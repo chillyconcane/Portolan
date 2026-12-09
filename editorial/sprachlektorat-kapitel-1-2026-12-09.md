@@ -24,3 +24,13 @@ Die vier Abschnitte sind sachlich, im Präsens und in der Herausgeberstimme gesc
 ## Ergebnis (erster Durchgang)
 
 Alle vier Abschnitte: **bestanden mit Hinweisen**, 29 offene Hinweise.
+
+## Korrekturschleife und Wiederholung
+
+Umgesetzt am 09.12.2026 (Commit `e061182`): b-001 bis b-028 wie vorgeschlagen, mit kleinen Anpassungen (b-004 ohne neue Steigerung, b-012 und b-018 ohne neue Häufigkeitsaussage, b-015 mit klarem Bezug). b-029 entschieden: nicht umgesetzt, weil „auszulegen“ die Aussage von „standhalten“ verschiebt.
+
+Unabhängige Wiederholungsprüfung (eigener Prüfdurchgang, Modellklasse mittel) auf Stand `e061182`: alle Umsetzungen ohne Bedeutungsänderung, keine verlorenen Einschränkungen. Sechs neue geringe Befunde aus der Korrektur selbst (b-030 bis b-035: Echos, „ist … zu“-Kette, „auf Jugo“ nach der Umstellung auf Scirocco) sind umgesetzt.
+
+## Ergebnis nach der Korrekturschleife
+
+1.1, 1.2, 1.3, 1.4: **bestanden**, keine offenen Befunde.

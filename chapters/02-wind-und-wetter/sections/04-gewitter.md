@@ -43,7 +43,7 @@ In einer Gewitterzelle steigt warme, feuchte Luft auf. Gleichzeitig kann durch N
 
 Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
 
-Wegen der seitlichen Ausbreitung der Böenfront zeigt der Wind vor dem Gewitter nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; die Lage auf einer vermeintlich freien Seite kann sich ändern.
+Wegen der seitlichen Ausbreitung der Böenfront zeigt der Wind vor dem Gewitter nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Richtung, in der sich die Böenfront ausbreitet, sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; die Lage auf einer vermeintlich freien Seite kann sich ändern.
 
 ### Schutzplatz oder Seeraum
 
@@ -61,4 +61,4 @@ Auch eine vertraute Ankerbucht ist nur dann ein geeigneter Schutz, wenn sie bei 
 
 Die Segelfläche ist rechtzeitig zu verkleinern oder die Segel sind vollständig zu bergen, bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline und Anschlagpunkt sind so zu wählen, dass ein Sturz über Bord möglichst verhindert wird.
 
-Bei Blitzgefahr sind Metallteile und elektrische Geräte möglichst nicht zu berühren, auch nicht unter Deck. Zu Mast, Wanten und deren Befestigungen ist besonders Abstand zu halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.
+Bei Blitzgefahr sind Metallteile und elektrische Geräte möglichst nicht zu berühren, auch nicht unter Deck. Besonders zu Mast, Wanten und deren Befestigungen ist Abstand zu halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.

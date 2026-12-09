@@ -249,3 +249,53 @@ befunde:
   alt: Anker, Kette, Leinen und gegebenenfalls die Boje müssen den zu erwartenden Belastungen standhalten.
   neu: Anker, Kette, Leinen und gegebenenfalls die Boje sind auf die zu erwartenden Belastungen auszulegen.
   status: entschieden
+- id: b-030
+  abschnitt: sec-02-01-bora
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholung, Der Wind und seine Wirkung] „starken Böen“ doppelt, Abschwächung von „besonders
+    heftige“.'
+  alt: In ihrem Einflussbereich ist mit starken Böen zu rechnen
+  neu: In ihrem Einflussbereich ist mit besonders heftigen Böen zu rechnen
+  status: erledigt
+- id: b-031
+  abschnitt: sec-02-01-bora
+  art: satzbau
+  schweregrad: gering
+  befund: '[Wiederholung, Vorzeichen und Törnplanung] Holprige „ist … zu“-Kette nach b-001.'
+  alt: Deshalb sind Prognosen regelmäßig zu aktualisieren und die Wetterentwicklung ist zu beobachten.
+  neu: Deshalb Prognosen regelmäßig aktualisieren und die Wetterentwicklung beobachten.
+  status: erledigt
+- id: b-032
+  abschnitt: sec-02-02-weitere-winde-und-gewitter
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholung, Entstehung und Wetterlage] „auf Jugo“ nach Umstellung auf Scirocco.'
+  alt: Nach dem Durchzug der Kaltfront kann auf Jugo rasch Bora folgen
+  neu: Nach dem Durchzug der Kaltfront kann auf den Scirocco rasch Bora folgen
+  status: erledigt
+- id: b-033
+  abschnitt: sec-02-02-weitere-winde-und-gewitter
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholung, Entstehung und Wetterlage] Wörtliche Wiederholung nach b-015.'
+  alt: Trübe Witterung und eingeschränkte Sicht sind bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
+  neu: die eingeschränkte Sicht ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
+  status: erledigt
+- id: b-034
+  abschnitt: sec-02-04-gewitter
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholung, Die Winde um die Gewitterzelle] „Ausbreitung der Böenfront“ doppelt nach b-023.'
+  alt: Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe.
+  neu: Auch die Zugrichtung der Zelle und die Richtung, in der sich die Böenfront ausbreitet, sind nicht
+    dasselbe.
+  status: erledigt
+- id: b-035
+  abschnitt: sec-02-04-gewitter
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholung, Schiff und Besatzung vorbereiten] Schwerfällige Voranstellung nach b-028.'
+  alt: Zu Mast, Wanten und deren Befestigungen ist besonders Abstand zu halten.
+  neu: Besonders zu Mast, Wanten und deren Befestigungen ist Abstand zu halten.
+  status: erledigt

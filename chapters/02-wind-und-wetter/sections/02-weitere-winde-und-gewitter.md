@@ -29,9 +29,9 @@ Siehe research/zusammenfuehrung.md und research/scirocco-quellenabgleich-2026-12
 
 Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet Süden. Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind entlang der Adria. An der mittleren und südlichen Adria tritt er häufiger und stärker auf als im Norden.
 
-Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Der Scirocco kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Trübe Witterung und eingeschränkte Sicht sind bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
+Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Der Scirocco kann dadurch feuchte, trübe Witterung und Regen mit sich bringen; die eingeschränkte Sicht ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
 
-Nach dem Durchzug der Kaltfront kann auf Jugo rasch Bora folgen, wenn auch nicht bei jeder Wetterlage. Den Wechsel, seine Vorzeichen und die Vorbereitung darauf beschreibt Abschnitt 1.1.
+Nach dem Durchzug der Kaltfront kann auf den Scirocco rasch Bora folgen, wenn auch nicht bei jeder Wetterlage. Den Wechsel, seine Vorzeichen und die Vorbereitung darauf beschreibt Abschnitt 1.1.
 
 ### Anlaufweg und Seegang
 
