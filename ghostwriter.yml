@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar."   # ein Satz
-  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Şarköy (Golf von Saros und Gelibolu-Halbinsel im Band 7 der Türkischen Ägäis). Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Gelibolu (Ort und Golf von Saros im Band 7 der Türkischen Ägäis); die Marmara-Küste der Gelibolu-Halbinsel zwischen Gelibolu und Şarköy gehört noch hierher. Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
