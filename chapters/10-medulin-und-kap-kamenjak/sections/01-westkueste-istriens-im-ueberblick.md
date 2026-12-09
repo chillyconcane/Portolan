@@ -2,11 +2,11 @@
 id: sec-10-01-westkueste-istriens-im-ueberblick
 number: '10.1'
 title: Südspitze Istriens im Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 10.1 Südspitze Istriens im Überblick

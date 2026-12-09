@@ -109,7 +109,7 @@ structure:
   - id: ch-02-triest
     title: Triest
     path: chapters/02-triest
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-sistiana-bis-barcola
       title: Sistiana bis Barcola
@@ -123,7 +123,7 @@ structure:
   - id: ch-03-koper-und-izola
     title: Koper und Izola
     path: chapters/03-koper-und-izola
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-koperski-zaliv
       title: Koprski zaliv
@@ -140,7 +140,7 @@ structure:
   - id: ch-04-piran-und-portoroz
     title: Piran und Portorož
     path: chapters/04-piran-und-portoroz
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-piranski-zaliv
       title: Piranski zaliv
@@ -154,7 +154,7 @@ structure:
   - id: ch-05-umag-und-novigrad
     title: Umag und Novigrad
     path: chapters/05-umag-und-novigrad
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-rt-savudrija
       title: Rt Savudrija
@@ -174,7 +174,7 @@ structure:
   - id: ch-06-porec
     title: Poreč
     path: chapters/06-porec
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-kueste-von-rt-zub-bis-porec
       title: Küste von Rt Zub bis Poreč
@@ -233,7 +233,7 @@ structure:
   - id: ch-10-medulin-und-kap-kamenjak
     title: Medulin und Kap Kamenjak
     path: chapters/10-medulin-und-kap-kamenjak
-    status: in_progress
+    status: approved
     sections:
     - id: sec-10-01-westkueste-istriens-im-ueberblick
       title: Südspitze Istriens im Überblick

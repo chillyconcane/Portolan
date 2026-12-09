@@ -2,11 +2,11 @@
 id: sec-06-02-luka-porec
 number: '6.2'
 title: Luka Poreč
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Luka Poreč
