@@ -81,49 +81,61 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-chios-stadt
+    public: true
     title: Chios-Stadt
     path: chapters/01-chios-stadt
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Chios-Stadt
       path: chapters/01-chios-stadt/sections/01-ueberblick.md
   - id: ch-02-oinousses
+    public: true
     title: Oinousses
     path: chapters/02-oinousses
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Oinousses und die beiden äußeren Passagen
       path: chapters/02-oinousses/sections/01-ueberblick.md
   - id: ch-03-volissos-und-die-westkueste
+    public: true
     title: Volissos und die Westküste
     path: chapters/03-volissos-und-die-westkueste
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Volissos und Nordwestküste
       path: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
   - id: ch-04-mesta-und-suedchios
+    public: true
     title: Mesta und Südchios
     path: chapters/04-mesta-und-suedchios
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Mesta und die südliche Inselküste
       path: chapters/04-mesta-und-suedchios/sections/01-ueberblick.md
     - id: sec-04-02-suedkueste-masticho-und-kalamoti
+      public: false
       title: Südküste, Masticho und Kalamoti
       path: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
   - id: ch-05-psara-und-antipsara
+    public: true
     title: Psara und Antipsara
     path: chapters/05-psara-und-antipsara
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Psara und seine Reede
       path: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
     - id: sec-05-02-antipsara-lageangabe-der-quelle
+      public: false
       title: 'Antipsara: Lageangabe der Quelle'
       path: chapters/05-psara-und-antipsara/sections/02-antipsara-lageangabe-der-quelle.md
 sources:
