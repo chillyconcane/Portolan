@@ -51,3 +51,21 @@ Befunddatei: `editorial/strukturlektorat-kapitel-1-2026-12-09.yml`.
 - Kapitel-README: nicht bestanden (b-003)
 
 **Kapitel 1 gesamt: nicht bestanden.** Prüfprotokoll mit Ergebnis `failed` und 14 offenen Hinweisen.
+
+## Korrekturschleife und Wiederholung
+
+Umgesetzt am 09.12.2026 (Commit `ec4065a`, Nachträge im folgenden Commit), Abschnitte 1.1 bis 1.4 waren bereits im Status `revision` und offen:
+
+- b-001: Küstenfunkstellen, Sendeplan, Kanalhinweis und NAVTEX nach 3.2 verschoben; in 1.1 bleiben der DHMZ-Satz zu Böen und der Verweis auf 3.2; Ausweichhafen-Absatz direkt hinter „… zu spät sein.“; „ohne Gewähr“ durch Prüfauftrag ersetzt.
+- b-002: abschnittseigene Ziele in 1.1 bis 1.4.
+- b-003: Absatz „Kapitelzusammenführung“ auf den Ist-Stand gebracht. Der Kapitelstatus bleibt unverändert; er ist Sache des Autors.
+- b-004, b-020: 1.4 gegliedert in „Schutzplatz oder Seeraum“, „Ankerplatz und Liegeplatz“, „Schiff und Besatzung vorbereiten“; nur verschoben.
+- b-005: Schlussabschnitt aufgelöst, Radar und Blitzinformation an „Entstehung und Entwicklung“, Verweis auf 3.2, Schlusssatz gestrichen.
+- b-006 bis b-013 wie vorgeschlagen; b-014 entschieden: keine Übersicht ohne Beleg, für das Kapitelziel nicht nötig.
+
+Unabhängige Wiederholungsprüfung (eigener Prüfdurchgang, Modellklasse groß) auf Stand `ec4065a`: 13 von 14 Befunden behoben, b-003 teilweise. Neue Befunde b-015 bis b-021 (abgerissener Verweis in 3.1, Doppelung im eingefügten Block in 3.2, Zeitstand, Restwiederholung in 1.1, Reihenfolge in 1.4, README) sind umgesetzt. Offen bleibt b-017 (Küstenfunk dreifach in Kapitel 3); er gehört zum Strukturlektorat von Kapitel 3.
+
+## Ergebnis nach der Korrekturschleife
+
+- 1.1, 1.2, 1.3, 1.4: **bestanden**, keine offenen Befunde.
+- Kapitel 1 gesamt: **bestanden mit Hinweisen** (1 offener Hinweis außerhalb des Kapitels, b-017).

@@ -53,12 +53,12 @@ Eine schnell ziehende Gewitterzelle ist mit einer Segelyacht kaum oder gar nicht
 
 Ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste.
 
+### Ankerplatz und Liegeplatz
+
+Auch eine vertraute Ankerbucht ist nur dann ein geeigneter Schutz, wenn sie bei den möglichen Windrichtungen ausreichend Deckung und Raum nach Lee bietet. Eine Winddrehung kann eine zuvor geschützte Küste zur Leeküste machen. Anker, Kette, Leinen und gegebenenfalls die Boje müssen den zu erwartenden Belastungen standhalten.
+
 ### Schiff und Besatzung vorbereiten
 
 Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig bergen – bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline und Anschlagpunkt müssen so gewählt sein, dass ein Sturz über Bord möglichst verhindert wird.
 
 Bei Blitzgefahr Metallteile und elektrische Geräte möglichst nicht berühren – auch nicht unter Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.
-
-### Ankerplatz und Liegeplatz
-
-Auch eine vertraute Ankerbucht ist nur dann ein geeigneter Schutz, wenn sie bei den möglichen Windrichtungen ausreichend Deckung und Raum nach Lee bietet. Eine Winddrehung kann eine zuvor geschützte Küste zur Leeküste machen. Anker, Kette, Leinen und gegebenenfalls die Boje müssen den zu erwartenden Belastungen standhalten.

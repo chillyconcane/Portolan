@@ -59,4 +59,4 @@ Vorhersagen helfen, ein mögliches Zeitfenster und betroffene Gebiete zu erkenne
 
 Bei stärkeren Böen oder ungünstigeren Bedingungen kann es notwendig sein, den Törn zu ändern, abzukürzen oder einen geeigneten Ausweichhafen anzulaufen. Ausweichmöglichkeiten gehören zur Vorbereitung und sind unterwegs neu zu bewerten. Ein Hafen oder Ankerplatz muss auch bei der zu erwartenden Wind- und Seegangslage erreichbar und geeignet sein. Eine windgeschützte Wasserfläche allein schließt heftige Böen nicht aus.
 
-Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen für die gesamte vorgesehene Route zur Vorbereitung; unterwegs kommen neuere Berichte und Warnungen hinzu. Die Küstenwindwarnungen des kroatischen Wetterdienstes DHMZ nennen auch Böen. Wetterdienste, Küstenfunkstellen und ihre Sendezeiten beschreibt Abschnitt 3.2.
+Die Küstenwindwarnungen des kroatischen Wetterdienstes DHMZ nennen auch Böen; zur Vorbereitung gehören sie für die gesamte vorgesehene Route. Wetterdienste, Küstenfunkstellen und ihre Sendezeiten beschreibt Abschnitt 3.2.

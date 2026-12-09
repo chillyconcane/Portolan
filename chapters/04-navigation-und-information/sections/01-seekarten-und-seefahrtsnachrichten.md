@@ -35,7 +35,7 @@ Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mari
 
 ### Kurzfristige Warnungen
 
-Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über UKW; Split Radio sendet zusätzlich NAVTEX. Sendezeiten und Kanäle stehen bei Plovput. Die Wetter-Sendezeiten sind auch in Abschnitt 1.1 genannt und vor Verwendung auf Aktualität zu prüfen.
+Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über UKW; Split Radio sendet zusätzlich NAVTEX. Sendezeiten und Kanäle stehen bei Plovput; die Sendezeiten der Wetterberichte nennt Abschnitt 3.2.
 
 Die HHI-Webübersicht der Funkwarnungen ist eine zusätzliche Informationsquelle für die Vorbereitung. Sie ersetzt das Verfolgen der Warnnachrichten über Küstenfunk nicht. Eine gespeicherte Liste ist nur ein Stand zu ihrem Abrufzeitpunkt.
 

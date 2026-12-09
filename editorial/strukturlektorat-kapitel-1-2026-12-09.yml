@@ -6,28 +6,28 @@ befunde:
   schweregrad: mittel
   befund: '[Vorzeichen und Törnplanung, Absätze 4–7] Der Block zu DHMZ, Küstenfunkstellen, Sendeplan und NAVTEX ist nicht borabezogen und doppelt 3.2 (anderer Zeitstand) sowie 1.4; er trennt außerdem den Ausweichhafen-Absatz von seinem Bezug.'
   richtung: Sendeplan, Kanalhinweis und NAVTEX nach 3.2 verschieben, in 1.1 nur Borabezogenes mit Verweis auf 3.2 behalten, Ausweichhafen-Absatz hinter „… zu spät sein.“ stellen; „ohne Gewähr“ durch Prüfauftrag ersetzen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-01-bora
   art: aufbau
   schweregrad: mittel
   befund: '[Ziel des Abschnitts in 1.1 bis 1.4] Alle vier Abschnitte tragen dieselbe Arbeitsregel als Ziel; sie grenzt die Abschnitte nicht ab.'
   richtung: Je Abschnitt ein eigenes Ziel aus dem vorhandenen Inhalt.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-01-bora
   art: kontinuitaet
   schweregrad: mittel
   befund: '[README, Kapitelzusammenführung und Kapitelstatus] Der Absatz meldet Lektorate und einen Quellenverweis der Fassung vom 06.12.; für die Fassung vom 07.12. gilt das nicht. Kapitelstatus ready_for_approval passt nicht zu vier offenen Abschnitten.'
   richtung: Absatz auf den Ist-Stand bringen; Kapitelstatus nur mit Freigabe ändern.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-04-gewitter
   art: aufbau
   schweregrad: mittel
   befund: '[Welche Richtung ist sicher?] Unter der Richtungsfrage stehen auch Segelbergen, Ausrüstung und Blitzschutz; der Seeraum-Absatz ist von Schutzplatz und Ausweichen getrennt.'
   richtung: In „Schutzplatz oder Seeraum“ und „Schiff und Besatzung vorbereiten“ teilen, nur verschieben.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-04-gewitter
   art: wiederholung
@@ -35,21 +35,21 @@ befunde:
   befund: '[Warnungen und Beobachtung] Schlussabschnitt wiederholt Beobachtung, Küstenfunk und „bevor die Böen eintreffen“ und endet mit einem mahnenden Satz.'
   richtung: Eigenes (Radar, Blitzinformation, Neubildung) an „Entstehung und Entwicklung“ anschließen, für Funk auf 3.2 verweisen, Schlusssatz streichen.
   alt: Schutz und Ausweichmöglichkeiten müssen feststehen, bevor die Böen eintreffen.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-02-01-bora
   art: aufbau
   schweregrad: gering
   befund: '[1.1 Der Wind und seine Wirkung; 1.2 Anlaufweg und Seegang; 1.3 Bedeutung für den Törn] Anlaufweg wird in 1.1 ohne Erklärung gebraucht, in 1.2 und 1.3 jeweils neu eingeführt.'
   richtung: Beim ersten Gebrauch in 1.1 einführen, danach nur verwenden.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: wiederholung
   schweregrad: gering
   befund: '[Wetterwechsel: vom Scirocco zur Bora] Wiederholt aus 1.1 Frontenlage, „nicht zwangsläufig“ und „rasch“ und verweist dann doch auf 1.1.'
   richtung: Auf einen Verweissatz am Ende von „Entstehung und Wetterlage“ kürzen.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: wiederholung
@@ -58,7 +58,7 @@ befunde:
   richtung: Seiche nur nennen; einheitlich „Windstau“ wie in 2.2.
   alt: Luftdruck, astronomische Tide und die nach einer Wetterstörung fortdauernde Eigenschwingung des Wassers, die Seiche, beeinflussen den Wasserstand zusätzlich.
   neu: Luftdruck, astronomische Tide und Seiche beeinflussen den Wasserstand zusätzlich.
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-02-01-bora
   art: aufbau
@@ -66,7 +66,7 @@ befunde:
   befund: '[Weiße und schwarze Bora: die Wetterlage, Absatz 3] „Tagbora“ und „Nachtbora“ werden nur zur Abgrenzung genannt, nicht erklärt, und unterbrechen den Gedanken.'
   richtung: Satz streichen.
   alt: Bezeichnungen wie „Tagbora“ und „Nachtbora“ sollten nicht mit der Einteilung in weiße und schwarze Bora verwechselt werden.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-02-01-bora
   art: ton
@@ -74,7 +74,7 @@ befunde:
   befund: '[Vom Jugo zur Bora, Absatz 2] Lehrsatz am Ende des Unterabschnitts, der Folgeabschnitt begründet dasselbe sachlich.'
   richtung: Streichen.
   alt: Die Gefahr liegt darin, den Windwechsel erst abzuwarten, statt vorher zu handeln.
-  status: offen
+  status: erledigt
 - id: b-011
   abschnitt: sec-02-03-maestral
   art: aufbau
@@ -83,7 +83,7 @@ befunde:
   richtung: Absätze 2 und 3 zusammenführen, Nachtsatz an Absatz 1, Schluss als Planungsaussage.
   alt: Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt.
   neu: Führt der Rückweg gegen Wind und Welle, gehört die Vorhersage für Windstärke und Seegang auch bei sommerlichem Wetter zur Etappenplanung.
-  status: offen
+  status: erledigt
 - id: b-012
   abschnitt: sec-02-04-gewitter
   art: aufbau
@@ -92,7 +92,7 @@ befunde:
   richtung: Folgesatz auf die Jahreszeit begrenzen; Überschrift auf Ankerplatz und Liegeplatz.
   alt: Unwetter sind damit weder auf den Hochsommer noch auf eine bestimmte Tageszeit beschränkt.
   neu: Unwetter sind damit nicht auf den Hochsommer beschränkt.
-  status: offen
+  status: erledigt
 - id: b-013
   abschnitt: sec-02-01-bora
   art: aufbau
@@ -101,11 +101,61 @@ befunde:
   richtung: Kurzbeschreibung um die Unterschiede zwischen Ost- und Westküste ergänzen.
   alt: Bora, Gebirgseinfluss und Böen, Wetterlagen und Windwechsel sowie Vorzeichen und Törnvorbereitung.
   neu: Bora, Gebirgseinfluss und Böen, Unterschiede zwischen Ost- und Westküste, Wetterlagen und Windwechsel sowie Vorzeichen und Törnvorbereitung.
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: book
   art: buchweit
   schweregrad: gering
   befund: '[Kapitel gesamt] Eine kompakte Einordnung der Winde nach Jahreszeit und Gebiet fehlt; für das Kapitelziel nicht zwingend.'
   richtung: Optional eine Übersicht nur aus vorhandenen Aussagen.
+  status: entschieden
+- id: b-015
+  abschnitt: sec-04-01-seekarten-und-seefahrtsnachrichten
+  art: aufbau
+  schweregrad: mittel
+  befund: '[Wiederholungsprüfung, 3.1 Absatz „Eine berichtigte Karte …“] Verweis auf Sendezeiten in 1.1 ist nach der Verschiebung (b-001) abgerissen.'
+  richtung: Verweis auf 3.2 umstellen.
+  alt: Die Wetter-Sendezeiten sind auch in Abschnitt 1.1 genannt und vor Verwendung auf Aktualität zu prüfen.
+  status: erledigt
+- id: b-016
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: wiederholung
+  schweregrad: mittel
+  befund: '[Wiederholungsprüfung, 3.2 Wetterbericht und Warnung] Der eingefügte Block doppelt den vorhandenen Plovput-Absatz (Wetterberichte mit Sturmwarnungen, dreimal Kanäle).'
+  richtung: Zu einem Absatz zusammenführen, keine Aussage streichen.
+  status: erledigt
+- id: b-017
+  abschnitt: book
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholungsprüfung, 3.1, 3.2, 3.3] Die drei Küstenfunkstellen samt NAVTEX stehen jetzt in drei Abschnitten von Kapitel 3; 3.2 und 3.3 fordern beide, Kanäle und Sendezeiten vorab zu ermitteln.'
+  richtung: Im Strukturlektorat von Kapitel 3 in 3.2 bündeln, 3.1 und 3.3 mit Verweis kürzen. Außerhalb von Kapitel 1.
   status: offen
+- id: b-018
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: kontinuitaet
+  schweregrad: gering
+  befund: '[Wiederholungsprüfung, 3.2] Abschnittsstand 7.12.2026, Sendeplan Stand 6.12.2026.'
+  richtung: Abweichenden Prüfstand des Sendeplans ausdrücklich kennzeichnen.
+  status: erledigt
+- id: b-019
+  abschnitt: sec-02-01-bora
+  art: wiederholung
+  schweregrad: gering
+  befund: '[Wiederholungsprüfung, 1.1 Vorzeichen und Törnplanung, letzter Absatz] Satz zur Vorbereitung wiederholt Absatz 2 und 3.2; nur der DHMZ-Satz ist borabezogen.'
+  richtung: Auf die borabezogene Aussage und den Verweis kürzen.
+  status: erledigt
+- id: b-020
+  abschnitt: sec-02-04-gewitter
+  art: aufbau
+  schweregrad: gering
+  befund: '[Wiederholungsprüfung, 1.4] „Ankerplatz und Liegeplatz“ bewertet den Schutzplatz, steht aber hinter „Schiff und Besatzung vorbereiten“.'
+  richtung: Direkt hinter „Schutzplatz oder Seeraum“ stellen, nur verschieben.
+  status: erledigt
+- id: b-021
+  abschnitt: sec-02-01-bora
+  art: kontinuitaet
+  schweregrad: gering
+  befund: '[Wiederholungsprüfung, Kapitel-README] Absatz „Kapitelzusammenführung“ ohne die Umgliederung vom 09.12.2026; Kapitelstatus ready_for_approval passt nicht zu vier Abschnitten in revision.'
+  richtung: Absatz ergänzen (erledigt). Den Kapitelstatus ändert nur der Autor; er wird beim Abschluss der Abschnitte durch Peter neu gesetzt.
+  status: erledigt

@@ -33,11 +33,9 @@ Stand der nachfolgend beschriebenen Angebote und Verfahren: 7. Dezember 2026.
 
 Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen zu lesen. Ausgabezeit, Vorhersagezeitraum und Gebietsgrenzen sind zu prüfen; bei Warnungen ist zusätzlich zu beachten, ob ein Endzeitpunkt genannt wird oder sie bis zur Aufhebung gelten. Ein Bericht für die gesamte Adria beschreibt nicht die Verhältnisse jeder einzelnen Einfahrt. Während des Törns muss die Besatzung neuere Berichte aufnehmen und Änderungen mit der Route und den Ausweichmöglichkeiten abgleichen.
 
-Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen Wetterberichte einschließlich Sturmwarnungen auf Kroatisch und Englisch. Die erreichbaren Sender und Kanäle sind schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen.
+Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** auf UKW Wetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten, auf Kroatisch und Englisch; Split Radio sendet Sicherheitsmeldungen auch über NAVTEX. Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort und Funkbedingungen ab. Die erreichbaren Sender und Kanäle sind deshalb schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen.
 
-Die kroatischen Küstenfunkstellen sind **Rijeka Radio, Split Radio und Dubrovnik Radio**. Sie senden auf UKW Seewetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten; Split Radio verbreitet Sicherheitsmeldungen auch über NAVTEX. Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort und Funkbedingungen ab.
-
-Sendezeiten der Wetterberichte, Stand 6. Dezember 2026, alle Zeiten **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
+Sendezeiten der Wetterberichte (abweichender Prüfstand: 6. Dezember 2026), alle Zeiten **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
 
 | Küstenfunkstelle | Sendezeiten UTC |
 | --- | --- |
