@@ -1106,3 +1106,17 @@ checks:
   report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
   note: Strukturlektorat Kapitel 6, Wiederholung nach Korrektur; Abschnitte bleiben offen
   notes: 0
+- id: pr-127
+  kind: language
+  scope:
+  - ch-06-porec
+  date: '2026-12-09'
+  result: passed
+  time: '11:45'
+  commit: 53c7d0cb1790d969d824d7baea41aa7c12a3572e
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:8815c600bb753bac
+    sec-06-02-luka-porec: sha256:6adff9fddae32285
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
+  report: editorial/sprachlektorat-kapitel-06-2026-12-09.md
+  note: Sprachlektorat Kapitel 6 (6.1 bis 6.3); b-001 bis b-010 umgesetzt, Struktur unabhängig nachgeprüft, zweite Prüfung nicht unabhängig

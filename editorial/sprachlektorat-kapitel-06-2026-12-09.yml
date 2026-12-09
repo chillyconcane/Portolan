@@ -1,0 +1,96 @@
+bericht: editorial/sprachlektorat-kapitel-06-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec
+  art: satzbau
+  schweregrad: gering
+  befund: Subjekt nachgestellt, langer Satz
+  alt: eine Nordkardinalbake an ihrer Nordwestseite und eine Westkardinalbake an ihrer Südwestseite bezeichnen sie.
+  neu: Sie ist mit einer Nordkardinalbake an der Nordwestseite und einer Westkardinalbake an der Südwestseite bezeichnet.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec
+  art: sprache
+  schweregrad: gering
+  befund: '"liegt" doppelt, "man" statt Infinitiv'
+  alt: Sie liegt an der riffgesäumten Küste; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein.
+  neu: Die Zufahrt führt durch den Riffgürtel; ohne Ortskenntnis bei Tag und nach aktueller Seekarte einlaufen.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-06-02-luka-porec
+  art: wiederholung
+  schweregrad: gering
+  befund: '"liegt" doppelt'
+  alt: und einem Riff, auf dem die Insel Sveti Nikola liegt.
+  neu: und der auf einem Riff gelegenen Insel Sveti Nikola.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-06-02-luka-porec
+  art: grammatik
+  schweregrad: gering
+  befund: Singular bei zwei Kanälen, Stand ohne "Stand", Lotsenform
+  alt: Der Hafen hört UKW-Kanal 10 und 16 ab (2025). / Lotsen kommen mit 24 Stunden Voranmeldung aus Pula.
+  neu: Der Hafen hört die UKW-Kanäle 10 und 16 ab (Stand 2025). / Lotsen kommen nach Anmeldung 24 Stunden im Voraus aus Pula.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-06-02-luka-porec
+  art: satzbau
+  schweregrad: gering
+  befund: ungleichartige Aufzählungspunkte
+  alt: Ansteuerung als Aufzählung
+  neu: Ansteuerung als Fließtext, Wortlaut unverändert
+  status: erledigt
+- id: b-006
+  abschnitt: sec-06-02-luka-porec
+  art: sprache
+  schweregrad: gering
+  befund: Einzelpunkt, Maß ohne Größe
+  alt: '- Größere Schiffe ankern WNW von Hrid Barbaran auf 22 m, guter Haltegrund.'
+  neu: Größere Schiffe ankern WNW von Hrid Barbaran in 22 m Tiefe auf gutem Haltegrund.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-06-02-luka-porec
+  art: ton
+  schweregrad: gering
+  befund: '"man" statt Infinitiv'
+  alt: erfragt man vor dem Ankern dort.
+  neu: vor dem Ankern dort erfragen.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: ton
+  schweregrad: gering
+  befund: '"Wer"-Satz statt Infinitiv'
+  alt: Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand.
+  neu: Ohne Ortskenntnis hier gut Abstand halten, sofern kein Hafen dieser Küste das Ziel ist.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: sprache
+  schweregrad: gering
+  befund: '"rund" bei Spanne'
+  alt: hat rund 180 bis 200 Plätze
+  neu: hat 180 bis 200 Plätze
+  status: erledigt
+- id: b-010
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: sprache
+  schweregrad: gering
+  befund: Quellenreferat im Lesetext
+  alt: angegeben werden bis 12 m Tiefe.
+  neu: die Tiefe soll bis 12 m betragen.
+  status: erledigt
+- id: b-011
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: wiederholung
+  schweregrad: gering
+  befund: '"Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen" fünfmal im Kapitel'
+  richtung: belassen, feste Leseraussage je Marina aus dem Strukturlektorat
+  status: entschieden
+- id: b-012
+  abschnitt: sec-06-02-luka-porec
+  art: ton
+  schweregrad: gering
+  befund: '"Poreč ist ein bedeutender Touristenort." zwischen Landmarken und Tiefen'
+  richtung: belassen, Inhalt
+  status: entschieden
