@@ -1,0 +1,91 @@
+bericht: editorial/kapitel-04-kapitellektorat-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-piranski-zaliv
+  absatz: 1
+  art: kontinuitaet
+  schweregrad: mittel
+  befund: Kap heißt in 1.1 und 5.1 Rt Gornja Savudrija; „Rt Savudrija“ ist dort der Name des Feuers auf Rt Far. (K-01)
+  richtung: Im ersten Satz den Kapnamen angleichen, Feuername im Absatz Ansteuerung belassen.
+  alt: zwischen Rt Savudrija im Südwesten
+  neu: zwischen Rt Gornja Savudrija im Südwesten
+  status: offen
+- id: b-002
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Kennungen mit und ohne Leerzeichen vor „s“; dasselbe Feuer Rt Savudrija in 4.1 „Fl(3)W 15s“, in 5.1 „Fl(3)W 15 s“. Kapitel 3, 4, 9 ohne, übrige überwiegend mit Leerzeichen. (K-02)
+  richtung: Bandweit eine Schreibweise festlegen und in einem Durchgang angleichen; Vorschlag mit Leerzeichen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-02-piran
+  art: fakt
+  schweregrad: mittel
+  befund: Molenfeuer Piran ohne Höhe und Tragweite, alle anderen Feuer im Kapitel und in 3.3 mit. (K-03)
+  richtung: Aus Pub. 113 Nr. 11852 und 11856 ergänzen; Faktenpunkt #1305.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-piran
+  art: fakt
+  schweregrad: mittel
+  befund: „Nordspitze der Halbinsel“ für Rt Madona; nach Karte West- bzw. Nordwestspitze. Zusammen mit F-2 kein stimmiges Lagebild. (K-04)
+  richtung: Gegen Seekarte 02 und Pub. 131 Abschn. 20.18 prüfen, mit F-2 korrigieren; Faktenpunkt #1305.
+  frage: Ist Rt Madona die Nord- oder die Westspitze der Halbinsel?
+  status: offen
+- id: b-005
+  abschnitt: sec-04-03-portoroz
+  absatz: 1
+  art: aufbau
+  schweregrad: mittel
+  befund: Portoroški zaliv erscheint ohne Bezug zum Piranski zaliv. (K-05)
+  richtung: Beim ersten Vorkommen als Teilbucht einordnen.
+  alt: im Westen des Portoroški zaliv bezeichnet
+  neu: im Westen des Portoroški zaliv, der Teilbucht vor dem Ort, bezeichnet
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-piranski-zaliv
+  art: aufbau
+  schweregrad: mittel
+  befund: Aussagen zum Ankern auf „Wind und Seegang“ und „Ankern, Sperr- und Schutzgebiete“ verteilt; der Windsatz setzt einen Ankerplatz voraus, den der Ankerteil erst danach ausschließt. (K-06)
+  richtung: Satz „Einen bei allen Windrichtungen geschützten Ankerplatz …“ in den Ankerteil nach „Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt.“ verschieben.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-03-portoroz
+  art: kontinuitaet
+  schweregrad: gering
+  befund: Grenzabfertigungshinweis in 4.2 mit, in 4.3 ohne zuständige Stelle. (K-07)
+  richtung: In 4.3 wie in 4.2 die slowenische Polizei nennen; inhaltlich hängt der Satz an b-005 in #1305.
+  alt: klärt vor dem Anlaufen, ob in Portorož eine Grenzabfertigung möglich ist
+  neu: klärt vor dem Anlaufen mit der slowenischen Polizei, ob in Portorož eine Grenzabfertigung möglich ist
+  status: offen
+- id: b-008
+  abschnitt: sec-04-01-piranski-zaliv
+  art: kontinuitaet
+  schweregrad: gering
+  befund: „Überblicksband der Serie“ in 4.1, „Überblicksband der Serie Adria“ in 3.4. (K-08)
+  richtung: Angleichen.
+  alt: behandelt der Überblicksband der Serie.
+  neu: behandelt der Überblicksband der Serie Adria.
+  status: offen
+- id: b-009
+  abschnitt: sec-04-02-piran
+  art: aufbau
+  schweregrad: mittel
+  befund: Küste zwischen Izola und Rt Madona (Strunjan, Landschaftspark Strunjan, Fiesa) fehlt im Band; Ansteuerung Piran nur von Norden oder Westen. (K-09)
+  richtung: Im Nachlauf klären; bei Stoff kurzer Teil am Ende von 3.3 oder Ansteuerung „von Osten“ in 4.2. Faktenpunkt #1305.
+  frage: Gelten zwischen Izola und Piran Fahr- oder Ankerbeschränkungen (Landschaftspark Strunjan), die ins Buch gehören?
+  status: offen
+- id: b-010
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Kapitel-README Kapitel 4, Ziel und Kurzbeschreibung wortgleich; Kapitel 3 und 5 nennen ein Leserziel. (K-10)
+  richtung: Ziel als Leserziel fassen; ohne Öffnen der Abschnitte.
+  status: offen
+- id: b-011
+  abschnitt: book
+  art: kontinuitaet
+  schweregrad: gering
+  befund: story/places.yml nach Umgliederung veraltet (Stadthafen Piran auf 4.3, short-Texte 3.4/4.1/4.3); Rt Madona, Rt Bernardin, Portoroški zaliv, Sečovlje ohne Eintrag. (K-11)
+  richtung: Einträge nachziehen, neue Positionen nur aus Quelle.
+  status: offen
