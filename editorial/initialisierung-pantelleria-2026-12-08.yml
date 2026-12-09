@@ -1,0 +1,62 @@
+bericht: editorial/initialisierung-pantelleria-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Meeresschutzgebiet Isole Pelagie: Regolamento 2008 und Disciplinare 2026 eingearbeitet (Ankerflächen, Gebühren,
+    100-m-Abstand, Schildkrötenschutz). Offen: Zonengrenzen A–C (Zonenkarte nur als Bild, DM 21.10.2002 nicht gelesen), Eckpunkte
+    Cala Pulcino im Disciplinare offenbar fehlerhaft.'
+  richtung: 'Nachlauf mit sichtbarem Browserfenster: Zonenkarte ansehen, Zonen in 3.1 beschreiben; Cala Pulcino bei der Verwaltung
+    klären.'
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Lampedusa und Linosa: Sperrflächen Albero Sole (35/2024), Cala Croce (16/2026) eingearbeitet. Offen: Yachtliegeplätze,
+    Betreiber, Versorgung; Meldepflicht für ausländische Sportboote; Verordnungen 15/2009 und 19/2014 (Bildscans) und Hafenordnung
+    10/2007 (zip) nicht gelesen.'
+  richtung: 'Nachlauf: Hafenordnung des Ufficio Circondariale Marittimo Lampedusa (guardiacostiera.gov.it) und Betreiberangaben;
+    in 3.1 einarbeiten.'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Secca di Campobello: Verordnung 32/2025 des UCM Pantelleria gelesen (Sperrfläche bis 15.06.2034, Eckpunkte) und
+    in 2.1 eingearbeitet (Nachlauf 09.12.2026).'
+  richtung: 'Nachlauf: Dekret (regione.sicilia.it) und Verordnung des Hafenamts Pantelleria lesen; Ankerplatz Campobello anpassen.'
+  status: erledigt
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pantelleria: Meldepflicht 26/2017 und Anlegestellen 16/2023 eingearbeitet. Offen: Lage der sechs Ankergebiete und
+    Hafenordnung (Verordnung 06/2021) sowie Regeln für Sportboote (08/2021), beide Bildscans; Liegeplätze und Versorgung Porto
+    di Pantelleria und Scauri.'
+  richtung: Nachlauf mit sichtbarem Browserfenster (Bildscans lesen) und Betreiberangaben.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Lagertanker Tazerka bei 36°36'N 11°41'E nur nach Pub. 131 (Stand 2025); ob er noch liegt, nicht geprüft.
+  richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III.'
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Positionen: 12 von 24 Orten mit Übersichtspunkt aus Pub. 131; Kaps und Häfen ohne eigene Position (Punta Tracino,
+    Punta Bue Marino, Porto Dietro Isola, Porto di Scauri u. a.).'
+  richtung: Korrekturlauf mit OSM; confirmed setzt nur Peter.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Zweitquellen je Abschnitt (amtlich, ergänzend) nur für 3.1 (Regolamento); 1.1 ohne amtliche Zweitquelle; Forenbereiche
+    nicht in #1083 vorgemerkt; EU-Grundlagen np-20261207-eu-grundlagen nicht abgeglichen.'
+  richtung: 'Nachlauf und Queue #1083.'
+  status: offen

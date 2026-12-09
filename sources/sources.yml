@@ -39,3 +39,132 @@ references:
       - 12
       - 4
   note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-decree-amp-pelagie-regolamento
+  type: legislation
+  title: Decreto 4 febbraio 2008, Approvazione del regolamento di disciplina dell'area marina protetta «Isole Pelagie» (GU n. 129 del 4.6.2008)
+  author:
+  - literal: Ministero dell'ambiente e della tutela del territorio e del mare
+  URL: https://www.mase.gov.it/sites/default/files/dm_04_02_2008_amp_pelagie.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Regolamento der AMP Isole Pelagie; Fassung der Gazzetta Ufficiale (Druck 29.05.2014). Spätere Änderungen und Verfügungen der Verwaltung (Gemeinde Lampedusa e Linosa) nicht geprüft.
+  gw:
+    kind: decree
+    license: Amtliches Werk (Gesetzes- und Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ministero dell'ambiente e della tutela del territorio e del mare, Gazzetta Ufficiale n. 129 del 4.6.2008
+    version_date: '2008-02-04'
+- id: src-decree-amp-pelagie-disciplinare
+  type: legislation
+  title: Disciplinare integrativo al Regolamento di esecuzione e organizzazione dell'AMP Isole Pelagie 2026
+  author:
+  - family: Comune di Lampedusa e Linosa
+    given: Ente gestore AMP Isole Pelagie
+  URL: https://www.ampisolepelagie.it/wp-content/uploads/2026/06/disciplinare_2026_MASE.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Comune di Lampedusa e Linosa, Ente gestore AMP Isole Pelagie
+    version_date: '2026-04-21'
+- id: src-decree-ucm-pantelleria-ord-32-2
+  type: legislation
+  title: Ufficio Circondariale Marittimo Pantelleria, Ordinanza n. 32/2025 (Progetto PANTHER, Interdizione specchio acqueo Secca di Campobello)
+  author:
+  - literal: Ufficio Circondariale Marittimo Pantelleria
+  URL: https://www.guardiacostiera.gov.it/portale/documents/116045/698997/Progetto+PANTHER+%E2%80%93+Interdizione+specchio+acqueo+per+attivit%C3%A0+tecnicoscientifiche.pdf/a27dea7d-3f79-1dc3-27cd-55295e26e03e
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ufficio Circondariale Marittimo Pantelleria
+    version_date: '2025-12-31'
+- id: src-decree-ucm-pantelleria-ord-26-2
+  type: legislation
+  title: Ufficio Circondariale Marittimo Pantelleria, Ordinanza n. 26/2017 (Ingresso acque del Circondario di unità battenti bandiera straniera)
+  author:
+  - literal: Ufficio Circondariale Marittimo Pantelleria
+  URL: https://www.guardiacostiera.gov.it/portale/documents/116045/698997/ORD+26+del+06-11-20217++disciplina+ingresso+acque+del+circondario+marittimo+pantelleria+di+unit%C3%A0+battenti+bandiera+straniera.pdf/3a6f161e-8973-06fe-ed66-09fa69ee57ef
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ufficio Circondariale Marittimo Pantelleria
+    version_date: '2017-11-06'
+- id: src-decree-ucm-pantelleria-ord-16-2
+  type: legislation
+  title: Ufficio Circondariale Marittimo Pantelleria, Ordinanza n. 16/2023 (Regolamentazione degli approdi)
+  author:
+  - literal: Ufficio Circondariale Marittimo Pantelleria
+  URL: https://www.guardiacostiera.gov.it/portale/documents/116045/698997/Ord+16+del+07-07-2023+regolamentazione+degli+approdi+del+Circondario+Marittimo+di+Pantelleria.pdf/9f2de536-f597-7d41-af04-ade8ef38d739
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ufficio Circondariale Marittimo Pantelleria
+    version_date: '2023-07-07'
+- id: src-decree-ucm-lampedusa-ord-35-202
+  type: legislation
+  title: Ufficio Circondariale Marittimo Lampedusa, Ordinanza n. 35/2024 (Interdizione specchio acqueo Contrada Albero Sole)
+  author:
+  - literal: Ufficio Circondariale Marittimo Lampedusa
+  URL: https://www.guardiacostiera.gov.it/portale/documents/315192/2278710/35_2024_Interdizione+specchio+acqueo+C.da+Albero+Sole.pdf/cdbed490-856b-1960-2ba0-36ff57539936
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ufficio Circondariale Marittimo Lampedusa
+    version_date: '2024-09-23'
+- id: src-decree-ucm-lampedusa-ord-16-202
+  type: legislation
+  title: Ufficio Circondariale Marittimo Lampedusa, Ordinanza n. 16/2026 (Interdizione Cala Croce)
+  author:
+  - literal: Ufficio Circondariale Marittimo Lampedusa
+  URL: https://www.guardiacostiera.gov.it/portale/documents/315192/8693241/0.+ORDINANZA+di+interdizione+n.+16.26_Firmato.pdf/684eb5c8-d543-ce59-4213-a046f0588d90
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: decree
+    license: Amtliches Werk (Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ufficio Circondariale Marittimo Lampedusa
+    version_date: '2026-04-09'

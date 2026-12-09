@@ -1,0 +1,127 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 6
+  uebereinstimmend: 6
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Isola di Lampedusa / Capo Grecale
+  nr: '10444'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 35°31,0′N 12°37,9′E
+    feuerhoehe_m: 82
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 22
+  text_kennung:
+  - Fl W 5s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 110, 82 m; Liste: Feuerhöhe 82 m, Bauwerk 18.9 m'
+- id: fa-02
+  ort: Isola di Lampedusa / Lampedusa, on Punta Maccaferri, entrance, E
+  nr: '10448'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 35°29,6′N 12°36,2′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 5s
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 5s
+  - F R
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 5s
+  - F R
+  - Fl G 3s
+  - Fl R 5s
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 133, 14, 17, 7, 80 m; Liste: Feuerhöhe 17 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Isola di Linosa / Punta Beppe Tuccio
+  nr: '10468'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 35°52,2′N 12°52,6′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(4) W 20s
+  - Fl W 5s
+  - Fl(4) W 20s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 17, 32, 9 m; Liste: Feuerhöhe 32 m, Bauwerk 17.1 m'
+- id: fa-04
+  ort: ISOLE PELAGIE / Isolotto Lampione
+  nr: '10476'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 35°32,9′N 12°19,2′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 133, 40 m; Liste: Feuerhöhe 40 m, Bauwerk 6.1 m'
+- id: fa-05
+  ort: ISOLA DI PANTELLARIA / Punta Spadillo
+  nr: '10480'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°49,3′N 12°00,7′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 24
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 21, 49, 50 m; Liste: Feuerhöhe 50 m, Bauwerk 21.0 m'
+- id: fa-06
+  ort: ISOLA DI PANTELLARIA / Punta Tracino
+  nr: '10484'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°47,9′N 12°02,9′E
+    feuerhoehe_m: 49
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 27, 320, 35, 49 m; Liste: Feuerhöhe 49 m, Bauwerk 7.0 m'
