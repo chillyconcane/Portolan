@@ -81,38 +81,47 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-san-felice-circeo-und-terracina
+    public: true
     title: San Felice Circeo und Terracina
     path: chapters/01-san-felice-circeo-und-terracina
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Circeo und Terracina
       path: chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md
   - id: ch-02-ponza-und-palmarola
+    public: true
     title: Ponza und Palmarola
     path: chapters/02-ponza-und-palmarola
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Ponza und Palmarola
       path: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
   - id: ch-03-ventotene-und-santo-stefano
+    public: true
     title: Ventotene und Santo Stefano
     path: chapters/03-ventotene-und-santo-stefano
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Ventotene und Santo Stefano
       path: chapters/03-ventotene-und-santo-stefano/sections/01-ueberblick.md
   - id: ch-04-gaeta-und-formia
+    public: true
     title: Gaeta und Formia
     path: chapters/04-gaeta-und-formia
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Gaeta, Formia und die große Reede
       path: chapters/04-gaeta-und-formia/sections/01-ueberblick.md
     - id: sec-04-02-reedeplaetze-und-schutzflaechen
+      public: false
       title: Reedeplätze und Schutzflächen
       path: chapters/04-gaeta-und-formia/sections/02-reedeplaetze-und-schutzflaechen.md
 public:
