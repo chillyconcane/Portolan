@@ -2,22 +2,22 @@
 id: sec-09-03-hafen
 number: '9.3'
 title: Hafen
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.3 Hafen
 
 ## Ziel des Abschnitts
 
-Äußerer und innerer Hafen Pula, Inseln, Tiefen und gewerbliche Hafenanlagen.
+Zeigt, wie der Hafen gegliedert ist, wo die Berufsschifffahrt liegt und wo eine Yacht festmachen kann.
 
 ## Kurzbeschreibung
 
-Äußerer und innerer Hafen Pula, Inseln, Tiefen und gewerbliche Hafenanlagen.
+Äußerer und innerer Hafen mit Inseln, Tiefen und Feuern, gewerbliche Anlagen, Hafenbehörde, ACI Marina Pula und Marina Polesana.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,11 +25,34 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
 
+**Überarbeitung 09.12.2026 nach Strukturlektorat** (Bericht `editorial/kapitel-09-strukturlektorat-2026-12-09.md`): Hafenbehörde, ACI Marina Pula und Marina Polesana aus 9.4 hierher, Stand an die Angaben (b-002, b-007); Wellenbrechersatz nach 9.2 (b-004); Feuer im Hafen ergänzt (b-003). Belege: Pub. 131 (2025) Abschn. 20.10, S. 469–470. Pub. 113 (Nov. 2025) Nr. 12008, 12012, 12016, 12020, 12024, 12032. Marina Polesana: Betreiberseite Marina 21, direkt gelesen 05.12.2026 (siehe Nachrecherche in 9.4).
+
 ## Manuskript
 
-Ein Wellenbrecher von Rt Kumpar nach NNW verengt die Einfahrt auf etwa 450 m. Die Inselchen Sveta Katarina und Sveti Andrija und die flache Landzunge Sveti Petar mit einem Zementwerk teilen den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen eine Marina, der Marinestützpunkt und mehrere Umschlaganlagen.
+Hinter der Einfahrt (9.2) teilen die Inselchen Sveta Katarina und Sveti Andrija und die flache Landzunge Sveti Petar mit einem Zementwerk den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen eine Marina, der Marinestützpunkt und mehrere Umschlaganlagen.
 
 - Im äußeren Hafen nimmt die Tiefe von 37 m in der Einfahrt auf 22 m südlich von Sveti Andrija ab. Große Schiffe fahren südlich und östlich dieser Insel mit über 18 m Wasser.
 - In der Mitte des inneren Hafens nimmt die Tiefe von 27 auf 9 m ab.
 - An der Ostseite des äußeren Hafens, 1 sm SO von Rt Kristo, liegt ein Ölsteg mit Tanklager.
 - Die Kais vor der Stadt haben 3 bis 6,1 m Tiefe und werden von Fähren, Fischern und Küstenschiffen genutzt.
+
+### Luka Pula – Feuer im Hafen
+
+- Sveta Katarina, Südseite: Fl R 2s, 6 m, 1 sm; etwa 80 m ENE ein zweites Feuer Fl R 2s, 6 m, 1 sm.
+- Sveti Andrija, Nordseite: Fl G 2s, 7 m, 1 sm; Südseite: Fl R 5s, 5 m, 4 sm.
+- Uljanik: Fl G 2s, 7 m, 3 sm.
+- Handelshafen, Gat Rijeka: Fl W 5s, 7 m, 3 sm.
+
+Kennungen nach Stand November 2025.
+
+### Luka Pula – Hafenbehörde
+
+Für die Hafenmeisterei Pula ist UKW-Kanal 9 verzeichnet, für die Lotsenstation Kanal 8 (2025). Eine erforderliche Grenzabfertigung und der dafür zugelassene Anlaufpunkt sind gesondert zu klären.
+
+### ACI Marina Pula
+
+- ACI Marina Pula an der Riva im Stadtzentrum, ganzjährig: rund 190 Plätze, UKW 17 (Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt).
+
+### Marina Polesana
+
+- Marina Polesana an der Nordseite der Luka Pula (Vallelunga): nach dem Betreiber Marina 21 rund 400 Plätze im Wasser und gut 40 an Land, UKW 17 (abgerufen 5. Dezember 2026). Maximallänge und Tiefe nennt der Betreiber nicht.

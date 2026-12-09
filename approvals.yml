@@ -2676,3 +2676,24 @@ entries:
   by: chat
   commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
   note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977
+- kind: section
+  action: revoked
+  id: sec-09-01-ueberblick
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-09-02-ansteuerung
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-09-03-hafen
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
