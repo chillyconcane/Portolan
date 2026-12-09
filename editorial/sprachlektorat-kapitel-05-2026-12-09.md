@@ -62,4 +62,4 @@ Kapitel 5 nach den Korrekturen vollständig neu gelesen (5.1 bis 5.5). Bezüge e
 
 ## Abschluss der Abschnitte
 
-5.1 bis 5.5 sind für die Korrekturen geöffnet (`status: revision`) und bleiben offen, bis Peter das Schließen im Thread bestätigt. Danach Freigabeeinträge mit neuem Fingerabdruck in `approvals.yml`.
+5.1 bis 5.5 sind für die Korrekturen geöffnet (`status: revision`) und bleiben offen, bis die Schlusskorrektur bestanden ist; schließen nur Peter. Danach Freigabeeinträge mit neuem Fingerabdruck in `approvals.yml`.
