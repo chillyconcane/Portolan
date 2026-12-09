@@ -2547,3 +2547,18 @@ checks:
     sec-06-01-laenderbezogener-abgleich: sha256:4253ceb076179ce0
   report: editorial/adria-nationaler-nachabgleich-2026-12-07.md
   note: Erneuter gezielter nationaler Abgleich; Abschnitt vollständig manuell gelesen und angrenzenden VTS-Text abgeglichen. Sechs Gruppen weiter teilweise offen.
+- id: pr-178
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: failed
+  time: '11:40'
+  commit: 3a2fcff960f483f99a9a666d679ef869ba039411
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/strukturlektorat-kapitel-1-2026-12-09.md
+  notes: 14
