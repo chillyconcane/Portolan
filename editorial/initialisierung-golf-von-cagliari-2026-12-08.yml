@@ -8,7 +8,9 @@ befunde:
     Zonen und Regeln für Ankern, Fahren und Festmachen nicht im Wortlaut gelesen; mase.gov.it und ampcapocarbonara.it aus
     der Cloud gesperrt. Ankerplatz Golfo di Carbonara steht deshalb nur mit Vorbehalt im Text.'
   richtung: 'Nachlauf im Browser: Dekret und Zonenkarte lesen, Zone des Ankerplatzes vor der Fortezza Vecchia bestimmen, Regeln
-    in 1.1 einarbeiten.'
+    in 1.1 einarbeiten. Nachlauf 09.12.2026: Disciplinare 2026 (Prot. 1576 vom 28.01.2026) und REO 2017 (DM 111/2017) gelesen und in 1.1
+    eingearbeitet (Zonenregeln, Ankerflächen Campulongu und Porto Giunco, Bojenfelder, Spiaggia del Riso). Offen: Lage des Ankerplatzes
+    vor der Fortezza Vecchia gegenüber der Ankerfläche Campulongu (Zonenkarte ist eine Grafik, vor Ort prüfen); Dekret 2012 ist ein Scan.'
   status: offen
 - id: b-002
   abschnitt: sec-01-01-ueberblick
@@ -16,7 +18,11 @@ befunde:
   schweregrad: wesentlich
   befund: 'Yachtliegeplätze Cagliari (Su Siccu, Sant''Elmo, Marina Piccola): Betreiber, Gastplätze, Tiefen, Funk und Versorgung
     nicht belegt; Betreiberseiten aus der Cloud gesperrt. Meldepflicht an VTS-Punkten P und Y für Sportboote ungeklärt.'
-  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten.'
+  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten. Nachlauf 09.12.2026: Seiten
+    der Stadt Cagliari (cagliariturismo.comune.cagliari.it) zu Su Siccu, Sant''Elmo und Marina Piccola gelesen und in 1.1 eingearbeitet
+    (Plätze, Ausstattung, Telefon, 3 kn und Ankerverbot im Hafen). Hafenordnung Ord. 50/2024 (Capitaneria Cagliari) gelesen und
+    eingearbeitet: Meldung bei der Einsatzzentrale nur für Sportboote ohne Yachthafenziel, 6 kn, Precautionary Area. Offen: Gastplätze, Tiefen,
+    Funk der Yachthäfen; Ord. 23/2026 und 24/2026 (Festmacherdienst) und 125/2026 nicht ausgewertet.'
   status: offen
 - id: b-003
   abschnitt: sec-01-01-ueberblick
@@ -24,7 +30,7 @@ befunde:
   schweregrad: gering
   befund: Naturschutzgebiet zwischen Punta Zavorra und Capo Sant'Elia nur nach Pub. 131 (eingeschränkte Fischerei); Art und
     Zuständigkeit amtlich nicht bestätigt.
-  richtung: 'Nachlauf: Regione Sardegna oder Capitaneria Cagliari.'
+  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Zweite Suche: Land ist als Gebiet "Monte Sant''Elia, Cala Mosca e Cala Fighera" mit Managementplan geschützt (Zugang und Wandern, Dekret 23.09.2025), zu Seeregeln nichts. Befund Prüf-Thread: ZSC ITB042243 (Monte Sant''Elia, Cala Mosca e Cala Fighera, ca. 27 ha, vor allem Land; Managementplan Dekret 1226/Dec. A7 vom 30.03.2023, Träger Gemeinde Cagliari), größeres Natura-2000-Gebiet Costa di Cagliari ITB040021 mit ungeklärtem Meeresanteil. Ankern: kein belegtes Meeresschutzgebiet mit Ankerverbot, Zuständigkeit Capitaneria Cagliari. Unbestätigt (Presse): 50 m Fahr-/Halteverbot zur Küste zwischen Marina Piccola und Sant''Elia. Art und Zuständigkeit des Meeresteils nicht amtlich belegt, bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -34,17 +40,20 @@ befunde:
     Sant''Antioco 2025, Zone Charlie 311); Gebiete, Zeiten und aktueller Stand nicht gelesen. Anker- und Fischereiverbotsgebiet
     am Kap nur nach Seekarte/Pub. 131.'
   richtung: 'Nachlauf: Verordnungen der Capitanerie Cagliari und Sant''Antioco und Navigationswarnungen; Sperrgebiet und Ankerfähigkeit
-    von Porto di Teulada, Cala Brigantina und Porto Scudo festlegen.'
+    von Porto di Teulada, Cala Brigantina und Porto Scudo festlegen. Nachlauf 09.12.2026: Ordinanze Capitaneria Cagliari 132/2021
+    (dauerhaft), 28/2026 (Zone Charlie 311) und 222/2026 (Bonifica Delta) gelesen und in 3.1 eingearbeitet. Ord. 15/2026 (Zone Echo 311) und
+    Sant''Antioco 42/2021 und 53/2026 ebenfalls eingearbeitet. Ord. 214/2026 (Nachtsperre), 19/2026 und 54/2026 (Porto di Teulada) sowie
+    Sant''Antioco 25/2020 (Regeln für Freizeitboote westlich des Kaps) in 3.1 eingearbeitet. Offen: Sant''Antioco 50/2026 nicht vorhanden,
+    Ankerfähigkeit von Cala Brigantina, Porto Scudo und Porto di Teulada nicht belegt. Die Ordinanza Canale Porto Pino vom 21.04.2026
+    (Kanal bei Sant''Anna Arresi gesperrt, Ende offen) gehört in den Band Sant''Antioco.'
   status: offen
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: 'Feuerzuordnung: Pub. 113 Nr. 8449/8449.1 (''Cala Verde'', 38°59''N 9°00''E, unter Capo Spartivento) und Nr. 8445/8446
-    (38°55,6''N 8°43,3''E, unter GOLFO DI PALMAS) gehören nach Lage zu Kleinhäfen bei Capo di Pula bzw. am Kopf des Golfo
-    di Teulada; Hafennamen offen, daher nicht im Text.'
-  richtung: Am Original der Liste und der Seekarte prüfen; Häfen ggf. als eigene Orte aufnehmen.
-  status: offen
+  befund: 'Feuerzuordnung: Pub. 113 Nr. 8445/8446 sind die Molenfeuer von Porto di Teulada, Nr. 8449/8449.1 die Molenfeuer von Cala Verde (Touristenhafen, rund 1 sm westlich von Capo di Pula).'
+  richtung: 'Nachlauf 09.12.2026: In der Liste nachgelesen und in 3.1 bzw. Kapitel 2 eingearbeitet.'
+  status: erledigt
 - id: b-006
   abschnitt: book
   art: buchweit
