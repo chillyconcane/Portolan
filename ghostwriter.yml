@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-ghazaouet-und-die-iles-habibas
+    public: true
     title: Ghazaouet und die Îles Habibas
     path: chapters/01-ghazaouet-und-die-iles-habibas
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Ghazaouet: Hafen und Reede'
       path: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
     - id: sec-01-02-habibas-und-die-inselgefahren
+      public: false
       title: Habibas und die Inselgefahren
       path: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
   - id: ch-02-beni-saf
+    public: true
     title: Beni Saf
     path: chapters/02-beni-saf
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Beni Saf: Einfahrt und Versandung'
       path: chapters/02-beni-saf/sections/01-ueberblick.md
     - id: sec-02-02-rachgoun-und-die-westliche-kueste
+      public: false
       title: Rachgoun und die westliche Küste
       path: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
   - id: ch-03-oran-und-mers-el-kebir
+    public: true
     title: Oran und Mers el-Kébir
     path: chapters/03-oran-und-mers-el-kebir
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Golfe d’Oran und Mers el-Kébir
       path: chapters/03-oran-und-mers-el-kebir/sections/01-ueberblick.md
     - id: sec-03-02-oran-handelsbecken-strom-und-reede
+      public: false
       title: 'Oran: Handelsbecken, Strom und Reede'
       path: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
   - id: ch-04-arzew-und-mostaganem
+    public: true
     title: Arzew und Mostaganem
     path: chapters/04-arzew-und-mostaganem
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Arzew und Bethioua
       path: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
     - id: sec-04-02-mostaganem
+      public: false
       title: Mostaganem
       path: chapters/04-arzew-und-mostaganem/sections/02-mostaganem.md
 public:
