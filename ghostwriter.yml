@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-saintes-maries-de-la-mer-und-die-rhone-muendungen
+    public: true
     title: Saintes-Maries-de-la-Mer und die Rhône-Mündungen
     path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Saintes-Maries und Petit Rhône
       path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/01-ueberblick.md
     - id: sec-01-02-beauduc-faraman-und-grand-rhone
+      public: false
       title: Beauduc, Faraman und Grand Rhône
       path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
   - id: ch-02-port-saint-louis-du-rhone
+    public: true
     title: Port-Saint-Louis-du-Rhône
     path: chapters/02-port-saint-louis-du-rhone
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Canal Saint-Louis statt Flussbarre
       path: chapters/02-port-saint-louis-du-rhone/sections/01-ueberblick.md
     - id: sec-02-02-schleuse-und-aussenbereich
+      public: false
       title: Schleuse und Außenbereich
       path: chapters/02-port-saint-louis-du-rhone/sections/02-schleuse-und-aussenbereich.md
   - id: ch-03-golfe-de-fos-und-port-de-bouc
+    public: true
     title: Golfe de Fos und Port-de-Bouc
     path: chapters/03-golfe-de-fos-und-port-de-bouc
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Fos: tiefe Industrieanlagen vor niedrigen Ufern'
       path: chapters/03-golfe-de-fos-und-port-de-bouc/sections/01-ueberblick.md
     - id: sec-03-02-port-de-bouc-und-caronte
+      public: false
       title: Port-de-Bouc und Caronte
       path: chapters/03-golfe-de-fos-und-port-de-bouc/sections/02-port-de-bouc-und-caronte.md
   - id: ch-04-die-cote-bleue
+    public: true
     title: Die Côte Bleue
     path: chapters/04-die-cote-bleue
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Die Côte Bleue und ihre kleinen Häfen
       path: chapters/04-die-cote-bleue/sections/01-ueberblick.md
     - id: sec-04-02-ankerverbote-und-schutzflaechen
+      public: false
       title: Ankerverbote und Schutzflächen
       path: chapters/04-die-cote-bleue/sections/02-ankerverbote-und-schutzflaechen.md
 public:
