@@ -1135,6 +1135,9 @@ checks:
   report: editorial/kapitel-08-schlusskorrektur-2026-12-09.md
   note: 'Schlusskorrektur Kapitel 8 (8.1, 8.3); b-001 umgesetzt, offen Faktenpunkte #1305; 8.2 ausgenommen'
   notes: 3
+- id: pr-129
+  kind: proofreading
+  scope:
   - ch-10-medulin-und-kap-kamenjak
   date: '2026-12-09'
   result: passed_with_notes
