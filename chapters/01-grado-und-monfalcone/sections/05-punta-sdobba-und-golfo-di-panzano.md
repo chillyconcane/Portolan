@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Punta Sdobba, Sandbänke, Golfo di Panzano und der kleine Hafen von Duino.
+Punta Sdobba als Gefahrenstelle an der Isonzo-Mündung zeigen und den Golfo di Panzano als Fahrtgebiet abgrenzen.
 
 ## Kurzbeschreibung
 
-Punta Sdobba, Sandbänke, Golfo di Panzano und der kleine Hafen von Duino.
+Punta Sdobba mit Sandbänken und Pfahlfahrwasser; Golfo di Panzano mit seinen Häfen im Überblick.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,8 +33,4 @@ Punta Sdobba (45°43'N, 13°33'E) ist eine flache, sandige Landspitze an der Mü
 
 ### Golfo di Panzano
 
-Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm NO.
-
-### Duino
-
-Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote.
+Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm NO. In seiner Nordwestecke liegt der Hafen von Monfalcone, an seinem Nordostende der Hafen von Duino (beide 1.6).
