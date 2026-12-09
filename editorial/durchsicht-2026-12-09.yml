@@ -129,10 +129,10 @@ autorenentscheidung:
   grund: „Vom Golfo di Panzano führt eine Leitung nach SSO.“ Art und Folge (Ankerverbot?) unklar.
   kontext: ''
   alt: ''
-  neu: ''
+  neu: 'Leitung: immer Ankerverbot'
   thema: rueckfragen
   schweregrad: gering
-  entscheidung: offen
+  entscheidung: geändert
   frage: Welche Leitung, gilt ein Ankerverbot?
 - id: e-024
   befund: editorial/sprachlektorat-kapitel-1-2026-12-09.yml#b-016
