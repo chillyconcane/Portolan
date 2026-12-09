@@ -4746,7 +4746,7 @@
       "title": "Archiv",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria.",
+      "description": "Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria, in zwei Bänden. Der Band Adria Ost behandelt Bora, Scirocco, Maestral und Gewitter, Strömung, Gezeiten und Seegang, Betonnung, Karten, Wetterberichte und Funk sowie die Formalitäten von Italien und Slowenien über Kroatien bis Bosnien-Herzegowina, Montenegro und Albanien. Der Band Adria West behandelt Wind und Wetter, Strömung, Gezeiten und Wasserstand, Leuchtfeuer, Betonnung, Karten und Funk sowie Gefahren, Sperrgebiete und Formalitäten an der italienischen Adriaküste. Die aktuellen Fassungen stehen in der Serie Adria.",
       "volumes": [
         "buch/test-adria-ost-reviergrundlagen",
         "buch/test-adria-west-reviergrundlagen"
@@ -4757,7 +4757,7 @@
       "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig.",
+      "description": "Revierführer für die Adria in zwölf Bänden, an der Ostküste vom Golf von Triest über Slowenien, Istrien, den Kvarner und Dalmatien bis Montenegro und Albanien, an der Westküste vom Golf von Tarent über Apulien und den Gargano bis zum Po-Delta und zur Lagune von Venedig. Band 1 fasst zusammen, was für das ganze Revier gilt: Wind und Wetter, Strömung und Wasserstand, Navigation, Gefahren und Schutzgebiete sowie Einreise der Crew, Schiffsformalitäten und Zoll. Die Bände der Ostküste führen von Grado, Triest, Piran, Poreč, Rovinj und Pula über Rijeka, Krk, Cres, Lošinj und Rab nach Pag, Zadar, Dugi otok, zu den Kornaten und nach Šibenik mit der Krka, weiter über Trogir, Split, Brač, Hvar und Vis nach Korčula, Lastovo, Mljet und zu den Elaphiten, nach Dubrovnik, in die Boka Kotorska und bis Ulcinj. Der Band Albanien reicht von der Bojana über Durrës und Vlorë bis Sarandë und Butrint und behandelt auch Einreise und Zuständigkeiten. An der Westküste folgen Tarent, Gallipoli und Leuca, Otranto, Brindisi, Bari und Manfredonia, dann Vieste, die Tremiti-Inseln, Pescara, Ancona, Rimini und Ravenna und zuletzt Chioggia, Venedig mit der Lagune, Caorle und Lignano. Gedacht für Skipper, die einen Törn an der Adria selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/das-revier-im-ueberblick",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -4778,7 +4778,7 @@
       "title": "Ägypten und Levante – Revierbände",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Küsten Ägyptens und der Levante in sechs Revierbänden, von Ägyptens Nordküste und dem Nildelta bis Israel, Libanon und Syrien.",
+      "description": "Revierführer für die Mittelmeerküsten Ägyptens und der Levante in sechs Bänden, von Sollum über Marsa Matruh, Alexandria, das Nildelta und Port Said bis Israel, Libanon und Syrien. Der Grundlagenband behandelt die jahreszeitlichen Windmuster im Südosten des Mittelmeers, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk sowie getrennt die Einreise der Crew, die Abfertigung des Schiffs und die Sicherheitslage mit Sperr- und Schutzgebieten. Eine Anleitung für die Passage des Suezkanals enthält die Serie nicht. Die Revierbände folgen der Küste: Ägyptens Nordküste mit Marsa Matruh, El Alamein und Alexandria; das Nildelta mit Abu Qir, Rosetta, Damietta und Port Said an der Zufahrt zum Suezkanal; Israel mit der Küste vor Gaza, Aschkelon, Aschdod, Tel Aviv, Jaffa, Herzlia, Haifa und Akko; Libanon mit Tyros, Sidon, Beirut, Jounieh, Byblos und Tripoli; Syrien mit Tartus, Arwad, Baniyas, Latakia und der Küste bis Ras al-Bassit. Gedacht für Skipper, die einen Törn an diesen Küsten selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus, und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-aegypten-und-levante-grundlagen",
         "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
@@ -4793,7 +4793,7 @@
       "title": "Balearen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Balearen in sieben Revierbänden, mit Formentera, Ibiza, Mallorca samt Cabrera und Menorca.",
+      "description": "Revierführer für die Balearen in sieben Bänden, mit Formentera, Ibiza, Mallorca samt Dragonera und Cabrera sowie Menorca. Der Grundlagenband gilt für alle Inseln und für die Überfahrt vom spanischen Festland: regionale Windmuster, Strömung, Wasserstand und Rissaga, Seezeichen, Karten, Wetterberichte und Funk, dazu Einreise, Schiff, Versicherung, Steuern und Charter sowie die balearischen Ankerregeln und Schutzgebiete. Danach folgt je Insel ein Band, Mallorca ist auf drei Bände verteilt: Formentera mit La Savina, Espalmador und den Freus; Ibiza mit Eivissa, Es Vedrà, Sant Antoni und Santa Eulària; Mallorca mit Palma und der Bucht von Palma, Andratx und Sóller, dann die Nordküste mit Pollença und Alcúdia, schließlich die Ost- und Südküste von Cala Rajada über Portocolom und Cala d'Or bis Cap de ses Salines und Cabrera; Menorca mit Ciutadella, Fornells, Addaia, Maó und der Südküste. Gedacht für Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom Festland, und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-balearen-grundlagen",
         "buch/revier-balearen-formentera",
@@ -4809,7 +4809,7 @@
       "title": "Costa del Sol",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Spaniens Südküste in fünf Revierbänden, von der Nordseite der Straße von Gibraltar über Costa del Sol und Almería bis Cabo de Palos.",
+      "description": "Revierführer für Spaniens Südküste in fünf Bänden, von Cabo Trafalgar auf der Nordseite der Straße von Gibraltar über Costa del Sol, Costa Tropical und Almería bis Cabo de Palos. Der Grundlagenband erklärt den Wind in der Straße von Gibraltar und im Alboránmeer, Strömung, Gezeiten und Seegang, das Verkehrstrennungsgebiet, Seezeichen, Karten, Wetterberichte und Funk sowie die getrennten Verfahren für Personen, Schiff und Zoll in Spanien und Gibraltar, dazu Hinweise zu Orcas, Sperr- und Schutzgebieten. Die Revierbände folgen der Küste: Barbate, Tarifa, Algeciras und Gibraltar; Sotogrande, Estepona, Puerto Banús, Marbella, Fuengirola, Benalmádena und Málaga bis Nerja; Marina del Este, Motril, Adra, Almerimar, Almería und die Isla de Alborán; Cabo de Gata mit San José, Garrucha, Águilas, Mazarrón und Cartagena bis Cabo de Palos. Gedacht für Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer, und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-costa-del-sol-grundlagen",
         "buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
@@ -4823,7 +4823,7 @@
       "title": "Côte d'Azur",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Côte d'Azur in fünf Revierbänden, von Toulon und den Îles d’Hyères über Saint-Tropez und Cannes bis Monaco und Menton.",
+      "description": "Revierführer für die Côte d'Azur in fünf Bänden, von Toulon und den Îles d’Hyères über die Küste der Maures, Saint-Tropez, das Estérel und Cannes bis Antibes, Nizza, Monaco und Menton. Der Grundlagenband behandelt Mistral, Ostwind und Gewitter, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Frankreich und Monaco sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Toulon, Saint-Mandrier, die Halbinsel Giens und Hyères mit Porquerolles, Port-Cros und der Île du Levant bis Le Lavandou; Cavalaire, Cap Camarat, Saint-Tropez, Port Grimaud und Sainte-Maxime; Saint-Raphaël, Fréjus, Agay, Mandelieu, Cannes und die Îles de Lérins; Golfe-Juan, Cap d’Antibes, die Baie des Anges, Nizza, Villefranche, Saint-Jean-Cap-Ferrat, Monaco und Menton. Gedacht für Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-cote-d-azur-grundlagen",
         "buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres",
@@ -4837,7 +4837,7 @@
       "title": "Ionisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für das Ionische Meer in neun Revierbänden, von Korfu und Epirus über Lefkas, Kefalonia und Zakynthos bis zur Mani und zum Golf von Korinth.",
+      "description": "Revierführer für das Ionische Meer in neun Bänden, von Korfu und der Küste von Epirus über Paxos, Lefkas, Kefalonia, Ithaka und Zakynthos entlang der Westküste der Peloponnes bis Messenien und zur Mani, dazu der Golf von Patras und der Golf von Korinth bis zum Kanal von Korinth. Der Grundlagenband behandelt den Wind im Ionischen Meer, Strömung, Gezeiten und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland sowie Sperr- und Schutzgebiete. Die Revierbände folgen Inseln und Küste: die Straße von Korfu mit Kerkyra, Gouvia, Igoumenitsa, Syvota und Parga; Paxos, Antipaxos, Preveza und der Amvrakische Golf; Lefkas mit dem Lefkas-Kanal, Nidri, Meganisi, Kalamos und Kastos; Ithaka und Kefalonia mit Fiskardo, Sami und Argostoli; Zakynthos mit dem Meeresnationalpark, Kyllini, Katakolo und die Strofaden; Pylos, Methoni, Koroni, Kalamata und die Mani bis Kap Tenaro; Mesolongi, Patras und die Meerenge von Rio-Antirrio; Nafpaktos, Galaxidi, Korinth und der Kanal. Gedacht für Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-ionisches-meer-grundlagen",
         "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
@@ -4855,7 +4855,7 @@
       "title": "Korsika",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Korsika in sechs Revierbänden, rund um die Insel vom Cap Corse über Bonifacio bis zur Balagne.",
+      "description": "Revierführer für Korsika in sechs Bänden, einmal rund um die Insel: vom Cap Corse und Bastia über die Ostküste mit Solenzara und Porto-Vecchio nach Bonifacio und durch die Straße von Bonifacio, dann entlang der Südwestküste mit Propriano und Ajaccio bis zur Nordwestküste mit Girolata, Scandola, Calvi, L’Île-Rousse und Saint-Florent. Der Grundlagenband erklärt Mistral, Libeccio und Tramontane, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Frankreich sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze, darunter Centuri, Macinaggio und die Giraglia, die Cerbicale-Inseln, Rondinara und Santa Manza, die Lavezzi-Inseln und Cavallo, Roccapina, den Golfe de Valinco, die Îles Sanguinaires, den Golfe de Porto und die Agriates. Gedacht für Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-korsika-grundlagen",
         "buch/revier-korsika-cap-corse-und-bastia",
@@ -4870,7 +4870,7 @@
       "title": "Ligurien und Toskana",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Ligurien und die Toskana in acht Revierbänden, von Ventimiglia über Genua und La Spezia bis Elba, Monte Argentario und zum Toskanischen Archipel.",
+      "description": "Revierführer für Ligurien und die Toskana in acht Bänden, von Ventimiglia an der Riviera di Ponente über Genua, Portofino, die Cinque Terre und den Golf von La Spezia bis zur toskanischen Küste, nach Elba, zum Monte Argentario und zu den Inseln des Toskanischen Archipels. Der Grundlagenband behandelt den Wind im Ligurischen Meer und um Elba, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Bordighera, Sanremo, Imperia, Alassio, Finale Ligure und Savona; Genua, Camogli, Santa Margherita Ligure, Rapallo, Sestri Levante und Levanto; Portovenere, La Spezia, Lerici, Marina di Carrara und Viareggio; Marina di Pisa, Livorno mit den Secche della Meloria, Baratti und Piombino; Elba mit Portoferraio, Porto Azzurro, Marina di Campo und Marciana Marina; Punta Ala, Castiglione della Pescaia, Talamone, Porto Santo Stefano und Porto Ercole; zuletzt Gorgona, Capraia, Pianosa, Montecristo, Giglio und Giannutri. Gedacht für Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-ligurien-und-toskana-grundlagen",
         "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
@@ -4887,7 +4887,7 @@
       "title": "Lykien und Zypern",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die türkische Südküste und Zypern in sechs Revierbänden, von der Bucht von Marmaris über Kekova und Antalya bis İskenderun und Zypern. Marmaris liegt an der Südküste, nicht am Marmarameer (eigene Serie bei Dardanellen, Istanbul und Bosporus).",
+      "description": "Revierführer für die türkische Südküste und Zypern in sechs Bänden. Das Revier beginnt an der Ostseite der Bozburun-Halbinsel mit der Bucht von Marmaris und führt über Ekincik, Dalyan und den Golf von Fethiye mit Göcek und den Zwölf Inseln entlang der lykischen Küste über Ölüdeniz, Kalkan und Kaş bis Kekova und Demre, mit dem Übergang nach Kastellorizo. Weiter geht es über Finike, Kap Gelidonya und Kemer nach Antalya und über Side und Kilikien bis zum Golf von İskenderun an der syrischen Grenze. Ein eigener Band umrundet Zypern mit der Republik Zypern, den britischen Hoheitsgebieten Akrotiri und Dhekelia und dem türkisch verwalteten Norden. Der Grundlagenband behandelt Wind und Wetter an der Südküste und um Zypern, Strömung, Wasserstand und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in der Türkei und auf Zypern einschließlich des Wechsels zwischen den Landesteilen sowie Sperr- und Schutzgebiete. Marmaris liegt an der Südküste und nicht am Marmarameer; die Westseite der Bozburun-Halbinsel und Datça gehören zur Serie Türkische Ägäis. Gedacht für Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-lykien-und-zypern-grundlagen",
         "buch/revier-lykien-und-zypern-marmaris-bis-fethiye",
@@ -4902,7 +4902,7 @@
       "title": "Marmarameer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für das Marmarameer zwischen Dardanellen und Bosporus in fünf Revierbänden, mit Südküste und Marmara-Inseln, thrakischer Küste, Istanbul und dem östlichen Marmarameer. Nicht zu verwechseln mit Marmaris (Band „Marmaris bis Fethiye“ der Serie Lykien und Zypern). Die Dardanellen mit Çanakkale, Lapseki und Gelibolu stehen im Band 7 der Türkischen Ägäis; die Grundlagen enthalten nur Durchfahrt und Verkehrsregeln.",
+      "description": "Revierführer für das Marmarameer zwischen den Dardanellen und dem Bosporus in fünf Bänden. Der Grundlagenband gilt für das ganze Binnenmeer: Durchfahrt der Dardanellen und des Bosporus, Verkehrstrennung und Meldepflichten bei VTS Çanakkale und VTS İstanbul, Strömung, Wind und Wetter, Funk, Ein- und Ausklarieren, Transitlog und weitere Formalitäten. Band 2 beschreibt die Südküste von den Dardanellen bis Bandırma mit Karabiga, der Kapıdağ-Halbinsel und Erdek sowie die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik. Band 3 folgt der thrakischen Nordküste von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. Band 4 umfasst Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln; das Schwarze Meer gehört nicht zum Revier. Band 5 reicht von Pendik und Tuzla über den Golf von İzmit nach Yalova, zur Armutlu-Halbinsel, zum Golf von Gemlik und nach Mudanya. Die Dardanellen mit Çanakkale, Lapseki und Gelibolu als Häfen stehen im letzten Band der Serie Türkische Ägäis, die Grundlagen hier behandeln nur Durchfahrt und Verkehrsregeln. Nicht zu verwechseln mit Marmaris an der Südküste, das zur Serie Lykien und Zypern gehört. Gedacht für Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-marmarameer-grundlagen",
         "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
@@ -4916,7 +4916,7 @@
       "title": "Marokko und Algerien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Mittelmeerküste Marokkos und Algeriens in sechs Revierbänden, von der Südseite der Straße von Gibraltar bis Ostalgerien.",
+      "description": "Revierführer für die Mittelmeerküste Marokkos und Algeriens in sechs Bänden, von Kap Spartel und Tanger auf der Südseite der Straße von Gibraltar über Ceuta, die marokkanische Mittelmeerküste und Melilla bis El Kala im Osten Algeriens. Der Grundlagenband behandelt den Wind in der Straße von Gibraltar und vor dem Maghreb, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Marokko, Algerien und den spanischen Exklaven sowie Verkehrstrennung, Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Tanger, Tanger Med, Ksar es-Seghir und Ceuta; Marina Smir, Kabila, M’diq, Al Hoceïma, Melilla und Nador, die Islas Chafarinas und Saïdia; Ghazaouet mit den Îles Habibas, Beni Saf, Oran, Mers el-Kébir, Arzew und Mostaganem; Ténès, Cherchell, Tipasa, Sidi Fredj und Algier; Dellys, Béjaïa, Jijel, Skikda, Annaba und El Kala. Gedacht für Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-marokko-und-algerien-grundlagen",
         "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
@@ -4931,7 +4931,7 @@
       "title": "Nordägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Nordägäis in elf Revierbänden, von Euböa und den Nördlichen Sporaden über Thessaloniki und Chalkidiki bis Lesbos, Chios und Samos.",
+      "description": "Revierführer für die Nordägäis in elf Bänden, von der Ostküste Euböas und Skyros über die Nördlichen Sporaden, den Pagasitischen Golf, Thessaloniki und die Chalkidiki entlang der thrakischen Küste bis Alexandroupolis, dazu die Inseln Thasos, Samothraki, Limnos, Lesbos, Chios und Samos. Der Grundlagenband widmet dem Meltemi ein eigenes Kapitel und behandelt außerdem weitere Winde, Gewitter und Winterstürme, Strömung, Gezeiten und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland und in der Nähe zur Türkei sowie Sperr- und Schutzgebiete. Die Revierbände reichen von Kymi und Linaria über Skiathos, Skopelos und Alonnisos, Volos und den Trikeri-Kanal, Thessaloniki, Porto Koufo und den Athos, Kavala und Thasos, Myrina und Moudros auf Limnos, Mytilini mit den Golfen von Gera und Kalloni und Chios mit Oinousses und Psara bis Vathy und Pythagorio auf Samos, Ikaria und Fourni. Gedacht für Skipper, die einen Törn in der Nordägäis selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-nordaegaeis-grundlagen",
         "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
@@ -4951,7 +4951,7 @@
       "title": "Provence und Golfe du Lion",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die französische Mittelmeerküste westlich von Toulon in sechs Revierbänden, von der Côte Vermeille über Languedoc und Camargue bis Marseille und Cap Sicié.",
+      "description": "Revierführer für die französische Mittelmeerküste westlich von Toulon in sechs Bänden, von der Côte Vermeille mit Cerbère über das Roussillon, die Küste des Languedoc und die Camargue bis Marseille, zu den Calanques und nach Cap Sicié. Der Grundlagenband erklärt Mistral und Tramontane im Golfe du Lion, Strömung, Seegang und Wasserstand, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Frankreich sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Banyuls-sur-Mer, Port-Vendres, Collioure, Canet-en-Roussillon und Port Leucate; Port-La-Nouvelle, Gruissan, Cap d’Agde, Sète mit dem Étang de Thau, La Grande-Motte und Port-Camargue; Saintes-Maries-de-la-Mer, die Rhône-Mündungen, Port-Saint-Louis-du-Rhône, der Golfe de Fos und die Côte Bleue; Marseille mit den Frioul-Inseln, die Calanques mit der Île de Riou und Cassis; La Ciotat, Bandol, Sanary-sur-Mer und Le Brusc. Gedacht für Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder eine Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-provence-und-golfe-du-lion-grundlagen",
         "buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
@@ -4966,7 +4966,7 @@
       "title": "Rund um Athen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Gewässer rund um Athen in sieben Revierbänden, von Lakonien und Kythira über den Argolischen und den Saronischen Golf bis zu den Euböischen Golfen.",
+      "description": "Revierführer für die Gewässer rund um Athen in sieben Bänden, von Lakonien, Kythira und Monemvasia über den Argolischen und den Saronischen Golf bis Attika und zu den Golfen zwischen Euböa und dem Festland. Der Grundlagenband behandelt den Wind im Saronischen und Argolischen Golf, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland sowie Sperr- und Schutzgebiete. Die Revierbände reichen von Gythio, Elafonisos, Kap Maleas und Kythira über Leonidio, Nafplio, Porto Cheli, Spetses und Ermioni, Hydra, Poros, Ägina und Piräus bis Kap Sounion und Salamis, weiter über Lavrio, Rafina, Karystos und die Petalii-Inseln durch den südlichen Euböischen Golf mit Eretria und dem Euripos bei Chalkis in den nördlichen Golf mit Limni, Loutra Edipsou, dem Malischen Golf und dem Oreoi-Kanal. Gedacht für Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-rund-um-athen-grundlagen",
         "buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia",
@@ -4982,7 +4982,7 @@
       "title": "Sardinien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Sardinien in acht Revierbänden, rund um die Insel von La Maddalena und der Costa Smeralda über Cagliari bis zur West- und Nordküste.",
+      "description": "Revierführer für Sardinien in acht Bänden, einmal rund um die Insel: von der Straße von Bonifacio und dem La-Maddalena-Archipel über die Costa Smeralda, Olbia und die Ostküste mit dem Golf von Orosei, Villasimius und Cagliari zur Südküste, nach Sant'Antioco und San Pietro, entlang der Westküste über Oristano, Bosa und Alghero bis Capo Caccia und über die Asinara und die Nordküste zurück. Der Grundlagenband behandelt den Wind um Sardinien, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze wie Santa Teresa Gallura, Palau, Caprera, Spargi und Budelli, Porto Cervo, Porto Rotondo, Golfo Aranci und Tavolara, Arbatax, den Golf von Teulada, Calasetta und Carloforte, Porto Conte, Stintino, Porto Torres und Castelsardo. Gedacht für Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-sardinien-grundlagen",
         "buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
@@ -4999,7 +4999,7 @@
       "title": "Sizilien und Malta",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Sizilien und Malta in neun Revierbänden, von der Straße von Messina und den Liparischen Inseln rund um Sizilien bis Pantelleria, zu den Pelagischen Inseln und nach Malta.",
+      "description": "Revierführer für Sizilien und Malta in neun Bänden, von der Straße von Messina und den Liparischen Inseln einmal rund um Sizilien, dazu Ustica, die Ägadischen Inseln, Pantelleria, Lampedusa und Linosa sowie Malta mit Gozo und Comino. Der Grundlagenband behandelt Wind und Wetter um Sizilien und Malta, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien und Malta sowie Sperr- und Schutzgebiete. Die Revierbände folgen Küste und Inseln: Messina, Milazzo und Capo d'Orlando; Lipari, Vulcano, Salina, Panarea, Stromboli, Filicudi und Alicudi; Cefalù, Termini Imerese, Palermo und Ustica; San Vito lo Capo, Trapani, Favignana, Levanzo, Marettimo und Marsala; die Südküste von Mazara del Vallo über Sciacca und Licata bis Capo Passero; die Ostküste mit Siracusa, Augusta, Catania und Giardini Naxos; die Straße von Sizilien mit Pantelleria und den Pelagischen Inseln; Malta mit Valletta und Grand Harbour, Msida und Marsaxlokk. Gedacht für Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-sizilien-und-malta-grundlagen",
         "buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
@@ -5017,7 +5017,7 @@
       "title": "Spaniens Ostküste",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Spaniens Ostküste in sieben Revierbänden, von Cabo de Palos über Costa Blanca, Valencia und Barcelona bis zur Costa Brava.",
+      "description": "Revierführer für Spaniens Ostküste in sieben Bänden, von Cabo de Palos und dem Mar Menor über Alicante, die Costa Blanca und den Golf von Valencia, die Costa del Azahar mit dem Ebrodelta und die Costa Daurada mit Barcelona bis zur Costa Brava und nach Portbou. Der Grundlagenband behandelt Wind und Wetter an der Ostküste, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Spanien sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Islas Hormigas, Torrevieja, Santa Pola mit Tabarca und Alicante; Benidorm, Altea, Calp, Jávea und Dénia; Gandia, Cullera, Valencia, Sagunto, Castellón und die Islas Columbretes; Peníscola, Vinaròs, Sant Carles de la Ràpita und Cap de Salou; Tarragona, Sitges, Barcelona und der Maresme; Blanes, Palamós, L'Estartit, der Golf von Roses, Cadaqués und Cap de Creus. Gedacht für Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste, und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-spaniens-ostkueste-grundlagen",
         "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
@@ -5033,7 +5033,7 @@
       "title": "Südägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Südägäis in elf Revierbänden, mit den Kykladen, dem Dodekanes samt Rhodos, Karpathos und Kastellorizo sowie Kreta.",
+      "description": "Revierführer für die Südägäis in elf Bänden: die Kykladen in vier Bänden von Kea bis Anafi, der Dodekanes in zwei Bänden von Patmos bis Chalki, Rhodos, ein Band für Karpathos, Kasos und Kastellorizo sowie zwei Bände für Kreta mit Nordküste und West- und Südküste. Der Grundlagenband widmet dem Meltemi ein eigenes Kapitel und behandelt außerdem weitere Winde, Gewitter und Winterstürme, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland und in der Nähe zur Türkei sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze, unter anderem auf Kythnos, Sifnos und Milos, Syros, Mykonos und Delos, Paros, Naxos, den Kleinen Kykladen und Amorgos, Ios und Santorini, Leros, Kalymnos und Astypalea, Kos, Nisyros und Symi, in Rhodos-Stadt und Lindos, in Chania, Heraklion und Spinalonga sowie in Paleochora, Ierapetra und auf Gavdos. Gedacht für Skipper, die einen Törn in der Südägäis selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-suedaegaeis-grundlagen",
         "buch/revier-suedaegaeis-westkykladen",
@@ -5053,7 +5053,7 @@
       "title": "Türkische Ägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die türkische Ägäisküste in sieben Revierbänden, von Datça und Bodrum über Kuşadası und İzmir bis zu den Dardanellen. Der letzte Band enthält die Dardanellen mit Çanakkale, Lapseki und Gelibolu; das Marmarameer ist eine eigene Serie. Die Ostseite der Bozburun-Halbinsel mit Marmaris steht in der Serie Lykien und Zypern.",
+      "description": "Revierführer für die türkische Ägäisküste in sieben Bänden, von der Westseite der Bozburun-Halbinsel und Datça bis zu den Dardanellen. Der Grundlagenband behandelt den Meltem und andere Winde, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in der Türkei und an der Grenze zu Griechenland sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste nach Norden: der Golf von Hisarönü und die Datça-Halbinsel bis Knidos; der Golf von Gökova mit Nord- und Südufer; die Bodrum-Halbinsel und der Golf von Güllük mit Iasos und Didim; die Straße von Samos, Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı; die Karaburun-Halbinsel, der Golf von İzmir, Foça, Dikili und Ayvalık mit Cunda; zuletzt der Golf von Edremit, Assos und Babakale, die Inseln Bozcaada und Gökçeada, der Golf von Saros und die Dardanellen mit Çanakkale, Lapseki und Gelibolu. Das Marmarameer jenseits der Dardanellen ist eine eigene Serie. Die Ostseite der Bozburun-Halbinsel mit Marmaris gehört zur Serie Lykien und Zypern. Gedacht für Skipper, die einen Törn an der türkischen Ägäisküste selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-tuerkische-aegaeis-grundlagen",
         "buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
@@ -5069,7 +5069,7 @@
       "title": "Tunesien und Libyen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Küsten Tunesiens und Libyens in sieben Revierbänden, von der tunesischen Nordküste über Cap Bon und den Golf von Gabès bis zur Kyrenaika.",
+      "description": "Revierführer für die Küsten Tunesiens und Libyens in sieben Bänden, von Tabarka an der tunesischen Nordküste über Bizerte, Tunis, Cap Bon und den Golf von Hammamet bis zum Golf von Gabès mit Djerba und weiter entlang der libyschen Küste durch Tripolitanien und die Große Syrte bis zur Kyrenaika und zur Grenze zu Ägypten. Der Grundlagenband behandelt den Wind vor Tunesien und Libyen, Strömung, Gezeiten und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in beiden Ländern sowie Sicherheitslage, Sperr- und Schutzgebiete. Die Revierbände beschreiben unter anderem Bizerte, Ghar el Melh, La Goulette und Sidi Bou Saïd; Kélibia, Hammamet, Port El-Kantaoui, Monastir und Mahdia; Sfax, die Kerkennah-Inseln, Gabès, Djerba und Zarzis; Zuwara, Tripolis und Misrata; Sirte und die Ölhäfen der Syrte; Bengasi, Derna, Tobruk und Bardia. Gedacht für Skipper, die einen Törn an der tunesischen Küste oder eine Überführung entlang der nordafrikanischen Küste selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-tunesien-und-libyen-grundlagen",
         "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
@@ -5085,7 +5085,7 @@
       "title": "Tyrrhenisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für das Tyrrhenische Meer in sieben Revierbänden, von Civitavecchia über den Golf von Neapel und die Amalfiküste bis zur kalabrischen Seite der Straße von Messina.",
+      "description": "Revierführer für das Tyrrhenische Meer in sieben Bänden, von Civitavecchia an der Küste Latiums über die Pontinischen Inseln, Gaeta, den Golf von Neapel, die Amalfiküste und den Cilento bis Kalabrien und zur kalabrischen Seite der Straße von Messina. Der Grundlagenband behandelt den Wind im Tyrrhenischen Meer, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Riva di Traiano, Santa Marinella, Fiumicino, Ostia, Anzio und Nettuno; San Felice Circeo, Terracina, Ponza, Palmarola, Ventotene, Gaeta und Formia; Ischia, Procida, Pozzuoli, Neapel, Sorrent und Capri; Positano, Amalfi, Salerno, Agropoli, Acciaroli und Palinuro; der Golf von Policastro, Tropea, Capo Vaticano und der Golf von Gioia; Scilla, Reggio Calabria und die Küste bis Capo Spartivento. Gedacht für Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.",
       "volumes": [
         "buch/revier-tyrrhenisches-meer-grundlagen",
         "buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",

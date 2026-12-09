@@ -1,7 +1,7 @@
 id: ser-revier-korsika
 title: Korsika
 kind: standalone
-description: Revierführer für Korsika in sechs Revierbänden, rund um die Insel vom Cap Corse über Bonifacio bis zur Balagne.
+description: 'Revierführer für Korsika in sechs Bänden, einmal rund um die Insel: vom Cap Corse und Bastia über die Ostküste mit Solenzara und Porto-Vecchio nach Bonifacio und durch die Straße von Bonifacio, dann entlang der Südwestküste mit Propriano und Ajaccio bis zur Nordwestküste mit Girolata, Scandola, Calvi, L’Île-Rousse und Saint-Florent. Der Grundlagenband erklärt Mistral, Libeccio und Tramontane, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Frankreich sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze, darunter Centuri, Macinaggio und die Giraglia, die Cerbicale-Inseln, Rondinara und Santa Manza, die Lavezzi-Inseln und Cavallo, Roccapina, den Golfe de Valinco, die Îles Sanguinaires, den Golfe de Porto und die Agriates. Gedacht für Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.'
 volumes:
 - buch/revier-korsika-grundlagen
 - buch/revier-korsika-cap-corse-und-bastia

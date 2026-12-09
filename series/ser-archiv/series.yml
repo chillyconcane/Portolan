@@ -1,7 +1,7 @@
 id: ser-archiv
 title: Archiv
 kind: standalone
-description: Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria.
+description: Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria, in zwei Bänden. Der Band Adria Ost behandelt Bora, Scirocco, Maestral und Gewitter, Strömung, Gezeiten und Seegang, Betonnung, Karten, Wetterberichte und Funk sowie die Formalitäten von Italien und Slowenien über Kroatien bis Bosnien-Herzegowina, Montenegro und Albanien. Der Band Adria West behandelt Wind und Wetter, Strömung, Gezeiten und Wasserstand, Leuchtfeuer, Betonnung, Karten und Funk sowie Gefahren, Sperrgebiete und Formalitäten an der italienischen Adriaküste. Die aktuellen Fassungen stehen in der Serie Adria.
 volumes:
 - buch/test-adria-ost-reviergrundlagen
 - buch/test-adria-west-reviergrundlagen

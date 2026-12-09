@@ -1,7 +1,7 @@
 id: ser-revier-nordaegaeis
 title: Nordägäis
 kind: standalone
-description: Revierführer für die Nordägäis in elf Revierbänden, von Euböa und den Nördlichen Sporaden über Thessaloniki und Chalkidiki bis Lesbos, Chios und Samos.
+description: Revierführer für die Nordägäis in elf Bänden, von der Ostküste Euböas und Skyros über die Nördlichen Sporaden, den Pagasitischen Golf, Thessaloniki und die Chalkidiki entlang der thrakischen Küste bis Alexandroupolis, dazu die Inseln Thasos, Samothraki, Limnos, Lesbos, Chios und Samos. Der Grundlagenband widmet dem Meltemi ein eigenes Kapitel und behandelt außerdem weitere Winde, Gewitter und Winterstürme, Strömung, Gezeiten und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland und in der Nähe zur Türkei sowie Sperr- und Schutzgebiete. Die Revierbände reichen von Kymi und Linaria über Skiathos, Skopelos und Alonnisos, Volos und den Trikeri-Kanal, Thessaloniki, Porto Koufo und den Athos, Kavala und Thasos, Myrina und Moudros auf Limnos, Mytilini mit den Golfen von Gera und Kalloni und Chios mit Oinousses und Psara bis Vathy und Pythagorio auf Samos, Ikaria und Fourni. Gedacht für Skipper, die einen Törn in der Nordägäis selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.
 volumes:
 - buch/revier-nordaegaeis-grundlagen
 - buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros

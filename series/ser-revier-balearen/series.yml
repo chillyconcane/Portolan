@@ -1,7 +1,7 @@
 id: ser-revier-balearen
 title: Balearen
 kind: standalone
-description: Revierführer für die Balearen in sieben Revierbänden, mit Formentera, Ibiza, Mallorca samt Cabrera und Menorca.
+description: 'Revierführer für die Balearen in sieben Bänden, mit Formentera, Ibiza, Mallorca samt Dragonera und Cabrera sowie Menorca. Der Grundlagenband gilt für alle Inseln und für die Überfahrt vom spanischen Festland: regionale Windmuster, Strömung, Wasserstand und Rissaga, Seezeichen, Karten, Wetterberichte und Funk, dazu Einreise, Schiff, Versicherung, Steuern und Charter sowie die balearischen Ankerregeln und Schutzgebiete. Danach folgt je Insel ein Band, Mallorca ist auf drei Bände verteilt: Formentera mit La Savina, Espalmador und den Freus; Ibiza mit Eivissa, Es Vedrà, Sant Antoni und Santa Eulària; Mallorca mit Palma und der Bucht von Palma, Andratx und Sóller, dann die Nordküste mit Pollença und Alcúdia, schließlich die Ost- und Südküste von Cala Rajada über Portocolom und Cala d''Or bis Cap de ses Salines und Cabrera; Menorca mit Ciutadella, Fornells, Addaia, Maó und der Südküste. Gedacht für Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom Festland, und das Wissen eines Segelscheins mitbringen.'
 volumes:
 - buch/revier-balearen-grundlagen
 - buch/revier-balearen-formentera

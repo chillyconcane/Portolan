@@ -1,7 +1,7 @@
 id: ser-revier-cote-d-azur
 title: Côte d'Azur
 kind: standalone
-description: Revierführer für die Côte d'Azur in fünf Revierbänden, von Toulon und den Îles d’Hyères über Saint-Tropez und Cannes bis Monaco und Menton.
+description: 'Revierführer für die Côte d''Azur in fünf Bänden, von Toulon und den Îles d’Hyères über die Küste der Maures, Saint-Tropez, das Estérel und Cannes bis Antibes, Nizza, Monaco und Menton. Der Grundlagenband behandelt Mistral, Ostwind und Gewitter, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Frankreich und Monaco sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Toulon, Saint-Mandrier, die Halbinsel Giens und Hyères mit Porquerolles, Port-Cros und der Île du Levant bis Le Lavandou; Cavalaire, Cap Camarat, Saint-Tropez, Port Grimaud und Sainte-Maxime; Saint-Raphaël, Fréjus, Agay, Mandelieu, Cannes und die Îles de Lérins; Golfe-Juan, Cap d’Antibes, die Baie des Anges, Nizza, Villefranche, Saint-Jean-Cap-Ferrat, Monaco und Menton. Gedacht für Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten und das Wissen eines Segelscheins mitbringen.'
 volumes:
 - buch/revier-cote-d-azur-grundlagen
 - buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres
