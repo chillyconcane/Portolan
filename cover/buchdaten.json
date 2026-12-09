@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-finike-bis-antalya",
+  "source_commit": "2e4317ba68b24163cdca1a21cd6edc5565d5d467",
+  "title": "Finike bis Antalya",
+  "title_short": "Finike bis Antalya",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
