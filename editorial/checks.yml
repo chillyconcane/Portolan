@@ -309,3 +309,19 @@ checks:
     sec-01-01-ueberblick: sha256:edb7d752b59c2759
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-013
+  kind: quality_correction
+  scope:
+  - ch-01-ostkueste-istriens-rabac-und-plomin
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:12'
+  commit: 4215455065bbd46400d0fe1fb804c3c7218a8b21
+  digests:
+    sec-01-01-ueberblick: sha256:e65621c128ebcf20
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:372fea660f2d3741
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:d029b4dc0d26d800
+  report: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md
+  note: Nachlauf Kapitel 1, vier vollständige Abschnitte nach Korrekturen gegengelesen. Sechs einschlägige Befundkennungen offen; b-009 blockierend (Vinjole). Drei Lektorate wegen INITIAL-Voraussetzung nicht begonnen.
+  notes: 6

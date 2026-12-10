@@ -10,9 +10,7 @@ references:
     - - 2026
       - 12
       - 8
-  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 17:58 UTC) und Kartenablesung OSM/OpenSeaMap.
-    Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 36 Orte; Einzelnachweise in research/positionen-einfahrt-kvarner-2026-12-08/zuordnungen.yml.
-    Lizenz: https://www.openstreetmap.org/copyright'
+  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 17:58 UTC) und Kartenablesung OSM/OpenSeaMap. Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 36 Orte; Einzelnachweise in research/positionen-einfahrt-kvarner-2026-12-08/zuordnungen.yml. Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -25,10 +23,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich
-    Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand
-    ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener
-    Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -43,8 +38,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-aci-cres-2026
   type: webpage
   title: ACI marina Cres
@@ -56,8 +50,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-aci-rab-2026
   type: webpage
   title: ACI marina Rab
@@ -69,8 +62,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-aci-supetarska-2026
   type: webpage
   title: ACI marina Supetarska Draga
@@ -82,8 +74,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-punat-2026
   type: webpage
   title: Marina Punat
@@ -95,8 +86,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-punat-faq-2026
   type: webpage
   title: Frequently asked questions
@@ -108,8 +98,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-punat-transit-2026
   type: webpage
   title: Transit berths
@@ -121,8 +110,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-losinj-bridges-2026
   type: webpage
   title: Mostovi i dizalice
@@ -134,8 +122,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-web-losinj-osor-2026
   type: webpage
   title: Luka Osor
@@ -147,8 +134,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
-    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
 - id: src-nga-pub113-2025
   type: book
   title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
@@ -158,13 +144,11 @@ references:
     date-parts:
     - - 2025
       - 11
-  note: 'Gezielter Abgleich Hrid Galiola Nr. 12116/E2744, PDF-Seite 217: Kennung,
-    Tragweite, Feuer-/Bauwerkshöhe, Racon. Kein heutiger Betriebsnachweis.'
+  note: 'Gezielter Abgleich Hrid Galiola Nr. 12116/E2744, PDF-Seite 217: Kennung, Tragweite, Feuer-/Bauwerkshöhe, Racon. Kein heutiger Betriebsnachweis.'
 - id: src-hr-safety-navigation-52-2025
   title: Pravilnik o sigurnosti pomorske plovidbe – NN52/2025
   URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_52_685.html
-  note: Amtlicher Originaltext, gezielt Art.59/60,102,105–110,143/144 gelesen; alte Naredba9/2007 einschließlich
-    Änderungen aufgehoben. Kein vollständiger Rechts-/Gebietsabgleich.
+  note: Amtlicher Originaltext, gezielt Art.59/60,102,105–110,143/144 gelesen; alte Naredba9/2007 einschließlich Änderungen aufgehoben. Kein vollständiger Rechts-/Gebietsabgleich.
   type: webpage
   accessed:
     date-parts:
@@ -176,8 +160,7 @@ references:
 - id: src-hr-safety-amendment-40-2026
   title: Änderung der Sicherheits-/VTS-Verordnung – NN40/2026
   URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
-  note: Änderungsartikel1–14 elektronisch gelesen. Art.59/60 und102 nicht geändert; Anlage4 ersetzt. Grafische
-    neue Sektorgrenzen nicht vollständig optisch geprüft.
+  note: Änderungsartikel1–14 elektronisch gelesen. Art.59/60 und102 nicht geändert; Anlage4 ersetzt. Grafische neue Sektorgrenzen nicht vollständig optisch geprüft.
   type: webpage
   accessed:
     date-parts:
@@ -189,14 +172,233 @@ references:
 - id: src-govhr-nautika-arrival-2026
   title: Nautika – e-Nautika, kroatisches Behördenportal
   URL: https://gov.hr/hr/nautika/1558?lang=sl
-  note: 'Kroatischer Text vollständig relevante Fachabschnitte gelesen: erster Anlauf/Datenänderung persönlich,
-    Wiederankunft elektronisch. Kein aktuelles Grenzstellenverzeichnis. Redaktionelle Überschrift des
-    Portalentwurfs nicht ins Buch übernommen.'
+  note: 'Kroatischer Text vollständig relevante Fachabschnitte gelesen: erster Anlauf/Datenänderung persönlich, Wiederankunft elektronisch. Kein aktuelles Grenzstellenverzeichnis. Redaktionelle Überschrift des Portalentwurfs nicht ins Buch übernommen.'
   type: webpage
   accessed:
     date-parts:
     - - 2026
       - 12
       - 7
+  gw:
+    kind: web
+- id: src-rabac-hafenordnung-2026
+  type: webpage
+  title: Pravilnik o redu u lukama – Županijska lučka uprava Rabac, Juli 2026
+  author:
+  - literal: Županijska lučka uprava Rabac
+  URL: https://www.lu-rabac.hr/assets/documents/2026/07/pravilnik_o_redu_u_lukama_pod_upravom_zupanijske_lucke_uprave_rabac_srpanj_2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-rabac-luke-20261210
+  type: webpage
+  title: 'Luka Rabac, Plomin Luka und Trget: Hafenübersicht'
+  author:
+  - literal: Županijska lučka uprava Rabac
+  URL: https://lu-rabac.hr/luke/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-brsica-terminal-20261210
+  type: webpage
+  title: Terminal za generalni teret, stoku i drvo Bršica
+  author:
+  - literal: Lučka uprava Rijeka
+  URL: https://www.portauthority.hr/terminal-za-generalni-teret-stoku-i-drvo-brsica/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-enautika-anleitung-2023
+  type: webpage
+  title: 'e-Nautics: Anleitung zur Ankunftsmeldung, Juli 2023'
+  author:
+  - literal: MMPI
+  URL: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%207_23/eNautikaENG%2021-7_23.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-hr-seegrenzen-79-2013
+  type: webpage
+  title: Uredba o graničnim prijelazima Republike Hrvatske, NN 79/2013
+  author:
+  - literal: Vlada Republike Hrvatske
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2013_06_79_1630.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-hr-seegrenzen-1-2023
+  type: webpage
+  title: Änderung der Grenzübergangsverordnung, NN 1/2023
+  author:
+  - literal: Vlada Republike Hrvatske
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-hr-grenzen-118-2026
+  type: webpage
+  title: Änderung der Grenzübergangsverordnung, NN 118/2026
+  author:
+  - literal: Vlada Republike Hrvatske
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_118_1405.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-cromaris-budava-20261210
+  type: webpage
+  title: 'Naša uzgajališta: Uzgajalište Budava'
+  author:
+  - literal: Cromaris
+  URL: https://cromaris.com/hr/odrzivost/nasa-uzgajalista/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-budava-umwelt-2025
+  type: webpage
+  title: 'Uzgajalište Budava: Elaborat zaštite okoliša, Juli 2025'
+  author:
+  - literal: Zelena infrastruktura d.o.o.; bereitgestellt durch MZOZT
+  URL: https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2025/31_10_2025_Elaborat_uzgajali%C5%A1te_Budava.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-navily-budava-20261210
+  type: webpage
+  title: 'Uvala Budava: ergänzende Gemeinschaftsangaben'
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/de/mouillage/uvala-budava/45960
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-navily-rabac-20261210
+  type: webpage
+  title: 'Rabac: ergänzende Gemeinschaftsangaben'
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/de/mouillage/rabac/24437
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-mmpi-deala-entfernung-2025
+  type: webpage
+  title: Brod Deala napustio teritorijalne vode Republike Hrvatske, 30.07.2025
+  author:
+  - literal: MMPI
+  URL: https://mmpi.gov.hr/vijesti-8/brod-deala-napustio-teritorijalne-vode-republike-hrvatske/25378
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-krnica-hafenverwaltung-20261210
+  type: webpage
+  title: 'Luka Krnica: Hafeninformationen'
+  author:
+  - literal: Županijska lučka uprava Pula
+  URL: https://www.lup.hr/hr/nase-luke/lucice/krnica/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-hhi-warnungen-20261210
+  type: webpage
+  title: 'Radio Navigational Warnings: auszugsweiser Abruf 10.12.2026 10:30 LT'
+  author:
+  - literal: Hrvatski hidrografski institut
+  URL: https://www.hhi.hr/en/e-services/radio-navigational-warnings
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-budava-umwelt-2026
+  type: webpage
+  title: 'Uzgajalište Budava: Elaborat zaštite okoliša, März 2026 V2'
+  author:
+  - literal: Zelena infrastruktura d.o.o.; bereitgestellt durch MZOZT
+  URL: https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2026/5_6_2026_elaborat_Uzgajali%C5%A1te_Budava.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-budava-bescheid-20260521
+  type: webpage
+  title: 'Budava: umweltfachlicher Bescheid vom 21.05.2026'
+  author:
+  - literal: MZOZT
+  URL: https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2026/5_6_2026_rjesenje_Uzgajali%C5%A1te_Budava.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-hhi-vinjole-2006
+  type: webpage
+  title: 'Oglas za pomorce 12/2006, Vinjole: Berichtigungen 1, 4 und 6'
+  author:
+  - literal: Hrvatski hidrografski institut
+  URL: https://www.hhi.hr/Portals/0/adam/HHI/OQof5SF1DEWFn-697MAtXg/PdfView/ozp200612.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
   gw:
     kind: web

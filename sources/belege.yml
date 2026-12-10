@@ -1,0 +1,120 @@
+belege:
+- id: bel-nachlauf-k1-20261210-01
+  src: src-enautika-anleitung-2023
+  claim: Erstmeldung persönlich; Meldung einmal für das laufende Jahr, Folgejahre elektronisch. Kein Grenz-/Zollnachweis.
+  locator: PDF-S. 1
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-nachlauf-k1-20261210-02
+  src: src-hr-seegrenzen-79-2013
+  claim: Rijeka und Raša-Bršica sind ständige Seegrenzübergänge für Personen und Güter.
+  locator: Art. 24/25; Änderungsabgleich bis NN 118/2026
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-nachlauf-k1-20261210-03
+  src: src-hr-seegrenzen-1-2023
+  claim: Mali Lošinj ist ständiger Seegrenzübergang für Personen; Hafenmeisterei dort nicht durchgehend vorgeschrieben.
+  locator: Art. 1 und 4
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-nachlauf-k1-20261210-04
+  src: src-hr-grenzen-118-2026
+  claim: Die Änderung vom Oktober 2026 betrifft Straßenübergänge (Art. 6/8/9), nicht Art. 24–26.
+  locator: Art. 1–4
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-nachlauf-k1-20261210-05
+  src: src-cromaris-budava-20261210
+  claim: Der Betreiber führt Budava als Standort einer Fischzucht.
+  locator: Abschnitt Uzgajalište Budava
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k1-20261210-06
+  src: src-budava-umwelt-2025
+  claim: Bestehende Zucht und geplante Änderung der Felder sind getrennt beschrieben; Planung ist kein Nachweis der Umsetzung oder einer Ankererlaubnis.
+  locator: Abschn. 2.2.1/2.2.2, Druck-S. 3–5, PDF-S. 11–13
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k1-20261210-07
+  src: src-brsica-terminal-20261210
+  claim: Bršica ist ein Terminal für Stückgut, Holz und lebendes Vieh.
+  locator: Terminalbeschreibung
+  certainty: confirmed
+  sections:
+  - sec-01-03-raski-zaljev
+- id: bel-nachlauf-k1-20261210-08
+  src: src-rabac-hafenordnung-2026
+  claim: Kommunale und nautische Ankerflächen Trget; genehmigungspflichtige Nutzung.
+  locator: Art. 67/68, S. 24–25; Anlage 6, S. 49, Scan optisch geprüft
+  certainty: confirmed
+  sections:
+  - sec-01-03-raski-zaljev
+- id: bel-nachlauf-k1-20261210-09
+  src: src-rabac-hafenordnung-2026
+  claim: RABAC TRAFFIC auf UKW 14; Ankern/Aufenthalt im Fahrwasser untersagt; Geschwindigkeit unter 3 kn.
+  locator: Art. 6/8/13/14/15, S. 9–12, Scan optisch geprüft
+  certainty: confirmed
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+- id: bel-nachlauf-k1-20261210-10
+  src: src-rabac-hafenordnung-2026
+  claim: 'Plomin: Betriebskaje für Fischanlandung, andere Nutzung nur mit Erlaubnis; zwei Säulen für Strom/Trinkwasser.'
+  locator: Art. 59/60, S. 22–23, Scan optisch geprüft
+  certainty: confirmed
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+- id: bel-nachlauf-k1-20261210-11
+  src: src-rabac-hafenordnung-2026
+  claim: 'Rabac: kommunaler/nautischer Ankerbereich, Genehmigung der Hafenverwaltung erforderlich.'
+  locator: Art. 61/62, S. 23; Anlage 2, S. 45, Scan optisch geprüft
+  certainty: confirmed
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+- id: bel-nachlauf-k1-20261210-12
+  src: src-rabac-hafenordnung-2026
+  claim: 'Trget: nautischer Liegebereich an der Südseite des äußeren 130-m-Pontons; Festmacheinrichtungen 1–40 kommunal und 41–50 nautisch.'
+  locator: Art. 67/68, S. 24–25; Anlage 6, S. 49, Scan optisch geprüft
+  certainty: confirmed
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+- id: bel-nachlauf-k1-20261210-13
+  src: src-mmpi-deala-entfernung-2025
+  claim: DEALA am 29.07.2025 aus Raški zaljev und am 30.07.2025 aus kroatischen Gewässern entfernt. Keine heutige 500-m-Sperre aus der historischen Meldung abgeleitet.
+  locator: MMPI-Abschlussmeldung 30.07.2025
+  certainty: confirmed
+  sections:
+  - sec-01-03-raski-zaljev
+- id: bel-nachlauf-k1-20261210-14
+  src: src-krnica-hafenverwaltung-20261210
+  claim: 'Krnica: kommunale/operative Nutzung, keine Reservierung; einmalige Hafenanläufe mit der Hafenverwaltung abstimmen. Keine Tiefengarantie daraus abgeleitet.'
+  locator: Allgemeine Informationen, Einlaufen, Aufenthalt und Reservierung, Abruf 10.12.2026
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k1-20261210-15
+  src: src-budava-umwelt-2026
+  claim: Neuere Fassung März 2026 V2 beschreibt weiterhin eine geplante Änderung zweier Zuchtfelder; keine Umsetzung aus der Planung abgeleitet.
+  locator: Titelblatt; Abschn. 2.2.2, Druck-S. 4, PDF-S. 12
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k1-20261210-16
+  src: src-budava-bescheid-20260521
+  claim: Bescheid 21.05.2026 entscheidet über die Erforderlichkeit weiterer Umweltprüfungen, mit Bedingungen; verlangt Antrag auf Standortgenehmigung/anderen Akt innerhalb der genannten Frist. Kein Fertigstellungsnachweis.
+  locator: Tenor I–V, PDF-S. 1 optisch gegengeprüft; Begründung PDF-S. 2 elektronisch gelesen
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k1-20261210-17
+  src: src-hhi-vinjole-2006
+  claim: 'Vinjole: historische Einzelgefahrkennzeichnung und 1,1 m in Berichtigungen 1/4/6; Abgleich mit 0,3 m aus NGA ungeklärt, kein neuer Tiefenwert ausgewählt.'
+  locator: OZP 12/2006, Nr. 1/4/6, Druck-/PDF-S. 4–5
+  certainty: confirmed
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica

@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren und überlieferten Ankerlagen. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac und Plomin mit Windexposition, Liege- und Ankerangaben.
+Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren, Fischzucht und Grenzen historischer Ankerangaben. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac, Plomin und Trget mit Windexposition, Hafenfunk, Nutzungsarten und Genehmigungspflichten.
 
 ## Ziel des Kapitels
 
-Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren und überlieferten Ankerlagen. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac und Plomin mit Windexposition, Liege- und Ankerangaben.
+Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren, Fischzucht und Grenzen historischer Ankerangaben. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac, Plomin und Trget mit Windexposition, Hafenfunk, Nutzungsarten und Genehmigungspflichten.
 
 ## Abschnitte
 
