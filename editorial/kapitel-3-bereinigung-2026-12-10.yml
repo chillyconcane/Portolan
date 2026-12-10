@@ -1,0 +1,11 @@
+bericht: editorial/kapitel-3-bereinigung-2026-12-10.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Dreifache Stationsliste und doppelte Vorbereitungsanweisung in 3.1–3.3;
+    Herkunft: strukturlektorat-kapitel-1-2026-12-09.yml#b-017.'
+  richtung: Funkdetails in 3.2 bündeln, Warnungsgültigkeit in 3.1, praktische Offline-Vorbereitung
+    in 3.3.
+  status: erledigt

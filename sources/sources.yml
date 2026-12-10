@@ -46,7 +46,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-web-hr-nautics
@@ -72,7 +72,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-web-si-koper-vts
@@ -85,7 +85,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-arpa-fvg-wind
@@ -126,7 +126,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   note: UKW-Sendezeiten UTC, Kanäle und NAVTEX; Angaben vor Verwendung aktualisieren.
   gw:
     kind: web
@@ -345,7 +345,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-arso-coast
@@ -358,7 +358,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-arso-adria
@@ -371,7 +371,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-meteoam-gale
@@ -384,7 +384,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 6
+      - 10
   gw:
     kind: web
 - id: src-nga-pub140-2017-stand2018
@@ -644,7 +644,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 7
+      - 10
   note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
     3–5 dokumentiert.
   gw:
@@ -657,7 +657,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 7
+      - 10
   note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
     3–5 dokumentiert.
   gw:
@@ -670,7 +670,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 7
+      - 10
   note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
     3–5 dokumentiert.
   gw:
@@ -809,7 +809,7 @@ references:
     date-parts:
     - - 2026
       - 12
-      - 7
+      - 10
   note: Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine
     Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4.
   gw:
@@ -1320,3 +1320,31 @@ references:
       - 7
   note: 'Vollständige offizielle FAQ gelesen: Bootslänge7m, Abrechnung nach Länge oder Personen/Übernachtungen,
     Befreiungen und getrennte Sicherheitsgebühr. Keine ungeprüfte feste Gebührentabelle im Manuskript.'
+- id: src-iim-documentazione-20261210
+  type: webpage
+  title: Pubblicazioni Nautiche – Marina Militare
+  author:
+  - literal: Istituto Idrografico della Marina
+  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/cosafacciamo/Pagine/Documentazione.aspx
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  note: 'Kapitel 3: Fundstellen in research/kapitel-3-nachpruefung-2026-12-10.md.'
+  gw:
+    kind: web
+- id: src-iim-aggiornamento-20261210
+  type: webpage
+  title: Aggiornamento della Documentazione Nautica
+  author:
+  - literal: Istituto Idrografico della Marina
+  URL: https://www.istitutoidrografico.it/it/pages-31/aggiornamento-della-documentazione-nautica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  note: 'Kapitel 3: Fundstellen in research/kapitel-3-nachpruefung-2026-12-10.md.'
+  gw:
+    kind: web

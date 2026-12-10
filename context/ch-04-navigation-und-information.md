@@ -1,8 +1,6 @@
 ---
-source_commit: 6108340c9fb334477e7da547a04634830a5fc073
-source_digest: 42c2a9e1949c825ce1eb550ab16ee8f8774ba320d53c049dc3adc556241612d9
+source_commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+source_digest: 6e133461893aa3777e99172a0eba29db072f676647d64147814a6b93503a3e89
 ---
 
-Amtliche Seekarten und Berichtigungen, kurzfristige Warnungen, Internetübersichten und ergänzende OpenSeaMap nach Status getrennt. Diensteauswahl DHMZ, ARSO, Aeronautica und Plovput; nIS und tatsächliche Offline-Verfügbarkeit. Koper VTS mit Fahrzeug-/Größengrenzen und Ausnahmen, 300 BRZ (Bruttoraumzahl) und 45 m; Verantwortung, Information/Empfehlung/Warnung und Anweisung unterschieden. Offline-Berichte bleiben zeitgebunden. Frühere Aussagen-/Originalabgleiche intern weitergeführt; keine App-Funktionstests behauptet.
-
-Sachliche Herausgebersprache im Präsens, keine sichtbaren Einzelzitate. Genau ein Endverzeichnis mit 78 Recherchequellen; Belege intern in research/belegzuordnung-regelwerk-2026-12-07.yml. Pub. 140 editionsgenau Ausgabe 2017/Stand 2018, keine heutige Rechtsbestätigung. Sechs nationale Beleggruppen offen. Aktuelle redaktionelle Nachprüfung: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Übernahme oder Veröffentlichung.
+Karten, Berichtigungen und kurzfristige Warnungen in 3.1; Warnungsgültigkeit von Ende der Funkausstrahlung unterschieden. Dienste, kroatische Küstenfunkstellen, NAVTEX und UTC-Sendeplan ausschließlich in 3.2; DHMZ, ARSO, italienische Warnungen, nIS und Koper VTS mit Geltungsbereich, 300 BRZ (Bruttoraumzahl)/45 m und Ausnahmen. In 3.3 Geräte-/Offline-Vorbereitung, laufende Aktualisierung und Quellenbewertung örtlicher Hinweise; gezielte Verweise statt wiederholter Stationslisten. Redaktionell am 10.12.2026 bereinigt, vollständige Struktur-, Sprach- und Schlussprüfung sowie aktueller Faktenabgleich bestanden. Quelle und Grenzen in research/kapitel-3-nachpruefung-2026-12-10.md, Bericht editorial/kapitel-3-bereinigung-2026-12-10.md. Sachliches Präsens, keine sichtbaren Einzelzitate. Keine Gerätefunktions- oder Drucklayoutprüfung. Abschnitte offen, Kapitel bereit zum Abschluss; keine Abschlussfreigabe oder Übernahme.

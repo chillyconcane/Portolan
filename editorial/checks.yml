@@ -2624,3 +2624,59 @@ checks:
     sec-02-04-gewitter: sha256:91d19476b0eb94d3
   report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
   notes: 0
+- id: pr-183
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-184
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-185
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-186
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0

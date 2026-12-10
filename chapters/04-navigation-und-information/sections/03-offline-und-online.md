@@ -23,19 +23,21 @@ Offline-Vorbereitung, Funkempfang, örtliche Hinweise und erneuter Abgleich aktu
 
 Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
+Bereinigung und vollständige Nachprüfung am 10.12.2026: editorial/kapitel-3-bereinigung-2026-12-10.md; Quellen/Fundstellen: research/kapitel-3-nachpruefung-2026-12-10.md.
+
 ## Manuskript
 
 ### Vor dem Auslaufen
 
 Benötigte Informationen sollten vor der Abfahrt so verfügbar sein, dass ein fehlender Internetzugang nicht erst auf See auffällt. Dazu gehören die Unterlagen für die Route, die vorgesehenen Ansteuerungen und Ausweichmöglichkeiten sowie die erreichbaren Wetter- und Sicherheitsmeldungen. Auf dem eigenen Gerät ist zu testen, ob Karten und Texte auch ohne Netz tatsächlich geöffnet werden können. Eine zuvor besuchte Internetseite ist nicht zwangsläufig dauerhaft gespeichert.
 
-Die kroatische nIS-Anwendung ermöglicht auch die Verwendung zuvor geladener Inhalte ohne Internetverbindung. Welche Inhalte auf dem eigenen Gerät vorhanden sind und welche Funktionen eine Verbindung benötigen, muss vor dem Törn geprüft werden. Der Abruf einer Wettervorhersage vor der Abfahrt ist kein Nachweis, dass sie unterwegs weiter aktualisiert wird.
+Dieser Test gilt auch für die in Abschnitt 3.2 beschriebene nIS-Anwendung. Funktionen, die neue Daten benötigen, sind von gespeicherten Inhalten zu unterscheiden.
 
 ### Meldungen ohne Internet
 
-Küstenfunk und NAVTEX sind von einer Internetverbindung unabhängige Empfangswege. In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW; Split Radio sendet außerdem NAVTEX. Welcher Sender empfangen werden kann, hängt von Position, Empfangsbedingungen und der vorhandenen Ausrüstung ab. Kanäle und Sendezeiten der für die Route geeigneten Sender sind schon bei der Vorbereitung zu ermitteln.
+Küstenfunk und NAVTEX ermöglichen den Empfang ohne Internetverbindung. Dafür sind die geeignete Ausrüstung und ausreichender Funkempfang erforderlich. Sender, Kanäle und Sendezeiten sind anhand von Abschnitt 3.2 und den dort genannten aktuellen Veröffentlichungen für die Route vorzubereiten.
 
-Bei einem gespeicherten Wetterbericht müssen Ausgabezeit und Vorhersagezeitraum auch offline erkennbar bleiben. Für nautische Warnungen ist zu prüfen, ob sie befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch ungültig, dass sie nicht mehr gesendet wird: Nach Veröffentlichung in den Nachrichten für Seefahrer kann die Funkausstrahlung nach sechs Wochen entfallen. Neuere Warnungen können eine frühere Vorhersage ergänzen oder die Planung verändern. Die Internetübersicht des HHI ist kein Ersatz für das Verfolgen der Funkwarnungen.
+Bei einem gespeicherten Wetterbericht müssen Ausgabezeit und Vorhersagezeitraum auch offline erkennbar bleiben. Ohne neue Daten bleibt er auf dem Stand des Abrufs. Neuere Berichte und Warnungen müssen unterwegs über die verfügbaren Empfangswege aufgenommen werden. Für die Gültigkeit nautischer Warnungen gilt die in Abschnitt 3.1 erläuterte Unterscheidung zwischen Aufhebung und Ende der Funkausstrahlung.
 
 ### Hinweise im Hafen
 

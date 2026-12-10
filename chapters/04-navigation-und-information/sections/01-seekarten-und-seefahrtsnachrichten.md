@@ -23,6 +23,8 @@ Amtliche Karten und Berichtigungen, kurzfristige Warnungen und Grenzen ergänzen
 
 Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
+Bereinigung und vollständige Nachprüfung am 10.12.2026: editorial/kapitel-3-bereinigung-2026-12-10.md; Quellen/Fundstellen: research/kapitel-3-nachpruefung-2026-12-10.md.
+
 ## Manuskript
 
 ### Karten und Berichtigungsstand
@@ -35,9 +37,11 @@ Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mari
 
 ### Kurzfristige Warnungen
 
-Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über UKW; Split Radio sendet zusätzlich NAVTEX. Sendezeiten und Kanäle stehen bei Plovput; die Sendezeiten der Wetterberichte nennt Abschnitt 3.2.
+Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die Empfangswege über Küstenfunk und NAVTEX sind in Abschnitt 3.2 beschrieben.
 
 Die HHI-Webübersicht der Funkwarnungen ist eine zusätzliche Informationsquelle für die Vorbereitung. Sie ersetzt das Verfolgen der Warnnachrichten über Küstenfunk nicht. Eine gespeicherte Liste ist nur ein Stand zu ihrem Abrufzeitpunkt.
+
+Für nautische Warnungen ist zu prüfen, ob sie befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch ungültig, dass sie nicht mehr gesendet wird: Nach Veröffentlichung in den Nachrichten für Seefahrer kann die Funkausstrahlung nach sechs Wochen entfallen.
 
 ### OpenSeaMap als Ergänzung
 

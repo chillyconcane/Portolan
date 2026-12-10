@@ -25,9 +25,11 @@ Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/ka
 
 Küstenfunkstellen, Sendeplan (Stand 06.12.2026), Kanalhinweis und NAVTEX am 09.12.2026 aus Abschnitt 1.1 hierher verschoben (Strukturlektorat Kapitel 1, editorial/strukturlektorat-kapitel-1-2026-12-09.yml, b-001). Belege: src-plovput-msi, src-plovput-coast-radio.
 
+Bereinigung und vollständige Nachprüfung am 10.12.2026: editorial/kapitel-3-bereinigung-2026-12-10.md; Quellen/Fundstellen: research/kapitel-3-nachpruefung-2026-12-10.md.
+
 ## Manuskript
 
-Stand der nachfolgend beschriebenen Angebote und Verfahren: 7. Dezember 2026.
+Stand der nachfolgend beschriebenen Angebote und Verfahren: 10. Dezember 2026.
 
 ### Wetterbericht und Warnung
 
@@ -35,7 +37,7 @@ Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugeh�
 
 Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** auf UKW Wetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten, auf Kroatisch und Englisch; Split Radio sendet Sicherheitsmeldungen auch über NAVTEX. Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort und Funkbedingungen ab. Die erreichbaren Sender und Kanäle sind deshalb schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen.
 
-Für die folgenden Sendezeiten der Wetterberichte gilt ein abweichender Prüfstand vom 6. Dezember 2026; alle Zeiten sind **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
+Die folgenden Sendezeiten der Wetterberichte wurden am 10. Dezember 2026 geprüft; alle Zeiten sind **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
 
 | Küstenfunkstelle | Sendezeiten UTC |
 | --- | --- |
