@@ -9,9 +9,9 @@ ai_generated: false
 source: chat
 original_file: originals/img-04-02-novigrad-dalmatien-abschnittsuebersicht-vor-20261210.png
 original_sha256: ed10e7bcc7254937e199cb2a69ed6b47d304d03da90e3cf2f7cf3a5365a51236
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), Seezeichen nach OpenSeaMap;
-  Stilentwurf 10.12.2026, vollständiger Feuerabgleich offen
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), OpenSeaMap; nur ausgewählte
+  Orientierungsfeuer, abgeglichen mit NGA Pub.113 November2025
 width_px: 1786
 height_px: 1436
 width_pct: 100

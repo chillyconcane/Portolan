@@ -2,43 +2,61 @@ date: '2026-12-10'
 items:
 - id: img-04-02-novigrad-dalmatien-abschnittsuebersicht
   metadata: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/images/sec-02-05-novigradsko-more-und-karinsko-more/img-04-02-novigrad-dalmatien-abschnittsuebersicht.yml
-  sha256: 57be81bf142715e9ce4515b17e5529a56c9cbf5f038b99c3946169118a8e6f45
+  sha256: dd7416324902595364c227d2650c62973ed5c06c259656dfeae2296c0ff63524
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 2
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet
 - id: img-04-03-silba-abschnittsuebersicht
   metadata: chapters/03-olib-silba-premuda-und-molat/images/sec-03-03-silba-und-olib/img-04-03-silba-abschnittsuebersicht.yml
-  sha256: f3d9771236b1d331bed85ff6bc5e83d690452e2549288f0abc3f619edaac7b66
+  sha256: 6099d83fbbbc6d792c901ce5456fc261c8fc6595ca23a52ff2cf2c9fefdeac6d
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 2
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet
 - id: img-04-04-zadar-abschnittsuebersicht
   metadata: chapters/04-zadar/images/sec-04-01-zadarski-kanal-und-ansteuerung/img-04-04-zadar-abschnittsuebersicht.yml
-  sha256: 626f2fa8464467409c9da9e20762ce6d3680f15fc8293cf100d384d5d8650840
+  sha256: bdd3c8dab603c47aed585690cdf217189c259d05b19d599527df11c9daee256b
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 2
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet
 - id: img-04-06-telascica-abschnittsuebersicht
   metadata: chapters/06-dugi-otok-und-telascica/images/sec-06-01-dugi-otok/img-04-06-telascica-abschnittsuebersicht.yml
-  sha256: 61c7473444d80857edf972666e5c60c8662b4be5f042af07ba4f2347b008d62e
+  sha256: ba52decf76fa139ff5a99a0ab70d81ff78d508ace1277dca81d0e2746827e1e4
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 2
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet
 - id: img-04-09-sibenik-abschnittsuebersicht
   metadata: chapters/09-sibenik-und-krka/images/sec-09-01-zufahrten-nach-sibenik/img-04-09-sibenik-abschnittsuebersicht.yml
-  sha256: 2e3b15c7a4140d53c8e285fb31d6da9c84fc1a53aa882e68b8eae4040c8a221b
+  sha256: 05266e0f040a562ff91ef715c8cd7d6bb7e4ca672862778dab61f8df25d0023b
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 1
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet
 - id: img-04-10-primosten-abschnittsuebersicht
   metadata: chapters/10-primosten-und-rogoznica/images/sec-10-01-rt-movar-und-hrid-mulo/img-04-10-primosten-abschnittsuebersicht.yml
-  sha256: 69373b1a64130d03e5625098017e2dc4527f6a28cb2d8a2db3617e219376b8f1
+  sha256: 255b81f86748375acdf15b658e08f4db264c1720787648016eb1c27805627acd
   status: draft
   limits:
-  - Feuerabgleich offen
-  - fachliche Orts-/Uferkontrolle offen
+  - Abnahme der Bildfassung offen
+  - Schematische Geometrie, keine nautische Genauigkeitsgarantie
+  selected_lights: 2
+  light_check: Elf ausgewählte Punkte unmittelbar an Original-PDF2025 geprüft; alter Extrakt nicht als2025-Beleg
+    verwendet

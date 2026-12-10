@@ -8,9 +8,9 @@ ai_generated: false
 source: chat
 original_file: originals/img-04-04-zadar-abschnittsuebersicht-vor-20261210.png
 original_sha256: b1caa7a8189a840b698d1a865dc2ad9f27927f75a8b4223c31f0aaa775f8a4c3
-run: run-003
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), Seezeichen nach OpenSeaMap;
-  Stilentwurf 10.12.2026, vollständiger Feuerabgleich offen
+run: run-004
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), OpenSeaMap; nur ausgewählte
+  Orientierungsfeuer, abgeglichen mit NGA Pub.113 November2025
 width_px: 1786
 height_px: 2915
 width_pct: 100

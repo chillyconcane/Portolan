@@ -1,0 +1,175 @@
+date: '2026-12-10'
+source_commit: de81469c491b1868a56a26cab1615820766e1bce
+source_pdf_sha256: 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+source_edition: November2025, Info15.11.2025
+scope: Elf bewusst ausgewählte Orientierungsfeuer in sechs schematischen Übersichten. Kein vollständiger Bestands-/Betriebsnachweis.
+method: Originaltabellen gelesen; fünf bestehende OSM-Übersichtsgeometrien über Feuerkonstellationen eingepasst,
+  Krka aus georeferenzierter OSM-Konfiguration. Positionsgenauigkeit der Illustration ist begrenzt; kein Passierpunkt.
+findings:
+- image_id: img-04-02-novigrad-dalmatien-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12672'
+  name: Rt Prutna
+  lat: 44.291666666666664
+  lon: 15.18
+  pdf_page: 224
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 89.442
+  - 142.239
+- image_id: img-04-02-novigrad-dalmatien-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12764'
+  name: Rt Zdrijac
+  lat: 44.22
+  lon: 15.541666666666666
+  pdf_page: 225
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 337.76
+  - 210.963
+- image_id: img-04-03-silba-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12784'
+  name: Krijal
+  lat: 44.336666666666666
+  lon: 14.593333333333334
+  pdf_page: 226
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 48.269
+  - 207.83
+- image_id: img-04-03-silba-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12836'
+  name: Rt Bonaster
+  lat: 44.2
+  lon: 14.838333333333333
+  pdf_page: 227
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 322.399
+  - 421.158
+- image_id: img-04-04-zadar-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12992'
+  name: Oštri rat
+  lat: 44.13
+  lon: 15.205
+  pdf_page: 230
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 301.031
+  - 513.066
+- image_id: img-04-04-zadar-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12976'
+  name: Ošljak
+  lat: 44.07833333333333
+  lon: 15.21
+  pdf_page: 229
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 310.726
+  - 652.592
+- image_id: img-04-06-telascica-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12864'
+  name: Veli rat
+  lat: 44.151666666666664
+  lon: 14.818333333333333
+  pdf_page: 227
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 13.903
+  - 98.381
+- image_id: img-04-06-telascica-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '12874'
+  name: Rt Vidilica
+  lat: 43.86666666666667
+  lon: 15.2
+  pdf_page: 227
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 288.656
+  - 383.744
+- image_id: img-04-09-sibenik-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '13234'
+  name: Vela Kapela
+  lat: 43.76166666666667
+  lon: 15.85
+  pdf_page: 233
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Projektion aus originaler OSM-Konfiguration
+  svg_point:
+  - 62.148
+  - 320.296
+- image_id: img-04-10-primosten-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '13316'
+  name: Rt Kremik
+  lat: 43.575
+  lon: 15.916666666666666
+  pdf_page: 234
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 370.822
+  - 93.507
+- image_id: img-04-10-primosten-abschnittsuebersicht
+  source_id: src-nga-pub113-2025-11
+  number: '13346'
+  name: Rt Ploča
+  lat: 43.49333333333333
+  lon: 15.968333333333334
+  pdf_page: 235
+  source_scope: Original-PDF2025, Tabellenzeile gelesen; keine aktuelle Betriebsbestätigung
+  mapping: Geometrieeinpassung anhand vorhandener OSM-Feuerkonstellation
+  svg_point:
+  - 423.87
+  - 210.175
+limits:
+- Heutiger Betrieb nicht bestätigt
+- Geometrieeinpassung der fünf alten Übersichten ist kein geodätischer Neuaufbau
+- Alter lokaler JSON-Extrakt weicht ab; frühere davon abhängige Belege nicht pauschal erledigt
+mapping_parameters:
+- source: k4-s2.svg
+  scale_x: 686.5943749085733
+  scale_y: 958.9432455214004
+  translation_x: -10333.06084511437
+  translation_y: 42615.43337546442
+  matching_points: 28
+- source: k4-s3.svg
+  scale_x: 1118.8969705330146
+  scale_y: 1560.9404945123001
+  translation_x: -16280.167317247573
+  translation_y: 69414.72831864264
+  matching_points: 15
+- source: k4-s4.svg
+  scale_x: 1939.083786682144
+  scale_y: 2700.494383627421
+  translation_x: -29182.738430457048
+  translation_y: 119685.88325740733
+  matching_points: 15
+- source: k4-s6.svg
+  scale_x: 719.876056657692
+  scale_y: 1001.2746691054222
+  translation_x: -10653.460059470386
+  translation_y: 44306.32612125612
+  matching_points: 55
+- source: k4-sa.svg
+  scale_x: 1026.7305329709952
+  scale_y: 1428.5780652956028
+  translation_x: -15971.305594546187
+  translation_y: 62343.79653739659
+  matching_points: 11
