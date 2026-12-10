@@ -35,6 +35,7 @@ Bewusst anders als die warmen, schraffierten Gebietsskizzen: Die Ortsskizzen sol
 - Lageplan: Küstenlinie aus OSM, Feuer, Molen und Seezeichen aus OpenSeaMap, mit der List of Lights abgleichen. Bei Widerspruch gilt die List of Lights.
 - Küstenansicht: Seitenlage aus OSM über Peilungen, Höhen nur aus belegten Quellen, sonst schematisch und gestrichelt; Überhöhung angeben.
 - Nichts zeigen, was nicht belegt ist. Keine Tiefenangaben, kein Gradnetz.
+- In Übersichtsskizzen tendenziell wenige Feuer zeigen: nur ausgewählte, für die räumliche Orientierung hilfreiche Punkte; meist etwa zwei bis vier, bei engem Ausschnitt auch weniger. Kein vollständiger Seezeichenbestand. Die Auswahl im Bild kenntlich machen. Hafenpläne behalten die für ihren örtlichen Zweck erforderlichen Details. (Peter, 10.12.2026)
 
 **Gestaltung**
 

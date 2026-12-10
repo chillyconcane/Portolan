@@ -267,38 +267,50 @@ entries:
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-02-novigrad-dalmatien-abschnittsuebersicht** — `sec-02-01-suedlicher-velebitski-kanal`:
     Abschnittsübersicht Velebitski kanal Süd und Novigradsko more; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 23
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-03-silba-abschnittsuebersicht** — `sec-03-01-ueberblick`: Abschnittsübersicht
     Olib, Silba, Premuda und Molat; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 24
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-04-zadar-abschnittsuebersicht** — `sec-04-01-zadarski-kanal-und-ansteuerung`:
     Abschnittsübersicht Zadar und Zadarski kanal; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 25
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-06-telascica-abschnittsuebersicht** — `sec-06-01-dugi-otok`: Abschnittsübersicht
     Dugi otok und Telašćica; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 26
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-09-sibenik-abschnittsuebersicht** — `sec-09-01-zufahrten-nach-sibenik`:
     Abschnittsübersicht Šibenik und Krka; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 27
   group: '### Norddalmatien — `buch/test-norddalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-04-10-primosten-abschnittsuebersicht** — `sec-10-01-rt-movar-und-hrid-mulo`:
     Abschnittsübersicht Primošten und Rogoznica; auf Ortsskizzen-Stil umstellen.'
-  status: stilentwurf_fachpruefung_offen
-  proof: Norddalmatien6 PNG/SVG-Entwürfe; Feuerabgleich und einzelne Beschriftungslagen noch offen; keine Bildfreigabe
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
 - snapshot_index: 28
   group: '### Mitteldalmatien — `buch/test-mitteldalmatien`'
   queue_entry: '- [ ] **SKIZZE · img-05-01-mitteldalmatien-uebersicht** — `sec-01-01-rt-ploca-bis-stari-trogir`:

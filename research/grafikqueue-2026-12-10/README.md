@@ -11,3 +11,9 @@ Frei lizenzierte Fotokandidaten recherchiert. Zwei Originaldownloads gelangen; w
 Ierakos gehört nach Lakonien; Durrës-Stadthafen/PortoRomano unterscheiden. Brindisi/BariVTS benötigen aktuellen amtlichen Abgleich vor neuer Betriebsdarstellung.
 
 Einzelergebnisse und Grenzen:stand.yml sowie drei Rechercheberichte. Dies ist der zentrale Auftrags-/Quellenindex, keine Buchbildfreigabe oder Veröffentlichung. Nicht alle50 Einträge sind abgeschlossen.
+
+## Fortsetzung: weniger Feuer in Übersichten
+
+Peters Gestaltungsvorgabe vom10.12.2026 im Stilregelwerk ergänzt. Die sechs Norddalmatien-Übersichten haben nun11 statt194 Feuerzeichen, geprüft an der Originalausgabe November2025. Die Hafenpläne bleiben im Detailgrad unverändert. Quelle/Geometrieeinpassung und verbleibende Grenzen sind im Buchpaket#1250 dokumentiert.
+
+Der beim Abgleich gefundene Extrakt-Widerspruch ist als eigener Auftrag `np-20261210-pub113-extrakt-widerspruch` in research/nachpruefungen.yml vorgemerkt. Ein bloßer Standvermerk im lokalen Extrakt ersetzt keinen Herkunftsnachweis.
