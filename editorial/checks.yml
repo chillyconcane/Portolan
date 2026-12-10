@@ -2680,3 +2680,52 @@ checks:
     sec-04-03-offline-und-online: sha256:2131162221b1de26
   report: editorial/kapitel-3-bereinigung-2026-12-10.md
   notes: 0
+- id: pr-187
+  kind: structure
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  note: 'Ausführlichkeit ausdrücklich geprüft: ausreichend für den Überblicksband.'
+  notes: 0
+- id: pr-188
+  kind: language
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  notes: 0
+- id: pr-189
+  kind: proofreading
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  notes: 0
+- id: pr-190
+  kind: analysis:fact_check
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: incomplete
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: research/abschnitt-1-1-faktencheck-2026-12-10.md
+  notes: 2

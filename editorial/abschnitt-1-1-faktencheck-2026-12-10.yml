@@ -1,0 +1,20 @@
+bericht: research/abschnitt-1-1-faktencheck-2026-12-10.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-bora
+  art: fakt
+  schweregrad: mittel
+  befund: Häufigkeitsaussage einer abgeschwächten Bora an Italiens Küste nicht hinreichend
+    durch die ausgewerteten Stellen gedeckt.
+  richtung: Häufigkeitsanspruch entfernen; Warnung vor kräftiger Bora und Seegang
+    erhalten.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-bora
+  art: fakt
+  schweregrad: mittel
+  befund: Erklärung der nächtlichen Verstärkung enger an die tatsächlich ausgewertete
+    Fallstudie binden.
+  richtung: Nächtlichen/täglichen Gegensatz und tagsüber wirksame Durchmischung beschreiben;
+    keine feste Tagesregel.
+  status: offen
