@@ -129,7 +129,7 @@ structure:
     public: true
     title: Navigation und Information
     path: chapters/04-navigation-und-information
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-04-01-seekarten-und-seefahrtsnachrichten
       public: false

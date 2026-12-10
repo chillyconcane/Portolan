@@ -413,3 +413,31 @@ entries:
   by: chillyconcane
   commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
   note: 'Ausdrücklicher Abschlussauftrag im Chat: Kapitel 2 und 4 abschließen.'
+- kind: section
+  id: sec-04-01-seekarten-und-seefahrtsnachrichten
+  action: granted
+  at: '2026-12-10T20:00:13.161383+01:00'
+  by: chillyconcane
+  commit: c2f3063cbd8277b49b5a6530978a9129cad0f76b
+  note: content_sha256=d55da6a42957ca414691f3d4c89e4b25979c8bfcc538745c2c5bda33a2fd3655
+- kind: section
+  id: sec-04-02-wetterdienste-und-vts
+  action: granted
+  at: '2026-12-10T20:00:13.161383+01:00'
+  by: chillyconcane
+  commit: c2f3063cbd8277b49b5a6530978a9129cad0f76b
+  note: content_sha256=a6647b1011f8a97aa9db20512470746f6fb4963b52c0c4a6c47c670eae14a196
+- kind: section
+  id: sec-04-03-offline-und-online
+  action: granted
+  at: '2026-12-10T20:00:13.161383+01:00'
+  by: chillyconcane
+  commit: c2f3063cbd8277b49b5a6530978a9129cad0f76b
+  note: content_sha256=2131162221b1de266f26d5777f92f5d42fca1f166752efbd174e76d333a534f0
+- kind: chapter
+  id: ch-04-navigation-und-information
+  action: granted
+  at: '2026-12-10T20:00:13.161383+01:00'
+  by: chillyconcane
+  commit: c2f3063cbd8277b49b5a6530978a9129cad0f76b
+  note: Ausdrücklicher Abschlussauftrag im Chat nach bestandenem Lektorat und Faktencheck.
