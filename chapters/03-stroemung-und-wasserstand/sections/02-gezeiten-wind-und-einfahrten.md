@@ -2,11 +2,11 @@
 id: sec-03-02-gezeiten-wind-und-einfahrten
 number: '2.2'
 title: 'Gezeiten, Windstau und Einfahrten'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Gezeiten, Windstau und Einfahrten

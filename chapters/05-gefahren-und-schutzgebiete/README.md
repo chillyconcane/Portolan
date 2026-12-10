@@ -12,13 +12,13 @@ Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichunge
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Gefahren und aktuelle Warnungen | `writing` |
-| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `writing` |
+| 4.1 | Gefahren und aktuelle Warnungen | `approved` |
+| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Vollständiger Aussagenabgleich, Lektorat und Schlusskorrektur am 07.12.2026 bestanden; keine offenen Manuskriptbefunde. Zur Autorenabnahme bereit. Keine formalen Abschlüsse, Übernahme oder Drucklayoutprüfung.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur der aktuellen Manuskriptfassung bestanden (Prüfprotokoll vom 07.12.2026). Beide Abschnitte und das Kapitel am 10.12.2026 ausdrücklich durch den Autor abgeschlossen. Texte gesperrt; Änderungen nur nach Wiederöffnen. Im Änderungspaket gespeichert, noch nicht in den Buchstand übernommen. Keine Drucklayout- oder Veröffentlichungsfreigabe.

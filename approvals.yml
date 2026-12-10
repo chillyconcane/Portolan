@@ -371,3 +371,45 @@ entries:
   by: chillyconcane
   commit: 6108340c9fb334477e7da547a04634830a5fc073
   note: Für die beauftragte Überarbeitung nach dem Regelwerk wieder geöffnet.
+- kind: section
+  id: sec-03-01-kuestenstroeme
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: content_sha256=e06a7c60f62f51b3b4e0a5cb5706966fa6f1e292f2cf988369182995b6ad4706
+- kind: section
+  id: sec-03-02-gezeiten-wind-und-einfahrten
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: content_sha256=b9e4daede55c1246e16ea3a63865fd30fc3fb7467febb5f6048267288f938b84
+- kind: chapter
+  id: ch-03-stroemung-und-wasserstand
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: 'Ausdrücklicher Abschlussauftrag im Chat: Kapitel 2 und 4 abschließen.'
+- kind: section
+  id: sec-05-01-gefahren-und-aktuelle-warnungen
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: content_sha256=fa485b3d3a5ad16a8c8245dc112fc097f696815a915da5c95eb90a29f1016548
+- kind: section
+  id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: content_sha256=d71fd77757fe834e95e92ec8e6f09ef43c4e2e51807fe627d9722eb2b03bcc28
+- kind: chapter
+  id: ch-05-gefahren-und-schutzgebiete
+  action: granted
+  at: '2026-12-10T19:50:23.952185+01:00'
+  by: chillyconcane
+  commit: 6a60d673e459d80a9e9c6895529dad659b1fd2ae
+  note: 'Ausdrücklicher Abschlussauftrag im Chat: Kapitel 2 und 4 abschließen.'

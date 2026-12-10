@@ -12,13 +12,13 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Küstenströme und regionale Unterschiede | `writing` |
-| 2.2 | Gezeiten, Windstau und Einfahrten | `writing` |
+| 2.1 | Küstenströme und regionale Unterschiede | `approved` |
+| 2.2 | Gezeiten, Windstau und Einfahrten | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur der aktuellen Manuskriptfassung bestanden (Prüfprotokoll vom 07.12.2026). Beide Abschnitte und das Kapitel am 10.12.2026 ausdrücklich durch den Autor abgeschlossen. Texte gesperrt; Änderungen nur nach Wiederöffnen. Im Änderungspaket gespeichert, noch nicht in den Buchstand übernommen. Keine Drucklayout- oder Veröffentlichungsfreigabe.
