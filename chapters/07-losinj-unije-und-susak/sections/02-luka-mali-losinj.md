@@ -23,7 +23,7 @@ Luka Mali Lošinj, drei Marinas, Stadtliegeplätze und die Brückendurchfahrt Pr
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.28, S. 186; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.27, S. 186. Zahlen, Wind- und Funkangaben: 4 von 8 in der Quelle bestätigt; nicht gefunden: 6 bis 7 m, 2,4 m; nur in anderem Quellabschnitt: 18 m, 18 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
@@ -35,17 +35,9 @@ Die Luka Mali Lošinj ist eine große natürliche Bucht an der Westseite der Ins
 
 Eine notwendige Grenzabfertigung ist von der Liegeplatzvergabe zu trennen. Neben den Marinas bestehen Liegeplätze an den Stadtkais; ihre Verfügbarkeit und örtliche Ankerregeln sind vor Ort zu bestätigen.
 
-### Mali Lošinj Marina
-
-Die Anlage liegt an der Ostseite der Bucht; ältere Angaben nennen rund 80 Plätze bis 18 m.
-
 ### Marina Lošinj
 
-Die gegenüberliegende Anlage ist mit gut 80 Plätzen bis 18 m überliefert.
-
-### Yacht Club Marina
-
-Für die Anlage im alten Hafen sind 110 Plätze bis 30 m, 6 bis 7 m Tiefe und Muringe überliefert. Für diese drei Marinas ist UKW 17 angegeben; Betriebsdaten und Kanal sind nicht aktuell bei den jeweiligen Betreibern bestätigt.
+Der Betreiber Losinia nennt für Marina Lošinj ganzjährigen Betrieb, Wasser und Strom sowie UKW 17 für die Festmachhilfe. Wasserplätze sind für Fahrzeuge bis 20 m beschrieben. Die Platzzahl widerspricht sich auf derselben Seite: 150 im Überblick, 160 im Abschnitt „Sea berths“; 80 weitere Plätze liegen an Land. Eine eindeutige aktuelle Wasserplatzzahl wird deshalb nicht zugesichert (Abruf 10.12.2026). Das Betreiberregelwerk führt auch den Namen Y/C Marina. Die historischen Namen und Zahlen 80/80/110 dürfen daher nicht als drei zweifelsfrei getrennte heutige Anlagen addiert werden. Weitere frühere Marinaeinträge sind nicht abschließend zugeordnet. Transitplätze werden zugewiesen; in der Anlage gilt nach dem Betreiberregelwerk höchstens 2 kn.
 
 ### Privlaka
 

@@ -23,11 +23,11 @@ Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.15, S. 183; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.1, S. 177. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
-Der Velebitski kanal (45°00'N, 14°50'E) ist der östliche der drei Zugänge zum Riječki zaljev, lang und schmal und dicht unter dem Festland, von dem Kvarnerić durch mehrere große Inseln getrennt. An beiden Ufern seines Nordteils gibt es zahlreiche Ankerplätze für kleine Fahrzeuge. Weil große Schiffe dort wenig Schutz finden, meiden sie diesen Teil im Spätherbst und Winter.
+Der Velebitski kanal (45°00'N, 14°50'E) ist der östliche der drei Zugänge zum Riječki zaljev, lang und schmal und dicht unter dem Festland, von dem Kvarnerić durch mehrere große Inseln getrennt. An beiden Ufern seines Nordteils sind Ankerlagen für kleine Fahrzeuge beschrieben; nur ein Teil eignet sich als Zuflucht bei der jeweils erwarteten Wetterlage. Weil große Schiffe dort wenig Schutz finden, meiden sie diesen Teil im Spätherbst und Winter.
 
 Die hohe Nordostküste erzeugt heftige Boraböen, die die Navigation gefährlich machen, zumal es nur wenige brauchbare Ankerplätze gibt. Dicht unter der Leeküste können heftige Fallböen einsetzen; Küstennähe ist keine allgemeine Sicherheitsstrategie. Bei angekündigter Bora keine Passage ohne belastbare Wetterbeurteilung und tatsächlich nutzbaren Zufluchtsort planen. Nachtfahrten im Winter erhöhen die Schwierigkeiten zusätzlich.
 

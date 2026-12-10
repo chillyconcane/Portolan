@@ -23,7 +23,7 @@ Verweis auf die eigenständige Beschreibung des Tihi kanal in Abschnitt 5.3.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 

@@ -1,8 +1,8 @@
 ---
-source_commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
-source_digest: 640ece9387b09fc479145b50f9804cbca9c55244f1e0a6a01decf54cb6526396
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 250d3c6500d9a2a7caa552e5d434ad249ab3dd9211fcc690e41d7ad63832119b
 ---
 
-RiječkiZaljev,Zugänge,VelaVrata,Rijeka/Bakar sowie Marinas. NN52/2025 mit40/2026: VelaVrata ab20m östlicher Verkehrsweg einlaufend,westlicher auslaufend. VTS14,62sekundär aufAnforderung,Manöver9; Lotsen12nicht neu bestätigt. Konkrete Yacht-Melderegeln und2026Sektorgrenzen nicht vollständig geprüft. Übrige Küsten-/Ankerwerte unverändert.
+Riječki zaljev mit drei Zufahrten und Vela-Vrata-Verkehr ab20m, östlich einlaufend/westlich auslaufend. Rijeka/Sušak und Industrieanlagen Martinšćica/Bakar von regionalen Yachtanlagen trennen. Manövriersektor2026 umfasst Rijeka/Bakar/Omišalj und Reede Malinska, UKW9 auch für kleine Boote;5kn gilt im Hafengebiet. ACI Opatija/Ičići und Marina Admiral getrennt; Admiral160 Wasser-/40 Landplätze, Einfahrt4m als Betreiberbeschreibung. Konkrete Yachtmeldepflichten, Gastplätze und Ankerflächen weiterhin begrenzt belegt.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 14 Einträge. Keine neue Freigabe.
+Nachlauf 10.12.2026: Abschnittstexte und Kapitelzusammenhang gelesen; begrenzte fachliche Korrekturen. Sachliches Präsens, eigenständige Herausgebersprache, keine garantierte Tagesverfügbarkeit aus historischen Beschreibungswerten. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; aktuelle Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Fachlicher Nachlauf unvollständig; drei Nacharbeits-Lektorate nicht begonnen. Keine neue Autorenfreigabe.

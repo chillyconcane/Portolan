@@ -23,10 +23,10 @@ Rt Zaglav und Uvala Sapan mit Industrie-/Gasterminal und Tankerankergebiet.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.43, S. 191. Zahlen, Wind- und Funkangaben: 1 von 4 in der Quelle bestätigt; nicht gefunden: 6 m; nur in anderem Quellabschnitt: 90 m, 2,5 sm. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
-Bei Rt Zaglav, 2 sm südlich der Einfahrt in den Omišaljski zaljev und südliches Einfahrtskap der Uvala Sapan (Uvala Sepen), liegt das Industrie- und Gasterminal Port Dina mit einem Mehrzweckkai von 90 m Länge und 6 m Tiefe. Etwa 2,5 sm WSW von Rt Zaglav liegt ein Ankergebiet für Gastanker.
+Rt Zaglav, 2 sm südlich der Einfahrt in den Omišaljski zaljev, bildet das südliche Einfahrtskap der Uvala Sapan (Uvala Sepen). Die ältere Küstenbeschreibung nennt dort Port Dina und einen Mehrzweckkai von 90 m Länge bei 6 m Tiefe (Stand April 2024); diese Werte sind keine aktuelle Anlauf- oder Liegeplatzzusage. Etwa 2,5 sm WSW von Rt Zaglav liegt ein Ankergebiet für Gastanker.
 
 Für den chemischen Terminalbereich ist bereits 2023 eine dauerhaft liegende schwimmende Speicher- und Wiederverdampfungsanlage beschrieben. Daraus lässt sich keine aktuelle Nutzung oder Freigabe für Sportboote ableiten; eine vollständige Betriebs- und Sicherheitszonenbestätigung liegt nicht vor.

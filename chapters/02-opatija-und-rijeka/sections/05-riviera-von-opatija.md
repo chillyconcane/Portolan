@@ -23,7 +23,7 @@ ACI Marina Opatija und Marina Admiral; aktualisierte Betreiberangaben und örtli
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 1 von 5 in der Quelle bestätigt; nicht gefunden: 40 m, 2 kn; nur in anderem Quellabschnitt: 4 m; 1 ohne klaren Ortsbezug. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
@@ -32,8 +32,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 ACI Marina Opatija in Ičići, etwa 2 sm südlich von Opatija: 283 Wasser- und 35 Landplätze, ganzjährig. Für Tageslieger sind bis 40 m, für Jahreslieger bis 35 m Länge angegeben. Die Einfahrt von Nordosten hat eine angegebene Tiefe von 7 m; im Hafen gilt 2 kn. UKW 17, Tel. +385 98 398 840 (Betreiberabruf Dezember 2026). Die Učka mindert die Boraexposition, bietet aber keine Schutzgarantie bei jeder Wetterlage.
 ### Marina Admiral
 
-Marina Admiral im Zentrum von Opatija: 160 Plätze bis 30 m, 4 m, UKW 17. Die Einfahrt von NO ist bei starkem auflandigem Wind schwierig.
+Marina Admiral gehört zum Hotel-Admiral-Komplex in Opatija. Der Betreiber nennt 160 Wasser- und 40 Landplätze, ganzjährigen Betrieb sowie Strom und Wasser. Für Fahrzeuge über 20 m wird der Preis vereinbart; daraus folgt keine feste Höchstlänge. Die Einfahrt ist mit 4 m beschrieben, der Wellenbrecherkopf wegen vorgelagerter Steinblöcke mit Abstand zu passieren. Arbeitskanal, passende Tiefe und Platzzuweisung sind vor der Ankunft zu bestätigen (Betreiberabruf 10.12.2026).
 - Der alte Hafen von Opatija hat eine Tankstelle, ist aber voll mit einheimischen Booten.
 - Die Außenstelle der Hafenmeisterei in Opatija ist unter Tel. +385 51 711 249 verzeichnet; den Arbeitskanal vorab bestätigen. Nicht mit dem Marina-Arbeitskanal gleichsetzen. Eine eigene Hafenverwaltung betreut die kleinen Häfen von Preluk, Volosko, Opatija, Ičići, Ika, Lovran, Medveja bis Mošćenička Draga.
 
-Die Betriebsdaten der Marina Admiral sowie heutige Yachtliegeplätze in Rijeka sind nicht abschließend bestätigt. Ein angekündigtes Marina-Projekt ist kein Nachweis eines bereits verfügbaren Gastliegeplatzes.
+Die genannten Admiral-Betriebsangaben bestätigen weder eine zulässige Tiefgangsgrenze noch einen verfügbaren Gastplatz. Heutige Yachtliegeplätze in Rijeka sind nicht abschließend bestätigt. Ein angekündigtes Marina-Projekt ist kein Nachweis eines bereits verfügbaren Gastliegeplatzes.

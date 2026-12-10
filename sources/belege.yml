@@ -118,3 +118,128 @@ belege:
   certainty: confirmed
   sections:
   - sec-01-02-rt-marlera-bis-luka-krnica
+- id: bel-nachlauf-k29-20261210-01
+  src: src-rijeka-hafenordnung-2023
+  claim: Hörwache UKW9 auch für brodice im Manövriersektor; höchstens5kn im Hafengebiet; Ankergebiete bedeuten keine freie Platzwahl.
+  locator: Art.19/20,25/26
+  certainty: confirmed
+  sections:
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+- id: bel-nachlauf-k29-20261210-02
+  src: src-rijeka-aenderung-2026
+  claim: Die geprüfte Änderung betrifft Schlepperbedingungen; Art.19/20 werden dort nicht geändert.
+  locator: PDF2–3, Anlage2 Punkt6
+  certainty: confirmed
+  sections:
+  - sec-02-03-rijeka
+- id: bel-nachlauf-k29-20261210-03
+  src: src-vts-anlage4-2026
+  claim: Manövriersektor Rijeka umfasst Riječki/Bakarski/Omišaljski zaljev und Reede Malinska; Karte9 UKW9, VTS-Rijeka außerhalb UKW14/62.
+  locator: Anlage4 DruckS30–31/37, Karten2/9; optisch gelesen
+  certainty: confirmed
+  sections:
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+  - sec-03-05-malinska-njivice-und-omisalj
+- id: bel-nachlauf-k29-20261210-04
+  src: src-krk-hafenordnung-2025
+  claim: Kommunale Dauerplätze, nautische Plätze und operative Kais getrennt; Linienverkehrsvorrang am operativen Kai.
+  locator: Art.11/12,17/18,24/25,30/32; Änderungen separat
+  certainty: confirmed
+  sections:
+  - sec-03-05-malinska-njivice-und-omisalj
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+- id: bel-nachlauf-k29-20261210-05
+  src: src-krk-aenderung-juni2025
+  claim: Omišalj186 kommunale/128 nautische Bootsplätze; Krk117 nautische Bootsplätze; keine Gastplatzverfügbarkeit.
+  locator: Art.3–7, PDF1–2
+  certainty: confirmed
+  sections:
+  - sec-03-05-malinska-njivice-und-omisalj
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+- id: bel-nachlauf-k29-20261210-06
+  src: src-admiral-betrieb-20261210
+  claim: 160 Wasser-/40 Landplätze, ganzjährig, Strom/Wasser; Preisvereinbarung über20m bedeutet keine Höchstlänge.
+  locator: Open/Berths
+  certainty: confirmed
+  sections:
+  - sec-02-05-riviera-von-opatija
+- id: bel-nachlauf-k29-20261210-07
+  src: src-admiral-zufahrt-20261210
+  claim: 4m Wassertiefe am Eingang, Abstand Wellenbrecherkopf wegen Steinblöcken; keine Tiefgangsgarantie.
+  locator: Approach
+  certainty: confirmed
+  sections:
+  - sec-02-05-riviera-von-opatija
+- id: bel-nachlauf-k29-20261210-08
+  src: src-punat-betrieb-20261210
+  claim: Fahrzeuge bis40m Länge, Festmachhilfe24/7 per Telefon/VHF17; kein pauschal belegter maximaler Tiefgang.
+  locator: About, Festmachhilfe
+  certainty: confirmed
+  sections:
+  - sec-04-02-puntarska-draga
+- id: bel-nachlauf-k29-20261210-09
+  src: src-punat-hafenordnung-2024
+  claim: Anmeldung vor Einlaufen per VHF17 oder Telefon; Transitplätze werden zugewiesen.
+  locator: Kap.3.1–3.4
+  certainty: confirmed
+  sections:
+  - sec-04-02-puntarska-draga
+- id: bel-nachlauf-k29-20261210-10
+  src: src-novi-stadt-nautik-20261210
+  claim: Marina Novi204 Wasserplätze bis20m; Mitan und öffentlicher Hafen getrennte Objekte.
+  locator: Marina Novi/Mitan/Luka Novi
+  certainty: confirmed
+  sections:
+  - sec-05-03-tihi-kanal
+  - sec-05-02-novi-vinodolski
+- id: bel-nachlauf-k29-20261210-11
+  src: src-novi-plan-20261210
+  claim: Einfahrt53m breit; Wassertiefe an Stegen2,9–5,7m; kein pauschaler maximaler Tiefgang.
+  locator: Marina plan
+  certainty: confirmed
+  sections:
+  - sec-05-03-tihi-kanal
+- id: bel-nachlauf-k29-20261210-12
+  src: src-losinia-betrieb-20261210
+  claim: Interner Widerspruch150/160 Wasserplätze; bis20m, ganzjährig, VHF17,80 Landplätze; keine eindeutige Wasserplatzzahl.
+  locator: Überblick und Sea berths/Dry marina getrennt
+  certainty: confirmed
+  sections:
+  - sec-07-02-luka-mali-losinj
+- id: bel-nachlauf-k29-20261210-13
+  src: src-losinia-hafenordnung-2024
+  claim: Y/C Marina gehört zur Betreiberanlage; Transitplätze zugewiesen, Anmeldung VHF17, höchstens2kn; historische Namen nicht addieren.
+  locator: Kap.1,4,5 und Anlage1; Textdatum10.03.2023
+  certainty: confirmed
+  sections:
+  - sec-07-02-luka-mali-losinj
+- id: bel-nachlauf-k29-20261210-14
+  src: src-losinj-jahresplan2026
+  claim: Unije22 kommunale und8 nautische Plätze; Planwerte sind keine Tagesverfügbarkeit.
+  locator: Tabelle DruckS7
+  certainty: confirmed
+  sections:
+  - sec-07-04-unije-und-srakane
+- id: bel-nachlauf-k29-20261210-15
+  src: src-lopar-anreise-20261210
+  claim: Fährverbindung zum südlichen Rab fährt Stinica–Mišnjak.
+  locator: Trajekt Stinica–Mišnjak
+  certainty: confirmed
+  sections:
+  - sec-09-02-jablanac
+- id: bel-nachlauf-k29-20261210-16
+  src: src-selce-zonen-20261210
+  claim: 'Selce: kommunale, nautische und operative Bereiche getrennt; kein Nachweis aktueller freier Gastplätze oder maximalen Tiefgangs.'
+  locator: S8 Luka Selce, Plandarstellung
+  certainty: confirmed
+  sections:
+  - sec-05-03-tihi-kanal
+- id: bel-nachlauf-k29-20261210-17
+  src: src-web-losinj-bridges-2026
+  claim: 'Erneuter Abruf10.12.2026: Osor-Regelöffnungen09/17; Vorrang aus Süden/nordwärts, nur ein Fahrzeug im Kanal.3,5m steht gegen3m auf Hafenbeschreibung; keine Tiefgangsfreigabe.'
+  locator: Mostovi, Osor; Gegenquelle src-web-losinj-osor-2026
+  certainty: confirmed
+  sections:
+  - sec-07-03-losinjski-kanal-und-osor

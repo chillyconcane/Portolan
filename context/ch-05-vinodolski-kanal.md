@@ -1,8 +1,8 @@
 ---
-source_commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
-source_digest: a6102090a6f769b0fb9b340466335af22d2f9e4972bbf27ad515c67348611b18
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 6a71cabdd4cf40f53e38b37431306c0c7363d56df475485c21af8640185e45f1
 ---
 
-VinodolskiKanal,Novi,Tihi,Krk-Brücke,Kraljevica,Crikvenica,Selce. Tihi jetzt nachNN52/2025 mit40/2026: Küstenlotse für Schiffe ab500BRZ/Yachten ab1000BRZ; keine pauschale Pflicht kleinerYacht. Alte allgemeine Genehmigungs-/Südvorrangbehauptung nicht weitergeführt. Aktuelle örtliche Anweisungen, Höhenbezug50/60m und Marina-Tiefen bleiben offen.
+Vinodolski kanal, Rt Šilo/Soline, Novi und Tihi kanal; im Tihi starke wetterabhängige Strömung und Bora. Lotsenpflicht nach BRZ nicht pauschal für jedes Sportboot. Krk-Brücke:50/60m sind ungesicherte ältere Beschreibungswerte, keine garantierte Passagehöhe; Bezugsstand/Fenster offen. Crikvenica/Selce-Nutzbarkeit nur begrenzt belegt. Marina Novi, Mitan und öffentlicher Hafen getrennt; Novi204/bis20m nach Stadt, Wassertiefen an Stegen2,9–5,7m nach Betreiber, kein pauschal erlaubter Tiefgang.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 14 Einträge. Keine neue Freigabe.
+Nachlauf 10.12.2026: Abschnittstexte und Kapitelzusammenhang gelesen; begrenzte fachliche Korrekturen. Sachliches Präsens, eigenständige Herausgebersprache, keine garantierte Tagesverfügbarkeit aus historischen Beschreibungswerten. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; aktuelle Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Fachlicher Nachlauf unvollständig; drei Nacharbeits-Lektorate nicht begonnen. Keine neue Autorenfreigabe.

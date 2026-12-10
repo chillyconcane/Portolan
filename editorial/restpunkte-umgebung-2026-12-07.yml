@@ -1,108 +1,134 @@
-bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md
+bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
 befunde:
 - id: b-001
   abschnitt: sec-05-03-tihi-kanal
   art: fakt
   schweregrad: wesentlich
-  befund: 'Verordnung52/2025 mit Änderung40/2026 direkt gelesen: Vela-Vrata-Schwelle ab20m/Richtungen, Tihi-Küstenlotsenpflicht
-    nach BRZ und VTS14/sekundär62/Manöver9 belegt. Konkrete heutige Yacht-Meldeanwendung, örtliche Genehmigung/Vorrang, 2026-Sektorgeometrie
-    und Krk-Brückenhöhenbezug weiter offen.'
-  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen und Bericht nachführen; keine Freigabe
-    erfinden.
+  befund: VTS-Sektorgeometrie2026 anhand Karten2/9 optisch geklärt und in2.3/3.2/3.5 eingearbeitet; Manövriersektor
+    einschließlich Bakar/Omišalj/Malinska, UKW9 auch kleine Boote. Keine pauschale VTS-Meldepflicht jeder Freizeityacht.
+    Krk-Brückenhöhen samt Wasserstandsbezug und nutzbarem Fenster sowie örtliche Tihi-Genehmigungs-/Vorrangbestätigung
+    weiter offen.
+  richtung: Amtlichen aktuellen Höhen-/Fensterbeleg und konkrete Fahrzeug-/Passageregel nachziehen; bereits belegte
+    Sektorzuordnung nicht wieder öffnen.
   status: offen
   quelle: research/restpunkte-umgebung-2026-12-07.md
 - id: b-002
   abschnitt: sec-07-03-losinjski-kanal-und-osor
   art: fakt
   schweregrad: blockierend
-  befund: 'Osor: verbindliche verfügbare Tiefe: Zwei direkt gelesene Seiten derselben Hafenverwaltung nennen etwa 3 beziehungsweise
-    3,5 m. Aktueller verbindlicher Tiefen- und Bezugsstand fehlt. Zeiten 09/17 Uhr und Vorrang für Fahrzeuge aus Süden sind
-    dagegen direkt bestätigt.'
-  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen und Bericht nachführen; keine Freigabe
-    erfinden.
+  befund: 'Osor: 3/3,5m auf zwei Seiten derselben Verwaltung weiter widersprüchlich. Unzulässige Ableitung „unter3m
+    Tiefgang befahrbar“ gestrichen. Vorrang ausdrücklich für aus Süden kommende/nordwärts fahrende Fahrzeuge. Aktuelle
+    verfügbare Tiefe samt Bezugsstand fehlt.'
+  richtung: Verbindliche aktuelle Hydrographie und Betriebsbestätigung; keine zulässige Tiefgangsgrenze aus Beschreibungstiefen
+    ableiten.
   status: offen
 - id: b-003
   abschnitt: sec-03-05-malinska-njivice-und-omisalj
   art: fakt
   schweregrad: wesentlich
-  befund: 'Nachlauf Kapitel 1 vom 10.12.2026: Trget-Nutzungsarten und Genehmigung aus Hafenordnung Juli 2026 belegt; Plomin-Fischereikaje
-    und Strom/Wasser belegt. Aktuell verfügbare Gastplätze, nutzbare Tiefen und zulässige Bootsmaße in Rabac/Trget/Plomin
-    weiterhin offen. Übrige im Befund vom 07.12. genannten Häfen und der Supetarska-Kapazitätswiderspruch wurden nicht neu
-    abgeglichen. Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md.'
-  richtung: Aktuelle Tiefen/Bootsgrenzen und die jeweilige Platznutzung gezielt amtlich beziehungsweise beim Betreiber bestätigen;
-    Teilbelege nicht als Gesamtabschluss werten.
+  befund: 'Nachlauf Kapitel1–9 vom10.12.2026: Betreiber-/Hafenidentitäten und Teilbetriebsdaten ergänzt. Supetarska274/344
+    und neu Losinia150/160 bleiben interne Widersprüche. Kommunale/nautische/operative Bereiche getrennt; Krk/Omišalj-Juniänderung2025
+    berücksichtigt. Aktuell nutzbare Tiefen, zulässige Bootsmaße und Gastzuweisung zahlreicher kleiner Häfen, Valun/Martinšćica,
+    Senj und Behördenfunk Rab/Opatija weiterhin unbestätigt.'
+  richtung: Konkrete örtliche Primärbelege und geeignete ergänzende Gegenquellen nachziehen; keine Bestandszahl
+    als freie Gastplätze ausgeben.
   status: offen
 - id: b-004
   abschnitt: sec-01-03-raski-zaljev
   art: fakt
   schweregrad: wesentlich
-  befund: 'Nachlauf 10.12.2026: Rabac und Trget haben getrennte kommunale/nautische Ankerbereiche, Nutzung mit Genehmigung
-    (Hafenordnung Juli 2026, Art. 62/68, Anlagen 2/6 optisch geprüft). Bršica ist Handelsterminal. Räumliche Nutzung der übrigen
-    Ankerlagen im Raški zaljev sowie Aquakultur, Kabel, Konzessionen und örtliche Verbote außerhalb der geprüften Bereiche
-    weiter offen; Rijeka/Bakar und übrige Inselbuchten nicht neu abgeglichen. Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md.'
-  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen und Bericht nachführen; keine Freigabe
-    erfinden.
+  befund: 'Nachlauf Kapitel1–9: Rijeka-Reede ist keine freie Yachtplatzwahl; Bakar-Regionalhäfen von Industriehafen
+    getrennt. Unije/Maračol und Inselbuchten Cres/Rab/Lošinj/Unijski kanal sowie Velebit-Ankerlagen sind nicht vollständig
+    auf Hafengrenzen, Konzessionen, Schutzgebiete, Kabel und aktuelle Ankerregeln geprüft. Alte Beschreibungswerte
+    teils ausdrücklich historisch eingeordnet.'
+  richtung: Flächen und Nutzungsart je konkreter Bucht amtlich kartieren und ergänzend gegenprüfen; Schutzbeschreibung
+    ersetzt keine Ankererlaubnis.
   status: offen
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Nachlauf 10.12.2026: Erstmeldung/Jahresmeldung e-Nautika sowie rechtliche Seegrenzstellen Rijeka, Raša-Bršica und
-    Mali Lošinj mit Primärquellen eingegrenzt. Konkrete Yachtabfertigung, Verfügbarkeit und ergänzende nationale Crew-/Zollverfahren
-    bleiben offen. Allgemeiner Gebühren-/Meldebeleg ersetzt keine Grenz- oder Zollabfertigung. Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md.'
-  richtung: Zuständige aktuelle Ankunfts-/Grenz-/Zollverfahren und praktische Abfertigung im Revier belegen; bereits bestätigte
-    rechtliche Hafenbenennung und Jahresmeldeabgrenzung erhalten.
+  befund: 'Nachlauf 10.12.2026: Erstmeldung/Jahresmeldung e-Nautika sowie rechtliche Seegrenzstellen Rijeka, Raša-Bršica
+    und Mali Lošinj mit Primärquellen eingegrenzt. Konkrete Yachtabfertigung, Verfügbarkeit und ergänzende nationale
+    Crew-/Zollverfahren bleiben offen. Allgemeiner Gebühren-/Meldebeleg ersetzt keine Grenz- oder Zollabfertigung.
+    Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md.'
+  richtung: Zuständige aktuelle Ankunfts-/Grenz-/Zollverfahren und praktische Abfertigung im Revier belegen; bereits
+    bestätigte rechtliche Hafenbenennung und Jahresmeldeabgrenzung erhalten.
   status: offen
   quelle: research/restpunkte-umgebung-2026-12-07.md
 - id: b-006
   abschnitt: book
   art: buchweit
   schweregrad: wesentlich
-  befund: 'Bildgestaltung und Bildfreigaben: Alle 16 vorhandenen Zeichnungen stehen auf draft und zeigen noch den alten technischen
-    Stil. Orts-/Abschnittszuordnung und Einbindung sind korrigiert, aber Umstellung gemäß vorhandener Queue #265, fachliche/visuelle
-    Abnahme und ausdrückliche Bildfreigaben fehlen. Eine Layout-Kontaktbogensichtung ersetzt diese Schritte nicht.'
-  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen und Bericht nachführen; keine Freigabe
-    erfinden.
+  befund: 'Bestandskorrektur10.12.2026: Alle16 Bildmetadaten stehen bereits auf approved. Der frühere pauschale
+    Befund „alle draft/keine Freigaben“ trifft auf diesen Arbeitsstand nicht zu; keine neue Freigabe erteilt. Eigenständige
+    fachliche Prüfung der Karteninhalte und vollständige Druckkontrolle sind damit nicht nachgewiesen.'
+  richtung: Vorhandene Bildfreigaben erhalten; fachliche Bildprüfung und Druckkontrolle getrennt nachweisen.
   status: offen
 - id: b-007
   abschnitt: book
   art: buchweit
   schweregrad: wesentlich
-  befund: TeX-Gyre-Schriften vorhanden; regulärer PDF-Export in dieser Umgebung wegen fehlendem XeLaTeX weiterhin blockiert.
-    Vollständige Druckkontrolle offen.
-  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen und Bericht nachführen; keine Freigabe
-    erfinden.
+  befund: 'Bestandskorrektur10.12.2026: /usr/bin/xelatex ist vorhanden; die frühere Abhängigkeitsblockade ist überholt.
+    Regulärer vollständiger Druckexport und optische Kontrolle aller Seiten wurden in diesem Nachlauf nicht durchgeführt.'
+  richtung: Druckexport am fachlich fertigen Stand ausführen und jede Seite optisch prüfen; vorhandenes Programm
+    ist kein Layout-Prüfnachweis.
   status: offen
   quelle: research/restpunkte-umgebung-2026-12-07.md
 - id: b-008
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben
-    am Buchstand prüfen; nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
-    Prüfkandidat; Betroffenheit und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit, Datum und Belegen fortschreiben.
-    Keine automatische Textänderung oder Übernahme.
+  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und vorhandene
+    Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem EU-Bezug fachlich abgleichen.
+    Eine Serienzuordnung allein beweist keine Lücke. Prüfkandidat; Betroffenheit und Änderungsbedarf sind noch nicht
+    am Buchtext festgestellt.'
+  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit, Datum und
+    Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
   status: offen
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
 - id: b-009
   abschnitt: sec-01-02-rt-marlera-bis-luka-krnica
   art: fakt
   schweregrad: blockierend
-  befund: 'Budava: Fischzucht, Umweltbericht März 2026 V2 und umweltfachlicher Bescheid 21.05.2026 belegt; umgesetzte Zuchtgrenzen
-    und heutige zulässige Ankerflächen weiterhin unbestätigt. Vinjole: NGA 2020/2024 nennt 0,3 m, HHI OZP 12/2006 Nr. 1/4/6
-    eine markierte Einfahrtsuntiefe mit 1,1 m. Identität, Höhen-/Tiefenbezug und heutiger Zustand sind nicht abschließend
-    abgeglichen; kein Wert als aktuell ausgewählt.'
-  richtung: Aktuelle zuständige Kartierung/HHI-Berichtigung und eindeutige Objektzuordnung für Vinjole; umgesetzter Budava-Konzessions-/Zuchtplan
-    und zulässige freie Ankerflächen erforderlich. Umweltbescheid ersetzt keine Standortgenehmigung oder Ausführungsmeldung.
+  befund: 'Budava: Fischzucht, Umweltbericht März 2026 V2 und umweltfachlicher Bescheid 21.05.2026 belegt; umgesetzte
+    Zuchtgrenzen und heutige zulässige Ankerflächen weiterhin unbestätigt. Vinjole: NGA 2020/2024 nennt 0,3 m, HHI
+    OZP 12/2006 Nr. 1/4/6 eine markierte Einfahrtsuntiefe mit 1,1 m. Identität, Höhen-/Tiefenbezug und heutiger
+    Zustand sind nicht abschließend abgeglichen; kein Wert als aktuell ausgewählt.'
+  richtung: Aktuelle zuständige Kartierung/HHI-Berichtigung und eindeutige Objektzuordnung für Vinjole; umgesetzter
+    Budava-Konzessions-/Zuchtplan und zulässige freie Ankerflächen erforderlich. Umweltbescheid ersetzt keine Standortgenehmigung
+    oder Ausführungsmeldung.
   status: offen
 - id: b-010
   abschnitt: sec-01-04-rt-crna-punta-bis-rabac
   art: fakt
   schweregrad: wesentlich
-  befund: 'Rabac: ergänzende Ankerangabe 8–12 m am Buchtende und vor dem Strand sowie kleinräumige Schutz-/Boraangaben sind
-    nicht durch die zugeordneten NGA-Passagen 11.38/11.45 vollständig belegt. Aktuelle Hafenordnung klärt Genehmigungen und
-    Funktionen, bestätigt diese Tiefen/Wetterbehauptungen aber nicht.'
-  richtung: Ursprüngliche ergänzende Quelle und konkrete Fundstelle nachziehen, mit zuständiger Hydrographie/Behörde und geeigneter
-    Ergänzungsquelle abgleichen; keine bloße Wiederholung aus Navily als Tiefenbestätigung.
+  befund: 'Rabac: ergänzende Ankerangabe 8–12 m am Buchtende und vor dem Strand sowie kleinräumige Schutz-/Boraangaben
+    sind nicht durch die zugeordneten NGA-Passagen 11.38/11.45 vollständig belegt. Aktuelle Hafenordnung klärt Genehmigungen
+    und Funktionen, bestätigt diese Tiefen/Wetterbehauptungen aber nicht.'
+  richtung: Ursprüngliche ergänzende Quelle und konkrete Fundstelle nachziehen, mit zuständiger Hydrographie/Behörde
+    und geeigneter Ergänzungsquelle abgleichen; keine bloße Wiederholung aus Navily als Tiefenbestätigung.
   status: offen
+- id: b-011
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Quellenhierarchie10.12.2026 geprüft: Bibliotheksregister169 Einträge, Adria-Zuordnung und Bandquellen
+    berücksichtigt. Pub1322020/2024 und LoLNovember2025 genutzt; Pub1402017/2018, HHI-Pilot und Imray-Supplement
+    nicht neu inhaltlich ausgewertet. Für zahlreiche örtliche Einzelangaben fehlen unabhängige Ergänzungsbelege;
+    Wiederverwendung des Küstenabgleichs07.12. ist keine heutige Vollprüfung.'
+  richtung: Fehlende Haupt-/Ergänzungsquellen je sachlichem Bedarf beschaffen/auswerten und konkrete Aussagefundstellen
+    dokumentieren. Keine Quellenverwendung allein aus Registereintrag ableiten.
+  status: offen
+  quelle: research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+- id: b-012
+  abschnitt: sec-07-03-losinjski-kanal-und-osor
+  art: fakt
+  schweregrad: wesentlich
+  befund: Amtliche Regelseite nennt Osor09/17 und Privlaka09/18; 2026 sind Ausfälle dokumentiert. Aktueller Osor-Wiederbeginn
+    nach angekündigter Reparatur bis02.10.2026 nicht abschließend belegt. Zeiten im Buch sind Regelzeiten, keine
+    Betriebsfreigabe.
+  richtung: Aktuellen Brückenstatus bei zuständiger Stelle belegen; Sperrung weder fortschreiben noch ohne Erledigungsbeleg
+    aufheben.
+  status: offen
+  quelle: research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md

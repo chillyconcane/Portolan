@@ -402,3 +402,211 @@ references:
       - 10
   gw:
     kind: web
+- id: src-rijeka-hafenordnung-2023
+  type: webpage
+  title: 'Lučka uprava Rijeka: Hafenordnung 17.05.2023'
+  author:
+  - literal: Lučka uprava Rijeka
+  URL: https://www.portauthority.hr/wp-content/uploads/2023/06/LUR-Pravilnik-o-redu-u-luci-17.5.2023._1.6.2023_.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-rijeka-aenderung-2026
+  type: webpage
+  title: 'Rijeka: Änderung der Hafenordnung März 2026'
+  author:
+  - literal: Lučka uprava Rijeka
+  URL: https://www.portauthority.hr/wp-content/uploads/2026/03/Odluka-o-dono%C5%A1enju-Pravilnika-o-izmjenama-Pravilnika-o-redu-u-luci.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-vts-anlage4-2026
+  type: webpage
+  title: 'NN40/2026: ersetzte Anlage4, VTS-Sektoren'
+  author:
+  - literal: Narodne novine
+  URL: https://narodne-novine.nn.hr/eli/sluzbeni/2026/40/495/pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-krk-hafenordnung-2025
+  type: webpage
+  title: 'ŽLU Krk: konsolidierte Hafenordnung 26.03.2025'
+  author:
+  - literal: Županijska lučka uprava Krk
+  URL: https://zluk.hr/assets/dokumenti/oglasna-ploca/pravilnici/pravilnici-red/Procisceni-tekst_Pravilnik-o-redu-u-lukama-Zupanijske-lucke-uprave-Krk.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-krk-aenderung-juni2025
+  type: webpage
+  title: 'ŽLU Krk: Hafenordnungsänderung 17.06.2025'
+  author:
+  - literal: Županijska lučka uprava Krk
+  URL: https://zluk.hr/assets/dokumenti/oglasna-ploca/pravilnici/pravilnici-red/Pravilnik-o-izmjenama-i-dopunama-Pravilnika-o-redu-u-lukama-ZLU-Krk-06-2025.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-admiral-betrieb-20261210
+  type: webpage
+  title: 'Marina Admiral: Facilities and services'
+  author:
+  - literal: Marina Admiral
+  URL: https://www.marina-opatija.com/facilities-and-services
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-admiral-zufahrt-20261210
+  type: webpage
+  title: 'Marina Admiral: Approach'
+  author:
+  - literal: Marina Admiral
+  URL: https://www.marina-opatija.com/where-we-are
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-punat-betrieb-20261210
+  type: webpage
+  title: 'Marina Punat: About Marina Punat'
+  author:
+  - literal: Marina Punat d.o.o.
+  URL: https://www.marina-punat.hr/about-marina-punat/316
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-punat-hafenordnung-2024
+  type: webpage
+  title: 'Marina Punat: Hafenordnung2024 EN'
+  author:
+  - literal: Marina Punat d.o.o.
+  URL: https://www.marina-punat.hr/UserDocsImages/dokumenti/Pravilnik%20o%20redu%20u%20luci%202024%20EN.pdf?vel=691209
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-novi-stadt-nautik-20261210
+  type: webpage
+  title: 'Novi Vinodolski: Nautika'
+  author:
+  - literal: Grad Novi Vinodolski
+  URL: https://novi-vinodolski.hr/nautika/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-novi-plan-20261210
+  type: webpage
+  title: 'Marina Novi: Marina plan'
+  author:
+  - literal: Marina Novi
+  URL: https://marinanovi.hr/en/location/marina-plan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-losinia-betrieb-20261210
+  type: webpage
+  title: 'Losinia: Marina Lošinj'
+  author:
+  - literal: Losinia
+  URL: https://losinia.hr/en/marina-losinj
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-losinia-hafenordnung-2024
+  type: webpage
+  title: 'Y/C Marina: Hafenordnung, Betreiberdatei2024'
+  author:
+  - literal: Lošinjska plovidba–Turizam
+  URL: https://losinia.hr/datastore/file/201/Pravilnik-YC-MARINA-2024.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-losinj-jahresplan2026
+  type: webpage
+  title: 'ŽLU Mali Lošinj: Jahresplan2026'
+  author:
+  - literal: Županijska lučka uprava Mali Lošinj
+  URL: https://www.luckauprava-losinj.hr/wp-content/uploads/2026/05/Godisnji-programa-rada-i-plana-razvoja-luka-Zupanijske-lucke-uprave-Mali-Losinj-za-2026.-godinu-FINALNO.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-lopar-anreise-20261210
+  type: webpage
+  title: 'Tourismusverband Lopar: Anreise'
+  author:
+  - literal: Turistička zajednica Lopar
+  URL: https://lopar.com/kako-do-nas/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
+- id: src-selce-zonen-20261210
+  type: webpage
+  title: 'ŽLU Crikvenica: Hafenpläne, Luka Selce'
+  author:
+  - literal: Županijska lučka uprava Crikvenica
+  URL: https://zlu-crikvenica.hr/assets/dokumenti/Dozvole/graficki-prikazi-luka.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  gw:
+    kind: web
