@@ -2624,3 +2624,108 @@ checks:
     sec-02-04-gewitter: sha256:91d19476b0eb94d3
   report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
   notes: 0
+- id: pr-183
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-184
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-185
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-186
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-10'
+  result: passed
+  time: '19:57'
+  commit: e5ff2e343d87ff388702e6b35ddc55ddaa218e8a
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d55da6a42957ca41
+    sec-04-02-wetterdienste-und-vts: sha256:a6647b1011f8a97a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/kapitel-3-bereinigung-2026-12-10.md
+  notes: 0
+- id: pr-187
+  kind: structure
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  note: 'Ausführlichkeit ausdrücklich geprüft: ausreichend für den Überblicksband.'
+  notes: 0
+- id: pr-188
+  kind: language
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  notes: 0
+- id: pr-189
+  kind: proofreading
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: passed
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: editorial/abschnitt-1-1-lektorat-2026-12-10.md
+  notes: 0
+- id: pr-190
+  kind: analysis:fact_check
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-10'
+  result: incomplete
+  time: '20:08'
+  commit: b04ab775bc23a8157cb7a2f51c0f58066ab1c540
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+  report: research/abschnitt-1-1-faktencheck-2026-12-10.md
+  notes: 2

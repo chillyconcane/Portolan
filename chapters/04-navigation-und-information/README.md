@@ -12,14 +12,14 @@ Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualit
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
-| 3.2 | Wetterdienste und Verkehrsdienste | `writing` |
-| 3.3 | Offline und Online | `writing` |
+| 3.1 | Seekarten und Nachrichten für Seefahrer | `revision` |
+| 3.2 | Wetterdienste und Verkehrsdienste | `revision` |
+| 3.3 | Offline und Online | `revision` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Vollständiger Aussagenabgleich, Lektorat und Schlusskorrektur am 07.12.2026 bestanden; keine offenen Manuskriptbefunde. Redaktionell zur Autorenabnahme bereit. Abschnitts-/Kapitelabschluss und Übernahme stehen gesondert aus. Keine Drucklayoutprüfung.
+Am 10.12.2026 auf ausdrücklichen Autorenauftrag wieder geöffnet. Abschnitts- und Kapitelabschlüsse zurückgenommen; Abschnitte im Status `revision`, Schreiben gemäß Wiederöffnungsregel gesperrt. Manuskripttexte unverändert. Bestehende Prüfberichte gelten nur für ihren dokumentierten Umfang; zusätzliche fachliche und redaktionelle Restanforderungen bleiben offen. Rücknahmen im bestehenden Änderungspaket gespeichert, noch nicht in den Buchstand übernommen.

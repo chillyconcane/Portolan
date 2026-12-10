@@ -2,10 +2,10 @@
 id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
 number: "4.2"
 title: "Schutzgebiete/Verkehrstrennungsgebiete"
-status: writing
+status: revision
 fact_check: optional   # disabled | optional | requested
 approvals:
-  writing: true
+  writing: false
   section: false
 ---
 

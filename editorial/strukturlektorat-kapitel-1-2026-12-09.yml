@@ -130,7 +130,7 @@ befunde:
   schweregrad: gering
   befund: '[Wiederholungsprüfung, 3.1, 3.2, 3.3] Die drei Küstenfunkstellen samt NAVTEX stehen jetzt in drei Abschnitten von Kapitel 3; 3.2 und 3.3 fordern beide, Kanäle und Sendezeiten vorab zu ermitteln.'
   richtung: Im Strukturlektorat von Kapitel 3 in 3.2 bündeln, 3.1 und 3.3 mit Verweis kürzen. Außerhalb von Kapitel 1.
-  status: offen
+  status: erledigt
 - id: b-018
   abschnitt: sec-04-02-wetterdienste-und-vts
   art: kontinuitaet

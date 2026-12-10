@@ -52,8 +52,8 @@ ai_providers:
     require_web_research_for_research_role: true
 workflow:
   current_phase: writing
-  current_chapter_id: ch-06-laender-und-formalitaeten
-  current_section_id: sec-06-01-laenderbezogener-abgleich
+  current_chapter_id: ch-04-navigation-und-information
+  current_section_id: sec-04-03-offline-und-online
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -115,7 +115,7 @@ structure:
     public: true
     title: Strömung und Wasserstand
     path: chapters/03-stroemung-und-wasserstand
-    status: ready_for_approval
+    status: in_progress
     sections:
     - id: sec-03-01-kuestenstroeme
       public: false
@@ -129,7 +129,7 @@ structure:
     public: true
     title: Navigation und Information
     path: chapters/04-navigation-und-information
-    status: ready_for_approval
+    status: in_progress
     sections:
     - id: sec-04-01-seekarten-und-seefahrtsnachrichten
       public: false
@@ -147,7 +147,7 @@ structure:
     public: true
     title: Gefahren und Schutzgebiete
     path: chapters/05-gefahren-und-schutzgebiete
-    status: ready_for_approval
+    status: in_progress
     sections:
     - id: sec-05-01-gefahren-und-aktuelle-warnungen
       public: false
