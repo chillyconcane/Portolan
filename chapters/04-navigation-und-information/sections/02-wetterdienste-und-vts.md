@@ -2,11 +2,11 @@
 id: sec-04-02-wetterdienste-und-vts
 number: '3.2'
 title: 'Wetterdienste und Verkehrsdienste'
-status: approved
+status: revision
 fact_check: requested
 approvals:
-  writing: true
-  section: true
+  writing: false
+  section: false
 ---
 
 # 3.2 Wetterdienste und Verkehrsdienste

@@ -441,3 +441,139 @@ entries:
   by: chillyconcane
   commit: c2f3063cbd8277b49b5a6530978a9129cad0f76b
   note: Ausdrücklicher Abschlussauftrag im Chat nach bestandenem Lektorat und Faktencheck.
+- kind: section
+  id: sec-03-01-kuestenstroeme
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-03-01-kuestenstroeme
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-03-02-gezeiten-wind-und-einfahrten
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-03-02-gezeiten-wind-und-einfahrten
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: chapter
+  id: ch-03-stroemung-und-wasserstand
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-04-01-seekarten-und-seefahrtsnachrichten
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-04-01-seekarten-und-seefahrtsnachrichten
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-04-02-wetterdienste-und-vts
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-04-02-wetterdienste-und-vts
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-04-03-offline-und-online
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-04-03-offline-und-online
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: chapter
+  id: ch-04-navigation-und-information
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-05-01-gefahren-und-aktuelle-warnungen
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-05-01-gefahren-und-aktuelle-warnungen
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: section
+  id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: writing
+  id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'
+- kind: chapter
+  id: ch-05-gefahren-und-schutzgebiete
+  action: revoked
+  at: '2026-12-10T20:03:31.767195+01:00'
+  by: chillyconcane
+  commit: 4661b3c9aeb1a11f9fb5f3c14fefdefbf2a24fa8
+  note: 'Ausdrücklicher Autorenauftrag: alle Abschlüsse dieses Bands wieder öffnen;
+    offene Prüfanforderungen bleiben bestehen.'

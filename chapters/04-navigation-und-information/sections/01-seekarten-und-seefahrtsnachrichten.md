@@ -2,11 +2,11 @@
 id: sec-04-01-seekarten-und-seefahrtsnachrichten
 number: '3.1'
 title: 'Seekarten und Nachrichten für Seefahrer'
-status: approved
+status: revision
 fact_check: requested
 approvals:
-  writing: true
-  section: true
+  writing: false
+  section: false
 ---
 
 # 3.1 Seekarten und Nachrichten für Seefahrer

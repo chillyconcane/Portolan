@@ -2,11 +2,11 @@
 id: sec-05-01-gefahren-und-aktuelle-warnungen
 number: '4.1'
 title: 'Gefahren und aktuelle Warnungen'
-status: approved
+status: revision
 fact_check: requested
 approvals:
-  writing: true
-  section: true
+  writing: false
+  section: false
 ---
 
 # 4.1 Gefahren und aktuelle Warnungen
