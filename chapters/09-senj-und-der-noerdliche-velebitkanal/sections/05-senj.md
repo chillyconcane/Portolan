@@ -23,7 +23,7 @@ Senj, Hafen, Boraexposition, Festung Nehaj und Otočić Zečevo.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.33, S. 187; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.32, S. 187; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.1, S. 147. Zahlen, Wind- und Funkangaben: 6 von 7 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
@@ -35,4 +35,4 @@ Otočić Zečevo (45°00'N, 14°50'E), 12 m hoch, kahl und außer an der Westsei
 
 ### Liegeplätze und örtliche Nutzung
 
-Senj bietet bei Bora keinen verlässlichen Schutz. Eine erforderliche Grenzabfertigung und ihr zulässiger Ort sind vor der Ankunft zu bestätigen. Hier fällt die Bora besonders heftig ein; bei Bora-Gefahr oder frischem Wind aus N bis SW meidet man den Hafen. Bei ruhigem Wetter liegen Gäste an der Innenseite des Nordwellenbrechers. Hafenbehörde Senj, Tel. +385 53 881 301. Die Festung Nehaj aus dem 16. Jahrhundert ist erhalten und wird als Museum genutzt; die ältere Bezeichnung als Ruine trifft auf diese Landmarke nicht zu.
+Senj bietet bei Bora keinen verlässlichen Schutz. Eine erforderliche Grenzabfertigung und ihr zulässiger Ort sind vor der Ankunft zu bestätigen. Hier fällt die Bora besonders heftig ein; bei Bora-Gefahr oder frischem Wind aus N bis SW meidet man den Hafen. Ältere ergänzende Angaben nennen bei ruhigem Wetter die Innenseite des Nordwellenbrechers als Gastlage; aktuelle Zuweisung und zulässige Bootsmaße sind bei der Hafenverwaltung zu bestätigen. Hafenbehörde Senj, Tel. +385 53 881 301. Die Festung Nehaj aus dem 16. Jahrhundert ist erhalten und wird als Museum genutzt; die ältere Bezeichnung als Ruine trifft auf diese Landmarke nicht zu.

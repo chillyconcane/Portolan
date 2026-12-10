@@ -1,6 +1,8 @@
 ---
-source_commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
-source_digest: 01160e0bbdf8b22764ca9a40b2741cd2fc1ba6773aecc129ecd050b5a5647131
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 4beed55db14c72191d1d184383ce4d2be5f6798b4cd9a0bf0dc3264ad930daef
 ---
 
-Insel Lošinj, gegliederte Gestalt und auffällige Gipfel. Luka Mali Lošinj, drei Marinas, Stadtliegeplätze und die Brückendurchfahrt Privlaka. Lošinjski kanal, Osor, Brückenzeiten, Südvorrang und widersprüchliche Tiefenangaben. Unije und Srakane mit Landmarken, Riffen und überlieferter Ankerlage. Unijski kanal, Wind- und Strömungseinflüsse sowie Grenzen der Ankernutzung. Susak und Hrid Galiola mit elektronisch abgeglichenen Galiola-Feuerdaten. Vollständig redaktionell überarbeitet. Gezielter Küstenabgleich Pub. 132 (2020, berichtigt 06.04.2024); aktuelle Primärquellen nur im ausgewiesenen Umfang. Keine neue Autorenfreigabe. Restpunkte: editorial/initialisierung-kvarner-2026-12-07.md.
+Lošinj, Mali Lošinj/Privlaka, Lošinjski kanal/Osor, Unije/Srakane, Unijski kanal, Susak/Galiola. Historische drei Marina-Namen nicht addieren; Losinia150/160 Wasserplätze widersprüchlich,80 an Land; VHF17, bis20m, ganzjährig. Osor: keine erlaubte Tiefgangsgrenze aus3/3,5m ableiten; Vorrang aus Süden/nordwärts, nur ein Fahrzeug im Kanal.09/17 Osor und09/18 Privlaka sind Regelzeiten, keine heutige Betriebsfreigabe. Unije-Plan22 kommunal/8 nautisch; keine Tagesverfügbarkeit. Galiola-Feuerwerte aus November2025 erhalten. Aktueller Brückenbetrieb, Marinaidentitäten und Anker-/Bojenregeln bleiben unvollständig.
+
+Nachlauf 10.12.2026: Abschnittstexte und Kapitelzusammenhang gelesen; begrenzte fachliche Korrekturen. Sachliches Präsens, eigenständige Herausgebersprache, keine garantierte Tagesverfügbarkeit aus historischen Beschreibungswerten. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; aktuelle Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Fachlicher Nachlauf unvollständig; drei Nacharbeits-Lektorate nicht begonnen. Keine neue Autorenfreigabe.

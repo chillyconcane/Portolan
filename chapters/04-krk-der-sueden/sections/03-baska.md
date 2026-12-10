@@ -23,7 +23,7 @@ Baščanska draga, Baška, Reede und Offenheit gegen Südost.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.31, S. 187. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 

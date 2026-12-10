@@ -1,6 +1,8 @@
 ---
-source_commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
-source_digest: 4fee419cfbdd9715c803c2f41b0d3642ac303e8eb52002e9f6f379afaf25e4ac
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 8cdf20bb0e947fbb8b44a397b5a7d781bbed93785c37d0bc932f1546e908fb2c
 ---
 
-Krk-Stadt, Hafen, Tiefen und beschriebene Reede. Puntarska draga, enger Zugang, Marina Punat und Košljun. Baščanska draga, Baška, Reede und Offenheit gegen Südost. Srednja vrata, Plavnik, Kanal Krušija und Untiefen östlich der Insel. Verweis auf Senjska vrata zwischen Krk und Prvić in Abschnitt 9.4. Vollständig redaktionell überarbeitet. Gezielter Küstenabgleich Pub. 132 (2020, berichtigt 06.04.2024); aktuelle Primärquellen nur im ausgewiesenen Umfang. Keine neue Autorenfreigabe. Restpunkte: editorial/initialisierung-kvarner-2026-12-07.md.
+Krk-Stadt, Puntarska draga mit Punat und Košljun, Baška, Srednja vrata mit Plavnik/Krušija und Querverweis Senjska vrata9.4. Punat-Betreiber nennt bis40m und VHF17; vor Einfahrt anmelden, Transitplatz zugewiesen. Küsten- und Untiefenwerte stammen aus älterer Hydrographie. Maximaler Tiefgang, Ankerflächen und Behördenfunk kleiner Häfen nicht umfassend aktuell belegt.
+
+Nachlauf 10.12.2026: Abschnittstexte und Kapitelzusammenhang gelesen; begrenzte fachliche Korrekturen. Sachliches Präsens, eigenständige Herausgebersprache, keine garantierte Tagesverfügbarkeit aus historischen Beschreibungswerten. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; aktuelle Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Fachlicher Nachlauf unvollständig; drei Nacharbeits-Lektorate nicht begonnen. Keine neue Autorenfreigabe.

@@ -309,3 +309,153 @@ checks:
     sec-01-01-ueberblick: sha256:edb7d752b59c2759
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-013
+  kind: quality_correction
+  scope:
+  - ch-01-ostkueste-istriens-rabac-und-plomin
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:12'
+  commit: 4215455065bbd46400d0fe1fb804c3c7218a8b21
+  digests:
+    sec-01-01-ueberblick: sha256:e65621c128ebcf20
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:372fea660f2d3741
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:d029b4dc0d26d800
+  report: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md
+  note: Nachlauf Kapitel 1, vier vollständige Abschnitte nach Korrekturen gegengelesen. Sechs einschlägige Befundkennungen offen; b-009 blockierend (Vinjole). Drei Lektorate wegen INITIAL-Voraussetzung nicht begonnen.
+  notes: 6
+- id: pr-014
+  kind: quality_correction
+  scope:
+  - ch-02-opatija-und-rijeka
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:8f5a052e466cb7bc
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:e7f0bcc49137e834
+    sec-02-04-martinscica-bis-bakar: sha256:59399a50835380c5
+    sec-02-05-riviera-von-opatija: sha256:cc578b2c795ba3b7
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-015
+  kind: quality_correction
+  scope:
+  - ch-03-krk-der-norden
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-03-01-ueberblick: sha256:6dc09e027c5916ec
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:b1125eb15095106b
+    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
+    sec-03-05-malinska-njivice-und-omisalj: sha256:6994327b62f8b238
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-016
+  kind: quality_correction
+  scope:
+  - ch-04-krk-der-sueden
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
+    sec-04-02-puntarska-draga: sha256:dd4d04fbf02c6a51
+    sec-04-03-baska: sha256:6cce73c666d1963f
+    sec-04-04-srednja-vrata-und-plavnik: sha256:6fb5d8ae92d8e428
+    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-017
+  kind: quality_correction
+  scope:
+  - ch-05-vinodolski-kanal
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-05-01-vinodolski-kanal: sha256:4d043274f0d13012
+    sec-05-02-novi-vinodolski: sha256:e8dfaa47355c070e
+    sec-05-03-tihi-kanal: sha256:a3a165cf571fd40a
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-018
+  kind: quality_correction
+  scope:
+  - ch-06-cres
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-019
+  kind: quality_correction
+  scope:
+  - ch-07-losinj-unije-und-susak
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-07-01-losinj: sha256:098a2f359911f117
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:fc73f3c3348f45f7
+    sec-07-04-unije-und-srakane: sha256:f52fdaed55c0147b
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-020
+  kind: quality_correction
+  scope:
+  - ch-08-rab
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-08-01-ueberblick: sha256:d0614cb990c4e7b4
+    sec-08-02-rab-stadt: sha256:1b69344777fb04bf
+    sec-08-03-dolin-und-barbatski-kanal: sha256:7c5a1a96c44669a2
+    sec-08-04-westspitze-und-supetarska-draga: sha256:923e28aee17c1e01
+    sec-08-05-lopar-und-suedostspitze: sha256:501ae254c9dbcfbb
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1
+- id: pr-021
+  kind: quality_correction
+  scope:
+  - ch-09-senj-und-der-noerdliche-velebitkanal
+  date: '2026-12-10'
+  result: incomplete
+  time: '13:45'
+  commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+  digests:
+    sec-09-01-noerdlicher-velebitski-kanal: sha256:ab1ade08bd93762c
+    sec-09-02-jablanac: sha256:4a580bad2f76ac9b
+    sec-09-03-goli-sveti-grgur-und-rapski-kanal: sha256:4fe6305d58473d32
+    sec-09-04-prvic-und-senjska-vrata: sha256:6003a27536b56b0e
+    sec-09-05-senj: sha256:a8660e9b10a66d02
+  report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
+  notes: 1

@@ -23,11 +23,11 @@ Rt Kalifront, Supetarska draga und ACI Marina mit widersprüchlicher Platzzahl.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 3 von 3 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
-Rt Kalifront, die Westspitze von Rab, ist eine breite, flache, bewaldete Landspitze mit Leuchtfeuer. Zwischen ihr und Rt Sorinj, 2,7 sm NNE, liegt eine große Einbuchtung mit zwei Buchten. Die nordöstliche, die **Supetarska draga**, bietet guten Ankergrund, geschützt bei allen Winden außer aus NW, auf 20 bis 30 m, weicher Schlick, etwa 1 sm vor dem Buchtende.
+Rt Kalifront, die Westspitze von Rab, ist eine breite, flache, bewaldete Landspitze mit Leuchtfeuer. Zwischen ihr und Rt Sorinj, 2,7 sm NNE, liegt eine große Einbuchtung mit zwei Buchten. Die nordöstliche, die **Supetarska draga**, ist mit gutem Ankergrund auf 20 bis 30 m, weichem Schlick und Schutz außer gegen NW beschrieben, etwa 1 sm vor dem Buchtende (Küstenbeschreibung Stand April 2024). Aktuelle Hafengrenzen, Nutzungszonen und Genehmigungen sind gesondert zu prüfen; der ACI-Betrieb belegt keine Ankerfreigabe für die ganze Bucht.
 
 ### ACI Marina Supetarska Draga
 

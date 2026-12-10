@@ -23,7 +23,7 @@ Puntarska draga, enger Zugang, Marina Punat und Košljun.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.31, S. 187. Zahlen, Wind- und Funkangaben: 0 von 2 in der Quelle bestätigt; nicht gefunden: 45 m, 3 m. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
@@ -31,4 +31,4 @@ Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandig
 
 ### Marina Punat
 
-Die Marina Punat bietet Liegeplätze in der Bucht. Der Betreiber ist unter Tel. +385 51 654 111 erreichbar und nennt als Übersichtslage 45°01,3'N, 14°37,6'E (Abruf Dezember 2026). Ältere Angaben zu 800 Plätzen, 45 m Maximallänge und 3 m Tiefgang sind nicht als aktuelle Liegeplatzzusage bestätigt. Vor der Einfahrt sind verfügbare Tiefe, Bootsmaße und Platzzuweisung zu klären. UKW 17 dient der Ankunft und Einweisung; Strom und Wasser sowie Festmachhilfe sind für Transitplätze angegeben (Betreiberabruf Dezember 2026). Die geschlossene Bucht ist keine Garantie gegen Windfolgen. Mitten in der Bucht liegt Košljun mit einem Franziskanerkloster aus dem 12. Jahrhundert, nur mit dem Boot erreichbar.
+Die Marina Punat bietet Liegeplätze in der Bucht. Der Betreiber ist unter Tel. +385 51 654 111 erreichbar und nennt als Übersichtslage 45°01,3'N, 14°37,6'E (Abruf Dezember 2026). Die aktuelle Betreiberbeschreibung nennt Fahrzeuge bis 40 m Länge und Festmachhilfe rund um die Uhr. Ältere Angaben zu 800 Plätzen, 45 m Maximallänge und 3 m Tiefgang werden nicht als aktuelle Grenzen übernommen. Vor der Einfahrt sind verfügbare Tiefe, Bootsmaße und Platzzuweisung zu klären. Vor dem Einlaufen ist eine Anmeldung auf UKW 17 oder telefonisch erforderlich; den Transitplatz weist der Mariner zu. UKW 17 dient der Ankunft und Einweisung; Strom und Wasser sowie Festmachhilfe sind für Transitplätze angegeben (Betreiberabruf Dezember 2026). Die geschlossene Bucht ist keine Garantie gegen Windfolgen. Mitten in der Bucht liegt Košljun mit einem Franziskanerkloster aus dem 12. Jahrhundert, nur mit dem Boot erreichbar.

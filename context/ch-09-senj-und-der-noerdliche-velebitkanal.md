@@ -1,6 +1,8 @@
 ---
-source_commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
-source_digest: 3136e60addedbd7b62de4b5ee9dcf7750513d72f2e6464030f460285e9b869ec
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 0226ba2aa7f3e18d1638bc366fe52882175f911ff9277bb8e8ccaefc9255c226
 ---
 
-Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung. Jablanac, enger Küstenkanal, Landmarke und Boragefahr. Goli, Sveti Grgur und die engen Passagen des Rapski kanal. Prvić und Senjska vrata zwischen Krk und dem nördlichen Velebitski kanal. Senj, Hafen, Boraexposition, Festung Nehaj und Otočić Zečevo. Vollständig redaktionell überarbeitet. Gezielter Küstenabgleich Pub. 132 (2020, berichtigt 06.04.2024); aktuelle Primärquellen nur im ausgewiesenen Umfang. Keine neue Autorenfreigabe. Restpunkte: editorial/initialisierung-kvarner-2026-12-07.md.
+Nördlicher Velebitski kanal mit schwerer Bora: beschriebene Ankerlagen sind nicht automatisch geeignete Zuflucht. Jablanac ist kleiner Hafen; aktuelle Rab-Fähre fährt Stinica–Mišnjak. Goli/Sveti Grgur/Rapski kanal und Prvić/Senjska vrata beschreiben schmale Passagen. Senj bei Bora nicht verlässlich geschützt; Nehaj ist erhaltenes Museum. Historische Gastlage Nordwellenbrecher keine aktuelle Platzfreigabe. Tiefen, Betriebsfunk, Bootsgrenzen und nutzbare Zufluchtsflächen weiter offen.
+
+Nachlauf 10.12.2026: Abschnittstexte und Kapitelzusammenhang gelesen; begrenzte fachliche Korrekturen. Sachliches Präsens, eigenständige Herausgebersprache, keine garantierte Tagesverfügbarkeit aus historischen Beschreibungswerten. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; aktuelle Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Fachlicher Nachlauf unvollständig; drei Nacharbeits-Lektorate nicht begonnen. Keine neue Autorenfreigabe.

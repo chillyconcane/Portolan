@@ -1,8 +1,12 @@
 ---
-source_commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
-source_digest: 3cd7ebac5cf5c6ea19a1c398fba0ea64b423500fab15b6022754ea9cd70698bd
+source_commit: b1029c707fddd98fd6dcdf3e57225a2e0eab494d
+source_digest: 05b526c6d47ff0f4eedc4770cf7458d7fc044fa11c3d1f8fae0013318ea4b22e
 ---
 
-AdriaBand3 Kvarner,9Kapitel/42Abschnitte. Historischer Küstenabgleich unverändert; Quellen amEnde. Nachprüfung4Abschnitte: NN52/2025 mit Änderung40/2026 zu VelaVrata ab20m,Richtungen,Tihi-LotsenBRZ und VTS14/sekundär62/Manöver9; konkrete Yachtmeldung, Sektorgeometrie2026 und Brückenhöhen weiter offen. Persönlicher erster Anlauf/Datenänderung und e-Nautika-Wiederankunft vom Grenzverfahren getrennt.7Gruppen weiterhin offen,2eingegrenzt.101Orte/47Positionen/54Lücken unverändert;16alte Bildentwürfe ohne neue Freigabe. XeLaTeX fehlt, Satzprüfung offen.
+Adria, Band 3 Kvarner: neun Kapitel, 42 Abschnitte. Küstenzug Ostistrien–Rijeka, Krk, Vinodolski kanal, Cres, Lošinj/Unije/Susak, Rab und nördlicher Velebitski kanal. Sachliche regionale Hafen-/Küstenbeschreibung im Präsens, genau ein Quellenverzeichnis am Ende. Ältere Beschreibungswerte und einzelne jüngere Betreiber-/Behördenabgleiche bilden keinen einheitlichen heutigen nautischen Datenstand.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 14 Einträge. Keine neue Freigabe.
+Nachlauf Kapitel 1, 10.12.2026: e-Nautika-Jahresmeldung und rechtliche Seegrenzstellen präzisiert; Positionshinweis differenziert; Budava-Fischzucht ergänzt; Bršica-Terminalnutzung berichtigt; Rabac/Trget/Plomin nach Hafenordnung Juli 2026 in belegtem Umfang aktualisiert. Aktueller Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md, Befunde: editorial/restpunkte-umgebung-2026-12-07.yml. Wesentliche Anker-, Tiefen- und Verfahrensfragen verhindern noch den vollständigen Nachlauf und den Lektoratsbeginn.
+
+Nachlauf Kapitel 2–9,10.12.2026: alle 38 Abschnitte gelesen, 16 Manuskriptabschnitte begrenzt korrigiert. Sektorgeometrie2026 und Rijeka-Hörwache geklärt; Admiral/Novi/Punat-Betriebsangaben präzisiert. Marina-Lošinj-Identitäten nicht addiert,150/160-Konflikt dokumentiert. Osor-Tiefgangsfreigabe entfernt, Vorrang aus Süden/nordwärts präzisiert; Unije-Planwerte von Tagesverfügbarkeit getrennt. Stinica statt Jablanac als aktueller Rab-Fährhafen. Alte Anker-/Gastplatzangaben begrenzt eingeordnet. Quellenhierarchie Bibliothek/Adria/Band ausdrücklich abgeglichen; Pub140/HHI-Pilot/Imray nicht neu ausgewertet. Aktueller Bericht editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md.
+
+Fachlicher Nachlauf weiterhin unvollständig: Osor-Tiefe, Brückenhöhen/Betrieb, örtliche Anker-/Konzessionsflächen und zusätzliche Einzelbelege bleiben offen. Drei Nacharbeits-Lektorate nicht begonnen. Alle 16 Bildmetadaten bereits approved; keine neue Freigabe erteilt. XeLaTeX vorhanden, vollständige Druckkontrolle offen. Für Positionen/Bilder aktuelle Register verwenden. Keine Übernahme oder Veröffentlichung.

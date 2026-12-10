@@ -23,21 +23,21 @@ Malinska, Njivice und Omišalj mit offenen Gastplatz- und Betriebsangaben.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 0 von 3 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
 ### Malinska
 
-Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: rund 150 Plätze bis 25 m. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.
+Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: Die ältere Angabe von rund 150 Plätzen bis 25 m ist nicht als heutiges Gastangebot bestätigt. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.
 ### Njivice
 
 Njivice (45°09,9'N, 14°32,4'E) hat einen Hafen unter der Hafenverwaltung auf Krk.
 
 ### Omišalj
 
-Omišalj (45°12,6'N, 14°33,0'E) hat ebenfalls einen solchen Hafen; die ältere Kapazitätsangabe beträgt etwa 200 Plätze.
+Omišalj (45°12,6'N, 14°33,0'E) hat ebenfalls einen solchen Hafen; eine pauschale Kapazitätsangabe von etwa 200 Plätzen wird nicht fortgeführt. Die Hafenordnungsänderung vom Juni 2025 unterscheidet 186 kommunale und 128 nautische Plätze für Boote. Diese Bestandszahlen sind keine verfügbaren Gastplätze und keine Zusage für jede Yachtgröße.
 
 ![](bild:img-03-03-omisalj-abschnittsuebersicht)
 
-Die genannten Kapazitäten und Gastliegemöglichkeiten sind frühere Orientierungsangaben. Ob und wo eine Yacht in Malinska, Njivice oder Omišalj anlegen darf, ist bei der jeweiligen Hafenverwaltung zu bestätigen. Eine Ansteuerungstonne oder ein freier Kai belegt keinen verfügbaren Gastplatz.
+Die Hafenordnung trennt kommunale Dauerliegeplätze, nautische Plätze und operative Kais. Am operativen Kai hat der öffentliche Linienverkehr Vorrang; ein kommunaler Platz ist kein Gastplatz. Malinska liegt zudem im Manövriersektor Rijeka (2.3). Ob und wo eine Yacht in Malinska, Njivice oder Omišalj anlegen darf, ist bei der jeweiligen Hafenverwaltung zu bestätigen. Eine Ansteuerungstonne oder ein freier Kai belegt keinen verfügbaren Gastplatz.

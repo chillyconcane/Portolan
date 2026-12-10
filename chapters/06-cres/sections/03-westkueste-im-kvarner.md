@@ -23,7 +23,7 @@ Westküste Cres mit Pernat, Zaglav, Zeča und den Häfen Valun und Martinšćica
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.37, S. 188. Zahlen, Wind- und Funkangaben: 6 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 65 m, 8 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Nachlauf 10.12.2026:** Abschnitt am aktuellen Buchstand gelesen. Küstenbeschreibungsstand NGA Pub. 132 (2020, berichtigt 06.04.2024); Feuerverzeichnis Pub. 113 November 2025, soweit konkret zugeordnet. Der ältere Quellenabgleich ist ein historischer Teilnachweis, keine heutige Betriebsfreigabe. Prüfweg, weiterverwendete Belege und offene Fragen: `research/nachlauf-kvarner-kapitel-2-9-2026-12-10.yml` und `editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md`. Keine neue Abschnittsfreigabe.
 
 ## Manuskript
 
@@ -39,7 +39,7 @@ Otočić Zeča (44°46'N, 14°19'E), ein helles Inselchen 1,5 sm vor der Westkü
 
 ### Valun
 
-Valun auf der Westseite der Bucht: Kai südlich des kurzen Wellenbrechers mit 2 bis 3 m und Muringen für etwa ein Dutzend Yachten. Bei Bora nicht geeignet.
+Valun auf der Westseite der Bucht: Ältere ergänzende Angaben beschreiben südlich des kurzen Wellenbrechers 2 bis 3 m und Muringe für etwa ein Dutzend Yachten. Aktuelle nutzbare Tiefe und Gastplatzvergabe sind unbestätigt. Bei Bora nicht geeignet.
 ### Martinšćica
 
-Martinšćica an der Südwestküste: Der Hafen hat höchstens 2,5 m und ist meist mit Fischerbooten belegt; Yachten ankern in der Bucht.
+Martinšćica an der Südwestküste: Die überlieferte Hafenangabe von höchstens 2,5 m und die Nutzung durch Fischerboote bestätigen keinen heutigen Gastplatz. Die Bucht ist als Ankerlage beschrieben; zulässige Flächen, örtliche Einschränkungen und tatsächlicher Schutz sind vor der Nutzung zu klären.
