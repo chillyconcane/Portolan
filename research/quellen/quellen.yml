@@ -359,3 +359,16 @@ sources:
       Abweichungen und geltende Rechtsakte je Gebiet prüfen. Kein Schengen-Verzeichnis.
     used_in: {}
     series_index: research/quellen/eu-serien.yml
+  - id: mmpi-enautika-anleitung-2023
+    name: 'MMPI, e-Nautics: Anleitung zur Ankunftsmeldung (Juli 2023)'
+    kind: web
+    category: behoerde
+    authority: official
+    url: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%207_23/eNautikaENG%2021-7_23.pdf
+    coverage: 'Kroatien: Erstaufnahme und jährliche e-Nautika-Ankunftsmeldung ausländischer Yachten und Boote'
+    terms: Nur Verfahren der Ankunftsmeldung im dokumentierten Umfang; ersetzt keine Grenz-/Zollabfertigung. Abruf
+      10.12.2026.
+    note: 'PDF-S. 1 tatsächlich ausgewertet; SHA-256 6b48e720b68458d4595ea3b94b3baae3b323109e847e9ce6da5a9171fb3ae4b8.
+      Kvarner 1.1: Änderungspaket #1884; weitere Bände nur Prüfkandidaten unter np-20261210-enautika-jahresmeldung.'
+    used_in:
+      kvarner: 1

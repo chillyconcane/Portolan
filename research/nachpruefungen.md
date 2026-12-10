@@ -208,3 +208,11 @@ Positionsfortschreibung Norddalmatien: [#1249](https://github.com/chillyconcane/
 Übernahme am 8. Dezember 2026: Norddalmatien [#1249](https://github.com/chillyconcane/Portolan/pull/1249), Buchcommit `633a5e06e154f5e85bbbe8a0241c13d51aaf29a0`. Positionsbelege, getrennte Ansteuerungsbezüge und Vorwort übernommen.81notwendige Positionszuordnungen und3ungeklärte Betreiberpositionspaare bleiben offen.
 
 Erster Kartenabgleich Norddalmatien: [#1250](https://github.com/chillyconcane/Portolan/pull/1250) gespeichert, noch nicht übernommen. Sechs Marina-Fälle und eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert; keine nautische Bestätigung,81Fachzuordnungen weiterhin offen.
+
+## Nachtrag 10. Dezember 2026: kroatische e-Nautika-Jahresmeldung
+
+`np-20261210-enautika-jahresmeldung`: Die MMPI-Anleitung unterscheidet persönliche Erstaufnahme und einmalige Meldung für das laufende Jahr; Folgejahre können elektronisch gemeldet werden. Keine Gleichsetzung mit Grenz- oder Zollabfertigung. Exakte Quelle und Fundstelle stehen im Register und unter `mmpi-enautika-anleitung-2023` in der zentralen Quellenliste.
+
+Kvarner, Abschnitt 1.1: begrenzte Präzisierung in [Änderungspaket #1884](https://github.com/chillyconcane/Portolan/pull/1884) gespeichert, nicht übernommen; nationale Restfragen bleiben offen. Sechs weitere Adria-Bände sind ausdrücklich ungeprüfte Kandidaten: Das Revier im Überblick; Golf von Triest, Slowenien und Westistrien; Norddalmatien; Mitteldalmatien; Süddalmatien; Dubrovnik und Montenegro. Keine neue Fachprüfung oder bestätigte Lücke in diesen Bänden.
+
+Die älteren Zahlenübersichten oben bleiben auf ihrem dort genannten Stand; dieser neue Auftrag umfasst sieben Bände: ein begrenztes Änderungspaket, sechs offene Prüfungen. Keine Automation oder Behördennachricht ausgelöst.
