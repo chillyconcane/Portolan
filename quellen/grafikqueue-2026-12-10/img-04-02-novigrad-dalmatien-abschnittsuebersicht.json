@@ -1,0 +1,14 @@
+{
+  "title": "Velebitski kanal und Novigradsko more",
+  "subtitle": "Küsten- und Ortsübersicht · Skizze, Norden oben, nicht zur Navigation",
+  "move": {
+    "Karinsko more": [
+      -38,
+      -1
+    ],
+    "Novigradsko more": [
+      -15,
+      -8
+    ]
+  }
+}

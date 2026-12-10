@@ -1,16 +1,17 @@
 id: img-04-10-primosten-abschnittsuebersicht
 section_id: sec-10-01-rt-movar-und-hrid-mulo
 file: img-04-10-primosten-abschnittsuebersicht.png
-caption: Abschnittsübersicht Primošten und Rogoznica (Stand 2026, nicht zur Navigation)
-alt: Abschnittsübersicht Primošten und Rogoznica mit Küste, Leuchtfeuern, den Hauptorten und allen weiteren Orten des Abschnitts
+caption: Primošten und Rogoznica (Ortsskizze, Norden oben, nicht zur Navigation)
+alt: Primošten und Rogoznica (Ortsskizze, Norden oben, nicht zur Navigation)
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
-original_file: img-04-10-primosten-abschnittsuebersicht.png
+original_file: originals/img-04-10-primosten-abschnittsuebersicht-vor-20261210.png
 original_sha256: 0ca2f4a52e61c3c558b3400cdee4b70925525af316c3e94e95471e63ba93e07b
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1120
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), Seezeichen nach OpenSeaMap;
+  Stilentwurf 10.12.2026, vollständiger Feuerabgleich offen
+width_px: 1786
+height_px: 1125
 width_pct: 100
 position: top-center

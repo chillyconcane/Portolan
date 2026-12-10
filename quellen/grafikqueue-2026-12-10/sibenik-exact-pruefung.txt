@@ -1,0 +1,22 @@
+{"W": 446.0, "H": 495.6, "scale_nm": 1, "bridges": 3, "report": []}
+1377046736 43.76247 15.85069 Rt Vela Kapela | Fl green 2s | light_minor
+8652151649 43.77416 15.84299  | Fl green 2s | light_minor
+1276666916 43.78052 15.84769  | Fl green 2s | light_minor
+1276666917 43.78377 15.84993  | Fl red 2s | light_minor
+1276667113 43.78977 15.85083  | Fl green 2s | light_minor
+1276665800 43.72826 15.86926 Rt Baba | Fl red 2s | light_minor
+1276665803 43.72706 15.87105 Rt Svet Ante | Fl green 2s | light_minor
+1276665866 43.72847 15.88116 Rt Juzni Turan | Fl green 5s | light_minor
+1276666064 43.73828 15.87629 Gata Martinska | Fl red 3s | light_minor
+1377046739 43.72871 15.88440 Plicini Paklena | Fl green 2s | light_minor
+1377046754 43.72854 15.87755 Rt Svet Kriz | Fl red 2s | light_minor
+1276667190 43.78797 15.86184  |   s | light_minor
+1276667289 43.80671 15.88248  | Fl green 2s | light_minor
+1759552209 43.80726 15.85606  |   s | light_minor
+1276665899 43.73297 15.89083 Sibenik | Fl white 3s | light_minor
+1276667290 43.80828 15.89401  | Fl red 2s | light_minor
+1276667525 43.80742 15.90904  | Fl red 2s | light_minor
+8745104346 43.80567 15.90717  | Fl green s | buoy_lateral
+1276667526 43.81011 15.91966  | Fl green 2s | light_minor
+1276667527 43.81678 15.92240  | Fl green 5s | light_minor
+8745104348 43.81391 15.92098  | Fl green s | buoy_lateral
