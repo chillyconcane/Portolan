@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Meloria und Livornos Zufahrten so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Meloria und Livornos Zufahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Die Secche della Meloria liegen westlich von Livorno annähernd küstenparallel und bestehen aus Sand und Schlamm mit Fels- und Seegrasstellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

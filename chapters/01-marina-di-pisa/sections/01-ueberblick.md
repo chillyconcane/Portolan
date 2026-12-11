@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marina di Pisa und Arnomündung so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Marina di Pisa und Arnomündung nach der Originalquelle und den genannten Ergänzungsquellen.
+Marina di Pisa liegt südlich der niedrigen Arnomündungslandschaft. Der Ort ist an einem hohen Glockenturm und einem ausgedehnten gelben Gebäude erkennbar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
