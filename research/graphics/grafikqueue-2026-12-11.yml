@@ -14,11 +14,10 @@ images:
   - 537
   - 336
   print_width_cm_at_300dpi: 4.55
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Capo Focardo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Capo Focardo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
 - queue_index_snapshot: 16
   image_id: img-portoferraio-aufnahme-aus-der-quellenpub
   section_id: sec-01-01-ueberblick
@@ -31,7 +30,7 @@ images:
   - 662
   - 420
   print_width_cm_at_300dpi: 5.6
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
   check: 'Historische Originalansicht: Portoferraio. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
-  approval: false
+  approval: true

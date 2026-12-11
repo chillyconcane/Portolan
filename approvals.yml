@@ -34,3 +34,17 @@ entries:
   by: chillyconcane
   commit: f5c50f1f6eac4d126def229c30263e5e62b2165c
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-portoferraio-aufnahme-aus-der-quellenpub
+  action: granted
+  at: '2026-12-11T13:01:32+00:00'
+  by: chillyconcane
+  commit: bfdb6b1a713013a273a2f1fc126450e442b29fa4
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=d10c01791fa7981a50e460bd3f3cfec9f23c9e291c056dce9e7b4e93c4dcd67e
+- kind: image
+  id: img-capo-focardo-light-aufnahme-aus-der-quel
+  action: granted
+  at: '2026-12-11T13:01:32+00:00'
+  by: chillyconcane
+  commit: bfdb6b1a713013a273a2f1fc126450e442b29fa4
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e
