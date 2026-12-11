@@ -44,10 +44,10 @@ Hinter der Einfahrt (9.2) teilen die Inselchen Sveta Katarina und Sveti Andrija 
 
 ### Luka Pula – Feuer im Hafen
 
-- Sveta Katarina, Südseite: Fl R 2s, 6 m, 1 sm; etwa 80 m ONO ein zweites Feuer Fl R 2s, 6 m, 1 sm.
-- Sveti Andrija, Nordseite: Fl G 2s, 7 m, 1 sm; Südseite: Fl R 5s, 5 m, 4 sm.
-- Uljanik: Fl G 2s, 7 m, 3 sm.
-- Handelshafen, Gat Rijeka: Fl W 5s, 7 m, 3 sm.
+- Sveta Katarina, Südseite: Fl.R 2 s, 6 m, 1 sm; etwa 80 m ONO ein zweites Feuer Fl.R 2 s, 6 m, 1 sm.
+- Sveti Andrija, Nordseite: Fl.G 2 s, 7 m, 1 sm; Südseite: Fl.R 5 s, 5 m, 4 sm.
+- Uljanik: Fl.G 2 s, 7 m, 3 sm.
+- Handelshafen, Gat Rijeka: Fl.W 5 s, 7 m, 3 sm.
 
 Kennungen nach Stand November 2025.
 
