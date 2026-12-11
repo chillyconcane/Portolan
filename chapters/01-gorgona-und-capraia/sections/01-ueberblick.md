@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gorgona und Capraia so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Gorgona und Capraia nach der Originalquelle und den genannten Ergänzungsquellen.
+Gorgona besitzt eine hohe felsige Westküste und einen niedriger gegliederten Osten. Der Hauptlandeplatz Cala dello Scalo liegt an der Ostseite.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
