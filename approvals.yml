@@ -76,3 +76,10 @@ entries:
   by: chillyconcane
   commit: fe283cc3e48563961b5d8b6e537f9f31c3a2e29b
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-mitilini-mitylene-aufnahme-aus-der-quell
+  action: granted
+  at: '2026-12-11T13:01:32+00:00'
+  by: chillyconcane
+  commit: d426e6d5626b0ca039be6a96206406e86924cd8e
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=dc94f87d741e9beb8278147bcb114ac5d39e815b3013c55b3e7f901304588be3
