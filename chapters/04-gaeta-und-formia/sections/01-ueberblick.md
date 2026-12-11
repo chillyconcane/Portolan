@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Gaeta, Formia und die große Reede nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

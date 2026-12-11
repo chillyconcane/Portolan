@@ -1,0 +1,135 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-san-felice-circeo
+  name: San Felice Circeo
+  aliases:
+  - Circeo
+  kind: Stadt und Kap
+  short: San Felice Circeo liegt am Fuß des Capo Circeo.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.235
+    lon: 13.095
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-terracina
+  name: Terracina
+  aliases: []
+  kind: Stadt und Hafen
+  short: Terracina liegt an der Bucht südöstlich von Capo Circeo.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.285
+    lon: 13.245
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-ponza
+  name: Ponza
+  aliases: []
+  kind: Insel und Hafen
+  short: Ponza ist die größte der Pontinischen Inseln.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.9
+    lon: 12.965
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-palmarola
+  name: Palmarola
+  aliases: []
+  kind: Insel
+  short: Palmarola liegt westlich von Ponza.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.935
+    lon: 12.855
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-ventotene
+  name: Ventotene
+  aliases: []
+  kind: Insel und Hafen
+  short: Ventotene liegt im östlichen Teil der Pontinischen Inseln.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.795
+    lon: 13.43
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-santo-stefano
+  name: Santo Stefano
+  aliases: []
+  kind: Insel
+  short: Santo Stefano liegt unmittelbar östlich von Ventotene.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.79
+    lon: 13.455
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-gaeta
+  name: Gaeta
+  aliases: []
+  kind: Stadt und Hafen
+  short: Gaeta liegt am Nordrand des Golfs von Gaeta.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  position:
+    lat: 41.215
+    lon: 13.575
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-formia
+  name: Formia
+  aliases: []
+  kind: Stadt und Hafen
+  short: Formia liegt nördlich von Gaeta an der Küste Latiums.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  position:
+    lat: 41.255
+    lon: 13.61
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-pontinische-inseln
+  name: Pontinische Inseln
+  aliases:
+  - Isole Pontine
+  kind: Inselgruppe
+  short: Die Pontinischen Inseln liegen vor der Küste zwischen Circeo und Gaeta.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.9
+    lon: 13.1
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
