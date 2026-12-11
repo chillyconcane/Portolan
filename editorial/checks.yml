@@ -2785,3 +2785,18 @@ checks:
   report: editorial/schlusskorrektur-kapitel-2-2026-12-11.md
   note: Schlusskorrektur nach Sprachlektorat; fünf Befunde im selben Durchgang korrigiert.
   notes: 0
+- id: pr-195
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:05
+  commit: 3bfa9b0
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:0c8c0e4b217397e2
+    sec-04-02-wetterdienste-und-vts: sha256:318fde5a0505532a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/strukturlektorat-kapitel-3-2026-12-11.md
+  note: Erster Durchgang nach der Wiederöffnung; b-004 bewusst belassen.
+  notes: 1
