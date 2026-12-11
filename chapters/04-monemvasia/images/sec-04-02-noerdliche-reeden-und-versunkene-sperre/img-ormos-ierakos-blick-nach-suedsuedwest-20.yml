@@ -1,0 +1,18 @@
+id: img-ormos-ierakos-blick-nach-suedsuedwest-20
+section_id: sec-04-02-noerdliche-reeden-und-versunkene-sperre
+file: img-ormos-ierakos-blick-nach-suedsuedwest-20.png
+caption: Ormos Ierakos, Blick nach Südsüdwest (204°); Höhen aus SRTM, 3-fach überhöht.
+alt: 'Schematische Küstenansicht: eine flache Bucht in einer hoch aufragenden Küste, darüber der Ortsname Ormos Ierakos; im Vordergrund Wasser.'
+status: approved
+ai_generated: false
+source: own
+original_file: img-ormos-ierakos-blick-nach-suedsuedwest-20.png
+original_sha256: 3ce2d0b60f06f8716ea7100e3fd3a1eca36469417eb2e6eab0245f802fac6987
+provider: Eigene Zeichnung
+prompt: Eigene belegte Küstenansicht aus freiem Höhenmodell (SRTM 30 m), Standort 3,2 sm nordöstlich der Bucht, Blickrichtung 204 Grad, Gesichtsfeld 14 Grad, 3-fach überhöht. Keine Rasterkonturen abgepaust.
+credit: 'Höhen: SRTM 30 m über Mapzen Terrain Tiles; Ortslage: OpenStreetMap-Mitwirkende (ODbL).'
+width_px: 1600
+height_px: 1000
+run: run-001
+width_pct: 100
+position: bottom-center
