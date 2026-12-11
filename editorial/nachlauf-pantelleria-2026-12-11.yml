@@ -1,0 +1,26 @@
+bericht: editorial/nachlauf-pantelleria-2026-12-11.md
+befunde:
+- id: b-008
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Nachlauf 11.12.2026: Drei weitere Übersichtspunkte als Schätzung ergänzt (Sizilien, Marsala, Montagna
+    Grande). Damit 15 von 24 Orten mit Position; 9 kleine Kaps, Buchten und Häfen bleiben ohne Position.'
+  richtung: OSM-Korrekturlauf für die 9 offenen Orte und Prüfung der drei Schätzungen; Bestätigung nur durch Peter.
+  status: offen
+- id: b-009
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Bildprüfung: drei Quellbilder und ein amtlicher Zonierungslink im Manifest dokumentiert, SHA-256 vorhanden.
+    Keine Buchbildfreigabe; Rechte vor Veröffentlichung klären.'
+  richtung: 'Bildqueue #265 und Rechteprüfung.'
+  status: offen
+- id: b-010
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: EU-Zoll- und Schengen-Grundlagen im Grundlagenband 1 abgeglichen; für diesen Band genügt der Verweis auf
+    Band 1, Kapitel 5.
+  richtung: Bei Änderungen der EU-Rechtslage Verweis und Band 1 gemeinsam prüfen.
+  status: erledigt
