@@ -33,7 +33,7 @@ Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen n
 
 Für die geplante Route gehören nicht nur die Karte der offenen See, sondern auch die erforderlichen Küsten- und Hafenkarten zur Vorbereitung. Vor der Abfahrt sind Ausgabe und Berichtigungsstand zu kontrollieren. Bei elektronischen Karten ist zu prüfen, welcher Datenstand tatsächlich auf dem Gerät vorhanden ist; eine installierte Anwendung allein sagt darüber nichts aus.
 
-Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe. Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich. Die genannten Dienste sind eine Auswahl; für die übrigen Anrainerstaaten sind die zuständigen hydrographischen Dienste und ihre Berichtigungswege vor der Route zu ermitteln.
+Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Berichtigung seiner Karten und nautischen Veröffentlichungen. Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe. Die amtliche Papierausgabe ist über seine autorisierten Händler erhältlich. Die genannten Dienste sind eine Auswahl; für die übrigen Anrainerstaaten sind die zuständigen hydrographischen Dienste und ihre Berichtigungswege vor der Route zu ermitteln.
 
 ### Kurzfristige Warnungen
 

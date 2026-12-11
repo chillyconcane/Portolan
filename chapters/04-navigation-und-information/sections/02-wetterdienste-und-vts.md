@@ -49,7 +49,7 @@ Die folgenden Sendezeiten der Wetterberichte wurden am 10. Dezember 2026 geprüf
 
 Für die slowenische Küste stellt ARSO eine eigene Küstenseite bereit. Daneben gibt es Modellvorhersagen für die Adria. Modellkarten und Warnberichte sind unterschiedliche Produkte; bei einer Kartenanzeige müssen auch Vorhersagezeit und dargestellte Größe bekannt sein.
 
-Für die italienischen Küsten veröffentlicht die Aeronautica Militare „Avvisi di Burrasca“ auf Italienisch und Englisch. Diese Warnungen unterscheiden Seegebiete und betroffene Küstenabschnitte. Sie gehören zum Abgleich einer Route entlang der italienischen Küste ebenso wie die übrigen Seewetterinformationen des Dienstes.
+Für die italienischen Küsten veröffentlicht die Aeronautica Militare „Avvisi di Burrasca“ auf Italienisch und Englisch. Diese Warnungen unterscheiden Seegebiete und betroffene Küstenabschnitte. Sie sind für eine Route entlang der italienischen Küste ebenso zum Abgleich heranzuziehen wie die übrigen Seewetterinformationen des Dienstes.
 
 Die genannten Angebote sind eine Auswahl für die Vorbereitung, keine vollständige Liste für sämtliche Anrainerstaaten. Bei einem Länder- oder Gebietswechsel ist zu prüfen, welches amtliche Angebot die neue Strecke abdeckt und wie es unterwegs empfangen werden kann.
 

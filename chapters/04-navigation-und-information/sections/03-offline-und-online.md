@@ -41,9 +41,9 @@ Bei einem gespeicherten Wetterbericht müssen Ausgabezeit und Vorhersagezeitraum
 
 ### Hinweise im Hafen
 
-Hafenmeister, Marinabüro und andere Besatzungen können zusätzliche Hinweise zu örtlichen Verhältnissen und verfügbaren Informationen geben. Dabei muss erkennbar bleiben, was eine aktuelle Anordnung, eine weitergegebene Vorhersage oder eine persönliche Erfahrung ist. Bei einer Wetterauskunft lohnt sich die Nachfrage, auf welchen Bericht und welche Ausgabezeit sie sich bezieht.
+Hafenmeister, Marinabüro und andere Besatzungen können zusätzliche Hinweise zu örtlichen Verhältnissen und verfügbaren Informationen geben. Dabei muss erkennbar bleiben, was eine aktuelle Anordnung, eine weitergegebene Vorhersage oder eine persönliche Erfahrung ist. Bei einer Wetterauskunft ist nachzufragen, auf welchen Bericht und welche Ausgabezeit sie sich bezieht.
 
-Auch das Verhalten anderer Menschen ist kein Ersatz für die eigene Beurteilung. Dass Fischer im Hafen bleiben, kann ein Anlass sein, nach dem Grund zu fragen; dass andere Yachten auslaufen, bestätigt kein geeignetes Wetterfenster für das eigene Schiff. Beobachtungen ergänzen die Vorhersage und die amtlichen Warnungen, sie setzen diese nicht außer Kraft.
+Auch das Verhalten anderer Menschen ist kein Ersatz für die eigene Beurteilung. Dass Fischer im Hafen bleiben, kann ein Anlass sein, nach dem Grund zu fragen; dass andere Yachten auslaufen, bestätigt kein geeignetes Wetterfenster für das eigene Schiff. Beobachtungen ergänzen die Vorhersage und die amtlichen Warnungen; sie setzen diese nicht außer Kraft.
 
 ### Online ergänzen und abgleichen
 
