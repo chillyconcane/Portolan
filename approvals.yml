@@ -17,3 +17,9 @@ entries:
   at: '2026-12-11T03:45:00Z'
   by: chillyconcane
   commit: 89633070702770abd34465287e9078fb4ea02853
+- kind: writing
+  id: sec-05-02-ankunft-aus-albanien-oder-italien
+  action: granted
+  at: '2026-12-11T03:45:00Z'
+  by: chillyconcane
+  commit: 1e57dae124c7688996d4364edb06c8e149ae5404
