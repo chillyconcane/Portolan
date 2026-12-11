@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sanremo und die Reeden so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Sanremo und die Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Sanremo liegt unter dem dunklen Monte Bignone und besitzt einen von zwei Wellenbrechern geschützten Hafen mit großer Yachtanlage im Osten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

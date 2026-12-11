@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:51'
+  commit: f2f4b32642c2fb2a1686c74206b5cdff37d817e9
+  digests:
+    sec-01-01-ueberblick: sha256:f7664ae0b4d7da56
+    sec-02-01-ueberblick: sha256:0ee0271f0b693d4c
+    sec-03-01-ueberblick: sha256:197794e0eb9cda77
+    sec-04-01-ueberblick: sha256:1ce030364d36e63e
+    sec-05-01-ueberblick: sha256:1beeda967fb8e606
+    sec-05-02-ergaenzende-amtliche-einordnung: sha256:99831d9b0fe5227d
+  report: editorial/lektorat-ligurien-und-toskana-riviera-di-ponente-2026-12-11.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:51'
+  commit: f2f4b32642c2fb2a1686c74206b5cdff37d817e9
+  digests:
+    sec-01-01-ueberblick: sha256:f7664ae0b4d7da56
+    sec-02-01-ueberblick: sha256:0ee0271f0b693d4c
+    sec-03-01-ueberblick: sha256:197794e0eb9cda77
+    sec-04-01-ueberblick: sha256:1ce030364d36e63e
+    sec-05-01-ueberblick: sha256:1beeda967fb8e606
+    sec-05-02-ergaenzende-amtliche-einordnung: sha256:99831d9b0fe5227d
+  report: editorial/lektorat-ligurien-und-toskana-riviera-di-ponente-2026-12-11.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:51'
+  commit: f2f4b32642c2fb2a1686c74206b5cdff37d817e9
+  digests:
+    sec-01-01-ueberblick: sha256:f7664ae0b4d7da56
+    sec-02-01-ueberblick: sha256:0ee0271f0b693d4c
+    sec-03-01-ueberblick: sha256:197794e0eb9cda77
+    sec-04-01-ueberblick: sha256:1ce030364d36e63e
+    sec-05-01-ueberblick: sha256:1beeda967fb8e606
+    sec-05-02-ergaenzende-amtliche-einordnung: sha256:99831d9b0fe5227d
+  report: editorial/lektorat-ligurien-und-toskana-riviera-di-ponente-2026-12-11.md
+  notes: 1

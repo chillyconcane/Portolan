@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Savona, Vado und Varazze so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Savona, Vado und Varazze nach der Originalquelle und den genannten Ergänzungsquellen.
+Vado gliedert sich in Außenreede, Hafen und Offshoreleitungsterminal. Im Winter können heftige Nordostwinde, ebenso starker Südwestwind, den Umschlag unterbrechen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

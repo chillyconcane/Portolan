@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ergänzende amtliche Einordnung so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Ergänzende amtliche Einordnung nach der Originalquelle und den genannten Ergänzungsquellen.
+Das italienische Hydrographische Institut führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie ist für die räumliche Trennung der beiden Hafenbereiche und den Abgleich von Zufahrten und Verbotsflächen heranzuziehen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

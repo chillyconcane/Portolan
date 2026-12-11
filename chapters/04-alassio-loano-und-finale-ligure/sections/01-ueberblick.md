@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Alassio, Loano und Finale Ligure so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Alassio, Loano und Finale Ligure nach der Originalquelle und den genannten Ergänzungsquellen.
+Alassios Hafen Luca Ferrari liegt nördlich Capo Santa Croce. Die NGA nennt 80 m Einfahrtsbreite und Tiefen bis 4 m, warnt aber vor Versandung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

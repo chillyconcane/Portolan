@@ -1,5 +1,13 @@
 # Kapitel 3 – Imperia
 
+## Kurzbeschreibung
+
+Imperia umfasst die westliche Anlage Porto Maurizio und das östliche Oneglia an der Impero-Mündung.
+
+## Ziel des Kapitels
+
+Das Kapitel beschreibt Porto Maurizio und Oneglia so, dass der Skipper die Bedingungen vor Ort selbst einschätzen kann.
+
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
@@ -9,3 +17,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Imperia umfasst die westliche Anlage Porto Maurizio und das östliche Oneglia an der Impero-Mündung.
