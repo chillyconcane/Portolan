@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Capo dell’Armi, Bova und Spartivento nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

@@ -1,0 +1,118 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-scilla
+  name: Scilla
+  aliases: []
+  kind: Stadt und Hafen
+  short: Scilla liegt am Nordeingang der Straße von Messina.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.255
+    lon: 15.715
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-villa-san-giovanni
+  name: Villa San Giovanni
+  aliases: []
+  kind: Stadt und Hafen
+  short: Villa San Giovanni ist der Fährhafen gegenüber von Messina.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-reggio-calabria-und-pentimele
+  position:
+    lat: 38.22
+    lon: 15.635
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-reggio-calabria
+  name: Reggio Calabria
+  aliases: []
+  kind: Stadt und Hafen
+  short: Reggio Calabria liegt an der kalabrischen Seite der Meerenge.
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+  position:
+    lat: 38.11
+    lon: 15.65
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-pentimele
+  name: Pentimele
+  aliases: []
+  kind: Hügel und Stadtteil
+  short: Pentimele ist der Hügel nördlich von Reggio Calabria.
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+  position:
+    lat: 38.135
+    lon: 15.665
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-dell-armi
+  name: Capo dell’Armi
+  aliases:
+  - Capo dell'Armi
+  kind: Kap
+  short: Capo dell’Armi ist das Kap südlich von Reggio Calabria.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.955
+    lon: 15.68
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-bova-marina
+  name: Bova Marina
+  aliases: []
+  kind: Stadt und Hafen
+  short: Bova Marina liegt an der Küste südlich von Capo dell’Armi.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.935
+    lon: 15.92
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-spartivento
+  name: Capo Spartivento
+  aliases: []
+  kind: Kap
+  short: Capo Spartivento ist der Südpunkt der kalabrischen Westküste.
+  sections:
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  position:
+    lat: 37.925
+    lon: 16.06
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-melito-di-porto-salvo
+  name: Melito di Porto Salvo
+  aliases: []
+  kind: Stadt und Hafen
+  short: Melito di Porto Salvo liegt an der Küste südlich von Reggio Calabria.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.92
+    lon: 15.79
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.

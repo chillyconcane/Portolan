@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Scilla und die Reeden am Nordeingang nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
