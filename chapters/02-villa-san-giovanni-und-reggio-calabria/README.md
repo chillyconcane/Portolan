@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Villa San Giovanni und Reggio Calabria“ führt die Abschnitte Villa San Giovanni sowie Reggio Calabria und Pentimele zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.

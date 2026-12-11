@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Scilla und die Reeden am Nordeingang nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Scilla steht an einem 72 m hohen Felsvorsprung unter einer markanten Burg.
 
 ## Kurzbeschreibung
 
-Scilla und die Reeden am Nordeingang nach der Originalquelle und den genannten Ergänzungsquellen.
+Scilla steht an einem 72 m hohen Felsvorsprung unter einer markanten Burg.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336, 339–342; PDF-Seiten 343, 346–349.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336, 339–342; PDF-Seiten 343, 346–349. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
