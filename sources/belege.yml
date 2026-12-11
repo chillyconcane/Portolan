@@ -1,0 +1,44 @@
+belege:
+- id: bel-grafik-20261211-islote-botafoch-light-aufnahme-aus-der-q
+  src: src-nga-pub131-2025
+  claim: Freistehender weißer hoher Turm über weißem zweigeschossigem Haus, vom Wasser gesehen; klar Botafoc, nicht
+    westliches Molenfeuer. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 93 / Druck-S. 84; Original quellen/recherchegrafiken/foto_islote-botafoch_sec-01-01-ueberblick_pub131-pdf93.jpg;
+    SHA256 d11527249c9a63c16c0b702223ff5dd7e78900711dad26b0976b1548642ff54e
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-puerto-de-ibizawest-mole-aufnahme-aus-de
+  src: src-nga-pub131-2025
+  claim: Blick entlang schmaler Westmole auf Dalt Vila; vorne rundes weißes Molenfeuer, dahinter große Segler. Eindeutiges
+    Westmolenmotiv, nicht Botafoc. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch
+    nicht bestätigt.
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 94 / Druck-S. 85; Original quellen/recherchegrafiken/foto_puerto-de-ibiza-westmole_sec-01-01-ueberblick_pub131-pdf94.jpg;
+    SHA256 374ebcefdf5af4920bf3fb7a16b366a843af11ce5a4a400462afb1fe566a0220
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-puerto-de-ibiza-aufnahme-aus-der-quellen
+  src: src-nga-pub131-2025
+  claim: Eigenständige Hafenübersicht mit Dalt Vila und Marina; korrektes Bildobjekt PDF95, nicht Westmolenfoto
+    PDF94. Fehler der Vorprüfung anhand PDF95 berichtigt. Quellenherkunft belegt; individuelle Bildrechte und heutiger
+    Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 95 / Druck-S. 86; Original quellen/recherchegrafiken/foto_puerto-de-ibiza_sec-01-01-ueberblick_pub131-pdf95.jpg;
+    SHA256 e1470ece993745b384c10b6312dddf223b5b632e8f96ab2a7852e7b1deff49e0
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-isla-conejera-light-zusammengesetzte-ges
+  src: src-nga-pub131-2025
+  claim: 'Bereits in NGA eine Fotomontage: Gesamtansicht der felsigen Insel plus eingesetzte Nahaufnahme und roter
+    Markierrahmen. Nicht als unveränderte einzelne dokumentarische Aufnahme beschriften; Inhalt des Originals vollständig
+    bewahren. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 95 / Druck-S. 86; Original quellen/recherchegrafiken/foto_isla-conejera-leuchtfeuer_sec-02-02-es-vedra-und-die-westlichen-inseln_pub131-pdf95.jpg;
+    SHA256 26b852ad1dcadcf494db11f2aca8f05ede774cccf02f2a996701d64ecdac5d3e
+  certainty: confirmed
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  use: image
