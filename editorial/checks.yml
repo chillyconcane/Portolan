@@ -1529,3 +1529,45 @@ checks:
     sec-01-06-monfalcone: sha256:17073ae87b270e9a
   report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
   notes: 0
+- id: pr-157
+  kind: structure
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
+- id: pr-158
+  kind: language
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
+- id: pr-159
+  kind: proofreading
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
