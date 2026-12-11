@@ -1,0 +1,32 @@
+belege:
+- id: bel-grafik-20261211-akra-oxia-light-aufnahme-aus-der-quellen
+  src: src-nga-pub132-2020-stand2024
+  claim: Foto zeigt steinerne Wärteranlage mit gedrungenem Turm auf felsigem Hang; Caption Akra Oxia. Die benachbarte
+    Antirrio-Grafik ist ein anderes Objekt. Abschnitt sec-01-01 nennt laut Queue Oxia, die Aufnahme des Feuers dort
+    bleibt redaktionell zu entscheiden. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch
+    nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 129 / Druck-S. 126; Original research/graphics/golf-von-patras/foto_akra-oxia-light_sec-01-01-ueberblick_pub132-pdf-p129.jpg;
+    SHA256 13e4373695883d5c3be5eb4604cddec73dd52b546457a32b55c897fb3ae31101
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-akra-antirrio-schematischer-rundturm-mit
+  src: src-nga-pub132-2020-stand2024
+  claim: Die Quelle belegt Rundturm, Galerie, Laterne und niedriges Wohngebäude. Fassadenfarben, exakte Maße und
+    vollständige Fensterzahl sind nicht belegt. Grautöne sind zeichnerische Flächentrennung. Abschnitt behandelt
+    die Enge; konkrete Einbindung des Feuers offen. Quellenherkunft belegt; individuelle Bildrechte und heutiger
+    Zustand dadurch nicht bestätigt.
+  locator: NGA Pub.132, 16.Aufl.2020, Stand06.04.2024, PDF129/Druck126; Pub.113 November2025 Nr.14784/N3938, PDF256/Druck228;
+    Original Eigener SVG-Master neben PNG; SHA256 0c2e54ed3f804779686e85230cb246a9a6bf0dc5f342d7ee8154bf5323b89f8d
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-feuer-20261211-akra-antirrio-schematischer-rundturm-mit
+  src: src-nga-pub113-2025-november
+  claim: Feueridentität und Bauwerkstyp anhand Originalausgabe November2025 geprüft; keine heutige Kennungsbestätigung.
+  locator: NGA Pub.132, 16.Aufl.2020, Stand06.04.2024, PDF129/Druck126; Pub.113 November2025 Nr.14784/N3938, PDF256/Druck228
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick

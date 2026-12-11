@@ -14,7 +14,8 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -372,7 +373,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -387,7 +390,8 @@ references:
     - - 2025
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger
+    Navigationsgültigkeit.
 - id: src-hcg-vts-20261204
   type: webpage
   title: Κέντρα Διαχείρισης Θαλάσσιας Κυκλοφορίας (VTS)
@@ -400,7 +404,6 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
-
 - id: src-olpa-patras-haefen-2026
   type: webpage
   title: The Port – South Port, North Port and Marina
@@ -412,4 +415,16 @@ references:
     - - 2026
       - 12
       - 5
-  note: Offizielle Website der Hafenbehörde; Nord- und Südhafen sowie Marina im Stadtzentrum, Abruf 05.12.2026. Keine Bestätigung historischer Tiefenangaben.
+  note: Offizielle Website der Hafenbehörde; Nord- und Südhafen sowie Marina im Stadtzentrum, Abruf 05.12.2026.
+    Keine Bestätigung historischer Tiefenangaben.
+- id: src-nga-pub113-2025-november
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub.113, November2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  note: Bereitgestellte Original-PDF, Informationsstand15.11.2025; nicht mit dem historischen Quellenregistereintrag2011
+    gleichsetzen.
