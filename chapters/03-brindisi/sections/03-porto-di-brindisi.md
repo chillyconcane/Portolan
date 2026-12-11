@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Porto di Brindisi
 
+![](bild:img-vts-gebiet-brindisi-grundpolygon-nach-de)
+
 Der große Industrie- und Handelshafen Brindisi (40°39'N, 17°59'E) liegt zwischen Capo Bianco, 1,2 sm WNW von Capo Cavallo, und Punta Riso, 1,5 sm weiter NW. Er hat drei Teile: den Außenhafen Porto Esterno mit Öl- und Petrochemieterminals, den Mittelhafen Porto Medio mit den wichtigsten Umschlaganlagen und den Innenhafen Porto Interno. In diesen fährt man vom Porto Medio durch den Canale Pigonati; sein inneres Becken hat Handelskais, den Fährterminal und große Marineanlagen.
 
 #### Landmarken und Feuer

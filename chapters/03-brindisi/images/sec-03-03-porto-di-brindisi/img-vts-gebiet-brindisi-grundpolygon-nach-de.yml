@@ -1,0 +1,18 @@
+id: img-vts-gebiet-brindisi-grundpolygon-nach-de
+section_id: sec-03-03-porto-di-brindisi
+file: img-vts-gebiet-brindisi-grundpolygon-nach-de.png
+caption: 'VTS-Gebiet Brindisi: Grundpolygon nach dem Dekret vom 10.05.2011, nicht maßstäblich.'
+alt: Küstenkarte mit sechseckigem VTS-Gebiet vor Brindisi; Grenzpunkte a bis f, Küstenlinie und umliegende Orte.
+status: approved
+ai_generated: true
+source: chat
+original_file: img-vts-gebiet-brindisi-grundpolygon-nach-de.png
+original_sha256: 781eaa9dd53fd66bd17514315d0befc900766a75c9e5a5b1fc4f2e14c4b60d62
+provider: Codex, programmierte SVG-Karte
+prompt: Eigene schematische Karte des VTS-Gebiets Brindisi. Grundpolygon nach Decreto Ministeriale 10.05.2011 (Gazzetta Ufficiale n. 118/2011), Küstenlinie aus OpenStreetMap (ODbL, abgerufen 11.12.2026). Keine Rasterkonturen abgepaust. Aktueller Betrieb nicht bestätigt; nicht maßstäblich, nicht zur Navigation.
+run: run-001
+credit: 'Eigene Zeichnung; Küste: OpenStreetMap/ODbL (abgerufen 11.12.2026); VTS-Grundpolygon: DM 10.05.2011, Gazzetta Ufficiale n. 118/2011. Aktueller Betrieb nicht bestätigt; nicht maßstäblich, nicht zur Navigation.'
+width_px: 1800
+height_px: 1400
+width_pct: 100
+position: top-center
