@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Zwei Mündungen, starke Flussströmung nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Fiumicino liegt am nördlichen Kanalarm des Tiber, Fiumara Grande rund 2 sm südlich.
 
 ## Kurzbeschreibung
 
-Zwei Mündungen, starke Flussströmung nach der Originalquelle und den genannten Ergänzungsquellen.
+Fiumicino liegt am nördlichen Kanalarm des Tiber, Fiumara Grande rund 2 sm südlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

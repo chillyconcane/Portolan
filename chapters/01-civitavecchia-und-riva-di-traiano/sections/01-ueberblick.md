@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Handelshafen und neue südliche Zufahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Civitavecchia liegt auf einer niedrigen Ebene und besitzt einen weitläufigen Außen- und Innenhafen mit Fähr-, Kreuzfahrt-, Güter- und Tankeranlagen.
 
 ## Kurzbeschreibung
 
-Handelshafen und neue südliche Zufahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Civitavecchia liegt auf einer niedrigen Ebene und besitzt einen weitläufigen Außen- und Innenhafen mit Fähr-, Kreuzfahrt-, Güter- und Tankeranlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Civitavecchia und Riva di Traiano“ führt die Abschnitte Handelshafen und neue südliche Zufahrt sowie Riva di Traiano zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.

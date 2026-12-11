@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Anzio: beschränkte Einfahrt und offene Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Anzio liegt östlich des felsigen Capo d’Anzio und besitzt einen durch zwei Molen geschützten kleinen Handels-, Fischerei- und Fährhafen.
 
 ## Kurzbeschreibung
 
-Anzio: beschränkte Einfahrt und offene Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Anzio liegt östlich des felsigen Capo d’Anzio und besitzt einen durch zwei Molen geschützten kleinen Handels-, Fischerei- und Fährhafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

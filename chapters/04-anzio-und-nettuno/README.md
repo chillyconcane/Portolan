@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Anzio und Nettuno“ führt die Abschnitte Anzio: beschränkte Einfahrt und offene Reede sowie Nettuno und vorgelagerte Hindernisse zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.
