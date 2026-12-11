@@ -120,3 +120,9 @@ belege:
   certainty: confirmed
   sections:
   - sec-03-01-ueberblick
+- id: bel-0014
+  src: src-decree-amp-pelagie-2002
+  claim: 'Grenzen der AMP Isole Pelagie und der Zonen A und B nach den Koordinaten des Gründungsdekrets'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick

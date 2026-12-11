@@ -1,0 +1,18 @@
+id: img-zonierung-der-amp-isole-pelagie-lampedus
+section_id: sec-03-01-ueberblick
+file: img-zonierung-der-amp-isole-pelagie-lampedus.png
+caption: 'Zonierung der AMP Isole Pelagie: Lampedusa, Linosa und Lampione mit den Zonen A, B und C nach den Grenzen des Gründungsdekrets vom 21. Oktober 2002.'
+alt: 'Drei Kartenausschnitte: Lampedusa, Linosa und Lampione. Die Schutzgebietszonen sind farbig abgestuft: Zone A dunkelblau, Zone B mittelblau, Zone C hellblau; die äußere Grenze ist rot gestrichelt.'
+status: approved
+ai_generated: false
+source: own
+original_file: img-zonierung-der-amp-isole-pelagie-lampedus.png
+original_sha256: b47806ce383e0f4f94d8c82154749a033cc2c6857d2a576ff7cee3e1db03d0c7
+provider: Eigene Zeichnung
+prompt: Eigene Zonierungskarte aus den Koordinaten des DM 21.10.2002, Küstenlinien aus OpenStreetMap, Nutzungsregeln nach dem Disciplinare 2026. Keine amtliche Karte übernommen.
+credit: 'Zonengrenzen: DM 21.10.2002 (G.U. n. 14/2003); Küstenlinien: OpenStreetMap-Mitwirkende (ODbL).'
+width_px: 1600
+height_px: 1120
+run: run-003
+width_pct: 100
+position: top-center

@@ -57,6 +57,24 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-decree-amp-pelagie-2002
+  type: legislation
+  title: Decreto 21 ottobre 2002, Istituzione dell'area marina protetta denominata «Isole Pelagie» (GU n. 14 del 18.1.2003)
+  author:
+  - literal: Ministero dell'ambiente e della tutela del territorio
+  URL: https://www.mase.gov.it/portale/sites/default/files/dm_21_10_2002_amp_pelagie.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Gründungsdekret mit den Koordinaten der äußeren Grenze (Art. 2) und der Zonen A und B (Art. 4);
+    Zonen C als Restfläche innerhalb der äußeren Grenze.
+  gw:
+    kind: decree
+    license: Amtliches Werk (Gesetzes- und Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ministero dell'ambiente e della tutela del territorio, Gazzetta Ufficiale n. 14 del 18.1.2003
+    version_date: '2002-10-21'
 - id: src-decree-amp-pelagie-regolamento
   type: legislation
   title: Decreto 4 febbraio 2008, Approvazione del regolamento di disciplina dell'area marina protetta «Isole Pelagie»
