@@ -14,11 +14,10 @@ images:
   - 495
   - 273
   print_width_cm_at_300dpi: 4.19
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Freistehender weißer hoher Turm über weißem zweigeschossigem Haus, vom Wasser gesehen; klar Botafoc, nicht
-    westliches Molenfeuer.
-  approval: false
+  check: Freistehender weißer hoher Turm über weißem zweigeschossigem Haus, vom Wasser gesehen; klar Botafoc, nicht westliches Molenfeuer.
+  approval: true
 - queue_index_snapshot: 11
   image_id: img-puerto-de-ibizawest-mole-aufnahme-aus-de
   section_id: sec-01-01-ueberblick
@@ -31,11 +30,10 @@ images:
   - 495
   - 372
   print_width_cm_at_300dpi: 4.19
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Blick entlang schmaler Westmole auf Dalt Vila; vorne rundes weißes Molenfeuer, dahinter große Segler. Eindeutiges
-    Westmolenmotiv, nicht Botafoc.
-  approval: false
+  check: Blick entlang schmaler Westmole auf Dalt Vila; vorne rundes weißes Molenfeuer, dahinter große Segler. Eindeutiges Westmolenmotiv, nicht Botafoc.
+  approval: true
 - queue_index_snapshot: 12
   image_id: img-puerto-de-ibiza-aufnahme-aus-der-quellen
   section_id: sec-01-01-ueberblick
@@ -48,11 +46,10 @@ images:
   - 468
   - 275
   print_width_cm_at_300dpi: 3.96
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Eigenständige Hafenübersicht mit Dalt Vila und Marina; korrektes Bildobjekt PDF95, nicht Westmolenfoto
-    PDF94. Fehler der Vorprüfung anhand PDF95 berichtigt.
-  approval: false
+  check: Eigenständige Hafenübersicht mit Dalt Vila und Marina; korrektes Bildobjekt PDF95, nicht Westmolenfoto PDF94. Fehler der Vorprüfung anhand PDF95 berichtigt.
+  approval: true
 - queue_index_snapshot: 14
   image_id: img-isla-conejera-light-zusammengesetzte-ges
   section_id: sec-02-02-es-vedra-und-die-westlichen-inseln
@@ -65,9 +62,7 @@ images:
   - 510
   - 286
   print_width_cm_at_300dpi: 4.32
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Bereits in NGA eine Fotomontage: Gesamtansicht der felsigen Insel plus eingesetzte Nahaufnahme und roter
-    Markierrahmen. Nicht als unveränderte einzelne dokumentarische Aufnahme beschriften; Inhalt des Originals vollständig
-    bewahren.'
-  approval: false
+  check: 'Bereits in NGA eine Fotomontage: Gesamtansicht der felsigen Insel plus eingesetzte Nahaufnahme und roter Markierrahmen. Nicht als unveränderte einzelne dokumentarische Aufnahme beschriften; Inhalt des Originals vollständig bewahren.'
+  approval: true
