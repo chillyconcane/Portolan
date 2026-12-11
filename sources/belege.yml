@@ -1,35 +1,40 @@
 belege:
 - id: bel-0001
   src: src-book-pub131-2011
-  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst
   locator: Abschn. 19.1–19.6
   certainty: likely
   sections:
   - sec-01-04-po-di-levante-bis-brenta
 - id: bel-0002
   src: src-book-pub131-2011
-  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst
   locator: Abschn. 19.7–19.8
   certainty: likely
   sections:
   - sec-02-02-zufahrten-zur-lagune
 - id: bel-0003
   src: src-book-pub131-2011
-  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst
   locator: Abschn. 19.10
   certainty: likely
   sections:
   - sec-03-03-ankern
 - id: bel-0004
   src: src-book-pub131-2011
-  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst
   locator: Abschn. 19.7, 19.9
   certainty: likely
   sections:
   - sec-04-03-fahren-in-der-lagune
 - id: bel-0005
   src: src-book-pub131-2011
-  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst
   locator: Abschn. 19.11–19.14, 20.2
   certainty: likely
   sections:
@@ -71,7 +76,8 @@ belege:
   - sec-01-04-po-di-levante-bis-brenta
 - id: bel-0011
   src: src-nga-pub131-2025
-  claim: 'Porto di Chioggia: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Wind, Wasserstand, Strom, Lotsen, UKW'
+  claim: 'Porto di Chioggia: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Wind, Wasserstand, Strom,
+    Lotsen, UKW'
   locator: Abschn. 19.8, S. 455–456
   certainty: confirmed
   sections:
@@ -86,7 +92,8 @@ belege:
   - sec-04-01-laguna-veneta
 - id: bel-0013
   src: src-nga-pub131-2025
-  claim: 'Porto di Lido: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln, UKW, Kanäle, Ankergebiete'
+  claim: 'Porto di Lido: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln, UKW, Kanäle,
+    Ankergebiete'
   locator: Abschn. 19.10, S. 457–462
   certainty: confirmed
   sections:
@@ -96,7 +103,8 @@ belege:
   - sec-04-03-fahren-in-der-lagune
 - id: bel-0014
   src: src-nga-pub131-2025
-  claim: 'Porto di Malamocco: Fahrwasser, Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln, UKW'
+  claim: 'Porto di Malamocco: Fahrwasser, Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln,
+    UKW'
   locator: Abschn. 19.9, S. 456–457
   certainty: confirmed
   sections:
@@ -134,3 +142,54 @@ belege:
   - sec-05-02-piave-vecchia-und-cortellazzo
   - sec-05-03-caorle
   - sec-05-05-lignano
+- id: bel-grafik-20261211-piazza-san-marco-aufnahme-aus-der-quelle
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 462 / Druck-S. 457; Original research/graphics/venedig/FOTO-piazza-san-marco-sec-03-02-kanaele-zur-stadt-pub131-pdf462.jpg;
+    SHA256 6f6fa1082b2e38d7e619c6606af4b3534a7b55b53d754c9ea9e54f3fe30b3a9f
+  certainty: confirmed
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+  use: image
+- id: bel-grafik-20261211-canal-vitoria-emanuale-from-se-with-isol
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Canal Vitoria Emanuale from SE with Isola delle Tressi. Kein Nachweis des
+    heutigen Ausbauzustands; Aufnahmedatum unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger
+    Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 465 / Druck-S. 460; Original research/graphics/venedig/FOTO-canal-vitoria-emanuale-from-se-with-isola-delle-tressi-sec-03-02-kanaele-zur-stadt-pub131-pdf465.jpeg;
+    SHA256 0fd90028327522573ebf179d2f27550e5c2fb685c0b270f0c56ce6a154865c80
+  certainty: confirmed
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+  use: image
+- id: bel-grafik-20261211-canal-vitoria-emanuale-aufnahme-aus-der
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Canal Vitoria Emanuale. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 466 / Druck-S. 461; Original research/graphics/venedig/FOTO-canal-vitoria-emanuale-sec-03-02-kanaele-zur-stadt-pub131-pdf466.jpeg;
+    SHA256 14df517eb474ca3c2d4ff5caf3ff36a1a72e7564d936caad59d4d5cb235244ed
+  certainty: confirmed
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+  use: image
+- id: bel-grafik-20261211-bacino-de-marittima-aufnahme-aus-der-que
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Bacino de Marittima. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 466 / Druck-S. 461; Original research/graphics/venedig/FOTO-bacino-de-marittima-sec-03-02-kanaele-zur-stadt-pub131-pdf466.jpeg;
+    SHA256 ec1f7a71a47a2c643144f9a9961b9be32b1b09944252fb30a6a281cf7215058f
+  certainty: confirmed
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+  use: image
+- id: bel-grafik-20261211-piazza-san-marco-aufnahme-aus-der-quelle-2
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 467 / Druck-S. 462; Original research/graphics/venedig/FOTO-piazza-san-marco-sec-03-02-kanaele-zur-stadt-pub131-pdf467.jpeg;
+    SHA256 5e1b2c3ffa669ba6e89851fac33117e956410a1b80811965c17ef25c85c393d3
+  certainty: confirmed
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+  use: image
