@@ -2757,3 +2757,17 @@ checks:
   report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
   note: Wiederholung nach der Korrekturschleife; offen bleiben b-004 und b-005 als Autorenentscheidungen.
   notes: 2
+- id: pr-193
+  kind: language
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:22
+  commit: b64194b
+  digests:
+    sec-03-01-kuestenstroeme: sha256:1340cca627c0316a
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:0b97984b9e4b7dff
+  report: editorial/sprachlektorat-kapitel-2-2026-12-11.md
+  note: Sprachlektorat nach dem wiederholten Strukturlektorat; l-004 und l-007 bewusst belassen.
+  notes: 2
