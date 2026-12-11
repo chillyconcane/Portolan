@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt beschreibt Toskanischer Archipel und die daraus folgenden Einschränkungen für die Törnplanung.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Portofino, Cinque Terre, Secche della Meloria), Nationalpark Toskanischer Archipel mit gesperrten Inseln, Walschutzgebiet Pelagos.
+Die Inseln des Archipels liegen zwischen der Ostküste Korsikas und dem italienischen Festland; die Durchfahrten zwischen ihnen sind breit und tief.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

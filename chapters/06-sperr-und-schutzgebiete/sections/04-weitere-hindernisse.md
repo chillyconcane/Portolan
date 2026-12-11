@@ -13,19 +13,21 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt beschreibt Weitere Hindernisse und die daraus folgenden Einschränkungen für die Törnplanung.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Portofino, Cinque Terre, Secche della Meloria), Nationalpark Toskanischer Archipel mit gesperrten Inseln, Walschutzgebiet Pelagos.
+Zwischen Viareggio und Livorno liegen mehrere Wracks; Lage nach der Seekarte. Vor Capo Mortola an der französischen Grenze tritt in 14 m Tiefe eine Süßwasserquelle aus; sie ist durch eine Leuchttonne bezeichnet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
 Zwischen Viareggio und Livorno liegen mehrere Wracks; Lage nach der Seekarte. Vor Capo Mortola an der französischen Grenze tritt in 14 m Tiefe eine Süßwasserquelle aus; sie ist durch eine Leuchttonne bezeichnet.
+
+Für die Navigation heißt das: Wracks und die Süßwasserquelle werden großräumig umfahren; die Leuchttonne vor Capo Mortola ist bei der Einfahrt nach Ventimiglia eine brauchbare Peilmarke. Die genauen Positionen stehen auf der Seekarte; das Buch nennt sie nur, wo sie für die Ansteuerung wichtig sind.
 
 ### Für die Recherche verwendete Quellen
 

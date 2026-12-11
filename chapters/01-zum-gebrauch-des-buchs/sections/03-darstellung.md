@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt die Darstellungskonventionen des Bandes für Kurse, Wind, Tiefen und Ortsnamen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von der französischen Grenze nach Südosten, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Kurse und Peilungen in Grad rechtweisend, dreistellig geschrieben. - Windrichtung nach der Herkunft, Stromrichtung nach dem Ziel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
@@ -30,3 +30,5 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - Entfernungen in Seemeilen (sm); Tiefen, bezogen auf Kartennull, und Höhen in Metern.
 - Positionen als Breite und Länge in Grad und Minuten.
 - Italienische Ortsnamen, beim ersten Auftreten mit gebräuchlichem deutschem Namen in Klammern, etwa Genova (Genua).
+
+Diese Konventionen gelten im ganzen Band. Wer eine Passage plant, liest Kurse und Peilungen daher unmittelbar von der Karte ab, ohne Missweisung oder Windrichtung umzurechnen. Wo die Vorlage eine Peilung in Grad nennt, ist sie rechtweisend; wo sie eine Windrichtung nennt, ist die Herkunft gemeint.

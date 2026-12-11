@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Formalitäten in Italien: Überblick, Behörden, Papiere, Von Frankreich nach Italien und Nationalpark und Inseln.
 
 ## Ziel des Kapitels
 
-Formalitäten in Italien so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Formalitäten in Italien so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -24,4 +24,4 @@ Formalitäten in Italien so beschreiben, dass der Skipper den Abschnitt der Rout
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte beginnen mit dem Überblick und führen über Behörden, Papiere, Von Frankreich nach Italien bis Nationalpark und Inseln. Für Yachten enthält die Vorlage keine Hinweise zu Papieren, Einreise oder Abgaben.

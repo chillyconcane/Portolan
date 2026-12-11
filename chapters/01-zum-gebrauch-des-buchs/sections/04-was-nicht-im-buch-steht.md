@@ -13,19 +13,21 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt grenzt ab, was das Buch nicht leistet, und verweist auf Leuchtfeuerverzeichnis, Seekarten und amtliche Veröffentlichungen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von der französischen Grenze nach Südosten, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Abgrenzung des Buchs gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten für Seefahrer und Hafenverordnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
 Kennungen von Leuchtfeuern erscheinen nur, wo die Ansteuerung sie verlangt; alles Weitere steht im Leuchtfeuerverzeichnis. Amtliche Seekarten, Nachrichten für Seefahrer und die Verordnungen der Hafenbehörden bleiben verbindlich, das Buch ersetzt sie nicht. Die Verantwortung für die Schiffsführung trägt der Skipper.
+
+Für die Törnplanung heißt das: Leuchtfeuerkennungen, Sperrgebiete und Hafenverordnungen vor dem Auslaufen in den aktuellen amtlichen Unterlagen prüfen. Das Buch nennt die Zusammenhänge und die Fundstellen, ersetzt aber weder die Seekarte noch die Nachrichten für Seefahrer.
 
 ### Für die Recherche verwendete Quellen
 

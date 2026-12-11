@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt die Nebellagen im Revier und die daraus folgenden Bedingungen für die Törnplanung.
 
 ## Kurzbeschreibung
 
-Vorherrschender Nordwest im Ligurischen Meer, Libeccio, Scirocco und Tramontana, Genua-Tief, Land- und Seewinde, Gewitter im Spätsommer.
+Nebel ist selten. Wenn er auftritt, dann meist am frühen Morgen, und er löst sich kurz nach Sonnenaufgang auf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

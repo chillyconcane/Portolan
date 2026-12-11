@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wasserstand und Gezeiten im Revier und die daraus folgenden Bedingungen für die Törnplanung.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Wasserstandsschwankungen bei Wind, Seegang bei Libeccio, Strömung im Kanal von Piombino.
+Gezeiten, Gezeitenströme und Oberflächenströme sind im Revier im Allgemeinen unbedeutend. Den Wasserstand verändern vor allem Wind und Luftdruck.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

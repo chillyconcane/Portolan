@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Aufbau und Streckenführung des Bandes und ordnet die folgenden Kapitel in die Törnplanung ein.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von der französischen Grenze nach Südosten, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Der Band beschreibt die italienische Küste von der französischen Grenze bei Ventimiglia bis zum Monte Argentario, in dieser Reihenfolge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
