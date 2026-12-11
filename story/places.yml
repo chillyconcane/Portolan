@@ -1,0 +1,109 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-castellammare-del-golfo
+  name: Castellammare del Golfo
+  aliases:
+  - Castellammare del Golfo
+  kind: Stadt
+  short: Castellammare del Golfo im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.03
+    lon: 12.88
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-san-vito-lo-capo
+  name: San Vito Lo Capo
+  aliases:
+  - San Vito Lo Capo
+  kind: Stadt
+  short: San Vito Lo Capo im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.17
+    lon: 12.74
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-trapani
+  name: Trapani
+  aliases:
+  - Trapani
+  kind: Stadt
+  short: Trapani im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.02
+    lon: 12.52
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-favignana
+  name: Favignana
+  aliases:
+  - Isola di Favignana
+  kind: Insel
+  short: Favignana im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.93
+    lon: 12.33
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-levanzo
+  name: Levanzo
+  aliases:
+  - Isola di Levanzo
+  kind: Insel
+  short: Levanzo im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.0
+    lon: 12.34
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-marettimo
+  name: Marettimo
+  aliases:
+  - Isola di Marettimo
+  kind: Insel
+  short: Marettimo im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.97
+    lon: 12.06
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-marsala
+  name: Marsala
+  aliases:
+  - Marsala
+  kind: Stadt
+  short: Marsala im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.8
+    lon: 12.44
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
