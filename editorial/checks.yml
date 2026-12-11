@@ -1,0 +1,51 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 221cb31a6eede5017b8ff4896db6ea0d6564ae96
+  digests:
+    sec-01-01-ueberblick: sha256:6c96b042cdd7fb91
+    sec-02-01-ueberblick: sha256:6bc2dfbc33e5142e
+    sec-03-01-ueberblick: sha256:62e15c73bbd7ba5a
+    sec-04-01-ueberblick: sha256:feaba8778570f1d8
+    sec-05-01-ueberblick: sha256:3df34a2de48586dc
+  report: editorial/lektorat-ligurien-und-toskana-elba-2026-12-11.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 221cb31a6eede5017b8ff4896db6ea0d6564ae96
+  digests:
+    sec-01-01-ueberblick: sha256:6c96b042cdd7fb91
+    sec-02-01-ueberblick: sha256:6bc2dfbc33e5142e
+    sec-03-01-ueberblick: sha256:62e15c73bbd7ba5a
+    sec-04-01-ueberblick: sha256:feaba8778570f1d8
+    sec-05-01-ueberblick: sha256:3df34a2de48586dc
+  report: editorial/lektorat-ligurien-und-toskana-elba-2026-12-11.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 221cb31a6eede5017b8ff4896db6ea0d6564ae96
+  digests:
+    sec-01-01-ueberblick: sha256:6c96b042cdd7fb91
+    sec-02-01-ueberblick: sha256:6bc2dfbc33e5142e
+    sec-03-01-ueberblick: sha256:62e15c73bbd7ba5a
+    sec-04-01-ueberblick: sha256:feaba8778570f1d8
+    sec-05-01-ueberblick: sha256:3df34a2de48586dc
+  report: editorial/lektorat-ligurien-und-toskana-elba-2026-12-11.md
+  notes: 1

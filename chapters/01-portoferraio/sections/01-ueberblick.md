@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Portoferraio: Hafen und weite Bucht so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Portoferraio: Hafen und weite Bucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

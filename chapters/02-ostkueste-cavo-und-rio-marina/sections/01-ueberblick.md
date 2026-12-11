@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cavo und Rio Marina so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Cavo und Rio Marina nach der Originalquelle und den genannten Ergänzungsquellen.
+Cavo liegt in einer kleinen Bucht südöstlich von Capo Castello. Der Fähr- und Kleinfahrzeugpier besitzt in der NGA 2–7 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

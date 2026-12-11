@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südküste, Lacona und Campo so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Südküste, Lacona und Campo nach der Originalquelle und den genannten Ergänzungsquellen.
+Die Südküste ist durch vorspringende Halbinseln und breite Golfe gegliedert. In Golfo Stella nennt die NGA 11 m über Sand im Nordwestwinkel; Lacona bietet Nordwindschutz und 5–16 m mit gutem Halt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
