@@ -1,0 +1,57 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: d657eb3402fe360da0cbfabd36ae46f7b34ed9e3
+  digests:
+    sec-01-01-ueberblick: sha256:66373b22b21158dd
+    sec-02-01-ueberblick: sha256:76c821f7fe2e20d0
+    sec-03-01-ueberblick: sha256:9d43858225d6f3c6
+    sec-04-01-ueberblick: sha256:cf88c7841f167eeb
+    sec-05-01-ueberblick: sha256:daa9acbd007f3977
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
+  report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: d657eb3402fe360da0cbfabd36ae46f7b34ed9e3
+  digests:
+    sec-01-01-ueberblick: sha256:66373b22b21158dd
+    sec-02-01-ueberblick: sha256:76c821f7fe2e20d0
+    sec-03-01-ueberblick: sha256:9d43858225d6f3c6
+    sec-04-01-ueberblick: sha256:cf88c7841f167eeb
+    sec-05-01-ueberblick: sha256:daa9acbd007f3977
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
+  report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: d657eb3402fe360da0cbfabd36ae46f7b34ed9e3
+  digests:
+    sec-01-01-ueberblick: sha256:66373b22b21158dd
+    sec-02-01-ueberblick: sha256:76c821f7fe2e20d0
+    sec-03-01-ueberblick: sha256:9d43858225d6f3c6
+    sec-04-01-ueberblick: sha256:cf88c7841f167eeb
+    sec-05-01-ueberblick: sha256:daa9acbd007f3977
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
+  report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
