@@ -33,7 +33,7 @@ Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf der Halbinsel, die in R
 
 ### Piran – Ansteuerung
 
-Das Feuer auf Rt Madona steht an der Nordspitze der Halbinsel (4.1). Die Hafeneinfahrt liegt südöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl.R 3 s von einem roten runden Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl.G 3 s von einem Ziegelturm (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten).
+Das Feuer auf Rt Madona steht an der Nordspitze der Halbinsel (4.1). Die Hafeneinfahrt liegt südöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s von einem roten runden Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s von einem Ziegelturm (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten).
 
 ### Piran – Gefahren und Naturschutzgebiet
 
