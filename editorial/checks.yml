@@ -2729,3 +2729,17 @@ checks:
     sec-02-01-bora: sha256:efca9a6b8f5128c7
   report: research/abschnitt-1-1-faktencheck-2026-12-10.md
   notes: 2
+- id: pr-191
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:20
+  commit: 67e05cf4328aab178a6179373bab3e4f8916f9d5
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
+  note: Erster Durchgang; b-004 und b-005 sind Autorenentscheidungen.
+  notes: 9
