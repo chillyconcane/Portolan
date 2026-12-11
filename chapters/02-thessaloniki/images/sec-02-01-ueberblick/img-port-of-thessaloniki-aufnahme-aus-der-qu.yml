@@ -2,9 +2,8 @@ id: img-port-of-thessaloniki-aufnahme-aus-der-qu
 section_id: sec-02-01-ueberblick
 file: img-port-of-thessaloniki-aufnahme-aus-der-qu.jpg
 caption: Port of Thessaloniki – Aufnahme aus der Quellenpublikation, Aufnahmedatum unbekannt.
-alt: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe
-  Auflösung begrenzt Druckgröße.
-status: draft
+alt: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe Auflösung begrenzt Druckgröße.
+status: approved
 ai_generated: false
 source: copy
 original_file: img-port-of-thessaloniki-aufnahme-aus-der-qu.jpg
@@ -12,9 +11,7 @@ original_sha256: eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca8
 provider: NGA-Original, keine Bilderzeugung
 prompt: Unveränderte Übernahme als NGA-Fallback-Entwurf; keine Manuskripteinfügung.
 run: run-001
-credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 246 / Druck-S. 259; Fotograf unbekannt. NGA-Fallback,
-  kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes
-  Original.
+credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 246 / Druck-S. 259; Fotograf unbekannt. NGA-Fallback, kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes Original.
 width_px: 288
 height_px: 441
 width_pct: 15

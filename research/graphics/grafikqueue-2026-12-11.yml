@@ -14,8 +14,7 @@ images:
   - 288
   - 441
   print_width_cm_at_300dpi: 2.44
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe
-    Auflösung begrenzt Druckgröße.
-  approval: false
+  check: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe Auflösung begrenzt Druckgröße.
+  approval: true
