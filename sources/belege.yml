@@ -1,0 +1,21 @@
+belege:
+- id: bel-grafik-20261211-capo-focardo-light-aufnahme-aus-der-quel
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Capo Focardo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 249 / Druck-S. 240; Original research/graphics/elba/FOTO-elba-capo-focardo-sec-03-01-ueberblick-pdf249.jpg;
+    SHA256 79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-portoferraio-aufnahme-aus-der-quellenpub
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Portoferraio. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.
+    Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 250 / Druck-S. 241; Original research/graphics/elba/FOTO-elba-portoferraio-sec-01-01-ueberblick-pdf250.jpg;
+    SHA256 d10c01791fa7981a50e460bd3f3cfec9f23c9e291c056dce9e7b4e93c4dcd67e
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
