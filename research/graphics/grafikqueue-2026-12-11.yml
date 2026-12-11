@@ -14,8 +14,7 @@ images:
   - 1080
   - 390
   print_width_cm_at_300dpi: 9.14
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Breites Panorama des Haupthafens Mytilini mit Fähren, Stadt und Burgberg. Motiv ist nicht Gera Bay. Keine
-    Verwechslung mit irreführend benannter historischer Commons-Karte.
-  approval: false
+  check: Breites Panorama des Haupthafens Mytilini mit Fähren, Stadt und Burgberg. Motiv ist nicht Gera Bay. Keine Verwechslung mit irreführend benannter historischer Commons-Karte.
+  approval: true
