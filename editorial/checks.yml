@@ -2830,3 +2830,45 @@ checks:
   report: editorial/schlusskorrektur-kapitel-3-2026-12-11.md
   note: Zwei Befunde korrigiert; Zahlen, Namen und Verweise ohne Befund.
   notes: 0
+- id: pr-198
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/strukturlektorat-kapitel-4-2026-12-11.md
+  note: 'Offen bleibt b-003: Titel mit Schrägstrich, Autorenentscheidung.'
+  notes: 1
+- id: pr-199
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/sprachlektorat-kapitel-4-2026-12-11.md
+  note: Zwei Befunde korrigiert; b-003 bewusst belassen.
+  notes: 1
+- id: pr-200
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/schlusskorrektur-kapitel-4-2026-12-11.md
+  note: Frontmatter von 4.2 und 3.3 vereinheitlicht.
+  notes: 0
