@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Castellammare di Stabia nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Castellammare liegt im Südostwinkel des Golfs und besitzt einen Wellenbrecher vor den inneren Liegestellen.
 
 ## Kurzbeschreibung
 
-Castellammare di Stabia nach der Originalquelle und den genannten Ergänzungsquellen.
+Castellammare liegt im Südostwinkel des Golfs und besitzt einen Wellenbrecher vor den inneren Liegestellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 309–312, 319–323; PDF-Seiten 316–319, 326–330.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 309–312, 319–323; PDF-Seiten 316–319, 326–330. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

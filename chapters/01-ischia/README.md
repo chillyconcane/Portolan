@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Ischia“ führt die Abschnitte Ischia und seine Hafenorte sowie Regno di Nettuno zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.

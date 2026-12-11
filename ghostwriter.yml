@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 4 des Quellbands buch/tyrrhenisches-meer.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: Revierhandbuch für den Golf von Neapel mit Ischia, Procida, Pozzuoli, Neapel, Sorrent und Capri.
+  description: 'Der Band beruht auf NGA Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 19. Auflage 2025, und den im Quellenverzeichnis genannten ergänzenden Quellen. Er beschreibt den Golf von Neapel mit Ischia, Procida und Vivara, Pozzuoli und Baia, Neapel, Castellammare di Stabia, Sorrent und Capri: Ansteuerung, Häfen, Liegeplätze, Wetterschutz und Schutzgebiete. Die Angaben sind für die Törnplanung gedacht; sie ersetzen keine Seekarte und keine Hafenverordnung.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
