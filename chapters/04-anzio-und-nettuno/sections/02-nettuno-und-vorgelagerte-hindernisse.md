@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Nettuno und vorgelagerte Hindernisse nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
