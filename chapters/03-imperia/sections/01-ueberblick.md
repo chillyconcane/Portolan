@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Maurizio und Oneglia so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Porto Maurizio und Oneglia nach der Originalquelle und den genannten Ergänzungsquellen.
+Imperia umfasst die westliche Anlage Porto Maurizio und das östliche Oneglia an der Impero-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

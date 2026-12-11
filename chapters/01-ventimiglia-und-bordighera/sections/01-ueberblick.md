@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ventimiglia, Mortola und Bordighera so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Ventimiglia, Mortola und Bordighera nach der Originalquelle und den genannten Ergänzungsquellen.
+Ventimiglia liegt an der Roja-Mündung. Vor dem Ort nennt die NGA bei Ost- und Nordostwind eine Reede auf 17 m mit gutem Halt; Südwind macht sie unhaltbar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
