@@ -39,7 +39,7 @@ Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblic
 
 ### Personen und Schiff
 
-Slowenien gehört wie Italien und Kroatien zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; Nach der slowenischen Verordnung über die Grenzübergänge (Uradni list RS 18/15, zuletzt geändert 50/23, nach dem Register PISRS Dezember 2026) sind Koper und Piran die Seegrenzübergänge für den internationalen Seeverkehr, beide ständig in Betrieb; Izola und Portorož (dort nur der Flughafen) sind nicht aufgeführt. Ob eine Yacht dort tatsächlich abgefertigt wird, ist vor der Ankunft bei der Polizei zu erfragen. Einreise der Crew und Zollstatus des Schiffs werden getrennt geklärt, und ein Platz in einer Marina ersetzt keines von beiden.
+Slowenien gehört wie Italien und Kroatien zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; nach der slowenischen Verordnung über die Grenzübergänge (Uradni list RS 18/15, zuletzt geändert 50/23, nach dem Register PISRS Dezember 2026) sind Koper und Piran die Seegrenzübergänge für den internationalen Seeverkehr, beide ständig in Betrieb; Izola und Portorož (dort nur der Flughafen) sind nicht aufgeführt. Ob eine Yacht dort tatsächlich abgefertigt wird, ist vor der Ankunft bei der Polizei zu erfragen. Einreise der Crew und Zollstatus des Schiffs werden getrennt geklärt, und ein Platz in einer Marina ersetzt keines von beiden.
 
 ### Registrierung
 
@@ -51,7 +51,7 @@ Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Tei
 
 ### Verfahren der Berufsschifffahrt
 
-Handelsschiffe melden Ankunftszeit und Tiefgang 24 Stunden vorher an, bei Gefahrgut 48 Stunden vorher; über 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
+Handelsschiffe melden Ankunftszeit und Tiefgang 24 Stunden vorher an, bei Gefahrgut 48 Stunden vorher; ab 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
 
 ### Seekarten und Berichtigungen
 

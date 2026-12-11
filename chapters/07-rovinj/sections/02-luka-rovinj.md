@@ -47,7 +47,7 @@ Der Turnina Vrh (107 m) mit Ruinen erhebt sich 2 sm ONO der Stadt, der Sveti Mar
 
 Von See sind Banjole und Sveta Katarina die Marken für die Ansteuerung der Bucht; das Hauptfeuer vor Rovinj steht 1,5 sm SSW von Rt Korente auf Hrid Sveti Ivan na Pučini (7.3). Im äußeren Teil der Bucht südlich von Sveta Katarina ist es 11 bis 26 m tief. Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.
 
-Lotsenpflichtig sind Schiffe über 500 BRZ und Yachten über 1000 BRZ (Verordnung über die Seelotsung, NN 52/2025, Art. 2). Die Lotsen kommen aus Pula und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E). Die Verordnung verlangt die Anforderung der Hafenlotsung spätestens 24 Stunden vorher, wenn der Hafen nicht am Sitz der Lotsengesellschaft liegt (Art. 4); Pub. 131 (2025) nennt für Rovinj 72 Stunden. Die beiden Angaben stimmen nicht überein; für die Planung ist die längere Frist die sichere, und die Lotsenstation bestätigt die Frist.
+Lotsenpflichtig sind Schiffe ab 500 BRZ und Yachten ab 1000 BRZ (Verordnung über die Seelotsung, NN 52/2025, Art. 2). Die Lotsen kommen aus Pula und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E). Die Verordnung verlangt die Anforderung der Hafenlotsung spätestens 24 Stunden vorher, wenn der Hafen nicht am Sitz der Lotsengesellschaft liegt (Art. 4); Pub. 131 (2025) nennt für Rovinj 72 Stunden. Die beiden Angaben stimmen nicht überein; für die Planung ist die längere Frist die sichere; die Lotsenstation bestätigt sie auf Anfrage.
 
 ![](bild:img-02-07-rovinj-ansicht)
 

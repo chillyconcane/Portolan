@@ -1,0 +1,39 @@
+bericht: editorial/kapitel-09-pruefung-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-09-04-ankern-und-sperrgebiete
+  absatz: 1
+  schweregrad: mittel
+  art: sprache
+  befund: Der erste Absatz stellt Ankerplätze im Hafen als Tatsache hin, der Aufzählungspunkt darunter nennt Ankern im äußeren Hafen verboten und die Hafenordnung nur zwei genehmigte Plätze. „auf 11 bis
+    35 m, Schlick, und“ ist zudem eine lose Apposition.
+  alt: Im Hafen gibt es mehrere Ankerplätze auf 11 bis 35 m, Schlick, und mehrere Festmachertonnen im äußeren und inneren Hafen.
+  neu: Im Hafen sind mehrere Ankerplätze auf 11 bis 35 m über Schlick verzeichnet, dazu mehrere Festmachertonnen im äußeren und inneren Hafen.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-09-02-ansteuerung
+  absatz: 1
+  schweregrad: gering
+  art: satzbau
+  befund: „bis zum 8 sm NW davon gelegenen Rt Kumpar“ – Partizipialkonstruktion zwischen Artikel und Name, schwer zu lesen.
+  alt: Die Küste von Rt Kamenjak bis zum 8 sm NW davon gelegenen Rt Kumpar ist hügelig
+  neu: Die Küste von Rt Kamenjak bis Rt Kumpar, 8 sm NW davon, ist hügelig
+  status: erledigt
+- id: b-003
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Kennungen werden im Band in zwei Schreibweisen geführt. Kapitel 1, 5, 7 und 8 schreiben „Fl.W 4 s“, Kapitel 3, 4, 9 und 10 „Fl R 3s“ (22 gegen 25 Stellen). Kapitel 9 ist in sich einheitlich.
+  richtung: Eine Form bandweit festlegen und angleichen; Vorschlag „Fl.W 4 s“ mit Punkt nach der Kennungsgruppe und Leerzeichen vor der Sekunde, wie in den Feuerlisten der Kapitel 1, 5, 7 und 8.
+  frage: Welche Schreibweise gilt bandweit?
+  status: erledigt
+  quelle: Am 11.12.2026 durch Peter entschieden und in editorial/bandweit-schreibweisen-2026-12-11.md umgesetzt.
+- id: b-004
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Lotsenpflicht heißt in 7.2 „über 500 BRZ“ und „über 1000 BRZ“, in 9.3 „ab 500 BRZ“ und „ab 1000 BRZ“. Beide Stellen beruhen auf kroatischen Verordnungen; „od 500 BT“ heißt wörtlich „ab“.
+  richtung: Einheitlich „ab“ oder „über“ verwenden, nach der Formulierung der Verordnung; betroffen sind 7.2, 9.3 und die Lotsenstellen in 3.4, 5.2 und 6.2.
+  frage: Gilt „ab“ oder „über“?
+  status: erledigt
+  quelle: Am 11.12.2026 durch Peter entschieden und in editorial/bandweit-schreibweisen-2026-12-11.md umgesetzt.

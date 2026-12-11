@@ -1512,3 +1512,428 @@ checks:
     sec-01-06-monfalcone: sha256:48cb612df76c1e2a
   report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
   notes: 5
+- id: pr-156
+  kind: proofreading
+  scope:
+  - ch-01-grado-und-monfalcone
+  date: '2026-12-11'
+  result: passed
+  time: 08:58
+  commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:17073ae87b270e9a
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
+- id: pr-157
+  kind: structure
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
+- id: pr-158
+  kind: language
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
+- id: pr-159
+  kind: proofreading
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed
+  time: '12:52'
+  commit: e44db45a7113d12eebf5943e1626547439bc80d0
+  digests:
+    sec-07-01-limski-kanal: sha256:60ff7d2e4d66af54
+    sec-07-02-luka-rovinj: sha256:e932fddd0dc60c71
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 8
+- id: pr-160
+  kind: structure
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed
+  time: '12:57'
+  commit: 1ce5a6f8617767c601828ec21dc5dac7c1cbcdc5
+  digests:
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:2d0be747df641331
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 0
+- id: pr-161
+  kind: language
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed
+  time: '12:57'
+  commit: 1ce5a6f8617767c601828ec21dc5dac7c1cbcdc5
+  digests:
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:2d0be747df641331
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 0
+- id: pr-162
+  kind: proofreading
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-11'
+  result: passed
+  time: '12:57'
+  commit: 1ce5a6f8617767c601828ec21dc5dac7c1cbcdc5
+  digests:
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:2d0be747df641331
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+  report: editorial/kapitel-07-pruefung-2026-12-11.md
+  notes: 0
+- id: pr-163
+  kind: structure
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-164
+  kind: language
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-165
+  kind: proofreading
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-166
+  kind: structure
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
+- id: pr-167
+  kind: language
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
+- id: pr-168
+  kind: proofreading
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
+- id: pr-169
+  kind: structure
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-170
+  kind: language
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-171
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-172
+  kind: structure
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-11'
+  result: passed
+  time: '13:05'
+  commit: c5cabf77fd255de432edd4c4a9ebfc258ac8de48
+  digests:
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
+- id: pr-173
+  kind: language
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-11'
+  result: passed
+  time: '13:05'
+  commit: c5cabf77fd255de432edd4c4a9ebfc258ac8de48
+  digests:
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
+- id: pr-174
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 7573dc8f01154ffa96745e8f257e042d0cae61ca
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:b7ee167cdcb0c90b
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+    sec-03-01-koperski-zaliv: sha256:13c0378c72ed5fd2
+    sec-03-02-koper: sha256:5db8aa336a858fe8
+    sec-03-03-izola: sha256:b3e9bb930cf1d027
+    sec-03-04-anlaufen-sloweniens: sha256:6ac603471829ece9
+    sec-04-01-piranski-zaliv: sha256:60e57af3e57e586e
+    sec-04-02-piran: sha256:c1461b465b470156
+    sec-04-03-portoroz: sha256:913943ca655c4b1e
+    sec-05-01-rt-savudrija: sha256:3cc1375e281472bd
+    sec-05-02-umag: sha256:24430b3f9551919e
+    sec-05-03-luka-dajla: sha256:c148275ce8716066
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+    sec-05-05-luka-mirna: sha256:0ca8217ba607f06f
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:8815c600bb753bac
+    sec-06-02-luka-porec: sha256:6adff9fddae32285
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:5a395b76c4835496
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:0bb55861123d7e01
+    sec-09-03-hafen: sha256:60c9a0d05dd92238
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:66da20451266fa8d
+    sec-10-02-rt-kamenjak: sha256:d8fa4c3dd46a8acb
+    sec-10-03-medulinski-zaljev: sha256:d99e3fe5a1390d2e
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/bandweit-schreibweisen-2026-12-11.md
+  notes: 1
+- id: pr-175
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 7573dc8f01154ffa96745e8f257e042d0cae61ca
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:b7ee167cdcb0c90b
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+    sec-03-01-koperski-zaliv: sha256:13c0378c72ed5fd2
+    sec-03-02-koper: sha256:5db8aa336a858fe8
+    sec-03-03-izola: sha256:b3e9bb930cf1d027
+    sec-03-04-anlaufen-sloweniens: sha256:6ac603471829ece9
+    sec-04-01-piranski-zaliv: sha256:60e57af3e57e586e
+    sec-04-02-piran: sha256:c1461b465b470156
+    sec-04-03-portoroz: sha256:913943ca655c4b1e
+    sec-05-01-rt-savudrija: sha256:3cc1375e281472bd
+    sec-05-02-umag: sha256:24430b3f9551919e
+    sec-05-03-luka-dajla: sha256:c148275ce8716066
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+    sec-05-05-luka-mirna: sha256:0ca8217ba607f06f
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:8815c600bb753bac
+    sec-06-02-luka-porec: sha256:6adff9fddae32285
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:5a395b76c4835496
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:0bb55861123d7e01
+    sec-09-03-hafen: sha256:60c9a0d05dd92238
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:66da20451266fa8d
+    sec-10-02-rt-kamenjak: sha256:d8fa4c3dd46a8acb
+    sec-10-03-medulinski-zaljev: sha256:d99e3fe5a1390d2e
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/bandweit-schreibweisen-2026-12-11.md
+  notes: 1
+- id: pr-176
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 7573dc8f01154ffa96745e8f257e042d0cae61ca
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:b7ee167cdcb0c90b
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+    sec-03-01-koperski-zaliv: sha256:13c0378c72ed5fd2
+    sec-03-02-koper: sha256:5db8aa336a858fe8
+    sec-03-03-izola: sha256:b3e9bb930cf1d027
+    sec-03-04-anlaufen-sloweniens: sha256:6ac603471829ece9
+    sec-04-01-piranski-zaliv: sha256:60e57af3e57e586e
+    sec-04-02-piran: sha256:c1461b465b470156
+    sec-04-03-portoroz: sha256:913943ca655c4b1e
+    sec-05-01-rt-savudrija: sha256:3cc1375e281472bd
+    sec-05-02-umag: sha256:24430b3f9551919e
+    sec-05-03-luka-dajla: sha256:c148275ce8716066
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+    sec-05-05-luka-mirna: sha256:0ca8217ba607f06f
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:8815c600bb753bac
+    sec-06-02-luka-porec: sha256:6adff9fddae32285
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
+    sec-07-01-limski-kanal: sha256:656bf75888e01d93
+    sec-07-02-luka-rovinj: sha256:5a395b76c4835496
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:0bb55861123d7e01
+    sec-09-03-hafen: sha256:60c9a0d05dd92238
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:66da20451266fa8d
+    sec-10-02-rt-kamenjak: sha256:d8fa4c3dd46a8acb
+    sec-10-03-medulinski-zaljev: sha256:d99e3fe5a1390d2e
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/bandweit-schreibweisen-2026-12-11.md
+  notes: 1

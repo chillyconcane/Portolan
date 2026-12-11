@@ -27,11 +27,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-### Monfalcone
+### Monfalcone – Überblick
 
-Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm (4,5 km) lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt eine Leitung nach SSO. In der Nähe der Leitung ist Ankern immer verboten.
+Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt die Wasserleitung zwischen Duino und Triest nach SSO; in ihrer Nähe sind Ankern und Fischen verboten.
 
-#### Hafenbehörde
+### Monfalcone – Hafenbehörde
 
 Zuständig ist die Capitaneria di porto Monfalcone, Tel. +39 0481 496611.
 
@@ -49,6 +49,6 @@ Kapazitäten, Funkkanäle, Zufahrtskurse und Kanaltiefen von Marina Hannibal, Ma
 
 Duino ist an seinen gelblichen Häusern und der auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. Belegte Angaben zu Tiefen und Gastliegeplätzen fehlen.
 
-#### Leitung zwischen Duino und Triest
+### Duino – Leitung nach Triest
 
 Zwischen Duino und Triest verläuft am Meeresgrund eine Wasserleitung, die 2 m aufragt und ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten, westlich davon liegt ein Fischereiverbotsgebiet.

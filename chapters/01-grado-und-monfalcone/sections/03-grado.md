@@ -31,22 +31,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-### Grado
-
 Grado (45°40'N, 13°23'E) liegt als kleine Stadt und Badeort auf einer flachen Insel vor der Lagune. Ein Damm mit Straße verbindet sie mit dem Festland nördlich der Lagune; eine Brücke mit beweglichem Teil verbindet Stadt und Damm.
 
-#### Ansteuerung und Fahrwasser
+### Ansteuerung und Fahrwasser
 
-Ein ausgebaggertes Fahrwasser führt westlich der Stadt zum kleinen Hafen von Grado und in die Kanäle der Lagune. Es ist mit Dalben und Pfählen bezeichnet; eine befeuerte Ansteuerungstonne liegt etwa 2 sm SW der Stadt. Die Mindesttiefe wurde 1988 mit 3 m angegeben; das Fahrwasser versandet, und 1994 hieß es, die Dalben bezeichneten es nicht mehr zuverlässig. Strom aus der Lagune und starker auflandiger Wind verändern die Tiefen.
+Ein ausgebaggertes Fahrwasser führt westlich der Stadt zum kleinen Hafen von Grado und in die Kanäle der Lagune. Es ist mit Dalben und Pfählen bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 2 sm SW der Stadt. Die Mindesttiefe wurde 1988 mit 3 m angegeben; das Fahrwasser versandet, und 1994 hieß es, die Dalben bezeichneten es nicht mehr zuverlässig. Strom aus der Lagune und starker auflandiger Wind verändern die Tiefen.
 
 - Winde aus dem südlichen Quadranten, vorherrschend im Herbst und Frühjahr, erzeugen in der Einfahrt sehr grobe See. Das Fahrwasser nur bei ruhigem Wetter und mit höchstens 7 kn benutzen; schneller lässt sich das Boot im flachen, engen Wasser schlecht manövrieren.
 - Örtliche Lotsen sind verfügbar. Für den Hafenkontakt ist UKW-Kanal 16 verzeichnet (2025); die älteren Kanalangaben sind innerhalb der fachlichen Grundlage widersprüchlich. Kanal 70 dient dem digitalen Selektivruf, nicht dem Sprechfunk.
 - Größere Schiffe ankern SSO von Grado auf See, guter Haltegrund aus Sand und Schlick.
 - Für die Lagunenzufahrt ist eine örtliche Wasserstandsvorhersage erforderlich. Werte aus Monfalcone lassen sich nicht unverändert auf das Fahrwasser von Grado übertragen.
 
-#### Für Yachten
+### Für Yachten
 
-Die Ansteuerungsbake liegt knapp 2 sm vor der Küste in 45°39,6'N, 13°20,9'E, das Einfahrtsfeuer an der Südseite in 45°40,8'N, 13°22,0'E (Feuerverzeichnis November 2025); von dort führt das mit Pfählen bezeichnete Fahrwasser etwa auf 040° in die Lagune. Die ältere Solltiefe beträgt 3,0 m; eine aktuelle Mindesttiefe ist nicht bestätigt. Beiderseits liegen fast 2 sm lange Sandbänke. Nahe Hochwasser und bei ruhigem Wetter einlaufen, nicht bei starkem auflandigem Wind. Hinter der Einfahrt führt der rechte Arm zur Stadt, der linke zur Natissa und zur Marina di Aquileia.
+Die Ansteuerungsbake liegt knapp 2 sm vor der Küste in 45°39,6'N, 13°20,9'E, das Einfahrtsfeuer an der Südseite in 45°40,8'N, 13°22,0'E (Feuerverzeichnis November 2025); von dort führt das mit Pfählen bezeichnete Fahrwasser etwa auf 040° in die Lagune. Eine aktuelle Mindesttiefe ist nicht bestätigt. Beiderseits liegen fast 2 sm lange Sandbänke. Nahe Hochwasser und bei ruhigem Wetter einlaufen, nicht bei starkem auflandigem Wind. Hinter der Einfahrt führt der rechte Arm zur Stadt, der linke zur Natissa und zur Marina di Aquileia.
 
 ### Porto San Vito
 

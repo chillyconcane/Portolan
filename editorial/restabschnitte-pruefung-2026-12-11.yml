@@ -1,0 +1,96 @@
+bericht: editorial/restabschnitte-pruefung-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 1
+  schweregrad: gering
+  art: satzbau
+  befund: Partizipialkonstruktion zwischen Artikel und Ortsname.
+  alt: zwischen Rt Ronco und dem 5 sm nordöstlich davon gelegenen Rt Debeli
+  neu: zwischen Rt Ronco und Rt Debeli, 5 sm nordöstlich davon
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 1
+  schweregrad: gering
+  art: satzbau
+  befund: „ragt einzeln … zwischen Salzfeldern auf“ – die Ortsangabe hängt am falschen Satzglied.
+  alt: Aus dem Flusstal ragt einzeln der Srmin (Monte Sermino) zwischen Salzfeldern auf.
+  neu: Zwischen den Salzfeldern ragt einzeln der Srmin (Monte Sermino) aus dem Flusstal auf.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  absatz: 2
+  schweregrad: gering
+  art: zeichensetzung
+  befund: Nach dem Semikolon beginnt ein neuer Hauptsatz mit großem „Nach“; richtig ist klein.
+  alt: an einem zugelassenen Grenzübergang; Nach der slowenischen Verordnung
+  neu: an einem zugelassenen Grenzübergang; nach der slowenischen Verordnung
+  status: erledigt
+- id: b-004
+  abschnitt: sec-04-01-piranski-zaliv
+  schweregrad: mittel
+  art: aufbau
+  befund: Der Abschnitt nutzt vier `####`-Ebenen, während der Band `### Ort – Thema` schreibt, und die erste Überschrift wiederholt den Abschnittstitel.
+  richtung: Erste Überschrift zu `### Piranski zaliv – Überblick`, die vier folgenden zu `### Piranski zaliv – …` heben.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-04-01-piranski-zaliv
+  absatz: 4
+  schweregrad: gering
+  art: satzbau
+  befund: Zwei Semikola in einem Satz zum Schiedsspruch; der zweite Teil ist ein eigener Gedanke.
+  alt: vor dem Gerichtshof der Europäischen Union geklagt; der Gerichtshof erklärte sich
+  neu: vor dem Gerichtshof der Europäischen Union geklagt. Der Gerichtshof erklärte sich
+  status: erledigt
+- id: b-006
+  abschnitt: sec-04-01-piranski-zaliv
+  absatz: 6
+  schweregrad: gering
+  art: satzbau
+  befund: Zwei Semikola am Absatzende; der letzte Teilsatz ist eine eigene Aussage.
+  alt: ist nicht geklärt; die Seekarte mit ihren Berichtigungen geht vor.
+  neu: ist nicht geklärt. Die Seekarte mit ihren Berichtigungen geht vor.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-04-02-piran
+  schweregrad: mittel
+  art: aufbau
+  befund: 'Wie 4.1: drei `####`-Ebenen statt `### Ort – Thema`, erste Überschrift gleich dem Abschnittstitel.'
+  richtung: Erste Überschrift zu `### Piran – Überblick`, die drei folgenden zu `### Piran – …` heben.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-04-02-piran
+  absatz: 1
+  schweregrad: gering
+  art: sprache
+  befund: „fallen … auf … auf“ – das zweite „auf“ schließt das Verb, das erste gehört zur Präposition; der Satz stolpert.
+  alt: Von See aus fallen die Ruine einer alten Burg auf den Höhen östlich der Stadt und der Kirchturm am Rand einer hohen Mauer auf.
+  neu: Von See aus sind die Ruine einer alten Burg auf den Höhen östlich der Stadt und der Kirchturm am Rand einer hohen Mauer zu erkennen.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-05-04-novigrad
+  absatz: 2
+  schweregrad: gering
+  art: satzbau
+  befund: Eingeschobene Klammer und Semikolon in einem Satz; die Handlungsempfehlung hängt lose am Ende.
+  alt: noch Tiefgangsgrenze); die Tiefe für das eigene Boot vorher bei der Marina erfragen.
+  neu: noch Tiefgangsgrenze). Die Tiefe für das eigene Boot vorher bei der Marina erfragen.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-01-06-monfalcone
+  schweregrad: gering
+  art: aufbau
+  befund: Zwei `####`-Überschriften in einem sonst auf `### Ort – Thema` umgestellten Band.
+  richtung: '`### Monfalcone – Überblick`, `### Monfalcone – Hafenbehörde`, `### Duino – Leitung nach Triest`.'
+  status: erledigt
+- id: b-011
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: gering
+  art: buchweit
+  befund: Der freigegebene Abschnitt 2.2 führt noch vier `####`-Ebenen (Ansteuerung, Fahrwasser/Funk, Wind und Wasserstand, Hindernisse) unter `### Triest`. Alle übrigen Abschnitte des Bands stehen auf
+    `### Ort – Thema`.
+  richtung: Auf `### Triest – Überblick` und `### Triest – …` heben, wie in 4.1, 4.2 und 1.6 geschehen.
+  frage: Darf der freigegebene Abschnitt 2.2 dafür angefasst werden?
+  status: erledigt
+  quelle: Am 11.12.2026 durch Peter entschieden und in editorial/bandweit-schreibweisen-2026-12-11.md umgesetzt.

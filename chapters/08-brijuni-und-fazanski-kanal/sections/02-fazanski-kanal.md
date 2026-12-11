@@ -29,17 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-### Fažanski kanal
-
-Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NO. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
+Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NNW. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
 
 ### Sveti Jerolim
 
-- Sveti Jerolim hat zwei Hügel, der höhere im Nordwesten ist 17 m hoch, und einen auffälligen, steilwandigen Steinbruch. Von der Nordwestseite führt ein kurzer Steg ab.
+Sveti Jerolim hat zwei Hügel; der höhere im Nordwesten ist 17 m hoch. Ein auffälliger, steilwandiger Steinbruch prägt die Insel. Von der Nordwestseite führt ein kurzer Steg ab.
 
 ### Kozada
 
-- Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe.
+Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe.
 
 ### Fažanski kanal – Durchfahrt und Sperrgebiete
 
@@ -47,4 +45,4 @@ Nach der Ordnung des Nationalparks Brijuni (Pravilnik NN 75/2000, Art. 58) ist d
 
 ### Fažanski kanal – Angaben des Nationalparks
 
-Vorübergehendes Festmachen ist nach der Parkordnung nur an eigens bezeichneten Liegestellen erlaubt (Art. 59). Für Sveti Jerolim ist Anlegen und Fahren im Wasser um die Insel für Boote mit geringem Tiefgang gegen Gebühr erlaubt, an Kozada (Kotež) ohne Gebühr (Art. 58). Ankern im Kanal selbst regelt die Ordnung nicht ausdrücklich; überlieferte touristische Angaben dazu beseitigen den Widerspruch zu den Durchfahrtsbeschränkungen nicht. Eine fehlende Verbotsnennung ist keine Erlaubnis. Vor einer Passage oder einem Landgang die Zustimmung und den zulässigen Weg bei den zuständigen Stellen klären; hier wird keine freie Durchfahrt oder Ankererlaubnis zugesichert.
+Vorübergehendes Festmachen ist nach der Parkordnung nur an eigens bezeichneten Liegestellen erlaubt (Art. 59). Für Sveti Jerolim ist Anlegen und Fahren im Wasser um die Insel für Boote mit geringem Tiefgang gegen Gebühr erlaubt, an Kozada (Kotež) ohne Gebühr (Art. 58). Ankern im Kanal selbst regelt die Ordnung nicht ausdrücklich; touristische Angaben, die freies Ankern nennen, lösen den Widerspruch zu den Durchfahrtsbeschränkungen nicht auf. Eine fehlende Verbotsnennung ist keine Erlaubnis. Vor einer Passage oder einem Landgang die Zustimmung und den zulässigen Weg bei den zuständigen Stellen klären; hier wird keine freie Durchfahrt oder Ankererlaubnis zugesichert.

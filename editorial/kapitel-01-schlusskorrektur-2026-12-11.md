@@ -20,13 +20,13 @@ Erhalten bleiben sollte die knappe, nüchterne Beschreibung mit klaren Warnungen
 
 | Nr. | Abschnitt | Schwere | Befund | Stand |
 |---|---|---|---|---|
-| b-001 | 1.3 | gering | Dasselbe Ansteuerungszeichen heißt einmal Tonne, einmal Bake (Feuerverzeichnis und „Für Yachten“: Bake) | offen |
-| b-002 | 1.3 | gering | Solltiefe und Ansteuerungspositionen stehen zweimal im Abschnitt | offen |
-| b-003 | 1.3 | gering | `### Grado` wiederholt den Abschnittstitel `# 1.3 Grado` | offen |
-| b-004 | 1.6 | mittel | Leitung im ersten Absatz und Wasserleitung Duino–Triest: gleiches Objekt? Verbotsweite unterschiedlich (Ankern bzw. Ankern und Fischen) | offen, Autorenfrage |
-| b-005 | 1.6 | gering | „2,4 sm (4,5 km)“ – Kilometerangabe entgegen der Stilvorgabe | offen |
+| b-001 | 1.3 | gering | Dasselbe Ansteuerungszeichen heißt einmal Tonne, einmal Bake (Feuerverzeichnis und „Für Yachten“: Bake) | umgesetzt |
+| b-002 | 1.3 | gering | Solltiefe und Ansteuerungspositionen stehen zweimal im Abschnitt | umgesetzt |
+| b-003 | 1.3 | gering | `### Grado` wiederholt den Abschnittstitel `# 1.3 Grado` | umgesetzt |
+| b-004 | 1.6 | mittel | Leitung im ersten Absatz und Wasserleitung Duino–Triest: gleiches Objekt? Verbotsweite unterschiedlich (Ankern bzw. Ankern und Fischen) | umgesetzt (Autorenantwort) |
+| b-005 | 1.6 | gering | „2,4 sm (4,5 km)“ – Kilometerangabe entgegen der Stilvorgabe | umgesetzt |
 
-**b-004, Frage:** Ist die Leitung im ersten Absatz von 1.6 dieselbe wie die Wasserleitung zwischen Duino und Triest, und gilt dort auch das Fischverbot? Ohne Quelle nicht entscheidbar; der Text lässt beide Lesarten zu.
+**b-004, beantwortet:** Peter hat am 11. Dezember bestätigt, dass es dieselbe Wasserleitung ist und dort auch das Fischverbot gilt. Der erste Absatz nennt sie jetzt beim Namen und mit derselben Verbotsweite.
 
 **Nicht als Befund gewertet:** Die knappen Entfernungsappositionen („zwischen Grado und Punta Sdobba, 7 sm ONO“) sind Bandgebrauch und stehen so in Kapitel 2, 5, 7, 8 und 9. `Rt Gornja Savudrija` ist die Bezeichnung des Bands; Kapitel 5 führt sie als Hauptnamen mit dem italienischen `Capo Salvore`.
 
@@ -34,7 +34,15 @@ Erhalten bleiben sollte die knappe, nüchterne Beschreibung mit klaren Warnungen
 
 ## 4. Ausgeführte Korrekturen
 
-Keine. Der Lauf war eine Prüfung; die Befunde liegen als Vorschlag vor. b-001, b-002, b-003 und b-005 lassen sich ohne Autorenentscheidung umsetzen, b-004 braucht die Antwort auf die Frage oben.
+Auf Auftrag vom 11. Dezember alle fünf Befunde umgesetzt:
+
+- **b-001:** „Ansteuerungstonne“ → „Ansteuerungsbake“ (1.3, Ansteuerung und Fahrwasser).
+- **b-002:** Doppelte Tiefenangabe entfernt; in „Für Yachten“ steht nur noch „Eine aktuelle Mindesttiefe ist nicht bestätigt.“
+- **b-003:** Überschrift `### Grado` entfernt, die beiden Unterüberschriften auf `###` gehoben; die Abschnittsgliederung ist damit einstufig wie in 1.6.
+- **b-004:** Erster Absatz nennt jetzt die Wasserleitung zwischen Duino und Triest mit Anker- und Fischverbot, passend zum Unterabschnitt.
+- **b-005:** Kilometerangabe entfernt: „Das rund 2,4 sm lange und 170 m breite Fahrwasser“.
+
+Danach 1.3 und 1.6 vollständig neu gelesen. Zahlen, Positionen, Kennungen und Verweise sind unverändert; keine neuen Befunde.
 
 ## 5. Ergebnis
 

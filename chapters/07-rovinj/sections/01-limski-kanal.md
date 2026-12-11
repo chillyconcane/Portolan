@@ -29,6 +29,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Limski kanal (45°07'N, 13°36'E) öffnet sich zwischen Rt Križ, 2,4 sm NW von Rovinj, und Rt Sjole, 1 sm NNW. Er ist 5 sm lang, mit steilen, 61 bis 152 m hohen, dicht bewachsenen Ufern, und offen gegen Wind und Seegang aus West. Die Tiefe nimmt von 33 m in der Mündung zum Ende hin gleichmäßig ab.
+### Fahrwasser und Gefahren
 
-Im Kanal liegen Schutz- und Aquakulturbereiche. Für Befahren und Ankern ist eine Genehmigungspflicht beschrieben (2025); daneben überlieferte pauschale Befahrungserlaubnisse sind damit nicht vereinbar. Der Kanal ist als Sonderreservat im Meer (Posebni rezervat u moru, seit 1980, 429 ha) und als bedeutende Landschaft (seit 1964, 883 ha) geschützt; als Schutzmaßnahme nennt die Verwaltung Natura Histrica nur, dass Arbeiten und Eingriffe nur mit Zustimmung der Naturschutzbehörde und ohne wesentliche Veränderung des Naturzustands zulässig sind. Eine Regel zu Befahren oder Ankern steht dort nicht. Ohne aktuelle Klärung bei Schutzgebietsverwaltung und Hafenbehörde wird hier keine freie Einfahrt oder Ankererlaubnis ausgewiesen. Felsige Untiefen reichen bis 1,3 sm nach SW, W und NW von Rt Sjole und sind mit Tonnen und Baken bezeichnet. Die äußerste, Plićina Mramori, liegt etwa 1,8 sm NW von Rt Sjole und trägt eine befeuerte Bake.
+Der Limski kanal (45°07'N, 13°36'E) öffnet sich zwischen Rt Križ, 2,4 sm NW von Rovinj, und Rt Sjole, 1 sm NNW von Rt Križ. Der Kanal ist 5 sm lang; seine Ufer sind steil, 61 bis 152 m hoch und dicht bewachsen. Er liegt offen gegen Wind und Seegang aus West. Die Tiefe nimmt von 33 m in der Mündung zum Ende hin gleichmäßig ab.
+
+Felsige Untiefen reichen bis 1,3 sm nach SW, W und NW von Rt Sjole und sind mit Tonnen und Baken bezeichnet. Die äußerste, Plićina Mramori, liegt etwa 1,8 sm NW von Rt Sjole und trägt eine befeuerte Bake.
+
+### Schutz und Befahren
+
+Im Kanal liegen Schutz- und Aquakulturbereiche. Für Befahren und Ankern ist eine Genehmigungspflicht beschrieben (2025); pauschale Befahrungserlaubnisse aus älteren Quellen sind damit nicht vereinbar. Der Kanal ist als Sonderreservat im Meer (Posebni rezervat u moru, seit 1980, 429 ha) und als bedeutende Landschaft (seit 1964, 883 ha) geschützt; als Schutzmaßnahme nennt die Verwaltung Natura Histrica lediglich, dass Arbeiten und Eingriffe der Zustimmung der Naturschutzbehörde bedürfen und den Naturzustand nicht wesentlich verändern dürfen. Eine Regel zu Befahren oder Ankern steht dort nicht. Ohne aktuelle Klärung bei Schutzgebietsverwaltung und Hafenbehörde wird hier keine freie Einfahrt oder Ankererlaubnis ausgewiesen.
