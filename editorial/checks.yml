@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: b955fca0c2a933ca58f6b769565ad460b06462ba
+  digests:
+    sec-01-01-ueberblick: sha256:61b0f10f85caf2d3
+    sec-02-01-ueberblick: sha256:81d6e467428c1013
+    sec-03-01-ueberblick: sha256:5cd0922fc9dbfeb9
+    sec-04-01-ueberblick: sha256:0910885c7fd4e391
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:cebbe8fb0b1b373a
+  report: editorial/lektorat-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: b955fca0c2a933ca58f6b769565ad460b06462ba
+  digests:
+    sec-01-01-ueberblick: sha256:61b0f10f85caf2d3
+    sec-02-01-ueberblick: sha256:81d6e467428c1013
+    sec-03-01-ueberblick: sha256:5cd0922fc9dbfeb9
+    sec-04-01-ueberblick: sha256:0910885c7fd4e391
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:cebbe8fb0b1b373a
+  report: editorial/lektorat-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: b955fca0c2a933ca58f6b769565ad460b06462ba
+  digests:
+    sec-01-01-ueberblick: sha256:61b0f10f85caf2d3
+    sec-02-01-ueberblick: sha256:81d6e467428c1013
+    sec-03-01-ueberblick: sha256:5cd0922fc9dbfeb9
+    sec-04-01-ueberblick: sha256:0910885c7fd4e391
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:cebbe8fb0b1b373a
+  report: editorial/lektorat-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
