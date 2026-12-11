@@ -83,3 +83,38 @@ entries:
   by: ploeffler
   commit: be3be6237243614cf202ce5e22601c7c79d618bb
   note: 'Ausdrücklicher Nutzerauftrag: nach Quelle ausarbeiten und Abschnitte selbständig erstellen. Keine Textfreigabe.'
+- kind: image
+  id: img-tarent-capo-trionto-bauwerkschema
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 546f067adcf0c4679460f3726dc8b5d085483147
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=de93df3cbf42cfca6b21b02b3f82f89716b47320532697a517b9576528b2b1ec
+- kind: image
+  id: img-tarent-punta-alice-foto
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 546f067adcf0c4679460f3726dc8b5d085483147
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=7bda2defe69698e11141913e2091b6b2db15a356b57a8da22935ad262288cab5
+- kind: image
+  id: img-tarent-ginosa-bauwerkschema
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 546f067adcf0c4679460f3726dc8b5d085483147
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=bd64a37e78279606585664eae6e4be5c2bcf04e9ac6f8b659ee381c14e667865
+- kind: image
+  id: img-tarent-passagio-piccolo-bauwerkschemen
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 546f067adcf0c4679460f3726dc8b5d085483147
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=f8c4c411aa099113b1eb8a769fe9374dcd04eb7e3db30a210bef50079d869710
+- kind: image
+  id: img-tarent-yacht-und-handelshafen-foto
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 546f067adcf0c4679460f3726dc8b5d085483147
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=2d3d1ad44f6ca9d095ae05cab1551cbc50db35235f9f50ff397ee0604bb3c1ba
