@@ -2729,3 +2729,159 @@ checks:
     sec-02-01-bora: sha256:efca9a6b8f5128c7
   report: research/abschnitt-1-1-faktencheck-2026-12-10.md
   notes: 2
+- id: pr-191
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:20
+  commit: 67e05cf4328aab178a6179373bab3e4f8916f9d5
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
+  note: Erster Durchgang; b-004 und b-005 sind Autorenentscheidungen.
+  notes: 9
+- id: pr-192
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:21
+  commit: 03c06f6
+  digests:
+    sec-03-01-kuestenstroeme: sha256:efa506ac0134b376
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:d0be37d854c8895a
+  report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
+  note: Wiederholung nach der Korrekturschleife; offen bleiben b-004 und b-005 als Autorenentscheidungen.
+  notes: 2
+- id: pr-193
+  kind: language
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:22
+  commit: b64194b
+  digests:
+    sec-03-01-kuestenstroeme: sha256:1340cca627c0316a
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:0b97984b9e4b7dff
+  report: editorial/sprachlektorat-kapitel-2-2026-12-11.md
+  note: Sprachlektorat nach dem wiederholten Strukturlektorat; b-004 und b-007 bewusst belassen.
+  notes: 2
+- id: pr-194
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed
+  time: 03:03
+  commit: ad18cff
+  digests:
+    sec-03-01-kuestenstroeme: sha256:19a7465837fdddb6
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+  report: editorial/schlusskorrektur-kapitel-2-2026-12-11.md
+  note: Schlusskorrektur nach Sprachlektorat; fünf Befunde im selben Durchgang korrigiert.
+  notes: 0
+- id: pr-195
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:05
+  commit: 3bfa9b0
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:0c8c0e4b217397e2
+    sec-04-02-wetterdienste-und-vts: sha256:318fde5a0505532a
+    sec-04-03-offline-und-online: sha256:2131162221b1de26
+  report: editorial/strukturlektorat-kapitel-3-2026-12-11.md
+  note: Erster Durchgang nach der Wiederöffnung; b-004 bewusst belassen.
+  notes: 1
+- id: pr-196
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:05
+  commit: f0dd511
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+  report: editorial/sprachlektorat-kapitel-3-2026-12-11.md
+  note: Drei Befunde im selben Durchgang korrigiert.
+  notes: 0
+- id: pr-197
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed
+  time: 03:05
+  commit: f0dd511
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+  report: editorial/schlusskorrektur-kapitel-3-2026-12-11.md
+  note: Zwei Befunde korrigiert; Zahlen, Namen und Verweise ohne Befund.
+  notes: 0
+- id: pr-198
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/strukturlektorat-kapitel-4-2026-12-11.md
+  note: 'Offen bleibt b-003: Titel mit Schrägstrich, Autorenentscheidung.'
+  notes: 1
+- id: pr-199
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/sprachlektorat-kapitel-4-2026-12-11.md
+  note: Zwei Befunde korrigiert; b-003 bewusst belassen.
+  notes: 1
+- id: pr-200
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-11'
+  result: passed
+  time: 03:06
+  commit: a14e275
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:887ed5c94a768c62
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:dd249dd26ca5469e
+  report: editorial/schlusskorrektur-kapitel-4-2026-12-11.md
+  note: Frontmatter von 4.2 und 3.3 vereinheitlicht.
+  notes: 0
+- id: pr-201
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:14
+  commit: 45ec51e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f823c7d9a3f68c61
+  report: editorial/strukturlektorat-kapitel-5-2026-12-11.md
+  note: Umfang und Zuschnitt offen (b-001, b-002); Teilung nur mit Autorenentscheidung.
+  notes: 2

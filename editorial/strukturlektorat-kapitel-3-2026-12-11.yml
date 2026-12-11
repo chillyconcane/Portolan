@@ -1,0 +1,45 @@
+bericht: editorial/strukturlektorat-kapitel-3-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: aufbau
+  schweregrad: mittel
+  befund: '„Verkehrsdienste“ im Titel, im Text nur Koper VTS, ohne Kennzeichnung als Auswahl.'
+  richtung: Auswahl kennzeichnen und auf die übrigen Seegebiete verweisen.
+  alt: Aus der Ausnahme von der VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln.
+  neu: Aus der Ausnahme von der VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln. Für andere Seegebiete der Adria sind die dortigen Verkehrsdienste und ihre Anforderungen gesondert zu prüfen.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-04-01-seekarten-und-seefahrtsnachrichten
+  art: sprache
+  schweregrad: gering
+  befund: '„Nachrichten für Seefahrer“ ohne Zuordnung zum englischen Begriff.'
+  richtung: Beim ersten Vorkommen einmal zuordnen.
+  alt: Nach Veröffentlichung in den Nachrichten für Seefahrer kann die Funkausstrahlung nach sechs Wochen entfallen.
+  neu: Nach Veröffentlichung in den Nachrichten für Seefahrer (Notices to Mariners) kann die Funkausstrahlung nach sechs Wochen entfallen.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-04-01-seekarten-und-seefahrtsnachrichten
+  art: aufbau
+  schweregrad: gering
+  befund: 'Italien und Kroatien genannt, Auswahl nicht gekennzeichnet; Slowenien, Montenegro und Albanien fehlen.'
+  richtung: Auswahl kennzeichnen und auf die zuständigen Dienste verweisen.
+  alt: Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich.
+  neu: Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich. Die genannten Dienste sind eine Auswahl; für die übrigen Anrainerstaaten sind die zuständigen hydrographischen Dienste und ihre Berichtigungswege vor der Route zu ermitteln.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Offline-Fähigkeit der nIS-Anwendung in 3.2, ihr Test in 3.3.'
+  richtung: Belassen, 3.3 verweist auf 3.2.
+  status: entschieden
+- id: b-005
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: aufbau
+  schweregrad: gering
+  befund: 'Überschrift „Weitere amtliche Angebote“ umfasst auch Modellvorhersagen.'
+  richtung: Überschrift ohne „amtlich“.
+  alt: '### Weitere amtliche Angebote'
+  neu: '### Weitere Angebote'
+  status: erledigt

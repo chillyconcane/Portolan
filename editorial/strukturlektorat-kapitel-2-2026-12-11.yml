@@ -1,0 +1,77 @@
+bericht: editorial/strukturlektorat-kapitel-2-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-kuestenstroeme
+  art: aufbau
+  schweregrad: mittel
+  befund: '[Ziel des Abschnitts in 2.1 und 2.2] Beide Abschnitte tragen dasselbe Leerziel; es grenzt sie nicht voneinander ab. Derselbe Fehler war in Kapitel 1 b-002.'
+  richtung: Je Abschnitt ein eigenes Ziel aus dem vorhandenen Inhalt.
+  alt: Die revierbezogenen Zusammenhänge eigenständig und mit intern nachvollziehbaren Belegen erklären.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-01-kuestenstroeme
+  art: aufbau
+  schweregrad: mittel
+  befund: '[Titel und Manuskript] Der Titel verspricht regionale Unterschiede, der Text liefert nur Albanien und Otranto. Dalmatien, Kvarner, Istrien, die italienische Seite und Apulien fehlen; die Windnamen aus Kapitel 1 kommen nicht vor, obwohl sie Stärke und Richtung steuern. Ausführlichkeit: strecken.'
+  richtung: Regionen ergänzen und den Windbezug herstellen; Ergänzen ist ein Schreibauftrag mit Faktenprüfung.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: aufbau
+  schweregrad: mittel
+  befund: '[Einleitung und Lagunenzufahrten] Der Einleitungsabsatz kündigt an, wie stark die Strömung in einer Zufahrt ist, führt das aber nie aus; der Teil „Einfahrten“ behandelt nur Tiefe, nicht den Gezeitenstrom.'
+  richtung: Strömung in den Zufahrten ergänzen oder den ankündigenden Satz streichen.
+  alt: Wie stark die Strömung an einer bestimmten Stelle ist, hängt auch von Form und Querschnitt der Zufahrt ab.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: wiederholung
+  schweregrad: mittel
+  befund: '[Windstau in 2.2 und 1.2] Der Windstau-Mechanismus steht fast wörtlich in beiden Abschnitten. Entscheidung vom 11.12.2026: bewusst belassen, weil 1.2 freigegeben ist und beide Abschnitte einzeln lesbar bleiben müssen.'
+  richtung: Mechanismus an einer Stelle führen, an der anderen nur verweisen.
+  alt: Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau.
+  frage: 1.2 ist freigegeben. Soll 1.2 gekürzt werden (Wiederöffnung nötig), oder soll 2.2 auf einen Verweis kürzen?
+  varianten:
+  - '1.2 kürzen: Mechanismus bleibt vollständig in 2.2, 1.2 verweist nur noch dorthin.'
+  - '2.2 kürzen: 2.2 nennt nur noch den Windstau als Ursache und verweist auf 1.2.'
+  - 'Bewusst lassen: Der Mechanismus gehört in beide Kapitel, 2.2 wird als Vertiefung gekennzeichnet.'
+  status: entschieden
+- id: b-005
+  abschnitt: book
+  art: buchweit
+  schweregrad: mittel
+  befund: '[Band] Seegang kommt im ganzen Band nicht vor, obwohl das Grundgerüst der Revierübersichten ihn vorsieht und die Kurzbeschreibung von 1.2 „Seegang im flachen Wasser“ nennt. Der Ostband hat einen eigenen Seegang-Abschnitt. Entscheidung vom 11.12.2026: kein eigener Abschnitt, weil 1.2 den Seegang unter „Anlaufweg und Seegang“ führt und ein Abschnitt 2.3 die Kapitelstruktur ändern würde.'
+  richtung: Eigener Abschnitt 2.3 Seegang oder ausdrücklicher Ausschluss im Buchkonzept.
+  frage: Soll das Kapitel einen Abschnitt Seegang bekommen, oder ist Seegang bewusst nicht Teil von Band 1?
+  varianten:
+  - 'Abschnitt 2.3 Seegang aufnehmen: kurze, steile Welle, Wind gegen Strom, Seegang im flachen Wasser.'
+  - 'Seegang ausdrücklich ausschließen und im Buchkonzept (project.description) festhalten.'
+  status: entschieden
+- id: b-006
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: aufbau
+  schweregrad: gering
+  befund: '[Gezeiten und Springtide] Der Tidenhub-Verlauf fehlt: im Süden kaum messbar, nach Norden zunehmend, im Golf von Triest am größten. Springtide wird nur abstrakt erklärt.'
+  richtung: Mit belegten Werten ergänzen; Ergänzen ist ein Schreibauftrag mit Faktenprüfung.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-03-01-kuestenstroeme
+  art: aufbau
+  schweregrad: gering
+  befund: '[Manuskriptbeginn] Die Strömungsskizze steht vor dem ersten Absatz und wird im Text nicht aufgegriffen.'
+  richtung: Bild nach dem Lead-Absatz stellen oder im Text darauf verweisen.
+  status: erledigt
+- id: b-008
+  abschnitt: book
+  art: kontinuitaet
+  schweregrad: gering
+  befund: '[Kapitel-README] „Schreiben gemäß Wiederöffnungsregel gesperrt“ nennt eine Regel, die in der Programmdokumentation nicht vorkommt; der offene Rest ist nicht benannt. Der Absatz steht wortgleich in den READMEs von Kapitel 2, 3 und 4.'
+  richtung: Ist-Stand und offene Punkte knapp benennen.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: aufbau
+  schweregrad: gering
+  befund: '[Windstau und Seiche] Die Seiche wird erklärt, aber ohne Beispiel; der Ostband nennt den Kanal Malog Stona bei Ston mit bis zu 2 m Wasserstandsänderung.'
+  richtung: Beispiel aufnehmen oder bewusst weglassen.
+  status: entschieden

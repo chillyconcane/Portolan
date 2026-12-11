@@ -1,0 +1,26 @@
+bericht: editorial/sprachlektorat-kapitel-3-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-seekarten-und-seefahrtsnachrichten
+  art: sprache
+  schweregrad: gering
+  befund: '„zur Fortführung seiner Karten“ ist für Berichtigungen unpräzise.'
+  alt: monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen
+  neu: monatlich zur Berichtigung seiner Karten und nautischen Veröffentlichungen
+  status: erledigt
+- id: b-002
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: satzbau
+  schweregrad: gering
+  befund: 'Ellipse trägt den Vergleich nicht.'
+  alt: Sie gehören zum Abgleich einer Route entlang der italienischen Küste ebenso wie die übrigen Seewetterinformationen des Dienstes.
+  neu: Sie sind für eine Route entlang der italienischen Küste ebenso zum Abgleich heranzuziehen wie die übrigen Seewetterinformationen des Dienstes.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-04-03-offline-und-online
+  art: ton
+  schweregrad: gering
+  befund: '„lohnt sich die Nachfrage“ ist umgangssprachlich.'
+  alt: Bei einer Wetterauskunft lohnt sich die Nachfrage, auf welchen Bericht und welche Ausgabezeit sie sich bezieht.
+  neu: Bei einer Wetterauskunft ist nachzufragen, auf welchen Bericht und welche Ausgabezeit sie sich bezieht.
+  status: erledigt

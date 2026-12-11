@@ -12,13 +12,13 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Küstenströme und regionale Unterschiede | `revision` |
-| 2.2 | Gezeiten, Windstau und Einfahrten | `revision` |
+| 2.1 | Küstenströme und regionale Unterschiede | `approved` |
+| 2.2 | Gezeiten, Windstau und Einfahrten | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Am 10.12.2026 auf ausdrücklichen Autorenauftrag wieder geöffnet. Abschnitts- und Kapitelabschlüsse zurückgenommen; Abschnitte im Status `revision`, Schreiben gemäß Wiederöffnungsregel gesperrt. Manuskripttexte unverändert. Bestehende Prüfberichte gelten nur für ihren dokumentierten Umfang; zusätzliche fachliche und redaktionelle Restanforderungen bleiben offen. Rücknahmen im bestehenden Änderungspaket gespeichert, noch nicht in den Buchstand übernommen.
+Am 10.12.2026 auf ausdrücklichen Autorenauftrag wieder geöffnet: Abschnitts- und Kapitelabschlüsse sowie die Schreibfreigaben zurückgenommen, Abschnitte im Status `revision`. Am 11.12.2026 folgten Strukturlektorat, Korrektur, Sprachlektorat und Schlusskorrektur; Berichte in `editorial/strukturlektorat-kapitel-2-2026-12-11.md`, `editorial/sprachlektorat-kapitel-2-2026-12-11.md` und `editorial/schlusskorrektur-kapitel-2-2026-12-11.md`. Offene Befunde der Prüfarten gibt es nicht. Freigabe steht aus. Ältere Prüfberichte gelten nur für ihre damalige Fassung.
