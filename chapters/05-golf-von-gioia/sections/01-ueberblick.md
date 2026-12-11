@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Gioia und der Containerhafen nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

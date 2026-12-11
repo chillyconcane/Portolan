@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Scalea, Cirella und die Küste bis Amantea nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
