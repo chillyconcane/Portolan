@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Zwei Mündungen, starke Flussströmung nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

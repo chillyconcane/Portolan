@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Handelshafen und neue südliche Zufahrt nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
