@@ -1,0 +1,21 @@
+date: '2026-12-11'
+book_branch: buch/test-apulien
+source_commit: 0a502a1ebf0bc7990419b0e9ea60bab973ff44ab
+images:
+- queue_index_snapshot: 38
+  image_id: img-approach-to-bari-aufnahme-aus-der-quelle
+  section_id: sec-05-05-ankern-und-gefahren
+  section_title: Ankern und Gefahren
+  source: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 434 / Druck-S. 429
+  source_file: research/graphics/apulien/FOTO-approach-to-bari-sec-05-05-ankern-und-gefahren-pub131-pdf434.jpeg
+  source_sha256: abf691761e40fdd06c01f8eb80422005e118e89840b027938e489d9c6cd2ea6e
+  asset: chapters/05-bari/images/sec-05-05-ankern-und-gefahren/img-approach-to-bari-aufnahme-aus-der-quelle.jpg
+  pixels:
+  - 549
+  - 349
+  print_width_cm_at_300dpi: 4.65
+  status: draft
+  rights: NGA-Fallback; individuelle Einzelbildrechte offen
+  check: 'Historische Originalansicht: Approach to Bari. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt.'
+  approval: false
