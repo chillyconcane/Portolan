@@ -2743,3 +2743,17 @@ checks:
   report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
   note: Erster Durchgang; b-004 und b-005 sind Autorenentscheidungen.
   notes: 9
+- id: pr-192
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 02:21
+  commit: 03c06f6
+  digests:
+    sec-03-01-kuestenstroeme: sha256:efa506ac0134b376
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:d0be37d854c8895a
+  report: editorial/strukturlektorat-kapitel-2-2026-12-11.md
+  note: Wiederholung nach der Korrekturschleife; offen bleiben b-004 und b-005 als Autorenentscheidungen.
+  notes: 2
