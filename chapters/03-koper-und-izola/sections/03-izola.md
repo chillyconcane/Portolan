@@ -35,7 +35,7 @@ Izola (italienisch Isola, 45°32'N, 13°39'E) liegt im Südwestteil der Bucht un
 
 ### Izola – Feuer
 
-Rt Petelin trägt Fl 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 3 sm, die Südmole Fl(2)R 10s, 6 m, 3 sm. Das Feuer der Nordmole ist bei starkem Nordost unzuverlässig (Stand November 2025).
+Rt Petelin trägt Fl.W 5 s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 3 sm, die Südmole Fl(2)R 10s, 6 m, 3 sm. Das Feuer der Nordmole ist bei starkem Nordost unzuverlässig (Stand November 2025).
 
 ### Marina Izola
 
