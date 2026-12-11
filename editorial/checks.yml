@@ -1,0 +1,129 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 441f74e939b38aa83f697b54f2685d435392355a
+  digests:
+    sec-01-01-ueberblick: sha256:b2387e09aa6ccbae
+    sec-01-02-grundlage-und-stand: sha256:45083a3d41dfdf1d
+    sec-01-03-angaben-im-text: sha256:49986af6a1924f46
+    sec-01-04-grenzen: sha256:a3a7764640cde481
+    sec-02-01-ueberblick: sha256:ff05588fa111adea
+    sec-02-02-latium: sha256:02f1ae59195ccf9e
+    sec-02-03-golf-von-neapel-und-salerno: sha256:ae529563086faf05
+    sec-02-04-kalabrien: sha256:ece8b5084295e2c3
+    sec-02-05-wetterzeichen-an-der-meerenge: sha256:3c370e79ab7c2b00
+    sec-03-01-gezeiten-und-wasserstand: sha256:a3de3c06db30b1fc
+    sec-03-02-carrobio: sha256:5a5db7799a5b832f
+    sec-03-03-kuestenstrom: sha256:c51d5748f31315cc
+    sec-03-04-pontinische-inseln: sha256:22f66bfc3cf02c59
+    sec-03-05-strasse-von-messina-kalabrische-seite: sha256:a59a5db1f2f8a582
+    sec-03-06-seegang: sha256:baa92ee87a188057
+    sec-04-01-seezeichen: sha256:eb48c1a4cc9ace4e
+    sec-04-02-leuchtfeuer: sha256:763fd94109d98304
+    sec-04-03-verkehrstrennungsgebiete: sha256:8461f47d0a2a16a3
+    sec-04-04-seekarten: sha256:b7b7111d7641578e
+    sec-04-05-wetterberichte: sha256:13583efcddb7a6ca
+    sec-04-06-funk: sha256:a15e369089b1cb1a
+    sec-05-01-ueberblick: sha256:6d2eda6f7335788d
+    sec-05-02-behoerden: sha256:0efc51b8822a4ec3
+    sec-05-03-papiere: sha256:87e08f162a4fd58f
+    sec-05-04-einreise: sha256:1698cc3b16b05333
+    sec-05-05-gebuehren-und-steuern: sha256:37ad1c26d06d9f0f
+    sec-06-01-meeresschutzgebiete: sha256:ec815503bbfc2ea2
+    sec-06-02-heutige-meeresschutzgebiete: sha256:b14431621d7a252a
+    sec-06-03-sperrgebiete-und-hindernisse: sha256:f9bcacc3c0a1a885
+    sec-06-04-fischerei: sha256:df638e1dbd0de116
+  report: editorial/lektorat-tyrrhenisches-meer-grundlagen-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 441f74e939b38aa83f697b54f2685d435392355a
+  digests:
+    sec-01-01-ueberblick: sha256:b2387e09aa6ccbae
+    sec-01-02-grundlage-und-stand: sha256:45083a3d41dfdf1d
+    sec-01-03-angaben-im-text: sha256:49986af6a1924f46
+    sec-01-04-grenzen: sha256:a3a7764640cde481
+    sec-02-01-ueberblick: sha256:ff05588fa111adea
+    sec-02-02-latium: sha256:02f1ae59195ccf9e
+    sec-02-03-golf-von-neapel-und-salerno: sha256:ae529563086faf05
+    sec-02-04-kalabrien: sha256:ece8b5084295e2c3
+    sec-02-05-wetterzeichen-an-der-meerenge: sha256:3c370e79ab7c2b00
+    sec-03-01-gezeiten-und-wasserstand: sha256:a3de3c06db30b1fc
+    sec-03-02-carrobio: sha256:5a5db7799a5b832f
+    sec-03-03-kuestenstrom: sha256:c51d5748f31315cc
+    sec-03-04-pontinische-inseln: sha256:22f66bfc3cf02c59
+    sec-03-05-strasse-von-messina-kalabrische-seite: sha256:a59a5db1f2f8a582
+    sec-03-06-seegang: sha256:baa92ee87a188057
+    sec-04-01-seezeichen: sha256:eb48c1a4cc9ace4e
+    sec-04-02-leuchtfeuer: sha256:763fd94109d98304
+    sec-04-03-verkehrstrennungsgebiete: sha256:8461f47d0a2a16a3
+    sec-04-04-seekarten: sha256:b7b7111d7641578e
+    sec-04-05-wetterberichte: sha256:13583efcddb7a6ca
+    sec-04-06-funk: sha256:a15e369089b1cb1a
+    sec-05-01-ueberblick: sha256:6d2eda6f7335788d
+    sec-05-02-behoerden: sha256:0efc51b8822a4ec3
+    sec-05-03-papiere: sha256:87e08f162a4fd58f
+    sec-05-04-einreise: sha256:1698cc3b16b05333
+    sec-05-05-gebuehren-und-steuern: sha256:37ad1c26d06d9f0f
+    sec-06-01-meeresschutzgebiete: sha256:ec815503bbfc2ea2
+    sec-06-02-heutige-meeresschutzgebiete: sha256:b14431621d7a252a
+    sec-06-03-sperrgebiete-und-hindernisse: sha256:f9bcacc3c0a1a885
+    sec-06-04-fischerei: sha256:df638e1dbd0de116
+  report: editorial/lektorat-tyrrhenisches-meer-grundlagen-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 441f74e939b38aa83f697b54f2685d435392355a
+  digests:
+    sec-01-01-ueberblick: sha256:b2387e09aa6ccbae
+    sec-01-02-grundlage-und-stand: sha256:45083a3d41dfdf1d
+    sec-01-03-angaben-im-text: sha256:49986af6a1924f46
+    sec-01-04-grenzen: sha256:a3a7764640cde481
+    sec-02-01-ueberblick: sha256:ff05588fa111adea
+    sec-02-02-latium: sha256:02f1ae59195ccf9e
+    sec-02-03-golf-von-neapel-und-salerno: sha256:ae529563086faf05
+    sec-02-04-kalabrien: sha256:ece8b5084295e2c3
+    sec-02-05-wetterzeichen-an-der-meerenge: sha256:3c370e79ab7c2b00
+    sec-03-01-gezeiten-und-wasserstand: sha256:a3de3c06db30b1fc
+    sec-03-02-carrobio: sha256:5a5db7799a5b832f
+    sec-03-03-kuestenstrom: sha256:c51d5748f31315cc
+    sec-03-04-pontinische-inseln: sha256:22f66bfc3cf02c59
+    sec-03-05-strasse-von-messina-kalabrische-seite: sha256:a59a5db1f2f8a582
+    sec-03-06-seegang: sha256:baa92ee87a188057
+    sec-04-01-seezeichen: sha256:eb48c1a4cc9ace4e
+    sec-04-02-leuchtfeuer: sha256:763fd94109d98304
+    sec-04-03-verkehrstrennungsgebiete: sha256:8461f47d0a2a16a3
+    sec-04-04-seekarten: sha256:b7b7111d7641578e
+    sec-04-05-wetterberichte: sha256:13583efcddb7a6ca
+    sec-04-06-funk: sha256:a15e369089b1cb1a
+    sec-05-01-ueberblick: sha256:6d2eda6f7335788d
+    sec-05-02-behoerden: sha256:0efc51b8822a4ec3
+    sec-05-03-papiere: sha256:87e08f162a4fd58f
+    sec-05-04-einreise: sha256:1698cc3b16b05333
+    sec-05-05-gebuehren-und-steuern: sha256:37ad1c26d06d9f0f
+    sec-06-01-meeresschutzgebiete: sha256:ec815503bbfc2ea2
+    sec-06-02-heutige-meeresschutzgebiete: sha256:b14431621d7a252a
+    sec-06-03-sperrgebiete-und-hindernisse: sha256:f9bcacc3c0a1a885
+    sec-06-04-fischerei: sha256:df638e1dbd0de116
+  report: editorial/lektorat-tyrrhenisches-meer-grundlagen-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
