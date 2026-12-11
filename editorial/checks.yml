@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 1dbc57e147ace97ee52a61cb5b4531790d97fd94
+  digests:
+    sec-01-01-ueberblick: sha256:39131efaef86d5fb
+    sec-02-01-ueberblick: sha256:37de2b29b7f2956f
+    sec-03-01-ueberblick: sha256:c756b3e5d529eeb4
+    sec-04-01-ueberblick: sha256:87e05c0e9ba7f0d3
+    sec-05-01-ueberblick: sha256:7be5ea9006a8d5fc
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-policastro-und-kalabrien-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 1dbc57e147ace97ee52a61cb5b4531790d97fd94
+  digests:
+    sec-01-01-ueberblick: sha256:39131efaef86d5fb
+    sec-02-01-ueberblick: sha256:37de2b29b7f2956f
+    sec-03-01-ueberblick: sha256:c756b3e5d529eeb4
+    sec-04-01-ueberblick: sha256:87e05c0e9ba7f0d3
+    sec-05-01-ueberblick: sha256:7be5ea9006a8d5fc
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-policastro-und-kalabrien-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 1dbc57e147ace97ee52a61cb5b4531790d97fd94
+  digests:
+    sec-01-01-ueberblick: sha256:39131efaef86d5fb
+    sec-02-01-ueberblick: sha256:37de2b29b7f2956f
+    sec-03-01-ueberblick: sha256:c756b3e5d529eeb4
+    sec-04-01-ueberblick: sha256:87e05c0e9ba7f0d3
+    sec-05-01-ueberblick: sha256:7be5ea9006a8d5fc
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-policastro-und-kalabrien-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
