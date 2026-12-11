@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7baf3b83e256e15087d44fa3a7550c66acc67e42
+  digests:
+    sec-01-01-ueberblick: sha256:6506bcdf0f6f0e96
+    sec-02-01-ueberblick: sha256:246ac2d5dd27865a
+    sec-02-02-reggio-calabria-und-pentimele: sha256:5887a30020959720
+    sec-03-01-ueberblick: sha256:945d34684997992f
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
+  report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7baf3b83e256e15087d44fa3a7550c66acc67e42
+  digests:
+    sec-01-01-ueberblick: sha256:6506bcdf0f6f0e96
+    sec-02-01-ueberblick: sha256:246ac2d5dd27865a
+    sec-02-02-reggio-calabria-und-pentimele: sha256:5887a30020959720
+    sec-03-01-ueberblick: sha256:945d34684997992f
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
+  report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7baf3b83e256e15087d44fa3a7550c66acc67e42
+  digests:
+    sec-01-01-ueberblick: sha256:6506bcdf0f6f0e96
+    sec-02-01-ueberblick: sha256:246ac2d5dd27865a
+    sec-02-02-reggio-calabria-und-pentimele: sha256:5887a30020959720
+    sec-03-01-ueberblick: sha256:945d34684997992f
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
+  report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
