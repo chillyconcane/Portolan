@@ -1766,3 +1766,27 @@ checks:
     sec-05-04-novigrad: sha256:48d902958ba0d774
   report: editorial/restabschnitte-pruefung-2026-12-11.md
   notes: 1
+- id: pr-172
+  kind: structure
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-11'
+  result: passed
+  time: '13:05'
+  commit: c5cabf77fd255de432edd4c4a9ebfc258ac8de48
+  digests:
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
+- id: pr-173
+  kind: language
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-11'
+  result: passed
+  time: '13:05'
+  commit: c5cabf77fd255de432edd4c4a9ebfc258ac8de48
+  digests:
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
