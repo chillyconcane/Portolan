@@ -1,0 +1,109 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-lipari
+  name: Lipari
+  aliases:
+  - Isola di Lipari
+  kind: Insel
+  short: Lipari im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.47
+    lon: 14.95
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-vulcano
+  name: Vulcano
+  aliases:
+  - Isola di Vulcano
+  kind: Insel
+  short: Vulcano im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.4
+    lon: 14.96
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-salina
+  name: Salina
+  aliases:
+  - Isola di Salina
+  kind: Insel
+  short: Salina im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.56
+    lon: 14.85
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-panarea
+  name: Panarea
+  aliases:
+  - Isola di Panarea
+  kind: Insel
+  short: Panarea im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.63
+    lon: 15.07
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-stromboli
+  name: Stromboli
+  aliases:
+  - Isola di Stromboli
+  kind: Insel
+  short: Stromboli im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.79
+    lon: 15.21
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-filicudi
+  name: Filicudi
+  aliases:
+  - Isola di Filicudi
+  kind: Insel
+  short: Filicudi im Revier Sizilien und Malta.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 38.57
+    lon: 14.57
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-alicudi
+  name: Alicudi
+  aliases:
+  - Isola di Alicudi
+  kind: Insel
+  short: Alicudi im Revier Sizilien und Malta.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 38.53
+    lon: 14.35
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
