@@ -2872,3 +2872,16 @@ checks:
   report: editorial/schlusskorrektur-kapitel-4-2026-12-11.md
   note: Frontmatter von 4.2 und 3.3 vereinheitlicht.
   notes: 0
+- id: pr-201
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:14
+  commit: 45ec51e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f823c7d9a3f68c61
+  report: editorial/strukturlektorat-kapitel-5-2026-12-11.md
+  note: Umfang und Zuschnitt offen (b-001, b-002); Teilung nur mit Autorenentscheidung.
+  notes: 2
