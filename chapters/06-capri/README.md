@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Capri“ führt die Abschnitte Capri und Marina Grande sowie Südküste, Faraglioni und Marina Piccola zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.
