@@ -1,0 +1,43 @@
+bericht: editorial/initialisierung-suedkueste-mazara-del-vallo-bis-capo-passero-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: 'Initialisierung 11.12.2026: 7 Abschnitte gesichtet, Platzhalter in Ziel und Recherchehinweis ersetzt,
+    Kapitelzusammenführungen nachgezogen.'
+  richtung: Abschnittsweise fachliche Schlussprüfung und Lektorat in der Nacharbeit.
+  status: erledigt
+- id: b-002
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Ortsregister mit 10 Orten angelegt; 10 mit geschätztem Übersichtspunkt, 0 ohne Position. Die Schätzungen
+    sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
+  richtung: OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter.
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Quellenverzeichnis mit 4 Einträgen; NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113 ausgewertet.
+    Die Abschnitte nennen Quellenstand und offene Punkte.
+  richtung: Abweichende Prüfstände je Abschnitt in der Nacharbeit gegen aktuelle amtliche Quellen abgleichen.
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Noch offen: OSM-Korrekturlauf, Bildqueue #265, Forenprüfung #1083, regulärer PDF-Probedruck (XeLaTeX
+    fehlt) und abschließende fachliche/Autorenprüfung.'
+  richtung: Nacharbeit und Veröffentlichungsvorbereitung; keine Freigabe behaupten.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'EU-Zoll- und Schengen-Grundlagen: im Grundlagenband 1 abgeglichen (Delegierte Verordnung (EU) 2015/2446,
+    Schengener Grenzkodex, TAXUD-Leitfaden, Gebietstabelle). Für diesen Regionalband genügt der Verweis auf Band
+    1, Kapitel 5.'
+  richtung: Bei künftigen Änderungen der EU-Rechtslage den Verweis und Band 1 gemeinsam prüfen.
+  status: erledigt
