@@ -1700,3 +1700,69 @@ checks:
     sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
   report: editorial/kapitel-09-pruefung-2026-12-11.md
   notes: 2
+- id: pr-169
+  kind: structure
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-170
+  kind: language
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-171
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-05-04-novigrad
+  - sec-01-06-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:04'
+  commit: 2a81b93aabb50ac55d61526dab613e080411783f
+  digests:
+    sec-01-06-monfalcone: sha256:93081da25472e913
+    sec-03-01-koperski-zaliv: sha256:af4fc90e6bd51355
+    sec-03-04-anlaufen-sloweniens: sha256:2ed261200924269b
+    sec-04-01-piranski-zaliv: sha256:231c591c92bd65f9
+    sec-04-02-piran: sha256:58b6bcbf63185d6f
+    sec-05-04-novigrad: sha256:48d902958ba0d774
+  report: editorial/restabschnitte-pruefung-2026-12-11.md
+  notes: 1
