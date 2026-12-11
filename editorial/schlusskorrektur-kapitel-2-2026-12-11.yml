@@ -1,0 +1,40 @@
+bericht: editorial/schlusskorrektur-kapitel-2-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-kuestenstroeme
+  art: sprache
+  schweregrad: gering
+  befund: '„einer der beiden“ ohne Bezugswort nach dem Sprachlektorat.'
+  alt: Je nach Wetterlage kann einer der beiden fehlen.
+  neu: Je nach Wetterlage kann einer der beiden Ströme fehlen.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: satzbau
+  schweregrad: gering
+  befund: 'Doppeldeutige Genitivkette mit „beziehungsweise“.'
+  alt: Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen.
+  neu: Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der Seekarte und die des örtlichen Pegels oder der Gezeitentafel zu prüfen.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Komma zwischen zwei Hauptsätzen.'
+  alt: Regen und Abfluss aus dem Hinterland verstärken ihn, bei starkem Wind kommt der Windstau hinzu.
+  neu: Regen und Abfluss aus dem Hinterland verstärken ihn; bei starkem Wind kommt der Windstau hinzu.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-03-01-kuestenstroeme
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Komma zwischen zwei Hauptsätzen, während der Abschnitt sonst Semikolons setzt.'
+  alt: Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt, im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar.
+  neu: Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt; im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar.
+  status: erledigt
+- id: b-005
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kapitel-README nannte b-004 und b-005 noch als offen.'
+  status: erledigt

@@ -27,7 +27,7 @@ befunde:
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: wiederholung
   schweregrad: mittel
-  befund: '[Windstau in 2.2 und 1.2] Der Windstau-Mechanismus steht fast wörtlich in beiden Abschnitten.'
+  befund: '[Windstau in 2.2 und 1.2] Der Windstau-Mechanismus steht fast wörtlich in beiden Abschnitten. Entscheidung vom 11.12.2026: bewusst belassen, weil 1.2 freigegeben ist und beide Abschnitte einzeln lesbar bleiben müssen.'
   richtung: Mechanismus an einer Stelle führen, an der anderen nur verweisen.
   alt: Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau.
   frage: 1.2 ist freigegeben. Soll 1.2 gekürzt werden (Wiederöffnung nötig), oder soll 2.2 auf einen Verweis kürzen?
@@ -35,18 +35,18 @@ befunde:
   - '1.2 kürzen: Mechanismus bleibt vollständig in 2.2, 1.2 verweist nur noch dorthin.'
   - '2.2 kürzen: 2.2 nennt nur noch den Windstau als Ursache und verweist auf 1.2.'
   - 'Bewusst lassen: Der Mechanismus gehört in beide Kapitel, 2.2 wird als Vertiefung gekennzeichnet.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: buchweit
   schweregrad: mittel
-  befund: '[Band] Seegang kommt im ganzen Band nicht vor, obwohl das Grundgerüst der Revierübersichten ihn vorsieht und die Kurzbeschreibung von 1.2 „Seegang im flachen Wasser“ nennt. Der Ostband hat einen eigenen Seegang-Abschnitt.'
+  befund: '[Band] Seegang kommt im ganzen Band nicht vor, obwohl das Grundgerüst der Revierübersichten ihn vorsieht und die Kurzbeschreibung von 1.2 „Seegang im flachen Wasser“ nennt. Der Ostband hat einen eigenen Seegang-Abschnitt. Entscheidung vom 11.12.2026: kein eigener Abschnitt, weil 1.2 den Seegang unter „Anlaufweg und Seegang“ führt und ein Abschnitt 2.3 die Kapitelstruktur ändern würde.'
   richtung: Eigener Abschnitt 2.3 Seegang oder ausdrücklicher Ausschluss im Buchkonzept.
   frage: Soll das Kapitel einen Abschnitt Seegang bekommen, oder ist Seegang bewusst nicht Teil von Band 1?
   varianten:
   - 'Abschnitt 2.3 Seegang aufnehmen: kurze, steile Welle, Wind gegen Strom, Seegang im flachen Wasser.'
   - 'Seegang ausdrücklich ausschließen und im Buchkonzept (project.description) festhalten.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: aufbau

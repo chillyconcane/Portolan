@@ -1,55 +1,64 @@
-book: das-revier-im-ueberblick
-chapter: ch-03-stroemung-und-wasserstand
-art: language
-date: '2026-12-11'
-fassung: nach wiederholtem Strukturlektorat (pr-192)
-ergebnis: bestanden_mit_hinweisen
-findings:
-- id: l-001
-  section: sec-03-01-kuestenstroeme
-  severity: mittel
-  befund: 'Doppeltes „vor“ in „Seine Achse liegt vor Norddalmatien etwa 9 sm vor Dugi otok und Kornat“.'
-  direction: Zweites „vor“ auflösen.
+bericht: editorial/sprachlektorat-kapitel-2-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-kuestenstroeme
+  art: satzbau
+  schweregrad: mittel
+  befund: 'Doppeltes „vor“ in einem Satz.'
+  alt: Seine Achse liegt vor Norddalmatien etwa 9 sm vor Dugi otok und Kornat.
+  neu: Seine Achse verläuft in Norddalmatien etwa 9 sm vor Dugi otok und Kornat.
   status: erledigt
-- id: l-002
-  section: sec-03-01-kuestenstroeme
-  severity: gering
-  befund: 'Zwei Begriffspaare für dieselbe Sache: „östliche Seite/italienische Seite“ und „Westseite/Ostseite“.'
-  direction: Auf ein Paar vereinheitlichen.
+- id: b-002
+  abschnitt: sec-03-01-kuestenstroeme
+  art: sprache
+  schweregrad: gering
+  befund: 'Zwei Begriffspaare für dieselbe Sache im selben Abschnitt.'
+  alt: an der östlichen Seite nordwärts und an der italienischen Seite südwärts
+  neu: an der Ostseite nordwärts und an der italienischen Westseite südwärts
   status: erledigt
-- id: l-003
-  section: sec-03-01-kuestenstroeme
-  severity: gering
-  befund: '„einer der beiden Äste“ ohne eingeführten Astbegriff.'
-  direction: Ohne Metapher formulieren.
+- id: b-003
+  abschnitt: sec-03-01-kuestenstroeme
+  art: sprache
+  schweregrad: gering
+  befund: '„einer der beiden Äste“ – der Astbegriff ist vorher nicht eingeführt.'
+  alt: Je nach Wetterlage kann einer der beiden Äste fehlen.
+  neu: Je nach Wetterlage kann einer der beiden Ströme fehlen.
   status: erledigt
-- id: l-004
-  section: sec-03-01-kuestenstroeme
-  severity: gering
-  befund: '„Scirocco und Maestral prägen den Umlauf mit“ – trennbares Verb am Satzende.'
-  direction: Belassen.
+- id: b-004
+  abschnitt: sec-03-01-kuestenstroeme
+  art: satzbau
+  schweregrad: gering
+  befund: 'Trennbares Verb am Satzende, im Sachtext hart, aber verständlich und in der Stimme.'
+  alt: Scirocco und Maestral prägen den Umlauf mit.
   status: entschieden
-- id: l-005
-  section: sec-03-02-gezeiten-wind-und-einfahrten
-  severity: gering
-  befund: '„Anziehung“ statt „Anziehungskraft“.'
-  direction: Wort ergänzen.
+- id: b-005
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: sprache
+  schweregrad: gering
+  befund: '„Anziehung“ allein ist umgangssprachlich.'
+  alt: Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne.
+  neu: Der Wasserstand ändert sich durch die Anziehungskraft von Mond und Sonne.
   status: erledigt
-- id: l-006
-  section: sec-03-02-gezeiten-wind-und-einfahrten
-  severity: mittel
+- id: b-006
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: ton
+  schweregrad: mittel
   befund: 'Unpersönliches „man“ bricht mit dem Passivregister des Bandes.'
-  direction: Passivkonstruktion.
+  alt: Einen venezianischen Pegelwert darf man nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addieren.
+  neu: Ein venezianischer Pegelwert darf nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addiert werden.
   status: erledigt
-- id: l-007
-  section: sec-03-02-gezeiten-wind-und-einfahrten
-  severity: gering
-  befund: '„Wasserstand“ achtmal in 510 Wörtern, gehäuft am Satzanfang.'
-  direction: Belassen, Thema des Abschnitts.
+- id: b-007
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: wiederholung
+  schweregrad: gering
+  befund: '„Wasserstand“ achtmal in 510 Wörtern, gehäuft am Satzanfang; Begriff ist das Thema.'
+  alt: Der Wasserstand ändert sich durch die Anziehungskraft von Mond und Sonne.
   status: entschieden
-- id: l-008
-  section: sec-03-02-gezeiten-wind-und-einfahrten
-  severity: gering
-  befund: 'Fachbegriff „amphidromer Punkt“ am Satzanfang, Erklärung folgt danach.'
-  direction: Erklärung vor die Aussage ziehen.
+- id: b-008
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: sprache
+  schweregrad: gering
+  befund: 'Fachbegriff am Satzanfang, Erklärung folgt erst danach.'
+  alt: An einem amphidromen Punkt in der Adria geht der Tidenhub gegen null; in seiner Nähe richtet sich der Wasserstand kaum noch nach der Gezeit.
+  neu: In der Adria gibt es einen amphidromen Punkt, an dem der Tidenhub gegen null geht; in seiner Nähe richtet sich der Wasserstand kaum noch nach der Gezeit.
   status: erledigt

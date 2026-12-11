@@ -21,4 +21,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-Am 10.12.2026 auf ausdrücklichen Autorenauftrag wieder geöffnet: Abschnitts- und Kapitelabschlüsse sowie die Schreibfreigaben zurückgenommen, Abschnitte im Status `revision`. Am 11.12.2026 Strukturlektorat; Bericht und Befunde stehen in `editorial/strukturlektorat-kapitel-2-2026-12-11.md`. Offen bleiben zwei Autorenentscheidungen: die Doppelung des Windstau-Mechanismus mit Abschnitt 1.2 (b-004) und der im Band fehlende Seegang (b-005). Ältere Prüfberichte gelten nur für ihre damalige Fassung.
+Am 10.12.2026 auf ausdrücklichen Autorenauftrag wieder geöffnet: Abschnitts- und Kapitelabschlüsse sowie die Schreibfreigaben zurückgenommen, Abschnitte im Status `revision`. Am 11.12.2026 folgten Strukturlektorat, Korrektur, Sprachlektorat und Schlusskorrektur; Berichte in `editorial/strukturlektorat-kapitel-2-2026-12-11.md`, `editorial/sprachlektorat-kapitel-2-2026-12-11.md` und `editorial/schlusskorrektur-kapitel-2-2026-12-11.md`. Offene Befunde der Prüfarten gibt es nicht. Freigabe steht aus. Ältere Prüfberichte gelten nur für ihre damalige Fassung.

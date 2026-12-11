@@ -43,11 +43,11 @@ Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schw
 
 Ein Pegelstand ist eine Höhenangabe über einem festgelegten Bezugsniveau. Die Stadt Venedig bezieht ihre Wasserstandsmessungen und Vorhersagen auf das **Zero Mareografico di Punta della Salute (ZMPS) 1897**. Dieses historische Null wurde aus den Messungen von 1885 bis 1909 abgeleitet. Ein gemeldeter Pegelstand ist damit keine Angabe darüber, wie tief ein Kanal oder eine Hafeneinfahrt gerade ist.
 
-Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen. Ein venezianischer Pegelwert darf nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addiert werden.
+Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der Seekarte und die des örtlichen Pegels oder der Gezeitentafel zu prüfen. Ein venezianischer Pegelwert darf nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addiert werden.
 
 ### Strömung in den Zufahrten
 
-Durch eine Lagunen- oder Flusszufahrt strömt mit Flut und Ebbe Wasser ein und aus. In den engen Querschnitten wird der Strom deutlich stärker als an der offenen Küste. Regen und Abfluss aus dem Hinterland verstärken ihn, bei starkem Wind kommt der Windstau hinzu. In den Zufahrten von Chioggia, Malamocco und Lido erreicht der Gezeitenstrom bei starkem Wind mehrere Knoten; das ist die Größenordnung der Fahrt eines Segelschiffs. Zufahrten werden deshalb mit der Tide geplant und nicht gegen einen auflandigen Starkwind.
+Durch eine Lagunen- oder Flusszufahrt strömt mit Flut und Ebbe Wasser ein und aus. In den engen Querschnitten wird der Strom deutlich stärker als an der offenen Küste. Regen und Abfluss aus dem Hinterland verstärken ihn; bei starkem Wind kommt der Windstau hinzu. In den Zufahrten von Chioggia, Malamocco und Lido erreicht der Gezeitenstrom bei starkem Wind mehrere Knoten; das ist die Größenordnung der Fahrt eines Segelschiffs. Zufahrten werden deshalb mit der Tide geplant und nicht gegen einen auflandigen Starkwind.
 
 ### Lagunenzufahrten bei wechselndem Wasserstand
 

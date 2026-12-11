@@ -29,7 +29,7 @@ Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den 
 
 ![](bild:img-die-stroemungen-der-adria-schematische-u)
 
-Eine Schwelle bei Palagruža teilt die Adria in ein nördliches und ein südliches Becken. Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt, im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar. Für die Törnplanung wichtiger ist der Jahresgang: Im Winter überwiegt ein Zustrom nach Nordwesten, im Sommer ein Ausstrom nach Südosten. Je nach Wetterlage kann einer der beiden fehlen.
+Eine Schwelle bei Palagruža teilt die Adria in ein nördliches und ein südliches Becken. Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt; im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar. Für die Törnplanung wichtiger ist der Jahresgang: Im Winter überwiegt ein Zustrom nach Nordwesten, im Sommer ein Ausstrom nach Südosten. Je nach Wetterlage kann einer der beiden Ströme fehlen.
 
 An der albanischen Küste setzt ein Küstenstrom nordwestwärts; bei Kep i Gjuhëzës dreht er nach Norden. Stärke und Verlauf sind windabhängig; bei Südostwind nimmt die Geschwindigkeit dort zu. Bei Otranto setzt der Küstenstrom im Allgemeinen südwärts.
 

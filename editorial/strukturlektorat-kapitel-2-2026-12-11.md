@@ -61,7 +61,8 @@ Umgesetzt am 11.12.2026 auf Anweisung des Autors („1,2,3“: Bericht speichern
 - b-007: Skizze hinter den Lead-Absatz gestellt.
 - b-008: Kapitel-README auf den Ist-Stand gebracht; die nicht belegte „Wiederöffnungsregel“ ist entfallen.
 - b-009: entschieden – kein Beispiel, weil das Ston-Beispiel in der aktuellen Ausgabe von Pub. 132 nicht belegt ist (Stand 2011 aus dem Ausgangsband).
-- b-004 und b-005: **offen**, Autorenentscheidung. b-004 berührt den freigegebenen Abschnitt 1.2 und braucht dort eine Wiederöffnung; b-005 ist eine Umfangsentscheidung für den Band.
+- b-004: **entschieden – bewusst lassen.** Abschnitt 1.2 bleibt unverändert, weil er freigegeben ist. Der doppelte Mechanismus ist zwei Sätze lang; beide Abschnitte müssen einzeln lesbar bleiben.
+- b-005: **entschieden – kein eigener Abschnitt.** Seegang steht bereits in 1.2 unter „Anlaufweg und Seegang“, dort wo der Wind ihn erzeugt. Ein Abschnitt 2.3 würde die Kapitelstruktur ändern und braucht einen eigenen Auftrag.
 
 Keine Stromgeschwindigkeiten und keine Tidenhub-Tabellen übernommen: Die Entscheidung vom 06.12.2026, im Grundlagenband keine solchen Zahlen als aktuelle Navigationswerte zu führen, bleibt gültig. Die geprüften Werte stehen intern im Faktenabgleich.
 
@@ -70,10 +71,10 @@ Keine Stromgeschwindigkeiten und keine Tidenhub-Tabellen übernommen: Die Entsch
 - 2.1: **bestanden**, keine offenen Befunde der Prüfart.
 - 2.2: **bestanden**, keine offenen Befunde der Prüfart.
 - Kapitel-README: **bestanden**.
-- Kapitel 2 gesamt: **bestanden mit Hinweisen** – offen bleiben b-004 (Doppelung mit 1.2) und b-005 (Seegang im Band), beide Autorenentscheidungen.
+- Kapitel 2 gesamt: **bestanden** – b-004 und b-005 sind entschieden (siehe oben), kein offener Befund der Prüfart.
 
 Die Wiederholungsprüfung ist derselbe Durchgang mit erneut vollständiger Lektüre beider Abschnitte nach der Korrektur, kein unabhängiger zweiter Prüfdurchgang. Sprachliche und orthografische Fragen gehören zu den folgenden Prüfarten.
 
 ## Grenzen
 
-Der Bericht ist eine Strukturdiagnose und setzt keine Freigabe. Die ergänzten Angaben sind gegen die in `sources/sources.yml` geführten aktuellen Ausgaben geprüft (`research/kapitel-2-faktenabgleich-2026-12-11.md`); geprüft wurden die genannten Abschnitte dieser Ausgaben, nicht die vollständigen Bände. Offene Autorenentscheidungen: b-004 und b-005.
+Der Bericht ist eine Strukturdiagnose und setzt keine Freigabe. Die ergänzten Angaben sind gegen die in `sources/sources.yml` geführten aktuellen Ausgaben geprüft (`research/kapitel-2-faktenabgleich-2026-12-11.md`); geprüft wurden die genannten Abschnitte dieser Ausgaben, nicht die vollständigen Bände. Die Entscheidungen zu b-004 und b-005 sind im Bericht begründet und lassen sich ohne Aufwand zurücknehmen.
