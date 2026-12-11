@@ -365,6 +365,15 @@ references:
   accessed: *id002
   gw:
     kind: web
+- id: src-web-bridgeinfo-rio-antirrio
+  type: webpage
+  title: 'Rio–Antirrio Bridge: technical data'
+  author:
+  - literal: Bridgeinfo.net
+  URL: https://www.bridgeinfo.net/bridge/index.php?ID=115
+  accessed: *id001
+  gw:
+    kind: web
 - id: src-web-yachtde-ionisches-meer-2020
   type: webpage
   title: 'Area info Yacht charter Greece: the Ionian Sea (18.2.2020)'
