@@ -1,0 +1,43 @@
+date: '2026-12-10'
+images:
+- section_id: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  image_id: img-tarent-capo-trionto-bauwerkschema
+  folder: chapters/01-der-golf-von-tarent-im-ueberblick/images/sec-01-02-punta-alice-und-die-westliche-golfkueste
+  caption: 'Capo Trionto: vereinfachtes Bauwerkschema nach der NGA-Ansicht (2025), nicht maßstäblich.'
+  alt: Konischer Turm mit Laterne und niedrigen Nebengebäuden; vereinfachte Darstellung der belegten Typmerkmale.
+  locator: PDF413, Caption Capo Trionto bearing156°; eigene Schemazeichnung ohne Peilungs-/Maßstabsbehauptung
+  png_sha256: de93df3cbf42cfca6b21b02b3f82f89716b47320532697a517b9576528b2b1ec
+  svg_sha256: 1828ccdb8ae2ab04b6322e1980996806ed17ffbc67bbc61e48813ceab860b3bd
+  status: draft
+- section_id: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  image_id: img-tarent-ginosa-bauwerkschema
+  folder: chapters/01-der-golf-von-tarent-im-ueberblick/images/sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  caption: 'Ginosa: Schema des in der Quelle als außer Betrieb bezeichneten Feuers, nicht maßstäblich.'
+  alt: Kantiger Turm auf zweigeschossigem Gebäudesockel; dunkle Bänder nach der historischen Monochromansicht.
+  locator: PDF414, Caption Ginosa Disused Light; Farbtöne nur als Monochrom-Kontrast, keine Anstrichbehauptung
+  png_sha256: bd64a37e78279606585664eae6e4be5c2bcf04e9ac6f8b659ee381c14e667865
+  svg_sha256: 2e8e93c3eff135d7703b9a97a419418fa2f0f6c86bb60a65579e43256af69f20
+  status: draft
+- section_id: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  image_id: img-tarent-passagio-piccolo-bauwerkschemen
+  folder: chapters/01-der-golf-von-tarent-im-ueberblick/images/sec-01-05-tarent-mar-grande-und-mar-piccolo
+  caption: 'Passagio Piccolo: Vorderfeuer links, Hinterfeuer rechts; eigene Bauwerkschemen ohne Lage- oder Größenverhältnis.'
+  alt: Links eine gestreifte Gitterpyramide auf offenem Unterbau, rechts ein massiver kantiger Turm mit schwarzen
+    Streifen.
+  locator: 'Pub131 PDF418: Front unten/Rear oben; Pub113Nov2025 PDF195 Nr10688/E2152 und10689/E2152.1; keine Gleichsetzung
+    mit allen aktuellen Richtfeuerbetriebsregeln'
+  png_sha256: f8c4c411aa099113b1eb8a769fe9374dcd04eb7e3db30a210bef50079d869710
+  svg_sha256: eab1bc07fba09b5b31e399ed558d44dc6b23c0f45bc8e89e83e25c8f1371360e
+  status: draft
+source_corrections:
+- object: Passagio Piccolo
+  finding: 'Original-PDF 418: Hinterfeuer oben, Vorderfeuer unten; Rohdateiname rear zeigt tatsächlich das Vorderfeuer.
+    Zuordnung im neuen Zweierbild korrigiert.'
+- object: Capo San Vito
+  finding: Rohfoto zeigt auffälliges Bergmassiv hinter dem Turm. Widerspruch zum flachen Küstenkontext Taranto;
+    trotz NGA-Caption nicht als Taranto-Bild verwenden. Unabhängige Ortsprüfung und geeignetes Ersatzfoto offen.
+  status: blocked_identity
+  sha256: 182babeba19a70f7e6bfc3e187de6bb3a120997b0878e5870d3b50b6aada9cb0
+  comparison_urls:
+  - https://commons.wikimedia.org/wiki/Category:Capo_San_Vito_(Taranto)
+  - https://heritage.iala.int/lighthouses/faro-di-capo-san-vito/

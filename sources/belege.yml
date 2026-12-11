@@ -1,0 +1,42 @@
+belege:
+- id: bel-foto-tarent-punta-alice-foto
+  src: src-foto-tarent-punta-alice-foto
+  claim: Dateibeschreibung und Lizenz nennen Fiorenzo Fiorenza, 2020-07-23, CC BY-SA4.0; Objektidentität am Foto
+    und NGA-Vorlage verglichen.
+  locator: 'Commons: Summary/Licensing, direkte Bilddatei; SHA256 7bda2defe69698e11141913e2091b6b2db15a356b57a8da22935ad262288cab5'
+  certainty: confirmed
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: bel-foto-tarent-yacht-und-handelshafen-foto
+  src: src-foto-tarent-yacht-und-handelshafen-foto
+  claim: Dateibeschreibung und Lizenz nennen Benjamin Smith, 2025-04-23, CC BY-SA4.0; Objektidentität am Foto und
+    NGA-Vorlage verglichen.
+  locator: 'Commons: Summary/Licensing, direkte Bilddatei; SHA256 2d3d1ad44f6ca9d095ae05cab1551cbc50db35235f9f50ff397ee0604bb3c1ba'
+  certainty: confirmed
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+- id: bel-tarent-capo-trionto-bauwerkschema
+  src: src-nga-pub131-2025
+  claim: Konischer Turm mit Laterne und niedrigen Nebengebäuden; vereinfachte Darstellung der belegten Typmerkmale.
+    Typmerkmale der Quellansicht, keine maßstäbliche oder aktuelle Bauaufnahme.
+  locator: PDF413, Caption Capo Trionto bearing156°; eigene Schemazeichnung ohne Peilungs-/Maßstabsbehauptung
+  certainty: confirmed
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: bel-tarent-ginosa-bauwerkschema
+  src: src-nga-pub131-2025
+  claim: Kantiger Turm auf zweigeschossigem Gebäudesockel; dunkle Bänder nach der historischen Monochromansicht.
+    Typmerkmale der Quellansicht, keine maßstäbliche oder aktuelle Bauaufnahme.
+  locator: PDF414, Caption Ginosa Disused Light; Farbtöne nur als Monochrom-Kontrast, keine Anstrichbehauptung
+  certainty: confirmed
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: bel-tarent-passagio-piccolo-bauwerkschemen
+  src: src-nga-pub131-2025
+  claim: Links eine gestreifte Gitterpyramide auf offenem Unterbau, rechts ein massiver kantiger Turm mit schwarzen
+    Streifen. Typmerkmale der Quellansicht, keine maßstäbliche oder aktuelle Bauaufnahme.
+  locator: 'Pub131 PDF418: Front unten/Rear oben; Pub113Nov2025 PDF195 Nr10688/E2152 und10689/E2152.1; keine Gleichsetzung
+    mit allen aktuellen Richtfeuerbetriebsregeln'
+  certainty: confirmed
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo

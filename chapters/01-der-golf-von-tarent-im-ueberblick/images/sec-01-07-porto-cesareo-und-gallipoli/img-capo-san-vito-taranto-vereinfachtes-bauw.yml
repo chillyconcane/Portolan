@@ -1,0 +1,18 @@
+id: img-capo-san-vito-taranto-vereinfachtes-bauw
+section_id: sec-01-07-porto-cesareo-und-gallipoli
+file: img-capo-san-vito-taranto-vereinfachtes-bauw.png
+caption: 'Capo San Vito (Taranto): vereinfachtes Bauwerkschema nach belegten Typmerkmalen, nicht maßstäblich.'
+alt: Weißer polygonaler Turm auf zweigeschossigem weißem Gebäude mit Terrasse; Laterne mit Galerie, niedrige Küste.
+status: approved
+ai_generated: true
+source: chat
+original_file: img-capo-san-vito-taranto-vereinfachtes-bauw.png
+original_sha256: fda16c3ce05338164454ada68920bb7368331c5a50b9c8ea67d91553a3cc7ca1
+provider: Codex, programmierte SVG-Schema
+prompt: 'Eigene schematische Bauwerkszeichnung aus belegten Typmerkmalen: weißer polygonaler Turm, 43 m, auf zweigeschossigem weißem Gebäude mit Terrasse; Laterne und Galerie. Quellen: Marina Militare Fari Nr. 3432, IALA Heritage, NGA Pub. 131 (2025), PDF-S. 422. Keine Rasterkonturen abgepaust, nicht maßstäblich, keine heutige Betriebsbestätigung.'
+run: run-001
+credit: 'Eigene Zeichnung; Grundlage: Marina Militare Fari Nr. 3432 (Capo San Vito, Taranto), IALA Heritage, NGA Pub. 131 (2025), PDF-S. 422. Nicht maßstäblich, keine heutige Betriebsbestätigung.'
+width_px: 1784
+height_px: 1240
+width_pct: 100
+position: top-center

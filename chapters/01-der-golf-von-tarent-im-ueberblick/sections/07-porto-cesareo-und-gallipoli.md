@@ -31,6 +31,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Von Capo San Vito bis Torre dell'Ovo, 15 sm ostsüdöstlich, ist die Küste überwiegend niedrig, felsig und unregelmäßig. Der Ort Roccaforzata mit seiner Burg auf einem 144 m hohen Hügel, 5 sm landeinwärts, ist von See aus gut zu erkennen. Torre dell'Ovo ist 17 m hoch und trägt eine Hütte; Torre Colimena, 11 sm östlich, ist der höchste der Türme an diesem Küstenstück. Zwischen Porto Cesareo und Gallipoli liegen zahlreiche Wracks vor der Küste, einige davon gefährlich; ihre Lage zeigt die Seekarte.
 
+![](bild:img-capo-san-vito-taranto-vereinfachtes-bauw)
+
 ### Porto Cesareo
 
 Porto Cesareo ist ein kleiner Hafen an der Südostseite einer Spitze, auf der Torre Cesareo steht, ein großer viereckiger Bau. Eine schmale Landzunge, die von Torre Squillace 1,5 sm südöstlich aus 1,2 sm nach Nordwest reicht, schützt das Becken. Die Einfahrt hat 5,0 m Wassertiefe, das Becken 1,5 bis 4,0 m. Ein Richtfeuer in 034° führt hinein: Unterfeuer Iso W 2s, Oberfeuer Oc W 3s (Stand 2025).
