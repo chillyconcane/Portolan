@@ -1,0 +1,24 @@
+[
+  [
+    4,
+    6837499,
+    "https://api.openstreetmap.org/api/0.6/map?bbox=13.556,45.448,13.5955,45.493",
+    "32d43f26e9bd728bb5ec63b1f3ea0d8637ea37247f9a27ba59869240946dd308"
+  ],
+  [
+    5,
+    13621909,
+    "https://api.openstreetmap.org/api/0.6/map?bbox=13.5955,45.448,13.635,45.493",
+    "ecb301f024ddc328aa9b0cf52c711d06aa477fc8eda812ecd20103458859da0a"
+  ],
+  [
+    6,
+    12495324,
+    "https://api.openstreetmap.org/api/0.6/map?bbox=13.556,45.493,13.5955,45.538",
+    "2343ec564daf0c06ddf83b1c64b29acddf2119aaf627650d213bdefc114a7c8d"
+  ],
+  [
+    7,
+    "HTTP Error 400: Bad Request"
+  ]
+]

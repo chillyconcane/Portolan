@@ -1,0 +1,22 @@
+[
+  [
+    0,
+    10105625,
+    "https://api.openstreetmap.org/api/0.6/map?bbox=13.476,45.448,13.556,45.493",
+    "57647687c5b2ae5fae0f64c9f20ea14e739baa5784a112d55c3321e7ffc26c7f"
+  ],
+  [
+    1,
+    "HTTP Error 400: Bad Request"
+  ],
+  [
+    2,
+    2627255,
+    "https://api.openstreetmap.org/api/0.6/map?bbox=13.476,45.493,13.556,45.538",
+    "c38dc0177d80427971c3fb608598e440a1496982506f9d05cc93a42f7afbe30b"
+  ],
+  [
+    3,
+    "HTTP Error 400: Bad Request"
+  ]
+]

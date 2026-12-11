@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    13.505,
+    45.426,
+    13.533,
+    45.447
+  ],
+  "title": "Umag · Stadthafen und ACI Marina",
+  "labels": [
+    [
+      "Umag",
+      13.523,
+      45.431,
+      "middle",
+      "main"
+    ],
+    [
+      "ACI Marina Umag",
+      13.511,
+      45.4414,
+      "middle",
+      "name"
+    ],
+    [
+      "Stadthafen",
+      13.519,
+      45.4368,
+      "middle",
+      "water"
+    ],
+    [
+      "Nordmole",
+      13.5095,
+      45.4369,
+      "middle",
+      "small"
+    ],
+    [
+      "Fl.G.5s",
+      13.508,
+      45.4353,
+      "start",
+      "light"
+    ],
+    [
+      "Fl.W.3s",
+      13.52,
+      45.4354,
+      "start",
+      "light"
+    ]
+  ],
+  "scale_sm": 0.2,
+  "leaders": [
+    [
+      13.5139,
+      45.4395,
+      13.511,
+      45.4411
+    ],
+    [
+      13.51293,
+      45.43628,
+      13.5095,
+      45.4367
+    ]
+  ],
+  "drop_lights": [
+    "2366689591",
+    "2366689595"
+  ],
+  "line2": "Skizze · Norden oben · nicht zur Navigation",
+  "line3": "© OpenStreetMap-Mitwirkende, ODbL · Abruf11.12.2026 · Feuer: Pub.113 November2025"
+}

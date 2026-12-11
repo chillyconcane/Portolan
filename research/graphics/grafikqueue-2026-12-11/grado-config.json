@@ -1,0 +1,89 @@
+{
+  "bbox": [
+    13.372,
+    45.674,
+    13.402,
+    45.694
+  ],
+  "title": "Grado · Kanäle und Stadthafen",
+  "labels": [
+    [
+      "Grado",
+      13.394,
+      45.676,
+      "middle",
+      "main"
+    ],
+    [
+      "Porto Mandracchio",
+      13.389,
+      45.6775,
+      "start",
+      "name"
+    ],
+    [
+      "Porto San Vito",
+      13.3758,
+      45.683,
+      "middle",
+      "name"
+    ],
+    [
+      "Darsena San Marco",
+      13.3866,
+      45.6856,
+      "start",
+      "name"
+    ],
+    [
+      "Canale di Belvedere",
+      13.3795,
+      45.6905,
+      "middle",
+      "water"
+    ],
+    [
+      "Canale di Grado",
+      13.395,
+      45.689,
+      "middle",
+      "water"
+    ],
+    [
+      "Lega Navale (Sitz)",
+      13.389,
+      45.6799,
+      "start",
+      "small"
+    ]
+  ],
+  "scale_sm": 0.2,
+  "leaders": [
+    [
+      13.38553,
+      45.67836,
+      13.389,
+      45.6778
+    ],
+    [
+      13.38602,
+      45.6788,
+      13.389,
+      45.6797
+    ],
+    [
+      13.38554,
+      45.68486,
+      13.3866,
+      45.6854
+    ]
+  ],
+  "drop_lights": [
+    "810284535",
+    "821292042",
+    "1347582540",
+    "1347582541"
+  ],
+  "line2": "Skizze · Norden oben · nicht zur Navigation",
+  "line3": "© OpenStreetMap-Mitwirkende, ODbL · Abruf11.12.2026 · ohne Feuerangaben"
+}
