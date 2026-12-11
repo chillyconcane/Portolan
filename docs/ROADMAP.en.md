@@ -1,6 +1,6 @@
 # Roadmap: where GhostWriter stands
 
-**GhostWriter 1.8.13 is published. 1.8.14 is prepared but not yet published. There is no separate 1.8.12 release. Further version steps are planning without commitments.**
+**GhostWriter 1.8.15 is published. There is no separate 1.8.12 release. Further version steps are planning without commitments.**
 
 This page keeps three things apart that are easily mixed up: what you get today, what is being worked on, and what is only planned. It gives no dates.
 
@@ -36,13 +36,14 @@ The full notes for each version are on the [GitHub releases page](https://github
 | **1.8.10** | Web app: delegating for large libraries, fully read evidence, correct check states, merging with draft and changed head, note and keywords on the package; update action with a clear message when access is missing |
 | **1.8.11** | Web app: creating and saving front and back matter, glossary with series comparison, editing the omnibus, locked models hidden in the browser; chapter subtitle, own font size for section text, series subtitle in the website template, visibility per chapter and section |
 | **1.8.13** | Combined release of the steps 1.8.12 and 1.8.13. Web app: insert and edit blocks in the editor, wide section page with three columns, neighbouring paragraphs, marking text and “set marker”, remarks on passages (notes list per section), “remember for later” (reminder list); chat: read the notes list per section and the reminder queue |
-| **1.8.14 · prepared, not published** | Web app: characters in the section view, collapsible tab column and draggable column widths, full backup and update in the settings, book settings and output options, faster delegating with a book tree grouped by series |
+| **1.8.14** | Web app: characters in the section view, collapsible tab column and draggable column widths, full backup and update in the settings, book settings and output options, faster delegating with a book tree grouped by series |
+| **1.8.15** | Web app: the remaining book forms (AI statement, ground rules, analysis, AI services), subsections on the wide section page, series in the breadcrumb; findings of removed sections no longer block an update; `collect --merge` without repetition; declarative PDF styles stage 1; website with feature overview and web app entry, roadmap up to 1.9.10 |
 
-The last table row records the prepared documentation version and explicitly has no published status. 1.8.13 remains the latest published release; preparing 1.8.14 creates neither a tag nor a release. There is no separate 1.8.12 release; its orders belong to 1.8.13.
+There is no separate 1.8.12 release; its orders belong to 1.8.13.
 
 ## In development
 
-1.8.14 is prepared but not yet published. Nothing beyond it is committed; further steps are listed below as planning.
+Nothing beyond 1.8.15 is committed and no further version step has been started; the next step 1.8.16 (PDF styles stage 3) and further steps are listed below as planning.
 
 ## Planned (planning, no commitment)
 
@@ -50,7 +51,10 @@ This sequence follows the latest coding queue and issue assignments checked on 5
 
 | Version | Intentions in the planning |
 |---|---|
-| **1.9.0 · Storytelling and readers** | Existing storytelling/reader plans and workflow actions for editions, checkout, images and material |
+| **1.8.16 · PDF styles stage 3** | Style selection and preview in chat and web (Q147, Q148), completion of #1027 |
+| **1.8.17 · RSS stage 1** | Library feed and public change history with at most 30 entries, volume reference and stable IDs (#1028) |
+| **1.8.18 · RSS stage 2** | Series feeds with volume reference and shared history, after stage 1 is released (#1028) |
+| **1.9.0 · Storytelling and readers, part 1** | Voice note (#644), family tree and relationship network of the characters (#645), network approvals (#958), reader circle plugin with proofreading; workflow actions for editions, checkout, images and material |
 | **1.9.1 · AI foundation and website** | AI source/foundation (#525), website index and map (#828), audiobook workflow and plugin (#1007) |
 | **1.9.2 · Claude AI** | Group 3 AI actions in the Claude app |
 | **1.9.3 · Web AI** | Group 3 AI actions in the standalone web app, import and character images |
@@ -60,6 +64,7 @@ This sequence follows the latest coding queue and issue assignments checked on 5
 | **1.9.7 · Continuity and checks** | Continuity watcher (#647), evaluation loop (#339) |
 | **1.9.8 · Prompt profiler** | Prompt profiler (#204) |
 | **1.9.9 · More clients** | Views for other clients (#555), Google AI Studio (#667) |
+| **1.9.10 · Storytelling and readers, part 2** | Variants (#646), locations map (#648), test readers (#649), rights check (#650), tension curve (#652), writing goals (#656), feedback from emails (#657), fine outline (#707), excerpt as partial edition (#713), web app offline (#61) |
 | **2.0 · Character conversation** | Stage 3 (#431) and related conversation actions |
 | **2.1 · Publishing** | “Guide” and “Publishing” plugins, trailer export in the “Film” plugin |
 | **2.2 · Appearance** | Website-theme selection in the web app (#972, planned no later than this version) |
