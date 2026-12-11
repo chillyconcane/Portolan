@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Scalea, Cirella und die Küste bis Amantea nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Vor Isola di Dino liegen Reeden nördlich und südlich der Insel, beide gegen Westwind offen.
 
 ## Kurzbeschreibung
 
-Scalea, Cirella und die Küste bis Amantea nach der Originalquelle und den genannten Ergänzungsquellen.
+Vor Isola di Dino liegen Reeden nördlich und südlich der Insel, beide gegen Westwind offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

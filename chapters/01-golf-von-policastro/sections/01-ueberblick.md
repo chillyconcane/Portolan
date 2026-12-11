@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Policastro, Scario, Sapri und Maratea nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Der Golf von Policastro hat hohe felsige Seiten und einen niedrigen sandigen Scheitel.
 
 ## Kurzbeschreibung
 
-Policastro, Scario, Sapri und Maratea nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Golf von Policastro hat hohe felsige Seiten und einen niedrigen sandigen Scheitel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
