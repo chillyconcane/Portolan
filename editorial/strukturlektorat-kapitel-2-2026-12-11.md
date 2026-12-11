@@ -18,10 +18,12 @@ Strukturell tragen nicht: das gleiche Leerziel in beiden Abschnitten; der Titel 
 
 `ausfuehrlichkeit.py`: 12 Abschnitte, Bandmedian 362 Wörter, zwei Hinweise im Band (1.3 Maestral, 2.1 Küstenströme).
 
-| Abschnitt | Wörter | Ergebnis |
+| Abschnitt | Wörter vorher | Ergebnis |
 |---|---|---|
-| 2.1 Küstenströme und regionale Unterschiede | 140 (38 % des Medians) | **strecken** – die Ausgangsbände beschreiben Dalmatien, den Kvarner, Istrien, die italienische Seite und Apulien mit Richtungen und örtlichen Werten; im Text stehen nur Albanien und Otranto |
-| 2.2 Gezeiten, Windstau und Einfahrten | 360 | **strecken** – Tidenhub-Verlauf und Strömung in den Zufahrten fehlen, obwohl beide Ausgangsbände sie belegen |
+| 2.1 Küstenströme und regionale Unterschiede | 140 (38 % des damaligen Medians 362) | **gestreckt auf 363 Wörter** – Dalmatien, Kvarner, Istrien, italienische Seite, Jahresgang und Windbezug ergänzt, mit Originalabgleich |
+| 2.2 Gezeiten, Windstau und Einfahrten | 360 | **gestreckt auf 510 Wörter** – Tidenhub, amphidromer Punkt, Windstau-Wirkung an beiden Küsten und Strömung in den Zufahrten ergänzt |
+
+Beim erneuten Lauf der Vorprüfung meldet nur noch 1.3 Maestral einen Hinweis (175 Wörter, 44 % des neuen Bandmedians 402).
 
 ## Befunde
 
@@ -48,6 +50,30 @@ Befunddatei: `editorial/strukturlektorat-kapitel-2-2026-12-11.yml`.
 
 **Kapitel 2 gesamt: bestanden mit Hinweisen**, 9 offene Hinweise. Kein Befund blockiert den Abschluss. b-004 und b-005 sind Autorenentscheidungen und vor der Kapitelfreigabe zu klären.
 
+## Korrekturschleife und Wiederholung
+
+Umgesetzt am 11.12.2026 auf Anweisung des Autors („1,2,3“: Bericht speichern, Befunde beheben, weiterprüfen):
+
+- b-001: abschnittseigene Ziele in 2.1 und 2.2.
+- b-002: 2.1 um Dalmatien (Achse vor Dugi otok und Kornat, Teilung südwestlich von Premuda), die Westküste Istriens, die italienische Gegenseite und den Jahresgang ergänzt; Scirocco und Maestral aus Kapitel 1 als Mitursache benannt; Becken an der Schwelle von Palagruža. Alle Aussagen gegen Pub. 140, Pub. 131 und Pub. 132 abgeglichen (`research/kapitel-2-faktenabgleich-2026-12-11.md`).
+- b-003: neuer Unterabschnitt „Strömung in den Zufahrten“; der ankündigende Satz im Einleitungsabsatz wurde dafür gekürzt, damit die Aussage nur einmal steht.
+- b-006: gemischte Gezeit, kleine Tidenhübe, amphidromer Punkt ergänzt; Springtide sauber erklärt.
+- b-007: Skizze hinter den Lead-Absatz gestellt.
+- b-008: Kapitel-README auf den Ist-Stand gebracht; die nicht belegte „Wiederöffnungsregel“ ist entfallen.
+- b-009: entschieden – kein Beispiel, weil das Ston-Beispiel in der aktuellen Ausgabe von Pub. 132 nicht belegt ist (Stand 2011 aus dem Ausgangsband).
+- b-004 und b-005: **offen**, Autorenentscheidung. b-004 berührt den freigegebenen Abschnitt 1.2 und braucht dort eine Wiederöffnung; b-005 ist eine Umfangsentscheidung für den Band.
+
+Keine Stromgeschwindigkeiten und keine Tidenhub-Tabellen übernommen: Die Entscheidung vom 06.12.2026, im Grundlagenband keine solchen Zahlen als aktuelle Navigationswerte zu führen, bleibt gültig. Die geprüften Werte stehen intern im Faktenabgleich.
+
+## Ergebnis nach der Korrekturschleife
+
+- 2.1: **bestanden**, keine offenen Befunde der Prüfart.
+- 2.2: **bestanden**, keine offenen Befunde der Prüfart.
+- Kapitel-README: **bestanden**.
+- Kapitel 2 gesamt: **bestanden mit Hinweisen** – offen bleiben b-004 (Doppelung mit 1.2) und b-005 (Seegang im Band), beide Autorenentscheidungen.
+
+Die Wiederholungsprüfung ist derselbe Durchgang mit erneut vollständiger Lektüre beider Abschnitte nach der Korrektur, kein unabhängiger zweiter Prüfdurchgang. Sprachliche und orthografische Fragen gehören zu den folgenden Prüfarten.
+
 ## Grenzen
 
-Der Bericht ist eine Strukturdiagnose. Er ändert kein Manuskript und setzt keine Freigabe. Die in b-002, b-003, b-006 und b-009 fehlenden Angaben stammen aus den beiden Ausgangsbänden („Stand 2011“) und sind vor einer Übernahme gegen die Originalquellen zu prüfen.
+Der Bericht ist eine Strukturdiagnose und setzt keine Freigabe. Die ergänzten Angaben sind gegen die in `sources/sources.yml` geführten aktuellen Ausgaben geprüft (`research/kapitel-2-faktenabgleich-2026-12-11.md`); geprüft wurden die genannten Abschnitte dieser Ausgaben, nicht die vollständigen Bände. Offene Autorenentscheidungen: b-004 und b-005.

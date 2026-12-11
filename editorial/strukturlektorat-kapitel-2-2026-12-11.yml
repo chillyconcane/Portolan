@@ -7,14 +7,14 @@ befunde:
   befund: '[Ziel des Abschnitts in 2.1 und 2.2] Beide Abschnitte tragen dasselbe Leerziel; es grenzt sie nicht voneinander ab. Derselbe Fehler war in Kapitel 1 b-002.'
   richtung: Je Abschnitt ein eigenes Ziel aus dem vorhandenen Inhalt.
   alt: Die revierbezogenen Zusammenhänge eigenständig und mit intern nachvollziehbaren Belegen erklären.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-03-01-kuestenstroeme
   art: aufbau
   schweregrad: mittel
   befund: '[Titel und Manuskript] Der Titel verspricht regionale Unterschiede, der Text liefert nur Albanien und Otranto. Dalmatien, Kvarner, Istrien, die italienische Seite und Apulien fehlen; die Windnamen aus Kapitel 1 kommen nicht vor, obwohl sie Stärke und Richtung steuern. Ausführlichkeit: strecken.'
   richtung: Regionen ergänzen und den Windbezug herstellen; Ergänzen ist ein Schreibauftrag mit Faktenprüfung.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: aufbau
@@ -22,7 +22,7 @@ befunde:
   befund: '[Einleitung und Lagunenzufahrten] Der Einleitungsabsatz kündigt an, wie stark die Strömung in einer Zufahrt ist, führt das aber nie aus; der Teil „Einfahrten“ behandelt nur Tiefe, nicht den Gezeitenstrom.'
   richtung: Strömung in den Zufahrten ergänzen oder den ankündigenden Satz streichen.
   alt: Wie stark die Strömung an einer bestimmten Stelle ist, hängt auch von Form und Querschnitt der Zufahrt ab.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: wiederholung
@@ -53,25 +53,25 @@ befunde:
   schweregrad: gering
   befund: '[Gezeiten und Springtide] Der Tidenhub-Verlauf fehlt: im Süden kaum messbar, nach Norden zunehmend, im Golf von Triest am größten. Springtide wird nur abstrakt erklärt.'
   richtung: Mit belegten Werten ergänzen; Ergänzen ist ein Schreibauftrag mit Faktenprüfung.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-03-01-kuestenstroeme
   art: aufbau
   schweregrad: gering
   befund: '[Manuskriptbeginn] Die Strömungsskizze steht vor dem ersten Absatz und wird im Text nicht aufgegriffen.'
   richtung: Bild nach dem Lead-Absatz stellen oder im Text darauf verweisen.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: book
   art: kontinuitaet
   schweregrad: gering
   befund: '[Kapitel-README] „Schreiben gemäß Wiederöffnungsregel gesperrt“ nennt eine Regel, die in der Programmdokumentation nicht vorkommt; der offene Rest ist nicht benannt. Der Absatz steht wortgleich in den READMEs von Kapitel 2, 3 und 4.'
   richtung: Ist-Stand und offene Punkte knapp benennen.
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: aufbau
   schweregrad: gering
   befund: '[Windstau und Seiche] Die Seiche wird erklärt, aber ohne Beispiel; der Ostband nennt den Kanal Malog Stona bei Ston mit bis zu 2 m Wasserstandsänderung.'
   richtung: Beispiel aufnehmen oder bewusst weglassen.
-  status: offen
+  status: entschieden

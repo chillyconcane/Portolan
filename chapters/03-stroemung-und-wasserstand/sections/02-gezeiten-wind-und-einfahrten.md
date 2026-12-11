@@ -13,27 +13,29 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die revierbezogenen Zusammenhänge eigenständig und mit intern nachvollziehbaren Belegen erklären.
+Gezeiten, Windstau und Seiche als Ursachen wechselnder Wasserstände unterscheiden und daraus die verfügbare Tiefe in Häfen und Zufahrten ableiten.
 
 ## Kurzbeschreibung
 
-Gezeiten, Windstau und Seiche; Höhenbezüge und verfügbare Tiefe in Häfen und Lagunenzufahrten.
+Gezeiten, Windstau und Seiche; Höhenbezüge sowie Strömung und verfügbare Tiefe in Häfen und Lagunenzufahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe research/zusammenfuehrung.md.
+Siehe research/zusammenfuehrung.md; Originalabgleich der Aussagen: research/kapitel-2-faktenabgleich-2026-12-11.md.
 
 ## Manuskript
 
-In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand. Durch die Lagunenzufahrten strömt mit Flut und Ebbe Wasser ein und aus. Wie stark die Strömung an einer bestimmten Stelle ist, hängt auch von Form und Querschnitt der Zufahrt ab. Die Verhältnisse einer einzelnen Einfahrt lassen sich deshalb nicht auf die gesamte Küste übertragen.
+In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand. Für die Törnplanung zählt, welche Tiefe in einem Hafen oder einer Zufahrt tatsächlich verfügbar ist; die Verhältnisse einer einzelnen Einfahrt lassen sich nicht auf die gesamte Küste übertragen.
 
 ### Gezeiten und Springtide
 
-Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. Um Neu- und Vollmond verstärken sich deren Wirkungen. Gezeiten mit besonders großem Unterschied zwischen Hoch- und Niedrigwasser heißen **Springtiden**. In der nördlichen Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen und Zufahrten aus.
+Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. In der Adria folgen meist zwei Hoch- und zwei Niedrigwasser aufeinander, deren Höhen sich deutlich unterscheiden; zeitweise wird die Gezeit eintägig. Die Tidenhübe sind klein; an der Ostküste betragen sie bei Springtide nur wenige Dezimeter. An einem amphidromen Punkt in der Adria geht der Tidenhub gegen null; in seiner Nähe richtet sich der Wasserstand kaum noch nach der Gezeit.
+
+Um Neu- und Vollmond wirken Mond und Sonne in dieselbe Richtung; der Unterschied zwischen Hoch- und Niedrigwasser wird dann größer. Solche Gezeiten heißen **Springtiden**. In der nördlichen Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen und Zufahrten aus.
 
 ### Windstau und Seiche
 
-Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide. Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau. Trifft dieser auf einen hohen astronomischen Wasserstand, kann die Hochwassergefahr zunehmen.
+Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide. Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau. Bei starkem Süd- bis Südostwind kann der Wasserstand in Venedig um nahezu zwei Meter steigen. Ablandiger Wind senkt ihn dagegen an der Ostküste und auf der Leeseite der Inseln.
 
 Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**. Sie kann sich mit der astronomischen Tide überlagern und auch nach dem Abklingen des Windes hohe Wasserstände mitverursachen. Im Adriabecken treten dabei Längs- und Querschwingungen auf.
 
@@ -42,6 +44,10 @@ Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schw
 Ein Pegelstand ist eine Höhenangabe über einem festgelegten Bezugsniveau. Die Stadt Venedig bezieht ihre Wasserstandsmessungen und Vorhersagen auf das **Zero Mareografico di Punta della Salute (ZMPS) 1897**. Dieses historische Null wurde aus den Messungen von 1885 bis 1909 abgeleitet. Ein gemeldeter Pegelstand ist damit keine Angabe darüber, wie tief ein Kanal oder eine Hafeneinfahrt gerade ist.
 
 Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen. Einen venezianischen Pegelwert darf man nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addieren.
+
+### Strömung in den Zufahrten
+
+Durch eine Lagunen- oder Flusszufahrt strömt mit Flut und Ebbe Wasser ein und aus. In den engen Querschnitten wird der Strom deutlich stärker als an der offenen Küste. Regen und Abfluss aus dem Hinterland verstärken ihn, bei starkem Wind kommt der Windstau hinzu. In den Zufahrten von Chioggia, Malamocco und Lido erreicht der Gezeitenstrom bei starkem Wind mehrere Knoten; das ist die Größenordnung der Fahrt eines Segelschiffs. Zufahrten werden deshalb mit der Tide geplant und nicht gegen einen auflandigen Starkwind.
 
 ### Lagunenzufahrten bei wechselndem Wasserstand
 
