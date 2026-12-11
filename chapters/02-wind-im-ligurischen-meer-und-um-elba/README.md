@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Vorherrschender Nordwest im Ligurischen Meer, Libeccio, Scirocco und Tramontana, Genua-Tief, Land- und Seewinde, Gewitter im Spätsommer.
+Wind im Ligurischen Meer und um Elba: Überblick, Riviera und Genua, Golf von La Spezia und Versilia, Toskanische Küste und Elba, Genua-Tief und Nebel.
 
 ## Ziel des Kapitels
 
-Wind im Ligurischen Meer und um Elba so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Wind im Ligurischen Meer und um Elba so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -25,4 +25,4 @@ Wind im Ligurischen Meer und um Elba so beschreiben, dass der Skipper den Abschn
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte beginnen mit dem Überblick und führen über Riviera und Genua, Golf von La Spezia und Versilia, Toskanische Küste und Elba, Genua-Tief bis Nebel. Im Ligurischen Meer und im Golf von Genua kommt der Wind fast das ganze Jahr überwiegend aus NW; an der Küste lenken Berge und Täler ihn örtlich ab.

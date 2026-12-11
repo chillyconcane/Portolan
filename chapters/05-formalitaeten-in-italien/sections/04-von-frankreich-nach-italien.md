@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt die Einreise von Frankreich nach Italien und die daraus folgenden Pflichten für den Skipper.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Frankreich und Italien gehören zur EU und zum Schengen-Raum; wer von Menton nach Ventimiglia segelt, passiert keine Schengen-Außengrenze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

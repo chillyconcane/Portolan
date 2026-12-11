@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wetterberichte und die daraus folgenden Regeln für die Navigation.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+*Italien.** Den Seewetterbericht Meteomar gibt der Wetterdienst der Luftwaffe (Aeronautica Militare) heraus; im Internet steht er auf meteoam.it.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt beschreibt die Windverhältnisse bei Genua-Tief und ihre Wirkung auf Ansteuerung und Liegeplatz.
 
 ## Kurzbeschreibung
 
-Vorherrschender Nordwest im Ligurischen Meer, Libeccio, Scirocco und Tramontana, Genua-Tief, Land- und Seewinde, Gewitter im Spätsommer.
+Das Revier liegt dort, wo sich das bekannteste Tief des Mittelmeers bildet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

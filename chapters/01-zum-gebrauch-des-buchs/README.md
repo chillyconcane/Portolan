@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von der französischen Grenze nach Südosten, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Zum Gebrauch des Buchs: Überblick, Vorlagen, Darstellung und Was nicht im Buch steht.
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Zum Gebrauch des Buchs so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -23,4 +23,4 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte beginnen mit dem Überblick und führen über Vorlagen, Darstellung bis Was nicht im Buch steht. Der Band beschreibt die italienische Küste von der französischen Grenze bei Ventimiglia bis zum Monte Argentario, in dieser Reihenfolge.

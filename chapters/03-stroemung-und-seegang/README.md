@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Wasserstandsschwankungen bei Wind, Seegang bei Libeccio, Strömung im Kanal von Piombino.
+Strömung und Seegang: Wasserstand, Strom, Secche della Meloria und Seegang.
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Strömung und Seegang so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -23,4 +23,4 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte führen von Wasserstand über Strom, Secche della Meloria bis Seegang. Gezeiten, Gezeitenströme und Oberflächenströme sind im Revier im Allgemeinen unbedeutend. Den Wasserstand verändern vor allem Wind und Luftdruck.

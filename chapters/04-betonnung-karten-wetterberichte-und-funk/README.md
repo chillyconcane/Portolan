@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Betonnung, Karten, Wetterberichte und Funk: Seezeichen, Leuchtfeuer, Pflichtwege im Golf von La Spezia, Seekarten, Wetterberichte und Funk.
 
 ## Ziel des Kapitels
 
-Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Betonnung, Karten, Wetterberichte und Funk so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -25,4 +25,4 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte führen von Seezeichen über Leuchtfeuer, Pflichtwege im Golf von La Spezia, Seekarten, Wetterberichte bis Funk. An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, gerechnet in Richtung des Einlaufens.

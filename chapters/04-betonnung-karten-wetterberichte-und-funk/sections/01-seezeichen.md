@@ -13,16 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seezeichen und die daraus folgenden Regeln für die Navigation.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, gerechnet in Richtung des Einlaufens.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
 An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, gerechnet in Richtung des Einlaufens.
+
+Für die Einfahrt gilt: Die Farbe der Tonnen zeigt die Seite des Fahrwassers in Einlaufrichtung, nicht die Himmelsrichtung. Bei der Ansteuerung von See her bleibt rot an Backbord und grün an Steuerbord; in engen Hafenbecken kann die Betonnung nach dem Einlaufen in den Hafen wechseln. Die Karte und die Hafenordnung bleiben maßgeblich.

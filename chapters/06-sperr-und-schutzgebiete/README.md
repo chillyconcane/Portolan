@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Portofino, Cinque Terre, Secche della Meloria), Nationalpark Toskanischer Archipel mit gesperrten Inseln, Walschutzgebiet Pelagos.
+Sperr- und Schutzgebiete: Toskanischer Archipel, Schutzgebiete an der Küste, Militärische Gebiete und Weitere Hindernisse.
 
 ## Ziel des Kapitels
 
-Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Das Kapitel beschreibt Sperr- und Schutzgebiete so, dass der Skipper die Bedingungen im Revier selbst einschätzen und die Route planen kann.
 
 ## Abschnitte
 
@@ -23,4 +23,4 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Die Abschnitte führen von Toskanischer Archipel über Schutzgebiete an der Küste, Militärische Gebiete bis Weitere Hindernisse. Die Inseln des Archipels liegen zwischen der Ostküste Korsikas und dem italienischen Festland; die Durchfahrten zwischen ihnen sind breit und tief.
