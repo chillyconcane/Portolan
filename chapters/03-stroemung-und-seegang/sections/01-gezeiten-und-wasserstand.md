@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 
 ## Manuskript
 

@@ -1,0 +1,330 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-tyrrhenisches-meer
+  name: Tyrrhenisches Meer
+  aliases:
+  - Tyrrhenian Sea
+  - Tyrrhenische Meer
+  kind: See
+  short: Das Tyrrhenische Meer ist der Seeraum zwischen Italien, Sizilien, Sardinien und Korsika.
+  sections:
+  - sec-02-05-wetterzeichen-an-der-meerenge
+  - sec-04-05-wetterberichte
+  position:
+    lat: 39.5
+    lon: 13.5
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-latium
+  name: Latium
+  aliases:
+  - Lazio
+  kind: Region
+  short: Latium ist die Küstenregion zwischen Toskana und Kampanien.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-02-02-latium
+  - sec-03-03-kuestenstrom
+  - sec-04-04-seekarten
+  position:
+    lat: 41.5
+    lon: 12.5
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-civitavecchia
+  name: Civitavecchia
+  aliases: []
+  kind: Stadt und Hafen
+  short: Civitavecchia ist der Haupthafen der römischen Küste.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-02-latium
+  - sec-02-05-wetterzeichen-an-der-meerenge
+  - sec-03-03-kuestenstrom
+  - sec-03-06-seegang
+  - sec-04-03-verkehrstrennungsgebiete
+  - sec-04-06-funk
+  position:
+    lat: 42.0938
+    lon: 11.7922
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-tiberm-ndung
+  name: Tibermündung
+  aliases:
+  - Fiumicino
+  - Tevere
+  kind: Flussmündung
+  short: Die Tibermündung bei Fiumicino bildet eine flache, strömungsreiche Küstenecke.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-03-kuestenstrom
+  - sec-03-06-seegang
+  position:
+    lat: 41.77
+    lon: 12.23
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-anzio
+  name: Anzio
+  aliases: []
+  kind: Stadt und Hafen
+  short: Anzio liegt an einer offenen Reede südlich von Rom.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-06-seegang
+  position:
+    lat: 41.447
+    lon: 12.628
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-circeo
+  name: Capo Circeo
+  aliases:
+  - Circeo
+  kind: Kap
+  short: Capo Circeo schließt die Bucht von Terracina nach Süden ab.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.235
+    lon: 13.09
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-pontinische-inseln
+  name: Pontinische Inseln
+  aliases:
+  - Isole Pontine
+  kind: Inselgruppe
+  short: Die Pontinischen Inseln liegen vor der Küste zwischen Circeo und Gaeta.
+  sections:
+  - sec-03-04-pontinische-inseln
+  - sec-03-06-seegang
+  - sec-06-01-meeresschutzgebiete
+  - sec-06-04-fischerei
+  position:
+    lat: 40.9
+    lon: 13.1
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-golf-von-gaeta
+  name: Golf von Gaeta
+  aliases:
+  - Golfo di Gaeta
+  kind: Golf
+  short: Der Golf von Gaeta öffnet sich zwischen Circeo und dem Golf von Neapel.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-02-latium
+  - sec-06-03-sperrgebiete-und-hindernisse
+  position:
+    lat: 41.2
+    lon: 13.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-golf-von-neapel
+  name: Golf von Neapel
+  aliases:
+  - Golfo di Napoli
+  kind: Golf
+  short: Der Golf von Neapel umfasst Ischia, Procida, Pozzuoli, Neapel und Sorrent.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-03-golf-von-neapel-und-salerno
+  - sec-04-04-seekarten
+  position:
+    lat: 40.7
+    lon: 14.2
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-ischia
+  name: Ischia
+  aliases: []
+  kind: Insel
+  short: Ischia ist die größte Insel im Golf von Neapel.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-04-seekarten
+  - sec-06-02-heutige-meeresschutzgebiete
+  position:
+    lat: 40.73
+    lon: 13.95
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capri
+  name: Capri
+  aliases: []
+  kind: Insel
+  short: Capri liegt am Südrand des Golfs von Neapel.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-06-02-heutige-meeresschutzgebiete
+  - sec-06-04-fischerei
+  position:
+    lat: 40.55
+    lon: 14.23
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-amalfik-ste
+  name: Amalfiküste
+  aliases:
+  - Costiera Amalfitana
+  kind: Küste
+  short: Die Amalfiküste zieht sich von Positano über Amalfi nach Salerno.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.63
+    lon: 14.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-salerno
+  name: Salerno
+  aliases: []
+  kind: Stadt und Hafen
+  short: Salerno ist der große Hafen am Nordende des Golfs von Salerno.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-03-golf-von-neapel-und-salerno
+  - sec-02-05-wetterzeichen-an-der-meerenge
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-06-seegang
+  position:
+    lat: 40.68
+    lon: 14.76
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-cilento
+  name: Cilento
+  aliases: []
+  kind: Küste
+  short: Der Cilento ist die dünn besiedelte Küste südlich von Salerno.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-02-leuchtfeuer
+  - sec-06-01-meeresschutzgebiete
+  - sec-06-02-heutige-meeresschutzgebiete
+  - sec-06-03-sperrgebiete-und-hindernisse
+  - sec-06-04-fischerei
+  position:
+    lat: 40.25
+    lon: 15.0
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-golf-von-policastro
+  name: Golf von Policastro
+  aliases:
+  - Golfo di Policastro
+  kind: Golf
+  short: Der Golf von Policastro liegt zwischen Cilento und Kalabrien.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-06-seegang
+  position:
+    lat: 40.05
+    lon: 15.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-kalabrien
+  name: Kalabrien
+  aliases:
+  - Calabria
+  kind: Region
+  short: Kalabrien bildet den südwestlichen Abschluss der tyrrhenischen Küste.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-02-04-kalabrien
+  - sec-02-05-wetterzeichen-an-der-meerenge
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-02-carrobio
+  - sec-03-05-strasse-von-messina-kalabrische-seite
+  - sec-03-06-seegang
+  - sec-04-04-seekarten
+  - sec-04-05-wetterberichte
+  - sec-04-06-funk
+  - sec-05-02-behoerden
+  - sec-06-02-heutige-meeresschutzgebiete
+  position:
+    lat: 39.0
+    lon: 16.0
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-stra-e-von-messina
+  name: Straße von Messina
+  aliases:
+  - Stretto di Messina
+  kind: Meerenge
+  short: Die Straße von Messina trennt Kalabrien von Sizilien.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-04-kalabrien
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-02-carrobio
+  - sec-03-03-kuestenstrom
+  - sec-03-04-pontinische-inseln
+  - sec-03-05-strasse-von-messina-kalabrische-seite
+  - sec-03-06-seegang
+  - sec-04-03-verkehrstrennungsgebiete
+  - sec-04-04-seekarten
+  - sec-04-06-funk
+  - sec-05-01-ueberblick
+  - sec-05-05-gebuehren-und-steuern
+  - sec-06-03-sperrgebiete-und-hindernisse
+  - sec-06-04-fischerei
+  position:
+    lat: 38.25
+    lon: 15.6
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-spartivento
+  name: Capo Spartivento
+  aliases: []
+  kind: Kap
+  short: Capo Spartivento ist der Südpunkt der kalabrischen Westküste.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.925
+    lon: 16.06
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an de
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die im Abschnitt genannten Wetterquellen.
 
 ## Manuskript
 

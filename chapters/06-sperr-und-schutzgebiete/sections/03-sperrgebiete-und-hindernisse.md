@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind die im Abschnitt genannten staatlichen und regionalen Schutzgebietsquellen sowie die Vorlage.
 
 ## Manuskript
 
