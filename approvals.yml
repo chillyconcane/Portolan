@@ -48,3 +48,10 @@ entries:
   by: chillyconcane
   commit: d120111e198a362d32bab8be7ba86cb74ac4a909
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-kos-harbor-aufnahme-aus-der-quellenpubli
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: cdb678d4e7e086680f51602245c69fd80609880d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=691f832f15e80a39d04c1953cad5231c5e9632ab731521c4c832bdc63271a310
