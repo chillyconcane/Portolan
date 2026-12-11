@@ -25,6 +25,6 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, gerechnet in Richtung des Einlaufens.
+An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, bezogen auf die in der Karte angegebene Betonnungsrichtung.
 
-Für die Einfahrt gilt: Die Farbe der Tonnen zeigt die Seite des Fahrwassers in Einlaufrichtung, nicht die Himmelsrichtung. Bei der Ansteuerung von See her bleibt rot an Backbord und grün an Steuerbord; in engen Hafenbecken kann die Betonnung nach dem Einlaufen in den Hafen wechseln. Die Karte und die Hafenordnung bleiben maßgeblich.
+An Hafeneinfahrten verläuft die Betonnungsrichtung in der Regel von See zum Hafen. Abweichungen sind der amtlichen Karte und der Hafenordnung zu entnehmen.

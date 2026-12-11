@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Not- und Anrufkanal ist UKW-Kanal 16. Größere Häfen wie Genua, La Spezia und Livorno haben eigene Hafenkanäle, die bei den Häfen stehen. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
+Not- und Anrufkanal ist UKW-Kanal 16. Die örtlichen Hafenkanäle für Genua, La Spezia und Livorno sind den aktuellen Hafeninformationen zu entnehmen. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
 
 ### Für die Recherche verwendete Quellen
 
