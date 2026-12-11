@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Vado gliedert sich in Außenreede, Hafen und Offshoreleitungsterminal. Im Winter können heftige Nordostwinde, ebenso starker Südwestwind, den Umschlag unterbrechen. Vor Savonas Zufahrt bestehen weit reichende Anker-, Stopp- und Fischereiverbote, ergänzt durch Leitungen und Schutzflächen. Varazze liegt weiter nordöstlich unter Monte Grosso und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen westlich der Stadt. Die NGA nennt bei Ortskenntnis 11 m über Sand vor dem Ort. Ein historisches Wrack mit umgebender Verbotsfläche liegt südöstlich Punta dell’Aspera. Die Reeden stehen unter der Savona-Verkehrsüberwachung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.11–10.14, S. 206, 211]
+Vor Savonas Zufahrt bestehen weit reichende Anker-, Stopp- und Fischereiverbote, ergänzt durch Leitungen und Schutzflächen.
+
+Vado gliedert sich in Außenreede, Hafen und Offshoreleitungsterminal. Im Winter können heftige Nordostwinde, ebenso starker Südwestwind, den Umschlag unterbrechen.
+
+Varazze liegt weiter nordöstlich unter Monte Grosso und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen westlich der Stadt. Die NGA nennt bei Ortskenntnis 11 m über Sand vor dem Ort. Ein historisches Wrack mit umgebender Verbotsfläche liegt südöstlich Punta dell’Aspera. Die Reeden stehen unter der Savona-Verkehrsüberwachung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.11–10.14, S. 206, 211]
