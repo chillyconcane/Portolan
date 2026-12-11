@@ -3999,3 +3999,81 @@ auftraege:
     aenderungsstatus: aenderung_gespeichert
     fachstatus: offen
     abschnitt: sec-05-01-einreise-und-papiere
+- id: np-20261210-enautika-jahresmeldung
+  datum: '2026-12-10'
+  thema: 'Kroatien: e-Nautika-Jahresmeldung von Erstaufnahme und Grenzabfertigung trennen'
+  ausloeser: Beim fachlichen Nachlauf Kvarner Kapitel 1 die unpräzise Wiederankunftsformulierung anhand der MMPI-Anleitung
+    eingegrenzt. Nationaler Anwendungsbereich kann weitere Adria-Bände betreffen; dortige Buchtexte noch nicht geprüft.
+  herkunftsbaende:
+  - buch/test-kvarner
+  quellen:
+  - mmpi-enautika-anleitung-2023
+  fundstellen:
+  - 'MMPI eNautikaENG, Juli 2023, PDF-S. 1: Meldung einmal für das laufende Jahr; Erstmeldung persönlich, Folgejahre
+    elektronisch.'
+  - https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%207_23/eNautikaENG%2021-7_23.pdf
+  geltungsbereich: Kroatische Ankunftsmeldung ausländischer Yachten/Boote im ausgewiesenen Anwendungsbereich; keine
+    Grenz- oder Zollabfertigung und keine pauschale Pflicht bei jedem erneuten Anlauf.
+  abgrenzung: Sechs weitere Bände sind Prüfkandidaten, keine bestätigten Fehler. Keine neuen lokalen Buchkopien
+    nur für Vormerkungen; keine automatische Übernahme, Freigabe oder Veröffentlichung.
+  baende:
+  - buchbranch: buch/das-revier-im-ueberblick
+    titel: Das Revier im Überblick
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
+  - buchbranch: buch/test-golf-von-triest-slowenien-und-westistrien
+    titel: Golf von Triest, Slowenien und Westistrien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
+  - buchbranch: buch/test-kvarner
+    titel: Kvarner
+    serie: ser-revier-adria
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_gespeichert
+    restfrage: Jahresmeldepräzisierung im Entwurf gespeichert, nicht übernommen; konkrete Yachtabfertigung und nationale
+      Restverfahren bleiben b-005. Kein vollständiger EU-/Grenz-/Zollabgleich.
+    pruefdatum: '2026-12-10'
+    gepruefter_commit: 4215455065bbd46400d0fe1fb804c3c7218a8b21
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1884
+    bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md
+    abschnitt: sec-01-01-ueberblick
+  - buchbranch: buch/test-norddalmatien
+    titel: Norddalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
+  - buchbranch: buch/test-mitteldalmatien
+    titel: Mitteldalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
+  - buchbranch: buch/test-sueddalmatien
+    titel: Süddalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
+  - buchbranch: buch/test-dubrovnik-und-montenegro
+    titel: Dubrovnik und Montenegro
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Am tatsächlichen Buchtext prüfen, ob e-Nautika-Jahresmeldung, persönliche Erstaufnahme und Grenz-/Zollabfertigung
+      richtig getrennt sind; keine Lücke allein aus Serienzuordnung ableiten. Allgemeine Angaben möglichst im Grundlagenband,
+      örtliche Ausnahmen erhalten.
