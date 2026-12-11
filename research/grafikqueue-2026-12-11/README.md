@@ -72,6 +72,10 @@ Erledigt mit `img-vts-gebiet-brindisi-grundpolygon-nach-de` im Band `buch/test-a
 
 Erledigt mit `img-vts-gebiet-bari-grundpolygon-nach-dem-de` im Band `buch/test-apulien`, Abschnitt 5.5. Eigene Karte des VTS-Grundpolygons nach DM 10.05.2011 (Gazzetta Ufficiale n. 118/2011), Küstenlinie aus OpenStreetMap/ODbL (abgerufen 11.12.2026). Der aktuelle Betriebsstatus bleibt ausdrücklich unbestätigt; keine Stilllegung behauptet. Bildfreigabe 11.12.2026.
 
+## Bildvorgabe Übersichtsskizzen
+
+Auf Anweisung vom 11.12.2026 zeigen Übersichtsskizzen nur wenige markante Leuchtfeuer, nicht alle Feuer des Abschnitts. Die sechs Norddalmatien-Übersichten in #1250 zeigen je zwei bis drei ausgewählte Orientierungsfeuer; die neuen VTS-Karten enthalten bewusst keine Feuerangaben.
+
 ## Prüfungen und Korrekturen
 
 Alle14 Buchpakete bestanden die Projekt-Strukturprüfung; neue Bildmetadaten und Belegschemata geprüft. Prüfberichte liegen je Band bei. Bestehende Manuskripttexte der 40 Entwürfe, Abschnitts-/Kapitelabschlüsse und Textfreigaben unverändert; die drei nachträglich abgeschlossenen Bilder sind in ihre Abschnitte eingebunden. Technische Strukturprüfung ist keine Bildfreigabe und keine neue Gesamtprüfung der Bücher.
