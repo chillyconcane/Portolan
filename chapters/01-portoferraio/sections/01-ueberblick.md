@@ -24,4 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend. Die Stadt bleibt bei seewärtiger Annäherung hinter ihrer Halbinsel verborgen, während Forte Falcone und Forte Stella sichtbar sind. Die alte Darsena besitzt laut Vorlage 12 m in der Mitte und rund 4 m an ihren Rändern; die Fähranlagen liegen gesondert. Auf der Außenreede kann heftiger Nordwind schwere See erzeugen. Der weiche Schlamm bietet schlechten Halt, sodass Fahrzeuge besonders bei Südostwind schleppen können. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.38–10.39, S. 240–241]
+Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend. Die Stadt bleibt bei seewärtiger Annäherung hinter ihrer Halbinsel verborgen, während Forte Falcone und Forte Stella sichtbar sind. Die alte Darsena besitzt laut Vorlage 12 m in der Mitte und rund 4 m an ihren Rändern; die Fähranlagen liegen gesondert.
+
+Auf der Außenreede kann heftiger Nordwind schwere See erzeugen. Der weiche Schlamm bietet schlechten Halt, sodass der Anker besonders bei Südostwind über Grund gezogen werden kann. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.38–10.39, S. 240–241]
