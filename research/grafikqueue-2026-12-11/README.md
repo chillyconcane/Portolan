@@ -1,6 +1,6 @@
 # Grafikqueue: Produktionsprotokoll11.12.2026
 
-29 neue Bildentwürfe in14 Buch-Änderungspaketen gespeichert:24 unveränderte NGA-Fotokandidaten,2 eigene Bauwerkschemen und3 eigene Ortsskizzen. Keine Manuskripteinfügung, keine Bildfreigabe und keine Übernahme.
+29 neue Bildentwürfe in14 Buch-Änderungspaketen gespeichert:24 unveränderte NGA-Fotokandidaten,2 eigene Bauwerkschemen und3 eigene Ortsskizzen. Am 11.12.2026 wurden alle 40 offenen Bildentwürfe der Grafikqueue auf ausdrückliche Anweisung im Chat freigegeben. Keine Manuskripteinfügung der 40 Entwürfe, keine Übernahme.
 
 ## Neue Änderungspakete
 
@@ -29,19 +29,11 @@ Jedes Paket enthält Quellenfundstellen, Bildnachweise, Metadaten und Prüfberic
 - Norddalmatien: PR1250, sechs Übersichts-Entwürfe; elf dargestellte Feuer anhand Original Pub113 November2025 bereits geprüft. Die pauschale ältere Queue-Notiz „Feuer ungeprüft“ ist für diesen dokumentierten Umfang überholt.
 - Rt Zub: im aktuellen Istrien-Buch bereits approved vorhanden; alte offene Kommentarzeile ist überholt. Keine Dublette produziert und keine neue Freigabe erteilt.
 
-## Noch nicht produziert: sieben Aufträge
-
-### Capo San Vito, Taranto
-
-NGA-Rohmotiv mit Bergmassiv passt nicht sicher zu Taranto. Neuer Commons-Kandidat nach Sichtprüfung ebenfalls ungeeignet: zeigt Marineschul-Eingang statt Leuchtturm. Nächster konkreter Schritt: Echtes, unabhängig identifiziertes Taranto-Leuchtturmfoto beschaffen oder aus widerspruchsfrei belegten Bauwerksmerkmalen eigene Zeichnung herstellen.
-
-- [Quellenfundstelle](https://commons.wikimedia.org/wiki/File:Taranto_-_Faro_di_Capo_San_Vito_-_2023-09-29_09-45-49_001.jpeg)
-- [Quellenfundstelle](https://www.marina.difesa.it/media-cultura/editoria/notiziario/Documents/2019/ottobre/unico.pdf)
+## Verbleibende Aufträge: vier
 
 ### Islets off SW Ibiza from S
 
 Eine neue Küstensilhouette benötigt Sichtpunkt, Inselreihenfolge und belegte Höhen; NGA-Vektoransicht darf nicht abgepaust werden. Nächster konkreter Schritt: Geografisch belegte Südansicht mit OSM und belastbaren Höhen-/Ansichtsquellen konstruieren; geografische Zuordnung zum Abschnitt2.2 bestätigen.
-
 
 ### Zonierung AMP Pelagische Inseln
 
@@ -50,20 +42,6 @@ Amtlicher Karten-PDF-Download und Disciplinare2026 gefunden; Veröffentlichungsr
 - [Quellenfundstelle](https://www.ampisolepelagie.it/zonazione/)
 - [Quellenfundstelle](https://www.ampisolepelagie.it/wp-content/uploads/2026/02/Zonazione_AMP_Isole_Pelagie.pdf)
 - [Quellenfundstelle](https://www.ampisolepelagie.it/wp-content/uploads/2026/06/disciplinare_2026_MASE.pdf)
-
-### Brindisi VTS
-
-Grundpolygon2011 bekannt. Zeitweilige Nichtverfügbarkeit wird für27.11.2026 gemeldet; amtliche aktuelle Betriebs- und Berichtigungsunterlagen fehlen. Nächster konkreter Schritt: Aktuelles amtliches VTS-Handbuch sowie Aufhebung/Status der Meldung585/26 prüfen; keine heutige Stilllegung aus Sekundärspiegeln behaupten.
-
-- [Quellenfundstelle](https://www.gazzettaufficiale.it/eli/gu/2011/05/23/118/sg/pdf)
-- [Quellenfundstelle](https://navtex.online/messages/313667?text-only=1)
-
-### Bari VTS
-
-Grundpolygon2011 bekannt, aktuelle amtliche Betriebsunterlagen nicht vollständig geprüft. Frühere Suchzuordnung des Hinweises21/38/26 zu Bari war zu weitgehend. Nächster konkreter Schritt: Aktuelles amtliches VTS-Handbuch und Berichtigungsstand beschaffen. Admiralty50/26 getrennt lesen:21/38/26 steht beim Alassio-Port-Abschnitt; anschließend folgt ADRIREP mit VTS-Bari-Kontakt, kein daraus belegter Bari-Polygonwechsel.
-
-- [Quellenfundstelle](https://www.gazzettaufficiale.it/eli/gu/2011/05/23/118/sg/pdf)
-- [Quellenfundstelle](https://msi.admiralty.co.uk/NoticesToMariners/DownloadFile?batchId=c0f69c85-70bc-4ae9-bf73-e12d8d319176&fileName=50wknm26.pdf&frequency=Weekly&mimeType=application%2Fpdf)
 
 ### Durrës from SSW
 
@@ -78,12 +56,28 @@ Queue-Zuordnung Argolischer Golf ist falsch; Objekt Gerakas/Ierakas liegt in Lak
 - [Quellenfundstelle](https://gtp.gr/PortPage.asp?id=9623)
 - [Quellenfundstelle](https://www.visitpeloponnese.com/en/prdct/port-gerakas)
 
+## Nachträglich abgeschlossen (11.12.2026)
+
+Drei der sieben offenen Produktionsaufträge wurden am 11.12.2026 mit eigenen, aus amtlichen Quellen programmierten Zeichnungen abgeschlossen. Die Bilder sind freigegeben und in den jeweiligen Abschnitt eingebunden; die Queue-Häkchen bleiben bis zur Übernahme offen.
+
+### Capo San Vito, Taranto
+
+Erledigt mit `img-capo-san-vito-taranto-vereinfachtes-bauw` im Band `buch/test-golf-von-tarent`, Abschnitt 1.7. Eigene schematische Bauwerkszeichnung aus den belegten Typmerkmalen: weißer polygonaler Turm, 43 m, auf zweigeschossigem weißen Gebäude mit Terrasse. Quellen: Marina Militare Fari Nr. 3432, IALA Heritage, NGA Pub. 131 (2025), PDF-S. 422. Keine Rasterkonturen abgepaust; nicht maßstäblich, keine heutige Betriebsbestätigung. Bildfreigabe 11.12.2026.
+
+### Brindisi VTS
+
+Erledigt mit `img-vts-gebiet-brindisi-grundpolygon-nach-de` im Band `buch/test-apulien`, Abschnitt 3.3. Eigene Karte des VTS-Grundpolygons nach DM 10.05.2011 (Gazzetta Ufficiale n. 118/2011), Küstenlinie aus OpenStreetMap/ODbL (abgerufen 11.12.2026). Der aktuelle Betriebsstatus bleibt ausdrücklich unbestätigt; keine Stilllegung behauptet. Bildfreigabe 11.12.2026.
+
+### Bari VTS
+
+Erledigt mit `img-vts-gebiet-bari-grundpolygon-nach-dem-de` im Band `buch/test-apulien`, Abschnitt 5.5. Eigene Karte des VTS-Grundpolygons nach DM 10.05.2011 (Gazzetta Ufficiale n. 118/2011), Küstenlinie aus OpenStreetMap/ODbL (abgerufen 11.12.2026). Der aktuelle Betriebsstatus bleibt ausdrücklich unbestätigt; keine Stilllegung behauptet. Bildfreigabe 11.12.2026.
+
 ## Prüfungen und Korrekturen
 
-Alle14 Buchpakete bestanden die Projekt-Strukturprüfung; neue Bildmetadaten und Belegschemata geprüft. Prüfberichte liegen je Band bei. Bestehende Manuskripttexte, Abschnitts-/Kapitelabschlüsse und approvals.yml unverändert. Technische Strukturprüfung ist keine Bildfreigabe und keine neue Gesamtprüfung der Bücher.
+Alle14 Buchpakete bestanden die Projekt-Strukturprüfung; neue Bildmetadaten und Belegschemata geprüft. Prüfberichte liegen je Band bei. Bestehende Manuskripttexte der 40 Entwürfe, Abschnitts-/Kapitelabschlüsse und Textfreigaben unverändert; die drei nachträglich abgeschlossenen Bilder sind in ihre Abschnitte eingebunden. Technische Strukturprüfung ist keine Bildfreigabe und keine neue Gesamtprüfung der Bücher.
 
 - Ibiza: Fehler im früheren Arbeitsprotokoll korrigiert: Puerto-de-Ibiza-Hafenfoto ist PDF95/SHAe1470e…; Westmolenfoto PDF94/SHA374ebc… ist ein anderes Objekt. Beide korrekten Originale jetzt bytegleich bestätigt.
-- San Vito: Dateititel/Commons-Kategorie reichen nicht als Motivbeleg. Heruntergeladenes vermeintliches Leuchtturmfoto zeigt Marineschul-Schild und wurde verworfen.
+- San Vito: Dateititel/Commons-Kategorie reichen nicht als Motivbeleg. Heruntergeladenes vermeintliches Leuchtturmfoto zeigt Marineschul-Schild und wurde verworfen; am 11.12.2026 durch ein eigenes Bauwerkschema aus belegten Typmerkmalen ersetzt.
 - Rt Zub: Freier Kandidat Lanterna-panoramio zeigt Novigrad statt des Feuers. Im aktuellen Buch ist die NGA-Nahaufnahme bereits approved; zusätzliche Kopie vor Commit verworfen.
 - Split: Historischer Bildlauf001 nach Abschlusskontrolle bytegleich wiederhergestellt; neuer Fotolauf003 in PR1913. Alte Protokolle nicht inhaltlich umgeschrieben.
 - Grado: Anfangs unvollständige Küsten-/Lagunen-Topologie vor Registrierung korrigiert; vollständige OSM-Lagunenrelation6504161 ergänzt. Y-Mandracchio und Land-Wassertrennung visuell kontrolliert.
@@ -93,4 +87,4 @@ Alle14 Buchpakete bestanden die Projekt-Strukturprüfung; neue Bildmetadaten und
 
 Die24 NGA-Fotokandidaten enthalten vollständige Provenienz und den Negativbefund „kein Fremdcredit im geprüften Bildumfeld“. Individuelle Urheberschaft und Einzelbildrechte sind damit nicht positiv geklärt; vor Veröffentlichung nachprüfen. Kleine Originalauflösungen begrenzen die Druckgröße.
 
-Alle neuen Bilder bleiben draft. Peters Freigabe ist je konkreter Bildversion erforderlich. Die offenen Häkchen werden nicht wegen einer bloßen Entwurfserstellung erledigt gesetzt. Kein automatischer Merge.
+Alle 40 offenen Bildentwürfe wurden am 11.12.2026 auf ausdrückliche Anweisung im Chat freigegeben; die drei nachträglich erzeugten Bilder ebenfalls. Die Freigabe ist je konkreter Bildversion im Freigabeprotokoll mit PNG-Prüfsumme festgehalten. Die offenen Häkchen werden nicht wegen einer bloßen Entwurfserstellung erledigt gesetzt. Kein automatischer Merge.

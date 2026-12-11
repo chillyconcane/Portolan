@@ -100,67 +100,57 @@ already_completed_rt_zub:
   status: approved
   sha256: 4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16
 production_remaining:
-- task: Capo San Vito, Taranto
-  book: buch/test-golf-von-tarent
-  reason: 'NGA-Rohmotiv mit Bergmassiv passt nicht sicher zu Taranto. Neuer Commons-Kandidat nach Sichtprüfung ebenfalls
-    ungeeignet: zeigt Marineschul-Eingang statt Leuchtturm.'
-  next: Echtes, unabhängig identifiziertes Taranto-Leuchtturmfoto beschaffen oder aus widerspruchsfrei belegten
-    Bauwerksmerkmalen eigene Zeichnung herstellen.
-  sources:
-  - https://commons.wikimedia.org/wiki/File:Taranto_-_Faro_di_Capo_San_Vito_-_2023-09-29_09-45-49_001.jpeg
-  - https://www.marina.difesa.it/media-cultura/editoria/notiziario/Documents/2019/ottobre/unico.pdf
 - task: Islets off SW Ibiza from S
   book: buch/revier-balearen-ibiza
-  reason: Eine neue Küstensilhouette benötigt Sichtpunkt, Inselreihenfolge und belegte Höhen; NGA-Vektoransicht
-    darf nicht abgepaust werden.
-  next: Geografisch belegte Südansicht mit OSM und belastbaren Höhen-/Ansichtsquellen konstruieren; geografische
-    Zuordnung zum Abschnitt2.2 bestätigen.
+  reason: Eine neue Küstensilhouette benötigt Sichtpunkt, Inselreihenfolge und belegte Höhen; NGA-Vektoransicht darf nicht abgepaust werden.
+  next: Geografisch belegte Südansicht mit OSM und belastbaren Höhen-/Ansichtsquellen konstruieren; geografische Zuordnung zum Abschnitt2.2 bestätigen.
   sources: []
 - task: Zonierung AMP Pelagische Inseln
   book: buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
-  reason: Amtlicher Karten-PDF-Download und Disciplinare2026 gefunden; Veröffentlichungsrecht der Kartengrafik und
-    vollständiger Abgleich von Grenzen/Legende noch offen.
-  next: 2026-Regelung vollständig gegen amtliche Grenzgeometrie prüfen; Nutzungsrecht klären oder eigene Karte aus
-    rechtlich belegten Koordinaten zeichnen.
+  reason: Amtlicher Karten-PDF-Download und Disciplinare2026 gefunden; Veröffentlichungsrecht der Kartengrafik und vollständiger Abgleich von Grenzen/Legende noch offen.
+  next: 2026-Regelung vollständig gegen amtliche Grenzgeometrie prüfen; Nutzungsrecht klären oder eigene Karte aus rechtlich belegten Koordinaten zeichnen.
   sources:
   - https://www.ampisolepelagie.it/zonazione/
   - https://www.ampisolepelagie.it/wp-content/uploads/2026/02/Zonazione_AMP_Isole_Pelagie.pdf
   - https://www.ampisolepelagie.it/wp-content/uploads/2026/06/disciplinare_2026_MASE.pdf
-- task: Brindisi VTS
-  book: buch/test-apulien
-  reason: Grundpolygon2011 bekannt. Zeitweilige Nichtverfügbarkeit wird für27.11.2026 gemeldet; amtliche aktuelle
-    Betriebs- und Berichtigungsunterlagen fehlen.
-  next: Aktuelles amtliches VTS-Handbuch sowie Aufhebung/Status der Meldung585/26 prüfen; keine heutige Stilllegung
-    aus Sekundärspiegeln behaupten.
-  sources:
-  - https://www.gazzettaufficiale.it/eli/gu/2011/05/23/118/sg/pdf
-  - https://navtex.online/messages/313667?text-only=1
-- task: Bari VTS
-  book: buch/test-apulien
-  reason: Grundpolygon2011 bekannt, aktuelle amtliche Betriebsunterlagen nicht vollständig geprüft. Frühere Suchzuordnung
-    des Hinweises21/38/26 zu Bari war zu weitgehend.
-  next: Aktuelles amtliches VTS-Handbuch und Berichtigungsstand beschaffen. Admiralty50/26 getrennt lesen:21/38/26
-    steht beim Alassio-Port-Abschnitt; anschließend folgt ADRIREP mit VTS-Bari-Kontakt, kein daraus belegter Bari-Polygonwechsel.
-  sources:
-  - https://www.gazzettaufficiale.it/eli/gu/2011/05/23/118/sg/pdf
-  - https://msi.admiralty.co.uk/NoticesToMariners/DownloadFile?batchId=c0f69c85-70bc-4ae9-bf73-e12d8d319176&fileName=50wknm26.pdf&frequency=Weekly&mimeType=application%2Fpdf
 - task: Durrës from SSW
   book: buch/test-albanien
-  reason: Küstensilhouette des bestehenden Stadthafens verlangt aktuelle Landmarken- und Höhenbelege; Porto-Romano-Projekt
-    ist kein gleiches Motiv.
-  next: Belegte Landmarken und Sichtpunkt für bestehenden Stadthafen bestimmen; keine geplanten Hafenanlagen als
-    gebaut zeichnen.
+  reason: Küstensilhouette des bestehenden Stadthafens verlangt aktuelle Landmarken- und Höhenbelege; Porto-Romano-Projekt ist kein gleiches Motiv.
+  next: Belegte Landmarken und Sichtpunkt für bestehenden Stadthafen bestimmen; keine geplanten Hafenanlagen als gebaut zeichnen.
   sources:
   - https://durresport.al/en/information-on-the-commercial-port-project-porto-romano-durres/
 - task: Ormos Ierakos bearing204°
   book: buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia
-  reason: Queue-Zuordnung Argolischer Golf ist falsch; Objekt Gerakas/Ierakas liegt in Lakonien. Neuer Zielabschnitt
-    und belastbare Profilgeometrie noch festzulegen.
-  next: Auftrag nach Abgleich mit library.json dem tatsächlichen Lakonien-Abschnitt zuordnen und eigene belegte
-    Ansicht konstruieren.
+  reason: Queue-Zuordnung Argolischer Golf ist falsch; Objekt Gerakas/Ierakas liegt in Lakonien. Neuer Zielabschnitt und belastbare Profilgeometrie noch festzulegen.
+  next: Auftrag nach Abgleich mit library.json dem tatsächlichen Lakonien-Abschnitt zuordnen und eigene belegte Ansicht konstruieren.
   sources:
   - https://gtp.gr/PortPage.asp?id=9623
   - https://www.visitpeloponnese.com/en/prdct/port-gerakas
-approvals_granted: false
+approvals_granted: true
 merged: false
 queue_boxes_changed: false
+image_drafts_approved: 40
+approval_date: '2026-12-11'
+approval_note: Bildfreigabe auf ausdrückliche Anweisung im Chat; je Bild PNG-Prüfsumme im Freigabeprotokoll.
+production_completed:
+- task: Capo San Vito, Taranto
+  book: buch/test-golf-von-tarent
+  section: '1.7'
+  image: img-capo-san-vito-taranto-vereinfachtes-bauw
+  pr: 1888
+  status: approved
+  inserted: true
+- task: Brindisi VTS
+  book: buch/test-apulien
+  section: '3.3'
+  image: img-vts-gebiet-brindisi-grundpolygon-nach-de
+  pr: 1911
+  status: approved
+  inserted: true
+- task: Bari VTS
+  book: buch/test-apulien
+  section: '5.5'
+  image: img-vts-gebiet-bari-grundpolygon-nach-dem-de
+  pr: 1911
+  status: approved
+  inserted: true
