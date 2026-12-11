@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln fü
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-Rechtsakte und Verbandsangaben.
 
 ## Manuskript
 

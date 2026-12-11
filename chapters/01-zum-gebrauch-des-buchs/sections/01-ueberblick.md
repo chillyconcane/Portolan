@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 201
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind die Vorlage, das Quellenverzeichnis und die Projektvorgaben zur Darstellung.
 
 ## Manuskript
 

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt behandelt IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wet
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Abschnitt genannten italienischen und europäischen Quellen.
 
 ## Manuskript
 
