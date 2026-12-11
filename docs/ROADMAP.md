@@ -1,6 +1,6 @@
 # Roadmap: Wo GhostWriter steht
 
-**Veröffentlicht ist GhostWriter 1.8.13. 1.8.14 ist vorbereitet, aber noch nicht veröffentlicht. Ein eigenes Release 1.8.12 gibt es nicht. Weitere Versionsschritte sind Planung ohne Zusage.**
+**Veröffentlicht ist GhostWriter 1.8.15. Ein eigenes Release 1.8.12 gibt es nicht. Weitere Versionsschritte sind Planung ohne Zusage.**
 
 Diese Seite trennt drei Dinge, die sonst leicht vermischt werden: was du heute bekommst, woran gerade gearbeitet wird und was nur geplant ist. Sie nennt keine Termine.
 
@@ -36,13 +36,14 @@ Die vollständigen Hinweise je Version stehen bei den [Releases auf GitHub](http
 | **1.8.10** | Web-App: Bevollmächtigen für große Bibliotheken, vollständig gelesene Nachweise, richtige Prüfzustände, Übernehmen mit Entwurf und geändertem Kopf, Bemerkung und Schlagwörter am Paket; Update-Aktion mit verständlicher Meldung bei fehlendem Zugriff |
 | **1.8.11** | Web-App: Vor- und Nachspann anlegen und speichern, Glossar mit Serienabgleich, Sammelband bearbeiten, gesperrte Modelle im Browser ausgeblendet; Kapitel-Untertitel, eigene Schriftgröße für den Abschnittstext, Serienuntertitel in der Website-Vorlage, Sichtbarkeit je Kapitel und Abschnitt |
 | **1.8.13** | Gemeinsames Release der Schritte 1.8.12 und 1.8.13. Web-App: Bausteine im Editor einfügen und bearbeiten, breite Abschnittsseite mit drei Spalten, Nachbarabsätze, Markieren und „Marker setzen“, Bemerkungen zu Textstellen (Hinweisliste je Abschnitt), „Für später merken“ (Merkliste); Chat: Hinweisliste je Abschnitt und Erinnerungs-Queue lesen |
-| **1.8.14 · vorbereitet, nicht veröffentlicht** | Web-App: Figuren in der Abschnittsansicht, einklappbare Reiterspalte und ziehbare Spaltenbreiten, Gesamtsicherung und Update in den Einstellungen, Bucheinstellungen und Ausgabeoptionen, schnelleres Bevollmächtigen mit Bücherbaum nach Serien |
+| **1.8.14** | Web-App: Figuren in der Abschnittsansicht, einklappbare Reiterspalte und ziehbare Spaltenbreiten, Gesamtsicherung und Update in den Einstellungen, Bucheinstellungen und Ausgabeoptionen, schnelleres Bevollmächtigen mit Bücherbaum nach Serien |
+| **1.8.15** | Web-App: die übrigen Buchformulare (KI-Angabe, Grundregeln, Analyse, KI-Dienste), Unterabschnitte in der breiten Abschnittsseite, Serie in der Pfadleiste; Befunde entfernter Abschnitte blockieren kein Update mehr; `collect --merge` ohne Wiederholung; deklarative PDF-Stile Stufe 1; Website mit Funktionsübersicht und Web-App-Einstieg, Roadmap bis 1.9.10 |
 
-Die letzte Tabellenzeile führt den vorbereiteten Versionsstand zur Zuordnung der Dokumentation auf, ausdrücklich ohne Veröffentlichungsstatus. 1.8.13 bleibt der neueste veröffentlichte Release; die Vorbereitung von 1.8.14 legt weder Tag noch Release an. Einen eigenen Release 1.8.12 gibt es nicht; seine Aufträge gehören zu 1.8.13.
+Ein eigenes Release 1.8.12 gibt es nicht; seine Aufträge gehören zu 1.8.13.
 
 ## In Entwicklung
 
-1.8.14 ist vorbereitet, aber noch nicht veröffentlicht. Darüber hinaus ist nichts zugesagt; die weiteren Schritte stehen unten als Planung.
+Nach 1.8.15 ist nichts zugesagt und kein weiterer Versionsschritt gestartet; der nächste Schritt 1.8.16 (PDF-Stile Stufe 3) und die weiteren Schritte stehen unten als Planung.
 
 ## Geplant (Planung, keine Zusage)
 
@@ -50,7 +51,10 @@ Die folgende Folge beruht auf der jüngsten Coding-Queue und den Issue-Zuordnung
 
 | Version | Vorhaben in der Planung |
 |---|---|
-| **1.9.0 · Erzählen und Leser** | Bestehende Erzähl-/Leserplanung und Aktionen über Workflows für Auflagen, Checkout, Bilder und Material |
+| **1.8.16 · PDF-Stile Stufe 3** | Auswahl und Vorschau der Stile in Chat und Web (Q147, Q148), Abschluss von #1027 |
+| **1.8.17 · RSS Stufe 1** | Bibliotheksfeed und öffentlicher Änderungsverlauf mit höchstens 30 Meldungen, Bandbezug und stabilen Kennungen (#1028) |
+| **1.8.18 · RSS Stufe 2** | Serienfeeds mit Bandbezug und gemeinsamer Historie, nach veröffentlichter Stufe 1 (#1028) |
+| **1.9.0 · Erzählen und Leser, Teil 1** | Sprachnotiz (#644), Stammbaum und Beziehungsnetz der Figuren (#645), Netzfreigaben (#958), Plugin Leserunde mit Gegenlesen; Aktionen über Workflows für Auflagen, Checkout, Bilder und Material |
 | **1.9.1 · KI-Grundgerüst und Website** | KI-Quelle/Grundgerüst (#525), Website-Register und Karte (#828), Hörbuch-Workflow und Plugin (#1007) |
 | **1.9.2 · Claude-KI** | Gruppe 3 der KI-Aktionen in der Claude-App |
 | **1.9.3 · Web-KI** | Gruppe 3 der KI-Aktionen in der eigenständigen Web-App, Import und Figurenbilder |
@@ -60,6 +64,7 @@ Die folgende Folge beruht auf der jüngsten Coding-Queue und den Issue-Zuordnung
 | **1.9.7 · Kontinuität und Prüfung** | Kontinuitäts-Wächter (#647), Bewertungsschleife (#339) |
 | **1.9.8 · Prompt-Profiler** | Prompt-Profiler (#204) |
 | **1.9.9 · Weitere Clients** | Ansichten für andere Clients (#555), Google AI Studio (#667) |
+| **1.9.10 · Erzählen und Leser, Teil 2** | Varianten (#646), Schauplätze-Karte (#648), Testleser (#649), Rechte-Prüfung (#650), Spannungskurve (#652), Schreibziele (#656), Feedback aus E-Mails (#657), Feingliederung (#707), Auszug als Teil-Auflage (#713), Web-App offline (#61) |
 | **2.0 · Figurengespräch** | Stufe 3 (#431) und zugehörige Gesprächsaktionen |
 | **2.1 · Veröffentlichen** | Plugins „Guide“ und „Veröffentlichen“, Trailer-Export im Plugin „Film“ |
 | **2.2 · Gestaltung** | Auswahl von Website-Themen in der Web-App (#972, spätestens für diese Version vorgemerkt) |
