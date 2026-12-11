@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Viareggio und die Sandküste so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Viareggio und die Sandküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Zwischen Forte dei Marmi und Viareggio begleitet eine fast geschlossene Bebauung die niedrige Sandküste, dahinter stehen Pinienwälder.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

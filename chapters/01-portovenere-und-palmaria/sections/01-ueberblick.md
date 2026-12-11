@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Portovenere und die Inselpassagen so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Portovenere und die Inselpassagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Portovenere liegt am geschützten nordwestlichen Rand des Golfs hinter Palmaria. Die kleine Hafenanlage wird durch zwei Molen geschützt; ihre Reede bietet nach der NGA 10–12 m über gut haltendem Schlamm und Westwindschutz.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

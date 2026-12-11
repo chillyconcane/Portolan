@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marina di Carrara so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Marina di Carrara nach der Originalquelle und den genannten Ergänzungsquellen.
+Marina di Carrara liegt vor der niedrigen Sandküste unter den weithin erkennbaren Marmorbrüchen der Apuanischen Alpen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

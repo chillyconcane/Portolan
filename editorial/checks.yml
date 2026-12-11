@@ -1,0 +1,51 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: cfd23bd6b48e3a704db295ba82970b13b7455994
+  digests:
+    sec-01-01-ueberblick: sha256:86e898b34d8ec27e
+    sec-02-01-ueberblick: sha256:5cd8ccc78615d6da
+    sec-03-01-ueberblick: sha256:2ded05dfd4f6f0bd
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:8d48dc6585b347a0
+    sec-04-01-ueberblick: sha256:7f2699b2dcade507
+  report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: cfd23bd6b48e3a704db295ba82970b13b7455994
+  digests:
+    sec-01-01-ueberblick: sha256:86e898b34d8ec27e
+    sec-02-01-ueberblick: sha256:5cd8ccc78615d6da
+    sec-03-01-ueberblick: sha256:2ded05dfd4f6f0bd
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:8d48dc6585b347a0
+    sec-04-01-ueberblick: sha256:7f2699b2dcade507
+  report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: cfd23bd6b48e3a704db295ba82970b13b7455994
+  digests:
+    sec-01-01-ueberblick: sha256:86e898b34d8ec27e
+    sec-02-01-ueberblick: sha256:5cd8ccc78615d6da
+    sec-03-01-ueberblick: sha256:2ded05dfd4f6f0bd
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:8d48dc6585b347a0
+    sec-04-01-ueberblick: sha256:7f2699b2dcade507
+  report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
+  notes: 1
