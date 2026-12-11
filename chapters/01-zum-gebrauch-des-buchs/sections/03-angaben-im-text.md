@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Der Abschnitt behandelt Konventionen für Kurse, Wind- und Stromrichtungen, Entfernungen, Tiefen, Positionen und Ortsnamen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Konventionen für Kurse, Wind- und Stromrichtungen, Entfernungen, Tiefen, Positionen und Ortsnamen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,3 +30,5 @@ Ausgewertet sind die Vorlage, das Quellenverzeichnis und die Projektvorgaben zur
 - Entfernungen in Seemeilen (sm), Tiefen und Höhen in Metern, Tiefen auf Kartennull.
 - Positionen in Grad und Minuten geografischer Breite und Länge.
 - Ortsnamen italienisch, deutsche Namen beim ersten Auftreten in Klammern, etwa Napoli (Neapel).
+
+Kurse und Peilungen werden rechtweisend und dreistellig in Grad angegeben. Windrichtungen nennen die Richtung, aus der der Wind kommt; Stromrichtungen dagegen die Richtung, in die das Wasser setzt. Entfernungen stehen in Seemeilen, Tiefen und Höhen in Metern. Tiefen beziehen sich auf Kartennull. Positionen werden in Grad und Minuten geografischer Breite und Länge angegeben. Ortsnamen stehen auf Italienisch; beim ersten Auftreten folgt der deutsche Name in Klammern, etwa Napoli (Neapel).

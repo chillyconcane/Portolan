@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Der Abschnitt behandelt Zweck, Aufbau und Streckenführung des Bandes von der Toskana-Grenze bis Capo Spartivento.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Zweck, Aufbau und Streckenführung des Bandes von der Toskana-Grenze bis Capo Spartivento.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

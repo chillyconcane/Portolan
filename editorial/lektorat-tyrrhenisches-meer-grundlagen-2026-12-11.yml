@@ -1,0 +1,54 @@
+bericht: editorial/lektorat-tyrrhenisches-meer-grundlagen-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnitts-Kurzbeschreibungen waren in Band 1 Kapiteltexte und in den Regionalbänden generische Vorlagen;
+    sie wurden durch abschnittsbezogene Beschreibungen ersetzt.
+  richtung: Bei neuen Abschnitten die Kurzbeschreibung aus dem Manuskript ableiten.
+  status: erledigt
+- id: b-002
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Kapitelzusammenführungen waren Platzhalter oder fehlten. Für alle 6 Kapitel ergänzt.
+  richtung: Bei Strukturänderungen die Zusammenführung nachziehen.
+  status: erledigt
+- id: b-003
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: Doppelte Satzpunkte in Quellenhinweisen der Bände 2–7 korrigiert; in Band 1 nicht vorhanden.
+  richtung: Bei neuen Quellenblöcken auf Satzzeichen prüfen.
+  status: erledigt
+- id: b-004
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: 'Band 1: acht kurze Abschnitte gestreckt und die Quellenliste der Meeresschutzgebiete von 6.4 nach 6.2
+    verschoben. Regionalbände: keine Abschnitte unter der Schwelle.'
+  richtung: Die ergänzten Absätze bei der nächsten Faktenprüfung gegen die Quellen lesen.
+  status: erledigt
+- id: b-005
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Buchbeschreibung von „Versuchsband/Strukturversuch“ auf das tatsächliche Revier umgestellt.
+  richtung: Bei einer neuen Auflage Beschreibung und Zielgruppe gemeinsam prüfen.
+  status: erledigt
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Vollständiger Faktenabgleich gegen die 2025er-Auflage und die aktuellen Hafen- und Schutzgebietsverordnungen
+    steht aus.
+  richtung: Quellenstand je Abschnitt gegen NGA Pub. 131 (2025) und die amtlichen Verordnungen prüfen.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
+  richtung: Technische und visuelle Ausgabe vorbereiten; keine Freigabe behaupten.
+  status: offen

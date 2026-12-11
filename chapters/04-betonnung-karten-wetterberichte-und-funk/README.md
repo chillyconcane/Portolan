@@ -25,4 +25,4 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel führt in Betonnung, Leuchtfeuer, Verkehrstrennungsgebiete, Seekarten, Wetterberichte und Funk ein. Es nennt die amtlichen Grundlagen und die Grenzen der Darstellung.

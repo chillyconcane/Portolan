@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Der Abschnitt behandelt Verkehrstrennungsgebiete vor Civitavecchia, Neapel und in der Straße von Messina.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Verkehrstrennungsgebiete vor Civitavecchia, Neapel und in der Straße von Messina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

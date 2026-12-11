@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Der Abschnitt behandelt Luxussteuer, Liegegebühren und die Quellenlage zu weiteren Abgaben.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Luxussteuer, Liegegebühren und die Quellenlage zu weiteren Abgaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

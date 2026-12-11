@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Der Abschnitt behandelt Zusammenfassung der örtlichen Windangaben aus der Vorlage; kein allgemeiner Windabschnitt für die ganze Küste.
 
 ## Kurzbeschreibung
 
-Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Zusammenfassung der örtlichen Windangaben aus der Vorlage; kein allgemeiner Windabschnitt für die ganze Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,3 +26,5 @@ Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die i
 ## Manuskript
 
 Die Windverhältnisse an der tyrrhenischen Küste sind in der Vorlage bei den einzelnen Häfen beschrieben. Die folgende Übersicht führt diese örtlichen Angaben zusammen; einen allgemeinen Windabschnitt für die ganze Küste enthält das Handbuch nicht (alle Angaben Stand 2011).
+
+Die folgenden Abschnitte ordnen die Angaben nach Latium, dem Golf von Neapel und Salerno sowie Kalabrien. Sie zeigen kein einheitliches Windklima: Entscheidend sind die jeweilige Küstenausrichtung, die Berge im Hinterland und die Tageszeit. An der offenen Küste Latiums wechseln Land- und Seewind, im Golf von Neapel und vor Salerno prägen Fallwinde und Dünung die Hafeneinfahrten, an der Straße von Messina kommen die besonderen Wetterzeichen der Meerenge hinzu. Wer die Vorlage nutzt, muss die örtlichen Angaben deshalb für den jeweiligen Hafen lesen und nicht als Revierdurchschnitt übertragen.

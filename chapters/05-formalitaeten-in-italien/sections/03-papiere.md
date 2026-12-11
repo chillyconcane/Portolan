@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Der Abschnitt behandelt Versicherung, Bootspapiere und Nachweise für Sportboote in Italien.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Versicherung, Bootspapiere und Nachweise für Sportboote in Italien.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,6 @@ Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-R
 - **Boot:** Registrierung oder Internationaler Bootsschein, dazu ein Eigentumsnachweis oder eine Vollmacht des Eigners. Ein Nachweis über die in der EU bezahlte Mehrwertsteuer kann verlangt werden (ÖAMTC, ohne Datum).
 - **Skipper:** Ein Befähigungsnachweis wird verlangt, aber selten kontrolliert; der internationale Bootsführerschein (ICC) wird anerkannt (RYA, 2025). Nach dem ÖAMTC ist ein Führerschein für Boote unter 24 m vorgeschrieben, die sich mehr als 6 sm von der Küste entfernen oder bestimmte Motorleistungen überschreiten.
 - **Funk:** Ist eine UKW-Anlage eingebaut, muss an Bord jemand ein passendes Funkzeugnis haben (SRC oder LRC), dazu die Genehmigung der Anlage aus dem Heimatland (ÖAMTC).
-- **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (siehe unten).
+- **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (siehe Abschnitt 5.4).
+
+Die folgenden Nachweise gelten für Sportboote unter italienischer Flagge und für Gastyachten; im Einzelfall entscheidet die Hafenbehörde. Vollständigkeit ist wichtiger als die genaue Form, weil bei einer Kontrolle niemand Zeit für Rückfragen hat. Für die Praxis empfiehlt sich eine Mappe mit Kopien von Versicherung, Registrierung, Eigentumsnachweis, Mehrwertsteuerbeleg, Befähigungsnachweis und Funkzeugnis; die Originale bleiben an Bord.

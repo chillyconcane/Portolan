@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Der Abschnitt behandelt Winde vor Vibo Valentia Marina und an der kalabrischen Seite der Straße von Messina.
 
 ## Kurzbeschreibung
 
-Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Winde vor Vibo Valentia Marina und an der kalabrischen Seite der Straße von Messina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

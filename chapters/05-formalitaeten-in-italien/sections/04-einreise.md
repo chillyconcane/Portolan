@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Der Abschnitt behandelt Schengen-Einreise, Nicht-EU-Yachten, vorübergehende Verwendung und Crew ohne EU-Pass.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Schengen-Einreise, Nicht-EU-Yachten, vorübergehende Verwendung und Crew ohne EU-Pass.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

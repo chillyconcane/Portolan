@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Der Abschnitt behandelt Grenzen der Darstellung gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten für Seefahrer und Hafenverordnungen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Grenzen der Darstellung gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten für Seefahrer und Hafenverordnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
