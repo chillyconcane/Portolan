@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Procida, Vivara und die Kanäle nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
