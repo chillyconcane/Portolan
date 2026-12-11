@@ -14,7 +14,8 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -418,7 +419,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -433,7 +436,8 @@ references:
     - - 2025
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger
+    Navigationsgültigkeit.
 - id: src-hnhs-ntm-20261204
   type: webpage
   title: Notices to Mariners
@@ -448,16 +452,17 @@ references:
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
 - id: src-web-ramsar-axios-delta
   type: webpage
-  title: 'Axios, Loudias, Aliakmon Delta (Ramsar Site Information Sheet 59)'
+  title: Axios, Loudias, Aliakmon Delta (Ramsar Site Information Sheet 59)
   author:
   - literal: Ramsar-Konvention, Sekretariat
   URL: https://rsis.ramsar.org/ris/59
-  accessed: &id_therm
+  accessed: &id003
     date-parts:
     - - 2026
       - 12
       - 5
-  note: Amtliches Datenblatt des Ramsar-Sekretariats (Stand 1998); Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet.
+  note: Amtliches Datenblatt des Ramsar-Sekretariats (Stand 1998); Inhalt über Suchauszug geprüft, Seite aus der
+    Arbeitsumgebung nicht geöffnet.
   gw:
     kind: web
 - id: src-web-thpa-infobuch-2023
@@ -466,8 +471,9 @@ references:
   author:
   - literal: Οργανισμός Λιμένος Θεσσαλονίκης Α.Ε. (ThPA S.A.)
   URL: https://www.thpa.gr/wp-content/uploads/2023/06/Βιβλίο-Πληροφοριών-ΟΛΘ-Α.Ε.-FINAL-1.pdf
-  accessed: *id_therm
-  note: Betreibergesellschaft des Hafens; Lotsendienst UKW 12 über Suchauszug geprüft, Datei aus der Arbeitsumgebung nicht geöffnet.
+  accessed: *id003
+  note: Betreibergesellschaft des Hafens; Lotsendienst UKW 12 über Suchauszug geprüft, Datei aus der Arbeitsumgebung
+    nicht geöffnet.
   gw:
     kind: web
 - id: src-web-parlament-moudania-2022
@@ -476,8 +482,9 @@ references:
   author:
   - literal: Griechisches Parlament
   URL: https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/11961606.pdf
-  accessed: *id_therm
-  note: Parlamentsdokument; Zuständigkeit (Β' Λιμενικό Τμήμα unter dem Zentralen Hafenamt Thessaloniki) über Suchauszug geprüft. Ob die Aufwertung inzwischen erfolgt ist, ist offen.
+  accessed: *id003
+  note: Parlamentsdokument; Zuständigkeit (Β' Λιμενικό Τμήμα unter dem Zentralen Hafenamt Thessaloniki) über Suchauszug
+    geprüft. Ob die Aufwertung inzwischen erfolgt ist, ist offen.
   gw:
     kind: web
 - id: src-web-visit-centralmacedonia-potidea
@@ -486,7 +493,7 @@ references:
   author:
   - literal: Region Zentralmakedonien (visit-centralmacedonia.gr)
   URL: https://visit-centralmacedonia.gr/en/what-to-do/64/culture/388/nea-potidea-canal
-  accessed: *id_therm
+  accessed: *id003
   note: Amtliche Tourismusseite der Region; über Suchauszug, im Text nicht zitiert.
   gw:
     kind: web
@@ -496,7 +503,7 @@ references:
   author:
   - literal: Greek Reporter
   URL: https://greekreporter.com/2026/06/22/axios-delta-thessaloniki-floating-community-mussel-farming-haven/
-  accessed: *id_therm
+  accessed: *id003
   note: Ergänzend, nur Hinweis; im Text nicht zitiert.
   gw:
     kind: web
@@ -506,7 +513,7 @@ references:
   author:
   - literal: Noonsite
   URL: https://www.noonsite.com/?p=38517
-  accessed: *id_therm
+  accessed: *id003
   note: Ergänzend, nur Hinweis; im Text nicht zitiert.
   gw:
     kind: web
@@ -516,7 +523,7 @@ references:
   author:
   - literal: Sail la Vie
   URL: https://sail-la-vie.com/destinations/greece/north-east-aegean/nea-propontida/harbor-of-nea-moudania
-  accessed: *id_therm
+  accessed: *id003
   note: Ergänzend, nur Hinweis; im Text nicht zitiert.
   gw:
     kind: web
@@ -526,23 +533,24 @@ references:
   author:
   - literal: NECCA, Organisation für Natur und Klimawandel
   URL: https://necca.gov.gr/mdpp/m-d-ethnikon-koroneias-volvis-kerkinis-thermaikou-kai-prostatevomenon-periochon-kentrikis-makedonias/
-  accessed: *id_therm
+  accessed: *id003
   note: Amtliche Schutzgebietsverwaltung; am 05.12.2026 direkt gelesen.
   gw:
     kind: web
 - id: src-hnhs-navwarn-1491-2026
   type: webpage
-  title: '1491/2026 – North Aigaio Sea. Thermaikos Gulf. Light unlit (4.12.2026)'
+  title: 1491/2026 – North Aigaio Sea. Thermaikos Gulf. Light unlit (4.12.2026)
   author:
   - literal: Hellenic Navy Hydrographic Service
   URL: https://hnhs.gr/en/1491-2026-north-aigaio-sea-thermaikos-gulf-light-unlit/
-  accessed: *id_therm
+  accessed: *id003
   note: Amtliche nautische Warnung; vorübergehend, im Text nicht zitiert.
   gw:
     kind: web
 - id: src-web-eu-grenzuebergangsstellen-2025
   type: legislation
-  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen Borders Code), C/2025/2756
+  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen
+    Borders Code), C/2025/2756
   author:
   - literal: Europäische Kommission
   issued:
