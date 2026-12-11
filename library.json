@@ -4635,8 +4635,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-11T08:47:56+01:00",
-      "last_commit": "Merge pull request #1900 from chillyconcane/ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien",
+      "updated_at": "2026-12-11T12:45:12+01:00",
+      "last_commit": "Merge pull request #1915 from chillyconcane/hinweise-kapitel-1",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4842,6 +4842,34 @@
       "last_edition": null,
       "series": "ser-revier-adria",
       "volume": 11
+    },
+    {
+      "branch": "hinweise-kapitel-1",
+      "title": "Golf von Triest, Slowenien und Westistrien",
+      "title_short": "Golf von Triest, Slowenien und Westistrien",
+      "slug": "golf-von-triest-slowenien-und-westistrien",
+      "language": "de",
+      "status": "ready",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/hinweise-kapitel-1",
+      "author": "Peter Löffler",
+      "chapters_total": 10,
+      "chapters_approved": 6,
+      "sections_total": 38,
+      "sections_approved": 17,
+      "cost": {
+        "amount": null,
+        "estimated": false,
+        "text": "–"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 0,
+      "updated_at": "2026-12-11T11:44:48Z",
+      "last_commit": "Kapitel 1: Hinweise b-001 bis b-005 umgesetzt, Nachprüfung pr-156",
+      "editions": [],
+      "last_edition": null
     }
   ],
   "sessions": [],
