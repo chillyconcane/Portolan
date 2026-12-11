@@ -77,7 +77,7 @@ Für die Vorbereitung ergeben sich daraus getrennte Fragen:
 
 Eine Crewliste hält die Personen und ihre Dokumente zusammen; die Schiffsmappe enthält die getrennten Fahrzeug- und Nutzungsnachweise. Die folgende Übersicht beschreibt die Vorbereitung und ersetzt keine für jeden Einzelfall geprüfte Liste der erforderlichen Dokumente und Verfahren.
 
-### Die Anlaufstelle vor der Abfahrt klären
+### Anlaufstelle und örtliche Meldungen
 
 Vor einer Landesgrenze muss feststehen, wo und wie erforderliche Ankunfts- und Abfahrtsmeldungen erfolgen. Dazu gehören die zuständige Stelle, der geeignete Anlaufhafen, Erreichbarkeit und gegebenenfalls verlangte Vorabmeldungen. Ein gebuchter Marinaplatz beantwortet diese Fragen nicht automatisch. Bei einer geänderten Route sind auch die Formalitäten neu zu prüfen.
 

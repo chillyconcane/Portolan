@@ -1,0 +1,24 @@
+bericht: editorial/strukturlektorat-kapitel-5-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Rund 1.900 Wörter, 4,5-fach über dem Bandmedian; ein Abschnitt trägt EU-Recht, fünf Länder und die Schiffsformalitäten.'
+  richtung: Autorenentscheidung über eine Teilung in Schengen/Crew, Schiff/Zoll und Länderverfahren.
+  status: offen
+- id: b-002
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: aufbau
+  schweregrad: gering
+  befund: 'Befähigungsregeln für Italien und Kroatien stehen vor den Länderabschnitten; Kroatien erscheint an zwei Stellen.'
+  richtung: Mit der Teilung nach b-001 auflösen.
+  status: offen
+- id: b-003
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: aufbau
+  schweregrad: gering
+  befund: 'Überschrift kündigt ein allgemeines Verfahren an, der Absatz behandelt Italien, Slowenien und das MNSW.'
+  alt: '### Die Anlaufstelle vor der Abfahrt klären'
+  neu: '### Anlaufstelle und örtliche Meldungen'
+  status: erledigt
