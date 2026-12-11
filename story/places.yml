@@ -1,0 +1,79 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-cefalu
+  name: Cefalù
+  aliases:
+  - Cefalù
+  kind: Stadt
+  short: Cefalù im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.04
+    lon: 14.02
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-termini-imerese
+  name: Termini Imerese
+  aliases:
+  - Termini Imerese
+  kind: Stadt
+  short: Termini Imerese im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.98
+    lon: 13.7
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-palermo
+  name: Palermo
+  aliases:
+  - Palermo
+  kind: Stadt
+  short: Palermo im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.12
+    lon: 13.36
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-golf-von-palermo
+  name: Golf von Palermo
+  aliases:
+  - Golfo di Palermo
+  kind: Bucht
+  short: Golf von Palermo im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-monte-pellegrino
+  name: Monte Pellegrino
+  aliases: []
+  kind: Berg
+  short: Monte Pellegrino im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ustica
+  name: Ustica
+  aliases:
+  - Isola di Ustica
+  kind: Insel
+  short: Ustica im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.71
+    lon: 13.18
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
