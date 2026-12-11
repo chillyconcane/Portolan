@@ -35,13 +35,13 @@ Der Standort einer Gefahr ist nur ein Teil der Meldung. Ebenso wichtig sind Art,
 
 ### Warnnachrichten unterwegs
 
-Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet. Die HHI-Webübersicht kann den Abruf vor dem Auslaufen unterstützen; sie ersetzt den Empfang der Funkwarnungen nicht. Meldungen sind auf ihren räumlichen Bezug und ihren Gültigkeitsstand zu prüfen. Eine alte Warnung darf weder ungeprüft als aufgehoben noch ohne weiteres als weiterhin gültig behandelt werden.
+Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet; die Empfangswege sind in Abschnitt 3.2 beschrieben. Die HHI-Webübersicht kann den Abruf vor dem Auslaufen unterstützen; sie ersetzt den Empfang der Funkwarnungen nicht. Meldungen sind auf ihren räumlichen Bezug und ihren Gültigkeitsstand zu prüfen. Eine alte Warnung darf weder ungeprüft als aufgehoben noch ohne weiteres als weiterhin gültig behandelt werden.
 
 Bei unklaren oder widersprüchlichen Angaben sind die Verhältnisse vor der Ansteuerung bei der zuständigen Stelle zu klären. Eine Kursänderung oder ein anderer Liegeplatz ist einer Annahme über eine angeblich freie Durchfahrt vorzuziehen. Die bloße Anwesenheit anderer Boote bestätigt weder ausreichende Tiefe für das eigene Schiff noch die Zulässigkeit der Passage.
 
 ### Ankern und örtliche Einschränkungen
 
-Ankerverbote sind in den dafür vorgesehenen Karten und Veröffentlichungen des HHI verzeichnet. Für den gewählten Ankerplatz sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen Hafenbehörde beachten.
+Ankerverbote sind in den dafür vorgesehenen Karten und Veröffentlichungen des HHI verzeichnet. Für den gewählten Ankerplatz sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen Hafenbehörde beachten. Die genannten Regelungen gelten für Kroatien; für andere Anrainerstaaten sind die dortigen Verordnungen und Schutzgebiete vor der Route zu prüfen.
 
 Vor dem Fallenlassen des Ankers ist der gesamte benötigte Raum zu betrachten: die Lage des Schiffs, der Schwojkreis, der Verlauf der Kette und der Abstand zu Nachbarliegern. Ein freier Platz auf dem Wasser ist keine Zusage, dass der Grund dort zum Ankern freigegeben ist. Schutzgebietsregeln und Verkehrsanordnungen sind zusätzlich zu berücksichtigen.
 

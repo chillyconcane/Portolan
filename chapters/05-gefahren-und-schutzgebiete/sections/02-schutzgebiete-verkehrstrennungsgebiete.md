@@ -1,9 +1,9 @@
 ---
 id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
-number: "4.2"
-title: "Schutzgebiete/Verkehrstrennungsgebiete"
+number: '4.2'
+title: 'Schutzgebiete/Verkehrstrennungsgebiete'
 status: revision
-fact_check: optional   # disabled | optional | requested
+fact_check: optional
 approvals:
   writing: false
   section: false
@@ -37,11 +37,11 @@ Vor dem Anlaufen sind die Gebietsgrenzen und die für die geplanten Tätigkeiten
 
 Im Naturpark Telašćica gelten Geschwindigkeitsbeschränkungen, eine Erlaubnispflicht für Gerätetauchen an bestimmten Stellen sowie Verbote für das Sammeln von Meeresorganismen und für Unterwasserjagd mit Harpune. Eine Eintrittskarte erlaubt nicht jede Tätigkeit. Die jeweils geltenden Bedingungen sind vor dem Besuch bei der Parkverwaltung abzugleichen. Die Regeln dieses einen Parks gelten nicht automatisch für andere Gebiete.
 
-Auch innerhalb eines zulässigen Ankergebiets sind Sicherheit, kartierte Ankerverbote und Anweisungen der zuständigen Hafenbehörde zu beachten. Ob eine Stelle landschaftlich geschützt erscheint oder bereits von anderen Yachten genutzt wird, ersetzt diesen Abgleich nicht.
+Auch innerhalb eines zulässigen Ankergebiets sind Sicherheit, kartierte Ankerverbote und Anweisungen der zuständigen Hafenbehörde zu beachten. Dass eine Stelle landschaftlich geschützt erscheint oder bereits von anderen Yachten genutzt wird, ersetzt diesen Abgleich nicht.
 
 ### Verkehrstrennung
 
-Für Verkehrstrennungsgebiete gelten die folgenden Regeln, geprüft am 7. Dezember 2026: Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von Trennlinie und Trennzone frei. Das Ein- und Auslaufen erfolgt normalerweise an den Enden des Einbahnwegs; beim seitlichen Ein- oder Auslaufen ist ein möglichst kleiner Winkel zur Verkehrsrichtung vorgesehen. Davon zu unterscheiden ist das Queren: Es soll möglichst vermieden und, wenn erforderlich, mit der Kielrichtung möglichst rechtwinklig zur allgemeinen Verkehrsrichtung durchgeführt werden.
+Für Verkehrstrennungsgebiete gelten die folgenden Regeln, die am 7. Dezember 2026 geprüft wurden: Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von Trennlinie und Trennzone frei. Das Ein- und Auslaufen erfolgt normalerweise an den Enden des Einbahnwegs; beim seitlichen Ein- oder Auslaufen ist ein möglichst kleiner Winkel zur Verkehrsrichtung vorgesehen. Davon zu unterscheiden ist das Queren: Es soll möglichst vermieden und, wenn erforderlich, mit der Kielrichtung möglichst rechtwinklig zur allgemeinen Verkehrsrichtung durchgeführt werden.
 
 Fahrzeuge unter 20 Metern Länge und Segelfahrzeuge dürfen die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht behindern. Aus dem Segeln allein lässt sich hier daher kein Anspruch ableiten, vor dem Verkehr auf dem Einbahnweg passieren zu können. Die Vorschrift hebt die übrigen Ausweichregeln nicht auf.
 

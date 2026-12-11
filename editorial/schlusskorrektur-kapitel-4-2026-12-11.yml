@@ -1,0 +1,16 @@
+bericht: editorial/schlusskorrektur-kapitel-4-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Frontmatter mit doppelten Anführungszeichen und Kommentarrest.'
+  neu: "number: '4.2', title: 'Schutzgebiete/Verkehrstrennungsgebiete', fact_check: optional"
+  status: erledigt
+- id: b-002
+  abschnitt: sec-04-03-offline-und-online
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Derselbe Kommentarrest wie in 4.2.'
+  neu: "fact_check: requested"
+  status: erledigt

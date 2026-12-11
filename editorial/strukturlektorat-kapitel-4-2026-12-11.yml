@@ -1,0 +1,26 @@
+bericht: editorial/strukturlektorat-kapitel-4-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-01-gefahren-und-aktuelle-warnungen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Küstenfunk ohne Verweis auf die Empfangswege in 3.2.'
+  richtung: Verweis ergänzen.
+  alt: Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet.
+  neu: Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet; die Empfangswege sind in Abschnitt 3.2 beschrieben.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-05-01-gefahren-und-aktuelle-warnungen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kroatische Regelungen ohne Kennzeichnung als Auswahl.'
+  richtung: Auswahl kennzeichnen.
+  neu: Die genannten Regelungen gelten für Kroatien; für andere Anrainerstaaten sind die dortigen Verordnungen und Schutzgebiete vor der Route zu prüfen.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  art: aufbau
+  schweregrad: gering
+  befund: 'Titel mit Schrägstrich, während alle anderen Abschnittstitel „und“ verwenden.'
+  richtung: Autorenentscheidung; Änderung berührt ghostwriter.yml, Abschnittsdatei und README.
+  status: offen

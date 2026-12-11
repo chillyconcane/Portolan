@@ -1,9 +1,9 @@
 ---
 id: sec-04-03-offline-und-online
-number: "3.3"
-title: "Offline und Online"
+number: '3.3'
+title: 'Offline und Online'
 status: revision
-fact_check: requested   # disabled | optional | requested
+fact_check: requested
 approvals:
   writing: false
   section: false
