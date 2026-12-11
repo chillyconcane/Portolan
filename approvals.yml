@@ -888,3 +888,10 @@ entries:
   by: chat
   commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
   note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: image
+  id: img-approach-to-bari-aufnahme-aus-der-quelle
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: ea189a35eda3f90b37d9f46411a3a22805234e55
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=abf691761e40fdd06c01f8eb80422005e118e89840b027938e489d9c6cd2ea6e
