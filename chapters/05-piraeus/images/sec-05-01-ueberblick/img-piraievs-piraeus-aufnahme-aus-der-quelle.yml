@@ -3,7 +3,7 @@ section_id: sec-05-01-ueberblick
 file: img-piraievs-piraeus-aufnahme-aus-der-quelle.jpg
 caption: Piraievs (Piraeus) – Aufnahme aus der Quellenpublikation, Aufnahmedatum unbekannt.
 alt: Schräge Luftübersicht Haupt-/Kantharos-Hafen mit Fähranlegern und großen Schiffen; keine Zea-/Mikrolimano-Verwechslung.
-status: draft
+status: approved
 ai_generated: false
 source: copy
 original_file: img-piraievs-piraeus-aufnahme-aus-der-quelle.jpg
@@ -11,9 +11,7 @@ original_sha256: 9544a3d2a249122cb1507f14cc6b1fd19c3a20e29e172739e450d2c6d41db94
 provider: NGA-Original, keine Bilderzeugung
 prompt: Unveränderte Übernahme als NGA-Fallback-Entwurf; keine Manuskripteinfügung.
 run: run-001
-credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 204 / Druck-S. 209; Fotograf unbekannt. NGA-Fallback,
-  kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes
-  Original.
+credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 204 / Druck-S. 209; Fotograf unbekannt. NGA-Fallback, kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes Original.
 width_px: 438
 height_px: 329
 width_pct: 23
