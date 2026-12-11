@@ -1,0 +1,148 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-positano
+  name: Positano
+  aliases: []
+  kind: Stadt und Hafen
+  short: Positano liegt amphitheaterartig an der Amalfiküste.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.628
+    lon: 14.485
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-amalfi
+  name: Amalfi
+  aliases: []
+  kind: Stadt und Hafen
+  short: Amalfi liegt in einem engen Tal an der Amalfiküste.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.634
+    lon: 14.603
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-salerno
+  name: Salerno
+  aliases: []
+  kind: Stadt und Hafen
+  short: Salerno ist der große Hafen am Nordende des Golfs von Salerno.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.68
+    lon: 14.76
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-agropoli
+  name: Agropoli
+  aliases: []
+  kind: Stadt und Hafen
+  short: Agropoli liegt am Südrand des Golfs von Salerno.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.35
+    lon: 14.99
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-castellabate
+  name: Castellabate
+  aliases:
+  - Santa Maria di Castellabate
+  kind: Stadt und Hafen
+  short: Castellabate liegt an der Küste südlich von Agropoli.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.29
+    lon: 14.95
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-acciaroli
+  name: Acciaroli
+  aliases: []
+  kind: Stadt und Hafen
+  short: Acciaroli liegt an der Cilento-Küste südlich von Castellabate.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.18
+    lon: 15.02
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-casal-velino
+  name: Casal Velino
+  aliases: []
+  kind: Stadt und Hafen
+  short: Casal Velino liegt an der Cilento-Küste östlich von Acciaroli.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.155
+    lon: 15.09
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-palinuro
+  name: Palinuro
+  aliases: []
+  kind: Stadt und Kap
+  short: Palinuro liegt am Capo Palinuro.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.03
+    lon: 15.285
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-marina-di-camerota
+  name: Marina di Camerota
+  aliases: []
+  kind: Stadt und Hafen
+  short: Marina di Camerota liegt südöstlich von Palinuro.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  position:
+    lat: 40.0
+    lon: 15.37
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-costa-degli-infreschi
+  name: Costa degli Infreschi
+  aliases:
+  - Infreschi
+  - Masseta
+  kind: Küste und Schutzgebiet
+  short: Die Costa degli Infreschi e della Masseta ist ein Meeresschutzgebiet bei Camerota.
+  sections:
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  position:
+    lat: 40.02
+    lon: 15.33
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.

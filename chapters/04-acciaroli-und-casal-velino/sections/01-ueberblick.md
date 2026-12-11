@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Acciaroli und Casal Velino nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
