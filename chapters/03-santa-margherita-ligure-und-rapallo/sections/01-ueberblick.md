@@ -24,4 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golfo Marconi reicht von Portofino bis Chiavari und nach Nordwesten zum inneren Rapallo. Die Westseite mit ihren kleinen Buchten schützt vor südlichen bis nördlichen Winden, die Nordostseite bleibt Süd- und Südwestwind ausgesetzt. Im Winter kann Nordwestwind heftig werden. Rapallo besitzt gesonderte Kleinfahrzeug- und Yachtbecken hinter Molen. Seine Außenreede ist sehr offen und nur für gutes Wetter beschrieben: 18–30 m über gut haltendem Schlamm. Ein langer Auslass reicht vom Buchtscheitel nach Südsüdost und besitzt Anker- und Fischereiverbote. Hafenliegeplatztiefen für Santa Margherita sind aus den hier ausgewerteten Passagen nicht hinreichend belegt. [@src-nga-pub131-2025, Abschn. 10.18–10.19, S. 220–221]
+Der Golfo Marconi reicht von Portofino bis Chiavari und nach Nordwesten zum inneren Rapallo. Die Westseite mit ihren kleinen Buchten schützt vor südlichen bis nördlichen Winden, die Nordostseite bleibt Süd- und Südwestwind ausgesetzt. Im Winter kann Nordwestwind heftig werden. Für Santa Margherita Ligure nennt die hier ausgewertete Quelle keine belastbaren Liegeplatztiefen.
+
+Rapallo besitzt gesonderte Kleinfahrzeug- und Yachtbecken hinter Molen. Seine Außenreede ist sehr offen und nur für gutes Wetter beschrieben: 18–30 m über gut haltendem Schlamm. Am langen Auslass, der vom Buchtscheitel nach Südsüdost führt, gelten Anker- und Fischereiverbote. [@src-nga-pub131-2025, Abschn. 10.18–10.19, S. 220–221]
