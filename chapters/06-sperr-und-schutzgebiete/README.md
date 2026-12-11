@@ -23,4 +23,4 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell zusammengeführt am 11.12.2026; Abschnitte noch nicht abschließend fachgeprüft.

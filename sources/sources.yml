@@ -37,3 +37,47 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-eu-ucc-da-consolidated-20261101
+  type: webpage
+  title: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+  author:
+  - literal: Europäische Union
+  URL: https://publications.europa.eu/resource/celex/02015R2446-20261101
+  accessed: &id009
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'EU-Zollgebiet: vorübergehende Verwendung von Yachten, Registrierung, Ansässigkeit, zulässige Nutzer, Anmeldung und Fristen; insbesondere Art. 81, 136, 139, 141, 163, 165 und 212–218. Konsolidierung ist Dokumentationshilfe; authentische Amtsblattfassungen gehen vor.'
+  gw:
+    kind: web
+- id: src-eu-schengen-consolidated-20251012
+  type: webpage
+  title: Verordnung (EU) 2016/399, Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+  author:
+  - literal: Europäische Union
+  URL: https://publications.europa.eu/resource/celex/02016R0399-20251012
+  accessed: *id009
+  note: 'Personengrenzkontrollen bei Sportbootreisen; insbesondere Art. 5 und Anhang VI 3.2.4–3.2.6. Schengen-Geltung getrennt von EU-Mitgliedschaft, Zoll- und Umsatzsteuergebiet prüfen.'
+  gw:
+    kind: web
+- id: src-eu-pleasure-craft-guidance-20260430
+  type: webpage
+  title: 'Europäische Kommission, TAXUD – Guidance Note for Pleasure Craft, 30. April 2026'
+  author:
+  - literal: Europäische Kommission
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  accessed: *id009
+  note: 'Zollstatus, vorübergehende Verwendung und EU-Yacht-Zollfragen; erläuternder, nicht rechtsverbindlicher Leitfaden, Rechtsakte haben Vorrang.'
+  gw:
+    kind: web
+- id: src-eu-territorial-scope-20261207
+  type: webpage
+  title: 'Europäische Kommission, TAXUD – Territorial Scope'
+  author:
+  - literal: Europäische Kommission
+  URL: https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en
+  accessed: *id009
+  note: 'Räumlicher Anwendungsbereich von EU-Zoll-, Umsatzsteuer- und Verbrauchsteuerregeln einschließlich Sondergebieten; EU-Gebiet, Zollgebiet und Steuergebiet unterscheiden.'
+  gw:
+    kind: web

@@ -1,0 +1,151 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-sizilien
+  name: Sizilien
+  aliases:
+  - Sizilien
+  kind: Insel
+  short: Sizilien im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-jahreszeiten-an-der-nordkueste
+  - sec-03-01-gezeiten
+  - sec-04-03-seekarten
+  - sec-05-01-ueberblick
+  - sec-06-01-meeresschutzgebiete
+  position:
+    lat: 37.5
+    lon: 14.0
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung aus der Lage auf Übersichtskarten, nicht aus der Vorlage
+      abgeglichen.
+- id: pl-malta
+  name: Malta
+  aliases:
+  - Republic of Malta
+  kind: Insel
+  short: Malta im Revier Sizilien und Malta.
+  sections:
+  - sec-02-05-strasse-von-sizilien-und-malta
+  - sec-03-01-gezeiten
+  - sec-05-06-zwischen-italien-und-malta
+  - sec-06-02-malta
+  position:
+    lat: 35.9
+    lon: 14.4
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung aus der Lage auf Übersichtskarten.
+- id: pl-strasse-von-messina
+  name: Straße von Messina
+  aliases:
+  - Stretto di Messina
+  kind: Meerenge
+  short: Straße von Messina im Revier Sizilien und Malta.
+  sections:
+  - sec-02-03-strasse-von-messina
+  - sec-03-04-strasse-von-messina
+  position:
+    lat: 38.25
+    lon: 15.6
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Mitte der Meerenge; Schätzung.
+- id: pl-liparische-inseln
+  name: Liparische Inseln
+  aliases:
+  - Isole Eolie
+  - Äolische Inseln
+  kind: Inselgruppe
+  short: Liparische Inseln im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.6
+    lon: 14.9
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Mitte der Inselgruppe; Schätzung.
+- id: pl-aegadische-inseln
+  name: Ägadische Inseln
+  aliases:
+  - Isole Egadi
+  kind: Inselgruppe
+  short: Ägadische Inseln im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.95
+    lon: 12.2
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Mitte der Inselgruppe; Schätzung.
+- id: pl-pantelleria
+  name: Pantelleria
+  aliases:
+  - Isola di Pantelleria
+  kind: Insel
+  short: Pantelleria im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 12.0
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-lampedusa
+  name: Lampedusa
+  aliases:
+  - Isola di Lampedusa
+  kind: Insel
+  short: Lampedusa im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.5
+    lon: 12.6
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-gozo
+  name: Gozo
+  aliases:
+  - Għawdex
+  kind: Insel
+  short: Gozo im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.05
+    lon: 14.25
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-valletta
+  name: Valletta
+  aliases:
+  - Il-Belt Valletta
+  kind: Stadt
+  short: Valletta im Revier Sizilien und Malta.
+  sections:
+  - sec-02-05-strasse-von-sizilien-und-malta
+  - sec-06-02-malta
+  position:
+    lat: 35.9
+    lon: 14.51
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.

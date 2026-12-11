@@ -23,4 +23,4 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell zusammengeführt am 11.12.2026; Abschnitte noch nicht abschließend fachgeprüft.

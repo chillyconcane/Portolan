@@ -24,4 +24,4 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell zusammengeführt am 11.12.2026; Abschnitte noch nicht abschließend fachgeprüft.

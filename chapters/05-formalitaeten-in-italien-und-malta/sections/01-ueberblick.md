@@ -5,7 +5,7 @@ title: Überblick
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt ist dem Thema „Überblick“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Anmeldung 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 ## Manuskript
 
-Die Vorlage beschreibt Formalitäten nur für die Berufsschifffahrt: Lotsenpflicht in der Straße von Messina ab 15.000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten gibt sie fast nichts her. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
+Formalitäten sind nur für die Berufsschifffahrt beschrieben: Lotsenpflicht in der Straße von Messina ab 15.000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten ist kaum etwas geregelt. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
