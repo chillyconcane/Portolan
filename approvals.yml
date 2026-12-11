@@ -111,3 +111,10 @@ entries:
   by: chillyconcane
   commit: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=26b852ad1dcadcf494db11f2aca8f05ede774cccf02f2a996701d64ecdac5d3e
+- kind: image
+  id: img-es-vedra-und-es-vedranell-von-see-blick
+  action: granted
+  at: '2026-12-11T19:50:00+00:00'
+  by: chillyconcane
+  commit: 5db6365c30945d0ae003c44441d202e65ba4b865
+  note: 'Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=779bbb765cbc97c2b247cdf4c88398350e8585d30e8a9e490252e9c101eb1237'
