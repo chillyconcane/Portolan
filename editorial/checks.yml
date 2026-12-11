@@ -1,0 +1,69 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7de1d8551b5bd05dd6011578ebdd9f050293cea0
+  digests:
+    sec-01-01-ueberblick: sha256:7ee56568ee7d89ec
+    sec-01-02-regno-di-nettuno: sha256:bb3a9b827199c9ae
+    sec-02-01-ueberblick: sha256:5a27c763cfe80ee8
+    sec-03-01-ueberblick: sha256:06ee45ff26403c38
+    sec-03-02-baia-und-unterwasserparks: sha256:f923dce8d88daf1c
+    sec-04-01-ueberblick: sha256:36b97c50aa62434e
+    sec-05-01-ueberblick: sha256:9ee59c9ecf07b209
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:c57ed348823732ee
+    sec-06-01-ueberblick: sha256:a4a455701ff36a07
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7de1d8551b5bd05dd6011578ebdd9f050293cea0
+  digests:
+    sec-01-01-ueberblick: sha256:7ee56568ee7d89ec
+    sec-01-02-regno-di-nettuno: sha256:bb3a9b827199c9ae
+    sec-02-01-ueberblick: sha256:5a27c763cfe80ee8
+    sec-03-01-ueberblick: sha256:06ee45ff26403c38
+    sec-03-02-baia-und-unterwasserparks: sha256:f923dce8d88daf1c
+    sec-04-01-ueberblick: sha256:36b97c50aa62434e
+    sec-05-01-ueberblick: sha256:9ee59c9ecf07b209
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:c57ed348823732ee
+    sec-06-01-ueberblick: sha256:a4a455701ff36a07
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 7de1d8551b5bd05dd6011578ebdd9f050293cea0
+  digests:
+    sec-01-01-ueberblick: sha256:7ee56568ee7d89ec
+    sec-01-02-regno-di-nettuno: sha256:bb3a9b827199c9ae
+    sec-02-01-ueberblick: sha256:5a27c763cfe80ee8
+    sec-03-01-ueberblick: sha256:06ee45ff26403c38
+    sec-03-02-baia-und-unterwasserparks: sha256:f923dce8d88daf1c
+    sec-04-01-ueberblick: sha256:36b97c50aa62434e
+    sec-05-01-ueberblick: sha256:9ee59c9ecf07b209
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:c57ed348823732ee
+    sec-06-01-ueberblick: sha256:a4a455701ff36a07
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
+  report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
