@@ -1,0 +1,31 @@
+bericht: editorial/bandweit-schreibweisen-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Kennungen standen in zwei Schreibweisen („Fl.W 4 s“ in Kapitel 1, 5, 7, 8; „Fl R 3s“ in Kapitel 3, 4, 9, 10).
+  richtung: Am 11.12.2026 in 3.1, 4.1, 4.2, 9.2 und 9.3 auf „Fl.X N s“ umgestellt; 2.2, 3.2, 3.3, 4.3 und 10.2 folgen nach der Neu-Freigabe.
+  status: offen
+- id: b-002
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Lotsenpflicht stand als „über 500 BRZ“ (7.2, 3.4) und „ab 500 BRZ“ (9.3).
+  quelle: 'Am 11.12.2026 entschieden: gleichbedeutend, einheitlich „ab“.'
+  status: erledigt
+- id: b-003
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: gering
+  art: aufbau
+  befund: Der freigegebene Abschnitt 2.2 führte vier `####`-Ebenen unter `### Triest`.
+  status: offen
+  frage: Neu-Freigabe für 2.2, danach Hebung der vier Ebenen?
+  richtung: Auf `### Triest – Überblick` und `### Triest – …` heben; vorbereitet, noch nicht umgesetzt.
+- id: b-004
+  abschnitt: sec-03-03-izola
+  schweregrad: gering
+  art: sprache
+  befund: „Rt Petelin trägt Fl 5 s, 7 m, 6 sm“ nennt keine Farbe; alle übrigen Kennungen im Band tragen eine.
+  frage: Ist das Feuer weiß (Fl.W 5 s), oder bleibt die Farbe offen?
+  status: offen

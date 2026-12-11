@@ -43,8 +43,8 @@ Die Einfahrt liegt zwischen Rt Kumpar und Rt Kristo. Ein Wellenbrecher von Rt Ku
 
 ### Luka Pula – Feuer der Ansteuerung
 
-- Rt Kristo, Nordostseite der Einfahrt: Fl R 3s, 9 m, 5 sm, viereckiger Steinturm mit roter Spitze.
-- Wellenbrecher Rt Kumpar, Kopf: Fl G 3s, 9 m, 6 sm, grüner Turm.
-- Rt Verudica, Nordseite der Einfahrt nach Veruda: Fl R 3s, 11 m, 6 sm, weißer Turm mit roter Spitze und Wohnhaus.
+- Rt Kristo, Nordostseite der Einfahrt: Fl.R 3 s, 9 m, 5 sm, viereckiger Steinturm mit roter Spitze.
+- Wellenbrecher Rt Kumpar, Kopf: Fl.G 3 s, 9 m, 6 sm, grüner Turm.
+- Rt Verudica, Nordseite der Einfahrt nach Veruda: Fl.R 3 s, 11 m, 6 sm, weißer Turm mit roter Spitze und Wohnhaus.
 
 Kennungen nach Stand November 2025.

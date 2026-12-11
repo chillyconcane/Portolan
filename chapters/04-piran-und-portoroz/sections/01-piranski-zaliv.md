@@ -33,7 +33,7 @@ Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich
 
 ### Piranski zaliv – Ansteuerung und Seezeichen
 
-Beide Einfahrtskaps sind befeuert. Rt Savudrija zeigt von einem weißen runden Steinturm Fl(3)W 15s, 36 m, 30 sm; Rt Madona von einem grauen achteckigen Turm Iso W 4s, 10 m, 15 sm, sichtbar von 351° bis 253° (Stand November 2025). Die Gefahren vor Rt Madona (Abwasserleitung, Wrack, Naturschutzgebiet) beschreibt 4.2.
+Beide Einfahrtskaps sind befeuert. Rt Savudrija zeigt von einem weißen runden Steinturm Fl(3)W 15 s, 36 m, 30 sm; Rt Madona von einem grauen achteckigen Turm Iso.W 4 s, 10 m, 15 sm, sichtbar von 351° bis 253° (Stand November 2025). Die Gefahren vor Rt Madona (Abwasserleitung, Wrack, Naturschutzgebiet) beschreibt 4.2.
 
 Maßgeblich ist die slowenische Seekarte Piranski zaliv 02 (3. Ausgabe 2018) mit den monatlichen Berichtigungen der slowenischen Seefahrtsbehörde; elektronisch deckt die ENC SI5PI002 (2. Ausgabe 2025) die Bucht ab.
 
@@ -51,4 +51,4 @@ Beide Staaten beanspruchen damit in einem Teil der Bucht die Hoheit, auch für P
 
 Große Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm südwestlich von Rt Madona auf 14 m Wassertiefe über Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; die Grenzen des Verbotsgebiets sind in der Seekarte eingetragen. Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt. Eine ruhige Wasserfläche, etwa nördlich der Marina Portorož, ist keine Ankererlaubnis.
 
-Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl Y 4s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt. Der Landschaftspark Sečoveljske soline ist nur über seine Rezeptionen Lera und Fontanigge zugänglich; vom Meer aus geht das nur organisiert am Anlegesteg Lera und am Steg Fontanigge, und ein Aufenthalt im Park ist nachts nicht erlaubt (Betreiberseite, Dezember 2026). Fahr- oder Ankerverbote vor dem Park nennt die Betreiberseite nicht; ob die Seekarte welche verzeichnet, ist nicht geklärt. Die Seekarte mit ihren Berichtigungen geht vor.
+Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl.Y 4 s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt. Der Landschaftspark Sečoveljske soline ist nur über seine Rezeptionen Lera und Fontanigge zugänglich; vom Meer aus geht das nur organisiert am Anlegesteg Lera und am Steg Fontanigge, und ein Aufenthalt im Park ist nachts nicht erlaubt (Betreiberseite, Dezember 2026). Fahr- oder Ankerverbote vor dem Park nennt die Betreiberseite nicht; ob die Seekarte welche verzeichnet, ist nicht geklärt. Die Seekarte mit ihren Berichtigungen geht vor.
