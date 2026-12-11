@@ -1,1 +1,19 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-03-05-preveza-und-der-lefkas-kanal
+  action: granted
+  at: '2026-12-11T03:45:00Z'
+  by: chillyconcane
+  commit: 89633070702770abd34465287e9078fb4ea02853
+- kind: writing
+  id: sec-04-05-funk-und-verkehrsdienste
+  action: granted
+  at: '2026-12-11T03:45:00Z'
+  by: chillyconcane
+  commit: 89633070702770abd34465287e9078fb4ea02853
+- kind: writing
+  id: sec-06-01-ueberblick
+  action: granted
+  at: '2026-12-11T03:45:00Z'
+  by: chillyconcane
+  commit: 89633070702770abd34465287e9078fb4ea02853
