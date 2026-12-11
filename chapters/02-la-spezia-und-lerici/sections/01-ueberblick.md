@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Spezia, Lerici und die innere Reede so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-La Spezia, Lerici und die innere Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Golf reicht zwischen Tino und Capo Corvo rund 5,5 sm nach Nordwesten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
