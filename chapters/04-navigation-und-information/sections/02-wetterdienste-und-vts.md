@@ -45,7 +45,7 @@ Die folgenden Sendezeiten der Wetterberichte wurden am 10. Dezember 2026 geprüf
 | Split Radio | 00:45, 05:45, 12:45, 19:45 |
 | Dubrovnik Radio | 01:20, 06:20, 13:20, 20:20 |
 
-### Weitere amtliche Angebote
+### Weitere Angebote
 
 Für die slowenische Küste stellt ARSO eine eigene Küstenseite bereit. Daneben gibt es Modellvorhersagen für die Adria. Modellkarten und Warnberichte sind unterschiedliche Produkte; bei einer Kartenanzeige müssen auch Vorhersagezeit und dargestellte Größe bekannt sein.
 
@@ -59,6 +59,6 @@ Die kroatische Anwendung „Nautical Information Service“ bündelt Wetterinfor
 
 ### Verkehrsdienste
 
-Wetterdienste beschreiben die Wetterentwicklung; ein Vessel Traffic Service unterstützt die Sicherheit und Organisation des Schiffsverkehrs in seinem Zuständigkeitsgebiet. Koper VTS betreut die slowenischen inneren Gewässer und das slowenische Küstenmeer. Verpflichtend ist die Teilnahme für Schiffe ab 300 BRZ (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge ab 45 m Länge. Kriegsschiffe, staatliche Fahrzeuge und Fahrzeuge unterhalb dieser Grenzen sind von der verpflichtenden Teilnahme ausgenommen; eine freiwillige Teilnahme wird empfohlen. Vor dem Anlaufen sind die für das eigene Fahrzeug geltenden Teilnahme- und Meldeanforderungen im aktuellen Handbuch zu prüfen. Aus der Ausnahme von der VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln.
+Wetterdienste beschreiben die Wetterentwicklung; ein Vessel Traffic Service unterstützt die Sicherheit und Organisation des Schiffsverkehrs in seinem Zuständigkeitsgebiet. Koper VTS betreut die slowenischen inneren Gewässer und das slowenische Küstenmeer. Verpflichtend ist die Teilnahme für Schiffe ab 300 BRZ (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge ab 45 m Länge. Kriegsschiffe, staatliche Fahrzeuge und Fahrzeuge unterhalb dieser Grenzen sind von der verpflichtenden Teilnahme ausgenommen; eine freiwillige Teilnahme wird empfohlen. Vor dem Anlaufen sind die für das eigene Fahrzeug geltenden Teilnahme- und Meldeanforderungen im aktuellen Handbuch zu prüfen. Aus der Ausnahme von der VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln. Für andere Seegebiete der Adria sind die dortigen Verkehrsdienste und ihre Anforderungen gesondert zu prüfen.
 
 Ein Verkehrsdienst übernimmt die Schiffsführung nicht. Die Verantwortung für die sichere Navigation bleibt beim Schiffsführer. Diese Verantwortung macht VTS-Anweisungen nicht unverbindlich. Teilnehmende Schiffe sollen Anforderungen und Anweisungen des Dienstes befolgen, sofern keine entgegenstehenden Gründe der Sicherheit oder des Meeresumweltschutzes vorliegen. Informationen, Empfehlungen und Warnungen sind bei der Schiffsführung zu berücksichtigen. Wer von einer Anweisung abweicht, muss damit rechnen, sein Handeln gegenüber dem Dienst erläutern zu müssen.

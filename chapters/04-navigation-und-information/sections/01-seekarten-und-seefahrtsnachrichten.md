@@ -33,7 +33,7 @@ Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen n
 
 Für die geplante Route gehören nicht nur die Karte der offenen See, sondern auch die erforderlichen Küsten- und Hafenkarten zur Vorbereitung. Vor der Abfahrt sind Ausgabe und Berichtigungsstand zu kontrollieren. Bei elektronischen Karten ist zu prüfen, welcher Datenstand tatsächlich auf dem Gerät vorhanden ist; eine installierte Anwendung allein sagt darüber nichts aus.
 
-Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe. Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich.
+Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe. Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich. Die genannten Dienste sind eine Auswahl; für die übrigen Anrainerstaaten sind die zuständigen hydrographischen Dienste und ihre Berichtigungswege vor der Route zu ermitteln.
 
 ### Kurzfristige Warnungen
 
@@ -41,7 +41,7 @@ Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene 
 
 Die HHI-Webübersicht der Funkwarnungen ist eine zusätzliche Informationsquelle für die Vorbereitung. Sie ersetzt das Verfolgen der Warnnachrichten über Küstenfunk nicht. Eine gespeicherte Liste ist nur ein Stand zu ihrem Abrufzeitpunkt.
 
-Für nautische Warnungen ist zu prüfen, ob sie befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch ungültig, dass sie nicht mehr gesendet wird: Nach Veröffentlichung in den Nachrichten für Seefahrer kann die Funkausstrahlung nach sechs Wochen entfallen.
+Für nautische Warnungen ist zu prüfen, ob sie befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch ungültig, dass sie nicht mehr gesendet wird: Nach Veröffentlichung in den Nachrichten für Seefahrer (Notices to Mariners) kann die Funkausstrahlung nach sechs Wochen entfallen.
 
 ### OpenSeaMap als Ergänzung
 
