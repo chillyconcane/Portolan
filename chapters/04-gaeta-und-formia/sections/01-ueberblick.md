@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Gaeta, Formia und die große Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Gaeta liegt an der Westseite des Golfs unter einem markanten Vorsprung; Formia besitzt zwei kleine Häfen am nordwestlichen Reederand.
 
 ## Kurzbeschreibung
 
-Gaeta, Formia und die große Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Gaeta liegt an der Westseite des Golfs unter einem markanten Vorsprung; Formia besitzt zwei kleine Häfen am nordwestlichen Reederand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

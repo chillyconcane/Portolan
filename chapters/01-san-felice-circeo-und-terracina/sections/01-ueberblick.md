@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Circeo und Terracina nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Abschnitt behandelt folgende Angaben: Capo Circeo bildet den südwestlichen Rand eines markanten Bergvorsprungs, der über eine niedrige Ebene mit dem Festland verbunden ist.
 
 ## Kurzbeschreibung
 
-Circeo und Terracina nach der Originalquelle und den genannten Ergänzungsquellen.
+Capo Circeo bildet den südwestlichen Rand eines markanten Bergvorsprungs, der über eine niedrige Ebene mit dem Festland verbunden ist.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 

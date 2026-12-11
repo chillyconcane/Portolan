@@ -9,3 +9,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Ponza und Palmarola“ führt die Abschnitte Ponza und Palmarola zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.
