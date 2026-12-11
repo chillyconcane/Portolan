@@ -1,0 +1,18 @@
+id: img-vts-gebiet-bari-grundpolygon-nach-dem-de
+section_id: sec-05-05-ankern-und-gefahren
+file: img-vts-gebiet-bari-grundpolygon-nach-dem-de.png
+caption: 'VTS-Gebiet Bari: Grundpolygon nach dem Dekret vom 10.05.2011, nicht maßstäblich.'
+alt: Küstenkarte mit vierseitigem VTS-Gebiet vor Bari; Grenzpunkte a bis d, Küstenlinie und umliegende Orte.
+status: approved
+ai_generated: true
+source: chat
+original_file: img-vts-gebiet-bari-grundpolygon-nach-dem-de.png
+original_sha256: 07f2cc4869a9851d6d0a43b7da6f07e199e474c98a07464be996b7edf8f51899
+provider: Codex, programmierte SVG-Karte
+prompt: Eigene schematische Karte des VTS-Gebiets Bari. Grundpolygon nach Decreto Ministeriale 10.05.2011 (Gazzetta Ufficiale n. 118/2011), Küstenlinie aus OpenStreetMap (ODbL, abgerufen 11.12.2026). Keine Rasterkonturen abgepaust. Aktueller Betrieb nicht bestätigt; nicht maßstäblich, nicht zur Navigation.
+run: run-002
+credit: 'Eigene Zeichnung; Küste: OpenStreetMap/ODbL (abgerufen 11.12.2026); VTS-Grundpolygon: DM 10.05.2011, Gazzetta Ufficiale n. 118/2011. Aktueller Betrieb nicht bestätigt; nicht maßstäblich, nicht zur Navigation.'
+width_px: 1800
+height_px: 1400
+width_pct: 100
+position: top-center

@@ -15,7 +15,8 @@ references:
     license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
 - id: src-book-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -60,7 +61,8 @@ references:
     kind: article
 - id: src-article-ursella-poulain-signell-2007
   type: article-journal
-  title: 'Surface drifter derived circulation in the northern and middle Adriatic Sea: Response to wind regime and season'
+  title: 'Surface drifter derived circulation in the northern and middle Adriatic Sea: Response to wind regime and
+    season'
   author:
   - literal: L. Ursella; P.-M. Poulain; R. P. Signell
   issued:
@@ -491,14 +493,15 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine
+    pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub113-2025-11
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
-    Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:

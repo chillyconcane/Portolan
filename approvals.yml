@@ -888,3 +888,24 @@ entries:
   by: chat
   commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
   note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: image
+  id: img-approach-to-bari-aufnahme-aus-der-quelle
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: ea189a35eda3f90b37d9f46411a3a22805234e55
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=abf691761e40fdd06c01f8eb80422005e118e89840b027938e489d9c6cd2ea6e
+- kind: image
+  id: img-vts-gebiet-brindisi-grundpolygon-nach-de
+  action: granted
+  at: '2026-12-11T13:10:59+00:00'
+  by: chillyconcane
+  commit: ec6080bb3e24f86e0cec6b926810f24fbb5f0e8b
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=781eaa9dd53fd66bd17514315d0befc900766a75c9e5a5b1fc4f2e14c4b60d62
+- kind: image
+  id: img-vts-gebiet-bari-grundpolygon-nach-dem-de
+  action: granted
+  at: '2026-12-11T13:10:59+00:00'
+  by: chillyconcane
+  commit: ec6080bb3e24f86e0cec6b926810f24fbb5f0e8b
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=07f2cc4869a9851d6d0a43b7da6f07e199e474c98a07464be996b7edf8f51899

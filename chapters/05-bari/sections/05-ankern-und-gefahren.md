@@ -40,3 +40,5 @@ In den Einfahrten beider Häfen ist Ankern verboten. 2018 wurde im Hafen Munitio
 Dicht nördlich des Porto Vecchio liegt die Secca del Monte, ein flacher Felsgrund, auf dem die See bricht. Etwa 1,6 sm westlich des Kopfs des Nuovo Molo Foraneo führt eine Abwasserleitung etwa 750 m nach NE; sie endet etwa 0,5 sm SW des Ankergebiets C.
 
 Nördlich von Bari liegt ein Sperrgebiet zwischen den Punkten 41°30,4'N, 17°03,4'E; 41°25,3'N, 17°05,6'E; 41°16,6'N, 16°57,1'E und 41°21,3'N, 16°57,1'E.
+
+![](bild:img-vts-gebiet-bari-grundpolygon-nach-dem-de)
