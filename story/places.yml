@@ -1,0 +1,125 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-marzamemi
+  name: Marzamemi
+  aliases:
+  - Marzamemi
+  kind: Ort
+  short: Marzamemi im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.74
+    lon: 15.12
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-vendicari
+  name: Vendicari
+  aliases:
+  - Riserva naturale di Vendicari
+  kind: Naturschutzgebiet
+  short: Vendicari im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-siracusa
+  name: Siracusa
+  aliases:
+  - Siracusa
+  kind: Stadt
+  short: Siracusa im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.06
+    lon: 15.29
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-ortigia
+  name: Ortigia
+  aliases:
+  - Ortigia
+  kind: Altstadt
+  short: Ortigia im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.06
+    lon: 15.29
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Altstadtmitte; Schätzung.
+- id: pl-plemmirio
+  name: Plemmirio
+  aliases:
+  - Area marina protetta Plemmirio
+  kind: Schutzgebiet
+  short: Plemmirio im Revier Sizilien und Malta.
+  sections:
+  - sec-02-02-plemmirio
+- id: pl-augusta
+  name: Augusta
+  aliases:
+  - Augusta
+  kind: Stadt
+  short: Augusta im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.23
+    lon: 15.22
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-catania
+  name: Catania
+  aliases:
+  - Catania
+  kind: Stadt
+  short: Catania im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.5
+    lon: 15.09
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-riposto
+  name: Riposto
+  aliases:
+  - Riposto
+  kind: Ort
+  short: Riposto im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.73
+    lon: 15.2
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-giardini-naxos
+  name: Giardini Naxos
+  aliases:
+  - Giardini Naxos
+  kind: Ort
+  short: Giardini Naxos im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.83
+    lon: 15.27
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
