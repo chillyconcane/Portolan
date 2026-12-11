@@ -41,3 +41,17 @@ entries:
   by: chillyconcane
   commit: 3efb47f9eb3ff365e8fba02019f8834e094004f7
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-akra-oxia-light-aufnahme-aus-der-quellen
+  action: granted
+  at: '2026-12-11T13:01:32+00:00'
+  by: chillyconcane
+  commit: f02cfca0cce9d333d27b4820c16584c287d28c53
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=13e4373695883d5c3be5eb4604cddec73dd52b546457a32b55c897fb3ae31101
+- kind: image
+  id: img-akra-antirrio-schematischer-rundturm-mit
+  action: granted
+  at: '2026-12-11T13:01:32+00:00'
+  by: chillyconcane
+  commit: f02cfca0cce9d333d27b4820c16584c287d28c53
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=0c2e54ed3f804779686e85230cb246a9a6bf0dc5f342d7ee8154bf5323b89f8d
