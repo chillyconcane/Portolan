@@ -1,0 +1,41 @@
+bericht: editorial/initialisierung-tyrrhenisches-meer-golf-von-policastro-und-kalabrien-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: 'Initialisierung 11.12.2026: Abschnittsziele aus der Kurzbeschreibung konkretisiert; Platzhalter in Ziel
+    und Recherchehinweis ersetzt.'
+  richtung: Abschnittsweise fachliche Schlussprüfung und Lektorat in der Nacharbeit.
+  status: erledigt
+- id: b-002
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Ortsregister mit 12 Orten angelegt; 12 mit geschätztem Übersichtspunkt, 0 ohne Position. Die Schätzungen
+    sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
+  richtung: OSM-Korrekturlauf für die geschätzten Positionen; Bestätigung nur durch Peter.
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: Schreibfreigaben für 5 Abschnitte protokolliert. Es handelt sich um reine Schreibfreigaben, nicht um Abschnitts-,
+    Kapitel- oder Textfreigaben.
+  richtung: Abschnitts-, Kapitel- und Auflagenfreigaben nur nach ausdrücklicher Bestätigung durch Peter.
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: '`changes.auto_merge: true` gesetzt. Auto-Merge erlaubt ausschließlich reguläre Übernahmen; gesonderte
+    Text-, Kapitel- und Auflagenfreigaben bleiben erforderlich.'
+  richtung: Bei PRs weiterhin prüfen, ob nur reguläre Übernahmen vorliegen.
+  status: erledigt
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Noch offen: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung sowie regulärer PDF-Probedruck.'
+  richtung: Nacharbeit und Veröffentlichungsvorbereitung; keine Freigabe behaupten.
+  status: offen

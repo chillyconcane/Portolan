@@ -1,0 +1,177 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-policastro-bussentino
+  name: Policastro Bussentino
+  aliases:
+  - Policastro
+  kind: Stadt und Hafen
+  short: Policastro Bussentino liegt am Nordrand des Golfs von Policastro.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.075
+    lon: 15.675
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-scario
+  name: Scario
+  aliases: []
+  kind: Stadt und Hafen
+  short: Scario liegt an der Ostseite des Golfs von Policastro.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.055
+    lon: 15.7
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-sapri
+  name: Sapri
+  aliases: []
+  kind: Stadt und Hafen
+  short: Sapri liegt an der Küste südlich von Policastro.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.075
+    lon: 15.63
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-maratea
+  name: Maratea
+  aliases: []
+  kind: Stadt und Hafen
+  short: Maratea liegt an der felsigen Küste südlich von Sapri.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.995
+    lon: 15.715
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-scalea
+  name: Scalea
+  aliases: []
+  kind: Stadt und Hafen
+  short: Scalea liegt an der Küste nördlich von Cirella.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.815
+    lon: 15.79
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-cirella
+  name: Cirella
+  aliases: []
+  kind: Stadt und Hafen
+  short: Cirella liegt bei der Ruine auf dem Felsen südlich von Scalea.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.8
+    lon: 15.79
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-amantea
+  name: Amantea
+  aliases: []
+  kind: Stadt und Hafen
+  short: Amantea liegt an der tyrrhenischen Küste Kalabriens.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.135
+    lon: 16.075
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-sant-eufemia
+  name: Sant’Eufemia
+  aliases:
+  - Sant'Eufemia
+  - Lamezia Terme
+  kind: Golf und Hafen
+  short: Der Golf von Sant’Eufemia liegt bei Lamezia Terme.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.95
+    lon: 16.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-vibo-valentia
+  name: Vibo Valentia
+  aliases: []
+  kind: Stadt und Hafen
+  short: Vibo Valentia liegt über dem Golf von Sant’Eufemia.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.675
+    lon: 16.1
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-tropea
+  name: Tropea
+  aliases: []
+  kind: Stadt und Hafen
+  short: Tropea liegt auf einem Felsen über der Küste.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.675
+    lon: 15.9
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-vaticano
+  name: Capo Vaticano
+  aliases: []
+  kind: Kap
+  short: Capo Vaticano ist das markante Kap südlich von Tropea.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.62
+    lon: 15.83
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-gioia-tauro
+  name: Gioia Tauro
+  aliases: []
+  kind: Stadt und Hafen
+  short: Gioia Tauro ist der große Containerhafen an der Küste Kalabriens.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.425
+    lon: 15.9
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.

@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Sant’Eufemia und Vibo Valentia nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
