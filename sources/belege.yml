@@ -82,3 +82,41 @@ belege:
   certainty: likely
   sections:
   - sec-03-01-ueberblick
+- id: bel-grafik-20261211-punta-spadillo-light-aufnahme-aus-der-qu
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Punta Spadillo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 351 / Druck-S. 345; Original research/graphics/pelagische-inseln/FOTO-pantelleria-punta-spadillo-sec-02-01-ueberblick-pdf351.jpg;
+    SHA256 136f3c2960b6c9ea846bf6661742c18106de7e9589f9683c5cba7e62da2b3377
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-capo-grecale-light-aufnahme-aus-der-quel
+  src: src-nga-pub131-2025
+  claim: 'Historische Originalansicht: Capo Grecale Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
+    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 352 / Druck-S. 346; Original research/graphics/pelagische-inseln/FOTO-lampedusa-capo-grecale-sec-03-01-ueberblick-pdf352.jpg;
+    SHA256 ce944c500eea5c7749be0896b3760da384bfda4841b54762d21c85a69f71d10f
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-punta-beppe-tuccio-auf-linosa-schematisc
+  src: src-nga-pub131-2025
+  claim: Linosa, nicht das benachbarte Grecale-Foto auf Lampedusa. Weißer Rundturm auf Gebäude belegt; Öffnungen
+    nur schematisch, keine exakte Fensterzahl oder Fassadenrekonstruktion. Keine Maße oder Peilung behauptet. Quellenherkunft
+    belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub.131, 19.Aufl.2025, Stand05.07.2025, PDF352/Druck346; Pub.113 November2025 Nr.10468/E2082, PDF192/Druck164;
+    Original Eigener SVG-Master neben PNG; SHA256 46e73c635669afe2b7faba0309c9f034cc53ea92a4dfb7cc43e68ef177770dd1
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-feuer-20261211-punta-beppe-tuccio-auf-linosa-schematisc
+  src: src-nga-pub113-2025-november
+  claim: Feueridentität und Bauwerkstyp anhand Originalausgabe November2025 geprüft; keine heutige Kennungsbestätigung.
+  locator: NGA Pub.131, 19.Aufl.2025, Stand05.07.2025, PDF352/Druck346; Pub.113 November2025 Nr.10468/E2082, PDF192/Druck164
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick

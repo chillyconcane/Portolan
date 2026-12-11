@@ -20,3 +20,24 @@ entries:
   by: chillyconcane
   commit: 97e7801c35504d49298603b4444c343474c0feb0
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-punta-spadillo-light-aufnahme-aus-der-qu
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 661d20c6f3b0822ac6fac2ae2c3c03acebf23284
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=136f3c2960b6c9ea846bf6661742c18106de7e9589f9683c5cba7e62da2b3377
+- kind: image
+  id: img-capo-grecale-light-aufnahme-aus-der-quel
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 661d20c6f3b0822ac6fac2ae2c3c03acebf23284
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=ce944c500eea5c7749be0896b3760da384bfda4841b54762d21c85a69f71d10f
+- kind: image
+  id: img-punta-beppe-tuccio-auf-linosa-schematisc
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 661d20c6f3b0822ac6fac2ae2c3c03acebf23284
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=46e73c635669afe2b7faba0309c9f034cc53ea92a4dfb7cc43e68ef177770dd1
