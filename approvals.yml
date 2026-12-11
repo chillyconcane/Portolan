@@ -1,1 +1,233 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-01-02-vorlagen
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-01-03-darstellung
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-01-04-was-nicht-im-buch-steht
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-02-riviera-und-genua
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-03-golf-von-la-spezia-und-versilia
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-04-toskanische-kueste-und-elba
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-05-genua-tief
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-02-06-nebel
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-03-01-wasserstand
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-03-02-strom
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-03-03-secche-della-meloria
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-03-04-seegang
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-01-seezeichen
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-02-leuchtfeuer
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-03-pflichtwege-im-golf-von-la-spezia
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-04-seekarten
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-05-wetterberichte
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-04-06-funk
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-05-02-behoerden
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-05-03-papiere
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-05-04-von-frankreich-nach-italien
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-05-05-nationalpark-und-inseln
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-06-01-toskanischer-archipel
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-06-02-schutzgebiete-an-der-kueste
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-06-03-militaerische-gebiete
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: sec-06-04-weitere-hindernisse
+  action: granted
+  at: '2026-12-11T15:43:48+01:00'
+  by: ploeffler
+  commit: bce329cccc72f358e890f67643bc306de482487f
+  note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
+    GitHub PR #1284, Review 6239742263.'

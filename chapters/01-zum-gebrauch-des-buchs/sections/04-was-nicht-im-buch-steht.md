@@ -5,7 +5,7 @@ title: Was nicht im Buch steht
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

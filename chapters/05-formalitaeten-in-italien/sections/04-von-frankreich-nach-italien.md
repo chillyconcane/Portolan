@@ -5,7 +5,7 @@ title: Von Frankreich nach Italien
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
