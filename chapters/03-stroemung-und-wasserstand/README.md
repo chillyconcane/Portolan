@@ -12,12 +12,12 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Küstenströme und regionale Unterschiede | `revision` |
-| 2.2 | Gezeiten, Windstau und Einfahrten | `revision` |
+| 2.1 | Küstenströme und regionale Unterschiede | `approved` |
+| 2.2 | Gezeiten, Windstau und Einfahrten | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

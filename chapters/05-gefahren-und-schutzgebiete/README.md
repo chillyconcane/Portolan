@@ -12,12 +12,12 @@ Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichunge
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Gefahren und aktuelle Warnungen | `revision` |
-| 4.2 | Schutzgebiete und Verkehrstrennungsgebiete | `revision` |
+| 4.1 | Gefahren und aktuelle Warnungen | `approved` |
+| 4.2 | Schutzgebiete und Verkehrstrennungsgebiete | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

@@ -115,7 +115,7 @@ structure:
     public: true
     title: Strömung und Wasserstand
     path: chapters/03-stroemung-und-wasserstand
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-kuestenstroeme
       public: false
@@ -129,7 +129,7 @@ structure:
     public: true
     title: Navigation und Information
     path: chapters/04-navigation-und-information
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-seekarten-und-seefahrtsnachrichten
       public: false
@@ -147,7 +147,7 @@ structure:
     public: true
     title: Gefahren und Schutzgebiete
     path: chapters/05-gefahren-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-gefahren-und-aktuelle-warnungen
       public: false

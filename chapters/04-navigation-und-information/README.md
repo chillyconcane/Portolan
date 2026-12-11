@@ -12,13 +12,13 @@ Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualit
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Seekarten und Nachrichten für Seefahrer | `revision` |
-| 3.2 | Wetterdienste und Verkehrsdienste | `revision` |
-| 3.3 | Offline und Online | `revision` |
+| 3.1 | Seekarten und Nachrichten für Seefahrer | `approved` |
+| 3.2 | Wetterdienste und Verkehrsdienste | `approved` |
+| 3.3 | Offline und Online | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

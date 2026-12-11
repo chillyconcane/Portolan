@@ -2,11 +2,11 @@
 id: sec-03-01-kuestenstroeme
 number: '2.1'
 title: 'Küstenströme und regionale Unterschiede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Küstenströme und regionale Unterschiede

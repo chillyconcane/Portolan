@@ -2,11 +2,11 @@
 id: sec-04-03-offline-und-online
 number: '3.3'
 title: 'Offline und Online'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Offline und Online
