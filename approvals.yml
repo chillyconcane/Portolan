@@ -118,3 +118,10 @@ entries:
   by: chillyconcane
   commit: 546f067adcf0c4679460f3726dc8b5d085483147
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=2d3d1ad44f6ca9d095ae05cab1551cbc50db35235f9f50ff397ee0604bb3c1ba
+- kind: image
+  id: img-capo-san-vito-taranto-vereinfachtes-bauw
+  action: granted
+  at: '2026-12-11T13:05:32+00:00'
+  by: chillyconcane
+  commit: e991f5e334f60e402d1ddf8e5c814ea2a06b9327
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=fda16c3ce05338164454ada68920bb7368331c5a50b9c8ea67d91553a3cc7ca1
