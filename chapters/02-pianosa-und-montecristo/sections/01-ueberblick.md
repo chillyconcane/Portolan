@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pianosa: flache Insel und strenger Schutz so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Pianosa: flache Insel und strenger Schutz nach der Originalquelle und den genannten Ergänzungsquellen.
+Pianosa unterscheidet sich durch ihre flache gleichförmige Silhouette von den übrigen Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

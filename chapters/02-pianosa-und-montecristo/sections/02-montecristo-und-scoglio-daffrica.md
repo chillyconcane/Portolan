@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Montecristo und Scoglio d’Affrica so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Montecristo und Scoglio d’Affrica nach der Originalquelle und den genannten Ergänzungsquellen.
+Montecristo besteht aus kahlem Granit, steigt steil auf 645 m und bietet wegen großer küstennaher Tiefen und vieler Felsen keine Reede für große Schiffe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

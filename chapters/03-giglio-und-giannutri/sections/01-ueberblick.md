@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Giglio und sein Osthafen so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Giglio und sein Osthafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Giglio ist granitisch mit hohen überwiegend steil abfallenden Küsten. Das hoch liegende Giglio Castello und die Feuer an Fenaio und Capel Rosso bilden weithin sichtbare Merkmale.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

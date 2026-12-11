@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Giannutri: tiefe Buchten und Zugangskorridore so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Giannutri: tiefe Buchten und Zugangskorridore nach der Originalquelle und den genannten Ergänzungsquellen.
+Giannutri hat felsige steil abfallende Küsten. Cala Maestra liegt westlich, Golfo degli Spalmatoi östlich und schützt außer gegen Südostwind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

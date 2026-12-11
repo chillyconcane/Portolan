@@ -1,0 +1,51 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 6bc538d3df19c432fc42e445b9e91e1ff086b85c
+  digests:
+    sec-01-01-ueberblick: sha256:16404b80ed3e0183
+    sec-02-01-ueberblick: sha256:55830a41d39c04b2
+    sec-02-02-montecristo-und-scoglio-daffrica: sha256:7d8ab4b830beddf5
+    sec-03-01-ueberblick: sha256:f5994e835928d1aa
+    sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
+  report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 6bc538d3df19c432fc42e445b9e91e1ff086b85c
+  digests:
+    sec-01-01-ueberblick: sha256:16404b80ed3e0183
+    sec-02-01-ueberblick: sha256:55830a41d39c04b2
+    sec-02-02-montecristo-und-scoglio-daffrica: sha256:7d8ab4b830beddf5
+    sec-03-01-ueberblick: sha256:f5994e835928d1aa
+    sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
+  report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 6bc538d3df19c432fc42e445b9e91e1ff086b85c
+  digests:
+    sec-01-01-ueberblick: sha256:16404b80ed3e0183
+    sec-02-01-ueberblick: sha256:55830a41d39c04b2
+    sec-02-02-montecristo-und-scoglio-daffrica: sha256:7d8ab4b830beddf5
+    sec-03-01-ueberblick: sha256:f5994e835928d1aa
+    sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
+  report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
+  notes: 1
