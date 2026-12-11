@@ -29,5 +29,5 @@ Leuchtfeuer nennt das Buch nur, soweit sie zur Ansteuerung gehören; vollständi
 
 ### Für die Recherche verwendete Quellen
 
-- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Sektor 13.
+- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 19. Aufl. 2025, Sektor 13.
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Stand 27.8.2011), Sektion 7.

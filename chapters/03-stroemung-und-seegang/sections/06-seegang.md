@@ -29,5 +29,5 @@ Libeccio und Scirocco treffen die nach SW und S offenen Häfen am stärksten, so
 
 ### Für die Recherche verwendete Quellen
 
-- NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
+- NGA, Pub. 131 (2025), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
 - Meteored (ilmeteo.net): Alla scoperta delle misteriose correnti dello Stretto di Messina (23.6.2022). https://www.ilmeteo.net/notizie/scienza/stretto-messina-correnti-miti-leggende-vortici-scilla-cariddi.html, abgerufen 3.12.2026.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schutzgebiete der Vorlage von 2011, ihre Grenzen und die örtlichen Zuständigkeiten.
+Der Abschnitt behandelt Schutzgebiete der Vorlage (19. Auflage 2025), ihre Grenzen und die örtlichen Zuständigkeiten.
 
 ## Kurzbeschreibung
 
-Schutzgebiete der Vorlage von 2011, ihre Grenzen und die örtlichen Zuständigkeiten.
+Schutzgebiete der Vorlage (19. Auflage 2025), ihre Grenzen und die örtlichen Zuständigkeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,7 +25,7 @@ Ausgewertet sind die im Abschnitt genannten staatlichen und regionalen Schutzgeb
 
 ## Manuskript
 
-Die Vorlage nennt 2011 an dieser Küste mehrere Schutzgebiete, meist ohne ihre Grenzen zu beschreiben; maßgeblich ist die Seekarte, Einzelheiten erteilen die örtlichen Behörden.
+Die Vorlage nennt an dieser Küste mehrere Schutzgebiete, meist ohne ihre Grenzen zu beschreiben; maßgeblich ist die Seekarte, Einzelheiten erteilen die örtlichen Behörden.
 
 - **Pontinische Inseln:** Um Ponza und Ventotene sind Naturschutzgebiete mit Sperrflächen eingerichtet. An beiden Inseln kann es Felsstürze geben; bei der Cala dell'Acqua auf Ponza bestehen deshalb Verbote.
 - **Gaeta:** Längs der Südseite des Monte Orlando liegt ein Meeresschutzgebiet, durch befeuerte Tonnen bezeichnet.

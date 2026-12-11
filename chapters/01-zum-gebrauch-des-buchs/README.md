@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 (19. Auflage 2025) und wie geprüfte Angaben gekennzeichnet sind.
 
 ## Ziel des Kapitels
 

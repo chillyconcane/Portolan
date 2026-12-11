@@ -31,4 +31,4 @@ Vor der Tibermündung (Fiumara Grande) und vor dem Canale di Fiumicino drückt d
 
 Zwischen der Sarno-Mündung und Torre Annunziata setzt der Strom nachts nach NW mit 1 bis 1,5 kn; bei frischem Ost wird er stärker. Tagsüber kehrt der Seewind ihn nach E um. Vor Vibo Valentia Marina laufen die Ströme mit der Küste und stehen unter dem Einfluss der Straße von Messina; vor der Einfahrt erreichen sie zeitweise 1 kn.
 
-(Alle Angaben Stand 2011.)
+Die Angaben stehen in der 19. Auflage 2025 (Abschn. 13.12, 13.15, 13.34 und 13.69).

@@ -29,7 +29,7 @@ Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu
 
 ### Für die Recherche verwendete Quellen
 
-- NGA, Pub. 131 (2011), 13.1 (Regulations), 13.77 (Pilotage Stretto di Messina).
+- NGA, Pub. 131 (2025), 13.1 (Regulations), 13.77 (Pilotage Stretto di Messina).
 - RYA: Italy, country specific advice (aktualisiert 27.10.2025). https://www.rya.org.uk/boating-abroad/country-specific-advice/italy/, abgerufen 3.12.2026.
 - noonsite: Italy, Documents und Restrictions (Stand Februar 2024). https://v2.noonsite.com/place/italy/view/documents, https://v2.noonsite.com/place/italy/view/restrictions, abgerufen 3.12.2026.
 - ÖAMTC: Revierinformationen Italien. https://www.oeamtc.at/thema/reiseplanung/revierinformationen-italien-26213594, abgerufen 3.12.2026.
