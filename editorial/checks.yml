@@ -1495,3 +1495,20 @@ checks:
     sec-04-03-portoroz: sha256:a5be3b67fb670a24
   report: editorial/kapitel-04-kapitellektorat-2026-12-09.md
   notes: 11
+- id: pr-155
+  kind: proofreading
+  scope:
+  - ch-01-grado-und-monfalcone
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 07:47
+  commit: 44f2d723310f5eb964fbe4fc48e8d4e8c8b48a99
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:89f9d11a2e86ccdb
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:48cb612df76c1e2a
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 5
