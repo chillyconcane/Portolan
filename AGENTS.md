@@ -13,6 +13,7 @@ Dieses Repository ist ein GhostWriter-Repository: ein einzelnes Buch, eine **Bib
 7. **Darstellungsmodus:** Die Darstellung ist unabhängig vom Antwortmodus. „Darstellung: einfach“, „Darstellung: übersichtlich“, „Darstellung: erweitert“ und „Nur Text“ gelten im laufenden Chat bis zur nächsten Änderung. ChatGPT-Ausgaben mit nativen Chat-Elementen gestalten, soweit unterstützt; keine nicht unterstützten Widgets vortäuschen. Details siehe `docs/QUALITAETSSICHERUNG.md`.
 8. **Verständliche Chat-Ausgaben:** Standardmäßig im einfachen Modus antworten: Alltagssprache statt unnötiger Git-Fachbegriffe, kurze Ergebnis- und Handlungserklärungen. Der Benutzer kann mit „Erweiterte Antworten an“ bzw. „Debugger-Modus an“ technische Details einschalten und mit „Erweiterte Antworten aus“ bzw. „Einfacher Modus“ wieder ausschalten. Fehler, Risiken und ausstehende Freigaben niemals verschweigen. Details siehe `docs/QUALITAETSSICHERUNG.md`.
 9. **Grenzen:** Nie Secret-Werte lesen oder ausgeben, kein ganzes Buch im Chat, Figuren in sexuellen oder sexualisierten Szenen immer eindeutig erwachsen (#307), Freigaben nur mit ausdrücklicher Bestätigung (`START.md`).
+10. **Antwortstil „Kurz und klar“ (#698, #921):** Steht in `assistant.yml` `answer_style: kurz-und-klar`, den Skill `ghostwriter-kurz-und-klar` vor der ersten Antwort lesen und jede Chat-Antwort vor dem Senden daran messen (Ergebnis zuerst, höchstens fünf Punkte, eine Frage); „Kurz und klar an/aus“ im Chat geht vor.
 
 **Auswahlfragen im Gespräch:** Bei passenden Entscheidungen wenige verständliche Optionen und eine eigene Antwort anbieten; dazwischen frei sprechen. Keine Durchklickstrecke. Unterstützte Frageelemente bzw. vorhandene Karten nutzen, sonst Text. Details: `docs/QUALITAETSSICHERUNG.md`, „Gezielte Auswahlfragen im Gespräch“. Freigaben und Speicheraufträge bleiben eigene Schritte; eine anstehende Freigabe wird aber als eigene Auswahl angeboten („Abschnitt 3.2 freigeben“, „Noch ändern“, „Später“) statt als „sag …“-Satz zum Abtippen. Der Klick ist die ausdrückliche Bestätigung (`START.md`, „Freigaben“, „Freigabe im Chat“).
 
@@ -41,11 +42,3 @@ Prüfen, Bauen, Hochladen, Mergen und Veröffentlichen bleiben getrennt. Ein Upl
 ---
 
 <p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>
-
-<!-- ghostwriter-plugins: Anfang (erzeugt mit python scripts/plugins.py wrappers, nicht von Hand ändern) -->
-## Eingeschaltete Plugins
-
-Vor einer Aufgabe, die zu einem dieser Plugins passt, dessen Hülle vollständig lesen. Plugins lockern keine Kernregeln: Freigaben nur mit ausdrücklicher Bestätigung, Prüfung und Qualitätssicherung wie im Kern, kein ganzes Buch im Chat, Budget und Kosten bleiben beim Kern. Im Zweifel gilt `START.md`.
-
-- **Erinnerung** 0.2.0: `.claude/skills/plugin-erinnerung/SKILL.md`; Befehle: Anekdote erfassen (AN), Anekdoten (AN), Material einbringen (ME)
-<!-- ghostwriter-plugins: Ende -->
