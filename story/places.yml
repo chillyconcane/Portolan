@@ -1,0 +1,177 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-gozo
+  name: Gozo
+  aliases:
+  - Għawdex
+  kind: Insel
+  short: Gozo im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.05
+    lon: 14.25
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-comino
+  name: Comino
+  aliases:
+  - Kemmuna
+  kind: Insel
+  short: Comino im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.01
+    lon: 14.33
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-mgarr
+  name: Mgarr
+  aliases:
+  - Mġarr
+  kind: Hafen
+  short: Mgarr im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.03
+    lon: 14.3
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Hafenmitte; Schätzung.
+- id: pl-valletta
+  name: Valletta
+  aliases:
+  - Il-Belt Valletta
+  kind: Stadt
+  short: Valletta im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.9
+    lon: 14.51
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-grand-harbour
+  name: Grand Harbour
+  aliases:
+  - Il-Port il-Kbir
+  kind: Hafen
+  short: Grand Harbour im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.89
+    lon: 14.52
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Hafenmitte; Schätzung.
+- id: pl-marsamxett
+  name: Marsamxett
+  aliases:
+  - Marsamxett Harbour
+  kind: Hafen
+  short: Marsamxett im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.9
+    lon: 14.5
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Hafenmitte; Schätzung.
+- id: pl-msida
+  name: Msida
+  aliases:
+  - Msida
+  kind: Ort
+  short: Msida im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.9
+    lon: 14.49
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-sliema
+  name: Sliema
+  aliases:
+  - Sliema
+  kind: Ort
+  short: Sliema im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.91
+    lon: 14.5
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-mellieha
+  name: Mellieha
+  aliases:
+  - Mellieħa
+  kind: Ort
+  short: Mellieha im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.96
+    lon: 14.36
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-st-pauls-bay
+  name: St Paul’s Bay
+  aliases:
+  - San Pawl il-Baħar
+  kind: Bucht
+  short: St Paul’s Bay im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.95
+    lon: 14.4
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Buchtmitte; Schätzung.
+- id: pl-marsaxlokk
+  name: Marsaxlokk
+  aliases:
+  - Marsaxlokk
+  kind: Ort
+  short: Marsaxlokk im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.84
+    lon: 14.55
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-delimara
+  name: Delimara
+  aliases:
+  - Delimara
+  kind: Halbinsel
+  short: Delimara im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
