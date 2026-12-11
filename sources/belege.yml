@@ -1,0 +1,11 @@
+belege:
+- id: bel-grafik-20261211-kos-harbor-aufnahme-aus-der-quellenpubli
+  src: src-nga-pub132-2020-stand2024
+  claim: Schräge Hafenübersicht mit markanter Festung Neratzia im Vordergrund; eindeutig Stadt Kos/Mandraki, nicht
+    Kardamena. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 256 / Druck-S. 270; Original research/graphics/suedlicher-dodekanes/FOTO-kos-harbor-sec-01-01-ueberblick-pub132-pdf256.jpeg;
+    SHA256 691f832f15e80a39d04c1953cad5231c5e9632ab731521c4c832bdc63271a310
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: image
