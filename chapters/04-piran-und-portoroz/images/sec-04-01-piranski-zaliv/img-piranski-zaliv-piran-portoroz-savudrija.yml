@@ -1,0 +1,18 @@
+id: img-piranski-zaliv-piran-portoroz-savudrija
+section_id: sec-04-01-piranski-zaliv
+file: img-piranski-zaliv-piran-portoroz-savudrija.png
+caption: 'Piranski zaliv: Piran, Portorož, Savudrija und Sečovlje.'
+alt: OSM-Küsten, Hafen Piran, Marina Portorož, Rt Sveti Bernard, Salinen, Dragonja-Mündung und Aquakulturflächen. Nur Rt Madona und Rt Savudrija als Feuer; Pub113 November2025 Nr11848/E2624 und11868/E2642. Keine Grenzlinie, Schutzgebiets- oder Ankerverbotsgrenze.
+status: approved
+ai_generated: true
+source: chat
+original_file: img-piranski-zaliv-piran-portoroz-savudrija.png
+original_sha256: c97a7d05907354d14d0c9f5b835a4e438982654dda7ee2eeeda4fa6ab3b9c366
+provider: Codex, programmierte SVG-Ortsskizze
+prompt: Eigene SVG-Konstruktion aus OSM-Daten vom11.12.2026 nach Portolan-Stil. OSM-Küsten, Hafen Piran, Marina Portorož, Rt Sveti Bernard, Salinen, Dragonja-Mündung und Aquakulturflächen. Nur Rt Madona und Rt Savudrija als Feuer; Pub113 November2025 Nr11848/E2624 und11868/E2642. Keine Grenzlinie, Schutzgebiets- oder Ankerverbotsgrenze.
+run: run-001
+credit: Eigene Zeichnung; © OpenStreetMap-Mitwirkende, ODbL1.0, https://www.openstreetmap.org/copyright; Seezeichen aus OSM/OpenSeaMap, gegen NGA Pub113 November2025 geprüft, soweit dargestellt.
+width_px: 1784
+height_px: 1647
+width_pct: 100
+position: top-center

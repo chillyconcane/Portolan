@@ -3257,3 +3257,24 @@ entries:
   by: chillyconcane
   commit: 944a9d6cbd0dc3a54ae04c8cb11462bccdb537e2
   note: 'Nachlauf Band 2 (INITIAL #1305): Seegrenzübergänge nach PISRS, Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“'
+- kind: image
+  id: img-grado-kanaele-und-porto-mandracchio-eige
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=49962dd49f36881874b3ea0e347839aae31e4a3a2047c73dfc7a7fbd6c4ed67f
+- kind: image
+  id: img-piranski-zaliv-piran-portoroz-savudrija
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=c97a7d05907354d14d0c9f5b835a4e438982654dda7ee2eeeda4fa6ab3b9c366
+- kind: image
+  id: img-umag-stadthafen-und-aci-marina-im-noerdl
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=9022aba89f112f5cfb6dd03433a1df8747d2c316220da861ea30076002e477ba

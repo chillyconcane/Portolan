@@ -95,3 +95,28 @@ belege:
   certainty: likely
   sections:
   - sec-09-03-hafen
+- id: bel-grafik-20261211-grado
+  src: src-osm-grafiken-20261211
+  claim: Y-förmiger Mandracchio, Porto San Vito, Canale di Grado und Belvedere; Lega Navale als Sitz gemäß OSM,
+    keine Liegeplatzzusage.
+  locator: research/graphics/grafikqueue-2026-12-11/manifest.yml; chapters/01-grado-und-monfalcone/images/sec-01-03-grado/img-grado-kanaele-und-porto-mandracchio-eige.png
+  certainty: confirmed
+  sections:
+  - sec-01-03-grado
+- id: bel-grafik-20261211-umag
+  src: src-osm-grafiken-20261211
+  claim: ACI Marina Umag nach OSM-Way619785648, Außen- und Innenmole. Zwei dargestellte Feuer anhand Pub113 November2025
+    Nr11876/E2646 und11880/E2648 geprüft.
+  locator: research/graphics/grafikqueue-2026-12-11/manifest.yml; chapters/05-umag-und-novigrad/images/sec-05-02-umag/img-umag-stadthafen-und-aci-marina-im-noerdl.png
+  certainty: confirmed
+  sections:
+  - sec-05-02-umag
+- id: bel-grafik-20261211-piran
+  src: src-osm-grafiken-20261211
+  claim: OSM-Küsten, Hafen Piran, Marina Portorož, Rt Sveti Bernard, Salinen, Dragonja-Mündung und Aquakulturflächen.
+    Nur Rt Madona und Rt Savudrija als Feuer; Pub113 November2025 Nr11848/E2624 und11868/E2642. Keine Grenzlinie,
+    Schutzgebiets- oder Ankerverbotsgrenze.
+  locator: research/graphics/grafikqueue-2026-12-11/manifest.yml; chapters/04-piran-und-portoroz/images/sec-04-01-piranski-zaliv/img-piranski-zaliv-piran-portoroz-savudrija.png
+  certainty: confirmed
+  sections:
+  - sec-04-01-piranski-zaliv

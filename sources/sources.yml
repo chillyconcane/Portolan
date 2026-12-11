@@ -11,7 +11,8 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine
+    pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -26,7 +27,9 @@ references:
     - - 2026
       - 12
       - 5
-  note: 'Offizielle Betreiberseite, am 5. Dezember 2026 im Browser direkt gelesen: 515 Wasser- und 40 Landplätze, größte Bootslänge 119 m (Tagesplatz) bzw. 40 m (Jahresplatz), im Begleittext 60 m; 4 m im bezeichneten Fahrwasser; Ansteuerung Paklena.'
+  note: 'Offizielle Betreiberseite, am 5. Dezember 2026 im Browser direkt gelesen: 515 Wasser- und 40 Landplätze,
+    größte Bootslänge 119 m (Tagesplatz) bzw. 40 m (Jahresplatz), im Begleittext 60 m; 4 m im bezeichneten Fahrwasser;
+    Ansteuerung Paklena.'
   gw:
     kind: web
 - id: src-web-aci-bedingungen
@@ -96,7 +99,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20. Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
+  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20. Jahrhunderts; am Abrufdatum
+    nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-grado-wassersport
@@ -110,7 +114,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße Bojen; am Abrufdatum nur über den Suchindex gelesen.
+  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße Bojen; am Abrufdatum nur über
+    den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-turismofvg-lni-grado
@@ -171,7 +176,8 @@ references:
     - - 2016
       - 1
       - 9
-  note: Erschienen am 9. Januar 2016 (Seitenangabe, im Browser gelesen am 5. Dezember 2026); keine neuere Meldung über Baggerarbeiten im Mandracchio gefunden.
+  note: Erschienen am 9. Januar 2016 (Seitenangabe, im Browser gelesen am 5. Dezember 2026); keine neuere Meldung
+    über Baggerarbeiten im Mandracchio gefunden.
   gw:
     kind: web
 - id: src-nga-pub113-2025
@@ -183,7 +189,8 @@ references:
     date-parts:
     - - 2025
       - 11
-  note: November 2025; Grado Nr. 11608–11628 und Novigrad Nr. 11892–11900 gezielt abgeglichen. Kein Berichtigungsnachweis bis Dezember 2026.
+  note: November 2025; Grado Nr. 11608–11628 und Novigrad Nr. 11892–11900 gezielt abgeglichen. Kein Berichtigungsnachweis
+    bis Dezember 2026.
 - id: src-web-brijuni-nautics-2026
   type: webpage
   title: Nautical tourism in Brijuni National Park
@@ -195,7 +202,8 @@ references:
     - - 2026
       - 12
       - 7
-  note: Zugangsregel, Zuständigkeit Hafenbehörde Pula, UKW 9, Gebührenabgrenzung und Bootslänge bis 55 m gelesen; Preisliste selbst noch nicht vollständig geprüft.
+  note: Zugangsregel, Zuständigkeit Hafenbehörde Pula, UKW 9, Gebührenabgrenzung und Bootslänge bis 55 m gelesen;
+    Preisliste selbst noch nicht vollständig geprüft.
 - id: src-web-govsi-maritime-2026
   type: webpage
   title: Slovenian Maritime Administration
@@ -207,7 +215,8 @@ references:
     - - 2026
       - 12
       - 7
-  note: Zuständigkeit und Hinweis auf Koper VTS/Maritime National Single Window; bestätigt keine pauschalen Yacht-Voranmeldefristen oder Registrierungsregeln.
+  note: Zuständigkeit und Hinweis auf Koper VTS/Maritime National Single Window; bestätigt keine pauschalen Yacht-Voranmeldefristen
+    oder Registrierungsregeln.
 - id: src-web-koper-vts-2026
   type: webpage
   title: Vessel Traffic Service – Koper VTS
@@ -231,10 +240,12 @@ references:
     - - 2026
       - 12
       - 6
-  note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026. Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
+  note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026. Berechneter Übersichtspunkt,
+    keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-osm-openseamap-positionen-2026-12-08
   type: dataset
-  title: 'OpenStreetMap/OpenSeaMap: Hafenfeuer, Seezeichen, Marinas, Buchten und Kaps Golf von Triest bis Medulin (Daten unter ODbL 1.0)'
+  title: 'OpenStreetMap/OpenSeaMap: Hafenfeuer, Seezeichen, Marinas, Buchten und Kaps Golf von Triest bis Medulin
+    (Daten unter ODbL 1.0)'
   author:
   - literal: © OpenStreetMap-Mitwirkende
   URL: https://map.openseamap.org/
@@ -243,11 +254,14 @@ references:
     - - 2026
       - 12
       - 8
-  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 15:27 UTC), Nominatim-Suche und Kartenablesung auf map.openseamap.org. Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 47 Orte; Einzelnachweise in research/positionen-einfahrt-2026-12-08/zuordnungen.yml. Lizenz: https://www.openstreetmap.org/copyright'
+  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 15:27 UTC), Nominatim-Suche und Kartenablesung auf map.openseamap.org.
+    Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 47 Orte; Einzelnachweise in research/positionen-einfahrt-2026-12-08/zuordnungen.yml.
+    Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-marina21-nautica-direct-2026
   title: Marina Nautica Novigrad – Marina 21
   URL: https://marina21.com/en/marina-nautica-novigrad/
-  note: 'Direkter Volltext: Überblick365 Wasser/50 Land, Funk17. Dynamische Null-Zähler nicht als Kapazität verwendet; keine Tiefenzusage.'
+  note: 'Direkter Volltext: Überblick365 Wasser/50 Land, Funk17. Dynamische Null-Zähler nicht als Kapazität verwendet;
+    keine Tiefenzusage.'
   type: webpage
   accessed:
     date-parts:
@@ -259,7 +273,8 @@ references:
 - id: src-portoroz-berths-direct-2026
   title: Marina Portorož – Berths
   URL: https://www.marinap.si/en/berths/
-  note: Sea berths:650 Plätze,6–30m, maximaler Tiefgang3,80m. Kein Mindestwasserstand mit Bezugsniveau oder individueller Liegeplatznachweis.
+  note: Sea berths:650 Plätze,6–30m, maximaler Tiefgang3,80m. Kein Mindestwasserstand mit Bezugsniveau oder individueller
+    Liegeplatznachweis.
   type: webpage
   accessed:
     date-parts:
@@ -271,7 +286,8 @@ references:
 - id: src-portoroz-order-direct-2026
   title: Marina Portorož – Terms of Service / Pravilnik o redu
   URL: https://www.marinap.si/en/terms-of-service/
-  note: Marinaordnung3.1 und4.1 Anmeldung/Anweisung. Unklare Einheit2NM in3.2 nicht als sichere Geschwindigkeitsangabe übertragen.
+  note: Marinaordnung3.1 und4.1 Anmeldung/Anweisung. Unklare Einheit2NM in3.2 nicht als sichere Geschwindigkeitsangabe
+    übertragen.
   type: webpage
   accessed:
     date-parts:
@@ -291,7 +307,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Betreiberseite; Gastplätze an der Riva Camperio an Bojen mit Grundgeschirr, Wasser und Strom, drei Tage frei für Mitglieder.
+  note: Betreiberseite; Gastplätze an der Riva Camperio an Bojen mit Grundgeschirr, Wasser und Strom, drei Tage
+    frei für Mitglieder.
   gw:
     kind: web
 - id: src-web-lni-grado-basi
@@ -305,7 +322,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Betreiberseite; Ansteuerung etwa 030°, 2,5 bis 3 m am ersten Dalben, Küstenstrom 0,5 bis 1 kn nach W, Versandung der Ostseite.
+  note: Betreiberseite; Ansteuerung etwa 030°, 2,5 bis 3 m am ersten Dalben, Küstenstrom 0,5 bis 1 kn nach W, Versandung
+    der Ostseite.
   gw:
     kind: web
 - id: src-web-grado-lni-gemeinde
@@ -319,7 +337,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Gastplätze nicht reservierbar, Zuweisung durch den Bootsmann; Festmachen an freien rot-weißen Bojen ausdrücklich erlaubt.
+  note: Gastplätze nicht reservierbar, Zuweisung durch den Bootsmann; Festmachen an freien rot-weißen Bojen ausdrücklich
+    erlaubt.
   gw:
     kind: web
 - id: src-web-marina21-polesana-2026
@@ -333,7 +352,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Betreiberseite; 400 Wasser- und 40 bzw. 42 Landplätze (zwei Angaben auf derselben Seite), UKW 17, Lage Vallelunga, Nordseite der Luka Pula; keine Angabe zu Tiefe und Höchstlänge.
+  note: Betreiberseite; 400 Wasser- und 40 bzw. 42 Landplätze (zwei Angaben auf derselben Seite), UKW 17, Lage Vallelunga,
+    Nordseite der Luka Pula; keine Angabe zu Tiefe und Höchstlänge.
   gw:
     kind: web
 - id: src-web-govsi-arbitraza-2026
@@ -414,3 +434,18 @@ references:
       - 9
   gw:
     kind: web
+- id: src-osm-grafiken-20261211
+  type: dataset
+  title: OpenStreetMap-Geometrie Grado, Umag und Piranski zaliv
+  author:
+  - literal: OpenStreetMap-Mitwirkende
+  URL: https://www.openstreetmap.org/copyright
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  gw:
+    kind: web
+    license: ODbL1.0
+    attribution: © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright; ODbL1.0
