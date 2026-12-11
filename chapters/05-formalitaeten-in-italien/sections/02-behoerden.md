@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Der Abschnitt behandelt Capitaneria di Porto und Guardia Costiera: Zuständigkeiten, Liegeplätze und örtliche Verordnungen.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten.
+Capitaneria di Porto und Guardia Costiera: Zuständigkeiten, Liegeplätze und örtliche Verordnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

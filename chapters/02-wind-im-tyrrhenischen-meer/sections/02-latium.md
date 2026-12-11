@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Der Abschnitt behandelt Windregime bei Civitavecchia, im Golf von Gaeta und an der Küste Latiums.
 
 ## Kurzbeschreibung
 
-Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Windregime bei Civitavecchia, im Golf von Gaeta und an der Küste Latiums.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

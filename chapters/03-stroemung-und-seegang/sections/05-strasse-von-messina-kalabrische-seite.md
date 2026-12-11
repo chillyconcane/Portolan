@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Abschnitt behandelt Starke Strömungen, Neeren, Strudel und Ankerbedingungen an der kalabrischen Seite der Meerenge.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Starke Strömungen, Neeren, Strudel und Ankerbedingungen an der kalabrischen Seite der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

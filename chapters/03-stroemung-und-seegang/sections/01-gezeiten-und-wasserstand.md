@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Abschnitt behandelt Wind- und Luftdruckeinfluss auf den Wasserstand, Tidenhub und Sturmflutwirkungen in Neapel und Salerno.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Wind- und Luftdruckeinfluss auf den Wasserstand, Tidenhub und Sturmflutwirkungen in Neapel und Salerno.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

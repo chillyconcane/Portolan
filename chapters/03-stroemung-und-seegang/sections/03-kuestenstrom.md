@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Abschnitt behandelt Küstenstrom vor Latium, an der Tibermündung und entlang der tyrrhenischen Küste.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Küstenstrom vor Latium, an der Tibermündung und entlang der tyrrhenischen Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

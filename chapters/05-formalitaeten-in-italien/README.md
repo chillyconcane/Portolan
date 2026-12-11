@@ -24,4 +24,4 @@ Formalitäten in Italien so beschreiben, dass der Skipper den Abschnitt der Rout
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel ordnet die Formalitäten für Sportboote: Behörden, Papiere, Einreise und Gebühren. Es trennt allgemeine Regeln von den Nachweisen, die nur für Sportboote gelten.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Abschnitt behandelt den Carrobio bei Reggio Calabria: Wasserstandsschwankungen, Ursache und Vorzeichen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Carrobio bei Reggio Calabria: Wasserstandsschwankungen, Ursache und Vorzeichen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,3 +26,5 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 ## Manuskript
 
 An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt in kurzen Abständen um etwa 1 m. Die Vorlage führt ihn auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend dunkelblauer Himmel und tiefer Luftdruck (Stand 2011).
+
+Für die Praxis ist der Carrobio vor allem ein Warnzeichen: Der Wasserstand ändert sich ohne regelmäßige Gezeit, und in den kurzen Phasen starker Bewegung können Festmacher und Passerelle unter Spannung geraten. Die Vorlage nennt keine verlässliche Vorhersage; wer die Anzeichen bemerkt, sollte den Liegeplatz kontrollieren und den Bootsverkehr im Hafen beobachten. Die Erscheinung tritt nicht jeden Tag auf und ist von der Wetterlage abhängig.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Der Abschnitt behandelt Meteomar, UKW-Verbreitung und die Grenzen der amtlichen Bestätigung von Sendezeiten.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Meteomar, UKW-Verbreitung und die Grenzen der amtlichen Bestätigung von Sendezeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

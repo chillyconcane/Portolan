@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.
+Der Abschnitt behandelt Schutzgebiete der Vorlage von 2011, ihre Grenzen und die örtlichen Zuständigkeiten.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.
+Schutzgebiete der Vorlage von 2011, ihre Grenzen und die örtlichen Zuständigkeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -32,3 +32,5 @@ Die Vorlage nennt 2011 an dieser Küste mehrere Schutzgebiete, meist ohne ihre G
 - **Nisida:** Um die Insel im Golf von Pozzuoli liegt ein Schutzgebiet mit umgebender Sperrzone.
 - **Cilento:** Schutzgebiete liegen bei Santa Maria di Castellabate, bei Punta Licosa und bei Marina di Camerota.
 - **Scoglio Isca:** Das Schutzgebiet „Oasi Blu di Isca“ vor Amantea schließt die beiden Felsen ein. Befahren, Fischen und Anhalten sind dort verboten.
+
+Für die Törnplanung heißt das: Die Grenzen vor Ort prüfen und nicht aus dem Buch ableiten. Die Vorlage nennt die Gebiete, aber keine belastbaren Grenzlinien.

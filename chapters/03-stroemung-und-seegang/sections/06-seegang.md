@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Der Abschnitt behandelt Seegang bei Libeccio und Scirocco in den offenen Häfen, Strudel vor Isola di Dino und gefährliche Kreuzsee in der Meerenge.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste.
+Seegang bei Libeccio und Scirocco in den offenen Häfen, Strudel vor Isola di Dino und gefährliche Kreuzsee in der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.
+Der Abschnitt behandelt Sperrflächen, Wracks und Beschränkungsgebiete an der tyrrhenischen Küste.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.
+Sperrflächen, Wracks und Beschränkungsgebiete an der tyrrhenischen Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,3 +31,5 @@ Ausgewertet sind die im Abschnitt genannten staatlichen und regionalen Schutzgeb
 - In der Straße von Messina verlaufen zahlreiche Seekabel; Anker- und Fischverbote gelten in ihrer Nähe.
 
 (Alle Angaben Stand 2011.)
+
+Die folgenden Sperren sind aus der Vorlage übernommen und dienen als Suchhilfe. Sie sind keine vollständige Liste der aktuellen Bekanntmachungen; vor dem Törn sind die Nachrichten für Seefahrer und die Hafenverordnungen zu prüfen. Wo keine genauen Grenzen genannt sind, bleibt nur der sichere Abstand zur Küste und die Beobachtung der örtlichen Beschilderung.

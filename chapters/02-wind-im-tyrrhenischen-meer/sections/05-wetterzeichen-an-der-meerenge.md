@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Der Abschnitt behandelt Überlieferte Wetterzeichen aus Villa San Giovanni, Scilla und Messina sowie die Grenzen der Windstatistik.
 
 ## Kurzbeschreibung
 
-Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer.
+Überlieferte Wetterzeichen aus Villa San Giovanni, Scilla und Messina sowie die Grenzen der Windstatistik.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

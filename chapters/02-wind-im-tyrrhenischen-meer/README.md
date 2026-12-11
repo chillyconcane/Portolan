@@ -24,4 +24,4 @@ Wind im Tyrrhenischen Meer so beschreiben, dass der Skipper den Abschnitt der Ro
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel fasst die örtlichen Windangaben der Vorlage zusammen. Es zeigt, dass die Windverhältnisse von Hafen zu Hafen wechseln und die Vorlage keine durchgehende Windklimatologie für die Küste bietet.

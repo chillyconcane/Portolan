@@ -23,4 +23,4 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel beschreibt Schutz- und Sperrgebiete an der tyrrhenischen Küste. Es unterscheidet die Angaben der Vorlage von den heutigen Regeln und nennt die Fischerei als zusätzliche Gefahrenquelle.

@@ -25,4 +25,4 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel behandelt Wasserstand, Strömung und Seegang. Schwerpunkte sind der Carrobio bei Reggio Calabria, der Küstenstrom vor Latium und die starken Strömungen in der Straße von Messina.

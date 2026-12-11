@@ -23,4 +23,4 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Das Kapitel erklärt, wie der Band aufgebaut ist, auf welcher Vorlage er beruht und wie die Angaben zu lesen sind. Es trennt den Anspruch des Buches von dem, was Seekarten, Leuchtfeuerverzeichnis und Hafenverordnungen leisten.
