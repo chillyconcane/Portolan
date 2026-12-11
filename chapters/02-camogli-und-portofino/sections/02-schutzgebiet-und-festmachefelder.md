@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schutzgebiet und Festmachefelder so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Schutzgebiet und Festmachefelder nach der Originalquelle und den genannten Ergänzungsquellen.
+Das Meeresschutzgebiet Portofino besitzt geregelte Festmachefelder und bestimmte Ankerflächen. Die amtliche Nautikregelung untersagt Ankern unter anderem in Paraggi, in markierten Badezonen und innerhalb beziehungsweise unmittelbar neben Bojenfeldern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
