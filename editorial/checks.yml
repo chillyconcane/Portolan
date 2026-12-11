@@ -1613,3 +1613,45 @@ checks:
     sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
   report: editorial/kapitel-07-pruefung-2026-12-11.md
   notes: 0
+- id: pr-163
+  kind: structure
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-164
+  kind: language
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
+- id: pr-165
+  kind: proofreading
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '12:59'
+  commit: be9c1a930a7b8a920beb157658b5ec4a93f00d0a
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:900f51086e1c8bec
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
+  report: editorial/kapitel-08-pruefung-2026-12-11.md
+  notes: 1
