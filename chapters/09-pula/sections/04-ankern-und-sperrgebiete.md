@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Pula – Ankern
 
-Im Hafen gibt es mehrere Ankerplätze auf 11 bis 35 m, Schlick, und mehrere Festmachertonnen im äußeren und inneren Hafen. Für das Ankern ist eine behördliche Genehmigungspflicht beschrieben (2025). Welche Stelle heute für die konkrete Position zuständig ist, ist vor Ort zu klären.
+Im Hafen sind mehrere Ankerplätze auf 11 bis 35 m über Schlick verzeichnet, dazu mehrere Festmachertonnen im äußeren und inneren Hafen. Für das Ankern ist eine behördliche Genehmigungspflicht beschrieben (2025). Welche Stelle heute für die konkrete Position zuständig ist, ist vor Ort zu klären.
 
 Die Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) lässt Festmachen und Ankern im Hafen Pula nur mit deren Genehmigung zu (Art. 24). Sie nennt zwei Ankerplätze: Vela draga, dort gegen Gebühr „ohne Verwendung von Ankervorrichtungen“, und einen Platz außerhalb des Wellenbrechers, dort gegen Gebühr nur für Schiffe, die Passagiere oder Ladung umschlagen. Schiffe ohne solchen Umschlag ankern nach besonderer Absprache mit der Hafenkontrollstelle der Verwaltung auf einem der beiden Plätze (Art. 9 und 10). Lage und Grenzen beider Plätze nennt die Ordnung im Text nicht. Wer in den Hafen oder dessen Manövrierbereich einläuft, meldet sich 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16 und 17) und meldet die Ankunft unverzüglich bei der Hafenkapitanerie (Art. 33).
 
