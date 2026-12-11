@@ -11,16 +11,16 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners
-    14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung,
-    keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub113-2025-11
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa,
-    the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -35,8 +35,8 @@ references:
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa,
-    the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -45,8 +45,8 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Bethesda, Maryland
   URL: https://msi.nga.mil/Publications/NGALOL
-  note: Ausgabe 2011; Feuer Nr. 13328 bis 13708 am 8. Dezember 2026 mit dem Text abgeglichen. Eine neuere
-    Ausgabe ist nicht abgeglichen.
+  note: Ausgabe 2011; Feuer Nr. 13328 bis 13708 am 8. Dezember 2026 mit dem Text abgeglichen. Eine neuere Ausgabe
+    ist nicht abgeglichen.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -61,8 +61,8 @@ references:
     - - 2026
       - 11
       - 27
-  note: Revierwiki; Seiten zu Trogir, Čiovo, Split, Kaštela, Šolta, Milna, Makarska, Hvar, Vis und Komiža.
-    Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  note: Revierwiki; Seiten zu Trogir, Čiovo, Split, Kaštela, Šolta, Milna, Makarska, Hvar, Vis und Komiža. Ergänzende,
+    nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-noonsite
@@ -76,8 +76,8 @@ references:
     - - 2026
       - 11
       - 27
-  note: Revier- und Einklarierungsportal; Split, Hvar, Sućuraj, Vis. Ergänzende, nicht amtliche Quelle;
-    nicht zur Navigation.
+  note: Revier- und Einklarierungsportal; Split, Hvar, Sućuraj, Vis. Ergänzende, nicht amtliche Quelle; nicht zur
+    Navigation.
   gw:
     kind: web
 - id: src-web-adac-skipper
@@ -91,8 +91,7 @@ references:
     - - 2026
       - 11
       - 27
-  note: Hafen- und Revierportal; Brač und Makarska-Riviera. Ergänzende, nicht amtliche Quelle; nicht zur
-    Navigation.
+  note: Hafen- und Revierportal; Brač und Makarska-Riviera. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-predictwind
@@ -149,8 +148,7 @@ references:
     - - 2026
       - 11
       - 27
-  note: Pannendienst und Revierhinweise; Makarska-Riviera. Ergänzende, nicht amtliche Quelle; nicht zur
-    Navigation.
+  note: Pannendienst und Revierhinweise; Makarska-Riviera. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-tz-komiza
@@ -164,8 +162,7 @@ references:
     - - 2026
       - 11
       - 27
-  note: Offizielles Tourismusportal; Vis, Biševo, Jabuka. Ergänzende, nicht amtliche Quelle; nicht zur
-    Navigation.
+  note: Offizielles Tourismusportal; Vis, Biševo, Jabuka. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-enavtika
@@ -193,8 +190,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Charterportal; Brücke 2,80 m, Tiefe 4,5 m; nennt noch das Feuer Rt Čubrijan, teilweise veraltet.
-    Nur über den Suchindex gelesen. Nicht zur Navigation.
+  note: Charterportal; Brücke 2,80 m, Tiefe 4,5 m; nennt noch das Feuer Rt Čubrijan, teilweise veraltet. Nur über
+    den Suchindex gelesen. Nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-wikipedia-ciovo
@@ -208,8 +205,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: 'Am 8. Dezember 2026 direkt gelesen: beide Brücken als Klappbrücken, neue Brücke eröffnet 17.
-    Juli 2018. Nicht zur Navigation.'
+  note: 'Am 8. Dezember 2026 direkt gelesen: beide Brücken als Klappbrücken, neue Brücke eröffnet 17. Juli 2018.
+    Nicht zur Navigation.'
   gw:
     kind: web
 - id: src-web-hrvatske-ceste-ciovo
@@ -251,8 +248,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Revierportal mit Nutzerbeiträgen (Forenquelle), ältere Angaben; nur über den Suchindex gelesen.
-    Nicht zur Navigation.
+  note: Revierportal mit Nutzerbeiträgen (Forenquelle), ältere Angaben; nur über den Suchindex gelesen. Nicht zur
+    Navigation.
   gw:
     kind: web
 - id: src-web-marinatips-trogir

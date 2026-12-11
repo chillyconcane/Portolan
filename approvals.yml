@@ -1707,3 +1707,10 @@ entries:
   by: chat
   commit: fb90acac9772f388534e40b3adb6645779c92995
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: image
+  id: img-split-harbor-croatia-aufnahme-aus-der-qu
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: edbeeb2a5e604c6fe3b5b36485c01aa32e3e832f
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=825ea56964297c1a8fa7ede74516b7c198f0472dc862ec4f45795f47f983def4

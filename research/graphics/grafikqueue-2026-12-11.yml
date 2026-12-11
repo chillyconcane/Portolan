@@ -1,0 +1,20 @@
+date: '2026-12-11'
+book_branch: buch/test-mitteldalmatien
+source_commit: 956875922ed98b40a7597401996e4d3e0caa8e3a
+images:
+- queue_index_snapshot: 39
+  image_id: img-split-harbor-croatia-aufnahme-aus-der-qu
+  section_id: sec-02-02-split
+  section_title: Split
+  source: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 170 / Druck-S. 172
+  source_file: research/graphics/mitteldalmatien/FOTO-split-harbor-croatia-sec-02-02-split-pub132-pdf170.jpeg
+  source_sha256: 825ea56964297c1a8fa7ede74516b7c198f0472dc862ec4f45795f47f983def4
+  asset: chapters/02-kastela-und-split/images/sec-02-02-split/img-split-harbor-croatia-aufnahme-aus-der-qu.jpg
+  pixels:
+  - 510
+  - 348
+  print_width_cm_at_300dpi: 4.32
+  status: approved
+  rights: NGA-Fallback; individuelle Einzelbildrechte offen
+  check: Übersicht Stadthafen mit Fährmolen, Altstadt und Berghintergrund. Eindeutiger Split-Stadthafen, kein ACI-Marina-Detailplan.
+  approval: true

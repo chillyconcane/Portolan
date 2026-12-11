@@ -1,0 +1,2 @@
+✓ /tmp/portolan-graphics-20261211/test-mitteldalmatien (Strukturprüfung; Freigabeperson nicht geprüft)
+  ⚠ Plugin „erinnerung“ ist eingeschaltet, aber noch nicht eingespielt (.ghostwriter/plugins/erinnerung/ fehlt)
