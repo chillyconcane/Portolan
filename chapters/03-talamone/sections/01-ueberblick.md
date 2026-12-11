@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht von Talamone so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Bucht von Talamone nach der Originalquelle und den genannten Ergänzungsquellen.
+Talamones Bucht ist an der Einfahrt rund 1,2 sm breit und wird von einer Bank gesäumt, die sich häufig durch verfärbtes Wasser abzeichnet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

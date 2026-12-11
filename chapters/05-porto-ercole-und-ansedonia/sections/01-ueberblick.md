@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Ercole und Ansedonia so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Porto Ercole und Ansedonia nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Ercole liegt auf der Südostseite Argentarios in einer kleinen Einbuchtung hinter einem Wellenbrecher.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

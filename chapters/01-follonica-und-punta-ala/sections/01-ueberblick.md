@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Follonica und Punta Ala so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Follonica und Punta Ala nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Golf von Follonica liegt zwischen Piombino und Punta Ala. Seine Nord- und Nordostufer sind niedrig und sumpfig, die Südostseite besitzt Sandstrand unter grünen Hügeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

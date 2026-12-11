@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ergänzende amtliche Einordnung so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Ergänzende amtliche Einordnung nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Regionalpark Maremma beschreibt den geschützten Küstenabschnitt von Principina a Mare bis Talamone und führt Cala di Forno als eigenen Besucherbereich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Santo Stefano und Argentario so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Porto Santo Stefano und Argentario nach der Originalquelle und den genannten Ergänzungsquellen.
+Argentario wirkt aus der Ferne inselartig und besitzt zerklüftete steile Felsküsten. Porto Santo Stefano liegt an seiner Nordostseite und gliedert sich in Porto del Valle und Porto Vecchio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
