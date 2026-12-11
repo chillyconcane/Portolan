@@ -1490,3 +1490,10 @@ entries:
   by: ploeffler
   commit: f6654451114fb87008c499dd4e39471814f4c2a4
   note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (NGA-Grafik, gemeinfrei); sha256=bf2a826c1c1ab2b9a67ec139be0ecfa6d1f5bb44ffea910dc028b9fb885f86f2
+- kind: image
+  id: img-durres-von-suedsuedwest-kuestensilhouett
+  action: granted
+  at: '2026-12-11T19:50:00+00:00'
+  by: chillyconcane
+  commit: 8bf8d72b468c485840759a8083daa2e8f39d7dcd
+  note: 'Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=32a915ba7c200ce0944cfe35103c53195ab1ab257b349189752647eadcd3324b'
