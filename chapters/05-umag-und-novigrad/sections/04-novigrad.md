@@ -43,7 +43,7 @@ Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der 
 
 ### Marina Nautica
 
-Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben (so nur Hafenführer; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze); die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
+Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben (so nur Hafenführer; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze). Die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
 
 ### Luka Novigrad – Feuer
 
