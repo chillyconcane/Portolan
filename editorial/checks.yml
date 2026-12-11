@@ -1512,3 +1512,20 @@ checks:
     sec-01-06-monfalcone: sha256:48cb612df76c1e2a
   report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
   notes: 5
+- id: pr-156
+  kind: proofreading
+  scope:
+  - ch-01-grado-und-monfalcone
+  date: '2026-12-11'
+  result: passed
+  time: 08:58
+  commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:5dc8b427c265ff31
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:17073ae87b270e9a
+  report: editorial/kapitel-01-schlusskorrektur-2026-12-11.md
+  notes: 0
