@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Spartivento und die südliche Küstenreede nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

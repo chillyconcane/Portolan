@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Villa San Giovanni nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
