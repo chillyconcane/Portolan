@@ -1,6 +1,6 @@
 # Portolan – bandübergreifende Nachprüfungen
 
-Stand: 7. Dezember 2026. Aktueller maschinenlesbarer Stand: [nachpruefungen.yml](nachpruefungen.yml).
+Stand: 10. Dezember 2026. Aktueller maschinenlesbarer Stand: [nachpruefungen.yml](nachpruefungen.yml).
 
 Diese Liste unterscheidet belegte Buchänderungen von bloßen Prüfkandidaten. Eine Vormerkung bedeutet nicht, dass im Band bereits eine Lücke festgestellt wurde.
 
@@ -208,3 +208,9 @@ Positionsfortschreibung Norddalmatien: [#1249](https://github.com/chillyconcane/
 Übernahme am 8. Dezember 2026: Norddalmatien [#1249](https://github.com/chillyconcane/Portolan/pull/1249), Buchcommit `633a5e06e154f5e85bbbe8a0241c13d51aaf29a0`. Positionsbelege, getrennte Ansteuerungsbezüge und Vorwort übernommen.81notwendige Positionszuordnungen und3ungeklärte Betreiberpositionspaare bleiben offen.
 
 Erster Kartenabgleich Norddalmatien: [#1250](https://github.com/chillyconcane/Portolan/pull/1250) gespeichert, noch nicht übernommen. Sechs Marina-Fälle und eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert; keine nautische Bestätigung,81Fachzuordnungen weiterhin offen.
+
+## Pub113: abweichender lokaler Feuerextrakt
+
+`np-20261210-pub113-extrakt-widerspruch`: Beim Norddalmatien-Bildabgleich wurden konkrete Abweichungen des lokalen JSON von der Original-PDF November2025 gefunden (Positionen und Kennung, nicht nur Schreibweisen). Original-SHA und drei Gegenbeispiele im YAML-Register. Die frühere Ausgabezuordnung des Extrakts gilt nicht als gesichert.
+
+Norddalmatien: elf ausgewählte Grafikfeuer unmittelbar aus Original2025 neu belegt; frühere Text-/Hafenplanbelege weiterhin zu prüfen. Kvarner: tatsächliche Auswirkungen noch zu prüfen. Andere Bände erst nach nachgewiesener Verwendung zuordnen; keine pauschalen Fehlerbehauptungen. Keine automatische Bildfreigabe oder Übernahme.

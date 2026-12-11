@@ -1,5 +1,5 @@
 format: 1
-stand: '2026-12-07'
+stand: '2026-12-10'
 zweck: Zentrale redaktionelle Nachprüfaufträge mit Status je Band; keine automatische Textänderung, Übernahme oder
   Veröffentlichung.
 regeln: site/PORTOLAN-REDAKTIONSREGELN.md#bandübergreifenden-nachprüfbedarf-auslösen
@@ -3999,3 +3999,50 @@ auftraege:
     aenderungsstatus: aenderung_gespeichert
     fachstatus: offen
     abschnitt: sec-05-01-einreise-und-papiere
+- id: np-20261210-pub113-extrakt-widerspruch
+  datum: '2026-12-10'
+  thema: Lokaler Pub113-Extrakt weicht von Originalausgabe November2025 ab
+  ausloeser: Beim Reduzieren der Norddalmatien-Übersichtsfeuer Originaltabellen mit lokalem JSON verglichen; mehrere
+    Positions-/Kennungsabweichungen festgestellt. Der bisherige lokale Standvermerk bezeichnete den Extrakt als
+    November2025. Diese Zuordnung ist nicht nachgewiesen.
+  herkunftsbaende:
+  - buch/test-norddalmatien
+  quellen:
+  - list-of-lights-2025
+  fundstellen:
+  - Original-PDF2025 November Edition/Preface, Info15.11.2025; SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  - Original-PDF224 Nr12672:15°10,8′E; JSON:15°11,1′E
+  - Original-PDF227 Nr12864:LFl(2)W20s; JSON:Fl(2)W20s
+  - Original-PDF233 Nr13224:43°45,0′N; JSON:43°44,0′N
+  - Lokales pub113.json SHA25695998c463713e0d34b5e2bce880a226d33e9b5c1694cc63ab4139628557cc2d1; Originaldatei-Zuordnung
+    offen
+  geltungsbereich: Tatsächlich aus dem betroffenen JSON übernommene Feuer-/Positions-/Kennungsbelege; keine pauschale
+    Falschbehauptung sämtlicher Buchangaben. Andere Originaldateien und ältere Prüfberichte je Beleg unterscheiden.
+  abgrenzung: Originalausgabe2025 ist nicht wegen eines abweichenden lokalen Extrakts ungültig. Eine Prüfung ausgewählter
+    Grafikpunkte erledigt keine früheren Text-/Bildbelege des ganzen Bandes. Weitere Bände nur bei festgestellter
+    Extraktverwendung aufnehmen.
+  baende:
+  - buchbranch: buch/test-norddalmatien
+    titel: Norddalmatien
+    serie: ser-revier-adria
+    betroffenheit: bestaetigt
+    pruefstatus: teilweise_geprueft
+    pruefdatum: '2026-12-10'
+    gepruefter_commit: de81469c491b1868a56a26cab1615820766e1bce
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1250
+    bericht: research/feuer-uebersichten-2026-12-10.yml
+    restfrage: Elf ausgewählte Übersichtsfeuer aus Original2025 neu belegt. Frühere bandweite Text-/Hafenplan-/Positionsbelege
+      auf tatsächliche Verwendung des abweichenden Extrakts prüfen; nicht pauschal erledigt.
+    lokale_vormerkung:
+      status: gespeichert
+      bericht: editorial/grafikqueue-2026-12-10.md
+  - buchbranch: buch/test-kvarner
+    titel: Kvarner
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Vorhandene Verwendung des gemeinsamen Extrakts in Recherche und Feuerzuordnungen festgestellt; konkrete
+      übernommene Aussagebelege gegen damaliges Original prüfen. Keine pauschale Fehlerbehauptung.
+    lokale_vormerkung:
+      status: ausstehend
+      hinweis: Reine bandübergreifende Prüfvornotiz nur im Zentralregister; keine neue Buchkopie oder Textänderung.

@@ -1,0 +1,537 @@
+date: '2026-12-10'
+queue: https://github.com/chillyconcane/Portolan/issues/265
+snapshot_open_entries: 50
+entries:
+- snapshot_index: 1
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **FOTO · punta alice light** — Band `buch/test-golf-von-tarent`, Abschnitt `sec-01-02-punta-alice-und-die-westliche-golfkueste`;
+    Quellausschnitt (`research/graphics/tarent/FOTO-punta-alice-light-sec-01-02-punta-alice-und-die-westliche-golfkueste-pub131-pdf412.jpg`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 412. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: kandidat_lokal_sichtpruefung_begonnen
+  photo_candidate:
+    queue_index: 1
+    commons_file: Faro_Punta_Alice.jpg
+    author: Fiorenzo Fiorenza
+    license: CC BY-SA 4.0
+    date: '2020-07-23'
+    source: https://commons.wikimedia.org/wiki/File:Faro_Punta_Alice.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Faro_Punta_Alice.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    size:
+    - 2000
+    - 3000
+    sha256: 7bda2defe69698e11141913e2091b6b2db15a356b57a8da22935ad262288cab5
+    download: ok
+- snapshot_index: 2
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **SKIZZE · capo trionto** — Band `buch/test-golf-von-tarent`, Abschnitt `sec-01-02-punta-alice-und-die-westliche-golfkueste`;
+    Quellausschnitt (`research/graphics/tarent/SKIZZE-capo-trionto-sec-01-02-punta-alice-und-die-westliche-golfkueste-pub131-pdf413.jpg`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 413. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 3
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **SKIZZE · ginosa disused light** — Band `buch/test-golf-von-tarent`, Abschnitt `sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste`;
+    Quellausschnitt (`research/graphics/tarent/SKIZZE-ginosa-disused-light-sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste-pub131-pdf414.jpg`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 414. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 4
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **SKIZZE · passagio piccolo rear range light** — Band `buch/test-golf-von-tarent`, Abschnitt
+    `sec-01-05-tarent-mar-grande-und-mar-piccolo`; Quellausschnitt (`research/graphics/tarent/SKIZZE-passagio-piccolo-rear-range-light-sec-01-05-tarent-mar-grande-und-mar-piccolo-pub131-pdf418.png`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 418. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 5
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **SKIZZE · passagio piccolo front range light** — Band `buch/test-golf-von-tarent`, Abschnitt
+    `sec-01-05-tarent-mar-grande-und-mar-piccolo`; Quellausschnitt (`research/graphics/tarent/SKIZZE-passagio-piccolo-front-range-light-sec-01-05-tarent-mar-grande-und-mar-piccolo-pub131-pdf418.png`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 418. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 6
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **FOTO · port of taranto** — Band `buch/test-golf-von-tarent`, Abschnitt `sec-01-05-tarent-mar-grande-und-mar-piccolo`;
+    Quellausschnitt (`research/graphics/tarent/FOTO-port-of-taranto-sec-01-05-tarent-mar-grande-und-mar-piccolo-pub131-pdf418.jpg`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 418. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: kandidat_lokal_sichtpruefung_begonnen
+  photo_candidate:
+    queue_index: 6
+    commons_file: Taranto_-_Porto_turistico_&_Porto_mercantile.jpg
+    author: Benjamin Smith
+    license: CC BY-SA 4.0
+    date: '2025-04-23'
+    source: https://commons.wikimedia.org/wiki/File:Taranto_-_Porto_turistico_%26_Porto_mercantile.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/4/4f/Taranto_-_Porto_turistico_%26_Porto_mercantile.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    size:
+    - 6744
+    - 4168
+    sha256: 2d3d1ad44f6ca9d095ae05cab1551cbc50db35235f9f50ff397ee0604bb3c1ba
+    download: ok
+- snapshot_index: 7
+  group: '### Golf von Tarent — [Recherche-PR #531](https://github.com/chillyconcane/Portolan/pull/531)'
+  queue_entry: '- [ ] **FOTO · capo san vito light** — Band `buch/test-golf-von-tarent`, Abschnitt `sec-01-07-porto-cesareo-und-gallipoli`;
+    Quellausschnitt (`research/graphics/tarent/FOTO-capo-san-vito-light-sec-01-07-porto-cesareo-und-gallipoli-pub131-pdf422.jpg`
+    @ `b638241`). NGA Pub. 131, 19. Aufl. 2025, 422. PDF-Seite. Nach späteren Bildvorgaben überarbeiten; Original
+    und Provenienz bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 8
+  group: '### Golf von Patras — [Recherche-PR #534](https://github.com/chillyconcane/Portolan/pull/534)'
+  queue_entry: '- [ ] **FOTO · Akra Oxia Light** — Band `buch/revier-ionisches-meer-golf-von-patras`, Abschnitt
+    `sec-01-01-ueberblick`; Quellausschnitt (`research/graphics/golf-von-patras/foto_akra-oxia-light_sec-01-01-ueberblick_pub132-pdf-p129.jpg`
+    @ `e4d0fe6`). NGA Pub. 132, 16. Aufl. 2020, PDF-S. 129 / Druck-S. 126. **Zuordnung zu prüfen:** Der Abschnitt
+    nennt Oxia, aber nicht das Leuchtfeuer. Nach späteren Bildvorgaben überarbeiten; Original bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 9
+  group: '### Golf von Patras — [Recherche-PR #534](https://github.com/chillyconcane/Portolan/pull/534)'
+  queue_entry: '- [ ] **SKIZZE · Akra Antirrio Light** — Band `buch/revier-ionisches-meer-golf-von-patras`, Abschnitt
+    `sec-03-01-ueberblick`; Quellausschnitt (`research/graphics/golf-von-patras/skizze_akra-antirrio-light_sec-03-01-ueberblick_pub132-pdf-p129.png`
+    @ `e4d0fe6`). NGA Pub. 132, 16. Aufl. 2020, PDF-S. 129 / Druck-S. 126. **Zuordnung zu prüfen:** Der Abschnitt
+    behandelt die Enge Rio–Antirrio, aber nicht das Leuchtfeuer. Nach späteren Bildvorgaben überarbeiten; Original
+    bewahren.'
+  status: recherche_vorbereitet
+- snapshot_index: 10
+  group: '### Ibiza — [Recherche-PR #535](https://github.com/chillyconcane/Portolan/pull/535), Quellenabgleich [Entwurf
+    #553](https://github.com/chillyconcane/Portolan/pull/553)'
+  queue_entry: '- [ ] **FOTO · Islote Botafoch Light** — Band `buch/revier-balearen-ibiza`, Abschnitt `sec-01-01-ueberblick`;
+    Quellausschnitt (`quellen/recherchegrafiken/foto_islote-botafoch_sec-01-01-ueberblick_pub131-pdf93.jpg` @ `2d36af2`).
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 93 / Druck-S. 84. Nach späteren Bildvorgaben überarbeiten; Original/Provenienz
+    bewahren, Bildrechte vor Veröffentlichung prüfen. SHA-256 `d11527249c9a63c16c0b702223ff5dd7e78900711dad26b0976b1548642ff54e`
+    (byte-gleich mit dem Bildobjekt der PDF geprüft).'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 10
+    commons_file: El_faro_de_botafoch_eivissa-2003_05.jpg
+    author: Matthias Prinke
+    license: CC BY-SA 2.5
+    date: 2003-05
+    source: https://commons.wikimedia.org/wiki/File:El_faro_de_botafoch_eivissa-2003_05.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/8/87/El_faro_de_botafoch_eivissa-2003_05.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 11
+  group: '### Ibiza — [Recherche-PR #535](https://github.com/chillyconcane/Portolan/pull/535), Quellenabgleich [Entwurf
+    #553](https://github.com/chillyconcane/Portolan/pull/553)'
+  queue_entry: '- [ ] **FOTO · Puerto de Ibiza—West Mole** — Band `buch/revier-balearen-ibiza`, Abschnitt `sec-01-01-ueberblick`;
+    Quellausschnitt (`quellen/recherchegrafiken/foto_puerto-de-ibiza-westmole_sec-01-01-ueberblick_pub131-pdf94.jpg`
+    @ `2d36af2`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 94 / Druck-S. 85. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren, Bildrechte vor Veröffentlichung prüfen. SHA-256 `374ebcefdf5af4920bf3fb7a16b366a843af11ce5a4a400462afb1fe566a0220`
+    (byte-gleich mit dem Bildobjekt der PDF geprüft).'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 11
+    commons_file: Ibiza_City_seaport_asv2023-04_img3.jpg
+    author: A.Savin
+    license: Free Art License
+    date: '2023-04-22'
+    source: https://commons.wikimedia.org/wiki/File:Ibiza_City_seaport_asv2023-04_img3.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/3/39/Ibiza_City_seaport_asv2023-04_img3.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 12
+  group: '### Ibiza — [Recherche-PR #535](https://github.com/chillyconcane/Portolan/pull/535), Quellenabgleich [Entwurf
+    #553](https://github.com/chillyconcane/Portolan/pull/553)'
+  queue_entry: '- [ ] **FOTO · Puerto de Ibiza** — Band `buch/revier-balearen-ibiza`, Abschnitt `sec-01-01-ueberblick`;
+    Quellausschnitt (`quellen/recherchegrafiken/foto_puerto-de-ibiza_sec-01-01-ueberblick_pub131-pdf95.jpg` @ `2d36af2`).
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 95 / Druck-S. 86. Nach späteren Bildvorgaben überarbeiten; Original/Provenienz
+    bewahren, Bildrechte vor Veröffentlichung prüfen. SHA-256 `e1470ece993745b384c10b6312dddf223b5b632e8f96ab2a7852e7b1deff49e0`
+    (byte-gleich mit dem Bildobjekt der PDF geprüft).'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 12
+    commons_file: Ibiza_Port.jpg
+    author: Josi
+    license: CC BY 4.0
+    date: '2022-06-20'
+    source: https://commons.wikimedia.org/wiki/File:Ibiza_Port.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Ibiza_Port.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 13
+  group: '### Ibiza — [Recherche-PR #535](https://github.com/chillyconcane/Portolan/pull/535), Quellenabgleich [Entwurf
+    #553](https://github.com/chillyconcane/Portolan/pull/553)'
+  queue_entry: '- [ ] **SKIZZE · Islets off the SW extremity of Ibiza from S** — Band `buch/revier-balearen-ibiza`,
+    Abschnitt `sec-02-02-es-vedra-und-die-westlichen-inseln`; Quellausschnitt (`quellen/recherchegrafiken/skizze_inseln-suedwestlich-ibiza_sec-02-02-es-vedra-und-die-westlichen-inseln_pub131-pdf95.png`
+    @ `a55dc0e`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 95 / Druck-S. 86. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren, Bildrechte vor Veröffentlichung prüfen. SHA-256 `aba6c0114521458ebaf7d0cf9ffe81a0780ecb138c54c4d88d7c73089e573b60`
+    (byte-gleiches Originalbildobjekt aus der PDF, mit #553 statt der neu kodierten Fassung). **Zuordnung zu prüfen:**
+    Repo 2.2, Seitenschätzung des Abgleichs 1.2.'
+  status: recherche_vorbereitet
+- snapshot_index: 14
+  group: '### Ibiza — [Recherche-PR #535](https://github.com/chillyconcane/Portolan/pull/535), Quellenabgleich [Entwurf
+    #553](https://github.com/chillyconcane/Portolan/pull/553)'
+  queue_entry: '- [ ] **FOTO · Isla Conejera Light** — Band `buch/revier-balearen-ibiza`, Abschnitt `sec-02-02-es-vedra-und-die-westlichen-inseln`;
+    Quellausschnitt (`quellen/recherchegrafiken/foto_isla-conejera-leuchtfeuer_sec-02-02-es-vedra-und-die-westlichen-inseln_pub131-pdf95.jpg`
+    @ `2d36af2`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 95 / Druck-S. 86. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren, Bildrechte vor Veröffentlichung prüfen. SHA-256 `26b852ad1dcadcf494db11f2aca8f05ede774cccf02f2a996701d64ecdac5d3e`
+    (byte-gleich mit dem Bildobjekt der PDF geprüft).'
+  status: recherche_vorbereitet
+- snapshot_index: 15
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **FOTO · Capo Focardo Light** — Band `buch/revier-ligurien-und-toskana-elba`, Abschnitt `sec-03-01-ueberblick`;
+    Quellausschnitt (`research/graphics/elba/FOTO-elba-capo-focardo-sec-03-01-ueberblick-pdf249.jpg` @ `94a1974`).
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 249 / Druck-S. 240. Nach späteren Bildvorgaben überarbeiten; Original/Provenienz
+    bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 15
+    commons_file: Forte_focardo.jpg
+    author: F Ceragioli
+    license: CC BY-SA 3.0
+    date: '2011-06-15'
+    source: https://commons.wikimedia.org/wiki/File:Forte_focardo.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/9/95/Forte_focardo.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 16
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **FOTO · Portoferraio** — Band `buch/revier-ligurien-und-toskana-elba`, Abschnitt `sec-01-01-ueberblick`;
+    Quellausschnitt (`research/graphics/elba/FOTO-elba-portoferraio-sec-01-01-ueberblick-pdf250.jpg` @ `94a1974`).
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 250 / Druck-S. 241. Nach späteren Bildvorgaben überarbeiten; Original/Provenienz
+    bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 16
+    commons_file: Portoferraio_panorama.jpg
+    author: Tulumnes
+    license: CC BY-SA 4.0
+    date: '2017-08-31'
+    source: https://commons.wikimedia.org/wiki/File:Portoferraio_panorama.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/7/70/Portoferraio_panorama.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 17
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **FOTO · Punta Spadillo Light** — Band `buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln`,
+    Abschnitt `sec-02-01-ueberblick`; Quellausschnitt (`research/graphics/pelagische-inseln/FOTO-pantelleria-punta-spadillo-sec-02-01-ueberblick-pdf351.jpg`
+    @ `454c1c1`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 351 / Druck-S. 345. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 17
+    commons_file: Faro_pantelleria.JPG
+    author: Michael Leithold
+    license: Public domain
+    date: '2004-05-09'
+    source: https://commons.wikimedia.org/wiki/File:Faro_pantelleria.JPG
+    download_url: https://upload.wikimedia.org/wikipedia/commons/7/79/Faro_pantelleria.JPG
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 18
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **SKIZZE · Punta Beppe Tuccio Light** — Band `buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln`,
+    Abschnitt `sec-03-01-ueberblick`; Quellausschnitt (`research/graphics/pelagische-inseln/SKIZZE-linosa-punta-beppe-tuccio-sec-03-01-ueberblick-pdf352.png`
+    @ `454c1c1`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 352 / Druck-S. 346. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: recherche_vorbereitet
+- snapshot_index: 19
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **FOTO · Capo Grecale Light** — Band `buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln`,
+    Abschnitt `sec-03-01-ueberblick`; Quellausschnitt (`research/graphics/pelagische-inseln/FOTO-lampedusa-capo-grecale-sec-03-01-ueberblick-pdf352.jpg`
+    @ `454c1c1`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 352 / Druck-S. 346. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: recherche_vorbereitet
+- snapshot_index: 20
+  group: '### Elba und Pelagische Inseln — [PR #529](https://github.com/chillyconcane/Portolan/pull/529), [PR #533](https://github.com/chillyconcane/Portolan/pull/533)'
+  queue_entry: '- [ ] **SKIZZE · Pelagische Inseln (Linosa, Lampedusa, Lampione)** — Band `buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln`,
+    Abschnitt `sec-03-01-ueberblick`; Quellausschnitt (`research/graphics/pelagische-inseln/SKIZZE-pelagische-inseln-zonierung-sec-03-01-ueberblick-amp-2026.pdf`
+    @ `454c1c1`). Amtliche AMP-Zonierung, PDF-S. 1; Nutzungsrechte offen. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren und Bildrechte vor Veröffentlichung klären.'
+  status: recherche_vorbereitet
+- snapshot_index: 21
+  group: '### Golf von Venedig — [Recherche-PR #537](https://github.com/chillyconcane/Portolan/pull/537)'
+  queue_entry: '- [ ] **FOTO · Piazza San Marco** — Band `buch/test-golf-von-venedig`, Abschnitt `sec-03-02-kanaele-zur-stadt`;
+    Quellausschnitt (`research/graphics/venedig/FOTO-piazza-san-marco-sec-03-02-kanaele-zur-stadt-pub131-pdf462.jpg`
+    @ `0ed2fb9`). NGA Pub. 131, 19. Aufl. 2025, PDF-S. 462 / Druck-S. 457. Nach späteren Bildvorgaben überarbeiten;
+    Original/Provenienz bewahren und Bildrechte vor Veröffentlichung prüfen.'
+  status: recherche_vorbereitet
+- snapshot_index: 22
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-02-novigrad-dalmatien-abschnittsuebersicht** — `sec-02-01-suedlicher-velebitski-kanal`:
+    Abschnittsübersicht Velebitski kanal Süd und Novigradsko more; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 23
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-03-silba-abschnittsuebersicht** — `sec-03-01-ueberblick`: Abschnittsübersicht
+    Olib, Silba, Premuda und Molat; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 24
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-04-zadar-abschnittsuebersicht** — `sec-04-01-zadarski-kanal-und-ansteuerung`:
+    Abschnittsübersicht Zadar und Zadarski kanal; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 25
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-06-telascica-abschnittsuebersicht** — `sec-06-01-dugi-otok`: Abschnittsübersicht
+    Dugi otok und Telašćica; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 26
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-09-sibenik-abschnittsuebersicht** — `sec-09-01-zufahrten-nach-sibenik`:
+    Abschnittsübersicht Šibenik und Krka; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 27
+  group: '### Norddalmatien — `buch/test-norddalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-04-10-primosten-abschnittsuebersicht** — `sec-10-01-rt-movar-und-hrid-mulo`:
+    Abschnittsübersicht Primošten und Rogoznica; auf Ortsskizzen-Stil umstellen.'
+  status: reduzierter_stilentwurf_originalbelege_geprueft
+  proof: 'PR1250: sechs PNG/SVG-Entwürfe auf insgesamt elf ausgewählte Feuer reduziert (2/2/2/2/1/2), unmittelbar
+    gegen Original-PDFNovember2025 geprüft; Bildabnahme offen.'
+  limit: Schematische Geometrie, keine nautische Genauigkeits-/Betriebszusage; keine Bildfreigabe.
+- snapshot_index: 28
+  group: '### Mitteldalmatien — `buch/test-mitteldalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-05-01-mitteldalmatien-uebersicht** — `sec-01-01-rt-ploca-bis-stari-trogir`:
+    Mitteldalmatien; auf Ortsskizzen-Stil umstellen.'
+  status: bereits_uebernommen
+  proof: PR1297, übernommen08.12.2026; vier Metadaten approved, dokumentierte Peter-Bildfreigabe im PR
+- snapshot_index: 29
+  group: '### Mitteldalmatien — `buch/test-mitteldalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-05-02-split-hafenplan** — `sec-02-01-splitski-kanal-und-plic-macina`: Split,
+    Stadthafen und ACI Marina; auf Ortsskizzen-Stil umstellen.'
+  status: bereits_uebernommen
+  proof: PR1297, übernommen08.12.2026; vier Metadaten approved, dokumentierte Peter-Bildfreigabe im PR
+- snapshot_index: 30
+  group: '### Mitteldalmatien — `buch/test-mitteldalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-05-06-luka-hvar-hafenplan** — `sec-06-01-hvar`: Luka Hvar; auf Ortsskizzen-Stil
+    umstellen.'
+  status: bereits_uebernommen
+  proof: PR1297, übernommen08.12.2026; vier Metadaten approved, dokumentierte Peter-Bildfreigabe im PR
+- snapshot_index: 31
+  group: '### Mitteldalmatien — `buch/test-mitteldalmatien`'
+  queue_entry: '- [ ] **SKIZZE · img-05-08-komiza-hafenplan** — `sec-08-01-ueberblick`: Komiža; auf Ortsskizzen-Stil
+    umstellen.'
+  status: bereits_uebernommen
+  proof: PR1297, übernommen08.12.2026; vier Metadaten approved, dokumentierte Peter-Bildfreigabe im PR
+- snapshot_index: 32
+  group: '### buch/test-golf-von-venedig — [PR #560](https://github.com/chillyconcane/Portolan/pull/560)'
+  queue_entry: '- [ ] **FOTO · Canal Vitoria Emanuale from SE with Isola delle Tressi** — Abschnitt `sec-03-02-kanaele-zur-stadt`;
+    `FOTO-canal-vitoria-emanuale-from-se-with-isola-delle-tressi-sec-03-02-kanaele-zur-stadt-pub131-pdf465.jpeg`;
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 465 / Druck-S. 460. SHA-256 `0fd90028327522573ebf179d2f27550e5c2fb685c0b270f0c56ce6a154865c80`.'
+  status: recherche_vorbereitet
+- snapshot_index: 33
+  group: '### buch/test-golf-von-venedig — [PR #560](https://github.com/chillyconcane/Portolan/pull/560)'
+  queue_entry: '- [ ] **FOTO · Canal Vitoria Emanuale** — Abschnitt `sec-03-02-kanaele-zur-stadt`; `FOTO-canal-vitoria-emanuale-sec-03-02-kanaele-zur-stadt-pub131-pdf466.jpeg`;
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 466 / Druck-S. 461. SHA-256 `14df517eb474ca3c2d4ff5caf3ff36a1a72e7564d936caad59d4d5cb235244ed`.'
+  status: recherche_vorbereitet
+- snapshot_index: 34
+  group: '### buch/test-golf-von-venedig — [PR #560](https://github.com/chillyconcane/Portolan/pull/560)'
+  queue_entry: '- [ ] **FOTO · Bacino de Marittima** — Abschnitt `sec-03-02-kanaele-zur-stadt`; `FOTO-bacino-de-marittima-sec-03-02-kanaele-zur-stadt-pub131-pdf466.jpeg`;
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 466 / Druck-S. 461. SHA-256 `ec1f7a71a47a2c643144f9a9961b9be32b1b09944252fb30a6a281cf7215058f`.'
+  status: recherche_vorbereitet
+- snapshot_index: 35
+  group: '### buch/test-golf-von-venedig — [PR #560](https://github.com/chillyconcane/Portolan/pull/560)'
+  queue_entry: '- [ ] **FOTO · Piazza San Marco** — Abschnitt `sec-03-02-kanaele-zur-stadt`; `FOTO-piazza-san-marco-sec-03-02-kanaele-zur-stadt-pub131-pdf467.jpeg`;
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 467 / Druck-S. 462. SHA-256 `5e1b2c3ffa669ba6e89851fac33117e956410a1b80811965c17ef25c85c393d3`.'
+  status: recherche_vorbereitet
+- snapshot_index: 36
+  group: '### buch/test-apulien — [PR #561](https://github.com/chillyconcane/Portolan/pull/561)'
+  queue_entry: '- [ ] **SKIZZE · Brindisi—Vessel Traffic Service (VTS)** — Abschnitt `sec-03-03-porto-di-brindisi`;
+    `SKIZZE-brindisivessel-traffic-service-vts-sec-03-03-porto-di-brindisi-pub131-pdf429.png`; NGA Pub. 131, 19.
+    Aufl. 2025, PDF-S. 429 / Druck-S. 424. SHA-256 `dc8d8bac8902fbec7ded785222bbc04e1684e77dfcacdfdbebd016dffa7c65f3`.'
+  status: recherche_vorbereitet
+  limit: VTS-Grundgeometrie bekannt; aktuelle Betriebs-/Berichtigungsnachweise fehlen, insbesondere Brindisi-Warnhinweis
+    und BariNfS2026.
+- snapshot_index: 37
+  group: '### buch/test-apulien — [PR #561](https://github.com/chillyconcane/Portolan/pull/561)'
+  queue_entry: '- [ ] **SKIZZE · Bari—Vessel Traffic Service (VTS)** — Abschnitt `sec-05-05-ankern-und-gefahren`;
+    `SKIZZE-barivessel-traffic-service-vts-sec-05-05-ankern-und-gefahren-pub131-pdf432.png`; NGA Pub. 131, 19. Aufl.
+    2025, PDF-S. 432 / Druck-S. 427. SHA-256 `6545ed42c6b123204662320c4170067566f861b05e9f33029cadba3b8715fb09`.'
+  status: recherche_vorbereitet
+  limit: VTS-Grundgeometrie bekannt; aktuelle Betriebs-/Berichtigungsnachweise fehlen, insbesondere Brindisi-Warnhinweis
+    und BariNfS2026.
+- snapshot_index: 38
+  group: '### buch/test-apulien — [PR #561](https://github.com/chillyconcane/Portolan/pull/561)'
+  queue_entry: '- [ ] **FOTO · Approach to Bari** — Abschnitt `sec-05-05-ankern-und-gefahren`; `FOTO-approach-to-bari-sec-05-05-ankern-und-gefahren-pub131-pdf434.jpeg`;
+    NGA Pub. 131, 19. Aufl. 2025, PDF-S. 434 / Druck-S. 429. SHA-256 `abf691761e40fdd06c01f8eb80422005e118e89840b027938e489d9c6cd2ea6e`.'
+  status: recherche_vorbereitet
+- snapshot_index: 39
+  group: '### buch/test-mitteldalmatien — [PR #566](https://github.com/chillyconcane/Portolan/pull/566)'
+  queue_entry: '- [ ] **FOTO · Split Harbor, Croatia** — Abschnitt `sec-02-02-split`; `FOTO-split-harbor-croatia-sec-02-02-split-pub132-pdf170.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 170 / Druck-S. 172. SHA-256 `825ea56964297c1a8fa7ede74516b7c198f0472dc862ec4f45795f47f983def4`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 39
+    commons_file: Split_Harbor_-_panoramio.jpg
+    author: lianyuan lee
+    license: CC BY 3.0
+    date: '2016-05-01'
+    source: https://commons.wikimedia.org/wiki/File:Split_Harbor_-_panoramio.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/6/65/Split_Harbor_-_panoramio.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 40
+  group: '### buch/test-sueddalmatien — [PR #567](https://github.com/chillyconcane/Portolan/pull/567)'
+  queue_entry: '- [ ] **FOTO · Dubrovnik (Old City) from SE** — Abschnitt `sec-07-01-ueberblick`; `FOTO-dubrovnik-old-city-from-se-sec-07-01-ueberblick-pub132-pdf157.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 157 / Druck-S. 157. SHA-256 `aaa1848612166d5c60e9be2d33717d4ab5246066c65b581f830d7be061dafa31`.
+    Gehört zu Band 7 (Bandkommentar 08.12.2026); dort unter `buch/test-dubrovnik-und-montenegro` bearbeiten.'
+  status: bereits_anderem_band_zugeordnet_und_uebernommen
+  proof: Dasselbe Dubrovnik-Objekt mit SHA aaa1848612166d5c60e9be2d33717d4ab5246066c65b581f830d7be061dafa31 in Band7
+    mitPR1301 freigegeben/übernommen; kein zweites Motiv in Süddalmatien erstellen
+- snapshot_index: 41
+  group: '### buch/test-albanien — [PR #569](https://github.com/chillyconcane/Portolan/pull/569)'
+  queue_entry: '- [ ] **SKIZZE · Durres from SSW** — Abschnitt `sec-04-02-durres`; `SKIZZE-durres-from-ssw-sec-04-02-durres-pub132-pdf149.png`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 149 / Druck-S. 149. SHA-256 `45fe9247f80928862f6b789ca420044542735a34076e4ffb781b63e1230baf47`.'
+  status: recherche_vorbereitet
+- snapshot_index: 42
+  group: '### buch/revier-nordaegaeis-pagasitischer-golf — [PR #602](https://github.com/chillyconcane/Portolan/pull/602)'
+  queue_entry: '- [ ] **FOTO · Volos Harbor** — Abschnitt `sec-04-01-ueberblick`; `FOTO-volos-harbor-sec-04-01-ueberblick-pub132-pdf241.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 241 / Druck-S. 252. SHA-256 `57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf93`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 42
+    commons_file: Volos_port.jpg
+    author: Apo meng
+    license: CC0 1.0
+    date: '2017-11-03'
+    source: https://commons.wikimedia.org/wiki/File:Volos_port.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/1/18/Volos_port.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests (f061ab2)'
+- snapshot_index: 43
+  group: '### buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki — [PR #604](https://github.com/chillyconcane/Portolan/pull/604)'
+  queue_entry: '- [ ] **FOTO · Port of Thessaloniki** — Abschnitt `sec-02-01-ueberblick`; `FOTO-port-of-thessaloniki-sec-02-01-ueberblick-pub132-pdf246.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 246 / Druck-S. 259. SHA-256 `eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca88`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 43
+    commons_file: Thessaloniki_Port.jpg
+    author: Vanbasten 23
+    license: CC BY-SA 3.0
+    date: '2021-09-27'
+    source: https://commons.wikimedia.org/wiki/File:Thessaloniki_Port.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Thessaloniki_Port.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach
+      or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'
+- snapshot_index: 44
+  group: '### buch/revier-nordaegaeis-lesbos — [PR #612](https://github.com/chillyconcane/Portolan/pull/612)'
+  queue_entry: '- [ ] **FOTO · Mitilini (Mitylene)** — Abschnitt `sec-01-01-ueberblick`; `FOTO-mitilini-sec-01-01-ueberblick-pub132-pdf274.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 274 / Druck-S. 292. SHA-256 `dc94f87d741e9beb8278147bcb114ac5d39e815b3013c55b3e7f901304588be3`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 44
+    commons_file: Mytilini_harbour,_view_from_the_air,_Mytilini,_Lesbos,_Greece.jpg
+    author: Bj.schoenmakers
+    license: CC0 1.0
+    date: '2012-10-12'
+    source: https://commons.wikimedia.org/wiki/File:Mytilini_harbour%2C_view_from_the_air%2C_Mytilini%2C_Lesbos%2C_Greece.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/1/16/Mytilini_harbour%2C_view_from_the_air%2C_Mytilini%2C_Lesbos%2C_Greece.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach
+      or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'
+- snapshot_index: 45
+  group: '### buch/revier-suedaegaeis-rhodos — [PR #596](https://github.com/chillyconcane/Portolan/pull/596)'
+  queue_entry: '- [ ] **FOTO · Akra Prasonisi Light** — Abschnitt `sec-03-02-prasonisi-und-die-suedliche-bank`;
+    `FOTO-akra-prasonisi-light-sec-03-02-prasonisi-und-die-suedliche-bank-pub132-pdf108.jpeg`; NGA Pub. 132, 16.
+    Aufl. 2020, PDF-S. 108 / Druck-S. 103. SHA-256 `9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9f`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 45
+    commons_file: Leuchtturm_prasonisi.jpg
+    author: Besserwisser123
+    license: CC BY-SA 4.0
+    date: '2024-08-26'
+    source: https://commons.wikimedia.org/wiki/File:Leuchtturm_prasonisi.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Leuchtturm_prasonisi.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach
+      or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'
+- snapshot_index: 46
+  group: '### buch/revier-suedaegaeis-suedlicher-dodekanes — [PR #605](https://github.com/chillyconcane/Portolan/pull/605)'
+  queue_entry: '- [ ] **FOTO · Kos Harbor** — Abschnitt `sec-01-01-ueberblick`; `FOTO-kos-harbor-sec-01-01-ueberblick-pub132-pdf256.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 256 / Druck-S. 270. SHA-256 `691f832f15e80a39d04c1953cad5231c5e9632ab731521c4c832bdc63271a310`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 46
+    commons_file: Kos-Harbour-17ESD.jpg
+    author: Rikki Mitterer
+    license: CC BY-SA 4.0
+    date: 2019-12 (17/19 widersprüchlich)
+    source: https://commons.wikimedia.org/wiki/File:Kos-Harbour-17ESD.jpg
+    download_url: https://upload.wikimedia.org/wikipedia/commons/a/af/Kos-Harbour-17ESD.jpg
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach
+      or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'
+- snapshot_index: 47
+  group: '### buch/revier-rund-um-athen-saronischer-golf — [PR #608](https://github.com/chillyconcane/Portolan/pull/608)'
+  queue_entry: '- [ ] **FOTO · Piraievs (Piraeus)** — Abschnitt `sec-05-01-ueberblick`; `FOTO-piraievs-piraeus-sec-05-01-ueberblick-pub132-pdf204.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 204 / Druck-S. 209. SHA-256 `9544a3d2a249122cb1507f14cc6b1fd19c3a20e29e172739e450d2c6d41db943`.'
+  status: download_blockiert_kandidat_recherchiert
+  photo_candidate:
+    queue_index: 47
+    commons_file: Piraeus.JPG
+    author: Mywood
+    license: Public domain
+    date: '2007-06-16'
+    source: https://commons.wikimedia.org/wiki/File:Piraeus.JPG
+    download_url: https://upload.wikimedia.org/wikipedia/commons/5/54/Piraeus.JPG
+    accessed: '2026-12-10'
+    status: candidate
+    download: failed
+    error: 'HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach
+      or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'
+- snapshot_index: 48
+  group: '### buch/revier-rund-um-athen-saronischer-golf — [PR #608](https://github.com/chillyconcane/Portolan/pull/608)'
+  queue_entry: '- [ ] **FOTO · Molos Vasileus Yeoryios (light at head of breakwater)** — Abschnitt `sec-05-01-ueberblick`;
+    `FOTO-molos-vasileus-yeoryios-sec-05-01-ueberblick-pub132-pdf206.jpeg`; NGA Pub. 132, 16. Aufl. 2020, PDF-S.
+    206 / Druck-S. 211. SHA-256 `fd3beecaa21d6a13eb09670105df1101b4369607e9c8f866a2aa54fe055281af`.'
+  status: recherche_vorbereitet
+- snapshot_index: 49
+  group: '### buch/revier-rund-um-athen-saronischer-golf — [PR #608](https://github.com/chillyconcane/Portolan/pull/608)'
+  queue_entry: '- [ ] **FOTO · Chimney NE of Akra Themistokleous** — Abschnitt `sec-05-01-ueberblick`; `FOTO-chimney-ne-of-akra-themistokleous-sec-05-01-ueberblick-pub132-pdf207.jpeg`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 207 / Druck-S. 212. SHA-256 `cb525d9d639c8de78ea96d199a0faa2c8d57f85dfe1510b5ea00a9df1b1a30ad`.'
+  status: recherche_vorbereitet
+- snapshot_index: 50
+  group: '### buch/revier-rund-um-athen-argolischer-golf — [PR #609](https://github.com/chillyconcane/Portolan/pull/609)'
+  queue_entry: '- [ ] **SKIZZE · Ormos Ierakos bearing 204°** — Abschnitt `sec-01-01-ueberblick`; `SKIZZE-ormos-ierakos-bearing-204-sec-01-01-ueberblick-pub132-pdf195.png`;
+    NGA Pub. 132, 16. Aufl. 2020, PDF-S. 195 / Druck-S. 199. SHA-256 `9c1b861a533e50e8397345a752af03a364dbba019253917079ff4c10604a9598`
+    (byte-gleich mit dem Bildobjekt der PDF). Nach späteren Bildvorgaben überarbeiten; Original bewahren. **Zuordnung
+    zu prüfen:** Ierakos liegt zwischen Monemvasia und Kyparissi (Nachbarband Lakonien).'
+  status: recherche_vorbereitet
+  limit: Ierakos/Gerakas gehört nach Lakonien; genaue Abschnittszuordnung im Nachbarband und neue Belege vor Produktion
+    erforderlich.
