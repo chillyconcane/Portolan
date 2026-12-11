@@ -5,7 +5,7 @@ title: Pflichtwege im Golf von La Spezia
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

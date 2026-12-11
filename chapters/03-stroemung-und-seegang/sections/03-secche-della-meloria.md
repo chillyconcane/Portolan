@@ -5,7 +5,7 @@ title: Secche della Meloria
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,6 +25,6 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Die Untiefen der Meloria liegen 2,7 bis 5 sm westlich von Livorno, fast parallel zur Küste. Sie bestehen aus Sand und Schlick mit einzelnen Fels- und Seegrasflecken. Bei starkem Südwest bricht die See auf ihnen. Auf dem Südteil steht der Torre della Meloria, ein quadratischer Bau von 20 m Höhe, daneben ein Leuchtfeuer. Das Gebiet ist heute Meeresschutzgebiet (Abschnitt 1.6).
+Die Untiefen der Meloria liegen 2,7 bis 5 sm westlich von Livorno, fast parallel zur Küste. Sie bestehen aus Sand und Schlick mit einzelnen Fels- und Seegrasflecken. Bei starkem Südwest bricht die See auf ihnen. Auf dem Südteil steht der Torre della Meloria, ein quadratischer Bau von 20 m Höhe, daneben ein Leuchtfeuer. Das Gebiet ist heute Meeresschutzgebiet (Abschnitt 6.2).
 
-Für die Passage ist der Turm die sicherste Peilmarke; die Untiefen bleiben westlich und südwestlich davon. Bei Südwest ist die See auf den flachen Stellen kurz und steil, deshalb plant man die Umfahrung mit Abstand und nicht dicht an der Tonnenlinie. Die Schutzgebietsregeln sind vor dem Anlaufen zu prüfen.
+Der Turm dient als sichtbares Orientierungsmerkmal. Verlauf und Ausdehnung der Untiefen sind der aktuellen amtlichen Seekarte zu entnehmen. Die Schutzgebietsregeln sind vor dem Anlaufen zu prüfen.

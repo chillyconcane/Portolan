@@ -5,7 +5,7 @@ title: Toskanische Küste und Elba
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -27,7 +27,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 Vor Livorno und Marina di Pisa weht im Sommer meist W bis NW, im Winter SE bis SW mit gelegentlichen Südweststürmen. Um Elba überwiegen im Winter Winde aus NE und SE, vor allem aus S bis SE; in den übrigen Jahreszeiten kommt der Wind meist aus dem Südwestquadranten. Im Februar und März kann Nordwind sehr heftig werden und auf den äußeren Ankerplätzen von Portoferraio schwere See aufbauen.
 
-In der Bucht von Talamone ist Nordwest oft stark und wirft auf der Reede Seegang auf; Wind aus NE, besonders aus NNE, macht das Liegen an den Kais gefährlich. In Piombino läuft bei S- und SE-Wind schwierige Dünung in den Hafen.
+In der Bucht von Talamone kann Nordwestwind Seegang auf der Reede aufbauen. Die Warnung vor Nordostwind an den Kais ist im Maremma-Band für Porto Santo Stefano beschrieben. In Piombino läuft bei S- und SE-Wind schwierige Dünung in den Hafen.
 
 (Alle Angaben Stand 2011.)
 

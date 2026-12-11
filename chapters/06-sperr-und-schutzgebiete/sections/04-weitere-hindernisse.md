@@ -5,7 +5,7 @@ title: Weitere Hindernisse
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -32,12 +32,6 @@ Für die Navigation heißt das: Wracks und die Süßwasserquelle werden großrä
 ### Für die Recherche verwendete Quellen
 
 Die folgenden Quellen belegen die einzelnen Hindernisse und die zugehörigen Regelungen: Pub. 131 für Wracks, Untiefen und Ansteuerungen, die italienischen Schutzgebietsverordnungen für die Sperrungen, die Parkverwaltung für die jährlichen Regelungen und die nautischen Bekanntmachungen für die aktuellen Änderungen. Die Liste nennt die Fundstellen; die Seekarte bleibt für die genaue Position maßgeblich.
-
-Die Liste ersetzt keine Prüfung vor Ort: Wer eine Sperrzone nur aus dem Buch kennt, hat den Rechtsstatus nicht geprüft. Die Verordnung nennt die Grenzen, die Bekanntmachung die Änderungen, die Karte die Position; erst diese drei zusammen ergeben eine belastbare Planung.
-
-Die Liste ist nach Sachgebieten geordnet. Pub. 131 und die IIM-Premessa belegen die nautischen Hindernisse und die allgemeinen Bekanntmachungen; die DPR- und DM-Verordnungen die Schutzgebiete; die Parkseiten die jährlichen Regelungen; die Pelagos- und Verbandsquellen die freiwilligen Regeln. Die Zeitungsquelle zum Militärpoligon ist nur ein Hinweis auf die Verlegung, keine nautische Fundstelle. Für die Ansteuerung zählt die Seekarte, für die Sperrung die Verordnung, für die Tageslage die letzte Bekanntmachung.
-
-Wer die Angaben für eine Törnplanung übernimmt, prüft deshalb immer drei Dinge getrennt: die Position auf der aktuellen Karte, den Rechtsstatus im Schutzgebiet und die zeitliche Gültigkeit der Bekanntmachung. Das Buch kann diese Prüfung nicht abnehmen; es nennt nur die Stellen, an denen sie zuverlässig möglich ist.
 
 - NGA, Pub. 131 (2011), 10.1 (Caution), 10.2 (Capo Mortola), Golfo della Spezia (Caution, Signals), 10.35 (Wracks), 10.41 (Arcipelago Toscano), 10.55 (Montecristo), 10.57 (Giglio); Sektor 13: 13.11 (Schutzgebiet), Castiglione della Pescaia (Caution).
 - DPR vom 22.7.1996, Istituzione dell'Ente Parco nazionale dell'Arcipelago Toscano, Anlage A. https://www.mase.gov.it/sites/default/files/dpr_22_07_1996_pn_arctoscano.pdf, abgerufen 3.12.2026.

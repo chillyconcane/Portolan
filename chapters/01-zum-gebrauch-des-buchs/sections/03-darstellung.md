@@ -5,7 +5,7 @@ title: Darstellung
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -31,4 +31,4 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 - Positionen als Breite und Länge in Grad und Minuten.
 - Italienische Ortsnamen, beim ersten Auftreten mit gebräuchlichem deutschem Namen in Klammern, etwa Genova (Genua).
 
-Diese Konventionen gelten im ganzen Band. Wer eine Passage plant, liest Kurse und Peilungen daher unmittelbar von der Karte ab, ohne Missweisung oder Windrichtung umzurechnen. Wo die Vorlage eine Peilung in Grad nennt, ist sie rechtweisend; wo sie eine Windrichtung nennt, ist die Herkunft gemeint.
+Diese Konventionen gelten im ganzen Band. Kartenkurse und die im Buch genannten Peilungen beziehen sich auf rechtweisend Nord. Für die Umsetzung am Magnetkompass sind Missweisung und gegebenenfalls Deviation zu berücksichtigen. Wo die Vorlage eine Peilung in Grad nennt, ist sie rechtweisend; wo sie eine Windrichtung nennt, ist die Herkunft gemeint.

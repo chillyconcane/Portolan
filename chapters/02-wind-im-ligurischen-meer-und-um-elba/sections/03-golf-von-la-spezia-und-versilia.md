@@ -5,7 +5,7 @@ title: Golf von La Spezia und Versilia
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -27,4 +27,4 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 Im Golf von La Spezia überwiegen im Sommer Winde aus den Quadranten SE und SW, im Winter aus NE und N; nach der Vorlage ist keiner davon gefährlich. Südost kann im Winter heftig werden und bringt dann Regen; Wolken auf der Punta della Castellana kündigen ihn an. In Marina di Carrara wirft starker Südwest erheblichen Seegang in den Hafen.
 
-Für die Ansteuerung heißt das: Der Golf von La Spezia liegt geschützt, Marina di Carrara dagegen offen für Südwest. Bei einer Südwestlage ist die Einfahrt nach Marina di Carrara unruhig; im Golf von La Spezia bleiben die inneren Becken ruhiger, während der Südost im Winter Regen und schlechte Sicht bringt.
+Bei Südwest sind die inneren Becken von La Spezia geschützter als die Einfahrt von Marina di Carrara.
