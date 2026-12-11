@@ -1,0 +1,101 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-strasse-von-messina
+  name: Straße von Messina
+  aliases:
+  - Stretto di Messina
+  kind: Meerenge
+  short: Straße von Messina im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.25
+    lon: 15.6
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Mitte der Meerenge; Schätzung.
+- id: pl-messina
+  name: Messina
+  aliases:
+  - Messina
+  kind: Stadt
+  short: Messina im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.19
+    lon: 15.55
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-milazzo
+  name: Milazzo
+  aliases:
+  - Milazzo
+  kind: Stadt
+  short: Milazzo im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.22
+    lon: 15.24
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-capo-milazzo
+  name: Capo Milazzo
+  aliases: []
+  kind: Kap
+  short: Capo Milazzo im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-golf-von-patti
+  name: Golf von Patti
+  aliases:
+  - Golfo di Patti
+  kind: Bucht
+  short: Golf von Patti im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-patti
+  name: Patti
+  aliases:
+  - Patti
+  kind: Stadt
+  short: Patti im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.15
+    lon: 14.97
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-capo-d-orlando
+  name: Capo d’Orlando
+  aliases:
+  - Capo d'Orlando
+  kind: Stadt
+  short: Capo d’Orlando im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.14
+    lon: 14.73
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-capo-calava
+  name: Capo Calavà
+  aliases: []
+  kind: Kap
+  short: Capo Calavà im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
