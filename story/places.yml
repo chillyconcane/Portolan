@@ -1,0 +1,179 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-ischia
+  name: Ischia
+  aliases: []
+  kind: Insel
+  short: Ischia ist die größte Insel im Golf von Neapel.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.73
+    lon: 13.95
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-procida
+  name: Procida
+  aliases: []
+  kind: Insel
+  short: Procida liegt zwischen Ischia und der Küste von Pozzuoli.
+  sections:
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.76
+    lon: 14.02
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-vivara
+  name: Vivara
+  aliases: []
+  kind: Insel
+  short: Vivara ist die kleine Insel zwischen Procida und Ischia.
+  sections:
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.745
+    lon: 14.01
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-pozzuoli
+  name: Pozzuoli
+  aliases: []
+  kind: Stadt und Hafen
+  short: Pozzuoli liegt am inneren Golf von Pozzuoli.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.823
+    lon: 14.122
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-baia
+  name: Baia
+  aliases: []
+  kind: Stadt und Bucht
+  short: Baia liegt an der Bucht zwischen Pozzuoli und Kap Miseno.
+  sections:
+  - sec-03-02-baia-und-unterwasserparks
+  position:
+    lat: 40.82
+    lon: 14.07
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-neapel
+  name: Neapel
+  aliases:
+  - Napoli
+  kind: Stadt und Hafen
+  short: Neapel ist der große Hafen am Nordrand des Golfs.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.84
+    lon: 14.265
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-castellammare-di-stabia
+  name: Castellammare di Stabia
+  aliases: []
+  kind: Stadt und Hafen
+  short: Castellammare di Stabia liegt am Südostrand des Golfs von Neapel.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.695
+    lon: 14.48
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-sorrent
+  name: Sorrent
+  aliases: []
+  kind: Stadt und Hafen
+  short: Sorrent liegt auf der Halbinsel gegenüber von Neapel.
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.626
+    lon: 14.375
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capri
+  name: Capri
+  aliases: []
+  kind: Insel
+  short: Capri liegt am Südrand des Golfs von Neapel.
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  position:
+    lat: 40.55
+    lon: 14.23
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-marina-grande
+  name: Marina Grande
+  aliases: []
+  kind: Hafen
+  short: Marina Grande ist der Haupthafen von Capri.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.555
+    lon: 14.24
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-marina-piccola
+  name: Marina Piccola
+  aliases: []
+  kind: Hafen
+  short: Marina Piccola liegt an der Südseite von Capri.
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  position:
+    lat: 40.545
+    lon: 14.235
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-regno-di-nettuno
+  name: Regno di Nettuno
+  aliases: []
+  kind: Meeresschutzgebiet
+  short: Das Regno di Nettuno umfasst die Gewässer um Ischia, Procida und Vivara.
+  sections:
+  - sec-01-02-regno-di-nettuno
+  position:
+    lat: 40.75
+    lon: 14.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
