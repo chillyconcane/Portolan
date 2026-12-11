@@ -13,7 +13,7 @@ name: GhostWriter
 
 # Programmversion. Wird beim Merge eines Versionsschritts nach main erhöht.
 # Ein Buch wird nie auf eine ältere Version zurückgesetzt.
-version: 1.8.14
+version: 1.8.15
 
 upstream:
   repo: ploeffler/GhostWriter
@@ -126,4 +126,4 @@ plugins:
 update:
   # Liegt ein Buch als Branch im Hauptrepository selbst (z. B. das Testbuch),
   # werden diese Branches nie aktualisiert:
-  skip_branches: [main, 'v*', 'ghostwriter/*', 'codex/*', 'claude/*', 'dependabot/*', gh-pages, 'feuer-petelin']   # gh-pages: Website der Bibliothek, kein Buch (#825)
+  skip_branches: [main, 'v*', 'ghostwriter/*', 'codex/*', 'claude/*', 'dependabot/*', gh-pages]   # gh-pages: Website der Bibliothek, kein Buch (#825)
