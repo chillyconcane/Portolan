@@ -1,11 +1,9 @@
 id: img-canal-vitoria-emanuale-from-se-with-isol
 section_id: sec-03-02-kanaele-zur-stadt
 file: img-canal-vitoria-emanuale-from-se-with-isol.jpg
-caption: Canal Vitoria Emanuale from SE with Isola delle Tressi – Aufnahme aus der Quellenpublikation, Aufnahmedatum
-  unbekannt.
-alt: 'Historische Originalansicht: Canal Vitoria Emanuale from SE with Isola delle Tressi. Kein Nachweis des heutigen
-  Ausbauzustands; Aufnahmedatum unbekannt.'
-status: draft
+caption: Canal Vitoria Emanuale from SE with Isola delle Tressi – Aufnahme aus der Quellenpublikation, Aufnahmedatum unbekannt.
+alt: 'Historische Originalansicht: Canal Vitoria Emanuale from SE with Isola delle Tressi. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+status: approved
 ai_generated: false
 source: copy
 original_file: img-canal-vitoria-emanuale-from-se-with-isol.jpg
@@ -13,9 +11,7 @@ original_sha256: 0fd90028327522573ebf179d2f27550e5c2fb685c0b270f0c56ce6a154865c8
 provider: NGA-Original, keine Bilderzeugung
 prompt: Unveränderte Übernahme als NGA-Fallback-Entwurf; keine Manuskripteinfügung.
 run: run-002
-credit: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 465 / Druck-S. 460; Fotograf unbekannt. NGA-Fallback,
-  kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes
-  Original.
+credit: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 465 / Druck-S. 460; Fotograf unbekannt. NGA-Fallback, kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes Original.
 width_px: 360
 height_px: 270
 width_pct: 19

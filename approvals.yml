@@ -587,3 +587,38 @@ entries:
   by: chat
   commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
   note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: image
+  id: img-bacino-de-marittima-aufnahme-aus-der-que
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=ec1f7a71a47a2c643144f9a9961b9be32b1b09944252fb30a6a281cf7215058f
+- kind: image
+  id: img-canal-vitoria-emanuale-aufnahme-aus-der
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=14df517eb474ca3c2d4ff5caf3ff36a1a72e7564d936caad59d4d5cb235244ed
+- kind: image
+  id: img-canal-vitoria-emanuale-from-se-with-isol
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=0fd90028327522573ebf179d2f27550e5c2fb685c0b270f0c56ce6a154865c80
+- kind: image
+  id: img-piazza-san-marco-aufnahme-aus-der-quelle-2
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=5e1b2c3ffa669ba6e89851fac33117e956410a1b80811965c17ef25c85c393d3
+- kind: image
+  id: img-piazza-san-marco-aufnahme-aus-der-quelle
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=6f6fa1082b2e38d7e619c6606af4b3534a7b55b53d754c9ea9e54f3fe30b3a9f

@@ -14,11 +14,10 @@ images:
   - 432
   - 576
   print_width_cm_at_300dpi: 3.66
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
 - queue_index_snapshot: 32
   image_id: img-canal-vitoria-emanuale-from-se-with-isol
   section_id: sec-03-02-kanaele-zur-stadt
@@ -31,11 +30,10 @@ images:
   - 360
   - 270
   print_width_cm_at_300dpi: 3.05
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Canal Vitoria Emanuale from SE with Isola delle Tressi. Kein Nachweis des
-    heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Canal Vitoria Emanuale from SE with Isola delle Tressi. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
 - queue_index_snapshot: 33
   image_id: img-canal-vitoria-emanuale-aufnahme-aus-der
   section_id: sec-03-02-kanaele-zur-stadt
@@ -48,11 +46,10 @@ images:
   - 360
   - 270
   print_width_cm_at_300dpi: 3.05
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Canal Vitoria Emanuale. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Canal Vitoria Emanuale. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
 - queue_index_snapshot: 34
   image_id: img-bacino-de-marittima-aufnahme-aus-der-que
   section_id: sec-03-02-kanaele-zur-stadt
@@ -65,11 +62,10 @@ images:
   - 360
   - 270
   print_width_cm_at_300dpi: 3.05
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Bacino de Marittima. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Bacino de Marittima. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
 - queue_index_snapshot: 35
   image_id: img-piazza-san-marco-aufnahme-aus-der-quelle-2
   section_id: sec-03-02-kanaele-zur-stadt
@@ -82,8 +78,7 @@ images:
   - 360
   - 270
   print_width_cm_at_300dpi: 3.05
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt.'
-  approval: false
+  check: 'Historische Originalansicht: Piazza San Marco. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.'
+  approval: true
