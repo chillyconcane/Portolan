@@ -5,94 +5,213 @@ places:
   kind: Golf
   short: Der Golf liegt westlich der Meerenge von Rio–Antirrio.
   sections: [sec-01-01-ueberblick, sec-02-01-ueberblick, sec-03-01-ueberblick]
+  position:
+    lat: 38.249967
+    lon: 21.488291
+    accuracy: 2
+    accuracy_unit: km
+    source: estimate
+    note: 'Mitte des Golf von Patras; OSM/Nominatim (Patraikos Kolpos), abgerufen 11.12.2026; Schätzung, nicht vom Autor bestätigt.'
 - id: pl-akra-oxia
   name: Akra Oxia
   aliases: [Oxia]
   kind: Kap
   short: Küstenpunkt westlich des Lagunenzugangs von Mesolongi.
   sections: [sec-01-01-ueberblick]
+  position:
+    lat: 38.283333
+    lon: 21.1
+    accuracy: 1
+    accuracy_unit: km
+    source: estimate
+    note: 'ARLHS World List of Lights, Greece, GRE-101 „Oksai (Gulf of Patraikos)“, 38°17′N 021°06′E, abgerufen 11.12.2026; Minutenangabe, Schätzung.'
 - id: pl-akra-evinos
   name: Akra Evinos
   aliases: [Evinos, Kap Evinos]
   kind: Kap
   short: Östlich der Lagune von Mesolongi liegender Küstenpunkt.
   sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+  position:
+    lat: 38.3
+    lon: 21.483333
+    accuracy: 1
+    accuracy_unit: km
+    source: estimate
+    note: 'Getamap/Tageo, Ákra Évinou, 38°18′N 21°29′E, abgerufen 11.12.2026; Minutenangabe, Schätzung.'
 - id: pl-lagune-mesolongi
   name: Lagune von Mesolongi
   aliases: [Mesolongion Lagoon]
   kind: Lagune
   short: Lagune hinter niedrigen Sandinseln an der Nordseite des Golfs von Patras.
   sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+  position:
+    lat: 38.370048
+    lon: 21.362529
+    accuracy: 1
+    accuracy_unit: km
+    source: estimate
+    note: 'OSM/Nominatim (Limnothalassa Mesolongiou), abgerufen 11.12.2026; Schätzung, nicht vom Autor bestätigt.'
 - id: pl-hafen-mesolongi
   name: Hafen Mesolongi
   aliases: [Limin Mesolongion]
   kind: Hafen
   short: Hafen innerhalb der Lagune mit schmalem bezeichnetem Zugang.
   sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+  position:
+    lat: 38.36015
+    lon: 21.4207
+    accuracy: 300
+    accuracy_unit: m
+    source: estimate
+    note: 'MagicPort/UN-Locode GRMEL, Hafen Mesolongi, abgerufen 11.12.2026; Schätzung.'
 - id: pl-tourlis
   name: Tourlis
   aliases: [Nisos Tourlis]
   kind: Insel
   short: Kleines Inselchen nahe der Ostseite des Fahrwassers nach Mesolongi.
   sections: [sec-01-02-tourlis-und-aeussere-warteflaechen]
+  position:
+    lat: 38.328743
+    lon: 21.418253
+    accuracy: 300
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Τουρλίδα/Mesolongi), abgerufen 11.12.2026; Ortslage, Schätzung.'
 - id: pl-agios-sostis
   name: Agios Sostis
   aliases: [Nisis Ayios Sostis]
   kind: Insel
   short: Westlich des Mesolongi-Zugangs vor dem flachen Inselufer gelegen.
   sections: [sec-01-02-tourlis-und-aeussere-warteflaechen]
+  position:
+    lat: 38.316667
+    lon: 21.366667
+    accuracy: 1
+    accuracy_unit: km
+    source: estimate
+    note: 'ARLHS World List of Lights, Greece, GRE-055 „Agios Sostis (Mesologi)“, 38°19′N 021°22′E, abgerufen 11.12.2026; Minutenangabe, Schätzung.'
 - id: pl-patras
   name: Patras
   aliases: [Patrai, Patron]
   kind: Hafenstadt
   short: Hafenstadt an der Südseite des Golfs von Patras.
   sections: [sec-02-01-ueberblick, sec-02-02-wetter-strom-und-reede, sec-03-02-verkehrsregelung-und-faehren]
+  position:
+    lat: 38.246242
+    lon: 21.735085
+    accuracy: 300
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Patra), abgerufen 11.12.2026; Schätzung.'
 - id: pl-marina-patras
   name: Marina Patras
   kind: Marina
   short: Nördlich des Haupthafens von Patras gelegene Marina.
   sections: [sec-02-01-ueberblick]
+  position:
+    lat: 38.262415
+    lon: 21.738256
+    accuracy: 200
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Patras Marina), abgerufen 11.12.2026; Schätzung.'
 - id: pl-panachaiko
   name: Panachaiko
   kind: Berg
   short: Im östlichen Hinterland von Patras gelegener Orientierungspunkt.
   sections: [sec-02-01-ueberblick]
+  position:
+    lat: 38.196377
+    lon: 21.870736
+    accuracy: 2
+    accuracy_unit: km
+    source: estimate
+    note: 'OSM/Nominatim (Panachaiko, mountain range), abgerufen 11.12.2026; Schätzung.'
 - id: pl-pantokrator-kirche-patras
   name: Pantokrator-Kirche in Patras
   kind: Gebäude
   short: Mehrkuppelige Kirche als Orientierungspunkt bei Patras.
   sections: [sec-02-01-ueberblick]
+  position:
+    lat: 38.243097
+    lon: 21.740383
+    accuracy: 100
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Pantokratoras, Patra), abgerufen 11.12.2026; Schätzung.'
 - id: pl-burg-patras
   name: Burg von Patras
   aliases: [Frourion Patron, Venetia Castle]
   kind: Burg
   short: Burg als Orientierungspunkt bei Patras.
   sections: [sec-02-01-ueberblick]
+  position:
+    lat: 38.244952
+    lon: 21.741728
+    accuracy: 100
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Kastro tis Patras), abgerufen 11.12.2026; Schätzung.'
 - id: pl-meerenge-rio-antirrio
   name: Meerenge von Rio–Antirrio
   aliases: [Steno Riou Antirriou]
   kind: Meerenge
   short: Verbindung zwischen dem Golf von Patras und dem Golf von Korinth.
   sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+  position:
+    lat: 38.32139
+    lon: 21.77278
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: 'Wikipedia/Wikidata Rio–Antirrio-Brücke, 38°19′17″N 21°46′22″E, abgerufen 11.12.2026; Brückenmitte, Schätzung.'
 - id: pl-golf-von-korinth
   name: Golf von Korinth
   aliases: [Korinthiakos Kolpos]
   kind: Golf
   short: Östlich der Meerenge von Rio–Antirrio gelegener Golf.
   sections: [sec-03-01-ueberblick]
+  position:
+    lat: 38.190813
+    lon: 22.556514
+    accuracy: 5
+    accuracy_unit: km
+    source: estimate
+    note: 'OSM/Nominatim (Korinthiakos Kolpos), abgerufen 11.12.2026; Schätzung.'
 - id: pl-rio
   name: Rio
   aliases: [Akra Rio]
   kind: Küstenort
   short: Südlicher Uferbereich der Meerenge von Rio–Antirrio.
   sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+  position:
+    lat: 38.301899
+    lon: 21.782579
+    accuracy: 300
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM/Nominatim (Rio, Patra), abgerufen 11.12.2026; Schätzung.'
 - id: pl-antirrio
   name: Antirrio
   kind: Küstenort
   short: Nördlicher Uferbereich der Meerenge mit einer VTS-Stelle.
   sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+  position:
+    lat: 38.33205
+    lon: 21.76316
+    accuracy: 300
+    accuracy_unit: m
+    source: estimate
+    note: 'Wikipedia/Apple Maps, Antirrio, 38.33205° N 21.76316° E, abgerufen 11.12.2026; Schätzung.'
 - id: pl-akra-antirrio
   name: Akra Antirrio
   kind: Kap
   short: Nördlicher Küstenpunkt der Meerenge mit einem Leuchtfeuer.
   sections: [sec-03-01-ueberblick]
+  position:
+    lat: 38.333333
+    lon: 21.766667
+    accuracy: 1
+    accuracy_unit: km
+    source: estimate
+    note: 'ARLHS World List of Lights, Greece, GRE-006 „Antirio (Cape Antirio)“, 38°20′N 021°46′E, abgerufen 11.12.2026; Minutenangabe, Schätzung.'
