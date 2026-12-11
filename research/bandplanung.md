@@ -4,9 +4,9 @@ Serie Marmarameer, Band 5. Angelegt am 08.12.2026 als Gerüst ohne Buchtext; Aus
 
 ## Umfang
 
-Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel, den Golf von Gemlik und Mudanya.
+Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel und den Golf von Gemlik über Mudanya hinaus bis Bandırma.
 
-**Grenzen:** West: Pendik (Band 4) und Mudanya. Der Golf von İzmit ist ganz enthalten.
+**Grenzen:** West: Pendik (Band 4). Der Streifen zwischen Bandırma und Mudanya wird in Band 2 und Band 5 behandelt (Überlappung, entschieden 11.12.2026), Mudanya mit Schwerpunkt hier. Der Golf von İzmit ist ganz enthalten.
 
 ## Orte (Arbeitsliste, ungeprüft)
 
@@ -24,6 +24,7 @@ Vorläufige Liste für die Gliederung. Namen, Zuordnung und Positionen sind noch
 - Golf von Gemlik: Gemlik, Kumla
 - Mudanya
 - Zeytinbağı
+- Küste zwischen Mudanya und Bandırma (Überlappung mit Band 2)
 
 ## Umfang in den Verzeichnissen
 
