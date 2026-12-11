@@ -41,3 +41,10 @@ entries:
   by: chillyconcane
   commit: 661d20c6f3b0822ac6fac2ae2c3c03acebf23284
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=46e73c635669afe2b7faba0309c9f034cc53ea92a4dfb7cc43e68ef177770dd1
+- kind: image
+  id: img-zonierung-der-amp-isole-pelagie-lampedus
+  action: granted
+  at: '2026-12-11T19:50:00+00:00'
+  by: chillyconcane
+  commit: 0d83bae033459c5943b40aecb55fed1a037dee62
+  note: 'Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=b47806ce383e0f4f94d8c82154749a033cc2c6857d2a576ff7cee3e1db03d0c7'

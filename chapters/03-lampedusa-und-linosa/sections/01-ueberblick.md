@@ -36,7 +36,7 @@ Freies Ankern ist im ganzen Schutzgebiet verboten. Mit Genehmigung darf nur in d
 
 Zum Schutz der Nistplätze der Unechten Karettschildkröte (Caretta caretta) sind vom 1. Juni bis 30. September zwischen 19:30 und 7:30 Uhr vor der Isola dei Conigli auf Lampedusa und vor dem Strand Pozzolana di Ponente auf Linosa Fahren, Ankern und Liegen verboten.
 
-Die Zonenkarte stellt die Verwaltung als Bild bereit; die Grenzen der Zonen A bis C sind für diesen Stand nicht im Einzelnen nachgezogen. Das Disciplinare wird jährlich neu erlassen. Vor dem Besuch Zonenkarte und geltende Fassung bei der Verwaltung einholen.
+Die Zonenkarte stellt die Verwaltung nur als Bild bereit. Die Grenzen der Zonen A bis C stehen dagegen mit Koordinaten im Gründungsdekret vom 21. Oktober 2002 [@src-decree-amp-pelagie-2002, Art. 2 und Art. 4]; die beigefügte eigene Karte ist aus diesen Angaben gezeichnet. Das Disciplinare wird jährlich neu erlassen und regelt die Nutzung, nicht die Grenzen. Vor dem Besuch Zonenkarte und geltende Fassung bei der Verwaltung einholen.
 
 ### Linosa
 
