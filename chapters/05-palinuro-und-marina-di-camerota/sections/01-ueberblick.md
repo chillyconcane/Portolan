@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Palinuro und die Südseite des Kaps nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 

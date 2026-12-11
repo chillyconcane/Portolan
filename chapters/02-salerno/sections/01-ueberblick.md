@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt behandelt Salerno und die nordöstliche Golfecke nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Kurzbeschreibung
 
