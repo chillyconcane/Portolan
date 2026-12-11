@@ -1,0 +1,73 @@
+bericht: editorial/kapitel-07-pruefung-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-01-limski-kanal
+  absatz: 2
+  schweregrad: mittel
+  art: aufbau
+  befund: Die Untiefen an der Zufahrt stehen am Ende von 7.1, hinter dem Rechtsabsatz zu Schutzgebiet und Genehmigung. Wer die Einfahrt liest, trifft die Gefahr erst nach einem Absatz über Naturschutzrecht; in den übrigen Abschnitten des Bands stehen Gefahren bei der Beschreibung des Fahrwassers.
+  richtung: Den Absatz „Felsige Untiefen reichen bis 1,3 sm …“ direkt hinter den Tiefensatz ziehen; Schutz- und Genehmigungsregeln danach.
+  status: offen
+- id: b-002
+  abschnitt: sec-07-01-limski-kanal
+  schweregrad: gering
+  art: aufbau
+  befund: 7.1 ist ein einziger Block ohne Untergliederung, während 7.2 und 7.3 mit `### Ort – Thema` arbeiten. 7.1 behandelt zwei Themen, Fahrwasser und Schutzregeln.
+  richtung: Zwei `###`-Überschriften erwägen (etwa `### Limski kanal` und `### Limski kanal – Schutz und Befahren`) oder den Block bewusst als kurzen Gesamtabschnitt belassen.
+  status: offen
+- id: b-003
+  abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
+  absatz: 1
+  schweregrad: gering
+  art: aufbau
+  befund: Die Überschrift `### Rt Korente bis Rt Barbariga` steht unmittelbar unter `# 7.3 Rt Korente bis Rt Barbariga` und wiederholt den Abschnittstitel. Sonst trägt die erste `###`-Überschrift eines Abschnitts einen Ort oder ein Thema (1.3, 1.6, 7.2).
+  richtung: Überschrift entfernen; die Feuerliste behält `### Rt Korente bis Rt Barbariga – Feuer`.
+  status: offen
+- id: b-004
+  abschnitt: sec-07-01-limski-kanal
+  absatz: 2
+  schweregrad: mittel
+  art: sprache
+  befund: „daneben überlieferte pauschale Befahrungserlaubnisse“ schwebt zwischen Ort und Quelle; gemeint sind ältere pauschale Erlaubnisse, die der Genehmigungspflicht widersprechen.
+  alt: daneben überlieferte pauschale Befahrungserlaubnisse sind damit nicht vereinbar
+  neu: Pauschale Befahrungserlaubnisse aus älteren Quellen sind damit nicht vereinbar.
+  status: offen
+- id: b-005
+  abschnitt: sec-07-01-limski-kanal
+  absatz: 2
+  schweregrad: gering
+  art: wiederholung
+  befund: Zweimal „nur“ in einem Satz; die zweite Einschränkung ist eine Bedingung, keine Ausnahme und liest sich dadurch wie eine zusätzliche Abschwächung.
+  alt: als Schutzmaßnahme nennt die Verwaltung Natura Histrica nur, dass Arbeiten und Eingriffe nur mit Zustimmung der Naturschutzbehörde und ohne wesentliche Veränderung des Naturzustands zulässig sind
+  neu: als Schutzmaßnahme nennt die Verwaltung Natura Histrica lediglich, dass Arbeiten und Eingriffe der Zustimmung der Naturschutzbehörde bedürfen und den Naturzustand nicht wesentlich verändern dürfen
+  status: offen
+- id: b-006
+  abschnitt: sec-07-01-limski-kanal
+  absatz: 1
+  schweregrad: gering
+  art: sprache
+  befund: „und Rt Sjole, 1 sm NNW“ nennt keinen Bezugspunkt. Aus dem Satzbau lässt sich Rovinj vermuten, aus der Lage des Kanals Rt Križ. Bekannt als Buchgedächtnis-Befund b-006 vom 9. Dezember.
+  alt: und Rt Sjole, 1 sm NNW
+  varianten:
+  - und Rt Sjole, 1 sm NNW von Rt Križ
+  - und Rt Sjole, 1 sm NNW von Rovinj
+  frage: Von welchem Punkt sind die 1 sm NNW gemessen, von Rt Križ oder von Rovinj?
+  status: offen
+- id: b-007
+  abschnitt: sec-07-01-limski-kanal
+  absatz: 1
+  schweregrad: gering
+  art: satzbau
+  befund: Drei Attribute vor dem Bezugswort und ein Komma vor „und offen“, das keine gleichrangigen Satzteile trennt; der Satz trägt außerdem zwei Aussagen (Form und Wetterlage).
+  alt: Er ist 5 sm lang, mit steilen, 61 bis 152 m hohen, dicht bewachsenen Ufern, und offen gegen Wind und Seegang aus West.
+  neu: Er ist 5 sm lang; seine Ufer sind steil, 61 bis 152 m hoch und dicht bewachsen. Er liegt offen gegen Wind und Seegang aus West.
+  status: offen
+- id: b-008
+  abschnitt: sec-07-02-luka-rovinj
+  absatz: 4
+  schweregrad: gering
+  art: sprache
+  befund: „und die Lotsenstation bestätigt die Frist“ liest sich wie eine bestehende Zusage; gemeint ist die Bestätigung auf Anfrage.
+  alt: für die Planung ist die längere Frist die sichere, und die Lotsenstation bestätigt die Frist
+  neu: für die Planung ist die längere Frist die sichere; die Lotsenstation bestätigt sie auf Anfrage.
+  status: offen
