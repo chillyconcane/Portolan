@@ -97,3 +97,24 @@ entries:
   by: chillyconcane
   commit: 6e4486c667552c7f54a53f86c80382678136d2eb
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-chimney-ne-of-akra-themistokleous-aufnah
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 09075f2d5464ee861ece6243bd6bd52aa9459003
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=cb525d9d639c8de78ea96d199a0faa2c8d57f85dfe1510b5ea00a9df1b1a30ad
+- kind: image
+  id: img-molos-vasileus-yeoryios-ight-at-head-of
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 09075f2d5464ee861ece6243bd6bd52aa9459003
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=fd3beecaa21d6a13eb09670105df1101b4369607e9c8f866a2aa54fe055281af
+- kind: image
+  id: img-piraievs-piraeus-aufnahme-aus-der-quelle
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 09075f2d5464ee861ece6243bd6bd52aa9459003
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=9544a3d2a249122cb1507f14cc6b1fd19c3a20e29e172739e450d2c6d41db943

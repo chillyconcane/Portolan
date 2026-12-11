@@ -1,0 +1,35 @@
+belege:
+- id: bel-grafik-20261211-piraievs-piraeus-aufnahme-aus-der-quelle
+  src: src-nga-pub132-2020-stand2024
+  claim: Schräge Luftübersicht Haupt-/Kantharos-Hafen mit Fähranlegern und großen Schiffen; keine Zea-/Mikrolimano-Verwechslung.
+    Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 204 / Druck-S. 209; Original research/graphics/saronischer-golf/FOTO-piraievs-piraeus-sec-05-01-ueberblick-pub132-pdf204.jpeg;
+    SHA256 9544a3d2a249122cb1507f14cc6b1fd19c3a20e29e172739e450d2c6d41db943
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-molos-vasileus-yeoryios-ight-at-head-of
+  src: src-nga-pub132-2020-stand2024
+  claim: Nahfoto eines weißen zylindrischen Betonturms mit breitem rotem Band, roter Laterne, Fahrzeug im Vordergrund
+    und Kreuzfahrtschiff dahinter. Caption hat im PDF sichtbar den Tippfehler „ight“ statt „light“. Konkretes nördliches
+    Molenfeuer, nicht Nachbarfeuer Molos Themistokleous. Quellenherkunft belegt; individuelle Bildrechte und heutiger
+    Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 206 / Druck-S. 211; Original research/graphics/saronischer-golf/FOTO-molos-vasileus-yeoryios-sec-05-01-ueberblick-pub132-pdf206.jpeg;
+    SHA256 fd3beecaa21d6a13eb09670105df1101b4369607e9c8f866a2aa54fe055281af
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: image
+- id: bel-grafik-20261211-chimney-ne-of-akra-themistokleous-aufnah
+  src: src-nga-pub132-2020-stand2024
+  claim: Ein hoher dünner, hell/dunkel gestreifter Industrieschornstein vor niedrigen Werkshallen und braunem Hügel.
+    Direkt angrenzender Absatz 13.16 beschreibt markantes Zementwerk bei Akra Themistokleous; Werksname/Fotograf
+    nicht genannt. Nicht ungeprüft durch Keratsini-Stromwerkschornsteine ersetzen. Quellenherkunft belegt; individuelle
+    Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 207 / Druck-S. 212; Original research/graphics/saronischer-golf/FOTO-chimney-ne-of-akra-themistokleous-sec-05-01-ueberblick-pub132-pdf207.jpeg;
+    SHA256 cb525d9d639c8de78ea96d199a0faa2c8d57f85dfe1510b5ea00a9df1b1a30ad
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: image
