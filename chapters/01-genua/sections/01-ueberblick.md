@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Genua und die großen Hafenbereiche so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Genua und die großen Hafenbereiche nach der Originalquelle und den genannten Ergänzungsquellen.
+Genua besitzt einen ausgedehnten Handels-, Fähr- und Reparaturhafen mit gesonderten Container-, Öl- und Güterbereichen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

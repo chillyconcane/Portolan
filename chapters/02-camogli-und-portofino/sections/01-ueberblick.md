@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Camogli und der Portofino-Vorsprung so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Camogli und der Portofino-Vorsprung nach der Originalquelle und den genannten Ergänzungsquellen.
+Zwischen Nervi und Camogli fällt eine stark gegliederte felsige Küste steil zum Meer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

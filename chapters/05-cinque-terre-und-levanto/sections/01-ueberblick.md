@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Levanto und die Cinque Terre so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Levanto und die Cinque Terre nach der Originalquelle und den genannten Ergänzungsquellen.
+Levanto liegt hinter einem Sandstrand in einer von Hügeln umgebenen Bucht. Westlich liegt Secca del Peria; der Durchlass zur Küste besitzt nach der NGA 10–14 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

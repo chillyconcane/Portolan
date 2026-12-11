@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Santa Margherita und Rapallo so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Santa Margherita und Rapallo nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Golfo Marconi reicht von Portofino bis Chiavari und nach Nordwesten zum inneren Rapallo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

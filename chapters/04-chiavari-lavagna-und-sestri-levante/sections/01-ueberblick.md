@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Entella-Mündung und Sestri Levante so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Entella-Mündung und Sestri Levante nach der Originalquelle und den genannten Ergänzungsquellen.
+Chiavari liegt nordwestlich, Lavagna südöstlich der Entella-Mündung. Beide besitzen gesonderte Häfen; Lavagnas große Yachtanlage wird von zwei Molen geschützt und trägt einen auffälligen gläsernen Kontrollturm.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

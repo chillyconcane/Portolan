@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: c48c2930a2359df5284b838b40d180320b112fee
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:9e7d85338e218e65
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: c48c2930a2359df5284b838b40d180320b112fee
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:9e7d85338e218e65
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: c48c2930a2359df5284b838b40d180320b112fee
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:9e7d85338e218e65
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 2
