@@ -1,0 +1,18 @@
+id: img-es-vedra-und-es-vedranell-von-see-blick
+section_id: sec-02-02-es-vedra-und-die-westlichen-inseln
+file: img-es-vedra-und-es-vedranell-von-see-blick.png
+caption: Es Vedrà und Es Vedranell von See, Blick nach Nordnordwest; Höhen aus SRTM, 3-fach überhöht.
+alt: 'Schematische Küstenansicht: links der steile Gipfel Es Vedrà mit 382 Metern, rechts daneben Es Vedranell mit 128 Metern, am rechten Rand die Küste von Ibiza bei Cap des Jueu.'
+status: approved
+ai_generated: false
+source: own
+original_file: img-es-vedra-und-es-vedranell-von-see-blick.png
+original_sha256: 779bbb765cbc97c2b247cdf4c88398350e8585d30e8a9e490252e9c101eb1237
+provider: Eigene Zeichnung
+prompt: Eigene belegte Küstenansicht aus freiem Höhenmodell (SRTM 30 m), Standort 6 sm südlich des Gipfels, Blickrichtung 340 Grad, Gesichtsfeld 36 Grad, 3-fach überhöht. Keine Rasterkonturen abgepaust.
+credit: 'Höhen: SRTM 30 m über Mapzen Terrain Tiles; Ortslagen: OpenStreetMap-Mitwirkende (ODbL).'
+width_px: 1600
+height_px: 1000
+run: run-002
+width_pct: 100
+position: bottom-center
