@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt San Vincenzo und Baratti so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-San Vincenzo und Baratti nach der Originalquelle und den genannten Ergänzungsquellen.
+San Vincenzo erstreckt sich hinter einem Sandstrand und besitzt einen kleinen Bootshafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

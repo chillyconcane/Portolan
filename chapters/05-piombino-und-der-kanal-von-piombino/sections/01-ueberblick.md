@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Piombino und der Kanal nach Elba so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Piombino und der Kanal nach Elba nach der Originalquelle und den genannten Ergänzungsquellen.
+Piombino liegt am südöstlichen Rand seines felsigen Vorsprungs gegenüber Elba. Inseln und einzelne Gefahren gliedern den Kanal: Palmaiola ist steil, besitzt aber nördlich ausgreifende Untiefen; Cerboli liegt weiter östlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

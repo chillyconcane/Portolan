@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 99a2ace0b442fb7a7583ab7df2eb9d703faf2a83
+  digests:
+    sec-01-01-ueberblick: sha256:62e4c595f4ae9213
+    sec-02-01-ueberblick: sha256:18cdb1e85d9a92ea
+    sec-02-02-reede-und-verkehrskontrolle: sha256:f509f9deea57386b
+    sec-03-01-ueberblick: sha256:78bd41ec89e06419
+    sec-04-01-ueberblick: sha256:d32fdab12fe594af
+    sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
+  report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 99a2ace0b442fb7a7583ab7df2eb9d703faf2a83
+  digests:
+    sec-01-01-ueberblick: sha256:62e4c595f4ae9213
+    sec-02-01-ueberblick: sha256:18cdb1e85d9a92ea
+    sec-02-02-reede-und-verkehrskontrolle: sha256:f509f9deea57386b
+    sec-03-01-ueberblick: sha256:78bd41ec89e06419
+    sec-04-01-ueberblick: sha256:d32fdab12fe594af
+    sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
+  report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:52'
+  commit: 99a2ace0b442fb7a7583ab7df2eb9d703faf2a83
+  digests:
+    sec-01-01-ueberblick: sha256:62e4c595f4ae9213
+    sec-02-01-ueberblick: sha256:18cdb1e85d9a92ea
+    sec-02-02-reede-und-verkehrskontrolle: sha256:f509f9deea57386b
+    sec-03-01-ueberblick: sha256:78bd41ec89e06419
+    sec-04-01-ueberblick: sha256:d32fdab12fe594af
+    sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
+  report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
+  notes: 1

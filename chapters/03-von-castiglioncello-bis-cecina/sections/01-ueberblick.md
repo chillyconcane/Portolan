@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Castiglioncello, Vada und Cecina so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Castiglioncello, Vada und Cecina nach der Originalquelle und den genannten Ergänzungsquellen.
+Castiglioncello liegt auf einem begrünten Felsvorsprung; südöstlich folgen die Industrieanlagen von Rosignano Solvay.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

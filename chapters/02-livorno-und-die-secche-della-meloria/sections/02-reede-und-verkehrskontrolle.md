@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und Verkehrskontrolle so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Reede und Verkehrskontrolle nach der Originalquelle und den genannten Ergänzungsquellen.
+Zwischen Meloria und Küste beschreibt die NGA vorübergehende Reedeplätze auf etwa 9 m; zusätzliche zugewiesene Außenplätze liegen je nach Fahrzeugklasse auf 10–50 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
