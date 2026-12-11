@@ -1,0 +1,63 @@
+bericht: editorial/kapitel-08-pruefung-2026-12-11.md
+befunde:
+- id: b-001
+  abschnitt: sec-08-02-fazanski-kanal
+  absatz: 1
+  schweregrad: mittel
+  art: fakt
+  befund: „von Rt Kristo bis Rt Barbariga, 6,4 sm NO“ – Rt Barbariga liegt nach 7.3, 8.3 und der Ortsliste NNW von Rt Kristo, nicht NO. Bekannt als Buchgedächtnis-Befund b-007 vom 9. Dezember.
+  alt: reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NO.
+  neu: reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NNW.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-08-02-fazanski-kanal
+  absatz: 1
+  schweregrad: gering
+  art: aufbau
+  befund: Die Überschrift `### Fažanski kanal` steht unmittelbar unter `# 8.2 Fažanski kanal` und wiederholt den Abschnittstitel; die beiden Themenüberschriften darunter tragen den Ortsnamen bereits.
+  richtung: Überschrift entfernen.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-08-02-fazanski-kanal
+  absatz: 1
+  schweregrad: gering
+  art: aufbau
+  befund: Sveti Jerolim und Kozada bestehen aus je einem Aufzählungspunkt mit einem vollständigen Satzgefüge. Der Band nutzt Aufzählungen für gleichartige Angaben (Liegeplätze, Feuer), nicht für Fließtext zu einem Ort.
+  richtung: Als Fließtext setzen; den Schachtelsatz zu Sveti Jerolim in zwei Sätze teilen.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-08-02-fazanski-kanal
+  absatz: 3
+  schweregrad: mittel
+  art: sprache
+  befund: „überlieferte touristische Angaben dazu beseitigen den Widerspruch zu den Durchfahrtsbeschränkungen nicht“ – es bleibt offen, welcher Widerspruch gemeint ist und wer etwas beseitigt.
+  alt: überlieferte touristische Angaben dazu beseitigen den Widerspruch zu den Durchfahrtsbeschränkungen nicht
+  neu: touristische Angaben, die freies Ankern nennen, lösen den Widerspruch zu den Durchfahrtsbeschränkungen nicht auf
+  status: erledigt
+- id: b-005
+  abschnitt: sec-08-02-fazanski-kanal
+  absatz: 3
+  schweregrad: gering
+  art: sprache
+  befund: „Auch Übungsbetrieb in der Nordeinfahrt ist verzeichnet (2025).“ nennt nicht, wo er verzeichnet ist, und nicht, für wen er gilt.
+  richtung: Quelle nennen (Seekarte, Bekanntmachung, Parkordnung) oder den Satz streichen.
+  frage: Wo ist der Übungsbetrieb verzeichnet, und gilt er für alle Fahrzeuge?
+  status: offen
+- id: b-006
+  abschnitt: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  absatz: 2
+  schweregrad: gering
+  art: sprache
+  befund: „Liegeplätze für Gastyachten“ – der Band schreibt sonst Gastplätze oder Gastliegeplätze.
+  alt: Wassertiefen und Liegeplätze für Gastyachten sind nicht bekannt
+  neu: Wassertiefen und Gastliegeplätze sind nicht bekannt
+  status: erledigt
+- id: b-007
+  abschnitt: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  absatz: 2
+  schweregrad: gering
+  art: sprache
+  befund: „3 sm NO“ für Vodnjan nennt keinen Bezugspunkt; gemeint ist Fažana.
+  alt: auf einem 135 m hohen Hügel 3 sm NO.
+  neu: auf einem 135 m hohen Hügel 3 sm NO von Fažana.
+  status: erledigt
