@@ -10,3 +10,7 @@
 ## Kapitelstatus
 
 `in_progress`
+
+## Kapitelzusammenführung
+
+Das Kapitel „Von Capo dell'Armi bis Capo Spartivento“ führt die Abschnitte Capo dell’Armi, Bova und Spartivento sowie Spartivento und die südliche Küstenreede zusammen. Es beschreibt Ansteuerung, Liegeplätze und die örtlichen Bedingungen; Einzelheiten und Quellen stehen in den Abschnitten.
