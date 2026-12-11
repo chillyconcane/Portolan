@@ -2800,3 +2800,33 @@ checks:
   report: editorial/strukturlektorat-kapitel-3-2026-12-11.md
   note: Erster Durchgang nach der Wiederöffnung; b-004 bewusst belassen.
   notes: 1
+- id: pr-196
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: 03:05
+  commit: f0dd511
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+  report: editorial/sprachlektorat-kapitel-3-2026-12-11.md
+  note: Drei Befunde im selben Durchgang korrigiert.
+  notes: 0
+- id: pr-197
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-11'
+  result: passed
+  time: 03:05
+  commit: f0dd511
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+  report: editorial/schlusskorrektur-kapitel-3-2026-12-11.md
+  note: Zwei Befunde korrigiert; Zahlen, Namen und Verweise ohne Befund.
+  notes: 0
