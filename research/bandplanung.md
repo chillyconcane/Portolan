@@ -4,9 +4,9 @@ Serie Marmarameer, Band 2. Angelegt am 08.12.2026 als Gerüst ohne Buchtext; Aus
 
 ## Umfang
 
-Südküste des Marmarameers von Lapseki bis Bandırma mit Karabiga, der Kapıdağ-Halbinsel und Erdek, dazu die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik.
+Südküste des Marmarameers von Lapseki über Bandırma bis Mudanya mit Karabiga, der Kapıdağ-Halbinsel und Erdek, dazu die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik.
 
-**Grenzen:** West: Lapseki und Gelibolu (Dardanellen im Band 7 der Türkischen Ägäis). Ost: Bandırma; Mudanya und der Golf von Gemlik in Band 5.
+**Grenzen:** West: Lapseki und Gelibolu (Dardanellen im Band 7 der Türkischen Ägäis). Ost: bis Mudanya; der Streifen zwischen Bandırma und Mudanya wird in Band 2 und Band 5 behandelt (Überlappung, entschieden 11.12.2026). Mudanya und der Golf von Gemlik haben ihren Schwerpunkt in Band 5.
 
 ## Orte (Arbeitsliste, ungeprüft)
 
@@ -22,6 +22,7 @@ Vorläufige Liste für die Gliederung. Namen, Zuordnung und Positionen sind noch
 - Ekinlik
 - Kapıdağ-Halbinsel: Erdek, Ormanlı, Tatlısu, Kum Limanı, Çakıl Köy
 - Bandırma
+- Fener Adası und die Küste zwischen Bandırma und Mudanya (Überlappung mit Band 5)
 
 ## Umfang in den Verzeichnissen
 
