@@ -14,7 +14,7 @@ images:
   - 510
   - 348
   print_width_cm_at_300dpi: 4.32
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
   check: Übersicht Stadthafen mit Fährmolen, Altstadt und Berghintergrund. Eindeutiger Split-Stadthafen, kein ACI-Marina-Detailplan.
-  approval: false
+  approval: true
