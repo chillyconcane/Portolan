@@ -32,3 +32,5 @@ Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-R
 - **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (siehe Abschnitt 5.4).
 
 Die folgenden Nachweise gelten für Sportboote unter italienischer Flagge und für Gastyachten; im Einzelfall entscheidet die Hafenbehörde. Vollständigkeit ist wichtiger als die genaue Form, weil bei einer Kontrolle niemand Zeit für Rückfragen hat. Für die Praxis empfiehlt sich eine Mappe mit Kopien von Versicherung, Registrierung, Eigentumsnachweis, Mehrwertsteuerbeleg, Befähigungsnachweis und Funkzeugnis; die Originale bleiben an Bord.
+
+Die Mappe gehört an Bord, nicht ins Auto; bei einer Kontrolle zählt, was sich an Bord befindet. Kopien allein ersetzen die Originale nicht, wenn die Behörde sie ausdrücklich verlangt.

@@ -7,7 +7,7 @@
 
 ## Gesamteinschätzung
 
-Der Band ist nach der Initialisierung sprachlich und strukturell konsistent. Die Abschnitte sind auf ihren Gegenstand bezogen, die Kapitel führen die Abschnitte zusammen, und die Buchbeschreibung nennt das tatsächliche Revier. Es bleibt bei einem **bestanden mit Hinweisen**: Der vollständige Faktenabgleich gegen die 2025er-Auflage und die technische Ausgabe stehen noch aus.
+Der Band ist nach der Initialisierung sprachlich und strukturell konsistent. Die Abschnitte sind auf ihren Gegenstand bezogen, die Kapitel führen die Abschnitte zusammen, und die Buchbeschreibung nennt das tatsächliche Revier. Der Faktenabgleich gegen die 2025er-Ausgabe wurde für die in Band 1 genannten Angaben durchgeführt. Es bleibt bei einem **bestanden mit Hinweisen**: Leuchtfeuer Pub. 113 (2011), einzelne nicht bestätigte Details und die technische Ausgabe stehen noch aus.
 
 ## Abschnittsebene
 
@@ -15,6 +15,7 @@ Der Band ist nach der Initialisierung sprachlich und strukturell konsistent. Die
 - Acht Abschnitte lagen unter der Ausführlichkeitsschwelle und wurden gestreckt; die übrigen sind ausreichend.
 - Die Abschnittsziele und Kurzbeschreibungen stimmen mit dem jeweiligen Manuskript überein.
 - Querverweise wurden geprüft; der Verweis in 5.3 zeigt jetzt auf Abschnitt 5.4.
+- Faktenabgleich: Wind-, Gezeiten-, Strom-, TSS-, Schutzgebiets- und Fischereiangaben wurden gegen NGA Pub. 131 (2025) gelesen. Die Napoligeschwindigkeit wurde von 6 auf 3 kn, die Messina-Traffic-Kanäle von 8 auf 13 korrigiert.
 
 ## Kapitalebene
 
@@ -27,7 +28,7 @@ Der Band ist nach der Initialisierung sprachlich und strukturell konsistent. Die
 - Die Buchbeschreibung war ein „Versuchsband“ aus einem Strukturversuch. Sie beschreibt jetzt Revier, Grundlage und Grenzen.
 - Die Bezeichnungen des Reviers und der Orte wurden auf Einheitlichkeit geprüft.
 - `validate_project.py` und `citations.py` sind grün.
-- Offen bleiben der vollständige Faktenabgleich gegen NGA Pub. 131 (19. Auflage 2025), der OSM-Korrekturlauf, Bildrechte und Bildqueue, die Forenprüfung sowie der PDF-Probedruck.
+- Offen bleiben der Leuchtfeuerabgleich gegen Pub. 113 (2011), einzelne nicht bestätigte Details, die aktuellen Hafen- und Schutzgebietsverordnungen, der OSM-Korrekturlauf, Bildrechte und Bildqueue, die Forenprüfung sowie der PDF-Probedruck.
 
 ## Befunde
 
@@ -36,8 +37,9 @@ Der Band ist nach der Initialisierung sprachlich und strukturell konsistent. Die
 - **b-003 (erledigt):** Doppelte Satzpunkte in Quellenhinweisen der Bände 2–7 korrigiert; in Band 1 nicht vorhanden.
 - **b-004 (erledigt):** Band 1: acht kurze Abschnitte gestreckt und die Quellenliste der Meeresschutzgebiete von 6.4 nach 6.2 verschoben. Regionalbände: keine Abschnitte unter der Schwelle.
 - **b-005 (erledigt):** Buchbeschreibung von „Versuchsband/Strukturversuch“ auf das tatsächliche Revier umgestellt.
-- **b-006 (offen):** Vollständiger Faktenabgleich gegen die 2025er-Auflage und die aktuellen Hafen- und Schutzgebietsverordnungen steht aus.
+- **b-006 (offen):** Faktenabgleich gegen NGA Pub. 131 (2025) für die in Band 1 genannten Angaben durchgeführt. Offen bleiben Leuchtfeuer Pub. 113 (2011), einzelne nicht bestätigte Details und die aktuellen Hafen- und Schutzgebietsverordnungen.
 - **b-007 (offen):** OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
+- **b-008 (erledigt):** Napoli: Höchstgeschwindigkeit 6 kn → 3 kn. Messina Traffic: Kanäle 8, 10, 14, 16 → 10, 13, 14, 16; Teilnahmepflicht für Sportboote unter 45 m klargestellt. TSS 200/700 m, Carrobio, Strömungen und Schutzgebiete gegen 2025 bestätigt.
 
 ## Ergebnis
 

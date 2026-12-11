@@ -41,9 +41,9 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: Vollständiger Faktenabgleich gegen die 2025er-Auflage und die aktuellen Hafen- und Schutzgebietsverordnungen
-    steht aus.
-  richtung: Quellenstand je Abschnitt gegen NGA Pub. 131 (2025) und die amtlichen Verordnungen prüfen.
+  befund: Faktenabgleich gegen NGA Pub. 131 (2025) für die in Band 1 genannten Angaben durchgeführt. Offen bleiben
+    Leuchtfeuer Pub. 113 (2011), einzelne nicht bestätigte Details und die aktuellen Hafen- und Schutzgebietsverordnungen.
+  richtung: Leuchtfeuer und nicht bestätigte Details gegen die amtlichen Veröffentlichungen prüfen.
   status: offen
 - id: b-007
   abschnitt: book
@@ -52,3 +52,11 @@ befunde:
   befund: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
   richtung: Technische und visuelle Ausgabe vorbereiten; keine Freigabe behaupten.
   status: offen
+- id: b-008
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Napoli: Höchstgeschwindigkeit 6 kn → 3 kn. Messina Traffic: Kanäle 8, 10, 14, 16 → 10, 13, 14, 16; Teilnahmepflicht
+    für Sportboote unter 45 m klargestellt. TSS 200/700 m, Carrobio, Strömungen und Schutzgebiete gegen 2025 bestätigt.'
+  richtung: Bei künftigen Auflagen die Geschwindigkeits- und Funkangaben zuerst gegen die neue Ausgabe prüfen.
+  status: erledigt

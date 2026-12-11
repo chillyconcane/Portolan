@@ -30,6 +30,6 @@ Ausgewertet sind die im Abschnitt genannten staatlichen und regionalen Schutzgeb
 - Etwa 200 m vor Marina di Camerota liegt ein Flugzeugwrack in 10 m Tiefe.
 - In der Straße von Messina verlaufen zahlreiche Seekabel; Anker- und Fischverbote gelten in ihrer Nähe.
 
-(Alle Angaben Stand 2011.)
+Die Angaben stehen in der 19. Auflage 2025 (Abschn. 13.22 und 13.49–13.56) [@src-nga-pub131-2025, Abschn. 13.22, 13.49–13.56].
 
 Die folgenden Sperren sind aus der Vorlage übernommen und dienen als Suchhilfe. Sie sind keine vollständige Liste der aktuellen Bekanntmachungen; vor dem Törn sind die Nachrichten für Seefahrer und die Hafenverordnungen zu prüfen. Wo keine genauen Grenzen genannt sind, bleibt nur der sichere Abstand zur Küste und die Beobachtung der örtlichen Beschilderung.

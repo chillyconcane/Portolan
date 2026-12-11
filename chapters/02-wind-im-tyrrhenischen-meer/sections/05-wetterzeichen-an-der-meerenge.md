@@ -31,6 +31,6 @@ Eine allgemeine Windstatistik für das mittlere und südliche Tyrrhenische Meer 
 
 ### Für die Recherche verwendete Quellen
 
-- NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Gaeta, Napoli, Pozzuoli, Torre Annunziata, Castellammare di Stabia, Salerno, Vibo Valentia Marina, Villa San Giovanni, Reggio Calabria (jeweils Winds—Weather).
+- NGA, Pub. 131 (2025), Sektor 13: Civitavecchia, Gaeta, Napoli, Pozzuoli, Torre Annunziata, Castellammare di Stabia, Salerno, Vibo Valentia Marina, Villa San Giovanni, Reggio Calabria (jeweils Winds—Weather).
 - Windfinder: Wind- und Wetterstatistik Strombolicchio. https://it.windfinder.com/windstatistics/strombolicchio, abgerufen 3.12.2026.
 - Meteored (ilmeteo.net): Il maestrale, l'impetuoso vento che esce dalla valle del Rodano (14.8.2019). https://www.ilmeteo.net/notizie/divulgazione/maestrale-vento-impetuoso-valle-rodano-come-si-forma.html, abgerufen 3.12.2026.

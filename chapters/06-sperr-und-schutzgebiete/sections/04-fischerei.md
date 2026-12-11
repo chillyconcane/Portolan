@@ -31,4 +31,4 @@ Die Netze stehen oft in den Durchfahrten und vor den Hafeneinfahrten, wo der Ver
 
 ### Für die Recherche verwendete Quellen
 
-- NGA, Pub. 131 (2011), 13.19 und 13.20 (Isole Pontine), 13.22 (Gaeta), Nisida, 13.49, 13.50 und 13.56 (Cilento), 13.66 (Scoglio Isca), 15.41 (Fischerei Straße von Messina).
+- NGA, Pub. 131 (2025), 13.19 und 13.20 (Isole Pontine), 13.22 (Gaeta), Nisida, 13.49, 13.50 und 13.56 (Cilento), 13.66 (Scoglio Isca), 15.41 (Fischerei Straße von Messina).
