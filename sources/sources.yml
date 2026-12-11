@@ -14,7 +14,8 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -355,7 +356,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -370,7 +373,8 @@ references:
     - - 2025
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger
+    Navigationsgültigkeit.
 - id: src-hnhs-ntm-20261204
   type: webpage
   title: Notices to Mariners
@@ -385,7 +389,7 @@ references:
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
 - id: src-web-eunis-gr3000005
   type: webpage
-  title: 'Sounio – Nisida Patroklou kai paraktia thalassia zoni (Natura 2000, GR3000005)'
+  title: Sounio – Nisida Patroklou kai paraktia thalassia zoni (Natura 2000, GR3000005)
   author:
   - literal: Europäische Umweltagentur (EEA), EUNIS
   URL: https://eunis.eea.europa.eu/sites/GR3000005
@@ -408,7 +412,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Ergänzend, nicht amtlich; nur Hinweis im Recherche-Block (UKW des Verkehrsdienstes Piräus). Über Suchauszug gelesen.
+  note: Ergänzend, nicht amtlich; nur Hinweis im Recherche-Block (UKW des Verkehrsdienstes Piräus). Über Suchauszug
+    gelesen.
   gw:
     kind: web
 - id: src-web-hartis-vts
