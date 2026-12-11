@@ -14,7 +14,8 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -375,7 +376,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -390,7 +393,8 @@ references:
     - - 2025
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger
+    Navigationsgültigkeit.
 - id: src-hnhs-ntm-20261204
   type: webpage
   title: Notices to Mariners
@@ -414,7 +418,8 @@ references:
     - - 2026
       - 12
       - 5
-  note: Amtliche Stelle; Kontaktangaben des Zentralen Hafenamts Rhodos. Über die Websuche gelesen, Seite aus der Sitzung nicht direkt abrufbar.
+  note: Amtliche Stelle; Kontaktangaben des Zentralen Hafenamts Rhodos. Über die Websuche gelesen, Seite aus der
+    Sitzung nicht direkt abrufbar.
   gw:
     kind: web
 - id: src-web-allovergreece-prasonisi

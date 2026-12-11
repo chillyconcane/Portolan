@@ -1,0 +1,20 @@
+date: '2026-12-11'
+book_branch: buch/revier-suedaegaeis-rhodos
+source_commit: 9a0ae0fce68e1570490cbe789b888b662940af83
+images:
+- queue_index_snapshot: 45
+  image_id: img-akra-prasonisi-light-aufnahme-aus-der-qu
+  section_id: sec-03-02-prasonisi-und-die-suedliche-bank
+  section_title: Prasonisi und die südliche Bank
+  source: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 108 / Druck-S. 103
+  source_file: research/graphics/rhodos/FOTO-akra-prasonisi-light-sec-03-02-prasonisi-und-die-suedliche-bank-pub132-pdf108.jpeg
+  source_sha256: 9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9f
+  asset: chapters/03-westkueste-und-suedkap/images/sec-03-02-prasonisi-und-die-suedliche-bank/img-akra-prasonisi-light-aufnahme-aus-der-qu.jpg
+  pixels:
+  - 510
+  - 439
+  print_width_cm_at_300dpi: 4.32
+  status: approved
+  rights: NGA-Fallback; individuelle Einzelbildrechte offen
+  check: Nahaufnahme des gelblich hellen Turms mit grüner Kuppel und Wärterhaus auf felsiger Kuppe; Caption und Abschnitt verorten ihn Prasonisi/Rhodos.
+  approval: true
