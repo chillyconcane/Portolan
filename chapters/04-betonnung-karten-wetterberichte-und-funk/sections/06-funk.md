@@ -29,6 +29,12 @@ Not- und Anrufkanal ist UKW-Kanal 16. Größere Häfen wie Genua, La Spezia und 
 
 ### Für die Recherche verwendete Quellen
 
+Die Quellen sind bewusst breit gestreut: Die amtlichen NGA-Bände und das IIM-Katalogwerk belegen die Funk- und Leuchtfeuerangaben, die italienischen Radioservizi die aktuellen Frequenzen und Bekanntmachungen, die Wetter- und Revierportale die praktische Handhabung. Wo sich Angaben überschneiden, gilt die amtliche Fassung. Die Liste nennt die verwendeten Ausgaben, damit Kanäle und Rufnummern bei einer Änderung nachvollziehbar geprüft werden können.
+
+Für die Bordpraxis reicht die Liste nicht: Die Kanäle werden vor dem Auslaufen in die aktuelle Hafeninformation eingetragen, und die Notrufnummer gilt nur für italienische Gewässer. Wer die Nummer weitergibt, nennt deshalb Revier und Datum.
+
+Die Liste trennt amtliche und praktische Quellen. Die NGA-Bände und das IIM-Katalogwerk sind für die dauerhaften Angaben maßgeblich; die Radioservizi und die Avvisi ai naviganti für Änderungen; die Portale und Segelmagazine nur für die Erklärung. Wer eine Nummer oder einen Kanal weitergibt, nennt deshalb die amtliche Fundstelle und das Datum. Die beiden deutschsprachigen Revierinformationen helfen bei der Übersetzung der italienischen Begriffe, sind aber keine Rechts- oder Funkquelle.
+
 - NGA, Pub. 113, List of Lights (2011), Nr. 7568 (Lanterna), 7696 (Isola del Tino), 8892 (Scoglietto, Portoferraio); Abschnitt IALA Buoyage System.
 - NGA, Pub. 131 (2011), Sektor 10, Golfo della Spezia (Regulations).
 - IIM: Catalogo generale I.I. 3001, Ausgabe 2025, berichtigt bis Avvisi ai naviganti 14/2026. https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2026/catalogo/Catalogo%20Generale-2026-14.pdf, abgerufen 3.12.2026.

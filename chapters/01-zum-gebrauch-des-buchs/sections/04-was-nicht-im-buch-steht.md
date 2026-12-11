@@ -31,5 +31,8 @@ Für die Törnplanung heißt das: Leuchtfeuerkennungen, Sperrgebiete und Hafenve
 
 ### Für die Recherche verwendete Quellen
 
+Die beiden amtlichen Werke decken unterschiedliche Aufgaben ab: Pub. 131 beschreibt Revier, Ansteuerungen und örtliche Regelungen, Pub. 113 die Leuchtfeuer und Funkhilfen. Für die Törnplanung sind sie Ausgangspunkt und Nachweis; verbindlich bleibt die aktuelle Fassung mit den letzten Bekanntmachungen. Wo das Buch eine Kennung oder ein Gebiet nur kurz nennt, steht die vollständige Angabe in diesen Verzeichnissen.
+
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Sektor 10 und Sektor 13 (Piombino bis Argentario).
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Stand 27.8.2011), Sektionen 6 und 7.
+
