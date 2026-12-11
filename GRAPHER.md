@@ -61,4 +61,4 @@ Beispiel: `Punta-Alice-Foto: Tarent 1.2` oder `Cover Ibiza: Umschlag`
 
 ## Muster für andere Rollen
 
-Gleiche Form, nur drei Dinge tauschen: Rolle und Queue-Link, was als Auftrag gilt und wie er übernommen wird, und was als Mini-Rückgabe zurückgeschrieben wird. Vorgesehene Dateien: `GRAPHER.md`, `INIT-VORBEREITUNG.md`, `INITIALISIERUNG.md`, `NACHLAUF.md`, `LEKTORAT.md`.
+Gleiche Form, nur drei Dinge tauschen: Rolle und Queue-Link, was als Auftrag gilt und wie er übernommen wird, und was als Mini-Rückgabe zurückgeschrieben wird. Vorgesehene Dateien: `GRAFIK-ANALYSE.md`, `GRAPHER.md`, `INIT-VORBEREITUNG.md`, `INITIALISIERUNG.md`, `NACHLAUF.md`, `LEKTORAT.md`.
