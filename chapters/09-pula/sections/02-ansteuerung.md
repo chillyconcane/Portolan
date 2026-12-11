@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Küste von Rt Kamenjak bis zum 8 sm NW davon gelegenen Rt Kumpar ist hügelig und von vielen kleinen Buchten eingeschnitten; zu Rt Kamenjak und Medulin siehe Kapitel 10. Auf Rt Verudica, 5,5 sm NW von Rt Kamenjak, stehen ein Hotel und ein verfallenes Kloster. Das Kap bildet die Nordseite der Einfahrt in die Bucht Veruda (9.4) und trägt ein Feuer. Von Norden führt der Fažanski kanal zwischen den Brijuni und dem Festland auf Pula zu (Kapitel 8).
+Die Küste von Rt Kamenjak bis Rt Kumpar, 8 sm NW davon, ist hügelig und von vielen kleinen Buchten eingeschnitten; zu Rt Kamenjak und Medulin siehe Kapitel 10. Auf Rt Verudica, 5,5 sm NW von Rt Kamenjak, stehen ein Hotel und ein verfallenes Kloster. Das Kap bildet die Nordseite der Einfahrt in die Bucht Veruda (9.4) und trägt ein Feuer. Von Norden führt der Fažanski kanal zwischen den Brijuni und dem Festland auf Pula zu (Kapitel 8).
 
 ### Luka Pula – Landmarken
 

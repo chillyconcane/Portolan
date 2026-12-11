@@ -1655,3 +1655,48 @@ checks:
     sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:91a6c1ac79db902e
   report: editorial/kapitel-08-pruefung-2026-12-11.md
   notes: 1
+- id: pr-166
+  kind: structure
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
+- id: pr-167
+  kind: language
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
+- id: pr-168
+  kind: proofreading
+  scope:
+  - ch-09-pula
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:00'
+  commit: 9567162fa118e4a886c5a627d4105642f8a1be35
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:08d7bfd2b0ec3227
+    sec-09-03-hafen: sha256:61333dd875f97e13
+    sec-09-04-ankern-und-sperrgebiete: sha256:165acc059c607fa8
+  report: editorial/kapitel-09-pruefung-2026-12-11.md
+  notes: 2
