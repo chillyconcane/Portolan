@@ -31,6 +31,8 @@ Die Messungen des italienischen Wellenmessnetzes stützen das. Nach dem Wellenat
 
 ### Quellen
 
+Die Quellen stützen die Aussagen unterschiedlich: Pub. 131 liefert die beobachteten Seegangsfolgen an den einzelnen Ansteuerungen, der APAT-Atlas die statistische Einordnung der Wellenhöhen, der Frangente-Nachtrag die aktuelle italienische Portolan-Fassung. Die Zahlen des Atlas beziehen sich auf die Messboje vor La Spezia und lassen sich nicht ohne Weiteres auf jede Bucht übertragen. Der Text nennt deshalb die Richtungen und die Dauer der hohen See, nicht eine scheinbar genaue Wellenhöhe für jeden Ort.
+
 - NGA, Pub. 131 (2011), 10.1 (Tides—Currents); Sektor 10: Vado Ligure, Genova (10.17), Golfo della Spezia, Marina di Pisa, Secche della Meloria (10.36); Sektor 13: Piombino (13.3), Formiche di Grosseto.
 - APAT: Atlante delle onde nei mari italiani (Textband, 2004). https://ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Waves/ItalyWaveStat-Text2004.PDF, abgerufen 3.12.2026.
 - Frangente: Portolano Cartografico 2, Nachtrag vom 9.9.2024. https://frangente.com/trunk/pr_upd_6750_p2-2-agg-09_2024.pdf, abgerufen 3.12.2026.
