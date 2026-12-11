@@ -52,3 +52,54 @@ checks:
     sec-05-01-ueberblick: sha256:3a8bc94895299d2c
   report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '14:19'
+  commit: 61b79b19b190fb69acb7c2a7018f8d7d974f629a
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:0fac7760430133cd
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 1
+- id: pr-005
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '14:19'
+  commit: 61b79b19b190fb69acb7c2a7018f8d7d974f629a
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:0fac7760430133cd
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 1
+- id: pr-006
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '14:19'
+  commit: 61b79b19b190fb69acb7c2a7018f8d7d974f629a
+  digests:
+    sec-01-01-ueberblick: sha256:a6d81a80527fed74
+    sec-02-01-ueberblick: sha256:c6a7bb2df64be770
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:0fac7760430133cd
+    sec-03-01-ueberblick: sha256:cbe5e082d9320a3e
+    sec-04-01-ueberblick: sha256:5ba8702bc91db72d
+    sec-05-01-ueberblick: sha256:3a8bc94895299d2c
+  report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
+  notes: 1
