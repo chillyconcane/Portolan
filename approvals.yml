@@ -2523,3 +2523,45 @@ entries:
   by: chat
   commit: 184e5f0356b24d00df54a801eacb08d113277c0f
   note: 'Einklarieren: Nachprüfung Seegrenzübergänge 09.12.2026 (Band-Issue bzw. #556), auf Anweisung Peter geöffnet, bleibt offen'
+- kind: image
+  id: img-04-02-novigrad-dalmatien-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=dd7416324902595364c227d2650c62973ed5c06c259656dfeae2296c0ff63524
+- kind: image
+  id: img-04-03-silba-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=6099d83fbbbc6d792c901ce5456fc261c8fc6595ca23a52ff2cf2c9fefdeac6d
+- kind: image
+  id: img-04-04-zadar-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=bdd3c8dab603c47aed585690cdf217189c259d05b19d599527df11c9daee256b
+- kind: image
+  id: img-04-06-telascica-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=ba52decf76fa139ff5a99a0ab70d81ff78d508ace1277dca81d0e2746827e1e4
+- kind: image
+  id: img-04-09-sibenik-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=05266e0f040a562ff91ef715c8cd7d6bb7e4ca672862778dab61f8df25d0023b
+- kind: image
+  id: img-04-10-primosten-abschnittsuebersicht
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 36d81b609dba12084bfb735282c121aa45b4700d
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=255b81f86748375acdf15b658e08f4db264c1720787648016eb1c27805627acd
