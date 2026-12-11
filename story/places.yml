@@ -1,0 +1,153 @@
+# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
+# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
+# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
+places:
+- id: pl-mazara-del-vallo
+  name: Mazara del Vallo
+  aliases:
+  - Mazara del Vallo
+  kind: Stadt
+  short: Mazara del Vallo im Revier Sizilien und Malta.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 12.59
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-sciacca
+  name: Sciacca
+  aliases:
+  - Sciacca
+  kind: Stadt
+  short: Sciacca im Revier Sizilien und Malta.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.51
+    lon: 13.08
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-porto-empedocle
+  name: Porto Empedocle
+  aliases:
+  - Porto Empedocle
+  kind: Stadt
+  short: Porto Empedocle im Revier Sizilien und Malta.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.29
+    lon: 13.53
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-licata
+  name: Licata
+  aliases:
+  - Licata
+  kind: Stadt
+  short: Licata im Revier Sizilien und Malta.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.1
+    lon: 13.94
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-gela
+  name: Gela
+  aliases:
+  - Gela
+  kind: Stadt
+  short: Gela im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.07
+    lon: 14.25
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-scoglitti
+  name: Scoglitti
+  aliases:
+  - Scoglitti
+  kind: Ort
+  short: Scoglitti im Revier Sizilien und Malta.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.89
+    lon: 14.44
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
+- id: pl-marina-di-ragusa
+  name: Marina di Ragusa
+  aliases:
+  - Marina di Ragusa
+  kind: Marina
+  short: Marina di Ragusa im Revier Sizilien und Malta.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.78
+    lon: 14.55
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Marinamitte; Schätzung.
+- id: pl-pozzallo
+  name: Pozzallo
+  aliases:
+  - Pozzallo
+  kind: Stadt
+  short: Pozzallo im Revier Sizilien und Malta.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.73
+    lon: 14.85
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung.
+- id: pl-capo-passero
+  name: Capo Passero
+  aliases: []
+  kind: Kap
+  short: Capo Passero im Revier Sizilien und Malta.
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 36.68
+    lon: 15.15
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Kapposition; Schätzung.
+- id: pl-portopalo
+  name: Portopalo
+  aliases:
+  - Portopalo di Capo Passero
+  kind: Ort
+  short: Portopalo im Revier Sizilien und Malta.
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 36.68
+    lon: 15.13
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ortsmitte; Schätzung.
