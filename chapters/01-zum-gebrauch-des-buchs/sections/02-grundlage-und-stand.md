@@ -5,7 +5,7 @@ title: Grundlage und Stand
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt ist dem Thema „Grundlage und Stand“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,13 @@ Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 vo
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 ## Manuskript
 
 Für Sizilien, die vorgelagerten Inseln und Malta steht eine jüngere Ausgabe von Pub. 131 als Abgleichsquelle bereit.
+
+**Redaktionsstand: Dezember 2026.** Der Vermerk belegt den redaktionellen Bearbeitungsstand, nicht eine flächendeckende Neubestätigung aller Revierangaben. Abweichende Prüfstände einzelner Angaben sind im Text gesondert ausgewiesen.
 
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].

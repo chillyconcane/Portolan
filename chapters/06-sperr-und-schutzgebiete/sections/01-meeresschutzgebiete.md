@@ -5,7 +5,7 @@ title: Meeresschutzgebiete
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt ist dem Thema „Meeresschutzgebiete“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Meeresschutzgebiete (Isole Egadi, Ustica, Isole Pelagie, Isole Ciclopi, Plemmiri
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 ## Manuskript
 
-Mehrere Inseln und Küstenstücke des Reviers stehen unter Schutz. Innerhalb der Gebiete gelten Zonen mit abgestuften Verboten für Ankern, Fischen, Tauchen und Befahren. Die Vorlage nennt 2011:
+Mehrere Inseln und Küstenstücke des Reviers stehen unter Schutz. Innerhalb der Gebiete gelten Zonen mit abgestuften Verboten für Ankern, Fischen, Tauchen und Befahren. Stand 2011:
 
 - **Ägadische Inseln:** Das Meer um die Inselgruppe ist Schutzgebiet mit mehreren Zonen; um Marettimo gelten zahlreiche Einschränkungen. Bei Favignana liegen außerdem historische Wracks.
 - **Ustica:** Die Gewässer um die Insel sind Schutzgebiet mit eigenen Vorschriften; in der Cala Santa Maria ist das Ankern und Fischen in einem in der Karte eingetragenen Bereich verboten, dicht südöstlich des Wellenbrecherfeuers liegt ein historisches Wrack.

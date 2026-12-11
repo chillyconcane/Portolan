@@ -5,7 +5,7 @@ title: Seegang
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt ist dem Thema „Seegang“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Gezeitenströme in der Straße von Messina, Oberflächenströme in der Straße v
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 ## Manuskript
 
