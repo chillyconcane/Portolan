@@ -14,7 +14,8 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -418,7 +419,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -433,7 +436,8 @@ references:
     - - 2025
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger
+    Navigationsgültigkeit.
 - id: src-hnhs-ntm-20261204
   type: webpage
   title: Notices to Mariners
@@ -452,12 +456,14 @@ references:
   author:
   - literal: Hellenische Küstenwache (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
   URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
-  accessed: &id951
+  accessed: &id003
     date-parts:
     - - 2026
       - 12
       - 5
-  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Am 05.12.2026 über den Browser direkt gelesen; automatische Abrufe sperrt die Seite (403). Für Lesbos genannt sind das Zentrale Hafenamt Mytilini, die Hafenabteilung Skala Kallonis und die Hafenstationen Mithymna, Perama Kolpou Geras, Plomari und Sigri. Kontaktdaten nicht übernommen.
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Am 05.12.2026 über den Browser direkt gelesen; automatische
+    Abrufe sperrt die Seite (403). Für Lesbos genannt sind das Zentrale Hafenamt Mytilini, die Hafenabteilung Skala
+    Kallonis und die Hafenstationen Mithymna, Perama Kolpou Geras, Plomari und Sigri. Kontaktdaten nicht übernommen.
   gw:
     kind: web
 - id: src-web-filotis-gr4110003
@@ -466,7 +472,7 @@ references:
   author:
   - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
   URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110003/
-  accessed: *id951
+  accessed: *id003
   note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
   gw:
     kind: web
@@ -476,7 +482,7 @@ references:
   author:
   - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
   URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110004/
-  accessed: *id951
+  accessed: *id003
   note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
   gw:
     kind: web
@@ -486,7 +492,7 @@ references:
   author:
   - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
   URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110005/
-  accessed: *id951
+  accessed: *id003
   note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
   gw:
     kind: web
@@ -496,8 +502,9 @@ references:
   author:
   - literal: Naturkundemuseum des Versteinerten Waldes von Lesbos
   URL: https://www.lesvosmuseum.gr/en/parks/nissiopi-park
-  accessed: *id951
-  note: Öffentliche Einrichtung, die den Versteinerten Wald betreut (Quellenabgleich 05.12.2026); über den Browser direkt gelesen.
+  accessed: *id003
+  note: Öffentliche Einrichtung, die den Versteinerten Wald betreut (Quellenabgleich 05.12.2026); über den Browser
+    direkt gelesen.
   gw:
     kind: web
 - id: src-web-setur-mytilini
@@ -506,8 +513,9 @@ references:
   author:
   - literal: Setur Marinas
   URL: https://www.seturmarinas.com/en/marinas/mytilini
-  accessed: *id951
-  note: Ergänzende Quelle, Betreiberangaben (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Gebühren nicht übernommen.
+  accessed: *id003
+  note: Ergänzende Quelle, Betreiberangaben (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Gebühren
+    nicht übernommen.
   gw:
     kind: web
 - id: src-web-noonsite-lesvos-docking
@@ -516,8 +524,9 @@ references:
   author:
   - literal: Noonsite
   URL: https://www.noonsite.com/place/greece/eastern-sporades/lesvos/view/docking
-  accessed: *id951
-  note: Ergänzende Quelle, nur als Hinweis (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Im Text nur für die Lage der Marina verwendet.
+  accessed: *id003
+  note: Ergänzende Quelle, nur als Hinweis (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Im Text
+    nur für die Lage der Marina verwendet.
   gw:
     kind: web
 - id: src-web-wikipedia-megalonisi-leuchtturm
@@ -526,13 +535,15 @@ references:
   author:
   - literal: Wikipedia
   URL: https://en.wikipedia.org/wiki/Megalonisi_Lighthouse
-  accessed: *id951
-  note: Ergänzende Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt gelesen (Namensform Nisiopi, Turmhöhe 13,4 m, Feuerhöhe 53 m, Fl.(2)W. 15s, 21 sm, seit 1861).
+  accessed: *id003
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt gelesen (Namensform Nisiopi, Turmhöhe
+    13,4 m, Feuerhöhe 53 m, Fl.(2)W. 15s, 21 sm, seit 1861).
   gw:
     kind: web
 - id: src-web-eu-grenzuebergangsstellen-2025
   type: legislation
-  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen Borders Code), C/2025/2756
+  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen
+    Borders Code), C/2025/2756
   author:
   - literal: Europäische Kommission
   issued:
