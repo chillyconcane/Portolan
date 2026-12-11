@@ -17,7 +17,7 @@ Warte 60 Sekunden. Gibt es einen älteren Claim ohne `GRAFIK-ANALYSE-FERTIG`, br
 ## 2. Bestand lesen
 
 - `library.json`, `series/*/series.yml` und die Buchbranches.
-- Ausschluss: `ser-archiv`, `ser-revier-adria`, `ser-revier-ligurien-und-toskana` (Vorgänger).
+- Ausschluss: nur `ser-archiv` und `ser-revier-adria`. Alle übrigen Serien werden geprüft, auch Ligurien und Toskana.
 - Je Band: `cover/cover.json`, `cover/front.png`, `cover/gebietsskizze.*`, `images/`, `ghostwriter.yml`, INITIAL-Issue.
 
 ## 3. Bedarf bestimmen
