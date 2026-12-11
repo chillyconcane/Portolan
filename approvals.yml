@@ -41,3 +41,10 @@ entries:
   by: chillyconcane
   commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-akra-prasonisi-light-aufnahme-aus-der-qu
+  action: granted
+  at: '2026-12-11T13:01:33+00:00'
+  by: chillyconcane
+  commit: 5883e7fcb6539038720ff47828a8d8f765df3cf9
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9f

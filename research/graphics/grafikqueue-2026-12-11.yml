@@ -14,8 +14,7 @@ images:
   - 510
   - 439
   print_width_cm_at_300dpi: 4.32
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Nahaufnahme des gelblich hellen Turms mit grüner Kuppel und Wärterhaus auf felsiger Kuppe; Caption und
-    Abschnitt verorten ihn Prasonisi/Rhodos.
-  approval: false
+  check: Nahaufnahme des gelblich hellen Turms mit grüner Kuppel und Wärterhaus auf felsiger Kuppe; Caption und Abschnitt verorten ihn Prasonisi/Rhodos.
+  approval: true

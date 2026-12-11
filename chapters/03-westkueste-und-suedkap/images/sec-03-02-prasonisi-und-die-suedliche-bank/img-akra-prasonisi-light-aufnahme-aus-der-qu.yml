@@ -2,9 +2,8 @@ id: img-akra-prasonisi-light-aufnahme-aus-der-qu
 section_id: sec-03-02-prasonisi-und-die-suedliche-bank
 file: img-akra-prasonisi-light-aufnahme-aus-der-qu.jpg
 caption: Akra Prasonisi Light – Aufnahme aus der Quellenpublikation, Aufnahmedatum unbekannt.
-alt: Nahaufnahme des gelblich hellen Turms mit grüner Kuppel und Wärterhaus auf felsiger Kuppe; Caption und Abschnitt
-  verorten ihn Prasonisi/Rhodos.
-status: draft
+alt: Nahaufnahme des gelblich hellen Turms mit grüner Kuppel und Wärterhaus auf felsiger Kuppe; Caption und Abschnitt verorten ihn Prasonisi/Rhodos.
+status: approved
 ai_generated: false
 source: copy
 original_file: img-akra-prasonisi-light-aufnahme-aus-der-qu.jpg
@@ -12,9 +11,7 @@ original_sha256: 9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9
 provider: NGA-Original, keine Bilderzeugung
 prompt: Unveränderte Übernahme als NGA-Fallback-Entwurf; keine Manuskripteinfügung.
 run: run-001
-credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 108 / Druck-S. 103; Fotograf unbekannt. NGA-Fallback,
-  kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes
-  Original.
+credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 108 / Druck-S. 103; Fotograf unbekannt. NGA-Fallback, kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes Original.
 width_px: 510
 height_px: 439
 width_pct: 27
