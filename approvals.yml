@@ -83,3 +83,31 @@ entries:
   by: chillyconcane
   commit: 27040822726c1ed61d54e086db5efeb2bce94f47
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: image
+  id: img-islote-botafoch-light-aufnahme-aus-der-q
+  action: granted
+  at: '2026-12-11T13:01:15+00:00'
+  by: chillyconcane
+  commit: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=d11527249c9a63c16c0b702223ff5dd7e78900711dad26b0976b1548642ff54e
+- kind: image
+  id: img-puerto-de-ibiza-aufnahme-aus-der-quellen
+  action: granted
+  at: '2026-12-11T13:01:15+00:00'
+  by: chillyconcane
+  commit: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=e1470ece993745b384c10b6312dddf223b5b632e8f96ab2a7852e7b1deff49e0
+- kind: image
+  id: img-puerto-de-ibizawest-mole-aufnahme-aus-de
+  action: granted
+  at: '2026-12-11T13:01:15+00:00'
+  by: chillyconcane
+  commit: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=374ebcefdf5af4920bf3fb7a16b366a843af11ce5a4a400462afb1fe566a0220
+- kind: image
+  id: img-isla-conejera-light-zusammengesetzte-ges
+  action: granted
+  at: '2026-12-11T13:01:15+00:00'
+  by: chillyconcane
+  commit: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
+  note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=26b852ad1dcadcf494db11f2aca8f05ede774cccf02f2a996701d64ecdac5d3e
