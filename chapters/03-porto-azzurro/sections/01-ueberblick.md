@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Azzurro und sein Golf so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Porto Azzurro und sein Golf nach der Originalquelle und den genannten Ergänzungsquellen.
+Der Golf von Porto Azzurro liegt zwischen Punta dello Stendardo und Capo Focardo unter einer großen Zitadelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

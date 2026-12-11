@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marciana Marina, Procchio und Enfola so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Marciana Marina, Procchio und Enfola nach der Originalquelle und den genannten Ergänzungsquellen.
+Marciana Marina liegt hinter einem Wellenbrecher und besitzt laut NGA 3–6 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
