@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Castiglione und die Ombrone-Küste so, dass der Skipper Ansteuerung, Liegeplätze und Schutzmöglichkeiten selbst beurteilen kann.
 
 ## Kurzbeschreibung
 
-Castiglione und die Ombrone-Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Castiglione della Pescaia liegt nördlich eines Kanals teils auf der Ebene, teils an einem von der alten Zitadelle gekrönten Hang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
