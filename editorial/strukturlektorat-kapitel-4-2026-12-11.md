@@ -20,8 +20,8 @@ Beide Abschnitte decken ihre Kurzbeschreibung ab. 4.1 führt von der Karte über
 
 ## Korrekturschleife
 
-b-001 und b-002 sind im selben Durchgang umgesetzt. b-003 bleibt offen; eine Titeländerung berührt `ghostwriter.yml`, die Abschnittsdatei und das Kapitel-README und gehört deshalb dem Autor.
+b-001 und b-002 sind im selben Durchgang umgesetzt. b-003 hat der Autor am 11.12.2026 entschieden: Der Titel heißt jetzt „Schutzgebiete und Verkehrstrennungsgebiete“; geändert sind Abschnittsdatei, Kapitel-README und `ghostwriter.yml`.
 
 ## Ergebnis
 
-**Bestanden mit Hinweisen.** Offen ist b-003 als Autorenentscheidung. Die Prüfung ist ein Strukturlektorat; Sprachlektorat und Schlusskorrektur folgen getrennt. Kein Ergebnis setzt eine Freigabe.
+**Bestanden.** Alle Befunde sind erledigt. Die Prüfung ist ein Strukturlektorat; Sprachlektorat und Schlusskorrektur folgen getrennt. Kein Ergebnis setzt eine Freigabe.

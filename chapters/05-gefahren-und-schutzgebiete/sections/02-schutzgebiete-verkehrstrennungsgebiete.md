@@ -1,7 +1,7 @@
 ---
 id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
 number: '4.2'
-title: 'Schutzgebiete/Verkehrstrennungsgebiete'
+title: 'Schutzgebiete und Verkehrstrennungsgebiete'
 status: revision
 fact_check: optional
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 4.2 Schutzgebiete/Verkehrstrennungsgebiete
+# 4.2 Schutzgebiete und Verkehrstrennungsgebiete
 
 ## Ziel des Abschnitts
 

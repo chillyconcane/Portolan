@@ -23,4 +23,5 @@ befunde:
   schweregrad: gering
   befund: 'Titel mit Schrägstrich, während alle anderen Abschnittstitel „und“ verwenden.'
   richtung: Autorenentscheidung; Änderung berührt ghostwriter.yml, Abschnittsdatei und README.
-  status: offen
+  neu: '4.2 Schutzgebiete und Verkehrstrennungsgebiete (Titel am 11.12.2026 auf Autorenentscheidung geändert).'
+  status: erledigt
