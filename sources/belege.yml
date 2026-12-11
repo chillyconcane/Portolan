@@ -1,0 +1,12 @@
+belege:
+- id: bel-grafik-20261211-volos-harbor-aufnahme-aus-der-quellenpub
+  src: src-nga-pub132-2020-stand2024
+  claim: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und
+    angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild. Quellenherkunft belegt; individuelle Bildrechte
+    und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 241 / Druck-S. 252; Original research/graphics/pagasitischer-golf/FOTO-volos-harbor-sec-04-01-ueberblick-pub132-pdf241.jpeg;
+    SHA256 57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf93
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  use: image
