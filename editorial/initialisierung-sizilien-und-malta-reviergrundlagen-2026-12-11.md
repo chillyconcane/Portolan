@@ -17,3 +17,6 @@
 
 ## Gesamtstand
 Initialisierung in Arbeit; redaktionell ausgearbeitet, nicht abschlussfertig und nicht freigegeben.
+
+## Redaktion 11.12.2026
+Acht kurze Grundlagenabschnitte wurden erweitert: Jahreszeiten, Land- und Seewind, Gezeiten, Betonnung, Untiefen, Formalitätenüberblick, Gebühren und Sperrgebiete. Die Ergänzungen bleiben qualitativ; neue Zahlen wurden nur dort eingeführt, wo sie bereits durch die Quellen gedeckt sind.

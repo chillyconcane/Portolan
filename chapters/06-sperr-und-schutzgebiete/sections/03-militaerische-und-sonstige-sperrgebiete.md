@@ -29,4 +29,6 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 - Vor Lampedusa liegt ein Sperrgebiet mit 200 m Radius; Lage nach der Seekarte.
 - Seekabel durchziehen die Straße von Messina. Ihre Landungsstellen sind durch Paare von Baken mit Toppzeichen in Gelb und Schwarz bezeichnet; in ihrer Nähe nicht ankern.
 
-(Stand 2011.)
+Die genannten Flächen sind Beispiele, nicht die vollständige Liste. Übungs- und Schießgebiete werden durch Hafenbekanntmachungen, Avvisi ai Naviganti und NAVTEX angekündigt; die Seekarte zeigt die festen Grenzen. Bei angezeigten Übungen ist der Bereich großräumig zu umfahren, auch wenn keine Schiffe zu sehen sind. Vor Lampedusa und in der Straße von Messina kommen zeitweilige Sperren für Bergung, Kabelarbeit oder militärische Vorhaben hinzu. Vor dem Auslaufen die aktuellen Bekanntmachungen prüfen.
+
+(Stand 2011; Bekanntmachungen laufend prüfen.)
