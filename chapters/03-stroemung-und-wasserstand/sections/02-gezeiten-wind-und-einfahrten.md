@@ -29,7 +29,7 @@ In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand. Für 
 
 ### Gezeiten und Springtide
 
-Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. In der Adria folgen meist zwei Hoch- und zwei Niedrigwasser aufeinander, deren Höhen sich deutlich unterscheiden; zeitweise wird die Gezeit eintägig. Die Tidenhübe sind klein; an der Ostküste betragen sie bei Springtide nur wenige Dezimeter. An einem amphidromen Punkt in der Adria geht der Tidenhub gegen null; in seiner Nähe richtet sich der Wasserstand kaum noch nach der Gezeit.
+Der Wasserstand ändert sich durch die Anziehungskraft von Mond und Sonne. In der Adria folgen meist zwei Hoch- und zwei Niedrigwasser aufeinander, deren Höhen sich deutlich unterscheiden; zeitweise wird die Gezeit eintägig. Die Tidenhübe sind klein; an der Ostküste betragen sie bei Springtide nur wenige Dezimeter. In der Adria gibt es einen amphidromen Punkt, an dem der Tidenhub gegen null geht; in seiner Nähe richtet sich der Wasserstand kaum noch nach der Gezeit.
 
 Um Neu- und Vollmond wirken Mond und Sonne in dieselbe Richtung; der Unterschied zwischen Hoch- und Niedrigwasser wird dann größer. Solche Gezeiten heißen **Springtiden**. In der nördlichen Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen und Zufahrten aus.
 
@@ -43,7 +43,7 @@ Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schw
 
 Ein Pegelstand ist eine Höhenangabe über einem festgelegten Bezugsniveau. Die Stadt Venedig bezieht ihre Wasserstandsmessungen und Vorhersagen auf das **Zero Mareografico di Punta della Salute (ZMPS) 1897**. Dieses historische Null wurde aus den Messungen von 1885 bis 1909 abgeleitet. Ein gemeldeter Pegelstand ist damit keine Angabe darüber, wie tief ein Kanal oder eine Hafeneinfahrt gerade ist.
 
-Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen. Einen venezianischen Pegelwert darf man nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addieren.
+Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen. Ein venezianischer Pegelwert darf nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addiert werden.
 
 ### Strömung in den Zufahrten
 

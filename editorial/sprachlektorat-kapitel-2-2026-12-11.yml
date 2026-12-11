@@ -1,0 +1,55 @@
+book: das-revier-im-ueberblick
+chapter: ch-03-stroemung-und-wasserstand
+art: language
+date: '2026-12-11'
+fassung: nach wiederholtem Strukturlektorat (pr-192)
+ergebnis: bestanden_mit_hinweisen
+findings:
+- id: l-001
+  section: sec-03-01-kuestenstroeme
+  severity: mittel
+  befund: 'Doppeltes „vor“ in „Seine Achse liegt vor Norddalmatien etwa 9 sm vor Dugi otok und Kornat“.'
+  direction: Zweites „vor“ auflösen.
+  status: erledigt
+- id: l-002
+  section: sec-03-01-kuestenstroeme
+  severity: gering
+  befund: 'Zwei Begriffspaare für dieselbe Sache: „östliche Seite/italienische Seite“ und „Westseite/Ostseite“.'
+  direction: Auf ein Paar vereinheitlichen.
+  status: erledigt
+- id: l-003
+  section: sec-03-01-kuestenstroeme
+  severity: gering
+  befund: '„einer der beiden Äste“ ohne eingeführten Astbegriff.'
+  direction: Ohne Metapher formulieren.
+  status: erledigt
+- id: l-004
+  section: sec-03-01-kuestenstroeme
+  severity: gering
+  befund: '„Scirocco und Maestral prägen den Umlauf mit“ – trennbares Verb am Satzende.'
+  direction: Belassen.
+  status: entschieden
+- id: l-005
+  section: sec-03-02-gezeiten-wind-und-einfahrten
+  severity: gering
+  befund: '„Anziehung“ statt „Anziehungskraft“.'
+  direction: Wort ergänzen.
+  status: erledigt
+- id: l-006
+  section: sec-03-02-gezeiten-wind-und-einfahrten
+  severity: mittel
+  befund: 'Unpersönliches „man“ bricht mit dem Passivregister des Bandes.'
+  direction: Passivkonstruktion.
+  status: erledigt
+- id: l-007
+  section: sec-03-02-gezeiten-wind-und-einfahrten
+  severity: gering
+  befund: '„Wasserstand“ achtmal in 510 Wörtern, gehäuft am Satzanfang.'
+  direction: Belassen, Thema des Abschnitts.
+  status: entschieden
+- id: l-008
+  section: sec-03-02-gezeiten-wind-und-einfahrten
+  severity: gering
+  befund: 'Fachbegriff „amphidromer Punkt“ am Satzanfang, Erklärung folgt danach.'
+  direction: Erklärung vor die Aussage ziehen.
+  status: erledigt

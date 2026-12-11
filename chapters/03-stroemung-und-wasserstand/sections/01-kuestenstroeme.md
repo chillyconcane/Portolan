@@ -25,15 +25,15 @@ Siehe research/zusammenfuehrung.md; Originalabgleich der Aussagen: research/kapi
 
 ## Manuskript
 
-Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der östlichen Seite nordwärts und an der italienischen Seite südwärts. Die Strömungen sind im Allgemeinen schwach. Am stärksten sind sie in der Straße von Otranto, durch die das Wasser aus dem Ionischen Meer in die Adria eintritt.
+Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der Ostseite nordwärts und an der italienischen Westseite südwärts. Die Strömungen sind im Allgemeinen schwach. Am stärksten sind sie in der Straße von Otranto, durch die das Wasser aus dem Ionischen Meer in die Adria eintritt.
 
 ![](bild:img-die-stroemungen-der-adria-schematische-u)
 
-Eine Schwelle bei Palagruža teilt die Adria in ein nördliches und ein südliches Becken. Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt, im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar. Für die Törnplanung wichtiger ist der Jahresgang: Im Winter überwiegt ein Zustrom nach Nordwesten, im Sommer ein Ausstrom nach Südosten. Je nach Wetterlage kann einer der beiden Äste fehlen.
+Eine Schwelle bei Palagruža teilt die Adria in ein nördliches und ein südliches Becken. Im Sommer und im Winter kreist das Wasser in beiden Becken getrennt, im Frühjahr und Herbst ist die Trennung nicht mehr erkennbar. Für die Törnplanung wichtiger ist der Jahresgang: Im Winter überwiegt ein Zustrom nach Nordwesten, im Sommer ein Ausstrom nach Südosten. Je nach Wetterlage kann einer der beiden fehlen.
 
 An der albanischen Küste setzt ein Küstenstrom nordwestwärts; bei Kep i Gjuhëzës dreht er nach Norden. Stärke und Verlauf sind windabhängig; bei Südostwind nimmt die Geschwindigkeit dort zu. Bei Otranto setzt der Küstenstrom im Allgemeinen südwärts.
 
-Entlang der dalmatinischen Küste setzt der Strom an der offenen Küste und in den Kanälen nach Nordwesten. Seine Achse liegt vor Norddalmatien etwa 9 sm vor Dugi otok und Kornat. Südwestlich von Premuda teilt er sich: Ein Zweig läuft zwischen Unije und Lošinj in den Mali Kvarnerić, der andere an der Westküste Istriens weiter nach Norden.
+Entlang der dalmatinischen Küste setzt der Strom an der offenen Küste und in den Kanälen nach Nordwesten. Seine Achse verläuft in Norddalmatien etwa 9 sm vor Dugi otok und Kornat. Südwestlich von Premuda teilt er sich: Ein Zweig läuft zwischen Unije und Lošinj in den Mali Kvarnerić, der andere an der Westküste Istriens weiter nach Norden.
 
 An der italienischen Gegenküste läuft das Wasser nach Süden und Südosten zurück. Vor Bari folgt der Strom der Küste; nördliche Winde können ihn beschleunigen, ein frischer Südost kehrt seine Richtung um. Im Sommer ist die Strömung an der Westseite der Adria kräftiger, im Winter an der Ostseite; im Frühjahr und Herbst sind beide Seiten ähnlich.
 
