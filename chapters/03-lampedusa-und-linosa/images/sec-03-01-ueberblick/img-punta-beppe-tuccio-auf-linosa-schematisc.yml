@@ -2,20 +2,16 @@ id: img-punta-beppe-tuccio-auf-linosa-schematisc
 section_id: sec-03-01-ueberblick
 file: img-punta-beppe-tuccio-auf-linosa-schematisc.png
 caption: 'Punta Beppe Tuccio auf Linosa: schematischer Rundturm auf niedrigem Gebäude; nicht maßstäblich.'
-alt: Linosa, nicht das benachbarte Grecale-Foto auf Lampedusa. Weißer Rundturm auf Gebäude belegt; Öffnungen nur
-  schematisch, keine exakte Fensterzahl oder Fassadenrekonstruktion. Keine Maße oder Peilung behauptet.
-status: draft
+alt: Linosa, nicht das benachbarte Grecale-Foto auf Lampedusa. Weißer Rundturm auf Gebäude belegt; Öffnungen nur schematisch, keine exakte Fensterzahl oder Fassadenrekonstruktion. Keine Maße oder Peilung behauptet.
+status: approved
 ai_generated: true
 source: chat
 original_file: img-punta-beppe-tuccio-auf-linosa-schematisc.png
 original_sha256: 46e73c635669afe2b7faba0309c9f034cc53ea92a4dfb7cc43e68ef177770dd1
 provider: Codex, programmierte SVG-Zeichnung
-prompt: Eigene SVG-Geometrie aus belegten groben Bauwerkstypen, keine Rasterkonturen abgepaust. Linosa, nicht das
-  benachbarte Grecale-Foto auf Lampedusa. Weißer Rundturm auf Gebäude belegt; Öffnungen nur schematisch, keine exakte
-  Fensterzahl oder Fassadenrekonstruktion. Keine Maße oder Peilung behauptet.
+prompt: Eigene SVG-Geometrie aus belegten groben Bauwerkstypen, keine Rasterkonturen abgepaust. Linosa, nicht das benachbarte Grecale-Foto auf Lampedusa. Weißer Rundturm auf Gebäude belegt; Öffnungen nur schematisch, keine exakte Fensterzahl oder Fassadenrekonstruktion. Keine Maße oder Peilung behauptet.
 run: run-002
-credit: Eigene schematische Zeichnung nach NGA Pub.131, 19.Aufl.2025, Stand05.07.2025, PDF352/Druck346; Pub.113
-  November2025 Nr.10468/E2082, PDF192/Druck164
+credit: Eigene schematische Zeichnung nach NGA Pub.131, 19.Aufl.2025, Stand05.07.2025, PDF352/Druck346; Pub.113 November2025 Nr.10468/E2082, PDF192/Druck164
 width_px: 1784
 height_px: 1240
 width_pct: 100
