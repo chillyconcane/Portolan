@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 091b22c71ecef272b07a0fafc9c24aa07c9cbb88
+  digests:
+    sec-01-01-ueberblick: sha256:f30a837f8be8a448
+    sec-01-02-riva-di-traiano: sha256:d12a6a23850f77c7
+    sec-02-01-ueberblick: sha256:587e65e62f660f50
+    sec-03-01-ueberblick: sha256:466b5bb31446194d
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:045c63c6bbf5d1df
+    sec-04-01-ueberblick: sha256:65273476998f1a9f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
+  report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 091b22c71ecef272b07a0fafc9c24aa07c9cbb88
+  digests:
+    sec-01-01-ueberblick: sha256:f30a837f8be8a448
+    sec-01-02-riva-di-traiano: sha256:d12a6a23850f77c7
+    sec-02-01-ueberblick: sha256:587e65e62f660f50
+    sec-03-01-ueberblick: sha256:466b5bb31446194d
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:045c63c6bbf5d1df
+    sec-04-01-ueberblick: sha256:65273476998f1a9f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
+  report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-11'
+  result: passed_with_notes
+  time: '13:06'
+  commit: 091b22c71ecef272b07a0fafc9c24aa07c9cbb88
+  digests:
+    sec-01-01-ueberblick: sha256:f30a837f8be8a448
+    sec-01-02-riva-di-traiano: sha256:d12a6a23850f77c7
+    sec-02-01-ueberblick: sha256:587e65e62f660f50
+    sec-03-01-ueberblick: sha256:466b5bb31446194d
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:045c63c6bbf5d1df
+    sec-04-01-ueberblick: sha256:65273476998f1a9f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
+  report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  notes: 2

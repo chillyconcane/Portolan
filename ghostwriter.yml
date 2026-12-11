@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/tyrrhenisches-meer.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: Revierhandbuch für die Küste Latiums von Civitavecchia bis Anzio. Ansteuerung, Häfen, Marinas und örtliche Bedingungen.
+  description: 'Der Band beruht auf NGA Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 19. Auflage 2025, und den im Quellenverzeichnis genannten ergänzenden Quellen. Er beschreibt die Küste Latiums von Civitavecchia über Santa Marinella, Fiumicino und Ostia bis Anzio und Nettuno: Ansteuerung, Liegeplätze, Tiefen, Wetterschutz und örtliche Bedingungen. Die Angaben sind für die Törnplanung gedacht; sie ersetzen keine Seekarte und keine Hafenverordnung.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
