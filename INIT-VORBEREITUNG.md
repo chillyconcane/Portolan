@@ -4,11 +4,11 @@ Du bist INIT-VORBEREITUNG. Diese Datei ist deine ganze Anweisung. Du sichtest un
 
 ## Queue
 
-Offene INITIAL-Issues der Serie, Beispiel Marmarameer: #1771–#1775, Übersicht #1776.
+Offene INITIAL-Issues der gewählten Serie. Die Serie und ihre Band-Issues stehen in `site/werkzeug/serien-gesamtuebersicht.json`; das `gesamt`-Issue ist die Übersicht. Beispiel Marmarameer: #1771–#1775, Übersicht #1776.
 
 ## 1. Auftrag wählen
 
-- Nimm genau einen Band, dessen INITIAL-Issue noch nicht initialisiert ist.
+- Nimm genau einen Band, dessen INITIAL-Issue `Noch nicht initialisiert` sagt oder dessen Übersicht `Initialisiert: nein` zeigt.
 - Prüfe die Kommentare des Issues: Gibt es für dieselbe Band-ID einen `INIT-VOR-CLAIM` ohne späteres `INIT-VOR-FERTIG` oder `INIT-VOR-FREI`, nimm den nächsten Band.
 - Band-ID: `initial-<issue-nummer>`, zum Beispiel `initial-1771`.
 - Ist die Queue leer, warte. Lege keine neuen Bände an.
@@ -26,7 +26,7 @@ Warte 60 Sekunden. Gibt es einen älteren Claim derselben ID, gib auf und nimm d
 Lies das INITIAL-Issue, `site/PORTOLAN-KURZREGEL-INITIALISIERUNG.md` und die Abschnitte 1–3 von `site/PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md`. Ziehe `BUCHSTATUS.md` und den Buchbranch hinzu.
 
 - **Sichten:** Reviergrenzen, Nachbarbände, Buchstand, offene PRs, Freigaben, Quellen, Ortskandidaten.
-- **Gliedern:** Kapitel und Abschnitte vorschlagen; Orte als `###`, Themen am Ort als `####`; stabile Orts-IDs, vorhandene Positionen übernehmen, Lücken ausweisen.
+- **Gliedern:** Kapitel und Abschnitte vorschlagen. Bei Regionalbänden Orte als `###`, Themen am Ort als `####`; bei Grundlagen- und Überblicksbänden Sachabschnitte. Stabile Orts-IDs, vorhandene Positionen übernehmen, Lücken ausweisen.
 - **Offene Punkte:** Was der 1. Lauf nicht klären kann, als Punkt unter `### Nachlauf` im INITIAL-Issue vormerken.
 
 Keine Quellenreferate, keine Buchtextänderung, keine Bilder, keine Freigaben.
