@@ -6,6 +6,13 @@ places:
   short: Insel nördlich der beschriebenen Bänke.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.5
+    lon: 14.0
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Übersichtspunkt der Insel; Schätzung aus der Lage auf Übersichtskarten.
 - id: pl-isola-di-pantelleria
   name: Isola di Pantelleria
   aliases: []
@@ -20,8 +27,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-skerki-bank
   name: Skerki Bank
   aliases: []
@@ -35,8 +42,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.1, S. 345, PDF-S. 351: 37°50''N., 10°55''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.1, S. 345, PDF-S. 351: 37°50''N., 10°55''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-keith-reef
   name: Keith Reef
   aliases: []
@@ -57,8 +64,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 12°00''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-marsala
   name: Marsala
   aliases: []
@@ -66,6 +73,13 @@ places:
   short: Ort an der Südwestküste Siziliens.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.8
+    lon: 12.44
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Stadtmitte; Schätzung aus der Lage auf Übersichtskarten.
 - id: pl-talbot-shoal
   name: Talbot Shoal
   aliases: []
@@ -79,8 +93,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 11°41''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 11°41''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-pantelleria-shoal
   name: Pantelleria Shoal
   aliases: []
@@ -94,8 +108,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°10''N., 12°07''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°10''N., 12°07''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-graham-shoal
   name: Graham Shoal
   aliases: []
@@ -109,8 +123,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.37, S. 368, PDF-S. 374: 37°10''N., 12°43''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.37, S. 368, PDF-S. 374: 37°10''N., 12°43''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-montagna-grande
   name: Montagna Grande
   aliases: []
@@ -118,6 +132,13 @@ places:
   short: Höchste Erhebung Pantellerias.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.78
+    lon: 12.02
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Gipfellage auf Pantelleria; Schätzung aus der Lage auf Übersichtskarten.
 - id: pl-porto-di-pantelleria
   name: Porto di Pantelleria
   aliases: []
@@ -131,8 +152,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°50''N., 11°56''E. Punktzweck: Hafen; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°50''N., 11°56''E. Punktzweck: Hafen;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-tracino
   name: Punta Tracino
   aliases: []
@@ -174,8 +195,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.3, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.3, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-isola-di-linosa
   name: Isola di Linosa
   aliases: []
@@ -189,8 +210,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.4, S. 346, PDF-S. 352: 35°52''N., 12°52''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.4, S. 346, PDF-S. 352: 35°52''N., 12°52''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-calcarella
   name: Punta Calcarella
   aliases: []
@@ -218,8 +239,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-lampedusa
   name: Lampedusa
   aliases: []
@@ -233,8 +254,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.6, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Hafenort; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.6, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Hafenort;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-grecale
   name: Capo Grecale
   aliases: []
@@ -255,8 +276,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°33''N., 12°19''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
-      Übernommen mit ortsgliederung.py am 2026-12-08.'
+    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°33''N., 12°19''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-porto-di-scauri
   name: Porto di Scauri
   kind: Hafen
