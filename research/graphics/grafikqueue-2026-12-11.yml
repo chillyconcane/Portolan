@@ -14,8 +14,7 @@ images:
   - 1080
   - 487
   print_width_cm_at_300dpi: 9.14
-  status: draft
+  status: approved
   rights: NGA-Fallback; individuelle Einzelbildrechte offen
-  check: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und
-    angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild.
-  approval: false
+  check: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild.
+  approval: true

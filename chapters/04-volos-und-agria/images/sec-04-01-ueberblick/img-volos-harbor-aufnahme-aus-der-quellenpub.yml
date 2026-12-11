@@ -2,9 +2,8 @@ id: img-volos-harbor-aufnahme-aus-der-quellenpub
 section_id: sec-04-01-ueberblick
 file: img-volos-harbor-aufnahme-aus-der-quellenpub.jpg
 caption: Volos Harbor – Aufnahme aus der Quellenpublikation, Aufnahmedatum unbekannt.
-alt: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und angrenzendem
-  Abschnitt. Kein erkennbarer Fremdcredit im Rohbild.
-status: draft
+alt: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild.
+status: approved
 ai_generated: false
 source: copy
 original_file: img-volos-harbor-aufnahme-aus-der-quellenpub.jpg
@@ -12,9 +11,7 @@ original_sha256: 57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf9
 provider: NGA-Original, keine Bilderzeugung
 prompt: Unveränderte Übernahme als NGA-Fallback-Entwurf; keine Manuskripteinfügung.
 run: run-001
-credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 241 / Druck-S. 252; Fotograf unbekannt. NGA-Fallback,
-  kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes
-  Original.
+credit: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 241 / Druck-S. 252; Fotograf unbekannt. NGA-Fallback, kein Fremdcredit im geprüften Bildumfeld gefunden; Einzelbildrechte vor Veröffentlichung prüfen. Unverändertes Original.
 width_px: 1080
 height_px: 487
 width_pct: 57
