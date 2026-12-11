@@ -2771,3 +2771,17 @@ checks:
   report: editorial/sprachlektorat-kapitel-2-2026-12-11.md
   note: Sprachlektorat nach dem wiederholten Strukturlektorat; b-004 und b-007 bewusst belassen.
   notes: 2
+- id: pr-194
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-11'
+  result: passed
+  time: 03:03
+  commit: ad18cff
+  digests:
+    sec-03-01-kuestenstroeme: sha256:19a7465837fdddb6
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+  report: editorial/schlusskorrektur-kapitel-2-2026-12-11.md
+  note: Schlusskorrektur nach Sprachlektorat; fünf Befunde im selben Durchgang korrigiert.
+  notes: 0
