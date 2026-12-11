@@ -1,0 +1,78 @@
+belege:
+- id: bel-uebersicht-feuer-20261210-01
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-02-novigrad-dalmatien-abschnittsuebersicht: ausgewähltes Feuer Rt Prutna, NGA-Nr.12672; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite224, Zeile12672; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: bel-uebersicht-feuer-20261210-02
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-02-novigrad-dalmatien-abschnittsuebersicht: ausgewähltes Feuer Rt Zdrijac, NGA-Nr.12764; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite225, Zeile12764; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: bel-uebersicht-feuer-20261210-03
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-03-silba-abschnittsuebersicht: ausgewähltes Feuer Krijal, NGA-Nr.12784; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite226, Zeile12784; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-03-03-silba-und-olib
+- id: bel-uebersicht-feuer-20261210-04
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-03-silba-abschnittsuebersicht: ausgewähltes Feuer Rt Bonaster, NGA-Nr.12836; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite227, Zeile12836; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-03-03-silba-und-olib
+- id: bel-uebersicht-feuer-20261210-05
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-04-zadar-abschnittsuebersicht: ausgewähltes Feuer Oštri rat, NGA-Nr.12992; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite230, Zeile12992; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: bel-uebersicht-feuer-20261210-06
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-04-zadar-abschnittsuebersicht: ausgewähltes Feuer Ošljak, NGA-Nr.12976; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite229, Zeile12976; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: bel-uebersicht-feuer-20261210-07
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-06-telascica-abschnittsuebersicht: ausgewähltes Feuer Veli rat, NGA-Nr.12864; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite227, Zeile12864; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-06-01-dugi-otok
+- id: bel-uebersicht-feuer-20261210-08
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-06-telascica-abschnittsuebersicht: ausgewähltes Feuer Rt Vidilica, NGA-Nr.12874; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite227, Zeile12874; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-06-01-dugi-otok
+- id: bel-uebersicht-feuer-20261210-09
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-09-sibenik-abschnittsuebersicht: ausgewähltes Feuer Vela Kapela, NGA-Nr.13234; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite233, Zeile13234; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-09-01-zufahrten-nach-sibenik
+- id: bel-uebersicht-feuer-20261210-10
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-10-primosten-abschnittsuebersicht: ausgewähltes Feuer Rt Kremik, NGA-Nr.13316; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite234, Zeile13316; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- id: bel-uebersicht-feuer-20261210-11
+  src: src-nga-pub113-2025-11
+  claim: 'Übersicht img-04-10-primosten-abschnittsuebersicht: ausgewähltes Feuer Rt Ploča, NGA-Nr.13346; Position der Originalausgabe2025 übernommen, kein heutiger Betriebsnachweis.'
+  locator: PDF-Seite235, Zeile13346; Originaldatei SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217
+  certainty: confirmed
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo

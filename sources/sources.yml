@@ -11,9 +11,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname
-    enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung
-    vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -28,8 +28,8 @@ references:
     - - 2026
       - 12
       - 7
-  note: Abgerufen am 7. Dezember 2026; Lage außerhalb des Nationalparks, vorübergehende Steg-/Restaurantschließung. Kein Nachweis
-    eines freien Liegeplatzes.
+  note: Abgerufen am 7. Dezember 2026; Lage außerhalb des Nationalparks, vorübergehende Steg-/Restaurantschließung.
+    Kein Nachweis eines freien Liegeplatzes.
 - id: src-kornati-preise2026
   type: report
   title: Kornati National Park – Ticket prices and fees for year 2026
@@ -41,8 +41,8 @@ references:
     - - 2026
       - 12
       - 7
-  note: 'Elektronisch ausgewertete Preistabelle: Längenklassen, Saisonspalten, Tages- und Kombikarten. Dateifassung mit 10.09.2026;
-    keine Bestätigung für 2027.'
+  note: 'Elektronisch ausgewertete Preistabelle: Längenklassen, Saisonspalten, Tages- und Kombikarten. Dateifassung
+    mit 10.09.2026; keine Bestätigung für 2027.'
 - id: src-positionen-aci-simuni-20261208
   type: webpage
   title: ACI Marina Šimuni – Anfahrt
@@ -52,7 +52,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Adriatic Croatia International Club
 - id: src-positionen-aci-jezera-20261208
@@ -64,7 +65,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Adriatic Croatia International Club
 - id: src-positionen-aci-piskera-20261208
@@ -76,7 +78,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Adriatic Croatia International Club
 - id: src-positionen-aci-skradin-20261208
@@ -88,7 +91,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Adriatic Croatia International Club
 - id: src-positionen-frapa-20261208
@@ -100,7 +104,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Marina Frapa
 - id: src-positionen-veli-rat-20261208
@@ -112,7 +117,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Baotić Yachting
 - id: src-positionen-veli-rat-location-20261208
@@ -124,7 +130,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Baotić Yachting
 - id: src-positionen-dmarin-borik-20261208
@@ -136,7 +143,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: D-Marin
 - id: src-positionen-dmarin-dalmacija-20261208
@@ -148,7 +156,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: D-Marin
 - id: src-positionen-dmarin-mandalina-20261208
@@ -160,7 +169,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: D-Marin
 - id: src-positionen-kremik-20261208
@@ -172,7 +182,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Marina Kremik
 - id: src-positionen-kornati-faq-20261208
@@ -184,7 +195,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder Aktualitätsbestätigung.
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
   author:
   - literal: Ilirija Biograd
 - id: src-googlemaps-norddalmatien-20261208
@@ -196,14 +208,14 @@ references:
     - - 2026
       - 12
       - 8
-  note: Sechs sichtbare Marina-Ortseinträge und ein eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert; genaue Links
-    und Prüfgrenzen in research/kartenabgleich-2026-12-08.yml. Keine nautische Bestätigung.
+  note: Sechs sichtbare Marina-Ortseinträge und ein eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert;
+    genaue Links und Prüfgrenzen in research/kartenabgleich-2026-12-08.yml. Keine nautische Bestätigung.
   author:
   - literal: Google
 - id: src-nga-pub113-2025-11
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
-    Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -212,14 +224,18 @@ references:
       - 11
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/NGALOL
-  note: Ausgabe November 2025; Feuer Nr. 12600 bis 13340 am 8. Dezember 2026 elektronisch abgeglichen (research/feuerabgleich-2026-12-08.yml).
+  note: 'Ausgabe November 2025; Feuer Nr. 12600 bis 13340 am 8. Dezember 2026 elektronisch abgeglichen (research/feuerabgleich-2026-12-08.yml).
+    Nachtrag10.12.2026: elf ausgewählte Übersichtsfeuer unmittelbar gegen Original-PDF November2025 (Info15.11.2025),
+    SHA256 90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217 geprüft; Fundstellen research/feuer-uebersichten-2026-12-10.yml.
+    Älterer lokaler JSON-Extrakt stimmt in mehreren Fällen nicht mit dieser Originaldatei überein; seine frühere
+    Ausgabezuordnung bleibt zu prüfen.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-hr-pravilnik-nn52-2025
   type: legislation
-  title: Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske te
-    načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  title: Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske
+    te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
   author:
   - literal: Ministarstvo mora, prometa i infrastrukture
   issued:
@@ -234,19 +250,19 @@ references:
     - - 2026
       - 12
       - 8
-  note: In Kraft seit 29.03.2025. Vollständiger amtlicher Text am 08.12.2026 aus den Narodne novine gelesen; ausgewertet Art. 50,
-    53, 57, 61–66 und 70. Einzige Änderung NN 40/2026 (src-hr-pravilnik-nn40-2026); NN 53/2026 und 75/2026 ändern die Verordnung
-    nach der Fundstellenliste des Ministeriums (NN 52/25, 40/26) nicht.
+  note: In Kraft seit 29.03.2025. Vollständiger amtlicher Text am 08.12.2026 aus den Narodne novine gelesen; ausgewertet
+    Art. 50, 53, 57, 61–66 und 70. Einzige Änderung NN 40/2026 (src-hr-pravilnik-nn40-2026); NN 53/2026 und 75/2026
+    ändern die Verordnung nach der Fundstellenliste des Ministeriums (NN 52/25, 40/26) nicht.
   gw:
     kind: norm
     version_date: '2025-03-29'
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
-    attribution: Narodne novine 52/2025, Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom
-      moru Republike Hrvatske
+    attribution: Narodne novine 52/2025, Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i
+      teritorijalnom moru Republike Hrvatske
 - id: src-hr-pravilnik-nn40-2026
   type: legislation
-  title: Pravilnik o izmjenama i dopunama Pravilnika o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom
-    moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  title: Pravilnik o izmjenama i dopunama Pravilnika o sigurnosti pomorske plovidbe u unutarnjim morskim vodama
+    i teritorijalnom moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
   author:
   - literal: Ministarstvo mora, prometa i infrastrukture
   issued:
@@ -261,9 +277,9 @@ references:
     - - 2026
       - 12
       - 8
-  note: Veröffentlicht 17.04.2026, in Kraft am achten Tag nach der Veröffentlichung (25.04.2026). Ändert u. a. Art. 53 Abs. 7, Art. 63
-    (Murtersko more, Žirjanski und Vrgadski kanal), Art. 64 (Pašmanski tjesnac), Art. 66 (Kanal Sv. Ante, Segelverbot, Hafenlotsen)
-    und fügt Art. 66a (Krka-Mündung) ein. Amtlicher Text am 08.12.2026 gelesen.
+  note: Veröffentlicht 17.04.2026, in Kraft am achten Tag nach der Veröffentlichung (25.04.2026). Ändert u. a. Art.
+    53 Abs. 7, Art. 63 (Murtersko more, Žirjanski und Vrgadski kanal), Art. 64 (Pašmanski tjesnac), Art. 66 (Kanal
+    Sv. Ante, Segelverbot, Hafenlotsen) und fügt Art. 66a (Krka-Mündung) ein. Amtlicher Text am 08.12.2026 gelesen.
   gw:
     kind: norm
     version_date: '2026-04-25'
@@ -286,8 +302,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Begriffsbestimmungen in Art. 5 Pomorski zakonik in dieser Fassung; brodica bis einschließlich 15 m Rumpflänge, jahta über 15 m.
-    Amtlicher Text am 08.12.2026 gelesen.
+  note: Begriffsbestimmungen in Art. 5 Pomorski zakonik in dieser Fassung; brodica bis einschließlich 15 m Rumpflänge,
+    jahta über 15 m. Amtlicher Text am 08.12.2026 gelesen.
   gw:
     kind: norm
     version_date: '2019-02-20'
@@ -304,8 +320,9 @@ references:
     - - 2026
       - 12
       - 8
-  note: Ortseinträge Marina Kornati, Marina Šangulin, Marina Kremik, ACI Marina Skradin, Marina Zadar, Marina Vitrenjak, Uvala Lučina,
-    Luka Jazi und Strand Vrulje (Molat). Nur Koordinaten übernommen, im Ortsregister als geschätzt gekennzeichnet; nicht zur Navigation.
+  note: Ortseinträge Marina Kornati, Marina Šangulin, Marina Kremik, ACI Marina Skradin, Marina Zadar, Marina Vitrenjak,
+    Uvala Lučina, Luka Jazi und Strand Vrulje (Molat). Nur Koordinaten übernommen, im Ortsregister als geschätzt
+    gekennzeichnet; nicht zur Navigation.
   gw:
     kind: web
 - id: src-wikidata-orte-20261208
@@ -319,8 +336,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Q988388 Obrovac, Q930516 Tisno, Q25300523 Brguljski Zaliv, Q25287128 Luka Zapuntel, Q25295251 Luka Jazi, Q64148011 Marina
-    Zadar, Q3505138 Planik. Daten unter CC0.
+  note: Q988388 Obrovac, Q930516 Tisno, Q25300523 Brguljski Zaliv, Q25287128 Luka Zapuntel, Q25295251 Luka Jazi,
+    Q64148011 Marina Zadar, Q3505138 Planik. Daten unter CC0.
   gw:
     kind: web
 - id: src-web-cruiserswiki
@@ -334,8 +351,8 @@ references:
     - - 2026
       - 11
       - 27
-  note: Revierwiki; Seiten zu Pag, Šimuni, Premuda, Ist, Molat, Zadar, Marina Kornati, Ugljan, Pašman, Dugi otok, Marina Jezera,
-    Krka, Skradin, Kremik, Primošten und Frapa. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  note: Revierwiki; Seiten zu Pag, Šimuni, Premuda, Ist, Molat, Zadar, Marina Kornati, Ugljan, Pašman, Dugi otok,
+    Marina Jezera, Krka, Skradin, Kremik, Primošten und Frapa. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-noonsite
@@ -405,8 +422,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Meldung zu den Öffnungszeiten der Brücke Tisno ab Juni 2022 nach Tourismusverband Tisno; Revierhinweise Dugi otok
-    und Murter (Recherche 27.11.2026).
+  note: Meldung zu den Öffnungszeiten der Brücke Tisno ab Juni 2022 nach Tourismusverband Tisno; Revierhinweise
+    Dugi otok und Murter (Recherche 27.11.2026).
   gw:
     kind: web
 - id: src-web-enavtika
@@ -491,8 +508,8 @@ references:
     - - 2026
       - 11
       - 27
-  note: Eintrittspreise je Person 2027 und Bootsverbindung Skradin–Skradinski buk (Recherche 27.11.2026, Lauf run-003); nicht
-    erneut abgerufen.
+  note: Eintrittspreise je Person 2027 und Bootsverbindung Skradin–Skradinski buk (Recherche 27.11.2026, Lauf run-003);
+    nicht erneut abgerufen.
   gw:
     kind: web
 - id: src-web-htz-nautik
@@ -524,8 +541,8 @@ references:
     - - 2026
       - 12
       - 8
-  note: Nennt Sali, Božava und Primošten unter den saisonalen Seegrenzübergängen. Am 08.12.2026 nur über Suchergebnisse ausgewertet;
-    spätere Änderungen nicht geprüft.
+  note: Nennt Sali, Božava und Primošten unter den saisonalen Seegrenzübergängen. Am 08.12.2026 nur über Suchergebnisse
+    ausgewertet; spätere Änderungen nicht geprüft.
   gw:
     kind: norm
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
@@ -552,8 +569,8 @@ references:
   container-title: Narodne novine 141/2010 und 53/2011
   URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2010_12_141_3593.html
   accessed: *id001
-  note: Ausgewiesene Ankerbuchten und Platzzahlen; nach dem Managementplan 2023 weiterhin in Kraft. Am 08.12.2026 nur über
-    Suchergebnisse ausgewertet.
+  note: Ausgewiesene Ankerbuchten und Platzzahlen; nach dem Managementplan 2023 weiterhin in Kraft. Am 08.12.2026
+    nur über Suchergebnisse ausgewertet.
   gw:
     kind: norm
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
@@ -568,8 +585,8 @@ references:
     - - 2015
   URL: https://www.hhi.hr/Portals/0/adam/HHI/AyRaTnviLEiarKwiCgZsyw/PdfView/ozp201504.pdf
   accessed: *id001
-  note: Reste der alten Brücke unter der südlichen Brücke im Novsko ždrilo, Kanalmitte halten. Am 08.12.2026 nur über Suchergebnisse
-    ausgewertet; Fortgeltung nicht geprüft.
+  note: Reste der alten Brücke unter der südlichen Brücke im Novsko ždrilo, Kanalmitte halten. Am 08.12.2026 nur
+    über Suchergebnisse ausgewertet; Fortgeltung nicht geprüft.
   gw:
     kind: article
 - id: src-hhi-peljar-mali-brodovi-2025
@@ -582,8 +599,8 @@ references:
     - - 2025
   URL: https://www.hhi.hr/
   accessed: *id001
-  note: Regeln für Mali Ždrelac (Schallsignal und Meldung ab 15 m, Verbote in der Durchfahrt). Am 08.12.2026 nur über Suchergebnisse
-    ausgewertet.
+  note: Regeln für Mali Ždrelac (Schallsignal und Meldung ab 15 m, Verbote in der Durchfahrt). Am 08.12.2026 nur
+    über Suchergebnisse ausgewertet.
   gw:
     kind: book
 - id: src-lzmk-pomorski-leksikon
@@ -612,7 +629,7 @@ references:
   author:
   - literal: verschiedene
   accessed: *id001
-  note: Platzzahlen, Längen und Tiefen für Olive Island, Betina, ACI Vodice, D-Marin Mandalina, Solaris und Zaton, am 08.12.2026
-    über Suchergebnisse abgeglichen. Verzeichnisangaben mit Schwankungen; nicht amtlich.
+  note: Platzzahlen, Längen und Tiefen für Olive Island, Betina, ACI Vodice, D-Marin Mandalina, Solaris und Zaton,
+    am 08.12.2026 über Suchergebnisse abgeglichen. Verzeichnisangaben mit Schwankungen; nicht amtlich.
   gw:
     kind: web
