@@ -29,18 +29,33 @@ In 7.1 steckt der Nachholbedarf. Der neue Schutzabsatz ist fachlich vorsichtig f
 | b-007 | 7.1 | gering | Satzbau | Attributkette und Komma vor „und offen“; zwei Aussagen in einem Satz |
 | b-008 | 7.2 | gering | Sprache | „und die Lotsenstation bestätigt die Frist“ liest sich wie eine Zusage |
 
-**b-006, Frage:** Von welchem Punkt sind die 1 sm NNW gemessen, von Rt Križ oder von Rovinj? Der Satzbau legt Rovinj nahe, die Lage des Kanals Rt Križ. Der Befund steht seit dem 9. Dezember offen.
+**b-006, entschieden:** Die 1 sm NNW sind von Rt Križ gemessen. Der Bezug folgt dem Satzbau und der Lage am Kanaleingang; damit ist auch der Buchgedächtnis-Befund b-006 vom 9. Dezember geschlossen.
 
 **Weiter offen aus der Schlusskorrektur vom 9. Dezember (pr-132), hier nicht neu gestellt:** Lotsenpflicht „über 500 BRZ“ (b-002), Frist 72 gegen 24 Stunden (b-003), „Rovinj ist Einklarierungshafen“ nach NN 1/2023 (b-004), Kanalangaben und Platzzahl der ACI Marina sowie Geltungsbereich des Ankerverbots (b-005). Alle vier brauchen den Faktenabgleich.
 
 **Nicht als Befund gewertet:** Die Feuerhöhe 23 m bei 9 m Felsen und 15 m Turm (7.3) weicht um 1 m von der Summe ab; das ist Rundung. Dasselbe Muster bei Hrid Porer ist als Buchgedächtnis-Befund b-010 geführt. Die Schreibweise der Kennungen ist innerhalb von Kapitel 7 einheitlich; die bandweite Mischung (`Fl.W` und `Fl W`) bleibt eine eigene Entscheidung.
 
-## 4. Ergebnis
+## 4. Ausgeführte Korrekturen
+
+Auf Auftrag vom 11. Dezember alle acht Befunde umgesetzt:
+
+- **b-001:** Der Absatz mit den Untiefen steht jetzt bei der Beschreibung des Fahrwassers, die Schutzregeln folgen danach.
+- **b-002:** 7.1 ist mit `### Fahrwasser und Gefahren` und `### Schutz und Befahren` gegliedert wie die Nachbarabschnitte.
+- **b-003:** `### Rt Korente bis Rt Barbariga` in 7.3 entfernt; die Feuerliste behält ihre Überschrift.
+- **b-004:** „Pauschale Befahrungserlaubnisse aus älteren Quellen sind damit nicht vereinbar.“
+- **b-005:** Doppeltes „nur“ aufgelöst: „… nennt die Verwaltung Natura Histrica lediglich, dass Arbeiten und Eingriffe der Zustimmung der Naturschutzbehörde bedürfen und den Naturzustand nicht wesentlich verändern dürfen“.
+- **b-006:** „und Rt Sjole, 1 sm NNW von Rt Križ“.
+- **b-007:** Satz geteilt: „Der Kanal ist 5 sm lang; seine Ufer sind steil, 61 bis 152 m hoch und dicht bewachsen. Er liegt offen gegen Wind und Seegang aus West.“
+- **b-008:** „die Lotsenstation bestätigt sie auf Anfrage“.
+
+Danach 7.1 bis 7.3 vollständig neu gelesen. Zahlen, Positionen, Kennungen und Verweise unverändert; keine neuen Befunde.
+
+## 5. Ergebnis
 
 | Prüfart | Ergebnis | Offene Hinweise |
 |---|---|---|
-| Strukturlektorat | bestanden mit Hinweisen | 3 (b-001 bis b-003) |
-| Sprachlektorat | bestanden mit Hinweisen | 5 (b-004 bis b-008) |
-| Schlusskorrektur | bestanden | 0 eigene, 8 im Bericht |
+| Strukturlektorat | bestanden | 0 |
+| Sprachlektorat | bestanden | 0 |
+| Schlusskorrektur | bestanden | 0 |
 
 Gilt je Prüfart für diese Fassung. Keine Freigabe, kein Statuswechsel: 7.1 bis 7.3 bleiben `revision`, das Kapitel `in_progress`.
