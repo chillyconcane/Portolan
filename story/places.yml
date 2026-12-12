@@ -1,0 +1,57 @@
+places:
+- id: pl-karaburun
+  name: "Karaburun"
+  kind: "Ort und Halbinsel"
+  short: "Ort an der Karaburun-Halbinsel."
+  sections: [sec-01-02-karaburun-und-mordogan]
+- id: pl-mordogan
+  name: "Mordoğan"
+  kind: "Ort"
+  short: "Ort an der Karaburun-Halbinsel."
+  sections: [sec-01-02-karaburun-und-mordogan]
+- id: pl-urla-iskelesi
+  name: "Urla İskele"
+  kind: "Ort und Hafen"
+  short: "Ort am Golf von Urla."
+  sections: [sec-01-03-urla-iskelesi-und-guelbahce]
+- id: pl-izmir
+  name: "İzmir"
+  kind: "Stadt und Hafen"
+  short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  sections: [sec-01-04-izmir]
+- id: pl-eski-foca
+  name: "Eski Foça"
+  kind: "Ort und Hafen"
+  short: "Stadt an der Bucht von Foça."
+  sections: [sec-02-02-eski-foca-und-yeni-foca]
+- id: pl-yeni-foca
+  name: "Yeni Foça"
+  kind: "Ort"
+  short: "Ort an der Küste nördlich von Foça."
+  sections: [sec-02-02-eski-foca-und-yeni-foca]
+- id: pl-aliaga
+  name: "Aliağa"
+  kind: "Hafen"
+  short: "Kleiner Hafen mit Raffinerie."
+  sections: [sec-02-03-aliaga]
+- id: pl-candarli
+  name: "Çandarlı"
+  kind: "Ort und Hafen"
+  short: "Ort am Golf von Çandarlı mit Festung."
+  sections: [sec-02-04-candarli]
+- id: pl-dikili
+  name: "Dikili"
+  kind: "Ort und Hafen"
+  short: "Kleiner Hafen am Kopf einer Bucht."
+  sections: [sec-02-05-dikili]
+- id: pl-ayvalik
+  name: "Ayvalık"
+  kind: "Stadt und Hafen"
+  short: "Stadt am Ayvalık Limanı."
+  sections: [sec-02-06-ayvalik-und-cunda]
+- id: pl-cunda
+  name: "Cunda"
+  aliases: ["Alibey Adası"]
+  kind: "Insel und Ort"
+  short: "Insel mit Ferienort Alibey im Ayvalık Limanı."
+  sections: [sec-02-06-ayvalik-und-cunda]
