@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wichtige Leuchtfeuer.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salva
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Die folgenden Feuer dienen der Ansteuerung aus See. Alle Angaben stammen aus Pub. 113 (Stand 2011) und sind vor Gebrauch mit dem aktuellen Leuchtfeuerverzeichnis abzugleichen.
+Die folgenden Feuer dienen der Ansteuerung aus See. Alle Angaben stammen aus Pub. 113 und sind vor Gebrauch mit dem aktuellen Leuchtfeuerverzeichnis abzugleichen.
 
 | Feuer | Kennung | Feuerhöhe | Tragweite |
 |---|---|---|---|

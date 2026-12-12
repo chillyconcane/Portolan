@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ebrodelta.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,8 @@ Nordostwärts setzender Küstenstrom, Seegang bei Levante, Wellenbrecher und Bar
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Das Delta des Ebro wächst nach der Vorlage an seiner Südost- und Nordostseite weiter ins Meer. Aus Schwemmsand entstehen zuerst Bänke und kleine Inseln, die später mit dem Land verwachsen; so sind die Buchten Els Alfacs im S und El Fangar im N entstanden. Die Mündung des Ebro hat eine flache Barre mit wandernden Bänken und ist nur für Fahrzeuge mit geringem Tiefgang und Ortskenntnis befahrbar. Die Tiefen vor dem Delta ändern sich; die Seekarte ist hier besonders kritisch zu lesen.
-
-### Quellen
-
-- NGA, Pub. 131 (2011), 3.1, Tides—Currents; Alicante, Tarragona und Barcelona, Tides—Currents und Winds—Weather; 3.28 (Ebrodelta) (Sektor 3).
+Das Delta des Ebro wächst nach den NGA-Unterlagen an seiner Südost- und Nordostseite weiter ins Meer. Aus Schwemmsand entstehen zuerst Bänke und kleine Inseln, die später mit dem Land verwachsen; so sind die Buchten Els Alfacs im S und El Fangar im N entstanden. Die Mündung des Ebro hat eine flache Barre mit wandernden Bänken und ist nur für Fahrzeuge mit geringem Tiefgang und Ortskenntnis befahrbar. Die Tiefen vor dem Delta ändern sich; die Seekarte ist hier besonders kritisch zu lesen.

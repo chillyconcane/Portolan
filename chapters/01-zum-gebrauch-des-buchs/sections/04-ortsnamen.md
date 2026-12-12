@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ortsnamen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Ang
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-In Katalonien und in der Region Valencia sind Katalanisch bzw. Valencianisch neben Spanisch Amtssprachen; viele Orte führen amtlich die katalanische Form (Roses, Palamós, Vinaròs, Xàbia). Die Vorlage verwendet durchgehend die spanischen Namen (Rosas, Palamos, Vinaroz, Javea). Das Buch nennt den heute amtlichen Namen mit diakritischen Zeichen und beim ersten Auftreten die andere Form in Klammern. Im Zweifel gilt die Schreibweise der benutzten Seekarte.
+In Katalonien und in der Region Valencia sind Katalanisch bzw. Valencianisch neben Spanisch Amtssprachen; viele Orte führen amtlich die katalanische Form (Roses, Palamós, Vinaròs, Xàbia). Die NGA-Unterlagen verwendet durchgehend die spanischen Namen (Rosas, Palamos, Vinaroz, Javea). Das Buch nennt den heute amtlichen Namen mit diakritischen Zeichen und beim ersten Auftreten die andere Form in Klammern. Im Zweifel gilt die Schreibweise der benutzten Seekarte.
