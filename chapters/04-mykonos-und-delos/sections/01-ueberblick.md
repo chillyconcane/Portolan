@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mykonos: westliche Hafenräume.
 
 ## Kurzbeschreibung
 
-Mykonos: westliche Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Mykonos: westliche Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die NGA beschreibt Mykonos-Stadt mit kleinem Hafen, 4–7 m am Kleinfahrzeugkai und tieferen Fährliegeplätzen. Tourlos nördlich ist West und Südwest ausgesetzt, bietet im Sommer aber Schutz vor Nordost. Die dortige Baumeldung von 1996 ist ausdrücklich historisch und kein heutiger Hafenplan. Korfos südlich der Stadt ist nach Norden offen und besitzt 22–24 m festen Sand; eine Kraftwerksleitung reicht in die Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 14.31–14.32, S. 230]
+Die NGA beschreibt Mykonos-Stadt mit kleinem Hafen, 4–7 m am Kleinfahrzeugkai und tieferen Fährliegeplätzen. Tourlos nördlich ist West und Südwest ausgesetzt, bietet im Sommer aber Schutz vor Nordost. Die dortige Baumeldung von 1996 ist ausdrücklich historisch und kein heutiger Hafenplan. Korfos südlich der Stadt ist nach Norden offen und besitzt 22–24 m festen Sand; eine Kraftwerksleitung reicht in die Bucht.

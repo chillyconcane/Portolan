@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Syros und Ermoupolis.
 
 ## Kurzbeschreibung
 
-Syros und Ermoupolis nach der Originalquelle und den genannten Ergänzungsquellen.
+Syros und Ermoupolis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ermoupolis steigt an der Ostküste in zwei mit weißen Häusern besetzten Hügeln auf, beide von Kirchen gekrönt. Der Hafen liegt hinter zwei Wellenbrechern; im Quellenstand nennt die NGA an der Nordseite 5,5–9,1 m. Südlich prägen Werften, Werkstätten und Tanks das Hafenbild. Der Zugang führt südwestlich oder nördlich von Didimi, dessen Umgebung weitere Inselchen, Riffe und Unterwasserhindernisse besitzt. [@src-nga-pub132-2020-stand2024, Abschn. 14.27–14.29, S. 228–229]
+Ermoupolis steigt an der Ostküste in zwei mit weißen Häusern besetzten Hügeln auf, beide von Kirchen gekrönt. Der Hafen liegt hinter zwei Wellenbrechern; im Quellenstand nennt die NGA an der Nordseite 5,5–9,1 m. Südlich prägen Werften, Werkstätten und Tanks das Hafenbild. Der Zugang führt südwestlich oder nördlich von Didimi, dessen Umgebung weitere Inselchen, Riffe und Unterwasserhindernisse besitzt.

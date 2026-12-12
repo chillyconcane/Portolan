@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Panormos und Disvato.
 
 ## Kurzbeschreibung
 
-Panormos und Disvato nach der Originalquelle und den genannten Ergänzungsquellen.
+Panormos und Disvato.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Panormos an der Nordseite bietet ortskundigen kleinen Fahrzeugen Schutz am Westufer. Planitis am Zugang ist durch einen schmalen Hals mit Tinos verbunden. Die Disvato-Straße zwischen Tinos und Andros ist in der Mitte tief und frei; bei Nordwind setzt der Strom südwestlich. Die NGA nennt sie für schwach motorisierte nordwestwärts fahrende Fahrzeuge als günstigere Alternative zur stärker durchströmten Kafireas-Straße. Ufernah stehen jedoch Inselchen und Felsen vor. [@src-nga-pub132-2020-stand2024, Abschn. 14.34, S. 230–231]
+Panormos an der Nordseite bietet ortskundigen kleinen Fahrzeugen Schutz am Westufer. Planitis am Zugang ist durch einen schmalen Hals mit Tinos verbunden. Die Disvato-Straße zwischen Tinos und Andros ist in der Mitte tief und frei; bei Nordwind setzt der Strom südwestlich. Die NGA nennt sie für schwach motorisierte nordwestwärts fahrende Fahrzeuge als günstigere Alternative zur stärker durchströmten Kafireas-Straße. Ufernah stehen jedoch Inselchen und Felsen vor.
