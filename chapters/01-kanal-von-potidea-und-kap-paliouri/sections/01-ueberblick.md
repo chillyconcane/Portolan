@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Potidea-Kanal und Kassandra.
 
 ## Kurzbeschreibung
 
-Potidea-Kanal und Kassandra nach der Originalquelle und den genannten Ergänzungsquellen.
+Potidea-Kanal und Kassandra.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Potidea-Kanal durchschneidet den Isthmus am Nordende Kassandras und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Toronäischen Golfs. Die NGA nennt 35 m geringste Breite in Höhe des Wasserspiegels, 2,7 m Baggertiefe und eine Brücke mit 18 m lichter Höhe am Ostende; Versandung ist ausdrücklich vermerkt. Die Passage wird von Fischereifahrzeugen genutzt. Kassandra endet südöstlich am niedrigen Kap Paliouri, dem ein gefährlicher Felsen vorliegt. Ankerplätze an der Halbinsel sind nicht mit der engen Kanaldurchfahrt gleichzusetzen. [@src-nga-pub132-2020-stand2024, Abschn. 17.3–17.4, S. 257]
+Der Potidea-Kanal durchschneidet den Isthmus am Nordende Kassandras und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Toronäischen Golfs. Die NGA nennt 35 m geringste Breite in Höhe des Wasserspiegels, 2,7 m Baggertiefe und eine Brücke mit 18 m lichter Höhe am Ostende; Versandung ist ausdrücklich vermerkt. Die Passage wird von Fischereifahrzeugen genutzt. Kassandra endet südöstlich am niedrigen Kap Paliouri, dem ein gefährlicher Felsen vorliegt. Ankerplätze an der Halbinsel sind nicht mit der engen Kanaldurchfahrt gleichzusetzen.
 
-Dicht südlich der Brücke stehen die Reste einer antiken Mauer, die einst quer über den Isthmus lief. Der Ort Potidea liegt an der Nordseite der östlichen Kanaleinfahrt; rund 2 sm nordöstlich davon liegt nach der NGA ein befeuertes Zielfloß verankert, das man in der Dämmerung lieber vorher kennt als hinterher. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 257; @src-nga-pub132-2020-stand2024, Abschn. 17.8, S. 260]
+Dicht südlich der Brücke stehen die Reste einer antiken Mauer, die einst quer über den Isthmus lief. Der Ort Potidea liegt an der Nordseite der östlichen Kanaleinfahrt; rund 2 sm nordöstlich davon liegt nach der NGA ein befeuertes Zielfloß verankert, das man in der Dämmerung lieber vorher kennt als hinterher.
 
-Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen Kleinfahrzeughafen hinter einer Mole. Der Hafen hört nach dem Quellenstand UKW-Kanal 12 und 19 ab. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 257–258] Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt. [@src-web-eu-grenzuebergangsstellen-2025]
+Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen Kleinfahrzeughafen hinter einer Mole. Der Hafen hört nach dem Quellenstand UKW-Kanal 12 und 19 ab. Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt.

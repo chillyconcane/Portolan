@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Neos Marmaras und Porto Carras.
 
 ## Kurzbeschreibung
 
-Neos Marmaras und Porto Carras nach der Originalquelle und den genannten Ergänzungsquellen.
+Neos Marmaras und Porto Carras.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Neos Marmaras liegt an Sithonias Westseite, 5,2 sm nordnordwestlich von Kap Papadia; die NGA beschreibt einen kleinen Pier, ein auffälliges Schulgebäude am Südende des Orts und eine Ankerreede südwestlich davon. Porto Carras, 1 sm südlich, ist als Yachtbecken genannt, mit einem auffälligen Hotel an der Nordseite der Einfahrt. Eine aktuelle Marinatiefen- oder Ausstattungsangabe enthält der Abschnitt nicht. Südlich im Vorfeld liegen das unbewohnte, 110 m hohe Inselchen Kelifos mit flachem Randsaum, 6,5 sm nordwestlich von Kap Papadia, und die Gruppe Spalathronisia. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]
+Neos Marmaras liegt an Sithonias Westseite, 5,2 sm nordnordwestlich von Kap Papadia; die NGA beschreibt einen kleinen Pier, ein auffälliges Schulgebäude am Südende des Orts und eine Ankerreede südwestlich davon. Porto Carras, 1 sm südlich, ist als Yachtbecken genannt, mit einem auffälligen Hotel an der Nordseite der Einfahrt. Eine aktuelle Marinatiefen- oder Ausstattungsangabe enthält der Abschnitt nicht. Südlich im Vorfeld liegen das unbewohnte, 110 m hohe Inselchen Kelifos mit flachem Randsaum, 6,5 sm nordwestlich von Kap Papadia, und die Gruppe Spalathronisia.
 
-Der Betreiber der Marina gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind nach seiner Angabe auf 5,5 m gebaggert. [@src-web-portocarras-marina-2026]
+Der Betreiber der Marina gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind nach seiner Angabe auf 5,5 m gebaggert.

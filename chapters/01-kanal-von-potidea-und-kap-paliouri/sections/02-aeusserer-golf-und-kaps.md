@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Äußerer Golf und Kaps.
 
 ## Kurzbeschreibung
 
-Äußerer Golf und Kaps nach der Originalquelle und den genannten Ergänzungsquellen.
+Äußerer Golf und Kaps.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Toronäische Golf zwischen Kassandra und Sithonia öffnet sich zwischen Kap Paliouri und Kap Ambelos, 8 sm ostnordöstlich. Er ist meist zu tief zum Ankern; nutzbare Räume liegen eher am Kopf. Das felsengesäumte Kap Soulina vor Afitos, Nea Fokea mit Turm und Schulgebäude sowie das flache nördliche Golfende bilden räumliche Orientierungspunkte. Afitos selbst erkennt man an zwei auffälligen Windmühlen, je eine zu beiden Seiten des Orts; 2,5 sm südsüdöstlich von Kap Soulina wurde 1994 ein auffälliges Hotel gemeldet. Im November beobachtete man am Südeingang des Golfs einen nach Nordosten setzenden Strom von mehr als 1 kn bei leichter Brise aus Ostsüdost. [@src-nga-pub132-2020-stand2024, Abschn. 17.8, S. 260]
+Der Toronäische Golf zwischen Kassandra und Sithonia öffnet sich zwischen Kap Paliouri und Kap Ambelos, 8 sm ostnordöstlich. Er ist meist zu tief zum Ankern; nutzbare Räume liegen eher am Kopf. Das felsengesäumte Kap Soulina vor Afitos, Nea Fokea mit Turm und Schulgebäude sowie das flache nördliche Golfende bilden räumliche Orientierungspunkte. Afitos selbst erkennt man an zwei auffälligen Windmühlen, je eine zu beiden Seiten des Orts; 2,5 sm südsüdöstlich von Kap Soulina wurde 1994 ein auffälliges Hotel gemeldet. Im November beobachtete man am Südeingang des Golfs einen nach Nordosten setzenden Strom von mehr als 1 kn bei leichter Brise aus Ostsüdost.
 
-Kap Kassandra, die Südwestspitze der Halbinsel, ist ein niedriges Vorgebirge, das von weitem wie eine Insel aussieht. Das Feuer steht auf einem 14 m hohen Bauwerk 0,7 sm nordöstlich der Spitze. Bei Wind zwischen Nordwest und Nordost nennt die NGA ostsüdöstlich des Feuers 24 m feinen Sand und Muscheln. Bei ablandigem Wind lässt sich auch rund 1,5 sm nordnordöstlich des Feuers auf 22 m Schlick ankern; der Grund ist dort uneben, und die Tiefen nehmen zur Küste rasch ab. Kap Pirgos mit seinem Turm, 9 sm nordnordwestlich von Kap Kassandra, hat unreinen Grund vor sich. [@src-nga-pub132-2020-stand2024, Abschn. 17.3, S. 257]
+Kap Kassandra, die Südwestspitze der Halbinsel, ist ein niedriges Vorgebirge, das von weitem wie eine Insel aussieht. Das Feuer steht auf einem 14 m hohen Bauwerk 0,7 sm nordöstlich der Spitze. Bei Wind zwischen Nordwest und Nordost nennt die NGA ostsüdöstlich des Feuers 24 m feinen Sand und Muscheln. Bei ablandigem Wind lässt sich auch rund 1,5 sm nordnordöstlich des Feuers auf 22 m Schlick ankern; der Grund ist dort uneben, und die Tiefen nehmen zur Küste rasch ab. Kap Pirgos mit seinem Turm, 9 sm nordnordwestlich von Kap Kassandra, hat unreinen Grund vor sich.
 
-Die Feuerliste in der Ausgabe 2025 führt das Feuer von Kap Kassandra mit der Kennung Fl.(2)W. 15s auf einem 18,3 m hohen Bauwerk; die NGA nennt 14 m. [@src-nga-pub113-2025, Nr. 16640, S. 259]
+Die Feuerliste in der Ausgabe 2025 führt das Feuer von Kap Kassandra mit der Kennung Fl.(2)W. 15s auf einem 18,3 m hohen Bauwerk; die NGA nennt 14 m.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

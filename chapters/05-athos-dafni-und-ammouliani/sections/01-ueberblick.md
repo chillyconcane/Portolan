@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Athos und Dafni.
 
 ## Kurzbeschreibung
 
-Athos und Dafni nach der Originalquelle und den genannten Ergänzungsquellen.
+Athos und Dafni.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der 2.033 m hohe Athos steht als isolierter weißer Kalkkegel nahe dem südöstlichen Halbinselende. Schwere Fallböen treten entlang der südöstlichen Küste auf. Die Halbinsel ist größtenteils gebirgig, dicht bewaldet und von Schluchten durchzogen. Dafni an der südwestlichen Küstenseite, 7,2 sm nordwestlich des befeuerten Kaps Pinnes, besitzt einen kleinen Pier und dient der Anlandung von Besuchern der Klostergemeinschaft. Die NGA schildert damit die Funktion des Hafens, ohne allgemeine Besuchs-, Anlande- oder Aufenthaltsrechte zu begründen. [@src-nga-pub132-2020-stand2024, Abschn. 17.10–17.11, S. 260]
+Der 2.033 m hohe Athos steht als isolierter weißer Kalkkegel nahe dem südöstlichen Halbinselende. Schwere Fallböen treten entlang der südöstlichen Küste auf. Die Halbinsel ist größtenteils gebirgig, dicht bewaldet und von Schluchten durchzogen. Dafni an der südwestlichen Küstenseite, 7,2 sm nordwestlich des befeuerten Kaps Pinnes, besitzt einen kleinen Pier und dient der Anlandung von Besuchern der Klostergemeinschaft. Die NGA schildert damit die Funktion des Hafens, ohne allgemeine Besuchs-, Anlande- oder Aufenthaltsrechte zu begründen.
 
-Kap Akrathos, die Südostspitze der Halbinsel, ist befeuert, ein kleines Inselchen liegt davor, und 2,1 sm nordnordwestlich steht ein auffälliger Turm an der Küste. Rund 1,5 sm vor dem Kap wurde ein südwestlich setzender Strom von etwa 1,5 kn beobachtet. Kap Chalkias, 11 sm nordwestlich, trägt eine kleine Kapelle. Viele Klöster an dieser Küste wirken aus der Ferne wie kleine Städte; vor einigen findet ein kleines Fahrzeug mit Ortskenntnis vorübergehend Ankerplatz. [@src-nga-pub132-2020-stand2024, Abschn. 17.12, S. 261]
+Kap Akrathos, die Südostspitze der Halbinsel, ist befeuert, ein kleines Inselchen liegt davor, und 2,1 sm nordnordwestlich steht ein auffälliger Turm an der Küste. Rund 1,5 sm vor dem Kap wurde ein südwestlich setzender Strom von etwa 1,5 kn beobachtet. Kap Chalkias, 11 sm nordwestlich, trägt eine kleine Kapelle. Viele Klöster an dieser Küste wirken aus der Ferne wie kleine Städte; vor einigen findet ein kleines Fahrzeug mit Ortskenntnis vorübergehend Ankerplatz.
 
-Betreten und übernachten dürfen auf der Halbinsel nur Männer, und nur mit einer schriftlichen Erlaubnis, dem Diamonitirion, das das Pilgerbüro des Athos in begrenzter Zahl ausstellt. Frauen ist das Betreten nach dem Avaton verboten; ein Verstoß ist strafbar. Ihnen bleibt die Fahrt entlang der Küste: Die Ausflugsboote aus Ouranoupoli zeigen die Klöster aus mindestens 500 m Abstand. Der Zugang führt ausschließlich über See, vor allem von Ouranoupoli oder Ierissos nach Dafni oder zu den Klosteranlegern. [@src-web-visitgreece-athos-2026]
+Betreten und übernachten dürfen auf der Halbinsel nur Männer, und nur mit einer schriftlichen Erlaubnis, dem Diamonitirion, das das Pilgerbüro des Athos in begrenzter Zahl ausstellt. Frauen ist das Betreten nach dem Avaton verboten; ein Verstoß ist strafbar. Ihnen bleibt die Fahrt entlang der Küste: Die Ausflugsboote aus Ouranoupoli zeigen die Klöster aus mindestens 500 m Abstand. Der Zugang führt ausschließlich über See, vor allem von Ouranoupoli oder Ierissos nach Dafni oder zu den Klosteranlegern.
 
-Der Abstand von 500 m gilt nicht nur für Frauen: Kein Fahrzeug darf sich den Küsten der Halbinsel auf weniger als 500 m nähern, gleich ob zur Durchfahrt, Besichtigung, zum Ankern oder Fischen. So bestimmt es die Besondere Hafenordnung des Athos Nr. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019); ausgenommen sind nur die dort genannten Fahrzeuge, und das Mindestbußgeld beträgt 200 € [@src-web-lim-ierissou-athos-2019]. Für Yachten gilt dieser Abstand auch vor den Klöstern. Dafni und Ivira stehen zwar in der Liste der Grenzübergangsstellen der EU [@src-web-eu-grenzuebergangsstellen-2025]; ein Recht für Yachten, dort einzulaufen, folgt daraus nicht.
+Der Abstand von 500 m gilt nicht nur für Frauen: Kein Fahrzeug darf sich den Küsten der Halbinsel auf weniger als 500 m nähern, gleich ob zur Durchfahrt, Besichtigung, zum Ankern oder Fischen. So bestimmt es die Besondere Hafenordnung des Athos Nr. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019); ausgenommen sind nur die dort genannten Fahrzeuge, und das Mindestbußgeld beträgt 200 €. Für Yachten gilt dieser Abstand auch vor den Klöstern. Dafni und Ivira stehen zwar in der Liste der Grenzübergangsstellen der EU; ein Recht für Yachten, dort einzulaufen, folgt daraus nicht.
 
-Der Seeraum östlich und südlich der Halbinsel ist als Natura-2000-Gebiet nach der Vogelschutzrichtlinie ausgewiesen (GR1270016, rund 171 km², vollständig Meeresfläche). [@src-web-eea-natura-gr1270016]
+Der Seeraum östlich und südlich der Halbinsel ist als Natura-2000-Gebiet nach der Vogelschutzrichtlinie ausgewiesen (GR1270016, rund 171 km², vollständig Meeresfläche).

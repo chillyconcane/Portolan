@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sykia und Adolo.
 
 ## Kurzbeschreibung
 
-Sykia und Adolo nach der Originalquelle und den genannten Ergänzungsquellen.
+Sykia und Adolo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kap Psevdokavos, der südwestliche Eingangspunkt des Singitischen Golfs, 2,7 sm westnordwestlich von Kap Ambelos, trägt ein Feuer und hat unreinen Grund vor sich. [@src-nga-pub132-2020-stand2024, Abschn. 17.10, S. 260]
+Kap Psevdokavos, der südwestliche Eingangspunkt des Singitischen Golfs, 2,7 sm westnordwestlich von Kap Ambelos, trägt ein Feuer und hat unreinen Grund vor sich.
 
-Kap Adolo, 5,5 sm nordnordöstlich davon, ist ebenfalls befeuert; gefährliches Felsriff reicht bis 1,5 sm südöstlich vom Kap. Die Sykia-Bucht zwischen Adolo und dem 1 sm nordnordwestlich gelegenen Kap Sykia, dem ein Inselchen und mehrere Felsen vorliegen, bietet Schutz für kleinere Fahrzeuge. Im tiefen, freien Fahrwasser nennt die NGA rund 0,6 sm Breite, in der Buchtmitte 30 m und zum Kopf 9–18 m. Den günstigeren kleinen Ankerraum legt sie in die Südwestecke. Ein auffälliges weißes Haus 0,5 sm westlich von Kap Sykia und zwei Windmühlen am Strand des Buchtkopfs sind als Landmarken genannt. [@src-nga-pub132-2020-stand2024, Abschn. 17.10, S. 260]
+Kap Adolo, 5,5 sm nordnordöstlich davon, ist ebenfalls befeuert; gefährliches Felsriff reicht bis 1,5 sm südöstlich vom Kap. Die Sykia-Bucht zwischen Adolo und dem 1 sm nordnordwestlich gelegenen Kap Sykia, dem ein Inselchen und mehrere Felsen vorliegen, bietet Schutz für kleinere Fahrzeuge. Im tiefen, freien Fahrwasser nennt die NGA rund 0,6 sm Breite, in der Buchtmitte 30 m und zum Kopf 9–18 m. Den günstigeren kleinen Ankerraum legt sie in die Südwestecke. Ein auffälliges weißes Haus 0,5 sm westlich von Kap Sykia und zwei Windmühlen am Strand des Buchtkopfs sind als Landmarken genannt.

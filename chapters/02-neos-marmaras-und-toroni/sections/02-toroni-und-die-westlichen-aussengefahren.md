@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Toroni und die westlichen Außengefahren.
 
 ## Kurzbeschreibung
 
-Toroni und die westlichen Außengefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Toroni und die westlichen Außengefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Toronis kleiner Einschnitt liegt östlich des Kaps Papadia und bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum. Ein kleines befeuertes Inselchen steht unmittelbar vor dem Kap; die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers bis zu 0,5 sm vor der Küste. Weiter nördlich am Kap Kastro, 13 sm nordnordwestlich von Kap Papadia, reicht eine Bank rund 1,2 sm nach Südsüdwesten; an deren äußerem Ende liegt eine flache felsige Stelle, die weiten Abstand erfordert. Die großen Tiefen der Golfmitte dürfen daher nicht auf die Küstenpassagen übertragen werden. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]
+Toronis kleiner Einschnitt liegt östlich des Kaps Papadia und bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum. Ein kleines befeuertes Inselchen steht unmittelbar vor dem Kap; die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers bis zu 0,5 sm vor der Küste. Weiter nördlich am Kap Kastro, 13 sm nordnordwestlich von Kap Papadia, reicht eine Bank rund 1,2 sm nach Südsüdwesten; an deren äußerem Ende liegt eine flache felsige Stelle, die weiten Abstand erfordert. Die großen Tiefen der Golfmitte dürfen daher nicht auf die Küstenpassagen übertragen werden.
 
-Am Kopf des Golfs liegt das Erzterminal Skala Gerakini mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier. Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern; 1,5 sm nordwestlich davon lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Der Hafen hört nach dem Quellenstand UKW-Kanal 7 und 12 ab. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]
+Am Kopf des Golfs liegt das Erzterminal Skala Gerakini mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier. Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern; 1,5 sm nordwestlich davon lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Der Hafen hört nach dem Quellenstand UKW-Kanal 7 und 12 ab.

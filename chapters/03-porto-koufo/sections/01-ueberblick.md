@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Koufo als Naturhafen.
 
 ## Kurzbeschreibung
 
-Porto Koufo als Naturhafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Koufo als Naturhafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Porto Koufo liegt an der Ostseite des Eingangs zum Toronäischen Golf. Hohe, markante Ufer begrenzen die Einfahrt; der Ort Koufos liegt an der Nordostseite des inneren Beckens. Die NGA bezeichnet die kleine Bucht als gegen alle Windrichtungen geschützt und nennt vor allem Fischereiverkehr. Sie liefert in diesem Abschnitt jedoch weder einen vollständigen Tiefenplan noch präzise Ankerstellen. Die Aussage zum natürlichen Schutz ist deshalb von heutigen Liegeflächen und inneren Hindernissen zu trennen. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]
+Porto Koufo liegt an der Ostseite des Eingangs zum Toronäischen Golf. Hohe, markante Ufer begrenzen die Einfahrt; der Ort Koufos liegt an der Nordostseite des inneren Beckens. Die NGA bezeichnet die kleine Bucht als gegen alle Windrichtungen geschützt und nennt vor allem Fischereiverkehr. Sie liefert in diesem Abschnitt jedoch weder einen vollständigen Tiefenplan noch präzise Ankerstellen. Die Aussage zum natürlichen Schutz ist deshalb von heutigen Liegeflächen und inneren Hindernissen zu trennen.

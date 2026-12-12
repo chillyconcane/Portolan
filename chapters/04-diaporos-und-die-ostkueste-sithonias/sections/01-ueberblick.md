@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Diaporos und die nördlichen Buchten.
 
 ## Kurzbeschreibung
 
-Diaporos und die nördlichen Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Diaporos und die nördlichen Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Diaporos liegt als größere bewaldete Insel dicht vor Sithonias Ostküste, umgeben von weiteren Inselchen und Felsen. Mesopanagia südöstlich davon bietet nach der NGA ortskundigen kleinen Fahrzeugen Ankerraum auf 7–16 m. Dimitri nordwestlich der Insel wird zwischen zwei kleinen Inselchen erreicht und dient ebenfalls als Schutzraum mit Ortskenntnis. Die Quelle beschreibt einzelne geschützte Einschnitte, keine durchgehend freie Durchfahrt zwischen allen Inseln. [@src-nga-pub132-2020-stand2024, Abschn. 17.11, S. 260]
+Diaporos liegt als größere bewaldete Insel dicht vor Sithonias Ostküste, umgeben von weiteren Inselchen und Felsen. Mesopanagia südöstlich davon bietet nach der NGA ortskundigen kleinen Fahrzeugen Ankerraum auf 7–16 m. Dimitri nordwestlich der Insel wird zwischen zwei kleinen Inselchen erreicht und dient ebenfalls als Schutzraum mit Ortskenntnis. Die Quelle beschreibt einzelne geschützte Einschnitte, keine durchgehend freie Durchfahrt zwischen allen Inseln.
 
-Am Kopf des Golfs steigt Kap Arkouda steil auf 180 m an und ist von weitem gut auszumachen. [@src-nga-pub132-2020-stand2024, Abschn. 17.11, S. 260]
+Am Kopf des Golfs steigt Kap Arkouda steil auf 180 m an und ist von weitem gut auszumachen.

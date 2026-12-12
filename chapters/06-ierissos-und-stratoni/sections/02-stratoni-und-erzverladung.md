@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Stratoni und Erzverladung.
 
 ## Kurzbeschreibung
 
-Stratoni und Erzverladung nach der Originalquelle und den genannten Ergänzungsquellen.
+Stratoni und Erzverladung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Stratoni liegt im Nordwesten des Golfs vor einem Erzterminal. Förderanlage, Öfen und zahlreiche Häuser kennzeichnen den Ort. Ein T-Pier besitzt im Quellenstand eine nutzbare Tiefgangsgrenze von 4,6 m; Schiffe bis 18.000 tdw liegen an einem gesonderten Ladesockel mit mehreren Festmachetonnen nahe dem Ende der Förderanlage. Im Vorfeld liegt ein versunkener Damm mit mindestens 14 m Wasser darüber. Die Industrieanlagen sind kein frei nutzbarer Yachthafen: Die Lotsenpflicht gilt, und Lotsen im Dienst der Bergbaugesellschaft helfen beim Festmachen. [@src-nga-pub132-2020-stand2024, Abschn. 17.14, S. 261]
+Stratoni liegt im Nordwesten des Golfs vor einem Erzterminal. Förderanlage, Öfen und zahlreiche Häuser kennzeichnen den Ort. Ein T-Pier besitzt im Quellenstand eine nutzbare Tiefgangsgrenze von 4,6 m; Schiffe bis 18.000 tdw liegen an einem gesonderten Ladesockel mit mehreren Festmachetonnen nahe dem Ende der Förderanlage. Im Vorfeld liegt ein versunkener Damm mit mindestens 14 m Wasser darüber. Die Industrieanlagen sind kein frei nutzbarer Yachthafen: Die Lotsenpflicht gilt, und Lotsen im Dienst der Bergbaugesellschaft helfen beim Festmachen.

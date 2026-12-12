@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ammouliani und Provlakas.
 
 ## Kurzbeschreibung
 
-Ammouliani und Provlakas nach der Originalquelle und den genannten Ergänzungsquellen.
+Ammouliani und Provlakas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ammouliani liegt im nordöstlichen Singitischen Golf, eine kahle, 100 m hohe Insel. Zwischen ihrem Südostende und dem Festland stehen kleinere Inseln und Felsen. Provlakas erstreckt sich zwischen der Nordseite der Insel und dem Isthmus der Athos-Halbinsel; für größere Fahrzeuge nennt die NGA Ankertiefen über 40 m. Unterwasserkabel queren die Bucht von Ammoulianis Nordseite, dort gehört der Anker nicht hin. [@src-nga-pub132-2020-stand2024, Abschn. 17.11, S. 260–261]
+Ammouliani liegt im nordöstlichen Singitischen Golf, eine kahle, 100 m hohe Insel. Zwischen ihrem Südostende und dem Festland stehen kleinere Inseln und Felsen. Provlakas erstreckt sich zwischen der Nordseite der Insel und dem Isthmus der Athos-Halbinsel; für größere Fahrzeuge nennt die NGA Ankertiefen über 40 m. Unterwasserkabel queren die Bucht von Ammoulianis Nordseite, dort gehört der Anker nicht hin.
 
-Auf der äußeren Nordostküste des Athos liegt Kap Arapis, 129 m hoch, mit den beiden Stiliaria-Inseln davor; die nördliche, 0,3 sm nördlich des Kaps, ist befeuert. Der enge Weg zwischen den Inseln und dem Kap ist unrein. [@src-nga-pub132-2020-stand2024, Abschn. 17.12, S. 261]
+Auf der äußeren Nordostküste des Athos liegt Kap Arapis, 129 m hoch, mit den beiden Stiliaria-Inseln davor; die nördliche, 0,3 sm nördlich des Kaps, ist befeuert. Der enge Weg zwischen den Inseln und dem Kap ist unrein.
 
-Ouranoupoli hat ein eigenes Hafenamt der Küstenwache (Limeniko Tmima Ouranoupolis). [@src-web-hcg-limenikes-arxes-2026]
+Ouranoupoli hat ein eigenes Hafenamt der Küstenwache (Limeniko Tmima Ouranoupolis).
