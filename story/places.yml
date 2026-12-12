@@ -1,0 +1,41 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-pollenca
+  name: "Pollença"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.8792
+    lon: 3.0157
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-formentor-als-landmarke
+  name: "Formentor als Landmarke"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-bucht-von-pollenca
+  name: "Bucht von Pollença"
+  kind: "Bucht"
+  sections:
+  - sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+- id: pl-alcudia
+  name: "Alcúdia"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.8532
+    lon: 3.1213
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kuestenmerkmale
+  name: "Küstenmerkmale"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
