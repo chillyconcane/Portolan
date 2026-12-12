@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Favàritx und die Ostküste.
 
 ## Kurzbeschreibung
 
-Favàritx und die Ostküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Favàritx und die Ostküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap de Favàritx ist niedrig und kann aus der Ferne wie drei kleine Inseln erscheinen. Südlich folgt die küstennahe Illa d’en Colom. Weiter südlich liegt die hohe Halbinsel La Mola mit klippiger Nord- und Südseite; ihre Ostspitze Punta del Espero trägt nach der NGA ein Leuchtfeuer. Vor Punta de Fora und Punta de Sant Carles begrenzen felsige Bänke die Annäherung an die Einfahrt von Maó. [@src-nga-pub131-2025, Abschn. 4.34, S. 92]
+Cap de Favàritx ist niedrig und kann aus der Ferne wie drei kleine Inseln erscheinen. Südlich folgt die küstennahe Illa d’en Colom. Weiter südlich liegt die hohe Halbinsel La Mola mit klippiger Nord- und Südseite; ihre Ostspitze Punta del Espero trägt nach der NGA ein Leuchtfeuer. Vor Punta de Fora und Punta de Sant Carles begrenzen felsige Bänke die Annäherung an die Einfahrt von Maó.

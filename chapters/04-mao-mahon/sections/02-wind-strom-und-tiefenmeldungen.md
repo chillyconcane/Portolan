@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Strom und Tiefenmeldungen.
 
 ## Kurzbeschreibung
 
-Wind, Strom und Tiefenmeldungen nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Strom und Tiefenmeldungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nordwind kann auch im Sommer beträchtliche Dünung vor der Einfahrt verursachen. Winde aus Südost über Süd bis Südwest können die Sicht stark vermindern. Nord- und Nordostwind fördern nach NGA einen südwestsetzenden Strom vor der Einfahrt, der sich bei Südwestwind umkehren kann. Der Wasserstand im Hafen wird trotz geringer astronomischer Tide vom Wind beeinflusst. Besonders zu beachten ist die pauschale NGA-Warnung, Tiefen seien im Hafen allgemein bis zu 2 m geringer als kartiert. Die Meldung wird als Quellenstand Juli 2025 geführt; aktuelle Peilungen und Hafenvorgaben müssen sie klären. [@src-nga-pub131-2025, Abschn. 4.35, S. 92–93]
+Nordwind kann auch im Sommer beträchtliche Dünung vor der Einfahrt verursachen. Winde aus Südost über Süd bis Südwest können die Sicht stark vermindern. Nord- und Nordostwind fördern nach NGA einen südwestsetzenden Strom vor der Einfahrt, der sich bei Südwestwind umkehren kann. Der Wasserstand im Hafen wird trotz geringer astronomischer Tide vom Wind beeinflusst. Besonders zu beachten ist die pauschale NGA-Warnung, Tiefen seien im Hafen allgemein bis zu 2 m geringer als kartiert. Die Meldung wird als Quellenstand Juli 2025 geführt; aktuelle Peilungen und Hafenvorgaben müssen sie klären.

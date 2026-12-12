@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Addaia.
 
 ## Kurzbeschreibung
 
-Addaia nach der Originalquelle und den genannten Ergänzungsquellen.
+Addaia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cala d’Addaia ist ein schmaler, tief einschneidender Meeresarm. Inselchen und über Wasser liegende Felsen säumen die Einfahrt. Ein auffälliger Turm steht am westlichen Ufer, weiter innen liegt auf derselben Seite ein Yachthafen. Die Übersicht der NGA beschreibt die Gliederung, enthält aber keine hinreichende Fahrwasserbeschreibung für eine eigenständige Einsteuerung. Verlauf, aktuelle Betonnung, nutzbare Tiefen und Liegeplatzzuteilung bleiben mit amtlicher Karte und Hafen zu prüfen. [@src-nga-pub131-2025, Abschn. 4.34, S. 92]
+Cala d’Addaia ist ein schmaler, tief einschneidender Meeresarm. Inselchen und über Wasser liegende Felsen säumen die Einfahrt. Ein auffälliger Turm steht am westlichen Ufer, weiter innen liegt auf derselben Seite ein Yachthafen. Die Übersicht der NGA beschreibt die Gliederung, enthält aber keine hinreichende Fahrwasserbeschreibung für eine eigenständige Einsteuerung. Verlauf, aktuelle Betonnung, nutzbare Tiefen und Liegeplatzzuteilung bleiben mit amtlicher Karte und Hafen zu prüfen.

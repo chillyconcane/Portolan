@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Freu de Menorca.
 
 ## Kurzbeschreibung
 
-Freu de Menorca nach der Originalquelle und den genannten Ergänzungsquellen.
+Freu de Menorca.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Wasserraum zwischen Menorca und Mallorca ist nach NGA rund 20 sm breit. Bei Nordwind baut sich dort sehr schwere See auf. Die weitgehende Freiheit von ausgedehnten Außenriffen entlang Menorcas hebt diese Wetterexposition nicht auf. Die Quelle liefert für die einzelnen Südküstenbuchten keine detaillierten Ankerbeschreibungen; geeignete Liegeplätze dürfen daraus nicht ergänzt werden. [@src-nga-pub131-2025, Abschn. 4.30, 4.36, S. 91, 93]
+Der Wasserraum zwischen Menorca und Mallorca ist nach NGA rund 20 sm breit. Bei Nordwind baut sich dort sehr schwere See auf. Die weitgehende Freiheit von ausgedehnten Außenriffen entlang Menorcas hebt diese Wetterexposition nicht auf. Die Quelle liefert für die einzelnen Südküstenbuchten keine detaillierten Ankerbeschreibungen; geeignete Liegeplätze dürfen daraus nicht ergänzt werden.

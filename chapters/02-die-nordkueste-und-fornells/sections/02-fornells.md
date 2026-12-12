@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fornells.
 
 ## Kurzbeschreibung
 
-Fornells nach der Originalquelle und den genannten Ergänzungsquellen.
+Fornells.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Fornells ist ein schmaler, nahezu landumschlossener Naturhafen. Ein auffälliger Turm steht an der westlichen Eingangshalbinsel, ein Inselchen unmittelbar davor. Das Fischerdorf liegt im Nordwesten, eine Marina im Südwesten. Sargantana mit einer Kastellruine liegt weiter innen. Die NGA beschreibt guten Halt auf Schlamm und Seegras, betont jedoch den begrenzten Schwojraum: Für ein Schiff über 100 m Länge reicht der Raum in Wassertiefen über 8 m nicht aus. Diese Begrenzung ist keine Aussage über freie Yachtankerflächen im heutigen Hafen. [@src-nga-pub131-2025, Abschn. 4.33, S. 92]
+Fornells ist ein schmaler, nahezu landumschlossener Naturhafen. Ein auffälliger Turm steht an der westlichen Eingangshalbinsel, ein Inselchen unmittelbar davor. Das Fischerdorf liegt im Nordwesten, eine Marina im Südwesten. Sargantana mit einer Kastellruine liegt weiter innen. Die NGA beschreibt guten Halt auf Schlamm und Seegras, betont jedoch den begrenzten Schwojraum: Für ein Schiff über 100 m Länge reicht der Raum in Wassertiefen über 8 m nicht aus. Diese Begrenzung ist keine Aussage über freie Yachtankerflächen im heutigen Hafen.

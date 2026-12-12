@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cavalleria und die Nordküste.
 
 ## Kurzbeschreibung
 
-Cavalleria und die Nordküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Cavalleria und die Nordküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap de Cavalleria ist das Ende einer nach Norden vorspringenden Halbinsel. Von Osten und Westen kann das hohe Kap wie eine Insel erscheinen. Westlich liegen die Bledes dicht vor der Küste. Die Bucht von Tirant öffnet sich zwischen Cavalleria und der Halbinsel westlich Fornells. Die NGA nennt bei ablandigem Wind küstennahe Plätze für kleine ortskundige Fahrzeuge; bei Wind zwischen Nord und Ost läuft sehr schwere See ein. [@src-nga-pub131-2025, Abschn. 4.32, S. 92]
+Cap de Cavalleria ist das Ende einer nach Norden vorspringenden Halbinsel. Von Osten und Westen kann das hohe Kap wie eine Insel erscheinen. Westlich liegen die Bledes dicht vor der Küste. Die Bucht von Tirant öffnet sich zwischen Cavalleria und der Halbinsel westlich Fornells. Die NGA nennt bei ablandigem Wind küstennahe Plätze für kleine ortskundige Fahrzeuge; bei Wind zwischen Nord und Ost läuft sehr schwere See ein.

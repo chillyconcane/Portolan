@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Illa de l’Aire und die Südküste.
 
 ## Kurzbeschreibung
 
-Illa de l’Aire und die Südküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Illa de l’Aire und die Südküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Punta Mabres bildet die Südostspitze Menorcas. Südöstlich liegt die Illa de l’Aire, nordwestlich flach, südöstlich steil und klippig. Die NGA nennt die Passage zum Festland nur für ortskundige Fahrzeuge und beschreibt einen damaligen Tiefgang bis 6,5 m. Die Südküste bis Cap d’Artrutx ist überwiegend frei von weiter vorgelagerten Gefahren, besitzt jedoch einzelne küstennahe Felsen und Untiefen. Die allgemeine Aussage gilt nicht als Freigabe beliebiger Küstenabstände oder jeder Cala-Einfahrt. [@src-nga-pub131-2025, Abschn. 4.36, S. 93]
+Punta Mabres bildet die Südostspitze Menorcas. Südöstlich liegt die Illa de l’Aire, nordwestlich flach, südöstlich steil und klippig. Die NGA nennt die Passage zum Festland nur für ortskundige Fahrzeuge und beschreibt einen damaligen Tiefgang bis 6,5 m. Die Südküste bis Cap d’Artrutx ist überwiegend frei von weiter vorgelagerten Gefahren, besitzt jedoch einzelne küstennahe Felsen und Untiefen. Die allgemeine Aussage gilt nicht als Freigabe beliebiger Küstenabstände oder jeder Cala-Einfahrt.
