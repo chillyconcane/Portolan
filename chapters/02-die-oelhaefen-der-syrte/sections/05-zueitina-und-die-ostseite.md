@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Zueitina und die Ostseite.
 
 ## Kurzbeschreibung
 
-Zueitina und die Ostseite nach der Originalquelle und den genannten Ergänzungsquellen.
+Zueitina und die Ostseite.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Zwischen Brega und Zueitina reichen Riffe, Felsen und Inselchen bis fast 5 sm vor die Küste. Tre Scogli und die überspülte Trinity Shoal liegen im Ansteuerungsraum des LPG-Terminals. Die NGA beschreibt besondere Lade- und Warteflächen, ein Ankerverbot im gebaggerten Vorbereich und ein Wrack nahe einem Einpunktliegeplatz. Plötzlicher Starkwind und schwere Dünung können im Winter sowohl Ladeplätze als auch Reede unhaltbar machen. Die Richtung Bengasi anschließende Küste besitzt weitere Wracks sowie wind- und strombedingte Landwärtsversetzung. [@src-nga-pub132-2020-stand2024, Abschn. 1.21–1.23, S. 16–17]
+Zwischen Brega und Zueitina reichen Riffe, Felsen und Inselchen bis fast 5 sm vor die Küste. Tre Scogli und die überspülte Trinity Shoal liegen im Ansteuerungsraum des LPG-Terminals. Die NGA beschreibt besondere Lade- und Warteflächen, ein Ankerverbot im gebaggerten Vorbereich und ein Wrack nahe einem Einpunktliegeplatz. Plötzlicher Starkwind und schwere Dünung können im Winter sowohl Ladeplätze als auch Reede unhaltbar machen. Die Richtung Bengasi anschließende Küste besitzt weitere Wracks sowie wind- und strombedingte Landwärtsversetzung.

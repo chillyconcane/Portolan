@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Großer Golf und Witterung.
 
 ## Kurzbeschreibung
 
-Großer Golf und Witterung nach der Originalquelle und den genannten Ergänzungsquellen.
+Großer Golf und Witterung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die Große Syrte, in der NGA Khalij Surt, öffnet sich zwischen Misrata und Bengasi. Nordwest- und Nordostwinde heben häufig schwere Dünung an den Ufern. Der heiße, trockene Ghibli aus Süd bis Südost führt Sand und Staub mit sich und tritt besonders im Frühjahr und Herbst auf. Die Quelle beschreibt saisonal wechselnde Strömungen und im Ostteil eine großräumige Umlaufbewegung. Diese Übersicht ist keine ortsgenaue Stromvorhersage für die gesamte Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 1.14, S. 9–10]
+Die Große Syrte, in der NGA Khalij Surt, öffnet sich zwischen Misrata und Bengasi. Nordwest- und Nordostwinde heben häufig schwere Dünung an den Ufern. Der heiße, trockene Ghibli aus Süd bis Südost führt Sand und Staub mit sich und tritt besonders im Frühjahr und Herbst auf. Die Quelle beschreibt saisonal wechselnde Strömungen und im Ostteil eine großräumige Umlaufbewegung. Diese Übersicht ist keine ortsgenaue Stromvorhersage für die gesamte Bucht.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Länderhinweis vom 04.12.2026.
 
 ## Kurzbeschreibung
 
-Länderhinweis vom 04.12.2026 nach der Originalquelle und den genannten Ergänzungsquellen.
+Länderhinweis vom 04.12.2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Für den hier beschriebenen Syrte-Küstenraum außerhalb der gesondert genannten Städte rät das FCDO im Stand 04.12.2026 von jeder Reise ab. Die historischen Reeden- und Hafentiefen sind keine Aussage zur gegenwärtigen Sicherheit oder Zugänglichkeit. [@src-fcdo-libya-west]
+Für den hier beschriebenen Syrte-Küstenraum außerhalb der gesondert genannten Städte rät das FCDO im Stand 04.12.2026 von jeder Reise ab. Die historischen Reeden- und Hafentiefen sind keine Aussage zur gegenwärtigen Sicherheit oder Zugänglichkeit.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras Lanuf: Hafen und Außenliegeplätze.
 
 ## Kurzbeschreibung
 
-Ras Lanuf: Hafen und Außenliegeplätze nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras Lanuf: Hafen und Außenliegeplätze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Ras Lanuf verbindet einen Wellenbrecherhafen mit getrennten Offshore-Ladeplätzen. Die NGA nennt 15,5 m in der gebaggerten Hafenzufahrt und 11,5 bis 14 m an den inneren Ölkais. Der windbedingte Strom kann bis 3 kn erreichen und noch 12 bis 24 Stunden nach Windende fortbestehen. Zwei getrennte Reeden dienen Innenhafen und Offshore-Terminal; sie besitzen 30 bis 31 m über gut haltendem Sand. Ein ausgedehnter beschränkter Raum ist anderen Fahrzeugen in der Vorlage verschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 1.18, S. 13–14]
+Ras Lanuf verbindet einen Wellenbrecherhafen mit getrennten Offshore-Ladeplätzen. Die NGA nennt 15,5 m in der gebaggerten Hafenzufahrt und 11,5 bis 14 m an den inneren Ölkais. Der windbedingte Strom kann bis 3 kn erreichen und noch 12 bis 24 Stunden nach Windende fortbestehen. Zwei getrennte Reeden dienen Innenhafen und Offshore-Terminal; sie besitzen 30 bis 31 m über gut haltendem Sand. Ein ausgedehnter beschränkter Raum ist anderen Fahrzeugen in den NGA-Unterlagen verschlossen.
