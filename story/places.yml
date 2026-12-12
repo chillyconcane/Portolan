@@ -1,0 +1,79 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-portovenere
+  name: "Portovenere"
+  kind: "Hafen"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.0507
+    lon: 9.8345
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-palmaria
+  name: "Palmaria"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.0424
+    lon: 9.8447
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-spezia
+  name: "La Spezia"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.2384
+    lon: 9.6912
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-lerici
+  name: "Lerici"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.0736
+    lon: 9.9099
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-marina-di-carrara
+  name: "Marina di Carrara"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.0377
+    lon: 10.0455
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ergaenzende-amtliche-einordnung
+  name: "Ergänzende amtliche Einordnung"
+  kind: "Ort"
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+- id: pl-viareggio
+  name: "Viareggio"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.8672
+    lon: 10.2506
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
