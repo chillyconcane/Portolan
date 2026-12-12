@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Fiumicino liegt am nördlichen Kanalarm des Tiber, Fiumara Grande rund 2 sm südlich. Dazwischen liegt die flache Isola Sacra. Lido di Ostia folgt südöstlich der südlichen Mündung. Die NGA warnt vor wechselnden, unregelmäßigen Strömungen und vorgelagerten Flachstellen. Bei vorherrschendem Südwind kann der Abfluss nach Nordnordwest setzen und zeitweise 6–7 kn erreichen. Die deutliche Farbgrenze zwischen trübem Fluss- und blauem Meerwasser ist ein Merkmal, keine verlässliche Fahrwassergrenze. [@src-nga-pub131-2025, Abschn. 13.15, S. 303]
+Fiumicino liegt am nördlichen Kanalarm des Tiber, Fiumara Grande rund 2 sm südlich. Dazwischen liegt die flache Isola Sacra. Lido di Ostia folgt südöstlich der südlichen Mündung. Die NGA warnt vor wechselnden, unregelmäßigen Strömungen und vorgelagerten Flachstellen. Bei vorherrschendem Südwind kann der Abfluss nach Nordnordwest setzen und zeitweise 6–7 kn erreichen. Die deutliche Farbgrenze zwischen trübem Fluss- und blauem Meerwasser ist ein Merkmal, keine verlässliche Fahrwassergrenze.

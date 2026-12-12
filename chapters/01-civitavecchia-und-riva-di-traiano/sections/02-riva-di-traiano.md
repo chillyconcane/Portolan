@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Südöstlich der Stadt liegt beim Torre Marangone ein großer, durch zwei Molen geschützter Yacht- und Freizeithafen. Die NGA beschreibt die Anlage, ohne in dieser Passage die Tiefen einzelner Yachtliegeplätze zu nennen. Vor Capo Linaro liegen Wracks und künstliche Hindernisse gegen Schleppnetzfischerei; die Handelshafentiefen von Civitavecchia gelten nicht für Riva di Traiano. [@src-nga-pub131-2025, Abschn. 13.13, S. 302–303]
+Südöstlich der Stadt liegt beim Torre Marangone ein großer, durch zwei Molen geschützter Yacht- und Freizeithafen. Die NGA beschreibt die Anlage, ohne in dieser Passage die Tiefen einzelner Yachtliegeplätze zu nennen. Vor Capo Linaro liegen Wracks und künstliche Hindernisse gegen Schleppnetzfischerei; die Handelshafentiefen von Civitavecchia gelten nicht für Riva di Traiano.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
