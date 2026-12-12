@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Filicudi und Alicudi.
 
 ## Kurzbeschreibung
 
-Filicudi und Alicudi nach der Originalquelle und den genannten Ergänzungsquellen.
+Filicudi und Alicudi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Alicudi ist ein hoher runder Kegel; seine Westseite ist steil, zerklüftet und unbewohnt, die Ostseite sanfter mit Häusern und Anbauflächen. Filicudi besitzt steile kahle Nord- und Westseiten sowie sanftere Süd- und Osthänge. Die NGA nennt am Pier nahe Capo Graziano 5 m, aber keine geeignete Reede für große Schiffe. Nordwestlich steht der 70 m hohe Felsobelisk La Canna. Der Durchlass zwischen Felsgruppe und Insel ist tief, schafft jedoch keinen geschützten Ankerplatz. Eine Wrackschutzfläche südöstlich Filicudis untersagt Ankern, Fischerei und Unterwasseraktivitäten. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.18, S. 381]
+Alicudi ist ein hoher runder Kegel; seine Westseite ist steil, zerklüftet und unbewohnt, die Ostseite sanfter mit Häusern und Anbauflächen. Filicudi besitzt steile kahle Nord- und Westseiten sowie sanftere Süd- und Osthänge. Die NGA nennt am Pier nahe Capo Graziano 5 m, aber keine geeignete Reede für große Schiffe. Nordwestlich steht der 70 m hohe Felsobelisk La Canna. Der Durchlass zwischen Felsgruppe und Insel ist tief, schafft jedoch keinen geschützten Ankerplatz. Eine Wrackschutzfläche südöstlich Filicudis untersagt Ankern, Fischerei und Unterwasseraktivitäten. Stand Juli 2025.

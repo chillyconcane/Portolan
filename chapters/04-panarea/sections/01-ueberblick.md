@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Panarea und ihre Reeden.
 
 ## Kurzbeschreibung
 
-Panarea und ihre Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Panarea und ihre Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Panareas bewohnte Ostseite liegt bei Punta Peppemaria und San Pietro. Eine kleine Mole dient Fischerei und Fähren; am Kopf nennt die NGA 5 m. Vor dem Ort bestehen offene Reedeplätze: 22–24 m nordöstlich, 8–9 m nahe nördlich und 15–26 m südöstlich über Sand beziehungsweise Sand und Seegras. Die flachen Formiche-Felsen südöstlich Punta Drauto sind fast überspült. Die geringe Entfernung zwischen Inseln und Felsspitzen darf daher nicht als nutzbare freie Durchfahrt verstanden werden. Die Reedeangaben entsprechen Juli 2025 und setzen passende Windrichtung, Tiefe und örtliche Zulassung voraus. [@src-nga-pub131-2025, Abschn. 15.25, S. 384]
+Panareas bewohnte Ostseite liegt bei Punta Peppemaria und San Pietro. Eine kleine Mole dient Fischerei und Fähren; am Kopf nennt die NGA 5 m. Vor dem Ort bestehen offene Reedeplätze: 22–24 m nordöstlich, 8–9 m nahe nördlich und 15–26 m südöstlich über Sand beziehungsweise Sand und Seegras. Die flachen Formiche-Felsen südöstlich Punta Drauto sind fast überspült. Die geringe Entfernung zwischen Inseln und Felsspitzen darf daher nicht als nutzbare freie Durchfahrt verstanden werden. Die Reedeangaben entsprechen Juli 2025 und setzen passende Windrichtung, Tiefe und örtliche Zulassung voraus.
