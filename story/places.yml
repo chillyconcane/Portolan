@@ -8,26 +8,61 @@ places:
   name: "Gümbet"
   kind: "Bucht"
   short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  position:
+    lat: 37.0332
+    lon: 27.4050
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-guembet-bitez-und-guemuesluek]
 - id: pl-bitez
   name: "Bitez"
   kind: "Bucht"
   short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  position:
+    lat: 37.0420
+    lon: 27.3786
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-guembet-bitez-und-guemuesluek]
 - id: pl-guemuesluek
   name: "Gümüşlük"
   kind: "Bucht"
   short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  position:
+    lat: 37.0535
+    lon: 27.2366
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-guembet-bitez-und-guemuesluek]
 - id: pl-turgutreis
   name: "Turgutreis"
   kind: "Ort und Marina"
   short: "Marinaort an der Westseite der Halbinsel."
+  position:
+    lat: 37.0058
+    lon: 27.2578
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-turgutreis-und-yalikavak]
 - id: pl-yalikavak
   name: "Yalıkavak"
   kind: "Ort und Marina"
   short: "Marinaort an der Westseite der Halbinsel."
+  position:
+    lat: 37.1056
+    lon: 27.2931
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-turgutreis-und-yalikavak]
 - id: pl-guendogan
   name: "Gündoğan"
@@ -53,19 +88,47 @@ places:
   name: "Iasos"
   kind: "Ruine und Bucht"
   short: "Antike Stadt im Golf von Güllük."
+  position:
+    lat: 37.2799
+    lon: 27.5844
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-iasos-kuyucak-und-kazikli]
 - id: pl-kuyucak
   name: "Kuyucak"
   kind: "Bucht"
   short: "Bucht im Golf von Güllük."
+  position:
+    lat: 37.1541
+    lon: 27.5664
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Lagebezeichnung (Mevkii) bei Milas; Zuordnung nicht gegen Seekarte geprüft"
   sections: [sec-02-04-iasos-kuyucak-und-kazikli]
 - id: pl-kazikli
   name: "Kazıklı"
   kind: "Bucht"
   short: "Bucht im Golf von Güllük."
+  position:
+    lat: 37.3715
+    lon: 27.4931
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-iasos-kuyucak-und-kazikli]
 - id: pl-didim
   name: "Didim"
   kind: "Ort und Marina"
   short: "Ort am Nordrand des Bandes."
+  position:
+    lat: 37.3697
+    lon: 27.2685
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-didim]
