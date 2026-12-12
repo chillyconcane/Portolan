@@ -3,11 +3,25 @@ places:
   name: "Burhaniye"
   kind: "Ort"
   short: "Ort am Golf von Edremit."
+  position:
+    lat: 39.5030
+    lon: 26.9807
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-burhaniye-und-oeren]
 - id: pl-oeren-edremit
   name: "Ören"
   kind: "Ort und Marina"
   short: "Ort mit Marina am Golf von Edremit."
+  position:
+    lat: 39.5001
+    lon: 26.9360
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-burhaniye-und-oeren]
 - id: pl-akcay
   name: "Akçay"
@@ -23,17 +37,38 @@ places:
   name: "Küçükkuyu"
   kind: "Ort"
   short: "Ort an der Südküste der Troas."
+  position:
+    lat: 39.5465
+    lon: 26.6045
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-kuecuekkuyu-und-assos]
 - id: pl-assos
   name: "Assos"
   aliases: ["Behramkale"]
   kind: "Ort und Ruine"
   short: "Ort an der Südküste der Troas."
+  position:
+    lat: 39.4889
+    lon: 26.3361
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-kuecuekkuyu-und-assos]
 - id: pl-babakale
   name: "Babakale"
   kind: "Ort"
   short: "Ort an der Westspitze der Troas."
+  position:
+    lat: 39.4797
+    lon: 26.0649
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-05-babakale]
 - id: pl-bozcaada
   name: "Bozcaada"
@@ -55,4 +90,11 @@ places:
   name: "Enez"
   kind: "Ort"
   short: "Ort an der griechischen Grenze."
+  position:
+    lat: 40.7250
+    lon: 26.0846
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-06-enez]
