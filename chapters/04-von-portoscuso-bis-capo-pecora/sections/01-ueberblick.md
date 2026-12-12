@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Portoscuso, Portovesme und Pecora.
 
 ## Kurzbeschreibung
 
-Portoscuso, Portovesme und Pecora nach der Originalquelle und den genannten Ergänzungsquellen.
+Portoscuso, Portovesme und Pecora.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Portovesme ist ein Industrie- und Massenguthafen nordöstlich Carlofortes. Seine Ankerplätze besitzen unterschiedliche Grenztiefgänge und erfordern Genehmigung; einzelne sind während der Thunfischsaison gesperrt. Capo Altano und die Felsen um Isola dei Meli begrenzen die nördliche Weiterfahrt. Thunfischnetze können weit westlich des Kaps liegen. Bis Porto Paglia und weiter entlang der hohen Felsküste folgen Industrie- und Bergbaumerkmale. Capo Pecora ist ein niedriger Vorsprung unter deutlich höherem Hinterland. Diese offene Westküste bietet keine durchgehende geschützte Reede, auch wenn kleine Buchten die Felsküste unterbrechen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.39–12.41, S. 285–287]
+Portovesme ist ein Industrie- und Massenguthafen nordöstlich Carlofortes. Seine Ankerplätze besitzen unterschiedliche Grenztiefgänge und erfordern Genehmigung; einzelne sind während der Thunfischsaison gesperrt. Capo Altano und die Felsen um Isola dei Meli begrenzen die nördliche Weiterfahrt. Thunfischnetze können weit westlich des Kaps liegen. Bis Porto Paglia und weiter entlang der hohen Felsküste folgen Industrie- und Bergbaumerkmale. Capo Pecora ist ein niedriger Vorsprung unter deutlich höherem Hinterland. Diese offene Westküste bietet keine durchgehende geschützte Reede, auch wenn kleine Buchten die Felsküste unterbrechen. Stand Juli 2025.
 
-Die Hafenbehörde behandelt Portovesme im strategischen Plan 2026 als eigenen industriellen Funktionsbereich. Die räumliche Trennung von Fischerei-, Fähr- und Industrieanlagen bleibt für Liegeplatzanfragen wesentlich. [@src-adsp-sardegna-piani-2026]
+Die Hafenbehörde behandelt Portovesme im strategischen Plan 2026 als eigenen industriellen Funktionsbereich. Die räumliche Trennung von Fischerei-, Fähr- und Industrieanlagen bleibt für Liegeplatzanfragen wesentlich.
