@@ -3,16 +3,37 @@ places:
   name: "Güzelçamlı"
   kind: "Ort"
   short: "Ort am Südrand des Golfs von Kuşadası."
+  position:
+    lat: 37.7129
+    lon: 27.2266
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-guezelcamli-und-davutlar]
 - id: pl-davutlar
   name: "Davutlar"
   kind: "Ort"
   short: "Ort am Südrand des Golfs von Kuşadası."
+  position:
+    lat: 37.7330
+    lon: 27.2944
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-guezelcamli-und-davutlar]
 - id: pl-kusadasi
   name: "Kuşadası"
   kind: "Stadt und Hafen"
   short: "Stadt mit Handelshafen, Fischerbecken und Yachtmarina."
+  position:
+    lat: 37.8632
+    lon: 27.2669
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-kusadasi]
 - id: pl-oezdere
   name: "Özdere"
@@ -30,16 +51,37 @@ places:
   name: "Sığacık"
   kind: "Ort und Hafen"
   short: "Dorf am Kopf eines engen Einschnitts mit Burg."
+  position:
+    lat: 38.1932
+    lon: 26.7860
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-sigacik]
 - id: pl-alacati
   name: "Alaçatı"
   kind: "Ort und Bucht"
   short: "Großer Einschnitt mit gutem Ankergrund."
+  position:
+    lat: 38.2848
+    lon: 26.3745
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-alacati]
 - id: pl-cesme
   name: "Çeşme"
   kind: "Ort und Hafen"
   short: "Kleiner Hafen am Südostkopf der Bucht von Çeşme."
+  position:
+    lat: 38.3244
+    lon: 26.3030
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-cesme]
 - id: pl-dalyan-cesme
   name: "Dalyan"
@@ -69,4 +111,11 @@ places:
   name: "Golf von Ildır"
   kind: "Golf"
   short: "Golf an der Straße von Chios mit Marinas und Hotels."
+  position:
+    lat: 38.3836
+    lon: 26.4768
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-06-golf-von-ildir]
