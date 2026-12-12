@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Dia und die westlichen Anlagen.
 
 ## Kurzbeschreibung
 
-Dia und die westlichen Anlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Dia und die westlichen Anlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Insel Dia steht als hohe Kalkmasse nordöstlich des Golfs. An ihrer Südseite liegen tiefe Buchten, die nach der NGA ortskundigen Fahrzeugen winterlichen Schutz bieten; genannt sind unter anderem Mesaios mit 44–69 m und Agrilia mit 25 m. Westlich Heraklions liegen bei Linoperamata Ölanlagen, Piers und bis 400 m reichende Leitungen. Die Sommerreede vor dem Stadthafen auf 33 m Schlick und Sand ist von diesen Industrie- und Kabelräumen getrennt zu betrachten. [@src-nga-pub132-2020-stand2024, Abschn. 6.35–6.37, S. 115–116]
+Die Insel Dia steht als hohe Kalkmasse nordöstlich des Golfs. An ihrer Südseite liegen tiefe Buchten, die nach der NGA ortskundigen Fahrzeugen winterlichen Schutz bieten; genannt sind unter anderem Mesaios mit 44–69 m und Agrilia mit 25 m. Westlich Heraklions liegen bei Linoperamata Ölanlagen, Piers und bis 400 m reichende Leitungen. Die Sommerreede vor dem Stadthafen auf 33 m Schlick und Sand ist von diesen Industrie- und Kabelräumen getrennt zu betrachten.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Spinalonga und die inneren Buchten.
 
 ## Kurzbeschreibung
 
-Spinalonga und die inneren Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Spinalonga und die inneren Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die befestigte Insel Spinalonga liegt am Zugang zur inneren Bucht westlich der gleichnamigen Halbinsel. Die NGA nennt außen tieferen Ankerraum, warnt aber vor begrenztem Platz und schweren Böen. Westlich der Insel sind nur ortskundige Fahrzeuge unter 5 m Tiefgang beschrieben; eine flache Barre sperrt Teile des inneren Raums. Poros südöstlich der Halbinsel bietet 27–36 m auf Schlick, Sand und Bewuchs als Schutz bei Nord- und Nordoststurm. Eine 31-m-Korallenbank liegt im Buchtenzentrum. [@src-nga-pub132-2020-stand2024, Abschn. 6.39, S. 116]
+Die befestigte Insel Spinalonga liegt am Zugang zur inneren Bucht westlich der gleichnamigen Halbinsel. Die NGA nennt außen tieferen Ankerraum, warnt aber vor begrenztem Platz und schweren Böen. Westlich der Insel sind nur ortskundige Fahrzeuge unter 5 m Tiefgang beschrieben; eine flache Barre sperrt Teile des inneren Raums. Poros südöstlich der Halbinsel bietet 27–36 m auf Schlick, Sand und Bewuchs als Schutz bei Nord- und Nordoststurm. Eine 31-m-Korallenbank liegt im Buchtenzentrum.

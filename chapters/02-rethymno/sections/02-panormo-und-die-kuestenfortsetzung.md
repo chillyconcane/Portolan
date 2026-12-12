@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Panormo und die Küstenfortsetzung.
 
 ## Kurzbeschreibung
 
-Panormo und die Küstenfortsetzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Panormo und die Küstenfortsetzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Östlich Rethymnos folgen das felsige Kap Chondros Kavos und Panormo unmittelbar westlich davon. Die Küste bis Stavros ist gegliedert und von kleinen Inselchen begleitet. Eine in der NGA verzeichnete Explosivstoffstelle bei 35°22,4′N,24°28,6′E bleibt ein datierter Gefahrenhinweis, kein Nachweis ihrer heutigen Beseitigung. Die Exposition der offenen Nordküste wird durch einen inneren Molenschutz nicht auf der Außenreede aufgehoben. [@src-nga-pub132-2020-stand2024, Abschn. 6.34, S. 115]
+Östlich Rethymnos folgen das felsige Kap Chondros Kavos und Panormo unmittelbar westlich davon. Die Küste bis Stavros ist gegliedert und von kleinen Inselchen begleitet. Eine in der NGA verzeichnete Explosivstoffstelle bei 35°22,4′N,24°28,6′E bleibt ein datierter Gefahrenhinweis, kein Nachweis ihrer heutigen Beseitigung. Die Exposition der offenen Nordküste wird durch einen inneren Molenschutz nicht auf der Außenreede aufgehoben.

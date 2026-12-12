@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rethymno: Hafen und sommerliche Reeden.
 
 ## Kurzbeschreibung
 
-Rethymno: Hafen und sommerliche Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Rethymno: Hafen und sommerliche Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Rethymno besitzt einen durch zwei Molen gebildeten Hafen. Die NGA nennt 5–8 m an den Kais. Zitadelle mit Kuppel, Uhrturm, zwei Minarette und eine Kirche bilden das Stadtprofil. Nordöstlich des Orts nennt die Quelle eine 9-m-Reede auf schlammigem Sand, die nach Norden offen und nur bei gutem Sommerwetter oder beständigem Wind geeignet ist. Größere Fahrzeuge liegen nordwestlich auf 18 m Sand; weitere äußere Wartezonen sind gesondert abgegrenzt. [@src-nga-pub132-2020-stand2024, Abschn. 6.34, S. 113–115]
+Rethymno besitzt einen durch zwei Molen gebildeten Hafen. Die NGA nennt 5–8 m an den Kais. Zitadelle mit Kuppel, Uhrturm, zwei Minarette und eine Kirche bilden das Stadtprofil. Nordöstlich des Orts nennt die Quelle eine 9-m-Reede auf schlammigem Sand, die nach Norden offen und nur bei gutem Sommerwetter oder beständigem Wind geeignet ist. Größere Fahrzeuge liegen nordwestlich auf 18 m Sand; weitere äußere Wartezonen sind gesondert abgegrenzt.

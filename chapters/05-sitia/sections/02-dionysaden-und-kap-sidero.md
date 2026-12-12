@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Dionysaden und Kap Sidero.
 
 ## Kurzbeschreibung
 
-Dionysaden und Kap Sidero nach der Originalquelle und den genannten Ergänzungsquellen.
+Dionysaden und Kap Sidero.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nördlich Sitias liegen die steilen Dionysaden; östlich der südlichen Insel steht der isolierte Spitfire-Felsen. Kap Sidero bildet das nordöstliche Ende Kretas. Überwasser- und überspülte Felsen sowie weitere Untiefen umgeben das Kap; die NGA rät von der Passage zwischen den Riffen und der Küste ab. Ein gefährliches Wrack ist auf dem inneren Riff gemeldet. Die große Sichtbarkeit des Hochlands lässt die niedrigen Außengefahren nicht verschwinden. [@src-nga-pub132-2020-stand2024, Abschn. 6.42–6.43, S. 117]
+Nördlich Sitias liegen die steilen Dionysaden; östlich der südlichen Insel steht der isolierte Spitfire-Felsen. Kap Sidero bildet das nordöstliche Ende Kretas. Überwasser- und überspülte Felsen sowie weitere Untiefen umgeben das Kap; die NGA rät von der Passage zwischen den Riffen und der Küste ab. Ein gefährliches Wrack ist auf dem inneren Riff gemeldet. Die große Sichtbarkeit des Hochlands lässt die niedrigen Außengefahren nicht verschwinden.
