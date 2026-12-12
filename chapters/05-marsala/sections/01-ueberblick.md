@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marsala und die Salinenküste.
 
 ## Kurzbeschreibung
 
-Marsala und die Salinenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Marsala und die Salinenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Zwischen Trapani und Marsala liegt eine niedrige Ebene mit Salinen, Windmühlen und flachen Inseln. Vor Punta Scario greift eine Bank mit weniger als 9 m nach außen. Marsalas Hafen wird durch drei Wellenbrecher geschützt. Die NGA nennt 200 m Einfahrtsbreite, 4,5–6,5 m an Handelskais und 5,2 m Grenztiefgang. Vor dem Hafen werden 11 m über Ton und Seegras beschrieben, jedoch ausschließlich in genehmigten Ankerflächen. Marrobbio kann plötzliche heftige Strömungen auslösen; bei Südoststurm ist die Einfahrt gefährlich. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.20–14.21, S. 361–362]
+Zwischen Trapani und Marsala liegt eine niedrige Ebene mit Salinen, Windmühlen und flachen Inseln. Vor Punta Scario greift eine Bank mit weniger als 9 m nach außen. Marsalas Hafen wird durch drei Wellenbrecher geschützt. Die NGA nennt 200 m Einfahrtsbreite, 4,5–6,5 m an Handelskais und 5,2 m Grenztiefgang. Vor dem Hafen werden 11 m über Ton und Seegras beschrieben, jedoch ausschließlich in genehmigten Ankerflächen. Marrobbio kann plötzliche heftige Strömungen auslösen; bei Südoststurm ist die Einfahrt gefährlich. Stand Juli 2025.

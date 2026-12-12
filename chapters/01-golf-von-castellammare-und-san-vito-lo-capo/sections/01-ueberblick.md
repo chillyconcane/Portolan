@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Castellammare und San Vito.
 
 ## Kurzbeschreibung
 
-Castellammare und San Vito nach der Originalquelle und den genannten Ergänzungsquellen.
+Castellammare und San Vito.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Castellammare liegt zwischen Solanto und Raisi unter hohen Bergen. Im Sommer herrscht reger Fischereiverkehr. Die im Absatzkopf gedruckte Breite ist gegenüber der beschriebenen Lage unplausibel und wird nicht in die Karte übernommen. Capo San Vito ist ein wichtiger nordwestlicher Landfall. Bei schlechtem Wetter bricht nördlich davon schwere See. Südöstlich des Feuers nennt die NGA 12 m über gut haltendem Sand, außer bei Nordostwind. San Vito lo Capo liegt am inneren Sandstrand. Die Außenreede und die kleine Hafenanlage sind hinsichtlich Schutz und Tiefen getrennt zu beurteilen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.18, 15.2, 15.5, S. 359, 370–371]
+Der Golf von Castellammare liegt zwischen Solanto und Raisi unter hohen Bergen. Im Sommer herrscht reger Fischereiverkehr. Die im Absatzkopf gedruckte Breite ist gegenüber der beschriebenen Lage unplausibel und wird nicht in die Karte übernommen. Capo San Vito ist ein wichtiger nordwestlicher Landfall. Bei schlechtem Wetter bricht nördlich davon schwere See. Südöstlich des Feuers nennt die NGA 12 m über gut haltendem Sand, außer bei Nordostwind. San Vito lo Capo liegt am inneren Sandstrand. Die Außenreede und die kleine Hafenanlage sind hinsichtlich Schutz und Tiefen getrennt zu beurteilen. Stand Juli 2025.
