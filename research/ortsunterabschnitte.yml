@@ -1,0 +1,187 @@
+datum: '2026-12-12'
+quellcommit: b5adc8e415d9285aa61317995da7106d3a22ad3d
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs.
+  Überschrift und Pfad sind die genaue Fundstelle. Manuell erstellt, da die Projektordner-Skripte hier
+  nicht vorliegen.'
+zuordnungen:
+- orts_id: pl-la-savina
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-savina/sections/01-ueberblick.md
+  ueberschrift: La Savina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-sabina
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-savina/sections/01-ueberblick.md
+  ueberschrift: Cala Sabina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-del-cabrito
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-savina/sections/01-ueberblick.md
+  ueberschrift: Ensenada del Cabrito
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-savina
+  abschnitt: sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  pfad: chapters/01-la-savina/sections/02-getrennte-ein-und-ausfahrtsbereiche.md
+  ueberschrift: La Savina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-sabina
+  abschnitt: sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  pfad: chapters/01-la-savina/sections/03-cala-sabina-und-ensenada-del-cabrito.md
+  ueberschrift: Cala Sabina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-del-cabrito
+  abschnitt: sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  pfad: chapters/01-la-savina/sections/03-cala-sabina-und-ensenada-del-cabrito.md
+  ueberschrift: Ensenada del Cabrito
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-sabina
+  abschnitt: sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  pfad: chapters/01-la-savina/sections/03-cala-sabina-und-ensenada-del-cabrito.md
+  ueberschrift: Punta Sabina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-los-trocados
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-espalmador-und-die-freus/sections/01-ueberblick.md
+  ueberschrift: Los Trocados
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-espalmador
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-espalmador-und-die-freus/sections/01-ueberblick.md
+  ueberschrift: s’Espalmador
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-es-porcs
+  abschnitt: sec-02-02-es-porcs-sespardell-und-la-estancia
+  pfad: chapters/02-espalmador-und-die-freus/sections/02-es-porcs-sespardell-und-la-estancia.md
+  ueberschrift: Es Porcs
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-espardell
+  abschnitt: sec-02-02-es-porcs-sespardell-und-la-estancia
+  pfad: chapters/02-espalmador-und-die-freus/sections/02-es-porcs-sespardell-und-la-estancia.md
+  ueberschrift: s’Espardell
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-estancia
+  abschnitt: sec-02-02-es-porcs-sespardell-und-la-estancia
+  pfad: chapters/02-espalmador-und-die-freus/sections/02-es-porcs-sespardell-und-la-estancia.md
+  ueberschrift: La Estancia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reserva-marina-des-freus
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  pfad: chapters/02-espalmador-und-die-freus/sections/03-meeresschutzgebiet-und-grenzen-der-ankernutzung.md
+  ueberschrift: Reserva Marina des Freus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kernzone-espardell
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  pfad: chapters/02-espalmador-und-die-freus/sections/03-meeresschutzgebiet-und-grenzen-der-ankernutzung.md
+  ueberschrift: Kernzone an s’Espardell
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-freu-grande
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  pfad: chapters/02-espalmador-und-die-freus/sections/03-meeresschutzgebiet-und-grenzen-der-ankernutzung.md
+  ueberschrift: Freu Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ankerverbote-freus
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  pfad: chapters/02-espalmador-und-die-freus/sections/03-meeresschutzgebiet-und-grenzen-der-ankernutzung.md
+  ueberschrift: Kabel und Ankerverbote
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-formentera
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-rund-um-formentera/sections/01-ueberblick.md
+  ueberschrift: Formentera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-prima
+  abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  pfad: chapters/03-rund-um-formentera/sections/02-punta-prima-es-pujols-und-tramuntana.md
+  ueberschrift: Punta Prima
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-es-pujols
+  abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  pfad: chapters/03-rund-um-formentera/sections/02-punta-prima-es-pujols-und-tramuntana.md
+  ueberschrift: Es Pujols
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-de-tramontana
+  abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  pfad: chapters/03-rund-um-formentera/sections/02-punta-prima-es-pujols-und-tramuntana.md
+  ueberschrift: Ensenada de Tramontana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-la-creu
+  abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  pfad: chapters/03-rund-um-formentera/sections/02-punta-prima-es-pujols-und-tramuntana.md
+  ueberschrift: Punta de la Creu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-faro
+  abschnitt: sec-03-03-la-mola-und-die-ostspitze
+  pfad: chapters/03-rund-um-formentera/sections/03-la-mola-und-die-ostspitze.md
+  ueberschrift: Punta del Faro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-mola
+  abschnitt: sec-03-03-la-mola-und-die-ostspitze
+  pfad: chapters/03-rund-um-formentera/sections/03-la-mola-und-die-ostspitze.md
+  ueberschrift: La Mola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-rotja
+  abschnitt: sec-03-03-la-mola-und-die-ostspitze
+  pfad: chapters/03-rund-um-formentera/sections/03-la-mola-und-die-ostspitze.md
+  ueberschrift: Punta Rotja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-grava
+  abschnitt: sec-03-03-la-mola-und-die-ostspitze
+  pfad: chapters/03-rund-um-formentera/sections/03-la-mola-und-die-ostspitze.md
+  ueberschrift: Punta Grava
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabo-berberia
+  abschnitt: sec-03-04-cap-de-barbaria-und-migjorn
+  pfad: chapters/03-rund-um-formentera/sections/04-cap-de-barbaria-und-migjorn.md
+  ueberschrift: Cap de Barbaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-de-mitjorn
+  abschnitt: sec-03-04-cap-de-barbaria-und-migjorn
+  pfad: chapters/03-rund-um-formentera/sections/04-cap-de-barbaria-und-migjorn.md
+  ueberschrift: Ensenada de Mitjorn
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-de-catala
+  abschnitt: sec-03-04-cap-de-barbaria-und-migjorn
+  pfad: chapters/03-rund-um-formentera/sections/04-cap-de-barbaria-und-migjorn.md
+  ueberschrift: Torre de Català
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banco-del-emile-baudot
+  abschnitt: sec-03-05-vorgelagerte-baenke
+  pfad: chapters/03-rund-um-formentera/sections/05-vorgelagerte-baenke.md
+  ueberschrift: Banco del Emile Baudot
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bank-ost
+  abschnitt: sec-03-05-vorgelagerte-baenke
+  pfad: chapters/03-rund-um-formentera/sections/05-vorgelagerte-baenke.md
+  ueberschrift: Bank östlich der Insel
+  ebene: 3
+  bezug: ausgearbeitet

@@ -61,3 +61,14 @@ references:
     - - 2026
       - 12
       - 4
+- id: src-nga-pub113-ausgabestand-ungeklaert
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Auszug aus dem Projektordner (04-pub113/ausgabestand-ungeklaert); Ausgabestand ungeklärt. Nur als Vorprüfung der Feuer im Band verwendet, keine Bestätigung des aktuellen Betriebszustands.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

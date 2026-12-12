@@ -1,0 +1,58 @@
+bericht: editorial/initialisierung-formentera-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Feuerkennungen, Feuerhöhen und Tragweiten stammen aus einem Auszug der List of Lights mit ungeklärtem Ausgabestand (04-pub113/ausgabestand-ungeklaert). Der aktuelle Stand der List of Lights (Pub. 113) und die Bekanntmachungen für Seefahrer wurden nicht geprüft.'
+  richtung: Aktuelle List of Lights und NtM für die Feuer Formentera, Cabo Berberia, Punta Cala Sabina, La Sabina, Es Porcs und s’Espardell prüfen; Abweichungen in den Text und den Feuerabgleich nachziehen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  art: fakt
+  schweregrad: wesentlich
+  befund: Es Pujols und die Ensenada de Tramontana sind nur nach Pub. 131 beschrieben. Amtliche Regeln zu Ankern, Baden, Fischerei und Schutzgebieten in diesen Buchten wurden nicht eingesehen.
+  richtung: Zuständige Hafenbehörde, Consell Insular de Formentera und Schutzgebietsverwaltung prüfen; Verbote und Zonen im Text ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Gebühren, Öffnungszeiten, Funkkanal und Versorgung der Marina La Savina sind nicht belegt. Die Hafeninformation nennt den Hafenplan, aber keine belastbaren Betreiberdaten für Sportboote.
+  richtung: Betreiber und Hafenbehörde prüfen; nur belegte Angaben mit Stand aufnehmen.
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 18 von 32 Orten haben eine geschätzte oder aus Pub. 131 abgeleitete Position; 14 Positionen stammen direkt aus der Quelle. Ein OSM- oder Kartenabgleich und die Autorenprüfung stehen aus.
+  richtung: Korrekturlauf mit Seekarte und OSM; bestätigte Positionen nur durch den Autor.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Quellbilder und Kartenausschnitte wurden für diesen Lauf nicht geprüft. Es wurden keine Bilder freigegeben oder in Queue #265 neu eingetragen.
+  richtung: Bildthread nach den Regeln der Queue #265; Fund und Freigabe getrennt behandeln.
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Der Treffer in Pub. 132, PDF-Seite 155, gehört zu Montenegro und nicht zu Formentera. Die Seite wurde nicht als Beleg verwendet.
+  richtung: Keine Aktion; bei der Bandauszugserzeugung als Fehltreffer vermerken.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Die Grenzen der Reserva Marina des Freus und der Kernzone an s’Espardell sind nur aus der amtlichen Inselinformation und dem dort verlinkten Plan bekannt. Der Plan wurde nicht im Einzelnen ausgewertet; die Grenzen stehen nicht im Text.
+  richtung: Amtlichen Plan laden und die Grenzen für Ankern, Tauchen und Fischerei prüfen; bei Bedarf in den Text aufnehmen.
+  status: offen
+- id: b-008
+  abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  art: fakt
+  schweregrad: gering
+  befund: Die Angaben zu Strömungen im Freu Grande stammen aus Pub. 131 und sind nicht durch aktuelle amtliche Quellen bestätigt.
+  richtung: Aktuelle Bekanntmachungen und Revierinformationen prüfen; als Erfahrungswert kennzeichnen, falls keine amtliche Bestätigung vorliegt.
+  status: offen
