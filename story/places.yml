@@ -27,11 +27,25 @@ places:
   name: "Akçay"
   kind: "Ort"
   short: "Ort an der Nordseite des Golfs von Edremit."
+  position:
+    lat: 39.5837
+    lon: 26.9231
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-akcay-und-altinoluk]
 - id: pl-altinoluk
   name: "Altınoluk"
   kind: "Ort"
   short: "Ort an der Nordseite des Golfs von Edremit."
+  position:
+    lat: 39.5795
+    lon: 26.7378
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-akcay-und-altinoluk]
 - id: pl-kuecuekkuyu
   name: "Küçükkuyu"
@@ -74,17 +88,38 @@ places:
   name: "Bozcaada"
   kind: "Insel und Hafen"
   short: "Insel mit kleinem Hafen am Nordostende."
+  position:
+    lat: 39.8347
+    lon: 26.0702
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-bozcaada]
 - id: pl-goekceada
   name: "Gökçeada"
   aliases: ["Imroz Adası"]
   kind: "Insel"
   short: "Insel mit Kuzu Limanı und Kaleköy."
+  position:
+    lat: 40.2004
+    lon: 25.9085
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-goekceada]
 - id: pl-golf-von-saros
   name: "Golf von Saros"
   kind: "Golf"
   short: "Golf an der Nordwestseite der Halbinsel Gelibolu."
+  position:
+    lat: 40.5379
+    lon: 26.5702
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-golf-von-saros]
 - id: pl-enez
   name: "Enez"
