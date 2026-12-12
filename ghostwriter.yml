@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/sizilien-und-malta.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet.'
+  description: 'Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind. Südwestwinde im Winter an der Nordküste, Scirocco, Mistral-Ausläufer in der Straße von Sizilien, Gewitter im Spätsommer und der Marrobbio, die plötzlichen Wasserstandsschwankungen an der Südwestküste. Gezeitenströme in der Straße von Messina, Oberflächenströme in der Straße von Sizilien und an der Ostküste, Seegang bei Scirocco und Mistral. IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen. Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Anmeldung bei der Ein- und Ausreise zwischen Italien und Malta, Regeln für Yachten aus Nicht-EU-Staaten. Meeresschutzgebiete (Isole Egadi, Ustica, Isole Pelagie, Isole Ciclopi, Plemmirio), Sperrgebiete vor Militärhäfen und Ölterminals, Schutzgebiete um Malta.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

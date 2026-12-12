@@ -26,8 +26,3 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 ## Manuskript
 
 Leuchtfeuer werden nur dort mit Kennung genannt, wo sie für die Ansteuerung wichtig sind; Sektoren und Nebelsignale stehen im Leuchtfeuerverzeichnis. Das Buch ist kein Ersatz für amtliche Seekarten, Nachrichten für Seefahrer und die Verordnungen der Hafenbehörden. Vor dem Törn sind die aktuellen amtlichen Unterlagen zu beschaffen; die Verantwortung für die Schiffsführung trägt der Skipper.
-
-### Quellen
-
-- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Sektoren 14 und 15.
-- NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Stand 27.8.2011), Sektionen 7 und 8.
