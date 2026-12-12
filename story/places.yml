@@ -1,0 +1,154 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-marina-smir
+  name: "Marina Smir"
+  kind: "Hafen"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.7486
+    lon: -5.3456
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kabila
+  name: "Kabila"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.7199
+    lon: -5.3381
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-m-diq
+  name: "M’diq"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-mdiq-und-cabo-negro
+  position:
+    lat: 35.6834
+    lon: -5.3232
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cabo-negro
+  name: "Cabo Negro"
+  kind: "Kap"
+  sections:
+  - sec-01-02-mdiq-und-cabo-negro
+  position:
+    lat: 35.6667
+    lon: -5.2884
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-mazari
+  name: "Cap Mazari"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-oued-laou
+  name: "Oued Laou"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.4505
+    lon: -5.0930
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-banco-cotelle
+  name: "Banco Cotelle"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-pescadores
+  name: "Pescadores"
+  kind: "Ort"
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+- id: pl-cala-iris
+  name: "Cala Iris"
+  kind: "Bucht"
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  position:
+    lat: 35.1491
+    lon: -4.3685
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-baba
+  name: "Cap Baba"
+  kind: "Kap"
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+- id: pl-melilla
+  name: "Melilla"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  position:
+    lat: 35.2918
+    lon: -2.9409
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-nador
+  name: "Nador"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  position:
+    lat: 35.1736
+    lon: -2.9368
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-trois-fourches
+  name: "Trois Fourches"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.4393
+    lon: -2.9590
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-islas-chafarinas
+  name: "Islas Chafarinas"
+  kind: "Insel"
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-saidia
+  name: "Saïdia"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-moulouya-und-saidia
+- id: pl-ras-el-ma
+  name: "Ras el Ma"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-moulouya
+  name: "Moulouya"
+  kind: "Ort"
+  sections:
+  - sec-05-02-moulouya-und-saidia
