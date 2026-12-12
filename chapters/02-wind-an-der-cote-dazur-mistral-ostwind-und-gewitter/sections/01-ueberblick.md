@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewin
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Für die französische Mittelmeerküste insgesamt nennt die Vorlage Wind aus Nord und Nordwest als vorherrschend, vor allem in der stürmischen Jahreszeit im Winter. Stürme sind im Sommer selten. Innerhalb des Reviers ändert sich das Bild: Bei Toulon bestimmt der Mistral das Wetter, bei Cannes überwiegen im Sommer Ost- und Westwind.
+Für die französische Mittelmeerküste insgesamt nennt die NGA-Unterlagen Wind aus Nord und Nordwest als vorherrschend, vor allem in der stürmischen Jahreszeit im Winter. Stürme sind im Sommer selten. Innerhalb des Reviers ändert sich das Bild: Bei Toulon bestimmt der Mistral das Wetter, bei Cannes überwiegen im Sommer Ost- und Westwind.

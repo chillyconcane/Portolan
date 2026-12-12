@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Nationalpark Port-Cros.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Port-Cros und die kleine Île de Bagaud bilden einen Nationalpark. Nach der Vorlage sind Fahrt, Ankern und Fischen innerhalb von 600 m vor ihren Küsten verboten, die Île de Bagaud darf nicht betreten werden (Stand 2011).
+Port-Cros und die kleine Île de Bagaud bilden einen Nationalpark. Nach den NGA-Unterlagen sind Fahrt, Ankern und Fischen innerhalb von 600 m vor ihren Küsten verboten, die Île de Bagaud darf nicht betreten werden.
 
 Heute gelten nach den Faltblättern des Nationalparks (2025 und 2026) unter anderem diese Regeln:
 

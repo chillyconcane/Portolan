@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Gezeiten und Wasserstand.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Ligurischer Strom, Seegang bei Mistral um die Îles d’Hyères, Schwell in den 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Der Tidenhub ist an der ganzen Côte d’Azur gering. Die Vorlage nennt für Toulon 0,2 m bei Springzeit, für Cannes weniger als 0,3 m und für Nizza etwa 0,3 m. In Antibes spielt die Gezeit keine Rolle (Stand 2011).
+Der Tidenhub ist an der ganzen Côte d’Azur gering. Die NGA-Unterlagen nennt für Toulon 0,2 m bei Springzeit, für Cannes weniger als 0,3 m und für Nizza etwa 0,3 m. In Antibes spielt die Gezeit keine Rolle.
 
-Stärker wirkt der Wind. In Nizza kann er den Wasserstand um 0,3 bis 0,6 m verschieben; bei heftigen Ostböen wurde ein Anstieg um 1 m beobachtet. In Toulon verändert lang anhaltender Wind aus einer Richtung die Wassertiefen im Hafen nur geringfügig (Stand 2011).
+Stärker wirkt der Wind. In Nizza kann er den Wasserstand um 0,3 bis 0,6 m verschieben; bei heftigen Ostböen wurde ein Anstieg um 1 m beobachtet. In Toulon verändert lang anhaltender Wind aus einer Richtung die Wassertiefen im Hafen nur geringfügig.

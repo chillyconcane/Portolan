@@ -1,0 +1,19 @@
+bericht: editorial/initialisierung-revier-cote-d-azur-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-frankreich
+  art: fakt
+  schweregrad: mittel
+  befund: Nicht ermittelt sind die Regeln zur Mehrwertsteuer und zur vorübergehenden
+    Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische
+    Yachten und die Anerkennung ausländischer Führerscheine.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-03-monaco
+  art: fakt
+  schweregrad: mittel
+  befund: Nicht ermittelt sind auch die rechtliche Stellung Monacos zu EU, Schengen-Raum
+    und französischem Zollgebiet und die Ankerregeln vor der Küste.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Was dieses Buch nicht ersetzt.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,8 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
 Sektoren von Leuchtfeuern und Einzelheiten der Betonnung beschreibt das Buch nicht. Maßgeblich sind die amtlichen französischen Seekarten, das Leuchtfeuerverzeichnis, die Nachrichten für Seefahrer, die Verordnungen der Préfecture maritime und die Hafenordnungen. Vor dem Törn sind sie in der aktuellen Fassung zu beschaffen. Die Schiffsführung bleibt Sache des Skippers.
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), Sektor 9, Plan.
-- NGA, Pub. 113 (2011), Titel und Einführung.

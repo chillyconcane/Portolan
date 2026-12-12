@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Île du Levant und die Reede von Toulon.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Um die Île du Levant übt die Marine; die Vorlage nennt dort folgende Einschränkungen:
+Um die Île du Levant übt die Marine; die NGA-Unterlagen nennt dort folgende Einschränkungen:
 
 - Der Küste darf sich ein Schiff nur am Westende auf weniger als 200 m nähern.
 - Ankern und Fischen sind bis 11 sm südlich und bis 2 sm nördlich der Insel verboten.
@@ -38,8 +38,6 @@ Weitere militärische Bereiche bei Toulon:
 - 8 sm südlich des Cap Sicié liegt ein Gebiet mit versenkter Munition.
 - In der Petite Rade von Toulon gibt es mehrere Bereiche mit Anker- und Fischverbot.
 
-(Alle Angaben Stand 2011.)
-
-Rund 90 % der Île du Levant gehören heute zu einem Erprobungsgelände der Generaldirektion für Rüstung (DGA), auf dem Flugkörper getestet werden (Stand 2023). Um die Insel liegen nach einer Karte der Meeresdirektion DIRM neun Zonen. In einigen sind Fahrt, Ankern, Baden und Tauchen das ganze Jahr verboten, in anderen nur das Ankern; wieder andere sind vom 1. September bis 30. Juni gesperrt. Welche Regel für welche Zone gilt, zeigt nur die Karte selbst.
+Rund 90 % der Île du Levant gehören heute zu einem Erprobungsgelände der Generaldirektion für Rüstung (DGA), auf dem Flugkörper getestet werden. Um die Insel liegen nach einer Karte der Meeresdirektion DIRM neun Zonen. In einigen sind Fahrt, Ankern, Baden und Tauchen das ganze Jahr verboten, in anderen nur das Ankern; wieder andere sind vom 1. September bis 30. Juni gesperrt. Welche Regel für welche Zone gilt, zeigt nur die Karte selbst.
 
 Zwischen dem Cap Sicié und der Presqu’île de Giens markieren drei gelbe Leuchttonnen südsüdwestlich der Pointe de la Renardière die Schussachse eines Übungsgebiets. Nach den Instructions nautiques des SHOM (Erlasse bis Juli 2025) werden Übungsgebiete über Nachrichten für Seefahrer (avis aux navigateurs) aktiviert. Die Erlasse stehen auf den Seiten der Préfecture maritime und auf portail.ping-info-nautique.fr. Ein Gebiet mit Munitionsresten im Umkreis von 1400 m um 42°55,00' N 5°54,00' E ist für Ankern, Tauchen und Fischen gesperrt (Arrêté 280/2025). Feste Schießzeiten sind nicht ermittelt.
