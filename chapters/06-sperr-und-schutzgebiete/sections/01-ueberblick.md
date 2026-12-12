@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Zwischen Toulon und Menton liegen zahlreiche Gebiete, in denen Fahrt, Ankern, Fischen oder Tauchen eingeschränkt sind. Die Grenzen sind in den Seekarten eingetragen. Die folgende Übersicht nennt, was die Vorlage 2011 verzeichnet; seither können Gebiete hinzugekommen oder geändert worden sein.
+Zwischen Toulon und Menton liegen zahlreiche Gebiete, in denen Fahrt, Ankern, Fischen oder Tauchen eingeschränkt sind. Die Grenzen sind in den Seekarten eingetragen. Die folgende Übersicht nennt, was die NGA-Unterlagen 2011 verzeichnet; seither können Gebiete hinzugekommen oder geändert worden sein.

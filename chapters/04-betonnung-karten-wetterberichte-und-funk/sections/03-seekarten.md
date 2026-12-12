@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seekarten.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 

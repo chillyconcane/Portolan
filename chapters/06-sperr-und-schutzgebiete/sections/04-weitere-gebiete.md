@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Weitere Gebiete.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Von West nach Ost nennt die Vorlage außerdem (Stand 2011):
+Von West nach Ost nennt die NGA-Unterlagen außerdem:
 
 - Zwischen der Île du Grand Ribaud und Porquerolles verbieten Kabel das Ankern und Fischen.
 - In der Rade d’Hyères ist ein Gebiet, das 2 sm südöstlich von Hyères-Plage reicht, für das Ankern gesperrt.

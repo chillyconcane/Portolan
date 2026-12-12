@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Sommerwind an der Riviera.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewin
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Bei Cannes überwiegen im Sommer Ost- und Westwind; dazwischen kommt gelegentlich starker Südwind auf. Süd- und Südwestwind sind bei Nizza selten. Wenn sie wehen, dann oft in Böen mit Regenschauern, und in der Hafeneinfahrt steht dann ein starker Schwell (Stand 2011).
+Bei Cannes überwiegen im Sommer Ost- und Westwind; dazwischen kommt gelegentlich starker Südwind auf. Süd- und Südwestwind sind bei Nizza selten. Wenn sie wehen, dann oft in Böen mit Regenschauern, und in der Hafeneinfahrt steht dann ein starker Schwell.
 
 Land- und Seewind im Sommer, Thermik im Golf von Saint-Tropez und die Gewitterlagen im Spätsommer und Herbst sind in den ausgewerteten Quellen nicht beschrieben; sie sind nicht ermittelt.

@@ -25,4 +25,4 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

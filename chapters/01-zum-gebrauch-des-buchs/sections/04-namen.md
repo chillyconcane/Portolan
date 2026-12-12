@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Namen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
 ## Manuskript
 
-Orte, Kaps und Inseln heißen wie in den französischen Seekarten, mit Akzenten, die in der Vorlage fehlen. Wo es einen gebräuchlichen deutschen Namen gibt, steht er beim ersten Auftreten in Klammern, etwa Nice (Nizza). Für Monaco gelten die monegassischen Bezeichnungen.
+Orte, Kaps und Inseln heißen wie in den französischen Seekarten, mit Akzenten, die in den NGA-Unterlagen fehlen. Wo es einen gebräuchlichen deutschen Namen gibt, steht er beim ersten Auftreten in Klammern, etwa Nice (Nizza). Für Monaco gelten die monegassischen Bezeichnungen.

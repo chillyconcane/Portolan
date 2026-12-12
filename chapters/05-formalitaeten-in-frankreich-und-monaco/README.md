@@ -22,4 +22,4 @@ Formalitäten in Frankreich und Monaco so beschreiben, dass der Skipper den Absc
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

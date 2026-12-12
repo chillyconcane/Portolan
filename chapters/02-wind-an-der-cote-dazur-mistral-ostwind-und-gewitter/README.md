@@ -24,4 +24,4 @@ Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter so beschreiben, dass d
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
