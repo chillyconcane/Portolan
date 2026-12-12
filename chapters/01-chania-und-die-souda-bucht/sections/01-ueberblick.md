@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chania und die offene Nordwestbucht.
 
 ## Kurzbeschreibung
 
-Chania und die offene Nordwestbucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Chania und die offene Nordwestbucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Chanias kleiner alter Hafen liegt hinter einem Wellenbrecher an der Südostseite einer großen Bucht. Die NGA nennt am Hauptkai 3,7 m und eine offene Außenreede auf 37 m rund 0,7 sm nördlich des Wellenbrechers. Die größere Chania-Bucht ist nahezu vollständig Nordwind ausgesetzt. Bei drohendem Nordsturm oder raschem Drehen von Südwest nach Nord verlangt die Quelle, rechtzeitig freien Seeraum aufzusuchen. Felsen und starke Norddünung begleiten außerdem die Akrotiri-Nordseite. [@src-nga-pub132-2020-stand2024, Abschn. 6.29–6.31, S. 111–112]
+Chanias kleiner alter Hafen liegt hinter einem Wellenbrecher an der Südostseite einer großen Bucht. Die NGA nennt am Hauptkai 3,7 m und eine offene Außenreede auf 37 m rund 0,7 sm nördlich des Wellenbrechers. Die größere Chania-Bucht ist nahezu vollständig Nordwind ausgesetzt. Bei drohendem Nordsturm oder raschem Drehen von Südwest nach Nord verlangt die Quelle, rechtzeitig freien Seeraum aufzusuchen. Felsen und starke Norddünung begleiten außerdem die Akrotiri-Nordseite.

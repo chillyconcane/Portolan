@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Souda: tiefer Naturhafen und Marinegebiet.
 
 ## Kurzbeschreibung
 
-Souda: tiefer Naturhafen und Marinegebiet nach der Originalquelle und den genannten Ergänzungsquellen.
+Souda: tiefer Naturhafen und Marinegebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Souda liegt südlich der Akrotiri-Halbinsel und besitzt einen tiefen, von steilen Hügeln begleiteten Wasserraum. Das bezeichnete Hauptfahrwasser läuft südlich der Insel Souda zum Kopf. Nördliche Winde sind innen weniger gefährlich, südliche sehr böig; selbst zwischen Nordufer und Buchtmitte können Richtung und Stärke erheblich abweichen. Die NGA nennt 23–30 m als günstigen Ankerraum, doch Marine-, Anker- und Fischereiverbotsgebiete sowie historische Wrackschutzräume begrenzen die nutzbaren Flächen. Tiefenänderungen nördlich des Hauptkais sind ausdrücklich verzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 6.32, S. 112–113]
+Souda liegt südlich der Akrotiri-Halbinsel und besitzt einen tiefen, von steilen Hügeln begleiteten Wasserraum. Das bezeichnete Hauptfahrwasser läuft südlich der Insel Souda zum Kopf. Nördliche Winde sind innen weniger gefährlich, südliche sehr böig; selbst zwischen Nordufer und Buchtmitte können Richtung und Stärke erheblich abweichen. Die NGA nennt 23–30 m als günstigen Ankerraum, doch Marine-, Anker- und Fischereiverbotsgebiete sowie historische Wrackschutzräume begrenzen die nutzbaren Flächen. Tiefenänderungen nördlich des Hauptkais sind ausdrücklich verzeichnet.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

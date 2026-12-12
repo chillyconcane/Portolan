@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Heraklion: Hafen und Zufahrt.
 
 ## Kurzbeschreibung
 
-Heraklion: Hafen und Zufahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Heraklion: Hafen und Zufahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Heraklion liegt hinter einem langen äußeren Wellenbrecher. Die NGA nennt im kleinen Innenbecken 2–3,7 m für Yachten und Kleinfahrzeuge, an den größeren Kais 6–11 m. Das Fort an der Wellenbrecherwurzel, die Kathedrale mit Kuppel und zwei Türmen sowie der südliche Giouchtas bilden Landmarken. Vor der Einfahrt ist der Strom windabhängig und setzt häufig nordwestlich bis 1,5 kn. Ein Kabelverbotsbereich liegt östlich der Hafeneinfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 6.37, S. 115–116]
+Heraklion liegt hinter einem langen äußeren Wellenbrecher. Die NGA nennt im kleinen Innenbecken 2–3,7 m für Yachten und Kleinfahrzeuge, an den größeren Kais 6–11 m. Das Fort an der Wellenbrecherwurzel, die Kathedrale mit Kuppel und zwei Türmen sowie der südliche Giouchtas bilden Landmarken. Vor der Einfahrt ist der Strom windabhängig und setzt häufig nordwestlich bis 1,5 kn. Ein Kabelverbotsbereich liegt östlich der Hafeneinfahrt.

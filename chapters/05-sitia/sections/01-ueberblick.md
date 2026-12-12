@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sitia und ihr Hafen.
 
 ## Kurzbeschreibung
 
-Sitia und ihr Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Sitia und ihr Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Sitia liegt an der Westseite einer kleinen Bucht unter einer Festungsruine. Ein Wellenbrecher schützt Hafen und Marina. Die NGA nennt 10 m am Fährpier sowie 3–4 m an einem kleineren Steg, warnt aber vor Versandung. Östlich der Stegspitze liegt ein beschriebener Ankerraum auf 11 m Schlick und Sand, weiter draußen 26 m Schlick für größere Fahrzeuge. Kap Vamvakia an der westlichen Einfahrt ist felsig vorgelagert. [@src-nga-pub132-2020-stand2024, Abschn. 6.41, S. 117]
+Sitia liegt an der Westseite einer kleinen Bucht unter einer Festungsruine. Ein Wellenbrecher schützt Hafen und Marina. Die NGA nennt 10 m am Fährpier sowie 3–4 m an einem kleineren Steg, warnt aber vor Versandung. Östlich der Stegspitze liegt ein beschriebener Ankerraum auf 11 m Schlick und Sand, weiter draußen 26 m Schlick für größere Fahrzeuge. Kap Vamvakia an der westlichen Einfahrt ist felsig vorgelagert.
