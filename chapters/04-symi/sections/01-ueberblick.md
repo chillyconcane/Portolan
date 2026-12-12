@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Symi: Hafen und Pedi.
 
 ## Kurzbeschreibung
 
-Symi: Hafen und Pedi nach der Originalquelle und den genannten Ergänzungsquellen.
+Symi: Hafen und Pedi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Symi (617 m) ist gebirgig und liegt an der Nordseite des Rhodos-Kanals. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268]
+Symi (617 m) ist gebirgig und liegt an der Nordseite des Rhodos-Kanals.
 
-Symis Hafen liegt im tiefen nordöstlichen Buchtenraum unter den Hängen der Stadt. Die große, tiefe Bucht öffnet sich zwischen der Südostspitze von Nimos und dem befeuerten Akra Koutsoumba, 1,2 sm südsüdöstlich davon. Die markante Stadt steht auf den Hügeln rund um den Kopf eines Einschnitts an der Südseite der Bucht. Die NGA nennt bis 6 m an den Kais, aber einen Felsen mit 4,6 m nahe der Einfahrt. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268]
+Symis Hafen liegt im tiefen nordöstlichen Buchtenraum unter den Hängen der Stadt. Die große, tiefe Bucht öffnet sich zwischen der Südostspitze von Nimos und dem befeuerten Akra Koutsoumba, 1,2 sm südsüdöstlich davon. Die markante Stadt steht auf den Hügeln rund um den Kopf eines Einschnitts an der Südseite der Bucht. Die NGA nennt bis 6 m an den Kais, aber einen Felsen mit 4,6 m nahe der Einfahrt. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis.
 
-Pedi, 0,9 sm südlich von Akra Koutsoumba, ist innen tief, hat jedoch einen engen Zugang mit einem Überwasserfelsen mitten im Fahrwasser. Die Tiefen liegen zwischen 9 und 37 m; der kleine Pier am Kopf besitzt 6,4 m. Mehrere Windmühlen und ein Rundbau stehen auf einem Hügel 1 sm westlich des Buchtkopfs. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268]
+Pedi, 0,9 sm südlich von Akra Koutsoumba, ist innen tief, hat jedoch einen engen Zugang mit einem Überwasserfelsen mitten im Fahrwasser. Die Tiefen liegen zwischen 9 und 37 m; der kleine Pier am Kopf besitzt 6,4 m. Mehrere Windmühlen und ein Rundbau stehen auf einem Hügel 1 sm westlich des Buchtkopfs.

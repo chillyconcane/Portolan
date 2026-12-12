@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reeden, Kefalos und Kardamena.
 
 ## Kurzbeschreibung
 
-Reeden, Kefalos und Kardamena nach der Originalquelle und den genannten Ergänzungsquellen.
+Reeden, Kefalos und Kardamena.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Reede vor Kos ist laut NGA bei kräftigem Nordwest günstig, wird bei auflandigem Wind zwischen Nord über Ost bis Süd jedoch unhaltbar. Geankert wird vor der Stadt auf passender Tiefe über Schlick und Seegras; eine beschriebene gute Stelle liegt auf 11 m rund 0,2 sm östlich des neuen Kais. [@src-nga-pub132-2020-stand2024, Abschn. 18.14, S. 269]
+Die Reede vor Kos ist laut NGA bei kräftigem Nordwest günstig, wird bei auflandigem Wind zwischen Nord über Ost bis Süd jedoch unhaltbar. Geankert wird vor der Stadt auf passender Tiefe über Schlick und Seegras; eine beschriebene gute Stelle liegt auf 11 m rund 0,2 sm östlich des neuen Kais.
 
-Akra Krikellos ist die Südspitze der Insel; 2 sm nordnordwestlich trägt der 427 m hohe Berg Latra einen auffälligen Funkturm. Die Bucht von Kefalos öffnet sich zwischen Akra Krikellos und dem 8,5 sm nordöstlich gelegenen Akra Chelona. Kefalos an der Südwestseite der Bucht besitzt einen kleinen, durch eine Mole geschützten Hafen; das Dorf liegt 0,8 sm nordwestlich davon, dicht südlich des Dorfs steht eine auffällige Burgruine. Weiter außen liegt eine tiefe 40-m-Reede, rund 0,5 sm nordöstlich des Molenkopfs. 1 sm nordöstlich der Mole liegt dicht unter Land ein kleines Felsinselchen. Kardamena liegt weiter nordöstlich, 2,3 sm von Akra Chelona, und ist von See aus gut zu erkennen. Vor dem Ort liegt ein durch einen Wellenbrecher geschützter Kleinfahrzeughafen; an der Küste in der Nähe stehen mehrere Windmühlen. [@src-nga-pub132-2020-stand2024, Abschn. 18.13, S. 269]
+Akra Krikellos ist die Südspitze der Insel; 2 sm nordnordwestlich trägt der 427 m hohe Berg Latra einen auffälligen Funkturm. Die Bucht von Kefalos öffnet sich zwischen Akra Krikellos und dem 8,5 sm nordöstlich gelegenen Akra Chelona. Kefalos an der Südwestseite der Bucht besitzt einen kleinen, durch eine Mole geschützten Hafen; das Dorf liegt 0,8 sm nordwestlich davon, dicht südlich des Dorfs steht eine auffällige Burgruine. Weiter außen liegt eine tiefe 40-m-Reede, rund 0,5 sm nordöstlich des Molenkopfs. 1 sm nordöstlich der Mole liegt dicht unter Land ein kleines Felsinselchen. Kardamena liegt weiter nordöstlich, 2,3 sm von Akra Chelona, und ist von See aus gut zu erkennen. Vor dem Ort liegt ein durch einen Wellenbrecher geschützter Kleinfahrzeughafen; an der Küste in der Nähe stehen mehrere Windmühlen.
 
-Der tiefere nördliche Weg der Kos-Straße ist von den flachen Rändern und Felsen vor beiden Ufern zu unterscheiden. Der Kos-Kanal führt zwischen Akra Ammoglossa und dem türkischen Festland in den Golf von Kerme; angesteuert wird er von Südwesten durch den Dhiavlos Kapari zwischen der Nordseite von Kos und der Südseite von Pserimos. Die NGA empfiehlt die Nordseite des Kanals, wo die Tiefen beträchtlich sind. Fener Burnu (Hüseyin), die nordwestliche Einfahrtsspitze, trägt ein Feuer auf einem markanten, 9 m hohen Bauwerk. [@src-nga-pub132-2020-stand2024, Abschn. 18.15, S. 270]
+Der tiefere nördliche Weg der Kos-Straße ist von den flachen Rändern und Felsen vor beiden Ufern zu unterscheiden. Der Kos-Kanal führt zwischen Akra Ammoglossa und dem türkischen Festland in den Golf von Kerme; angesteuert wird er von Südwesten durch den Dhiavlos Kapari zwischen der Nordseite von Kos und der Südseite von Pserimos. Die NGA empfiehlt die Nordseite des Kanals, wo die Tiefen beträchtlich sind. Fener Burnu (Hüseyin), die nordwestliche Einfahrtsspitze, trägt ein Feuer auf einem markanten, 9 m hohen Bauwerk.
 
-**Vorsicht:** Rund 0,3 sm südwestlich von Fener Burnu liegt ein von Untiefen gesäumter Überwasserfelsen mit Bake. Magpie Rock mit 1,2 m Mindesttiefe liegt rund 0,5 sm vor der Küste, 0,8 sm südöstlich von Fener Burnu; das 1,4 sm östlich davon gelegene Inselchen Karga Adası ist ebenfalls von Untiefen umgeben und befeuert. 0,6 sm südlich des Feuers auf Akra Roussa, der Südspitze von Pserimos, liegt ein Wrack mit 11 m Wassertiefe. [@src-nga-pub132-2020-stand2024, Abschn. 18.15, S. 270]
+**Vorsicht:** Rund 0,3 sm südwestlich von Fener Burnu liegt ein von Untiefen gesäumter Überwasserfelsen mit Bake. Magpie Rock mit 1,2 m Mindesttiefe liegt rund 0,5 sm vor der Küste, 0,8 sm südöstlich von Fener Burnu; das 1,4 sm östlich davon gelegene Inselchen Karga Adası ist ebenfalls von Untiefen umgeben und befeuert. 0,6 sm südlich des Feuers auf Akra Roussa, der Südspitze von Pserimos, liegt ein Wrack mit 11 m Wassertiefe.
 
-Der südliche Weg in den Golf von Kerme verläuft zwischen Akra Agios Fokas und dem 10,4 sm südlich gelegenen Deveboynu Burnu. Dieses steile Kap hängt über eine niedrige, schmale Landenge am Festland und wirkt von weitem wie eine Insel; sein Feuer steht auf einem markanten, 9 m hohen Bauwerk. **Vorsicht:** Südlich von Palamutbükü Adası liegt um 36°38'N, 27°30'E ein Betriebsgebiet für Wasserflugzeuge mit 0,5 sm Radius. [@src-nga-pub132-2020-stand2024, Abschn. 18.15, S. 270]
+Der südliche Weg in den Golf von Kerme verläuft zwischen Akra Agios Fokas und dem 10,4 sm südlich gelegenen Deveboynu Burnu. Dieses steile Kap hängt über eine niedrige, schmale Landenge am Festland und wirkt von weitem wie eine Insel; sein Feuer steht auf einem markanten, 9 m hohen Bauwerk. **Vorsicht:** Südlich von Palamutbükü Adası liegt um 36°38'N, 27°30'E ein Betriebsgebiet für Wasserflugzeuge mit 0,5 sm Radius.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nisyros und Giali.
 
 ## Kurzbeschreibung
 
-Nisyros und Giali nach der Originalquelle und den genannten Ergänzungsquellen.
+Nisyros und Giali.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nisyros ist eine steile, terrassierte Vulkaninsel mit heißen Quellen und Fruchthainen. Mit zwei vorgelagerten Inselchen liegt sie vor der türkischen Küste in der Zufahrt zu den Golfen von Hisarönü und Kerme. Der Gipfel (NGA: Korifi Ilias, 698 m) erhebt sich nahe der Inselmitte. Mandraki am Nordwestende ist gut erkennbar; Paloi, 1,7 sm östlich davon, besitzt einen kleinen, von Wellenbrechern geschützten Fischereihafen. Akra Palos, die Nordostspitze, ist befeuert. Hafentiefen nennt die NGA für Nisyros nicht. Pachia (137 m) und Pergousa (81 m) liegen 3,5 sm südwestlich bzw. 4,5 sm westsüdwestlich der Nordwestspitze. [@src-nga-pub132-2020-stand2024, Abschn. 18.8, S. 268]
+Nisyros ist eine steile, terrassierte Vulkaninsel mit heißen Quellen und Fruchthainen. Mit zwei vorgelagerten Inselchen liegt sie vor der türkischen Küste in der Zufahrt zu den Golfen von Hisarönü und Kerme. Der Gipfel (NGA: Korifi Ilias, 698 m) erhebt sich nahe der Inselmitte. Mandraki am Nordwestende ist gut erkennbar; Paloi, 1,7 sm östlich davon, besitzt einen kleinen, von Wellenbrechern geschützten Fischereihafen. Akra Palos, die Nordostspitze, ist befeuert. Hafentiefen nennt die NGA für Nisyros nicht. Pachia (137 m) und Pergousa (81 m) liegen 3,5 sm südwestlich bzw. 4,5 sm westsüdwestlich der Nordwestspitze.
 
-Giali nordwestlich (179 m) besteht aus zwei durch einen niedrigen Hals verbundenen Teilen. In seiner südöstlichen Bucht liegen Bimsverladung, Förderanlage, Festmachetonnen und eine küstennahe Bank. Die auffällige Förderanlage auf Masten reicht vom Buchtkopf 0,2 sm hinaus; an ihrem seeseitigen Ende besteht der Liegeplatz aus einem Mast und mehreren Festmachetonnen für Schiffe bis 230 m Länge und 11 m Tiefgang. Für sie gilt Lotsenpflicht; der Lotse ist im Quellenstand über UKW-Kanal 6 erreichbar. Auf einem Inselchen dicht vor der östlichen Einfahrtsspitze steht ein Feuer. Im Nordteil der Bucht sind 5–7 m als Ankerraum beschrieben. Der industrielle Liegeplatz ist von kleinen Buchtenliegeflächen zu trennen. Strongyli (NGA: Stronili), ein 120 m hohes Felsinselchen, liegt 2,1 sm östlich der Nordspitze von Giali. [@src-nga-pub132-2020-stand2024, Abschn. 18.9, S. 268]
+Giali nordwestlich (179 m) besteht aus zwei durch einen niedrigen Hals verbundenen Teilen. In seiner südöstlichen Bucht liegen Bimsverladung, Förderanlage, Festmachetonnen und eine küstennahe Bank. Die auffällige Förderanlage auf Masten reicht vom Buchtkopf 0,2 sm hinaus; an ihrem seeseitigen Ende besteht der Liegeplatz aus einem Mast und mehreren Festmachetonnen für Schiffe bis 230 m Länge und 11 m Tiefgang. Für sie gilt Lotsenpflicht; der Lotse ist im Quellenstand über UKW-Kanal 6 erreichbar. Auf einem Inselchen dicht vor der östlichen Einfahrtsspitze steht ein Feuer. Im Nordteil der Bucht sind 5–7 m als Ankerraum beschrieben. Der industrielle Liegeplatz ist von kleinen Buchtenliegeflächen zu trennen. Strongyli (NGA: Stronili), ein 120 m hohes Felsinselchen, liegt 2,1 sm östlich der Nordspitze von Giali.

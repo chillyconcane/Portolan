@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chalki und Alimia.
 
 ## Kurzbeschreibung
 
-Chalki und Alimia nach der Originalquelle und den genannten Ergänzungsquellen.
+Chalki und Alimia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Chalki ist gebirgig; der Gipfel im Ostteil erreicht 600 m. Die Insel ist die westliche einer Gruppe vor der Südwestküste von Rhodos; ihre Südwestspitze Akra Mirtos liegt 8,5 sm nordwestlich von Akra Armenistis. 0,5 sm südöstlich von Akra Kefalos, der Nordwestspitze, steht ein Turm. Akra Trachra ist die Südspitze einer kleinen Halbinsel, die über eine schmale Landenge mit der Südküste verbunden ist; dicht nördlich der Landenge steht eine Burg auf einem 305 m hohen Hügel. [@src-nga-pub132-2020-stand2024, Abschn. 6.7, S. 104]
+Chalki ist gebirgig; der Gipfel im Ostteil erreicht 600 m. Die Insel ist die westliche einer Gruppe vor der Südwestküste von Rhodos; ihre Südwestspitze Akra Mirtos liegt 8,5 sm nordwestlich von Akra Armenistis. 0,5 sm südöstlich von Akra Kefalos, der Nordwestspitze, steht ein Turm. Akra Trachra ist die Südspitze einer kleinen Halbinsel, die über eine schmale Landenge mit der Südküste verbunden ist; dicht nördlich der Landenge steht eine Burg auf einem 305 m hohen Hügel.
 
-Emborio liegt im Südosten unter den Ortshängen. Ein vorgelagertes 78 m hohes, befeuertes Inselchen schützt von Osten. Die NGA nennt sommerlichen Schutz am Buchtkopf für ortskundige kleine Fahrzeuge, aber ausdrücklich schlechten Ankerhalt. Vor dem Ort liegt ein kleiner Wellenbrecher; auf der Landspitze an der Nordseite der Bucht steht ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 6.7, S. 104]
+Emborio liegt im Südosten unter den Ortshängen. Ein vorgelagertes 78 m hohes, befeuertes Inselchen schützt von Osten. Die NGA nennt sommerlichen Schutz am Buchtkopf für ortskundige kleine Fahrzeuge, aber ausdrücklich schlechten Ankerhalt. Vor dem Ort liegt ein kleiner Wellenbrecher; auf der Landspitze an der Nordseite der Bucht steht ein Feuer.
 
-Alimia (NGA: Alimnia, 268 m) liegt mit seiner Südspitze 4 sm ostnordöstlich der Ostspitze von Chalki. Im Südwesten besitzt es einen Naturhafen, der bei allen Winden Schutz bietet; ortskundige Fahrzeuge ankern auf 14–18 m vor dem verlassenen Dorf am Kopf. Dicht östlich des Gipfels steht eine markante Burgruine. Tragousa, ein 59 m hohes Felsinselchen, liegt 1,3 sm südlich der Südspitze von Alimia; vor seiner Südseite liegt unreiner Grund, an der Nordostseite steht ein Feuer. Strongyli (75 m) liegt 3 sm nordöstlich von Tragousa, Makri 0,8 sm nördlich davon; 0,4 sm südwestlich von Makris Südende liegt ein Überwasserfelsen. [@src-nga-pub132-2020-stand2024, Abschn. 6.7, S. 104–105]
+Alimia (NGA: Alimnia, 268 m) liegt mit seiner Südspitze 4 sm ostnordöstlich der Ostspitze von Chalki. Im Südwesten besitzt es einen Naturhafen, der bei allen Winden Schutz bietet; ortskundige Fahrzeuge ankern auf 14–18 m vor dem verlassenen Dorf am Kopf. Dicht östlich des Gipfels steht eine markante Burgruine. Tragousa, ein 59 m hohes Felsinselchen, liegt 1,3 sm südlich der Südspitze von Alimia; vor seiner Südseite liegt unreiner Grund, an der Nordostseite steht ein Feuer. Strongyli (75 m) liegt 3 sm nordöstlich von Tragousa, Makri 0,8 sm nördlich davon; 0,4 sm südwestlich von Makris Südende liegt ein Überwasserfelsen.
 
-**Vorsicht:** Zwischen Chalki, Alimia und Tragousa liegen zahlreiche Inselchen und Felsen; wegen möglicher nicht kartierter Gefahren verlangt die Quelle große Vorsicht. Der äußere Weg östlich Alimia und Tragousa ist tief und frei. [@src-nga-pub132-2020-stand2024, Abschn. 6.7, S. 105]
+**Vorsicht:** Zwischen Chalki, Alimia und Tragousa liegen zahlreiche Inselchen und Felsen; wegen möglicher nicht kartierter Gefahren verlangt die Quelle große Vorsicht. Der äußere Weg östlich Alimia und Tragousa ist tief und frei.

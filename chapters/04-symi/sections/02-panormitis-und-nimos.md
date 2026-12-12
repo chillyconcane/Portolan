@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Panormitis und Nimos.
 
 ## Kurzbeschreibung
 
-Panormitis und Nimos nach der Originalquelle und den genannten Ergänzungsquellen.
+Panormitis und Nimos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Panormitis im südlichen Teil der Westseite bietet kleinen ortskundigen Fahrzeugen Schutz. Windmühle an der Ostseite des Zugangs und Kloster nahe dem Kopf der kleinen Bucht sind markant. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 269]
+Panormitis im südlichen Teil der Westseite bietet kleinen ortskundigen Fahrzeugen Schutz. Windmühle an der Ostseite des Zugangs und Kloster nahe dem Kopf der kleinen Bucht sind markant.
 
-Nimos (363 m) nördlich Symis ist durch einen nur 150 m breiten, im Quellenstand 4 m tiefen Weg getrennt; sein Nordostende ist befeuert. Vor der Westseite von Nimos liegen die beiden befeuerten Felsinselchen Vrachonisis Chondros. Von der Westseite Symis reicht die Kette der Diavates-Inselchen und -Felsen 1,8 sm nach Südwesten; Marmaras an ihrem äußeren Ende ist befeuert und liegt 6,5 sm westnordwestlich von Kouloundros. Dieses 87 m hohe, befeuerte Inselchen 1,5 sm südsüdöstlich der Südspitze ist das äußerste mehrerer Inselchen vor der Südseite Symis. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268]
+Nimos (363 m) nördlich Symis ist durch einen nur 150 m breiten, im Quellenstand 4 m tiefen Weg getrennt; sein Nordostende ist befeuert. Vor der Westseite von Nimos liegen die beiden befeuerten Felsinselchen Vrachonisis Chondros. Von der Westseite Symis reicht die Kette der Diavates-Inselchen und -Felsen 1,8 sm nach Südwesten; Marmaras an ihrem äußeren Ende ist befeuert und liegt 6,5 sm westnordwestlich von Kouloundros. Dieses 87 m hohe, befeuerte Inselchen 1,5 sm südsüdöstlich der Südspitze ist das äußerste mehrerer Inselchen vor der Südseite Symis.

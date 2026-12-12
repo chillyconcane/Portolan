@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tilos: Livadia und Agios Antonios.
 
 ## Kurzbeschreibung
 
-Tilos: Livadia und Agios Antonios nach der Originalquelle und den genannten Ergänzungsquellen.
+Tilos: Livadia und Agios Antonios.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tilos ist zerklüftet und gebirgig, nur das Nordende bildet eine Ebene. Der Gipfel Profitis (654 m) steht am Nordwestende. Anditilos, zwei kleine Inselchen, liegt 1,9 sm südöstlich von Akra Episkopi, der Südostspitze; 0,5 sm westlich dieses Kaps steht eine markante Richtfunkstation. [@src-nga-pub132-2020-stand2024, Abschn. 18.7, S. 268]
+Tilos ist zerklüftet und gebirgig, nur das Nordende bildet eine Ebene. Der Gipfel Profitis (654 m) steht am Nordwestende. Anditilos, zwei kleine Inselchen, liegt 1,9 sm südöstlich von Akra Episkopi, der Südostspitze; 0,5 sm westlich dieses Kaps steht eine markante Richtfunkstation.
 
-Livadia an der Ostseite gilt in der NGA als sicherster Ankerraum der Insel, bleibt aber Nordostwind ausgesetzt. Eine auffällige Kathedrale steht 1 sm westsüdwestlich der östlichen Einfahrtsspitze. Im Südostteil der Bucht nennt die NGA 20–26 m und guten Halt. [@src-nga-pub132-2020-stand2024, Abschn. 18.7, S. 268]
+Livadia an der Ostseite gilt in der NGA als sicherster Ankerraum der Insel, bleibt aber Nordostwind ausgesetzt. Eine auffällige Kathedrale steht 1 sm westsüdwestlich der östlichen Einfahrtsspitze. Im Südostteil der Bucht nennt die NGA 20–26 m und guten Halt.
 
-Die Nordbucht Plagio mit Agios Antonios ist nach Norden offen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen für Kleinfahrzeuge; 0,3 sm westlich steht eine einzelne Windmühle an der Küste. Vor dem Hafen liegen 14–18 m Sand mit schlechtem Halt; kleinere Fahrzeuge finden rund 0,2 sm nordnordwestlich des östlichen Wellenbrechers 10 m. Gaidaros (156 m) liegt auf einer Bank 1 sm nordnordwestlich der Nordwestspitze und trägt an seiner Nordwestseite ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 18.7, S. 268]
+Die Nordbucht Plagio mit Agios Antonios ist nach Norden offen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen für Kleinfahrzeuge; 0,3 sm westlich steht eine einzelne Windmühle an der Küste. Vor dem Hafen liegen 14–18 m Sand mit schlechtem Halt; kleinere Fahrzeuge finden rund 0,2 sm nordnordwestlich des östlichen Wellenbrechers 10 m. Gaidaros (156 m) liegt auf einer Bank 1 sm nordnordwestlich der Nordwestspitze und trägt an seiner Nordwestseite ein Feuer.
