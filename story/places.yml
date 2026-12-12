@@ -1,0 +1,128 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-chania
+  name: "Chania"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.5121
+    lon: 24.0192
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-souda
+  name: "Souda"
+  kind: "Ort"
+  sections:
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  position:
+    lat: 35.4871
+    lon: 24.0659
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rethymno
+  name: "Rethymno"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.3676
+    lon: 24.4736
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-panormo
+  name: "Panormo"
+  kind: "Ort"
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  position:
+    lat: 35.4152
+    lon: 24.6939
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-heraklion
+  name: "Heraklion"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.3391
+    lon: 25.1333
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-dia
+  name: "Dia"
+  kind: "Ort"
+  sections:
+  - sec-03-02-dia-und-die-westlichen-anlagen
+  position:
+    lat: 35.4452
+    lon: 25.2123
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-agios-nikolaos
+  name: "Agios Nikolaos"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.3659
+    lon: 24.2639
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-spinalonga
+  name: "Spinalonga"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+  position:
+    lat: 35.2978
+    lon: 25.7380
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sitia
+  name: "Sitia"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.1562
+    lon: 26.0815
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-dionysaden
+  name: "Dionysaden"
+  kind: "Ort"
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero
+- id: pl-kap-sidero
+  name: "Kap Sidero"
+  kind: "Kap"
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero
+  position:
+    lat: 35.3161
+    lon: 26.3113
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
