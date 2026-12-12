@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt El Kala und die westliche Reede.
 
 ## Kurzbeschreibung
 
-El Kala und die westliche Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+El Kala und die westliche Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-El Kala liegt zwischen Pointe Noire und der bebauten Îlot de France, die am Südostende mit dem Festland verbunden ist. Die NGA nennt im äußeren Becken 4,6 m, innen 3 m und Einlaufen nur bei gutem Wetter. Versandung macht die Tiefen unzuverlässig. Die Bucht nordwestlich Pointe Noires schützt gegen West, erhält aber bei Nordwest schwere Dünung. Auf der offenen Reede nördlich des Feuers liegen 20 bis 26 m über schlecht haltendem Sand und Kies. Beide Liegeräume werden bei Nordwest oder Nordost im Allgemeinen unhaltbar. [@src-nga-pub131-2025, Abschn. 7.24, S. 137]
+El Kala liegt zwischen Pointe Noire und der bebauten Îlot de France, die am Südostende mit dem Festland verbunden ist. Die NGA nennt im äußeren Becken 4,6 m, innen 3 m und Einlaufen nur bei gutem Wetter. Versandung macht die Tiefen unzuverlässig. Die Bucht nordwestlich Pointe Noires schützt gegen West, erhält aber bei Nordwest schwere Dünung. Auf der offenen Reede nördlich des Feuers liegen 20 bis 26 m über schlecht haltendem Sand und Kies. Beide Liegeräume werden bei Nordwest oder Nordost im Allgemeinen unhaltbar.

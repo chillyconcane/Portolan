@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bis zur Grenze.
 
 ## Kurzbeschreibung
 
-Bis zur Grenze nach der Originalquelle und den genannten Ergänzungsquellen.
+Bis zur Grenze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Rosa ist felsig und bewachsen mit rötlichen Westkliffs. Die beiden Canier-Buchten schützen nur bedingt vor West bis Westnordwest und bleiben nach Nordost offen. Östlich El Kalas folgen Monte Rotondo und das an roten Westkliffs erkennbare Cap Roux. Die tunesische Grenze liegt östlich davon. Diese Küstenbeschreibung ergänzt keine unbestätigten Einreise- oder Durchfahrtserlaubnisse. [@src-nga-pub131-2025, Abschn. 7.23, 7.25, S. 136–137]
+Cap Rosa ist felsig und bewachsen mit rötlichen Westkliffs. Die beiden Canier-Buchten schützen nur bedingt vor West bis Westnordwest und bleiben nach Nordost offen. Östlich El Kalas folgen Monte Rotondo und das an roten Westkliffs erkennbare Cap Roux. Die tunesische Grenze liegt östlich davon. Diese Küstenbeschreibung ergänzt keine unbestätigten Einreise- oder Durchfahrtserlaubnisse.

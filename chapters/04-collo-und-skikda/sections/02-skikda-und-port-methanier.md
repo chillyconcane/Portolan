@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skikda und Port Méthanier.
 
 ## Kurzbeschreibung
 
-Skikda und Port Méthanier nach der Originalquelle und den genannten Ergänzungsquellen.
+Skikda und Port Méthanier.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Skikda und der östliche Öl- und Gashafen sind getrennte Anlagen im Golfe de Stora. Bei Nordwestwind läuft schwere See in den Golf, während die Reede vor Westwind besser schützt. Die NGA nennt bereits bei 2 m Dünung auf der Reede problematische Sogbewegungen an den Liegeplätzen Port Méthaniers. Die Molenköpfe fallen unter Wasser nicht steil ab und sind mit Abstand zu passieren. Verkehrstrennung, Lotsenpflicht, Reedezuweisung und ein Ankerverbot bei Îlot des Singes bestimmen den geregelten Zugang. [@src-nga-pub131-2025, Abschn. 7.16–7.17, S. 131–133]
+Skikda und der östliche Öl- und Gashafen sind getrennte Anlagen im Golfe de Stora. Bei Nordwestwind läuft schwere See in den Golf, während die Reede vor Westwind besser schützt. Die NGA nennt bereits bei 2 m Dünung auf der Reede problematische Sogbewegungen an den Liegeplätzen Port Méthaniers. Die Molenköpfe fallen unter Wasser nicht steil ab und sind mit Abstand zu passieren. Verkehrstrennung, Lotsenpflicht, Reedezuweisung und ein Ankerverbot bei Îlot des Singes bestimmen den geregelten Zugang.

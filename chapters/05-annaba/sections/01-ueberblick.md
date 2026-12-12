@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Annaba.
 
 ## Kurzbeschreibung
 
-Golf von Annaba nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Annaba.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ras el Hamra begrenzt den Golf im Westen, Cap Rosa im Osten. Die niedrige Ebene am Scheitel lässt ihn aus der Ferne größer erscheinen. Die Seybouse-Mündung besitzt flache, nach Regenzeiten wechselnde Tiefen. Vor der Hafeneinfahrt liegen mehrere felsige Stellen mit 13 m und weiter südöstlich eine mit 8 m. Nordweststürme verursachen schwere See im Zufahrtsraum. [@src-nga-pub131-2025, Abschn. 7.21–7.22, S. 134–136]
+Ras el Hamra begrenzt den Golf im Westen, Cap Rosa im Osten. Die niedrige Ebene am Scheitel lässt ihn aus der Ferne größer erscheinen. Die Seybouse-Mündung besitzt flache, nach Regenzeiten wechselnde Tiefen. Vor der Hafeneinfahrt liegen mehrere felsige Stellen mit 13 m und weiter südöstlich eine mit 8 m. Nordweststürme verursachen schwere See im Zufahrtsraum.

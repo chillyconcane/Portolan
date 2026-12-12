@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Carbon und der Golf.
 
 ## Kurzbeschreibung
 
-Cap Carbon und der Golf nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Carbon und der Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Carbon und der von Fort gekrönte Djebel Gouraya bilden die auffällige Westbegrenzung des Golfs von Béjaïa. Die südlichen Ufer sind gebirgig. Im Osten liegen Banc des Kabyles mit 7 m und Écueil de la Salamandre mit 4 m vor Ras Afia; bei schlechtem Wetter bricht See über der Bank. Der Golf enthält nach NGA außer bei Béjaïa keinen sicheren Ankerplatz für große Schiffe. Starker Strom in der nördlichen Ansteuerung setzt zeitweise in den Golf. [@src-nga-pub131-2025, Abschn. 7.1, 7.7–7.8, S. 125, 127]
+Cap Carbon und der von Fort gekrönte Djebel Gouraya bilden die auffällige Westbegrenzung des Golfs von Béjaïa. Die südlichen Ufer sind gebirgig. Im Osten liegen Banc des Kabyles mit 7 m und Écueil de la Salamandre mit 4 m vor Ras Afia; bei schlechtem Wetter bricht See über der Bank. Der Golf enthält nach NGA außer bei Béjaïa keinen sicheren Ankerplatz für große Schiffe. Starker Strom in der nördlichen Ansteuerung setzt zeitweise in den Golf.
