@@ -1,0 +1,61 @@
+places:
+- id: pl-marmaris
+  name: "Marmaris"
+  kind: "Stadt und Hafen"
+  short: "Stadt am Kopf der Bucht von Marmaris mit Hafen und Marina."
+  sections: [sec-01-02-marmaris]
+- id: pl-turunc
+  name: "Turunç"
+  kind: "Bucht"
+  short: "Bucht südlich der Bucht von Marmaris."
+  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+- id: pl-kumlubuek
+  name: "Kumlubük"
+  kind: "Bucht"
+  short: "Bucht südlich der Bucht von Marmaris."
+  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+- id: pl-ciftlik
+  name: "Çiftlik"
+  kind: "Bucht"
+  short: "Bucht südlich der Bucht von Marmaris."
+  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+- id: pl-icmeler
+  name: "İçmeler"
+  kind: "Bucht"
+  short: "Bucht südlich der Bucht von Marmaris."
+  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+- id: pl-ekincik
+  name: "Ekincik"
+  kind: "Bucht"
+  short: "Bucht mit Marina zwischen Marmaris und Fethiye."
+  sections: [sec-02-02-ekincik-und-my-marina]
+- id: pl-dalyan
+  name: "Dalyan"
+  kind: "Delta"
+  short: "Delta mit Kaunos im Hinterland des Köyceğiz Limanı."
+  sections: [sec-02-03-dalyan-delta]
+- id: pl-baba-adasi
+  name: "Baba Adası"
+  kind: "Insel"
+  short: "Insel mit Feuer westlich von Fethiye."
+  sections: [sec-02-04-baba-adasi-und-kursunlu]
+- id: pl-kursunlu
+  name: "Kurşunlu"
+  kind: "Ort"
+  short: "Ort an der Küste bei Baba Adası."
+  sections: [sec-02-04-baba-adasi-und-kursunlu]
+- id: pl-goecek
+  name: "Göcek"
+  kind: "Ort und Marina"
+  short: "Ort am Nordostufer des Golfs von Fethiye."
+  sections: [sec-03-02-goecek]
+- id: pl-skopea-limani
+  name: "Skopea Limanı"
+  kind: "Bucht"
+  short: "Bucht an der Westseite des Golfs von Fethiye."
+  sections: [sec-03-03-skopea-limani-und-zwoelf-inseln]
+- id: pl-fethiye
+  name: "Fethiye"
+  kind: "Stadt und Hafen"
+  short: "Hafenstadt an der Südostseite des Golfs."
+  sections: [sec-03-04-fethiye]

@@ -1,0 +1,44 @@
+bericht: editorial/initialisierung-revier-lykien-und-zypern-marmaris-bis-fethiye-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  art: fakt
+  schweregrad: mittel
+  befund: "Turunç, Kumlubük, Çiftlik und İçmeler sind in Pub. 132 nicht beschrieben; Tiefen und Liegeplätze fehlen."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-ekincik-und-my-marina
+  art: fakt
+  schweregrad: mittel
+  befund: "Bucht und Marina von Ekincik sind nicht beschrieben."
+  richtung: "Betreiberangaben mit Stand erheben."
+  status: offen
+- id: b-003
+  abschnitt: sec-02-03-dalyan-delta
+  art: fakt
+  schweregrad: mittel
+  befund: "Durchfahrt und Regeln im Dalyan-Delta sind nicht belegt."
+  richtung: "Zuständige Stelle und Schutzgebietsregeln prüfen."
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-goecek
+  art: fakt
+  schweregrad: mittel
+  befund: "Göcek und seine Marinas sind nicht beschrieben."
+  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-005
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  art: fakt
+  schweregrad: gering
+  befund: "Die Zwölf Inseln sind nicht einzeln beschrieben; Tiefen und Ankergründe fehlen."
+  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
+  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  status: offen
