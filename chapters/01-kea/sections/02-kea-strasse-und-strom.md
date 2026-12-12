@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kea-Straße und Strom.
 
 ## Kurzbeschreibung
 
-Kea-Straße und Strom nach der Originalquelle und den genannten Ergänzungsquellen.
+Kea-Straße und Strom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die offene Straße zwischen Kea und Makronisos ist in der Mitte tief und frei. Der allgemeine Süd- bis Südweststrom erreicht nach der NGA meist 2–3 kn, bei sehr starkem Nordwind auch 5–7 kn. Kleine oder schwach motorisierte Fahrzeuge können deshalb bei einer Passage nordostwärts Schwierigkeiten haben. Auch in der südlichen Kythnos-Straße erzeugt Sommerwind kräftigen Südweststrom. Die tiefen breiten Passagen sind damit nicht automatisch leicht gegenan zu befahren. [@src-nga-pub132-2020-stand2024, Abschn. 14.1,14.12, S. 221,223–224]
+Die offene Straße zwischen Kea und Makronisos ist in der Mitte tief und frei. Der allgemeine Süd- bis Südweststrom erreicht nach der NGA meist 2–3 kn, bei sehr starkem Nordwind auch 5–7 kn. Kleine oder schwach motorisierte Fahrzeuge können deshalb bei einer Passage nordostwärts Schwierigkeiten haben. Auch in der südlichen Kythnos-Straße erzeugt Sommerwind kräftigen Südweststrom. Die tiefen breiten Passagen sind damit nicht automatisch leicht gegenan zu befahren.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
