@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skiathos-Straße und Lefteris.
 
 ## Kurzbeschreibung
 
-Skiathos-Straße und Lefteris nach der Originalquelle und den genannten Ergänzungsquellen.
+Skiathos-Straße und Lefteris.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Skiathos-Straße (Dhiavlos Skiathou) trennt die Südostküste der Halbinsel Magnisia von der Westküste von Skiathos. Sie ist mindestens 2 sm breit und hat im Fahrwasser mindestens 18 m. Für Schiffe mit großem Tiefgang empfiehlt die NGA sie trotzdem nicht: Die Vermessung ist unvollkommen, und bei Nordostwind treibt häufig Seegras und Treibholz in der Straße. [@src-nga-pub132-2020-stand2024, Abschn. 16.10, S. 249]
+Die Skiathos-Straße (Dhiavlos Skiathou) trennt die Südostküste der Halbinsel Magnisia von der Westküste von Skiathos. Sie ist mindestens 2 sm breit und hat im Fahrwasser mindestens 18 m. Für Schiffe mit großem Tiefgang empfiehlt die NGA sie trotzdem nicht: Die Vermessung ist unvollkommen, und bei Nordostwind treibt häufig Seegras und Treibholz in der Straße.
 
-Akra Sipias, der nordwestliche Eingangspunkt, ist ein steiles, sehr dunkles Kap von 111 m Höhe mit Feuer. Akra Arapis, der südwestliche Eingangspunkt, liegt 3,6 sm südwestlich davon. Am Südende der Straße liegt auf der Westseite des Fahrwassers die Felsuntiefe Lefteris (Ifalos Levkari, auch Ifalos Levtheris), 1,8 sm östlich von Akra Arapis. Sie ist mit einer Feuerbake bezeichnet und weiträumig zu runden. Die Untiefe Agia Eleni (Ifalos Ayia Eleni) mit mindestens 2,5 m liegt etwa 0,7 sm vor der Küste, 0,9 sm nordwestlich von Akra Pounda, dem Südwestende von Skiathos. Ein Seekabel quert die Straße; in seiner Nähe ist das Ankern verboten. [@src-nga-pub132-2020-stand2024, Abschn. 16.10, S. 249]
+Akra Sipias, der nordwestliche Eingangspunkt, ist ein steiles, sehr dunkles Kap von 111 m Höhe mit Feuer. Akra Arapis, der südwestliche Eingangspunkt, liegt 3,6 sm südwestlich davon. Am Südende der Straße liegt auf der Westseite des Fahrwassers die Felsuntiefe Lefteris (Ifalos Levkari, auch Ifalos Levtheris), 1,8 sm östlich von Akra Arapis. Sie ist mit einer Feuerbake bezeichnet und weiträumig zu runden. Die Untiefe Agia Eleni (Ifalos Ayia Eleni) mit mindestens 2,5 m liegt etwa 0,7 sm vor der Küste, 0,9 sm nordwestlich von Akra Pounda, dem Südwestende von Skiathos. Ein Seekabel quert die Straße; in seiner Nähe ist das Ankern verboten.
 
-Der Strom in der Straße ist veränderlich und hängt vom Wind ab, setzt aber meist mit 1–2 kn nach Norden. Nahe der Südeinfahrt wurde im Januar bei Windstille ein ostsüdöstlich setzender Strom von 2 kn beobachtet. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m geschützt; Lage und Auflagen stehen in der Seekarte. [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]
+Der Strom in der Straße ist veränderlich und hängt vom Wind ab, setzt aber meist mit 1–2 kn nach Norden. Nahe der Südeinfahrt wurde im Januar bei Windstille ein ostsüdöstlich setzender Strom von 2 kn beobachtet. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m geschützt; Lage und Auflagen stehen in der Seekarte.
 
-Die Feuerliste in der Ausgabe 2025 führt auf Akra Sipias L.Fl.W. 10s in 105 m Höhe, Tragweite 10 sm. Lefteris trägt eine Einzelgefahrenbake (schwarz-rot-schwarz) mit Fl.(2)W. 8s, 11 m, 9 sm. [@src-nga-pub113-2025, Nr. 16520–16524, S. 256]
+Die Feuerliste in der Ausgabe 2025 führt auf Akra Sipias L.Fl.W. 10s in 105 m Höhe, Tragweite 10 sm. Lefteris trägt eine Einzelgefahrenbake (schwarz-rot-schwarz) mit Fl.(2)W. 8s, 11 m, 9 sm.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

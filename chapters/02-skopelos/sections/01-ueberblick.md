@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skopelos: offene Nordostbucht.
 
 ## Kurzbeschreibung
 
-Skopelos: offene Nordostbucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Skopelos: offene Nordostbucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Skopelos ist 680 m hoch, fruchtbar und dicht bewaldet. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]
+Skopelos ist 680 m hoch, fruchtbar und dicht bewaldet.
 
-Die Bucht von Skopelos (Ormos Skopelou) schneidet in die Nordostseite der Insel ein und liegt den vorherrschenden, zeitweise heftigen Nordwinden völlig offen. Die auffällige Stadt Skopelos steht auf einem Felsvorsprung an der Südwestseite der Bucht; südlich davon erstreckt sich eine Ebene vor bewaldeten Hügeln. Zwei Wellenbrecher schützen den kleinen Hafen vor der Stadt. Er hat 3–5 m und wird von Fähren, kleinen Fahrzeugen und Küstenmotorschiffen genutzt. Kleine Fahrzeuge mit Ortskenntnis ankern unter den Kliffs im Nordwestteil der Bucht auf 12–18 m und machen mit einer Trosse an den Felsen am Fuß der Kliffs fest. Im Winter rät die NGA außer im Notfall vom Ankern in der Bucht ab, weil bei Nordostwind eine kurze, schwere See aufläuft. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]
+Die Bucht von Skopelos (Ormos Skopelou) schneidet in die Nordostseite der Insel ein und liegt den vorherrschenden, zeitweise heftigen Nordwinden völlig offen. Die auffällige Stadt Skopelos steht auf einem Felsvorsprung an der Südwestseite der Bucht; südlich davon erstreckt sich eine Ebene vor bewaldeten Hügeln. Zwei Wellenbrecher schützen den kleinen Hafen vor der Stadt. Er hat 3–5 m und wird von Fähren, kleinen Fahrzeugen und Küstenmotorschiffen genutzt. Kleine Fahrzeuge mit Ortskenntnis ankern unter den Kliffs im Nordwestteil der Bucht auf 12–18 m und machen mit einer Trosse an den Felsen am Fuß der Kliffs fest. Im Winter rät die NGA außer im Notfall vom Ankern in der Bucht ab, weil bei Nordostwind eine kurze, schwere See aufläuft.
 
-Die Feuerliste in der Ausgabe 2025 führt am Nordwellenbrecher des Stadthafens Fl.G. 2s in 7 m Höhe, Tragweite 6 sm. [@src-nga-pub113-2025, Nr. 16492, S. 256]
+Die Feuerliste in der Ausgabe 2025 führt am Nordwellenbrecher des Stadthafens Fl.G. 2s in 7 m Höhe, Tragweite 6 sm.

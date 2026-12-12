@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Peristera und die südlichen Gefahren.
 
 ## Kurzbeschreibung
 
-Peristera und die südlichen Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Peristera und die südlichen Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Peristera (Nisis Peristera) liegt parallel und dicht vor der Südostküste von Alonnisos. Die Insel ist 260 m hoch und kahl; ihr Feuer steht an der Westseite des Südteils. Das steil abfallende Inselchen Likorema liegt 1 sm östlich des Nordendes. [@src-nga-pub132-2020-stand2024, Abschn. 16.15, S. 250]
+Peristera (Nisis Peristera) liegt parallel und dicht vor der Südostküste von Alonnisos. Die Insel ist 260 m hoch und kahl; ihr Feuer steht an der Westseite des Südteils. Das steil abfallende Inselchen Likorema liegt 1 sm östlich des Nordendes.
 
-Die Gaidouronisia (Gaidhouronisia), zwei niedrige, von Untiefen umgebene Inselchen, liegen in der südöstlichen Anfahrt zur Alonnisos-Straße, 6 sm südöstlich von Akra Notos. Zeitweise bricht die See schwer über diese Gruppe. Adelfi (Nisis Adhelfi), 178 m hoch, liegt 2,5 sm nordnordöstlich davon. Vom Nordende dieses Inselchens zieht eine Kette aus Inselchen, Felsen und Untiefen bis zu 2 sm nach Nordnordosten. [@src-nga-pub132-2020-stand2024, Abschn. 16.15, S. 250]
+Die Gaidouronisia (Gaidhouronisia), zwei niedrige, von Untiefen umgebene Inselchen, liegen in der südöstlichen Anfahrt zur Alonnisos-Straße, 6 sm südöstlich von Akra Notos. Zeitweise bricht die See schwer über diese Gruppe. Adelfi (Nisis Adhelfi), 178 m hoch, liegt 2,5 sm nordnordöstlich davon. Vom Nordende dieses Inselchens zieht eine Kette aus Inselchen, Felsen und Untiefen bis zu 2 sm nach Nordnordosten.
 
-Die Feuerliste in der Ausgabe 2025 führt auf Peristera Fl.W. 3s in 10 m Höhe, Tragweite 5 sm, von einem weißen Rundhäuschen. [@src-nga-pub113-2025, Nr. 16469, S. 255]
+Die Feuerliste in der Ausgabe 2025 führt auf Peristera Fl.W. 3s in 10 m Höhe, Tragweite 5 sm, von einem weißen Rundhäuschen.

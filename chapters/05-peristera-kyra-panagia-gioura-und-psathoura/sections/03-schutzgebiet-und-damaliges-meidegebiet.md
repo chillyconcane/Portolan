@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schutzgebiet und damaliges Meidegebiet.
 
 ## Kurzbeschreibung
 
-Schutzgebiet und damaliges Meidegebiet nach der Originalquelle und den genannten Ergänzungsquellen.
+Schutzgebiet und damaliges Meidegebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Nordostteil der Nördlichen Sporaden ist Meeresschutzgebiet. Um ihn hat die IMO ein Gebiet festgelegt, das bestimmte Schiffe meiden sollen (Area to be Avoided); es liegt um Kyra Panagia (Pelagos) herum und ist in der Seekarte eingetragen. Es soll Verschmutzung und Umweltschäden vermeiden. Meiden sollen es alle Schiffe mit chemischen, giftigen oder nuklearen Stoffen und Öltanker über 500 BRT mit Ölladung. Das Gebiet reicht bis 4 sm östlich von Piperi, 3,5 sm südlich von Skantzoura, 4 sm nördlich von Psathoura und 9 sm westlich der Westseite von Kyra Panagia. Die NGA führt es im Berichtigungsstand 2024 weiter. [@src-nga-pub132-2020-stand2024, Abschn. 16.17, S. 250; @src-web-imo-a827]
+Der Nordostteil der Nördlichen Sporaden ist Meeresschutzgebiet. Um ihn hat die IMO ein Gebiet festgelegt, das bestimmte Schiffe meiden sollen (Area to be Avoided); es liegt um Kyra Panagia (Pelagos) herum und ist in der Seekarte eingetragen. Es soll Verschmutzung und Umweltschäden vermeiden. Meiden sollen es alle Schiffe mit chemischen, giftigen oder nuklearen Stoffen und Öltanker über 500 BRT mit Ölladung. Das Gebiet reicht bis 4 sm östlich von Piperi, 3,5 sm südlich von Skantzoura, 4 sm nördlich von Psathoura und 9 sm westlich der Westseite von Kyra Panagia. Die NGA führt es im Berichtigungsstand 2024 weiter.
 
-Für Yachten ist diese Verkehrsmaßnahme nicht die maßgebliche Regel; für sie gelten die Zonen des Nationalparks. Die aktuelle Seite der NECCA bestätigt das Eintrittsverfahren für Zone A. Eine alte Ankerbeschreibung für Planitis oder Kyra Panagia befreit nicht von den Parkregeln. [@src-necca-sporades-20261204]
+Für Yachten ist diese Verkehrsmaßnahme nicht die maßgebliche Regel; für sie gelten die Zonen des Nationalparks. Die aktuelle Seite der NECCA bestätigt das Eintrittsverfahren für Zone A. Eine alte Ankerbeschreibung für Planitis oder Kyra Panagia befreit nicht von den Parkregeln.
 
-Die Parkverwaltung nennt für Zone A unter anderem diese Auflagen: Yachten dürfen sich Piperi nicht nähern und dort nicht ankern. In der Zyklopenhöhle bei Gioura ist das Ankern nur zwischen Sonnenaufgang und Sonnenuntergang an zwei bezeichneten Stellen erlaubt. Tauchen mit Atemgerät ist verboten, und innerhalb 0,5 sm vor den Inseln der Zone A gilt für Motorboote höchstens 10 kn. [@src-web-alonissos-park-zonen]
+Die Parkverwaltung nennt für Zone A unter anderem diese Auflagen: Yachten dürfen sich Piperi nicht nähern und dort nicht ankern. In der Zyklopenhöhle bei Gioura ist das Ankern nur zwischen Sonnenaufgang und Sonnenuntergang an zwei bezeichneten Stellen erlaubt. Tauchen mit Atemgerät ist verboten, und innerhalb 0,5 sm vor den Inseln der Zone A gilt für Motorboote höchstens 10 kn.

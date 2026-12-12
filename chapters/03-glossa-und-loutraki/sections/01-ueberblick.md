@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Glossa und Loutraki.
 
 ## Kurzbeschreibung
 
-Glossa und Loutraki nach der Originalquelle und den genannten Ergänzungsquellen.
+Glossa und Loutraki.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen Bauwerk 0,5 sm westsüdwestlich des Kaps. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]
+Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen Bauwerk 0,5 sm westsüdwestlich des Kaps.
 
-Der in der NGA als Hafen in der Bucht von Glossa beschriebene Kleinfahrzeughafen ist Loutraki. Er liegt 2,8 sm südsüdöstlich des Feuers und ist durch Wellenbrecher geschützt. Das Dorf Glossa mit seiner auffälligen Kirche steht 0,5 sm nordöstlich auf einem Hügel, das Dorf Klima 0,7 sm südöstlich des Hafens. Der Hafen hat bis zu 4,2 m und dient kleinen Fahrzeugen, Fischerbooten und Fähren. Ankern kann man auf 13 m, etwa 0,3 sm südlich des Kopfes des Nordwellenbrechers. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]
+Der in der NGA als Hafen in der Bucht von Glossa beschriebene Kleinfahrzeughafen ist Loutraki. Er liegt 2,8 sm südsüdöstlich des Feuers und ist durch Wellenbrecher geschützt. Das Dorf Glossa mit seiner auffälligen Kirche steht 0,5 sm nordöstlich auf einem Hügel, das Dorf Klima 0,7 sm südöstlich des Hafens. Der Hafen hat bis zu 4,2 m und dient kleinen Fahrzeugen, Fischerbooten und Fähren. Ankern kann man auf 13 m, etwa 0,3 sm südlich des Kopfes des Nordwellenbrechers.
 
-Die Feuerliste in der Ausgabe 2025 führt auf Akra Gourouni Fl.(3)W. 30s in 69 m Höhe, Tragweite 20 sm, von einem viereckigen Turm mit Wohnhaus. Am Hafen von Glossa brennen Fl.R. 3s am Nordmolenkopf und Fl.G. 3s am Südmolenkopf, im kleinen Hafen Neo Klima weiter südlich Fl.R. 3s an der West- und Fl.G. 3s an der Ostmole. [@src-nga-pub113-2025, Nr. 16480–16486.5, S. 256]
+Die Feuerliste in der Ausgabe 2025 führt auf Akra Gourouni Fl.(3)W. 30s in 69 m Höhe, Tragweite 20 sm, von einem viereckigen Turm mit Wohnhaus. Am Hafen von Glossa brennen Fl.R. 3s am Nordmolenkopf und Fl.G. 3s am Südmolenkopf, im kleinen Hafen Neo Klima weiter südlich Fl.R. 3s an der West- und Fl.G. 3s an der Ostmole.

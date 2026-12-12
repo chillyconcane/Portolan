@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skantzoura und Korakas.
 
 ## Kurzbeschreibung
 
-Skantzoura und Korakas nach der Originalquelle und den genannten Ergänzungsquellen.
+Skantzoura und Korakas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Skantzoura (Nisis Skantzoura) liegt 12,5 sm ostsüdöstlich von Akra Notos, dem Südende von Alonnisos, und ist die größte Insel einer Gruppe niedriger Inselchen. Korakas (Vrakhonisis Korakas), 23 m hoch, liegt 2,2 sm südwestlich ihres Südendes und ist das südliche und äußere Inselchen der Gruppe. Etwa 0,5 sm südöstlich von Korakas liegt eine Untiefe mit mindestens 3 m, die meist an schwerer Brandung zu erkennen ist. [@src-nga-pub132-2020-stand2024, Abschn. 16.15, S. 250]
+Skantzoura (Nisis Skantzoura) liegt 12,5 sm ostsüdöstlich von Akra Notos, dem Südende von Alonnisos, und ist die größte Insel einer Gruppe niedriger Inselchen. Korakas (Vrakhonisis Korakas), 23 m hoch, liegt 2,2 sm südwestlich ihres Südendes und ist das südliche und äußere Inselchen der Gruppe. Etwa 0,5 sm südöstlich von Korakas liegt eine Untiefe mit mindestens 3 m, die meist an schwerer Brandung zu erkennen ist.
 
-Ankerbuchten oder Liegeplätze bei Skantzoura beschreiben die Sailing Directions nicht. Die Gruppe gehört zum Zuständigkeitsbereich der Parkverwaltung. [@src-necca-sporades-20261204]
+Ankerbuchten oder Liegeplätze bei Skantzoura beschreiben die Sailing Directions nicht. Die Gruppe gehört zum Zuständigkeitsbereich der Parkverwaltung.
