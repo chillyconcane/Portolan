@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ostküste zwischen Sommerlee und Wintersee.
 
 ## Kurzbeschreibung
 
-Ostküste zwischen Sommerlee und Wintersee nach der Originalquelle und den genannten Ergänzungsquellen.
+Ostküste zwischen Sommerlee und Wintersee.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Sommer schützt die Ostküste vor dem fast beständigen West- bis Nordwestwind; dieser kann jedoch so kräftig wehen, dass keine Verbindung zum Land möglich ist. Im Winter macht Südostwind die Küste zeitweise unzugänglich. [@src-nga-pub132-2020-stand2024, Abschn. 6.2, S. 103]
+Im Sommer schützt die Ostküste vor dem fast beständigen West- bis Nordwestwind; dieser kann jedoch so kräftig wehen, dass keine Verbindung zum Land möglich ist. Im Winter macht Südostwind die Küste zeitweise unzugänglich.
 
-Zwischen Akra Agios Aimilianos, 3 sm nördlich von Akra Lindhos, und Akra Archangelos (Akra Arkhangelos) schneidet eine Bucht aus zwei Teilbuchten in die Küste ein. Ormos Viglika im Süden ist nach Nordost und Ost offen, gilt aber im Winter als sicherer Ankerplatz; am besten liegt man im Südwestteil auf 12–35 m Schlick. Ormos Malonas im Norden ist ein schlechter Ankerplatz; an seiner Südwestseite steht eine auffällige Burgruine. [@src-nga-pub132-2020-stand2024, Abschn. 6.4, S. 104]
+Zwischen Akra Agios Aimilianos, 3 sm nördlich von Akra Lindhos, und Akra Archangelos (Akra Arkhangelos) schneidet eine Bucht aus zwei Teilbuchten in die Küste ein. Ormos Viglika im Süden ist nach Nordost und Ost offen, gilt aber im Winter als sicherer Ankerplatz; am besten liegt man im Südwestteil auf 12–35 m Schlick. Ormos Malonas im Norden ist ein schlechter Ankerplatz; an seiner Südwestseite steht eine auffällige Burgruine.
 
-Weiter nördlich ist der 305 m hohe Tsambika (Oros Tsambikas), 1,5 sm südwestlich von Akra Vagia (36°15'N, 28°10'E), eine gute Landmarke. **In der Bucht von Afandou liegt 0,6 sm vor dem Sandstrand, 1,2 sm nordnordöstlich von Akra Vagia, eine Stelle mit 6,7 m.** Akra Ladiko (164 m) trägt ein weißes Haus, das von Norden nicht zu sehen sein soll. **Der Südteil der Bucht von Kalithea (Kolpos Kalithion) ist mit flachen Felsstellen durchsetzt; eine abgesetzte Stelle mit 12 m liegt etwa 2 sm nordnordöstlich von Akra Ladiko.** [@src-nga-pub132-2020-stand2024, Abschn. 6.5, S. 104]
+Weiter nördlich ist der 305 m hohe Tsambika (Oros Tsambikas), 1,5 sm südwestlich von Akra Vagia (36°15'N, 28°10'E), eine gute Landmarke. **In der Bucht von Afandou liegt 0,6 sm vor dem Sandstrand, 1,2 sm nordnordöstlich von Akra Vagia, eine Stelle mit 6,7 m.** Akra Ladiko (164 m) trägt ein weißes Haus, das von Norden nicht zu sehen sein soll. **Der Südteil der Bucht von Kalithea (Kolpos Kalithion) ist mit flachen Felsstellen durchsetzt; eine abgesetzte Stelle mit 12 m liegt etwa 2 sm nordnordöstlich von Akra Ladiko.**
 
-Akra Voudi (36°23'N, 28°15'E) ist eine niedrige, felsige Spitze; Koskinou 1,5 sm westlich ist an Glockenturm und Windmühlen zu erkennen. 2,5 sm nördlich von Akra Voudi steht ein auffälliges Kraftwerk mit zwei Auslaufleitungen und mehreren Festmachetonnen davor. Die einzelnen Buchten lassen sich daher nicht zu einem pauschalen Ostküstenankerplatz zusammenfassen. [@src-nga-pub132-2020-stand2024, Abschn. 6.5, S. 104]
+Akra Voudi (36°23'N, 28°15'E) ist eine niedrige, felsige Spitze; Koskinou 1,5 sm westlich ist an Glockenturm und Windmühlen zu erkennen. 2,5 sm nördlich von Akra Voudi steht ein auffälliges Kraftwerk mit zwei Auslaufleitungen und mehreren Festmachetonnen davor. Die einzelnen Buchten lassen sich daher nicht zu einem pauschalen Ostküstenankerplatz zusammenfassen.

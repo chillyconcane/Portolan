@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Westküste und Langonia.
 
 ## Kurzbeschreibung
 
-Westküste und Langonia nach der Originalquelle und den genannten Ergänzungsquellen.
+Westküste und Langonia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Westküste ist im Sommer bei Westwind und im Winter bei Wind zwischen Nordwest und Südost kaum zugänglich. [@src-nga-pub132-2020-stand2024, Abschn. 6.2, S. 103]
+Die Westküste ist im Sommer bei Westwind und im Winter bei Wind zwischen Nordwest und Südost kaum zugänglich.
 
-Akra Karavolas (35°56'N, 27°43'E), 4 sm nordnordwestlich von Akra Prasonisi, ist ein markantes Vorgebirge; die Küste dazwischen ist steil und felsig. Das Felsinselchen Karavolas liegt 0,8 sm westsüdwestlich des Kaps. **Ktenies (Nisos Khtenies), ein niedriges, gezacktes Felsinselchen mit unreinem Grund ringsum, liegt etwa 1,8 sm vor der Küste, 3 sm nördlich von Akra Karavolas.** Zwischen Akra Karavolas und Akra Monolithos, 10,5 sm nördlich, liegt die Bucht von Apolakkia; das Felsinselchen Strongyli (75 m) liegt dicht westlich von Akra Monolithos. Bis Akra Armenistis (36°09'N, 27°41'E), dem ein Fels über Wasser vorgelagert ist, ist die Küste hoch, felsig und von kleinen, felsgesäumten Buchten eingeschnitten. [@src-nga-pub132-2020-stand2024, Abschn. 6.6, S. 104]
+Akra Karavolas (35°56'N, 27°43'E), 4 sm nordnordwestlich von Akra Prasonisi, ist ein markantes Vorgebirge; die Küste dazwischen ist steil und felsig. Das Felsinselchen Karavolas liegt 0,8 sm westsüdwestlich des Kaps. **Ktenies (Nisos Khtenies), ein niedriges, gezacktes Felsinselchen mit unreinem Grund ringsum, liegt etwa 1,8 sm vor der Küste, 3 sm nördlich von Akra Karavolas.** Zwischen Akra Karavolas und Akra Monolithos, 10,5 sm nördlich, liegt die Bucht von Apolakkia; das Felsinselchen Strongyli (75 m) liegt dicht westlich von Akra Monolithos. Bis Akra Armenistis (36°09'N, 27°41'E), dem ein Fels über Wasser vorgelagert ist, ist die Küste hoch, felsig und von kleinen, felsgesäumten Buchten eingeschnitten.
 
-Akra Kopria (36°16'N, 27°48'E) liegt 9 sm nordöstlich von Akra Armenistis, dicht östlich davon eine auffällige Burgruine. Die kleine Bucht Langonia, 1 sm nordöstlich des Kaps, ist vor Westen geschützt; ein Feuer steht an der westlichen Einfahrtsspitze, eine Mole an der Westseite dient kleinen Fahrzeugen und Fähren. Kleine Fahrzeuge mit Ortskenntnis können hier ankern. Der bewaldete Profitis Ilias (799 m) mit Funkmast steht 6 sm östlich von Akra Kopria. [@src-nga-pub132-2020-stand2024, Abschn. 6.8, S. 105]
+Akra Kopria (36°16'N, 27°48'E) liegt 9 sm nordöstlich von Akra Armenistis, dicht östlich davon eine auffällige Burgruine. Die kleine Bucht Langonia, 1 sm nordöstlich des Kaps, ist vor Westen geschützt; ein Feuer steht an der westlichen Einfahrtsspitze, eine Mole an der Westseite dient kleinen Fahrzeugen und Fähren. Kleine Fahrzeuge mit Ortskenntnis können hier ankern. Der bewaldete Profitis Ilias (799 m) mit Funkmast steht 6 sm östlich von Akra Kopria.
 
-**Akra Agios Minas, 7 sm nordöstlich von Akra Kopria, trägt einen verfallenen Turm; etwa 0,2 sm vor der Küste, 0,5 sm westlich des Kaps, liegt ein gefährliches Wrack.** Beim Kraftwerk von Tholos, 5,5 sm nordöstlich von Akra Agios Minas, ragt ein L-förmiger Wellenbrecher mit Feuer 80 m nach Nordnordost; in seiner Nähe liegen zwei Unterwasserleitungen und mehrere Festmachetonnen. Von Akra Kopria bis Akra Milon ist die Küste auf 23 sm Sandstrand. Die Bucht von Trianda bietet ortskundigen Fahrzeugen im Winter einen Ankerplatz, doch Nordwestwind erzeugt dort schwere Brandung. [@src-nga-pub132-2020-stand2024, Abschn. 6.8, S. 105]
+**Akra Agios Minas, 7 sm nordöstlich von Akra Kopria, trägt einen verfallenen Turm; etwa 0,2 sm vor der Küste, 0,5 sm westlich des Kaps, liegt ein gefährliches Wrack.** Beim Kraftwerk von Tholos, 5,5 sm nordöstlich von Akra Agios Minas, ragt ein L-förmiger Wellenbrecher mit Feuer 80 m nach Nordnordost; in seiner Nähe liegen zwei Unterwasserleitungen und mehrere Festmachetonnen. Von Akra Kopria bis Akra Milon ist die Küste auf 23 sm Sandstrand. Die Bucht von Trianda bietet ortskundigen Fahrzeugen im Winter einen Ankerplatz, doch Nordwestwind erzeugt dort schwere Brandung.
