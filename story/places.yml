@@ -1,0 +1,73 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-golf-von-oristano
+  name: "Golf von Oristano"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-mannu
+  name: "Capo Mannu"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.0345
+    lon: 8.3820
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bosa
+  name: "Bosa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.2970
+    lon: 8.4986
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-marco
+  name: "San Marco"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-alghero
+  name: "Alghero"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.5587
+    lon: 8.3153
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-caccia
+  name: "Capo Caccia"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.5606
+    lon: 8.1635
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-conte
+  name: "Porto Conte"
+  kind: "Hafen"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.5895
+    lon: 8.1891
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
