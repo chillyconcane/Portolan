@@ -24,4 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf reicht zwischen Tino und Capo Corvo rund 5,5 sm nach Nordwesten. Berge und der lange freiliegende Innenwellenbrecher schützen die große Reede. La Spezia besitzt Handelshäfen und eine bedeutende Marinebasis. Die NGA nennt am östlichen Durchlass 228 m Breite und 11 m Tiefe, im westlichen Hauptfahrwasser 410 m Breite und 13,9 m Baggertiefe. Innen besteht gut haltender zäher Schlamm auf 6–12 m; Ankerplätze sind unterschiedlichen Nutzern zugewiesen. Muschelkulturen, Kabel, militärische Übungsräume und geregelte Verkehrswege schränken den Golf ein. Für Lericis Yachtliegeplätze enthält die ausgewertete Passage keine eigene Tiefenstaffelung. [@src-nga-pub131-2025, Abschn. 10.23–10.24, S. 223, 228]
+Der Golf reicht zwischen Tino und Capo Corvo rund 5,5 sm nach Nordwesten. Berge und der lange freiliegende Innenwellenbrecher schützen die große Reede. La Spezia besitzt Handelshäfen und eine bedeutende Marinebasis. Die NGA nennt am östlichen Durchlass 228 m Breite und 11 m Tiefe, im westlichen Hauptfahrwasser 410 m Breite und 13,9 m Baggertiefe. Innen besteht gut haltender zäher Schlamm auf 6–12 m; Ankerplätze sind unterschiedlichen Nutzern zugewiesen. Muschelkulturen, Kabel, militärische Übungsräume und geregelte Verkehrswege schränken den Golf ein.
+
+Für Lerici nennt die ausgewertete Passage keine gesonderten Tiefen an den Yachtliegeplätzen. [@src-nga-pub131-2025, Abschn. 10.23–10.24, S. 223, 228]
