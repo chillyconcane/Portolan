@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bosa und die Temo-Mündung.
 
 ## Kurzbeschreibung
 
-Bosa und die Temo-Mündung nach der Originalquelle und den genannten Ergänzungsquellen.
+Bosa und die Temo-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Bosa Marina liegt an der Temo-Mündung nahe der durch einen Damm angebundenen Isola Rossa. Die NGA nennt am Pierkopf bei der Insel 4 m und am 115 m langen Kai des Orts 3 m. Davor liegt eine offene Reede auf 16 m nordwestlich der Insel. Die große Marina- und Kleinfahrzeuganlage ist von diesen Einzelkais zu unterscheiden. Nördlich ist Capo Marargiu an grünlichem Fels erkennbar, besitzt aber eine abgesetzte 5-m-Stelle südwestlich. Die Tiefenangaben entsprechen Juli 2025 und ersetzen keine aktuelle Bestätigung für die Fluss- und Hafenmündung. [@src-nga-pub131-2025, Abschn. 12.45, S. 290]
+Bosa Marina liegt an der Temo-Mündung nahe der durch einen Damm angebundenen Isola Rossa. Die NGA nennt am Pierkopf bei der Insel 4 m und am 115 m langen Kai des Orts 3 m. Davor liegt eine offene Reede auf 16 m nordwestlich der Insel. Die große Marina- und Kleinfahrzeuganlage ist von diesen Einzelkais zu unterscheiden. Nördlich ist Capo Marargiu an grünlichem Fels erkennbar, besitzt aber eine abgesetzte 5-m-Stelle südwestlich. Die Tiefenangaben entsprechen Juli 2025 und ersetzen keine aktuelle Bestätigung für die Fluss- und Hafenmündung.
