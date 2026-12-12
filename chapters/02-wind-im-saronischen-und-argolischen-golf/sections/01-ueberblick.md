@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); Bisher ohne Zitat. Winterlagen mit 13.1 (S. 205 = PDF-S. 200), Land- und Seewind mit 12.18 (S. 199 = PDF-S. 195) belegt. Skriptmeldung „N/S/SW keine Windangabe zum Ort“ betraf einen Treffer aus Sektor 1 ohne Bezug. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr, olne.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
 
 ## Manuskript
 
-Rund um Athen bestimmen zwei Lagen das Segeln: im Sommer der beständige Nordwind über der Ägäis, im Winterhalbjahr die Tiefdrucklagen mit Süd- und Südwestwind (siehe 2.2 und 2.3). Dazu kommen ausgeprägte Land- und Seewinde in den geschlossenen Golfen und heftige Fallböen überall dort, wo hohes Land dicht an die Küste tritt (siehe 2.4 und 2.5). [@src-nga-pub132-2020-stand2024, Abschn. 12.18 und 13.1, S. 199 und 205]
+Rund um Athen bestimmen zwei Lagen das Segeln: im Sommer der beständige Nordwind über der Ägäis, im Winterhalbjahr die Tiefdrucklagen mit Süd- und Südwestwind (siehe 2.2 und 2.3). Dazu kommen ausgeprägte Land- und Seewinde in den geschlossenen Golfen und heftige Fallböen überall dort, wo hohes Land dicht an die Küste tritt (siehe 2.4 und 2.5).
