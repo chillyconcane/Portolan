@@ -14,6 +14,13 @@ places:
   aliases: ["İngiliz Limanı"]
   kind: "Bucht"
   short: "Bucht an der Südküste des Golfs."
+  position:
+    lat: 36.9224
+    lon: 28.1566
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-english-harbour]
 - id: pl-soeguet-limani-goekova
   name: "Söğüt Limanı"
@@ -24,6 +31,13 @@ places:
   name: "Sedir Adası"
   kind: "Insel"
   short: "Insel im Golf von Gökova."
+  position:
+    lat: 36.9933
+    lon: 28.2022
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-05-sedir-adasi]
 - id: pl-degirmen-buekue
   name: "Değirmen Bükü"
@@ -49,6 +63,13 @@ places:
   name: "Çökertme"
   kind: "Ort"
   short: "Ort an der Südküste des Golfs."
+  position:
+    lat: 37.0193
+    lon: 27.8147
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-08-coekertme-kargicik-und-alakisla]
 - id: pl-kargicik
   name: "Kargıcık"
