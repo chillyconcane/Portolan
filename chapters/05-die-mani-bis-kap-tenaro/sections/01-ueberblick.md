@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Limeni, Kardamyli und Kitries.
 
 ## Kurzbeschreibung
 
-Limeni, Kardamyli und Kitries nach der Originalquelle und den genannten Ergänzungsquellen.
+Limeni, Kardamyli und Kitries.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Westseite der Mani bildet den östlichen Rand des Messenischen Golfs. Limeni beschreibt die NGA als besten Naturhafen des Golfs; kleine Fahrzeuge finden am Südufer 5–18 m. Kardamyli weiter nördlich besitzt einen kleinen Pier und einen Wellenbrecher. Südlich davor liegt Meropi mit einer auffälligen Kirche. Vor Kardamyli nennt die Vorlage 12 m als Ankertiefe. Das Kap Kitries bildet einen kräftigen, steil abfallenden Vorsprung; nördlich liegt Almyros mit einer beschriebenen 12-m-Reede. [@src-nga-pub132-2020-stand2024, Abschn. 7.3, S. 121]
+Die Westseite der Mani bildet den östlichen Rand des Messenischen Golfs. Limeni beschreibt die NGA als besten Naturhafen des Golfs; kleine Fahrzeuge finden am Südufer 5–18 m. Kardamyli weiter nördlich besitzt einen kleinen Pier und einen Wellenbrecher. Südlich davor liegt Meropi mit einer auffälligen Kirche. Vor Kardamyli nennt die NGA-Unterlagen 12 m als Ankertiefe. Das Kap Kitries bildet einen kräftigen, steil abfallenden Vorsprung; nördlich liegt Almyros mit einer beschriebenen 12-m-Reede.

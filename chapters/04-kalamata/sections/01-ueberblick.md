@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kalamata: Hafen und Vorfeld.
 
 ## Kurzbeschreibung
 
-Kalamata: Hafen und Vorfeld nach der Originalquelle und den genannten Ergänzungsquellen.
+Kalamata: Hafen und Vorfeld.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kalamata liegt am Nordostende des Messenischen Golfs vor einer Ebene mit Bergen im Norden und Nordosten. Die NGA beschreibt einen durch Wellenbrecher geschützten Handelshafen mit Kais von 7,1–10 m Tiefe. Eine Zitadelle auf bewaldeter Höhe nördlich des Hafens dient als größeres Erkennungsmerkmal. Rund 1,8 sm westlich liegen Ölanlagen mit einem durch Unterwasserleitungen verbundenen Außenliegeplatz. [@src-nga-pub132-2020-stand2024, Abschn. 7.5, S. 122]
+Kalamata liegt am Nordostende des Messenischen Golfs vor einer Ebene mit Bergen im Norden und Nordosten. Die NGA beschreibt einen durch Wellenbrecher geschützten Handelshafen mit Kais von 7,1–10 m Tiefe. Eine Zitadelle auf bewaldeter Höhe nördlich des Hafens dient als größeres Erkennungsmerkmal. Rund 1,8 sm westlich liegen Ölanlagen mit einem durch Unterwasserleitungen verbundenen Außenliegeplatz.

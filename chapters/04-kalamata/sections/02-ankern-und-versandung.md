@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ankern und Versandung.
 
 ## Kurzbeschreibung
 
-Ankern und Versandung nach der Originalquelle und den genannten Ergänzungsquellen.
+Ankern und Versandung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Südlich des Hafens beschreibt die NGA eine Reede auf 22–40 m, Sand und Schlick mit gutem Halt. Zugleich warnt sie vor Versandung im Hafen und verlangt die jeweils jüngste Tiefenauskunft. Der Übergang vom tiefen Golf zur versandungsanfälligen Hafenanlage ist daher wesentlich. Die damalige Aufnahmekapazität bis 8,5 m Tiefgang wird als historischer Hafenstand genannt und ist keine heutige Zusicherung. [@src-nga-pub132-2020-stand2024, Abschn. 7.5, S. 122]
+Südlich des Hafens beschreibt die NGA eine Reede auf 22–40 m, Sand und Schlick mit gutem Halt. Zugleich warnt sie vor Versandung im Hafen und verlangt die jeweils jüngste Tiefenauskunft. Der Übergang vom tiefen Golf zur versandungsanfälligen Hafenanlage ist daher wesentlich. Die damalige Aufnahmekapazität bis 8,5 m Tiefgang wird als historischer Hafenstand genannt und ist keine heutige Zusicherung.

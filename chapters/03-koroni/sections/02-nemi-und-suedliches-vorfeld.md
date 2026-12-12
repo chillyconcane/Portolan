@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nemi und südliches Vorfeld.
 
 ## Kurzbeschreibung
 
-Nemi und südliches Vorfeld nach der Originalquelle und den genannten Ergänzungsquellen.
+Nemi und südliches Vorfeld.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht Nemi liegt rund 2 sm südwestlich des Kaps Livadies; die NGA nennt dort 16–18 m Sand in etwa 0,5 sm Küstenabstand. Südlich des Golfzugangs liegen Venetiko und die vier Überwasserfelsen Petrokaravo. Akritas bildet das markante westliche Einfahrtskap des Messenischen Golfs. Windbedingte Strömungen vor diesem Küstenende erreichen nach der allgemeinen Revierbeschreibung zeitweise 2 kn. [@src-nga-pub132-2020-stand2024, Abschn. 7.2, 7.4, S. 121]
+Die Bucht Nemi liegt rund 2 sm südwestlich des Kaps Livadies; die NGA nennt dort 16–18 m Sand in etwa 0,5 sm Küstenabstand. Südlich des Golfzugangs liegen Venetiko und die vier Überwasserfelsen Petrokaravo. Akritas bildet das markante westliche Einfahrtskap des Messenischen Golfs. Windbedingte Strömungen vor diesem Küstenende erreichen nach der allgemeinen Revierbeschreibung zeitweise 2 kn.

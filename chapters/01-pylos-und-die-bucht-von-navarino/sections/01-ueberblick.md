@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Navarino: Zugang und Orientierung.
 
 ## Kurzbeschreibung
 
-Navarino: Zugang und Orientierung nach der Originalquelle und den genannten Ergänzungsquellen.
+Navarino: Zugang und Orientierung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die annähernd runde Bucht von Navarino ist nach Westen durch Sfaktiria abgeschirmt. Pylos liegt an der Südostseite. Die Haupteinfahrt öffnet sich zwischen dem durchbrochenen Felsinselchen Pylos und Kap Varela. Rund 1 sm westsüdwestlich von Varela liegen Untiefen mit 11 m geringster Tiefe. Weiße Kliffs am Südende Sfaktirias, die Burg Neokastro bei Pylos und die alte Festung nördlich der Insel prägen das Bild. Im Nordwesten der Bucht liegt die flache Stelle Sfaktirias Xera. [@src-nga-pub132-2020-stand2024, Abschn. 7.8, S. 122]
+Die annähernd runde Bucht von Navarino ist nach Westen durch Sfaktiria abgeschirmt. Pylos liegt an der Südostseite. Die Haupteinfahrt öffnet sich zwischen dem durchbrochenen Felsinselchen Pylos und Kap Varela. Rund 1 sm westsüdwestlich von Varela liegen Untiefen mit 11 m geringster Tiefe. Weiße Kliffs am Südende Sfaktirias, die Burg Neokastro bei Pylos und die alte Festung nördlich der Insel prägen das Bild. Im Nordwesten der Bucht liegt die flache Stelle Sfaktirias Xera.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Methoni und der Inselkanal.
 
 ## Kurzbeschreibung
 
-Methoni und der Inselkanal nach der Originalquelle und den genannten Ergänzungsquellen.
+Methoni und der Inselkanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Methonis befestigter Küstenvorsprung ist mit einem kleinen Inselchen verbunden, auf dem ein markanter Turm steht. Östlich liegt ein durch Mole geschützter Kleinfahrzeughafen. Rund 0,3 sm ostsüdöstlich der Spitze Sakouli nennt die NGA eine Ankerstelle auf 9 m. Im Kanal zwischen Methoni und Sapientza liegen zwei unmarkierte Untiefen mit 7,2–9,2 m; die Vorlage schließt diese Passage für große Fahrzeuge aus. [@src-nga-pub132-2020-stand2024, Abschn. 7.7, S. 122]
+Methonis befestigter Küstenvorsprung ist mit einem kleinen Inselchen verbunden, auf dem ein markanter Turm steht. Östlich liegt ein durch Mole geschützter Kleinfahrzeughafen. Rund 0,3 sm ostsüdöstlich der Spitze Sakouli nennt die NGA eine Ankerstelle auf 9 m. Im Kanal zwischen Methoni und Sapientza liegen zwei unmarkierte Untiefen mit 7,2–9,2 m; die NGA-Unterlagen schließt diese Passage für große Fahrzeuge aus.

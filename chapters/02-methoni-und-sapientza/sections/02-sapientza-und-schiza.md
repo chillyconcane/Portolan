@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sapientza und Schiza.
 
 ## Kurzbeschreibung
 
-Sapientza und Schiza nach der Originalquelle und den genannten Ergänzungsquellen.
+Sapientza und Schiza.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Sapientza steigt auf 219 m und trägt an ihrem Südende ein Feuer auf einer landeinwärts liegenden Höhe. Schiza südöstlich davon ist kahl und erreicht nahe dem Nordende 202 m. Die kleinen Buchten an Sapientzas Ostseite und Schizas Südseite bieten laut NGA nur Fahrzeugen mit Ortskenntnis Schutz. Westlich des Nordendes Schizas liegt die felsige, unbewachsene Insel Agia Mariani. Die Inselgruppe besitzt damit mehrere eigenständige Hindernisse; das scheinbar freie Wasser zwischen den hohen Inselkörpern ist nicht pauschal tief. [@src-nga-pub132-2020-stand2024, Abschn. 7.7, S. 122]
+Sapientza steigt auf 219 m und trägt an ihrem Südende ein Feuer auf einer landeinwärts liegenden Höhe. Schiza südöstlich davon ist kahl und erreicht nahe dem Nordende 202 m. Die kleinen Buchten an Sapientzas Ostseite und Schizas Südseite bieten laut NGA nur Fahrzeugen mit Ortskenntnis Schutz. Westlich des Nordendes Schizas liegt die felsige, unbewachsene Insel Agia Mariani. Die Inselgruppe besitzt damit mehrere eigenständige Hindernisse; das scheinbar freie Wasser zwischen den hohen Inselkörpern ist nicht pauschal tief.

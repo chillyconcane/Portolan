@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Koroni und Kap Livadies.
 
 ## Kurzbeschreibung
 
-Koroni und Kap Livadies nach der Originalquelle und den genannten Ergänzungsquellen.
+Koroni und Kap Livadies.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Koroni liegt nördlich des markanten Kaps Livadies, an dessen Westseite die Festungsruine steht. Ein Wellenbrecher schützt den kleinen Hafen. Die NGA nennt am Bauwerk 1,8–5,5 m, nordöstlich des Wellenbrecherkopfs auf der Reede 14–18 m Schlick. Um das Kap setzt nach der Vorlage zeitweise kräftiger Strom. Die niedrigen Hafentiefen und die tiefere Reede bezeichnen unterschiedliche Liegeräume. [@src-nga-pub132-2020-stand2024, Abschn. 7.4, S. 121]
+Koroni liegt nördlich des markanten Kaps Livadies, an dessen Westseite die Festungsruine steht. Ein Wellenbrecher schützt den kleinen Hafen. Die NGA nennt am Bauwerk 1,8–5,5 m, nordöstlich des Wellenbrecherkopfs auf der Reede 14–18 m Schlick. Um das Kap setzt nach den NGA-Unterlagen zeitweise kräftiger Strom. Die niedrigen Hafentiefen und die tiefere Reede bezeichnen unterschiedliche Liegeräume.
