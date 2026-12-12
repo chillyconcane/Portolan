@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bellavista bis Ferrato.
 
 ## Kurzbeschreibung
 
-Bellavista bis Ferrato nach der Originalquelle und den genannten Ergänzungsquellen.
+Bellavista bis Ferrato.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Porto Frailis südlich Bellavista bietet laut NGA auf 20 m Sandgrund Schutz gegen Nordwestwind. Weiter südlich wechseln hohe Felsstrecken mit niedrigen sandigen und sumpfigen Abschnitten. Quirras Inselpassage setzt Ortskenntnis voraus. Bei Capo San Lorenzo und südlich Porto Corallo säumen Untiefen die Küste; die NGA verlangt mindestens 0,5 sm Abstand. Sie meldet Kampfmittel im Raum Murtas–Monte Rosso und weit um Capo San Lorenzo. Ferrato ist ein weißlicher steiler Vorsprung unter Monte Ferru; südlich liegt eine abgesetzte 12,5-m-Felsstelle. Zwischen Sant’Elmo und Punta dei Cappuccini werden 20 m über Sand nur bei ablandigem Wind genannt. [@src-nga-pub131-2025, Abschn. 12.24–12.25, S. 276–277]
+Porto Frailis südlich Bellavista bietet laut NGA auf 20 m Sandgrund Schutz gegen Nordwestwind. Weiter südlich wechseln hohe Felsstrecken mit niedrigen sandigen und sumpfigen Abschnitten. Quirras Inselpassage setzt Ortskenntnis voraus. Bei Capo San Lorenzo und südlich Porto Corallo säumen Untiefen die Küste; die NGA verlangt mindestens 0,5 sm Abstand. Sie meldet Kampfmittel im Raum Murtas–Monte Rosso und weit um Capo San Lorenzo. Ferrato ist ein weißlicher steiler Vorsprung unter Monte Ferru; südlich liegt eine abgesetzte 12,5-m-Felsstelle. Zwischen Sant’Elmo und Punta dei Cappuccini werden 20 m über Sand nur bei ablandigem Wind genannt.

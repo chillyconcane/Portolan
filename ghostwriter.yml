@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 4 des Quellbands buch/sardinien.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Ostküste – Golf von Orosei bis Capo Carbonara: Kapitel 1 – Golf von Orosei; Kapitel 2 – Arbatax; Kapitel 3 – Von Capo Bellavista bis Capo Ferrato; Kapitel 4 – Villasimius und Capo Carbonara. Der Band.'
+  description: 'Ostküste – Golf von Orosei bis Capo Carbonara: Kapitel 1 – Golf von Orosei; Kapitel 2 – Arbatax; Kapitel 3 – Von Capo Bellavista bis Capo Ferrato; Kapitel 4 – Villasimius und Capo Carbonara. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
