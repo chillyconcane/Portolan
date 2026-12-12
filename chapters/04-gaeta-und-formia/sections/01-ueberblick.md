@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Gaeta liegt an der Westseite des Golfs unter einem markanten Vorsprung; Formia besitzt zwei kleine Häfen am nordwestlichen Reederand. Im Winter können plötzlich einsetzende Nordböen heftig werden. Der Garigliano aus Nordost bis Ostnordost erschwert Manöver, Südost- bis Südsüdwestwind erzeugt starke Brandung besonders vor Porto Salvo. Die Reedezufahrt ist tief und frei von abgesetzten Gefahren, die Uferbereiche enthalten jedoch Muschelkulturen, Kabel und Leitungen. [@src-nga-pub131-2025, Abschn. 13.22, S. 307–309]
+Gaeta liegt an der Westseite des Golfs unter einem markanten Vorsprung; Formia besitzt zwei kleine Häfen am nordwestlichen Reederand. Im Winter können plötzlich einsetzende Nordböen heftig werden. Der Garigliano aus Nordost bis Ostnordost erschwert Manöver, Südost- bis Südsüdwestwind erzeugt starke Brandung besonders vor Porto Salvo. Die Reedezufahrt ist tief und frei von abgesetzten Gefahren, die Uferbereiche enthalten jedoch Muschelkulturen, Kabel und Leitungen.
