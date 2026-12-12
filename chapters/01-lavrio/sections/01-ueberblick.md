@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lavrio und Makronisos-Straße.
 
 ## Kurzbeschreibung
 
-Lavrio und Makronisos-Straße nach der Originalquelle und den genannten Ergänzungsquellen.
+Lavrio und Makronisos-Straße.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Lavrio liegt an der Westseite einer kleinen Naturbucht. Schornsteine auf den Hängen und eine große Halde an der südlichen Einfahrt prägen die in der NGA beschriebene Industrieansicht. Die damaligen Hauptliegeplätze besitzen 5–7 m. Vor der nördlichen Einfahrtsspitze Ergastiria liegt eine 5-m-Riffstelle. Im größeren Makronisos-Kanal bleibt die Mitte tief und frei, doch Passa, Makri und Tripiti bilden eigenständige Gefahren, darunter ein fast überspülter Felsen und eine 3-m-Stelle. [@src-nga-pub132-2020-stand2024, Abschn. 15.3–15.4, S. 235–236]
+Lavrio liegt an der Westseite einer kleinen Naturbucht. Schornsteine auf den Hängen und eine große Halde an der südlichen Einfahrt prägen die in der NGA beschriebene Industrieansicht. Die damaligen Hauptliegeplätze besitzen 5–7 m. Vor der nördlichen Einfahrtsspitze Ergastiria liegt eine 5-m-Riffstelle. Im größeren Makronisos-Kanal bleibt die Mitte tief und frei, doch Passa, Makri und Tripiti bilden eigenständige Gefahren, darunter ein fast überspülter Felsen und eine 3-m-Stelle.

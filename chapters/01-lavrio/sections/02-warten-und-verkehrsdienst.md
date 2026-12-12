@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Warten und Verkehrsdienst.
 
 ## Kurzbeschreibung
 
-Warten und Verkehrsdienst nach der Originalquelle und den genannten Ergänzungsquellen.
+Warten und Verkehrsdienst.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ankern in Lavrios enger Hafenbucht empfiehlt die NGA nicht; vor dem Südufer liegen Abwrackreste und Hulks. Thoriko nördlich davon bietet eine geschützte 18-m-Reede auf Schlick und Bewuchs mit gutem Halt. Die NGA beschreibt Lavrio-VTS noch als Versuchsbetrieb. Das aktuelle Verzeichnis der Küstenwache führt am 04.12.2026 eine regulär benannte VTS-Stelle Lavrio mit UKW 71/74; die heutige Meldepflicht ist gesondert anzuwenden. [@src-hcg-vts-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 15.4, S. 235–236]
+Ankern in Lavrios enger Hafenbucht empfiehlt die NGA nicht; vor dem Südufer liegen Abwrackreste und Hulks. Thoriko nördlich davon bietet eine geschützte 18-m-Reede auf Schlick und Bewuchs mit gutem Halt. Die NGA beschreibt Lavrio-VTS noch als Versuchsbetrieb. Das aktuelle Verzeichnis der Küstenwache führt am 04.12.2026 eine regulär benannte VTS-Stelle Lavrio mit UKW 71/74; die heutige Meldepflicht ist gesondert anzuwenden.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

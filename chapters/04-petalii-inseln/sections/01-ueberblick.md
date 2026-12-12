@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Petalii-Inseln und ihre nördlichen Nachbarn.
 
 ## Kurzbeschreibung
 
-Petalii-Inseln und ihre nördlichen Nachbarn nach der Originalquelle und den genannten Ergänzungsquellen.
+Petalii-Inseln und ihre nördlichen Nachbarn.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Petalii-Gruppe liegt dicht vor Euböas Südwestseite. Megalo Petali ist die größte und südwestlichste Insel und erreicht 371 m. Die NGA betont starke, vom vorherrschenden Wind beeinflusste Ströme zwischen Inseln und Inselchen. Weiter nördlich liegen Elafi, Akio und Dipsa; im enger werdenden nördlichen Golf folgen die Verdougi- und Stouronisia-Gruppen. Ein tiefes Hauptfahrwasser ist von flachen Inselrändern und Seitenwegen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 15.8–15.9, S. 237]
+Die Petalii-Gruppe liegt dicht vor Euböas Südwestseite. Megalo Petali ist die größte und südwestlichste Insel und erreicht 371 m. Die NGA betont starke, vom vorherrschenden Wind beeinflusste Ströme zwischen Inseln und Inselchen. Weiter nördlich liegen Elafi, Akio und Dipsa; im enger werdenden nördlichen Golf folgen die Verdougi- und Stouronisia-Gruppen. Ein tiefes Hauptfahrwasser ist von flachen Inselrändern und Seitenwegen zu unterscheiden.

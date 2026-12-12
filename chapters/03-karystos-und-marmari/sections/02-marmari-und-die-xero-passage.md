@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marmari und die Xero-Passage.
 
 ## Kurzbeschreibung
 
-Marmari und die Xero-Passage nach der Originalquelle und den genannten Ergänzungsquellen.
+Marmari und die Xero-Passage.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Marmari liegt vor niedriger Küste an der Ostseite einer kleinen Bucht. Ein Molenkörper schützt den Hafen für Fähren, Fischerei und Yachten. Vor dem Ort nennt die NGA 22–31 m Schlick. Die Xero-Passage zwischen den Petalii-Inseln und Euböa verengt sich im Norden durch vorspringende Bänke und besitzt mindestens 11 m; südlich liegen zwei weitere Untiefen im Zugang. Die Strömung zwischen den Inseln ist kräftig und windabhängig. [@src-nga-pub132-2020-stand2024, Abschn. 15.8, S. 237]
+Marmari liegt vor niedriger Küste an der Ostseite einer kleinen Bucht. Ein Molenkörper schützt den Hafen für Fähren, Fischerei und Yachten. Vor dem Ort nennt die NGA 22–31 m Schlick. Die Xero-Passage zwischen den Petalii-Inseln und Euböa verengt sich im Norden durch vorspringende Bänke und besitzt mindestens 11 m; südlich liegen zwei weitere Untiefen im Zugang. Die Strömung zwischen den Inseln ist kräftig und windabhängig.
