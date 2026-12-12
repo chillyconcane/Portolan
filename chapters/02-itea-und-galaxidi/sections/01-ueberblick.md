@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Itea: innerer Golf und Hafen.
 
 ## Kurzbeschreibung
 
-Itea: innerer Golf und Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Itea: innerer Golf und Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Itea liegt am Kopf eines nach Süden offenen Golfs. In seinem Westteil liegen zahlreiche Inselchen, Felsen und Untiefen mit engen, unmarkierten Zwischenräumen. Die NGA rät großen oder tiefgehenden Fahrzeugen von solchen Passagen ab. Ein Stückgutpier besitzt im Quellenstand 6,3–7,5 m; Erzliegeplätze liegen gesondert im Hafenraum. Für die Ankerreede südwestlich des Piers nennt die Vorlage 18 m Schlick. Ein großer Teil des südwestlichen Innenraums ist als Aufliegerankergebiet ausgewiesen. [@src-nga-pub132-2020-stand2024, Abschn. 7.24, S. 127–128]
+Itea liegt am Kopf eines nach Süden offenen Golfs. In seinem Westteil liegen zahlreiche Inselchen, Felsen und Untiefen mit engen, unmarkierten Zwischenräumen. Die NGA rät großen oder tiefgehenden Fahrzeugen von solchen Passagen ab. Ein Stückgutpier besitzt im Quellenstand 6,3–7,5 m; Erzliegeplätze liegen gesondert im Hafenraum. Für die Ankerreede südwestlich des Piers nennt die NGA-Unterlagen 18 m Schlick. Ein großer Teil des südwestlichen Innenraums ist als Aufliegerankergebiet ausgewiesen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

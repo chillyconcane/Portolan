@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Loutraki und Kabelgebiet.
 
 ## Kurzbeschreibung
 
-Loutraki und Kabelgebiet nach der Originalquelle und den genannten Ergänzungsquellen.
+Loutraki und Kabelgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Loutraki liegt am nordöstlichen Buchtenkopf rund 3 sm nordnordöstlich von Korinth. In etwa 0,3 sm Küstenabstand nennt die NGA Ankertiefen von 16–33 m. Ein Ankerverbotsbereich wegen Unterseekabeln liegt rund 1,5 sm südsüdwestlich des Orts. Die alten Reedeangaben müssen daher räumlich vom Kabelkorridor getrennt bleiben. Das hoch aufragende Kap Melagkavi bildet den nördlichen Zugang dieses Golfabschnitts. [@src-nga-pub132-2020-stand2024, Abschn. 7.26–7.27, S. 128]
+Loutraki liegt am nordöstlichen Buchtenkopf rund 3 sm nordnordöstlich von Korinth. In etwa 0,3 sm Küstenabstand nennt die NGA Ankertiefen von 16–33 m. Ein Ankerverbotsbereich wegen Unterseekabeln liegt rund 1,5 sm südsüdwestlich des Orts. Die alten Reedeangaben müssen daher räumlich vom Kabelkorridor getrennt bleiben. Das hoch aufragende Kap Melagkavi bildet den nördlichen Zugang dieses Golfabschnitts.
