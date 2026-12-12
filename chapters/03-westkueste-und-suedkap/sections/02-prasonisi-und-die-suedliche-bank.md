@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-akra-prasonisi-light-aufnahme-aus-der-qu)
 Akra Prasonisi (35°52'N, 27°45'E), die Südwestspitze von Rhodos, ist ein felsiger Vorsprung, der über einen niedrigen Sandhals mit der Insel verbunden ist und oft für eine Insel gehalten wird. Das Feuer steht auf einem 14 m hohen, markanten Bauwerk; die Feuerliste von 2011 nennt Fl(4)W 30 s, 61 m, 17 sm, sichtbar 273°–179°. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
 
 **Eine Bank unter 200 m reicht bis 8 sm südsüdwestlich von Akra Prasonisi. Der dort nach Nordwest setzende Strom von 0,7 bis 1,5 kn erzeugt bei Nordwestwind eine Kreuzsee, die tief beladenen kleinen Fahrzeugen gefährlich wird.**
