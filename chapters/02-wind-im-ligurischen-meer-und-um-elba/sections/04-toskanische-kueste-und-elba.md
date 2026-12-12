@@ -29,6 +29,4 @@ Vor Livorno und Marina di Pisa weht im Sommer meist W bis NW, im Winter SE bis S
 
 In der Bucht von Talamone kann Nordwestwind Seegang auf der Reede aufbauen. Die Warnung vor Nordostwind an den Kais ist im Maremma-Band für Porto Santo Stefano beschrieben. In Piombino läuft bei S- und SE-Wind schwierige Dünung in den Hafen.
 
-(Alle Angaben Stand 2011.)
-
 Ein neueres Hafenhandbuch bestätigt das Bild für die Küste zwischen La Spezia und dem Argentario: Vom Herbst bis zum Frühjahr kommen die vorherrschenden Winde aus dem Nordostquadranten, und Stürme sind in dieser Zeit häufiger. Die Seebrise, die tagsüber aus W bis SW einsetzt, erreicht selten mehr als 4 Bft. Zirren über dem Kanal von Piombino gelten als Vorzeichen für Libeccio oder Böen aus Süd (Frangente, Nachtrag 2024).

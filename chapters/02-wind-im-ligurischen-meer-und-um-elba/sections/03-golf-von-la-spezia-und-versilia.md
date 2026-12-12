@@ -25,6 +25,6 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Im Golf von La Spezia überwiegen im Sommer Winde aus den Quadranten SE und SW, im Winter aus NE und N; nach der Vorlage ist keiner davon gefährlich. Südost kann im Winter heftig werden und bringt dann Regen; Wolken auf der Punta della Castellana kündigen ihn an. In Marina di Carrara wirft starker Südwest erheblichen Seegang in den Hafen.
+Im Golf von La Spezia überwiegen im Sommer Winde aus den Quadranten SE und SW, im Winter aus NE und N; nach den NGA-Unterlagen ist keiner davon gefährlich. Südost kann im Winter heftig werden und bringt dann Regen; Wolken auf der Punta della Castellana kündigen ihn an. In Marina di Carrara wirft starker Südwest erheblichen Seegang in den Hafen.
 
 Bei Südwest sind die inneren Becken von La Spezia geschützter als die Einfahrt von Marina di Carrara.

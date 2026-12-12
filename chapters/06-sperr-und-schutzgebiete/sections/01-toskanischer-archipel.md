@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Die Inseln des Archipels liegen zwischen der Ostküste Korsikas und dem italienischen Festland; die Durchfahrten zwischen ihnen sind breit und tief. Wegen Seekabeln und Rohrleitungen bestehen mehrere Anker- und Fischverbotsgebiete. Montecristo ist nach der Vorlage ein Wildschutzgebiet mit Zugangsbeschränkung. Dicht südlich des kleinen Hafens von Giglio Marina liegt in 42 m Tiefe Munition, die für die Schifffahrt gefährlich ist (Stand 2011).
+Die Inseln des Archipels liegen zwischen der Ostküste Korsikas und dem italienischen Festland; die Durchfahrten zwischen ihnen sind breit und tief. Wegen Seekabeln und Rohrleitungen bestehen mehrere Anker- und Fischverbotsgebiete. Montecristo ist nach den NGA-Unterlagen ein Wildschutzgebiet mit Zugangsbeschränkung. Dicht südlich des kleinen Hafens von Giglio Marina liegt in 42 m Tiefe Munition, die für die Schifffahrt gefährlich ist.
 
 Der Nationalpark Arcipelago Toscano wurde 1996 eingerichtet. Seine Gründungsverordnung legt um vier Inseln Meeresflächen der Zone 1 mit vollem Schutz fest: um Montecristo, Gorgona und Giannutri sowie vor einem Teil der Küste von Capraia. Dort sind Fahren, Anhalten, Ankern und Zugang für alle Boote verboten; Ausnahmen gelten nur für Bewohner mit Genehmigung des Parks und für Dienstfahrzeuge. Fischen ist in der Zone 1 verboten, Unterwasserjagd im ganzen Park (DPR vom 22.7.1996, Anlage A). Die Grenzen sind als Koordinatenpolygone festgelegt und in der Seekarte eingetragen. Ob diese vorläufigen Regeln inzwischen durch einen Parkplan ersetzt wurden, war nicht zu ermitteln.
 
