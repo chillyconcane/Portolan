@@ -1,0 +1,210 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cabo-de-gata
+  name: "Cabo de Gata"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7212
+    lon: -2.1932
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-jose
+  name: "San José"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-san-jose-und-die-schutzkueste
+- id: pl-cap-de-gata
+  name: "Cap de Gata"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7212
+    lon: -2.1932
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-genoveses
+  name: "Genoveses"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7440
+    lon: -2.1221
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-carboneras
+  name: "Carboneras"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.9969
+    lon: -1.8947
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-garrucha
+  name: "Garrucha"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-garrucha-und-die-reede
+  position:
+    lat: 37.1854
+    lon: -1.8203
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-aguilas
+  name: "Águilas"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.4100
+    lon: -1.5805
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hornillo
+  name: "Hornillo"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8875
+    lon: -2.0857
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-calabardina
+  name: "Calabardina"
+  kind: "Bucht"
+  sections:
+  - sec-03-02-calabardina-und-cope
+  position:
+    lat: 37.4345
+    lon: -1.5035
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cope
+  name: "Cope"
+  kind: "Ort"
+  sections:
+  - sec-03-02-calabardina-und-cope
+  position:
+    lat: 37.4349
+    lon: -1.4851
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mazarron
+  name: "Mazarrón"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.5984
+    lon: -1.3152
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-azohia
+  name: "La Azohía"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.5633
+    lon: -1.1734
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tinoso
+  name: "Tiñoso"
+  kind: "Ort"
+  sections:
+  - sec-04-02-tinoso-und-die-vorgelagerten-gefahren
+  position:
+    lat: 37.5908
+    lon: -1.1376
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cartagena
+  name: "Cartagena"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  position:
+    lat: 37.6155
+    lon: -0.9875
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-wasserstand
+  name: "Wasserstand"
+  kind: "Ort"
+  sections:
+  - sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+- id: pl-tiefenvorbehalt
+  name: "Tiefenvorbehalt"
+  kind: "Ort"
+  sections:
+  - sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+- id: pl-cabo-de-palos
+  name: "Cabo de Palos"
+  kind: "Kap"
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-escombreras
+  name: "Escombreras"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 37.5715
+    lon: -0.9192
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-portman
+  name: "Portmán"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 37.5912
+    lon: -0.8527
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bis-cap-de-palos
+  name: "Bis Cap de Palos"
+  kind: "Kap"
+  sections:
+  - sec-06-02-bis-cap-de-palos
