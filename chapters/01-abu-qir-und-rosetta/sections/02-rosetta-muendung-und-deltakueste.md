@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rosetta-Mündung und Deltaküste.
 
 ## Kurzbeschreibung
 
-Rosetta-Mündung und Deltaküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Rosetta-Mündung und Deltaküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der westliche Nilarm mündet bei Masabb Rashid durch ausgedehnte, veränderliche Sandbänke. Der in der Vorlage nur etwa 2 m tiefe Durchlass verändert Lage und Tiefe ständig; örtliche Fahrzeuge werden durch einen Lotsen geführt, der unmittelbar vorher lotet. Die NGA berichtet sogar eine gegenüber älteren Karten um bis zu 2 sm südöstlich abweichende Mündungslage. Innen nimmt die Tiefe rasch auf 3–6 m zu. Zwischen beiden Nilarmen besteht der küstennahe Grund aus dunklem, schwerem Sand. Die niedrige sandige Deltaküste ist erosionsgefährdet; vor ihr liegen zahlreiche Offshoreanlagen und Leitungen. [@src-nga-pub132-2020-stand2024, Abschn. 2.16–2.18, S. 38]
+Der westliche Nilarm mündet bei Masabb Rashid durch ausgedehnte, veränderliche Sandbänke. Der in den NGA-Unterlagen nur etwa 2 m tiefe Durchlass verändert Lage und Tiefe ständig; örtliche Fahrzeuge werden durch einen Lotsen geführt, der unmittelbar vorher lotet. Die NGA berichtet sogar eine gegenüber älteren Karten um bis zu 2 sm südöstlich abweichende Mündungslage. Innen nimmt die Tiefe rasch auf 3–6 m zu. Zwischen beiden Nilarmen besteht der küstennahe Grund aus dunklem, schwerem Sand. Die niedrige sandige Deltaküste ist erosionsgefährdet; vor ihr liegen zahlreiche Offshoreanlagen und Leitungen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
