@@ -1,0 +1,84 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-golf-von-palmas
+  name: "Golf von Palmas"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-sant-antioco
+  name: "Sant'Antioco"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.0648
+    lon: 8.4563
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-calasetta
+  name: "Calasetta"
+  kind: "Bucht"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.1108
+    lon: 8.3683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-carloforte
+  name: "Carloforte"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.1455
+    lon: 8.3064
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-pietro
+  name: "San Pietro"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.1406
+    lon: 8.2746
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-portoscuso
+  name: "Portoscuso"
+  kind: "Hafen"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.2070
+    lon: 8.3809
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-pecora
+  name: "Capo Pecora"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-portovesme
+  name: "Portovesme"
+  kind: "Hafen"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.1957
+    lon: 8.4070
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
