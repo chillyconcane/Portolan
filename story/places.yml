@@ -1,0 +1,149 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-tarragona
+  name: "Tarragona"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.1172
+    lon: 1.2546
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-wirbel
+  name: "Wirbel"
+  kind: "Ort"
+  sections:
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+- id: pl-reedezuweisung
+  name: "Reedezuweisung"
+  kind: "Ort"
+  sections:
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+- id: pl-vilanova-i-la-geltru
+  name: "Vilanova i la Geltrú"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.2242
+    lon: 1.7256
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sitges
+  name: "Sitges"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  position:
+    lat: 41.2354
+    lon: 1.8114
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-garraf
+  name: "Garraf"
+  kind: "Ort"
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  position:
+    lat: 41.2610
+    lon: 1.8045
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-barcelona
+  name: "Barcelona"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.3826
+    lon: 2.1771
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-wasserstand
+  name: "Wasserstand"
+  kind: "Ort"
+  sections:
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+- id: pl-ansteuerungsverkehr
+  name: "Ansteuerungsverkehr"
+  kind: "Ort"
+  sections:
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+- id: pl-maresme-von-el-masnou
+  name: "Maresme von El Masnou"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-arenys-de-mar
+  name: "Arenys de Mar"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-el-balis-caldetes-und-arenys
+  position:
+    lat: 41.5797
+    lon: 2.5492
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-el-masnou
+  name: "El Masnou"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.4797
+    lon: 2.3118
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mataro
+  name: "Mataró"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.5398
+    lon: 2.4449
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-el-balis
+  name: "El Balís"
+  kind: "Ort"
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+  position:
+    lat: 41.5671
+    lon: 2.5034
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-caldetes
+  name: "Caldetes"
+  kind: "Ort"
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+  position:
+    lat: 41.3227
+    lon: 2.0979
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
