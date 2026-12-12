@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kythnos: Merichas und Apokrousi.
 
 ## Kurzbeschreibung
 
-Kythnos: Merichas und Apokrousi nach der Originalquelle und den genannten Ergänzungsquellen.
+Kythnos: Merichas und Apokrousi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Merichas liegt an der Westküste hinter einer Mole. Die NGA nennt bis 6 m am Kai und 20–29 m Schlick und Bewuchs mit gutem Halt in der Buchtenmitte. Unmittelbar nördlich des vorgelagerten Merikou liegt ein gefährliches Wrack mit nur 1 m Wasser darüber; weitere Wracks sind in der Anfahrt genannt. Apokrousi nördlich bietet ortskundigen kleinen Fahrzeugen 10–24 m festen Sand und Muscheln. [@src-nga-pub132-2020-stand2024, Abschn. 14.10–14.11, S. 223]
+Merichas liegt an der Westküste hinter einer Mole. Die NGA nennt bis 6 m am Kai und 20–29 m Schlick und Bewuchs mit gutem Halt in der Buchtenmitte. Unmittelbar nördlich des vorgelagerten Merikou liegt ein gefährliches Wrack mit nur 1 m Wasser darüber; weitere Wracks sind in der Anfahrt genannt. Apokrousi nördlich bietet ortskundigen kleinen Fahrzeugen 10–24 m festen Sand und Muscheln.

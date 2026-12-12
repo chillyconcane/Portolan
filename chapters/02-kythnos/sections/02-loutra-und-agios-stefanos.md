@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Loutra und Agios Stefanos.
 
 ## Kurzbeschreibung
 
-Loutra und Agios Stefanos nach der Originalquelle und den genannten Ergänzungsquellen.
+Loutra und Agios Stefanos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Loutra an der Nordostseite besitzt eine geschützte Kaianlage; die NGA nennt in der Buchtenmitte 25–35 m, warnt aber vor zahlreichen von den Ufern vorspringenden Untiefen. Agios Stefanos im Südosten bietet kleinen Fahrzeugen Schutz, doch der äußere Teil ist zu tief zum Ankern. Rund um Kythnos treten während der sommerlichen Etesien hohe Windstärken auf. Die einzelnen Buchten erfordern daher eine von den offenen Meerengen getrennte Wetterbeurteilung. [@src-nga-pub132-2020-stand2024, Abschn. 14.10–14.11, S. 223]
+Loutra an der Nordostseite besitzt eine geschützte Kaianlage; die NGA nennt in der Buchtenmitte 25–35 m, warnt aber vor zahlreichen von den Ufern vorspringenden Untiefen. Agios Stefanos im Südosten bietet kleinen Fahrzeugen Schutz, doch der äußere Teil ist zu tief zum Ankern. Rund um Kythnos treten während der sommerlichen Etesien hohe Windstärken auf. Die einzelnen Buchten erfordern daher eine von den offenen Meerengen getrennte Wetterbeurteilung.

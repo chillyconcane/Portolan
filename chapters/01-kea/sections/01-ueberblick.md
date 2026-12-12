@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kea: Agios Nikolaos und Korissia.
 
 ## Kurzbeschreibung
 
-Kea: Agios Nikolaos und Korissia nach der Originalquelle und den genannten Ergänzungsquellen.
+Kea: Agios Nikolaos und Korissia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kea ist gebirgig; ein Rücken begleitet die Ostseite. Agios Nikolaos an der Nordwestseite bildet den günstigsten Naturhafen der Insel. Korissia liegt am südlichen Innenarm mit kleinem befestigtem Hafen. Die NGA beschreibt einen 80-m-Hauptliegeplatz mit 6,5 m sowie weitere Kleinfahrzeuganlagen. Für größere Fahrzeuge nennt sie im nordwestlichen Buchtraum 25–30 m Schlick. Livadi unmittelbar vor Korissia ist dagegen als Ankerverbotsbereich bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 14.12, S. 224]
+Kea ist gebirgig; ein Rücken begleitet die Ostseite. Agios Nikolaos an der Nordwestseite bildet den günstigsten Naturhafen der Insel. Korissia liegt am südlichen Innenarm mit kleinem befestigtem Hafen. Die NGA beschreibt einen 80-m-Hauptliegeplatz mit 6,5 m sowie weitere Kleinfahrzeuganlagen. Für größere Fahrzeuge nennt sie im nordwestlichen Buchtraum 25–30 m Schlick. Livadi unmittelbar vor Korissia ist dagegen als Ankerverbotsbereich bezeichnet.

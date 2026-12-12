@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Milos: große Bucht und Adamas.
 
 ## Kurzbeschreibung
 
-Milos: große Bucht und Adamas nach der Originalquelle und den genannten Ergänzungsquellen.
+Milos: große Bucht und Adamas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die große Milos-Bucht schneidet die Insel von Norden fast in zwei Hälften. Hohe Ufer begrenzen sie, der Kopf ist niedrig und sumpfig. Adamas liegt an dessen Nordseite mit Mole und Steg; die NGA nennt bis 5,5 m an den Liegeplätzen. In der Bucht sind 18–45 m Schlick als Ankergrund beschrieben. Wracks, unreine Stellen und mehrere kartierte Ankerverbotsflächen unterbrechen den sonst weiten Liegeraum. [@src-nga-pub132-2020-stand2024, Abschn. 14.2–14.3, S. 221–222]
+Die große Milos-Bucht schneidet die Insel von Norden fast in zwei Hälften. Hohe Ufer begrenzen sie, der Kopf ist niedrig und sumpfig. Adamas liegt an dessen Nordseite mit Mole und Steg; die NGA nennt bis 5,5 m an den Liegeplätzen. In der Bucht sind 18–45 m Schlick als Ankergrund beschrieben. Wracks, unreine Stellen und mehrere kartierte Ankerverbotsflächen unterbrechen den sonst weiten Liegeraum.

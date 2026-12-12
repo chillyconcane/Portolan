@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sifnos: Vathi und Kamares.
 
 ## Kurzbeschreibung
 
-Sifnos: Vathi und Kamares nach der Originalquelle und den genannten Ergänzungsquellen.
+Sifnos: Vathi und Kamares.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Sifnos ist von einer Nord-Süd-Gebirgskette durchzogen und besitzt meist steile Küsten. Vathi im Südwesten bietet im Nordteil 5–8 m Sand für kleine Fahrzeuge. Kamares weiter nördlich schützt gegen Nordwind; im Buchtenzentrum nennt die NGA 25–35 m. Südöstlich des Kapfeuers Kokkala liegen zwei Riffe mit 15 und 31 m geringster Tiefe. Die günstige Nordwindlage schließt diese Gefahren in der Anfahrt nicht aus. [@src-nga-pub132-2020-stand2024, Abschn. 14.7, S. 222–223]
+Sifnos ist von einer Nord-Süd-Gebirgskette durchzogen und besitzt meist steile Küsten. Vathi im Südwesten bietet im Nordteil 5–8 m Sand für kleine Fahrzeuge. Kamares weiter nördlich schützt gegen Nordwind; im Buchtenzentrum nennt die NGA 25–35 m. Südöstlich des Kapfeuers Kokkala liegen zwei Riffe mit 15 und 31 m geringster Tiefe. Die günstige Nordwindlage schließt diese Gefahren in der Anfahrt nicht aus.

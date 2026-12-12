@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Faros und Platy Gialos.
 
 ## Kurzbeschreibung
 
-Faros und Platy Gialos nach der Originalquelle und den genannten Ergänzungsquellen.
+Faros und Platy Gialos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Faros an der Südküste besitzt vor dem Dorf eine beschriebene 10–12-m-Ankerstelle auf festem Sand. Die kirchengekrönte kleine Insel Chrysopigi begrenzt den Zugang. Platy Gialos weiter südwestlich ist nach Südosten offen; die NGA nennt 12 m Sand und Bewuchs, warnt aber bei starkem Nordwind vor so heftigen Fallböen, dass der Platz unsicher wird. Kitriani und eine südlich vorgelagerte 8,8-m-Stelle begrenzen den südwestlichen Küstenraum. [@src-nga-pub132-2020-stand2024, Abschn. 14.7–14.8, S. 222–223]
+Faros an der Südküste besitzt vor dem Dorf eine beschriebene 10–12-m-Ankerstelle auf festem Sand. Die kirchengekrönte kleine Insel Chrysopigi begrenzt den Zugang. Platy Gialos weiter südwestlich ist nach Südosten offen; die NGA nennt 12 m Sand und Bewuchs, warnt aber bei starkem Nordwind vor so heftigen Fallböen, dass der Platz unsicher wird. Kitriani und eine südlich vorgelagerte 8,8-m-Stelle begrenzen den südwestlichen Küstenraum.

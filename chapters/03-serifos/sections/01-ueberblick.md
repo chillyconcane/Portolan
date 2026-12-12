@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Serifos: Livadi und Koutalas.
 
 ## Kurzbeschreibung
 
-Serifos: Livadi und Koutalas nach der Originalquelle und den genannten Ergänzungsquellen.
+Serifos: Livadi und Koutalas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Serifos ist bergig und kahl, mit alten Bergbauspuren. Livadi an der Südostseite bietet geschützten Ankerraum auf 15–20 m festem Sand für ortskundige kleine Fahrzeuge; am Kopf liegt ein Kleinfahrzeughafen. Koutalas im Südwesten besitzt ebenfalls ortskundig nutzbaren Ankerraum und einen früheren Erzladesteg. Östlich liegt Vous mit unreinem felsigem Rand, nordöstlich Serifopoula und das keilförmige Piperi, in dessen Umgebung die NGA kräftige Ströme nennt. [@src-nga-pub132-2020-stand2024, Abschn. 14.9, S. 223]
+Serifos ist bergig und kahl, mit alten Bergbauspuren. Livadi an der Südostseite bietet geschützten Ankerraum auf 15–20 m festem Sand für ortskundige kleine Fahrzeuge; am Kopf liegt ein Kleinfahrzeughafen. Koutalas im Südwesten besitzt ebenfalls ortskundig nutzbaren Ankerraum und einen früheren Erzladesteg. Östlich liegt Vous mit unreinem felsigem Rand, nordöstlich Serifopoula und das keilförmige Piperi, in dessen Umgebung die NGA kräftige Ströme nennt.
