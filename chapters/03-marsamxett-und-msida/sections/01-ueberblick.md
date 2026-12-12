@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marsamxett und Msida.
 
 ## Kurzbeschreibung
 
-Marsamxett und Msida nach der Originalquelle und den genannten Ergänzungsquellen.
+Marsamxett und Msida.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Marsamxett liegt nördlich der Valletta-Halbinsel und wird zwischen Tigné und St Elmo erreicht. Sliema, Lazaretto, Msida und Pietà bilden seine Verzweigungen. Die NGA beschreibt eine große Yachtanlage neben begrenzten Marine- und Reparaturnutzungen, aber nur geringe allgemeine Handelsaktivität. Die Tiefenangaben des Grand Harbour sind deshalb nicht auf die inneren Marinafinger von Msida übertragbar. Kabel, Festmachebereiche und örtliche Hafenverbote bestimmen die tatsächlich nutzbaren Flächen. Weil Transport Malta fortlaufend Pontonverlegungen und andere Korrekturen veröffentlicht, benötigen Liegeplatzzuweisung und Einlaufplan einen aktuellen Stand. [@src-nga-pub131-2025, Abschn. 14.13, S. 350, 355] [@src-tm-notices-2026]
+Marsamxett liegt nördlich der Valletta-Halbinsel und wird zwischen Tigné und St Elmo erreicht. Sliema, Lazaretto, Msida und Pietà bilden seine Verzweigungen. Die NGA beschreibt eine große Yachtanlage neben begrenzten Marine- und Reparaturnutzungen, aber nur geringe allgemeine Handelsaktivität. Die Tiefenangaben des Grand Harbour sind deshalb nicht auf die inneren Marinafinger von Msida übertragbar. Kabel, Festmachebereiche und örtliche Hafenverbote bestimmen die tatsächlich nutzbaren Flächen. Weil Transport Malta fortlaufend Pontonverlegungen und andere Korrekturen veröffentlicht, benötigen Liegeplatzzuweisung und Einlaufplan einen aktuellen Stand.
