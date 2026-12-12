@@ -1,0 +1,120 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-gythio
+  name: "Gythio"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7616
+    lon: 22.5659
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-fallboeen
+  name: "Fallböen"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+- id: pl-schwemmland
+  name: "Schwemmland"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+- id: pl-elafonisos
+  name: "Elafonisos"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.4836
+    lon: 22.9590
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kap-maleas
+  name: "Kap Maleas"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-maleas-wind-und-strom
+  position:
+    lat: 36.4359
+    lon: 23.1985
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-neapoli
+  name: "Neapoli"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.5122
+    lon: 23.0599
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kythira
+  name: "Kythira"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.2580
+    lon: 23.0024
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-antikythira
+  name: "Antikythira"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+- id: pl-diakofti
+  name: "Diakofti"
+  kind: "Ort"
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  position:
+    lat: 36.2630
+    lon: 23.0759
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-agia-pelagia
+  name: "Agia Pelagia"
+  kind: "Ort"
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  position:
+    lat: 36.3254
+    lon: 22.9820
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-monemvasia
+  name: "Monemvasia"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.6885
+    lon: 23.0517
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-noerdliche-reeden
+  name: "Nördliche Reeden"
+  kind: "Ort"
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
