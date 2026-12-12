@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vardaris, Wasserstand und Reede.
 
 ## Kurzbeschreibung
 
-Vardaris, Wasserstand und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Vardaris, Wasserstand und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der kalte, trockene Nordwestwind Vardaris fällt meist im Winter plötzlich aus dem Axios-Tal ein, hält 1–5 Tage an und erreicht häufig Stärke 6–8. Er erzeugt schwierige See auf der Reede. Im Sommer wehen zeitweise kräftige Etesien aus Nord, die Sturmstärke erreichen und Staubwolken aufwirbeln können. Anhaltender Nordwind senkt den Wasserstand um bis 0,6 m. Der Tidenhub ist gering: Die Tidentafel nennt 0,5 m bei mittlerem Springhochwasser und 0,2 m bei mittlerem Springniedrigwasser über Kartennull. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 258–259]
+Der kalte, trockene Nordwestwind Vardaris fällt meist im Winter plötzlich aus dem Axios-Tal ein, hält 1–5 Tage an und erreicht häufig Stärke 6–8. Er erzeugt schwierige See auf der Reede. Im Sommer wehen zeitweise kräftige Etesien aus Nord, die Sturmstärke erreichen und Staubwolken aufwirbeln können. Anhaltender Nordwind senkt den Wasserstand um bis 0,6 m. Der Tidenhub ist gering: Die Tidentafel nennt 0,5 m bei mittlerem Springhochwasser und 0,2 m bei mittlerem Springniedrigwasser über Kartennull.
 
-Die NGA nennt südlich des Hafens 10–20 m Schlick mit gutem Halt, aber ohne Schutz gegen Südwest. Tanker sollen auf 17–20 m etwa 1 sm westnordwestlich des Leitfeuers ankern. Eine unreine Stelle mit mindestens 5,8 m liegt 0,5 sm südsüdwestlich des Westendes des Wellenbrechers, ein durch Leuchttonne bezeichnetes Wrack mit mindestens 4,5 m am Nordwestrand des Ankergebiets. Eine Abwasserleitung reicht 0,3 sm nach Südwest von einem Uferpunkt 0,7 sm südöstlich des Ostendes des Wellenbrechers; in ihrer Nähe sind Ankern und Fischen verboten. Wegen Seekabeln ist ein Gebiet, das von der Westseite des Hafens 4 sm nach Süden reicht, für das Ankern gesperrt. Die NGA meldet in der Reede Tiefen unter den Kartenwerten und verweist auf die örtlichen Behörden. Vor Kalochori ist ein umweltempfindliches Seegebiet (ESSA) eingerichtet. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 259]
+Die NGA nennt südlich des Hafens 10–20 m Schlick mit gutem Halt, aber ohne Schutz gegen Südwest. Tanker sollen auf 17–20 m etwa 1 sm westnordwestlich des Leitfeuers ankern. Eine unreine Stelle mit mindestens 5,8 m liegt 0,5 sm südsüdwestlich des Westendes des Wellenbrechers, ein durch Leuchttonne bezeichnetes Wrack mit mindestens 4,5 m am Nordwestrand des Ankergebiets. Eine Abwasserleitung reicht 0,3 sm nach Südwest von einem Uferpunkt 0,7 sm südöstlich des Ostendes des Wellenbrechers; in ihrer Nähe sind Ankern und Fischen verboten. Wegen Seekabeln ist ein Gebiet, das von der Westseite des Hafens 4 sm nach Süden reicht, für das Ankern gesperrt. Die NGA meldet in der Reede Tiefen unter den Kartenwerten und verweist auf die örtlichen Behörden. Vor Kalochori ist ein umweltempfindliches Seegebiet (ESSA) eingerichtet.
 
-Lotsenpflicht besteht für Schiffe über 500 BRZ; die Lotsen kommen etwa 1 sm südlich des Ostendes des Wellenbrechers an Bord und sind über UKW-Kanal 12 erreichbar. Die Hafengesellschaft nennt für den Lotsendienst ebenfalls Kanal 12. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 259; @src-web-thpa-infobuch-2023]
+Lotsenpflicht besteht für Schiffe über 500 BRZ; die Lotsen kommen etwa 1 sm südlich des Ostendes des Wellenbrechers an Bord und sind über UKW-Kanal 12 erreichbar. Die Hafengesellschaft nennt für den Lotsendienst ebenfalls Kanal 12.

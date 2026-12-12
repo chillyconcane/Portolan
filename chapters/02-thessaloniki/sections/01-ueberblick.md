@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Thessaloniki: Zufahrt und Stadtbild.
 
 ## Kurzbeschreibung
 
-Thessaloniki: Zufahrt und Stadtbild nach der Originalquelle und den genannten Ergänzungsquellen.
+Thessaloniki: Zufahrt und Stadtbild.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die innere Bucht wird zwischen Vardaris und Megalo Emvolo erreicht, die 3 sm auseinanderliegen. Trübes Flusswasser kann quer über den Zugang stehen. Eine empfohlene, in der Karte dargestellte Route führt nordnordwestlich und dann nordöstlich zum Hafen. Die NGA warnt vor fast dauernder Luftspiegelung über dem niedrigen Nordwestufer, die schon viele Unfälle verursacht hat. Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel mit vielen großen Gebäuden liegen tiefer und ziehen sich bis Mikro Emvolo. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum. [@src-nga-pub132-2020-stand2024, Abschn. 17.5–17.6, S. 258–259]
+Die innere Bucht wird zwischen Vardaris und Megalo Emvolo erreicht, die 3 sm auseinanderliegen. Trübes Flusswasser kann quer über den Zugang stehen. Eine empfohlene, in der Karte dargestellte Route führt nordnordwestlich und dann nordöstlich zum Hafen. Die NGA warnt vor fast dauernder Luftspiegelung über dem niedrigen Nordwestufer, die schon viele Unfälle verursacht hat. Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel mit vielen großen Gebäuden liegen tiefer und ziehen sich bis Mikro Emvolo. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum.
 
-Auf der Ostseite der Bucht liegt das 26 m hohe, steile und befeuerte Kap Mikro Emvolo; nördlich davon führt die Reede von Thessaloniki zum Hafen. Als Landmarken nennt die NGA eine Mühle mit hohem Schornstein 1,1 sm nordöstlich, einen Funkmast 0,4 sm südöstlich und eine Kirche mit auffälliger Kuppel 0,6 sm östlich des Kaps. Leuchttonnen mit Racon liegen etwa 0,6 und 2,2 sm westlich des Kaps an den Rändern der Küstenbänke. 1,7 sm nordnordöstlich des Kaps zeigt ein Turm ein Leitfeuer mit Racon für die Ansteuerung des Hafens. [@src-nga-pub132-2020-stand2024, Abschn. 17.5, S. 258]
+Auf der Ostseite der Bucht liegt das 26 m hohe, steile und befeuerte Kap Mikro Emvolo; nördlich davon führt die Reede von Thessaloniki zum Hafen. Als Landmarken nennt die NGA eine Mühle mit hohem Schornstein 1,1 sm nordöstlich, einen Funkmast 0,4 sm südöstlich und eine Kirche mit auffälliger Kuppel 0,6 sm östlich des Kaps. Leuchttonnen mit Racon liegen etwa 0,6 und 2,2 sm westlich des Kaps an den Rändern der Küstenbänke. 1,7 sm nordnordöstlich des Kaps zeigt ein Turm ein Leitfeuer mit Racon für die Ansteuerung des Hafens.
 
-Am Südostufer der Bucht liegt der Flughafen. Vom Kontrollturm, 4 sm südsüdöstlich von Mikro Emvolo, wird zeitweise ein Flugfeuer gezeigt. 0,5 sm vor der Startbahn steht eine befeuerte Plattform; zwischen ihr und dem Ufer verlaufen ein Seekabel und eine Pfahlreihe mit der Anflugbefeuerung. In der ganzen Bucht gilt nach der NGA eine Höchstgeschwindigkeit von 10 kn. Historische Wracks sind in 300 m Umkreis gegen unbefugte Eingriffe geschützt; ihre Grenzen zeigt die Seekarte. Für die Zufahrten zum Thermaischen Golf und zur Bucht ist ein Verkehrstrennungsgebiet eingerichtet. [@src-nga-pub132-2020-stand2024, Abschn. 17.5–17.6, S. 258–259]
+Am Südostufer der Bucht liegt der Flughafen. Vom Kontrollturm, 4 sm südsüdöstlich von Mikro Emvolo, wird zeitweise ein Flugfeuer gezeigt. 0,5 sm vor der Startbahn steht eine befeuerte Plattform; zwischen ihr und dem Ufer verlaufen ein Seekabel und eine Pfahlreihe mit der Anflugbefeuerung. In der ganzen Bucht gilt nach der NGA eine Höchstgeschwindigkeit von 10 kn. Historische Wracks sind in 300 m Umkreis gegen unbefugte Eingriffe geschützt; ihre Grenzen zeigt die Seekarte. Für die Zufahrten zum Thermaischen Golf und zur Bucht ist ein Verkehrstrennungsgebiet eingerichtet.
 
-Der Hafen zieht sich an der Ost- und Nordseite der Reede entlang und schließt eine Freizone ein. Sechs Hauptpiers bieten zusammen 6.200 m Kai mit 27 Liegeplätzen und 3,2–11,3 m Wassertiefe; westlich schließen Industrieanlagen mit Seeliegeplätzen an. Das Hafenamt hört nach dem Quellenstand die UKW-Kanäle 7 und 12 ab, Lotsen und Schlepper Kanal 12. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 258–259]
+Der Hafen zieht sich an der Ost- und Nordseite der Reede entlang und schließt eine Freizone ein. Sechs Hauptpiers bieten zusammen 6.200 m Kai mit 27 Liegeplätzen und 3,2–11,3 m Wassertiefe; westlich schließen Industrieanlagen mit Seeliegeplätzen an. Das Hafenamt hört nach dem Quellenstand die UKW-Kanäle 7 und 12 ab, Lotsen und Schlepper Kanal 12.
 
-Die Feuerliste (Ausgabe 2025) führt Mikro Emvolo mit Fl.(3)G. 15s, 16 m und 5 sm, das Leitfeuer (Richtung 050°) mit Fl.(3)W. 20s, 9 m, 19 sm und Racon A sowie die Köpfe des abgesetzten Wellenbrechers mit Fl.R. 4s im Südosten und Fl.G. 4s im Westen, je 7 sm. [@src-nga-pub113-2025, Nr. 16596, 16608, 16620–16624, S. 258]
+Die Feuerliste (Ausgabe 2025) führt Mikro Emvolo mit Fl.(3)G. 15s, 16 m und 5 sm, das Leitfeuer (Richtung 050°) mit Fl.(3)W. 20s, 9 m, 19 sm und Racon A sowie die Köpfe des abgesetzten Wellenbrechers mit Fl.R. 4s im Südosten und Fl.G. 4s im Westen, je 7 sm.
 
-Thessaloniki ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Thessaloniki ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren.

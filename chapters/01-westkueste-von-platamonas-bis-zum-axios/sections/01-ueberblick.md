@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Platamonas bis Axios: flache Küstensäume.
 
 ## Kurzbeschreibung
 
-Platamonas bis Axios: flache Küstensäume nach der Originalquelle und den genannten Ergänzungsquellen.
+Platamonas bis Axios: flache Küstensäume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Am Westufer des Thermaischen Golfs weichen die Berge nördlich des Pinios zunehmend von der Küste zurück. Um Platamon liegen flache Landzungen und vorgelagerte Untiefen; die niedrige Sandküste bis Atherida ist zeitweise schwerer Brandung ausgesetzt. Weiter nordnordöstlich folgt sumpfiges, ständig veränderliches Schwemmland. Der Axios bildet westlich Vardaris ein ausgedehntes Delta; seine Ablagerungen und die benachbarter Flüsse verursachen starke Verflachung. Austernbänke und andere Meeresfarmen belegen küstennahe Flächen. [@src-nga-pub132-2020-stand2024, Abschn. 17.2–17.3, S. 257]
+Am Westufer des Thermaischen Golfs weichen die Berge nördlich des Pinios zunehmend von der Küste zurück. Um Platamon liegen flache Landzungen und vorgelagerte Untiefen; die niedrige Sandküste bis Atherida ist zeitweise schwerer Brandung ausgesetzt. Weiter nordnordöstlich folgt sumpfiges, ständig veränderliches Schwemmland. Der Axios bildet westlich Vardaris ein ausgedehntes Delta; seine Ablagerungen und die benachbarter Flüsse verursachen starke Verflachung. Austernbänke und andere Meeresfarmen belegen küstennahe Flächen.
 
-Der Golf öffnet sich zwischen Kap Sipias am Nordwesteingang der Skiathos-Straße und Kap Paliouri, 47 sm nordnordöstlich. Am Südwestufer steht eine eindrucksvolle Gebirgskette mit mehreren auffälligen Gipfeln, das Nordostufer ist ebenfalls bergig, aber niedriger. Kap Dermatas, ein hohes, befeuertes Vorgebirge, ist die letzte markante Landmarke vor der Flachküste: Bis 6 sm nordwestlich davon bleibt die Küste hoch und felsig und bricht dann in einem Steilabfall ab, dahinter weichen die Berge zurück. Karitsa an den Nordosthängen des Ossa ist von See aus gut auszumachen. [@src-nga-pub132-2020-stand2024, Abschn. 17.2, S. 257]
+Der Golf öffnet sich zwischen Kap Sipias am Nordwesteingang der Skiathos-Straße und Kap Paliouri, 47 sm nordnordöstlich. Am Südwestufer steht eine eindrucksvolle Gebirgskette mit mehreren auffälligen Gipfeln, das Nordostufer ist ebenfalls bergig, aber niedriger. Kap Dermatas, ein hohes, befeuertes Vorgebirge, ist die letzte markante Landmarke vor der Flachküste: Bis 6 sm nordwestlich davon bleibt die Küste hoch und felsig und bricht dann in einem Steilabfall ab, dahinter weichen die Berge zurück. Karitsa an den Nordosthängen des Ossa ist von See aus gut auszumachen.
 
-Kap Platamon, 4,7 sm nordnordwestlich von Stomio, ist eine niedrige, von Untiefen gesäumte Spitze mit den auffälligen Ruinen einer Festung. Das Dorf Platamon liegt 5,7 sm weiter nordwestlich, von einer Mauer umschlossen, auf einer felsigen Höhe über dem Meer; 0,5 sm nordwestlich davon steht eine weitere auffällige Festung nahe der Küste. Kap Atherida ist niedrig, befeuert und ebenfalls von Untiefen gesäumt. [@src-nga-pub132-2020-stand2024, Abschn. 17.2–17.3, S. 257]
+Kap Platamon, 4,7 sm nordnordwestlich von Stomio, ist eine niedrige, von Untiefen gesäumte Spitze mit den auffälligen Ruinen einer Festung. Das Dorf Platamon liegt 5,7 sm weiter nordwestlich, von einer Mauer umschlossen, auf einer felsigen Höhe über dem Meer; 0,5 sm nordwestlich davon steht eine weitere auffällige Festung nahe der Küste. Kap Atherida ist niedrig, befeuert und ebenfalls von Untiefen gesäumt.
 
-Kap Vardaris, das Südostende einer niedrigen Nehrung, liegt 9,8 sm nordnordöstlich von Kap Atherida. Auf der Nehrung stehen alte Geschützstellungen, die wie grasbewachsene Hügel aussehen. 0,3 sm südlich liegt auf der Küstenbank die kleine Insel Kavoura, durch einen Damm mit dem Ufer verbunden; an ihrem Westende steht ein Feuer mit Racon, und eine Leuchttonne etwa 0,7 sm südöstlich bezeichnet den Rand der Küstenbank. [@src-nga-pub132-2020-stand2024, Abschn. 17.3, S. 257]
+Kap Vardaris, das Südostende einer niedrigen Nehrung, liegt 9,8 sm nordnordöstlich von Kap Atherida. Auf der Nehrung stehen alte Geschützstellungen, die wie grasbewachsene Hügel aussehen. 0,3 sm südlich liegt auf der Küstenbank die kleine Insel Kavoura, durch einen Damm mit dem Ufer verbunden; an ihrem Westende steht ein Feuer mit Racon, und eine Leuchttonne etwa 0,7 sm südöstlich bezeichnet den Rand der Küstenbank.
 
-Die Feuerliste (Ausgabe 2025) führt Kap Dermatas mit Fl.(2)W. 10s, 75 m Feuerhöhe und 11 sm Tragweite, Kap Atherida (dort Akheradha) mit Fl.W. 5s, 12 m und 10 sm sowie Kavoura (dort Nisis Axios) mit Fl.(2)W. 15s, 8 m, 16 sm und Racon X. [@src-nga-pub113-2025, Nr. 16560 und 16572, S. 257; @src-nga-pub113-2025, Nr. 16584, S. 258]
+Die Feuerliste (Ausgabe 2025) führt Kap Dermatas mit Fl.(2)W. 10s, 75 m Feuerhöhe und 11 sm Tragweite, Kap Atherida (dort Akheradha) mit Fl.W. 5s, 12 m und 10 sm sowie Kavoura (dort Nisis Axios) mit Fl.(2)W. 15s, 8 m, 16 sm und Racon X.
 
-Die Küste von Kalochori bis zur Lagune von Alyki Kitrous ist Schutzgebiet. Es umfasst drei Natura-2000-Gebiete mit den Mündungen von Gallikos, Axios, Loudias und Aliakmonas, ist Feuchtgebiet nach der Ramsar-Konvention und seit 2009 Nationalpark. Vor den Westufern des Golfs liegen schwimmende und auf Pfählen stehende Muschelfarmen, aus denen 75–80 % der griechischen Miesmuscheln kommen. [@src-web-necca-thermaikos; @src-web-ramsar-axios-delta]
+Die Küste von Kalochori bis zur Lagune von Alyki Kitrous ist Schutzgebiet. Es umfasst drei Natura-2000-Gebiete mit den Mündungen von Gallikos, Axios, Loudias und Aliakmonas, ist Feuchtgebiet nach der Ramsar-Konvention und seit 2009 Nationalpark. Vor den Westufern des Golfs liegen schwimmende und auf Pfählen stehende Muschelfarmen, aus denen 75–80 % der griechischen Miesmuscheln kommen.

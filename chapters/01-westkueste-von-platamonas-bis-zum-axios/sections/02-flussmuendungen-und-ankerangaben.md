@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Flussmündungen und Ankerangaben.
 
 ## Kurzbeschreibung
 
-Flussmündungen und Ankerangaben nach der Originalquelle und den genannten Ergänzungsquellen.
+Flussmündungen und Ankerangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter nennt die NGA für kleinere Fahrzeuge 12 m Wasser etwa 0,5 sm vor dem Dorf und für größere 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Vor der Pinios-Mündung, 2 sm nordnordwestlich des Dorfs, liegen beschriebene Ankerstellen auf 16–18 m Schlick; zeitweilige Versandung ist ausdrücklich genannt. Im März und April beobachteter starker Ausstrom aus dem Golf wird mit Schmelzwasser und erhöhten Flussabflüssen erklärt. Solche Mündungsräume sind daher keine dauerhaft unveränderlichen Tiefenflächen. [@src-nga-pub132-2020-stand2024, Abschn. 17.2, S. 257]
+Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter nennt die NGA für kleinere Fahrzeuge 12 m Wasser etwa 0,5 sm vor dem Dorf und für größere 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Vor der Pinios-Mündung, 2 sm nordnordwestlich des Dorfs, liegen beschriebene Ankerstellen auf 16–18 m Schlick; zeitweilige Versandung ist ausdrücklich genannt. Im März und April beobachteter starker Ausstrom aus dem Golf wird mit Schmelzwasser und erhöhten Flussabflüssen erklärt. Solche Mündungsräume sind daher keine dauerhaft unveränderlichen Tiefenflächen.
 
-Die Feuerliste (Ausgabe 2025) führt bei Stomio ein Feuer auf dem Riff Tsayezi (Fl.W. 3s, 8 m, 5 sm) und die Molenköpfe eines kleinen Hafens (Südmole Fl.G. 2s, Nordmole Fl.R. 2s, je 3 sm). Die Beschreibung der NGA erwähnt diesen Hafen nicht. [@src-nga-pub113-2025, Nr. 16564–16565.5, S. 257]
+Die Feuerliste (Ausgabe 2025) führt bei Stomio ein Feuer auf dem Riff Tsayezi (Fl.W. 3s, 8 m, 5 sm) und die Molenköpfe eines kleinen Hafens (Südmole Fl.G. 2s, Nordmole Fl.R. 2s, je 3 sm). Die Beschreibung der NGA erwähnt diesen Hafen nicht.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
