@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südliche Buchten und Chapman Rock.
 
 ## Kurzbeschreibung
 
-Südliche Buchten und Chapman Rock nach der Originalquelle und den genannten Ergänzungsquellen.
+Südliche Buchten und Chapman Rock.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kalando im Süden bietet bei Nordwind 15–35 m, günstiger auf 18 m festem Sand. Um Roga an der Südwestseite liegen Buchten mit 9–16 m. Prokopi besitzt 11–13 m auf Sand und Bewuchs mit gutem Halt, aber Chapman Rock südwestlich des Kaps hat nur 2,5 m; südlich davon liegt ein gefährliches Wrack. An Südost- und Südwestküste reichen Felsen und Flachstellen stellenweise bis 0,9 sm vor. [@src-nga-pub132-2020-stand2024, Abschn. 14.23–14.24, S. 227]
+Kalando im Süden bietet bei Nordwind 15–35 m, günstiger auf 18 m festem Sand. Um Roga an der Südwestseite liegen Buchten mit 9–16 m. Prokopi besitzt 11–13 m auf Sand und Bewuchs mit gutem Halt, aber Chapman Rock südwestlich des Kaps hat nur 2,5 m; südlich davon liegt ein gefährliches Wrack. An Südost- und Südwestküste reichen Felsen und Flachstellen stellenweise bis 0,9 sm vor.

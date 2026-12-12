@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Naoussa und Despotiko.
 
 ## Kurzbeschreibung
 
-Naoussa und Despotiko nach der Originalquelle und den genannten Ergänzungsquellen.
+Naoussa und Despotiko.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Naoussa bildet einen großen Naturhafen mit mehreren getrennten Einschnitten: Agios Ioannis mit 11–16 m, Plastira mit 7–10 m und Langeri mit 11 m, dessen Eingang von Untiefen belegt ist. Vor der nordöstlichen Halbinsel stehen Felsen bis 0,9 sm vor. Despotiko südwestlich Antiparos bietet mit Ortskenntnis 5–10 m festen Sand; Tsimindiri sperrt die nördliche Verbindung bis auf flache Bootskanäle. Die gedruckte Kratzi-Position 37°38′N in14.21 passt nicht zum beschriebenen Paros-Ostufer und wird nicht verwendet. [@src-nga-pub132-2020-stand2024, Abschn. 14.20–14.21, S. 226–227]
+Naoussa bildet einen großen Naturhafen mit mehreren getrennten Einschnitten: Agios Ioannis mit 11–16 m, Plastira mit 7–10 m und Langeri mit 11 m, dessen Eingang von Untiefen belegt ist. Vor der nordöstlichen Halbinsel stehen Felsen bis 0,9 sm vor. Despotiko südwestlich Antiparos bietet mit Ortskenntnis 5–10 m festen Sand; Tsimindiri sperrt die nördliche Verbindung bis auf flache Bootskanäle. Die gedruckte Kratzi-Position 37°38′N in14.21 passt nicht zum beschriebenen Paros-Ostufer und wird nicht verwendet.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

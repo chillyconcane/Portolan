@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nikouria und Aigiali.
 
 ## Kurzbeschreibung
 
-Nikouria und Aigiali nach der Originalquelle und den genannten Ergänzungsquellen.
+Nikouria und Aigiali.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Verbindung östlich Nikourias zum Inselufer ist flach und unrein. Südlich der Insel liegt Kalotiri mit 33–37 m, nach Westen offen und böenanfällig. Aigiali liegt in der ebenfalls westoffenen Agia-Anna-Bucht, deren loser Kies schlecht hält; die NGA nennt nur einen Notankerraum auf 25 m im Nordostwinkel. Am Fährliegeplatz sind bis 6 m beschrieben. Bei unbeständigem Wetter treten plötzliche Windwechsel und schwere Böen auf. Die Amorgos-Südküste bietet laut Quelle keine bedeutenden Schutzräume. [@src-nga-pub132-2020-stand2024, Abschn. 14.19, S. 226]
+Die Verbindung östlich Nikourias zum Inselufer ist flach und unrein. Südlich der Insel liegt Kalotiri mit 33–37 m, nach Westen offen und böenanfällig. Aigiali liegt in der ebenfalls westoffenen Agia-Anna-Bucht, deren loser Kies schlecht hält; die NGA nennt nur einen Notankerraum auf 25 m im Nordostwinkel. Am Fährliegeplatz sind bis 6 m beschrieben. Bei unbeständigem Wetter treten plötzliche Windwechsel und schwere Böen auf. Die Amorgos-Südküste bietet laut Quelle keine bedeutenden Schutzräume.

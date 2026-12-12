@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schinoussa, Iraklia und Donoussa.
 
 ## Kurzbeschreibung
 
-Schinoussa, Iraklia und Donoussa nach der Originalquelle und den genannten Ergänzungsquellen.
+Schinoussa, Iraklia und Donoussa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Schinoussa ist von Felsen und Untiefen begleitet; Psili Ammos und Mersini sind örtliche Schutzräume für kleine Fahrzeuge. Iraklia steigt an der Südküste steil bis zum Pappas auf und besitzt weitere Inselchen vor West- und Ostseite. Donoussa im Nordosten ist küstennah tief, doch besonders vor Nord-, Nordwest- und Südwestseite stehen Gefahren bis 1 sm vor. Die NGA nennt eine weiße Kapelle am Kopf der südlichen Dendron-Bucht, aber keinen vollständigen Tiefenplan des Inselhafens. [@src-nga-pub132-2020-stand2024, Abschn. 14.25–14.26, S. 228]
+Schinoussa ist von Felsen und Untiefen begleitet; Psili Ammos und Mersini sind örtliche Schutzräume für kleine Fahrzeuge. Iraklia steigt an der Südküste steil bis zum Pappas auf und besitzt weitere Inselchen vor West- und Ostseite. Donoussa im Nordosten ist küstennah tief, doch besonders vor Nord-, Nordwest- und Südwestseite stehen Gefahren bis 1 sm vor. Die NGA nennt eine weiße Kapelle am Kopf der südlichen Dendron-Bucht, aber keinen vollständigen Tiefenplan des Inselhafens.

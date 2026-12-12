@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Amorgos: Katapola.
 
 ## Kurzbeschreibung
 
-Amorgos: Katapola nach der Originalquelle und den genannten Ergänzungsquellen.
+Amorgos: Katapola.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Amorgos besitzt hohe, teils unmittelbar aus dem Meer steigende Kliffs. Katapola an der Nordwestseite bietet am Kopf guten Halt auf hellem Sand unter 20 m; die NGA beschreibt sicheren Aufenthalt auch bei starkem Nordost mit Böen. Nahe dem Nordufer liegt jedoch eine 5-m-Stelle. Der Ortshafen besitzt einen 60-m-Hauptkai. Westlich liegen Gramvousa und vorgelagerte Felsen; der enge südliche Weg ist zwar mit 13 m beschrieben, wird wegen felsiger Ränder jedoch gegenüber dem äußeren Weg nördlich der Inselchen zurückgestellt. [@src-nga-pub132-2020-stand2024, Abschn. 14.18, S. 226]
+Amorgos besitzt hohe, teils unmittelbar aus dem Meer steigende Kliffs. Katapola an der Nordwestseite bietet am Kopf guten Halt auf hellem Sand unter 20 m; die NGA beschreibt sicheren Aufenthalt auch bei starkem Nordost mit Böen. Nahe dem Nordufer liegt jedoch eine 5-m-Stelle. Der Ortshafen besitzt einen 60-m-Hauptkai. Westlich liegen Gramvousa und vorgelagerte Felsen; der enge südliche Weg ist zwar mit 13 m beschrieben, wird wegen felsiger Ränder jedoch gegenüber dem äußeren Weg nördlich der Inselchen zurückgestellt.
