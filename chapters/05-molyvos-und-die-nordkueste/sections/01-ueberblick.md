@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Molyvos und Mithymna.
 
 ## Kurzbeschreibung
 
-Molyvos und Mithymna nach der Originalquelle und den genannten Ergänzungsquellen.
+Molyvos und Mithymna.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Molivos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps. Die Feuerliste (Ausgabe 2025) gibt L.Fl.W.G. 10s, 27 m, weiß 12 und grün 8 sm an: weiß von 068° bis 219°, grün bis 239°, weiß bis 263°. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293; @src-nga-pub113-2025, Nr. 19740, S. 307]
+Akra Molivos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps. Die Feuerliste (Ausgabe 2025) gibt L.Fl.W.G. 10s, 27 m, weiß 12 und grün 8 sm an: weiß von 068° bis 219°, grün bis 239°, weiß bis 263°.
 
-An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf führt die Feuerliste (Ausgabe 2025) ein rotes Blitzfeuer Fl.R. 3s, 7 m, 3 sm. Bei Ostwind kann man auf der Reede vor Mithymna ankern, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18–37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293; @src-nga-pub113-2025, Nr. 19744, S. 307]
+An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf führt die Feuerliste (Ausgabe 2025) ein rotes Blitzfeuer Fl.R. 3s, 7 m, 3 sm. Bei Ostwind kann man auf der Reede vor Mithymna ankern, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18–37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede.
 
-Eine Abwasserleitung beginnt 0,6 sm südwestlich von Akra Molivos am Ufer und reicht 330 m nach Westen unter Wasser. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]
+Eine Abwasserleitung beginnt 0,6 sm südwestlich von Akra Molivos am Ufer und reicht 330 m nach Westen unter Wasser.
 
-Zuständig ist die Hafenstation (Limenikos Stathmos) Mithymna. [@src-web-hcg-limenikes-arxes]
+Zuständig ist die Hafenstation (Limenikos Stathmos) Mithymna.
 
-Mithymna ist keine Grenzübergangsstelle der EU. Einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini [@src-web-eu-grenzuebergangsstellen-2025].
+Mithymna ist keine Grenzübergangsstelle der EU. Einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini.

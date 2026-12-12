@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Plomari.
 
 ## Kurzbeschreibung
 
-Plomari nach der Originalquelle und den genannten Ergänzungsquellen.
+Plomari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Ayios Fokas, eine auffällige Landspitze 6 sm südöstlich der Einfahrt in den Golf von Kalloni, ist von einem Riff umgeben, das bis 0,5 sm seewärts reicht; man soll sie weit runden. 0,5 sm nördlich der Spitze steht ein auffälliges weißes Haus. [@src-nga-pub132-2020-stand2024, Abschn. 20.5, S. 291]
+Akra Ayios Fokas, eine auffällige Landspitze 6 sm südöstlich der Einfahrt in den Golf von Kalloni, ist von einem Riff umgeben, das bis 0,5 sm seewärts reicht; man soll sie weit runden. 0,5 sm nördlich der Spitze steht ein auffälliges weißes Haus.
 
-Die Kleinstadt Plomari liegt an der Südküste von Lesbos hinter einem kleinen Fischerhafen, den zwei Wellenbrecher schützen. Rund um den Ort stehen mehrere auffällige Gebäude. Ein markantes weißes Schulgebäude 0,3 sm nordöstlich des Kopfs des Südwellenbrechers ist von Osten eine ausgezeichnete Landmarke, von Westen aber nicht zu sehen. Tiefen und Liegeplätze nennt die NGA nicht. [@src-nga-pub132-2020-stand2024, Abschn. 20.5, S. 291–292]
+Die Kleinstadt Plomari liegt an der Südküste von Lesbos hinter einem kleinen Fischerhafen, den zwei Wellenbrecher schützen. Rund um den Ort stehen mehrere auffällige Gebäude. Ein markantes weißes Schulgebäude 0,3 sm nordöstlich des Kopfs des Südwellenbrechers ist von Osten eine ausgezeichnete Landmarke, von Westen aber nicht zu sehen. Tiefen und Liegeplätze nennt die NGA nicht.
 
-Die Feuerliste (Ausgabe 2025) führt am Kopf des Ostwellenbrechers ein Feuer Fl.G. 3s, 8 m, 3 sm und am Kopf des Westwellenbrechers Fl.R. 3s, 7 m, 3 sm. [@src-nga-pub113-2025, Nr. 19712 und 19716, S. 307]
+Die Feuerliste (Ausgabe 2025) führt am Kopf des Ostwellenbrechers ein Feuer Fl.G. 3s, 8 m, 3 sm und am Kopf des Westwellenbrechers Fl.R. 3s, 7 m, 3 sm.
 
-Zuständig ist die Hafenstation (Limenikos Stathmos) Plomari. [@src-web-hcg-limenikes-arxes]
+Zuständig ist die Hafenstation (Limenikos Stathmos) Plomari.
 
-Plomari ist im Sommer Grenzübergangsstelle der EU; außerhalb der Saison klariert man in Mytilini ein [@src-web-eu-grenzuebergangsstellen-2025].
+Plomari ist im Sommer Grenzübergangsstelle der EU; außerhalb der Saison klariert man in Mytilini ein.

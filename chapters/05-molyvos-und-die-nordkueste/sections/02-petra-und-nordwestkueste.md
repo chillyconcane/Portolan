@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Petra und Nordwestküste.
 
 ## Kurzbeschreibung
 
-Petra und Nordwestküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Petra und Nordwestküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nisis Petra ist ein Inselchen etwa 0,5 sm vor der Küste, 2,5 sm südwestlich von Akra Molivos. Rund 0,2 sm nördlich ihrer Nordspitze liegt ein Felsen mit mindestens 3,5 m Wasser darüber. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]
+Nisis Petra ist ein Inselchen etwa 0,5 sm vor der Küste, 2,5 sm südwestlich von Akra Molivos. Rund 0,2 sm nördlich ihrer Nordspitze liegt ein Felsen mit mindestens 3,5 m Wasser darüber.
 
-Nisis Gavadhas, ein felsiges Inselchen etwa 0,8 sm vor der Küste, liegt 6 sm westsüdwestlich von Nisis Petra. Es trägt ein Feuer, laut Feuerliste (Ausgabe 2025) Fl.W. 2s, 15 m, 4 sm. Bis 0,3 sm um die Insel herum ist es weniger als 10 m tief. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293; @src-nga-pub113-2025, Nr. 19748, S. 307]
+Nisis Gavadhas, ein felsiges Inselchen etwa 0,8 sm vor der Küste, liegt 6 sm westsüdwestlich von Nisis Petra. Es trägt ein Feuer, laut Feuerliste (Ausgabe 2025) Fl.W. 2s, 15 m, 4 sm. Bis 0,3 sm um die Insel herum ist es weniger als 10 m tief.
 
-Akra Fournia (Ordhimnos), 5 sm westlich von Gavadhas, ist das Nordwestende der klippigen Nordwestküste. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]
+Akra Fournia (Ordhimnos), 5 sm westlich von Gavadhas, ist das Nordwestende der klippigen Nordwestküste.
 
-Auf der östlichen Nordküste öffnet sich 7,5 sm südöstlich von Akra Skamnia die große Bucht Ormos Makris Yialos; vor ihrem Kopf kann man ankern. Im Südteil der Bucht liegt 0,6 sm vor dem Ufer Nisis Prassologos, zwei kleine Inselchen mit einem Riff. Den Nordteil der Bucht belegen die Inseln und Felsen der Gruppe Nisoi Tokmakia. Ihr äußerstes, nordöstliches Inselchen, Nisis Panayia, trägt am Ostende ein Feuer auf einem Gittermast; die Feuerliste (Ausgabe 2025) gibt Fl.W. 10s, 22 m und 7 sm an. Rund 0,8 sm landeinwärts vom Südufer der Bucht, 5 sm südlich von Nisis Panayia, soll ein Funkfeuer stehen. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 292–293; @src-nga-pub113-2025, Nr. 19754, S. 307]
+Auf der östlichen Nordküste öffnet sich 7,5 sm südöstlich von Akra Skamnia die große Bucht Ormos Makris Yialos; vor ihrem Kopf kann man ankern. Im Südteil der Bucht liegt 0,6 sm vor dem Ufer Nisis Prassologos, zwei kleine Inselchen mit einem Riff. Den Nordteil der Bucht belegen die Inseln und Felsen der Gruppe Nisoi Tokmakia. Ihr äußerstes, nordöstliches Inselchen, Nisis Panayia, trägt am Ostende ein Feuer auf einem Gittermast; die Feuerliste (Ausgabe 2025) gibt Fl.W. 10s, 22 m und 7 sm an. Rund 0,8 sm landeinwärts vom Südufer der Bucht, 5 sm südlich von Nisis Panayia, soll ein Funkfeuer stehen.
 
-Der Muselim-Kanal trennt die Nordseite von Lesbos von der türkischen Küste. Von Osten führt er zwischen Akra Skamnia und dem 5,7 sm nordnordöstlich gelegenen Kadirga Burnu hinein, im Westen zwischen Akra Fournia und dem 13 sm nordöstlich gelegenen Baba Burnu. Er ist mindestens 4,7 sm breit; in seiner Mitte liegen mehrere Gefahren. [@src-nga-pub132-2020-stand2024, Abschn. 20.16, S. 296]
+Der Muselim-Kanal trennt die Nordseite von Lesbos von der türkischen Küste. Von Osten führt er zwischen Akra Skamnia und dem 5,7 sm nordnordöstlich gelegenen Kadirga Burnu hinein, im Westen zwischen Akra Fournia und dem 13 sm nordöstlich gelegenen Baba Burnu. Er ist mindestens 4,7 sm breit; in seiner Mitte liegen mehrere Gefahren.
 
-Muselim Rock, ein Flachfelsen, liegt mitten im Kanal etwa 2,7 sm südlich von Suruce Burnu, mit Untiefen von 5,5 m dicht nordwestlich und 8,2 m dicht südöstlich. Man kann beiderseits passieren; tiefgehende Fahrzeuge sollen das Fahrwasser nördlich davon nehmen. Etwa 2,8 sm ostsüdöstlich von Muselim Rock wurde 1967 eine einzelne Untiefe mit 10 m gemeldet. Das Anlanden am Nordufer des Kanals ist verboten. [@src-nga-pub132-2020-stand2024, Abschn. 20.17, S. 296]
+Muselim Rock, ein Flachfelsen, liegt mitten im Kanal etwa 2,7 sm südlich von Suruce Burnu, mit Untiefen von 5,5 m dicht nordwestlich und 8,2 m dicht südöstlich. Man kann beiderseits passieren; tiefgehende Fahrzeuge sollen das Fahrwasser nördlich davon nehmen. Etwa 2,8 sm ostsüdöstlich von Muselim Rock wurde 1967 eine einzelne Untiefe mit 10 m gemeldet. Das Anlanden am Nordufer des Kanals ist verboten.

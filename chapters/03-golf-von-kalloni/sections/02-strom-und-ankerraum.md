@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Strom und Ankerraum.
 
 ## Kurzbeschreibung
 
-Strom und Ankerraum nach der Originalquelle und den genannten Ergänzungsquellen.
+Strom und Ankerraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-In der engen Einfahrt läuft der Gezeitenstrom meist mit bis zu 1,5 kn; für den auslaufenden Strom sind zeitweise bis zu 4 kn gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]
+In der engen Einfahrt läuft der Gezeitenstrom meist mit bis zu 1,5 kn; für den auslaufenden Strom sind zeitweise bis zu 4 kn gemeldet.
 
-Skala Polichnitou (NGA: Skala Polikhnitou) an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen führt die Feuerliste (Ausgabe 2025) ein festes rotes Feuer und am Kopf der Südmole ein festes grünes Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291; @src-nga-pub113-2025, Nr. 19724–19725, S. 307]
+Skala Polichnitou (NGA: Skala Polikhnitou) an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen führt die Feuerliste (Ausgabe 2025) ein festes rotes Feuer und am Kopf der Südmole ein festes grünes Feuer.
 
-Große Fahrzeuge finden überall im Golf guten Ankergrund auf 7–18 m Schlick; die NGA rät zu Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]
+Große Fahrzeuge finden überall im Golf guten Ankergrund auf 7–18 m Schlick; die NGA rät zu Ortskenntnis.
 
-Der Golf mit seinem Küstenstreifen ist das Natura-2000-Gebiet GR4110004, rund 18.300 ha groß und zu etwa 80 % Meer. Der Golf selbst misst rund 110 km² und ist bis etwa 19 m, im Mittel 10 m tief. An seinem Nord- und Ostufer liegen große Feuchtgebiete, und er gehört zu den wichtigen Fischereigebieten Griechenlands. [@src-web-filotis-gr4110004]
+Der Golf mit seinem Küstenstreifen ist das Natura-2000-Gebiet GR4110004, rund 18.300 ha groß und zu etwa 80 % Meer. Der Golf selbst misst rund 110 km² und ist bis etwa 19 m, im Mittel 10 m tief. An seinem Nord- und Ostufer liegen große Feuchtgebiete, und er gehört zu den wichtigen Fischereigebieten Griechenlands.

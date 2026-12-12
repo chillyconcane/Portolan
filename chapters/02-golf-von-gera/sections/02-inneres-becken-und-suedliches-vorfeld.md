@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inneres Becken und südliches Vorfeld.
 
 ## Kurzbeschreibung
 
-Inneres Becken und südliches Vorfeld nach der Originalquelle und den genannten Ergänzungsquellen.
+Inneres Becken und südliches Vorfeld.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ortskundige Fahrzeuge können überall im Golf von Gera auf 13–18 m Schlick ankern. [@src-nga-pub132-2020-stand2024, Abschn. 20.6, S. 292]
+Ortskundige Fahrzeuge können überall im Golf von Gera auf 13–18 m Schlick ankern.
 
-Nisis Profilaki liegt 0,6 sm vor dem Ufer und ist die südöstliche, äußerste Gefahr vor der Südostküste von Lesbos. Ihr Feuer zeigt laut Feuerliste (Ausgabe 2025) Fl.W. 3s, 27 m, 6 sm. [@src-nga-pub132-2020-stand2024, Abschn. 20.5, S. 292; @src-nga-pub113-2025, Nr. 19810, S. 308]
+Nisis Profilaki liegt 0,6 sm vor dem Ufer und ist die südöstliche, äußerste Gefahr vor der Südostküste von Lesbos. Ihr Feuer zeigt laut Feuerliste (Ausgabe 2025) Fl.W. 3s, 27 m, 6 sm.
 
-Akra Malea (Agrilia), das Südostende der Insel, ist von einer Landzunge mit einem Überwasserfelsen gesäumt und trägt ein Feuer. Die Feuerliste (Ausgabe 2025) gibt Fl.(2)W. 12s, 52 m und 9 sm an, sichtbar von 210° bis 102°. [@src-nga-pub132-2020-stand2024, Abschn. 20.6, S. 292; @src-nga-pub113-2025, Nr. 19772, S. 307]
+Akra Malea (Agrilia), das Südostende der Insel, ist von einer Landzunge mit einem Überwasserfelsen gesäumt und trägt ein Feuer. Die Feuerliste (Ausgabe 2025) gibt Fl.(2)W. 12s, 52 m und 9 sm an, sichtbar von 210° bis 102°.
 
-Der Golf von Gera bildet mit dem Sumpf von Ntipi und dem Olympos das Natura-2000-Gebiet GR4110005 von rund 11.200 ha; knapp die Hälfte davon ist Meer. Die Salzwiesen am Golf sind ein wichtiger Rastplatz für Zugvögel. [@src-web-filotis-gr4110005]
+Der Golf von Gera bildet mit dem Sumpf von Ntipi und dem Olympos das Natura-2000-Gebiet GR4110005 von rund 11.200 ha; knapp die Hälfte davon ist Meer. Die Salzwiesen am Golf sind ein wichtiger Rastplatz für Zugvögel.
