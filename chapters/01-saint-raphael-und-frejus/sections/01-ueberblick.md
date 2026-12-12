@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fréjus und die südlich offene Reede.
 
 ## Kurzbeschreibung
 
-Fréjus und die südlich offene Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Fréjus und die südlich offene Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf von Fréjus liegt zwischen Issambres und Dramont. Die sandige West- und Nordwestküste wird von der Argens-Mündung und einer niedrigen Ebene geprägt. Port Fréjus und Santa Lucia sind eigene Yachtanlagen. Die Reede von Saint-Raphaël ist nach Süden offen; die NGA beschreibt zähen, schlammigen Ton als guten Haltegrund und damalige Ankertiefen von 12 bis 20 m nach Fahrzeugart. Wracks, eine Hindernisfläche vor der Argens-Mündung und benachbarte Sperrflächen sind ausgespart. [@src-nga-pub131-2025, Abschn. 9.52, S. 187–188]
+Der Golf von Fréjus liegt zwischen Issambres und Dramont. Die sandige West- und Nordwestküste wird von der Argens-Mündung und einer niedrigen Ebene geprägt. Port Fréjus und Santa Lucia sind eigene Yachtanlagen. Die Reede von Saint-Raphaël ist nach Süden offen; die NGA beschreibt zähen, schlammigen Ton als guten Haltegrund und damalige Ankertiefen von 12 bis 20 m nach Fahrzeugart. Wracks, eine Hindernisfläche vor der Argens-Mündung und benachbarte Sperrflächen sind ausgespart.

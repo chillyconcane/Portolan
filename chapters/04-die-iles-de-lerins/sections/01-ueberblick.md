@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inseln auf felsiger Bank.
 
 ## Kurzbeschreibung
 
-Inseln auf felsiger Bank nach der Originalquelle und den genannten Ergänzungsquellen.
+Inseln auf felsiger Bank.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Saint-Honorat ist östlich von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken. [@src-nga-pub131-2025, Abschn. 9.59, S. 192]
+Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Saint-Honorat ist östlich von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken.
