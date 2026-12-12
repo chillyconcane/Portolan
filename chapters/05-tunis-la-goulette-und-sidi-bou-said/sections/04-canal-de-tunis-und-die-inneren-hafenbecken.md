@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Canal de Tunis und die inneren Hafenbecken.
 
 ## Kurzbeschreibung
 
-Canal de Tunis und die inneren Hafenbecken nach der Originalquelle und den genannten Ergänzungsquellen.
+Canal de Tunis und die inneren Hafenbecken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Tunis liegt etwa 5 sm westlich von La Goulette und wird durch den Canal de Tunis erreicht. Der Kanal führt zwischen gemauerten Uferbefestigungen quer durch den See von Tunis. Die NGA beschreibt eine Baggertiefe von 7 m über 45 m Breite ausdrücklich mit Stand 1997. Diese ältere Angabe ist keine Bestätigung der heute verfügbaren Tiefe. Leuchtbaken bezeichnen den Weg; wegen des V-förmigen Kanalquerschnitts verlangt die Vorlage einen Kurs in der Fahrwassermitte. Am Rand steht somit nicht dieselbe Tiefe wie auf der Kanalachse zur Verfügung. [@src-nga-pub131-2025, Abschn. 8.11, S. 144]
+Tunis liegt etwa 5 sm westlich von La Goulette und wird durch den Canal de Tunis erreicht. Der Kanal führt zwischen gemauerten Uferbefestigungen quer durch den See von Tunis. Die NGA beschreibt eine Baggertiefe von 7 m über 45 m Breite ausdrücklich mit Stand 1997. Diese ältere Angabe ist keine Bestätigung der heute verfügbaren Tiefe. Leuchtbaken bezeichnen den Weg; wegen des V-förmigen Kanalquerschnitts verlangt die NGA-Unterlagen einen Kurs in der Fahrwassermitte. Am Rand steht somit nicht dieselbe Tiefe wie auf der Kanalachse zur Verfügung.
 
-Der Hafen besteht in der NGA aus drei Becken mit zusammen 1.135 m Liegelänge und 5 bis 7,5 m an den Kais. Die damalige Beschreibung nennt Anlagen für Ro-Ro-, Container- und Massengutschiffe sowie aufgenommene Fahrzeuge bis 130 m Länge und 6,2 m Tiefgang. Diese Daten gehören zum Quellenstand Juli 2025 und sind weder eine aktuelle Liegeplatzzusage noch auf La Goulette oder Radès übertragbar. Ein auffälliges Hotel liegt nach der Vorlage etwa 3 sm nordwestlich des Hafens. An dessen Westseite steht ein 11 m hohes Feuerbauwerk; der verstärkte Sektor weist entlang der Kanalausrichtung. Für Betrieb und Kennzeichnung gilt die aktuelle amtliche Feuerinformation. [@src-nga-pub131-2025, Abschn. 8.11, S. 144]
+Der Hafen besteht in der NGA aus drei Becken mit zusammen 1.135 m Liegelänge und 5 bis 7,5 m an den Kais. Die damalige Beschreibung nennt Anlagen für Ro-Ro-, Container- und Massengutschiffe sowie aufgenommene Fahrzeuge bis 130 m Länge und 6,2 m Tiefgang. Diese Daten gehören zum Quellenstand Juli 2025 und sind weder eine aktuelle Liegeplatzzusage noch auf La Goulette oder Radès übertragbar. Ein auffälliges Hotel liegt nach den NGA-Unterlagen etwa 3 sm nordwestlich des Hafens. An dessen Westseite steht ein 11 m hohes Feuerbauwerk; der verstärkte Sektor weist entlang der Kanalausrichtung. Für Betrieb und Kennzeichnung gilt die aktuelle amtliche Feuerinformation.

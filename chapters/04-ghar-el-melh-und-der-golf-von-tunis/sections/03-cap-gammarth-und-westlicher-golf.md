@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Gammarth und westlicher Golf.
 
 ## Kurzbeschreibung
 
-Cap Gammarth und westlicher Golf nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Gammarth und westlicher Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Cap Gammarth wird von einer rötlichen, etwa 20 m hohen Klippe gebildet. Die NGA verzeichnet einen Fels mit 5,4 m rund 0,4 sm nordöstlich der Spitze und ein Wrack mit 22 m weiter ostsüdöstlich davon. Nach Süden führt die Küste zu Cap Carthage und Sidi Bou Saïd. [@src-nga-pub131-2025, Abschn. 8.8–8.9, S. 142]
+Cap Gammarth wird von einer rötlichen, etwa 20 m hohen Klippe gebildet. Die NGA verzeichnet einen Fels mit 5,4 m rund 0,4 sm nordöstlich der Spitze und ein Wrack mit 22 m weiter ostsüdöstlich davon. Nach Süden führt die Küste zu Cap Carthage und Sidi Bou Saïd.
 
-Der große Golf bildet keine überall geschlossene Schutzzone. Die im Hafenabschnitt La Goulette beschriebene Reede ist lediglich gegen südliche bis westliche Winde abgeschirmt. Diese Exposition ist bei der Betrachtung der westlichen Golfküste von der stärkeren Einfassung einzelner Hafenbecken zu trennen. [@src-nga-pub131-2025, Abschn. 8.10, S. 143]
+Der große Golf bildet keine überall geschlossene Schutzzone. Die im Hafenabschnitt La Goulette beschriebene Reede ist lediglich gegen südliche bis westliche Winde abgeschirmt. Diese Exposition ist bei der Betrachtung der westlichen Golfküste von der stärkeren Einfassung einzelner Hafenbecken zu trennen.

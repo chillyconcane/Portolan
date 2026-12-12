@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Les Fratelli und Ras Ennghela.
 
 ## Kurzbeschreibung
 
-Les Fratelli und Ras Ennghela nach der Originalquelle und den genannten Ergänzungsquellen.
+Les Fratelli und Ras Ennghela.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Les Fratelli, in der NGA Rashadat al Akhawat genannt, besteht aus Felsinseln und unreinem Grund etwa 2,5 sm nordnordöstlich von Ragoubet el Goulea. Die Gruppe bildet die äußerste Küstengefahr dieses Abschnitts. In ihrer Umgebung ist ein kartiertes Gefahrengebiet ausgewiesen. [@src-nga-pub131-2025, Abschn. 8.2, S. 139]
+Les Fratelli, in der NGA Rashadat al Akhawat genannt, besteht aus Felsinseln und unreinem Grund etwa 2,5 sm nordnordöstlich von Ragoubet el Goulea. Die Gruppe bildet die äußerste Küstengefahr dieses Abschnitts. In ihrer Umgebung ist ein kartiertes Gefahrengebiet ausgewiesen.
 
-Ras Ennghela, die nördlichste Landspitze Afrikas, ist ein niedriges Plateau. Felsen und Untiefen reichen bis etwa 0,7 sm vor die Küste. Nach Osten folgen zunächst Sandstrand und Dünen, dann die senkrechten weißen Klippen von Cap Blanc. Cap Bizerte liegt weiter östlich und ist niedriger, springt jedoch deutlicher vor. Die Vorlage verzeichnet ein überspültes gefährliches Wrack etwa 0,5 sm östlich dieses Kaps. [@src-nga-pub131-2025, Abschn. 8.3–8.4, S. 139]
+Ras Ennghela, die nördlichste Landspitze Afrikas, ist ein niedriges Plateau. Felsen und Untiefen reichen bis etwa 0,7 sm vor die Küste. Nach Osten folgen zunächst Sandstrand und Dünen, dann die senkrechten weißen Klippen von Cap Blanc. Cap Bizerte liegt weiter östlich und ist niedriger, springt jedoch deutlicher vor. Die NGA-Unterlagen verzeichnet ein überspültes gefährliches Wrack etwa 0,5 sm östlich dieses Kaps.

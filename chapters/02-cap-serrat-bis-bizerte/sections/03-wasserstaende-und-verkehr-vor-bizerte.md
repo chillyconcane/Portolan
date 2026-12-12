@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wasserstände und Verkehr vor Bizerte.
 
 ## Kurzbeschreibung
 
-Wasserstände und Verkehr vor Bizerte nach der Originalquelle und den genannten Ergänzungsquellen.
+Wasserstände und Verkehr vor Bizerte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Die astronomischen Gezeiten an der tunesischen Nordküste sind gering. Wind und Luftdruck können sie überlagern und den Wasserstand nach der NGA um bis zu 1 m verändern. Die bei Bizerte angegebenen Gezeitenhöhen sind deshalb von solchen wetterbedingten Veränderungen zu unterscheiden. [@src-nga-pub131-2025, Abschn. 8.1, S. 139]
+Die astronomischen Gezeiten an der tunesischen Nordküste sind gering. Wind und Luftdruck können sie überlagern und den Wasserstand nach der NGA um bis zu 1 m verändern. Die bei Bizerte angegebenen Gezeitenhöhen sind deshalb von solchen wetterbedingten Veränderungen zu unterscheiden.
 
-Die Bucht von Bizerte öffnet sich zwischen Cap Bizerte und Cap Zebib. Nordöstlich des Kaps liegt ein von der IMO angenommenes Verkehrstrennungsgebiet, dessen Grenzen der Seekarte zu entnehmen sind. Außerhalb der unmittelbaren Hafenansteuerung liegen weitere Bänke und Wracks; die Küstenlinie ist keine vollständige Darstellung der Gefahren. [@src-nga-pub131-2025, Abschn. 8.4, S. 139]
+Die Bucht von Bizerte öffnet sich zwischen Cap Bizerte und Cap Zebib. Nordöstlich des Kaps liegt ein von der IMO angenommenes Verkehrstrennungsgebiet, dessen Grenzen der Seekarte zu entnehmen sind. Außerhalb der unmittelbaren Hafenansteuerung liegen weitere Bänke und Wracks; die Küstenlinie ist keine vollständige Darstellung der Gefahren.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Serrat und die Felsenküste.
 
 ## Kurzbeschreibung
 
-Cap Serrat und die Felsenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Serrat und die Felsenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Cap Serrat wird von einem nach Nordosten vorspringenden Rücken mit drei etwa 186 m hohen Gipfeln gebildet. Die NGA nennt am Kap ein Leuchtturmgebäude und südlich davon eine Signalstation. Im Hinterland stehen Djebel el Hamar, Djebel Zeizia und Djebel Blida; dessen drei kegelförmige Gipfel sind ein weiteres Erkennungsmerkmal. [@src-nga-pub131-2025, Abschn. 8.2, S. 139]
+Cap Serrat wird von einem nach Nordosten vorspringenden Rücken mit drei etwa 186 m hohen Gipfeln gebildet. Die NGA nennt am Kap ein Leuchtturmgebäude und südlich davon eine Signalstation. Im Hinterland stehen Djebel el Hamar, Djebel Zeizia und Djebel Blida; dessen drei kegelförmige Gipfel sind ein weiteres Erkennungsmerkmal.
 
-Östlich schließen Ragoubet el Goulea und Ras el Dukara an. Felsige Klippen werden von trockenen Rinnen unterbrochen; bei Ras el Dukara steigen gezackte Klippen stufenweise aus dem Meer. Weiter bis Ras el Korane wechseln kleinere Klippen, Felsen und sandige Strandabschnitte. Der Küstenstrom ist bei Cap Serrat unregelmäßig und setzt im Allgemeinen mit dem vorherrschenden Wind. Dunst kann die Landerkennung erschweren. [@src-nga-pub131-2025, Abschn. 8.1–8.2, S. 139]
+Östlich schließen Ragoubet el Goulea und Ras el Dukara an. Felsige Klippen werden von trockenen Rinnen unterbrochen; bei Ras el Dukara steigen gezackte Klippen stufenweise aus dem Meer. Weiter bis Ras el Korane wechseln kleinere Klippen, Felsen und sandige Strandabschnitte. Der Küstenstrom ist bei Cap Serrat unregelmäßig und setzt im Allgemeinen mit dem vorherrschenden Wind. Dunst kann die Landerkennung erschweren.

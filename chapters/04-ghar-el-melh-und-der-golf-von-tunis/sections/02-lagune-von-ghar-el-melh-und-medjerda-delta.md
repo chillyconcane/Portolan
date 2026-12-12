@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lagune von Ghar el Melh und Medjerda-Delta.
 
 ## Kurzbeschreibung
 
-Lagune von Ghar el Melh und Medjerda-Delta nach der Originalquelle und den genannten Ergänzungsquellen.
+Lagune von Ghar el Melh und Medjerda-Delta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Der Golf von Tunis öffnet sich zwischen Cap Farina und Cap Bon. Südwestlich von Cap Farina mündet die Medjerda durch ein Delta in den Golf. Die vorgelagerte flache Bank wächst nach Darstellung der NGA nach Osten weiter. Die Küste am Delta ist deshalb nicht allein anhand einer älteren Uferlinie zu beurteilen. [@src-nga-pub131-2025, Abschn. 8.8, S. 142]
+Der Golf von Tunis öffnet sich zwischen Cap Farina und Cap Bon. Südwestlich von Cap Farina mündet die Medjerda durch ein Delta in den Golf. Die vorgelagerte flache Bank wächst nach Darstellung der NGA nach Osten weiter. Die Küste am Delta ist deshalb nicht allein anhand einer älteren Uferlinie zu beurteilen.
 
-Die Einfahrt zur flachen Lagune von Porto Farina, dem Raum Ghar el Melh, liegt in einer Bucht nordwestlich des Deltas. Die NGA nennt nordöstlich des Laguneneingangs einen Yachthafen, gibt dort aber keine hinreichenden Einfahrts- oder Liegeplatztiefen an. Solche Werte werden hier nicht aus Nachbarhäfen übertragen. Die örtliche Versandung und eine aktuelle örtliche Bestätigung sind für die Beurteilung dieses Zugangs entscheidend. [@src-nga-pub131-2025, Abschn. 8.8, S. 142]
+Die Einfahrt zur flachen Lagune von Porto Farina, dem Raum Ghar el Melh, liegt in einer Bucht nordwestlich des Deltas. Die NGA nennt nordöstlich des Laguneneingangs einen Yachthafen, gibt dort aber keine hinreichenden Einfahrts- oder Liegeplatztiefen an. Solche Werte werden hier nicht aus Nachbarhäfen übertragen. Die örtliche Versandung und eine aktuelle örtliche Bestätigung sind für die Beurteilung dieses Zugangs entscheidend.

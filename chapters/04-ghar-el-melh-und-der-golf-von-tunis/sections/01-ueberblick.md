@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Zebib, Cani und Cap Farina.
 
 ## Kurzbeschreibung
 
-Cap Zebib, Cani und Cap Farina nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Zebib, Cani und Cap Farina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Cap Zebib ist an zwei kegelförmigen, etwa 90 m hohen Hügeln erkennbar; die niedrige Spitze ist von unreinem Grund gesäumt. Nördlich liegen die Îles Cani auf einer nach Nordosten und Südsüdwesten ausgedehnten Felsbank. Die südwestliche Fortsetzung ist in der Vorlage durch eine Tonne markiert. Daneben nennt die NGA isolierte Bänke, ein Wrack und ein für Schleppnetzfischerei gefährliches Gebiet. [@src-nga-pub131-2025, Abschn. 8.6, S. 142]
+Cap Zebib ist an zwei kegelförmigen, etwa 90 m hohen Hügeln erkennbar; die niedrige Spitze ist von unreinem Grund gesäumt. Nördlich liegen die Îles Cani auf einer nach Nordosten und Südsüdwesten ausgedehnten Felsbank. Die südwestliche Fortsetzung ist in den NGA-Unterlagen durch eine Tonne markiert. Daneben nennt die NGA isolierte Bänke, ein Wrack und ein für Schleppnetzfischerei gefährliches Gebiet.
 
-Cap Farina, Ras Sidi Ali el Mekki, bildet das Ende einer schmalen, gebirgigen Halbinsel. Nordwestlich liegt die kegelförmige Île Pilau, östlich die niedrige Île Plane. Von Île Plane setzt sich eine Bank etwa 2,8 sm nach Nordosten fort. Weitere Felsstellen liegen nahe dem Kap; die flachste der ausdrücklich genannten Stellen hat 4,6 m etwa 1 sm nordnordöstlich davon. [@src-nga-pub131-2025, Abschn. 8.7, S. 142]
+Cap Farina, Ras Sidi Ali el Mekki, bildet das Ende einer schmalen, gebirgigen Halbinsel. Nordwestlich liegt die kegelförmige Île Pilau, östlich die niedrige Île Plane. Von Île Plane setzt sich eine Bank etwa 2,8 sm nach Nordosten fort. Weitere Felsstellen liegen nahe dem Kap; die flachste der ausdrücklich genannten Stellen hat 4,6 m etwa 1 sm nordnordöstlich davon.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Goulette, Radès und der Kanal nach Tunis.
 
 ## Kurzbeschreibung
 
-La Goulette, Radès und der Kanal nach Tunis nach der Originalquelle und den genannten Ergänzungsquellen.
+La Goulette, Radès und der Kanal nach Tunis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-La Goulette liegt südwestlich von Cap Carthage und bildet den Zugang zum gebaggerten Kanal nach Tunis. Der Hafen besitzt ein Außenbecken, ein Hauptbecken und das Becken Radès an der Südseite des Kanals. Der Außenbereich wird in der NGA mit 3 m und Nutzung durch Fischerei- und Freizeitfahrzeuge beschrieben, das Hauptbecken mit 10,5 bis 12 m. Die historische Angabe von 12,8 m für das Ansteuerungsfahrwasser ist in der Quelle ausdrücklich auf 1998 datiert. [@src-nga-pub131-2025, Abschn. 8.10, S. 142–143]
+La Goulette liegt südwestlich von Cap Carthage und bildet den Zugang zum gebaggerten Kanal nach Tunis. Der Hafen besitzt ein Außenbecken, ein Hauptbecken und das Becken Radès an der Südseite des Kanals. Der Außenbereich wird in der NGA mit 3 m und Nutzung durch Fischerei- und Freizeitfahrzeuge beschrieben, das Hauptbecken mit 10,5 bis 12 m. Die historische Angabe von 12,8 m für das Ansteuerungsfahrwasser ist in der Quelle ausdrücklich auf 1998 datiert.
 
-Die am 04.12.2026 abrufbaren amtlichen Übersichten unterscheiden La Goulette als Passagier- und Kreuzfahrthafen von Radès als Container- und Ro-Ro-Hafen. Sie sind weder ein gemeinsamer Yachtliegeplatz noch funktional austauschbar. Das tunesische Verkehrsministerium führt für beide eigene Kenndaten, nennt dafür aber keinen eindeutigen aktuellen Vermessungsstand. Die Seite enthält zudem Verkehrsstatistik von 2015. Das Abrufdatum bestätigt daher weder heutige Tiefen noch einen Liegeplatz für ein bestimmtes Gastboot. [@src-ommp-ports-2026; @src-tunisie-transport-ports]
+Die am 04.12.2026 abrufbaren amtlichen Übersichten unterscheiden La Goulette als Passagier- und Kreuzfahrthafen von Radès als Container- und Ro-Ro-Hafen. Sie sind weder ein gemeinsamer Yachtliegeplatz noch funktional austauschbar. Das tunesische Verkehrsministerium führt für beide eigene Kenndaten, nennt dafür aber keinen eindeutigen aktuellen Vermessungsstand. Die Seite enthält zudem Verkehrsstatistik von 2015. Das Abrufdatum bestätigt daher weder heutige Tiefen noch einen Liegeplatz für ein bestimmtes Gastboot.
