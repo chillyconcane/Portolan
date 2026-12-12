@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-kos-harbor-aufnahme-aus-der-quellenpubli)
 Kos ist gebirgig und sehr fruchtbar. Der Gipfel Oros Dikeo (846 m) steht etwa in der Mitte eines Rückens, der vom Ostende 13 sm nach Südwesten an der Südseite entlangläuft; von seiner Nordseite fallen Ausläufer allmählich zu einer Ebene mit Sandküste ab. Auch das Westende trägt einen nach Süden verlaufenden Bergrücken. Die Insel teilt die Zufahrt zum Golf von Kerme (Gökova Körfezi) in zwei Wege: den Kos-Kanal im Norden zwischen Kos und dem türkischen Festland und den Südweg zwischen der Südostseite der Insel und der Halbinsel Reşadiye (Datça).
 
 Akra Agios Fokas, die Ostspitze, ist befeuert; 1,7 sm westlich davon steht ein auffälliger Funkmast auf einem Hügel. 2 sm nordnordwestlich folgt das niedrige, sandige und befeuerte Akra Louros, weitere 3,2 sm nordwestlich das ebenfalls niedrige und befeuerte Akra Ammoglossa (NGA: Akra Skandharion). Dicht südlich dieses Feuers soll ein markantes Hotel stehen. Bei Südoststurm wird westsüdwestlich des Feuers ein sehr guter Ankerplatz auf 15–18 m Schlick und Seegras gemeldet.
