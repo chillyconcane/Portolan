@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reeden und Sportbootbereich.
 
 ## Kurzbeschreibung
 
-Reeden und Sportbootbereich nach der Originalquelle und den genannten Ergänzungsquellen.
+Reeden und Sportbootbereich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt bei gutem Wetter 11 m östlich des Peñón de Alhucemas, bei Nordostwind 12 m im Südostwinkel und bei Ostwind 10 bis 20 m an der Ostseite. Sand überwiegt, doch Felsstellen verlangen Grundprüfung. Die amtliche ANP-Mitteilung dokumentiert einen eigenen Sportbootbereich; sie ist von einer älteren Betriebsordnung zu unterscheiden, die nur kurzzeitiges Anlegen nach Platzverfügbarkeit vorsieht. Eine heutige Zusage zu Liegeplatz oder Aufenthalt wird daraus nicht abgeleitet. [@src-anp-hoceima-west] [@src-nga-pub131-2025, Abschn. 5.10, S. 98–99]
+Die NGA nennt bei gutem Wetter 11 m östlich des Peñón de Alhucemas, bei Nordostwind 12 m im Südostwinkel und bei Ostwind 10 bis 20 m an der Ostseite. Sand überwiegt, doch Felsstellen verlangen Grundprüfung. Die amtliche ANP-Mitteilung dokumentiert einen eigenen Sportbootbereich; sie ist von einer älteren Betriebsordnung zu unterscheiden, die nur kurzzeitiges Anlegen nach Platzverfügbarkeit vorsieht. Eine heutige Zusage zu Liegeplatz oder Aufenthalt wird daraus nicht abgeleitet.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Trois Fourches und die Ansteuerung Melillas.
 
 ## Kurzbeschreibung
 
-Trois Fourches und die Ansteuerung Melillas nach der Originalquelle und den genannten Ergänzungsquellen.
+Trois Fourches und die Ansteuerung Melillas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap des Trois Fourches ist ein auffälliger mehrspitziger Vorsprung. Ostwind hebt davor oft schwere See; die NGA verlangt Abstand. Nahe Tacsafet liegen weniger als 1,8 m, nordwestlich Tío Pinar eine 0,3-m-Stelle. Los Farallones und die gewöhnlich brechende Laja Lipiana liegen an der Ostseite. Diese Gefahren bleiben vom gut sichtbaren Gebirgsvorsprung zu unterscheiden. [@src-nga-pub131-2025, Abschn. 5.12, S. 99]
+Cap des Trois Fourches ist ein auffälliger mehrspitziger Vorsprung. Ostwind hebt davor oft schwere See; die NGA verlangt Abstand. Nahe Tacsafet liegen weniger als 1,8 m, nordwestlich Tío Pinar eine 0,3-m-Stelle. Los Farallones und die gewöhnlich brechende Laja Lipiana liegen an der Ostseite. Diese Gefahren bleiben vom gut sichtbaren Gebirgsvorsprung zu unterscheiden.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chafarinas und Ras el Ma.
 
 ## Kurzbeschreibung
 
-Chafarinas und Ras el Ma nach der Originalquelle und den genannten Ergänzungsquellen.
+Chafarinas und Ras el Ma.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Chafarinas bestehen aus Congreso, Isabel II und Rey. Von Nord sind sie vor dem Hinterland schwer zu unterscheiden. Die NGA nennt 10 bis 17 m über gut haltendem Sand mit Schlamm; starke Ost- und Nordostwinde schicken dennoch beträchtliche Dünung beziehungsweise See durch die Zwischenräume. Südwind kommt im Winter vor. Zwischen Inseln und Festland liegen Aquakulturflächen und stillgelegte Kabel. Die Reedenbeschreibung begründet keine Erlaubnis zum Landgang oder zur Schutzgebietsnutzung. [@src-nga-pub131-2025, Abschn. 5.2, S. 95–96]
+Die Chafarinas bestehen aus Congreso, Isabel II und Rey. Von Nord sind sie vor dem Hinterland schwer zu unterscheiden. Die NGA nennt 10 bis 17 m über gut haltendem Sand mit Schlamm; starke Ost- und Nordostwinde schicken dennoch beträchtliche Dünung beziehungsweise See durch die Zwischenräume. Südwind kommt im Winter vor. Zwischen Inseln und Festland liegen Aquakulturflächen und stillgelegte Kabel. Die Reedenbeschreibung begründet keine Erlaubnis zum Landgang oder zur Schutzgebietsnutzung.

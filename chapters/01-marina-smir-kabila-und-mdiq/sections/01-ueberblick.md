@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Smir und Kabila.
 
 ## Kurzbeschreibung
 
-Smir und Kabila nach der Originalquelle und den genannten Ergänzungsquellen.
+Smir und Kabila.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Ensenada de Ceuta zieht von Almina südwärts bis Cabo Negro. Stellenweise felsiger Grund und saisonale Thunfischnetze begrenzen das Außenliegen. Marina Smir nennt die NGA als Einklarierungshafen mit von der Marine kontrollierten Bewegungen und gemeldeten 3 m in der Einfahrt. Für Kabila an der Smir-Mündung nennt sie ein Minimum von 2,5 m an der Ostseite des Kanals. Beide Werte sind Quellenstand Juli 2025, keine garantierten heutigen Durchfahrtstiefen. [@src-nga-pub131-2025, Abschn. 5.3, S. 96]
+Die Ensenada de Ceuta zieht von Almina südwärts bis Cabo Negro. Stellenweise felsiger Grund und saisonale Thunfischnetze begrenzen das Außenliegen. Marina Smir nennt die NGA als Einklarierungshafen mit von der Marine kontrollierten Bewegungen und gemeldeten 3 m in der Einfahrt. Für Kabila an der Smir-Mündung nennt sie ein Minimum von 2,5 m an der Ostseite des Kanals. Beide Werte sind Quellenstand Juli 2025, keine garantierten heutigen Durchfahrtstiefen.

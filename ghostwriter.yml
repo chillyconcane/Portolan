@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 3 des Quellbands buch/marokko-und-algerien.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Marokkanische Mittelmeerküste: Kapitel 1 – Marina Smir, Kabila und M’diq; Kapitel 2 – Von Cap Mazari bis Al Hoceïma; Kapitel 3 – Al Hoceïma; Kapitel 4 – Melilla und Nador; Kapitel 5 – Islas.'
+  description: 'Marokkanische Mittelmeerküste: Kapitel 1 – Marina Smir, Kabila und M’diq; Kapitel 2 – Von Cap Mazari bis Al Hoceïma; Kapitel 3 – Al Hoceïma; Kapitel 4 – Melilla und Nador; Kapitel 5 – Islas Chafarinas und Saïdia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

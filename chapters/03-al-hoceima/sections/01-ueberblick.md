@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht und Hafen Al Hoceïma.
 
 ## Kurzbeschreibung
 
-Bucht und Hafen Al Hoceïma nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht und Hafen Al Hoceïma.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht liegt zwischen Ras Tarf und Ras Sidi Chaib, an den Seiten gebirgig, am Scheitel niedrig. Al Hoceïma liegt an ihrer Westseite und ist nach NGA Fischerei-, Marine- und Einklarierungshafen. Starke winterliche Nordoststürme verursachen schwere Schäden; der Strom ist windabhängig und unregelmäßig. Die Einfahrt besitzt nach der Ausgabe 13 bis 20 m, innen liegen meist weniger als 6 m; Versandung bleibt ausdrücklich genannt. [@src-nga-pub131-2025, Abschn. 5.9–5.10, S. 97–98]
+Die Bucht liegt zwischen Ras Tarf und Ras Sidi Chaib, an den Seiten gebirgig, am Scheitel niedrig. Al Hoceïma liegt an ihrer Westseite und ist nach NGA Fischerei-, Marine- und Einklarierungshafen. Starke winterliche Nordoststürme verursachen schwere Schäden; der Strom ist windabhängig und unregelmäßig. Die Einfahrt besitzt nach der Ausgabe 13 bis 20 m, innen liegen meist weniger als 6 m; Versandung bleibt ausdrücklich genannt.

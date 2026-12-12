@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt M’diq und Cabo Negro.
 
 ## Kurzbeschreibung
 
-M’diq und Cabo Negro nach der Originalquelle und den genannten Ergänzungsquellen.
+M’diq und Cabo Negro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-M’diqs kleiner Hafen liegt östlich des Ortes und dient Küstenfahrzeugen und Yachten. Die NGA nennt am Hauptkai 5 m und außen Sandankergrund auf 10 bis 22 m mit Schutz gegen Süd und Südsüdost, jedoch Offenheit nach Norden. Cabo Negro ist klippig und von Monte Taifor überragt. Vor dem Kap treten zeitweise starke Tidenströme und innerhalb von 1 sm Wirbel auf. [@src-nga-pub131-2025, Abschn. 5.4–5.5, S. 96]
+M’diqs kleiner Hafen liegt östlich des Ortes und dient Küstenfahrzeugen und Yachten. Die NGA nennt am Hauptkai 5 m und außen Sandankergrund auf 10 bis 22 m mit Schutz gegen Süd und Südsüdost, jedoch Offenheit nach Norden. Cabo Negro ist klippig und von Monte Taifor überragt. Vor dem Kap treten zeitweise starke Tidenströme und innerhalb von 1 sm Wirbel auf.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
