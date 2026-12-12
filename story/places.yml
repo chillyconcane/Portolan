@@ -1,0 +1,62 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-stintino
+  name: "Stintino"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.9392
+    lon: 8.2255
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-torres
+  name: "Porto Torres"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.8370
+    lon: 8.4013
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-castelsardo
+  name: "Castelsardo"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.9163
+    lon: 8.7131
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-isola-rossa
+  name: "Isola Rossa"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.3775
+    lon: 11.1302
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-testa
+  name: "Capo Testa"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.2437
+    lon: 9.1442
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
