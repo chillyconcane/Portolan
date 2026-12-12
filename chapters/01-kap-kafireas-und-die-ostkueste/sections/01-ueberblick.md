@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kafireas bis Ochthonia.
 
 ## Kurzbeschreibung
 
-Kafireas bis Ochthonia nach der Originalquelle und den genannten Ergänzungsquellen.
+Kafireas bis Ochthonia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zwischen Akra Kafireas, der Südostspitze Euböas, und Akra Ochthonia bildet die Küste eine weite Bucht. Sie besteht fast ohne Unterbrechung aus steilen Felsen und liegt dem Nordost voll offen. Weht er stark, läuft schwere See auf die Küste, und der allgemeine südwestliche Strom wird schneller. Wer an der Nordostküste Euböas entlangfährt, muss vor allem bei Nordost damit rechnen, dass der Strom ihn gegen die Küste versetzt. [@src-nga-pub132-2020-stand2024, Abschn. 16.1–16.2, S. 247]
+Zwischen Akra Kafireas, der Südostspitze Euböas, und Akra Ochthonia bildet die Küste eine weite Bucht. Sie besteht fast ohne Unterbrechung aus steilen Felsen und liegt dem Nordost voll offen. Weht er stark, läuft schwere See auf die Küste, und der allgemeine südwestliche Strom wird schneller. Wer an der Nordostküste Euböas entlangfährt, muss vor allem bei Nordost damit rechnen, dass der Strom ihn gegen die Küste versetzt.
 
-Zwischen Ochthonia und der Mitte dieser Bucht wurde ein Strom von 1,2 kn nach Südsüdwest beobachtet. Gegen Kafireas nimmt er auf 2 kn zu und teilt sich dort in einen südlichen und einen östlichen Arm; zeitweise läuft er mit 3 kn um das Kap. Weiter draußen sind die Beobachtungen uneinheitlich: Zwischen einem Punkt 15 sm östlich von Skyros und Kafireas fand man im September bei leichtem Südsüdwest keinen Strom, im Oktober bei frischem Nord 0,7 kn nach Südsüdwest. Zwischen Skyros und Kafireas setzte der Strom im Oktober bei frischem Nordnordwest mit 1 kn nach Südost. [@src-nga-pub132-2020-stand2024, Abschn. 16.2, S. 247]
+Zwischen Ochthonia und der Mitte dieser Bucht wurde ein Strom von 1,2 kn nach Südsüdwest beobachtet. Gegen Kafireas nimmt er auf 2 kn zu und teilt sich dort in einen südlichen und einen östlichen Arm; zeitweise läuft er mit 3 kn um das Kap. Weiter draußen sind die Beobachtungen uneinheitlich: Zwischen einem Punkt 15 sm östlich von Skyros und Kafireas fand man im September bei leichtem Südsüdwest keinen Strom, im Oktober bei frischem Nord 0,7 kn nach Südsüdwest. Zwischen Skyros und Kafireas setzte der Strom im Oktober bei frischem Nordnordwest mit 1 kn nach Südost.
 
-Akra Ochthonia (38°32'N, 24°14'E) ist ein großes, auffälliges Vorgebirge und das Ostende des 761 m hohen Oros Ochthonia, das 2,5 sm landeinwärts steht. Vor dem Kap liegen zwei Inselchen und mehrere Felsen auf einer Bank, die bis etwa 0,8 sm seewärts reicht. Rund 1 sm vor der Küste, etwa 3,3 sm nordwestlich des Kaps, liegt ein gefährliches Wrack. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m vor unbefugten Eingriffen geschützt; Lage und Auflagen zeigt die Seekarte. [@src-nga-pub132-2020-stand2024, Abschn. 16.1–16.2, S. 247]
+Akra Ochthonia (38°32'N, 24°14'E) ist ein großes, auffälliges Vorgebirge und das Ostende des 761 m hohen Oros Ochthonia, das 2,5 sm landeinwärts steht. Vor dem Kap liegen zwei Inselchen und mehrere Felsen auf einer Bank, die bis etwa 0,8 sm seewärts reicht. Rund 1 sm vor der Küste, etwa 3,3 sm nordwestlich des Kaps, liegt ein gefährliches Wrack. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m vor unbefugten Eingriffen geschützt; Lage und Auflagen zeigt die Seekarte.
 
-Das Feuer vor Kafireas steht auf Nisis Arapis. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.(2)W. 15s, 34 m Feuerhöhe und 10 sm Tragweite an. [@src-nga-pub113-2025, Nr. 16424, S. 254]
+Das Feuer vor Kafireas steht auf Nisis Arapis. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.(2)W. 15s, 34 m Feuerhöhe und 10 sm Tragweite an.

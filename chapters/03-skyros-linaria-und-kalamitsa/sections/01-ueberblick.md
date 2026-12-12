@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skyros: Kalamitsa und Linaria.
 
 ## Kurzbeschreibung
 
-Skyros: Kalamitsa und Linaria nach der Originalquelle und den genannten Ergänzungsquellen.
+Skyros: Kalamitsa und Linaria.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Skyros (38°53'N, 24°30'E) ist die südöstlichste und größte Insel der Nördlichen Sporaden. Sie ist gebirgig; ein niedriges Tal quert die Inselmitte. Höchster Punkt ist der 792 m hohe Kochylas im Südteil. Die hohen Berge im Südosten sind von tiefen Schluchten zerschnitten und bis auf die bewaldeten Gipfel schroff. Der Nordwesten ist ebenfalls gebirgig, aber bewaldet und bebaut. Vor den Ufern liegen vielerorts Inselchen, Felsen und Untiefen. Skyropoula (Nisis Skiropoula, 38°50'N, 24°21'E), 188 m hoch, ist die westliche und äußerste der Gefahren vor der Westseite. [@src-nga-pub132-2020-stand2024, Abschn. 16.6, S. 248]
+Skyros (38°53'N, 24°30'E) ist die südöstlichste und größte Insel der Nördlichen Sporaden. Sie ist gebirgig; ein niedriges Tal quert die Inselmitte. Höchster Punkt ist der 792 m hohe Kochylas im Südteil. Die hohen Berge im Südosten sind von tiefen Schluchten zerschnitten und bis auf die bewaldeten Gipfel schroff. Der Nordwesten ist ebenfalls gebirgig, aber bewaldet und bebaut. Vor den Ufern liegen vielerorts Inselchen, Felsen und Untiefen. Skyropoula (Nisis Skiropoula, 38°50'N, 24°21'E), 188 m hoch, ist die westliche und äußerste der Gefahren vor der Westseite.
 
-Die große Bucht Kalamitsa (Ormos Kalamitsas, 38°49'N, 24°32'E) schneidet die Südwestseite ein. Sie öffnet sich zwischen Akra Apoklistria, 2,8 sm nordwestlich von Akra Marmara, und Akra Valaxa (Akra Latomio), 1,8 sm westlich davon. Akra Valaxa trägt ein Feuer und ist das Südende der 219 m hohen Insel Valaxa vor der Westseite von Skyros. Exo Diavatis, 24 m hoch, liegt 1 sm südwestlich von Akra Apoklistria und ist das äußerste Inselchen einer Gruppe rötlicher Inselchen und Felsen vor dieser Spitze. Die Feuerliste in der Ausgabe 2025 gibt das Feuer Akra Latomion mit Fl.W. 3,3s, 18 m Feuerhöhe und 5 sm an. [@src-nga-pub132-2020-stand2024, Abschn. 16.7, S. 248; @src-nga-pub113-2025, Nr. 16448, S. 255]
+Die große Bucht Kalamitsa (Ormos Kalamitsas, 38°49'N, 24°32'E) schneidet die Südwestseite ein. Sie öffnet sich zwischen Akra Apoklistria, 2,8 sm nordwestlich von Akra Marmara, und Akra Valaxa (Akra Latomio), 1,8 sm westlich davon. Akra Valaxa trägt ein Feuer und ist das Südende der 219 m hohen Insel Valaxa vor der Westseite von Skyros. Exo Diavatis, 24 m hoch, liegt 1 sm südwestlich von Akra Apoklistria und ist das äußerste Inselchen einer Gruppe rötlicher Inselchen und Felsen vor dieser Spitze. Die Feuerliste in der Ausgabe 2025 gibt das Feuer Akra Latomion mit Fl.W. 3,3s, 18 m Feuerhöhe und 5 sm an.
 
-An der Nordseite der Bucht liegen zwei geschützte Einschnitte, Aragma und Linaria. Vom Kopf von Aragma zieht das Tal nach Nordnordost, das die Berge im Nordwesten und Südosten der Insel trennt. In Aragma ankert man nach Bedarf auf 18–35 m über Schlick, Kies und Bewuchs bei gutem Halt. [@src-nga-pub132-2020-stand2024, Abschn. 16.7, S. 248]
+An der Nordseite der Bucht liegen zwei geschützte Einschnitte, Aragma und Linaria. Vom Kopf von Aragma zieht das Tal nach Nordnordost, das die Berge im Nordwesten und Südosten der Insel trennt. In Aragma ankert man nach Bedarf auf 18–35 m über Schlick, Kies und Bewuchs bei gutem Halt.
 
-Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Kleinfahrzeughafen. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Die Feuerliste in der Ausgabe 2025 führt für die Bucht ein Sektorenfeuer (Fl.WRG. 2,5s, 7 m, weiß 6 sm, rot und grün 4 sm). [@src-nga-pub132-2020-stand2024, Abschn. 16.7, S. 248; @src-nga-pub113-2025, Nr. 16452, S. 255]
+Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Kleinfahrzeughafen. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Die Feuerliste in der Ausgabe 2025 führt für die Bucht ein Sektorenfeuer (Fl.WRG. 2,5s, 7 m, weiß 6 sm, rot und grün 4 sm).
 
-Die Inselchen um Skyros und das umgebende Meer sind als Natura-2000-Vogelschutzgebiet GR2420009 ausgewiesen; es umfasst 490 km², fast ganz Meeresfläche. Besondere Fahr- oder Ankerregeln für Sportboote fanden sich in den geprüften amtlichen Angaben nicht. [@src-web-eea-gr2420009]
+Die Inselchen um Skyros und das umgebende Meer sind als Natura-2000-Vogelschutzgebiet GR2420009 ausgewiesen; es umfasst 490 km², fast ganz Meeresfläche. Besondere Fahr- oder Ankerregeln für Sportboote fanden sich in den geprüften amtlichen Angaben nicht.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Petries und das nördliche Vorfeld.
 
 ## Kurzbeschreibung
 
-Petries und das nördliche Vorfeld nach der Originalquelle und den genannten Ergänzungsquellen.
+Petries und das nördliche Vorfeld.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Küste zwischen Kafireas und Ochthonia ist fast ununterbrochen felsig und steil. Die Bucht Petries (Ormos Petrion) öffnet sich 7,6 sm südsüdwestlich von Akra Ochthonia. Sie bietet kleinen Fahrzeugen einen Ankerplatz, der gegen Nordost geschützt ist. Dicht vor dem Südwestufer liegt das kleine Inselchen Gamila, von Untiefen gesäumt. Ein 200 m langer Wellenbrecher reicht vom Ostufer nach Westen; dicht nordwestlich seines Kopfes liegt ein gefährliches Wrack. Geankert wird nach Bedarf rund 0,2 sm vom Ufer auf 18–20 m Sand. [@src-nga-pub132-2020-stand2024, Abschn. 16.3, S. 247]
+Die Küste zwischen Kafireas und Ochthonia ist fast ununterbrochen felsig und steil. Die Bucht Petries (Ormos Petrion) öffnet sich 7,6 sm südsüdwestlich von Akra Ochthonia. Sie bietet kleinen Fahrzeugen einen Ankerplatz, der gegen Nordost geschützt ist. Dicht vor dem Südwestufer liegt das kleine Inselchen Gamila, von Untiefen gesäumt. Ein 200 m langer Wellenbrecher reicht vom Ostufer nach Westen; dicht nordwestlich seines Kopfes liegt ein gefährliches Wrack. Geankert wird nach Bedarf rund 0,2 sm vom Ufer auf 18–20 m Sand.
 
-An der Nordseite der Einfahrt steht ein Feuer. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.W. 5s, 40 m Feuerhöhe und 4 sm Tragweite an. [@src-nga-pub113-2025, Nr. 16428, S. 254]
+An der Nordseite der Einfahrt steht ein Feuer. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.W. 5s, 40 m Feuerhöhe und 4 sm Tragweite an.
 
-Weiter nördlich liegen Lithari, 3,5 sm südsüdwestlich von Prasouda, und Prasouda selbst. Lithari ist auffällig, aber unbefeuert. Die NGA rät, auf der Küstenfahrt östlich an beiden vorbeizugehen. [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247]
+Weiter nördlich liegen Lithari, 3,5 sm südsüdwestlich von Prasouda, und Prasouda selbst. Lithari ist auffällig, aber unbefeuert. Die NGA rät, auf der Küstenfahrt östlich an beiden vorbeizugehen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
