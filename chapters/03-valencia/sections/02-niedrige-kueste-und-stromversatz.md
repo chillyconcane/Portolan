@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Niedrige Küste und Stromversatz.
 
 ## Kurzbeschreibung
 
-Niedrige Küste und Stromversatz nach der Originalquelle und den genannten Ergänzungsquellen.
+Niedrige Küste und Stromversatz.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die astronomische Tide ist klein, doch Windstrom bleibt für die Ansteuerung bedeutend. Bei Ostwind warnt die allgemeine NGA-Beschreibung vor landwärts setzendem Strom bis 3 kn im Golf. Nördlich Valèncias folgen Sandküste, kleine Häfen und felsig-bewachsene Grundflächen Algar de Albuixech, del Puig und de Murviedro. Die auffällige Stadtlinie und großen Industrieanlagen lassen diese Unterwasserstruktur nicht erkennen. [@src-nga-pub131-2025, Abschn. 3.1, 3.16, S. 48, 58]
+Die astronomische Tide ist klein, doch Windstrom bleibt für die Ansteuerung bedeutend. Bei Ostwind warnt die allgemeine NGA-Beschreibung vor landwärts setzendem Strom bis 3 kn im Golf. Nördlich Valèncias folgen Sandküste, kleine Häfen und felsig-bewachsene Grundflächen Algar de Albuixech, del Puig und de Murviedro. Die auffällige Stadtlinie und großen Industrieanlagen lassen diese Unterwasserstruktur nicht erkennen.

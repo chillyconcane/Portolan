@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Borriana.
 
 ## Kurzbeschreibung
 
-Borriana nach der Originalquelle und den genannten Ergänzungsquellen.
+Borriana.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Borrianas Hafen ist von Wellenbrechern geschützt. Die NGA nennt 6 m in der Einfahrt, außen eine Sanduntiefe mit 3,3 m südwestlich und steinige Stellen mit 2,7 beziehungsweise 3 m nordöstlich des Ostmolenkopfes. Wracks und ein dreieckiges Fischhabitat liegen ebenfalls in der Zufahrt. Der Außenankerplatz südlich der Mole auf 10 m darf nicht ohne diese benachbarten Gefahren beschrieben werden. [@src-nga-pub131-2025, Abschn. 3.19, S. 59]
+Borrianas Hafen ist von Wellenbrechern geschützt. Die NGA nennt 6 m in der Einfahrt, außen eine Sanduntiefe mit 3,3 m südwestlich und steinige Stellen mit 2,7 beziehungsweise 3 m nordöstlich des Ostmolenkopfes. Wracks und ein dreieckiges Fischhabitat liegen ebenfalls in der Zufahrt. Der Außenankerplatz südlich der Mole auf 10 m darf nicht ohne diese benachbarten Gefahren beschrieben werden.

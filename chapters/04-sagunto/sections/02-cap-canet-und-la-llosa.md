@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Canet und La Llosa.
 
 ## Kurzbeschreibung
 
-Cap Canet und La Llosa nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Canet und La Llosa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Canet ist niedrig und sandig mit auffälligem Feuerturm landeinwärts und einem kleinen Yachthafen nördlich davon. Vor der Küste liegen Leitung, Aquakultur und Fischhabitate. Bajo Punta la Llosa besitzt 5,5 m und liegt weit außerhalb einer nur nach Uferform gewählten Küstenroute. Die Sierra de Almenara und der weiter entfernte Espadán sind die Hintergrundlandmarken. [@src-nga-pub131-2025, Abschn. 3.18, S. 58–59]
+Cap Canet ist niedrig und sandig mit auffälligem Feuerturm landeinwärts und einem kleinen Yachthafen nördlich davon. Vor der Küste liegen Leitung, Aquakultur und Fischhabitate. Bajo Punta la Llosa besitzt 5,5 m und liegt weit außerhalb einer nur nach Uferform gewählten Küstenroute. Die Sierra de Almenara und der weiter entfernte Espadán sind die Hintergrundlandmarken.

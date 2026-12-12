@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Castelló und Offshore-Terminal.
 
 ## Kurzbeschreibung
 
-Castelló und Offshore-Terminal nach der Originalquelle und den genannten Ergänzungsquellen.
+Castelló und Offshore-Terminal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Castelló besitzt getrennte Fischerei-, Yacht- und Handelsanlagen. Die Stadt liegt landeinwärts in der Ebene; Raffinerie und Fackel prägen den industriellen Küstenraum. Die NGA beschreibt den Ölterminal mit Rohrleitung und Navigationsverbot zwischen äußerer Ansteuerungstonne und Plattform für nicht anlegende Schiffe. Die Reede östlich des Hafens liegt auf 11 bis 13 m und ist vollständig offen; bei nahendem Schlechtwetter empfiehlt die Vorlage Auslaufen. [@src-nga-pub131-2025, Abschn. 3.20–3.21, S. 59–62]
+Castelló besitzt getrennte Fischerei-, Yacht- und Handelsanlagen. Die Stadt liegt landeinwärts in der Ebene; Raffinerie und Fackel prägen den industriellen Küstenraum. Die NGA beschreibt den Ölterminal mit Rohrleitung und Navigationsverbot zwischen äußerer Ansteuerungstonne und Plattform für nicht anlegende Schiffe. Die Reede östlich des Hafens liegt auf 11 bis 13 m und ist vollständig offen; bei nahendem Schlechtwetter empfiehlt die NGA-Unterlagen Auslaufen.

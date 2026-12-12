@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sagunt und seine Reeden.
 
 ## Kurzbeschreibung
 
-Sagunt und seine Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Sagunt und seine Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sagunts Industrieanlagen sind von See leicht erkennbar. Die NGA beschreibt kommerzielle Becken, Außenanlagen und getrennte Gefahrgut- beziehungsweise Normalreeden südöstlich des Wellenbrechers auf 40 m oder mehr. Nord- und Ostwind können störende Dünung in der Einfahrt verursachen und Ein- oder Auslaufen verhindern. Aquakulturflächen wechseln nach der Quelle ihre Lage. Die gedruckte Lotsenposition trägt irrtümlich Ostlänge; sie wird nicht als belegter Kartenpunkt übernommen. [@src-nga-pub131-2025, Abschn. 3.17, S. 58–59]
+Sagunts Industrieanlagen sind von See leicht erkennbar. Die NGA beschreibt kommerzielle Becken, Außenanlagen und getrennte Gefahrgut- beziehungsweise Normalreeden südöstlich des Wellenbrechers auf 40 m oder mehr. Nord- und Ostwind können störende Dünung in der Einfahrt verursachen und Ein- oder Auslaufen verhindern. Aquakulturflächen wechseln nach der Quelle ihre Lage. Die gedruckte Lotsenposition trägt irrtümlich Ostlänge; sie wird nicht als belegter Kartenpunkt übernommen.
