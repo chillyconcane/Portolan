@@ -1,0 +1,108 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-follonica
+  name: "Follonica"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.9263
+    lon: 10.7616
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-punta-ala
+  name: "Punta Ala"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.8013
+    lon: 10.7511
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-castiglione-della-pescaia
+  name: "Castiglione della Pescaia"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.7639
+    lon: 10.8791
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ergaenzende-amtliche-einordnung
+  name: "Ergänzende amtliche Einordnung"
+  kind: "Ort"
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+- id: pl-talamone
+  name: "Talamone"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.5550
+    lon: 11.1335
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bucht-von-talamone
+  name: "Bucht von Talamone"
+  kind: "Bucht"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-porto-santo-stefano
+  name: "Porto Santo Stefano"
+  kind: "Hafen"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.4338
+    lon: 11.1237
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-argentario
+  name: "Argentario"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.4074
+    lon: 11.1504
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-ercole
+  name: "Porto Ercole"
+  kind: "Hafen"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.3960
+    lon: 11.2025
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ansedonia
+  name: "Ansedonia"
+  kind: "Bucht"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.4073
+    lon: 11.2895
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
