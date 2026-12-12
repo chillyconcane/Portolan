@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port Vauban.
 
 ## Kurzbeschreibung
 
-Port Vauban nach der Originalquelle und den genannten Ergänzungsquellen.
+Port Vauban.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Antibes liegt auf dem befestigten Vorsprung zwischen Hafen und südlicher Bucht. Fort Carré beherrscht die Nordseite des Hafens; zwei große quadratische Türme flankieren die Stadt. Die NGA unterscheidet Yacht-, Fischerei- und Kleinfahrzeugbecken. Außerhalb ist der feine Sandgrund östlich und nordöstlich der Einfahrt als schlecht haltend beschrieben. Die dort genannten Ankertiefen von 10 bis 20 m dürfen nicht über diesen Haltevorbehalt hinwegtäuschen. [@src-nga-pub131-2025, Abschn. 9.64, S. 193–194]
+Antibes liegt auf dem befestigten Vorsprung zwischen Hafen und südlicher Bucht. Fort Carré beherrscht die Nordseite des Hafens; zwei große quadratische Türme flankieren die Stadt. Die NGA unterscheidet Yacht-, Fischerei- und Kleinfahrzeugbecken. Außerhalb ist der feine Sandgrund östlich und nordöstlich der Einfahrt als schlecht haltend beschrieben. Die dort genannten Ankertiefen von 10 bis 20 m dürfen nicht über diesen Haltevorbehalt hinwegtäuschen.

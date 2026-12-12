@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Baie des Anges und Var-Mündung.
 
 ## Kurzbeschreibung
 
-Baie des Anges und Var-Mündung nach der Originalquelle und den genannten Ergänzungsquellen.
+Baie des Anges und Var-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Marina Baie des Anges ist durch markante pyramidenförmige Wohnbauten erkennbar. Saint-Laurent-du-Var liegt weiter nordöstlich; die Flussmündung selbst ist kein Hafenzugang. Die NGA warnt vor nächtlicher Annäherung an die vorspringenden Mündungsufer. Vor dem aufgeschütteten Flughafen bestehen Sperrzonen und höhenabhängige Beschränkungen. Leitungen und Kabel liegen auch vor den übrigen niedrigen Golfufern. [@src-nga-pub131-2025, Abschn. 9.65–9.66, S. 194–195]
+Die Marina Baie des Anges ist durch markante pyramidenförmige Wohnbauten erkennbar. Saint-Laurent-du-Var liegt weiter nordöstlich; die Flussmündung selbst ist kein Hafenzugang. Die NGA warnt vor nächtlicher Annäherung an die vorspringenden Mündungsufer. Vor dem aufgeschütteten Flughafen bestehen Sperrzonen und höhenabhängige Beschränkungen. Leitungen und Kabel liegen auch vor den übrigen niedrigen Golfufern.

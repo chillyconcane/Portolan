@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rade de Villefranche.
 
 ## Kurzbeschreibung
 
-Rade de Villefranche nach der Originalquelle und den genannten Ergänzungsquellen.
+Rade de Villefranche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die tiefe Bucht zwischen Mont Boron und Cap Ferrat zieht nordwärts ein. Die NGA beschreibt guten natürlichen Schutz und bei l’Espalmador besonderen Schutz gegen Ostwind. Zugleich enthält die Ausgabe gegensätzliche Angaben: Einerseits nennt sie die Westseite als Ankerraum, andererseits verbietet sie freies Ankern und erlaubt nur Festmachen an Mooringbojen. Diese Aussagen werden nicht als freie Ankerempfehlung vereinheitlicht. Hafen- und aktuelle Zonenweisung müssen den nutzbaren Liegeplatz bestimmen. [@src-nga-pub131-2025, Abschn. 9.68–9.69, S. 196–197]
+Die tiefe Bucht zwischen Mont Boron und Cap Ferrat zieht nordwärts ein. Die NGA beschreibt guten natürlichen Schutz und bei l’Espalmador besonderen Schutz gegen Ostwind. Zugleich enthält die Ausgabe gegensätzliche Angaben: Einerseits nennt sie die Westseite als Ankerraum, andererseits verbietet sie freies Ankern und erlaubt nur Festmachen an Mooringbojen. Diese Aussagen werden nicht als freie Ankerempfehlung vereinheitlicht. Hafen- und aktuelle Zonenweisung müssen den nutzbaren Liegeplatz bestimmen.

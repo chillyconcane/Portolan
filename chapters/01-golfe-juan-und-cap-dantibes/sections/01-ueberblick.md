@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfe-Juan: Bänke und Zufahrten.
 
 ## Kurzbeschreibung
 
-Golfe-Juan: Bänke und Zufahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfe-Juan: Bänke und Zufahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf liegt zwischen Croisette und Pointe de l’Ilette. Die Lérins-Inseln und südliche Untiefen schirmen ihn teilweise ab. Die westliche Hauptzufahrt liegt zwischen Sainte-Marguerite und La Fourmigue, die östliche zwischen Le Sécanion und Cap d’Antibes. Basses de la Fourmigue besitzt felsige Stellen mit 5 bis 9 m; Le Sécanion bildet ihr östliches Ende. In Port Gallice führt das Fahrwasser unmittelbar südöstlich einer 2-m-Untiefe vorbei. [@src-nga-pub131-2025, Abschn. 9.60–9.62, S. 192–193]
+Der Golf liegt zwischen Croisette und Pointe de l’Ilette. Die Lérins-Inseln und südliche Untiefen schirmen ihn teilweise ab. Die westliche Hauptzufahrt liegt zwischen Sainte-Marguerite und La Fourmigue, die östliche zwischen Le Sécanion und Cap d’Antibes. Basses de la Fourmigue besitzt felsige Stellen mit 5 bis 9 m; Le Sécanion bildet ihr östliches Ende. In Port Gallice führt das Fahrwasser unmittelbar südöstlich einer 2-m-Untiefe vorbei.

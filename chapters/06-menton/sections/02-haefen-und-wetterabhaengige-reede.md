@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Häfen und wetterabhängige Reede.
 
 ## Kurzbeschreibung
 
-Häfen und wetterabhängige Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Häfen und wetterabhängige Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der alte Hafen wird durch zwei Molen geschützt und dient Fischerei und Yachten. Garavan liegt nordöstlich als eigener großer Sportboothafen. Die NGA nennt bei gutem Wetter östlich bis südöstlich der alten Einfahrt 10 bis 15 m, weiter außen 20 bis 25 m. Bei auf Ost oder Süd drehendem Wind muss die offene Reede verlassen werden. Ein ausgewiesener Ankerkreis liegt zugleich in einem Wasserflugzeuglandebereich; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz. [@src-nga-pub131-2025, Abschn. 9.74, S. 199]
+Der alte Hafen wird durch zwei Molen geschützt und dient Fischerei und Yachten. Garavan liegt nordöstlich als eigener großer Sportboothafen. Die NGA nennt bei gutem Wetter östlich bis südöstlich der alten Einfahrt 10 bis 15 m, weiter außen 20 bis 25 m. Bei auf Ost oder Süd drehendem Wind muss die offene Reede verlassen werden. Ein ausgewiesener Ankerkreis liegt zugleich in einem Wasserflugzeuglandebereich; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz.

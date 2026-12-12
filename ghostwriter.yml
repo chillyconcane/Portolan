@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 5 des Quellbands buch/cote-d-azur.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Antibes, Nizza, Monaco und Menton: Kapitel 1 – Golfe-Juan und Cap d’Antibes; Kapitel 2 – Antibes und die Baie des Anges; Kapitel 3 – Nizza; Kapitel 4 – Villefranche und Saint-Jean-Cap-Ferrat; Kapitel.'
+  description: 'Antibes, Nizza, Monaco und Menton: Kapitel 1 – Golfe-Juan und Cap d’Antibes; Kapitel 2 – Antibes und die Baie des Anges; Kapitel 3 – Nizza; Kapitel 4 – Villefranche und Saint-Jean-Cap-Ferrat; Kapitel 5 – Monaco; Kapitel 6 – Menton. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

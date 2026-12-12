@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Martin und Menton.
 
 ## Kurzbeschreibung
 
-Cap Martin und Menton nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Martin und Menton.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Baie de Roquebrune liegt zwischen Pointe de la Vieille und Cap Martin. Die NGA nennt Ankern nur bei gutem Wetter auf 10 bis 20 m über Fels und Seegras. Cap Martin ist bewaldet und niedrig; eine Leitung zieht südwärts. Mentons Altstadt steht am östlichen Ende eines Strandes amphitheaterartig am Hang. Quadratischer Uferturm und Kirchturm sind von See markant. [@src-nga-pub131-2025, Abschn. 9.73–9.74, S. 199]
+Baie de Roquebrune liegt zwischen Pointe de la Vieille und Cap Martin. Die NGA nennt Ankern nur bei gutem Wetter auf 10 bis 20 m über Fels und Seegras. Cap Martin ist bewaldet und niedrig; eine Leitung zieht südwärts. Mentons Altstadt steht am östlichen Ende eines Strandes amphitheaterartig am Hang. Quadratischer Uferturm und Kirchturm sind von See markant.
