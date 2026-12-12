@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen und Erkennung.
 
 ## Kurzbeschreibung
 
-Hafen und Erkennung nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen und Erkennung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Palma liegt am Scheitel der gleichnamigen Bucht. Dique del Oeste begrenzt den Hafen im Süden, Dique de Levante im Norden. Die NGA trennt den kommerziellen Südwestteil mit Fracht-, Ro-Ro- und Tankerverkehr von den weitläufigen Yacht- und Sportbootanlagen. Auf der Halbinsel Sant Carles liegen Feuer und Fort; dahinter steht eine auffällige Burg. Die rötliche Kathedrale erhebt sich am Nordostende des Hafenraums. Eine alte Meldung von 1990 schränkt ihre Verwendbarkeit als Landmarke auf größere Entfernung ein. [@src-nga-pub131-2025, Abschn. 4.17, S. 87]
+Palma liegt am Scheitel der gleichnamigen Bucht. Dique del Oeste begrenzt den Hafen im Süden, Dique de Levante im Norden. Die NGA trennt den kommerziellen Südwestteil mit Fracht-, Ro-Ro- und Tankerverkehr von den weitläufigen Yacht- und Sportbootanlagen. Auf der Halbinsel Sant Carles liegen Feuer und Fort; dahinter steht eine auffällige Burg. Die rötliche Kathedrale erhebt sich am Nordostende des Hafenraums. Eine alte Meldung von 1990 schränkt ihre Verwendbarkeit als Landmarke auf größere Entfernung ein.

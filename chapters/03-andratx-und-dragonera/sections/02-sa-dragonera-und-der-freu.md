@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sa Dragonera und der Freu.
 
 ## Kurzbeschreibung
 
-Sa Dragonera und der Freu nach der Originalquelle und den genannten Ergänzungsquellen.
+Sa Dragonera und der Freu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sa Dragonera erreicht nach der NGA 357 m. Ihre Südwest- und Nordostspitze tragen Leuchtfeuer; um die Insel besteht ein Meeresschutzgebiet. Der Freu de la Dragonera trennt sie vom Westende Mallorcas. Für diesen rund 0,4 sm breiten Wasserraum meldet die Quelle unregelmäßige Strömungen und ein weiteres Schutzgebiet zwischen Insel und Küste. Die nautische Beschreibung ist getrennt von den heutigen Schutzgebietsvorschriften zu lesen. [@src-nga-pub131-2025, Abschn. 4.20, S. 89]
+Sa Dragonera erreicht nach der NGA 357 m. Ihre Südwest- und Nordostspitze tragen Leuchtfeuer; um die Insel besteht ein Meeresschutzgebiet. Der Freu de la Dragonera trennt sie vom Westende Mallorcas. Für diesen rund 0,4 sm breiten Wasserraum meldet die Quelle unregelmäßige Strömungen und ein weiteres Schutzgebiet zwischen Insel und Küste. Die nautische Beschreibung ist getrennt von den heutigen Schutzgebietsvorschriften zu lesen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port d’Andratx.
 
 ## Kurzbeschreibung
 
-Port d’Andratx nach der Originalquelle und den genannten Ergänzungsquellen.
+Port d’Andratx.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Hafen liegt nordöstlich Cap de la Mola in einer Bucht. Ein äußerer und zwei innere Wellenbrecher schützen die Anlagen, die nach NGA überwiegend Yachten dienen. Ein schmaler, betonnt beschriebener Kanal führt zur Einfahrt. Die Küste nordwestlich bis Punta Galinda ist felsig und gegliedert; die kleinen Buchten weiter bis Punta Galera bezeichnet die Quelle lediglich als geeignet für kleine ortskundige Fahrzeuge. Es Pantaleu liegt nahe der Küste, Mitjana weiter nördlich. [@src-nga-pub131-2025, Abschn. 4.20, S. 89]
+Der Hafen liegt nordöstlich Cap de la Mola in einer Bucht. Ein äußerer und zwei innere Wellenbrecher schützen die Anlagen, die nach NGA überwiegend Yachten dienen. Ein schmaler, betonnt beschriebener Kanal führt zur Einfahrt. Die Küste nordwestlich bis Punta Galinda ist felsig und gegliedert; die kleinen Buchten weiter bis Punta Galera bezeichnet die Quelle lediglich als geeignet für kleine ortskundige Fahrzeuge. Es Pantaleu liegt nahe der Küste, Mitjana weiter nördlich.
