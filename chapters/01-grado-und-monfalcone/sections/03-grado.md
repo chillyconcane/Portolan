@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Grado (45°40'N, 13°23'E) liegt als kleine Stadt und Badeort auf einer flachen Insel vor der Lagune. Ein Damm mit Straße verbindet sie mit dem Festland nördlich der Lagune; eine Brücke mit beweglichem Teil verbindet Stadt und Damm.
 
+![](bild:img-grado-kanaele-und-porto-mandracchio-eige)
+
 ### Ansteuerung und Fahrwasser
 
 Ein ausgebaggertes Fahrwasser führt westlich der Stadt zum kleinen Hafen von Grado und in die Kanäle der Lagune. Es ist mit Dalben und Pfählen bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 2 sm SW der Stadt. Die Mindesttiefe wurde 1988 mit 3 m angegeben; das Fahrwasser versandet, und 1994 hieß es, die Dalben bezeichneten es nicht mehr zuverlässig. Strom aus der Lagune und starker auflandiger Wind verändern die Tiefen.

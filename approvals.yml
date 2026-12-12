@@ -3278,3 +3278,10 @@ entries:
   by: chillyconcane
   commit: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=9022aba89f112f5cfb6dd03433a1df8747d2c316220da861ea30076002e477ba
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-12T03:00:00+00:00'
+  by: chat
+  commit: bc58b503d77a3e6c9d66c34452192a60ede889ba
+  note: 'Bild eingefügt (Grafikqueue #265); Abschnittsfreigabe zur Prüfung geöffnet.'
