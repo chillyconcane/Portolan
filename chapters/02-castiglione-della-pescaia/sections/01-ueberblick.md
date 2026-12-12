@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Castiglione della Pescaia liegt nördlich eines Kanals teils auf der Ebene, teils an einem von der alten Zitadelle gekrönten Hang. Südöstlich folgen Marina di Grosseto, die Ombrone-Mündung und die Türme der Uccellina-Küste. Der niedrigen Ombrone-Mündung ist weiter Abstand zu geben. Westlich Castigliones meldet die NGA Kampfmittel in 6,4 m Tiefe. Zwischen Ombrone und Cala Forno beschreibt sie wegen verteilter Munition ein Anker- und Fischereiverbot bis 1,5 sm vor der Küste. Die kleine Cala Forno besitzt in ihrer Mitte 5 m, ist damit aber nicht automatisch ein zugelassener Ankerplatz. [@src-nga-pub131-2025, Abschn. 13.6, S. 297–298]
+Castiglione della Pescaia liegt nördlich eines Kanals teils auf der Ebene, teils an einem von der alten Zitadelle gekrönten Hang. Südöstlich folgen Marina di Grosseto, die Ombrone-Mündung und die Türme der Uccellina-Küste. Der niedrigen Ombrone-Mündung ist weiter Abstand zu geben. Westlich Castigliones meldet die NGA Kampfmittel in 6,4 m Tiefe. Zwischen Ombrone und Cala Forno beschreibt sie wegen verteilter Munition ein Anker- und Fischereiverbot bis 1,5 sm vor der Küste. Die kleine Cala Forno besitzt in ihrer Mitte 5 m, ist damit aber nicht automatisch ein zugelassener Ankerplatz.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
