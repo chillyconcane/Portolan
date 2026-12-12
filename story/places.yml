@@ -1,0 +1,85 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-tartus
+  name: "Tartus"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 34.8936
+    lon: 35.8852
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-arwad
+  name: "Arwad"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 34.8561
+    lon: 35.8585
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-betreiberwechsel
+  name: "Betreiberwechsel"
+  kind: "Ort"
+  sections:
+  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+- id: pl-baniyas
+  name: "Baniyas"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.1851
+    lon: 35.9478
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-jableh
+  name: "Jableh"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-jableh-und-ras-ziyarah
+  position:
+    lat: 35.3611
+    lon: 35.9235
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-ziyarah
+  name: "Ras Ziyarah"
+  kind: "Ort"
+  sections:
+  - sec-02-02-jableh-und-ras-ziyarah
+- id: pl-latakia
+  name: "Latakia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.5799
+    lon: 35.9773
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-ibn-hani
+  name: "Ras Ibn Hani"
+  kind: "Ort"
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  position:
+    lat: 35.5883
+    lon: 35.7373
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
