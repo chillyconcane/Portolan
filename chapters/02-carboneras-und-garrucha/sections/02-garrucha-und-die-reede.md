@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Garrucha und die Reede.
 
 ## Kurzbeschreibung
 
-Garrucha und die Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Garrucha und die Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Garrucha besitzt einen Fischereikai im Norden und ein Yachtbecken im Westen. Das Hinterland mit Sierra Cabrera und dem auf einem Hügel gelegenen Mojácar ist weithin sichtbar. Die NGA warnt vor zu weit seewärts gewähltem Ankern, da die 100-m-Linie nahe der Hafeneinfahrt liegt. Ihr Reedenpolygon trägt irrtümlich Ostlängen statt Westlängen; es wird nicht als navigierbare Fläche übernommen. Die gültigen Reedegrenzen und die Zuweisung bleiben durch die Hafenbehörde zu klären. [@src-nga-pub131-2025, Abschn. 2.26–2.27, S. 40]
+Garrucha besitzt einen Fischereikai im Norden und ein Yachtbecken im Westen. Das Hinterland mit Sierra Cabrera und dem auf einem Hügel gelegenen Mojácar ist weithin sichtbar. Die NGA warnt vor zu weit seewärts gewähltem Ankern, da die 100-m-Linie nahe der Hafeneinfahrt liegt. Ihr Reedenpolygon trägt irrtümlich Ostlängen statt Westlängen; es wird nicht als navigierbare Fläche übernommen. Die gültigen Reedegrenzen und die Zuweisung bleiben durch die Hafenbehörde zu klären.

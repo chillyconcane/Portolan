@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bis Cap de Palos.
 
 ## Kurzbeschreibung
 
-Bis Cap de Palos nach der Originalquelle und den genannten Ergänzungsquellen.
+Bis Cap de Palos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Negrete ist hoch, rau und dunkel. Die beiden Juncos-Hügel bilden auffällige Landmarken. Vor Punta de la Espada liegt Bajo del Descargador mit 2,9 m. Cala Avellán liegt am Isthmus der Halbinsel von Cap de Palos; das kleine, durch einen Wellenbrecher geschützte Becken dient nach NGA Fischerei und Freizeitbooten. Die Ansteuerung des Kaps mit den Hormigas setzt sich im benachbarten Band fort und darf nicht aus dieser Küstenübersicht vereinfacht werden. [@src-nga-pub131-2025, Abschn. 2.37, S. 46]
+Cap Negrete ist hoch, rau und dunkel. Die beiden Juncos-Hügel bilden auffällige Landmarken. Vor Punta de la Espada liegt Bajo del Descargador mit 2,9 m. Cala Avellán liegt am Isthmus der Halbinsel von Cap de Palos; das kleine, durch einen Wellenbrecher geschützte Becken dient nach NGA Fischerei und Freizeitbooten. Die Ansteuerung des Kaps mit den Hormigas setzt sich im benachbarten Band fort und darf nicht aus dieser Küstenübersicht vereinfacht werden.

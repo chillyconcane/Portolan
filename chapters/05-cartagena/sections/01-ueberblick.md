@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Naturhafen und getrennte Zufahrten.
 
 ## Kurzbeschreibung
 
-Naturhafen und getrennte Zufahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Naturhafen und getrennte Zufahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cartagena liegt im natürlichen Einschnitt zwischen Punta de la Podadera und Bajo de Santa Ana und dient zugleich als Marinestützpunkt. Navidad und Curra schützen die Einfahrt. Stadtmauern, Castillo de la Concepción und die umgebenden Kastelle bilden das markante Hintergrundbild. Die NGA beschreibt im Einfahrtsraum Bajo de las Losas und die Untiefen bei Escombreras. Das weiter südöstlich gelegene Escombreras ist ein eigener Industriehafenraum. [@src-nga-pub131-2025, Abschn. 2.34–2.35, S. 42–43]
+Cartagena liegt im natürlichen Einschnitt zwischen Punta de la Podadera und Bajo de Santa Ana und dient zugleich als Marinestützpunkt. Navidad und Curra schützen die Einfahrt. Stadtmauern, Castillo de la Concepción und die umgebenden Kastelle bilden das markante Hintergrundbild. Die NGA beschreibt im Einfahrtsraum Bajo de las Losas und die Untiefen bei Escombreras. Das weiter südöstlich gelegene Escombreras ist ein eigener Industriehafenraum.

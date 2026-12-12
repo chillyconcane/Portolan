@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Águilas und Hornillo.
 
 ## Kurzbeschreibung
 
-Águilas und Hornillo nach der Originalquelle und den genannten Ergänzungsquellen.
+Águilas und Hornillo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die rötliche, kegelförmige Halbinsel mit Castillo de San Juan bildet die Westseite des Hafens Águilas. Östlich liegen Punta de la Aguilica, ein vorgelagertes Inselchen und die Bucht Hornillo; weiter außen begrenzt Isla del Fraile den Raum. Die NGA beschreibt Handels-, Fischerei- und Yachtanlagen getrennt. Hornillo wird als Erzumschlaganlage dem Hafen Águilas zugerechnet und ist keine aus der bloßen Buchtform ableitbare Marina. [@src-nga-pub131-2025, Abschn. 2.29–2.30, S. 40–41]
+Die rötliche, kegelförmige Halbinsel mit Castillo de San Juan bildet die Westseite des Hafens Águilas. Östlich liegen Punta de la Aguilica, ein vorgelagertes Inselchen und die Bucht Hornillo; weiter außen begrenzt Isla del Fraile den Raum. Die NGA beschreibt Handels-, Fischerei- und Yachtanlagen getrennt. Hornillo wird als Erzumschlaganlage dem Hafen Águilas zugerechnet und ist keine aus der bloßen Buchtform ableitbare Marina.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Calabardina und Cope.
 
 ## Kurzbeschreibung
 
-Calabardina und Cope nach der Originalquelle und den genannten Ergänzungsquellen.
+Calabardina und Cope.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Calabardina liegt nordöstlich Hornillos und bietet nach NGA für ortskundige Fahrzeuge Schutz vor Ostwind. Cap Cope bildet die östliche Begrenzung als hoher, rötlicher, südöstlich steil abfallender Vorsprung. Die genannten Ankerplätze besitzen unterschiedliche Sand-, Kies- und Seegrasgründe. Sie sind als Stand Juli 2025 zu lesen; örtliche Schutz- und Nutzungsgrenzen bleiben unabhängig vom beschriebenen Windschutz zu prüfen. [@src-nga-pub131-2025, Abschn. 2.30, S. 41]
+Calabardina liegt nordöstlich Hornillos und bietet nach NGA für ortskundige Fahrzeuge Schutz vor Ostwind. Cap Cope bildet die östliche Begrenzung als hoher, rötlicher, südöstlich steil abfallender Vorsprung. Die genannten Ankerplätze besitzen unterschiedliche Sand-, Kies- und Seegrasgründe. Sie sind als Stand Juli 2025 zu lesen; örtliche Schutz- und Nutzungsgrenzen bleiben unabhängig vom beschriebenen Windschutz zu prüfen.

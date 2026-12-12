@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Carboneras: getrennte Häfen.
 
 ## Kurzbeschreibung
 
-Carboneras: getrennte Häfen nach der Originalquelle und den genannten Ergänzungsquellen.
+Carboneras: getrennte Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA unterscheidet den kleinen Fischereihafen bei Punta Carboneras von den südlich gelegenen Industrieanlagen für Kohle, Zement und Gips. Mesa de Roldán bildet das markante Hochplateau südwestlich davon. Ein großer Schornstein ist als industrielle Landmarke beschrieben. Die angegebenen Handelshafentiefen und Lotsenverfahren sind keine Beschreibung von Gastliegeplätzen. Die Position und heutige Nutzung einzelner Industriebecken ist wegen widersprüchlicher Richtungsangaben der Vorlage besonders mit amtlichen Plänen abzugleichen. [@src-nga-pub131-2025, Abschn. 2.24–2.26, S. 38–40]
+Die NGA unterscheidet den kleinen Fischereihafen bei Punta Carboneras von den südlich gelegenen Industrieanlagen für Kohle, Zement und Gips. Mesa de Roldán bildet das markante Hochplateau südwestlich davon. Ein großer Schornstein ist als industrielle Landmarke beschrieben. Die angegebenen Handelshafentiefen und Lotsenverfahren sind keine Beschreibung von Gastliegeplätzen. Die Position und heutige Nutzung einzelner Industriebecken ist wegen widersprüchlicher Richtungsangaben den NGA-Unterlagen besonders mit amtlichen Plänen abzugleichen.

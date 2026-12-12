@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mazarrón und La Azohía.
 
 ## Kurzbeschreibung
 
-Mazarrón und La Azohía nach der Originalquelle und den genannten Ergänzungsquellen.
+Mazarrón und La Azohía.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Reede von Mazarrón liegt zwischen Cabezo del Puerto und Punta de la Azohía. Meist sandige Ufer wechseln mit felsigen Vorsprüngen, kleinen Häfen und den Felsen La Galerica. Ein Denkmal über Cabezo del Puerto und der achteckige Turm von La Azohía sind die beschriebenen Landmarken. Für die Zwischenküste nennt die NGA mehrere Ankertiefen; diese gelten nicht pauschal für freie Flächen im heutigen Revier. [@src-nga-pub131-2025, Abschn. 2.31, S. 41]
+Die Reede von Mazarrón liegt zwischen Cabezo del Puerto und Punta de la Azohía. Meist sandige Ufer wechseln mit felsigen Vorsprüngen, kleinen Häfen und den Felsen La Galerica. Ein Denkmal über Cabezo del Puerto und der achteckige Turm von La Azohía sind die beschriebenen Landmarken. Für die Zwischenküste nennt die NGA mehrere Ankertiefen; diese gelten nicht pauschal für freie Flächen im heutigen Revier.

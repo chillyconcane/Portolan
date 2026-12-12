@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap de Gata und Genoveses.
 
 ## Kurzbeschreibung
 
-Cap de Gata und Genoveses nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap de Gata und Genoveses.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap de Gata bildet das schroffe Südende der Sierra de Gata. Südöstlich des Feuers liegt eine felsige Untiefe mit 3,3 m; die NGA verbietet in ihrer Ansteuerungsempfehlung die Passage zwischen Fels und Kap. Nordwestlich liegen künstliche Riffe. Östlich folgt der Vorsprung Vela Blanca mit weißem Fleck am Fuß. Genoveses ist durch ein kegelförmiges Vorgebirge begrenzt; die NGA nennt dort für ortskundige Fahrzeuge Ankern auf 8 bis 10 m. [@src-nga-pub131-2025, Abschn. 2.22–2.23, S. 37–38]
+Cap de Gata bildet das schroffe Südende der Sierra de Gata. Südöstlich des Feuers liegt eine felsige Untiefe mit 3,3 m; die NGA verbietet in ihrer Ansteuerungsempfehlung die Passage zwischen Fels und Kap. Nordwestlich liegen künstliche Riffe. Östlich folgt der Vorsprung Vela Blanca mit weißem Fleck am Fuß. Genoveses ist durch ein kegelförmiges Vorgebirge begrenzt; die NGA nennt dort für ortskundige Fahrzeuge Ankern auf 8 bis 10 m.

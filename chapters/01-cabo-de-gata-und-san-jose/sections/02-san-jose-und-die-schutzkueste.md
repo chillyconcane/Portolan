@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt San José und die Schutzküste.
 
 ## Kurzbeschreibung
 
-San José und die Schutzküste nach der Originalquelle und den genannten Ergänzungsquellen.
+San José und die Schutzküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Monte del Fortín trennt Genoveses von San José. Am Nordende der Bucht liegt ein durch Wellenbrecher geschützter Yachthafen. Weiter nordöstlich folgen los Escullos, Los Frailes und Punta de la Polacra. Die NGA weist ein Meeresschutzgebiet bis Punta de los Muertos aus; nautisch beschriebener Schutz in einer Bucht ist daher von der rechtlich zulässigen Nutzung zu trennen. Die andalusische Hafenübersicht führt San José im Abrufstand 04.12.2026 als Sportboothafen. [@src-appp-sistema-west] [@src-nga-pub131-2025, Abschn. 2.23–2.24, S. 38]
+Monte del Fortín trennt Genoveses von San José. Am Nordende der Bucht liegt ein durch Wellenbrecher geschützter Yachthafen. Weiter nordöstlich folgen los Escullos, Los Frailes und Punta de la Polacra. Die NGA weist ein Meeresschutzgebiet bis Punta de los Muertos aus; nautisch beschriebener Schutz in einer Bucht ist daher von der rechtlich zulässigen Nutzung zu trennen. Die andalusische Hafenübersicht führt San José im Abrufstand 04.12.2026 als Sportboothafen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
