@@ -28,6 +28,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 ## Manuskript
 
 - **Nordostküste Korfus:** Zwischen der Bucht von Ipsos und Kap Agia Ekaterini an der Nordspitze der Insel liegt ein Gebiet, das ohne Erlaubnis der Marine nicht befahren werden darf.
-- **Festlandküste gegenüber Korfu:** Auch vor der Küste zwischen der Insel Prasoudi nördlich von Syvota und der Bucht von Ftelia an der albanischen Grenze ist die Fahrt ohne Erlaubnis der Marine verboten. In diesem Abschnitt liegt die Grenze zu Albanien; wer nach Sarandë will, quert die Straße von Korfu und meldet sich bei Kerkira Traffic (siehe 1.4).
+- **Festlandküste gegenüber Korfu:** Auch vor der Küste zwischen der Insel Prasoudi nördlich von Syvota und der Bucht von Ftelia an der albanischen Grenze ist die Fahrt ohne Erlaubnis der Marine verboten. In diesem Abschnitt liegt die Grenze zu Albanien; wer nach Sarandë will, quert die Straße von Korfu und meldet sich bei Kerkira Traffic (siehe den entsprechenden Abschnitt).
 - **Südküste Kefalonias:** Rund 4 sm südlich von Kap Liakas liegt ein Übungsgebiet für Minenkriegführung.
 - **Kap Araxos:** Vor der Küste beim Kap, an der Einfahrt zum Golf von Patras, liegt bis 1,5 sm vom Ufer ein Sperrgebiet.
