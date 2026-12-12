@@ -27,4 +27,4 @@ Formalitäten in Griechenland so beschreiben, dass der Skipper den Abschnitt der
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
