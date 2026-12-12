@@ -1,0 +1,75 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-centuri
+  name: "Centuri"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.9606
+    lon: 9.3682
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ankergrund
+  name: "Ankergrund"
+  kind: "Ort"
+  sections:
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+- id: pl-giraglia
+  name: "Giraglia"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.0250
+    lon: 9.4067
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-macinaggio
+  name: "Macinaggio"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.9594
+    lon: 9.4548
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sainte-marie
+  name: "Sainte-Marie"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-schutzinseln-am-kap
+  name: "Schutzinseln am Kap"
+  kind: "Ort"
+  sections:
+  - sec-02-02-schutzinseln-am-kap
+- id: pl-bastia
+  name: "Bastia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.6975
+    lon: 9.4498
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-drei-getrennte-hafenbereiche
+  name: "Drei getrennte Hafenbereiche"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-verkehrsraeume
+  name: "Verkehrsräume"
+  kind: "Ort"
+  sections:
+  - sec-03-02-reede-und-verkehrsraeume
