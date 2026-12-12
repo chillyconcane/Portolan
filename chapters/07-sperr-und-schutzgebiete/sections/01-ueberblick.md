@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Militärische Übungsgebiete, Grenzgewässer und Meeresschutzgebiete.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-suedaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Bezug auf die Ausgabe 2020 umgestellt, da die Gebiete in 7.2 bis 7.5 gegen diese Ausgabe abgeglichen sind.
 

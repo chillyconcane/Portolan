@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Namen, Maße und Richtungen.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-suedaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Quellenangaben aus Pub. 132; Umschriftbeispiele (Mikonos, Thira, Iraklion) entsprechen der Schreibweise der Ausgabe 2020. Keine Änderung.
 
