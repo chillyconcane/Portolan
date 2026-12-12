@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ankergrund, Sperrraum und Ostgefahren.
 
 ## Kurzbeschreibung
 
-Ankergrund, Sperrraum und Ostgefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Ankergrund, Sperrraum und Ostgefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im inneren Becken, Limenas Moudhrou, kann man fast überall auf 11–18 m Sand und Schlick ankern, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+Im inneren Becken, Limenas Moudhrou, kann man fast überall auf 11–18 m Sand und Schlick ankern, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
 
-Das Hafenamt Myrina erließ 2015 für die Bucht von Moudros einen besonderen Hafenkanonismus (Nr. 20/2015): Ankern ist im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen lagen bei der Recherche nicht vor; vor dem Ankern im Nordteil beim Hafenamt nachfragen. [@src-web-oenet-moudros-2015]
+Das Hafenamt Myrina erließ 2015 für die Bucht von Moudros einen besonderen Hafenkanonismus (Nr. 20/2015): Ankern ist im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen lagen bei der Recherche nicht vor; vor dem Ankern im Nordteil beim Hafenamt nachfragen.
 
-Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres meist aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er. Südlich von Ifaloi Keros setzt der Strom mit etwa 0,2 kn nach Norden. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]
+Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres meist aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er. Südlich von Ifaloi Keros setzt der Strom mit etwa 0,2 kn nach Norden.
 
-Akra Plaka, ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt laut Feuerliste in der Ausgabe 2025 Fl.(3)W. 30s, 55 m Feuerhöhe, 22 sm, dazu ein festes rotes Feuer von 301° bis 346°. Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297; @src-nga-pub113-2025, Nr. 16920 und 16920.1, S. 264]
+Akra Plaka, ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt laut Feuerliste in der Ausgabe 2025 Fl.(3)W. 30s, 55 m Feuerhöhe, 22 sm, dazu ein festes rotes Feuer von 301° bis 346°. Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m.
 
-Ifaloi Keros, ein ausgedehntes Untiefengebiet, liegt 6 bis 10 sm vor dem Nordteil der Ostküste. Die flachste Stelle mit 1,5 m ist durch eine Bake bezeichnet. Über das Gebiet verteilen sich viele felsige Stellen, die man tagsüber meist an der Farbe des Grundes erkennt. Die NGA rät, es weit zu meiden. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]
+Ifaloi Keros, ein ausgedehntes Untiefengebiet, liegt 6 bis 10 sm vor dem Nordteil der Ostküste. Die flachste Stelle mit 1,5 m ist durch eine Bake bezeichnet. Über das Gebiet verteilen sich viele felsige Stellen, die man tagsüber meist an der Farbe des Grundes erkennt. Die NGA rät, es weit zu meiden.
 
-Akra Ayia Irini, das niedrige Südostende der Insel, liegt 15,7 sm südsüdwestlich von Akra Plaka. Bei Weststurm findet man in den drei Buchten nördlich davon, im Südteil der Ostküste, vorübergehend Ankerschutz. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]
+Akra Ayia Irini, das niedrige Südostende der Insel, liegt 15,7 sm südsüdwestlich von Akra Plaka. Bei Weststurm findet man in den drei Buchten nördlich davon, im Südteil der Ostküste, vorübergehend Ankerschutz.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Moudros: großer innerer Ankerraum.
 
 ## Kurzbeschreibung
 
-Moudros: großer innerer Ankerraum nach der Originalquelle und den genannten Ergänzungsquellen.
+Moudros: großer innerer Ankerraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Limnos liegt im Norden der Ägäis, 16 sm nordnordöstlich von Agios Efstratios. Die unregelmäßig geformte Insel hat schroffe, kahl wirkende Hügel, aber keine großen Höhen. Zwei Buchten, Ormos Moudhrou im Süden und Ormos Pournias im Norden, teilen sie beinahe in zwei Hälften. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]
+Limnos liegt im Norden der Ägäis, 16 sm nordnordöstlich von Agios Efstratios. Die unregelmäßig geformte Insel hat schroffe, kahl wirkende Hügel, aber keine großen Höhen. Zwei Buchten, Ormos Moudhrou im Süden und Ormos Pournias im Norden, teilen sie beinahe in zwei Hälften.
 
-Ormos Moudhrou, die große Bucht von Moudros, öffnet sich zwischen Akra Velanidhia, vor der ein Riff liegt, und dem 3,2 sm westlich gelegenen Akra Koumbi, einem runden, 78 m hohen Kopf. Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich davor und ist durch ein Riff mit dem Kap verbunden. Auf seinem Gipfel steht ein Feuer auf einem Gittermast, nach der Feuerliste in der Ausgabe 2025 13 Fuß (rund 4 m) hoch, Fl.(2)W. 6s, 61 m Feuerhöhe, 10 sm; die NGA nennt das Bauwerk 7 m hoch. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297; @src-nga-pub113-2025, Nr. 16888, S. 264]
+Ormos Moudhrou, die große Bucht von Moudros, öffnet sich zwischen Akra Velanidhia, vor der ein Riff liegt, und dem 3,2 sm westlich gelegenen Akra Koumbi, einem runden, 78 m hohen Kopf. Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich davor und ist durch ein Riff mit dem Kap verbunden. Auf seinem Gipfel steht ein Feuer auf einem Gittermast, nach der Feuerliste in der Ausgabe 2025 13 Fuß (rund 4 m) hoch, Fl.(2)W. 6s, 61 m Feuerhöhe, 10 sm; die NGA nennt das Bauwerk 7 m hoch.
 
-Die Bucht bietet großen Schiffen einen hervorragenden Sommerankerplatz auf Schlick und soll auch im Winter sicher sein. In den inneren Teil, Limenas Moudhrou, führen drei Fahrwasser. Das mittlere ist etwa 0,2 sm breit und hat im Fahrwasser mindestens 11,3 m. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+Die Bucht bietet großen Schiffen einen hervorragenden Sommerankerplatz auf Schlick und soll auch im Winter sicher sein. In den inneren Teil, Limenas Moudhrou, führen drei Fahrwasser. Das mittlere ist etwa 0,2 sm breit und hat im Fahrwasser mindestens 11,3 m.
 
-Der kleine Ort Moudros liegt am Ostufer des inneren Beckens; auffällig ist seine Kathedrale mit zwei Türmen. Vor dem Ort liegt ein kleiner Hafen, den vor allem Fischer und Fähren nutzen. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+Der kleine Ort Moudros liegt am Ostufer des inneren Beckens; auffällig ist seine Kathedrale mit zwei Türmen. Vor dem Ort liegt ein kleiner Hafen, den vor allem Fischer und Fähren nutzen.
 
-In der Bucht und westlich davon führt die Feuerliste (Ausgabe 2025) zwei weitere Feuer, die die NGA nicht beschreibt: Aspros Kavos, Fl.W. 3s, und Akra Lena an der Bucht Kondias, Fl.W. 3,3s. [@src-nga-pub113-2025, Nr. 16892 und 16900, S. 264]
+In der Bucht und westlich davon führt die Feuerliste (Ausgabe 2025) zwei weitere Feuer, die die NGA nicht beschreibt: Aspros Kavos, Fl.W. 3s, und Akra Lena an der Bucht Kondias, Fl.W. 3,3s.
 
-Die Seen Chortarolimni und Alyki mit dem angrenzenden Meer bilden das Natura-2000-Gebiet GR4110001 von gut 18.300 ha; Ein größeres Meeres- und Küstenschutzgebiet von rund 428 km² umfasst außerdem den Golf von Moudros, das Feuchtgebiet Diapori, die Halbinsel Fakos und mehrere Inselchen vor der Küste. [@src-web-eea-natura-gr4110001; @src-web-protectedplanet-limnos]
+Die Seen Chortarolimni und Alyki mit dem angrenzenden Meer bilden das Natura-2000-Gebiet GR4110001 von gut 18.300 ha; Ein größeres Meeres- und Küstenschutzgebiet von rund 428 km² umfasst außerdem den Golf von Moudros, das Feuchtgebiet Diapori, die Halbinsel Fakos und mehrere Inselchen vor der Küste.

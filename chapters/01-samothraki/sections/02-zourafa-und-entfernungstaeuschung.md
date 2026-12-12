@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Zourafa und Entfernungstäuschung.
 
 ## Kurzbeschreibung
 
-Zourafa und Entfernungstäuschung nach der Originalquelle und den genannten Ergänzungsquellen.
+Zourafa und Entfernungstäuschung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zourafa liegt 6,3 sm östlich des Nordostendes von Samothraki: ein gefährlicher Felsrücken von rund 30 m Länge. Der größte Teil ist überspült, nur an zwei etwa 15 m auseinanderliegenden Stellen ragt er aus dem Wasser; der westliche und höchste Teil erreicht 0,6 m. Auf dem Rücken steht ein Feuer, dicht südlich davon liegt eine Untiefe mit 4 m. Die Feuerliste in der Ausgabe 2025 führt es als Einzelgefahrenzeichen, schwarzes Gittergerüst mit Toppzeichen, rotem Band und schwarzem Sockel, Fl.(2)W. 10s, 9 m Feuerhöhe, 8 sm. [@src-nga-pub132-2020-stand2024, Abschn. 20.29, S. 299; @src-nga-pub113-2025, Nr. 16860, S. 263]
+Zourafa liegt 6,3 sm östlich des Nordostendes von Samothraki: ein gefährlicher Felsrücken von rund 30 m Länge. Der größte Teil ist überspült, nur an zwei etwa 15 m auseinanderliegenden Stellen ragt er aus dem Wasser; der westliche und höchste Teil erreicht 0,6 m. Auf dem Rücken steht ein Feuer, dicht südlich davon liegt eine Untiefe mit 4 m. Die Feuerliste in der Ausgabe 2025 führt es als Einzelgefahrenzeichen, schwarzes Gittergerüst mit Toppzeichen, rotem Band und schwarzem Sockel, Fl.(2)W. 10s, 9 m Feuerhöhe, 8 sm.
 
-Der Turm wurde im Winter 2012 von schwerem Wetter zerstört und bis September desselben Jahres mit Solarbetrieb neu errichtet. [@src-web-wikipedia-zourafa]
+Der Turm wurde im Winter 2012 von schwerem Wetter zerstört und bis September desselben Jahres mit Solarbetrieb neu errichtet.
 
-In der Umgebung von Zourafa wurde Strom nach Osten mit 2 kn beobachtet. [@src-nga-pub132-2020-stand2024, Abschn. 20.29, S. 299]
+In der Umgebung von Zourafa wurde Strom nach Osten mit 2 kn beobachtet.
 
-Bei Nacht und bei unsichtigem Wetter ist in der Nähe von Akra Akrotiri Vorsicht geboten: Das hohe Land dicht dahinter macht jede Abstandsschätzung unsicher. [@src-nga-pub132-2020-stand2024, Abschn. 20.29, S. 299]
+Bei Nacht und bei unsichtigem Wetter ist in der Nähe von Akra Akrotiri Vorsicht geboten: Das hohe Land dicht dahinter macht jede Abstandsschätzung unsicher.
 
-Zourafa gehört mit dem umgebenden Meer zum Natura-2000-Gebiet GR1110004. [@src-web-filotis-gr1110004]
+Zourafa gehört mit dem umgebenden Meer zum Natura-2000-Gebiet GR1110004.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
