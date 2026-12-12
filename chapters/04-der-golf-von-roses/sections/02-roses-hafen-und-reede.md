@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Roses: Hafen und Reede.
 
 ## Kurzbeschreibung
 
-Roses: Hafen und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Roses: Hafen und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Roses liegt im Nordostteil mit Zitadellenruinen nordwestlich der Stadt. Die NGA nennt 6 m in der Hafeneinfahrt und unterschiedliche Tiefen in Handels- und Yachtbereichen. Als äußeren Platz beschreibt sie 17 bis 18 m über Schlamm und Sand südlich der Zitadelle. Aquakultur und eine Rohrleitung begrenzen die Reede westlich und nordwestlich. Die Ortsnähe hebt diese Hindernisse und die betriebliche Trennung des Hafens nicht auf. [@src-nga-pub131-2025, Abschn. 3.40, S. 77–78]
+Roses liegt im Nordostteil mit Zitadellenruinen nordwestlich der Stadt. Die NGA nennt 6 m in der Hafeneinfahrt und unterschiedliche Tiefen in Handels- und Yachtbereichen. Als äußeren Platz beschreibt sie 17 bis 18 m über Schlamm und Sand südlich der Zitadelle. Aquakultur und eine Rohrleitung begrenzen die Reede westlich und nordwestlich. Die Ortsnähe hebt diese Hindernisse und die betriebliche Trennung des Hafens nicht auf.
