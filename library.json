@@ -4776,11 +4776,11 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
         "claude": 0,
-        "other": 1
+        "other": 2
       },
       "updated_at": "2026-12-12T07:25:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
