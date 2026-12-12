@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Les Moines und die Küste nach Nordwesten.
 
 ## Kurzbeschreibung
 
-Les Moines und die Küste nach Nordwesten nach der Originalquelle und den genannten Ergänzungsquellen.
+Les Moines und die Küste nach Nordwesten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Les Moines besteht aus drei gefährlichen Felsgruppen westlich der Olmeto-Untiefen. Rocks und Untiefen reichen über das Feuer hinaus; eine isolierte 17-m-Stelle liegt weiter westlich. Die NGA beschreibt um Les Moines ein Naturreservat mit Zutrittsverbot. Vor Capu di Zivia liegen weitere Felsen und unreiner Grund; über Haut-Fond de Latoniccia mit 23 m kann Westwind durch Wirbel schwere See erzeugen. Die in der Kapitelüberschrift genannte Küste bis Roccapina liegt im Anschluss an diesen Gefahrenraum; die vorliegenden Passagen liefern keine gesonderte sichere Einfahrtsbeschreibung der Bucht Roccapina. [@src-nga-pub131-2025, Abschn. 11.21, S. 255]
+Les Moines besteht aus drei gefährlichen Felsgruppen westlich der Olmeto-Untiefen. Rocks und Untiefen reichen über das Feuer hinaus; eine isolierte 17-m-Stelle liegt weiter westlich. Die NGA beschreibt um Les Moines ein Naturreservat mit Zutrittsverbot. Vor Capu di Zivia liegen weitere Felsen und unreiner Grund; über Haut-Fond de Latoniccia mit 23 m kann Westwind durch Wirbel schwere See erzeugen. Die in der Kapitelüberschrift genannte Küste bis Roccapina liegt im Anschluss an diesen Gefahrenraum; die vorliegenden Passagen liefern keine gesonderte sichere Einfahrtsbeschreibung der Bucht Roccapina.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reservat und Ruhebereiche.
 
 ## Kurzbeschreibung
 
-Reservat und Ruhebereiche nach der Originalquelle und den genannten Ergänzungsquellen.
+Reservat und Ruhebereiche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Präfecture maritime erläutert zur Verfügung 235/2023 zusätzliche Ruhebereiche um Lavezzi sowie Ratino, Porraggia und Perduto zum Schutz brütender und ruhender Seevögel. Die auf fünf Jahre angelegte Regelung betrifft Navigation und Ankern in genau abgegrenzten Zonen. Sie ergänzt die allgemeinen Regeln der Réserve naturelle des Bouches de Bonifacio. Die pauschale ältere NGA-Formulierung zu Tauch- und Fischereiverboten wird deshalb nicht als vollständiger heutiger Zonenkatalog übernommen. Recherche: 04.12.2026. [@src-premar-lavezzi-2023]
+Die Präfecture maritime erläutert zur Verfügung 235/2023 zusätzliche Ruhebereiche um Lavezzi sowie Ratino, Porraggia und Perduto zum Schutz brütender und ruhender Seevögel. Die auf fünf Jahre angelegte Regelung betrifft Navigation und Ankern in genau abgegrenzten Zonen. Sie ergänzt die allgemeinen Regeln der Réserve naturelle des Bouches de Bonifacio. Die pauschale ältere NGA-Formulierung zu Tauch- und Fischereiverboten wird deshalb nicht als vollständiger heutiger Zonenkatalog übernommen. Recherche: 04.12.2026.

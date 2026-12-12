@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Windverstärkung und Strom in der Meerenge.
 
 ## Kurzbeschreibung
 
-Windverstärkung und Strom in der Meerenge nach der Originalquelle und den genannten Ergänzungsquellen.
+Windverstärkung und Strom in der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Straße von Bonifacio ist insgesamt etwa 6,5 sm breit; Inseln und Gefahren verengen die Hauptpassage auf rund 3 sm. Zwischen Lavezzi und Razzoli nennt die NGA im Fahrwasser mindestens 53 m. Im Sommer herrschen Westwinde, im Winter Nordostwinde vor. Die Meerenge verstärkt und dreht den Wind. Nachts lässt er häufig nach und erreicht mittags erneut große Stärke; Nordwestwind kann rasch aufkommen. [@src-nga-pub131-2025, Abschn. 11.16, S. 252]
+Die Straße von Bonifacio ist insgesamt etwa 6,5 sm breit; Inseln und Gefahren verengen die Hauptpassage auf rund 3 sm. Zwischen Lavezzi und Razzoli nennt die NGA im Fahrwasser mindestens 53 m. Im Sommer herrschen Westwinde, im Winter Nordostwinde vor. Die Meerenge verstärkt und dreht den Wind. Nachts lässt er häufig nach und erreicht mittags erneut große Stärke; Nordwestwind kann rasch aufkommen.
