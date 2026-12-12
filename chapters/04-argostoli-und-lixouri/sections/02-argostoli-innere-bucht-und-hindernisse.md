@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Argostoli: innere Bucht und Hindernisse.
 
 ## Kurzbeschreibung
 
-Argostoli: innere Bucht und Hindernisse nach der Originalquelle und den genannten Ergänzungsquellen.
+Argostoli: innere Bucht und Hindernisse.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Argostoli liegt an der Westseite eines geschützten inneren Einschnitts. Der Handelspier wird mit 210 m Länge und 5,5–7 m beschrieben; vor ihm führt eine Anfahrt mit 6,1–7 m. Größere Fahrzeuge liegen im mittleren Buchtraum auf 18 m weichem Schlick. Obelisk am Damm, Friedhofskapelle und Windmühlen dienen der Orientierung. Die NGA warnt vor durch Erdbeben verursachten Tiefen- und Geländeveränderungen. Bei der Kraftwerksanlage reichen Leitungen bis 240 m ins Wasser; ihre Lage ist gesondert zu berücksichtigen. [@src-nga-pub132-2020-stand2024, Abschn. 8.3, S. 133–134]
+Argostoli liegt an der Westseite eines geschützten inneren Einschnitts. Der Handelspier wird mit 210 m Länge und 5,5–7 m beschrieben; vor ihm führt eine Anfahrt mit 6,1–7 m. Größere Fahrzeuge liegen im mittleren Buchtraum auf 18 m weichem Schlick. Obelisk am Damm, Friedhofskapelle und Windmühlen dienen der Orientierung. Die NGA warnt vor durch Erdbeben verursachten Tiefen- und Geländeveränderungen. Bei der Kraftwerksanlage reichen Leitungen bis 240 m ins Wasser; ihre Lage ist gesondert zu berücksichtigen.

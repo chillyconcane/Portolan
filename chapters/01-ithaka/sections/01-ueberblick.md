@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ithaka und der Golf von Molos.
 
 ## Kurzbeschreibung
 
-Ithaka und der Golf von Molos nach der Originalquelle und den genannten Ergänzungsquellen.
+Ithaka und der Golf von Molos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ithaka ist hoch, gebirgig und überwiegend steil am Wasser. Der tiefe Golf von Molos schneidet von Osten fast bis zur Westseite ein; seine inneren Ufer sind ebenfalls steil. Vathi liegt in einer Seitenbucht an seiner Südostseite. Die tiefe Meerenge zwischen Ithaka und Kefalonia unterscheidet sich deutlich von den engen inneren Hafenräumen. Im Winter treten in Vathi häufig starke West- und Nordwestböen auf. [@src-nga-pub132-2020-stand2024, Abschn. 8.6, S. 134]
+Ithaka ist hoch, gebirgig und überwiegend steil am Wasser. Der tiefe Golf von Molos schneidet von Osten fast bis zur Westseite ein; seine inneren Ufer sind ebenfalls steil. Vathi liegt in einer Seitenbucht an seiner Südostseite. Die tiefe Meerenge zwischen Ithaka und Kefalonia unterscheidet sich deutlich von den engen inneren Hafenräumen. Im Winter treten in Vathi häufig starke West- und Nordwestböen auf.

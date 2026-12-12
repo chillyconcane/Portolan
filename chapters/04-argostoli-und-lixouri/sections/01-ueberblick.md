@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Argostoli und Lixouri.
 
 ## Kurzbeschreibung
 
-Golf von Argostoli und Lixouri nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Argostoli und Lixouri.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der lange Golf von Argostoli öffnet sich zwischen Agios Georgios und Lardhigos. Sein östliches Ufer ist hoch und steil, die Westseite niedriger. Im Fahrwasser beschreibt die NGA 18–28 m, zum Kopf hin 11 m und weniger. Lixouri an der Westseite besitzt einen von zwei Wellenbrechern geschützten Hafen mit 4–5 m im Quellenstand; größere Fahrzeuge finden vor der Einfahrt einen beschriebenen Ankerraum auf 11–18 m Schlick. Im Winter treten im Golf häufig schwere Böen auf. [@src-nga-pub132-2020-stand2024, Abschn. 8.2, S. 133]
+Der lange Golf von Argostoli öffnet sich zwischen Agios Georgios und Lardhigos. Sein östliches Ufer ist hoch und steil, die Westseite niedriger. Im Fahrwasser beschreibt die NGA 18–28 m, zum Kopf hin 11 m und weniger. Lixouri an der Westseite besitzt einen von zwei Wellenbrechern geschützten Hafen mit 4–5 m im Quellenstand; größere Fahrzeuge finden vor der Einfahrt einen beschriebenen Ankerraum auf 11–18 m Schlick. Im Winter treten im Golf häufig schwere Böen auf.
 
-Im Bereich des Flughafens Kefalonia sind Fahrzeuge mit mehr als 10 m Masthöhe verboten. Rund 4 sm südlich von Akra Liakas liegt ein Übungsgebiet für Minenkriegführung; die Seekarte und die Nachrichten für Seefahrer grenzen es ab. [@src-nga-pub132-2020-stand2024, Abschn. 8.2, S. 133]
+Im Bereich des Flughafens Kefalonia sind Fahrzeuge mit mehr als 10 m Masthöhe verboten. Rund 4 sm südlich von Akra Liakas liegt ein Übungsgebiet für Minenkriegführung; die Seekarte und die Nachrichten für Seefahrer grenzen es ab.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vardiani und südliche Anfahrt.
 
 ## Kurzbeschreibung
 
-Vardiani und südliche Anfahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Vardiani und südliche Anfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die niedrige Insel Vardiani vor dem Golf ist von einem Riff unter 9 m Tiefe eingefasst, das nach Westen bis 0,5 sm vorsteht. Die Verbindung zum nördlichen Festland ist überwiegend unrein und nach der NGA nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Am Südostkap Mounda reicht ein Riff mit 2,4 m geringster Tiefe etwa 1,7 sm nach Südosten. Eine großzügig erscheinende Außenansteuerung ersetzt daher weder den Abstand zu den Riffen noch den Abgleich mit der aktuellen Karte. [@src-nga-pub132-2020-stand2024, Abschn. 8.2, S. 133]
+Die niedrige Insel Vardiani vor dem Golf ist von einem Riff unter 9 m Tiefe eingefasst, das nach Westen bis 0,5 sm vorsteht. Die Verbindung zum nördlichen Festland ist überwiegend unrein und nach der NGA nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Am Südostkap Mounda reicht ein Riff mit 2,4 m geringster Tiefe etwa 1,7 sm nach Südosten. Eine großzügig erscheinende Außenansteuerung ersetzt daher weder den Abstand zu den Riffen noch den Abgleich mit der aktuellen Karte.

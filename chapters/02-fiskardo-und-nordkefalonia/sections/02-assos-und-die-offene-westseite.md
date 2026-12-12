@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Assos und die offene Westseite.
 
 ## Kurzbeschreibung
 
-Assos und die offene Westseite nach der Originalquelle und den genannten Ergänzungsquellen.
+Assos und die offene Westseite.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Südlich des Nordkaps Dafnoudi begleiten hohe rötliche Kliffs die Küste. Weiter südwestlich liegt die tiefe, ausgesetzte Myrtos-Bucht. Die Assos-Halbinsel an ihrer Nordostseite besitzt zwei Gipfel und auffällige Festungsruinen. Unmittelbar nördlich davon nennt die NGA einen zeitweiligen Ankerraum auf 24–31 m. Zwischen Atheras und Gerogombos stehen steile Kliffs; Gerogombos bildet das felsige Südwestkap. Die offenen Westküstenplätze besitzen eine andere Wetterexposition als die geschützten Ostbuchten. [@src-nga-pub132-2020-stand2024, Abschn. 8.4, S. 134]
+Südlich des Nordkaps Dafnoudi begleiten hohe rötliche Kliffs die Küste. Weiter südwestlich liegt die tiefe, ausgesetzte Myrtos-Bucht. Die Assos-Halbinsel an ihrer Nordostseite besitzt zwei Gipfel und auffällige Festungsruinen. Unmittelbar nördlich davon nennt die NGA einen zeitweiligen Ankerraum auf 24–31 m. Zwischen Atheras und Gerogombos stehen steile Kliffs; Gerogombos bildet das felsige Südwestkap. Die offenen Westküstenplätze besitzen eine andere Wetterexposition als die geschützten Ostbuchten.

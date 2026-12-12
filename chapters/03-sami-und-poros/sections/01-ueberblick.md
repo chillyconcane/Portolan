@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sami und Agia Efimia.
 
 ## Kurzbeschreibung
 
-Sami und Agia Efimia nach der Originalquelle und den genannten Ergänzungsquellen.
+Sami und Agia Efimia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die große Bucht von Sami liegt westlich des felsigen Kaps Dikhali. Sie bietet nach der NGA Schutz gegen alle Richtungen außer Norden. Sami am Südufer besitzt einen durch zwei Molen geschützten Hafen mit 5–7 m im Quellenstand, genutzt von Küstenschifffahrt und Fähren. Vor dem Ort nennt die Vorlage 7 m als Ankertiefe. Agia Efimia liegt am Nordwestende der größeren Bucht; vor dem Pier sind 4–14 m und guter Halt beschrieben. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]
+Die große Bucht von Sami liegt westlich des felsigen Kaps Dikhali. Sie bietet nach der NGA Schutz gegen alle Richtungen außer Norden. Sami am Südufer besitzt einen durch zwei Molen geschützten Hafen mit 5–7 m im Quellenstand, genutzt von Küstenschifffahrt und Fähren. Vor dem Ort nennt die NGA-Unterlagen 7 m als Ankertiefe. Agia Efimia liegt am Nordwestende der größeren Bucht; vor dem Pier sind 4–14 m und guter Halt beschrieben.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Poros und die Südostküste.
 
 ## Kurzbeschreibung
 
-Poros und die Südostküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Poros und die Südostküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Poros liegt nordwestlich des steilen Ostkaps Kapri. Die NGA führt am Kap Poros ein auffälliges Gebäude als Landmarke auf und bezeichnet die kleine Bucht nördlich des Kaps als Ankerverbotsbereich. Weiter nordwestlich folgt die steile Küste bis Dikhali; das Kap Sikia besitzt dort eine auffällige senkrechte Felswand von 30–40 m Höhe. Für eine kleine Bucht unmittelbar südlich Dikhali nennt die Quelle sommerliches, vorübergehendes Ankern auf 18–22 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]
+Poros liegt nordwestlich des steilen Ostkaps Kapri. Die NGA führt am Kap Poros ein auffälliges Gebäude als Landmarke auf und bezeichnet die kleine Bucht nördlich des Kaps als Ankerverbotsbereich. Weiter nordwestlich folgt die steile Küste bis Dikhali; das Kap Sikia besitzt dort eine auffällige senkrechte Felswand von 30–40 m Höhe. Für eine kleine Bucht unmittelbar südlich Dikhali nennt die Quelle sommerliches, vorübergehendes Ankern auf 18–22 m.
