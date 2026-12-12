@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bandol und Bendor.
 
 ## Kurzbeschreibung
 
-Bandol und Bendor nach der Originalquelle und den genannten Ergänzungsquellen.
+Bandol und Bendor.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Insel vor Bandol ist durch eine Bank mit nur 0,2 bis 2 m vom nördlichen Vorsprung getrennt. La Fourmigue östlich davon steht auf einer Untiefe; die NGA warnt vor der Passage zwischen ihrer Bake und der Insel. Auch Cride besitzt ein südwestliches Riff. Bandols Hafen dient Yachten und Kleinfahrzeugen; die Quelle nennt Tiefgänge bis 4 m, aber Versandungsgefahr. Östlich der Einfahrt liegt unreiner Grund aus versenkten Moorings. [@src-nga-pub131-2025, Abschn. 9.32–9.33, S. 179]
+Die Insel vor Bandol ist durch eine Bank mit nur 0,2 bis 2 m vom nördlichen Vorsprung getrennt. La Fourmigue östlich davon steht auf einer Untiefe; die NGA warnt vor der Passage zwischen ihrer Bake und der Insel. Auch Cride besitzt ein südwestliches Riff. Bandols Hafen dient Yachten und Kleinfahrzeugen; die Quelle nennt Tiefgänge bis 4 m, aber Versandungsgefahr. Östlich der Einfahrt liegt unreiner Grund aus versenkten Moorings.

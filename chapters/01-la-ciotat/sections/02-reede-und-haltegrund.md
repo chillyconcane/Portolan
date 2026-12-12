@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und Haltegrund.
 
 ## Kurzbeschreibung
 
-Reede und Haltegrund nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede und Haltegrund.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Schlamm und Seegras halten nach NGA schlecht; bei starkem Wind können Fahrzeuge vertreiben. Weiter außen fällt der Grund steil ab. Die Quelle nennt einen küstennahen Liegeraum nordöstlich des Hafens und 14 m in der Rade de Ceyreste. Zugleich sind beschränkte Ankerflächen und ein Hindernis verzeichnet. Der Nationalpark veröffentlicht für große Fahrzeuge eigene Pflichtzonen in La Ciotat und Saint-Cyr. Die alte Reedenbeschreibung ist deshalb mit dem aktuellen Flächenplan zu verbinden. [@src-calanques-west] [@src-nga-pub131-2025, Abschn. 9.31, S. 179]
+Schlamm und Seegras halten nach NGA schlecht; bei starkem Wind können Fahrzeuge vertreiben. Weiter außen fällt der Grund steil ab. Die Quelle nennt einen küstennahen Liegeraum nordöstlich des Hafens und 14 m in der Rade de Ceyreste. Zugleich sind beschränkte Ankerflächen und ein Hindernis verzeichnet. Der Nationalpark veröffentlicht für große Fahrzeuge eigene Pflichtzonen in La Ciotat und Saint-Cyr. Die alte Reedenbeschreibung ist deshalb mit dem aktuellen Flächenplan zu verbinden.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
