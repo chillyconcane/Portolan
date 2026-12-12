@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Verkehrsüberwachung und UKW in der Meerenge.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
@@ -32,8 +32,8 @@ Die Straße von Gibraltar wird von zwei Verkehrszentralen überwacht (Einzelheit
 | Tarifa Traffic (MRCC Tarifa) | Spanien | 10 | 67 |
 | Tanger Traffic (CSTM Tanger) | Marokko | 69 | 68 |
 
-Beide Zentralen senden regelmäßig Warnungen sowie Verkehrs-, Navigations- und Wetterlagen, auf Englisch und bei Bedarf auf Spanisch, Französisch oder Arabisch. Auf Anfrage geben sie einem Schiff seinen Standort, Kurs und Geschwindigkeit oder nennen den Verkehr in der Nähe. Die Verkehrszentrale von Tanger Med ist auf UKW-Kanal 14 zu erreichen (Stand 2011).
+Beide Zentralen senden regelmäßig Warnungen sowie Verkehrs-, Navigations- und Wetterlagen, auf Englisch und bei Bedarf auf Spanisch, Französisch oder Arabisch. Auf Anfrage geben sie einem Schiff seinen Standort, Kurs und Geschwindigkeit oder nennen den Verkehr in der Nähe. Die Verkehrszentrale von Tanger Med ist auf UKW-Kanal 14 zu erreichen.
 
-Die Marinas Smir und Kabila südlich von Ceuta stehen unter Aufsicht der Königlich Marokkanischen Marine, die das Ein- und Auslaufen kontrolliert (Stand 2011).
+Die Marinas Smir und Kabila südlich von Ceuta stehen unter Aufsicht der Königlich Marokkanischen Marine, die das Ein- und Auslaufen kontrolliert.
 
-In Marokko wird der Hafen vor dem Einlaufen über UKW gerufen (noonsite, Stand Januar 2024). In Algerien meldet man sich beim Einlaufen in die Hoheitsgewässer bei der Küstenwache auf Kanal 16; für Oran und Annaba nennt noonsite die Kanäle 16 und 14 (Stand 2014). Die Arbeitskanäle der einzelnen Marinas sind nicht ermittelt.
+In Marokko wird der Hafen vor dem Einlaufen über UKW gerufen. In Algerien meldet man sich beim Einlaufen in die Hoheitsgewässer bei der Küstenwache auf Kanal 16; für Oran und Annaba nennt noonsite die Kanäle 16 und 14. Die Arbeitskanäle der einzelnen Marinas sind nicht ermittelt.

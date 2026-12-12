@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Thunfischnetze.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, milit�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Vor den Küsten der Meerenge, vor Marokko und vor Algerien stehen zu bestimmten Jahreszeiten Thunfischnetze bis zu 7 sm vom Ufer; in der Ensenada de Ceuta von Juni bis Oktober. Netze unter spanischer Aufsicht sind so bezeichnet (Stand 2011):
+Vor den Küsten der Meerenge, vor Marokko und vor Algerien stehen zu bestimmten Jahreszeiten Thunfischnetze bis zu 7 sm vom Ufer; in der Ensenada de Ceuta von Juni bis Oktober. Netze unter spanischer Aufsicht sind so bezeichnet:
 
 - am Tag mit einer weißen Flagge mit schwarzem „A“, gezeigt von einem Boot oder einer Boje in der Mitte und am äußeren Ende des Netzes;
 - bei Nacht am äußeren Ende mit einem roten über einem weißen Licht, in der Mitte mit zwei weißen Lichtern übereinander, jeweils etwa 2 sm weit sichtbar.

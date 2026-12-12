@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanis
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Die Einreise mit einer Yacht lässt sich aus den Vorschriften der Vorlage nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieser Abschnitt trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.
+Die Einreise mit einer Yacht lässt sich aus den Vorschriften den NGA-Unterlagen nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieser Abschnitt trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.

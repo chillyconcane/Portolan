@@ -25,4 +25,4 @@ Formalitäten in Marokko, Algerien und den spanischen Exklaven so beschreiben, d
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

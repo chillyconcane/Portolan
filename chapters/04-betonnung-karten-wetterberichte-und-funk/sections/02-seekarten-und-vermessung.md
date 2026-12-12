@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seekarten und Vermessung.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,13 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Für das Gebiet der Vorlage nennt die NGA die elektronischen Karten DNC 8 und 9 (Stand 2011).
+Für das Gebiet den NGA-Unterlagen nennt die NGA die elektronischen Karten DNC 8 und 9.
 
-Die marokkanische Mittelmeerküste war 2011 nach der Vorlage nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Für die übrige Küste rät die Vorlage zu besonderer Vorsicht bei jeder Annäherung. Seither sind an dieser Küste Häfen neu gebaut und erweitert worden.
+Die marokkanische Mittelmeerküste war 2011 nach den NGA-Unterlagen nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Für die übrige Küste rät die NGA-Unterlagen zu besonderer Vorsicht bei jeder Annäherung. Seither sind an dieser Küste Häfen neu gebaut und erweitert worden.
 
 In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet. Der Kompass kann dort abweichen; Kurse sollten mit GPS und Peilungen gegengeprüft werden.
 

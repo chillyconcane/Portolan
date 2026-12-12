@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/marokko-und-algerien.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht.'
+  description: 'Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt. Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung. Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste. IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spaniens und Algeriens, Navtex. Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanisches Gebiet außerhalb der EU-Zollunion. Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, militärische Sperrgebiete, Grenzgewässer und Schutzgebiete.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
