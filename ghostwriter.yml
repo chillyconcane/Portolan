@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Straße von Samos, Golf von Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı und dem Golf von Ildır."   # ein Satz
-  description: "Straße von Samos, Golf von Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı und dem Golf von Ildır. Süd: Straße von Samos. Nord: Golf von Ildır; die Karaburun-Halbinsel im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Kuşadası bis Çeşme": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
+  description: "Straße von Samos, Golf von Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı und dem Golf von Ildır. Grenzen: Süd: Straße von Samos; Nord: Golf von Ildır; die Karaburun-Halbinsel im Folgeband. Samos selbst steht im Band Südägäis. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von der Straße von Samos über Kuşadası und Sığacık bis Alaçatı, Çeşme und in den Golf von Ildır."
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,59 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-samos-strasse-und-golf-von-kusadasi
+    public: true
+    title: "Straße von Samos und Golf von Kuşadası"
+    path: chapters/01-samos-strasse-und-golf-von-kusadasi
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Straße von Samos"
+      path: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/01-ueberblick.md
+    - id: sec-01-02-guezelcamli-und-davutlar
+      public: false
+      title: "Güzelçamlı und Davutlar"
+      path: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/02-guezelcamli-und-davutlar.md
+    - id: sec-01-03-kusadasi
+      public: false
+      title: "Kuşadası"
+      path: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/03-kusadasi.md
+    - id: sec-01-04-oezdere
+      public: false
+      title: "Özdere"
+      path: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/04-oezdere.md
+  - id: ch-02-sigacik-alacati-und-cesme
+    public: true
+    title: "Sığacık, Alaçatı und Çeşme"
+    path: chapters/02-sigacik-alacati-und-cesme
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Sığacık Körfezi und Çeşme"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/01-ueberblick.md
+    - id: sec-02-02-sigacik
+      public: false
+      title: "Sığacık"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/02-sigacik.md
+    - id: sec-02-03-alacati
+      public: false
+      title: "Alaçatı"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/03-alacati.md
+    - id: sec-02-04-cesme
+      public: false
+      title: "Çeşme"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/04-cesme.md
+    - id: sec-02-05-dalyan-und-ilica
+      public: false
+      title: "Dalyan und Ilıca"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/05-dalyan-und-ilica.md
+    - id: sec-02-06-golf-von-ildir
+      public: false
+      title: "Golf von Ildır"
+      path: chapters/02-sigacik-alacati-und-cesme/sections/06-golf-von-ildir.md
 
 public:
   show: true
