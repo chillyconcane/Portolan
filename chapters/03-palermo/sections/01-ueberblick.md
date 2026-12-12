@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Palermo: Reede, Handelshafen und Industrieanlagen.
 
 ## Kurzbeschreibung
 
-Palermo: Reede, Handelshafen und Industrieanlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Palermo: Reede, Handelshafen und Industrieanlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Palermo liegt unter dem markanten Monte Pellegrino und wird von zerklüfteten Bergen mit kultivierten Tälern gerahmt. Der Handels- und Fährhafen befindet sich im Südwestwinkel, die Industrie- und Reparaturanlagen unmittelbar nördlich. Im Winter überwiegen Südwest- und Nordwestwinde, zeitweise treten Nordoststürme auf. Die NGA nennt vor der Einfahrt 46–64 m mit gutem Halt, aber offener Lage gegen Nord und Ost. Auslässe und Sperrgebiete liegen an der südlichen Golfküste. Großschiffsreede und innere Marinaliegeplätze sind daher unterschiedliche Räume. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.10–15.11, S. 373–374, 377]
+Der Golf von Palermo liegt unter dem markanten Monte Pellegrino und wird von zerklüfteten Bergen mit kultivierten Tälern gerahmt. Der Handels- und Fährhafen befindet sich im Südwestwinkel, die Industrie- und Reparaturanlagen unmittelbar nördlich. Im Winter überwiegen Südwest- und Nordwestwinde, zeitweise treten Nordoststürme auf. Die NGA nennt vor der Einfahrt 46–64 m mit gutem Halt, aber offener Lage gegen Nord und Ost. Auslässe und Sperrgebiete liegen an der südlichen Golfküste. Großschiffsreede und innere Marinaliegeplätze sind daher unterschiedliche Räume. Quellenstand Juli 2025.

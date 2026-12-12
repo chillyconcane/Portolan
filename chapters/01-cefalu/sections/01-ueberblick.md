@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cefalù und der östliche Küstenbogen.
 
 ## Kurzbeschreibung
 
-Cefalù und der östliche Küstenbogen nach der Originalquelle und den genannten Ergänzungsquellen.
+Cefalù und der östliche Küstenbogen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Cefalù liegt westlich eines auffälligen kegelförmigen Felsbergs mit Burgruine. Dom und Doppeltürme bestimmen das Stadtbild. Der Kleinfahrzeughafen befindet sich östlich des Kaps und besitzt eine Anlegestelle für Tragflächenboote. Eine lange Unterwasserleitung läuft nordostwärts hinaus. Die Bucht östlich Cefalùs ist offen und kann heftige Fallböen aus den Bergen aufnehmen; nur eine kleine Einbuchtung nahe dem Kap bietet Kleinfahrzeugen Südwestschutz. Die NGA nennt keine allgemeine Hafentiefe für Yachtliegeplätze. Felsige steil abfallende Abschnitte wechseln weiter östlich mit steinigen Stränden unter dicht gegliederten Bergen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.16, S. 380]
+Cefalù liegt westlich eines auffälligen kegelförmigen Felsbergs mit Burgruine. Dom und Doppeltürme bestimmen das Stadtbild. Der Kleinfahrzeughafen befindet sich östlich des Kaps und besitzt eine Anlegestelle für Tragflächenboote. Eine lange Unterwasserleitung läuft nordostwärts hinaus. Die Bucht östlich Cefalùs ist offen und kann heftige Fallböen aus den Bergen aufnehmen; nur eine kleine Einbuchtung nahe dem Kap bietet Kleinfahrzeugen Südwestschutz. Die NGA nennt keine allgemeine Hafentiefe für Yachtliegeplätze. Felsige steil abfallende Abschnitte wechseln weiter östlich mit steinigen Stränden unter dicht gegliederten Bergen. Quellenstand Juli 2025.
