@@ -1,0 +1,54 @@
+places:
+- id: pl-gemiler-adasi
+  name: "Gemiler Adası"
+  kind: "Insel"
+  short: "Insel vor Ölüdeniz am Westrand des Bandes."
+  sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
+- id: pl-oeluedeniz
+  name: "Ölüdeniz"
+  kind: "Bucht"
+  short: "Bucht am Westrand des Bandes."
+  sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
+- id: pl-kalkan
+  name: "Kalkan"
+  kind: "Ort und Hafen"
+  short: "Ort am Nordufer des Yalı Limanı."
+  sections: [sec-01-03-kalkan]
+- id: pl-kas
+  name: "Kaş"
+  kind: "Ort und Hafen"
+  short: "Ort mit Stadthafen und Marina östlich von Kalkan."
+  sections: [sec-01-04-kas-und-liman-agzi]
+- id: pl-uecagiz
+  name: "Üçağız"
+  kind: "Ort"
+  short: "Ort am Ostende der Kekova-Bucht."
+  sections: [sec-02-02-uecagiz-und-kalekoey]
+- id: pl-kalekoey
+  name: "Kaleköy"
+  aliases: ["Simena"]
+  kind: "Ort"
+  short: "Ort am Westrand der Kekova-Bucht."
+  sections: [sec-02-02-uecagiz-und-kalekoey]
+- id: pl-goekkaya-limani
+  name: "Gökkaya Limanı"
+  kind: "Bucht"
+  short: "Offene Bucht zwischen Kum Burnu und Kekova Adası."
+  sections: [sec-02-03-goekkaya-limani]
+- id: pl-demre
+  name: "Demre"
+  aliases: ["Çayağzı"]
+  kind: "Ort und Marina"
+  short: "Ort am Ostende des Bandes."
+  sections: [sec-02-04-demre]
+- id: pl-kekova-adasi
+  name: "Kekova Adası"
+  kind: "Insel"
+  short: "Langgestreckte Insel mit schmalem Durchgang zum Festland."
+  sections: [sec-02-01-ueberblick]
+- id: pl-kastellorizo
+  name: "Kastellorizo"
+  aliases: ["Meyisti"]
+  kind: "Hafen"
+  short: "Hafen auf der Insel Meyisti im Golf von Kastellorizo."
+  sections: [sec-02-05-uebergang-kastellorizo]

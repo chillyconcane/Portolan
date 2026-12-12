@@ -1,0 +1,44 @@
+bericht: editorial/initialisierung-revier-lykien-und-zypern-oeluedeniz-bis-kekova-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-gemiler-adasi-und-oeluedeniz
+  art: fakt
+  schweregrad: mittel
+  befund: "Gemiler Adası und Ölüdeniz sind in Pub. 132 nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-002
+  abschnitt: sec-01-04-kas-und-liman-agzi
+  art: fakt
+  schweregrad: mittel
+  befund: "Kaş, die Bucht von Kaş und der Liman Ağzı sind nicht beschrieben."
+  richtung: "Hafenbehörde und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-uecagiz-und-kalekoey
+  art: fakt
+  schweregrad: mittel
+  befund: "Üçağız und Kaleköy sind nicht beschrieben; Schutzgebietsregeln nicht belegt."
+  richtung: "Zuständige Stelle und Schutzgebietsregeln prüfen."
+  status: offen
+- id: b-004
+  abschnitt: sec-02-04-demre
+  art: fakt
+  schweregrad: mittel
+  befund: "Demre und die Mündung Çayağzı sind nicht beschrieben."
+  richtung: "Fahrrinne und Marina-Angaben im Nachlauf erheben."
+  status: offen
+- id: b-005
+  abschnitt: sec-02-03-goekkaya-limani
+  art: fakt
+  schweregrad: gering
+  befund: "Gökkaya Limanı ist nur für flachgehende Fahrzeuge mit Ortskenntnis belegt; Ankergrund schlecht."
+  richtung: "Seekarte und Lotung im Nachlauf prüfen."
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
+  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  status: offen
