@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Grenzen älterer Hafenangaben.
 
 ## Kurzbeschreibung
 
-Grenzen älterer Hafenangaben nach der Originalquelle und den genannten Ergänzungsquellen.
+Grenzen älterer Hafenangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Nutzerfassung enthält ausdrücklich die Folgen der Explosion vom August 2020: geschlossene oder eingeschränkt nutzbare Hafenabschnitte, möglicherweise fehlende oder versetzte Seezeichen sowie unsichere Tiefen und Landmarken. Gleichzeitig nennt sie ältere Ausbauvorhaben und erhebliche Landgewinnung im Osten. Insbesondere die damaligen Silo- und Kaibeschreibungen dürfen deshalb nicht unbesehen als heutige Ansteuerungsmerkmale übernommen werden. Aktuelle Freigabe, Arbeitsflächen und Liegeplätze sind mit der Hafenbehörde abzugleichen. [@src-nga-pub132-2020-stand2024, Abschn. 3.1, 3.15, S. 47, 57–59]
+Die Nutzerfassung enthält ausdrücklich die Folgen der Explosion vom August 2020: geschlossene oder eingeschränkt nutzbare Hafenabschnitte, möglicherweise fehlende oder versetzte Seezeichen sowie unsichere Tiefen und Landmarken. Gleichzeitig nennt sie ältere Ausbauvorhaben und erhebliche Landgewinnung im Osten. Insbesondere die damaligen Silo- und Kaibeschreibungen dürfen deshalb nicht unbesehen als heutige Ansteuerungsmerkmale übernommen werden. Aktuelle Freigabe, Arbeitsflächen und Liegeplätze sind mit der Hafenbehörde abzugleichen.
 
-Die aktuelle amtliche britische Sicherheitsinformation nennt Risiken in Beiruts südlichen Vororten und dortige Luftangriffe im Jahr 2026. Sie belegt keine allgemeine Schließung oder Öffnung des Seehafens. Für einen konkreten Anlauf bleibt eine unmittelbar aktuelle Bestätigung erforderlich. [@src-fcdo-lebanon-regional-2026]
+Die aktuelle amtliche britische Sicherheitsinformation nennt Risiken in Beiruts südlichen Vororten und dortige Luftangriffe im Jahr 2026. Sie belegt keine allgemeine Schließung oder Öffnung des Seehafens. Für einen konkreten Anlauf bleibt eine unmittelbar aktuelle Bestätigung erforderlich.

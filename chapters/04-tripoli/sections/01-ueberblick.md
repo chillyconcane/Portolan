@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Al Mina und die vorgelagerten Inseln.
 
 ## Kurzbeschreibung
 
-Al Mina und die vorgelagerten Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Al Mina und die vorgelagerten Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tripoli erstreckt sich östlich des niedrigen Vorsprungs Al Mina. Vor dessen West- und Nordwestseite liegt eine bis etwa 3,8 sm hinausreichende Kette von Inseln, Felsen und Untiefen mit Jazirat Ramkin am Außenende. Der unbetonnte Sanani-Durchlass ist in der Vorlage nur für kleine, ortskundige Fahrzeuge beschrieben. Wer sich der Reede aus Süden nähert, muss diese äußere Gefahrenkette berücksichtigen; eine geradlinige küstennahe Ansteuerung ist daraus nicht ableitbar. [@src-nga-pub132-2020-stand2024, Abschn. 3.19–3.20, S. 61, 63]
+Tripoli erstreckt sich östlich des niedrigen Vorsprungs Al Mina. Vor dessen West- und Nordwestseite liegt eine bis etwa 3,8 sm hinausreichende Kette von Inseln, Felsen und Untiefen mit Jazirat Ramkin am Außenende. Der unbetonnte Sanani-Durchlass ist in den NGA-Unterlagen nur für kleine, ortskundige Fahrzeuge beschrieben. Wer sich der Reede aus Süden nähert, muss diese äußere Gefahrenkette berücksichtigen; eine geradlinige küstennahe Ansteuerung ist daraus nicht ableitbar.

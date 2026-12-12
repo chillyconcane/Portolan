@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sidon und Zahrani.
 
 ## Kurzbeschreibung
 
-Sidon und Zahrani nach der Originalquelle und den genannten Ergänzungsquellen.
+Sidon und Zahrani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Sidon besitzt einen küstenparallelen äußeren Wellenbrecher und eine von der Stadt nach Nordnordwest reichende Mole. Das innere Hafenbecken beschreibt die Quelle als nahezu vollständig versandet; Güterliegeplätze liegen an der Außenseite. Die Öl-Liegeplätze von Zahrani sind eigene Offshoreanlagen mit Leitungen und Ankerverbotsflächen. Vor Sidon kann gelegentlich kräftiger südsetzender Strom auftreten. Historische Reedeplätze dürfen nicht auf Terminal- und Sicherheitszonen ausgedehnt werden. [@src-nga-pub132-2020-stand2024, Abschn. 3.13, S. 55–56]
+Sidon besitzt einen küstenparallelen äußeren Wellenbrecher und eine von der Stadt nach Nordnordwest reichende Mole. Das innere Hafenbecken beschreibt die Quelle als nahezu vollständig versandet; Güterliegeplätze liegen an der Außenseite. Die Öl-Liegeplätze von Zahrani sind eigene Offshoreanlagen mit Leitungen und Ankerverbotsflächen. Vor Sidon kann gelegentlich kräftiger südsetzender Strom auftreten. Historische Reedeplätze dürfen nicht auf Terminal- und Sicherheitszonen ausgedehnt werden.
 
-Die am 04.12.2026 geprüfte FCDO-Information warnt vor Reisen in südliche Teile Libanons und beschreibt fortbestehende Spannungen sowie eine UN-Präsenz südlich des Litani. Für Tyros und Sidon ist daher aus den älteren nautischen Beschreibungen keine aktuelle zivile Zugänglichkeit abzuleiten. [@src-fcdo-lebanon-regional-2026]
+Die am 04.12.2026 geprüfte FCDO-Information warnt vor Reisen in südliche Teile Libanons und beschreibt fortbestehende Spannungen sowie eine UN-Präsenz südlich des Litani. Für Tyros und Sidon ist daher aus den älteren nautischen Beschreibungen keine aktuelle zivile Zugänglichkeit abzuleiten.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

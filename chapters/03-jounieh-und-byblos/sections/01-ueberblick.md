@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht von Jounieh.
 
 ## Kurzbeschreibung
 
-Bucht von Jounieh nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht von Jounieh.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Jounieh liegt an der Südseite einer tief eingeschnittenen Bucht; der kleine Hafen wird durch Wellenbrecher geschützt. Die nördlichen und mittleren Buchtteile sind tief. Die Statue Notre Dame du Liban am südlichen Hang und Klöster am steilen Nordosthang prägen die Ansteuerung. Die NGA nennt im Hafen Tiefen bis 4 m und beschreibt eine Nutzung durch Kleinfahrzeuge, Yachten und Küstenfahrer. Die Baggertiefen und Grenzmaße sind nicht über den Stand April 2024 hinaus bestätigt. [@src-nga-pub132-2020-stand2024, Abschn. 3.17, S. 59–60]
+Jounieh liegt an der Südseite einer tief eingeschnittenen Bucht; der kleine Hafen wird durch Wellenbrecher geschützt. Die nördlichen und mittleren Buchtteile sind tief. Die Statue Notre Dame du Liban am südlichen Hang und Klöster am steilen Nordosthang prägen die Ansteuerung. Die NGA nennt im Hafen Tiefen bis 4 m und beschreibt eine Nutzung durch Kleinfahrzeuge, Yachten und Küstenfahrer. Die Baggertiefen und Grenzmaße sind nicht über den Stand April 2024 hinaus bestätigt.

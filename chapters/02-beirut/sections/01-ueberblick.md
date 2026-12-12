@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras Bayrut und Hafenbecken.
 
 ## Kurzbeschreibung
 
-Ras Bayrut und Hafenbecken nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras Bayrut und Hafenbecken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Beirut liegt östlich des dicht bebauten Vorsprungs Ras Bayrut. Der große Handelshafen wird nach Norden durch einen langen Wellenbrecher geschützt. Um das Kap liegen felsige Küstensäume und Flachstellen; die NGA verlangt bei Ansteuerung aus Süden großen Abstand. Starker auflandiger Winterwind kann schwere Dünung im Außenhafen und Schwell in den inneren Becken erzeugen. Am Kap ist mit nordsetzendem Strom zu rechnen. [@src-nga-pub132-2020-stand2024, Abschn. 3.14–3.15, S. 56–59]
+Beirut liegt östlich des dicht bebauten Vorsprungs Ras Bayrut. Der große Handelshafen wird nach Norden durch einen langen Wellenbrecher geschützt. Um das Kap liegen felsige Küstensäume und Flachstellen; die NGA verlangt bei Ansteuerung aus Süden großen Abstand. Starker auflandiger Winterwind kann schwere Dünung im Außenhafen und Schwell in den inneren Becken erzeugen. Am Kap ist mit nordsetzendem Strom zu rechnen.
