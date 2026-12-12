@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Landmarken und Küstenfortsetzung.
 
 ## Kurzbeschreibung
 
-Landmarken und Küstenfortsetzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Landmarken und Küstenfortsetzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zwei Landmarken liegen landeinwärts: eine Friedhofskapelle 1,1 sm südwestlich und eine Kathedrale 0,5 sm westsüdwestlich des Feuers Akra Kastro, beide auffällig. Dicht nördlich der Wurzel des Südwellenbrechers von Notio Limin steht ein auffälliges, 15 m hohes Denkmal, dicht westlich des Innenbeckens eine markante Kirche. [@src-nga-pub132-2020-stand2024, Abschn. 20.7, S. 292]
+Zwei Landmarken liegen landeinwärts: eine Friedhofskapelle 1,1 sm südwestlich und eine Kathedrale 0,5 sm westsüdwestlich des Feuers Akra Kastro, beide auffällig. Dicht nördlich der Wurzel des Südwellenbrechers von Notio Limin steht ein auffälliges, 15 m hohes Denkmal, dicht westlich des Innenbeckens eine markante Kirche.
 
-Die Hafenköpfe tragen laut Feuerliste (Ausgabe 2025) grüne und rote Feuer: Fl.G. 3s am Kopf des Wellenbrechers, Fl.R. 3s an seinem Nordostkopf, Q.G. am Südwestkopf und Q.R. am Kopf der Südmole. [@src-nga-pub113-2025, Nr. 19760–19762, S. 307; @src-nga-pub113-2025, Nr. 19770, S. 307]
+Die Hafenköpfe tragen laut Feuerliste (Ausgabe 2025) grüne und rote Feuer: Fl.G. 3s am Kopf des Wellenbrechers, Fl.R. 3s an seinem Nordostkopf, Q.G. am Südwestkopf und Q.R. am Kopf der Südmole.
 
-Akra Skamnia (Korakas), das Nordostende von Lesbos, trägt ein Feuer; die Feuerliste (Ausgabe 2025) gibt Fl.W.R. 5s, 14 m, weiß 11 und rot 8 sm an. Die Küste zwischen Mytilini und diesem Kap soll man weit meiden: Dicht vor dem Ufer liegen zahlreiche Felsen und Inselchen, und auf der Küstenbank ist weitere Verflachung gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 292; @src-nga-pub113-2025, Nr. 19752, S. 307]
+Akra Skamnia (Korakas), das Nordostende von Lesbos, trägt ein Feuer; die Feuerliste (Ausgabe 2025) gibt Fl.W.R. 5s, 14 m, weiß 11 und rot 8 sm an. Die Küste zwischen Mytilini und diesem Kap soll man weit meiden: Dicht vor dem Ufer liegen zahlreiche Felsen und Inselchen, und auf der Küstenbank ist weitere Verflachung gemeldet.
 
-Die Meerenge von Mytilini zwischen der Ostküste und dem türkischen Festland ist im Fahrwasser mindestens 3,5 sm breit, tief und frei von Gefahren. Von Süden läuft man zwischen Akra Malea, dem Südostende von Lesbos, und dem 9,5 sm ostsüdöstlich gelegenen Maltepe Burnu ein. Die Nordeinfahrt liegt zwischen Akra Skamnia und der 11 sm östlich gelegenen Insel Maden Ada. [@src-nga-pub132-2020-stand2024, Abschn. 20.13, S. 295]
+Die Meerenge von Mytilini zwischen der Ostküste und dem türkischen Festland ist im Fahrwasser mindestens 3,5 sm breit, tief und frei von Gefahren. Von Süden läuft man zwischen Akra Malea, dem Südostende von Lesbos, und dem 9,5 sm ostsüdöstlich gelegenen Maltepe Burnu ein. Die Nordeinfahrt liegt zwischen Akra Skamnia und der 11 sm östlich gelegenen Insel Maden Ada.
 
-Vor der Nordostausfahrt liegt Yumurta Adasi, ein kleines, steiles Inselchen mit Felsen davor und einem Feuer am Westende; es ist das westlichste der Inseln vor der türkischen Küste. Etwa 0,8 sm südlich des Feuers liegt die einzelne Untiefe Gunes Kayasi mit 5,6 m. Das Hauptfahrwasser der Meerenge führt westlich an beiden vorbei. [@src-nga-pub132-2020-stand2024, Abschn. 20.14, S. 296]
+Vor der Nordostausfahrt liegt Yumurta Adasi, ein kleines, steiles Inselchen mit Felsen davor und einem Feuer am Westende; es ist das westlichste der Inseln vor der türkischen Küste. Etwa 0,8 sm südlich des Feuers liegt die einzelne Untiefe Gunes Kayasi mit 5,6 m. Das Hauptfahrwasser der Meerenge führt westlich an beiden vorbei.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

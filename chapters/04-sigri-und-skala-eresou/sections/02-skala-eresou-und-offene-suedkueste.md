@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Skala Eresou und offene Südküste.
 
 ## Kurzbeschreibung
 
-Skala Eresou und offene Südküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Skala Eresou und offene Südküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Kopanos, 8 sm von Akra Saratsina entfernt, ist eine auffällige Klippenspitze, gesäumt von einem Riff und einem Überwasserfelsen. Die Küste dazwischen besteht überwiegend aus Stränden vor hohem Land. [@src-nga-pub132-2020-stand2024, Abschn. 20.3, S. 291]
+Akra Kopanos, 8 sm von Akra Saratsina entfernt, ist eine auffällige Klippenspitze, gesäumt von einem Riff und einem Überwasserfelsen. Die Küste dazwischen besteht überwiegend aus Stränden vor hohem Land.
 
-Skala Eresou, ein Anlandeplatz 5,7 sm südöstlich von Akra Saratsina, ist an einem schönen Strand mit einem kleinen Inselchen vor dem Ostende leicht zu erkennen. Hinter dem Strand öffnet sich ein auffälliges Tal mit einigen Häusern. Bei starkem Nord- bis Nordostwind findet man vor dem Anlandeplatz guten, vorübergehenden Ankerplatz auf 12–18 m. Etwa 0,3 sm westlich des Inselchens soll ein gefährliches Wrack liegen. [@src-nga-pub132-2020-stand2024, Abschn. 20.3, S. 291]
+Skala Eresou, ein Anlandeplatz 5,7 sm südöstlich von Akra Saratsina, ist an einem schönen Strand mit einem kleinen Inselchen vor dem Ostende leicht zu erkennen. Hinter dem Strand öffnet sich ein auffälliges Tal mit einigen Häusern. Bei starkem Nord- bis Nordostwind findet man vor dem Anlandeplatz guten, vorübergehenden Ankerplatz auf 12–18 m. Etwa 0,3 sm westlich des Inselchens soll ein gefährliches Wrack liegen.
 
-Eresos gehört zum Natura-2000-Gebiet GR4110003 der Westhalbinsel. [@src-web-filotis-gr4110003]
+Eresos gehört zum Natura-2000-Gebiet GR4110003 der Westhalbinsel.

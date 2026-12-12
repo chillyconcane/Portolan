@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mytilini: zwei Häfen am Burgvorsprung.
 
 ## Kurzbeschreibung
 
-Mytilini: zwei Häfen am Burgvorsprung nach der Originalquelle und den genannten Ergänzungsquellen.
+Mytilini: zwei Häfen am Burgvorsprung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,16 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Lesbos liegt dicht vor der türkischen Küste und ist durchweg gebirgig, mit teils gut bewaldeten Höhen. Markant sind der 512 m hohe Oros Ordhimnos nahe dem Westende, auf dessen Gipfel ein auffälliges Kloster stehen soll, der Oros Olimbos im Südosten und der Oros Lebetimnos im Norden, beide nach der NGA 968 m hoch. Nach Osten trennt die Meerenge von Mytilini die Insel vom Festland, nach Norden der Muselim-Kanal. [@src-nga-pub132-2020-stand2024, Abschn. 20.2, S. 291]
+Lesbos liegt dicht vor der türkischen Küste und ist durchweg gebirgig, mit teils gut bewaldeten Höhen. Markant sind der 512 m hohe Oros Ordhimnos nahe dem Westende, auf dessen Gipfel ein auffälliges Kloster stehen soll, der Oros Olimbos im Südosten und der Oros Lebetimnos im Norden, beide nach der NGA 968 m hoch. Nach Osten trennt die Meerenge von Mytilini die Insel vom Festland, nach Norden der Muselim-Kanal.
 
-Akra Kastro, das Ostende der kleinen Halbinsel vor der Stadt, trägt ein Feuer auf einem auffälligen Bauwerk; dicht westlich davon steht die auffällige Festung. Die Feuerliste in der Ausgabe 2025 gibt Fl.(3)W. 14s, 21 m Feuerhöhe und 6 sm an, sichtbar von 122° bis 027°. Rund 3,5 sm südsüdöstlich des Feuers stehen nahe dem Ufer mehrere Funkmasten beim Flughafen. [@src-nga-pub132-2020-stand2024, Abschn. 20.6, S. 292; @src-nga-pub113-2025, Nr. 19756, S. 307]
+Akra Kastro, das Ostende der kleinen Halbinsel vor der Stadt, trägt ein Feuer auf einem auffälligen Bauwerk; dicht westlich davon steht die auffällige Festung. Die Feuerliste in der Ausgabe 2025 gibt Fl.(3)W. 14s, 21 m Feuerhöhe und 6 sm an, sichtbar von 122° bis 027°. Rund 3,5 sm südsüdöstlich des Feuers stehen nahe dem Ufer mehrere Funkmasten beim Flughafen.
 
-Mytilini hat zwei durch Wellenbrecher geschützte Häfen nördlich und südlich dieser Halbinsel. Vorio Limin, der Nordhafen, ist nach Nordosten durch einen Wellenbrecher aus teils überspülten Felsblöcken geschützt; er ist flach und dient vor allem Fischern. Notio Limin, der Südhafen, besteht aus Außen- und Innenbecken. Das Innenbecken hat allgemein 5–8 m und an den Kais bis 5,9 m und wird überwiegend von örtlichen Kleinfahrzeugen genutzt. Das Außenbecken bietet 600 m Kailänge, darunter einen 270 m langen Hauptkai mit 8 m; dort machen Massengut- und Stückgutschiffe bis 160 m Länge und 7,5 m Tiefgang fest. [@src-nga-pub132-2020-stand2024, Abschn. 20.7, S. 292]
+Mytilini hat zwei durch Wellenbrecher geschützte Häfen nördlich und südlich dieser Halbinsel. Vorio Limin, der Nordhafen, ist nach Nordosten durch einen Wellenbrecher aus teils überspülten Felsblöcken geschützt; er ist flach und dient vor allem Fischern. Notio Limin, der Südhafen, besteht aus Außen- und Innenbecken. Das Innenbecken hat allgemein 5–8 m und an den Kais bis 5,9 m und wird überwiegend von örtlichen Kleinfahrzeugen genutzt. Das Außenbecken bietet 600 m Kailänge, darunter einen 270 m langen Hauptkai mit 8 m; dort machen Massengut- und Stückgutschiffe bis 160 m Länge und 7,5 m Tiefgang fest.
 
-Lotsenpflicht besteht nicht. Die NGA nennt für den Hafen UKW-Kanal 12 und 16; nach Voranmeldung helfen ortskundige Hafenbeamte beim Einlaufen und Festmachen. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden. Rund 1 sm nordwestlich der Stadt liegt vor einem Kraftwerk ein Ölliegeplatz aus mehreren Festmachertonnen. Unterwasserleitungen verbinden ihn mit dem Ufer, ihre seewärtigen Enden sind durch Leuchttonnen bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 20.7, S. 292]
+Lotsenpflicht besteht nicht. Die NGA nennt für den Hafen UKW-Kanal 12 und 16; nach Voranmeldung helfen ortskundige Hafenbeamte beim Einlaufen und Festmachen. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden. Rund 1 sm nordwestlich der Stadt liegt vor einem Kraftwerk ein Ölliegeplatz aus mehreren Festmachertonnen. Unterwasserleitungen verbinden ihn mit dem Ufer, ihre seewärtigen Enden sind durch Leuchttonnen bezeichnet.
 
-Zuständige Behörde ist das Zentrale Hafenamt (Kentriko Limenarchio) Mytilini. [@src-web-hcg-limenikes-arxes]
+Zuständige Behörde ist das Zentrale Hafenamt (Kentriko Limenarchio) Mytilini.
 
-Im Südteil des Außenhafens, gleich innerhalb des Westendes des abgesetzten Wellenbrechers, liegt eine Marina. Der Betreiber gibt 222 Wasserliegeplätze für Yachten bis 50 m Länge an, höchstens 6,3 m Wassertiefe und UKW-Kanal 71. [@src-web-noonsite-lesvos-docking; @src-web-setur-mytilini]
+Im Südteil des Außenhafens, gleich innerhalb des Westendes des abgesetzten Wellenbrechers, liegt eine Marina. Der Betreiber gibt 222 Wasserliegeplätze für Yachten bis 50 m Länge an, höchstens 6,3 m Wassertiefe und UKW-Kanal 71.
 
-Mytilini ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Mytilini ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.

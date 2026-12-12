@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kalloni: enger Eingang.
 
 ## Kurzbeschreibung
 
-Kalloni: enger Eingang nach der Originalquelle und den genannten Ergänzungsquellen.
+Kalloni: enger Eingang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Golf von Kalloni greift als landumschlossener Golf in die Südwestküste von Lesbos. Hügel, vielerorts mit Olivenhainen, umgeben ihn. Der Golf bietet guten Schutz, ist aber schweren Fallböen vom hohen Land ausgesetzt. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]
+Der Golf von Kalloni greift als landumschlossener Golf in die Südwestküste von Lesbos. Hügel, vielerorts mit Olivenhainen, umgeben ihn. Der Golf bietet guten Schutz, ist aber schweren Fallböen vom hohen Land ausgesetzt.
 
-Die Einfahrt liegt zwischen Akra Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Akra Makara. Eine große flache Bank und das Inselchen Vrakhonisis Kalloni engen sie ein; die Insel ist von Felsen umgeben und durch ein Feuer bezeichnet. 1 sm ostnordöstlich von Akra Vromousa steht der runde, auffällige Lowestoft Hill. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]
+Die Einfahrt liegt zwischen Akra Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Akra Makara. Eine große flache Bank und das Inselchen Vrakhonisis Kalloni engen sie ein; die Insel ist von Felsen umgeben und durch ein Feuer bezeichnet. 1 sm ostnordöstlich von Akra Vromousa steht der runde, auffällige Lowestoft Hill.
 
-Nördlich der Insel führt ein 200 m breiter Weg mit mindestens 6,7 m im Fahrwasser. Die Hauptzufahrt verläuft östlich der Insel; ihr Fahrwasser ist an der engsten Stelle nur 64 m breit, aber mindestens 17 m tief und durch Tonnen und Baken bezeichnet. Nach Voranmeldung stehen örtliche Lotsen bereit; sie steigen rund 0,3 sm südwestlich der Einfahrt zu. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]
+Nördlich der Insel führt ein 200 m breiter Weg mit mindestens 6,7 m im Fahrwasser. Die Hauptzufahrt verläuft östlich der Insel; ihr Fahrwasser ist an der engsten Stelle nur 64 m breit, aber mindestens 17 m tief und durch Tonnen und Baken bezeichnet. Nach Voranmeldung stehen örtliche Lotsen bereit; sie steigen rund 0,3 sm südwestlich der Einfahrt zu.
 
-Dicht an der Einfahrt führt die Feuerliste (Ausgabe 2025) ein Feuer am Nordende der Insel Garbia: Fl.W. 3s, 23 m, 6 sm. Die Position spricht dafür, dass es das Feuer auf Vrakhonisis Kalloni ist; die Feuerliste verwendet den Namen der NGA nicht. [@src-nga-pub113-2025, Nr. 19720, S. 307]
+Dicht an der Einfahrt führt die Feuerliste (Ausgabe 2025) ein Feuer am Nordende der Insel Garbia: Fl.W. 3s, 23 m, 6 sm. Die Position spricht dafür, dass es das Feuer auf Vrakhonisis Kalloni ist; die Feuerliste verwendet den Namen der NGA nicht.
 
-Zuständig für den Golf ist die Hafenabteilung (Limeniko Tmima) Skala Kallonis. [@src-web-hcg-limenikes-arxes]
+Zuständig für den Golf ist die Hafenabteilung (Limeniko Tmima) Skala Kallonis.
