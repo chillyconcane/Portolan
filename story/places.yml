@@ -1,0 +1,148 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-saintes-maries-de-la-mer
+  name: "Saintes-Maries-de-la-Mer"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.4516
+    lon: 4.4277
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-petit-rhone
+  name: "Petit Rhône"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.6101
+    lon: 4.4466
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-beauduc
+  name: "Beauduc"
+  kind: "Ort"
+  sections:
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  position:
+    lat: 43.4024
+    lon: 4.5956
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-faraman
+  name: "Faraman"
+  kind: "Ort"
+  sections:
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  position:
+    lat: 43.4094
+    lon: 4.7017
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-grand-rhone
+  name: "Grand Rhône"
+  kind: "Ort"
+  sections:
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  position:
+    lat: 43.7092
+    lon: 4.6361
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-saint-louis-du-rhone
+  name: "Port-Saint-Louis-du-Rhône"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.3881
+    lon: 4.8034
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-canal-saint-louis-statt-flussbarre
+  name: "Canal Saint-Louis statt Flussbarre"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-schleuse
+  name: "Schleuse"
+  kind: "Ort"
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+- id: pl-aussenbereich
+  name: "Außenbereich"
+  kind: "Ort"
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+- id: pl-golfe-de-fos
+  name: "Golfe de Fos"
+  kind: "Golf"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.4219
+    lon: 4.8747
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-de-bouc
+  name: "Port-de-Bouc"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  position:
+    lat: 43.4031
+    lon: 4.9807
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-caronte
+  name: "Caronte"
+  kind: "Ort"
+  sections:
+  - sec-03-02-port-de-bouc-und-caronte
+  position:
+    lat: 43.4027
+    lon: 5.0247
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cote-bleue
+  name: "Côte Bleue"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 48.1946
+    lon: 4.2642
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ankerverbote
+  name: "Ankerverbote"
+  kind: "Ort"
+  sections:
+  - sec-04-02-ankerverbote-und-schutzflaechen
+- id: pl-schutzflaechen
+  name: "Schutzflächen"
+  kind: "Ort"
+  sections:
+  - sec-04-02-ankerverbote-und-schutzflaechen
