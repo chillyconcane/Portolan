@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kavala: Hafen und Landmarken.
 
 ## Kurzbeschreibung
 
-Kavala: Hafen und Landmarken nach der Originalquelle und den genannten Ergänzungsquellen.
+Kavala: Hafen und Landmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kavala liegt an der Nordwestküste des Golfs von Kavala zwischen Akra Kalamitsas und dem Südende einer felsigen Landzunge 1 sm ostnordöstlich. Wellenbrecher schützen den Hafen gegen Süd und West. Ein eigenes Becken mit Wellenbrecher dicht nördlich von Akra Kalamitsas nutzen überwiegend Fischereifahrzeuge. Der Haupthafen hat 1.305 m Kais mit 6,2–10 m Wassertiefe und nimmt Fahrzeuge bis 200 m Länge und 8,4 m Tiefgang auf. [@src-nga-pub132-2020-stand2024, Abschn. 17.22, S. 262–263]
+Kavala liegt an der Nordwestküste des Golfs von Kavala zwischen Akra Kalamitsas und dem Südende einer felsigen Landzunge 1 sm ostnordöstlich. Wellenbrecher schützen den Hafen gegen Süd und West. Ein eigenes Becken mit Wellenbrecher dicht nördlich von Akra Kalamitsas nutzen überwiegend Fischereifahrzeuge. Der Haupthafen hat 1.305 m Kais mit 6,2–10 m Wassertiefe und nimmt Fahrzeuge bis 200 m Länge und 8,4 m Tiefgang auf.
 
-Die Altstadt steht ummauert auf der Landzunge an der Ostseite des Hafens, die Neustadt an den Hängen darüber. Der Turm der Festungsruine ist gut zu sehen, die auffälligste Landmarke ist aber ein weißer Glockenturm nahe dem Südende der Landzunge. Ein allein stehendes gelbes Gebäude auf einem Hügel hinter der Neustadt soll weit draußen noch auffallen. An der Westseite des Hafens steht beim Getreidepier ein Silo mit einem Turm an seinem Nordende. Vom Südende der Landzunge zeigt sich ein Feuer, Funkmasten stehen 1,3 und 1,6 sm westnordwestlich davon. In der Feuerliste (Ausgabe 2025) heißt es Akra Kara Orman, Fl.W. 5s, 33 m Feuerhöhe, 15 sm. [@src-nga-pub132-2020-stand2024, Abschn. 17.22, S. 263; @src-nga-pub113-2025, Nr. 16736, S. 260]
+Die Altstadt steht ummauert auf der Landzunge an der Ostseite des Hafens, die Neustadt an den Hängen darüber. Der Turm der Festungsruine ist gut zu sehen, die auffälligste Landmarke ist aber ein weißer Glockenturm nahe dem Südende der Landzunge. Ein allein stehendes gelbes Gebäude auf einem Hügel hinter der Neustadt soll weit draußen noch auffallen. An der Westseite des Hafens steht beim Getreidepier ein Silo mit einem Turm an seinem Nordende. Vom Südende der Landzunge zeigt sich ein Feuer, Funkmasten stehen 1,3 und 1,6 sm westnordwestlich davon. In der Feuerliste (Ausgabe 2025) heißt es Akra Kara Orman, Fl.W. 5s, 33 m Feuerhöhe, 15 sm.
 
-Lotsen und Hafenbehörde arbeiten nach der NGA auf UKW-Kanal 12, die Hafenbehörde zusätzlich auf Kanal 19. Das Hafenhandbuch der Hafengesellschaft nennt für Lotsenstation und Hafenkontrolle der Küstenwache Kanal 12 und 16. Geankert wird nach Belieben südlich des Feuers auf 30–40 m Sand und Schlick, außerhalb des in der Seekarte eingetragenen Anker- und Fischereiverbotsgebiets. [@src-nga-pub132-2020-stand2024, Abschn. 17.22, S. 263; @src-web-olk-handbuch]
+Lotsen und Hafenbehörde arbeiten nach der NGA auf UKW-Kanal 12, die Hafenbehörde zusätzlich auf Kanal 19. Das Hafenhandbuch der Hafengesellschaft nennt für Lotsenstation und Hafenkontrolle der Küstenwache Kanal 12 und 16. Geankert wird nach Belieben südlich des Feuers auf 30–40 m Sand und Schlick, außerhalb des in der Seekarte eingetragenen Anker- und Fischereiverbotsgebiets.
 
-Sportboote liegen im Zentralhafen „Apostolos Pavlos“ an Schwimmstegen der Hafengesellschaft Kavala (Ο.Λ.Κ.): 68 Plätze für Boote über 10 m, 115 für kleinere und 16 ohne Längengrenze. Es gibt Wasser und Strom, die Liegezeit ist auf höchstens 60 Tage im Jahr ausgelegt. Gebucht wird über Navily oder direkt bei der Hafengesellschaft; die Gebühr richtet sich nach ihrem Tarif. Zuständige Behörde ist das Zentrale Hafenamt Kavala der Küstenwache. [@src-web-olk-marinas; @src-web-olk-dienste; @src-web-olk-tarif; @src-web-hcg-limenikes-arches] Kavala ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Sportboote liegen im Zentralhafen „Apostolos Pavlos“ an Schwimmstegen der Hafengesellschaft Kavala (Ο.Λ.Κ.): 68 Plätze für Boote über 10 m, 115 für kleinere und 16 ohne Längengrenze. Es gibt Wasser und Strom, die Liegezeit ist auf höchstens 60 Tage im Jahr ausgelegt. Gebucht wird über Navily oder direkt bei der Hafengesellschaft; die Gebühr richtet sich nach ihrem Tarif. Zuständige Behörde ist das Zentrale Hafenamt Kavala der Küstenwache. Kavala ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren.

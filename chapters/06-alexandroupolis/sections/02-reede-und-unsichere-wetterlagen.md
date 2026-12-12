@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und unsichere Wetterlagen.
 
 ## Kurzbeschreibung
 
-Reede und unsichere Wetterlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede und unsichere Wetterlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der beste Ankerplatz vor Alexandroupolis liegt auf 8 m Schlick zwischen 0,5 und 1 sm vor der Küste. Der Grund hält gut, gegen Südwest aber bietet die Reede keinen Schutz, und starker Südwestwind baut schwere See auf. Der Strom setzt meist längs der Küste; Fahrzeuge schwojen dadurch quer zur See und rollen stark. Bei auflandigem Sturm zwischen Südost und Westsüdwest ist die Reede unsicher. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264]
+Der beste Ankerplatz vor Alexandroupolis liegt auf 8 m Schlick zwischen 0,5 und 1 sm vor der Küste. Der Grund hält gut, gegen Südwest aber bietet die Reede keinen Schutz, und starker Südwestwind baut schwere See auf. Der Strom setzt meist längs der Küste; Fahrzeuge schwojen dadurch quer zur See und rollen stark. Bei auflandigem Sturm zwischen Südost und Westsüdwest ist die Reede unsicher.
 
-Ein gefährliches Wrack ist ungefähr 2,6 sm südlich des Wellenbrecherkopfs gemeldet. Die Ausgabe 2011 nannte außerdem unreinen Grund rund 0,4 sm südlich des Kopfes, den die Ausgabe 2020 nicht mehr führt. Starker oder anhaltender Nordwind senkt den Wasserstand im Hafen. An der Mündung des Baches Khimarros Maistrou und östlich davon wurden 2000 umfangreiche Bauarbeiten gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264; @src-nga-pub132-2011, Abschn. 17.26, S. 207]
+Ein gefährliches Wrack ist ungefähr 2,6 sm südlich des Wellenbrecherkopfs gemeldet. Die Ausgabe 2011 nannte außerdem unreinen Grund rund 0,4 sm südlich des Kopfes, den die Ausgabe 2020 nicht mehr führt. Starker oder anhaltender Nordwind senkt den Wasserstand im Hafen. An der Mündung des Baches Khimarros Maistrou und östlich davon wurden 2000 umfangreiche Bauarbeiten gemeldet.
 
-Vor der Reede werden seit Juli 2026 neue Leuchttonnen ausgelegt, unter anderem bei 40°46,43'N, 25°50,07'E und 40°47,40'N, 25°55,43'E; eine weitere gelbe Bake ist bei 40°48,22'N, 25°57,72'E gestört gemeldet. [@src-web-hnhs-navwarn-938-2026; @src-web-hnhs-navwarn-1294-2026]
+Vor der Reede werden seit Juli 2026 neue Leuchttonnen ausgelegt, unter anderem bei 40°46,43'N, 25°50,07'E und 40°47,40'N, 25°55,43'E; eine weitere gelbe Bake ist bei 40°48,22'N, 25°57,72'E gestört gemeldet.

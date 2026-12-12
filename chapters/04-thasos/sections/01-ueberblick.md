@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Thasos-Stadt und Nordküste.
 
 ## Kurzbeschreibung
 
-Thasos-Stadt und Nordküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Thasos-Stadt und Nordküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Thasos, die nördlichste der Ägäisinseln, ist durch die Thasos-Straße vom Festland getrennt. Die annähernd runde Insel ist im Osten gebirgig und wirkt wie eine bewaldete Marmormasse. Der Gipfel Ipsarion steht dicht nördlich der Inselmitte und ist 1.129 m hoch. Felsen und Inselchen säumen die Küsten an vielen Stellen. [@src-nga-pub132-2020-stand2024, Abschn. 17.17, S. 261]
+Thasos, die nördlichste der Ägäisinseln, ist durch die Thasos-Straße vom Festland getrennt. Die annähernd runde Insel ist im Osten gebirgig und wirkt wie eine bewaldete Marmormasse. Der Gipfel Ipsarion steht dicht nördlich der Inselmitte und ist 1.129 m hoch. Felsen und Inselchen säumen die Küsten an vielen Stellen.
 
-Akra Pakhis, das Nordende der Insel, ist von einer Untiefenbank begleitet. 3 sm ostsüdöstlich liegt Akra Evraiokastro mit einer markanten Kapelle. Zwischen beiden öffnet sich die Bucht Panagia (Ormos Panayias), in deren Südostteil die Stadt Thasos (Limenas) steht. Im Westteil der Bucht liegt man auf 16–18 m bei sehr gutem Halt. Die Stadt hat einen durch Wellenbrecher geschützten Kleinfahrzeughafen; kleine Fahrzeuge ankern auf 11 m rund 0,3 sm vor dem Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 17.17, S. 261]
+Akra Pakhis, das Nordende der Insel, ist von einer Untiefenbank begleitet. 3 sm ostsüdöstlich liegt Akra Evraiokastro mit einer markanten Kapelle. Zwischen beiden öffnet sich die Bucht Panagia (Ormos Panayias), in deren Südostteil die Stadt Thasos (Limenas) steht. Im Westteil der Bucht liegt man auf 16–18 m bei sehr gutem Halt. Die Stadt hat einen durch Wellenbrecher geschützten Kleinfahrzeughafen; kleine Fahrzeuge ankern auf 11 m rund 0,3 sm vor dem Hafen.
 
-Die Feuerliste in der Ausgabe 2025 führt an den Wellenbrecherköpfen des Stadthafens Fl.G. 2s im Westen und Fl.R. 2s im Osten, dazu wenig westlich die Wellenbrecher eines Hafens „Panagia Marina“ mit Fl.R. 3s und Fl.G. 3s. Zuständig ist die Hafenstation Thasos der Küstenwache. [@src-nga-pub113-2025, Nr. 16776–16781.1, S. 261; @src-web-hcg-limenikes-arches] Thasos ist keine Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, klariert vorher in Kavala ein [@src-web-eu-grenzuebergangsstellen-2025].
+Die Feuerliste in der Ausgabe 2025 führt an den Wellenbrecherköpfen des Stadthafens Fl.G. 2s im Westen und Fl.R. 2s im Osten, dazu wenig westlich die Wellenbrecher eines Hafens „Panagia Marina“ mit Fl.R. 3s und Fl.G. 3s. Zuständig ist die Hafenstation Thasos der Küstenwache. Thasos ist keine Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, klariert vorher in Kavala ein.
 
-Große Teile von Thasos und seinen Gewässern sind Natura-2000-Gebiete: der Ipsarion mit dem Küstenstreifen und den Inselchen Koinira und Xeronisi, das Umland von Limenas und ein eigenes Meeresgebiet zwischen Kavala und Thasos (GR1150014). Verwaltet werden sie von derselben Stelle der NECCA wie Nestosdelta und Vistonida. [@src-web-necca-nestos-vistonida]
+Große Teile von Thasos und seinen Gewässern sind Natura-2000-Gebiete: der Ipsarion mit dem Küstenstreifen und den Inselchen Koinira und Xeronisi, das Umland von Limenas und ein eigenes Meeresgebiet zwischen Kavala und Thasos (GR1150014). Verwaltet werden sie von derselben Stelle der NECCA wie Nestosdelta und Vistonida.

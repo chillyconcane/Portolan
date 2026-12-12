@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kavanas, Stavros und Strymon.
 
 ## Kurzbeschreibung
 
-Kavanas, Stavros und Strymon nach der Originalquelle und den genannten Ergänzungsquellen.
+Kavanas, Stavros und Strymon.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nisis Kavanas liegt 4,8 sm nordwestlich von Akra Marmari rund 1 sm vor dem Westufer des Golfs. Das Inselchen ist 54 m hoch und trägt an seinem Ostende ein Feuer. Von seiner Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m. Die Feuerliste in der Ausgabe 2025 schreibt die Insel „Nisis Kavkanas“ und gibt das Feuer mit Fl.(3)W. 18s, 23 m Feuerhöhe und 7 sm Tragweite an. [@src-nga-pub132-2020-stand2024, Abschn. 17.16, S. 261; @src-nga-pub113-2025, Nr. 16712, S. 260]
+Nisis Kavanas liegt 4,8 sm nordwestlich von Akra Marmari rund 1 sm vor dem Westufer des Golfs. Das Inselchen ist 54 m hoch und trägt an seinem Ostende ein Feuer. Von seiner Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m. Die Feuerliste in der Ausgabe 2025 schreibt die Insel „Nisis Kavkanas“ und gibt das Feuer mit Fl.(3)W. 18s, 23 m Feuerhöhe und 7 sm Tragweite an.
 
-Die Bucht Stavros liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Kleinfahrzeughafen und eine auffällige Kirche. Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Als Landmarken nennt die NGA eine 130 m hohe graue Felsmasse am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche, die markante Brücke über diesen Fluss 1 sm nordnordwestlich der Kirche und die Kirche von Asprovalta nahe dem Ufer, 3,2 sm nördlich von Stavros. Der Molenkopf von Stavros trägt laut Feuerliste (Ausgabe 2025) ein Feuer Fl.R. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 17.16, S. 261; @src-nga-pub113-2025, Nr. 16716, S. 260]
+Die Bucht Stavros liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Kleinfahrzeughafen und eine auffällige Kirche. Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Als Landmarken nennt die NGA eine 130 m hohe graue Felsmasse am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche, die markante Brücke über diesen Fluss 1 sm nordnordwestlich der Kirche und die Kirche von Asprovalta nahe dem Ufer, 3,2 sm nördlich von Stavros. Der Molenkopf von Stavros trägt laut Feuerliste (Ausgabe 2025) ein Feuer Fl.R. 3s.
 
-Der Strymon mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 wurde gemeldet, dass der Fluss bis auf einen flachen Bootskanal versandet war und vor der Mündung Austernkulturen lagen. Eine neuere Angabe zur Mündung fand sich weder in der Ausgabe 2020 noch in den geprüften amtlichen Stellen. [@src-nga-pub132-2020-stand2024, Abschn. 17.16, S. 261]
+Der Strymon mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 wurde gemeldet, dass der Fluss bis auf einen flachen Bootskanal versandet war und vor der Mündung Austernkulturen lagen. Eine neuere Angabe zur Mündung fand sich weder in der Ausgabe 2020 noch in den geprüften amtlichen Stellen.
 
-Die kleinen Fischerhäfen am Golf versanden. Für die Einfahrt von Asprovalta besteht seit 2019 eine nautische Warnnachricht wegen unzuverlässiger Tiefen. In der Einfahrt von Karyani wurden 2022 links 3,5 m, in der Mitte 0,5 m und rechts 0,2 m gemeldet. (Stand der Warnnachrichten 05.12.2026) [@src-web-hnhs-navwarn-1421-2019; @src-web-hnhs-navwarn-1620-2022]
+Die kleinen Fischerhäfen am Golf versanden. Für die Einfahrt von Asprovalta besteht seit 2019 eine nautische Warnnachricht wegen unzuverlässiger Tiefen. In der Einfahrt von Karyani wurden 2022 links 3,5 m, in der Mitte 0,5 m und rechts 0,2 m gemeldet. (Stand der Warnnachrichten 05.12.2026)
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

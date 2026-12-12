@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Lagos und Fanari.
 
 ## Kurzbeschreibung
 
-Porto Lagos und Fanari nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Lagos und Fanari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht Vistonia (Ormos Vistonias) liegt zwischen Akra Baloustra, 9,8 sm nordöstlich von Akra Nestos, und Akra Fanari, 6,5 sm ostnordöstlich. Auf Akra Baloustra steht eine auffällige Kirche, 0,8 sm westlich liegt ein kleiner Fischerhafen hinter Wellenbrechern. [@src-nga-pub132-2020-stand2024, Abschn. 17.23, S. 263; @src-nga-pub113-2025, Nr. 16793, S. 262]
+Die Bucht Vistonia (Ormos Vistonias) liegt zwischen Akra Baloustra, 9,8 sm nordöstlich von Akra Nestos, und Akra Fanari, 6,5 sm ostnordöstlich. Auf Akra Baloustra steht eine auffällige Kirche, 0,8 sm westlich liegt ein kleiner Fischerhafen hinter Wellenbrechern.
 
-Akra Fanari, der östliche Eingangspunkt der Bucht, trägt ein markantes Hotel und ein Feuer; die Feuerliste in der Ausgabe 2025 gibt Fl.W. 8s, 40 m Feuerhöhe, 6 sm an, auf einem Wasserturm. Dicht nordnordwestlich des Feuers liegt ein kleiner Bootshafen; für seine Einfahrt besteht seit 2023 eine Warnung wegen unzuverlässiger Tiefen. Ein auffälliges Kloster und ein auffälliges Silo stehen 3 sm nordnordöstlich beziehungsweise 3 sm nördlich der Spitze. [@src-nga-pub132-2020-stand2024, Abschn. 17.23, S. 263; @src-nga-pub113-2025, Nr. 16796, S. 262; @src-web-hnhs-navwarn-318-2023]
+Akra Fanari, der östliche Eingangspunkt der Bucht, trägt ein markantes Hotel und ein Feuer; die Feuerliste in der Ausgabe 2025 gibt Fl.W. 8s, 40 m Feuerhöhe, 6 sm an, auf einem Wasserturm. Dicht nordnordwestlich des Feuers liegt ein kleiner Bootshafen; für seine Einfahrt besteht seit 2023 eine Warnung wegen unzuverlässiger Tiefen. Ein auffälliges Kloster und ein auffälliges Silo stehen 3 sm nordnordöstlich beziehungsweise 3 sm nördlich der Spitze.
 
-Porto Lagos (Lagos) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis zu 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt und ist durch eine befeuerte Richtlinie angezeigt, in der Feuerliste (Ausgabe 2025) zwei orangefarbene Festfeuer in 023,5°. Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Akra Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19. [@src-nga-pub132-2020-stand2024, Abschn. 17.24, S. 263; @src-nga-pub113-2025, Nr. 16808–16812, S. 262]
+Porto Lagos (Lagos) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis zu 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt und ist durch eine befeuerte Richtlinie angezeigt, in der Feuerliste (Ausgabe 2025) zwei orangefarbene Festfeuer in 023,5°. Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Akra Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19.
 
-Die Lagunen um Porto Lagos und der Vistonida-See sind Natura-2000-Gebiet (GR1130010). Sie gehören wie das Nestosdelta zum Bereich der Schutzgebietsverwaltung der NECCA, die in Porto Lagos sitzt. [@src-web-necca-nestos-vistonida]
+Die Lagunen um Porto Lagos und der Vistonida-See sind Natura-2000-Gebiet (GR1130010). Sie gehören wie das Nestosdelta zum Bereich der Schutzgebietsverwaltung der NECCA, die in Porto Lagos sitzt.
