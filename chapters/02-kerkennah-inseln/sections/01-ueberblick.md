@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kerkennah-Bänke und Inseln.
 
 ## Kurzbeschreibung
 
-Kerkennah-Bänke und Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Kerkennah-Bänke und Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Kerkennah-Bänke reichen weit vor die Küste zwischen Ras Kaboudia und Ras Bou Rmada. Sand, Schlamm und Bewuchs bilden ausgedehnte Flachgründe mit untiefengesäumtem Außenrand und zahlreichen Wracks. Die niedrigen Hauptinseln Chergui und Gharbi sind von See schwer auszumachen. Der Canal des Kerkennah führt über den inneren Bankteil; die NGA nennt ihn nur für Fahrzeuge bis 3 m Tiefgang. Die Betonnung ist kein Nachweis unveränderlicher Tiefen. [@src-nga-pub131-2025, Abschn. 8.26, S. 147]
+Die Kerkennah-Bänke reichen weit vor die Küste zwischen Ras Kaboudia und Ras Bou Rmada. Sand, Schlamm und Bewuchs bilden ausgedehnte Flachgründe mit untiefengesäumtem Außenrand und zahlreichen Wracks. Die niedrigen Hauptinseln Chergui und Gharbi sind von See schwer auszumachen. Der Canal des Kerkennah führt über den inneren Bankteil; die NGA nennt ihn nur für Fahrzeuge bis 3 m Tiefgang. Die Betonnung ist kein Nachweis unveränderlicher Tiefen.

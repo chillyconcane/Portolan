@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Adjim und Bahiret el Bou Grara.
 
 ## Kurzbeschreibung
 
-Adjim und Bahiret el Bou Grara nach der Originalquelle und den genannten Ergänzungsquellen.
+Adjim und Bahiret el Bou Grara.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die südliche Bucht wird von Djerbas gegliedertem Ufer und dem Festland eingeschlossen. Der westliche Zugang führt durch Canal d’Adjim, der östliche ist durch den Damm versperrt. Trotz 11 bis 14 m in der Buchtmitte begrenzen flache Enden der schmalen Fahrwasser den Tiefgang in der NGA auf etwa 3 m. Ein Freileitungskabel mit dort genannten 30 m Durchfahrtshöhe und ein Unterwasserkabel kreuzen den Kanal. Vor Taguermess liegen weitere Untiefen und Wracks; die Küstenumrundung und die innere Lagunenfahrt sind daher verschiedene Aufgaben. [@src-nga-pub131-2025, Abschn. 8.33, 8.36, S. 151–152]
+Die südliche Bucht wird von Djerbas gegliedertem Ufer und dem Festland eingeschlossen. Der westliche Zugang führt durch Canal d’Adjim, der östliche ist durch den Damm versperrt. Trotz 11 bis 14 m in der Buchtmitte begrenzen flache Enden der schmalen Fahrwasser den Tiefgang in der NGA auf etwa 3 m. Ein Freileitungskabel mit dort genannten 30 m Durchfahrtshöhe und ein Unterwasserkabel kreuzen den Kanal. Vor Taguermess liegen weitere Untiefen und Wracks; die Küstenumrundung und die innere Lagunenfahrt sind daher verschiedene Aufgaben.

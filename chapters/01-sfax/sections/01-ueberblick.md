@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sfax: schmaler Zugang zwischen Flachgründen.
 
 ## Kurzbeschreibung
 
-Sfax: schmaler Zugang zwischen Flachgründen nach der Originalquelle und den genannten Ergänzungsquellen.
+Sfax: schmaler Zugang zwischen Flachgründen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sfax liegt westlich der Kerkennah-Inseln. Die NGA beschreibt eine nordwestlich führende gebaggerte Zufahrt mit 11 m Tiefe und nur 40 m Breite sowie einen getrennten, flacheren Zugang zum Fischereihafen. Auf der Reede setzt der Flutstrom nordöstlich, der Ebbstrom südwestlich; bei Springzeit werden bis 1,7 kn genannt. In der NGA-Gezeitentabelle liegen mittleres Springhochwasser bei 1,7 m und mittleres Springniedrigwasser bei 0,3 m über Kartennull. Diese Höhen sind von einem Wasserstand für eine konkrete Ankunft zu unterscheiden. [@src-nga-pub131-2025, Abschn. 8.28, S. 148]
+Sfax liegt westlich der Kerkennah-Inseln. Die NGA beschreibt eine nordwestlich führende gebaggerte Zufahrt mit 11 m Tiefe und nur 40 m Breite sowie einen getrennten, flacheren Zugang zum Fischereihafen. Auf der Reede setzt der Flutstrom nordöstlich, der Ebbstrom südwestlich; bei Springzeit werden bis 1,7 kn genannt. In der NGA-Gezeitentabelle liegen mittleres Springhochwasser bei 1,7 m und mittleres Springniedrigwasser bei 0,3 m über Kartennull. Diese Höhen sind von einem Wasserstand für eine konkrete Ankunft zu unterscheiden.

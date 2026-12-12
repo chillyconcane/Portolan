@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bis Ras Ajdir.
 
 ## Kurzbeschreibung
 
-Bis Ras Ajdir nach der Originalquelle und den genannten Ergänzungsquellen.
+Bis Ras Ajdir.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Küste südöstlich Zarzis bleibt niedrig und lagunengesäumt. Eine Sand- und Bewuchsbank mit zahlreichen Untiefen reicht weit hinaus; Tiefen unter 20 m enden stellenweise erst 12 sm vor dem Ufer. Burj al Biban steht auf einem Inselchen am Laguneneingang. Die NGA nennt für ortskundige Fahrzeuge 7 m nördlich bis nordöstlich des Forts. Seewärts der Bank finden häufig Bohrarbeiten statt. Ras Ajdir markiert den Grenzraum zu Libyen; der niedrige Küstenverlauf ist kein freies küstennahes Fahrwasser. [@src-nga-pub131-2025, Abschn. 8.38, S. 152]
+Die Küste südöstlich Zarzis bleibt niedrig und lagunengesäumt. Eine Sand- und Bewuchsbank mit zahlreichen Untiefen reicht weit hinaus; Tiefen unter 20 m enden stellenweise erst 12 sm vor dem Ufer. Burj al Biban steht auf einem Inselchen am Laguneneingang. Die NGA nennt für ortskundige Fahrzeuge 7 m nördlich bis nordöstlich des Forts. Seewärts der Bank finden häufig Bohrarbeiten statt. Ras Ajdir markiert den Grenzraum zu Libyen; der niedrige Küstenverlauf ist kein freies küstennahes Fahrwasser.

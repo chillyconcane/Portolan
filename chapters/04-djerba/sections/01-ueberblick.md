@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Djerba und die nördliche Bank.
 
 ## Kurzbeschreibung
 
-Djerba und die nördliche Bank nach der Originalquelle und den genannten Ergänzungsquellen.
+Djerba und die nördliche Bank.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Djerba ist flach und palmenbestanden. Vor der Nordküste liegt eine weite Schlamm- und Bewuchsbank mit weniger als 5,5 m, an deren Außenkante nach NGA schon geringe Windstärken schwere See erzeugen. Bordj Djellidj bildet die Nordwestspitze. Houmt Souks Hafen liegt innerhalb der Flachgründe; die Vorlage beschreibt eine Hauptzufahrt und eine nur 15 m breite, auf 4 m gebaggerte Nebenzufahrt für kleine ortskundige Fahrzeuge bei Tag. Der Außenplatz schützt nur gegen südliche Winde. [@src-nga-pub131-2025, Abschn. 8.34–8.35, S. 151–152]
+Djerba ist flach und palmenbestanden. Vor der Nordküste liegt eine weite Schlamm- und Bewuchsbank mit weniger als 5,5 m, an deren Außenkante nach NGA schon geringe Windstärken schwere See erzeugen. Bordj Djellidj bildet die Nordwestspitze. Houmt Souks Hafen liegt innerhalb der Flachgründe; die NGA-Unterlagen beschreibt eine Hauptzufahrt und eine nur 15 m breite, auf 4 m gebaggerte Nebenzufahrt für kleine ortskundige Fahrzeuge bei Tag. Der Außenplatz schützt nur gegen südliche Winde.

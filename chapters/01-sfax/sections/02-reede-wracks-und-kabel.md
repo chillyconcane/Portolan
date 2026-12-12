@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede, Wracks und Kabel.
 
 ## Kurzbeschreibung
 
-Reede, Wracks und Kabel nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede, Wracks und Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt nordöstlich des äußeren Fahrwasserbeginns geschützte Reede mit gutem Halt auf Schlamm beziehungsweise Sand und Seegras. Ein gefährliches Wrack liegt am nördlichen Kanalrand; weitere Wrack- und Untiefenmeldungen liegen östlich bis südlich. Die 3-m-Meldung südlich des Hafens stammt ausdrücklich von 1962. Südwestlich der Einfahrt beginnt ein Kabel. Nächtliches Einlaufen wird in der Ausgabe trotz verfügbarer Lotsen nicht empfohlen; für Tanker ist Nachtverkehr dort ausgeschlossen. Das sind datierte Betriebsangaben, keine aktuelle Freigabe. [@src-nga-pub131-2025, Abschn. 8.28, S. 148–149]
+Die NGA beschreibt nordöstlich des äußeren Fahrwasserbeginns geschützte Reede mit gutem Halt auf Schlamm beziehungsweise Sand und Seegras. Ein gefährliches Wrack liegt am nördlichen Kanalrand; weitere Wrack- und Untiefenmeldungen liegen östlich bis südlich. Die 3-m-Meldung südlich des Hafens stammt ausdrücklich von 1962. Südwestlich der Einfahrt beginnt ein Kabel. Nächtliches Einlaufen wird in der Ausgabe trotz verfügbarer Lotsen nicht empfohlen; für Tanker ist Nachtverkehr dort ausgeschlossen. Das sind datierte Betriebsangaben, keine aktuelle Freigabe.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
