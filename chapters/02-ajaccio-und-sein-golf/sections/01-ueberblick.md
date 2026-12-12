@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfküsten und Hafenräume von Ajaccio.
 
 ## Kurzbeschreibung
 
-Golfküsten und Hafenräume von Ajaccio nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfküsten und Hafenräume von Ajaccio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Ajaccio öffnet sich zwischen Capo di Muro und La Parata weit nach Südwesten. Die östliche Seite besitzt drei offene Buchten zwischen felsgesäumten Vorsprüngen. Bei Aspretto liegen die Scoglietti-Felsen; vor der Zitadelle begrenzen 3,3- und 3,5-m-Stellen die inneren Gewässer. Der Hafen selbst umfasst mehrere Becken an der Westseite und den Außenhafen im mittleren und östlichen Teil. Bassin de la Ville dient teilweise Fischerei und Freizeitbooten, Bassin de Cannes der großen Marina. [@src-nga-pub131-2025, Abschn. 11.26–11.28, S. 256–257]
+Der Golf von Ajaccio öffnet sich zwischen Capo di Muro und La Parata weit nach Südwesten. Die östliche Seite besitzt drei offene Buchten zwischen felsgesäumten Vorsprüngen. Bei Aspretto liegen die Scoglietti-Felsen; vor der Zitadelle begrenzen 3,3- und 3,5-m-Stellen die inneren Gewässer. Der Hafen selbst umfasst mehrere Becken an der Westseite und den Außenhafen im mittleren und östlichen Teil. Bassin de la Ville dient teilweise Fischerei und Freizeitbooten, Bassin de Cannes der großen Marina.

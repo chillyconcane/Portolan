@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ankern, Schwell und beschränkte Wasserflächen.
 
 ## Kurzbeschreibung
 
-Ankern, Schwell und beschränkte Wasserflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Ankern, Schwell und beschränkte Wasserflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Südwestwind kann See und Dünung in die Bucht treiben; kräftiger Ostnordostwind macht die Reede ebenfalls unruhig. Die NGA nennt für kleine Fahrzeuge im Mouillage de la Ville 5–7 m bei 115 m Schwojradius, für den größeren Mouillage des Capucins 20–25 m über Schlamm mit sehr gutem Halt. Militärzonen, Terminalbereiche und die Einfahrt zum Stadtbecken besitzen eigene Beschränkungen. Nördlich der Linie Scoglietti–Zitadelle dürfen kleine Fahrzeuge laut Vorlage nur zu Hafen- oder Ankerplätzen ein- oder auslaufen und müssen großen Schiffen freihalten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 11.28, S. 257–258]
+Südwestwind kann See und Dünung in die Bucht treiben; kräftiger Ostnordostwind macht die Reede ebenfalls unruhig. Die NGA nennt für kleine Fahrzeuge im Mouillage de la Ville 5–7 m bei 115 m Schwojradius, für den größeren Mouillage des Capucins 20–25 m über Schlamm mit sehr gutem Halt. Militärzonen, Terminalbereiche und die Einfahrt zum Stadtbecken besitzen eigene Beschränkungen. Nördlich der Linie Scoglietti–Zitadelle dürfen kleine Fahrzeuge nach den NGA-Unterlagen nur zu Hafen- oder Ankerplätzen ein- oder auslaufen und müssen großen Schiffen freihalten. Quellenstand Juli 2025.
