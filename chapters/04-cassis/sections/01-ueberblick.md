@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cassis und die offene Reede.
 
 ## Kurzbeschreibung
 
-Cassis und die offene Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Cassis und die offene Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cassis liegt am Scheitel seiner Bucht unter einem auffälligen Kastell. Die NGA beschreibt einen durch Mole geschützten Yacht- und Kleinfahrzeughafen. Außen liegen 10 bis 12 m über Sand und Seegras mit gutem Halt; starker Südwind hebt jedoch schwere See. Port-Miou ist ein eigener schmaler Einschnitt westlich der Bucht. Die NGA beschreibt dort 6 bis 7 m und guten Wetterschutz, nennt zugleich die seewärtige Rohrleitung und ein Ankerverbotsgebiet. [@src-nga-pub131-2025, Abschn. 9.29, S. 178]
+Cassis liegt am Scheitel seiner Bucht unter einem auffälligen Kastell. Die NGA beschreibt einen durch Mole geschützten Yacht- und Kleinfahrzeughafen. Außen liegen 10 bis 12 m über Sand und Seegras mit gutem Halt; starker Südwind hebt jedoch schwere See. Port-Miou ist ein eigener schmaler Einschnitt westlich der Bucht. Die NGA beschreibt dort 6 bis 7 m und guten Wetterschutz, nennt zugleich die seewärtige Rohrleitung und ein Ankerverbotsgebiet.

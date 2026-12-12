@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Calanques: Nutzungszonen.
 
 ## Kurzbeschreibung
 
-Calanques: Nutzungszonen nach der Originalquelle und den genannten Ergänzungsquellen.
+Calanques: Nutzungszonen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Nationalparkverwaltung nennt im Abrufstand 04.12.2026 5 kn innerhalb des 300-m-Küstenstreifens und ein Verbot, auf Posidonia oder koralligenen Riffen zu ankern. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten. Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Vor Riou müssen Fahrzeuge unter 24 m die für sie ausgewiesene Ankerzone benutzen. Gelbe Betonnungsbojen sind keine Mooringbojen. Diese Regeln sind vom allgemeinen Windschutz einer Calanque zu trennen. [@src-calanques-west]
+Die Nationalparkverwaltung nennt im Abrufstand 04.12.2026 5 kn innerhalb des 300-m-Küstenstreifens und ein Verbot, auf Posidonia oder koralligenen Riffen zu ankern. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten. Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Vor Riou müssen Fahrzeuge unter 24 m die für sie ausgewiesene Ankerzone benutzen. Gelbe Betonnungsbojen sind keine Mooringbojen. Diese Regeln sind vom allgemeinen Windschutz einer Calanque zu trennen.

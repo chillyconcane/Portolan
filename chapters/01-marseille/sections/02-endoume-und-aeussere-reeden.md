@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Endoume und äußere Reeden.
 
 ## Kurzbeschreibung
 
-Endoume und äußere Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Endoume und äußere Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Banc du Sourdaras besitzt 1,6 m, weitere Felsstellen liegen westlich Endoumes. Die NGA rät von der offenen Rade de Marseille ab: Westwind trifft sie unmittelbar, winterlicher Ostwind bringt kräftige Böen. Rade d’Endoume bietet bei gutem Wetter 21 bis 26 m für größere und 11 bis 13 m für kleinere Fahrzeuge zwischen zwei Ankerverbotsgebieten. Sand und Seegras wechseln mit Felsstellen. Kabel, Wracks und möglicherweise nicht mehr gebaggerte Handelsbecken verlangen aktuelle Hafenanweisung statt einer Tiefengarantie aus der Ausgabe. [@src-nga-pub131-2025, Abschn. 9.25, 9.27, S. 170, 177–178]
+Banc du Sourdaras besitzt 1,6 m, weitere Felsstellen liegen westlich Endoumes. Die NGA rät von der offenen Rade de Marseille ab: Westwind trifft sie unmittelbar, winterlicher Ostwind bringt kräftige Böen. Rade d’Endoume bietet bei gutem Wetter 21 bis 26 m für größere und 11 bis 13 m für kleinere Fahrzeuge zwischen zwei Ankerverbotsgebieten. Sand und Seegras wechseln mit Felsstellen. Kabel, Wracks und möglicherweise nicht mehr gebaggerte Handelsbecken verlangen aktuelle Hafenanweisung statt einer Tiefengarantie aus der Ausgabe.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

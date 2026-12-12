@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Riou und die Inselkette.
 
 ## Kurzbeschreibung
 
-Riou und die Inselkette nach der Originalquelle und den genannten Ergänzungsquellen.
+Riou und die Inselkette.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Zwischen Cap Croisette und Riou liegen Jarre, Calseraigne und weitere Felsen. Südöstlich Jarres nennt die NGA 2,5 m, südlich Calseraigne 3,3 m. Riou ist kahl und steigt zu einem scharfen, weithin sichtbaren Gipfel auf. Nordöstlich Riou bis Calseraigne liegt ein Anker-, Fischerei- und Baggerverbotsgebiet mit schwimmenden und versenkten Hindernissen. Plateau des Chèvres vor der Festlandküste besteht aus Fels und Seegras mit mindestens 6,7 m. [@src-nga-pub131-2025, Abschn. 9.28–9.29, S. 178]
+Zwischen Cap Croisette und Riou liegen Jarre, Calseraigne und weitere Felsen. Südöstlich Jarres nennt die NGA 2,5 m, südlich Calseraigne 3,3 m. Riou ist kahl und steigt zu einem scharfen, weithin sichtbaren Gipfel auf. Nordöstlich Riou bis Calseraigne liegt ein Anker-, Fischerei- und Baggerverbotsgebiet mit schwimmenden und versenkten Hindernissen. Plateau des Chèvres vor der Festlandküste besteht aus Fels und Seegras mit mindestens 6,7 m.
