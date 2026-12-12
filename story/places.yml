@@ -1,0 +1,79 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-golf-von-orosei
+  name: "Golf von Orosei"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-arbatax
+  name: "Arbatax"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.9361
+    lon: 9.7071
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tortoli
+  name: "Tortolì"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.9266
+    lon: 9.6592
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-bellavista
+  name: "Capo Bellavista"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.0446
+    lon: 9.8483
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-ferrato
+  name: "Capo Ferrato"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.2965
+    lon: 9.6071
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-villasimius
+  name: "Villasimius"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.1431
+    lon: 9.5209
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-carbonara
+  name: "Capo Carbonara"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.0964
+    lon: 9.5222
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
