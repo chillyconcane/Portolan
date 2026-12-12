@@ -24,4 +24,4 @@ Wind im Saronischen und Argolischen Golf so beschreiben, dass der Skipper den Ab
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
