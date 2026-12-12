@@ -39,6 +39,8 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
-  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  befund: >-
+    Ortsregister: Positionen der Orte fehlten; für 6 Orte sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 6 Orte bleiben ohne Position.
+  richtung: >-
+    Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
   status: offen

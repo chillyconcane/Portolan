@@ -8,26 +8,61 @@ places:
   name: "Turunç"
   kind: "Bucht"
   short: "Bucht südlich der Bucht von Marmaris."
+  position:
+    lat: 36.7729
+    lon: 28.2467
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-buchten-suedlich-von-marmaris]
 - id: pl-kumlubuek
   name: "Kumlubük"
   kind: "Bucht"
   short: "Bucht südlich der Bucht von Marmaris."
+  position:
+    lat: 36.7469
+    lon: 28.2697
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-buchten-suedlich-von-marmaris]
 - id: pl-ciftlik
   name: "Çiftlik"
   kind: "Bucht"
   short: "Bucht südlich der Bucht von Marmaris."
+  position:
+    lat: 36.7169
+    lon: 28.2370
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Ortsteil Çiftlik; Zuordnung nicht gegen Seekarte geprüft"
   sections: [sec-01-03-buchten-suedlich-von-marmaris]
 - id: pl-icmeler
   name: "İçmeler"
   kind: "Bucht"
   short: "Bucht südlich der Bucht von Marmaris."
+  position:
+    lat: 36.8013
+    lon: 28.2314
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-buchten-suedlich-von-marmaris]
 - id: pl-ekincik
   name: "Ekincik"
   kind: "Bucht"
   short: "Bucht mit Marina zwischen Marmaris und Fethiye."
+  position:
+    lat: 36.8326
+    lon: 28.5506
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-ekincik-und-my-marina]
 - id: pl-dalyan
   name: "Dalyan"
@@ -48,6 +83,13 @@ places:
   name: "Göcek"
   kind: "Ort und Marina"
   short: "Ort am Nordostufer des Golfs von Fethiye."
+  position:
+    lat: 36.7537
+    lon: 28.9423
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-02-goecek]
 - id: pl-skopea-limani
   name: "Skopea Limanı"
