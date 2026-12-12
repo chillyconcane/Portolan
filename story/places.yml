@@ -4,6 +4,13 @@ places:
   aliases: [Bucht von Abu Qir, Khalij Abu Qir]
   kind: Bucht
   short: Niedrige sandige Ufer; im Südwesten liegen Riffe und unreiner Grund.
+  position:
+    lat: 31.3061
+    lon: 30.1644
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-01-ueberblick]
 - id: pl-burg-fort
   name: Burg Fort
@@ -21,6 +28,13 @@ places:
   aliases: [Gaziret Dusuqi, Jaziret Disuqi]
   kind: Insel
   short: Im Südwesten der Abu-Qir-Bucht von Riffen und unreinem Grund umgeben.
+  position:
+    lat: 31.3581
+    lon: 30.1061
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-01-ueberblick]
 - id: pl-nildelta
   name: Nildelta
@@ -33,6 +47,13 @@ places:
   aliases: [Dumyat]
   kind: Hafenstadt
   short: Tiefwasserhafen westlich der Nilarmmündung.
+  position:
+    lat: 31.4167
+    lon: 31.8214
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
 - id: pl-damietta-banks
   name: Damietta Banks
@@ -49,6 +70,13 @@ places:
   name: Ras al Barr
   kind: Küstenort
   short: Einer der beiden im Abschnitt genannten Begrenzungspunkte der Damietta-Mündung.
+  position:
+    lat: 31.5274
+    lon: 31.8438
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-die-veraenderliche-flussmuendung]
 - id: pl-kawa-burun
   name: Kawa Burun
@@ -59,11 +87,25 @@ places:
   name: Port Said
   kind: Hafenstadt
   short: Stadt am Nordende des Suezkanals westlich der Wasserstraße.
+  position:
+    lat: 31.2632
+    lon: 32.3055
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
 - id: pl-port-fouad
   name: Port Fouad
   kind: Hafenstadt
   short: Östlich der Wasserstraße gegenüber Port Said gelegen.
+  position:
+    lat: 31.2467
+    lon: 32.3199
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-01-ueberblick]
 - id: pl-suezkanal
   name: Suezkanal
@@ -79,6 +121,13 @@ places:
   name: Manzala-See
   kind: See
   short: Zwischen Damietta und Port Said nur durch einen niedrigen Sandstreifen vom Meer getrennt.
+  position:
+    lat: 31.2761
+    lon: 32.1364
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-02-diba-bucht-und-yachttransit]
 - id: pl-marina-port-said
   name: Marina Port Said
