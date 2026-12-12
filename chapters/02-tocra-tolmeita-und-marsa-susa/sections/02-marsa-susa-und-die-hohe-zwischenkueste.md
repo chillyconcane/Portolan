@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marsa Susa und die hohe Zwischenküste.
 
 ## Kurzbeschreibung
 
-Marsa Susa und die hohe Zwischenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Marsa Susa und die hohe Zwischenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Bei Al Haniyah gliedern sandige Buchten die niedrige Felsküste, meist ohne Schutz. Weiter östlich steigen Hügel mit wandartigem Seeabfall und tiefen Schluchten an. Marsa Susa liegt nach NGA zwischen befestigten Hügeln; unreiner Grund zieht nördlich und östlich vor. Die Reede westlich des Ortsfeuers wird auf 10 bis 18 m als gut haltend, aber gegen auflandigen Wind offen beschrieben. Felsen östlich des Ortes und die Stromteilung bei Ras al Hamamah begrenzen eine enge Küstenfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 1.27–1.28, S. 20]
+Bei Al Haniyah gliedern sandige Buchten die niedrige Felsküste, meist ohne Schutz. Weiter östlich steigen Hügel mit wandartigem Seeabfall und tiefen Schluchten an. Marsa Susa liegt nach NGA zwischen befestigten Hügeln; unreiner Grund zieht nördlich und östlich vor. Die Reede westlich des Ortsfeuers wird auf 10 bis 18 m als gut haltend, aber gegen auflandigen Wind offen beschrieben. Felsen östlich des Ortes und die Stromteilung bei Ras al Hamamah begrenzen eine enge Küstenfahrt.

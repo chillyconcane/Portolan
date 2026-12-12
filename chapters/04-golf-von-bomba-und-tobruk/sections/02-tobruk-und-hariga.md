@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tobruk und Hariga.
 
 ## Kurzbeschreibung
 
-Tobruk und Hariga nach der Originalquelle und den genannten Ergänzungsquellen.
+Tobruk und Hariga.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Tobruks geräumiger Einschnitt öffnet sich nach Osten; der Hafen liegt am Nordufer, Harigas Ölterminal am Südufer. Die NGA beschreibt Schutz gegen alle Richtungen außer Ost. Ghibli kann im Frühjahr und Herbst kräftig aus Süd bis Ost einfallen. Unreine Flächen liegen innerhalb des Einschnitts, vor der Zufahrt weitere Untiefen. Tiefen und zulässige Tankermaße widersprechen sich zwischen Beschreibungstext und Kaitabelle; sie werden nicht zu einer eigenen Betriebsgrenze vereinheitlicht. Terminalraum und örtliche Reede sind von einer möglichen Freizeitnutzung zu trennen. [@src-nga-pub132-2020-stand2024, Abschn. 1.33–1.34, S. 22–23]
+Tobruks geräumiger Einschnitt öffnet sich nach Osten; der Hafen liegt am Nordufer, Harigas Ölterminal am Südufer. Die NGA beschreibt Schutz gegen alle Richtungen außer Ost. Ghibli kann im Frühjahr und Herbst kräftig aus Süd bis Ost einfallen. Unreine Flächen liegen innerhalb des Einschnitts, vor der Zufahrt weitere Untiefen. Tiefen und zulässige Tankermaße widersprechen sich zwischen Beschreibungstext und Kaitabelle; sie werden nicht zu einer eigenen Betriebsgrenze vereinheitlicht. Terminalraum und örtliche Reede sind von einer möglichen Freizeitnutzung zu trennen.

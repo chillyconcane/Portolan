@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küste östlich Tobruks.
 
 ## Kurzbeschreibung
 
-Küste östlich Tobruks nach der Originalquelle und den genannten Ergänzungsquellen.
+Küste östlich Tobruks.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Östlich Punta Tobruks liegen isolierte Untiefen mit 9,8 m, Secca Ahal mit 5,2 m und Shiek Rocks mit 0,6 m. Unreiner Grund verbindet die letzteren mit der Küste. Bis Ras Azzaz begleiten Felsen und Untiefen den Ufersaum; zwischen Azzaz und Muraysah verlangt die NGA weiten Abstand wegen flachen Wassers und landwärts setzenden Stroms. Der örtliche Westwindschutz bei Muraysah ist kein Ersatz für die Freihaltung dieser äußeren Gefahren. [@src-nga-pub132-2020-stand2024, Abschn. 1.35, S. 23–24]
+Östlich Punta Tobruks liegen isolierte Untiefen mit 9,8 m, Secca Ahal mit 5,2 m und Shiek Rocks mit 0,6 m. Unreiner Grund verbindet die letzteren mit der Küste. Bis Ras Azzaz begleiten Felsen und Untiefen den Ufersaum; zwischen Azzaz und Muraysah verlangt die NGA weiten Abstand wegen flachen Wassers und landwärts setzenden Stroms. Der örtliche Westwindschutz bei Muraysah ist kein Ersatz für die Freihaltung dieser äußeren Gefahren.
