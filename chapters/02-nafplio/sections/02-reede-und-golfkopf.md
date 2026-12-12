@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und Golfkopf.
 
 ## Kurzbeschreibung
 
-Reede und Golfkopf nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede und Golfkopf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Nafplio (Ormos Navplion, 37°33'N, 22°46'E) bildet den Nordteil des Golfs und öffnet sich zwischen Akra Kiveri und Akra Khondros, 4 sm östlich. Geankert werden kann überall, wo die Tiefe es zulässt; **in der Bucht liegen jedoch mehrere Hindernisse und unreine Flächen, die nur die Seekarte zeigt.** Die Seiten werden von hohen Bergen begleitet, der Kopf der Bucht ist niedrig und sumpfig, dahinter liegt eine bebaute Ebene. [@src-nga-pub132-2020-stand2024, Abschn. 12.19, S. 199]
+Die Bucht von Nafplio (Ormos Navplion, 37°33'N, 22°46'E) bildet den Nordteil des Golfs und öffnet sich zwischen Akra Kiveri und Akra Khondros, 4 sm östlich. Geankert werden kann überall, wo die Tiefe es zulässt; **in der Bucht liegen jedoch mehrere Hindernisse und unreine Flächen, die nur die Seekarte zeigt.** Die Seiten werden von hohen Bergen begleitet, der Kopf der Bucht ist niedrig und sumpfig, dahinter liegt eine bebaute Ebene.
 
-Das Dorf Kiveri liegt 0,5 sm nordwestlich von Akra Kiveri bei der auffälligen Ruine einer mittelalterlichen Burg; davor kann man vorübergehend auf 11–15 m Sand ankern. Etwa 1 sm östlich des Dorfs Miloi, 1,8 sm nordnordwestlich von Kiveri, liegt ein Ankerplatz auf 13 m mit gutem Halt. Weithin sichtbar steht die Akropolis Larissa mit einer Bake auf einem 285 m hohen Hügel dicht westlich von Argos, 5,2 sm nördlich von Miloi; ein markanter Schornstein steht 2,7 sm nordöstlich von Miloi dicht östlich von Nea Kios. [@src-nga-pub132-2020-stand2024, Abschn. 12.19, S. 199–200]
+Das Dorf Kiveri liegt 0,5 sm nordwestlich von Akra Kiveri bei der auffälligen Ruine einer mittelalterlichen Burg; davor kann man vorübergehend auf 11–15 m Sand ankern. Etwa 1 sm östlich des Dorfs Miloi, 1,8 sm nordnordwestlich von Kiveri, liegt ein Ankerplatz auf 13 m mit gutem Halt. Weithin sichtbar steht die Akropolis Larissa mit einer Bake auf einem 285 m hohen Hügel dicht westlich von Argos, 5,2 sm nördlich von Miloi; ein markanter Schornstein steht 2,7 sm nordöstlich von Miloi dicht östlich von Nea Kios.
 
-Die Feuerliste von 2011 nennt in der Bucht Feuer am Pierkopf Ormos Navpliou (Fl.R 3 s), an Wellenbrecher und Mole von Kiveri (Fl.Y 1,5 s und F.R) und in Nea Kios (Fl.R 2 s). Für Nea Kios meldet der Hydrographische Dienst 2026 neu errichtete Feuer, grün und rot, bei 37°34'58"N, 22°44'55"E; eine ältere Meldung von 2020, das rote Feuer am Molenkopf sei außer Betrieb, steht weiter in der Liste der gültigen Warnungen (Stand 05.12.2026). Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 15132–15135, S. 262] [@src-web-hnhs-navwarn-563-2026] [@src-web-hnhs-navwarn-78-2020]
+Die Feuerliste von 2011 nennt in der Bucht Feuer am Pierkopf Ormos Navpliou (Fl.R 3 s), an Wellenbrecher und Mole von Kiveri (Fl.Y 1,5 s und F.R) und in Nea Kios (Fl.R 2 s). Für Nea Kios meldet der Hydrographische Dienst 2026 neu errichtete Feuer, grün und rot, bei 37°34'58"N, 22°44'55"E; eine ältere Meldung von 2020, das rote Feuer am Molenkopf sei außer Betrieb, steht weiter in der Liste der gültigen Warnungen (Stand 05.12.2026). Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
 
-Vor Nafplio empfiehlt die NGA einen Ankerplatz auf 10–14 m etwa 0,6 sm westnordwestlich von Akra Panagitsa. **Ein Unterseekabel und eine Rohrleitung führen von Bourtzi nach Süden** und begrenzen den nutzbaren Grund. [@src-nga-pub132-2020-stand2024, Abschn. 12.20, S. 200]
+Vor Nafplio empfiehlt die NGA einen Ankerplatz auf 10–14 m etwa 0,6 sm westnordwestlich von Akra Panagitsa. **Ein Unterseekabel und eine Rohrleitung führen von Bourtzi nach Süden** und begrenzen den nutzbaren Grund.
 
-Akra Khondros (37°32'N, 22°49'E) ist die südöstliche Einfahrtsspitze der Bucht. 0,8 sm nördlich davon öffnet sich die kleine Bucht Karathona, die guten Schutz bietet; ein 14 m hohes Inselchen liegt 0,2 sm nordnordwestlich des Kaps, guter Ankergrund auf 20 m etwa 0,3 sm nördlich davon. Am Ufer nahe der Buchtmitte steht eine markante Kirche. **Etwa 0,5 sm südwestlich von Akra Khondros liegt das einzelne Schwammriff Ayiou Vlkendiou mit 10,1 m.** [@src-nga-pub132-2020-stand2024, Abschn. 12.21, S. 200]
+Akra Khondros (37°32'N, 22°49'E) ist die südöstliche Einfahrtsspitze der Bucht. 0,8 sm nördlich davon öffnet sich die kleine Bucht Karathona, die guten Schutz bietet; ein 14 m hohes Inselchen liegt 0,2 sm nordnordwestlich des Kaps, guter Ankergrund auf 20 m etwa 0,3 sm nördlich davon. Am Ufer nahe der Buchtmitte steht eine markante Kirche. **Etwa 0,5 sm südwestlich von Akra Khondros liegt das einzelne Schwammriff Ayiou Vlkendiou mit 10,1 m.**
