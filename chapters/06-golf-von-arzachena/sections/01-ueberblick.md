@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Arzachena und Tre Monti.
 
 ## Kurzbeschreibung
 
-Arzachena und Tre Monti nach der Originalquelle und den genannten Ergänzungsquellen.
+Arzachena und Tre Monti.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Arzachena öffnet sich zwischen Punta Saline und Capo Tre Monti und schützt außer gegen Winde des Nordostquadranten. Secca di Tre Monti liegt nordnordwestlich des Kaps mit 5 m. Vor Cala Battistoni verläuft eine lange Leitung. Die NGA nennt östlich von Isolotto Pa 15 m über Sand und Seegras; kleine Fahrzeuge können südlich der Insel bei Nordwest- oder Südwestwind auf 5 m Schutz finden. Liscia di Vacca östlich des Kaps besitzt einen Reedeplatz auf 20 m, ist aber gegen Nordwestwind und Nordostdünung offen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.4, S. 266]
+Der Golf von Arzachena öffnet sich zwischen Punta Saline und Capo Tre Monti und schützt außer gegen Winde des Nordostquadranten. Secca di Tre Monti liegt nordnordwestlich des Kaps mit 5 m. Vor Cala Battistoni verläuft eine lange Leitung. Die NGA nennt östlich von Isolotto Pa 15 m über Sand und Seegras; kleine Fahrzeuge können südlich der Insel bei Nordwest- oder Südwestwind auf 5 m Schutz finden. Liscia di Vacca östlich des Kaps besitzt einen Reedeplatz auf 20 m, ist aber gegen Nordwestwind und Nordostdünung offen. Stand Juli 2025.
