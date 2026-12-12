@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mostaganem.
 
 ## Kurzbeschreibung
 
-Mostaganem nach der Originalquelle und den genannten Ergänzungsquellen.
+Mostaganem.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Mostaganem ist ein kleiner Handels- und Fischereihafen am Ostufer. Weiße Stadtbauten heben sich gegen graue Hügel ab. Die Küstenbank reicht bis vor die südwestliche Zufahrt. Die Reede ist vollständig offen; Wind zwischen West und Nord macht sie gefährlich. Für Winter und Frühjahr nennt die NGA häufige Hafenschließungen bei starkem Nord- und Westwind und hoher See. Außer in Notfällen erfolgt die Einfahrt im beschriebenen Stand nicht nachts. Die Sedimentzunge der Cheliff-Mündung nördlich des Hafens wächst seewärts und verlangt Abstand. [@src-nga-pub131-2025, Abschn. 6.13, 6.16, S. 112, 115–116]
+Mostaganem ist ein kleiner Handels- und Fischereihafen am Ostufer. Weiße Stadtbauten heben sich gegen graue Hügel ab. Die Küstenbank reicht bis vor die südwestliche Zufahrt. Die Reede ist vollständig offen; Wind zwischen West und Nord macht sie gefährlich. Für Winter und Frühjahr nennt die NGA häufige Hafenschließungen bei starkem Nord- und Westwind und hoher See. Außer in Notfällen erfolgt die Einfahrt im beschriebenen Stand nicht nachts. Die Sedimentzunge der Cheliff-Mündung nördlich des Hafens wächst seewärts und verlangt Abstand.

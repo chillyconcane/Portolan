@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfe d’Oran und Mers el-Kébir.
 
 ## Kurzbeschreibung
 
-Golfe d’Oran und Mers el-Kébir nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfe d’Oran und Mers el-Kébir.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf liegt zwischen Cap Falcon und Cap de l’Aiguille. Mers el-Kébir ist in der NGA ausdrücklich Militärhafen; Handels-, Fischerei- und Freizeitfahrzeuge dürfen Zufahrt und Ansteuerungsraum nur mit Genehmigung der Marinebehörden in Oran benutzen. Auch außerhalb der Wellenbrecher besteht ein definierter Militärbereich mit Anker-, Fischerei- und Tauchverbot. Die beschriebenen großen Hafentiefen begründen somit keine zivile Ausweichmöglichkeit. Nord- bis Ostwinde und Fallböen können Liegeplätze beziehungsweise Einfahrt stark belasten. [@src-nga-pub131-2025, Abschn. 6.9–6.10, S. 108–109]
+Der Golf liegt zwischen Cap Falcon und Cap de l’Aiguille. Mers el-Kébir ist in der NGA ausdrücklich Militärhafen; Handels-, Fischerei- und Freizeitfahrzeuge dürfen Zufahrt und Ansteuerungsraum nur mit Genehmigung der Marinebehörden in Oran benutzen. Auch außerhalb der Wellenbrecher besteht ein definierter Militärbereich mit Anker-, Fischerei- und Tauchverbot. Die beschriebenen großen Hafentiefen begründen somit keine zivile Ausweichmöglichkeit. Nord- bis Ostwinde und Fallböen können Liegeplätze beziehungsweise Einfahrt stark belasten.

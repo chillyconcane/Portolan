@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Beni Saf: Einfahrt und Versandung.
 
 ## Kurzbeschreibung
 
-Beni Saf: Einfahrt und Versandung nach der Originalquelle und den genannten Ergänzungsquellen.
+Beni Saf: Einfahrt und Versandung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Beni Saf ist ein künstlicher, überwiegend von der Fischerei genutzter Hafen. Die NGA nennt 160 m Einfahrtsbreite; vor dem Eingang setzt ein Strom ostwärts. Eine Sandbank zieht vom Wellenbrecherkopf rund 320 m nordöstlich vor. Die Hafentiefen ändern sich durch Versandung. Bei schwerem Wetter kann See bis 1 sm vor der Küste brechen; Einlaufen ist dann gefährlich. Bei frischem Nord- oder Nordwestwind bezeichnet die Quelle die Einfahrt als schwierig und ortskundige Hilfe als erforderlich. [@src-nga-pub131-2025, Abschn. 6.6, S. 108]
+Beni Saf ist ein künstlicher, überwiegend von der Fischerei genutzter Hafen. Die NGA nennt 160 m Einfahrtsbreite; vor dem Eingang setzt ein Strom ostwärts. Eine Sandbank zieht vom Wellenbrecherkopf rund 320 m nordöstlich vor. Die Hafentiefen ändern sich durch Versandung. Bei schwerem Wetter kann See bis 1 sm vor der Küste brechen; Einlaufen ist dann gefährlich. Bei frischem Nord- oder Nordwestwind bezeichnet die Quelle die Einfahrt als schwierig und ortskundige Hilfe als erforderlich.

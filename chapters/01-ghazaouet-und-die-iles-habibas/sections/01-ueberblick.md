@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ghazaouet: Hafen und Reede.
 
 ## Kurzbeschreibung
 
-Ghazaouet: Hafen und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Ghazaouet: Hafen und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ghazaouet liegt östlich der Grenzmündung Oued Kiss und ist ein Handels-, Fähr- und Massenguthafen. Les Deux Frères, zwei säulenartige Felsen an der Südseite der Einfahrt, und das Plateau de Touent bestimmen das Nahbild. Die NGA beschreibt einen 225 m breiten äußeren und 166 m breiten inneren Kanal; die Tiefenangaben lauten 12 bis 20 m außen und 10 m innen. Regelmäßige Baggerung ist ausdrücklich genannt. Die offene Reede nördlich des Wellenbrechers besitzt 18 bis 22 m über feinem Sand, ist aber bei schlechtem Wetter nicht empfohlen. Westwind schickt Dünung in die Einfahrt und den Westhafen. [@src-nga-pub131-2025, Abschn. 6.3–6.4, S. 105–107]
+Ghazaouet liegt östlich der Grenzmündung Oued Kiss und ist ein Handels-, Fähr- und Massenguthafen. Les Deux Frères, zwei säulenartige Felsen an der Südseite der Einfahrt, und das Plateau de Touent bestimmen das Nahbild. Die NGA beschreibt einen 225 m breiten äußeren und 166 m breiten inneren Kanal; die Tiefenangaben lauten 12 bis 20 m außen und 10 m innen. Regelmäßige Baggerung ist ausdrücklich genannt. Die offene Reede nördlich des Wellenbrechers besitzt 18 bis 22 m über feinem Sand, ist aber bei schlechtem Wetter nicht empfohlen. Westwind schickt Dünung in die Einfahrt und den Westhafen.

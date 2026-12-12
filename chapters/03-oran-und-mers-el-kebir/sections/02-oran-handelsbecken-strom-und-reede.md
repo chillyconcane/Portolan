@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Oran: Handelsbecken, Strom und Reede.
 
 ## Kurzbeschreibung
 
-Oran: Handelsbecken, Strom und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Oran: Handelsbecken, Strom und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Oran liegt östlich Mers el-Kébirs hinter Wellenbrechern. Die NGA unterscheidet sieben Becken; der Vieux Port dient Hafenfahrzeugen und Freizeitbooten. Westwind hebt, Ostwind senkt den Wasserstand; die Differenz kann nach Quelle 0,7 m erreichen. Bei Weststurm setzt Strom südwärts über die Einfahrt. Als äußere Reede nennt die NGA 26 bis 40 m außerhalb der Sperrflächen. Kabel, Pflichtlotsung und das örtliche Verkehrstrennungssystem gehören zum Quellenstand Juli 2025 und sind vor der Ansteuerung amtlich zu bestätigen. [@src-nga-pub131-2025, Abschn. 6.11, S. 109–111]
+Oran liegt östlich Mers el-Kébirs hinter Wellenbrechern. Die NGA unterscheidet sieben Becken; der Vieux Port dient Hafenfahrzeugen und Freizeitbooten. Westwind hebt, Ostwind senkt den Wasserstand; die Differenz kann nach Quelle 0,7 m erreichen. Bei Weststurm setzt Strom südwärts über die Einfahrt. Als äußere Reede nennt die NGA 26 bis 40 m außerhalb der Sperrflächen. Kabel, Pflichtlotsung und das örtliche Verkehrstrennungssystem gehören zum Quellenstand Juli 2025 und sind vor der Ansteuerung amtlich zu bestätigen.
