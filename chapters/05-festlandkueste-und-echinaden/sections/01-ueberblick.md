@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Acheloos-Mündung und Echinaden.
 
 ## Kurzbeschreibung
 
-Acheloos-Mündung und Echinaden nach der Originalquelle und den genannten Ergänzungsquellen.
+Acheloos-Mündung und Echinaden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-An der Acheloos-Mündung liegt eine Barre mit nur 0,6 m im Quellenstand, die bei Südwestwind bricht. Fast überspülte Sandbänke begrenzen die schmalen Flussarme. Die Echinaden liegen westlich und nordwestlich dieses Schwemmlandufers. Vromonas bildet den äußeren, oben flachen Inselkörper der südlichen Gruppe, Makri besitzt einen auffälligen Kegelgipfel. Die NGA beschreibt die dazwischenliegenden Hauptpassagen als tief. In der nördlichen Dhragonera-Gruppe gibt es dagegen zahlreiche Inseln und Überwasserfelsen. [@src-nga-pub132-2020-stand2024, Abschn. 8.11–8.12, S. 136]
+An der Acheloos-Mündung liegt eine Barre mit nur 0,6 m im Quellenstand, die bei Südwestwind bricht. Fast überspülte Sandbänke begrenzen die schmalen Flussarme. Die Echinaden liegen westlich und nordwestlich dieses Schwemmlandufers. Vromonas bildet den äußeren, oben flachen Inselkörper der südlichen Gruppe, Makri besitzt einen auffälligen Kegelgipfel. Die NGA beschreibt die dazwischenliegenden Hauptpassagen als tief. In der nördlichen Dhragonera-Gruppe gibt es dagegen zahlreiche Inseln und Überwasserfelsen.

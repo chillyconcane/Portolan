@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inselform und Buchten.
 
 ## Kurzbeschreibung
 
-Inselform und Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Inselform und Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Meganisi ist durch eine schmale, tiefe Durchfahrt von Lefkas getrennt. Im Südwesten zieht eine lange schmale Halbinsel bis zum Kap Kefali. Die von ihr eingefasste große Einbuchtung ist tief und von hohen Kliffs begleitet. Im Norden gliedern mehrere Einschnitte die Küste; die NGA nennt Spilia und Vathi als Schutzräume für kleine Fahrzeuge mit Ortskenntnis. Eine pauschale Aussage über freie Plätze oder Kaiausstattung enthält sie nicht. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135]
+Meganisi ist durch eine schmale, tiefe Durchfahrt von Lefkas getrennt. Im Südwesten zieht eine lange schmale Halbinsel bis zum Kap Kefali. Die von ihr eingefasste große Einbuchtung ist tief und von hohen Kliffs begleitet. Im Norden gliedern mehrere Einschnitte die Küste; die NGA nennt Spilia und Vathi als Schutzräume für kleine Fahrzeuge mit Ortskenntnis. Eine pauschale Aussage über freie Plätze oder Kaiausstattung enthält sie nicht.

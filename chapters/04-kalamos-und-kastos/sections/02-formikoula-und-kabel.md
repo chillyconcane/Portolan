@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Formikoula und Kabel.
 
 ## Kurzbeschreibung
 
-Formikoula und Kabel nach der Originalquelle und den genannten Ergänzungsquellen.
+Formikoula und Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Südwestlich von Kalamos liegt die niedrige, oben flache Insel Formikoula. Aus dem Wasser ragende Felsen säumen sie; ein flaches Untiefenfeld reicht bis etwa 0,8 sm nordnordwestlich und nordwestlich davon. In der direkten Anfahrt aus dem Golf von Patras bilden Insel und Untiefen ein wichtiges Hindernis. Kabel verlaufen zwischen Festland und Kalamos sowie zwischen Kalamos und Kastos; in deren Nähe ist Ankern nach der NGA ausgeschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 8.13, S. 136–137]
+Südwestlich von Kalamos liegt die niedrige, oben flache Insel Formikoula. Aus dem Wasser ragende Felsen säumen sie; ein flaches Untiefenfeld reicht bis etwa 0,8 sm nordnordwestlich und nordwestlich davon. In der direkten Anfahrt aus dem Golf von Patras bilden Insel und Untiefen ein wichtiges Hindernis. Kabel verlaufen zwischen Festland und Kalamos sowie zwischen Kalamos und Kastos; in deren Nähe ist Ankern nach der NGA ausgeschlossen.
