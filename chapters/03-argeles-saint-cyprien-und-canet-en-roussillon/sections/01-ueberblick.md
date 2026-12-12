@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Übergang zur niedrigen Sandküste.
 
 ## Kurzbeschreibung
 
-Übergang zur niedrigen Sandküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Übergang zur niedrigen Sandküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nördlich Collioures endet die Felsküste; bis Leucate überwiegen Sand beziehungsweise Sand mit Schlamm. Die NGA nennt Fischerei- und Yachthäfen bei Argelès-Massane, Saint-Cyprien und Canet. Aus ihrer bloßen Aufzählung lassen sich keine modernen Einfahrts- oder Tiefgangswerte ableiten. Bei Ostwind tritt häufig Nebel auf; für schlechtes Wetter rät die Quelle zu Wassertiefen über 25 m. Kirchtürme, Resortbauten und der Turm bei Canet gliedern die sonst niedrige Küste. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]
+Nördlich Collioures endet die Felsküste; bis Leucate überwiegen Sand beziehungsweise Sand mit Schlamm. Die NGA nennt Fischerei- und Yachthäfen bei Argelès-Massane, Saint-Cyprien und Canet. Aus ihrer bloßen Aufzählung lassen sich keine modernen Einfahrts- oder Tiefgangswerte ableiten. Bei Ostwind tritt häufig Nebel auf; für schlechtes Wetter rät die Quelle zu Wassertiefen über 25 m. Kirchtürme, Resortbauten und der Turm bei Canet gliedern die sonst niedrige Küste.

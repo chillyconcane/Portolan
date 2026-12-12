@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Béar und Port-Vendres.
 
 ## Kurzbeschreibung
 
-Béar und Port-Vendres nach der Originalquelle und den genannten Ergänzungsquellen.
+Béar und Port-Vendres.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Béar endet in einer schwarzen senkrechten Felswand. Feuer, Signalstation und Fort bilden auffällige Merkmale. Die NGA nennt zahlreiche Wracks und ein weitreichendes Kabelgebiet mit Anker- und Schleppfischereiverbot. Port-Vendres liegt westnordwestlich in einem natürlichen, gegen See und Dünung geschützten Hafen mit Handel, Fischerei und Freizeitbooten. Starker Nordwestwind kann durch eine Lücke im nahen Gebirge hindurchfegen. Nach längerem Nordwind erreicht der südostsetzende Küstenstrom vor dem Hafen laut Quelle bis 5 kn. [@src-nga-pub131-2025, Abschn. 9.4–9.5, S. 155–156]
+Cap Béar endet in einer schwarzen senkrechten Felswand. Feuer, Signalstation und Fort bilden auffällige Merkmale. Die NGA nennt zahlreiche Wracks und ein weitreichendes Kabelgebiet mit Anker- und Schleppfischereiverbot. Port-Vendres liegt westnordwestlich in einem natürlichen, gegen See und Dünung geschützten Hafen mit Handel, Fischerei und Freizeitbooten. Starker Nordwestwind kann durch eine Lücke im nahen Gebirge hindurchfegen. Nach längerem Nordwind erreicht der südostsetzende Küstenstrom vor dem Hafen laut Quelle bis 5 kn.

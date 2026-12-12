@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Canet: Hindernis- und Wrackflächen.
 
 ## Kurzbeschreibung
 
-Canet: Hindernis- und Wrackflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Canet: Hindernis- und Wrackflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nordöstlich Canets beschreibt die NGA eine rechteckige Unterwasserhindernisfläche. Südöstlich der Hafenzufahrt liegt ein durch Leuchttonnen markiertes, beschränktes Wrackgebiet, das teilweise in eine weitere Verbotsfläche übergeht. Die flach aussehende Sandküste erlaubt deshalb keine beliebige Annäherung außerhalb der Hafenfahrwasser. Die Lage der aktuellen Grenzen ist anhand der amtlichen Karte zu bestimmen. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]
+Nordöstlich Canets beschreibt die NGA eine rechteckige Unterwasserhindernisfläche. Südöstlich der Hafenzufahrt liegt ein durch Leuchttonnen markiertes, beschränktes Wrackgebiet, das teilweise in eine weitere Verbotsfläche übergeht. Die flach aussehende Sandküste erlaubt deshalb keine beliebige Annäherung außerhalb der Hafenfahrwasser. Die Lage der aktuellen Grenzen ist anhand der amtlichen Karte zu bestimmen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cerbère und die Felsküste.
 
 ## Kurzbeschreibung
 
-Cerbère und die Felsküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Cerbère und die Felsküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Cerbère bildet ein steiles, dreieckig erscheinendes Ende der Albères. Die gleichnamige Bucht schützt kleine ortskundige Fahrzeuge gegen Süd über West bis Nord. Die schmale Passage zwischen den Felsen vor Cap Canadell und dem Kap ist nicht sicher. Terrambou weiter nördlich ist als Ankerplatz ungeeignet. Hohe, raue und felsengesäumte Küste begleitet den Weg bis Banyuls. [@src-nga-pub131-2025, Abschn. 9.2, S. 154–155]
+Cap Cerbère bildet ein steiles, dreieckig erscheinendes Ende der Albères. Die gleichnamige Bucht schützt kleine ortskundige Fahrzeuge gegen Süd über West bis Nord. Die schmale Passage zwischen den Felsen vor Cap Canadell und dem Kap ist nicht sicher. Terrambou weiter nördlich ist als Ankerplatz ungeeignet. Hohe, raue und felsengesäumte Küste begleitet den Weg bis Banyuls.

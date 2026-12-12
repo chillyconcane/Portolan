@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wetter und Quellenumfang.
 
 ## Kurzbeschreibung
 
-Wetter und Quellenumfang nach der Originalquelle und den genannten Ergänzungsquellen.
+Wetter und Quellenumfang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golfe du Lion ist für plötzliche Wetterwechsel und lang anhaltenden Mistral bekannt. Die NGA beschreibt für die niedrige Küste häufigen Ostwindnebel und empfiehlt bei schlechtem Wetter große Tiefen statt enger Küstenfahrt. Die aufgeführten Häfen sind jeweils eigenständig anzusteuern; eine zusammenhängende Küstenlinie ist keine Fahrwasserbeschreibung. Aktuelle Einfahrtspeilungen und Gastbelegung bleiben außerhalb des von dieser NGA-Fundstelle belegten Umfangs. [@src-nga-pub131-2025, Abschn. 9.1, 9.6, S. 154, 156]
+Der Golfe du Lion ist für plötzliche Wetterwechsel und lang anhaltenden Mistral bekannt. Die NGA beschreibt für die niedrige Küste häufigen Ostwindnebel und empfiehlt bei schlechtem Wetter große Tiefen statt enger Küstenfahrt. Die aufgeführten Häfen sind jeweils eigenständig anzusteuern; eine zusammenhängende Küstenlinie ist keine Fahrwasserbeschreibung. Aktuelle Einfahrtspeilungen und Gastbelegung bleiben außerhalb des von dieser NGA-Fundstelle belegten Umfangs.
