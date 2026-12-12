@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Region Toscana ordnet Marina di Carrara zusammen mit La Spezia der Autorità di Sistema Portuale del Mar Ligure Orientale zu. Damit sind die für Tiefen, Liegeplatzzuweisung und bauliche Veränderungen zuständigen Hafeninformationen von denen anderer toskanischer Häfen zu unterscheiden. Die regionale Übersicht enthält keine zusätzliche aktuelle Tiefenfreigabe. Recherche: 04.12.2026. [@src-regione-toscana-porti]
+Die Region Toscana ordnet Marina di Carrara zusammen mit La Spezia der Autorità di Sistema Portuale del Mar Ligure Orientale zu. Damit sind die für Tiefen, Liegeplatzzuweisung und bauliche Veränderungen zuständigen Hafeninformationen von denen anderer toskanischer Häfen zu unterscheiden. Die regionale Übersicht enthält keine zusätzliche aktuelle Tiefenfreigabe. Recherche: 04.12.2026.
