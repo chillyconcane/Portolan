@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Stylida: altes Fahrwasser und Quelle.
 
 ## Kurzbeschreibung
 
-Stylida: altes Fahrwasser und Quelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Stylida: altes Fahrwasser und Quelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Stylida liegt am Kopf einer flachen nördlichen Bucht. Die NGA beschreibt ein 45 m breites, nordwestlich führendes Fahrwasser mit 4,6 m Baggertiefe und Richtlinie 315° rechtweisend. Der quadratische Pier besitzt im Quellenstand 6 m. Ein Erzterminal liegt weiter südwestlich. Quer durch den Golf zieht eine Leitung von Chliomili mit Ankerverbot in ihrer Nähe. Diese ältere Fahrwasserbeschreibung ist keine Bestätigung der aktuellen Passierbarkeit. [@src-nga-pub132-2020-stand2024, Abschn. 15.25, S. 242]
+Stylida liegt am Kopf einer flachen nördlichen Bucht. Die NGA beschreibt ein 45 m breites, nordwestlich führendes Fahrwasser mit 4,6 m Baggertiefe und Richtlinie 315° rechtweisend. Der quadratische Pier besitzt im Quellenstand 6 m. Ein Erzterminal liegt weiter südwestlich. Quer durch den Golf zieht eine Leitung von Chliomili mit Ankerverbot in ihrer Nähe. Diese ältere Fahrwasserbeschreibung ist keine Bestätigung der aktuellen Passierbarkeit.

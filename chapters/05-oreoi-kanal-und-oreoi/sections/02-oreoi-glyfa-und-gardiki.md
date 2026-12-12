@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Oreoi, Glyfa und Gardiki.
 
 ## Kurzbeschreibung
 
-Oreoi, Glyfa und Gardiki nach der Originalquelle und den genannten Ergänzungsquellen.
+Oreoi, Glyfa und Gardiki.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht Oreoi liegt östlich Nisiotissa. Zwei Inselchen stehen an ihrer Südseite auf einer felsigen Bank; vor dem kleinen Fischereihafen nennt die NGA 29–31 m Sand. Glyfa am gegenüberliegenden Ufer bietet 26 m nahe dem Buchtenkopf; Gardiki weiter westlich 26–33 m in etwa 0,5 sm Abstand vom Kopf. Die äußeren Tiefen und der kleine innere Hafenraum bleiben jeweils getrennte Liegeräume. [@src-nga-pub132-2020-stand2024, Abschn. 15.26, S. 242]
+Die Bucht Oreoi liegt östlich Nisiotissa. Zwei Inselchen stehen an ihrer Südseite auf einer felsigen Bank; vor dem kleinen Fischereihafen nennt die NGA 29–31 m Sand. Glyfa am gegenüberliegenden Ufer bietet 26 m nahe dem Buchtenkopf; Gardiki weiter westlich 26–33 m in etwa 0,5 sm Abstand vom Kopf. Die äußeren Tiefen und der kleine innere Hafenraum bleiben jeweils getrennte Liegeräume.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Oreoi-Kanal.
 
 ## Kurzbeschreibung
 
-Oreoi-Kanal nach der Originalquelle und den genannten Ergänzungsquellen.
+Oreoi-Kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Oreoi-Kanal trennt Nordwest-Euböa vom Festland und verbindet die inneren Golfräume mit Trikeri und der Ägäis. Die NGA nennt mindestens 1,5 sm Breite und bis 1,5 kn Gezeitenstrom bei Springzeit. Die niedrigen Küstenstreifen sind von bewaldeten Bergen hinterfangen. Vor Oreoi liegt das gefährliche Riff Ifalos Oreon; östlich im Kanalausgang steht Argyronisos mit weiteren Felsen, zu dem die Quelle mindestens 0,5 sm südlichen Abstand empfiehlt. [@src-nga-pub132-2020-stand2024, Abschn. 15.26–15.27, S. 242]
+Der Oreoi-Kanal trennt Nordwest-Euböa vom Festland und verbindet die inneren Golfräume mit Trikeri und der Ägäis. Die NGA nennt mindestens 1,5 sm Breite und bis 1,5 kn Gezeitenstrom bei Springzeit. Die niedrigen Küstenstreifen sind von bewaldeten Bergen hinterfangen. Vor Oreoi liegt das gefährliche Riff Ifalos Oreon; östlich im Kanalausgang steht Argyronisos mit weiteren Felsen, zu dem die Quelle mindestens 0,5 sm südlichen Abstand empfiehlt.
