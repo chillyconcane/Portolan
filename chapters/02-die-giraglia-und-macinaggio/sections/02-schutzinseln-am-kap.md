@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schutzinseln am Kap.
 
 ## Kurzbeschreibung
 
-Schutzinseln am Kap nach der Originalquelle und den genannten Ergänzungsquellen.
+Schutzinseln am Kap.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Giraglia, Capense und die Finocchiarola-Inseln gehören zur Réserve naturelle des îles du Cap Corse. Nach der amtlichen DREAL-Information ist Ankern innerhalb von 10 m vor Giraglia und Capense sowie im gesamten an die Finocchiarola-Inseln angrenzenden marinen Reservatsbereich untersagt. Die Grenzen des Schutzgebiets sind dem amtlichen Plan zu entnehmen; Schutzregeln sind von den hydrographisch möglichen Reedeplätzen bei Sainte-Marie zu unterscheiden. Stand der Recherche: 04.12.2026. [@src-dreal-cap-corse]
+Giraglia, Capense und die Finocchiarola-Inseln gehören zur Réserve naturelle des îles du Cap Corse. Nach der amtlichen DREAL-Information ist Ankern innerhalb von 10 m vor Giraglia und Capense sowie im gesamten an die Finocchiarola-Inseln angrenzenden marinen Reservatsbereich untersagt. Die Grenzen des Schutzgebiets sind dem amtlichen Plan zu entnehmen; Schutzregeln sind von den hydrographisch möglichen Reedeplätzen bei Sainte-Marie zu unterscheiden. Stand der Recherche: 04.12.2026.
