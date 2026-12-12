@@ -1,0 +1,183 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-blanes
+  name: "Blanes"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.6756
+    lon: 2.7932
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tossa-de-mar
+  name: "Tossa de Mar"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-lloret-und-tossa
+  position:
+    lat: 41.7198
+    lon: 2.9312
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tordera
+  name: "Tordera"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.7014
+    lon: 2.7183
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-lloret
+  name: "Lloret"
+  kind: "Ort"
+  sections:
+  - sec-01-02-lloret-und-tossa
+  position:
+    lat: 41.6974
+    lon: 2.8392
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sant-feliu-de-guixols
+  name: "Sant Feliu de Guíxols"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.7839
+    lon: 3.0283
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-palamos
+  name: "Palamós"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-palamos
+  position:
+    lat: 41.8495
+    lon: 3.1279
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sant-pol
+  name: "Sant Pol"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.9296
+    lon: 3.0360
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-begur
+  name: "Cap de Begur"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.9504
+    lon: 3.2335
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-l-estartit
+  name: "L'Estartit"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-lestartit-und-die-medes
+  position:
+    lat: 42.0512
+    lon: 3.1991
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golf-von-roses
+  name: "Golf von Roses"
+  kind: "Golf"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-roses-hafen-und-reede
+- id: pl-montgri-kueste
+  name: "Montgrí-Küste"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-cadaques
+  name: "Cadaqués"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.2893
+    lon: 3.2752
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-creus
+  name: "Cap de Creus"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.3215
+    lon: 3.2386
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-portbou
+  name: "Portbou"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-selva-llanca-colera-und-portbou
+- id: pl-selva
+  name: "Selva"
+  kind: "Ort"
+  sections:
+  - sec-05-02-selva-llanca-colera-und-portbou
+  position:
+    lat: 41.8547
+    lon: 2.6267
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-llanca
+  name: "Llançà"
+  kind: "Ort"
+  sections:
+  - sec-05-02-selva-llanca-colera-und-portbou
+  position:
+    lat: 42.3617
+    lon: 3.1512
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-colera
+  name: "Colera"
+  kind: "Ort"
+  sections:
+  - sec-05-02-selva-llanca-colera-und-portbou
