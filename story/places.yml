@@ -1,0 +1,117 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-bastia
+  name: "Bastia"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.6975
+    lon: 9.4498
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-campoloro
+  name: "Campoloro"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.3353
+    lon: 9.4940
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-solenzara
+  name: "Solenzara"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.8563
+    lon: 9.3986
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pinarellu
+  name: "Pinarellu"
+  kind: "Ort"
+  sections:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  position:
+    lat: 41.6830
+    lon: 9.3745
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-ciprianu
+  name: "San Ciprianu"
+  kind: "Ort"
+  sections:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  position:
+    lat: 42.3010
+    lon: 9.3109
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-vecchio
+  name: "Porto-Vecchio"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.5911
+    lon: 9.2794
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cerbicale-inseln
+  name: "Cerbicale-Inseln"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-rondinara
+  name: "Rondinara"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-rondinara-und-santa-manza
+  position:
+    lat: 41.4723
+    lon: 9.2724
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-santa-manza
+  name: "Santa Manza"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-rondinara-und-santa-manza
+  position:
+    lat: 41.4037
+    lon: 9.1999
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-toro
+  name: "Toro"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.5094
+    lon: 9.3819
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
