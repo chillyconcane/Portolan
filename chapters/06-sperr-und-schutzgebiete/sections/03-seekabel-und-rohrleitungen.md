@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seekabel und Rohrleitungen.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,10 @@ Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
 - In der Straße von Bonifacio liegen mehrere Seekabel, teils Starkstrom; in ihrer Nähe ist Ankern und Fischen verboten.
 - Im Golfo Spurlatta südlich von Olbia besteht wegen Kabeln ein Anker- und Fischverbot.
 - Bei La Maddalena sind am Westufer des Stagno Torto Seekabel angelandet.
-
-(Stand 2011.)

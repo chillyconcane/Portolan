@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-revier-sardinien-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-maestrale
+  art: fakt
+  schweregrad: mittel
+  befund: Wie viele Tage im Sommer Mistral weht, war für Sardinien nicht zu ermitteln;
+    die oft genannte Zahl von rund 110 Tagen im Jahr gilt für Marseille, nicht für
+    die Insel (ilmeteo.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-04-von-korsika-nach-sardinien
+  art: fakt
+  schweregrad: mittel
+  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
+    besondere Regel für Yachtcrews war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-05-nationalpark-la-maddalena
+  art: fakt
+  schweregrad: mittel
+  befund: Die Gebühren für 2026 waren nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-01-schutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Wie das Hauptverfahren ausging, war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-04-fischerei
+  art: fakt
+  schweregrad: mittel
+  befund: Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
