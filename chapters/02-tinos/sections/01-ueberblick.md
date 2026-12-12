@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tinos und südliche Reeden.
 
 ## Kurzbeschreibung
 
-Tinos und südliche Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Tinos und südliche Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tinos-Stadt besitzt einen Hafen hinter zwei Wellenbrechern; die NGA nennt 5–10 m am damaligen Hauptliegeplatz. Vom Ankern unmittelbar außerhalb rät sie ab, außer im Notfall auf 30–35 m. Agios Nikolaos südöstlich bietet 10–15 m festen Sand, doch schwere Nordwindböen bleiben möglich. Stavros westlich hat 18–36 m, schlechten Halt und heftige Nordböen. Der Schutz der Insel vor direktem Nordseegang beseitigt die Fallböengefahr nicht. [@src-nga-pub132-2020-stand2024, Abschn. 14.33–14.34, S. 230]
+Tinos-Stadt besitzt einen Hafen hinter zwei Wellenbrechern; die NGA nennt 5–10 m am damaligen Hauptliegeplatz. Vom Ankern unmittelbar außerhalb rät sie ab, außer im Notfall auf 30–35 m. Agios Nikolaos südöstlich bietet 10–15 m festen Sand, doch schwere Nordwindböen bleiben möglich. Stavros westlich hat 18–36 m, schlechten Halt und heftige Nordböen. Der Schutz der Insel vor direktem Nordseegang beseitigt die Fallböengefahr nicht.

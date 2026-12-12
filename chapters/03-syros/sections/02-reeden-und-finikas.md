@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reeden und Finikas.
 
 ## Kurzbeschreibung
 
-Reeden und Finikas nach der Originalquelle und den genannten Ergänzungsquellen.
+Reeden und Finikas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die unmittelbare Außenreede bezeichnet die NGA wegen Bewuchs und schlechten Halts als wenig geeignet. Südlich Didimi findet sich sommerlich Schutz gegen Nord auf 20 m; südwestlich davon nennt die Vorlage bei Nordost 22–33 m groben Sand und Muscheln mit Bewuchsflecken. Ankerverbotsflächen und Kabelkorridore bleiben ausgenommen. Finikas im Südwesten besitzt einen kleinen Yachthafen und ortskundig nutzbaren Ankerraum; Inselchen stehen in seiner westlichen und südöstlichen Anfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 14.28–14.29, S. 228–229]
+Die unmittelbare Außenreede bezeichnet die NGA wegen Bewuchs und schlechten Halts als wenig geeignet. Südlich Didimi findet sich sommerlich Schutz gegen Nord auf 20 m; südwestlich davon nennt die NGA-Unterlagen bei Nordost 22–33 m groben Sand und Muscheln mit Bewuchsflecken. Ankerverbotsflächen und Kabelkorridore bleiben ausgenommen. Finikas im Südwesten besitzt einen kleinen Yachthafen und ortskundig nutzbaren Ankerraum; Inselchen stehen in seiner westlichen und südöstlichen Anfahrt.

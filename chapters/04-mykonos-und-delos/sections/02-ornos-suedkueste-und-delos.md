@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ornos, Südküste und Delos.
 
 ## Kurzbeschreibung
 
-Ornos, Südküste und Delos nach der Originalquelle und den genannten Ergänzungsquellen.
+Ornos, Südküste und Delos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ornos bietet nahe dem Kopf 6–12 m mit gutem Halt; über den niedrigen Isthmus nach Korfos bläst Nordwind jedoch kräftig. Agia Anna an der Südküste hat 16–18 m festen Sand. Delos und Rinia westlich besitzen einen durch Inselchen geteilten Kanal mit starkem Nordwindstrom; sein westlicher enger Weg hat 7–9 m. Die NGA dokumentiert eine Erlaubnispflicht für Annäherung innerhalb 0,2 sm an Delos und für das Anlanden. Die antike Uferanlage ist kein allgemeiner Yachtliegeplatz. [@src-nga-pub132-2020-stand2024, Abschn. 14.30–14.32, S. 229–230]
+Ornos bietet nahe dem Kopf 6–12 m mit gutem Halt; über den niedrigen Isthmus nach Korfos bläst Nordwind jedoch kräftig. Agia Anna an der Südküste hat 16–18 m festen Sand. Delos und Rinia westlich besitzen einen durch Inselchen geteilten Kanal mit starkem Nordwindstrom; sein westlicher enger Weg hat 7–9 m. Die NGA dokumentiert eine Erlaubnispflicht für Annäherung innerhalb 0,2 sm an Delos und für das Anlanden. Die antike Uferanlage ist kein allgemeiner Yachtliegeplatz.
