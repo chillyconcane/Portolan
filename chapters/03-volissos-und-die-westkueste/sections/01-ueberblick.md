@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Volissos und Nordwestküste.
 
 ## Kurzbeschreibung
 
-Volissos und Nordwestküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Volissos und Nordwestküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ormos Volissos, ein kleiner, flacher Hafen, liegt 10 sm nördlich von Ormos Mesta. Ein Wellenbrecher schützt ihn; genutzt wird er von Kleinfahrzeugen und Fischern. Der Ort mit einer auffälligen Burg steht 1 sm nördlich des Hafens auf einem Hügel. Ankern kann man etwa 0,5 sm südlich der Burg; eine Tiefe nennt die NGA nicht. [@src-nga-pub132-2020-stand2024, Abschn. 19.11, S. 282]
+Ormos Volissos, ein kleiner, flacher Hafen, liegt 10 sm nördlich von Ormos Mesta. Ein Wellenbrecher schützt ihn; genutzt wird er von Kleinfahrzeugen und Fischern. Der Ort mit einer auffälligen Burg steht 1 sm nördlich des Hafens auf einem Hügel. Ankern kann man etwa 0,5 sm südlich der Burg; eine Tiefe nennt die NGA nicht.
 
-Die Feuerliste in der Ausgabe 2025 führt für den Hafen drei Molenfeuer: Außenmole Fl.R. 3s (seit 2023 vorübergehend gelöscht), Innenmole Fl.R. 1.5s, Ostmole Fl.G. 3s. [@src-nga-pub113-2025, Nr. 19911–19912, S. 311]
+Die Feuerliste in der Ausgabe 2025 führt für den Hafen drei Molenfeuer: Außenmole Fl.R. 3s (seit 2023 vorübergehend gelöscht), Innenmole Fl.R. 1.5s, Ostmole Fl.G. 3s.
 
-Akra Melanios, die Nordwestspitze von Chios, ist von einer Küstenbank gesäumt und trägt einen runden Turm. Bei Südoststurm fallen von den Hügeln östlich der Spitze schwere Böen ein. [@src-nga-pub132-2020-stand2024, Abschn. 19.11, S. 282]
+Akra Melanios, die Nordwestspitze von Chios, ist von einer Küstenbank gesäumt und trägt einen runden Turm. Bei Südoststurm fallen von den Hügeln östlich der Spitze schwere Böen ein.
 
-Akra Anapomera, die Nordspitze der Insel, bildet das Ende eines Ausläufers, der vom Gipfel nach Norden zieht. 1 sm östlich davon liegt 0,4 sm vor der Küste das kleine felsige Inselchen Gertis mit einem Feuer; die Feuerliste (Ausgabe 2025) schreibt es „Gevtis“ und gibt Fl.(3)W. 12s, 33 m Feuerhöhe, 11 sm an. [@src-nga-pub132-2020-stand2024, Abschn. 19.11, S. 282; @src-nga-pub113-2025, Nr. 19908, S. 311]
+Akra Anapomera, die Nordspitze der Insel, bildet das Ende eines Ausläufers, der vom Gipfel nach Norden zieht. 1 sm östlich davon liegt 0,4 sm vor der Küste das kleine felsige Inselchen Gertis mit einem Feuer; die Feuerliste (Ausgabe 2025) schreibt es „Gevtis“ und gibt Fl.(3)W. 12s, 33 m Feuerhöhe, 11 sm an.
 
-Der gebirgige Norden von Chios bildet das Natura-2000-Gebiet GR4130003, rund 32.600 ha Land, dessen Datenbogen vor allem die Brutvögel hervorhebt; mit dem Küstenmeer und Oinousses gehört er außerdem zu GR4130001. Als Gefährdung nennt er den Vogelfang mit Leimruten, der hier eine alte Gewohnheit ist. [@src-web-filotis-gr4130003; @src-web-filotis-gr4130001]
+Der gebirgige Norden von Chios bildet das Natura-2000-Gebiet GR4130003, rund 32.600 ha Land, dessen Datenbogen vor allem die Brutvögel hervorhebt; mit dem Küstenmeer und Oinousses gehört er außerdem zu GR4130001. Als Gefährdung nennt er den Vogelfang mit Leimruten, der hier eine alte Gewohnheit ist.

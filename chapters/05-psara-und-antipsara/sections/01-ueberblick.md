@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Psara und seine Reede.
 
 ## Kurzbeschreibung
 
-Psara und seine Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Psara und seine Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Psara ist eine kleine Insel; ihr Gipfel von 531 m steht nahe dem Nordende. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283]
+Psara ist eine kleine Insel; ihr Gipfel von 531 m steht nahe dem Nordende.
 
-Akra Ayios Yeoryios, die Südostspitze, ist von einer Flachbank gesäumt. Auf der Spitze steht ein Feuer auf einem auffälligen Bauwerk, das die NGA mit 9 m angibt. Die Feuerliste in der Ausgabe 2025 nennt einen runden Turm mit Wohnhaus von 47 Fuß, rund 14 m, und Fl.W. 10s, 78 m Feuerhöhe, 18 sm. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283; @src-nga-pub113-2025, Nr. 19900, S. 311]
+Akra Ayios Yeoryios, die Südostspitze, ist von einer Flachbank gesäumt. Auf der Spitze steht ein Feuer auf einem auffälligen Bauwerk, das die NGA mit 9 m angibt. Die Feuerliste in der Ausgabe 2025 nennt einen runden Turm mit Wohnhaus von 47 Fuß, rund 14 m, und Fl.W. 10s, 78 m Feuerhöhe, 18 sm.
 
-Akra Trifilli, das Südende einer schmalen Halbinsel, liegt 2,2 sm westlich von Akra Ayios Yeoryios. Östlich der Halbinsel öffnet sich die Bucht Limin Psaran, an deren Kopf der Ort Psara steht. Vor dem Ort liegt ein Kleinfahrzeughafen, von zwei Molen geschützt. Dicht westlich der Hafeneinfahrt steht eine auffällige Kirche, auf der Halbinsel nördlich von Akra Trifilli mehrere Windmühlen. Die Feuerliste (Ausgabe 2025) führt am Kopf der Ostmole Fl.R. 1.5s und an der Innenmole Fl.R. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283; @src-nga-pub113-2025, Nr. 19904–19905, S. 311]
+Akra Trifilli, das Südende einer schmalen Halbinsel, liegt 2,2 sm westlich von Akra Ayios Yeoryios. Östlich der Halbinsel öffnet sich die Bucht Limin Psaran, an deren Kopf der Ort Psara steht. Vor dem Ort liegt ein Kleinfahrzeughafen, von zwei Molen geschützt. Dicht westlich der Hafeneinfahrt steht eine auffällige Kirche, auf der Halbinsel nördlich von Akra Trifilli mehrere Windmühlen. Die Feuerliste (Ausgabe 2025) führt am Kopf der Ostmole Fl.R. 1.5s und an der Innenmole Fl.R. 3s.
 
-Im Sommer gilt der Ankerplatz in Limin Psaran als sicher. Kleine Fahrzeuge mit Ortskenntnis ankern auf 14 m mit gutem Halt etwa 0,3 sm ostsüdöstlich des kleinen Hafens, größere auf 22 m etwa 0,5 sm südöstlich. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283]
+Im Sommer gilt der Ankerplatz in Limin Psaran als sicher. Kleine Fahrzeuge mit Ortskenntnis ankern auf 14 m mit gutem Halt etwa 0,3 sm ostsüdöstlich des kleinen Hafens, größere auf 22 m etwa 0,5 sm südöstlich.
 
-Nördlich von Psara kann der Strom sehr kräftig setzen; die NGA rät, diese Seite der Insel weiträumig zu runden. An der Ostküste setzt er meist nach Norden, an der Westküste nach Süden. Beides kann sich umkehren, an der Westküste läuft er sogar häufig nach Norden. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283]
+Nördlich von Psara kann der Strom sehr kräftig setzen; die NGA rät, diese Seite der Insel weiträumig zu runden. An der Ostküste setzt er meist nach Norden, an der Westküste nach Süden. Beides kann sich umkehren, an der Westküste läuft er sogar häufig nach Norden.
 
-Die Hellenische Küstenwache unterhält auf Psara eine eigene Dienststelle. [@src-web-hcg-limenikes-arxes]
+Die Hellenische Küstenwache unterhält auf Psara eine eigene Dienststelle.
