@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Äußere Reede und Algar de l’Almadrava.
 
 ## Kurzbeschreibung
 
-Äußere Reede und Algar de l’Almadrava nach der Originalquelle und den genannten Ergänzungsquellen.
+Äußere Reede und Algar de l’Almadrava.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Für größere Fahrzeuge nennt die NGA 12 bis 18 m auf der Reede beziehungsweise 26 m nordöstlich der Nordmole. Eine Leitung zieht von der Nordwestseite des Hafens hinaus. Nordwestlich liegt der ausgedehnte unreine Grund Algar de la Almadraba in 25 bis 36 m. Auflandiger Wind hebt darüber schwere See. Das Küstenmeer zwischen Dénia und Oliva ist deshalb nicht allein anhand der relativ großen Tiefenzahlen zu beurteilen. [@src-nga-pub131-2025, Abschn. 3.12, S. 54]
+Für größere Fahrzeuge nennt die NGA 12 bis 18 m auf der Reede beziehungsweise 26 m nordöstlich der Nordmole. Eine Leitung zieht von der Nordwestseite des Hafens hinaus. Nordwestlich liegt der ausgedehnte unreine Grund Algar de la Almadraba in 25 bis 36 m. Auflandiger Wind hebt darüber schwere See. Das Küstenmeer zwischen Dénia und Oliva ist deshalb nicht allein anhand der relativ großen Tiefenzahlen zu beurteilen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Calp und Ifac.
 
 ## Kurzbeschreibung
 
-Calp und Ifac nach der Originalquelle und den genannten Ergänzungsquellen.
+Calp und Ifac.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ifac bildet eine hochklippige rötliche Halbinsel, die wegen des niedrigen Hinterlands aus Südwest und Nordost wie eine Insel erscheint. Der Hafen liegt nordwestlich davon. Die NGA nennt in der Bucht nur bei gutem Wetter 12 m über Sand und Seegras; bei West oder Südwest 26 m vor der nördlichen Playa de la Fossa. Gefährliches Wrack, Aquakultur und künstliche Riffe sind bei der Platzwahl auszusparen. Der markante Fels schafft keinen Schutz gegen jede Windrichtung. [@src-nga-pub131-2025, Abschn. 3.10–3.11, S. 53]
+Ifac bildet eine hochklippige rötliche Halbinsel, die wegen des niedrigen Hinterlands aus Südwest und Nordost wie eine Insel erscheint. Der Hafen liegt nordwestlich davon. Die NGA nennt in der Bucht nur bei gutem Wetter 12 m über Sand und Seegras; bei West oder Südwest 26 m vor der nördlichen Playa de la Fossa. Gefährliches Wrack, Aquakultur und künstliche Riffe sind bei der Platzwahl auszusparen. Der markante Fels schafft keinen Schutz gegen jede Windrichtung.

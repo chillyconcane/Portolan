@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Moraira und Cap de la Nau.
 
 ## Kurzbeschreibung
 
-Moraira und Cap de la Nau nach der Originalquelle und den genannten Ergänzungsquellen.
+Moraira und Cap de la Nau.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Moraira liegt zwischen Cap Blanc und Cap Moraira. Die NGA beschreibt örtlichen Schutz vor West, Nord und Ost und 16 m über Sand oder Schlamm. Nordöstlich steigt Monte Isabela auf. Cap de la Nau fällt relativ steil ab; an seinem Fuß liegen Fels und Höhle. Die schmale Passage zwischen Illa del Descobridor und Festland ist unbrauchbar. Weiter nördlich liegen das felsige Cap Negre, Portitxol und Cap de Sant Martí. [@src-nga-pub131-2025, Abschn. 3.11, S. 53]
+Moraira liegt zwischen Cap Blanc und Cap Moraira. Die NGA beschreibt örtlichen Schutz vor West, Nord und Ost und 16 m über Sand oder Schlamm. Nordöstlich steigt Monte Isabela auf. Cap de la Nau fällt relativ steil ab; an seinem Fuß liegen Fels und Höhle. Die schmale Passage zwischen Illa del Descobridor und Festland ist unbrauchbar. Weiter nördlich liegen das felsige Cap Negre, Portitxol und Cap de Sant Martí.

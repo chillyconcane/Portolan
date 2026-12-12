@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Xàbia und Sant Antoni.
 
 ## Kurzbeschreibung
 
-Xàbia und Sant Antoni nach der Originalquelle und den genannten Ergänzungsquellen.
+Xàbia und Sant Antoni.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Xàbias Hafen liegt in einer Bucht unter dem hohen, oben flachen Cap de Sant Antoni. Östlich des Hafens nennt die NGA 14 bis 20 m über Sand. Südlich beginnen Kabel, die seewärts ziehen. Windmühlen und ein Signalposten prägen den Kamm des Kaps; der Montgó bildet die entfernte Berglandmarke. Das Meeresschutzgebiet erstreckt sich im NGA-Überblick bis Dénia. Sein heutiger Zonenplan ist von den alten Ankerbeschreibungen getrennt zu prüfen. [@src-nga-pub131-2025, Abschn. 3.11, S. 53]
+Xàbias Hafen liegt in einer Bucht unter dem hohen, oben flachen Cap de Sant Antoni. Östlich des Hafens nennt die NGA 14 bis 20 m über Sand. Südlich beginnen Kabel, die seewärts ziehen. Windmühlen und ein Signalposten prägen den Kamm des Kaps; der Montgó bildet die entfernte Berglandmarke. Das Meeresschutzgebiet erstreckt sich im NGA-Überblick bis Dénia. Sein heutiger Zonenplan ist von den alten Ankerbeschreibungen getrennt zu prüfen.

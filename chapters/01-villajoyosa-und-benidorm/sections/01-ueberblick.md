@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Vila Joiosa und Benidorm.
 
 ## Kurzbeschreibung
 
-La Vila Joiosa und Benidorm nach der Originalquelle und den genannten Ergänzungsquellen.
+La Vila Joiosa und Benidorm.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-La Vila Joiosa besitzt einen durch Wellenbrecher geschützten Fischereihafen mit Marina. Weiter östlich liegt das weißliche Cabezo del Tosal vor der Bucht von Benidorm. Die NGA beschreibt Schutz gegen Nordwest und Nordost und nennt vor der Stadt bei ablandigem Wind 20 bis 26 m über schlammigem Sand und Seegras. Unterwasserfundamente am Molenkopf und Versandung verlangen Abstand. Die gedruckte Länge des Benidorm-Inselchens ist geografisch unplausibel und wird nicht als Kartenposition übernommen. [@src-nga-pub131-2025, Abschn. 3.9, S. 52]
+La Vila Joiosa besitzt einen durch Wellenbrecher geschützten Fischereihafen mit Marina. Weiter östlich liegt das weißliche Cabezo del Tosal vor der Bucht von Benidorm. Die NGA beschreibt Schutz gegen Nordwest und Nordost und nennt vor der Stadt bei ablandigem Wind 20 bis 26 m über schlammigem Sand und Seegras. Unterwasserfundamente am Molenkopf und Versandung verlangen Abstand. Die gedruckte Länge des Benidorm-Inselchens ist geografisch unplausibel und wird nicht als Kartenposition übernommen.

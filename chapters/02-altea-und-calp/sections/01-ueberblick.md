@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Altea und das nördliche Ufer.
 
 ## Kurzbeschreibung
 
-Altea und das nördliche Ufer nach der Originalquelle und den genannten Ergänzungsquellen.
+Altea und das nördliche Ufer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Altea wird durch die hohen blau-weißen Kirchenkuppeln erkennbar. Süd-südwestlich des Ortes liegt der Hafen mit Marina. Die NGA nennt außen 16 bis 20 m über Schlamm, aber ein gefährliches Wrack süd-südöstlich der Einfahrt. Vor der Illa de l’Olla liegt ein Riff zum Festland; ein weiteres Wrack und zahlreiche Fischhabitate begrenzen die Bucht. [@src-nga-pub131-2025, Abschn. 3.10, S. 52–53]
+Altea wird durch die hohen blau-weißen Kirchenkuppeln erkennbar. Süd-südwestlich des Ortes liegt der Hafen mit Marina. Die NGA nennt außen 16 bis 20 m über Schlamm, aber ein gefährliches Wrack süd-südöstlich der Einfahrt. Vor der Illa de l’Olla liegt ein Riff zum Festland; ein weiteres Wrack und zahlreiche Fischhabitate begrenzen die Bucht.
