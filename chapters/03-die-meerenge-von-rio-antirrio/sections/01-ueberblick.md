@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rio–Antirrio: Strom und Brücke.
 
 ## Kurzbeschreibung
 
-Rio–Antirrio: Strom und Brücke nach der Originalquelle und den genannten Ergänzungsquellen.
+Rio–Antirrio: Strom und Brücke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Enge verbindet den Golf von Patras mit dem Golf von Korinth. In der Mitte des Fahrwassers nennt die NGA mindestens 27 m. Der Gezeitenstrom erreicht bei Springzeit etwa 2 kn; bei starkem Wind kann der aus dem Golf setzende Strom im Zentrum 3,5 kn und an den Seiten 5 kn erreichen. Eine Brücke überspannt die Enge; die Vorlage gibt in ihrer Mitte 45 m Durchfahrtshöhe an. Die konkrete Durchfahrtsöffnung und der freie Luftraum benötigen die aktuelle Verkehrsfreigabe. [@src-nga-pub132-2020-stand2024, Abschn. 7.21, S. 126]
+Die Enge verbindet den Golf von Patras mit dem Golf von Korinth. In der Mitte des Fahrwassers nennt die NGA mindestens 27 m. Der Gezeitenstrom erreicht bei Springzeit etwa 2 kn; bei starkem Wind kann der aus dem Golf setzende Strom im Zentrum 3,5 kn und an den Seiten 5 kn erreichen. Eine Brücke überspannt die Enge; die NGA-Unterlagen gibt in ihrer Mitte 45 m Durchfahrtshöhe an. Die konkrete Durchfahrtsöffnung und der freie Luftraum benötigen die aktuelle Verkehrsfreigabe.

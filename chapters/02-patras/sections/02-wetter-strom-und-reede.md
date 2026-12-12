@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wetter, Strom und Reede.
 
 ## Kurzbeschreibung
 
-Wetter, Strom und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Wetter, Strom und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Winter herrschen zwischen Nordost und Südost liegende Winde, die Sturmstärke erreichen. Bei starkem Nordost kann vor dem Hafen ein kräftiger Gegenstrom zum Wind entstehen; der schwächere Gezeitenstrom setzt meist beim Fallen südwestlich und beim Steigen nordöstlich. Für größere Fahrzeuge nennt die NGA westlich des Wellenbrechers 22–29 m Schlick und Sand. Ankerverbotsflächen, Wasserflugzeugbereiche, ein Munitionsversenkungsgebiet und mit Stand 2013 gemeldete Bauarbeiten begrenzen die Aussagekraft eines alten Reedeplans. [@src-nga-pub132-2020-stand2024, Abschn. 7.18, S. 125–126]
+Im Winter herrschen zwischen Nordost und Südost liegende Winde, die Sturmstärke erreichen. Bei starkem Nordost kann vor dem Hafen ein kräftiger Gegenstrom zum Wind entstehen; der schwächere Gezeitenstrom setzt meist beim Fallen südwestlich und beim Steigen nordöstlich. Für größere Fahrzeuge nennt die NGA westlich des Wellenbrechers 22–29 m Schlick und Sand. Ankerverbotsflächen, Wasserflugzeugbereiche, ein Munitionsversenkungsgebiet und mit Stand 2013 gemeldete Bauarbeiten begrenzen die Aussagekraft eines alten Reedeplans.
