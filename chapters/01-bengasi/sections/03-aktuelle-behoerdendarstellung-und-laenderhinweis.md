@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Aktuelle Behördendarstellung und Länderhinweis.
 
 ## Kurzbeschreibung
 
-Aktuelle Behördendarstellung und Länderhinweis nach der Originalquelle und den genannten Ergänzungsquellen.
+Aktuelle Behördendarstellung und Länderhinweis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die libysche Hafenbehörde führt Bengasi und Tobruk im Abrufstand 04.12.2026 als aktive Häfen; daraus ergibt sich keine Zulassung für Yachten. [@src-lpma-ports-west]
+Die libysche Hafenbehörde führt Bengasi und Tobruk im Abrufstand 04.12.2026 als aktive Häfen; daraus ergibt sich keine Zulassung für Yachten.
 
-Das FCDO rät im Stand 04.12.2026 für Bengasi, Derna und den ausdrücklich abgegrenzten Jebel-Akhdar-Raum von nicht notwendigen Reisen ab, für die übrigen hier behandelten Gebiete von jeder Reise. Dies bestätigt keinen Seezugang. [@src-fcdo-libya-west]
+Das FCDO rät im Stand 04.12.2026 für Bengasi, Derna und den ausdrücklich abgegrenzten Jebel-Akhdar-Raum von nicht notwendigen Reisen ab, für die übrigen hier behandelten Gebiete von jeder Reise. Dies bestätigt keinen Seezugang.

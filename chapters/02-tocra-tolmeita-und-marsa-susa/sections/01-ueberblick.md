@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tocra und Tolmeita.
 
 ## Kurzbeschreibung
 
-Tocra und Tolmeita nach der Originalquelle und den genannten Ergänzungsquellen.
+Tocra und Tolmeita.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Tocra, in der NGA Tukrah, erscheint als kleine befestigte Küstensiedlung. Tolmeita, dort Tulmaythah, liegt vor Hügeln mit Feuer und Wasserturm als beschriebenen Landmarken. Die offene Reede besitzt nach Vorlage auf 18 m guten Sandhalt; südwestlich reichen Riffe und Felsen weit vor die Küste. Die guten Halteeigenschaften ändern nichts an der Exposition. Die Bauwerke dienen hier nur als historisches Ansteuerungsbild, ihre heutige Erhaltung wird nicht vorausgesetzt. [@src-nga-pub132-2020-stand2024, Abschn. 1.26, S. 19–20]
+Tocra, in der NGA Tukrah, erscheint als kleine befestigte Küstensiedlung. Tolmeita, dort Tulmaythah, liegt vor Hügeln mit Feuer und Wasserturm als beschriebenen Landmarken. Die offene Reede besitzt nach Vorlage auf 18 m guten Sandhalt; südwestlich reichen Riffe und Felsen weit vor die Küste. Die guten Halteeigenschaften ändern nichts an der Exposition. Die Bauwerke dienen hier nur als historisches Ansteuerungsbild, ihre heutige Erhaltung wird nicht vorausgesetzt.

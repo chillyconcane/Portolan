@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bengasi: niedrige Küste und Hafen.
 
 ## Kurzbeschreibung
 
-Bengasi: niedrige Küste und Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Bengasi: niedrige Küste und Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Bengasi, in der NGA Banghazi, liegt auf einem niedrigen Vorsprung am östlichen Eingang der Syrte. Der Hafen wird durch Wellenbrecher geschützt und in äußere, mittlere und innere Teile gegliedert. Die im Text genannten Zufahrts- und Beckentiefen beruhen teilweise auf Meldungen von 1988 und 1993; sie werden nicht als aktuelle Peilungen behandelt. Wind kann den Hafenwasserstand um 0,6 m verändern. West und Nordwest verstärken den süd- bis südwestsetzenden Außenstrom und können schweren Schwell in den Hafen tragen. [@src-nga-pub132-2020-stand2024, Abschn. 1.24, S. 17–18]
+Bengasi, in der NGA Banghazi, liegt auf einem niedrigen Vorsprung am östlichen Eingang der Syrte. Der Hafen wird durch Wellenbrecher geschützt und in äußere, mittlere und innere Teile gegliedert. Die im Text genannten Zufahrts- und Beckentiefen beruhen teilweise auf Meldungen von 1988 und 1993; sie werden nicht als aktuelle Peilungen behandelt. Wind kann den Hafenwasserstand um 0,6 m verändern. West und Nordwest verstärken den süd- bis südwestsetzenden Außenstrom und können schweren Schwell in den Hafen tragen.

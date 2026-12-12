@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras al Hilal bis Derna.
 
 ## Kurzbeschreibung
 
-Ras al Hilal bis Derna nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras al Hilal bis Derna.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Ras al Hilal ist von unreinem Grund und Felsstellen gesäumt. Die offene Bucht südlich bietet laut NGA auf 11 bis 18 m über Sand und Seegras Schutz gegen ablandigen Wind. Vor dem Pier liegen versenkte Blöcke. Zwischen Hilal und Derna liegt die Gruppe Karissah vor der steilen Felsküste; der landwärtige Kanal wird nicht empfohlen. Eine weiter draußen gemeldete 10,9-m-Stelle stammt ausdrücklich von 1964 und bleibt als alte Meldung gekennzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 1.29, S. 20]
+Ras al Hilal ist von unreinem Grund und Felsstellen gesäumt. Die offene Bucht südlich bietet laut NGA auf 11 bis 18 m über Sand und Seegras Schutz gegen ablandigen Wind. Vor dem Pier liegen versenkte Blöcke. Zwischen Hilal und Derna liegt die Gruppe Karissah vor der steilen Felsküste; der landwärtige Kanal wird nicht empfohlen. Eine weiter draußen gemeldete 10,9-m-Stelle stammt ausdrücklich von 1964 und bleibt als alte Meldung gekennzeichnet.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bardia und die Landesgrenze.
 
 ## Kurzbeschreibung
 
-Bardia und die Landesgrenze nach der Originalquelle und den genannten Ergänzungsquellen.
+Bardia und die Landesgrenze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Bardia, in der NGA Mina Bardiyah, bildet einen kleinen natürlichen Einschnitt nordwestlich eines hohen, befeuerten Vorsprungs. Die Vorlage nennt geschütztes Ankern für kleine Fahrzeuge innen und außen 42 m über Sand ostnordöstlich des Turms. Sie beschreibt große Teile der Siedlung als Ruinen; diese historische Zustandsmeldung wird nicht aktualisiert. Die ägyptische Grenze liegt südlich. Bei Ghibli treten hier ungewöhnliche Refraktion und Luftspiegelungen auf, sodass scheinbare Entfernungen und Küstenformen besonders unsicher sein können. [@src-nga-pub132-2020-stand2024, Abschn. 1.36, S. 24]
+Bardia, in der NGA Mina Bardiyah, bildet einen kleinen natürlichen Einschnitt nordwestlich eines hohen, befeuerten Vorsprungs. Die NGA-Unterlagen nennt geschütztes Ankern für kleine Fahrzeuge innen und außen 42 m über Sand ostnordöstlich des Turms. Sie beschreibt große Teile der Siedlung als Ruinen; diese historische Zustandsmeldung wird nicht aktualisiert. Die ägyptische Grenze liegt südlich. Bei Ghibli treten hier ungewöhnliche Refraktion und Luftspiegelungen auf, sodass scheinbare Entfernungen und Küstenformen besonders unsicher sein können.

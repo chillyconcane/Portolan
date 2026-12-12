@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Bomba.
 
 ## Kurzbeschreibung
 
-Golf von Bomba nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Bomba.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Ras at Tin bildet eine niedrige, felsengesäumte Landzunge; die NGA verlangt mindestens 1,5 sm Abstand. Der Golf von Bomba besitzt niedrige Sandufer vor höherem Hinterland, morgendlichen Dunst und Refraktion. Einzelne Buchten bieten West- oder Nordwindschutz; die Vorlage nennt 14 m bei Umm al Qarami und 11 m südlich Punta Bumbahs. Inseln und Untiefen ziehen teils weit hinaus. Westlich der niedrigen al-Ulbah nennt sie einen örtlichen Ostwindliegeraum nur für kleine ortskundige Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 1.31–1.32, S. 22]
+Ras at Tin bildet eine niedrige, felsengesäumte Landzunge; die NGA verlangt mindestens 1,5 sm Abstand. Der Golf von Bomba besitzt niedrige Sandufer vor höherem Hinterland, morgendlichen Dunst und Refraktion. Einzelne Buchten bieten West- oder Nordwindschutz; die NGA-Unterlagen nennt 14 m bei Umm al Qarami und 11 m südlich Punta Bumbahs. Inseln und Untiefen ziehen teils weit hinaus. Westlich der niedrigen al-Ulbah nennt sie einen örtlichen Ostwindliegeraum nur für kleine ortskundige Fahrzeuge.
