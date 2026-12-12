@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südliche Mani bis Tenaro.
 
 ## Kurzbeschreibung
 
-Südliche Mani bis Tenaro nach der Originalquelle und den genannten Ergänzungsquellen.
+Südliche Mani bis Tenaro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zwischen Limeni und Tenaro wechseln kleine Einschnitte mit ausgeprägten Vorsprüngen. Tigani ist weiß, steil und von einer Turmruine gekrönt; Girosso bildet südlich davon das Ende eines hohen Vorgebirges mit rötlichen Kliffs. Etwa 4 sm westnordwestlich von Tenaro liegen die Karavi-Felsen. Die NGA betont für die kleineren Buchten Ortskenntnis. Ihre Wetterbeschreibung nennt im Winter kräftige Böen aus den Bergen und plötzliche Richtungswechsel zwischen Nordost und Südost am Ausgang des Messenischen Golfs. [@src-nga-pub132-2020-stand2024, Abschn. 7.3, 7.6, S. 121–122]
+Zwischen Limeni und Tenaro wechseln kleine Einschnitte mit ausgeprägten Vorsprüngen. Tigani ist weiß, steil und von einer Turmruine gekrönt; Girosso bildet südlich davon das Ende eines hohen Vorgebirges mit rötlichen Kliffs. Etwa 4 sm westnordwestlich von Tenaro liegen die Karavi-Felsen. Die NGA betont für die kleineren Buchten Ortskenntnis. Ihre Wetterbeschreibung nennt im Winter kräftige Böen aus den Bergen und plötzliche Richtungswechsel zwischen Nordost und Südost am Ausgang des Messenischen Golfs.

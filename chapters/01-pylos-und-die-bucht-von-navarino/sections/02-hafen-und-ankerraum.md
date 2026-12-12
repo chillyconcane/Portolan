@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen und Ankerraum.
 
 ## Kurzbeschreibung
 
-Hafen und Ankerraum nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen und Ankerraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die NGA beschreibt einen 215 m langen Pier mit 9,8 m und weitere rund 600 m für kleinere Fahrzeuge. Im Sommer liegen große Fahrzeuge typischerweise nördlich von Pylos auf 18 m. Im Winter nennt die Quelle 18–24 m östlich von Chelonisi, um einen Teil der schweren Dünung zu vermeiden. Der unreine Nordteil ist ausgenommen. Eine Wasserflugzeugfläche ist nordnordwestlich des Hafenzugangs verzeichnet. Diese Aufteilung beschreibt die historische Nutzung; eine heutige Liegeerlaubnis wird damit nicht zugesagt. [@src-nga-pub132-2020-stand2024, Abschn. 7.8, S. 122–123]
+Die NGA beschreibt einen 215 m langen Pier mit 9,8 m und weitere rund 600 m für kleinere Fahrzeuge. Im Sommer liegen große Fahrzeuge typischerweise nördlich von Pylos auf 18 m. Im Winter nennt die Quelle 18–24 m östlich von Chelonisi, um einen Teil der schweren Dünung zu vermeiden. Der unreine Nordteil ist ausgenommen. Eine Wasserflugzeugfläche ist nordnordwestlich des Hafenzugangs verzeichnet. Diese Aufteilung beschreibt die historische Nutzung; eine heutige Liegeerlaubnis wird damit nicht zugesagt.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
