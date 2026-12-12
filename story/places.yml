@@ -4,16 +4,37 @@ places:
   aliases: ["Latchi"]
   kind: "Ort und Hafen"
   short: "Ort an der Nordwestküste Zyperns."
+  position:
+    lat: 35.0408
+    lon: 32.3939
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-latsi-polis-und-agios-georgios]
 - id: pl-polis
   name: "Polis"
   kind: "Ort"
   short: "Ort an der Nordwestküste Zyperns."
+  position:
+    lat: 35.0345
+    lon: 32.4265
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-latsi-polis-und-agios-georgios]
 - id: pl-agios-georgios-pegeias
   name: "Agios Georgios Pegeias"
   kind: "Ort"
   short: "Ort an der Westküste Zyperns."
+  position:
+    lat: 34.9022
+    lon: 32.3259
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-latsi-polis-und-agios-georgios]
 - id: pl-paphos
   name: "Paphos"
@@ -34,6 +55,13 @@ places:
   name: "Zygi"
   kind: "Ort und Hafen"
   short: "Ort an der Südküste zwischen Limassol und Larnaca."
+  position:
+    lat: 34.7290
+    lon: 33.3380
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-zygi]
 - id: pl-larnaca
   name: "Larnaca"
@@ -44,16 +72,37 @@ places:
   name: "Agia Napa"
   kind: "Ort und Marina"
   short: "Ort im Südosten bei Kap Greco."
+  position:
+    lat: 34.9893
+    lon: 33.9962
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-agia-napa-paralimni-und-protaras]
 - id: pl-paralimni
   name: "Paralimni"
   kind: "Ort"
   short: "Ort im Südosten bei Kap Greco."
+  position:
+    lat: 35.0392
+    lon: 33.9828
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-agia-napa-paralimni-und-protaras]
 - id: pl-protaras
   name: "Protaras"
   kind: "Ort"
   short: "Ort im Südosten bei Kap Greco."
+  position:
+    lat: 35.0149
+    lon: 34.0531
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-agia-napa-paralimni-und-protaras]
 - id: pl-kap-greco
   name: "Kap Greco"
@@ -75,11 +124,25 @@ places:
   name: "Karpaz Gate Marina"
   kind: "Marina"
   short: "Marina auf der Karpaz-Halbinsel."
+  position:
+    lat: 35.5567
+    lon: 34.2311
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-04-karpaz-gate-und-esentepe]
 - id: pl-esentepe
   name: "Esentepe"
   kind: "Ort"
   short: "Ort an der Nordküste östlich von Kyrenia."
+  position:
+    lat: 35.3394
+    lon: 33.5832
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-04-karpaz-gate-und-esentepe]
 - id: pl-kyrenia
   name: "Kyrenia"
