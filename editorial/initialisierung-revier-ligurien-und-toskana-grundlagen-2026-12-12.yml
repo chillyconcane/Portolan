@@ -1,0 +1,43 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-06-nebel
+  art: fakt
+  schweregrad: mittel
+  befund: Zahlen dazu, wie oft im Sommer Libeccio- oder Mistrallagen auftreten und
+    wie häufig Gewitter an der Riviera sind, waren in den zugänglichen Quellen nicht
+    zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-strom
+  art: fakt
+  schweregrad: mittel
+  befund: Für den Kanal von Piombino nennen weder die Vorlage noch das neuere Hafenhandbuch
+    Stromstärken oder -richtungen; Angaben dazu waren nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-04-von-frankreich-nach-italien
+  art: fakt
+  schweregrad: mittel
+  befund: Aufenthaltsdauer und Visumfragen richten sich nach den allgemeinen Schengen-Regeln;
+    eine besondere Regel für Yachtcrews war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-01-toskanischer-archipel
+  art: fakt
+  schweregrad: mittel
+  befund: Ob diese vorläufigen Regeln inzwischen durch einen Parkplan ersetzt wurden,
+    war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-03-militaerische-gebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Aktuelle Grenzen und Übungszeiten vor La Spezia waren nicht zu ermitteln;
+    sie sind bei der Capitaneria La Spezia zu erfragen.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen

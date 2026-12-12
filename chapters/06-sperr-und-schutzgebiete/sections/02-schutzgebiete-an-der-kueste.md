@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor der Küste südöstlich von Ansedonia ist für Fischerei, Ankern, Tauchen und Schleppnetze gesperrt (Stand 2011).
+Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor der Küste südöstlich von Ansedonia ist für Fischerei, Ankern, Tauchen und Schleppnetze gesperrt.
 
 **Portofino.** Wassermotorräder und Wasserski sind verboten. In der Zone A ist freies Fahren untersagt. In den Zonen B und C dürfen Segel-, Ruder- und Elektroboote fahren; Motorboote nur, wenn sie die Umweltanforderungen erfüllen (Fäkalientank, Motor nach Richtlinie 2003/44/EG oder umweltverträgliches Antifouling), sonst nur auf direktem Weg zu den Bojenfeldern. Die Höchstgeschwindigkeit beträgt 5 kn. Ankern ist in den Zonen A und B verboten, in der Zone C erlaubt, außer in der Bucht von Paraggi, in Badebereichen und an Bojenfeldern. Für *imbarcazioni* gilt zusätzlich das Ankerverbot im Posidonia-Streifen zwischen Punta Cannette und Tonnarella. In der Zone B liegen Bojenfelder bei Punta Chiappa, in San Fruttuoso und in der Cala degli Inglesi; sie sind genehmigungs- und gebührenpflichtig (Regolamento AMP Portofino, englische Fassung).
 

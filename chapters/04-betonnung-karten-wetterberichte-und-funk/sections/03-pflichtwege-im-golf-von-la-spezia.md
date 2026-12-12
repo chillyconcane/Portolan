@@ -25,6 +25,6 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Wegen Gefahrengebieten, U-Boot-Übungsgebieten, Übungsminen und Torpedostrecken gibt es für die Zufahrt zur Reede von La Spezia und den inneren Golf drei vorgeschriebene Fahrwege, die in der Seekarte eingetragen sind. Beim Einlaufen in den Golf meldet sich die Berufsschifffahrt bei der Signalstation auf Isola Palmaria (Stand 2011).
+Wegen Gefahrengebieten, U-Boot-Übungsgebieten, Übungsminen und Torpedostrecken gibt es für die Zufahrt zur Reede von La Spezia und den inneren Golf drei vorgeschriebene Fahrwege, die in der Seekarte eingetragen sind. Beim Einlaufen in den Golf meldet sich die Berufsschifffahrt bei der Signalstation auf Isola Palmaria.
 
 Ob die Pflichtwege und die Meldung auch für Sportboote gelten, ließ sich in den zugänglichen Quellen nicht klären. Maßgeblich sind die Verordnungen der Capitaneria di Porto La Spezia und der aktuelle Plan der Seekarte.

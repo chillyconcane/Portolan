@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Die Windverhältnisse unterscheiden sich entlang der Riviera und in Genua vor allem nach Jahreszeit und Exposition. Die folgende Übersicht ordnet die Angaben der Vorlage nach Häfen; sie beschreibt die Wirkung des Windes im Hafen, nicht das allgemeine Windklima.
+Die Windverhältnisse unterscheiden sich entlang der Riviera und in Genua vor allem nach Jahreszeit und Exposition. Die folgende Übersicht ordnet die Angaben den NGA-Unterlagen nach Häfen; sie beschreibt die Wirkung des Windes im Hafen, nicht das allgemeine Windklima.
 
 - In Genua weht im Sommer meist Scirocco aus SE. Die stärksten Winde bringt der Libeccio aus SW; er erreicht den Hafen selten mit voller Kraft, dann aber heftig und mit hoher Dünung. Im Winter stürzen Winde aus N bis NW in Böen von den Bergen, oft mit Regen, Graupel oder Schnee.
 - In Sanremo macht Ostwind die Brandung im Hafen so stark, dass das Anlegen schwierig wird; in Imperia gilt das für kräftigen Wind aus SE und E.

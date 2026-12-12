@@ -25,12 +25,10 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Die Strömung im Revier ist meist schwach und wird von Wind und Wasserstand überlagert. Die folgenden Angaben der Vorlage beschreiben die örtlichen Muster; sie ersetzen keine aktuelle Stromtafel.
+Die Strömung im Revier ist meist schwach und wird von Wind und Wasserstand überlagert. Die folgenden Angaben den NGA-Unterlagen beschreiben die örtlichen Muster; sie ersetzen keine aktuelle Stromtafel.
 
 - **Vado Ligure:** Der Strom ist meist schwach und setzt nach SW, unter Land läuft ein Gegenstrom. Kehrt sich dieser um, kann er das Anlegen erschweren; das gilt dort zugleich als Zeichen für aufkommenden Südost.
 - **Golf von La Spezia:** Im Golf läuft das Wasser gewöhnlich am Ostufer nach N und am Westufer nach S. Der Wind kann dieses Muster deutlich verändern.
 - **Zwischen der Meloria und der Küste:** Im Sommer kann ein Strom von etwa 0,3 kn nach S setzen. Hält Westwind an, wird er bis 1,5 kn stark.
 
-(Alle Angaben Stand 2011.)
-
-Für den Kanal von Piombino nennen weder die Vorlage noch das neuere Hafenhandbuch Stromstärken oder -richtungen; Angaben dazu waren nicht zu ermitteln.
+Für den Kanal von Piombino nennen weder die NGA-Unterlagen noch das neuere Hafenhandbuch Stromstärken oder -richtungen; Angaben dazu waren nicht zu ermitteln.

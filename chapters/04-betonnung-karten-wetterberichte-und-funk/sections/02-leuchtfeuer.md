@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-Das Leuchtfeuerverzeichnis Pub. 113 führt die Feuer bis Piombino in Sektion 6, die südlich anschließende Küste in Sektion 7. Zwei Feuer prägen die Ansteuerung besonders (Stand 2011):
+Das Leuchtfeuerverzeichnis Pub. 113 führt die Feuer bis Piombino in Sektion 6, die südlich anschließende Küste in Sektion 7. Zwei Feuer prägen die Ansteuerung besonders:
 
 - **La Lanterna**, der alte Leuchtturm von Genua: Fl(2)W 20s.
 - **Isola del Tino** vor dem Golf von La Spezia: Fl(3)W 15s, dazu eine Radarbake mit der Kennung T.
