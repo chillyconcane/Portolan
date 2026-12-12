@@ -1,0 +1,122 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-la-ciotat
+  name: "La Ciotat"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.1759
+    lon: 5.6062
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ile-verte
+  name: "Île Verte"
+  kind: "Insel"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-haltegrund
+  name: "Haltegrund"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reede-und-haltegrund
+- id: pl-les-lecques
+  name: "Les Lecques"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.1811
+    lon: 5.6846
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bandol
+  name: "Bandol"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  position:
+    lat: 43.1358
+    lon: 5.7524
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bendor
+  name: "Bendor"
+  kind: "Ort"
+  sections:
+  - sec-02-02-bandol-und-bendor
+  position:
+    lat: 43.1277
+    lon: 5.7502
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sanary-sur-mer
+  name: "Sanary-sur-Mer"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.1177
+    lon: 5.8009
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-le-brusc
+  name: "Le Brusc"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  position:
+    lat: 43.0764
+    lon: 5.8037
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-coudouliere
+  name: "La Coudoulière"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.0980
+    lon: 5.8203
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-embiez
+  name: "Embiez"
+  kind: "Ort"
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  position:
+    lat: 43.0762
+    lon: 5.7847
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rouveau
+  name: "Rouveau"
+  kind: "Ort"
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  position:
+    lat: 43.0806
+    lon: 5.7679
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
