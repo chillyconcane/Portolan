@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ios: Hafenbucht und Süden.
 
 ## Kurzbeschreibung
 
-Ios: Hafenbucht und Süden nach der Originalquelle und den genannten Ergänzungsquellen.
+Ios: Hafenbucht und Süden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ios ist bergig, mit teils fruchtbaren Tälern. Der Hafen liegt an der Ostseite der nordwestlichen Ios-Bucht; an den Kais nennt die NGA 2–6 m, innen 10–20 m als ortskundig nutzbaren Ankerraum. Kap Fanari an der Westeinfahrt ist riffgesäumt. Manganari im Süden ist nach Süden offen und bietet 10–20 m festen Sand, günstiger auf 11 m südlich des Inselchens Pori. [@src-nga-pub132-2020-stand2024, Abschn. 14.17–14.18, S. 225–226]
+Ios ist bergig, mit teils fruchtbaren Tälern. Der Hafen liegt an der Ostseite der nordwestlichen Ios-Bucht; an den Kais nennt die NGA 2–6 m, innen 10–20 m als ortskundig nutzbaren Ankerraum. Kap Fanari an der Westeinfahrt ist riffgesäumt. Manganari im Süden ist nach Süden offen und bietet 10–20 m festen Sand, günstiger auf 11 m südlich des Inselchens Pori.

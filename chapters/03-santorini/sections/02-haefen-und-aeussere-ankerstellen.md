@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Häfen und äußere Ankerstellen.
 
 ## Kurzbeschreibung
 
-Häfen und äußere Ankerstellen nach der Originalquelle und den genannten Ergänzungsquellen.
+Häfen und äußere Ankerstellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Skala Thira liegt am Fuß der östlichen Kliffs und ist über eine Seilbahn mit der Oberstadt verbunden. Festmachetonnen dienen großen Passagierschiffen; Athinios weiter südlich ist der Fährhafen. Die Kaldera ist überwiegend zu tief zum Ankern. Die NGA nennt bei ablandigem Wind 16 m nordöstlich Exomitis und südliche Einschnitte mit 12–15 m Sand und Bewuchs als Schutz vor Nordwind. Diese äußeren Ankerstellen sind nicht mit den tiefen inneren Häfen gleichzusetzen. [@src-nga-pub132-2020-stand2024, Abschn. 14.14, S. 224–225]
+Skala Thira liegt am Fuß der östlichen Kliffs und ist über eine Seilbahn mit der Oberstadt verbunden. Festmachetonnen dienen großen Passagierschiffen; Athinios weiter südlich ist der Fährhafen. Die Kaldera ist überwiegend zu tief zum Ankern. Die NGA nennt bei ablandigem Wind 16 m nordöstlich Exomitis und südliche Einschnitte mit 12–15 m Sand und Bewuchs als Schutz vor Nordwind. Diese äußeren Ankerstellen sind nicht mit den tiefen inneren Häfen gleichzusetzen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Anafi und die südlichen Außengefahren.
 
 ## Kurzbeschreibung
 
-Anafi und die südlichen Außengefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Anafi und die südlichen Außengefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Anafi ist hügelig, kahl und von Felsen und Untiefen umgeben. Der Ort liegt oberhalb der mittleren Südküste. Ein nach Süden zu einem Inselchen reichender Wellenbrecher schützt den kleinen Hafen von Westen; im Quellenstand sind vor dem Hafen 3 m Sand mit gutem Halt für kleine Fahrzeuge genannt. Südlich liegen Ftena und Flini mit unreinem Grund, weiter draußen die höheren Inseln Pachia und Makra. Von Makra reichen Felsen und Untiefen stellenweise bis 1 sm seewärts. [@src-nga-pub132-2020-stand2024, Abschn. 14.15, S. 225]
+Anafi ist hügelig, kahl und von Felsen und Untiefen umgeben. Der Ort liegt oberhalb der mittleren Südküste. Ein nach Süden zu einem Inselchen reichender Wellenbrecher schützt den kleinen Hafen von Westen; im Quellenstand sind vor dem Hafen 3 m Sand mit gutem Halt für kleine Fahrzeuge genannt. Südlich liegen Ftena und Flini mit unreinem Grund, weiter draußen die höheren Inseln Pachia und Makra. Von Makra reichen Felsen und Untiefen stellenweise bis 1 sm seewärts.

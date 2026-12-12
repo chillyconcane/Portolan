@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Santorini: Kaldera und Zugänge.
 
 ## Kurzbeschreibung
 
-Santorini: Kaldera und Zugänge nach der Originalquelle und den genannten Ergänzungsquellen.
+Santorini: Kaldera und Zugänge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Santorinis Inselgruppe bildet den Rest eines ehemaligen ringförmigen Vulkans. Dunkle, 150–300 m hohe Kliffs begrenzen die Kaldera; Palea und Nea Kameni steigen in deren Mitte aus großer Tiefe. Die nördliche Einfahrt zwischen Thira und Thirasia ist rund 0,8 sm breit und sehr tief. Die westliche und südwestliche Einfahrt besitzen nach der NGA dagegen Barren mit 18 beziehungsweise 12 m. Aspronisi und das isolierte Mansell-Riff mit 2,7 m liegen im westlichen Vorfeld. [@src-nga-pub132-2020-stand2024, Abschn. 14.13–14.14, S. 224–225]
+Santorinis Inselgruppe bildet den Rest eines ehemaligen ringförmigen Vulkans. Dunkle, 150–300 m hohe Kliffs begrenzen die Kaldera; Palea und Nea Kameni steigen in deren Mitte aus großer Tiefe. Die nördliche Einfahrt zwischen Thira und Thirasia ist rund 0,8 sm breit und sehr tief. Die westliche und südwestliche Einfahrt besitzen nach der NGA dagegen Barren mit 18 beziehungsweise 12 m. Aspronisi und das isolierte Mansell-Riff mit 2,7 m liegen im westlichen Vorfeld.
