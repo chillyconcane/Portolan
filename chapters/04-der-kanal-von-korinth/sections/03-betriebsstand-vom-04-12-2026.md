@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Betriebsstand vom 04.12.2026.
 
 ## Kurzbeschreibung
 
-Betriebsstand vom 04.12.2026 nach der Originalquelle und den genannten Ergänzungsquellen.
+Betriebsstand vom 04.12.2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die offizielle Betreiberseite veröffentlicht eine Sperrmitteilung vom 03.11.2026: Die Schifffahrt ist seit diesem Tag, 06:00 Uhr, wegen der abschließenden Böschungssicherungsarbeiten ausgesetzt. Ein genauer Wiedereröffnungstermin soll gesondert bekannt gegeben werden. Damit ist die in der NGA beschriebene reguläre Passage für den Abrufstand 04.12.2026 nicht verfügbar. [@src-aedik-sperre-20261103]
+Die offizielle Betreiberseite veröffentlicht eine Sperrmitteilung vom 03.11.2026: Die Schifffahrt ist seit diesem Tag, 06:00 Uhr, wegen der abschließenden Böschungssicherungsarbeiten ausgesetzt. Ein genauer Wiedereröffnungstermin soll gesondert bekannt gegeben werden. Damit ist die in der NGA beschriebene reguläre Passage für den Abrufstand 04.12.2026 nicht verfügbar.

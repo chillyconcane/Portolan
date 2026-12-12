@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Galaxidi und seine vorgelagerten Inseln.
 
 ## Kurzbeschreibung
 
-Galaxidi und seine vorgelagerten Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Galaxidi und seine vorgelagerten Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Galaxidis Bucht liegt an der Westseite des Golfs. Eine nach Nordosten ziehende Reihe von Inselchen und Riffen schützt den Zugang, macht dessen Verlauf aber zugleich unübersichtlich. Die NGA nennt im äußeren Ankerraum 22–26 m. Mehrere Auslassleitungen liegen im Itea-Raum. Die genannte Tiefe ist deshalb weder eine Empfehlung für beliebige Stellen zwischen den Inseln noch eine Aussage über heutige Liegeplätze im kleinen Stadthafen. [@src-nga-pub132-2020-stand2024, Abschn. 7.24, S. 128]
+Galaxidis Bucht liegt an der Westseite des Golfs. Eine nach Nordosten ziehende Reihe von Inselchen und Riffen schützt den Zugang, macht dessen Verlauf aber zugleich unübersichtlich. Die NGA nennt im äußeren Ankerraum 22–26 m. Mehrere Auslassleitungen liegen im Itea-Raum. Die genannte Tiefe ist deshalb weder eine Empfehlung für beliebige Stellen zwischen den Inseln noch eine Aussage über heutige Liegeplätze im kleinen Stadthafen.

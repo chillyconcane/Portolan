@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nafpaktos und die nördliche Küste.
 
 ## Kurzbeschreibung
 
-Nafpaktos und die nördliche Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Nafpaktos und die nördliche Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nafpaktos liegt am Kopf einer kleinen Bucht nordwestlich des flachen Kaps Mornos. Der Ort besitzt einen Kleinfahrzeughafen; außerhalb beschreibt die NGA in rund 0,4 sm Abstand 13–24 m als Ankerraum. Östlich des Mornos-Deltas liegt Marathias mit einem Riff von 3,8 m geringster Tiefe südöstlich des Kaps. Trizonia weiter östlich ist an den rötlichen Kliffs der Süd- und Westseite erkennbar. Diese Küstenabschnitte besitzen eigene Untiefen; die freie Mitte des Golfs sagt darüber wenig aus. [@src-nga-pub132-2020-stand2024, Abschn. 7.23, S. 127]
+Nafpaktos liegt am Kopf einer kleinen Bucht nordwestlich des flachen Kaps Mornos. Der Ort besitzt einen Kleinfahrzeughafen; außerhalb beschreibt die NGA in rund 0,4 sm Abstand 13–24 m als Ankerraum. Östlich des Mornos-Deltas liegt Marathias mit einem Riff von 3,8 m geringster Tiefe südöstlich des Kaps. Trizonia weiter östlich ist an den rötlichen Kliffs der Süd- und Westseite erkennbar. Diese Küstenabschnitte besitzen eigene Untiefen; die freie Mitte des Golfs sagt darüber wenig aus.

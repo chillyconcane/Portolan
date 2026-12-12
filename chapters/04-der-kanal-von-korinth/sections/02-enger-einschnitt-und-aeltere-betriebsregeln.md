@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Enger Einschnitt und ältere Betriebsregeln.
 
 ## Kurzbeschreibung
 
-Enger Einschnitt und ältere Betriebsregeln nach der Originalquelle und den genannten Ergänzungsquellen.
+Enger Einschnitt und ältere Betriebsregeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die geräumiger wirkenden Einfahrten sind am Grund deutlich enger als an der Oberfläche. Die NGA empfiehlt besondere Aufmerksamkeit beim Einlaufen am Nordwestende mit Nordwind und beschreibt kräftige Fall- und Düseneffekte an den hohen Felswänden. Sie nennt 3 kn bei der Einfahrt und 6 kn im Kanal sowie UKW 11 für die Kanalverwaltung. Für größere Fahrzeuge enthält sie nach Breite gestaffelte Tiefgangsgrenzen, Lotsen- und Schlepperpflichten. Alle diese Werte sind ausschließlich historischer Quellenstand; sie ersetzen keine heutige Annahme durch den Betreiber. [@src-nga-pub132-2020-stand2024, Abschn. 7.28, S. 129]
+Die geräumiger wirkenden Einfahrten sind am Grund deutlich enger als an der Oberfläche. Die NGA empfiehlt besondere Aufmerksamkeit beim Einlaufen am Nordwestende mit Nordwind und beschreibt kräftige Fall- und Düseneffekte an den hohen Felswänden. Sie nennt 3 kn bei der Einfahrt und 6 kn im Kanal sowie UKW 11 für die Kanalverwaltung. Für größere Fahrzeuge enthält sie nach Breite gestaffelte Tiefgangsgrenzen, Lotsen- und Schlepperpflichten. Alle diese Werte sind ausschließlich historischer Quellenstand; sie ersetzen keine heutige Annahme durch den Betreiber.
