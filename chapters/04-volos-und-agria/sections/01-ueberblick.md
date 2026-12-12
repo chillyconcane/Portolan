@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-volos-harbor-aufnahme-aus-der-quellenpub)
 Die Bucht von Volos schneidet in den Kopf des Pagasitischen Golfs ein und bildet die Zufahrt zum Hafen. Sie öffnet sich zwischen Kap Angistri und einer Landspitze 3,5 sm ostnordöstlich. An ihrer Ostseite liegt die kleine Bucht von Agria; der Ort zieht sich mit mehreren Piers am Ufer entlang, geankert wird auf 13–20 m. Rund 1,3 sm nordwestlich von Agria stehen ein auffälliges Zementwerk mit Schornstein und ein Tanklager. Am kurzen Pier des Tanklagers liegen 9,5 m am Kopf; Tanker bis 7,9 m Tiefgang machen dort mit dem Heck an. Vor dem Zementwerk liegen zwei Anleger: der östliche, 130 m lang, mit 20 m am Kopf und einer kleinen unreinen Stelle dicht südlich, der westliche, 200 m lang, mit 13 m. Rund 150 m von der Südwestecke des Anlegers liegt ein Wrack mit 4,5 m Wasser darüber. Zwei Flugflächen für Wasserflugzeuge liegen 0,3 sm nördlich und 0,5 sm nordöstlich von Kap Sesklo. Die äußere Bucht ist daher keine beliebig nutzbare Liegefläche.
 
 Der Hafen von Volos liegt am Kopf eines Einschnitts an der Nordwestseite der Bucht, zwischen Kap Sesklo und Kap Goritsa 1,3 sm östlich. Ein Wellenbrecher, der von der Ostseite des Einschnitts nach Westsüdwesten läuft, schützt ihn. Von der Nordseite gehen mehrere Piers mit zusammen 2.500 m Kailänge und 8,3–11,6 m Wassertiefe ab, für Stückgut, Tanker, Ro-Ro-Schiffe und Massengut; Schiffe bis 35.000 tdw, 200 m Länge und 9,8 m Tiefgang haben dort gelegen.
