@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gouvia und Ipsos.
 
 ## Kurzbeschreibung
 
-Gouvia und Ipsos nach der Originalquelle und den genannten Ergänzungsquellen.
+Gouvia und Ipsos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die flache, geschützte Bucht von Gouvia dient kleinen Fahrzeugen und besitzt eine Marina. Von beiden Einfahrtsspitzen vorspringende Bänke lassen nur ein enges Fahrwasser. Nördlich schließt Ipsos an; die küstennahe Bank mit weniger als 9 m reicht dort stellenweise 0,4 sm seewärts. Für den südlichen Buchtraum nennt die NGA gelegentlich genutzte Ankerstellen auf 12–18 m Sand, bezeichnet den Halt aber ausdrücklich als schlecht. Die allgemeine Geschütztheit Gouvias darf nicht auf den offeneren Ipsos-Raum übertragen werden. [@src-nga-pub132-2020-stand2024, Abschn. 8.28, S. 143]
+Die flache, geschützte Bucht von Gouvia dient kleinen Fahrzeugen und besitzt eine Marina. Von beiden Einfahrtsspitzen vorspringende Bänke lassen nur ein enges Fahrwasser. Nördlich schließt Ipsos an; die küstennahe Bank mit weniger als 9 m reicht dort stellenweise 0,4 sm seewärts. Für den südlichen Buchtraum nennt die NGA gelegentlich genutzte Ankerstellen auf 12–18 m Sand, bezeichnet den Halt aber ausdrücklich als schlecht. Die allgemeine Geschütztheit Gouvias darf nicht auf den offeneren Ipsos-Raum übertragen werden.

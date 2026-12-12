@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Asprokavos und Lefkimmi.
 
 ## Kurzbeschreibung
 
-Asprokavos und Lefkimmi nach der Originalquelle und den genannten Ergänzungsquellen.
+Asprokavos und Lefkimmi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Asprokavos bildet die südöstliche Spitze Korfus mit hohen weißen Kliffs. Untiefen reichen rund 2,3 sm nach Osten und Südosten. Das Kap Lefkimmi liegt 6,3 sm nordnordwestlich davon und bildet das Nordende einer niedrigen sandigen Halbinsel, die sich aus See nur schwer abhebt. Die offene Bucht zwischen Lefkimmi und Voukari bezeichnet die NGA als guten Ankerraum auf 28–31 m; die Eignung gilt für den beschriebenen Quellenstand und die jeweilige Wetterlage. [@src-nga-pub132-2020-stand2024, Abschn. 8.24, 8.26, S. 139–140]
+Asprokavos bildet die südöstliche Spitze Korfus mit hohen weißen Kliffs. Untiefen reichen rund 2,3 sm nach Osten und Südosten. Das Kap Lefkimmi liegt 6,3 sm nordnordwestlich davon und bildet das Nordende einer niedrigen sandigen Halbinsel, die sich aus See nur schwer abhebt. Die offene Bucht zwischen Lefkimmi und Voukari bezeichnet die NGA als guten Ankerraum auf 28–31 m; die Eignung gilt für den beschriebenen Quellenstand und die jeweilige Wetterlage.

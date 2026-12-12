@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Außenreede und benachbarte Küste.
 
 ## Kurzbeschreibung
 
-Außenreede und benachbarte Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Außenreede und benachbarte Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Für sommerlichen, vorübergehenden Aufenthalt nennt die NGA eine Reede außerhalb der Bucht auf 37 m Schlick. Diese tiefe Außenlage ist vom kleinen inneren Hafenraum zu unterscheiden. Südöstlich liegt die Bucht Agios Ioannis mit einer beschriebenen Ankerstelle bei Nordwind auf 24 m Schlick. Weiter südlich folgen Fanari und die offene Küste Richtung Preveza, vor der die Quelle gefährliche Wracks mit Meldeständen 1993 und 2004 nennt; deren heutige Lage und Kennzeichnung bleiben gesondert zu prüfen. [@src-nga-pub132-2020-stand2024, Abschn. 8.21, S. 138–139]
+Für sommerlichen, vorübergehenden Aufenthalt nennt die NGA eine Reede außerhalb der Bucht auf 37 m Schlick. Diese tiefe Außenlage ist vom kleinen inneren Hafenraum zu unterscheiden. Südöstlich liegt die Bucht Agios Ioannis mit einer beschriebenen Ankerstelle bei Nordwind auf 24 m Schlick. Weiter südlich folgen Fanari und die offene Küste Richtung Preveza, vor der die Quelle gefährliche Wracks mit Meldeständen 1993 und 2004 nennt; deren heutige Lage und Kennzeichnung bleiben gesondert zu prüfen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kerkyra: Hafen und Reede.
 
 ## Kurzbeschreibung
 
-Kerkyra: Hafen und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Kerkyra: Hafen und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kerkyra erstreckt sich westlich von Agios Nikolaos. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist ein markantes Ansteuerungsmerkmal. Nördlich des Hafens liegt die bewaldete Insel Vido; weiter westnordwestlich liegt das von einem Riff eingefasste Lazaretto. Im Quellenstand liegen östlich und südöstlich Vidos über 35 m, auf der Reede nördlich des Hafens 18–30 m. Die NGA beschreibt Handelskais mit 3,6–8,8 m und nennt Fähr-, Ro-Ro-, Stückgut- und Massengutverkehr. Diese Angaben bezeichnen die damalige Hafenstruktur. [@src-nga-pub132-2020-stand2024, Abschn. 8.26–8.27, S. 140–141]
+Kerkyra erstreckt sich westlich von Agios Nikolaos. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist ein markantes Ansteuerungsmerkmal. Nördlich des Hafens liegt die bewaldete Insel Vido; weiter westnordwestlich liegt das von einem Riff eingefasste Lazaretto. Im Quellenstand liegen östlich und südöstlich Vidos über 35 m, auf der Reede nördlich des Hafens 18–30 m. Die NGA beschreibt Handelskais mit 3,6–8,8 m und nennt Fähr-, Ro-Ro-, Stückgut- und Massengutverkehr. Diese Angaben bezeichnen die damalige Hafenstruktur.

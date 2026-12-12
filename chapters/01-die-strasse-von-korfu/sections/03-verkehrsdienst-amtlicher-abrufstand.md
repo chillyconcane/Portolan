@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Verkehrsdienst: amtlicher Abrufstand.
 
 ## Kurzbeschreibung
 
-Verkehrsdienst: amtlicher Abrufstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Verkehrsdienst: amtlicher Abrufstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Küstenwache führt am 04.12.2026 eigene VTS-Stellen für Kerkyra und Igoumenitsa sowie UKW 13 und 14. Die Zuordnung zum zuständigen Sektor und die Anweisung für die konkrete Passage sind bei der jeweiligen Stelle einzuholen. Die ausführlichen Meldekategorien der NGA gelten als dokumentierter älterer Stand, nicht als aktuell bestätigter Meldeplan. [@src-hcg-vts-20261204]
+Die Küstenwache führt am 04.12.2026 eigene VTS-Stellen für Kerkyra und Igoumenitsa sowie UKW 13 und 14. Die Zuordnung zum zuständigen Sektor und die Anweisung für die konkrete Passage sind bei der jeweiligen Stelle einzuholen. Die ausführlichen Meldekategorien der NGA gelten als dokumentierter älterer Stand, nicht als aktuell bestätigter Meldeplan.

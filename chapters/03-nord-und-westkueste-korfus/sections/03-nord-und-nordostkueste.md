@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nord- und Nordostküste.
 
 ## Kurzbeschreibung
 
-Nord- und Nordostküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Nord- und Nordostküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Vom Kap Agia Aikaterini zieht eine überwiegend niedrige Sandküste mit unreinem Grund westwärts. Östlich liegt Kassiopi mit Festungsruine auf einem riffgesäumten Kap. Bolana ist eine offene Bucht mit Schutz gegen Südwind. Bei Agios Stefanos liegt das Riff Serpa mit einem aus dem Wasser ragenden Felsen; die Vorlage beschreibt eine rote Wasserverfärbung bei ruhiger See als mögliches Erkennungsmerkmal. Solche Sichtmerkmale ersetzen die genaue Lageprüfung in der aktuellen Karte nicht. [@src-nga-pub132-2020-stand2024, Abschn. 8.25, 8.28, S. 140, 143]
+Vom Kap Agia Aikaterini zieht eine überwiegend niedrige Sandküste mit unreinem Grund westwärts. Östlich liegt Kassiopi mit Festungsruine auf einem riffgesäumten Kap. Bolana ist eine offene Bucht mit Schutz gegen Südwind. Bei Agios Stefanos liegt das Riff Serpa mit einem aus dem Wasser ragenden Felsen; die NGA-Unterlagen beschreibt eine rote Wasserverfärbung bei ruhiger See als mögliches Erkennungsmerkmal. Solche Sichtmerkmale ersetzen die genaue Lageprüfung in der aktuellen Karte nicht.

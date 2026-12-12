@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafenbecken und Syvota.
 
 ## Kurzbeschreibung
 
-Hafenbecken und Syvota nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafenbecken und Syvota.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Igoumenitsa besitzt Fährpiers, weitere Kais und Industrieanlagen im Südosten. Die NGA erwähnt südlich des Hafens laufende Erweiterungen mit Meldestand 2016; die älteren Piermaße sind deshalb keine vollständige heutige Hafenbeschreibung. Syvota liegt rund 6 sm südlich der Bucht. Die gleichnamige hohe, dicht bewaldete Insel unmittelbar westlich von Megalo Mourtemeno fällt durch ihre dunkle Farbe auf. Für einzelne Yachtliegeplätze innerhalb der Inselgruppe enthält der gelesene Abschnitt keine belastbare Detailbeschreibung. [@src-nga-pub132-2020-stand2024, Abschn. 8.21, 8.29, S. 139, 143–144]
+Igoumenitsa besitzt Fährpiers, weitere Kais und Industrieanlagen im Südosten. Die NGA erwähnt südlich des Hafens laufende Erweiterungen mit Meldestand 2016; die älteren Piermaße sind deshalb keine vollständige heutige Hafenbeschreibung. Syvota liegt rund 6 sm südlich der Bucht. Die gleichnamige hohe, dicht bewaldete Insel unmittelbar westlich von Megalo Mourtemeno fällt durch ihre dunkle Farbe auf. Für einzelne Yachtliegeplätze innerhalb der Inselgruppe enthält der gelesene Abschnitt keine belastbare Detailbeschreibung.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südlicher Zugang und Inselufer.
 
 ## Kurzbeschreibung
 
-Südlicher Zugang und Inselufer nach der Originalquelle und den genannten Ergänzungsquellen.
+Südlicher Zugang und Inselufer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die südliche Straße von Korfu öffnet sich zwischen dem weißen Kliffkap Asprokavos und der bewaldeten Insel Syvota. Auf der Westseite reichen die Untiefen von Asprokavos rund 2 sm in den Zugang; die Ostseite beschreibt die NGA dagegen als tief und frei, mit 55–73 m. Weiter nördlich ist das Festland durch Buchten, Flussmündungen und Schwemmland gegliedert. Eine aus der Ferne offene Wasserfläche bedeutet dort keinen durchgehend tiefen Zugang. [@src-nga-pub132-2020-stand2024, Abschn. 8.24, 8.29, S. 139, 143]
+Die südliche Straße von Korfu öffnet sich zwischen dem weißen Kliffkap Asprokavos und der bewaldeten Insel Syvota. Auf der Westseite reichen die Untiefen von Asprokavos rund 2 sm in den Zugang; die Ostseite beschreibt die NGA dagegen als tief und frei, mit 55–73 m. Weiter nördlich ist das Festland durch Buchten, Flussmündungen und Schwemmland gegliedert. Eine aus der Ferne offene Wasserfläche bedeutet dort keinen durchgehend tiefen Zugang.
