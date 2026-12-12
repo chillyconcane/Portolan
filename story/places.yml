@@ -1,0 +1,179 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-villajoyosa
+  name: "Villajoyosa"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5101
+    lon: -0.2296
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-benidorm
+  name: "Benidorm"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5406
+    lon: -0.1291
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-vila-joiosa
+  name: "La Vila Joiosa"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5101
+    lon: -0.2296
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-untiefe
+  name: "Untiefe"
+  kind: "Ort"
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+- id: pl-serra-gelada
+  name: "Serra Gelada"
+  kind: "Ort"
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  position:
+    lat: 38.5448
+    lon: -0.0728
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-altea
+  name: "Altea"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.6028
+    lon: -0.0472
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-calp
+  name: "Calp"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-calp-und-ifac
+  position:
+    lat: 38.6443
+    lon: 0.0460
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ifac
+  name: "Ifac"
+  kind: "Ort"
+  sections:
+  - sec-02-02-calp-und-ifac
+  position:
+    lat: 38.6360
+    lon: 0.0741
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cabo-de-la-nao
+  name: "Cabo de la Nao"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7319
+    lon: 0.2311
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-javea
+  name: "Jávea"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7894
+    lon: 0.1634
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-moraira
+  name: "Moraira"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.6881
+    lon: 0.1345
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-la-nau
+  name: "Cap de la Nau"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7319
+    lon: 0.2311
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-xabia
+  name: "Xàbia"
+  kind: "Ort"
+  sections:
+  - sec-03-02-xabia-und-sant-antoni
+  position:
+    lat: 38.7894
+    lon: 0.1634
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sant-antoni
+  name: "Sant Antoni"
+  kind: "Ort"
+  sections:
+  - sec-03-02-xabia-und-sant-antoni
+- id: pl-denia
+  name: "Dénia"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8408
+    lon: 0.1061
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-aeussere-reede
+  name: "Äußere Reede"
+  kind: "Ort"
+  sections:
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+- id: pl-algar-de-l-almadrava
+  name: "Algar de l’Almadrava"
+  kind: "Ort"
+  sections:
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
