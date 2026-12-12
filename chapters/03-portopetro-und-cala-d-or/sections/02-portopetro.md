@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Portopetro.
 
 ## Kurzbeschreibung
 
-Portopetro nach der Originalquelle und den genannten Ergänzungsquellen.
+Portopetro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Portopetro ist ein sehr kleiner Naturhafen. Die NGA nennt eine 260 m breite Einfahrt mit 18 m in der Mitte und innen 5 bis 10 m. Für frei schwojende Fahrzeuge beschreibt sie nur Platz für ein oder zwei kleine Schiffe. Bei schlechtem Wetter gilt die enge Einfahrt in der Vorlage als gefährlich. Ein hoher, quadratischer Turm nahe der südwestlichen Eingangsspitze hebt sich durch seine Bauform von anderen Küstentürmen ab. Alle Maße sind der Stand Juli 2025 und keine Zusicherung freier Manövrierfläche. [@src-nga-pub131-2025, Abschn. 4.28, S. 91]
+Portopetro ist ein sehr kleiner Naturhafen. Die NGA nennt eine 260 m breite Einfahrt mit 18 m in der Mitte und innen 5 bis 10 m. Für frei schwojende Fahrzeuge beschreibt sie nur Platz für ein oder zwei kleine Schiffe. Bei schlechtem Wetter gilt die enge Einfahrt in den NGA-Unterlagen als gefährlich. Ein hoher, quadratischer Turm nahe der südwestlichen Eingangsspitze hebt sich durch seine Bauform von anderen Küstentürmen ab. Alle Maße sind der Stand Juli 2025 und keine Zusicherung freier Manövrierfläche.

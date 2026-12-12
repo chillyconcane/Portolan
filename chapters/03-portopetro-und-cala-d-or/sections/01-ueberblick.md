@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cala Llonga und Cala d’Or.
 
 ## Kurzbeschreibung
 
-Cala Llonga und Cala d’Or nach der Originalquelle und den genannten Ergänzungsquellen.
+Cala Llonga und Cala d’Or.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt Cala Llonga südwestlich Portocoloms als Bucht mit einem alten Fort an der südlichen Eingangsspitze. Beide Eingangsspitzen sind in der Vorlage befeuert. Innen liegen ein Pier und eine ausgedehnte Marina; für kleine ortskundige Fahrzeuge nennt die Quelle 7 bis 8 m zum Ankern. Die geografische Zuordnung ist aus der Kartenlage zu prüfen, da der Name Cala Llonga mehrfach vorkommt; gemeint ist hier der mallorquinische Küstenabschnitt bei Cala d’Or. [@src-nga-pub131-2025, Abschn. 4.27, S. 91]
+Die NGA beschreibt Cala Llonga südwestlich Portocoloms als Bucht mit einem alten Fort an der südlichen Eingangsspitze. Beide Eingangsspitzen sind in den NGA-Unterlagen befeuert. Innen liegen ein Pier und eine ausgedehnte Marina; für kleine ortskundige Fahrzeuge nennt die Quelle 7 bis 8 m zum Ankern. Die geografische Zuordnung ist aus der Kartenlage zu prüfen, da der Name Cala Llonga mehrfach vorkommt; gemeint ist hier der mallorquinische Küstenabschnitt bei Cala d’Or.

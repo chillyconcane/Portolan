@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Es Port und Genehmigungen.
 
 ## Kurzbeschreibung
 
-Es Port und Genehmigungen nach der Originalquelle und den genannten Ergänzungsquellen.
+Es Port und Genehmigungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt den Hafen von Cabrera zwischen Cap Llebeig und Punta Creueta und nennt geschützten Sand- und Seegrasgrund im östlichen Teil. Ihre Aussage zu pauschalen Navigationsverboten im Schutzgebiet wird durch die amtliche CAIB-Besucherinformation differenziert: Im Abrufstand 04.12.2026 verlangt die Behörde eine Navigationserlaubnis; gesperrt bleiben die Reservatzonen. Für Übernachtung beziehungsweise Bojennutzung bestehen eigene Genehmigungen. Die NGA-Ankertiefe ist daher keine Erlaubnis zum freien Ausbringen des Ankers. [@src-caib-cabrera-west]
+Die NGA beschreibt den Hafen von Cabrera zwischen Cap Llebeig und Punta Creueta und nennt geschützten Sand- und Seegrasgrund im östlichen Teil. Ihre Aussage zu pauschalen Navigationsverboten im Schutzgebiet wird durch die amtliche CAIB-Besucherinformation differenziert: Im Abrufstand 04.12.2026 verlangt die Behörde eine Navigationserlaubnis; gesperrt bleiben die Reservatzonen. Für Übernachtung beziehungsweise Bojennutzung bestehen eigene Genehmigungen. Die NGA-Ankertiefe ist daher keine Erlaubnis zum freien Ausbringen des Ankers.
 
-Der Hafen und die geschützten Inselgewässer sind nach den jeweils geltenden Zonenplänen und Genehmigungsbedingungen zu benutzen. Die alte Behördenbezeichnung ICONA in der NGA ist keine aktuelle Antragsadresse. [@src-nga-pub131-2025, Abschn. 4.29, S. 91]
+Der Hafen und die geschützten Inselgewässer sind nach den jeweils geltenden Zonenplänen und Genehmigungsbedingungen zu benutzen. Die alte Behördenbezeichnung ICONA in der NGA ist keine aktuelle Antragsadresse.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap de Capdepera und die nordöstliche Küste.
 
 ## Kurzbeschreibung
 
-Cap de Capdepera und die nordöstliche Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap de Capdepera und die nordöstliche Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA bezeichnet Mallorcas östlichstes Kap als Cabo Pera. Es ist rötlich und felsig und trägt ein Leuchtfeuer. Nordwestlich liegt Cap des Freu, ein schmaler Ausläufer des von einem Turm gekrönten Atalaya de Son Jaumell. Die Küste zwischen Cap Farrutx und Capdepera ist hoch und durch Buchten gegliedert. Die Ortschaft Capdepera steht auf einem landeinwärts gelegenen Hügel und ist von See auffällig. Für Cala Rajada selbst liefert diese Fundstelle keine belastbare Beschreibung heutiger Liegeplätze; Hafenmaße und Gastbelegung bleiben offen. [@src-nga-pub131-2025, Abschn. 4.26, S. 90]
+Die NGA bezeichnet Mallorcas östlichstes Kap als Cabo Pera. Es ist rötlich und felsig und trägt ein Leuchtfeuer. Nordwestlich liegt Cap des Freu, ein schmaler Ausläufer des von einem Turm gekrönten Atalaya de Son Jaumell. Die Küste zwischen Cap Farrutx und Capdepera ist hoch und durch Buchten gegliedert. Die Ortschaft Capdepera steht auf einem landeinwärts gelegenen Hügel und ist von See auffällig. Für Cala Rajada selbst liefert diese Fundstelle keine belastbare Beschreibung heutiger Liegeplätze; Hafenmaße und Gastbelegung bleiben offen.
