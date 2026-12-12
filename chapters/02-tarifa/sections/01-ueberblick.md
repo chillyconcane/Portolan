@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tarifa und die engste Passage.
 
 ## Kurzbeschreibung
 
-Tarifa und die engste Passage nach der Originalquelle und den genannten Ergänzungsquellen.
+Tarifa und die engste Passage.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die flache Isla de Tarifa ist durch einen Damm mit dem Festland verbunden und trägt ein auffälliges Feuer. Der Hafen liegt nordnordöstlich davor und ist durch zwei Wellenbrecher geschützt. Die NGA beschreibt Fähr-, Fischerei- und kleinere Marinefahrzeuge. Tidenstrom setzt nach ihrer lokalen Hafenbeschreibung bei Flut westwärts, bei Ebbe ostwärts. Diese Aussage darf nicht als alleinige Stromvorhersage für die gesamte Straße verwendet werden. [@src-nga-pub131-2025, Abschn. 1.5–1.6, S. 5]
+Die flache Isla de Tarifa ist durch einen Damm mit dem Festland verbunden und trägt ein auffälliges Feuer. Der Hafen liegt nordnordöstlich davor und ist durch zwei Wellenbrecher geschützt. Die NGA beschreibt Fähr-, Fischerei- und kleinere Marinefahrzeuge. Tidenstrom setzt nach ihrer lokalen Hafenbeschreibung bei Flut westwärts, bei Ebbe ostwärts. Diese Aussage darf nicht als alleinige Stromvorhersage für die gesamte Straße verwendet werden.

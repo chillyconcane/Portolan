@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Barbate und die Buchten bis Bolonia.
 
 ## Kurzbeschreibung
 
-Barbate und die Buchten bis Bolonia nach der Originalquelle und den genannten Ergänzungsquellen.
+Barbate und die Buchten bis Bolonia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Barbate liegt an einer von einem flachen Barren versperrten Flussmündung; der künstliche Hafen befindet sich westlich davon. Die NGA beschreibt seine Nutzung durch Fischerei und Freizeitfahrzeuge mit Ortskenntnis. Die Reede ist bei Seewind unsicher. Für April bis August nennt die Quelle Thunfischnetze südlich der Einfahrt. Zahara bietet bei Levante örtlichen Schutz, erlebt jedoch schwere Fallböen; auch in Bolonia ist der Grund stellenweise felsig. Die naturparkrechtlichen Beschränkungen sind getrennt von diesen alten Ankerbeschreibungen zu prüfen. [@src-nga-pub131-2025, Abschn. 1.2–1.4, S. 4–5]
+Barbate liegt an einer von einem flachen Barren versperrten Flussmündung; der künstliche Hafen befindet sich westlich davon. Die NGA beschreibt seine Nutzung durch Fischerei und Freizeitfahrzeuge mit Ortskenntnis. Die Reede ist bei Seewind unsicher. Für April bis August nennt die Quelle Thunfischnetze südlich der Einfahrt. Zahara bietet bei Levante örtlichen Schutz, erlebt jedoch schwere Fallböen; auch in Bolonia ist der Grund stellenweise felsig. Die naturparkrechtlichen Beschränkungen sind getrennt von diesen alten Ankerbeschreibungen zu prüfen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

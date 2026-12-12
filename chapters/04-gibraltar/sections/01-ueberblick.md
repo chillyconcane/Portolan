@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Felsen und Hafen.
 
 ## Kurzbeschreibung
 
-Felsen und Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Felsen und Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Felsen steigt am Ostende der Straße steil auf. Nord- und Ostseite sind schroff; an der Westseite liegen Stadt, Handelshafen, Marinehafen und Werften. Ein niedriger Isthmus mit Flughafen verbindet ihn mit dem Festland. Bei starkem Westwind treten östlich des Felsens abwärts gerichtete Luftströmungen auf. Die NGA berichtet von sehr heftigen Böen bei West- und Oststürmen. [@src-nga-pub131-2025, Abschn. 1.13, S. 12–13]
+Der Felsen steigt am Ostende der Straße steil auf. Nord- und Ostseite sind schroff; an der Westseite liegen Stadt, Handelshafen, Marinehafen und Werften. Ein niedriger Isthmus mit Flughafen verbindet ihn mit dem Festland. Bei starkem Westwind treten östlich des Felsens abwärts gerichtete Luftströmungen auf. Die NGA berichtet von sehr heftigen Böen bei West- und Oststürmen.

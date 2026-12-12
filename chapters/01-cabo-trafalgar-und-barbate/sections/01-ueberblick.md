@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Trafalgar: Bänke und Küstenbild.
 
 ## Kurzbeschreibung
 
-Trafalgar: Bänke und Küstenbild nach der Originalquelle und den genannten Ergänzungsquellen.
+Trafalgar: Bänke und Küstenbild.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Trafalgar ist eine kleine sandige Halbinsel mit niedrigem Isthmus und kann aus Nordwest oder Südost wie eine Insel wirken. Seewärts liegen mehrere gefährliche Bänke: Banco de Trafalgar, Placer de Meca und die felsige Rippe bis Bajo Aceitera. Die NGA rät von der Passage zwischen Bajo Aceitera und dem Kap ausdrücklich ab. Über den Bänken brechen bei schwerem Wetter See und Stromkabbelung; die geringeren Tiefen sind kein Küstenfahrwasser. [@src-nga-pub131-2025, Abschn. 1.2–1.3, S. 4–5]
+Cap Trafalgar ist eine kleine sandige Halbinsel mit niedrigem Isthmus und kann aus Nordwest oder Südost wie eine Insel wirken. Seewärts liegen mehrere gefährliche Bänke: Banco de Trafalgar, Placer de Meca und die felsige Rippe bis Bajo Aceitera. Die NGA rät von der Passage zwischen Bajo Aceitera und dem Kap ausdrücklich ab. Über den Bänken brechen bei schwerem Wetter See und Stromkabbelung; die geringeren Tiefen sind kein Küstenfahrwasser.
