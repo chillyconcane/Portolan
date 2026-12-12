@@ -67,6 +67,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:08:15Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -127,6 +134,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:08:28Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -157,6 +171,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:08:34Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -187,6 +208,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:08:41Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -217,6 +245,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:08:48Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -3986,6 +4021,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:22:56Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4016,6 +4058,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:02Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4046,6 +4095,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:09Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4106,6 +4162,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:22Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4136,6 +4199,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:29Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4196,6 +4266,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:42Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4226,6 +4303,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:48Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4256,6 +4340,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:23:55Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4286,6 +4377,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:24:01Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4346,6 +4444,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:24:15Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
@@ -4376,6 +4481,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T07:24:22Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.19 (47739f7)",
       "editions": [],
