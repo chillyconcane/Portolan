@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Villa San Giovanni ist ein großer Fährhafen mit engen Manöverflächen. Zufahrten und Fähranlagen müssen freibleiben. Die NGA nennt 6,7 m Baggertiefe im Fährbecken und durchschnittlich 5,2 m an den Fährliegeplätzen, warnt zugleich vor Versandung. Nordwestwind kann das Einlaufen und Verbleiben gefährlich machen. Südsetzender Meerenge-Strom kann gegen die Mole und in das Becken drücken. Ankern vor dem Hafen wird wegen starken Stroms und schlecht haltenden Felsgrunds abgeraten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.79, S. 339]
+Villa San Giovanni ist ein großer Fährhafen mit engen Manöverflächen. Zufahrten und Fähranlagen müssen freibleiben. Die NGA nennt 6,7 m Baggertiefe im Fährbecken und durchschnittlich 5,2 m an den Fährliegeplätzen, warnt zugleich vor Versandung. Nordwestwind kann das Einlaufen und Verbleiben gefährlich machen. Südsetzender Meerenge-Strom kann gegen die Mole und in das Becken drücken. Ankern vor dem Hafen wird wegen starken Stroms und schlecht haltenden Felsgrunds abgeraten. Quellenstand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

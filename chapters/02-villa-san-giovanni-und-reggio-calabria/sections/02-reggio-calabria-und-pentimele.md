@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Reggio besitzt einen durch Westmole und Wellenbrecher geschützten Hafen mit Handels-, Fähr- und Yachtbereichen. Vor der Einfahrt kann der Strom bis 5 kn erreichen; in Verbindung mit Südwestwind erschwert er die Ansteuerung. Die NGA nennt außerdem gelegentliche rasche Wasserstandsänderungen bis etwa 1 m. Nördlich liegt die Reede Pentimele auf 46–49 m etwa 400 m vor dem Ufer, mit gutem Halt und vergleichsweise schwächerem Strom. Die Hafenvorschriften verbieten laut Vorlage Stoppen und Ankern innerhalb von 0,5 sm vor der Einfahrt. [@src-nga-pub131-2025, Abschn. 13.81, S. 339–341]
+Reggio besitzt einen durch Westmole und Wellenbrecher geschützten Hafen mit Handels-, Fähr- und Yachtbereichen. Vor der Einfahrt kann der Strom bis 5 kn erreichen; in Verbindung mit Südwestwind erschwert er die Ansteuerung. Die NGA nennt außerdem gelegentliche rasche Wasserstandsänderungen bis etwa 1 m. Nördlich liegt die Reede Pentimele auf 46–49 m etwa 400 m vor dem Ufer, mit gutem Halt und vergleichsweise schwächerem Strom. Die Hafenvorschriften verbieten nach den NGA-Unterlagen Stoppen und Ankern innerhalb von 0,5 sm vor der Einfahrt.
 
-Für Villa San Giovanni, Reggio und Saline ist die Autorità di Sistema Portuale dello Stretto die aktuelle gemeinsame Hafenbehörde. Ihre veröffentlichten Hafeninformationen ergänzen die NGA; die Fähreinrichtungen sind keine frei verfügbaren Yachtliegeplätze. [@src-adsp-stretto]
+Für Villa San Giovanni, Reggio und Saline ist die Autorità di Sistema Portuale dello Stretto die aktuelle gemeinsame Hafenbehörde. Ihre veröffentlichten Hafeninformationen ergänzen die NGA; die Fähreinrichtungen sind keine frei verfügbaren Yachtliegeplätze.
