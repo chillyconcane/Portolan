@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Oristano und der Handelshafen.
 
 ## Kurzbeschreibung
 
-Oristano und der Handelshafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Oristano und der Handelshafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Oristano liegt zwischen den Vorsprüngen Frasca und San Marco. Der Handelshafen wird über ein ausgebaggertes Fahrwasser erreicht. Die NGA nennt 200 m Breite und 13 m Baggertiefe, kennzeichnet diesen Tiefenwert aber ausdrücklich als Angabe von 1982. Er ist deshalb keine aktuelle Tiefenbestätigung. Die Lagune San Giusti beeinflusst über ihren Verbindungskanal die Strömung: Bei hohem Wasser fließt sie zum Hafen, bei niedrigem davon weg. Vor Torre Grande werden 6 m für kleine Fahrzeuge genannt; die übrigen Ankerplätze sind bestimmten Grenztiefgängen zugeordnet. Kap-, Militär- und Kampfmittelbereiche begrenzen die nutzbaren Wasserflächen. [@src-nga-pub131-2025, Abschn. 12.41–12.43, S. 287–289]
+Der Golf von Oristano liegt zwischen den Vorsprüngen Frasca und San Marco. Der Handelshafen wird über ein ausgebaggertes Fahrwasser erreicht. Die NGA nennt 200 m Breite und 13 m Baggertiefe, kennzeichnet diesen Tiefenwert aber ausdrücklich als Angabe von 1982. Er ist deshalb keine aktuelle Tiefenbestätigung. Die Lagune San Giusti beeinflusst über ihren Verbindungskanal die Strömung: Bei hohem Wasser fließt sie zum Hafen, bei niedrigem davon weg. Vor Torre Grande werden 6 m für kleine Fahrzeuge genannt; die übrigen Ankerplätze sind bestimmten Grenztiefgängen zugeordnet. Kap-, Militär- und Kampfmittelbereiche begrenzen die nutzbaren Wasserflächen.
