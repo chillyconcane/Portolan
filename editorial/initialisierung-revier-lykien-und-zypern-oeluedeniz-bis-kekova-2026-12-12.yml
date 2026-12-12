@@ -40,7 +40,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: >-
-    Ortsregister: Positionen der Orte fehlten; für 4 Orte sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 6 Orte bleiben ohne Position.
+    Ortsregister: Positionen der Orte fehlten; für 10 von 10 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
   richtung: >-
     Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
   status: offen
