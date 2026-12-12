@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Santa Pola.
 
 ## Kurzbeschreibung
 
-Santa Pola nach der Originalquelle und den genannten Ergänzungsquellen.
+Santa Pola.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht besitzt küstennahe Tiefen unter 9 m bis weit hinaus und mehrere künstliche Fischhabitate. Die NGA verlangt Ortskenntnis. Tamarit im Nordwesten wird auf 5 bis 6 m über Seegras beschrieben. Santa Polas Hafen liegt am Nordufer, außen nennt die Quelle 6 bis 7 m südlich der Einfahrt und 12 bis 14 m weiter südöstlich. Eine markierte Wrackstelle liegt vor dem Wellenbrecher. Diese Räume sind von den An- und Abfahrtsflächen der örtlichen Schifffahrt zu trennen. [@src-nga-pub131-2025, Abschn. 3.6, S. 50]
+Die Bucht besitzt küstennahe Tiefen unter 9 m bis weit hinaus und mehrere künstliche Fischhabitate. Die NGA verlangt Ortskenntnis. Tamarit im Nordwesten wird auf 5 bis 6 m über Seegras beschrieben. Santa Polas Hafen liegt am Nordufer, außen nennt die Quelle 6 bis 7 m südlich der Einfahrt und 12 bis 14 m weiter südöstlich. Eine markierte Wrackstelle liegt vor dem Wellenbrecher. Diese Räume sind von den An- und Abfahrtsflächen der örtlichen Schifffahrt zu trennen.

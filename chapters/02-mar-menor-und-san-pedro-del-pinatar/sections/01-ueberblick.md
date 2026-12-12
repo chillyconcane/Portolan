@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Manga, Estacio und Mar Menor.
 
 ## Kurzbeschreibung
 
-La Manga, Estacio und Mar Menor nach der Originalquelle und den genannten Ergänzungsquellen.
+La Manga, Estacio und Mar Menor.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Mar Menor liegt hinter der langen Küstenbarriere nordnordwestlich des Kaps. Die NGA beschreibt mehrere kleine Yachthäfen in der Lagune und die große Marina westlich Punta del Estacio am Hauptzugang. Vor der Außenküste liegt die hohe, steilseitige Isla Grosa. Nordöstlich El Farallón liegt La Laja mit 1,3 m. Cabezo Gordo im Hinterland kann aus Nordost, besonders im Dunst, mit Isla Grosa verwechselt werden. [@src-nga-pub131-2025, Abschn. 3.4, S. 49]
+Der Mar Menor liegt hinter der langen Küstenbarriere nordnordwestlich des Kaps. Die NGA beschreibt mehrere kleine Yachthäfen in der Lagune und die große Marina westlich Punta del Estacio am Hauptzugang. Vor der Außenküste liegt die hohe, steilseitige Isla Grosa. Nordöstlich El Farallón liegt La Laja mit 1,3 m. Cabezo Gordo im Hinterland kann aus Nordost, besonders im Dunst, mit Isla Grosa verwechselt werden.

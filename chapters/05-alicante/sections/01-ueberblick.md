@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Alicante: Bucht und Landmarken.
 
 ## Kurzbeschreibung
 
-Alicante: Bucht und Landmarken nach der Originalquelle und den genannten Ergänzungsquellen.
+Alicante: Bucht und Landmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Alicante liegt im Nordwesten der Bucht zwischen Santa Pola und Cap de les Hortes. Santa Bárbara auf dem steilen Stadthügel ist die Nahlandmarke; Fontcalent und Jijona prägen das Hinterland. Die NGA unterscheidet Nord- und Südhafen sowie inneren und äußeren Teil des Nordhafens. Die Marina liegt an dessen nördlicher Innenseite. Albufereta nordöstlich ist ein eigener Yachthafen. [@src-nga-pub131-2025, Abschn. 3.7–3.8, S. 50–52]
+Alicante liegt im Nordwesten der Bucht zwischen Santa Pola und Cap de les Hortes. Santa Bárbara auf dem steilen Stadthügel ist die Nahlandmarke; Fontcalent und Jijona prägen das Hinterland. Die NGA unterscheidet Nord- und Südhafen sowie inneren und äußeren Teil des Nordhafens. Die Marina liegt an dessen nördlicher Innenseite. Albufereta nordöstlich ist ein eigener Yachthafen.

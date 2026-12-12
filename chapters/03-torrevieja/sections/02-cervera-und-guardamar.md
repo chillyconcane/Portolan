@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cervera und Guardamar.
 
 ## Kurzbeschreibung
 
-Cervera und Guardamar nach der Originalquelle und den genannten Ergänzungsquellen.
+Cervera und Guardamar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Cervera ist niedrig und trägt eine Turmruine. Guardamar steht weiter nördlich am Fuß eines mit Kastellruinen gekrönten Hügels. Östlich liegt eine Hindernisfläche mit Fischereiverbot. Die dunkle, zerklüftete Sierra de Callosa bildet die entfernte Landmarke. Der Übergang zur flachen Bucht von Santa Pola besitzt keine durchgehende Freihaltungsgarantie, auch wenn die Küste aus der Ferne niedrig und offen erscheint. [@src-nga-pub131-2025, Abschn. 3.5–3.6, S. 50]
+Cap Cervera ist niedrig und trägt eine Turmruine. Guardamar steht weiter nördlich am Fuß eines mit Kastellruinen gekrönten Hügels. Östlich liegt eine Hindernisfläche mit Fischereiverbot. Die dunkle, zerklüftete Sierra de Callosa bildet die entfernte Landmarke. Der Übergang zur flachen Bucht von Santa Pola besitzt keine durchgehende Freihaltungsgarantie, auch wenn die Küste aus der Ferne niedrig und offen erscheint.
