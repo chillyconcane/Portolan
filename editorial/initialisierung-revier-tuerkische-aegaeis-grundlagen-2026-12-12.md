@@ -4,15 +4,7 @@ Stand 2026-12-12. Alle 27 Abschnitte redaktionell bereinigt: Quellenreferate, St
 
 ## Offene Punkte (Nachlauf)
 
-- 2.4: Nicht ermittelt (Stand 3.
-- 3.3: Nicht ermittelt (Stand 3.
-- 4.2: Nicht ermittelt (Stand 3.
-- 4.3: Nicht ermittelt (Stand 3.
-- 5.1: Nicht ermittelt (Stand 3.
-- 5.3: Nicht ermittelt (Stand 3.
-- 5.4: Nicht ermittelt (Stand 3.
-- 6.1: Nicht ermittelt (Stand 3.
-- 6.4: Nicht ermittelt (Stand 3.
+- Keine „Nicht ermittelt“-Vermerke gefunden; fachliche Nachprüfung der Grundlagenangaben bleibt offen.
 
 ## Ergebnisstufe
 
