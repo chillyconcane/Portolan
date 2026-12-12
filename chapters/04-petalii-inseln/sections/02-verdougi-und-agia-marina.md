@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Verdougi und Agia Marina.
 
 ## Kurzbeschreibung
 
-Verdougi und Agia Marina nach der Originalquelle und den genannten Ergänzungsquellen.
+Verdougi und Agia Marina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Westlich der Verdougi-Gruppe nennt die NGA mindestens 11 m, östlich tiefes freies Wasser. Nordwestlich Fonias liegt eine 3,7-m-Stelle. Agia Marina auf der Festlandseite bietet in zwei Buchtenwinkeln Ankerraum für kleine Fahrzeuge, ist bei Nordwind jedoch gelegentlich schweren Böen ausgesetzt. Am Nordufer liegt ein militärischer Sperrbereich. Die alten Schutzangaben bedeuten deshalb keine freie Wahl sämtlicher ufernaher Flächen. [@src-nga-pub132-2020-stand2024, Abschn. 15.9, S. 237–238]
+Westlich der Verdougi-Gruppe nennt die NGA mindestens 11 m, östlich tiefes freies Wasser. Nordwestlich Fonias liegt eine 3,7-m-Stelle. Agia Marina auf der Festlandseite bietet in zwei Buchtenwinkeln Ankerraum für kleine Fahrzeuge, ist bei Nordwind jedoch gelegentlich schweren Böen ausgesetzt. Am Nordufer liegt ein militärischer Sperrbereich. Die alten Schutzangaben bedeuten deshalb keine freie Wahl sämtlicher ufernaher Flächen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Rafti: Inselgeschützte Teilräume.
 
 ## Kurzbeschreibung
 
-Porto Rafti: Inselgeschützte Teilräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Rafti: Inselgeschützte Teilräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Porto Rafti öffnet sich gegen Osten. Raftis mit einer großen weißen Statue und Raftopoula liegen im Eingang; beide können nach der NGA beiderseits passiert werden. Die schmale Halbinsel Pounda teilt den Kopf in zwei bewohnte Buchten mit Kleinfahrzeughäfen. Der Ankerraum ist weit, aber stellenweise tief und der Halt schlechter als in Thoriko. Die NGA nennt günstige Plätze auf 15 m südwestlich oder nordöstlich von Pounda. [@src-nga-pub132-2020-stand2024, Abschn. 15.6, S. 236]
+Porto Rafti öffnet sich gegen Osten. Raftis mit einer großen weißen Statue und Raftopoula liegen im Eingang; beide können nach der NGA beiderseits passiert werden. Die schmale Halbinsel Pounda teilt den Kopf in zwei bewohnte Buchten mit Kleinfahrzeughäfen. Der Ankerraum ist weit, aber stellenweise tief und der Halt schlechter als in Thoriko. Die NGA nennt günstige Plätze auf 15 m südwestlich oder nordöstlich von Pounda.

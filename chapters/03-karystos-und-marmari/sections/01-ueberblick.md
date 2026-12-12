@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Karystos: Schutz mit Grenzen.
 
 ## Kurzbeschreibung
 
-Karystos: Schutz mit Grenzen nach der Originalquelle und den genannten Ergänzungsquellen.
+Karystos: Schutz mit Grenzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Karystos bietet einen Warteplatz für Fahrzeuge, die bei starkem Nordost nicht durch die Kafireas-Straße kommen. Der Hafen am Buchtenkopf besitzt in der NGA 2,6–5 m; die Außenreede südlich der Hauptmole liegt auf 18–30 m Sand. Der Halt ist dort jedoch schlecht, Südwinde stehen offen hinein und Nordwind erzeugt schwere Fallböen vom Gebirge. Eine Schutzbucht vor Gegenwind ist damit kein uneingeschränkt sicherer Schlechtwetterhafen. [@src-nga-pub132-2020-stand2024, Abschn. 15.7, S. 237]
+Karystos bietet einen Warteplatz für Fahrzeuge, die bei starkem Nordost nicht durch die Kafireas-Straße kommen. Der Hafen am Buchtenkopf besitzt in der NGA 2,6–5 m; die Außenreede südlich der Hauptmole liegt auf 18–30 m Sand. Der Halt ist dort jedoch schlecht, Südwinde stehen offen hinein und Nordwind erzeugt schwere Fallböen vom Gebirge. Eine Schutzbucht vor Gegenwind ist damit kein uneingeschränkt sicherer Schlechtwetterhafen.
