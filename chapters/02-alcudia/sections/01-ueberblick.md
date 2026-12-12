@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht und Küstenmerkmale.
 
 ## Kurzbeschreibung
 
-Bucht und Küstenmerkmale nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht und Küstenmerkmale.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht von Alcúdia öffnet sich zwischen Cap Menorca und Cap Farrutx. Wegen des niedrigen Landes am Scheitel wirkt sie von See tiefer eingeschnitten, als sie ist. Bei Cap Farrutx steigt das Gelände steil zum felsigen Vorgebirge an. Aucanada liegt dicht vor dem Nordufer und ist durch ein Riff mit der Hauptinsel verbunden. Die allgemeine Revierbeschreibung warnt für Alcúdia und Pollença vor schwerer See und Dünung bei Nordost- und Oststürmen. [@src-nga-pub131-2025, Abschn. 4.1, 4.24, S. 82, 90]
+Die Bucht von Alcúdia öffnet sich zwischen Cap Menorca und Cap Farrutx. Wegen des niedrigen Landes am Scheitel wirkt sie von See tiefer eingeschnitten, als sie ist. Bei Cap Farrutx steigt das Gelände steil zum felsigen Vorgebirge an. Aucanada liegt dicht vor dem Nordufer und ist durch ein Riff mit der Hauptinsel verbunden. Die allgemeine Revierbeschreibung warnt für Alcúdia und Pollença vor schwerer See und Dünung bei Nordost- und Oststürmen.

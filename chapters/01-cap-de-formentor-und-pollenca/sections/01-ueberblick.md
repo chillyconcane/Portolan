@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Formentor als Landmarke.
 
 ## Kurzbeschreibung
 
-Formentor als Landmarke nach der Originalquelle und den genannten Ergänzungsquellen.
+Formentor als Landmarke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap de Formentor ist die Nordspitze Mallorcas. Die Halbinsel ist gebirgig und wirkt aus größerer nördlicher Entfernung wie eine Reihe von Inselchen. Näher kann der niedrige Isthmus den Eindruck einer einzelnen Insel erzeugen. Das Kap trägt nach NGA ein Leuchtfeuer. Die Küste westlich bis Sóller ist hoch und klippig. Die Erscheinung der Halbinsel hilft bei der Orientierung, ersetzt aber keine eindeutige Bestimmung des jeweiligen Kaps. [@src-nga-pub131-2025, Abschn. 4.22, S. 89]
+Cap de Formentor ist die Nordspitze Mallorcas. Die Halbinsel ist gebirgig und wirkt aus größerer nördlicher Entfernung wie eine Reihe von Inselchen. Näher kann der niedrige Isthmus den Eindruck einer einzelnen Insel erzeugen. Das Kap trägt nach NGA ein Leuchtfeuer. Die Küste westlich bis Sóller ist hoch und klippig. Die Erscheinung der Halbinsel hilft bei der Orientierung, ersetzt aber keine eindeutige Bestimmung des jeweiligen Kaps.

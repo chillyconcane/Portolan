@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht von Pollença: Exposition und Innenbereiche.
 
 ## Kurzbeschreibung
 
-Bucht von Pollença: Exposition und Innenbereiche nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht von Pollença: Exposition und Innenbereiche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht liegt zwischen Formentor und Cap des Pinar und ist nach Osten offen. Die NGA warnt vor den häufigen, aus dem Golfe du Lion kommenden Stürmen und vor plötzlich einfallenden Böen unter dem hohen Nordufer. Punta de l’Avançada teilt den inneren Raum; an ihr stehen Batterie und kleines Kastell. Nordwestlich folgen Hafenanlagen. Die NGA nennt Ankerplätze südlich und südöstlich der Landspitze ausdrücklich für gutes Wetter. Bauverdichtung kann die Identifizierung alter kartierter Landmarken erschweren. [@src-nga-pub131-2025, Abschn. 4.23, S. 89–90]
+Die Bucht liegt zwischen Formentor und Cap des Pinar und ist nach Osten offen. Die NGA warnt vor den häufigen, aus dem Golfe du Lion kommenden Stürmen und vor plötzlich einfallenden Böen unter dem hohen Nordufer. Punta de l’Avançada teilt den inneren Raum; an ihr stehen Batterie und kleines Kastell. Nordwestlich folgen Hafenanlagen. Die NGA nennt Ankerplätze südlich und südöstlich der Landspitze ausdrücklich für gutes Wetter. Bauverdichtung kann die Identifizierung alter kartierter Landmarken erschweren.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
