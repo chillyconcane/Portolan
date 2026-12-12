@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ierapetra und die südöstliche Küste.
 
 ## Kurzbeschreibung
 
-Ierapetra und die südöstliche Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Ierapetra und die südöstliche Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ierapetra liegt an einer niedrigen Spitze mit auffälligem Fort und Bootshafen. Östlich des Forts nennt die NGA für ortskundige kleine Fahrzeuge 7–9 m Sand. Weiter östlich stehen bei Fotia Felsen vor; Makry Gialos bietet zeitweiliges Ankern auf Sand, wird aber an der Osteinfahrt von flachen Einzelsteinen begleitet. An der südöstlichen Küste können Nordwindböen aus den Bergen so heftig sein, dass die NGA selbst innerhalb von 4–5 sm vor der Küste vor gefährlicher Passage warnt. [@src-nga-pub132-2020-stand2024, Abschn. 6.16,6.24–6.25, S. 108,110]
+Ierapetra liegt an einer niedrigen Spitze mit auffälligem Fort und Bootshafen. Östlich des Forts nennt die NGA für ortskundige kleine Fahrzeuge 7–9 m Sand. Weiter östlich stehen bei Fotia Felsen vor; Makry Gialos bietet zeitweiliges Ankern auf Sand, wird aber an der Osteinfahrt von flachen Einzelsteinen begleitet. An der südöstlichen Küste können Nordwindböen aus den Bergen so heftig sein, dass die NGA selbst innerhalb von 4–5 sm vor der Küste vor gefährlicher Passage warnt.

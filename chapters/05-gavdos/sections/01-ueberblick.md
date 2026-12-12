@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gavdos und Gavdopoula.
 
 ## Kurzbeschreibung
 
-Gavdos und Gavdopoula nach der Originalquelle und den genannten Ergänzungsquellen.
+Gavdos und Gavdopoula.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Gavdos liegt südlich Loutros. Hohe Kliffs prägen den Südwesten, niedriger flach abfallender Grund den Norden. Ein unterseeisches Riff mit zwei Felsinselchen reicht bis 1,6 sm nordwärts. Die NGA nennt ortskundigen Fahrzeugen vor der Ostküste 20–40 m auf Schlick und Sand, bei Nordwind außerdem 25 m östlich der Südspitze Tripiti mit ihren drei natürlichen Bögen. Gavdopoula liegt nordwestlich; im Zwischenraum empfiehlt die Quelle die ihr nähere Seite. Zwischen Gavdos und Kreta sind wechselnde Ströme bis 3,5 kn beobachtet. [@src-nga-pub132-2020-stand2024, Abschn. 6.19, S. 108–109]
+Gavdos liegt südlich Loutros. Hohe Kliffs prägen den Südwesten, niedriger flach abfallender Grund den Norden. Ein unterseeisches Riff mit zwei Felsinselchen reicht bis 1,6 sm nordwärts. Die NGA nennt ortskundigen Fahrzeugen vor der Ostküste 20–40 m auf Schlick und Sand, bei Nordwind außerdem 25 m östlich der Südspitze Tripiti mit ihren drei natürlichen Bögen. Gavdopoula liegt nordwestlich; im Zwischenraum empfiehlt die Quelle die ihr nähere Seite. Zwischen Gavdos und Kreta sind wechselnde Ströme bis 3,5 kn beobachtet.

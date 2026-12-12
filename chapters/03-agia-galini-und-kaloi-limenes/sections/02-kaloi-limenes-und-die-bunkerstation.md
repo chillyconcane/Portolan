@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kaloi Limenes und die Bunkerstation.
 
 ## Kurzbeschreibung
 
-Kaloi Limenes und die Bunkerstation nach der Originalquelle und den genannten Ergänzungsquellen.
+Kaloi Limenes und die Bunkerstation.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kaloi Limenes besitzt im westlichen Teil natürlichen Schutz. Auf Agios Pavlos liegen Tanks und Bunkerpiers, südlich der Insel zahlreiche Felsen. Kabelverbote, die schwarze Mavronisi-Felsinsel und weitere Randsäume unterbrechen den Ankerraum. Bei Nord oder West nennt die NGA zwischen Agios Pavlos und Mavronisi 10–37 m. Der Schutz bei Nord ist günstiger als im offenen Messara-Golf, doch die industrielle Bunkeranlage ist kein allgemeiner Kleinfahrzeugliegeplatz. [@src-nga-pub132-2020-stand2024, Abschn. 6.21–6.22, S. 109]
+Kaloi Limenes besitzt im westlichen Teil natürlichen Schutz. Auf Agios Pavlos liegen Tanks und Bunkerpiers, südlich der Insel zahlreiche Felsen. Kabelverbote, die schwarze Mavronisi-Felsinsel und weitere Randsäume unterbrechen den Ankerraum. Bei Nord oder West nennt die NGA zwischen Agios Pavlos und Mavronisi 10–37 m. Der Schutz bei Nord ist günstiger als im offenen Messara-Golf, doch die industrielle Bunkeranlage ist kein allgemeiner Kleinfahrzeugliegeplatz.

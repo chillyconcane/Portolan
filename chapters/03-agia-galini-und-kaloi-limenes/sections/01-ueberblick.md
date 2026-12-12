@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Agia Galini und Messara.
 
 ## Kurzbeschreibung
 
-Agia Galini und Messara nach der Originalquelle und den genannten Ergänzungsquellen.
+Agia Galini und Messara.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Agia Galini liegt an der Nordseite des Messara-Golfs. Der Kleinhafen besitzt in der NGA 1–6 m und schützt gegen Südwest, West und Nord. Südöstlich des Wellenbrecherkopfs sind mit Ortskenntnis 7–10 m als Ankerraum genannt. Vor der westlichen Golfeinfahrt liegen die beiden hohen Paximadia-Inseln; ihr enger Zwischenraum ist von Felsen belegt. Die offenen Messara-Flächen reagieren auf Wetter und Fallböen anders als der kleine Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 6.20–6.21, S. 109]
+Agia Galini liegt an der Nordseite des Messara-Golfs. Der Kleinhafen besitzt in der NGA 1–6 m und schützt gegen Südwest, West und Nord. Südöstlich des Wellenbrecherkopfs sind mit Ortskenntnis 7–10 m als Ankerraum genannt. Vor der westlichen Golfeinfahrt liegen die beiden hohen Paximadia-Inseln; ihr enger Zwischenraum ist von Felsen belegt. Die offenen Messara-Flächen reagieren auf Wetter und Fallböen anders als der kleine Hafen.
