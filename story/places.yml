@@ -3,6 +3,13 @@ places:
   name: "Bodrum"
   kind: "Stadt und Hafen"
   short: "Kleiner Hafen mit Innen- und Außenhafen an der Nordostseite des Golfs."
+  position:
+    lat: 37.0344
+    lon: 27.4307
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-bodrum]
 - id: pl-guembet
   name: "Gümbet"
@@ -68,21 +75,49 @@ places:
   name: "Gündoğan"
   kind: "Ort"
   short: "Ort an der Nordküste der Halbinsel."
+  position:
+    lat: 37.1294
+    lon: 27.3468
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
 - id: pl-tuerkbuekue
   name: "Türkbükü"
   kind: "Bucht"
   short: "Bucht an der Nordküste mit Schutz außer aus Nordost bis Ostsüdost."
+  position:
+    lat: 37.1305
+    lon: 27.3758
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
 - id: pl-torba
   name: "Torba"
   kind: "Bucht"
   short: "Bucht im Südosten des Golfs von Güllük."
+  position:
+    lat: 37.0744
+    lon: 27.4590
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
 - id: pl-guelluek
   name: "Güllük"
   kind: "Ort und Marina"
   short: "Ort am Golf von Asın mit Burg."
+  position:
+    lat: 37.2373
+    lon: 27.5986
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-guelluek]
 - id: pl-iasos
   name: "Iasos"

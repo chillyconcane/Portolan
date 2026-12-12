@@ -26,4 +26,4 @@ Interne Sammlung der Belege je Abschnitt; im Lesetext stehen keine Einzelzitate.
 Navily- und OSM-Zählungen aus der Ortsplanung dienen nur der Umfangsprüfung, nicht als Beleg für Tiefen, Liegeplätze oder Betrieb.
 ## Positionen im Ortsregister
 
-Abruf 12.12.2026 über OpenStreetMap (Nominatim, ODbL 1.0). Eingetragen ist die Ortsmitte mit 500 m oder 1000 m Genauigkeit; die Koordinaten sind nicht gegen die Seekarte geprüft. Mit Position: 9 von 14 Orten. Ohne Position bleiben: Bodrum, Gündoğan, Türkbükü, Torba, Güllük.
+Abruf 12.12.2026 über OpenStreetMap (Nominatim, ODbL 1.0). Eingetragen ist die Ortsmitte mit 500 m oder 1000 m Genauigkeit; die Koordinaten sind nicht gegen die Seekarte geprüft. Mit Position: 14 von 14 Orten. Ohne Position bleiben: keine.
