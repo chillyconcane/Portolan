@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marsaxlokk und die Südküste.
 
 ## Kurzbeschreibung
 
-Marsaxlokk und die Südküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Marsaxlokk und die Südküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Marsaxlokk liegt zwischen Delimara und Benghajsa. Der weite Hafen dient Industrie, Containern, Tankern und Fischerei. Er schützt außer gegen Südwind; sein Grund besteht aus feinem Sand und Schlamm zwischen harten Seegrasstellen. Nach längerem Südostwind kann etwa 1 sm vor der Einfahrt starker Nordoststrom auftreten. Hurd Bank ist eine tiefe offene Außenreede, kein allseitig geschützter Hafen. Maltas südwestliche Küste besteht weitgehend aus steilen Kliffs; Hamrija Bank und die Felsen um Filfla sind zusätzliche Gefahren. Um Filfla nennt die NGA eine Sperrfläche mit 1 sm Radius. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.14–14.17, S. 356–359]
+Marsaxlokk liegt zwischen Delimara und Benghajsa. Der weite Hafen dient Industrie, Containern, Tankern und Fischerei. Er schützt außer gegen Südwind; sein Grund besteht aus feinem Sand und Schlamm zwischen harten Seegrasstellen. Nach längerem Südostwind kann etwa 1 sm vor der Einfahrt starker Nordoststrom auftreten. Hurd Bank ist eine tiefe offene Außenreede, kein allseitig geschützter Hafen. Maltas südwestliche Küste besteht weitgehend aus steilen Kliffs; Hamrija Bank und die Felsen um Filfla sind zusätzliche Gefahren. Um Filfla nennt die NGA eine Sperrfläche mit 1 sm Radius. Quellenstand Juli 2025.

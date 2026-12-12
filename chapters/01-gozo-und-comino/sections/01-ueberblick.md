@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gozo und Comino.
 
 ## Kurzbeschreibung
 
-Gozo und Comino nach der Originalquelle und den genannten Ergänzungsquellen.
+Gozo und Comino.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Gozo erhebt sich von hohen Kliffs zu einem Plateau. Vor Mgarr nennt die NGA eine vorübergehende Reede auf 18 m Sandgrund, offen gegen Ost-, Süd- und Südwestwind. Comino teilt den Wasserraum in zwei Kanäle. Ihre Ströme sind wechselnd und können dem Wind entgegenlaufen; meist bleiben sie unter 1 kn. Felsen und Flachstellen um Cominotto sowie Sultan Rock mit 6 m begrenzen die Passage. Auf Cominos Westseite beschreibt die Quelle mit Ortskenntnis 16–21 m. Kabel zwischen den Inseln und Schutzflächen liegen zusätzlich im Revier. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.8–14.9, S. 349]
+Gozo erhebt sich von hohen Kliffs zu einem Plateau. Vor Mgarr nennt die NGA eine vorübergehende Reede auf 18 m Sandgrund, offen gegen Ost-, Süd- und Südwestwind. Comino teilt den Wasserraum in zwei Kanäle. Ihre Ströme sind wechselnd und können dem Wind entgegenlaufen; meist bleiben sie unter 1 kn. Felsen und Flachstellen um Cominotto sowie Sultan Rock mit 6 m begrenzen die Passage. Auf Cominos Westseite beschreibt die Quelle mit Ortskenntnis 16–21 m. Kabel zwischen den Inseln und Schutzflächen liegen zusätzlich im Revier. Stand Juli 2025.
 
-Transport Malta veröffentlicht 2026 weitere kleinräumige Beschränkungen im Comino-Raum, unter anderem wegen Felssturzgefahr. Die dynamischen Local Notices sind deshalb Teil der Anlaufprüfung und gehen einer älteren allgemeinen Buchtenbeschreibung vor. [@src-tm-notices-2026]
+Transport Malta veröffentlicht 2026 weitere kleinräumige Beschränkungen im Comino-Raum, unter anderem wegen Felssturzgefahr. Die dynamischen Local Notices sind deshalb Teil der Anlaufprüfung und gehen einer älteren allgemeinen Buchtenbeschreibung vor.
