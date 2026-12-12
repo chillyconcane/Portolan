@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kanalverlauf und Quellenstand.
 
 ## Kurzbeschreibung
 
-Kanalverlauf und Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Kanalverlauf und Quellenstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Lefkas-Kanal trennt das nordöstliche Inselende vom Festland und verkürzt den Weg zwischen der westlichen Peloponnes und Preveza. Die NGA beschreibt rund 3,5 sm Länge, annähernd 30 m Breite und 4,3 m geringste Tiefe; daneben steht eine Meldung von 4,9 m. Diese voneinander abweichenden Werte bleiben als Quellenangaben nebeneinander stehen. Die Nordeinfahrt ist ausdrücklich versandungsgefährdet. Die Quelle beschränkt die damalige Passage auf Fahrzeuge bis 4 m Tiefgang bei Tageslicht. Daraus folgt keine heutige Tiefgangszulassung. [@src-nga-pub132-2020-stand2024, Abschn. 8.15, S. 137]
+Der Lefkas-Kanal trennt das nordöstliche Inselende vom Festland und verkürzt den Weg zwischen der westlichen Peloponnes und Preveza. Die NGA beschreibt rund 3,5 sm Länge, annähernd 30 m Breite und 4,3 m geringste Tiefe; daneben steht eine Meldung von 4,9 m. Diese voneinander abweichenden Werte bleiben als Quellenangaben nebeneinander stehen. Die Nordeinfahrt ist ausdrücklich versandungsgefährdet. Die Quelle beschränkt die damalige Passage auf Fahrzeuge bis 4 m Tiefgang bei Tageslicht. Daraus folgt keine heutige Tiefgangszulassung.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Warten vor den Einfahrten.
 
 ## Kurzbeschreibung
 
-Warten vor den Einfahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Warten vor den Einfahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Außenreede nordöstlich der Zitadelle besitzt im Quellenstand etwa 10 m, weiter draußen 16–18 m; bei Nord- und Nordwestwind entsteht dort schwere See. Vor der Südeinfahrt nennt die NGA westlich des Fahrwassers 12 m Schlick und Bewuchs. Ankern im eigentlichen Kanalfahrwasser ist untersagt. In der südlichen Anfahrt liegen das Kap Kefali, das Riff Miaouli mit 2,7 m und die kleine Insel Volios; die tiefere Bucht Drepanou verflacht zum Kanalkopf auf etwa 8 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.14–8.15, S. 137]
+Die Außenreede nordöstlich der Zitadelle besitzt im Quellenstand etwa 10 m, weiter draußen 16–18 m; bei Nord- und Nordwestwind entsteht dort schwere See. Vor der Südeinfahrt nennt die NGA westlich des Fahrwassers 12 m Schlick und Bewuchs. Ankern im eigentlichen Kanalfahrwasser ist untersagt. In der südlichen Anfahrt liegen das Kap Kefali, das Riff Miaouli mit 2,7 m und die kleine Insel Volios; die tiefere Bucht Drepanou verflacht zum Kanalkopf auf etwa 8 m.

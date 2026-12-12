@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kalamos und Kastos.
 
 ## Kurzbeschreibung
 
-Kalamos und Kastos nach der Originalquelle und den genannten Ergänzungsquellen.
+Kalamos und Kastos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kalamos ist eine bergige Insel mit auffälligem, oben flachem Gipfel. Der Ort liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher. Nordöstlich davon beschreibt die NGA in etwa 0,2 sm Küstenabstand einen Ankerplatz auf 14–16 m. Kastos liegt südlich jenseits einer tiefen Durchfahrt; die schmale Insel besitzt kleine Häfen an Ost- und Westseite. Im Quellenstand ist südwestlich bei 38°32,3′N, 20°53,5′E ein überspülter Felsen gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 8.13, S. 136]
+Kalamos ist eine bergige Insel mit auffälligem, oben flachem Gipfel. Der Ort liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher. Nordöstlich davon beschreibt die NGA in etwa 0,2 sm Küstenabstand einen Ankerplatz auf 14–16 m. Kastos liegt südlich jenseits einer tiefen Durchfahrt; die schmale Insel besitzt kleine Häfen an Ost- und Westseite. Im Quellenstand ist südwestlich bei 38°32,3′N, 20°53,5′E ein überspülter Felsen gemeldet.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vlycho und die Inselpassagen.
 
 ## Kurzbeschreibung
 
-Vlycho und die Inselpassagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Vlycho und die Inselpassagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht Vlycho liegt hinter einem engen, von Norden kommenden Zugang, für den die NGA 7,3 m geringste Tiefe nennt. Hohe Ufer umschließen den inneren Raum; der Ort Vlycho liegt an der Westseite. Als ältere Ankerstelle beschreibt die Vorlage den mittleren Buchtraum auf 7 m Schlick. Die Inseln Madouri und Sparti liegen in der Anfahrt. Bei Skorpios, Skorpidi und Sokava verzweigt sich die Passage; von Sokava zieht unreiner Grund nach Nordnordwesten. [@src-nga-pub132-2020-stand2024, Abschn. 8.10, S. 135–136]
+Die Bucht Vlycho liegt hinter einem engen, von Norden kommenden Zugang, für den die NGA 7,3 m geringste Tiefe nennt. Hohe Ufer umschließen den inneren Raum; der Ort Vlycho liegt an der Westseite. Als ältere Ankerstelle beschreibt die NGA-Unterlagen den mittleren Buchtraum auf 7 m Schlick. Die Inseln Madouri und Sparti liegen in der Anfahrt. Bei Skorpios, Skorpidi und Sokava verzweigt sich die Passage; von Sokava zieht unreiner Grund nach Nordnordwesten.

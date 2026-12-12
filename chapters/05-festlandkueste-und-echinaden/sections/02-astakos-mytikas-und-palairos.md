@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Astakos, Mytikas und Palairos.
 
 ## Kurzbeschreibung
 
-Astakos, Mytikas und Palairos nach der Originalquelle und den genannten Ergänzungsquellen.
+Astakos, Mytikas und Palairos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Astakos liegt vor steil ansteigendem Hinterland am Nordwestkopf seiner Bucht. Die NGA nennt dort 22–24 m Schlick südöstlich des Fährpiers; Platygyali südlich davon ist ein geschützter Industriehafen mit gesonderten Anlagen. Nördlich liegen Vourkos und Mytikas mit beschriebenen Ankerstellen auf Sand. Das Kap Kamilafka besitzt unregelmäßige Tiefen und verlangt Abstand. Palairos liegt weiter nordwestlich vor einer offenen Bucht; am Kopf nennt die Vorlage 18 m Schlick. Alle Tiefen bezeichnen den Stand der alten Quelle. [@src-nga-pub132-2020-stand2024, Abschn. 8.12–8.14, S. 136–137]
+Astakos liegt vor steil ansteigendem Hinterland am Nordwestkopf seiner Bucht. Die NGA nennt dort 22–24 m Schlick südöstlich des Fährpiers; Platygyali südlich davon ist ein geschützter Industriehafen mit gesonderten Anlagen. Nördlich liegen Vourkos und Mytikas mit beschriebenen Ankerstellen auf Sand. Das Kap Kamilafka besitzt unregelmäßige Tiefen und verlangt Abstand. Palairos liegt weiter nordwestlich vor einer offenen Bucht; am Kopf nennt die NGA-Unterlagen 18 m Schlick. Alle Tiefen bezeichnen den Stand der alten Quelle.

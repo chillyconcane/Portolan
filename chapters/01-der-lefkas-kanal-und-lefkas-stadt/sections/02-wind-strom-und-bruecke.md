@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Strom und Brücke.
 
 ## Kurzbeschreibung
 
-Wind, Strom und Brücke nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Strom und Brücke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nordwind senkt den Wasserstand im Kanal laut NGA um etwa 0,3 m, Südwind hebt ihn in ähnlicher Größenordnung. Auch der Strom reagiert auf den Wind; häufig setzt er mit 1–2,5 kn südwärts. An der Nordeinfahrt quert eine schwimmende Drehbrücke mit einer beschriebenen Hauptöffnung von 30 m. Freileitungen sind mit 40 m Durchfahrtshöhe angegeben. Öffnungszeiten, Freigaben und der tatsächliche freie Luftraum benötigen eine aktuelle amtliche Bestätigung. Lefkas-Stadt und ihr Kleinfahrzeughafen liegen westlich des Kanals. [@src-nga-pub132-2020-stand2024, Abschn. 8.15, S. 137]
+Nordwind senkt den Wasserstand im Kanal laut NGA um etwa 0,3 m, Südwind hebt ihn in ähnlicher Größenordnung. Auch der Strom reagiert auf den Wind; häufig setzt er mit 1–2,5 kn südwärts. An der Nordeinfahrt quert eine schwimmende Drehbrücke mit einer beschriebenen Hauptöffnung von 30 m. Freileitungen sind mit 40 m Durchfahrtshöhe angegeben. Öffnungszeiten, Freigaben und der tatsächliche freie Luftraum benötigen eine aktuelle amtliche Bestätigung. Lefkas-Stadt und ihr Kleinfahrzeughafen liegen westlich des Kanals.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

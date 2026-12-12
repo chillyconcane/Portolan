@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Thilia und Quellenwiderspruch.
 
 ## Kurzbeschreibung
 
-Thilia und Quellenwiderspruch nach der Originalquelle und den genannten Ergänzungsquellen.
+Thilia und Quellenwiderspruch.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Westlich von Meganisis Nordwestteil liegt Thilia. Die NGA nennt für den dazwischenliegenden Ankerraum 18–22 m auf Sand. In der umgebenden Meerenge liegen Unterseekabel mit Ankerverbot in ihrer Nähe. Die in Abschn.8.9 gedruckte Inselposition 38°04′N, 20°47′E widerspricht dem beschriebenen räumlichen Zusammenhang und der in Abschn.8.10 angegebenen Meerenge bei 38°38′N, 20°44′E. Sie wird deshalb weder als gesicherte Position noch für die Gebietsskizze verwendet. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135–136]
+Westlich von Meganisis Nordwestteil liegt Thilia. Die NGA nennt für den dazwischenliegenden Ankerraum 18–22 m auf Sand. In der umgebenden Meerenge liegen Unterseekabel mit Ankerverbot in ihrer Nähe. Die im entsprechenden Abschnitt gedruckte Inselposition 38°04′N, 20°47′E widerspricht dem beschriebenen räumlichen Zusammenhang und der im entsprechenden Abschnitt angegebenen Meerenge bei 38°38′N, 20°44′E. Sie wird deshalb weder als gesicherte Position noch für die Gebietsskizze verwendet.

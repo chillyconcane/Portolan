@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nidri und Syvota: Grenzen der Quelle.
 
 ## Kurzbeschreibung
 
-Nidri und Syvota: Grenzen der Quelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Nidri und Syvota: Grenzen der Quelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die NGA beschreibt die Gewässer vor Nidri über die Inselpassagen und Vlycho, arbeitet jedoch keine einzelnen heutigen Nidri-Liegeplätze aus. Für Syvota an der Südostseite Lefkas liegt im gelesenen Abschnitt ebenfalls keine selbständige Hafenbeschreibung vor. Ersatzweise lässt sich daraus keine aktuelle Marinaausstattung ableiten. Im weiteren Südküstenraum beschreibt die Vorlage Vasiliki mit gutem Schutz, 22–28 m auf Sand am Buchtenkopf und 18 m westlich des Dorfs. Die örtliche Wind- und Dünungslage bleibt dabei entscheidend. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135–136]
+Die NGA beschreibt die Gewässer vor Nidri über die Inselpassagen und Vlycho, arbeitet jedoch keine einzelnen heutigen Nidri-Liegeplätze aus. Für Syvota an der Südostseite Lefkas liegt im gelesenen Abschnitt ebenfalls keine selbständige Hafenbeschreibung vor. Ersatzweise lässt sich daraus keine aktuelle Marinaausstattung ableiten. Im weiteren Südküstenraum beschreibt die NGA-Unterlagen Vasiliki mit gutem Schutz, 22–28 m auf Sand am Buchtenkopf und 18 m westlich des Dorfs. Die örtliche Wind- und Dünungslage bleibt dabei entscheidend.
