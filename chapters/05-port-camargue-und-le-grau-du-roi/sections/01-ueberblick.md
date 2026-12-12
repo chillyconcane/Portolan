@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Le Grau-du-Roi und Port-Camargue.
 
 ## Kurzbeschreibung
 
-Le Grau-du-Roi und Port-Camargue nach der Originalquelle und den genannten Ergänzungsquellen.
+Le Grau-du-Roi und Port-Camargue.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Le Grau-du-Roi liegt an der seeseitigen Öffnung des Kanals nach Aigues-Mortes. Die von Molen gefasste Einfahrt dient vorwiegend Fischerei und Yachten. Port-Camargue ist der getrennte große Yachthafen süd-südwestlich davon. Die weiter südlich gelegene Öffnung eines flachen Kanals ist nicht mit der Marinaeinfahrt gleichzusetzen. Ein gefährliches Wrack wird west-südwestlich Le Grau-du-Rois gemeldet. [@src-nga-pub131-2025, Abschn. 9.12, S. 162]
+Le Grau-du-Roi liegt an der seeseitigen Öffnung des Kanals nach Aigues-Mortes. Die von Molen gefasste Einfahrt dient vorwiegend Fischerei und Yachten. Port-Camargue ist der getrennte große Yachthafen süd-südwestlich davon. Die weiter südlich gelegene Öffnung eines flachen Kanals ist nicht mit der Marinaeinfahrt gleichzusetzen. Ein gefährliches Wrack wird west-südwestlich Le Grau-du-Rois gemeldet.

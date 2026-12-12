@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Espiguette und die wandernde Flachküste.
 
 ## Kurzbeschreibung
 
-Espiguette und die wandernde Flachküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Espiguette und die wandernde Flachküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Pointe de l’Espiguette ist eine veränderliche Sandspitze. Die NGA meldet westwärtiges Wachstum und 5 m bis etwa 1 sm vor der Küste. Die hohen Dünen Les Baronnets und der Feuerturm bilden die wenigen sichtbaren Merkmale. Weiter östlich bis Fos ist die Küste sehr niedrig, lagunengesäumt und arm an Landmarken; zahlreiche gefährliche Wracks liegen vor ihr. Die in der Quelle genannten jährlichen Wachstumsraten sind historische Meldungen und werden nicht linear auf die heutige Lage fortgeschrieben. [@src-nga-pub131-2025, Abschn. 9.13, S. 162–163]
+Pointe de l’Espiguette ist eine veränderliche Sandspitze. Die NGA meldet westwärtiges Wachstum und 5 m bis etwa 1 sm vor der Küste. Die hohen Dünen Les Baronnets und der Feuerturm bilden die wenigen sichtbaren Merkmale. Weiter östlich bis Fos ist die Küste sehr niedrig, lagunengesäumt und arm an Landmarken; zahlreiche gefährliche Wracks liegen vor ihr. Die in der Quelle genannten jährlichen Wachstumsraten sind historische Meldungen und werden nicht linear auf die heutige Lage fortgeschrieben.
