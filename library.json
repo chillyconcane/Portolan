@@ -1549,6 +1549,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-11T23:13:27Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.16 (2491c0f)",
       "editions": [],
