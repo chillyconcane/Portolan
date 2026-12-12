@@ -3,11 +3,25 @@ places:
   name: "Side"
   kind: "Ort"
   short: "Ort an der Ostküste des Golfs von Antalya."
+  position:
+    lat: 36.7664
+    lon: 31.3892
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-side-und-manavgat]
 - id: pl-manavgat
   name: "Manavgat"
   kind: "Ort"
   short: "Ort an der Ostküste des Golfs von Antalya."
+  position:
+    lat: 36.7870
+    lon: 31.4407
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-side-und-manavgat]
 - id: pl-alanya
   name: "Alanya"
@@ -18,6 +32,13 @@ places:
   name: "Gazipaşa"
   kind: "Ort und Marina"
   short: "Ort an der Küste östlich von Alanya."
+  position:
+    lat: 36.2683
+    lon: 32.3175
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-gazipasa]
 - id: pl-anamur
   name: "Anamur"
@@ -33,6 +54,13 @@ places:
   name: "Aydıncık"
   kind: "Ort"
   short: "Ort mit Soğuksu Limanı an der kilikischen Küste."
+  position:
+    lat: 36.1452
+    lon: 33.3224
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-aydincik-und-soguksu]
 - id: pl-tasucu
   name: "Taşucu"
@@ -43,11 +71,25 @@ places:
   name: "Kızkalesi"
   kind: "Ort"
   short: "Ort an der kilikischen Küste."
+  position:
+    lat: 36.4568
+    lon: 34.1485
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-kizkalesi-und-erdemli]
 - id: pl-erdemli
   name: "Erdemli"
   kind: "Ort"
   short: "Ort an der kilikischen Küste."
+  position:
+    lat: 36.6057
+    lon: 34.3103
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-kizkalesi-und-erdemli]
 - id: pl-mersin
   name: "Mersin"
