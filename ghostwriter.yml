@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Lykien und Zypern: Ostküste der Bozburun-Halbinsel ab Alobi Burnu (Westseite im Band „Bozburun-Halbinsel und Datça“ der Türkischen Ägäis), Marmaris liegt hier und nicht am Marmarameer (eigene Serie), Bucht von Marmaris, Ekincik, Dalyan, Golf von Fethiye mit Göcek, Skopea Limanı und den Zwölf Inseln, Fethiye."   # ein Satz
-  description: "Ostküste der Bozburun-Halbinsel ab Alobi Burnu (Westseite im Band „Bozburun-Halbinsel und Datça“ der Türkischen Ägäis), Marmaris liegt hier und nicht am Marmarameer (eigene Serie), Bucht von Marmaris, Ekincik, Dalyan, Golf von Fethiye mit Göcek, Skopea Limanı und den Zwölf Inseln, Fethiye. West: Alobi Burnu (Anschluss Türkische Ägäis, Band Bozburun-Halbinsel und Datça). Ost: Fethiye; Gemiler Adası und Ölüdeniz im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Marmaris bis Fethiye": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
+  description: "Ostküste der Bozburun-Halbinsel ab Alobi Burnu, Bucht von Marmaris, Ekincik, Dalyan, Golf von Fethiye mit Göcek, Skopea Limanı und den Zwölf Inseln sowie Fethiye. West: Alobi Burnu; die Westseite der Halbinsel steht im Band Bozburun-Halbinsel und Datça der Serie Türkische Ägäis. Ost: Fethiye; Gemiler Adası und Ölüdeniz im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von der Bucht von Marmaris über Ekincik und Dalyan bis in den Golf von Fethiye mit Göcek und Skopea Limanı."
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,69 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-bucht-von-marmaris
+    public: true
+    title: "Bucht von Marmaris"
+    path: chapters/01-bucht-von-marmaris
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Bucht von Marmaris"
+      path: chapters/01-bucht-von-marmaris/sections/01-ueberblick.md
+    - id: sec-01-02-marmaris
+      public: false
+      title: "Marmaris: Stadthafen und Marinas"
+      path: chapters/01-bucht-von-marmaris/sections/02-marmaris.md
+    - id: sec-01-03-buchten-suedlich-von-marmaris
+      public: false
+      title: "Turunç, Kumlubük, Çiftlik und İçmeler"
+      path: chapters/01-bucht-von-marmaris/sections/03-buchten-suedlich-von-marmaris.md
+  - id: ch-02-von-ekincik-bis-dalyan
+    public: true
+    title: "Von Ekincik bis Dalyan"
+    path: chapters/02-von-ekincik-bis-dalyan
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Küste zwischen Marmaris und Fethiye"
+      path: chapters/02-von-ekincik-bis-dalyan/sections/01-ueberblick.md
+    - id: sec-02-02-ekincik-und-my-marina
+      public: false
+      title: "Ekincik und My Marina"
+      path: chapters/02-von-ekincik-bis-dalyan/sections/02-ekincik-und-my-marina.md
+    - id: sec-02-03-dalyan-delta
+      public: false
+      title: "Dalyan-Delta und Kaunos"
+      path: chapters/02-von-ekincik-bis-dalyan/sections/03-dalyan-delta.md
+    - id: sec-02-04-baba-adasi-und-kursunlu
+      public: false
+      title: "Baba Adası und Kurşunlu"
+      path: chapters/02-von-ekincik-bis-dalyan/sections/04-baba-adasi-und-kursunlu.md
+  - id: ch-03-golf-von-fethiye
+    public: true
+    title: "Golf von Fethiye"
+    path: chapters/03-golf-von-fethiye
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Fethiye"
+      path: chapters/03-golf-von-fethiye/sections/01-ueberblick.md
+    - id: sec-03-02-goecek
+      public: false
+      title: "Göcek und die Marinas"
+      path: chapters/03-golf-von-fethiye/sections/02-goecek.md
+    - id: sec-03-03-skopea-limani-und-zwoelf-inseln
+      public: false
+      title: "Skopea Limanı und Zwölf Inseln"
+      path: chapters/03-golf-von-fethiye/sections/03-skopea-limani-und-zwoelf-inseln.md
+    - id: sec-03-04-fethiye
+      public: false
+      title: "Fethiye: Stadthafen und Marinas"
+      path: chapters/03-golf-von-fethiye/sections/04-fethiye.md
 
 public:
   show: true
