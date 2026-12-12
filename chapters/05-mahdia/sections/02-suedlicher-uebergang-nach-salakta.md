@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südlicher Übergang nach Salakta.
 
 ## Kurzbeschreibung
 
-Südlicher Übergang nach Salakta nach der Originalquelle und den genannten Ergänzungsquellen.
+Südlicher Übergang nach Salakta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ras Salakta ist felsengesäumt; nahebei treten höhere Ufer an die Küste und Sandstrände gehen in senkrechte Kliffs über. Ein kleiner Fischereihafen liegt südlich des Kaps. Weiter südöstlich folgt Ras Kaboudia mit Inselchen und einem Fischereihafen, bevor die weit vorgelagerten Kerkennah-Bänke beginnen. Die scheinbar kurze Küstenverbindung führt damit in einen anderen nautischen Raum, dessen Flachwasser und Tiden getrennt vorzubereiten sind. [@src-nga-pub131-2025, Abschn. 8.24–8.26, S. 147]
+Ras Salakta ist felsengesäumt; nahebei treten höhere Ufer an die Küste und Sandstrände gehen in senkrechte Kliffs über. Ein kleiner Fischereihafen liegt südlich des Kaps. Weiter südöstlich folgt Ras Kaboudia mit Inselchen und einem Fischereihafen, bevor die weit vorgelagerten Kerkennah-Bänke beginnen. Die scheinbar kurze Küstenverbindung führt damit in einen anderen nautischen Raum, dessen Flachwasser und Tiden getrennt vorzubereiten sind.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Monastir und die Inseln.
 
 ## Kurzbeschreibung
 
-Monastir und die Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Monastir und die Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Monastir steht am nordöstlichen Ende der Halbinsel. Deren Nordseite besitzt raue Kliffs, die Ostseite fällt flacher ins Meer. Zwischen Festland und der durch einen Sporn angebundenen Ile Egdemsi liegt ein großer Yachthafen; südöstlich folgt der alte Fischereihafen. Weiter östlich liegen die niedrigen Kuriat-Inseln vor einer flachen Bank. Die NGA verzeichnet lange saisonale Thunfischnetze, Aquakultur und mehrere gefährliche Wracks. Bei schlechtem Wetter hebt die Bank schwere See. [@src-nga-pub131-2025, Abschn. 8.22–8.23, S. 146]
+Monastir steht am nordöstlichen Ende der Halbinsel. Deren Nordseite besitzt raue Kliffs, die Ostseite fällt flacher ins Meer. Zwischen Festland und der durch einen Sporn angebundenen Ile Egdemsi liegt ein großer Yachthafen; südöstlich folgt der alte Fischereihafen. Weiter östlich liegen die niedrigen Kuriat-Inseln vor einer flachen Bank. Die NGA verzeichnet lange saisonale Thunfischnetze, Aquakultur und mehrere gefährliche Wracks. Bei schlechtem Wetter hebt die Bank schwere See.

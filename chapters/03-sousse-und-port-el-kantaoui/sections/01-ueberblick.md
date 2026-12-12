@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hergla und El-Kantaoui.
 
 ## Kurzbeschreibung
 
-Hergla und El-Kantaoui nach der Originalquelle und den genannten Ergänzungsquellen.
+Hergla und El-Kantaoui.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Hergla besitzt einen kleinen, durch Wellenbrecher geschützten Fischerei- und Yachthafen. Felsige Ufer und überspülte Steine gehen südlich wieder in Sandküste über. El-Kantaoui liegt weiter südöstlich bei Ras Marsa als großer Yachthafen zwischen zwei Molen. Zwischen dort und Sousse verzeichnet die NGA ein gestrandetes Wrack; südlich Ras Marsas zieht eine markierte Rohrleitung seewärts. Die weit draußen liegende Plattformzone ist von den Küstenhäfen getrennt zu betrachten. [@src-nga-pub131-2025, Abschn. 8.20, S. 145]
+Hergla besitzt einen kleinen, durch Wellenbrecher geschützten Fischerei- und Yachthafen. Felsige Ufer und überspülte Steine gehen südlich wieder in Sandküste über. El-Kantaoui liegt weiter südöstlich bei Ras Marsa als großer Yachthafen zwischen zwei Molen. Zwischen dort und Sousse verzeichnet die NGA ein gestrandetes Wrack; südlich Ras Marsas zieht eine markierte Rohrleitung seewärts. Die weit draußen liegende Plattformzone ist von den Küstenhäfen getrennt zu betrachten.

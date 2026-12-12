@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Bon und der äußere Wasserraum.
 
 ## Kurzbeschreibung
 
-Cap Bon und der äußere Wasserraum nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Bon und der äußere Wasserraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Bon, in der NGA Ras at Tib, bildet die nordöstliche Spitze Tunesiens und trennt den Golf von Tunis vom Golf von Hammamet. Die gebirgige Halbinsel trägt Signalstation und Funkmasten als auffällige Merkmale. Unmittelbar nördlich des Kaps liegt eine Untiefe mit 2 m. Weiter nördlich folgt Banc El Haouaria mit 22 m und gefährlichem Wrack; nordnordöstlich liegt das Verkehrstrennungssystem. Die Küstenform allein erlaubt deshalb keine beliebige Rundung des Kaps. [@src-nga-pub131-2025, Abschn. 8.14, S. 144]
+Cap Bon, in der NGA Ras at Tib, bildet die nordöstliche Spitze Tunesiens und trennt den Golf von Tunis vom Golf von Hammamet. Die gebirgige Halbinsel trägt Signalstation und Funkmasten als auffällige Merkmale. Unmittelbar nördlich des Kaps liegt eine Untiefe mit 2 m. Weiter nördlich folgt Banc El Haouaria mit 22 m und gefährlichem Wrack; nordnordöstlich liegt das Verkehrstrennungssystem. Die Küstenform allein erlaubt deshalb keine beliebige Rundung des Kaps.
