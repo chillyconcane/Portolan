@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Westküste und Pserimos.
 
 ## Kurzbeschreibung
 
-Westküste und Pserimos nach der Originalquelle und den genannten Ergänzungsquellen.
+Westküste und Pserimos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Arginonta (NGA: Ormos Argano) im Nordwesten öffnet sich zwischen Akra Kastelli und einem 141 m hohen Vorgebirge 1,7 sm nordwestlich davon. Kalavros, 94 m hoch und mit einer Bake bezeichnet, liegt 1 sm nordwestlich von Akra Kastelli in der Einfahrt; rund 0,3 sm ostsüdöstlich ihrer Ostseite liegt eine isolierte Stelle mit mindestens 7 m. Die Berge zu beiden Seiten steigen fast senkrecht an und bilden eine auffällige tiefe Schlucht nach Südost. Rund 0,3 sm vor dem Buchtkopf liegen 18–27 m Schlick mit gutem Halt; die Bucht eignet sich jedoch nur bei gutem Wetter. [@src-nga-pub132-2020-stand2024, Abschn. 18.21, S. 271]
+Arginonta (NGA: Ormos Argano) im Nordwesten öffnet sich zwischen Akra Kastelli und einem 141 m hohen Vorgebirge 1,7 sm nordwestlich davon. Kalavros, 94 m hoch und mit einer Bake bezeichnet, liegt 1 sm nordwestlich von Akra Kastelli in der Einfahrt; rund 0,3 sm ostsüdöstlich ihrer Ostseite liegt eine isolierte Stelle mit mindestens 7 m. Die Berge zu beiden Seiten steigen fast senkrecht an und bilden eine auffällige tiefe Schlucht nach Südost. Rund 0,3 sm vor dem Buchtkopf liegen 18–27 m Schlick mit gutem Halt; die Bucht eignet sich jedoch nur bei gutem Wetter.
 
-Telendos bildet mit 459 m einen hohen westlichen Inselkörper; 0,4 sm südlich seiner Westspitze liegt der Felsen Apano auf einer Bank. Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos. Nera liegt mit ihrem Nordende 0,5 sm südlich der Südwestseite von Kalymnos und kann beidseitig passiert werden; die NGA nennt im selben Absatz zwei Höhen, 58 m und 180 m. Safonidi, 51 m hoch, liegt 1,6 sm südsüdwestlich von Nera und trägt ein Feuer. Glaronisia besteht aus zwei Inselchen dicht vor der Nordspitze; das nördliche trägt an seiner Nordseite ein Feuer. Kalolimnos im Nordosten, 116 m hoch, ist von Untiefen gesäumt und trägt an seiner Ostspitze ein Feuer auf einem Gittermast; das Felsinselchen Pitta liegt 2,3 sm nordwestlich davon. [@src-nga-pub132-2020-stand2024, Abschn. 18.21, S. 271–272]
+Telendos bildet mit 459 m einen hohen westlichen Inselkörper; 0,4 sm südlich seiner Westspitze liegt der Felsen Apano auf einer Bank. Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos. Nera liegt mit ihrem Nordende 0,5 sm südlich der Südwestseite von Kalymnos und kann beidseitig passiert werden; die NGA nennt im selben Absatz zwei Höhen, 58 m und 180 m. Safonidi, 51 m hoch, liegt 1,6 sm südsüdwestlich von Nera und trägt ein Feuer. Glaronisia besteht aus zwei Inselchen dicht vor der Nordspitze; das nördliche trägt an seiner Nordseite ein Feuer. Kalolimnos im Nordosten, 116 m hoch, ist von Untiefen gesäumt und trägt an seiner Ostspitze ein Feuer auf einem Gittermast; das Felsinselchen Pitta liegt 2,3 sm nordwestlich davon.
 
-Pserimos zwischen Kalymnos und Kos ist 268 m hoch und von Inselchen und Außengefahren begleitet. Akra Roussa, sein Südkap, trägt ein Feuer; rund 0,6 sm südlich davon liegt ein Wrack mit 11 m. Plati liegt 1 sm westlich und ist von Felsen gesäumt, einige davon über Wasser; dicht nördlich davon trägt das Felsinselchen Nikrothikes ein Feuer. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt der Dhiavlos Kapari zum Kos-Kanal. Die NGA enthält hier keinen vollständigen Tiefenplan des kleinen Pserimos-Hafens. [@src-nga-pub132-2020-stand2024, Abschn. 18.15, S. 270]
+Pserimos zwischen Kalymnos und Kos ist 268 m hoch und von Inselchen und Außengefahren begleitet. Akra Roussa, sein Südkap, trägt ein Feuer; rund 0,6 sm südlich davon liegt ein Wrack mit 11 m. Plati liegt 1 sm westlich und ist von Felsen gesäumt, einige davon über Wasser; dicht nördlich davon trägt das Felsinselchen Nikrothikes ein Feuer. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt der Dhiavlos Kapari zum Kos-Kanal. Die NGA enthält hier keinen vollständigen Tiefenplan des kleinen Pserimos-Hafens.

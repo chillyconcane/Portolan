@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kalymnos: Haupthafen und Außenbucht.
 
 ## Kurzbeschreibung
 
-Kalymnos: Haupthafen und Außenbucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Kalymnos: Haupthafen und Außenbucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kalymnos ist gebirgig und von mehreren Inselchen umgeben; der Oros Ilias auf dem mittleren Rücken erreicht 676 m, ein weiterer markanter Gipfel 0,2 sm südöstlich davon 663 m. [@src-nga-pub132-2020-stand2024, Abschn. 18.20, S. 271]
+Kalymnos ist gebirgig und von mehreren Inselchen umgeben; der Oros Ilias auf dem mittleren Rücken erreicht 676 m, ein weiterer markanter Gipfel 0,2 sm südöstlich davon 663 m.
 
-Kalymnos-Hafen liegt am Kopf einer südöstlichen Bucht, deren Einfahrt zwischen Akra Agios Georgios und dem 3,5 sm ostnordöstlich gelegenen Akra Khali liegt. Eine Mole schützt den Hafen, den Fischer, Kleinfahrzeuge, Fähren und Küstenmotorschiffe nutzen. Die NGA nennt an den Kais 2,5–6,6 m, rund 270 m ostsüdöstlich des Molenkopfs 11 m und weiter draußen 22–37 m auf Schlick, Sand und Bewuchs. Bei starkem Nordwind rät sie von der inneren Reede wegen äußerst heftiger Fallböen ab. Kabel ziehen vom Ostufer in die Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 18.20, S. 271] Die Hafenkasse von Kalymnos gibt für den Hafen UKW-Kanal 12 an. [@src-web-portofkalymnos-pothia]
+Kalymnos-Hafen liegt am Kopf einer südöstlichen Bucht, deren Einfahrt zwischen Akra Agios Georgios und dem 3,5 sm ostnordöstlich gelegenen Akra Khali liegt. Eine Mole schützt den Hafen, den Fischer, Kleinfahrzeuge, Fähren und Küstenmotorschiffe nutzen. Die NGA nennt an den Kais 2,5–6,6 m, rund 270 m ostsüdöstlich des Molenkopfs 11 m und weiter draußen 22–37 m auf Schlick, Sand und Bewuchs. Bei starkem Nordwind rät sie von der inneren Reede wegen äußerst heftiger Fallböen ab. Kabel ziehen vom Ostufer in die Bucht. Die Hafenkasse von Kalymnos gibt für den Hafen UKW-Kanal 12 an.
 
-Als Landmarken nennt die NGA eine Kirche mit auffälliger Kuppel nahe der Molenwurzel und dicht südwestlich davon ein Kreuz, einen auffälligen Uhrturm an der Nordwestseite des Hafens und mehrere Tanks an der Ostseite. [@src-nga-pub132-2020-stand2024, Abschn. 18.20, S. 271]
+Als Landmarken nennt die NGA eine Kirche mit auffälliger Kuppel nahe der Molenwurzel und dicht südwestlich davon ein Kreuz, einen auffälligen Uhrturm an der Nordwestseite des Hafens und mehrere Tanks an der Ostseite.

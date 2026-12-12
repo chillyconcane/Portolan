@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Maltezana und äußere Inseln.
 
 ## Kurzbeschreibung
 
-Maltezana und äußere Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Maltezana und äußere Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Maltezana liegt zwischen Akra Diapori und dem 1 sm östlich gelegenen Akra Vrissi und bietet bei jedem Wetter guten Schutz. Inselchen und Felsen quer vor der Einfahrt schützen sie gegen Süden. Drei Zugänge führen hinein; der westliche bleibt kleinen ortskundigen Fahrzeugen vorbehalten, der mittlere zwischen Glinonisi und Khondronisi ist nur rund 200 m breit. Die östliche Vrissi-Passage zwischen Khondronisi und Akra Vrissi bezeichnet die NGA als sichersten und meistgenutzten Weg. In der Mitte liegen 24 m als Ankertiefe. [@src-nga-pub132-2020-stand2024, Abschn. 18.5, S. 268]
+Maltezana liegt zwischen Akra Diapori und dem 1 sm östlich gelegenen Akra Vrissi und bietet bei jedem Wetter guten Schutz. Inselchen und Felsen quer vor der Einfahrt schützen sie gegen Süden. Drei Zugänge führen hinein; der westliche bleibt kleinen ortskundigen Fahrzeugen vorbehalten, der mittlere zwischen Glinonisi und Khondronisi ist nur rund 200 m breit. Die östliche Vrissi-Passage zwischen Khondronisi und Akra Vrissi bezeichnet die NGA als sichersten und meistgenutzten Weg. In der Mitte liegen 24 m als Ankertiefe.
 
-Akra Poulari, die Südostspitze des Nordostteils, trägt ein Feuer. Kounoupoi, 89 m hoch, liegt 3 sm südlich davon als äußerste und größte der Inseln vor der Südostseite; ihr Nord- und Südteil hängen über einen niedrigen Isthmus zusammen. Westlich, 6 sm vor der Westseite, liegt auf einer Bank die klippige Ofidousa (113 m) als äußerste mehrerer Inseln, mit einer 8,5-m-Stelle rund 0,4 sm nördlich ihres Nordendes. [@src-nga-pub132-2020-stand2024, Abschn. 18.4, S. 267]
+Akra Poulari, die Südostspitze des Nordostteils, trägt ein Feuer. Kounoupoi, 89 m hoch, liegt 3 sm südlich davon als äußerste und größte der Inseln vor der Südostseite; ihr Nord- und Südteil hängen über einen niedrigen Isthmus zusammen. Westlich, 6 sm vor der Westseite, liegt auf einer Bank die klippige Ofidousa (113 m) als äußerste mehrerer Inseln, mit einer 8,5-m-Stelle rund 0,4 sm nördlich ihres Nordendes.
