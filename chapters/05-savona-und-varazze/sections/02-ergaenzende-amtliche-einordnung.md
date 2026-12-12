@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Das italienische Hydrographische Institut führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie ist für die räumliche Trennung der beiden Hafenbereiche und den Abgleich von Zufahrten und Verbotsflächen heranzuziehen. Die Katalogseite bestätigt den kartographischen Zuständigkeitsbereich, nennt jedoch keine für diesen Text zusätzlich verifizierte aktuelle Baggertiefe. Recherche: 04.12.2026. [@src-ihm-savona-vado]
+Das italienische Hydrographische Institut führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie ist für die räumliche Trennung der beiden Hafenbereiche und den Abgleich von Zufahrten und Verbotsflächen heranzuziehen. Die Katalogseite bestätigt den kartographischen Zuständigkeitsbereich, nennt jedoch keine für diesen Text zusätzlich verifizierte aktuelle Baggertiefe. Recherche: 04.12.2026.

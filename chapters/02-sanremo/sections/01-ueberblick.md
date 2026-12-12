@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Sanremo liegt unter dem dunklen Monte Bignone und besitzt einen von zwei Wellenbrechern geschützten Hafen mit großer Yachtanlage im Osten. Die NGA nennt 10–11 m in der Einfahrt und am 100-m-Handelskai 6 m; die für größere Fahrzeuge angeführten 4,3 m Grenztiefgang gelten nicht als Mindesttiefe sämtlicher Yachtliegeplätze. Ostwind kann starke Brandung und schwierige Manöver verursachen. Vor der Einfahrt liegt eine Reede auf 12 m über gut haltendem Sand, bei starkem Südwind ungeeignet. Östlich der Einfahrt liegt ein gefährliches Wrack, mehrere Auslässe und ein Ankerverbotsbereich ergänzen die Gefahren. [@src-nga-pub131-2025, Abschn. 10.4, S. 202]
+Sanremo liegt unter dem dunklen Monte Bignone und besitzt einen von zwei Wellenbrechern geschützten Hafen mit großer Yachtanlage im Osten. Die NGA nennt 10–11 m in der Einfahrt und am 100-m-Handelskai 6 m; die für größere Fahrzeuge angeführten 4,3 m Grenztiefgang gelten nicht als Mindesttiefe sämtlicher Yachtliegeplätze. Ostwind kann starke Brandung und schwierige Manöver verursachen. Vor der Einfahrt liegt eine Reede auf 12 m über gut haltendem Sand, bei starkem Südwind ungeeignet. Östlich der Einfahrt liegt ein gefährliches Wrack, mehrere Auslässe und ein Ankerverbotsbereich ergänzen die Gefahren.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
