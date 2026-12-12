@@ -40,16 +40,37 @@ places:
   name: "Paphos"
   kind: "Ort und Hafen"
   short: "Kleiner Hafen hinter zwei Molen an der Südseite von Paphos Point."
+  position:
+    lat: 34.7744
+    lon: 32.4232
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-paphos]
 - id: pl-limassol
   name: "Limassol"
   kind: "Stadt und Hafen"
   short: "Einer der Haupthäfen Zyperns am Kopf der Akrotiri-Bucht."
+  position:
+    lat: 34.6853
+    lon: 33.0333
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-limassol-und-st-raphael]
 - id: pl-st-raphael
   name: "St Raphael Marina"
   kind: "Marina"
   short: "Marina östlich von Limassol."
+  position:
+    lat: 34.7098
+    lon: 33.1664
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-limassol-und-st-raphael]
 - id: pl-zygi
   name: "Zygi"
@@ -67,6 +88,13 @@ places:
   name: "Larnaca"
   kind: "Stadt und Hafen"
   short: "Hafenstadt mit Haupthafen, Yachthafen und Offshore-Terminal."
+  position:
+    lat: 34.9236
+    lon: 33.6236
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-larnaca]
 - id: pl-agia-napa
   name: "Agia Napa"
@@ -108,17 +136,38 @@ places:
   name: "Kap Greco"
   kind: "Kap"
   short: "Südostspitze Zyperns mit kleiner Bucht."
+  position:
+    lat: 34.9597
+    lon: 34.0838
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-kap-greco-und-blue-lagoon]
 - id: pl-famagusta
   name: "Famagusta"
   aliases: ["Gazimağusa"]
   kind: "Stadt und Hafen"
   short: "Größter Hafen Zyperns."
+  position:
+    lat: 35.1205
+    lon: 33.9388
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-02-famagusta]
 - id: pl-bogaz
   name: "Boğaz"
   kind: "Handelsstation"
   short: "Kleine Handelsstation im Nordwesten der Bucht von Famagusta."
+  position:
+    lat: 35.3150
+    lon: 33.9506
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-03-bogaz-und-salamis]
 - id: pl-karpaz-gate
   name: "Karpaz Gate Marina"
@@ -149,9 +198,23 @@ places:
   aliases: ["Girne"]
   kind: "Stadt und Hafen"
   short: "Stadt mit altem Yachthafen und neuem Fährhafen."
+  position:
+    lat: 35.3396
+    lon: 33.3205
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-05-kyrenia]
 - id: pl-morphou-bucht
   name: "Morphou-Bucht"
   kind: "Bucht"
   short: "Tiefe Bucht an der Nordwestküste mit Xeros und Karavostasi."
+  position:
+    lat: 35.2500
+    lon: 32.8333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-06-morphou-bucht]
