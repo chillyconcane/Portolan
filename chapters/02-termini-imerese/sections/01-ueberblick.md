@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Termini Imerese.
 
 ## Kurzbeschreibung
 
-Termini Imerese nach der Originalquelle und den genannten Ergänzungsquellen.
+Termini Imerese.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Termini Imerese besitzt einen durch Wellenbrecher und Schüttsteinmole geschützten Hafen. Nord- und Westwinde werden abgeschirmt, die offene Ostseite macht starke Ost- und Südostwinde problematisch. Kräftige südwestliche Fallböen können aus den Bergen herabkommen, ohne entsprechend hohe See im Becken aufzubauen. Der sonst oft westsetzende Küstenstrom wird bei starkem Westwind umgekehrt. Außenreeden liegen auf weichem Schlamm, sind jedoch völlig gegen Osten offen und nach Fahrzeugart zugewiesen. Vor dem Ankern verlangt die NGA Kontakt zur Hafenbehörde. Industriepiers östlich des Hafens und Küstenleitungen sind von den Freizeitanlagen getrennt. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.14–15.15, S. 379]
+Termini Imerese besitzt einen durch Wellenbrecher und Schüttsteinmole geschützten Hafen. Nord- und Westwinde werden abgeschirmt, die offene Ostseite macht starke Ost- und Südostwinde problematisch. Kräftige südwestliche Fallböen können aus den Bergen herabkommen, ohne entsprechend hohe See im Becken aufzubauen. Der sonst oft westsetzende Küstenstrom wird bei starkem Westwind umgekehrt. Außenreeden liegen auf weichem Schlamm, sind jedoch völlig gegen Osten offen und nach Fahrzeugart zugewiesen. Vor dem Ankern verlangt die NGA Kontakt zur Hafenbehörde. Industriepiers östlich des Hafens und Küstenleitungen sind von den Freizeitanlagen getrennt. Stand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
