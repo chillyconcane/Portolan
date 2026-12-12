@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Centuri und die westliche Steilküste.
 
 ## Kurzbeschreibung
 
-Centuri und die westliche Steilküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Centuri und die westliche Steilküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Westseite des Cap Corse wird von küstennahen Bergen und steilen Felsabschnitten bestimmt. Nonza steht auf einem steilen Felsen unter einem auffälligen Turm; weiter nördlich folgen die weißen Kliffs von Albo und die Höhen bei Canari, Minervio und Pino. Centuri liegt im Südostwinkel seiner Bucht. Ein kleiner, durch eine Mole geschützter Hafen dient Fischerei und Yachten. Vor der Küste liegt Isola Centuri, durch einen Felsrücken mit dem Land verbunden und von über- sowie unterseeischen Felsen umgeben. [@src-nga-pub131-2025, Abschn. 11.42–11.43, S. 263]
+Die Westseite des Cap Corse wird von küstennahen Bergen und steilen Felsabschnitten bestimmt. Nonza steht auf einem steilen Felsen unter einem auffälligen Turm; weiter nördlich folgen die weißen Kliffs von Albo und die Höhen bei Canari, Minervio und Pino. Centuri liegt im Südostwinkel seiner Bucht. Ein kleiner, durch eine Mole geschützter Hafen dient Fischerei und Yachten. Vor der Küste liegt Isola Centuri, durch einen Felsrücken mit dem Land verbunden und von über- sowie unterseeischen Felsen umgeben.

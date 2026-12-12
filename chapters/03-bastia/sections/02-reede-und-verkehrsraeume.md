@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und Verkehrsräume.
 
 ## Kurzbeschreibung
 
-Reede und Verkehrsräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede und Verkehrsräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die NGA beschreibt in Anse de Porto Vecchio südlich des Vieux-Port einen Reedeplatz auf 15–30 m für Westwind. Vor dem Ankern verlangt sie eine Sichtprüfung des Grundes zum Schutz der Lebensgemeinschaften. In den Hafenzufahrten liegen Anker-, Fischerei- und Tauchverbotsflächen. Vor dem Handelshafen sind Sonderzufahrten für Gefahrgutschiffe und andere Fahrzeuge getrennt; die für große Handelsschiffe angeführten Tiefen gelten nicht für die Marinas. Südlich der Stadt können im Bereich der anlandenden Stromkabel magnetische Abweichungen bis 2°30′ auftreten. [@src-nga-pub131-2025, Abschn. 11.5, S. 248–249]
+Die NGA beschreibt in Anse de Porto Vecchio südlich des Vieux-Port einen Reedeplatz auf 15–30 m für Westwind. Vor dem Ankern verlangt sie eine Sichtprüfung des Grundes zum Schutz der Lebensgemeinschaften. In den Hafenzufahrten liegen Anker-, Fischerei- und Tauchverbotsflächen. Vor dem Handelshafen sind Sonderzufahrten für Gefahrgutschiffe und andere Fahrzeuge getrennt; die für große Handelsschiffe angeführten Tiefen gelten nicht für die Marinas. Südlich der Stadt können im Bereich der anlandenden Stromkabel magnetische Abweichungen bis 2°30′ auftreten.

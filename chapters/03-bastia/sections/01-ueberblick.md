@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Drei getrennte Hafenbereiche.
 
 ## Kurzbeschreibung
 
-Drei getrennte Hafenbereiche nach der Originalquelle und den genannten Ergänzungsquellen.
+Drei getrennte Hafenbereiche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Bastia besitzt drei räumlich und funktional getrennte Häfen: Port Saint-Nicolas dient dem Handels- und Fährverkehr, Vieux-Port im Süden Fischerei und Freizeitbooten, Toga im Norden Yachten und Kleinfahrzeugen. Die Berge des Cap Corse steigen unmittelbar hinter dem schmalen Stadtstreifen an. Le Pigno mit seinem markanten Mast und die Kirche Sainte-Marie in der Zitadelle bilden größere Landmarken. Der Libeccio aus West bis Südwest kann hier besonders heftig wehen. Gezeiten und regelmäßiger Strom sind gering; der Wasserstand wird wesentlich durch Wind beeinflusst. [@src-nga-pub131-2025, Abschn. 11.5, S. 248]
+Bastia besitzt drei räumlich und funktional getrennte Häfen: Port Saint-Nicolas dient dem Handels- und Fährverkehr, Vieux-Port im Süden Fischerei und Freizeitbooten, Toga im Norden Yachten und Kleinfahrzeugen. Die Berge des Cap Corse steigen unmittelbar hinter dem schmalen Stadtstreifen an. Le Pigno mit seinem markanten Mast und die Kirche Sainte-Marie in der Zitadelle bilden größere Landmarken. Der Libeccio aus West bis Südwest kann hier besonders heftig wehen. Gezeiten und regelmäßiger Strom sind gering; der Wasserstand wird wesentlich durch Wind beeinflusst.
