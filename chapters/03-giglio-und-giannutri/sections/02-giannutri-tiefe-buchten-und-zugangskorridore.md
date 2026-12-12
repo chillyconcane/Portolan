@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Giannutri hat felsige steil abfallende Küsten. Cala Maestra liegt westlich, Golfo degli Spalmatoi östlich und schützt außer gegen Südostwind. Die NGA beschreibt im großen Golf rund 40 m über Fels, in der kleinen inneren Cala Spalmatoi 13 m nur bei Ortskenntnis. Ihre älteren Küstenabstandsverbote werden durch die heutige Nationalpark-Zonierung ergänzt. [@src-nga-pub131-2025, Abschn. 10.44, S. 242–243]
+Giannutri hat felsige steil abfallende Küsten. Cala Maestra liegt westlich, Golfo degli Spalmatoi östlich und schützt außer gegen Südostwind. Die NGA beschreibt im großen Golf rund 40 m über Fels, in der kleinen inneren Cala Spalmatoi 13 m nur bei Ortskenntnis. Ihre älteren Küstenabstandsverbote werden durch die heutige Nationalpark-Zonierung ergänzt.
 
-Die amtliche Nationalparkseite nennt zwei außerhalb der marinen Schutzgebietsgrenzen liegende Zugangskorridore zu Cala dello Spalmatoio und Cala Maestra. Daraus folgt keine Freigabe der angrenzenden Zone 1. Für bestimmte Bewohner bestehen gesonderte Ausnahmen zum bloßen Transit. Recherche: 04.12.2026. [@src-pnat-giannutri-regole]
+Die amtliche Nationalparkseite nennt zwei außerhalb der marinen Schutzgebietsgrenzen liegende Zugangskorridore zu Cala dello Spalmatoio und Cala Maestra. Daraus folgt keine Freigabe der angrenzenden Zone 1. Für bestimmte Bewohner bestehen gesonderte Ausnahmen zum bloßen Transit. Recherche: 04.12.2026.

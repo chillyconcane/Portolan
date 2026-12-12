@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Montecristo besteht aus kahlem Granit, steigt steil auf 645 m und bietet wegen großer küstennaher Tiefen und vieler Felsen keine Reede für große Schiffe. Die NGA beschreibt kleine Buchten für Boote, untersagt aber Navigation innerhalb 500 m und Landung ohne Erlaubnis. Westlich liegt Scoglio d’Affrica auf einer ausgedehnten Bank mit abgesetzten Köpfen von 6 m und 7,5 m. Die niedrige Felsinsel ist bei schlechtem Wetter schwer zu erkennen; die Quelle verlangt mindestens 1 sm Abstand. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.42–10.43, S. 242]
+Montecristo besteht aus kahlem Granit, steigt steil auf 645 m und bietet wegen großer küstennaher Tiefen und vieler Felsen keine Reede für große Schiffe. Die NGA beschreibt kleine Buchten für Boote, untersagt aber Navigation innerhalb 500 m und Landung ohne Erlaubnis. Westlich liegt Scoglio d’Affrica auf einer ausgedehnten Bank mit abgesetzten Köpfen von 6 m und 7,5 m. Die niedrige Felsinsel ist bei schlechtem Wetter schwer zu erkennen; die Quelle verlangt mindestens 1 sm Abstand. Stand Juli 2025.
