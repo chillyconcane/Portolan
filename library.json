@@ -187,6 +187,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:36:06+01:00",
       "last_commit": "Merge pull request #2111 from chillyconcane/ghostwriter/init-revier-aegypten-und-levante-nildelta-und-port-said",
       "editions": [],
@@ -1207,6 +1214,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T15:35:32+01:00",
       "last_commit": "Merge pull request #2129 from chillyconcane/ghostwriter/grafikqueue-265-ligurien-und-toskana-elba-20261212",
       "editions": [],
@@ -3806,6 +3820,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T20:36:32Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
