@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cala Figuera und Cap de ses Salines.
 
 ## Kurzbeschreibung
 
-Cala Figuera und Cap de ses Salines nach der Originalquelle und den genannten Ergänzungsquellen.
+Cala Figuera und Cap de ses Salines.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cala Figuera bildet südwestlich Portopetros einen kleinen Fischereihafen. An der östlichen Eingangsspitze stehen nach der NGA ein Feuer und nahebei ein Turm. Die Kirche von Santanyí ist landeinwärts als Landmarke sichtbar. Bis Cap de ses Salines bleibt die Küste felsig und durch kleine Buchten gegliedert. Das Kap selbst ist niedrig und von einer flachen Bank gesäumt; hinter ihm steigt das Land sanft an. Die kleineren Durchfahrten zwischen Ufer und vorgelagerten Inselchen sind aus dieser Übersicht nicht als frei zu folgern. [@src-nga-pub131-2025, Abschn. 4.15, 4.28, S. 87, 91]
+Cala Figuera bildet südwestlich Portopetros einen kleinen Fischereihafen. An der östlichen Eingangsspitze stehen nach der NGA ein Feuer und nahebei ein Turm. Die Kirche von Santanyí ist landeinwärts als Landmarke sichtbar. Bis Cap de ses Salines bleibt die Küste felsig und durch kleine Buchten gegliedert. Das Kap selbst ist niedrig und von einer flachen Bank gesäumt; hinter ihm steigt das Land sanft an. Die kleineren Durchfahrten zwischen Ufer und vorgelagerten Inselchen sind aus dieser Übersicht nicht als frei zu folgern.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inselgruppe und äußerer Wasserraum.
 
 ## Kurzbeschreibung
 
-Inselgruppe und äußerer Wasserraum nach der Originalquelle und den genannten Ergänzungsquellen.
+Inselgruppe und äußerer Wasserraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cabrera liegt südwestlich Cap de ses Salines und ist mit seinen Nachbarinseln Teil des Nationalparks. Die Hauptinsel ist rau und hügelig. Punta Anciola bildet die Südwest-, Cap Llebeig die Nordwest- und Cap Ventós die Nordostspitze. Zahlreiche kleinere Inseln säumen den Archipel. Der Freu de Cabrera zwischen Mallorca und na Foradada wird in der NGA als frei von Gefahren beschrieben; zugleich warnt sie vor starken, mit dem Wind gerichteten Ost- oder Westströmen sowie vor unbeleuchteten Fischerbooten und Bojen. [@src-nga-pub131-2025, Abschn. 4.29, S. 91]
+Cabrera liegt südwestlich Cap de ses Salines und ist mit seinen Nachbarinseln Teil des Nationalparks. Die Hauptinsel ist rau und hügelig. Punta Anciola bildet die Südwest-, Cap Llebeig die Nordwest- und Cap Ventós die Nordostspitze. Zahlreiche kleinere Inseln säumen den Archipel. Der Freu de Cabrera zwischen Mallorca und na Foradada wird in der NGA als frei von Gefahren beschrieben; zugleich warnt sie vor starken, mit dem Wind gerichteten Ost- oder Westströmen sowie vor unbeleuchteten Fischerbooten und Bojen.
