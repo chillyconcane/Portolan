@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Sperrgebiete.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, milit�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 

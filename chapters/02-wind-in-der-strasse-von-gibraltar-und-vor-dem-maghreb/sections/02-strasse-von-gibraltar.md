@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Straße von Gibraltar.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco,
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest. Von Mai bis Oktober dreht er auf Ost bis Nordost und weht dann oft sehr kräftig. In Ceuta verteilt er sich nach der Vorlage so:
+Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest. Von Mai bis Oktober dreht er auf Ost bis Nordost und weht dann oft sehr kräftig. In Ceuta verteilt er sich nach den NGA-Unterlagen so:
 
 | Jahreszeit | vorherrschende Richtung |
 |---|---|

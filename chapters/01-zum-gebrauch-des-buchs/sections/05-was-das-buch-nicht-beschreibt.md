@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Was das Buch nicht beschreibt.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gek
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Leuchtfeuer erscheinen nur, wo sie für die Ansteuerung wichtig sind; Kennungen, Sektoren und Tragweiten stehen im Leuchtfeuerverzeichnis. Funknavigationshilfen sind nicht einzeln aufgeführt. Gefahren vor der Küste sind wie in der Vorlage vollständig genannt, Gefahren in gut vermessenen Häfen nur, wenn sie Yachten betreffen.
+Leuchtfeuer erscheinen nur, wo sie für die Ansteuerung wichtig sind; Kennungen, Sektoren und Tragweiten stehen im Leuchtfeuerverzeichnis. Funknavigationshilfen sind nicht einzeln aufgeführt. Gefahren vor der Küste sind wie in den NGA-Unterlagen vollständig genannt, Gefahren in gut vermessenen Häfen nur, wenn sie Yachten betreffen.

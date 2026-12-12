@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wetterberichte und Küstenfunk.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Außer den Sendungen der beiden Verkehrszentralen nennt die Vorlage keine Wetterberichte oder Küstenfunkstellen.
+Außer den Sendungen der beiden Verkehrszentralen nennt die NGA-Unterlagen keine Wetterberichte oder Küstenfunkstellen.
 
 Für den Navtex-Empfang ist Tarifa der wichtigste Sender. Er deckt nach dem Leitfaden des spanischen Wetterdienstes AEMET auch die Vorhersagegebiete Alborán, Argelia und Casablanca ab. An der marokkanischen Mittelmeerküste gibt es keinen eigenen Sender (ITU 2021; IHO 2024).
 

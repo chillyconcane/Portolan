@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ceuta, Melilla und die spanischen Inseln.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,12 @@ Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanis
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
 Ceuta und Melilla gehören zur EU, liegen aber außerhalb der Zollunion. Für den Grenzübertritt nach Marokko gelten die Regeln einer Außengrenze.
 
-Ceuta und Melilla liegen außerhalb des Zollgebiets der EU (Europäische Kommission) und außerhalb des Mehrwertsteuergebiets, gehören aber zum Schengen-Raum. Einklariert wird wie in Spanien; der Pass wird gestempelt, und damit beginnt bei Ankunft von außen ein neuer Schengen-Aufenthalt (noonsite, ohne Datum). Wie die Abfertigung bei Ankunft aus Marokko abläuft und ob es zollfreien Kraftstoff gibt, ist nicht ermittelt.
+Ceuta und Melilla liegen außerhalb des Zollgebiets der EU (Europäische Kommission) und außerhalb des Mehrwertsteuergebiets, gehören aber zum Schengen-Raum. Einklariert wird wie in Spanien; der Pass wird gestempelt, und damit beginnt bei Ankunft von außen ein neuer Schengen-Aufenthalt. Wie die Abfertigung bei Ankunft aus Marokko abläuft und ob es zollfreien Kraftstoff gibt, ist nicht ermittelt.
 
 Die Islas Chafarinas, etwa 27 sm östlich von Melilla, sind ein Schutzgebiet des Netzes Natura 2000 mit einem 500 m breiten Meeresstreifen. Genehmigungen zum Betreten gibt es nur für wissenschaftliche Aufenthalte, mit Zustimmung der spanischen Nationalparkverwaltung und des Verteidigungsministeriums (MITECO, ohne Datum). Für den Peñón de Vélez de la Gomera und den Peñón de Alhucemas sind Regeln für Besucher nicht ermittelt; Yachten halten Abstand.

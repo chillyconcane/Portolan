@@ -23,4 +23,4 @@ Wind in der Straße von Gibraltar und vor dem Maghreb so beschreiben, dass der S
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
