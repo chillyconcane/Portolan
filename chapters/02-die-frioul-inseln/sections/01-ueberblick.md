@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pomègues, Ratonneau und Frioul.
 
 ## Kurzbeschreibung
 
-Pomègues, Ratonneau und Frioul nach der Originalquelle und den genannten Ergänzungsquellen.
+Pomègues, Ratonneau und Frioul.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Pomègues ist hoch, kahl und steil, Ratonneaus Ufer sind durch Buchten gegliedert. Ein Damm verbindet beide. Port du Frioul liegt östlich dieses Damms zwischen den Inseln und dient vorwiegend Yachten. Östlich des Wellenbrecheransatzes liegt eine markierte Untiefe mit 2,5 m. Der kleine Port de Pomègues liegt dagegen in einer Verbotsfläche. Die Namen dürfen nicht als zwei gleichartig zugängliche Marinas behandelt werden. [@src-nga-pub131-2025, Abschn. 9.26, S. 170]
+Pomègues ist hoch, kahl und steil, Ratonneaus Ufer sind durch Buchten gegliedert. Ein Damm verbindet beide. Port du Frioul liegt östlich dieses Damms zwischen den Inseln und dient vorwiegend Yachten. Östlich des Wellenbrecheransatzes liegt eine markierte Untiefe mit 2,5 m. Der kleine Port de Pomègues liegt dagegen in einer Verbotsfläche. Die Namen dürfen nicht als zwei gleichartig zugängliche Marinas behandelt werden.

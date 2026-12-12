@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marseille: getrennte Hafenräume.
 
 ## Kurzbeschreibung
 
-Marseille: getrennte Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Marseille: getrennte Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Marseille liegt hinter einem langen System abgesetzter Wellenbrecher. Der Vieux Port ist vom ausgedehnten Handelshafen mit Fähr-, Container-, Kreuzfahrt- und Werftbecken zu unterscheiden. Südliche Ansteuerungen führen zwischen Château d’If und den Gefahren westlich Endoumes; die nördlich Ratonneaus beschriebene Außenroute ist tief. Notre-Dame de la Garde bildet die auffällige Stadtlandmarke. Mistral beeinträchtigt den Hafenbetrieb besonders zwischen Oktober und April; gute Sicht bei Nordwest ist kein Hinweis auf geringe Windlast. [@src-nga-pub131-2025, Abschn. 9.25–9.27, S. 169–171]
+Marseille liegt hinter einem langen System abgesetzter Wellenbrecher. Der Vieux Port ist vom ausgedehnten Handelshafen mit Fähr-, Container-, Kreuzfahrt- und Werftbecken zu unterscheiden. Südliche Ansteuerungen führen zwischen Château d’If und den Gefahren westlich Endoumes; die nördlich Ratonneaus beschriebene Außenroute ist tief. Notre-Dame de la Garde bildet die auffällige Stadtlandmarke. Mistral beeinträchtigt den Hafenbetrieb besonders zwischen Oktober und April; gute Sicht bei Nordwest ist kein Hinweis auf geringe Windlast.

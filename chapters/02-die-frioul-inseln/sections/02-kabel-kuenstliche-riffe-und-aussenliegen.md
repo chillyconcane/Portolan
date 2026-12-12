@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kabel, künstliche Riffe und Außenliegen.
 
 ## Kurzbeschreibung
 
-Kabel, künstliche Riffe und Außenliegen nach der Originalquelle und den genannten Ergänzungsquellen.
+Kabel, künstliche Riffe und Außenliegen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Zwischen Inseln und Endoume liegen Kabel und Leitungen mit Ankerverbot. Südöstlich Ratonneaus verzeichnet die NGA unkartierte künstliche Riffe; Tiefen können dort bis 7 m geringer als kartiert sein. Westlich des Verbindungsdamms bietet Grand-Soufre vorübergehenden Nordwindschutz auf 20 m. Die aktuelle Nationalparkseite beschränkt in Cambara und Sanlafond bestimmte Liegezonen auf Fahrzeuge unter 10 m. Eine Buchtform oder NGA-Ankertiefe hebt diese örtlichen Regeln nicht auf. [@src-calanques-west] [@src-nga-pub131-2025, Abschn. 9.26–9.27, S. 170, 177]
+Zwischen Inseln und Endoume liegen Kabel und Leitungen mit Ankerverbot. Südöstlich Ratonneaus verzeichnet die NGA unkartierte künstliche Riffe; Tiefen können dort bis 7 m geringer als kartiert sein. Westlich des Verbindungsdamms bietet Grand-Soufre vorübergehenden Nordwindschutz auf 20 m. Die aktuelle Nationalparkseite beschränkt in Cambara und Sanlafond bestimmte Liegezonen auf Fahrzeuge unter 10 m. Eine Buchtform oder NGA-Ankertiefe hebt diese örtlichen Regeln nicht auf.

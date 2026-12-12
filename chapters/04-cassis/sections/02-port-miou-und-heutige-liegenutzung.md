@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port-Miou und heutige Liegenutzung.
 
 ## Kurzbeschreibung
 
-Port-Miou und heutige Liegenutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Port-Miou und heutige Liegenutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Betreiberinformation von Port-Miou untersagt das Ankern in der gesamten Calanque seit 2004 und verweist auf Mooringbojen im äußeren Bereich. Die Nationalparkseite verlangt für Fahrzeuge unter 24 m in der Bucht von Cassis die ausgewiesenen Ankerflächen und ermöglicht die Reservierung von Port-Miou-Bojen über die Capitainerie. Stand ist der Abruf 04.12.2026; die NGA-Aussage zum Wetterschutz ist keine Freigabe zum freien Ankern. [@src-portmiou-west] [@src-calanques-west]
+Die Betreiberinformation von Port-Miou untersagt das Ankern in der gesamten Calanque seit 2004 und verweist auf Mooringbojen im äußeren Bereich. Die Nationalparkseite verlangt für Fahrzeuge unter 24 m in der Bucht von Cassis die ausgewiesenen Ankerflächen und ermöglicht die Reservierung von Port-Miou-Bojen über die Capitainerie. Stand ist der Abruf 04.12.2026; die NGA-Aussage zum Wetterschutz ist keine Freigabe zum freien Ankern.
