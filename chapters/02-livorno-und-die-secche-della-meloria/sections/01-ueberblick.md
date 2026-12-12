@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Secche della Meloria liegen westlich von Livorno annähernd küstenparallel und bestehen aus Sand und Schlamm mit Fels- und Seegrasstellen. Bei starkem Südwestwind bricht See darüber. Secca di Fuori weiter nordwestlich besitzt 8,9 m. Nach West- und Südwestwind bleibt erhebliche Dünung in Livornos Einlaufwasser. Südost- und Südwestwind können den Wasserstand um 0,5 m erhöhen. Der Hauptzugang im Süden besitzt laut NGA rund 250 m nutzbare Breite und 15 m Baggertiefe. Die Nordzufahrt enthält in derselben Quelle unterschiedliche Tiefgangsgrenzen und darf nicht aus einem einzelnen Wert abgeleitet werden. [@src-nga-pub131-2025, Abschn. 10.28–10.29, S. 229–230, 235]
+Die Secche della Meloria liegen westlich von Livorno annähernd küstenparallel und bestehen aus Sand und Schlamm mit Fels- und Seegrasstellen. Bei starkem Südwestwind bricht See darüber. Secca di Fuori weiter nordwestlich besitzt 8,9 m. Nach West- und Südwestwind bleibt erhebliche Dünung in Livornos Einlaufwasser. Südost- und Südwestwind können den Wasserstand um 0,5 m erhöhen. Der Hauptzugang im Süden besitzt laut NGA rund 250 m nutzbare Breite und 15 m Baggertiefe. Die Nordzufahrt enthält in derselben Quelle unterschiedliche Tiefgangsgrenzen und darf nicht aus einem einzelnen Wert abgeleitet werden.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
