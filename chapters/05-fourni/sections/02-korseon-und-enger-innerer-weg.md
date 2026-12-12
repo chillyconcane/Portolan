@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Korseon und enger innerer Weg.
 
 ## Kurzbeschreibung
 
-Korseon und enger innerer Weg nach der Originalquelle und den genannten Ergänzungsquellen.
+Korseon und enger innerer Weg.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Korseon schneidet in die Westseite des Südteils von Fourni ein. Sie ist Wind zwischen West und Nord ausgesetzt, bietet sonst aber kleinen Fahrzeugen guten Ankerplatz auf Sand und Seegras. Am Kopf der Bucht steht der Ort Fourni, auf einem Höhenrücken 0,4 sm südwestlich davon zwei auffällige Windmühlen. Vor dem Ort liegt ein kleiner Anleger für kleine Fahrzeuge, geschützt durch einen Wellenbrecher. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]
+Die Bucht von Korseon schneidet in die Westseite des Südteils von Fourni ein. Sie ist Wind zwischen West und Nord ausgesetzt, bietet sonst aber kleinen Fahrzeugen guten Ankerplatz auf Sand und Seegras. Am Kopf der Bucht steht der Ort Fourni, auf einem Höhenrücken 0,4 sm südwestlich davon zwei auffällige Windmühlen. Vor dem Ort liegt ein kleiner Anleger für kleine Fahrzeuge, geschützt durch einen Wellenbrecher.
 
-Die Passage Poros Fournon zwischen der Ostseite von Thymaina und der Westseite von Fourni empfiehlt die NGA nur im Notfall. An ihrer Ostseite liegt das lange Inselchen Diaporoi; das Fahrwasser ist 137 m breit und hat eine geringste Tiefe von 18 m. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]
+Die Passage Poros Fournon zwischen der Ostseite von Thymaina und der Westseite von Fourni empfiehlt die NGA nur im Notfall. An ihrer Ostseite liegt das lange Inselchen Diaporoi; das Fahrwasser ist 137 m breit und hat eine geringste Tiefe von 18 m.
 
-Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Fourni-Korseon (Λιμενικός Σταθμός Φούρνων Κορσεών). [@src-web-hcg-limenikes-arxes]
+Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Fourni-Korseon (Λιμενικός Σταθμός Φούρνων Κορσεών).
 
-Die Feuerliste (Ausgabe 2025) führt Kap Sbistokamiyos an der Bucht von Fourni mit Fl.W.R. 3,5s, 18 m, weiß 4 sm und rot 3 sm. [@src-nga-pub113-2025, Nr. 20056, S. 315]
+Die Feuerliste (Ausgabe 2025) führt Kap Sbistokamiyos an der Bucht von Fourni mit Fl.W.R. 3,5s, 18 m, weiß 4 sm und rot 3 sm.

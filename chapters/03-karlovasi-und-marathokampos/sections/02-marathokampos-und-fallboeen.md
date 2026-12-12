@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marathokampos und Fallböen.
 
 ## Kurzbeschreibung
 
-Marathokampos und Fallböen nach der Originalquelle und den genannten Ergänzungsquellen.
+Marathokampos und Fallböen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Den Westteil von Samos überragt der Kerkis, in der NGA Oros Kerketevs, mit 1.434 m der höchste Berg der Insel. Er trägt drei kahle Gipfel aus weißem Fels, die im Sonnenlicht wie verschneit wirken; der westliche ist etwas höher als die anderen, auf dem südlichen steht eine kleine Kapelle. In der Inselmitte erhebt sich der auffällige Karvounis, 1.150 m hoch, mit runder Kuppe und bewaldeten Hängen. [@src-nga-pub132-2020-stand2024, Abschn. 19.2, S. 279]
+Den Westteil von Samos überragt der Kerkis, in der NGA Oros Kerketevs, mit 1.434 m der höchste Berg der Insel. Er trägt drei kahle Gipfel aus weißem Fels, die im Sonnenlicht wie verschneit wirken; der westliche ist etwas höher als die anderen, auf dem südlichen steht eine kleine Kapelle. In der Inselmitte erhebt sich der auffällige Karvounis, 1.150 m hoch, mit runder Kuppe und bewaldeten Hängen.
 
-Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und ist befeuert. Östlich davon schneidet die weite Bucht von Marathokampos in die Südküste ein. Die NGA rät vom Ankern in der Bucht ab, weil bei Nordwind gefährliche Fallböen von den Bergen herabfallen. Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 19.2, S. 279]
+Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und ist befeuert. Östlich davon schneidet die weite Bucht von Marathokampos in die Südküste ein. Die NGA rät vom Ankern in der Bucht ab, weil bei Nordwind gefährliche Fallböen von den Bergen herabfallen. Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen.
 
-In der Bucht liegt ein kleines Sperrgebiet, das für das Sprengen von Explosivstoffen eingerichtet ist; seine Grenzen zeigt die Seekarte. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+In der Bucht liegt ein kleines Sperrgebiet, das für das Sprengen von Explosivstoffen eingerichtet ist; seine Grenzen zeigt die Seekarte.
 
-Der Kerkis gehört mit zwei Gebieten (GR4120003 und GR4120008) zum Natura-2000-Netz; zuständig ist die Schutzgebietsverwaltung Nordostägäis der NECCA mit Sitz in Mytilini und Außenstelle auf Samos. [@src-web-necca-nordostaegaeis]
+Der Kerkis gehört mit zwei Gebieten (GR4120003 und GR4120008) zum Natura-2000-Netz; zuständig ist die Schutzgebietsverwaltung Nordostägäis der NECCA mit Sitz in Mytilini und Außenstelle auf Samos.
 
-Die Feuerliste (Ausgabe 2025) führt Kap Agios Dominikos mit Fl.W. 3,6s, 16 m, 5 sm, den Molenkopf im Ormos Koumaiikon an der Bucht von Marathokampos mit Fl.R. 3s, 7 m, 3 sm und die Bucht Limnonaki mit Fl.G. 2s, 9 m, 3 sm. [@src-nga-pub113-2025, Nr. 20050–20052, S. 314–315]
+Die Feuerliste (Ausgabe 2025) führt Kap Agios Dominikos mit Fl.W. 3,6s, 16 m, 5 sm, den Molenkopf im Ormos Koumaiikon an der Bucht von Marathokampos mit Fl.R. 3s, 7 m, 3 sm und die Bucht Limnonaki mit Fl.G. 2s, 9 m, 3 sm.

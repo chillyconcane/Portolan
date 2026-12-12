@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ikaria: Gebirgsküste und Evdilos.
 
 ## Kurzbeschreibung
 
-Ikaria: Gebirgsküste und Evdilos nach der Originalquelle und den genannten Ergänzungsquellen.
+Ikaria: Gebirgsküste und Evdilos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ikaria ist eine lange, schmale Insel, von der Fourni-Gruppe durch eine tiefe und freie Passage getrennt. Eine Bergkette durchzieht sie der Länge nach, mit Gipfeln von 610–1.037 m. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Ikaria ist eine lange, schmale Insel, von der Fourni-Gruppe durch eine tiefe und freie Passage getrennt. Eine Bergkette durchzieht sie der Länge nach, mit Gipfeln von 610–1.037 m.
 
-Kap Drapano, in der NGA Akra Dhrapanon, ist ein flaches, befeuertes Kap an der Nordostspitze; 0,7 sm südwestlich davon steht ein auffälliger, 153 m hoher Hügel. Kap Papas an der Südwestspitze fällt steil ins Meer ab und trägt ein Feuer auf einem auffälligen, 11 m hohen Bauwerk. 8,5 sm ostnordöstlich dieses Feuers steht dicht östlich eines Dorfes an der Südseite eine weithin sichtbare Kirche. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Kap Drapano, in der NGA Akra Dhrapanon, ist ein flaches, befeuertes Kap an der Nordostspitze; 0,7 sm südwestlich davon steht ein auffälliger, 153 m hoher Hügel. Kap Papas an der Südwestspitze fällt steil ins Meer ab und trägt ein Feuer auf einem auffälligen, 11 m hohen Bauwerk. 8,5 sm ostnordöstlich dieses Feuers steht dicht östlich eines Dorfes an der Südseite eine weithin sichtbare Kirche.
 
-Kap Armenistis, die befeuerte Nordwestspitze, liegt 9 sm nordöstlich von Kap Papas. Eine kleine Bucht dicht südöstlich davon bietet bei Südwind guten Ankerplatz auf 31 m; vor ihrem östlichen Einfahrtspunkt liegen mehrere kleine Inselchen. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Kap Armenistis, die befeuerte Nordwestspitze, liegt 9 sm nordöstlich von Kap Papas. Eine kleine Bucht dicht südöstlich davon bietet bei Südwind guten Ankerplatz auf 31 m; vor ihrem östlichen Einfahrtspunkt liegen mehrere kleine Inselchen.
 
-Kap Evdilos liegt 4,8 sm östlich von Kap Armenistis; dicht nördlich davon liegt ein befeuertes Inselchen. Die kleine Bucht von Evdilos wird dicht östlich dieses Feuers angesteuert, das Dorf steht an ihrer Westseite. Ein vom Kap nach Osten reichender Wellenbrecher schützt einen kleinen Hafen für kleine Fahrzeuge dicht südlich davon. Tiefen nennt die NGA für diesen Hafen nicht. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Kap Evdilos liegt 4,8 sm östlich von Kap Armenistis; dicht nördlich davon liegt ein befeuertes Inselchen. Die kleine Bucht von Evdilos wird dicht östlich dieses Feuers angesteuert, das Dorf steht an ihrer Westseite. Ein vom Kap nach Osten reichender Wellenbrecher schützt einen kleinen Hafen für kleine Fahrzeuge dicht südlich davon. Tiefen nennt die NGA für diesen Hafen nicht.
 
-Für Evdilos ist nach dem Verzeichnis der Küstenwache eine eigene Hafenstation (Λιμενικός Σταθμός Ευδήλου) zuständig. [@src-web-hcg-limenikes-arxes] Ikaria und Fourni mit ihrer Küstenzone (GR4120004) sowie der Südwestteil Ikarias (GR4120005) sind Natura-2000-Gebiete in der Zuständigkeit der Schutzgebietsverwaltung Nordostägäis der NECCA. [@src-web-necca-nordostaegaeis]
+Für Evdilos ist nach dem Verzeichnis der Küstenwache eine eigene Hafenstation (Λιμενικός Σταθμός Ευδήλου) zuständig. Ikaria und Fourni mit ihrer Küstenzone (GR4120004) sowie der Südwestteil Ikarias (GR4120005) sind Natura-2000-Gebiete in der Zuständigkeit der Schutzgebietsverwaltung Nordostägäis der NECCA.
 
-Die Feuerliste (Ausgabe 2025) führt Kap Papas mit Fl.W. 20s, 75 m, 25 sm, Kap Drapano mit Fl.(3)W. 24s, 36 m, 12 sm, das Inselchen vor Evdilos mit Fl.W. 7,5s, 19 m, 11 sm, den Hafen von Evdilos mit Fl.G. 2s, 11 m, 3 sm und Kap Armenistis mit Fl.(3)W. 12s, 29 m, 11 sm. [@src-nga-pub113-2025, Nr. 20068–20080, S. 315]
+Die Feuerliste (Ausgabe 2025) führt Kap Papas mit Fl.W. 20s, 75 m, 25 sm, Kap Drapano mit Fl.(3)W. 24s, 36 m, 12 sm, das Inselchen vor Evdilos mit Fl.W. 7,5s, 19 m, 11 sm, den Hafen von Evdilos mit Fl.G. 2s, 11 m, 3 sm und Kap Armenistis mit Fl.(3)W. 12s, 29 m, 11 sm.
