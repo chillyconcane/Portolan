@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cala di Volpe und Porto Rotondo.
 
 ## Kurzbeschreibung
 
-Cala di Volpe und Porto Rotondo nach der Originalquelle und den genannten Ergänzungsquellen.
+Cala di Volpe und Porto Rotondo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Cala di Volpe liegt an der nordwestlichen Seite des Golfs und bietet Nordwestschutz. Die NGA nennt außen 20 m über Sand und Seegras, für kleine ortskundige Fahrzeuge innen 9 m mit Schutz gegen Ostwind. Der innere Porto di Cugnana ist flach. Im weiteren Golfo di Congianus liegen mehrere Marinas, darunter der Raum Porto Rotondo. Zahlreiche Inseln und Felsen gliedern die Nordwestseite: Poveri ist von Felsen umgeben, Mortorio rötlich und zerklüftet. Für einzelne Gastliegeplätze Porto Rotondos enthält die ausgewertete Passage keine eigene aktuelle Tiefenstaffelung. [@src-nga-pub131-2025, Abschn. 12.13–12.14, S. 269–270]
+Cala di Volpe liegt an der nordwestlichen Seite des Golfs und bietet Nordwestschutz. Die NGA nennt außen 20 m über Sand und Seegras, für kleine ortskundige Fahrzeuge innen 9 m mit Schutz gegen Ostwind. Der innere Porto di Cugnana ist flach. Im weiteren Golfo di Congianus liegen mehrere Marinas, darunter der Raum Porto Rotondo. Zahlreiche Inseln und Felsen gliedern die Nordwestseite: Poveri ist von Felsen umgeben, Mortorio rötlich und zerklüftet. Für einzelne Gastliegeplätze Porto Rotondos enthält die ausgewertete Passage keine eigene aktuelle Tiefenstaffelung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

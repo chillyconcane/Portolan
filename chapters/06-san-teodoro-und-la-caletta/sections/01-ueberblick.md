@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt San Teodoro bis La Caletta.
 
 ## Kurzbeschreibung
 
-San Teodoro bis La Caletta nach der Originalquelle und den genannten Ergänzungsquellen.
+San Teodoro bis La Caletta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Südlich Coda Cavallo folgen ausgedehnte Küstenebenen und niedrige, teilweise weiße Sandufer. Vor San Teodoro säumen Gefahren die Küste; Ottiolo und die Pedrami-Felsen liegen weiter südlich davor. Ein unterseeisches Riff reicht östlich des Ottiolo-Inselchens rund 0,5 sm hinaus. La Caletta bei Siniscola besitzt einen durch zwei Wellenbrecher geschützten Hafen unter Torre San Giovanni. Die NGA nennt einen 160-m-Liegeplatz an der äußeren Mole für kleine Fahrzeuge bis 4,5 m Tiefgang. Der Ort bildet damit eine Hafenanlage, während viele nördlich vorgelagerte Plätze offene Reeden bleiben. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.20, S. 274]
+Südlich Coda Cavallo folgen ausgedehnte Küstenebenen und niedrige, teilweise weiße Sandufer. Vor San Teodoro säumen Gefahren die Küste; Ottiolo und die Pedrami-Felsen liegen weiter südlich davor. Ein unterseeisches Riff reicht östlich des Ottiolo-Inselchens rund 0,5 sm hinaus. La Caletta bei Siniscola besitzt einen durch zwei Wellenbrecher geschützten Hafen unter Torre San Giovanni. Die NGA nennt einen 160-m-Liegeplatz an der äußeren Mole für kleine Fahrzeuge bis 4,5 m Tiefgang. Der Ort bildet damit eine Hafenanlage, während viele nördlich vorgelagerte Plätze offene Reeden bleiben. Stand Juli 2025.
