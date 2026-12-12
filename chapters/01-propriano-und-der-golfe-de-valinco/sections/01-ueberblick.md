@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfe de Valinco und seine Teilbuchten.
 
 ## Kurzbeschreibung
 
-Golfe de Valinco und seine Teilbuchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfe de Valinco und seine Teilbuchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Valinco reicht zwischen Camo Moro und Capo di Muro rund 6 sm nach Ostnordost. Er schützt bei Ost- und Südwind, ist dagegen von West bis Nord offen. In der Bucht von Campo Moro nennt die NGA 12–24 m über Seegras mit gutem Halt und Schutz von Südwest bis West; bei Nordwestwind ist dieser Platz unhaltbar. Porto Pollo bietet Nordwestwindschutz, aber schlechten Halt; genannt werden etwa 20 m im südwestlichen Buchtteil. In Cupabia liegt der beschriebene Platz auf 12–15 m über Sand und Seegras, ausgenommen bei Südwestwind. [@src-nga-pub131-2025, Abschn. 11.22, 11.24, S. 255–256]
+Valinco reicht zwischen Camo Moro und Capo di Muro rund 6 sm nach Ostnordost. Er schützt bei Ost- und Südwind, ist dagegen von West bis Nord offen. In der Bucht von Campo Moro nennt die NGA 12–24 m über Seegras mit gutem Halt und Schutz von Südwest bis West; bei Nordwestwind ist dieser Platz unhaltbar. Porto Pollo bietet Nordwestwindschutz, aber schlechten Halt; genannt werden etwa 20 m im südwestlichen Buchtteil. In Cupabia liegt der beschriebene Platz auf 12–15 m über Sand und Seegras, ausgenommen bei Südwestwind.

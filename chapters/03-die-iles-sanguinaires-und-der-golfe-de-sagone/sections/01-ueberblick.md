@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sanguinaires und La Parata.
 
 ## Kurzbeschreibung
 
-Sanguinaires und La Parata nach der Originalquelle und den genannten Ergänzungsquellen.
+Sanguinaires und La Parata.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Sanguinaires-Kette reicht rund 2 sm südwestlich von La Parata und umfasst Inseln, Felsen und Untiefen. Auch jenseits der äußeren Hauptinsel liegt unreiner Grund; Ecueil du Tabernacle südöstlich besitzt nur 3 m. Die NGA empfiehlt bei der Golfzufahrt Abstand von der ganzen Gruppe und mindestens 1 sm südwestlich des äußeren Inselendes. Der küstennahe Durchlass bei Ile Porri ist nur etwa 0,2 sm breit, besitzt 7 m und setzt nach der Vorlage Ortskenntnis, Tageslicht und gutes Wetter voraus. [@src-nga-pub131-2025, Abschn. 11.29, S. 258–259]
+Die Sanguinaires-Kette reicht rund 2 sm südwestlich von La Parata und umfasst Inseln, Felsen und Untiefen. Auch jenseits der äußeren Hauptinsel liegt unreiner Grund; Ecueil du Tabernacle südöstlich besitzt nur 3 m. Die NGA empfiehlt bei der Golfzufahrt Abstand von der ganzen Gruppe und mindestens 1 sm südwestlich des äußeren Inselendes. Der küstennahe Durchlass bei Ile Porri ist nur etwa 0,2 sm breit, besitzt 7 m und setzt nach den NGA-Unterlagen Ortskenntnis, Tageslicht und gutes Wetter voraus.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ergänzende amtliche Einordnung.
 
 ## Kurzbeschreibung
 
-Ergänzende amtliche Einordnung nach der Originalquelle und den genannten Ergänzungsquellen.
+Ergänzende amtliche Einordnung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die amtliche Seite des Hafens Charles Ornano beschreibt die Erneuerung der schwimmenden Hafeninfrastruktur einschließlich Pontons und Verankerungslinien. Für die Zuweisung eines konkreten Yachtliegeplatzes ist daher der aktuelle Hafenplan maßgeblich; die Großschiffs- und Reedeangaben der NGA bilden diese inneren Veränderungen nicht vollständig ab. Recherchestand: 04.12.2026. [@src-ajaccio-ornano-officiel]
+Die amtliche Seite des Hafens Charles Ornano beschreibt die Erneuerung der schwimmenden Hafeninfrastruktur einschließlich Pontons und Verankerungslinien. Für die Zuweisung eines konkreten Yachtliegeplatzes ist daher der aktuelle Hafenplan maßgeblich; die Großschiffs- und Reedeangaben der NGA bilden diese inneren Veränderungen nicht vollständig ab. Recherchestand: 04.12.2026.

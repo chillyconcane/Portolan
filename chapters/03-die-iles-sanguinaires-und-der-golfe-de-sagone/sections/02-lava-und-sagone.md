@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lava und Sagone.
 
 ## Kurzbeschreibung
 
-Lava und Sagone nach der Originalquelle und den genannten Ergänzungsquellen.
+Lava und Sagone.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Nördlich folgen eine felsige Küste und die offenen Golfe Lava und Sagone. Im Golfe de Sagone liegen mehrere weit vorspringende Riffe: Paliage besitzt nur 0,9 m, San Giuseppe reicht bis etwa 1 sm südwestlich des gleichnamigen Vorsprungs. Die innere Anse de Sagone bietet laut NGA einen Ankerplatz auf 12 m über Sand und Schlamm im Nordwestteil; Ortskenntnis wird angeraten. Cargèse liegt erhöht über dem nordwestlichen Golfrand und besitzt zwei markante Kirchtürme. Die offene westliche Exposition bleibt von den einzelnen inneren Reedeplätzen zu unterscheiden. [@src-nga-pub131-2025, Abschn. 11.30–11.31, S. 259]
+Nördlich folgen eine felsige Küste und die offenen Golfe Lava und Sagone. Im Golfe de Sagone liegen mehrere weit vorspringende Riffe: Paliage besitzt nur 0,9 m, San Giuseppe reicht bis etwa 1 sm südwestlich des gleichnamigen Vorsprungs. Die innere Anse de Sagone bietet laut NGA einen Ankerplatz auf 12 m über Sand und Schlamm im Nordwestteil; Ortskenntnis wird angeraten. Cargèse liegt erhöht über dem nordwestlichen Golfrand und besitzt zwei markante Kirchtürme. Die offene westliche Exposition bleibt von den einzelnen inneren Reedeplätzen zu unterscheiden.
