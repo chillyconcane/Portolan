@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Saintes-Maries und Petit Rhône.
 
 ## Kurzbeschreibung
 
-Saintes-Maries und Petit Rhône nach der Originalquelle und den genannten Ergänzungsquellen.
+Saintes-Maries und Petit Rhône.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Küste östlich Espiguettes ist niedrig und schwer auszumachen. Saintes-Maries erscheint bei sehr guter Sicht mit seiner Kirche wie ein isolierter Hügel. An der Petit-Rhône-Mündung nennt die NGA nur 1,6 m und Versandungsgefahr. Port Gardian liegt östlich davon als eigener, durch Wellenbrecher geschützter Yachthafen. Die Flussöffnung ist somit kein aus dem Molenbild ableitbarer Hafenzugang. [@src-nga-pub131-2025, Abschn. 9.14, S. 163]
+Die Küste östlich Espiguettes ist niedrig und schwer auszumachen. Saintes-Maries erscheint bei sehr guter Sicht mit seiner Kirche wie ein isolierter Hügel. An der Petit-Rhône-Mündung nennt die NGA nur 1,6 m und Versandungsgefahr. Port Gardian liegt östlich davon als eigener, durch Wellenbrecher geschützter Yachthafen. Die Flussöffnung ist somit kein aus dem Molenbild ableitbarer Hafenzugang.

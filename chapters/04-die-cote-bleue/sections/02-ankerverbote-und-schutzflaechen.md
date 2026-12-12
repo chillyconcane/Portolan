@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ankerverbote und Schutzflächen.
 
 ## Kurzbeschreibung
 
-Ankerverbote und Schutzflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Ankerverbote und Schutzflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Verwaltung des Parc Marin de la Côte Bleue unterscheidet im Abrufstand 04.12.2026 örtliche Verbotsflächen für alle Fahrzeuge und zusätzliche Regeln für größere Schiffe. Carry-le-Rouet und Cap Couronne besitzen stark geschützte Flächen mit Verbot des Ankerns, Gerätetauchens und Fischfangs; die aktuelle Aktivitätsseite erlaubt dort Navigation und Treibenlassen. Weitere örtliche Ankerverbote bestehen unter anderem bei Laurons, Tamaris, Sausset und Erevine. Die genauen Grenzen stammen aus den verlinkten amtlichen Anordnungen und dürfen nicht auf den gesamten Park verallgemeinert werden. [@src-cotebleue-west]
+Die Verwaltung des Parc Marin de la Côte Bleue unterscheidet im Abrufstand 04.12.2026 örtliche Verbotsflächen für alle Fahrzeuge und zusätzliche Regeln für größere Schiffe. Carry-le-Rouet und Cap Couronne besitzen stark geschützte Flächen mit Verbot des Ankerns, Gerätetauchens und Fischfangs; die aktuelle Aktivitätsseite erlaubt dort Navigation und Treibenlassen. Weitere örtliche Ankerverbote bestehen unter anderem bei Laurons, Tamaris, Sausset und Erevine. Die genauen Grenzen stammen aus den verlinkten amtlichen Anordnungen und dürfen nicht auf den gesamten Park verallgemeinert werden.

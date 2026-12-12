@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schleuse und Außenbereich.
 
 ## Kurzbeschreibung
 
-Schleuse und Außenbereich nach der Originalquelle und den genannten Ergänzungsquellen.
+Schleuse und Außenbereich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt für die Schleuse 135 m Länge, 19 m nutzbare Breite, 5,5 m Tiefe an den Seiten und 6,9 m in der Mitte. Fahrwasser und Kanal sind im damaligen Stand auf 7,9 m gebaggert. Diese Werte sind keine Garantie heutiger Schleusenverfügbarkeit oder Durchfahrtstiefe. Muschelkulturflächen liegen nahe dem Einfahrtsfahrwasser; südöstlich des Molenendes beschreibt die Quelle einen Ankerraum mit 7 bis 10 m. Die Fahrwasser und Liegeplätze stehen unter der Verkehrsregelung von Marseille-Fos. [@src-nga-pub131-2025, Abschn. 9.18, S. 166]
+Die NGA nennt für die Schleuse 135 m Länge, 19 m nutzbare Breite, 5,5 m Tiefe an den Seiten und 6,9 m in der Mitte. Fahrwasser und Kanal sind im damaligen Stand auf 7,9 m gebaggert. Diese Werte sind keine Garantie heutiger Schleusenverfügbarkeit oder Durchfahrtstiefe. Muschelkulturflächen liegen nahe dem Einfahrtsfahrwasser; südöstlich des Molenendes beschreibt die Quelle einen Ankerraum mit 7 bis 10 m. Die Fahrwasser und Liegeplätze stehen unter der Verkehrsregelung von Marseille-Fos.

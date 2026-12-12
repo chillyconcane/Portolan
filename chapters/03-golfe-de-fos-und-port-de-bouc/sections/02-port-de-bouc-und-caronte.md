@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port-de-Bouc und Caronte.
 
 ## Kurzbeschreibung
 
-Port-de-Bouc und Caronte nach der Originalquelle und den genannten Ergänzungsquellen.
+Port-de-Bouc und Caronte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Port-de-Bouc liegt am Zugang zum Étang de Berre. Nordseitig bestehen Fischerei- und Yachtanlagen, südseitig die Tankerterminals Lavéra. Im Kanal setzt nach NGA gewöhnlich 2 bis 3 kn; nach Regen und Nordostwind kann Ausstrom 4 kn erreichen. Kraftwerksabgaben können Stärke und Richtung zusätzlich ändern. Begegnung und Kreuzen im Einfahrtskanal sind im beschriebenen Verfahren verboten, Ausläufer haben Vorrang. Südwestwind kann Einlaufen erschweren. Brücken und Strom machen Caronte zu einer gesondert vorzubereitenden Passage. [@src-nga-pub131-2025, Abschn. 9.20–9.21, S. 167–168]
+Port-de-Bouc liegt am Zugang zum Étang de Berre. Nordseitig bestehen Fischerei- und Yachtanlagen, südseitig die Tankerterminals Lavéra. Im Kanal setzt nach NGA gewöhnlich 2 bis 3 kn; nach Regen und Nordostwind kann Ausstrom 4 kn erreichen. Kraftwerksabgaben können Stärke und Richtung zusätzlich ändern. Begegnung und Kreuzen im Einfahrtskanal sind im beschriebenen Verfahren verboten, Ausläufer haben Vorrang. Südwestwind kann Einlaufen erschweren. Brücken und Strom machen Caronte zu einer gesondert vorzubereitenden Passage.
