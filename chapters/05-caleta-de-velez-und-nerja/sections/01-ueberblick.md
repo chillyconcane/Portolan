@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Caleta de Vélez und Torre del Mar.
 
 ## Kurzbeschreibung
 
-Caleta de Vélez und Torre del Mar nach der Originalquelle und den genannten Ergänzungsquellen.
+Caleta de Vélez und Torre del Mar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die niedrige Punta de Vélez-Málaga wächst durch Flussablagerungen seewärts und darf nach NGA nicht eng passiert werden. Caleta de Vélez besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Östlich davon reicht eine Abwasserleitung seewärts. Die Reede vor Torre del Mar bietet nach der Vorlage bei ablandigem Wind Sand- und Schlammgrund; zahlreiche Aquakulturflächen begrenzen die nutzbaren Räume. [@src-nga-pub131-2025, Abschn. 2.13, S. 32–33]
+Die niedrige Punta de Vélez-Málaga wächst durch Flussablagerungen seewärts und darf nach NGA nicht eng passiert werden. Caleta de Vélez besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Östlich davon reicht eine Abwasserleitung seewärts. Die Reede vor Torre del Mar bietet nach den NGA-Unterlagen bei ablandigem Wind Sand- und Schlammgrund; zahlreiche Aquakulturflächen begrenzen die nutzbaren Räume.

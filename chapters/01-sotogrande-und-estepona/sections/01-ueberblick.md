@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sotogrande und die Küste nach Estepona.
 
 ## Kurzbeschreibung
 
-Sotogrande und die Küste nach Estepona nach der Originalquelle und den genannten Ergänzungsquellen.
+Sotogrande und die Küste nach Estepona.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt nördlich der Mündung des Guadiaro einen ausgedehnten, durch Wellenbrecher geschützten Yachthafen. Die Flussmündung selbst besitzt einen flachen Barren und ist nicht mit der Marinaeinfahrt gleichzusetzen. Bei Punta de la Chullera liegen Riff und Wachturm; weiter nordöstlich folgen die Felsen um Piedra Alcorrín. Laja de Salto de la Mora ist eine trockenfallende, gewöhnlich brechende Untiefe vor der Küste und verlangt Abstand. [@src-nga-pub131-2025, Abschn. 2.3–2.5, S. 27]
+Die NGA beschreibt nördlich der Mündung des Guadiaro einen ausgedehnten, durch Wellenbrecher geschützten Yachthafen. Die Flussmündung selbst besitzt einen flachen Barren und ist nicht mit der Marinaeinfahrt gleichzusetzen. Bei Punta de la Chullera liegen Riff und Wachturm; weiter nordöstlich folgen die Felsen um Piedra Alcorrín. Laja de Salto de la Mora ist eine trockenfallende, gewöhnlich brechende Untiefe vor der Küste und verlangt Abstand.

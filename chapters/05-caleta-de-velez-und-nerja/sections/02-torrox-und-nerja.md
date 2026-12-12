@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Torrox und Nerja.
 
 ## Kurzbeschreibung
 
-Torrox und Nerja nach der Originalquelle und den genannten Ergänzungsquellen.
+Torrox und Nerja.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Punta de Torrox ist niedrig und trägt ein Feuer; das Hinterland steigt allmählich an. Die NGA nennt vor Nerja 15 bis 20 m über Sand und benachbarten Felsgrund. Die offene Reede ist dadurch nicht zu einem allseitig geschützten Ankerplatz erklärt. Rohrleitungen ziehen sich abschnittsweise weit vor die Küste. Die amtliche andalusische Hafenübersicht führt Caleta de Vélez weiterhin als Fischerei- und Sportboothafen, Stand Abruf 04.12.2026; sie bestätigt keine der älteren Tiefenangaben. [@src-appp-sistema-west] [@src-nga-pub131-2025, Abschn. 2.13–2.14, S. 32–33]
+Punta de Torrox ist niedrig und trägt ein Feuer; das Hinterland steigt allmählich an. Die NGA nennt vor Nerja 15 bis 20 m über Sand und benachbarten Felsgrund. Die offene Reede ist dadurch nicht zu einem allseitig geschützten Ankerplatz erklärt. Rohrleitungen ziehen sich abschnittsweise weit vor die Küste. Die amtliche andalusische Hafenübersicht führt Caleta de Vélez weiterhin als Fischerei- und Sportboothafen, Stand Abruf 04.12.2026; sie bestätigt keine der älteren Tiefenangaben.

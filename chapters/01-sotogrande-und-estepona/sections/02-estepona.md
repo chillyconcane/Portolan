@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Estepona.
 
 ## Kurzbeschreibung
 
-Estepona nach der Originalquelle und den genannten Ergänzungsquellen.
+Estepona.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Yachthafen liegt zwischen Punta de la Sal Vieja und Punta de la Doncella. Die NGA nennt eine 80 m breite Einfahrt und im damaligen Stand 5 m im Eingang, 3 bis 4,5 m in den Becken. Das achteckige Feuergebäude auf Doncella ist eine beschriebene Landmarke. Küstennah liegen Felsköpfe; vor Guadalmaza weist die Quelle Ankerverbote und eine weitere felsige Untiefe aus. Die Tiefenangaben ersetzen keine aktuelle Hafenpeilung. [@src-nga-pub131-2025, Abschn. 2.6, S. 28]
+Der Yachthafen liegt zwischen Punta de la Sal Vieja und Punta de la Doncella. Die NGA nennt eine 80 m breite Einfahrt und im damaligen Stand 5 m im Eingang, 3 bis 4,5 m in den Becken. Das achteckige Feuergebäude auf Doncella ist eine beschriebene Landmarke. Küstennah liegen Felsköpfe; vor Guadalmaza weist die Quelle Ankerverbote und eine weitere felsige Untiefe aus. Die Tiefenangaben ersetzen keine aktuelle Hafenpeilung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

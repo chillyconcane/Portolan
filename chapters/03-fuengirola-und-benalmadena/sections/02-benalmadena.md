@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Benalmádena.
 
 ## Kurzbeschreibung
 
-Benalmádena nach der Originalquelle und den genannten Ergänzungsquellen.
+Benalmádena.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der ausgedehnte Yachthafen liegt nordöstlich Punta Negra und besitzt nach NGA Tiefen bis 4 m; zugleich wird Versandung gemeldet. Südlich der Südmole liegt Laja de Bermeja, ein felsiger Untiefenbereich mit damals angegebenen 2,5 m. Ein Fischhabitat setzt sich nordöstlich des Hafens fort. Ein weiter Schwenk vor der Einfahrt ist daher nicht allein nach der Lage der Molenköpfe zu planen. [@src-nga-pub131-2025, Abschn. 2.9, S. 29]
+Der ausgedehnte Yachthafen liegt nordöstlich Punta Negra und besitzt nach NGA Tiefen bis 4 m; zugleich wird Versandung gemeldet. Südlich der Südmole liegt Laja de Bermeja, ein felsiger Untiefenbereich mit damals angegebenen 2,5 m. Ein Fischhabitat setzt sich nordöstlich des Hafens fort. Ein weiter Schwenk vor der Einfahrt ist daher nicht allein nach der Lage der Molenköpfe zu planen.

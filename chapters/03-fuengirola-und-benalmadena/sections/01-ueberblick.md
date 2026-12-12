@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fuengirola.
 
 ## Kurzbeschreibung
 
-Fuengirola nach der Originalquelle und den genannten Ergänzungsquellen.
+Fuengirola.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Punta de Calaburras ist eine gut erkennbare Landspitze; die Sierra de Mijas mit dem weißen Ortsband am Südhang erhebt sich dahinter. Fuengirolas Wellenbrecherhafen dient Yachten und Fischereifahrzeugen. Die ehemalige Reede südöstlich des Hafens ist nach NGA durch ein Fischhabitat belegt. Nordöstlich liegen Aquakulturflächen mit künstlichen Riffen, denen die Vorlage ausdrücklich Abstand verlangt. [@src-nga-pub131-2025, Abschn. 2.8–2.9, S. 29]
+Punta de Calaburras ist eine gut erkennbare Landspitze; die Sierra de Mijas mit dem weißen Ortsband am Südhang erhebt sich dahinter. Fuengirolas Wellenbrecherhafen dient Yachten und Fischereifahrzeugen. Die ehemalige Reede südöstlich des Hafens ist nach NGA durch ein Fischhabitat belegt. Nordöstlich liegen Aquakulturflächen mit künstlichen Riffen, denen die NGA-Unterlagen ausdrücklich Abstand verlangt.
