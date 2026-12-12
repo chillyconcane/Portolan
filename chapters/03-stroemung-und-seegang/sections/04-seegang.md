@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seegang.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
@@ -32,10 +32,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - Vor der Rade de Sainte-Marie an der Ostseite des Cap Corse brechen die Untiefen Danger de Sainte-Marie (5 m) und Banc de Sainte-Marie (9,3 m) bei schwerem Wetter.
 - Über dem Haut-Fond de Naso vor L’Île-Rousse (13 m) bricht die See bei schlechtem Wetter.
 
-(Alle Angaben Stand 2011.)
-
 Typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France für Korsika und die Seegebiete Corse und Maddalena (siehe Abschnitt 1.4).
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), Sektor 11: 11.1 (Tides—Currents), 11.3 (Sainte-Marie), 11.5 (Bastia), 11.16 (Straße von Bonifacio, Tides—Currents), 11.23 (Propriano), 11.26 (Golfe d’Ajaccio), 11.36 bis 11.41 (Calvi, L’Île-Rousse, Golfe de Saint-Florent).

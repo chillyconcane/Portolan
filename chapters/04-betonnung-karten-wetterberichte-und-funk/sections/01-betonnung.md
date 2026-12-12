@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Betonnung.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Die Vorlage weist darauf hin, dass Tonnen vertreiben, sinken oder erlöschen können; ein Standort lässt sich deshalb nie allein an einer Tonne festmachen, sondern nur zusammen mit Peilungen auf feste Objekte an Land.
+Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Die NGA-Unterlagen weist darauf hin, dass Tonnen vertreiben, sinken oder erlöschen können; ein Standort lässt sich deshalb nie allein an einer Tonne festmachen, sondern nur zusammen mit Peilungen auf feste Objekte an Land.

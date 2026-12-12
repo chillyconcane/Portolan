@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Große Leuchtfeuer.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
@@ -39,7 +39,5 @@ Die folgenden Feuer markieren die Ansteuerung der Insel und die Straße von Boni
 | Capo di Muro | 41°44,4' N 8°39,7' E | Oc W 4s | 57 m | 9 sm |
 | Îles Sanguinaires | 41°52,7' N 8°35,7' E | Fl(3) W 15s | 98 m | 24 sm |
 | Pointe de la Revellata | 42°34,9' N 8°43,6' E | Fl(2) W 10s | 97 m | 21 sm |
-
-(Stand 2011.)
 
 Ein Abgleich mit dem Lighthouse Directory (überarbeitet im Juli 2026) ergab für alle korsischen Feuer der Tabelle dieselbe Kennung und Feuerhöhe wie 2011. Beim Capo di Muro beschreibt die Quelle das Feuer als 3 s hell, 1 s dunkel; das entspricht der Kennung Oc W 4s. Tragweiten nennt die Quelle nicht, sie sind deshalb nicht nachgeprüft. Das sardische Feuer auf Razzoli ist nicht nachgeprüft. Maßgeblich bleibt das amtliche Leuchtfeuerverzeichnis des SHOM („Feux et signaux de brume“).

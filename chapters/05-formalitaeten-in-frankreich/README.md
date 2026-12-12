@@ -22,4 +22,4 @@ Formalitäten in Frankreich so beschreiben, dass der Skipper den Abschnitt der R
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

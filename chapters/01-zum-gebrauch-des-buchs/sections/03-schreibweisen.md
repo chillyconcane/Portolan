@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Schreibweisen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angab
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Korsika ist zweisprachig beschildert. Ortsnamen stehen in der amtlichen französischen Form, die korsische Form folgt beim ersten Auftreten in Klammern, wenn sie an Ort und Stelle gebräuchlich ist, zum Beispiel Porto-Vecchio (Portivechju). Die Vorlage lässt Akzente weg; dieses Buch setzt sie.
+Korsika ist zweisprachig beschildert. Ortsnamen stehen in der amtlichen französischen Form, die korsische Form folgt beim ersten Auftreten in Klammern, wenn sie an Ort und Stelle gebräuchlich ist, zum Beispiel Porto-Vecchio (Portivechju). Die NGA-Unterlagen lässt Akzente weg; dieses Buch setzt sie.
