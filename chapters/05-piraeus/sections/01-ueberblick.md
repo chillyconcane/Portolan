@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Piräus: Handels- und Fährhafen.
 
 ## Kurzbeschreibung
 
-Piräus: Handels- und Fährhafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Piräus: Handels- und Fährhafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Piräus (Piraievs), der Hafen von Athen, liegt in einer Einbuchtung zwischen der Nordseite der Piräus-Halbinsel (Piraikis Khersonisos) und dem Industriegebiet Dhrapetsona. Er umfasst den Außenhafen Prolimin, den Zentralhafen Limin Kendrikos und den inneren Alon-Hafen für örtliche Kleinfahrzeuge und Fähren. Zwei Wellenbrecher mit Feuern, Molos Vasileus Yeoryios und Molos Themistokleous, schützen die Einfahrt, für die die NGA 26 m geringste Tiefe nennt. Dahinter liegen 6.800 m Kaianlagen mit 3,2–18 m für Stückgut-, Container-, Passagier-, Kreuzfahrt- und Ro-Ro-Schiffe. Dieser Hafenkomplex ist von den Yacht- und Bootshäfen weiter östlich zwischen der Halbinsel und Akra Kolias zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 13.13–13.15, S. 208–209]
+Piräus (Piraievs), der Hafen von Athen, liegt in einer Einbuchtung zwischen der Nordseite der Piräus-Halbinsel (Piraikis Khersonisos) und dem Industriegebiet Dhrapetsona. Er umfasst den Außenhafen Prolimin, den Zentralhafen Limin Kendrikos und den inneren Alon-Hafen für örtliche Kleinfahrzeuge und Fähren. Zwei Wellenbrecher mit Feuern, Molos Vasileus Yeoryios und Molos Themistokleous, schützen die Einfahrt, für die die NGA 26 m geringste Tiefe nennt. Dahinter liegen 6.800 m Kaianlagen mit 3,2–18 m für Stückgut-, Container-, Passagier-, Kreuzfahrt- und Ro-Ro-Schiffe. Dieser Hafenkomplex ist von den Yacht- und Bootshäfen weiter östlich zwischen der Halbinsel und Akra Kolias zu unterscheiden.
 
-Aus südlicher Anfahrt sind die Akropolis und die Bebauung Athens, 4,2 sm nordöstlich von Piräus und 2,5 sm landeinwärts, deutlich zu sehen, ebenso die Bebauung der Halbinsel. Deren weiße und rötliche Kliffs lassen sie aus rund 10 sm Süd wie eine Insel erscheinen. Auffällig sind außerdem ein Silo mit Signalstation auf einer Pier an der Nordseite der Hafenmitte und die Containerbrücken. Bei Akra Themistokleous, 0,5 sm nordwestlich des Kopfs des Nordwellenbrechers, steht ein Zementwerk mit hohen Schornsteinen. [@src-nga-pub132-2020-stand2024, Abschn. 13.13, 13.15–13.16, S. 208–212]
+Aus südlicher Anfahrt sind die Akropolis und die Bebauung Athens, 4,2 sm nordöstlich von Piräus und 2,5 sm landeinwärts, deutlich zu sehen, ebenso die Bebauung der Halbinsel. Deren weiße und rötliche Kliffs lassen sie aus rund 10 sm Süd wie eine Insel erscheinen. Auffällig sind außerdem ein Silo mit Signalstation auf einer Pier an der Nordseite der Hafenmitte und die Containerbrücken. Bei Akra Themistokleous, 0,5 sm nordwestlich des Kopfs des Nordwellenbrechers, steht ein Zementwerk mit hohen Schornsteinen.
 
-Im Hafen gelten 5 kn. Von der Signalstation auf dem Silo werden Verkehrssignale gezeigt; ist kein Signal gesetzt, ist Ein- und Auslaufen frei. Lotsen sind auf UKW-Kanal 12 erreichbar. Teilnahmepflichtig am Verkehrsdienst Piraievs Traffic (UKW 13, 14 und 15) sind Berufsschiffe über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen. [@src-nga-pub132-2020-stand2024, Abschn. 13.15, S. 209–211]
+Im Hafen gelten 5 kn. Von der Signalstation auf dem Silo werden Verkehrssignale gezeigt; ist kein Signal gesetzt, ist Ein- und Auslaufen frei. Lotsen sind auf UKW-Kanal 12 erreichbar. Teilnahmepflichtig am Verkehrsdienst Piraievs Traffic (UKW 13, 14 und 15) sind Berufsschiffe über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen.
 
-**In den Ansteuerungen herrscht oft dichter Verkehr, mit Kleinfahrzeugen in allen Richtungen und zahlreichen großen Schiffen vor Anker. Am südlichen Wellenbrecherkopf an der Einfahrt zum Kreuzfahrt- und Fährbecken und an den Terminals im Nordbecken wird gebaut; dort kann ein Sperrgebiet bestehen.** Nach der NGA (Stand 2024) ankert auf 37°55,4'N, 23°33,6'E ein aufgegebenes Schiff mit über 150 m Schwojkreis. Zahlreiche Wracks liegen in der Umgebung, auch auf den Ankerplätzen, die meisten tiefer als 50 m. Der ausgewiesene Ankerplatz erstreckt sich südlich und südwestlich von Atalandi. [@src-nga-pub132-2020-stand2024, Abschn. 13.15, S. 211–212]
+**In den Ansteuerungen herrscht oft dichter Verkehr, mit Kleinfahrzeugen in allen Richtungen und zahlreichen großen Schiffen vor Anker. Am südlichen Wellenbrecherkopf an der Einfahrt zum Kreuzfahrt- und Fährbecken und an den Terminals im Nordbecken wird gebaut; dort kann ein Sperrgebiet bestehen.** Nach der NGA ankert auf 37°55,4'N, 23°33,6'E ein aufgegebenes Schiff mit über 150 m Schwojkreis. Zahlreiche Wracks liegen in der Umgebung, auch auf den Ankerplätzen, die meisten tiefer als 50 m. Der ausgewiesene Ankerplatz erstreckt sich südlich und südwestlich von Atalandi.
 
-Die Feuerliste von 2011 führt für den Kopf von Molos Themistokleous L.Fl.G 6 s, 13 m, 9 sm, und für den Kopf von Molos Vasileus Yeoryios L.Fl.R 6 s, 14 m, 9 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 15524–15528, S. 267]
+Die Feuerliste von 2011 führt für den Kopf von Molos Themistokleous L.Fl.G 6 s, 13 m, 9 sm, und für den Kopf von Molos Vasileus Yeoryios L.Fl.R 6 s, 14 m, 9 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
