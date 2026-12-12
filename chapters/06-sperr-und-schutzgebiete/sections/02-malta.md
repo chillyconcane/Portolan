@@ -28,8 +28,6 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 - Vor den Klippen zwischen Il-Ponta ta' l-Aħrax und Dahlet ix-Xilep im Norden Maltas liegt ein Brutgebiet für Seevögel. Die Pufferzone reicht etwa 1,1 sm auf See; dort gelten Regeln für Licht und Lärm.
 - Zwischen St. Paul's Bay und Valletta liegt der Schießstand von Pembroke. Bei Schießbetrieb weht am Turm auf Saint George's Point eine rote Flagge.
 
-(Stand 2011.)
-
 Heute gelten in Malta unter anderem diese Regeln:
 
 - **Blaue Lagune (Comino):** Seit April 2026 ist dort ein Schwimmbereich ausgewiesen, in den kein Boot einfahren darf; der Abstand zu seiner Grenze beträgt mindestens 5 m, und im Nordkanal von Comino fährt man langsam (Transport Malta, Bekanntmachung 059/2026).

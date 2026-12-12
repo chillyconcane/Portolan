@@ -1,0 +1,66 @@
+bericht: editorial/initialisierung-revier-sizilien-und-malta-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-06-nebel-und-sicht
+  art: fakt
+  schweregrad: mittel
+  befund: Zahlen zur Häufigkeit von Nebel auf Sizilien waren nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-03-seekarten
+  art: fakt
+  schweregrad: mittel
+  befund: Die maltesischen Bekanntmachungen beziehen sich auf die britische Admiralty-Karte
+    BA 211 (Transport Malta, Bekanntmachung 059/2026); eine vollständige Liste der
+    Admiralty-Karten für Malta war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: mittel
+  befund: Wo der maltesische Wetterdienst seine Seewetterberichte im Internet veröffentlicht,
+    war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-05-04-einreise-nach-italien
+  art: fakt
+  schweregrad: mittel
+  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
+    besondere Regel für Yachtcrews war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  art: fakt
+  schweregrad: mittel
+  befund: Höhe der Hafengebühren, Regeln für die vorübergehende Verwendung von Yachten
+    aus Drittstaaten in Malta und Besonderheiten für Crew ohne Schengen-Visum waren
+    nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-01-meeresschutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Die Gebühren waren nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-01-meeresschutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Genehmigungspflichtige Tätigkeiten sind nach diesem Text erst zulässig,
+    wenn die Durchführungsbestimmungen gelten; deren Stand war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-008
+  abschnitt: sec-06-04-fischerei
+  art: fakt
+  schweregrad: mittel
+  befund: Ob einzelne Anlagen anderer Art an der Nordküste noch ausgelegt werden,
+    war nicht zu ermitteln; mit Stellnetzen ist weiter zu rechnen.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen

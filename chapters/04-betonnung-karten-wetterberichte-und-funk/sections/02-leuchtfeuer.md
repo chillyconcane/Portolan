@@ -25,7 +25,7 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Die Feuer Siziliens und der vorgelagerten Inseln stehen in Sektion 7 des Leuchtfeuerverzeichnisses Pub. 113, die von Malta und Gozo in Sektion 8. Für die Ansteuerung wichtig sind unter anderem (Stand 2011):
+Die Feuer Siziliens und der vorgelagerten Inseln stehen in Sektion 7 des Leuchtfeuerverzeichnisses Pub. 113, die von Malta und Gozo in Sektion 8. Für die Ansteuerung wichtig sind unter anderem:
 
 | Feuer | Kennung | Feuerhöhe | Tragweite |
 |---|---|--:|--:|

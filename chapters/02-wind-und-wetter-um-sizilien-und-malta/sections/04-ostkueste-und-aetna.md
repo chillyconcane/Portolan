@@ -30,5 +30,3 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 - Bei Capo Schisò treten, vor allem im Frühjahr, lang anhaltende Stürme aus NE auf; bei Capo Mulini sind E- und SE-Winde oft heftig.
 - Im Golf von Catania halten Winterlagen aus SE oder NW meist zwei bis drei Tage. Im September bringen kurze, heftige Südwestwinde Unruhe, im Oktober und November starker Südost mit schwerer Dünung.
 - Vor Siracusa wehen im Winter vor allem ENE und ESE, gelegentlich setzt heftiger W- bis SW-Wind ein.
-
-(Alle Angaben Stand 2011.)
