@@ -2,11 +2,11 @@
 id: sec-09-01-zufahrten-nach-sibenik
 number: '9.1'
 title: Zufahrten nach Šibenik
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.1 Zufahrten nach Šibenik
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-04-09-sibenik-abschnittsuebersicht)
 Drei Wege führen von See nach Šibenik. Alle münden in den Kanal Sveti Ante (9.2).
 
 ### Šibenski kanal

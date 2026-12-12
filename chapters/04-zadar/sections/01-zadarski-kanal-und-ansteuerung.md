@@ -2,11 +2,11 @@
 id: sec-04-01-zadarski-kanal-und-ansteuerung
 number: '4.1'
 title: Zadarski kanal und Ansteuerung
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.1 Zadarski kanal und Ansteuerung
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-04-04-zadar-abschnittsuebersicht)
 Der Zadarski kanal setzt den Pašmanski kanal nach NW fort und bildet die Zufahrt nach Zadar; an seinem Nordende öffnet er sich zum Virsko more. Rt Skala (44°12'N, 15°09'E), flach und felsig, ist das Nordosteinfahrtskap, 6 sm NW von Zadar. Rt Radman, 1 sm SO davon, ist bewaldet und auffällig; sein Feuer zeigt Fl WR 3s mit einem Rotsektor zwischen 141° und 262° (Stand 2025).
 
 ### Zadarski kanal – Landmarken

@@ -2565,3 +2565,24 @@ entries:
   by: chillyconcane
   commit: 36d81b609dba12084bfb735282c121aa45b4700d
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=255b81f86748375acdf15b658e08f4db264c1720787648016eb1c27805627acd
+- kind: section
+  action: revoked
+  id: sec-04-01-zadarski-kanal-und-ansteuerung
+  at: '2026-12-12T14:31:07+00:00'
+  by: chat
+  commit: 496743a65b50009f9a556abef17b386c084a02f3
+  note: 'Bild eingefügt (Grafikqueue #265); Abschnittsfreigabe zur Prüfung geöffnet.'
+- kind: section
+  action: revoked
+  id: sec-09-01-zufahrten-nach-sibenik
+  at: '2026-12-12T14:31:07+00:00'
+  by: chat
+  commit: 496743a65b50009f9a556abef17b386c084a02f3
+  note: 'Bild eingefügt (Grafikqueue #265); Abschnittsfreigabe zur Prüfung geöffnet.'
+- kind: section
+  action: revoked
+  id: sec-10-01-rt-movar-und-hrid-mulo
+  at: '2026-12-12T14:31:07+00:00'
+  by: chat
+  commit: 496743a65b50009f9a556abef17b386c084a02f3
+  note: 'Bild eingefügt (Grafikqueue #265); Abschnittsfreigabe zur Prüfung geöffnet.'
