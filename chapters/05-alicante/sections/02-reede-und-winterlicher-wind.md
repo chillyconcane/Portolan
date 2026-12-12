@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede und winterlicher Wind.
 
 ## Kurzbeschreibung
 
-Reede und winterlicher Wind nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede und winterlicher Wind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt vor dem äußeren Wellenbrecher 16 m über gut haltendem Grund. Im Winter können Fahrzeuge bei starkem Nordwestwind vertreiben, wenn sie zu weit draußen liegen. Küstenleitungen, Tanker- und Fähranlagen sind von diesem Liegeraum auszusparen. Die Tiefen und Lotsenverfahren der Ausgabe Juli 2025 belegen den damaligen Betrieb; sie ersetzen keine aktuelle Zuweisung für eine bestimmte Marina oder einen kommerziellen Kai. [@src-nga-pub131-2025, Abschn. 3.8, S. 51–52]
+Die NGA nennt vor dem äußeren Wellenbrecher 16 m über gut haltendem Grund. Im Winter können Fahrzeuge bei starkem Nordwestwind vertreiben, wenn sie zu weit draußen liegen. Küstenleitungen, Tanker- und Fähranlagen sind von diesem Liegeraum auszusparen. Die Tiefen und Lotsenverfahren der Ausgabe Juli 2025 belegen den damaligen Betrieb; sie ersetzen keine aktuelle Zuweisung für eine bestimmte Marina oder einen kommerziellen Kai.

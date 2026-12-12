@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap de Palos und die vorgelagerten Hormigas.
 
 ## Kurzbeschreibung
 
-Cap de Palos und die vorgelagerten Hormigas nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap de Palos und die vorgelagerten Hormigas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Das Kap bildet das Ende einer schmal angebundenen Halbinsel mit felsigem Ufersaum. Das hohe Feuer ist die Hauptlandmarke. Die Hormigas ziehen als Kette aus Inselchen und Untiefen nordöstlich hinaus; Bajo de Fuera besitzt nach NGA 3,8 m. Östlich liegt ein Verkehrstrennungssystem mit Küstenverkehrszone. Im Kabelraum südöstlich des Kaps besteht nach Quelle Anker- und Fischereiverbot. Die 1993 fehlend gemeldete Messboje wird nicht als heutiger Zustand ausgegeben. [@src-nga-pub131-2025, Abschn. 3.3, S. 48–49]
+Das Kap bildet das Ende einer schmal angebundenen Halbinsel mit felsigem Ufersaum. Das hohe Feuer ist die Hauptlandmarke. Die Hormigas ziehen als Kette aus Inselchen und Untiefen nordöstlich hinaus; Bajo de Fuera besitzt nach NGA 3,8 m. Östlich liegt ein Verkehrstrennungssystem mit Küstenverkehrszone. Im Kabelraum südöstlich des Kaps besteht nach Quelle Anker- und Fischereiverbot. Die 1993 fehlend gemeldete Messboje wird nicht als heutiger Zustand ausgegeben.

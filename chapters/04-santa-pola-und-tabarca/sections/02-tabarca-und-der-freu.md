@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tabarca und der Freu.
 
 ## Kurzbeschreibung
 
-Tabarca und der Freu nach der Originalquelle und den genannten Ergänzungsquellen.
+Tabarca und der Freu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Tabarca ist niedrig und eben; Nord- und Südseite sind felsengesäumt. Bajo del Oeste besitzt 4,2 m, Bajo de la Nao weiter östlich 3,7 m. Die NGA rät tiefgehenden und nicht ortskundigen Fahrzeugen vom Freu zwischen Insel und Festland ab. Eine Wasserleitung kreuzt ihn mit Anker- und Fischereiverbot. Das spanische Ministerium beschreibt Mooringbojen nur in dafür zugelassenen Zonen und getrennte Bojen für autorisierte Tauchboote. Die Reservatsgrenzen bleiben vom nautisch tief erscheinenden Wasser zu unterscheiden. [@src-tabarca-west] [@src-nga-pub131-2025, Abschn. 3.6, S. 50]
+Tabarca ist niedrig und eben; Nord- und Südseite sind felsengesäumt. Bajo del Oeste besitzt 4,2 m, Bajo de la Nao weiter östlich 3,7 m. Die NGA rät tiefgehenden und nicht ortskundigen Fahrzeugen vom Freu zwischen Insel und Festland ab. Eine Wasserleitung kreuzt ihn mit Anker- und Fischereiverbot. Das spanische Ministerium beschreibt Mooringbojen nur in dafür zugelassenen Zonen und getrennte Bojen für autorisierte Tauchboote. Die Reservatsgrenzen bleiben vom nautisch tief erscheinenden Wasser zu unterscheiden.

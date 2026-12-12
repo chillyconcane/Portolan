@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt San Pedro del Pinatar.
 
 ## Kurzbeschreibung
 
-San Pedro del Pinatar nach der Originalquelle und den genannten Ergänzungsquellen.
+San Pedro del Pinatar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-San Pedro besitzt einen durch zwei Wellenbrecher geschützten Handels- und Fischereihafen. Östlich und südöstlich sind künstliche Fischhabitate verzeichnet. Nördlich folgen der Kleinfahrzeughafen bei Torre de la Horadada und die Marina westlich Cap Roigs. Die NGA liefert für die innere Lagunenfahrt und bewegliche Brücken keine vollständige Anleitung; Einfahrts- und Brückenbedingungen dürfen aus der bloßen Beschreibung des Estacio-Zugangs nicht ergänzt werden. [@src-nga-pub131-2025, Abschn. 3.4, S. 49]
+San Pedro besitzt einen durch zwei Wellenbrecher geschützten Handels- und Fischereihafen. Östlich und südöstlich sind künstliche Fischhabitate verzeichnet. Nördlich folgen der Kleinfahrzeughafen bei Torre de la Horadada und die Marina westlich Cap Roigs. Die NGA liefert für die innere Lagunenfahrt und bewegliche Brücken keine vollständige Anleitung; Einfahrts- und Brückenbedingungen dürfen aus der bloßen Beschreibung des Estacio-Zugangs nicht ergänzt werden.

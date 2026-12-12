@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Torrevieja und die Hafenfunktionen.
 
 ## Kurzbeschreibung
 
-Torrevieja und die Hafenfunktionen nach der Originalquelle und den genannten Ergänzungsquellen.
+Torrevieja und die Hafenfunktionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Torrevieja liegt nördlich Punta Primas hinter Wellenbrechern. Die NGA beschreibt Handelskais und eine große Marina im nördlichen Hafenteil. Die Kaitiefen sind vom Fahrwasser und von Gastliegeplätzen zu unterscheiden; die Vorlage enthält zudem unterschiedliche Angaben für maximale Hafen- und Kaitiefen. Eine weiter seewärts gelegene Gefahrgutreede ist kein allgemeiner Yachtankerplatz. [@src-nga-pub131-2025, Abschn. 3.5, S. 49–50]
+Torrevieja liegt nördlich Punta Primas hinter Wellenbrechern. Die NGA beschreibt Handelskais und eine große Marina im nördlichen Hafenteil. Die Kaitiefen sind vom Fahrwasser und von Gastliegeplätzen zu unterscheiden; die NGA-Unterlagen enthält zudem unterschiedliche Angaben für maximale Hafen- und Kaitiefen. Eine weiter seewärts gelegene Gefahrgutreede ist kein allgemeiner Yachtankerplatz.
