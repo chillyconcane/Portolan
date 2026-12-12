@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Benicàssim und Orpesa.
 
 ## Kurzbeschreibung
 
-Benicàssim und Orpesa nach der Originalquelle und den genannten Ergänzungsquellen.
+Benicàssim und Orpesa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Vor Benicàssim nennt die NGA eine Reede mit 7 bis 11 m zwischen 0,6 und 1 sm vom Ufer. Östlich bis südöstlich liegen Unterwasserhindernisse weiter draußen. Cap d’Orpesa ist das niedrige Ende der dreigipfligen Los Colls, mit Feuer und altem Wachturm. Die Küste weiter nach Norden besitzt mehrere Aquakulturflächen. Die Reedenbeschreibung aus Juli 2025 belegt weder heutige freie Liegefläche noch Schutz vor auflandigem Wetter. [@src-nga-pub131-2025, Abschn. 3.22, S. 62]
+Vor Benicàssim nennt die NGA eine Reede mit 7 bis 11 m zwischen 0,6 und 1 sm vom Ufer. Östlich bis südöstlich liegen Unterwasserhindernisse weiter draußen. Cap d’Orpesa ist das niedrige Ende der dreigipfligen Los Colls, mit Feuer und altem Wachturm. Die Küste weiter nach Norden besitzt mehrere Aquakulturflächen. Die Reedenbeschreibung aus Juli 2025 belegt weder heutige freie Liegefläche noch Schutz vor auflandigem Wetter.

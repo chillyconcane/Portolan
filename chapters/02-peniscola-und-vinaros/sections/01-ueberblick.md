@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Peníscola und Benicarló.
 
 ## Kurzbeschreibung
 
-Peníscola und Benicarló nach der Originalquelle und den genannten Ergänzungsquellen.
+Peníscola und Benicarló.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Peníscola bildet eine kleine felsige, befestigte Halbinsel mit großem Kastell. Nördlich nennt die NGA 6 m mit Südwestschutz, jedoch Offenheit nach Osten. Der Hafen liegt südwestlich. Benicarló weiter nordöstlich ist versandungsanfällig; seine äußere Reede auf 5 bis 12 m bleibt gegen Seewind offen. Die starke visuelle Wirkung des Kastells darf nicht von diesen unterschiedlichen Expositionen ablenken. [@src-nga-pub131-2025, Abschn. 3.22, S. 62]
+Peníscola bildet eine kleine felsige, befestigte Halbinsel mit großem Kastell. Nördlich nennt die NGA 6 m mit Südwestschutz, jedoch Offenheit nach Osten. Der Hafen liegt südwestlich. Benicarló weiter nordöstlich ist versandungsanfällig; seine äußere Reede auf 5 bis 12 m bleibt gegen Seewind offen. Die starke visuelle Wirkung des Kastells darf nicht von diesen unterschiedlichen Expositionen ablenken.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
