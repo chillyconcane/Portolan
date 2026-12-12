@@ -1,0 +1,58 @@
+places:
+- id: pl-finike
+  name: "Finike"
+  kind: "Ort und Hafen"
+  short: "Kleiner Hafen hinter zwei Molen."
+  sections: [sec-01-02-finike]
+- id: pl-kumluca
+  name: "Kumluca"
+  kind: "Ort"
+  short: "Ort östlich von Finike."
+  sections: [sec-01-03-kumluca-und-karaoez]
+- id: pl-karaoez
+  name: "Karaöz"
+  kind: "Ort"
+  short: "Ort östlich von Finike."
+  sections: [sec-01-03-kumluca-und-karaoez]
+- id: pl-adrasan
+  name: "Adrasan"
+  kind: "Bucht"
+  short: "Bucht zwischen Finike und der Westeinfahrt."
+  sections: [sec-01-04-adrasan]
+- id: pl-kap-gelidonya
+  name: "Kap Gelidonya"
+  aliases: ["Yardımcı Burnu", "Taşlık Burnu"]
+  kind: "Kap"
+  short: "Kap an der Westeinfahrt des Golfs von Antalya."
+  sections: [sec-02-01-ueberblick]
+- id: pl-suluada
+  name: "Suluada"
+  aliases: ["Sulu Ada"]
+  kind: "Insel"
+  short: "Kahle Insel mit natürlichem Durchgang vor der Westeinfahrt."
+  sections: [sec-02-01-ueberblick]
+- id: pl-olympos
+  name: "Olympos"
+  kind: "Ort"
+  short: "Ort an der Küste südlich von Kemer."
+  sections: [sec-02-02-olympos-und-cirali]
+- id: pl-cirali
+  name: "Çıralı"
+  kind: "Ort"
+  short: "Ort an der Küste südlich von Kemer."
+  sections: [sec-02-02-olympos-und-cirali]
+- id: pl-phaselis
+  name: "Phaselis"
+  kind: "Ruine und Bucht"
+  short: "Antiker Ort an der Küste zwischen Olympos und Kemer."
+  sections: [sec-02-03-phaselis]
+- id: pl-kemer
+  name: "Kemer"
+  kind: "Ort und Marina"
+  short: "Ort an der Westküste des Golfs von Antalya."
+  sections: [sec-02-04-kemer]
+- id: pl-antalya
+  name: "Antalya"
+  kind: "Stadt und Hafen"
+  short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  sections: [sec-03-02-antalya]

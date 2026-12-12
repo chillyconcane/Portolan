@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-revier-lykien-und-zypern-finike-bis-antalya-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-kumluca-und-karaoez
+  art: fakt
+  schweregrad: mittel
+  befund: "Kumluca und Karaöz sind in Pub. 132 nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-002
+  abschnitt: sec-01-04-adrasan
+  art: fakt
+  schweregrad: mittel
+  befund: "Adrasan ist nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-olympos-und-cirali
+  art: fakt
+  schweregrad: mittel
+  befund: "Olympos und Çıralı sind nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-phaselis
+  art: fakt
+  schweregrad: mittel
+  befund: "Phaselis ist nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-005
+  abschnitt: sec-02-04-kemer
+  art: fakt
+  schweregrad: mittel
+  befund: "Kemer und die Marina sind nicht beschrieben."
+  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: "Die Gleichsetzung von Kap Gelidonya mit dem in der Quelle genannten Yardımcı Burnu ist nicht belegt."
+  richtung: "Identität und Lage im Nachlauf gegen Seekarte prüfen."
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
+  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  status: offen
