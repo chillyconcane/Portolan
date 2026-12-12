@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-revier-lykien-und-zypern-zypern-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-latsi-polis-und-agios-georgios
+  art: fakt
+  schweregrad: mittel
+  befund: "Latsi, Polis und Agios Georgios Pegeias sind in Pub. 132 nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-002
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  art: fakt
+  schweregrad: mittel
+  befund: "Angaben zur Marina St Raphael fehlen."
+  richtung: "Betreiberangaben mit Stand erheben."
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-zygi
+  art: fakt
+  schweregrad: mittel
+  befund: "Zygi und sein Hafen sind nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-004
+  abschnitt: sec-02-04-agia-napa-paralimni-und-protaras
+  art: fakt
+  schweregrad: mittel
+  befund: "Agia Napa, Paralimni und Protaras sind nicht beschrieben."
+  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-005
+  abschnitt: sec-02-05-kap-greco-und-blue-lagoon
+  art: fakt
+  schweregrad: gering
+  befund: "Die Blue Lagoon ist nicht beschrieben; Tiefen und Ankergrund fehlen."
+  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
+  status: offen
+- id: b-006
+  abschnitt: sec-03-04-karpaz-gate-und-esentepe
+  art: fakt
+  schweregrad: mittel
+  befund: "Karpaz Gate Marina und Esentepe sind nicht beschrieben."
+  richtung: "Betreiberangaben mit Stand erheben."
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten. Einreise und Wechsel zwischen den Landesteilen sind in diesem Lauf nicht geprüft."
+  richtung: "OSM-Abgleich im Nachlauf; Formalitäten gegen Kapitel 5 der Reviergrundlagen prüfen."
+  status: offen

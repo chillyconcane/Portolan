@@ -1,0 +1,94 @@
+places:
+- id: pl-latsi
+  name: "Latsi"
+  aliases: ["Latchi"]
+  kind: "Ort und Hafen"
+  short: "Ort an der Nordwestküste Zyperns."
+  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+- id: pl-polis
+  name: "Polis"
+  kind: "Ort"
+  short: "Ort an der Nordwestküste Zyperns."
+  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+- id: pl-agios-georgios-pegeias
+  name: "Agios Georgios Pegeias"
+  kind: "Ort"
+  short: "Ort an der Westküste Zyperns."
+  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+- id: pl-paphos
+  name: "Paphos"
+  kind: "Ort und Hafen"
+  short: "Kleiner Hafen hinter zwei Molen an der Südseite von Paphos Point."
+  sections: [sec-01-03-paphos]
+- id: pl-limassol
+  name: "Limassol"
+  kind: "Stadt und Hafen"
+  short: "Einer der Haupthäfen Zyperns am Kopf der Akrotiri-Bucht."
+  sections: [sec-01-04-limassol-und-st-raphael]
+- id: pl-st-raphael
+  name: "St Raphael Marina"
+  kind: "Marina"
+  short: "Marina östlich von Limassol."
+  sections: [sec-01-04-limassol-und-st-raphael]
+- id: pl-zygi
+  name: "Zygi"
+  kind: "Ort und Hafen"
+  short: "Ort an der Südküste zwischen Limassol und Larnaca."
+  sections: [sec-02-02-zygi]
+- id: pl-larnaca
+  name: "Larnaca"
+  kind: "Stadt und Hafen"
+  short: "Hafenstadt mit Haupthafen, Yachthafen und Offshore-Terminal."
+  sections: [sec-02-03-larnaca]
+- id: pl-agia-napa
+  name: "Agia Napa"
+  kind: "Ort und Marina"
+  short: "Ort im Südosten bei Kap Greco."
+  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+- id: pl-paralimni
+  name: "Paralimni"
+  kind: "Ort"
+  short: "Ort im Südosten bei Kap Greco."
+  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+- id: pl-protaras
+  name: "Protaras"
+  kind: "Ort"
+  short: "Ort im Südosten bei Kap Greco."
+  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+- id: pl-kap-greco
+  name: "Kap Greco"
+  kind: "Kap"
+  short: "Südostspitze Zyperns mit kleiner Bucht."
+  sections: [sec-02-05-kap-greco-und-blue-lagoon]
+- id: pl-famagusta
+  name: "Famagusta"
+  aliases: ["Gazimağusa"]
+  kind: "Stadt und Hafen"
+  short: "Größter Hafen Zyperns."
+  sections: [sec-03-02-famagusta]
+- id: pl-bogaz
+  name: "Boğaz"
+  kind: "Handelsstation"
+  short: "Kleine Handelsstation im Nordwesten der Bucht von Famagusta."
+  sections: [sec-03-03-bogaz-und-salamis]
+- id: pl-karpaz-gate
+  name: "Karpaz Gate Marina"
+  kind: "Marina"
+  short: "Marina auf der Karpaz-Halbinsel."
+  sections: [sec-03-04-karpaz-gate-und-esentepe]
+- id: pl-esentepe
+  name: "Esentepe"
+  kind: "Ort"
+  short: "Ort an der Nordküste östlich von Kyrenia."
+  sections: [sec-03-04-karpaz-gate-und-esentepe]
+- id: pl-kyrenia
+  name: "Kyrenia"
+  aliases: ["Girne"]
+  kind: "Stadt und Hafen"
+  short: "Stadt mit altem Yachthafen und neuem Fährhafen."
+  sections: [sec-03-05-kyrenia]
+- id: pl-morphou-bucht
+  name: "Morphou-Bucht"
+  kind: "Bucht"
+  short: "Tiefe Bucht an der Nordwestküste mit Xeros und Karavostasi."
+  sections: [sec-03-06-morphou-bucht]
