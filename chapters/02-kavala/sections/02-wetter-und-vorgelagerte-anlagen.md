@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wetter und vorgelagerte Anlagen.
 
 ## Kurzbeschreibung
 
-Wetter und vorgelagerte Anlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Wetter und vorgelagerte Anlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Golf von Kavala liegt im teilweisen Schutz von Thasos und öffnet sich zwischen Akra Ammodhis und Akra Vrasidhas, 13,2 sm westsüdwestlich. Das Westufer ist gebirgig, das Nordufer niedrig und sandig vor hohen Bergen, das Ostufer niedrig und sumpfig mit Lagunen, die im Winter oft übertreten. An der Westseite liegt das 85 m hohe Inselchen Xeronisi, 2,5 sm nördlich von Akra Vrasidhas. [@src-nga-pub132-2020-stand2024, Abschn. 17.20, S. 262]
+Der Golf von Kavala liegt im teilweisen Schutz von Thasos und öffnet sich zwischen Akra Ammodhis und Akra Vrasidhas, 13,2 sm westsüdwestlich. Das Westufer ist gebirgig, das Nordufer niedrig und sandig vor hohen Bergen, das Ostufer niedrig und sumpfig mit Lagunen, die im Winter oft übertreten. An der Westseite liegt das 85 m hohe Inselchen Xeronisi, 2,5 sm nördlich von Akra Vrasidhas.
 
-Bei Südwind läuft mitunter schwere See in den Haupthafen von Kavala. Starker Südwind hebt, starker Nordwind senkt den Wasserstand um bis zu 0,5 m. Die NGA führt Bauarbeiten im Nordostteil des Hafens (Meldung 2016) und südlich des Wellenbrechers (2011) noch als laufend; die Hafengesellschaft hat inzwischen Schwimmstege für Sportboote eingerichtet. Die Kaiangaben der NGA sind deshalb kein aktueller Bestandsplan. [@src-nga-pub132-2020-stand2024, Abschn. 17.22, S. 263; @src-web-olk-marinas]
+Bei Südwind läuft mitunter schwere See in den Haupthafen von Kavala. Starker Südwind hebt, starker Nordwind senkt den Wasserstand um bis zu 0,5 m. Die NGA führt Bauarbeiten im Nordostteil des Hafens (Meldung 2016) und südlich des Wellenbrechers (2011) noch als laufend; die Hafengesellschaft hat inzwischen Schwimmstege für Sportboote eingerichtet. Die Kaiangaben der NGA sind deshalb kein aktueller Bestandsplan.
 
-Am Kopf des Golfs liegt Nea Karvali mit einem kleinen Hafen vor einem Düngemittelwerk; zwei silberne Tanks östlich des Werks fallen auf. Dicht westlich davon wurde 1995 ein Massengutterminal mit 400 m langem Pier und 12 m Wassertiefe gemeldet; die Hafengesellschaft betreibt dort heute den Handelshafen „Filippos B'“. Das Prinos-Ölterminal liegt 1,5 sm vor der Küste im Nordostteil des Golfkopfs, eine Gruppe von Festmachetonnen auf 25 m. Ohne Erlaubnis der Behörden darf man sich ihm nicht nähern. [@src-nga-pub132-2020-stand2024, Abschn. 17.21, S. 262; @src-web-olk-hafensystem]
+Am Kopf des Golfs liegt Nea Karvali mit einem kleinen Hafen vor einem Düngemittelwerk; zwei silberne Tanks östlich des Werks fallen auf. Dicht westlich davon wurde 1995 ein Massengutterminal mit 400 m langem Pier und 12 m Wassertiefe gemeldet; die Hafengesellschaft betreibt dort heute den Handelshafen „Filippos B'“. Das Prinos-Ölterminal liegt 1,5 sm vor der Küste im Nordostteil des Golfkopfs, eine Gruppe von Festmachetonnen auf 25 m. Ohne Erlaubnis der Behörden darf man sich ihm nicht nähern.
 
-Die Bucht Eleftheron (Ormos Elevtheron) zwischen Akra Vrasidhas und Akra Irakliteas, 0,8 sm nördlich, ist der Schutzplatz bei Südwind und wird dann oft aufgesucht. Gezeitenstrom gibt es kaum, der Wasserstand hängt aber stark vom Wind ab. Ein auffälliges Fort steht nahe dem Ufer in der Südwestecke, Nea Peramos liegt am Westufer. Man ankert nach Belieben auf 9–21 m Schlick; nach Osten bleibt die Bucht offen. In ihrer Nordecke liegt ein kleiner Hafen mit Kais und bis zu 7,5 m Wasser. [@src-nga-pub132-2020-stand2024, Abschn. 17.20, S. 262]
+Die Bucht Eleftheron (Ormos Elevtheron) zwischen Akra Vrasidhas und Akra Irakliteas, 0,8 sm nördlich, ist der Schutzplatz bei Südwind und wird dann oft aufgesucht. Gezeitenstrom gibt es kaum, der Wasserstand hängt aber stark vom Wind ab. Ein auffälliges Fort steht nahe dem Ufer in der Südwestecke, Nea Peramos liegt am Westufer. Man ankert nach Belieben auf 9–21 m Schlick; nach Osten bleibt die Bucht offen. In ihrer Nordecke liegt ein kleiner Hafen mit Kais und bis zu 7,5 m Wasser.
 
-In der Bucht Eleftheron wurden 2024 und 2025 losgerissene und verholte Schwimmplattformen gemeldet, eine davon bei 40°50,95'N, 24°19,15'E. [@src-web-hnhs-navwarn-1444-2024; @src-web-hnhs-navwarn-368-2025]
+In der Bucht Eleftheron wurden 2024 und 2025 losgerissene und verholte Schwimmplattformen gemeldet, eine davon bei 40°50,95'N, 24°19,15'E.

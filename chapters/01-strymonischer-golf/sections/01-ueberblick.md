@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Strymonischer Golf.
 
 ## Kurzbeschreibung
 
-Strymonischer Golf nach der Originalquelle und den genannten Ergänzungsquellen.
+Strymonischer Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Strymonische Golf, in der NGA Kolpos Orfanou, öffnet sich zwischen Akra Elevthera und Akra Apollonias, 13 sm weiter nordnordöstlich. Aus der Ferne wirkt das Kopfende gebirgig und bewaldet; die recht ausgedehnte Ebene zwischen Küste und Vorbergen zeigt sich erst wenige Meilen vor dem Ufer. Akra Apollonias ist von gefährlichen Untiefen umgeben und wird in weitem Abstand gerundet. 3,7 sm ostnordöstlich des Kaps steht nahe der Küste ein auffälliger Turm. [@src-nga-pub132-2020-stand2024, Abschn. 17.15, S. 261]
+Der Strymonische Golf, in der NGA Kolpos Orfanou, öffnet sich zwischen Akra Elevthera und Akra Apollonias, 13 sm weiter nordnordöstlich. Aus der Ferne wirkt das Kopfende gebirgig und bewaldet; die recht ausgedehnte Ebene zwischen Küste und Vorbergen zeigt sich erst wenige Meilen vor dem Ufer. Akra Apollonias ist von gefährlichen Untiefen umgeben und wird in weitem Abstand gerundet. 3,7 sm ostnordöstlich des Kaps steht nahe der Küste ein auffälliger Turm.
 
-Akra Marmari, ein vorspringender Punkt 2,4 sm nordwestlich von Akra Elevthera, deckt die kleine Bucht Marmari. Sie ist frei von Gefahren und hat nahe ihrem Kopf 12 m. An ihrer Westseite liegt rund 0,3 sm vor dem Ufer ein Inselchen, nur 1 m hoch und schwer auszumachen. [@src-nga-pub132-2020-stand2024, Abschn. 17.15, S. 261]
+Akra Marmari, ein vorspringender Punkt 2,4 sm nordwestlich von Akra Elevthera, deckt die kleine Bucht Marmari. Sie ist frei von Gefahren und hat nahe ihrem Kopf 12 m. An ihrer Westseite liegt rund 0,3 sm vor dem Ufer ein Inselchen, nur 1 m hoch und schwer auszumachen.
 
-Olympiada (in der NGA Olimbias) liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Die Feuerliste in der Ausgabe 2025 führt bei Olympiada ein Feuer Fl.R. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 17.15, S. 261; @src-nga-pub113-2025, Nr. 16710, S. 260]
+Olympiada (in der NGA Olimbias) liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Die Feuerliste in der Ausgabe 2025 führt bei Olympiada ein Feuer Fl.R. 3s.

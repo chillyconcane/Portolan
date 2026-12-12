@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Limenaria und Prinos.
 
 ## Kurzbeschreibung
 
-Limenaria und Prinos nach der Originalquelle und den genannten Ergänzungsquellen.
+Limenaria und Prinos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Boumboras, das Südostende der Insel, ist von Felsen umgeben und trägt ein Feuer; die Feuerliste in der Ausgabe 2025 nennt es „Akra Stavros Babouras“, Fl.W. 3s, 35 m Feuerhöhe, 7 sm. 6 sm nördlich liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche, 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer das 141 m hohe Koinira. [@src-nga-pub132-2020-stand2024, Abschn. 17.18, S. 262; @src-nga-pub113-2025, Nr. 16792, S. 262]
+Akra Boumboras, das Südostende der Insel, ist von Felsen umgeben und trägt ein Feuer; die Feuerliste in der Ausgabe 2025 nennt es „Akra Stavros Babouras“, Fl.W. 3s, 35 m Feuerhöhe, 7 sm. 6 sm nördlich liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche, 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer das 141 m hohe Koinira.
 
-Akra Salonikios, das Südende der Insel, liegt 6,4 sm südwestlich von Akra Boumboras und ist von einer Untiefe gesäumt. Das 35 m hohe Inselchen Panagia liegt 0,8 sm südwestlich davon; vor seinem Südostende stehen zwei Überwasserfelsen. [@src-nga-pub132-2020-stand2024, Abschn. 17.18, S. 262]
+Akra Salonikios, das Südende der Insel, liegt 6,4 sm südwestlich von Akra Boumboras und ist von einer Untiefe gesäumt. Das 35 m hohe Inselchen Panagia liegt 0,8 sm südwestlich davon; vor seinem Südostende stehen zwei Überwasserfelsen.
 
-Akra Atspas mit Feuer liegt 7,3 sm nordwestlich von Akra Salonikios, die Bucht Limenaria öffnet sich 3 sm südöstlich davon. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer; für den Molenkopf nennt die Feuerliste 2011 ein Feuer Fl.G. 3s; in der Ausgabe 2025 ist es nicht mehr geführt. Mit Ortskenntnis ankert man auf 11–16 m rund 100 m südöstlich des Hafens. [@src-nga-pub132-2020-stand2024, Abschn. 17.18, S. 262; @src-nga-pub113-2011, Nr. 16790, S. 294; @src-nga-pub113-2025, S. 262]
+Akra Atspas mit Feuer liegt 7,3 sm nordwestlich von Akra Salonikios, die Bucht Limenaria öffnet sich 3 sm südöstlich davon. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer; für den Molenkopf nennt die Feuerliste 2011 ein Feuer Fl.G. 3s; in der Ausgabe 2025 ist es nicht mehr geführt. Mit Ortskenntnis ankert man auf 11–16 m rund 100 m südöstlich des Hafens.
 
-Die Einfahrt von Limenaria ist durch Anschwemmungen verflacht. Eine Warnnachricht von 2026 nennt zwei Flachstellen bei 40°37,48'N, 24°34,37'E und 40°37,42'N, 24°34,45'E, eine dritte vor Potamia an der Ostküste bei 40°42,58'N, 24°45,68'E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest. [@src-web-hnhs-navwarn-366-2026; @src-web-hnhs-navwarn-1227-2022]
+Die Einfahrt von Limenaria ist durch Anschwemmungen verflacht. Eine Warnnachricht von 2026 nennt zwei Flachstellen bei 40°37,48'N, 24°34,37'E und 40°37,42'N, 24°34,45'E, eine dritte vor Potamia an der Ostküste bei 40°42,58'N, 24°45,68'E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest.
 
-Akra Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Akra Atspas und trägt ein Feuer. Ortskundige ankern auf 35–40 m in einer Bucht an der Nordostseite der Spitze. Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Akra Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland, in ihrer Nähe ist Ankern verboten. Die Plattformen zeigen laut Feuerliste (Ausgabe 2025) gleichgeschaltete weiße Feuer Mo.(U) 15s und geben ein Nebelsignal. [@src-nga-pub132-2020-stand2024, Abschn. 17.18, S. 262; @src-nga-pub113-2025, Nr. 16775 und 16787, S. 261–262]
+Akra Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Akra Atspas und trägt ein Feuer. Ortskundige ankern auf 35–40 m in einer Bucht an der Nordostseite der Spitze. Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Akra Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland, in ihrer Nähe ist Ankern verboten. Die Plattformen zeigen laut Feuerliste (Ausgabe 2025) gleichgeschaltete weiße Feuer Mo.(U) 15s und geben ein Nebelsignal.
 
-Das Ölfeld Prinos ist nicht erschöpft: Die Förderung, 2025 unterbrochen, hat der Betreiber Energean nach seinem Jahresbericht vom März 2026 wieder aufgenommen [@src-web-energean-fy2025]. Anfang 2026 erhielt die Energean-Tochter EnEarth von der griechischen Genehmigungsbehörde eine Speichergenehmigung über 25 Jahre, um dort CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird im Feld eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4'N und 40°48,3'N sowie 24°28,9'E und 24°30,7'E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand. [@src-web-bgen-prinos-2026; @src-web-hnhs-navwarn-1426-2026]
+Das Ölfeld Prinos ist nicht erschöpft: Die Förderung, 2025 unterbrochen, hat der Betreiber Energean nach seinem Jahresbericht vom März 2026 wieder aufgenommen. Anfang 2026 erhielt die Energean-Tochter EnEarth von der griechischen Genehmigungsbehörde eine Speichergenehmigung über 25 Jahre, um dort CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird im Feld eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4'N und 40°48,3'N sowie 24°28,9'E und 24°30,7'E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Alexandroupolis: Hafen vor flacher Küste.
 
 ## Kurzbeschreibung
 
-Alexandroupolis: Hafen vor flacher Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Alexandroupolis: Hafen vor flacher Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Alexandroupolis liegt am Nordostende der Ägäis auf niedrigem Land vor einem Bergrücken. Der Hafen liegt vor der Stadt und ist durch einen Wellenbrecher geschützt. Er hat 2.467 m Kais mit 2,3–10 m Wassertiefe und nimmt Fahrzeuge bis 182 m Länge und 5,6 m Tiefgang auf. Tanker und Flüssiggasschiffe dürfen nicht in den Haupthafen. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 263–264]
+Alexandroupolis liegt am Nordostende der Ägäis auf niedrigem Land vor einem Bergrücken. Der Hafen liegt vor der Stadt und ist durch einen Wellenbrecher geschützt. Er hat 2.467 m Kais mit 2,3–10 m Wassertiefe und nimmt Fahrzeuge bis 182 m Länge und 5,6 m Tiefgang auf. Tanker und Flüssiggasschiffe dürfen nicht in den Haupthafen.
 
-Von weitem erkennt man die Stadt an einer auffälligen Kirche mit drei Kuppeltürmen. An der Westseite des Hafens zeigt sich ein Feuer von einem 18 m hohen markanten Bauwerk, bei dem eine Signalstation steht. Die Feuerliste in der Ausgabe 2025 führt das Feuer Alexandroupolis mit Fl.(3)W. 15s, 31 m Feuerhöhe und 24 sm, als zylindrischen Turm mit Wohnhaus von 76 Fuß, also rund 23 m; die beiden Bauwerkshöhen messen Verschiedenes, maßgeblich ist die Feuerhöhe. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264; @src-nga-pub113-2025, Nr. 16836, S. 263]
+Von weitem erkennt man die Stadt an einer auffälligen Kirche mit drei Kuppeltürmen. An der Westseite des Hafens zeigt sich ein Feuer von einem 18 m hohen markanten Bauwerk, bei dem eine Signalstation steht. Die Feuerliste in der Ausgabe 2025 führt das Feuer Alexandroupolis mit Fl.(3)W. 15s, 31 m Feuerhöhe und 24 sm, als zylindrischen Turm mit Wohnhaus von 76 Fuß, also rund 23 m; die beiden Bauwerkshöhen messen Verschiedenes, maßgeblich ist die Feuerhöhe.
 
-Rund 0,4 sm vor der Küste, 1 sm östlich der Hafeneinfahrt, liegt ein Tankerliegeplatz aus mehreren Festmachetonnen, durch eine Unterwasserleitung mit dem Land verbunden und durch eine Tonne bezeichnet. 0,2 sm östlich davon reicht eine Abwasserleitung 0,7 sm nach Süden, an ihrem Ende eine Leuchttonne. Eine weitere Leitung führt 0,7 sm nach Südsüdost, 0,2 sm dahinter liegen zwei befeuerte Festmachetonnen. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264]
+Rund 0,4 sm vor der Küste, 1 sm östlich der Hafeneinfahrt, liegt ein Tankerliegeplatz aus mehreren Festmachetonnen, durch eine Unterwasserleitung mit dem Land verbunden und durch eine Tonne bezeichnet. 0,2 sm östlich davon reicht eine Abwasserleitung 0,7 sm nach Süden, an ihrem Ende eine Leuchttonne. Eine weitere Leitung führt 0,7 sm nach Südsüdost, 0,2 sm dahinter liegen zwei befeuerte Festmachetonnen.
 
-Die Küste östlich und südöstlich des Hafens begleitet eine flache Bank mit mehreren Wracks; die NGA verlangt dort weiten Abstand. Vor dem Westende der Stadt liegt ein Riff, Tiefen unter 5 m reichen bis 0,5 sm hinaus. In der Ansteuerung sind viele Fischereifahrzeuge unterwegs. [@src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264]
+Die Küste östlich und südöstlich des Hafens begleitet eine flache Bank mit mehreren Wracks; die NGA verlangt dort weiten Abstand. Vor dem Westende der Stadt liegt ein Riff, Tiefen unter 5 m reichen bis 0,5 sm hinaus. In der Ansteuerung sind viele Fischereifahrzeuge unterwegs.
 
-Sportboote liegen im kleinen, alten Hafenbecken im Nordwestteil des Hafens. Dafür gilt eine eigene Liegeplatzordnung der Hafengesellschaft Alexandroupolis (ΟΛΑ, 2020). Danach sind Dauerplätze zum Teil an Bootsvereine vergeben. Wer festmachen will, holt zuerst die Erlaubnis der Hafenbehörde ein und meldet sich dann vor dem Einlaufen telefonisch bei der Hafengesellschaft. Die Gebühren stehen in ihrem Tarif. Hafenbehörde ist das Hafenamt Alexandroupolis der Küstenwache, nach der NGA auf UKW-Kanal 12 und 19. [@src-web-ola-kleinboote; @src-web-hcg-limenikes-arches; @src-nga-pub132-2020-stand2024, Abschn. 17.26, S. 264] Alexandroupoli ist amtliche Grenzübergangsstelle der EU [@src-web-eu-grenzuebergangsstellen-2025].
+Sportboote liegen im kleinen, alten Hafenbecken im Nordwestteil des Hafens. Dafür gilt eine eigene Liegeplatzordnung der Hafengesellschaft Alexandroupolis (ΟΛΑ, 2020). Danach sind Dauerplätze zum Teil an Bootsvereine vergeben. Wer festmachen will, holt zuerst die Erlaubnis der Hafenbehörde ein und meldet sich dann vor dem Einlaufen telefonisch bei der Hafengesellschaft. Die Gebühren stehen in ihrem Tarif. Hafenbehörde ist das Hafenamt Alexandroupolis der Küstenwache, nach der NGA auf UKW-Kanal 12 und 19. Alexandroupoli ist amtliche Grenzübergangsstelle der EU.
 
-In den Hafen führt inzwischen ein betonntes Fahrwasser; die Warnnachrichten zählen dessen Backbordtonnen für Einlaufende. Im Oktober 2026 waren die Tonne „12“ (sechste an Backbord) bei 40°49,83'N, 25°54,07'E gelöscht und eine gelbe Leuchtbake bei 40°46,45'N, 25°50,05'E verloren gemeldet (Stand 05.12.2026). [@src-web-hnhs-navwarn-1293-2026; @src-web-hnhs-navwarn-1294-2026]
+In den Hafen führt inzwischen ein betonntes Fahrwasser; die Warnnachrichten zählen dessen Backbordtonnen für Einlaufende. Im Oktober 2026 waren die Tonne „12“ (sechste an Backbord) bei 40°49,83'N, 25°54,07'E gelöscht und eine gelbe Leuchtbake bei 40°46,45'N, 25°50,05'E verloren gemeldet (Stand 05.12.2026).

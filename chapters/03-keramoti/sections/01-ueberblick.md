@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Keramoti und Thasos-Straße.
 
 ## Kurzbeschreibung
 
-Keramoti und Thasos-Straße nach der Originalquelle und den genannten Ergänzungsquellen.
+Keramoti und Thasos-Straße.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Thasos-Straße (Dhiavlos Thasou) führt zwischen der Nordseite von Thasos und dem niedrigen Festlandsufer hindurch. Sie ist mindestens 2 sm breit und bis auf Thasopoula frei von vorgelagerten Gefahren; der Grund besteht aus Schlick und Sand. Der Strom setzt in der Straße und südlich von Thasos meist nach Westen. Bei Südwind wurde in der Straße Oststrom von 0,5–1,5 kn beobachtet. [@src-nga-pub132-2020-stand2024, Abschn. 17.19, S. 262]
+Die Thasos-Straße (Dhiavlos Thasou) führt zwischen der Nordseite von Thasos und dem niedrigen Festlandsufer hindurch. Sie ist mindestens 2 sm breit und bis auf Thasopoula frei von vorgelagerten Gefahren; der Grund besteht aus Schlick und Sand. Der Strom setzt in der Straße und südlich von Thasos meist nach Westen. Bei Südwind wurde in der Straße Oststrom von 0,5–1,5 kn beobachtet.
 
-Thasopoula liegt 3,1 sm nordöstlich von Akra Pakhis, ist 112 m hoch und trägt an ihrem Südostende ein Feuer; das Hauptfahrwasser der Straße führt südlich an der Insel vorbei. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.WR. 4,5s, 26 m Feuerhöhe, weiß 6 sm und rot 4 sm an. [@src-nga-pub132-2020-stand2024, Abschn. 17.19, S. 262; @src-nga-pub113-2025, Nr. 16772, S. 261]
+Thasopoula liegt 3,1 sm nordöstlich von Akra Pakhis, ist 112 m hoch und trägt an ihrem Südostende ein Feuer; das Hauptfahrwasser der Straße führt südlich an der Insel vorbei. Die Feuerliste in der Ausgabe 2025 gibt es mit Fl.WR. 4,5s, 26 m Feuerhöhe, weiß 6 sm und rot 4 sm an.
 
-Die Bucht von Keramoti öffnet sich zwischen Akra Ammodhis und Akra Keramotis, 2,7 sm östlich. Akra Keramotis mit seinem Feuer ist das Westende einer niedrigen Sandzunge, die die Südostseite der Bucht bildet; dicht östlich des Feuers steht eine auffällige Säule. Keramoti liegt an der Ostseite des Buchtkopfs. Der kleine Hafen hat bis 7 m Wasser und dient Küstenmotorschiffen, Fähren und kleinen Fahrzeugen. Kleine Fahrzeuge ankern auf 10 m rund 300 m westlich des Hafens, größere im äußeren Buchtraum auf 13–15 m bei gutem Halt. Flache Stellen nahe dem Zufahrtsweg verlangen Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 17.19, S. 262]
+Die Bucht von Keramoti öffnet sich zwischen Akra Ammodhis und Akra Keramotis, 2,7 sm östlich. Akra Keramotis mit seinem Feuer ist das Westende einer niedrigen Sandzunge, die die Südostseite der Bucht bildet; dicht östlich des Feuers steht eine auffällige Säule. Keramoti liegt an der Ostseite des Buchtkopfs. Der kleine Hafen hat bis 7 m Wasser und dient Küstenmotorschiffen, Fähren und kleinen Fahrzeugen. Kleine Fahrzeuge ankern auf 10 m rund 300 m westlich des Hafens, größere im äußeren Buchtraum auf 13–15 m bei gutem Halt. Flache Stellen nahe dem Zufahrtsweg verlangen Ortskenntnis.
 
-Keramoti ist einer der vier Häfen der Hafengesellschaft Kavala. Von hier laufen täglich die Fähren nach Thasos, außerdem dient der Hafen dem Güterverkehr zur Insel und als Fischereischutzhafen; die Hafengesellschaft gibt bis 7,5 m Wassertiefe an. Sie will Keramoti nach und nach zum reinen Fährhafen machen und den Güterumschlag nach Nea Karvali verlegen. Am Kai stehen inzwischen Säulen für Strom und Wasser, die Slipanlage für Sportboote bei der Kirche Agios Nikolaos wurde erneuert. Zuständig ist die Hafenstation Keramoti der Küstenwache. [@src-web-olk-keramoti; @src-web-olk-keramoti-baggerung; @src-web-hcg-limenikes-arches]
+Keramoti ist einer der vier Häfen der Hafengesellschaft Kavala. Von hier laufen täglich die Fähren nach Thasos, außerdem dient der Hafen dem Güterverkehr zur Insel und als Fischereischutzhafen; die Hafengesellschaft gibt bis 7,5 m Wassertiefe an. Sie will Keramoti nach und nach zum reinen Fährhafen machen und den Güterumschlag nach Nea Karvali verlegen. Am Kai stehen inzwischen Säulen für Strom und Wasser, die Slipanlage für Sportboote bei der Kirche Agios Nikolaos wurde erneuert. Zuständig ist die Hafenstation Keramoti der Küstenwache.
 
-Das rot-weiße Sektorenfeuer auf Akra Keramotis ist seit dem 12.11.2026 als gelöscht gemeldet (Stand 05.12.2026); schon 2022 war es nicht im ganzen Sektor sichtbar. [@src-web-hnhs-navwarn-1385-2026; @src-web-hnhs-navwarn-186-2022]
+Das rot-weiße Sektorenfeuer auf Akra Keramotis ist seit dem 12.11.2026 als gelöscht gemeldet (Stand 05.12.2026); schon 2022 war es nicht im ganzen Sektor sichtbar.

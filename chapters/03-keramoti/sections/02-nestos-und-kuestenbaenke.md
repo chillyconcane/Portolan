@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nestos und Küstenbänke.
 
 ## Kurzbeschreibung
 
-Nestos und Küstenbänke nach der Originalquelle und den genannten Ergänzungsquellen.
+Nestos und Küstenbänke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Ammodhis, der nordwestliche Eingangspunkt der Thasos-Straße, ist niedrig und trägt ein Feuer (Feuerliste in der Ausgabe 2025: Fl.(2)W. 10s, 9 m Feuerhöhe, 7 sm). Vor dem Kap liegt unreiner Grund. Ein flacher Felsen rund 0,8 sm südsüdwestlich des Feuers ist die äußerste bekannte Gefahr. [@src-nga-pub132-2020-stand2024, Abschn. 17.19, S. 262; @src-nga-pub113-2025, Nr. 16760, S. 261]
+Akra Ammodhis, der nordwestliche Eingangspunkt der Thasos-Straße, ist niedrig und trägt ein Feuer (Feuerliste in der Ausgabe 2025: Fl.(2)W. 10s, 9 m Feuerhöhe, 7 sm). Vor dem Kap liegt unreiner Grund. Ein flacher Felsen rund 0,8 sm südsüdwestlich des Feuers ist die äußerste bekannte Gefahr.
 
-Akra Nestos, der nordöstliche Eingangspunkt der Straße, ist eine niedrige, vorspringende Spitze nahe der Mündung des Nestos. Das Ufer dort ist niedrig und sumpfig. Weil vor der Flussmündung Verflachung gemeldet ist, verlangt die NGA weiten Abstand. Mehrere Funktürme stehen 2,5 sm nordnordöstlich der Spitze. In der Thasos-Straße liegen Unterseekabel, deren Verlauf die Seekarte zeigt. [@src-nga-pub132-2020-stand2024, Abschn. 17.19, S. 262]
+Akra Nestos, der nordöstliche Eingangspunkt der Straße, ist eine niedrige, vorspringende Spitze nahe der Mündung des Nestos. Das Ufer dort ist niedrig und sumpfig. Weil vor der Flussmündung Verflachung gemeldet ist, verlangt die NGA weiten Abstand. Mehrere Funktürme stehen 2,5 sm nordnordöstlich der Spitze. In der Thasos-Straße liegen Unterseekabel, deren Verlauf die Seekarte zeigt.
 
-Das Nestosdelta mit den Lagunen bei Keramoti steht unter Natura-2000-Schutz, in zwei Gebieten: GR1150010 mit dem weiteren Umland und dem Küstenstreifen und GR1150001, das auch das Inselchen Thasopoula umfasst. Zuständig ist die Schutzgebietsverwaltung Nestos–Vistonida und Rhodopen der Naturschutzbehörde NECCA mit Sitz in Porto Lagos. Besondere Fahr- oder Ankerregeln für Sportboote vor dem Delta fanden sich in den geprüften amtlichen Stellen nicht. [@src-web-necca-nestos-vistonida; @src-web-n2k-gr1150010]
+Das Nestosdelta mit den Lagunen bei Keramoti steht unter Natura-2000-Schutz, in zwei Gebieten: GR1150010 mit dem weiteren Umland und dem Küstenstreifen und GR1150001, das auch das Inselchen Thasopoula umfasst. Zuständig ist die Schutzgebietsverwaltung Nestos–Vistonida und Rhodopen der Naturschutzbehörde NECCA mit Sitz in Porto Lagos. Besondere Fahr- oder Ankerregeln für Sportboote vor dem Delta fanden sich in den geprüften amtlichen Stellen nicht.
