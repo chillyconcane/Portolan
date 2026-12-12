@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Lykien und Zypern: Golf von Finike, Kap Gelidonya und die Westküste des Golfs von Antalya mit Kemer bis zur Stadt Antalya."   # ein Satz
-  description: "Golf von Finike, Kap Gelidonya und die Westküste des Golfs von Antalya mit Kemer bis zur Stadt Antalya. West: Finike. Ost: Antalya; die Küste östlich von Antalya im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Finike bis Antalya": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
+  description: "Golf von Finike, Kap Gelidonya und die Westküste des Golfs von Antalya mit Kemer bis zur Stadt Antalya. West: Finike; Kekova und Demre stehen im Band Ölüdeniz bis Kekova. Ost: Antalya; die Küste östlich der Stadt im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Finike über die Westeinfahrt mit Suluada bis Kemer und Antalya mit Altem Hafen und Handelshafen."
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,65 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-golf-von-finike
+    public: true
+    title: "Golf von Finike"
+    path: chapters/01-golf-von-finike
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Finike"
+      path: chapters/01-golf-von-finike/sections/01-ueberblick.md
+    - id: sec-01-02-finike
+      public: false
+      title: "Finike"
+      path: chapters/01-golf-von-finike/sections/02-finike.md
+    - id: sec-01-03-kumluca-und-karaoez
+      public: false
+      title: "Kumluca und Karaöz"
+      path: chapters/01-golf-von-finike/sections/03-kumluca-und-karaoez.md
+    - id: sec-01-04-adrasan
+      public: false
+      title: "Adrasan"
+      path: chapters/01-golf-von-finike/sections/04-adrasan.md
+  - id: ch-02-westeinfahrt-und-suluada
+    public: true
+    title: "Westeinfahrt und Suluada"
+    path: chapters/02-westeinfahrt-und-suluada
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Westeinfahrt mit Suluada"
+      path: chapters/02-westeinfahrt-und-suluada/sections/01-ueberblick.md
+    - id: sec-02-02-olympos-und-cirali
+      public: false
+      title: "Olympos und Çıralı"
+      path: chapters/02-westeinfahrt-und-suluada/sections/02-olympos-und-cirali.md
+    - id: sec-02-03-phaselis
+      public: false
+      title: "Phaselis"
+      path: chapters/02-westeinfahrt-und-suluada/sections/03-phaselis.md
+    - id: sec-02-04-kemer
+      public: false
+      title: "Kemer"
+      path: chapters/02-westeinfahrt-und-suluada/sections/04-kemer.md
+  - id: ch-03-antalya
+    public: true
+    title: "Antalya"
+    path: chapters/03-antalya
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Antalya"
+      path: chapters/03-antalya/sections/01-ueberblick.md
+    - id: sec-03-02-antalya
+      public: false
+      title: "Antalya: Alter Hafen und Handelshafen"
+      path: chapters/03-antalya/sections/02-antalya.md
 
 public:
   show: true
