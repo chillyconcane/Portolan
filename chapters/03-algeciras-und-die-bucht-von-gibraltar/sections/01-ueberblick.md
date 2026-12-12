@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Punta Carnero und die offene Bucht.
 
 ## Kurzbeschreibung
 
-Punta Carnero und die offene Bucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Punta Carnero und die offene Bucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht von Gibraltar öffnet sich vollständig nach Süden zwischen Punta Carnero und Europa Point. Große Tiefen reichen weit in sie hinein. Punta Carnero ist von Gefahren und einem gefährlichen Wrack gesäumt. Die NGA warnt vor starkem nordwest- bis nordostsetzendem Tidenstrom entlang des Kaps und rät vom küstennahen Passieren ab. In Getares besteht nach ihrem Kartenverweis Ankerverbot. [@src-nga-pub131-2025, Abschn. 1.8, S. 6–7]
+Die Bucht von Gibraltar öffnet sich vollständig nach Süden zwischen Punta Carnero und Europa Point. Große Tiefen reichen weit in sie hinein. Punta Carnero ist von Gefahren und einem gefährlichen Wrack gesäumt. Die NGA warnt vor starkem nordwest- bis nordostsetzendem Tidenstrom entlang des Kaps und rät vom küstennahen Passieren ab. In Getares besteht nach ihrem Kartenverweis Ankerverbot.

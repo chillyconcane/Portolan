@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Algeciras und die Verkehrsflächen.
 
 ## Kurzbeschreibung
 
-Algeciras und die Verkehrsflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Algeciras und die Verkehrsflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Algeciras erstreckt sich um die durch Landgewinnung eingebundene ehemalige Isla Verde. Hafenanlagen für Container, Fähren, Fischerei und Industrie setzen sich bis zum Buchtscheitel fort. Terminals, Rohrleitungen und Einpunktliegeplatz besitzen eigene Sicherheits- und Ankerverbotsbereiche. Die NGA führt mehrere zugewiesene Reeden; deren teils große Tiefen sind keine Empfehlung für Yachten. Algeciras Traffic und Lotsendienst koordinieren den dichten Verkehr. Funk- und Meldeverfahren der Ausgabe Juli 2025 bedürfen aktueller Bestätigung. [@src-nga-pub131-2025, Abschn. 1.9–1.12, S. 7–12]
+Algeciras erstreckt sich um die durch Landgewinnung eingebundene ehemalige Isla Verde. Hafenanlagen für Container, Fähren, Fischerei und Industrie setzen sich bis zum Buchtscheitel fort. Terminals, Rohrleitungen und Einpunktliegeplatz besitzen eigene Sicherheits- und Ankerverbotsbereiche. Die NGA führt mehrere zugewiesene Reeden; deren teils große Tiefen sind keine Empfehlung für Yachten. Algeciras Traffic und Lotsendienst koordinieren den dichten Verkehr. Funk- und Meldeverfahren der Ausgabe Juli 2025 bedürfen aktueller Bestätigung.

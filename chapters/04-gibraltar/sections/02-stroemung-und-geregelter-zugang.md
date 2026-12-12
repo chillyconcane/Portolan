@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Strömung und geregelter Zugang.
 
 ## Kurzbeschreibung
 
-Strömung und geregelter Zugang nach der Originalquelle und den genannten Ergänzungsquellen.
+Strömung und geregelter Zugang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-An Nord- und Südeinfahrt ändern Stromrichtung, Wirbel an Molenköpfen und Schiffsbewegungen die Versetzung. Die NGA betont, dass im Inneren schwacher und unregelmäßiger Strom eine kräftige Querwirkung an der Einfahrt nicht ausschließt. Sie beschreibt Yachtanlagen nördlich der Nordmole und getrennte, genehmigungspflichtige Hafen- und Militärgewässer. [@src-gibraltar-vts-west]
+An Nord- und Südeinfahrt ändern Stromrichtung, Wirbel an Molenköpfen und Schiffsbewegungen die Versetzung. Die NGA betont, dass im Inneren schwacher und unregelmäßiger Strom eine kräftige Querwirkung an der Einfahrt nicht ausschließt. Sie beschreibt Yachtanlagen nördlich der Nordmole und getrennte, genehmigungspflichtige Hafen- und Militärgewässer.
 
-Die amtliche VTS-Seite bestätigt im Abrufstand 04.12.2026 die Verkehrskoordination in den Territorialgewässern. Die NGA nennt zudem Beschränkungen vor dem Flughafen und Europa Point. Widersprüchliche Abstände für die Ostreede innerhalb der Vorlage werden nicht zu einer eigenen Ankeranweisung vereinheitlicht; die zugewiesene Position und heutige Hafenanweisung sind maßgeblich. [@src-nga-pub131-2025, Abschn. 1.13, S. 12–15]
+Die amtliche VTS-Seite bestätigt im Abrufstand 04.12.2026 die Verkehrskoordination in den Territorialgewässern. Die NGA nennt zudem Beschränkungen vor dem Flughafen und Europa Point. Widersprüchliche Abstände für die Ostreede innerhalb den NGA-Unterlagen werden nicht zu einer eigenen Ankeranweisung vereinheitlicht; die zugewiesene Position und heutige Hafenanweisung sind maßgeblich.
