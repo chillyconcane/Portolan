@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafeneinschnitt und Verwechslungsgefahr.
 
 ## Kurzbeschreibung
 
-Hafeneinschnitt und Verwechslungsgefahr nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafeneinschnitt und Verwechslungsgefahr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Maó liegt in einem langgestreckten, natürlichen und gut geschützten Meeresarm zwischen Punta de Sant Carles und Punta de Fora. Der Hafen zieht nach Nordwesten; die Nordseite umfasst auch einen Marinestützpunkt. Von Süden oder Südwesten darf die kleine Bucht südlich Sant Carles nicht mit der Hafeneinfahrt verwechselt werden. Von Norden kann der niedrige Isthmus La Molas eine falsche Öffnung vortäuschen. Die NGA schließt die militärisch genutzte Bucht zwischen Llatzeret und La Mola außer in Notfällen von der Einfahrt aus. [@src-nga-pub131-2025, Abschn. 4.35, S. 92–93]
+Maó liegt in einem langgestreckten, natürlichen und gut geschützten Meeresarm zwischen Punta de Sant Carles und Punta de Fora. Der Hafen zieht nach Nordwesten; die Nordseite umfasst auch einen Marinestützpunkt. Von Süden oder Südwesten darf die kleine Bucht südlich Sant Carles nicht mit der Hafeneinfahrt verwechselt werden. Von Norden kann der niedrige Isthmus La Molas eine falsche Öffnung vortäuschen. Die NGA schließt die militärisch genutzte Bucht zwischen Llatzeret und La Mola außer in Notfällen von der Einfahrt aus.

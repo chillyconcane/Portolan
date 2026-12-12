@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 7 des Quellbands buch/balearen.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Menorca: Kapitel 1 – Ciutadella; Kapitel 2 – Die Nordküste und Fornells; Kapitel 3 – Addaia und Cap de Favàritx; Kapitel 4 – Maó (Mahón); Kapitel 5 – Die Südküste. Der Band begleitet die Planung und.'
+  description: 'Menorca: Kapitel 1 – Ciutadella; Kapitel 2 – Die Nordküste und Fornells; Kapitel 3 – Addaia und Cap de Favàritx; Kapitel 4 – Maó (Mahón); Kapitel 5 – Die Südküste. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

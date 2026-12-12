@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Naturhafen und Witterung.
 
 ## Kurzbeschreibung
 
-Naturhafen und Witterung nach der Originalquelle und den genannten Ergänzungsquellen.
+Naturhafen und Witterung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ciutadella liegt in einem steilwandigen Meeresarm mit drei nördlichen Seitenbuchten. Die NGA beschreibt guten Schutz vor Ostwind. Südweststürme können dagegen über die ganze Einfahrt brechende See und schwere Dünung in den Hafen schicken. Die Stadt liegt am Scheitel und ist von See sichtbar. Die Tiefenangabe von mindestens 4 m in einem schmalen Fahrwasser bezieht sich auf den Quellenstand Juli 2025; daraus ist kein heutiger zulässiger Tiefgang abzuleiten. [@src-nga-pub131-2025, Abschn. 4.31, S. 92]
+Ciutadella liegt in einem steilwandigen Meeresarm mit drei nördlichen Seitenbuchten. Die NGA beschreibt guten Schutz vor Ostwind. Südweststürme können dagegen über die ganze Einfahrt brechende See und schwere Dünung in den Hafen schicken. Die Stadt liegt am Scheitel und ist von See sichtbar. Die Tiefenangabe von mindestens 4 m in einem schmalen Fahrwasser bezieht sich auf den Quellenstand Juli 2025; daraus ist kein heutiger zulässiger Tiefgang abzuleiten.
