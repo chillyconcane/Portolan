@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Maleas: Wind und Strom.
 
 ## Kurzbeschreibung
 
-Maleas: Wind und Strom nach der Originalquelle und den genannten Ergänzungsquellen.
+Maleas: Wind und Strom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Elafonisos-Straße wird in beiden Richtungen stark befahren. Häufig treten kräftiger Wind und plötzliche Wetterwechsel auf; westlich Maleas kann Nordwest stehen, während östlich Nord bis Nordost weht. Maleas selbst ist ein hohes markantes Vorgebirge, an dem schwere Fallböen von den Bergen auftreten. Der Strom setzt meist westwärts um 1 kn, Richtung und Stärke wechseln aber mit dem Wind. Diese Unterschiede auf kurzer Strecke prägen die Passageplanung. [@src-nga-pub132-2020-stand2024, Abschn. 12.9,12.15, S. 197–198]
+Die Elafonisos-Straße wird in beiden Richtungen stark befahren. Häufig treten kräftiger Wind und plötzliche Wetterwechsel auf; westlich Maleas kann Nordwest stehen, während östlich Nord bis Nordost weht. Maleas selbst ist ein hohes markantes Vorgebirge, an dem schwere Fallböen von den Bergen auftreten. Der Strom setzt meist westwärts um 1 kn, Richtung und Stärke wechseln aber mit dem Wind. Diese Unterschiede auf kurzer Strecke prägen die Passageplanung.

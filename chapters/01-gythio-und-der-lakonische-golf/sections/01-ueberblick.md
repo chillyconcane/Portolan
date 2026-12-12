@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gythio und der Lakonische Golf.
 
 ## Kurzbeschreibung
 
-Gythio und der Lakonische Golf nach der Originalquelle und den genannten Ergänzungsquellen.
+Gythio und der Lakonische Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Lakonische Golf öffnet sich zwischen Tenaro und Elafonisos. Hohe Gebirge begrenzen vor allem die Westseite; die klare Sicht kann dazu verleiten, Entfernungen zu unterschätzen. Gythios Reede wird nach Süden durch die dammverbundene Insel Kranai geschützt. An deren Ostende steht ein markanter 23 m hoher Leuchtturm. Der eigentliche Hafen liegt vor dem nördlichen Ortsteil hinter einer nach Norden und Nordosten ziehenden Mole; im Quellenstand liegen an den Kais 2–8 m. [@src-nga-pub132-2020-stand2024, Abschn. 12.2,12.6, S. 195–196]
+Der Lakonische Golf öffnet sich zwischen Tenaro und Elafonisos. Hohe Gebirge begrenzen vor allem die Westseite; die klare Sicht kann dazu verleiten, Entfernungen zu unterschätzen. Gythios Reede wird nach Süden durch die dammverbundene Insel Kranai geschützt. An deren Ostende steht ein markanter 23 m hoher Leuchtturm. Der eigentliche Hafen liegt vor dem nördlichen Ortsteil hinter einer nach Norden und Nordosten ziehenden Mole; im Quellenstand liegen an den Kais 2–8 m.

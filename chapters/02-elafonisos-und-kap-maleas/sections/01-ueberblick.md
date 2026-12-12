@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Elafonisos und Neapoli.
 
 ## Kurzbeschreibung
 
-Elafonisos und Neapoli nach der Originalquelle und den genannten Ergänzungsquellen.
+Elafonisos und Neapoli.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Elafonisos liegt vor dem östlichen Golfzugang. Die südliche Bucht Sarakiniko bietet im Quellenstand 15–27 m; die nördliche Verbindung zum Festland wird lediglich als Bootskanal beschrieben. Neapoli liegt am Kopf einer großen Bucht nördlich der äußeren Elafonisos-Straße. Die NGA nennt vor dem Ort 27 m, weiter am Buchtenkopf 18–22 m. Im Osten ist der Grund stellenweise felsig und unsicher; Südwind setzt schwere Dünung hinein. [@src-nga-pub132-2020-stand2024, Abschn. 12.8–12.9, S. 196–197]
+Elafonisos liegt vor dem östlichen Golfzugang. Die südliche Bucht Sarakiniko bietet im Quellenstand 15–27 m; die nördliche Verbindung zum Festland wird lediglich als Bootskanal beschrieben. Neapoli liegt am Kopf einer großen Bucht nördlich der äußeren Elafonisos-Straße. Die NGA nennt vor dem Ort 27 m, weiter am Buchtenkopf 18–22 m. Im Osten ist der Grund stellenweise felsig und unsicher; Südwind setzt schwere Dünung hinein.
