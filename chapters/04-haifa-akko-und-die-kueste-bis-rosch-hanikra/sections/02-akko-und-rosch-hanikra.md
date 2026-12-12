@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Akko und Rosch haNikra.
 
 ## Kurzbeschreibung
 
-Akko und Rosch haNikra nach der Originalquelle und den genannten Ergänzungsquellen.
+Akko und Rosch haNikra.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akko steht auf einer kleinen befestigten Halbinsel mit einem geschützten Kleinfahrzeughafen an der Ostseite. Westlich und südwestlich liegen mehrere benannte Riffgruppen sowie Akko Ledge; zwischen dem Hafen und freiem Wasser besteht deshalb kein hindernisfreier Küstenstreifen. Nach Norden folgt eine niedrige Küste mit Riffen vor Nahariyya. Rosch haNikra bildet ein auffälliges weißes, 79 m hohes Kap nahe der libanesischen Grenze. Die NGA verzeichnet entlang dieses Abschnitts mehrere Sperrflächen. [@src-nga-pub132-2020-stand2024, Abschn. 3.9–3.11, S. 51–54]
+Akko steht auf einer kleinen befestigten Halbinsel mit einem geschützten Kleinfahrzeughafen an der Ostseite. Westlich und südwestlich liegen mehrere benannte Riffgruppen sowie Akko Ledge; zwischen dem Hafen und freiem Wasser besteht deshalb kein hindernisfreier Küstenstreifen. Nach Norden folgt eine niedrige Küste mit Riffen vor Nahariyya. Rosch haNikra bildet ein auffälliges weißes, 79 m hohes Kap nahe der libanesischen Grenze. Die NGA verzeichnet entlang dieses Abschnitts mehrere Sperrflächen.
 
-Die im Dezember 2026 geprüfte FCDO-Information beschreibt weiterhin militärische Aktivität im israelisch-libanesischen Grenzraum. Sie ist eine zusätzliche Sicherheitsquelle, keine nautische Sperrgebietsbekanntmachung. Die tatsächliche Nutzbarkeit der Grenzgewässer bleibt ohne unmittelbar aktuelle Behördenanweisung offen. [@src-fcdo-israel-regional-2026]
+Die im Dezember 2026 geprüfte FCDO-Information beschreibt weiterhin militärische Aktivität im israelisch-libanesischen Grenzraum. Sie ist eine zusätzliche Sicherheitsquelle, keine nautische Sperrgebietsbekanntmachung. Die tatsächliche Nutzbarkeit der Grenzgewässer bleibt ohne unmittelbar aktuelle Behördenanweisung offen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Aschkelon und die Terminalgewässer.
 
 ## Kurzbeschreibung
 
-Aschkelon und die Terminalgewässer nach der Originalquelle und den genannten Ergänzungsquellen.
+Aschkelon und die Terminalgewässer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Aschkelon besitzt ein Offshoreölterminal mit mehreren über Unterwasserleitungen angeschlossenen Festmacheanlagen. Die NGA beschreibt eine kartierte Ansteuerungsroute und einen erlaubnispflichtigen Bereich um die Liegeplätze. Der Meeresgrund geht vor der Küste von Sand in Schlamm über; die damaligen Reedeangaben gelten nur außerhalb der Verbotsflächen. Nach westlichen Stürmen kann nordsetzender Strom auftreten. Terminalgewässer sind kein frei nutzbarer Schutz- oder Ankerplatz. [@src-nga-pub132-2020-stand2024, Abschn. 3.3, S. 47–48]
+Aschkelon besitzt ein Offshoreölterminal mit mehreren über Unterwasserleitungen angeschlossenen Festmacheanlagen. Die NGA beschreibt eine kartierte Ansteuerungsroute und einen erlaubnispflichtigen Bereich um die Liegeplätze. Der Meeresgrund geht vor der Küste von Sand in Schlamm über; die damaligen Reedeangaben gelten nur außerhalb der Verbotsflächen. Nach westlichen Stürmen kann nordsetzender Strom auftreten. Terminalgewässer sind kein frei nutzbarer Schutz- oder Ankerplatz.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

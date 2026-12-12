@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tel Aviv und Jaffa.
 
 ## Kurzbeschreibung
 
-Tel Aviv und Jaffa nach der Originalquelle und den genannten Ergänzungsquellen.
+Tel Aviv und Jaffa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tel Aviv und Yafo (Jaffa) bilden eine zusammenhängende Küstenstadt. Die Vorlage unterscheidet den nördlichen Bereich mit kleinem Hafenbecken und Marina vom ausgedehnten Kleinfahrzeug- und Yachthafen am Südende. Die Außenreeden bleiben offene Küstenliegeplätze; die in der NGA genannten 12–18 m sind historische Tiefenangaben und keine aktuelle Ankerzulassung. Vor dem mittleren Stadtabschnitt verzeichnet sie eine weit seewärts reichende Anker- und Fischereiverbotsfläche. [@src-nga-pub132-2020-stand2024, Abschn. 3.6, S. 50–51]
+Tel Aviv und Yafo (Jaffa) bilden eine zusammenhängende Küstenstadt. Die NGA-Unterlagen unterscheidet den nördlichen Bereich mit kleinem Hafenbecken und Marina vom ausgedehnten Kleinfahrzeug- und Yachthafen am Südende. Die Außenreeden bleiben offene Küstenliegeplätze; die in der NGA genannten 12–18 m sind historische Tiefenangaben und keine aktuelle Ankerzulassung. Vor dem mittleren Stadtabschnitt verzeichnet sie eine weit seewärts reichende Anker- und Fischereiverbotsfläche.

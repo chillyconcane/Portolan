@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Handelshafen und separate Kleinfahrzeuganlage.
 
 ## Kurzbeschreibung
 
-Handelshafen und separate Kleinfahrzeuganlage nach der Originalquelle und den genannten Ergänzungsquellen.
+Handelshafen und separate Kleinfahrzeuganlage.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Aschdod liegt unmittelbar nördlich der Lakhish-Mündung. Der von Wellenbrechern geschützte Handelshafen und die vorgelagerten Öl-Liegeplätze bilden unterschiedliche Verkehrsbereiche. Südlich liegt eine eigene Kleinfahrzeugmarina. Die NGA beschreibt die Handelshafenansteuerung aus Nordwesten unter Freihaltung der Offshoreliegeplätze. Zahlreiche Leitungen und Ankerverbotsflächen begrenzen die nutzbaren Gewässer. [@src-nga-pub132-2020-stand2024, Abschn. 3.4, S. 49–50]
+Aschdod liegt unmittelbar nördlich der Lakhish-Mündung. Der von Wellenbrechern geschützte Handelshafen und die vorgelagerten Öl-Liegeplätze bilden unterschiedliche Verkehrsbereiche. Südlich liegt eine eigene Kleinfahrzeugmarina. Die NGA beschreibt die Handelshafenansteuerung aus Nordwesten unter Freihaltung der Offshoreliegeplätze. Zahlreiche Leitungen und Ankerverbotsflächen begrenzen die nutzbaren Gewässer.
