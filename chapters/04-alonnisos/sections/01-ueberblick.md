@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Alonnisos und die westliche Anfahrt.
 
 ## Kurzbeschreibung
 
-Alonnisos und die westliche Anfahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Alonnisos und die westliche Anfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Alonnisos-Straße (Dhiavlos Alonnisou, auch Iliodhromias) ist 2 sm breit und führt zwischen dem Ostende von Skopelos und dem Südwestende von Alonnisos hindurch. Agios Georgios (Nisis Ayios Yeoryios), an der Südost- und Westseite von Felsuntiefen gesäumt, und das befeuerte Inselchen Mikro (Nisis Mikro) teilen sie. [@src-nga-pub132-2020-stand2024, Abschn. 16.14, S. 250]
+Die Alonnisos-Straße (Dhiavlos Alonnisou, auch Iliodhromias) ist 2 sm breit und führt zwischen dem Ostende von Skopelos und dem Südwestende von Alonnisos hindurch. Agios Georgios (Nisis Ayios Yeoryios), an der Südost- und Westseite von Felsuntiefen gesäumt, und das befeuerte Inselchen Mikro (Nisis Mikro) teilen sie.
 
-Das Hauptfahrwasser liegt zwischen der Ostseite von Mikro und dem Westende von Alonnisos; es ist 0,7 sm breit, tief und frei. Das Fahrwasser zwischen Agios Georgios und Mikro ist ebenfalls tief und frei, aber nur 0,2 sm breit und wird nach der NGA fast nie benutzt. Zwischen Akra Kiourto und der Westseite von Agios Georgios ist es tief, aber eng. Die Ströme in der Straße hängen stark vom Wind ab und erreichen zeitweise beträchtliche Stärke. [@src-nga-pub132-2020-stand2024, Abschn. 16.14, S. 250]
+Das Hauptfahrwasser liegt zwischen der Ostseite von Mikro und dem Westende von Alonnisos; es ist 0,7 sm breit, tief und frei. Das Fahrwasser zwischen Agios Georgios und Mikro ist ebenfalls tief und frei, aber nur 0,2 sm breit und wird nach der NGA fast nie benutzt. Zwischen Akra Kiourto und der Westseite von Agios Georgios ist es tief, aber eng. Die Ströme in der Straße hängen stark vom Wind ab und erreichen zeitweise beträchtliche Stärke.
 
-Alonnisos ist überwiegend kahl und hügelig und an mehreren Stellen von kleinen Inselchen und Felsen gesäumt. Der 476 m hohe Gipfel steht im Nordteil. Akra Telion, das Südwestende, trägt ein Feuer. Akra Notos, das Südende, liegt 1 sm südöstlich davon. Akra Kokkinokastro, 3,2 sm nordöstlich von Akra Notos, ist das auffällige Ende eines tiefroten Vorgebirges. [@src-nga-pub132-2020-stand2024, Abschn. 16.14, S. 250]
+Alonnisos ist überwiegend kahl und hügelig und an mehreren Stellen von kleinen Inselchen und Felsen gesäumt. Der 476 m hohe Gipfel steht im Nordteil. Akra Telion, das Südwestende, trägt ein Feuer. Akra Notos, das Südende, liegt 1 sm südöstlich davon. Akra Kokkinokastro, 3,2 sm nordöstlich von Akra Notos, ist das auffällige Ende eines tiefroten Vorgebirges.
 
-Die Feuerliste in der Ausgabe 2025 führt auf Akra Telion Fl.(3)W. 12s in 21 m Höhe, Tragweite 12 sm, auf Mikro Fl.W. 4s in 21 m, Tragweite 6 sm. [@src-nga-pub113-2025, Nr. 16472–16476, S. 255]
+Die Feuerliste in der Ausgabe 2025 führt auf Akra Telion Fl.(3)W. 12s in 21 m Höhe, Tragweite 12 sm, auf Mikro Fl.W. 4s in 21 m, Tragweite 6 sm.

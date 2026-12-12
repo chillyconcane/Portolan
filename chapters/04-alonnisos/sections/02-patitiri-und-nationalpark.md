@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Patitiri und Nationalpark.
 
 ## Kurzbeschreibung
 
-Patitiri und Nationalpark nach der Originalquelle und den genannten Ergänzungsquellen.
+Patitiri und Nationalpark.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Den Hafen von Patitiri beschreiben die Sailing Directions nicht; sie vermerken nur, dass die Inselgruppe in einem Meeresschutzgebiet liegt. [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]
+Den Hafen von Patitiri beschreiben die Sailing Directions nicht; sie vermerken nur, dass die Inselgruppe in einem Meeresschutzgebiet liegt.
 
-Die Feuerliste in der Ausgabe 2025 führt in der Bucht von Patitiri Fl.G. 1.5s am Wellenbrecherkopf und Fl.R. 1.5s an der Westseite der Bucht, beide in 7–11 m Höhe mit 3 sm Tragweite. [@src-nga-pub113-2025, Nr. 16470–16471, S. 255]
+Die Feuerliste in der Ausgabe 2025 führt in der Bucht von Patitiri Fl.G. 1.5s am Wellenbrecherkopf und Fl.R. 1.5s an der Westseite der Bucht, beide in 7–11 m Höhe mit 3 sm Tragweite.
 
-Die heutige Parkverwaltung der Umweltagentur NECCA nennt Patitiri als Hauptort und Hafen von Alonnisos. Ihr Zuständigkeitsbereich umfasst neben Alonnisos unter anderem Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura. Für die streng geschützte Zone A gilt ein Eintrittsverfahren. Tiefen und Kaimaße für Patitiri nennt die Verwaltung nicht. [@src-necca-sporades-20261204] Die Eintrittskarte ist seit Oktober 2021 vorgeschrieben [@src-web-necca-alonissos]. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren sowie für Boote bis 6 m gilt die Hälfte (Stand Dezember 2026) [@src-web-necca-alonissos-tickets].
+Die heutige Parkverwaltung der Umweltagentur NECCA nennt Patitiri als Hauptort und Hafen von Alonnisos. Ihr Zuständigkeitsbereich umfasst neben Alonnisos unter anderem Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura. Für die streng geschützte Zone A gilt ein Eintrittsverfahren. Tiefen und Kaimaße für Patitiri nennt die Verwaltung nicht. Die Eintrittskarte ist seit Oktober 2021 vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren sowie für Boote bis 6 m gilt die Hälfte (Stand Dezember 2026).
