@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rote Kaps bis Théoule.
 
 ## Kurzbeschreibung
 
-Rote Kaps bis Théoule nach der Originalquelle und den genannten Ergänzungsquellen.
+Rote Kaps bis Théoule.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Bei Pointe des Vieilles liegen Inselchen, flache Felsen und ein Wrack. Cap Roux besitzt einen roten Sattel mit Felszahn; der höhere Mont du Cap Roux steht landeinwärts. Die Küste bleibt felsengesäumt. Esquillon wird durch Kliffs, Waldhänge und Viadukt erkennbar. Vor Pointe de l’Aiguille liegt ein Fels mit 1,8 m. Die kleinen Häfen Figueirette und Galère sind von dieser Außenküste getrennte Einfahrten; die NGA weist bei Cap Roux außerdem eine Fischereiverbotsfläche aus. [@src-nga-pub131-2025, Abschn. 9.55–9.56, S. 189]
+Bei Pointe des Vieilles liegen Inselchen, flache Felsen und ein Wrack. Cap Roux besitzt einen roten Sattel mit Felszahn; der höhere Mont du Cap Roux steht landeinwärts. Die Küste bleibt felsengesäumt. Esquillon wird durch Kliffs, Waldhänge und Viadukt erkennbar. Vor Pointe de l’Aiguille liegt ein Fels mit 1,8 m. Die kleinen Häfen Figueirette und Galère sind von dieser Außenküste getrennte Einfahrten; die NGA weist bei Cap Roux außerdem eine Fischereiverbotsfläche aus.

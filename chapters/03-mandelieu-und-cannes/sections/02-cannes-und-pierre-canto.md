@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cannes und Pierre Canto.
 
 ## Kurzbeschreibung
 
-Cannes und Pierre Canto nach der Originalquelle und den genannten Ergänzungsquellen.
+Cannes und Pierre Canto.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cannes umfasst den Vieux Port im Westen und Pierre Canto im Osten. Vor der südöstlichen Zufahrtsseite liegen Felsen und Untiefen; die NGA verlangt beim Einlaufen in den Vieux Port das Passieren südwestlich der dortigen Begrenzung. Für Pierre Canto nennt sie 3 bis 8 m. Die Reede südwestlich Cannes ist beschränkt; Kabel, Leitungen und mehrere Felsstellen begrenzen die Annäherung. Häufig dichter Yachtverkehr und örtliche Vorfahrts- und Geschwindigkeitsregeln sind Teil des Hafenbetriebs, keine bloßen Komfortfragen. [@src-nga-pub131-2025, Abschn. 9.58, S. 189–192]
+Cannes umfasst den Vieux Port im Westen und Pierre Canto im Osten. Vor der südöstlichen Zufahrtsseite liegen Felsen und Untiefen; die NGA verlangt beim Einlaufen in den Vieux Port das Passieren südwestlich der dortigen Begrenzung. Für Pierre Canto nennt sie 3 bis 8 m. Die Reede südwestlich Cannes ist beschränkt; Kabel, Leitungen und mehrere Felsstellen begrenzen die Annäherung. Häufig dichter Yachtverkehr und örtliche Vorfahrts- und Geschwindigkeitsregeln sind Teil des Hafenbetriebs, keine bloßen Komfortfragen.
