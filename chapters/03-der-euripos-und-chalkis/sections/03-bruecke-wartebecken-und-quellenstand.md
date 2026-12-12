@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Brücke, Wartebecken und Quellenstand.
 
 ## Kurzbeschreibung
 
-Brücke, Wartebecken und Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Brücke, Wartebecken und Quellenstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die NGA beschreibt eine Brückenöffnung überwiegend nachts auf Anforderung und nennt UKW 12; die damaligen Wartungstage und Uhrzeiten werden nicht als aktueller Fahrplan ausgegeben. Schlechtwetter kann die Öffnung auch bei günstigem Strom verhindern. Im westlichen Teil von Notios Limin nennt die Quelle 7–9 m Schlick außerhalb des Fahrwassers als Wartefläche. Im Euripos selbst verhindern Kabel und Leitungen das Ankern. Gemeldete geringere Tiefen als kartiert tragen den Stand 2016. [@src-nga-pub132-2020-stand2024, Abschn. 15.16–15.18, S. 239–240]
+Die NGA beschreibt eine Brückenöffnung überwiegend nachts auf Anforderung und nennt UKW 12; die damaligen Wartungstage und Uhrzeiten werden nicht als aktueller Fahrplan ausgegeben. Schlechtwetter kann die Öffnung auch bei günstigem Strom verhindern. Im westlichen Teil von Notios Limin nennt die Quelle 7–9 m Schlick außerhalb des Fahrwassers als Wartefläche. Im Euripos selbst verhindern Kabel und Leitungen das Ankern. Gemeldete geringere Tiefen als kartiert tragen den Stand 2016.
