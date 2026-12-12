@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Gezeit und windbedingten Wasserstand im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Weststrom an der Südküste, Strom um Zypern und bei Kap Andreas, geringe Gezeit, windbedingter Wasserstand, Schwell aus Süd.
+Geringe Gezeit, Springtidenhub, windbedingte Hebung und Senkung, Strom im Hafen von Mersin.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.12, 5.4, 5.13, 5.22.
 
 ## Manuskript
 
-Die Gezeit spielt kaum eine Rolle. Bei Famagusta beträgt der Springtidenhub nur etwa 0,4 m, bei Mersin etwa 0,3 m. Deutlicher wirkt der Wind: In den Golfen von İskenderun, Mersin und Antalya hebt Wind aus S und W den Wasserstand um bis zu 0,6 m, Wind aus N und O senkt ihn ähnlich stark. Bei SW- und O-Wind entsteht im Hafen von Mersin oft spürbarer Strom. (Stand 2011.)
+Die Gezeit spielt kaum eine Rolle. Bei Famagusta beträgt der Springtidenhub nur etwa 0,4 m, bei Mersin etwa 0,3 m. Deutlicher wirkt der Wind: In den Golfen von İskenderun, Mersin und Antalya hebt Wind aus Süd und West den Wasserstand um bis zu 0,6 m, Wind aus Nord und Ost senkt ihn ähnlich stark. Bei Südwest- und Ostwind entsteht im Hafen von Mersin oft spürbarer Strom.

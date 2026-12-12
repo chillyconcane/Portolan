@@ -22,4 +22,4 @@ Die Wind- und Wetterlage so beschreiben, dass der Skipper Tagesetappen danach pl
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Drei Abschnitte neu gefasst und gegen Pub. 132 (16. Aufl. 2020) abgeglichen. Offene Punkte stehen im Initialisierungsbericht.

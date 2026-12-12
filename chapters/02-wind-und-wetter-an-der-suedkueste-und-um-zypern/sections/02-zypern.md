@@ -13,18 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Klima und Windverhältnisse rund um Zypern beschreiben.
 
 ## Kurzbeschreibung
 
-Jahreszeitlicher Wind an der Südküste, Golf von İskenderun, Mersin, Antalya, Klima und Wind um Zypern, Nebel und Dunst.
+Mittelmeerklima, Windverteilung an den Küsten, Stürme, Bucht von Famagusta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1 und 4.12.
 
 ## Manuskript
 
-Zypern hat Mittelmeerklima: kühle, regnerische Winter von November bis Februar und heiße, trockene Sommer von Juni bis August. Rund um die Insel ist Westwind im Sommer vorherrschend und auch im Winter häufig. An der Südküste sind im Dezember und Januar Ost- und Westwind etwa gleich oft, Südwind macht übers Jahr fast ein Drittel aus. An der Nordküste kommt mehr als die Hälfte aller Winde aus O oder W. An der Ostküste stammt im Sommer ein Viertel der Winde aus O. Vier von fünf Beobachtungen liegen bei 10 kn oder darunter. Stürme fallen meist in den Winter und treffen die Ostküste am häufigsten. (Stand 2011.)
+Zypern hat Mittelmeerklima: kühle, regnerische Winter von November bis Februar und heiße, trockene Sommer von Juni bis August. Rund um die Insel ist Westwind im Sommer vorherrschend und auch im Winter häufig. An der Südküste sind im Dezember und Januar Ost- und Westwind etwa gleich oft, Südwind macht übers Jahr fast ein Drittel aus. An der Nordküste kommt mehr als die Hälfte aller Winde aus Ost oder West. An der Ostküste stammt im Sommer ein Viertel der Winde aus Ost. Vier von fünf Beobachtungen liegen bei 10 kn oder darunter. Stürme fallen meist in den Winter und treffen die Ostküste am häufigsten.
 
-In der Bucht von Famagusta (Gazimağusa) bringt starker NO-Wind Schiffe auf Reede quer zur See; im Winter baut Nordwind dort eine kurze, harte See auf. Stürme aus ONO kommen besonders im Oktober, Dezember, Januar und März vor. (Stand 2011.)
+### Bucht von Famagusta
+
+In der Bucht von Famagusta (Gazimağusa) bringt starker Nordostwind Schiffe auf Reede quer zur See; im Winter baut Nordwind dort eine kurze, harte See auf. Stürme aus Ostnordost kommen besonders im Oktober, Dezember, Januar und März vor.

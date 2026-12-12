@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Den Umgang mit türkischen, griechischen und deutschen Ortsnamen erklären.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Zypern, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Amtliche Schreibweise in der Türkei, Namensformen auf Zypern, deutsche und abweichende Namen, keine Aussage über Hoheitsrechte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Reine Formvorgabe; keine Quellen nötig.
 
 ## Manuskript
 

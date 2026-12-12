@@ -13,24 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Militärische Sperr- und Übungsgebiete im Revier nennen.
 
 ## Kurzbeschreibung
 
-Übungs- und Schießgebiete um Zypern und im Golf von Antalya, Karaağaç, Kontrollzonen, Schutzgebiete und Schildkrötenstrände.
+U-Boot-Übungen um Zypern und im Golf von Antalya, Episkopi, britische Hoheitsgebiete, Karaağaç, Seekarte und Warnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 4.10, 5.22, 5.31. Offen (Nachlauf): heutige Sperr- und Übungsgebiete, auch vor Nordzypern.
 
 ## Manuskript
 
-- **Rund um Zypern:** U-Boote üben nach der Vorlage häufig in den Gewässern um die Insel.
+- **Rund um Zypern:** U-Boote üben häufig in den Gewässern um die Insel.
 - **Bucht von Episkopi:** Häufig Schießgebiet; in der Bucht können Zielscheiben verankert sein.
 - **Britische Hoheitsgebiete:** Akrotiri, Episkopi und Dhekelia, Grenzen in der Seekarte.
 - **Golf von Antalya:** Auch hier üben U-Boote häufig. Ein Militärkai im Hafen von Antalya ist von einem Sperrgebiet umgeben; Einfahrt nur mit vorheriger Erlaubnis.
-- **Karaağaç Limanı bei Marmaris:** Die Bucht liegt in einem Sperrgebiet, das nur für besonderen Verkehr mit Genehmigung offen ist. In der Zufahrt, bis etwa 2,5 sm südlich von Küçük Burun, sind Ankern, Schleppnetzfischerei, Tauchen und Anlanden verboten.
+- **Karaağaç Limanı bei Marmaris:** Die Bucht liegt in einem Sperrgebiet, das nur für besonderen Verkehr mit Genehmigung offen ist. In der Zufahrt, bis etwa 2,5 sm südlich von Küçük Burnu, sind Ankern, Schleppnetzfischerei, Tauchen und Anlanden verboten.
 
-(Alle Angaben Stand 2011.) Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten werden über Nachrichten für Seefahrer und Navtex bekanntgegeben.
-
-Nicht ermittelt (Stand 3.12.2026): die heutigen Sperr- und Übungsgebiete an der türkischen Südküste und um Zypern, auch vor Nordzypern. Navigationswarnungen verbreiten die Navtex-Sender Antalya und Zypern.
+Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten werden über Nachrichten für Seefahrer und Navtex bekanntgegeben. Navigationswarnungen verbreiten die Navtex-Sender Antalya und Zypern.

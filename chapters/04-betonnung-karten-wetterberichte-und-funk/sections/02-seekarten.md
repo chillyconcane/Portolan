@@ -13,18 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Seekarten für die türkische Küste und Zypern benennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Landfallfeuer, Fischfarmen, Seekarten, Funk und Wetterberichte.
+Amtliche Karten, NGA-Karten, türkische Yacht-Kartensätze, offene Punkte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.0; Kartensätze nach noonsite (2006). Offen (Nachlauf): amtliche Seekarten der Republik Zypern und Bezugsquellen.
 
 ## Manuskript
 
-Die Vorlage nutzt die Seekarten der NGA. Für die türkische Küste gibt der Hydrographische Dienst der Türkei amtliche Seekarten heraus, für die Republik Zypern die dortige Behörde.
+Für die türkische Küste gibt der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD) amtliche Seekarten heraus, für die Republik Zypern die dortige Behörde. Die NGA-Unterlagen nutzen eigene Karten.
 
-Der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD) gibt neben den amtlichen Seekarten Kartensätze für Yachten heraus. 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Weitere Sätze bis Ayvalık waren angekündigt. Nicht ermittelt (Stand 3.12.2026): amtliche Seekarten der Republik Zypern und deren Bezugsquellen.
+Der SHOD gibt neben den amtlichen Seekarten Kartensätze für Yachten heraus. 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Weitere Sätze bis Ayvalık waren angekündigt.

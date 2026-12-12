@@ -13,26 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Grundlagen des Bandes, den Berichtigungsstand und die Grenzen der Angaben benennen.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Zypern, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+NGA-Unterlagen, Leuchtfeuerverzeichnis, ergänzende Quellen, Umgang mit älteren und neueren Angaben, Redaktionsstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Abgleich der Grundlagenangaben gegen Pub. 132 (16. Aufl. 2020, berichtigt bis 2024); List of Lights in der vorliegenden Ausgabe nur als ältere Grundlage. Offene Punkte im Bericht editorial/initialisierung-lykien-und-zypern-grundlagen.yml.
 
 ## Manuskript
 
-Die türkische Südküste und Zypern lassen sich mit der jüngeren Fassung von Pub. 132 abgleichen.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Eastern Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 132, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Für Seezeichen dient die List of Lights, Pub. 113, in der vorliegenden Ausgabe. Beide Werke sind für die Berufsschifffahrt gedacht; Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und sind aus amtlichen Stellen, Betreiberseiten und Revierportalen ergänzt.
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+Die NGA-Unterlagen beschreiben den Zustand ihrer Ausgabe. Wo eine Angabe nur dort belegt ist und keine neuere Bestätigung vorliegt, ist sie mit diesem Stand zu lesen. Veränderliche Angaben – Gebühren, Verfahren, Öffnungszeiten, Schutzgebietsgrenzen – sind an der jeweils zuständigen Stelle zu prüfen. Neuere Angaben aus der Nachrecherche tragen ihre eigene Quelle und ihren Stand.
 
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben. Abweichende Prüfstände einzelner Angaben sind am Inhalt kenntlich gemacht.
 
-**Bisherige Textgrundlage:**
-Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 132 der National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, mit Sektor 4 (Zypern) und Sektor 5 (türkische Südküste von der Kassab-Bucht bis Alobi Burnu). Ergänzend dient die *List of Lights* Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt gemacht. Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und werden aus weiteren Quellen ergänzt.
-
-Gerade an dieser Küste sind seit 2011 viele Marinas neu entstanden oder gewachsen. Angaben, die nur aus der Vorlage stammen und noch keine neuere Bestätigung haben, tragen den Vermerk „Stand 2011“. Neuere Angaben aus der Nachrecherche tragen Quelle und Stand; was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
