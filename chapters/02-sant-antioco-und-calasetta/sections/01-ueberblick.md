@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sant’Antioco und Calasetta.
 
 ## Kurzbeschreibung
 
-Sant’Antioco und Calasetta nach der Originalquelle und den genannten Ergänzungsquellen.
+Sant’Antioco und Calasetta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Porto Ponte Romano ist der Tiefwasserhafen Sant’Antiocos am westlichen Golfscheitel. Das betonnte Einlaufwasser besitzt laut NGA 80 m Breite und 7,5 m Tiefe; Handelsliegestellen haben 7–8 m. Nordwestwind kann den Wasserstand senken, Südostwind ihn erhöhen. Calasetta liegt im Nordteil der Insel im Übergang zum San-Pietro-Kanal. Die westliche Inselküste ist felsig und von einer Küstenbank gesäumt; bei Mangiabarche nennt die Quelle einen gesperrten Nahbereich. Die historische Tiefwasserzufahrt Sant’Antiocos ist nicht auf den nördlichen Kanal oder einzelne Freizeitanlagen übertragbar. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.33–12.35, S. 283–284]
+Porto Ponte Romano ist der Tiefwasserhafen Sant’Antiocos am westlichen Golfscheitel. Das betonnte Einlaufwasser besitzt laut NGA 80 m Breite und 7,5 m Tiefe; Handelsliegestellen haben 7–8 m. Nordwestwind kann den Wasserstand senken, Südostwind ihn erhöhen. Calasetta liegt im Nordteil der Insel im Übergang zum San-Pietro-Kanal. Die westliche Inselküste ist felsig und von einer Küstenbank gesäumt; bei Mangiabarche nennt die Quelle einen gesperrten Nahbereich. Die historische Tiefwasserzufahrt Sant’Antiocos ist nicht auf den nördlichen Kanal oder einzelne Freizeitanlagen übertragbar. Stand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

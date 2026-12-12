@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Palmas.
 
 ## Kurzbeschreibung
 
-Golf von Palmas nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Palmas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf reicht zwischen Capo Teulada und Capo Sperone. Seine hohen Seiten und der niedrige, von Lagunen begleitete Scheitel umschließen eine nach Süden offene Reede. Südliche See schwächt sich bis zu den inneren Plätzen ab. Der beste Haltegrund liegt nach der NGA an der Ostseite; nördlich wird Sand und Seegras mit gutem Halt beschrieben. Genannt werden 9 m nahe dem Hafenzugang oder 14–18 m weiter südlich. Secca di Cala Piombo mit 1 m und Secca della Vacca mit 5 m sind die wesentlichen abgesetzten Gefahren. Militärische und industrielle Flächen bleiben gesondert zu prüfen. [@src-nga-pub131-2025, Abschn. 12.32–12.34, S. 283–284]
+Der Golf reicht zwischen Capo Teulada und Capo Sperone. Seine hohen Seiten und der niedrige, von Lagunen begleitete Scheitel umschließen eine nach Süden offene Reede. Südliche See schwächt sich bis zu den inneren Plätzen ab. Der beste Haltegrund liegt nach der NGA an der Ostseite; nördlich wird Sand und Seegras mit gutem Halt beschrieben. Genannt werden 9 m nahe dem Hafenzugang oder 14–18 m weiter südlich. Secca di Cala Piombo mit 1 m und Secca della Vacca mit 5 m sind die wesentlichen abgesetzten Gefahren. Militärische und industrielle Flächen bleiben gesondert zu prüfen.

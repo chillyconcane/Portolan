@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Carloforte und San Pietro.
 
 ## Kurzbeschreibung
 
-Carloforte und San Pietro nach der Originalquelle und den genannten Ergänzungsquellen.
+Carloforte und San Pietro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Carloforte liegt an der Ostseite San Pietros hinter zwei Wellenbrechern. Die NGA nennt am Hauptkai 5,4 m und einen aufgenommenen Tiefgang bis 4,6 m. Besonders Nord- und Südostwind erzeugen Brandung, Nordost- und Südostwind außerdem schwere See im Hafen. Zwei enge bezeichnete Kanäle führen zwischen den Untiefen zur Einfahrt. Der San-Pietro-Kanal ist in weiten Teilen durch Bänke beschränkt; eine zentrale Passage besitzt nur 5 m. Sein Südteil ist tiefer und weniger behindert als der Nordteil. San Pietros südliche Küste ist riffgesäumt, die Nord- und Mittelteile sind gebirgiger. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.36–12.38, S. 285]
+Carloforte liegt an der Ostseite San Pietros hinter zwei Wellenbrechern. Die NGA nennt am Hauptkai 5,4 m und einen aufgenommenen Tiefgang bis 4,6 m. Besonders Nord- und Südostwind erzeugen Brandung, Nordost- und Südostwind außerdem schwere See im Hafen. Zwei enge bezeichnete Kanäle führen zwischen den Untiefen zur Einfahrt. Der San-Pietro-Kanal ist in weiten Teilen durch Bänke beschränkt; eine zentrale Passage besitzt nur 5 m. Sein Südteil ist tiefer und weniger behindert als der Nordteil. San Pietros südliche Küste ist riffgesäumt, die Nord- und Mittelteile sind gebirgiger. Quellenstand Juli 2025.
