@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chios-Stadt.
 
 ## Kurzbeschreibung
 
-Chios-Stadt nach der Originalquelle und den genannten Ergänzungsquellen.
+Chios-Stadt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,30 +26,30 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Chios ist eine felsige, gebirgige Insel, die die Chios-Straße vom türkischen Festland trennt. Ihr Gipfel, der Pelinaion (Profitis Ilias), erreicht nahe dem Nordende 1.297 m, fällt in Steilwänden ab und endet in einer Kegelspitze. Nach Süden werden die Berge allmählich niedriger und laufen in einem 293 m hohen Hügel am Südende aus. Das Gestein ist überwiegend roter Marmor mit weißen Adern. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282]
+Chios ist eine felsige, gebirgige Insel, die die Chios-Straße vom türkischen Festland trennt. Ihr Gipfel, der Pelinaion (Profitis Ilias), erreicht nahe dem Nordende 1.297 m, fällt in Steilwänden ab und endet in einer Kegelspitze. Nach Süden werden die Berge allmählich niedriger und laufen in einem 293 m hohen Hügel am Südende aus. Das Gestein ist überwiegend roter Marmor mit weißen Adern.
 
-Im Winter wechseln die Winde um Chios häufig, am meisten wehen sie aus N und SW. Von April bis Oktober herrscht Nordwind vor. Im Herbst und Winter frischt der Nordost bisweilen kräftig auf und baut erheblichen Schwell auf. Auf der Ostseite der Straße, an der türkischen Küste, liegen zahlreiche Fischfarmen; ihre Lage entnimmt man am besten der Seekarte. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282]
+Im Winter wechseln die Winde um Chios häufig, am meisten wehen sie aus N und SW. Von April bis Oktober herrscht Nordwind vor. Im Herbst und Winter frischt der Nordost bisweilen kräftig auf und baut erheblichen Schwell auf. Auf der Ostseite der Straße, an der türkischen Küste, liegen zahlreiche Fischfarmen; ihre Lage entnimmt man am besten der Seekarte.
 
-In der Chios-Straße setzt der Strom bei Südwind kräftig nach Norden, besonders wenn vorher Nord- oder Nordostwind geweht hat. [@src-nga-pub132-2020-stand2024, Abschn. 19.16, S. 283]
+In der Chios-Straße setzt der Strom bei Südwind kräftig nach Norden, besonders wenn vorher Nord- oder Nordostwind geweht hat.
 
-Akra Vamvakas an der Nordostküste liegt 5,3 sm ostsüdöstlich von Nisis Gertis. 0,5 sm östlich davon liegt das kleine felsige Inselchen Glastri, dem ein Riff vorgelagert ist. Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Akra Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit bis 4 m. Ankern ist auf 13 m möglich, doch die NGA rät, die Bucht außer im Notfall zu meiden: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, laut Feuerliste in der Ausgabe 2025 Fl.W. 3s, 31 m Feuerhöhe, 5 sm. Den Pier von Kardamyla führt sie mit Fl.G. 2s. [@src-nga-pub132-2020-stand2024, Abschn. 19.12, S. 282; @src-nga-pub113-2025, Nr. 19948–19950, S. 312]
+Akra Vamvakas an der Nordostküste liegt 5,3 sm ostsüdöstlich von Nisis Gertis. 0,5 sm östlich davon liegt das kleine felsige Inselchen Glastri, dem ein Riff vorgelagert ist. Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Akra Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit bis 4 m. Ankern ist auf 13 m möglich, doch die NGA rät, die Bucht außer im Notfall zu meiden: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, laut Feuerliste in der Ausgabe 2025 Fl.W. 3s, 31 m Feuerhöhe, 5 sm. Den Pier von Kardamyla führt sie mit Fl.G. 2s.
 
-Nisis Strovillo, ein auffälliges kegelförmiges Inselchen, liegt dicht vor Akra Ayia Paraskevi, der Nordostspitze der Insel. Sein Feuer zeigt laut Feuerliste (Ausgabe 2025) Fl.W. 5s, 73 m Feuerhöhe, 10 sm. 5 sm weiter südlich liegt das niedrige Inselchen Agios Stefanos vor zwei Einbuchtungen der Ostküste, in denen kleine Fahrzeuge mit Ortskenntnis Schutz finden. Dazwischen führt die Feuerliste (Ausgabe 2025) an einer Spitze der Bucht Kolokithia bei Langada ein Feuer Fl.G. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 19.12, S. 282; @src-nga-pub113-2025, Nr. 19944–19946, S. 312]
+Nisis Strovillo, ein auffälliges kegelförmiges Inselchen, liegt dicht vor Akra Ayia Paraskevi, der Nordostspitze der Insel. Sein Feuer zeigt laut Feuerliste (Ausgabe 2025) Fl.W. 5s, 73 m Feuerhöhe, 10 sm. 5 sm weiter südlich liegt das niedrige Inselchen Agios Stefanos vor zwei Einbuchtungen der Ostküste, in denen kleine Fahrzeuge mit Ortskenntnis Schutz finden. Dazwischen führt die Feuerliste (Ausgabe 2025) an einer Spitze der Bucht Kolokithia bei Langada ein Feuer Fl.G. 3s.
 
-Der Hafen Chios liegt in der Mitte der Ostküste vor der Stadt und ist durch Wellenbrecher geschützt. Zwei Stege bieten zusammen 1.400 m Kai mit bis 7,5 m. Kleine Frachter und Fähren bis 6,1 m Tiefgang laufen ihn an. [@src-nga-pub132-2020-stand2024, Abschn. 19.13, S. 282]
+Der Hafen Chios liegt in der Mitte der Ostküste vor der Stadt und ist durch Wellenbrecher geschützt. Zwei Stege bieten zusammen 1.400 m Kai mit bis 7,5 m. Kleine Frachter und Fähren bis 6,1 m Tiefgang laufen ihn an.
 
-Kirchen und hohe Gebäude der Stadt fallen von See her auf. Nördlich des Hafens steht die Zitadelle, der ummauerte alte Stadtteil. Dicht westlich der Wurzel des Nordwellenbrechers steht ein auffälliger grauer Turm, an der Südwestseite des Hafens der Turm der Kathedrale. In der Umgebung der Stadt liegen mehrere Steinbrüche für roten Feuerstein. Die Köpfe der Wellenbrecher tragen laut Feuerliste (Ausgabe 2025) Fl.G. 3s (Nord) und Fl.R. 3s (Süd), je 10 m Feuerhöhe und 12 sm; die zwei festen gelben Lichter übereinander an einem Ausleger des Nordwellenbrechers sind in der Ausgabe 2025 nicht mehr geführt. [@src-nga-pub132-2020-stand2024, Abschn. 19.13, S. 282; @src-nga-pub113-2025, Nr. 19938–19938.1, S. 312]
+Kirchen und hohe Gebäude der Stadt fallen von See her auf. Nördlich des Hafens steht die Zitadelle, der ummauerte alte Stadtteil. Dicht westlich der Wurzel des Nordwellenbrechers steht ein auffälliger grauer Turm, an der Südwestseite des Hafens der Turm der Kathedrale. In der Umgebung der Stadt liegen mehrere Steinbrüche für roten Feuerstein. Die Köpfe der Wellenbrecher tragen laut Feuerliste (Ausgabe 2025) Fl.G. 3s (Nord) und Fl.R. 3s (Süd), je 10 m Feuerhöhe und 12 sm; die zwei festen gelben Lichter übereinander an einem Ausleger des Nordwellenbrechers sind in der Ausgabe 2025 nicht mehr geführt.
 
-Für alle ausländischen Fahrzeuge besteht laut NGA Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar. Ob die Pflicht auch Sportboote trifft, sagt die Quelle nicht, und amtlich ist der Kanal nicht bestätigt. [@src-nga-pub132-2020-stand2024, Abschn. 19.13, S. 282]
+Für alle ausländischen Fahrzeuge besteht laut NGA Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar. Ob die Pflicht auch Sportboote trifft, sagt die Quelle nicht, und amtlich ist der Kanal nicht bestätigt.
 
-Ankern kann man vor dem Hafen bis 0,5 sm südlich und bis 2 sm nördlich der Einfahrt, doch die Tiefen fallen vom Ufer steil ab. Großen Fahrzeugen empfiehlt die NGA einen Platz auf 22–33 m Schlick, etwa 0,7 sm nordöstlich der Zitadelle. Näher am Hafen besteht der Grund aus weichem Schlick und hält schlecht. [@src-nga-pub132-2020-stand2024, Abschn. 19.13, S. 282]
+Ankern kann man vor dem Hafen bis 0,5 sm südlich und bis 2 sm nördlich der Einfahrt, doch die Tiefen fallen vom Ufer steil ab. Großen Fahrzeugen empfiehlt die NGA einen Platz auf 22–33 m Schlick, etwa 0,7 sm nordöstlich der Zitadelle. Näher am Hafen besteht der Grund aus weichem Schlick und hält schlecht.
 
-Gut 1 sm nördlich des Hafens führt die Feuerliste (Ausgabe 2025) die Marina Chios mit einem Feuer Fl.G. 3s am Kopf der Ostmole. Die NGA beschreibt die Marina nicht; Liegeplätze und Betrieb sind amtlich nicht belegt. [@src-nga-pub113-2025, Nr. 19942, S. 312]
+Gut 1 sm nördlich des Hafens führt die Feuerliste (Ausgabe 2025) die Marina Chios mit einem Feuer Fl.G. 3s am Kopf der Ostmole. Die NGA beschreibt die Marina nicht; Liegeplätze und Betrieb sind amtlich nicht belegt.
 
-Akra Ayia Eleni liegt 2,5 sm südsüdöstlich von Chios. Die Küste dazwischen säumt eine Flachbank, die stellenweise bis 0,5 sm hinausreicht. Die Spitze ist niedrig und zerklüftet und steigt zu einem runden Hügel mit einem alten Turm an. 0,5 sm westlich steht ein auffälliges Kraftwerk, 0,3 sm nordwestlich eine Gruppe Öltanks; davor liegen dicht unter Land mehrere Festmachertonnen für Tanker. Die Mole bei Akra Ayia Eleni trägt laut Feuerliste (Ausgabe 2025) Fl.R. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 19.14, S. 282–283; @src-nga-pub113-2025, Nr. 19934, S. 312]
+Akra Ayia Eleni liegt 2,5 sm südsüdöstlich von Chios. Die Küste dazwischen säumt eine Flachbank, die stellenweise bis 0,5 sm hinausreicht. Die Spitze ist niedrig und zerklüftet und steigt zu einem runden Hügel mit einem alten Turm an. 0,5 sm westlich steht ein auffälliges Kraftwerk, 0,3 sm nordwestlich eine Gruppe Öltanks; davor liegen dicht unter Land mehrere Festmachertonnen für Tanker. Die Mole bei Akra Ayia Eleni trägt laut Feuerliste (Ausgabe 2025) Fl.R. 3s.
 
-Zuständig ist das Zentrale Hafenamt Chios der Hellenischen Küstenwache. An der Nordostküste unterhält die Küstenwache eine eigene Dienststelle in Kardamyla. [@src-web-hcg-limenikes-arxes]
+Zuständig ist das Zentrale Hafenamt Chios der Hellenischen Küstenwache. An der Nordostküste unterhält die Küstenwache eine eigene Dienststelle in Kardamyla.
 
-Der gebirgige Norden von Chios bildet mit Oinousses und dem Küstenmeer das Natura-2000-Gebiet GR4130001, rund 34.400 ha groß; im Meeresteil liegen Seegraswiesen und Riffe. [@src-web-filotis-gr4130001]
+Der gebirgige Norden von Chios bildet mit Oinousses und dem Küstenmeer das Natura-2000-Gebiet GR4130001, rund 34.400 ha groß; im Meeresteil liegen Seegraswiesen und Riffe.
 
-Chios ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Chios ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.

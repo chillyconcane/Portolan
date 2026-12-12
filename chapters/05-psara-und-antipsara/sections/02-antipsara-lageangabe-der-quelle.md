@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Antipsara: Lageangabe der Quelle.
 
 ## Kurzbeschreibung
 
-Antipsara: Lageangabe der Quelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Antipsara: Lageangabe der Quelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Antipsara wird in der NGA als 150 m hohe Insel rund 1,5 sm westlich des Südwestendes von Psara beschrieben. Die dort gedruckten Koordinaten 38°11′N, 26°30′E passen nicht zu dieser relativen Lage und werden ausdrücklich nicht als belastbare Inselposition übernommen. Die Ausgabe 2011 druckt dieselben Zahlen. Ein Feuer auf Antipsara führt die Feuerliste in der Ausgabe 2025 nicht. Für die Nautik und für eine spätere Skizze ist eine unabhängige amtliche Lageprüfung erforderlich; die widersprüchliche Zahl wird nicht stillschweigend korrigiert. [@src-nga-pub132-2020-stand2024, Abschn. 19.15, S. 283; @src-nga-pub132-2011, Abschn. 19.15, S. 224]
+Antipsara wird in der NGA als 150 m hohe Insel rund 1,5 sm westlich des Südwestendes von Psara beschrieben. Die dort gedruckten Koordinaten 38°11′N, 26°30′E passen nicht zu dieser relativen Lage und werden ausdrücklich nicht als belastbare Inselposition übernommen. Die Ausgabe 2011 druckt dieselben Zahlen. Ein Feuer auf Antipsara führt die Feuerliste in der Ausgabe 2025 nicht. Für die Nautik und für eine spätere Skizze ist eine unabhängige amtliche Lageprüfung erforderlich; die widersprüchliche Zahl wird nicht stillschweigend korrigiert.
 
-Antipsara bildet mit den Inselchen Daskalio, Mastrogiorgi, Prasonisi, Kato Nisi, Mesiako und Koutsoulia das Natura-2000-Gebiet GR4130002, rund 470 ha Land mit Macchie und Phrygana. Es ist vor allem für brütende Seevögel und Greifvögel wichtig, darunter Sturmtaucher, Krähenscharben und Eleonorenfalken. Als Gefährdungen nennt der Datenbogen vor allem illegale Jagd, daneben Überfischung, Störungen sowie eingeschleppte Katzen und Ratten. [@src-web-filotis-gr4130002]
+Antipsara bildet mit den Inselchen Daskalio, Mastrogiorgi, Prasonisi, Kato Nisi, Mesiako und Koutsoulia das Natura-2000-Gebiet GR4130002, rund 470 ha Land mit Macchie und Phrygana. Es ist vor allem für brütende Seevögel und Greifvögel wichtig, darunter Sturmtaucher, Krähenscharben und Eleonorenfalken. Als Gefährdungen nennt der Datenbogen vor allem illegale Jagd, daneben Überfischung, Störungen sowie eingeschleppte Katzen und Ratten.

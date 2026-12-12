@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mesta und die südliche Inselküste.
 
 ## Kurzbeschreibung
 
-Mesta und die südliche Inselküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Mesta und die südliche Inselküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Mesta, das Westende des südlichen Inselteils, ist von einem kleinen felsigen Inselchen gesäumt. Längs der Westseite der Insel setzt der Strom meist nach Norden. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282]
+Akra Mesta, das Westende des südlichen Inselteils, ist von einem kleinen felsigen Inselchen gesäumt. Längs der Westseite der Insel setzt der Strom meist nach Norden.
 
-Ormos Mesta öffnet sich 4 sm nordöstlich von Akra Mesta und bietet kleinen Fahrzeugen mit Ortskenntnis Schutz. Die westliche Einfahrtsspitze trägt ein Feuer und einen alten Wachturm; die Feuerliste in der Ausgabe 2025 nennt sie Akra Oura und gibt Fl.W. 3s, 12 m Feuerhöhe, 7 sm an. Von beiden Einfahrtsspitzen ziehen Bänke mit Unterwasserfelsen und weniger als 9 m bis etwa 100 m nach Norden. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282; @src-nga-pub113-2025, Nr. 19916, S. 311]
+Ormos Mesta öffnet sich 4 sm nordöstlich von Akra Mesta und bietet kleinen Fahrzeugen mit Ortskenntnis Schutz. Die westliche Einfahrtsspitze trägt ein Feuer und einen alten Wachturm; die Feuerliste in der Ausgabe 2025 nennt sie Akra Oura und gibt Fl.W. 3s, 12 m Feuerhöhe, 7 sm an. Von beiden Einfahrtsspitzen ziehen Bänke mit Unterwasserfelsen und weniger als 9 m bis etwa 100 m nach Norden.
 
-Der äußere Teil der Bucht ist tief. Ein Fahrwasser mit 10 m führt zum Buchtkopf, wo zwei Kais am Ufer liegen: der Nordkai, 120 m lang, mit 6,8–7,8 m und der Südkai, 150 m lang, mit 5,1–6,6 m. Die Einfahrt in den Innenhafen markieren laut Feuerliste (Ausgabe 2025) Q.G. an Steuerbord und Q.R. an Backbord. Vor der Siedlung Limenas am Buchtkopf liegt ein T-förmiger Pier, dessen 15 m langer Kopf 3,3 m hat. Kleine Fahrzeuge mit Ortskenntnis ankern auf 10–20 m, 200 bis 400 m vom Buchtkopf entfernt. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282; @src-nga-pub113-2025, Nr. 19918–19918.1, S. 311–312]
+Der äußere Teil der Bucht ist tief. Ein Fahrwasser mit 10 m führt zum Buchtkopf, wo zwei Kais am Ufer liegen: der Nordkai, 120 m lang, mit 6,8–7,8 m und der Südkai, 150 m lang, mit 5,1–6,6 m. Die Einfahrt in den Innenhafen markieren laut Feuerliste (Ausgabe 2025) Q.G. an Steuerbord und Q.R. an Backbord. Vor der Siedlung Limenas am Buchtkopf liegt ein T-förmiger Pier, dessen 15 m langer Kopf 3,3 m hat. Kleine Fahrzeuge mit Ortskenntnis ankern auf 10–20 m, 200 bis 400 m vom Buchtkopf entfernt.
 
-Für Ormos Mesta druckt die NGA die Position 38°18′N, 26°56′E, in der Ausgabe 2011 ebenso. Diese Länge liegt weit östlich der Insel. Die Feuerliste (Ausgabe 2025) setzt das Feuer an der Einfahrt auf 38°18,0′N, 25°55,4′E, was zur beschriebenen Lage passt; die Länge der NGA ist vermutlich verdruckt und wird nicht verwendet. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282; @src-nga-pub113-2025, Nr. 19916, S. 311]
+Für Ormos Mesta druckt die NGA die Position 38°18′N, 26°56′E, in der Ausgabe 2011 ebenso. Diese Länge liegt weit östlich der Insel. Die Feuerliste (Ausgabe 2025) setzt das Feuer an der Einfahrt auf 38°18,0′N, 25°55,4′E, was zur beschriebenen Lage passt; die Länge der NGA ist vermutlich verdruckt und wird nicht verwendet.
 
-Die Hellenische Küstenwache unterhält in Mesta eine eigene Dienststelle. [@src-web-hcg-limenikes-arxes]
+Die Hellenische Küstenwache unterhält in Mesta eine eigene Dienststelle.

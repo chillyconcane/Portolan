@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südküste, Masticho und Kalamoti.
 
 ## Kurzbeschreibung
 
-Südküste, Masticho und Kalamoti nach der Originalquelle und den genannten Ergänzungsquellen.
+Südküste, Masticho und Kalamoti.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,16 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Mastikho, die Südspitze von Chios, ist eine hohe, steile Landspitze, die sich auch nachts gut abhebt. Vor dem Südende ist der Strom kräftig und in der Richtung unbeständig; in Ormos Kalamotis und an der Westseite der Insel setzt er meist nach Norden. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282]
+Akra Mastikho, die Südspitze von Chios, ist eine hohe, steile Landspitze, die sich auch nachts gut abhebt. Vor dem Südende ist der Strom kräftig und in der Richtung unbeständig; in Ormos Kalamotis und an der Westseite der Insel setzt er meist nach Norden.
 
-Nisis Venetiko, ein auffälliges kegelförmiges Inselchen, liegt 1,2 sm südlich der Spitze und trägt ein Feuer, laut Feuerliste in der Ausgabe 2025 Fl.(2)W. 15s, 78 m Feuerhöhe, 12 sm; zwischen 132° und 217° verdeckt es das Hochland von Chios. Die NGA-Ausgabe 2011 meldete zusätzlich eine abgesetzte 13-m-Stelle etwa 10,5 sm südwestlich des Feuers; in der Ausgabe 2020 steht sie nicht mehr. [@src-nga-pub132-2020-stand2024, Abschn. 19.10, S. 282; @src-nga-pub132-2011, Abschn. 19.10, S. 223; @src-nga-pub113-2025, Nr. 19924, S. 312]
+Nisis Venetiko, ein auffälliges kegelförmiges Inselchen, liegt 1,2 sm südlich der Spitze und trägt ein Feuer, laut Feuerliste in der Ausgabe 2025 Fl.(2)W. 15s, 78 m Feuerhöhe, 12 sm; zwischen 132° und 217° verdeckt es das Hochland von Chios. Die NGA-Ausgabe 2011 meldete zusätzlich eine abgesetzte 13-m-Stelle etwa 10,5 sm südwestlich des Feuers; in der Ausgabe 2020 steht sie nicht mehr.
 
-Venetiko ist als eigenes Natura-2000-Gebiet GR4130004 geschützt. Auf dem Felsen brüten Eleonorenfalken in der höchsten Dichte, die aus Griechenland bekannt ist, dazu Krähenscharben und Korallenmöwen. Der Datenbogen nennt das Meer um die Insel einen beliebten Angelplatz und warnt, dass Besucher, zumal mit Haustieren, die Brutkolonien stören. [@src-web-filotis-gr4130004]
+Venetiko ist als eigenes Natura-2000-Gebiet GR4130004 geschützt. Auf dem Felsen brüten Eleonorenfalken in der höchsten Dichte, die aus Griechenland bekannt ist, dazu Krähenscharben und Korallenmöwen. Der Datenbogen nennt das Meer um die Insel einen beliebten Angelplatz und warnt, dass Besucher, zumal mit Haustieren, die Brutkolonien stören.
 
-Ormos Kalamotis liegt 4 sm südwestlich von Akra Nenita. Ankern kann man in seinem nördlichen Teil auf 26–29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Akra Mastikho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine. [@src-nga-pub132-2020-stand2024, Abschn. 19.14, S. 283]
+Ormos Kalamotis liegt 4 sm südwestlich von Akra Nenita. Ankern kann man in seinem nördlichen Teil auf 26–29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Akra Mastikho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine.
 
-Akra Nenita liegt 6,2 sm südsüdwestlich von Akra Ayia Eleni. Sie besteht aus steilen weißen Klippen mit flachen Kuppen und trägt an der Südseite eine Turmruine. Nördlich davon öffnet sich die große Bucht Megalos Limnionas. Kleinen Fahrzeugen, die bei starkem Nordwind nicht durch die Chios-Straße kommen, dient sie als Ankerplatz; im Nordteil sind es 15–18 m, Sand und Bewuchs. [@src-nga-pub132-2020-stand2024, Abschn. 19.14, S. 283]
+Akra Nenita liegt 6,2 sm südsüdwestlich von Akra Ayia Eleni. Sie besteht aus steilen weißen Klippen mit flachen Kuppen und trägt an der Südseite eine Turmruine. Nördlich davon öffnet sich die große Bucht Megalos Limnionas. Kleinen Fahrzeugen, die bei starkem Nordwind nicht durch die Chios-Straße kommen, dient sie als Ankerplatz; im Nordteil sind es 15–18 m, Sand und Bewuchs.
 
-An der Südostküste führt die Feuerliste (Ausgabe 2025) außerdem Molenfeuer in Vokaria (Fl.G. 3s), Kataraktis (Fl.R. 3s) und Agia Ermioni (Fl.G. 3s und Fl.R. 3s). Die NGA beschreibt diese Häfen nicht. [@src-nga-pub113-2025, Nr. 19928–19932.1, S. 312]
+An der Südostküste führt die Feuerliste (Ausgabe 2025) außerdem Molenfeuer in Vokaria (Fl.G. 3s), Kataraktis (Fl.R. 3s) und Agia Ermioni (Fl.G. 3s und Fl.R. 3s). Die NGA beschreibt diese Häfen nicht.
 
-Auf der türkischen Seite des Südteils der Straße liegt Fener Adasi, 2,4 sm nordwestlich von Ak Burun, mit einem Feuer auf einem auffälligen 8 m hohen Bauwerk; die Feuerliste (Ausgabe 2025) gibt Fl.W.R. 5s, 42 m Feuerhöhe, weiß 10 und rot 6 sm an. Etwa 0,5 sm westsüdwestlich und 0,4 sm nordöstlich des Feuers liegen abgesetzte Untiefen mit 10 m und 9,1 m. 0,7 sm östlich liegt Bogaz Adasi; die Fahrwasser östlich und westlich der beiden Inselchen sind frei von Gefahren. Ak Burun selbst, mäßig hohe weiße Klippen, bietet Fahrzeugen, die bei Nordwind nicht durch die Straße kommen, südöstlich davon einen Ankerplatz auf Sand in beliebiger Tiefe. Etwa 2 sm südsüdöstlich von Ak Burun liegt ein gefährliches Wrack. [@src-nga-pub132-2020-stand2024, Abschn. 19.16–19.17, S. 283; @src-nga-pub113-2025, Nr. 19984, S. 313]
+Auf der türkischen Seite des Südteils der Straße liegt Fener Adasi, 2,4 sm nordwestlich von Ak Burun, mit einem Feuer auf einem auffälligen 8 m hohen Bauwerk; die Feuerliste (Ausgabe 2025) gibt Fl.W.R. 5s, 42 m Feuerhöhe, weiß 10 und rot 6 sm an. Etwa 0,5 sm westsüdwestlich und 0,4 sm nordöstlich des Feuers liegen abgesetzte Untiefen mit 10 m und 9,1 m. 0,7 sm östlich liegt Bogaz Adasi; die Fahrwasser östlich und westlich der beiden Inselchen sind frei von Gefahren. Ak Burun selbst, mäßig hohe weiße Klippen, bietet Fahrzeugen, die bei Nordwind nicht durch die Straße kommen, südöstlich davon einen Ankerplatz auf Sand in beliebiger Tiefe. Etwa 2 sm südsüdöstlich von Ak Burun liegt ein gefährliches Wrack.
