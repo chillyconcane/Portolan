@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Golf von Edremit, Südküste der Troas mit Assos und Babakale, Bozcaada, Gökçeada, Eingang der Dardanellen und Golf von Saros."   # ein Satz
-  description: "Golf von Edremit, Südküste der Troas mit Assos und Babakale, Bozcaada, Gökçeada, Eingang der Dardanellen und Golf von Saros. Süd: Golf von Edremit. Nord: Eingang der Dardanellen und Golf von Saros bis zur griechischen Grenze; die Dardanellen mit Çanakkale, Çardak, Lapseki und Gelibolu als Ortskapitel; Durchfahrt und Verkehrsregeln zusätzlich in den Marmarameer-Grundlagen. Das Marmarameer ab Gelibolu ist eine eigene Serie. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Golf von Edremit bis zu den Dardanellen": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen,.'
+  description: "Golf von Edremit, Südküste der Troas mit Assos und Babakale, Bozcaada, Gökçeada, Eingang der Dardanellen und Golf von Saros. Grenzen: Süd: Golf von Edremit; Nord: Eingang der Dardanellen und Golf von Saros bis zur griechischen Grenze; die Dardanellen selbst nur mit ihren Verkehrsregeln. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Burhaniye und Akçay über Assos und Babakale bis Bozcaada, Gökçeada, den Dardanellen-Eingang und den Golf von Saros."
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,63 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-golf-von-edremit
+    public: true
+    title: "Golf von Edremit"
+    path: chapters/01-golf-von-edremit
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Edremit"
+      path: chapters/01-golf-von-edremit/sections/01-ueberblick.md
+    - id: sec-01-02-burhaniye-und-oeren
+      public: false
+      title: "Burhaniye und Ören"
+      path: chapters/01-golf-von-edremit/sections/02-burhaniye-und-oeren.md
+    - id: sec-01-03-akcay-und-altinoluk
+      public: false
+      title: "Akçay und Altınoluk"
+      path: chapters/01-golf-von-edremit/sections/03-akcay-und-altinoluk.md
+    - id: sec-01-04-kuecuekkuyu-und-assos
+      public: false
+      title: "Küçükkuyu und Assos"
+      path: chapters/01-golf-von-edremit/sections/04-kuecuekkuyu-und-assos.md
+    - id: sec-01-05-babakale
+      public: false
+      title: "Babakale"
+      path: chapters/01-golf-von-edremit/sections/05-babakale.md
+  - id: ch-02-bozcaada-goekceada-und-dardanellen
+    public: true
+    title: "Bozcaada, Gökçeada und die Dardanellen"
+    path: chapters/02-bozcaada-goekceada-und-dardanellen
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Inseln und Dardanellen-Eingang"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/01-ueberblick.md
+    - id: sec-02-02-bozcaada
+      public: false
+      title: "Bozcaada"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/02-bozcaada.md
+    - id: sec-02-03-goekceada
+      public: false
+      title: "Gökçeada"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+    - id: sec-02-04-eingang-der-dardanellen
+      public: false
+      title: "Eingang der Dardanellen"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/04-eingang-der-dardanellen.md
+    - id: sec-02-05-golf-von-saros
+      public: false
+      title: "Golf von Saros"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+    - id: sec-02-06-enez
+      public: false
+      title: "Enez"
+      path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/06-enez.md
 
 public:
   show: true
