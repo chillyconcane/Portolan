@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Loutro und Sfakia.
 
 ## Kurzbeschreibung
 
-Loutro und Sfakia nach der Originalquelle und den genannten Ergänzungsquellen.
+Loutro und Sfakia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Loutro liegt östlich des riffgesäumten Kaps Mouros. Die NGA nennt 28–37 m Sand vor dem Eingang und für kleine ortskundige Fahrzeuge 27–36 m nördlich des westlichen Inselchens. Sie bezeichnet den Raum als günstigen winterlichen Schutzplatz dieser Südküste. Sfakia weiter östlich besitzt dagegen nur eine Sommerreede auf 28 m Sand mit gutem Halt. Nordwind erzeugt entlang der Südküste schwere plötzliche Fallböen aus den Bergen. [@src-nga-pub132-2020-stand2024, Abschn. 6.16,6.18, S. 108]
+Loutro liegt östlich des riffgesäumten Kaps Mouros. Die NGA nennt 28–37 m Sand vor dem Eingang und für kleine ortskundige Fahrzeuge 27–36 m nördlich des westlichen Inselchens. Sie bezeichnet den Raum als günstigen winterlichen Schutzplatz dieser Südküste. Sfakia weiter östlich besitzt dagegen nur eine Sommerreede auf 28 m Sand mit gutem Halt. Nordwind erzeugt entlang der Südküste schwere plötzliche Fallböen aus den Bergen.

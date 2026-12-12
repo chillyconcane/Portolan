@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Offene Westküste.
 
 ## Kurzbeschreibung
 
-Offene Westküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Offene Westküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kretas Westküste ist winterlicher Dünung aus dem Ionischen Becken ausgesetzt. Kleine Buchten sind meist von küstennahen Felsen begleitet. Bei Koutri nennt die NGA 20–29 m, überwiegend Fels mit Sandflecken. Elafonisi im Südwesten ist niedrig und von zahlreichen Felsstellen umgeben; der enge Weg zum Festland ist weitgehend versperrt. Bei schlechtem Südwestwetter tritt hier sehr große Dünung auf. Vroulia südöstlich bietet bei Nordsturm einen beschriebenen vorübergehenden Ankerraum auf 14–22 m Sand. [@src-nga-pub132-2020-stand2024, Abschn. 6.16–6.17,6.27, S. 108,110]
+Kretas Westküste ist winterlicher Dünung aus dem Ionischen Becken ausgesetzt. Kleine Buchten sind meist von küstennahen Felsen begleitet. Bei Koutri nennt die NGA 20–29 m, überwiegend Fels mit Sandflecken. Elafonisi im Südwesten ist niedrig und von zahlreichen Felsstellen umgeben; der enge Weg zum Festland ist weitgehend versperrt. Bei schlechtem Südwestwetter tritt hier sehr große Dünung auf. Vroulia südöstlich bietet bei Nordsturm einen beschriebenen vorübergehenden Ankerraum auf 14–22 m Sand.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

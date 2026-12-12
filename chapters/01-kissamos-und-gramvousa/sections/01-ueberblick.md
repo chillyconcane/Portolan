@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kissamos und Gramvousa.
 
 ## Kurzbeschreibung
 
-Kissamos und Gramvousa nach der Originalquelle und den genannten Ergänzungsquellen.
+Kissamos und Gramvousa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kissamos liegt am Kopf eines nach Norden offenen Golfs. Die NGA beschreibt einen kleinen Hafen nordwestlich des Orts mit 6,5 m an den Liegeplätzen, rät vom Ankern im weiten Golf wegen Nordexposition und schlechten Halts jedoch allgemein ab. Gramvousa westlich besitzt steile, riffgesäumte Ufer und eine auffällige Festungsruine. Zwischen ihrer Südspitze und Tigani liegt ein ortskundig nutzbarer Ankerraum auf 6–15 m. Südlich der Insel ist ein gefährliches Wrack verzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 6.27–6.29, S. 110–111]
+Kissamos liegt am Kopf eines nach Norden offenen Golfs. Die NGA beschreibt einen kleinen Hafen nordwestlich des Orts mit 6,5 m an den Liegeplätzen, rät vom Ankern im weiten Golf wegen Nordexposition und schlechten Halts jedoch allgemein ab. Gramvousa westlich besitzt steile, riffgesäumte Ufer und eine auffällige Festungsruine. Zwischen ihrer Südspitze und Tigani liegt ein ortskundig nutzbarer Ankerraum auf 6–15 m. Südlich der Insel ist ein gefährliches Wrack verzeichnet.

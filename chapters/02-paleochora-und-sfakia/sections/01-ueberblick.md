@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Paleochora.
 
 ## Kurzbeschreibung
 
-Paleochora nach der Originalquelle und den genannten Ergänzungsquellen.
+Paleochora.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Paleochora bildet eine niedrige Halbinsel mit Festungsresten. Der Ort liegt am östlichen Isthmus; weiße Kirche mit roter Kuppel und hoher Turm sind auffällig. Der östliche kleine Bootshafen ist durch eine Mole geschützt. Westlich liegt eine ortskundig nutzbare Ankernische. Die NGA liefert hier keinen vollständigen Tiefenplan des Hafens. Umliegende Kaps und Felsen, darunter Schisto vor dem Südwestende, sind bei der Küstenannäherung eigenständig zu berücksichtigen. [@src-nga-pub132-2020-stand2024, Abschn. 6.18, S. 108]
+Paleochora bildet eine niedrige Halbinsel mit Festungsresten. Der Ort liegt am östlichen Isthmus; weiße Kirche mit roter Kuppel und hoher Turm sind auffällig. Der östliche kleine Bootshafen ist durch eine Mole geschützt. Westlich liegt eine ortskundig nutzbare Ankernische. Die NGA liefert hier keinen vollständigen Tiefenplan des Hafens. Umliegende Kaps und Felsen, darunter Schisto vor dem Südwestende, sind bei der Küstenannäherung eigenständig zu berücksichtigen.

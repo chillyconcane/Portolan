@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chrissi und Koufonisi.
 
 ## Kurzbeschreibung
 
-Chrissi und Koufonisi nach der Originalquelle und den genannten Ergänzungsquellen.
+Chrissi und Koufonisi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Chrissi südlich Ierapetras ist niedrig und besitzt je nach Wind vor Nord- oder Südufer vorübergehenden Schutz. Bei Südwind nennt die NGA 15 m feinen Sand nordöstlich des Inselendes; bei Südost- oder Südsturm 18–37 m weißen Sand mit mindestens 0,5 sm Abstand vom Nordufer. Koufonisi weiter östlich ist von Inselchen, Riffen und Wracks umgeben. Seine Verbindung zum Festland ist in der Mitte tief, bei Nordwind jedoch außergewöhnlich böig. Nautisch beschriebener Schutz bedeutet keine heutige naturschutzrechtliche Ankererlaubnis. [@src-nga-pub132-2020-stand2024, Abschn. 6.24–6.26, S. 110]
+Chrissi südlich Ierapetras ist niedrig und besitzt je nach Wind vor Nord- oder Südufer vorübergehenden Schutz. Bei Südwind nennt die NGA 15 m feinen Sand nordöstlich des Inselendes; bei Südost- oder Südsturm 18–37 m weißen Sand mit mindestens 0,5 sm Abstand vom Nordufer. Koufonisi weiter östlich ist von Inselchen, Riffen und Wracks umgeben. Seine Verbindung zum Festland ist in der Mitte tief, bei Nordwind jedoch außergewöhnlich böig. Nautisch beschriebener Schutz bedeutet keine heutige naturschutzrechtliche Ankererlaubnis.
