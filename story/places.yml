@@ -1,0 +1,71 @@
+places:
+- id: pl-bodrum
+  name: "Bodrum"
+  kind: "Stadt und Hafen"
+  short: "Kleiner Hafen mit Innen- und Außenhafen an der Nordostseite des Golfs."
+  sections: [sec-01-02-bodrum]
+- id: pl-guembet
+  name: "Gümbet"
+  kind: "Bucht"
+  short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  sections: [sec-01-03-guembet-bitez-und-guemuesluek]
+- id: pl-bitez
+  name: "Bitez"
+  kind: "Bucht"
+  short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  sections: [sec-01-03-guembet-bitez-und-guemuesluek]
+- id: pl-guemuesluek
+  name: "Gümüşlük"
+  kind: "Bucht"
+  short: "Bucht an der Südküste der Bodrum-Halbinsel."
+  sections: [sec-01-03-guembet-bitez-und-guemuesluek]
+- id: pl-turgutreis
+  name: "Turgutreis"
+  kind: "Ort und Marina"
+  short: "Marinaort an der Westseite der Halbinsel."
+  sections: [sec-01-04-turgutreis-und-yalikavak]
+- id: pl-yalikavak
+  name: "Yalıkavak"
+  kind: "Ort und Marina"
+  short: "Marinaort an der Westseite der Halbinsel."
+  sections: [sec-01-04-turgutreis-und-yalikavak]
+- id: pl-guendogan
+  name: "Gündoğan"
+  kind: "Ort"
+  short: "Ort an der Nordküste der Halbinsel."
+  sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
+- id: pl-tuerkbuekue
+  name: "Türkbükü"
+  kind: "Bucht"
+  short: "Bucht an der Nordküste mit Schutz außer aus Nordost bis Ostsüdost."
+  sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
+- id: pl-torba
+  name: "Torba"
+  kind: "Bucht"
+  short: "Bucht im Südosten des Golfs von Güllük."
+  sections: [sec-02-02-guendogan-tuerkbuekue-und-torba]
+- id: pl-guelluek
+  name: "Güllük"
+  kind: "Ort und Marina"
+  short: "Ort am Golf von Asın mit Burg."
+  sections: [sec-02-03-guelluek]
+- id: pl-iasos
+  name: "Iasos"
+  kind: "Ruine und Bucht"
+  short: "Antike Stadt im Golf von Güllük."
+  sections: [sec-02-04-iasos-kuyucak-und-kazikli]
+- id: pl-kuyucak
+  name: "Kuyucak"
+  kind: "Bucht"
+  short: "Bucht im Golf von Güllük."
+  sections: [sec-02-04-iasos-kuyucak-und-kazikli]
+- id: pl-kazikli
+  name: "Kazıklı"
+  kind: "Bucht"
+  short: "Bucht im Golf von Güllük."
+  sections: [sec-02-04-iasos-kuyucak-und-kazikli]
+- id: pl-didim
+  name: "Didim"
+  kind: "Ort und Marina"
+  short: "Ort am Nordrand des Bandes."
+  sections: [sec-02-05-didim]

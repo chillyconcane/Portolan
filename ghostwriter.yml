@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Bodrum-Halbinsel rundum, Golf von Güllük mit Iasos und Güllük, Didim."   # ein Satz
-  description: "Bodrum-Halbinsel rundum, Golf von Güllük mit Iasos und Güllük, Didim. Süd und Ost: Bodrum gehört hierher, der Golf von Gökova östlich davon in den Vorband. Nord: Didim; die Straße von Samos im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Bodrum-Halbinsel und Golf von Güllük": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten.'
+  description: "Bodrum-Halbinsel rundum, Golf von Güllük mit Iasos und Güllük, Didim. Grenzen: Süd und Ost: Bodrum gehört hierher, der Golf von Gökova östlich davon im Vorband. Nord: Didim; die Straße von Samos im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Bodrum über Gümbet, Bitez, Turgutreis und Yalıkavak bis Gündoğan, Türkbükü, Torba, Güllük und Didim."
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,55 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-bodrum-und-die-suedkueste
+    public: true
+    title: "Bodrum und die Südküste"
+    path: chapters/01-bodrum-und-die-suedkueste
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Bodrum-Halbinsel"
+      path: chapters/01-bodrum-und-die-suedkueste/sections/01-ueberblick.md
+    - id: sec-01-02-bodrum
+      public: false
+      title: "Bodrum: Stadthafen und Marinas"
+      path: chapters/01-bodrum-und-die-suedkueste/sections/02-bodrum.md
+    - id: sec-01-03-guembet-bitez-und-guemuesluek
+      public: false
+      title: "Gümbet, Bitez und Gümüşlük"
+      path: chapters/01-bodrum-und-die-suedkueste/sections/03-guembet-bitez-und-guemuesluek.md
+    - id: sec-01-04-turgutreis-und-yalikavak
+      public: false
+      title: "Turgutreis und Yalıkavak"
+      path: chapters/01-bodrum-und-die-suedkueste/sections/04-turgutreis-und-yalikavak.md
+  - id: ch-02-nordkueste-und-golf-von-guelluek
+    public: true
+    title: "Nordküste und Golf von Güllük"
+    path: chapters/02-nordkueste-und-golf-von-guelluek
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Güllük"
+      path: chapters/02-nordkueste-und-golf-von-guelluek/sections/01-ueberblick.md
+    - id: sec-02-02-guendogan-tuerkbuekue-und-torba
+      public: false
+      title: "Gündoğan, Türkbükü und Torba"
+      path: chapters/02-nordkueste-und-golf-von-guelluek/sections/02-guendogan-tuerkbuekue-und-torba.md
+    - id: sec-02-03-guelluek
+      public: false
+      title: "Güllük"
+      path: chapters/02-nordkueste-und-golf-von-guelluek/sections/03-guelluek.md
+    - id: sec-02-04-iasos-kuyucak-und-kazikli
+      public: false
+      title: "Iasos, Kuyucak und Kazıklı"
+      path: chapters/02-nordkueste-und-golf-von-guelluek/sections/04-iasos-kuyucak-und-kazikli.md
+    - id: sec-02-05-didim
+      public: false
+      title: "Didim"
+      path: chapters/02-nordkueste-und-golf-von-guelluek/sections/05-didim.md
 
 public:
   show: true
