@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Regionalpark Maremma beschreibt den geschützten Küstenabschnitt von Principina a Mare bis Talamone und führt Cala di Forno als eigenen Besucherbereich. Die terrestrischen Besucherwege und die nautisch möglichen Reedeplätze sind verschiedene Nutzungen. Aus der NGA-Tiefenangabe folgt daher keine allgemeine Erlaubnis zur Landung am geschützten Strand. Recherche: 04.12.2026. [@src-parco-maremma-spiagge]
+Der Regionalpark Maremma beschreibt den geschützten Küstenabschnitt von Principina a Mare bis Talamone und führt Cala di Forno als eigenen Besucherbereich. Die Parkseite beschreibt den Besuch an Land. Ob Boote am geschützten Strand anlanden dürfen, richtet sich nach den zuständigen Vorschriften. Recherche: 04.12.2026. [@src-parco-maremma-spiagge]
