@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Delta und Els Alfacs.
 
 ## Kurzbeschreibung
 
-Delta und Els Alfacs nach der Originalquelle und den genannten Ergänzungsquellen.
+Delta und Els Alfacs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Das Ebrodelta ist eine niedrige, durch Ablagerungen und wandernde Untiefen geprägte Küstenlandschaft. Die Flussmündung besitzt einen flachen Barren und veränderliche Untiefen; nur flachgehende Fahrzeuge mit Ortskenntnis kommen nach NGA infrage. Els Alfacs liegt südlich hinter einer langen Sandhalbinsel. Die Quelle nennt maximal 6,5 m, anhaltende Versandung und windbedingten Wasserstandswechsel. Kräftige Böen verursachen schwierige See im Flachwasser und können trotz meist brauchbaren Schlammgrunds zum Vertreiben führen. [@src-nga-pub131-2025, Abschn. 3.24, S. 62–63]
+Das Ebrodelta ist eine niedrige, durch Ablagerungen und wandernde Untiefen geprägte Küstenlandschaft. Die Flussmündung besitzt einen flachen Barren und veränderliche Untiefen; nur flachgehende Fahrzeuge mit Ortskenntnis kommen nach NGA infrage. Els Alfacs liegt südlich hinter einer langen Sandhalbinsel. Die Quelle nennt maximal 6,5 m, anhaltende Versandung und windbedingten Wasserstandswechsel. Kräftige Böen verursachen schwierige See im Flachwasser und können trotz meist brauchbaren Schlammgrunds zum Vertreiben führen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vinaròs.
 
 ## Kurzbeschreibung
 
-Vinaròs nach der Originalquelle und den genannten Ergänzungsquellen.
+Vinaròs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Vinaròs besitzt nach NGA eine 200 m breite, auf 7 m gebaggerte Einfahrt und 3,5 bis 7 m an den Kais. Der Hafen schützt außer gegen Süd bis Südwest. Die Quelle beschreibt sehr guten Halt, auch wenn diese Winde kräftig wehen, und nennt außen östlich der Ostmole 10 bis 11 m. Sol del Riu, die kleinen Anlagen Alcanars, Aquakultur, Gasleitung und eine seewärtige Verbotsfläche gliedern die anschließende Küste. [@src-nga-pub131-2025, Abschn. 3.23–3.24, S. 62]
+Vinaròs besitzt nach NGA eine 200 m breite, auf 7 m gebaggerte Einfahrt und 3,5 bis 7 m an den Kais. Der Hafen schützt außer gegen Süd bis Südwest. Die Quelle beschreibt sehr guten Halt, auch wenn diese Winde kräftig wehen, und nennt außen östlich der Ostmole 10 bis 11 m. Sol del Riu, die kleinen Anlagen Alcanars, Aquakultur, Gasleitung und eine seewärtige Verbotsfläche gliedern die anschließende Küste.

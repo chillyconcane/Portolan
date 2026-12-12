@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt L’Ampolla und der nördliche Deltaraum.
 
 ## Kurzbeschreibung
 
-L’Ampolla und der nördliche Deltaraum nach der Originalquelle und den genannten Ergänzungsquellen.
+L’Ampolla und der nördliche Deltaraum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf von l’Ampolla liegt zwischen Punta del Fangar und dem niedrigen Cap Roig. Die NGA beschreibt den kleinen Hafen vor dem Ort und einen Außenplatz südwestlich Cap Roigs auf 6 m über Schlamm und Sand. Fangar ist veränderlich; innerhalb der 25-m-Linie liegen zahlreiche Fischfarmen und künstliche Habitate. Im südwestlichen Golf verzeichnet die Quelle eigens Riffmodule, deren Flächen zu meiden sind. [@src-nga-pub131-2025, Abschn. 3.27, S. 63–64]
+Der Golf von l’Ampolla liegt zwischen Punta del Fangar und dem niedrigen Cap Roig. Die NGA beschreibt den kleinen Hafen vor dem Ort und einen Außenplatz südwestlich Cap Roigs auf 6 m über Schlamm und Sand. Fangar ist veränderlich; innerhalb der 25-m-Linie liegen zahlreiche Fischfarmen und künstliche Habitate. Im südwestlichen Golf verzeichnet die Quelle eigens Riffmodule, deren Flächen zu meiden sind.

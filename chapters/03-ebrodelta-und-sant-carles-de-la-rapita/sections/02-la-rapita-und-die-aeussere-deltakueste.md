@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Ràpita und die äußere Deltaküste.
 
 ## Kurzbeschreibung
 
-La Ràpita und die äußere Deltaküste nach der Originalquelle und den genannten Ergänzungsquellen.
+La Ràpita und die äußere Deltaküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-La Ràpita liegt im Nordwestwinkel der Bucht und besitzt Fischerei-, Handels- und Yachtbereiche. Die NGA nennt 90 m Einfahrtsbreite und 4 bis 6 m an den kommerziellen Kais. Vor Cap Tortosa verlangt sie mindestens 2 sm Abstand, besonders nachts und bei schlechter Sicht. Die Quelle beschreibt Küstenvorbau, versandete frühere Flussarme und teilweise überflutete Flächen; diese historischen Veränderungsmeldungen dürfen nicht in heutige Uferlinien extrapoliert werden. [@src-nga-pub131-2025, Abschn. 3.25–3.26, S. 63]
+La Ràpita liegt im Nordwestwinkel der Bucht und besitzt Fischerei-, Handels- und Yachtbereiche. Die NGA nennt 90 m Einfahrtsbreite und 4 bis 6 m an den kommerziellen Kais. Vor Cap Tortosa verlangt sie mindestens 2 sm Abstand, besonders nachts und bei schlechter Sicht. Die Quelle beschreibt Küstenvorbau, versandete frühere Flussarme und teilweise überflutete Flächen; diese historischen Veränderungsmeldungen dürfen nicht in heutige Uferlinien extrapoliert werden.

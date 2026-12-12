@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sant Jordi bis Salou.
 
 ## Kurzbeschreibung
 
-Sant Jordi bis Salou nach der Originalquelle und den genannten Ergänzungsquellen.
+Sant Jordi bis Salou.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sant Jordi ist am Kastell zu erkennen; bei Vandellòs liegen große Kraftwerksgebäude und markierte Wasserfassungen. L’Ametlla, l’Hospitalet und Cambrils besitzen getrennte kleine Hafenanlagen. Cap Salou ist felsig und kann wegen niedrigen Hinterlands wie eine Insel erscheinen. Die Reede westlich schützt nach NGA gegen Nordwest über Nord bis Ost auf 10 bis 12 m. Bei Anzeichen von Südwind ist sie zu verlassen, besonders im Winter. Das ist der wesentliche Wettervorbehalt dieser Küstenstrecke. [@src-nga-pub131-2025, Abschn. 3.27, S. 64]
+Sant Jordi ist am Kastell zu erkennen; bei Vandellòs liegen große Kraftwerksgebäude und markierte Wasserfassungen. L’Ametlla, l’Hospitalet und Cambrils besitzen getrennte kleine Hafenanlagen. Cap Salou ist felsig und kann wegen niedrigen Hinterlands wie eine Insel erscheinen. Die Reede westlich schützt nach NGA gegen Nordwest über Nord bis Ost auf 10 bis 12 m. Bei Anzeichen von Südwind ist sie zu verlassen, besonders im Winter. Das ist der wesentliche Wettervorbehalt dieser Küstenstrecke.
