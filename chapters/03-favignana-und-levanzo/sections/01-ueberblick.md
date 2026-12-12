@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Favignana und Levanzo.
 
 ## Kurzbeschreibung
 
-Favignana und Levanzo nach der Originalquelle und den genannten Ergänzungsquellen.
+Favignana und Levanzo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Favignana ist die größte Ägadische Insel. Eine Hügelkette trennt ihre Inselteile; der kleine Hafen liegt nördlich am Buchtscheitel. Die NGA beschreibt Fischerei- und Fährnutzung, aber keine allgemeine aktuelle Marinaliegeplatztiefe. Südlich der Insel besitzt Secca del Toro nur 6,2 m. Levanzo ist steil und zerklüftet, überwiegend von Kliffs begrenzt. Um die Insel liegen historische Wracks und gemeldete Kampfmittel. Strömungen zwischen Archipel und Festland sind windbeeinflusst und können kräftig nach Nordost oder Südwest setzen. [@src-nga-pub131-2025, Abschn. 14.24, 14.26–14.28, S. 363–364]
+Favignana ist die größte Ägadische Insel. Eine Hügelkette trennt ihre Inselteile; der kleine Hafen liegt nördlich am Buchtscheitel. Die NGA beschreibt Fischerei- und Fährnutzung, aber keine allgemeine aktuelle Marinaliegeplatztiefe. Südlich der Insel besitzt Secca del Toro nur 6,2 m. Levanzo ist steil und zerklüftet, überwiegend von Kliffs begrenzt. Um die Insel liegen historische Wracks und gemeldete Kampfmittel. Strömungen zwischen Archipel und Festland sind windbeeinflusst und können kräftig nach Nordost oder Südwest setzen.
 
-Die Meeresschutzgebietsverwaltung führt eigene Anträge für Navigation, Festmachen, Ankern und weitere Freizeitnutzungen. Die Berechtigung bezieht sich auf bestimmte Tätigkeiten und Zonen; die zahlreichen nautischen Durchlässe sind dadurch nicht pauschal zum Ankern freigegeben. [@src-amp-egadi-permessi]
+Die Meeresschutzgebietsverwaltung führt eigene Anträge für Navigation, Festmachen, Ankern und weitere Freizeitnutzungen. Die Berechtigung bezieht sich auf bestimmte Tätigkeiten und Zonen; die zahlreichen nautischen Durchlässe sind dadurch nicht pauschal zum Ankern freigegeben.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Trapani.
 
 ## Kurzbeschreibung
 
-Trapani nach der Originalquelle und den genannten Ergänzungsquellen.
+Trapani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Trapani ist der wesentliche Hafen an Siziliens Westküste. Wellenbrecher schützen das innere Wasser, der Zugang bleibt westlich offen; kräftiger saisonaler Südostwind kann im Frühjahr die Einfahrt gefährlich machen. Das 90 m breite innere Fahrwasser ist versandungsanfällig und wird laut NGA auf 8,8 m gehalten. Der Hauptkai besitzt 7,9 m. Ankern ist nur in kartierten, zugewiesenen Flächen gestattet. Bei Süd- und Westwind ist Einlaufen ohne Ortskenntnis gefährlich. Wracks, Leitungen, historische Fundstellen und Kampfmittelbereiche liegen in den Ansteuerungen. Die Reede ist nur im Sommer vergleichsweise frei von starkem Wind. [@src-nga-pub131-2025, Abschn. 14.19, S. 359–361]
+Trapani ist der wesentliche Hafen an Siziliens Westküste. Wellenbrecher schützen das innere Wasser, der Zugang bleibt westlich offen; kräftiger saisonaler Südostwind kann im Frühjahr die Einfahrt gefährlich machen. Das 90 m breite innere Fahrwasser ist versandungsanfällig und wird laut NGA auf 8,8 m gehalten. Der Hauptkai besitzt 7,9 m. Ankern ist nur in kartierten, zugewiesenen Flächen gestattet. Bei Süd- und Westwind ist Einlaufen ohne Ortskenntnis gefährlich. Wracks, Leitungen, historische Fundstellen und Kampfmittelbereiche liegen in den Ansteuerungen. Die Reede ist nur im Sommer vergleichsweise frei von starkem Wind.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

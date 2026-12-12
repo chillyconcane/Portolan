@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marettimo.
 
 ## Kurzbeschreibung
 
-Marettimo nach der Originalquelle und den genannten Ergänzungsquellen.
+Marettimo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Marettimo ist die westlichste und gebirgigste Ägadische Insel. Monte Falcone erreicht 686 m; der einzige Ort liegt östlich mit einem kleinen Hafen hinter zwei Molen. Südlich des südwestlichen Feuers liegt Secca Cretazzo mit 5,7 m, gewöhnlich durch Brandung erkennbar. Starker Westwind kann selbst nahe der Insel schwere See erzeugen und wird in der NGA teilweise durch dichten Nebel am Berg angekündigt. Weite Schutzgebietsflächen und mehrere Kampfmittel-Sperrflächen liegen im südlichen Umfeld. Die räumlich offenen Wasserflächen bieten daher keine beliebig wählbaren Ankerplätze. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.24–14.25, S. 363]
+Marettimo ist die westlichste und gebirgigste Ägadische Insel. Monte Falcone erreicht 686 m; der einzige Ort liegt östlich mit einem kleinen Hafen hinter zwei Molen. Südlich des südwestlichen Feuers liegt Secca Cretazzo mit 5,7 m, gewöhnlich durch Brandung erkennbar. Starker Westwind kann selbst nahe der Insel schwere See erzeugen und wird in der NGA teilweise durch dichten Nebel am Berg angekündigt. Weite Schutzgebietsflächen und mehrere Kampfmittel-Sperrflächen liegen im südlichen Umfeld. Die räumlich offenen Wasserflächen bieten daher keine beliebig wählbaren Ankerplätze. Quellenstand Juli 2025.
