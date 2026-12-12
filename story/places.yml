@@ -1,0 +1,118 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-strasse-von-bonifacio
+  name: "Straße von Bonifacio"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.3118
+    lon: 9.1812
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-windverstaerkung
+  name: "Windverstärkung"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-strom-in-der-meerenge
+  name: "Strom in der Meerenge"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-windstrom
+  name: "Windstrom"
+  kind: "Ort"
+  sections:
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+- id: pl-verkehrsfuehrung
+  name: "Verkehrsführung"
+  kind: "Ort"
+  sections:
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+- id: pl-bonifacio
+  name: "Bonifacio"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.3872
+    lon: 9.1591
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-fjordartiger-hafen-unter-den-kalkkliffs
+  name: "Fjordartiger Hafen unter den Kalkkliffs"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-hafenraeume
+  name: "Hafenräume"
+  kind: "Hafen"
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: pl-ankerflaechen
+  name: "Ankerflächen"
+  kind: "Ort"
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: pl-lavezzi-inseln
+  name: "Lavezzi-Inseln"
+  kind: "Insel"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-cavallo
+  name: "Cavallo"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.5119
+    lon: 8.6738
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-reservat
+  name: "Reservat"
+  kind: "Ort"
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
+- id: pl-ruhebereiche
+  name: "Ruhebereiche"
+  kind: "Ort"
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
+- id: pl-roccapina
+  name: "Roccapina"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.4978
+    lon: 8.9304
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-figari
+  name: "Figari"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.4875
+    lon: 9.1283
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-les-moines
+  name: "Les Moines"
+  kind: "Ort"
+  sections:
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
