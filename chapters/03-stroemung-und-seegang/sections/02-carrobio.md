@@ -25,6 +25,6 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 
 ## Manuskript
 
-An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt in kurzen Abständen um etwa 1 m. Die Vorlage führt ihn auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend dunkelblauer Himmel und tiefer Luftdruck [@src-nga-pub131-2025, Abschn. 13.81].
+An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt in kurzen Abständen um etwa 1 m. Die NGA-Unterlagen führt ihn auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend dunkelblauer Himmel und tiefer Luftdruck.
 
-Für die Praxis ist der Carrobio vor allem ein Warnzeichen: Der Wasserstand ändert sich ohne regelmäßige Gezeit, und in den kurzen Phasen starker Bewegung können Festmacher und Passerelle unter Spannung geraten. Die Vorlage nennt keine verlässliche Vorhersage; wer die Anzeichen bemerkt, sollte den Liegeplatz kontrollieren und den Bootsverkehr im Hafen beobachten. Die Erscheinung tritt nicht jeden Tag auf und ist von der Wetterlage abhängig.
+Für die Praxis ist der Carrobio vor allem ein Warnzeichen: Der Wasserstand ändert sich ohne regelmäßige Gezeit, und in den kurzen Phasen starker Bewegung können Festmacher und Passerelle unter Spannung geraten. Die NGA-Unterlagen nennt keine verlässliche Vorhersage; wer die Anzeichen bemerkt, sollte den Liegeplatz kontrollieren und den Bootsverkehr im Hafen beobachten. Die Erscheinung tritt nicht jeden Tag auf und ist von der Wetterlage abhängig.

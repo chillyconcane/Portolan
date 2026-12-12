@@ -31,4 +31,4 @@ Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die i
 - In Castellammare di Stabia fallen bei SE heftige Böen von den Bergen der Sorrentiner Halbinsel.
 - In Salerno stürzt die Tramontana aus N in Böen von den Bergen und zerrt an den Festmachern. Wind aus S bis SSW erzeugt Brandung und erschwert das Einlaufen.
 
-Die folgenden Beobachtungen stammen aus der Vorlage und sind nach Häfen geordnet. Sie beschreiben nicht das allgemeine Windklima, sondern die Wirkung, die ein bestimmter Wind im jeweiligen Hafen erzeugt. Für die Ansteuerung ist vor allem wichtig, ob der Wind Dünung in den Hafen schickt oder nur örtliche Böen erzeugt.
+Die folgenden Beobachtungen stammen aus den NGA-Unterlagen und sind nach Häfen geordnet. Sie beschreiben nicht das allgemeine Windklima, sondern die Wirkung, die ein bestimmter Wind im jeweiligen Hafen erzeugt. Für die Ansteuerung ist vor allem wichtig, ob der Wind Dünung in den Hafen schickt oder nur örtliche Böen erzeugt.

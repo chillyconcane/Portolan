@@ -26,8 +26,3 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 ## Manuskript
 
 Libeccio und Scirocco treffen die nach SW und S offenen Häfen am stärksten, so Neapel, Pozzuoli, Castellammare di Stabia und Salerno. Vor Isola di Dino im Golf von Policastro bilden sich bei Wind zwischen ENE und N Strudel, die den Ankerplatz unhaltbar machen. In der Straße von Messina erzeugen Südweststürme gegen den Strom eine kurze, gefährliche See.
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2025), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
-- Meteored (ilmeteo.net): Alla scoperta delle misteriose correnti dello Stretto di Messina (23.6.2022). https://www.ilmeteo.net/notizie/scienza/stretto-messina-correnti-miti-leggende-vortici-scilla-cariddi.html, abgerufen 3.12.2026.

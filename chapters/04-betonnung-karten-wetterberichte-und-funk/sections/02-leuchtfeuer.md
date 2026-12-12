@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Absch
 
 ## Manuskript
 
-Die Feuer dieser Küste stehen in Sektion 7 des Leuchtfeuerverzeichnisses Pub. 113. Zwei Landmarken der Ansteuerung (Stand 2011):
+Die Feuer dieser Küste stehen in Sektion 7 des Leuchtfeuerverzeichnisses Pub. 113. Zwei Landmarken der Ansteuerung:
 
 - **Capo Miseno** am Westeingang des Golfs von Neapel: Fl(2)W 10s, Feuerhöhe 80 m, Tragweite 16 sm.
 - **Capo Palinuro** an der Küste des Cilento: Fl(3)W 15s, Feuerhöhe 206 m, Tragweite 25 sm.

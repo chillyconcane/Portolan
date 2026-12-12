@@ -27,4 +27,4 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 
 Um die Pontinischen Inseln sind die Ströme gewöhnlich schwach und folgen dem Wind. Nach schweren Stürmen laufen sie in den Durchfahrten zwischen den Inseln oft kräftig.
 
-Die Durchfahrten zwischen Ponza, Palmarola, Ventotene und Santo Stefano sind eng; nach einem Sturm kann der Strom dort für einige Stunden deutlich stärker setzen als die Vorlage im Mittel angibt. Für die Passage heißt das: Die Strömung in die Törnplanung einrechnen und bei schwachem Wind nicht auf die eigene Fahrt verlassen. Die Vorlage nennt keine Richtwerte für die einzelnen Durchfahrten.
+Die Durchfahrten zwischen Ponza, Palmarola, Ventotene und Santo Stefano sind eng; nach einem Sturm kann der Strom dort für einige Stunden deutlich stärker setzen als die NGA-Unterlagen im Mittel angibt. Für die Passage heißt das: Die Strömung in die Törnplanung einrechnen und bei schwachem Wind nicht auf die eigene Fahrt verlassen. Die NGA-Unterlagen nennt keine Richtwerte für die einzelnen Durchfahrten.

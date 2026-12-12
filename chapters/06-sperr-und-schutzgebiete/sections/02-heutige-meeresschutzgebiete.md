@@ -37,13 +37,3 @@ In den staatlichen Meeresschutzgebieten (Aree marine protette) gilt fast überal
 - **Capo Vaticano:** Ein staatliches Meeresschutzgebiet war nicht zu belegen; eine Übersicht von 2025 nennt in Kalabrien nur Capo Rizzuto an der ionischen Küste (Mondo Balneare, 9.7.2025).
 
 Für die Törnplanung heißt das: Die jährlichen Bestimmungen und die Bojenfelder vor Ort prüfen. Die Regeln ändern sich von Jahr zu Jahr; das Buch kann nur den Rahmen und die Quellen nennen.
-
-### Für die Recherche verwendete Quellen
-
-- Figaro Nautisme: Naviguer à Ventotene et Santo Stefano en 2026 (12.9.2026). https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-09-12/91742-naviguer-a-ventotene-et-santo-stefano-en-2026-les-regles-a-connaitre-dans-laire-marine-protegee, abgerufen 3.12.2026.
-- DM vom 30.7.2009, Regolamento AMP Regno di Nettuno. https://mase.gov.it/sites/default/files/archivio/normativa/r_nettuno_dm_30-7-2009.pdf, abgerufen 3.12.2026.
-- DM vom 30.7.2010, Regolamento AMP Punta Campanella. https://www.mase.gov.it/sites/default/files/dm_30_07_2010_amp_punta_campanella.pdf, abgerufen 3.12.2026.
-- DM vom 28.7.2009, Nr. 220, AMP Santa Maria di Castellabate. https://mase.gov.it/sites/default/files/dm_28_07_2009_220_amp_castellabate.pdf, abgerufen 3.12.2026.
-- AMP Costa degli Infreschi e della Masseta: Disciplinare 2025. https://www.cilentoediano.it/wp-content/uploads/2025/06/Disciplinare_Costa_Infreschi_MASE_2025-1-1.pdf, abgerufen 3.12.2026.
-- LaPresse: Capri diventa area marina protetta (4.8.2026). https://www.lapresse.it/ambiente/2026/08/04/capri-diventa-area-marina-protetta/, abgerufen 3.12.2026.
-- Mondo Balneare: Aree marine protette, vecchi e nuovi santuari in Italia (9.7.2025). https://www.mondobalneare.com/?p=144427, abgerufen 3.12.2026.
