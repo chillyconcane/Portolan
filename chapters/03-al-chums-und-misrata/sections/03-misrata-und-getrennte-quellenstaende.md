@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Misrata und getrennte Quellenstände.
 
 ## Kurzbeschreibung
 
-Misrata und getrennte Quellenstände nach der Originalquelle und den genannten Ergänzungsquellen.
+Misrata und getrennte Quellenstände.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Qasr Ahmad beziehungsweise Misrata ist ein Wellenbrecherhafen mit Fracht-, Ro-Ro-, Container- und Stahlwerksanlagen. Die NGA nennt 13 m im Einfahrtskanal, 12 m im Wendebecken und 11 bis 12 m an älteren Handelskais. Ihre Reede ostnordöstlich Ras al Barqs besitzt 25 bis 37 m und schlechten Halt; bei drohendem Starkwind soll sie nach der Vorlage verlassen werden. Versandung verändert die gebaggerten Tiefen. [@src-nga-pub132-2020-stand2024, Abschn. 1.15, S. 10–11]
+Qasr Ahmad beziehungsweise Misrata ist ein Wellenbrecherhafen mit Fracht-, Ro-Ro-, Container- und Stahlwerksanlagen. Die NGA nennt 13 m im Einfahrtskanal, 12 m im Wendebecken und 11 bis 12 m an älteren Handelskais. Ihre Reede ostnordöstlich Ras al Barqs besitzt 25 bis 37 m und schlechten Halt; bei drohendem Starkwind soll sie nach den NGA-Unterlagen verlassen werden. Versandung verändert die gebaggerten Tiefen.

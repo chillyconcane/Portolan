@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Länderhinweis vom 04.12.2026.
 
 ## Kurzbeschreibung
 
-Länderhinweis vom 04.12.2026 nach der Originalquelle und den genannten Ergänzungsquellen.
+Länderhinweis vom 04.12.2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Das FCDO rät im Stand 04.12.2026 für große Teile Libyens von jeder Reise ab, für Tripolis und Misrata von nicht notwendigen Reisen. Die Differenzierung ist keine Erlaubnis zur Yachtansteuerung; Hafen- und Einreisezugang sind damit nicht bestätigt. [@src-fcdo-libya-west]
+Das FCDO rät im Stand 04.12.2026 für große Teile Libyens von jeder Reise ab, für Tripolis und Misrata von nicht notwendigen Reisen. Die Differenzierung ist keine Erlaubnis zur Yachtansteuerung; Hafen- und Einreisezugang sind damit nicht bestätigt.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tripolis und seine äußeren Riffe.
 
 ## Kurzbeschreibung
 
-Tripolis und seine äußeren Riffe nach der Originalquelle und den genannten Ergänzungsquellen.
+Tripolis und seine äußeren Riffe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Tripolis, in der NGA Tarabulus, liegt in einer flachen Küstenoase. Die ummauerte Altstadt steht auf felsigem Vorsprung; der Hafen liegt nordöstlich. Ras az Zur säumt die spanische Mole, Kaliyusha Reef zieht ostnordöstlich hinaus und besitzt 2,7 m. Das Riff bricht bei starkem Nordwind, ein gefährliches Wrack liegt an seinem Ostteil. Die Zufahrt führt durch einen markierten Riffdurchlass. Die 2018 außer Betrieb gemeldeten Richtfeuer werden ausdrücklich als alte Meldung geführt. [@src-nga-pub132-2020-stand2024, Abschn. 1.8, S. 5–6]
+Tripolis, in der NGA Tarabulus, liegt in einer flachen Küstenoase. Die ummauerte Altstadt steht auf felsigem Vorsprung; der Hafen liegt nordöstlich. Ras az Zur säumt die spanische Mole, Kaliyusha Reef zieht ostnordöstlich hinaus und besitzt 2,7 m. Das Riff bricht bei starkem Nordwind, ein gefährliches Wrack liegt an seinem Ostteil. Die Zufahrt führt durch einen markierten Riffdurchlass. Die 2018 außer Betrieb gemeldeten Richtfeuer werden ausdrücklich als alte Meldung geführt.
