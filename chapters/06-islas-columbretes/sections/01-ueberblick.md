@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vulkanische Inselgruppen.
 
 ## Kurzbeschreibung
 
-Vulkanische Inselgruppen nach der Originalquelle und den genannten Ergänzungsquellen.
+Vulkanische Inselgruppen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Columbretes bestehen aus vier Gruppen mit tiefen Zwischenkanälen, aber vielen küstennahen Gefahren. Die Inseln sind überwiegend steil und schwer zugänglich. Illa Grossa ist sichelförmig, mit niedrigem Mittelteil aus Lava und Fels; Bergantín wirkt aus der Ferne wie ein rahgetakeltes Schiff. Fels- und Untiefengürtel säumen Ferrera und Foradada. Südlich Ferrera liegt ein flacher Felskörper mit mindestens 1,8 m. [@src-nga-pub131-2025, Abschn. 3.2, S. 48]
+Die Columbretes bestehen aus vier Gruppen mit tiefen Zwischenkanälen, aber vielen küstennahen Gefahren. Die Inseln sind überwiegend steil und schwer zugänglich. Illa Grossa ist sichelförmig, mit niedrigem Mittelteil aus Lava und Fels; Bergantín wirkt aus der Ferne wie ein rahgetakeltes Schiff. Fels- und Untiefengürtel säumen Ferrera und Foradada. Südlich Ferrera liegt ein flacher Felskörper mit mindestens 1,8 m.

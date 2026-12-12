@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Oliva und die niedrige Küste.
 
 ## Kurzbeschreibung
 
-Oliva und die niedrige Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Oliva und die niedrige Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Oliva steht am Fuß eines kleinen Hügels vor niedriger Küste. Die NGA nennt zwei kleine Piers mit damals 3 m, jedoch keine vollständige Beschreibung einer heutigen Marina. Zwischen Dénia und Gandia liegt zudem unreiner Grund, über dem auflandiger Wind schwere See aufbaut. Alte Turmnennungen sind als historische Landmarkenmeldungen zu behandeln; für Torre de Piles berichtet die Quelle bereits 1990 fehlende Sichtbarkeit von See. [@src-nga-pub131-2025, Abschn. 3.12, S. 54]
+Oliva steht am Fuß eines kleinen Hügels vor niedriger Küste. Die NGA nennt zwei kleine Piers mit damals 3 m, jedoch keine vollständige Beschreibung einer heutigen Marina. Zwischen Dénia und Gandia liegt zudem unreiner Grund, über dem auflandiger Wind schwere See aufbaut. Alte Turmnennungen sind als historische Landmarkenmeldungen zu behandeln; für Torre de Piles berichtet die Quelle bereits 1990 fehlende Sichtbarkeit von See.

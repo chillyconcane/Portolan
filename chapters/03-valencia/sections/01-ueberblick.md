@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt València: Hafen und getrennte Sportbootzugänge.
 
 ## Kurzbeschreibung
 
-València: Hafen und getrennte Sportbootzugänge nach der Originalquelle und den genannten Ergänzungsquellen.
+València: Hafen und getrennte Sportbootzugänge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-València liegt vor der Stadt in der Ebene. Die NGA beschreibt den kommerziellen Hafen an der früheren Turia-Mündung und den verlegten Flusslauf weiter südwestlich. Marinaanlagen und Kleinfahrzeugzugänge sind vom Handelshafen zu unterscheiden. Nord- und Südreede liegen seewärts und sind für zugewiesene Schifffahrt bestimmt. Die großen Container-, Fähr- und Tankerkais ergeben keine frei verfügbare Yachtfläche. [@src-nga-pub131-2025, Abschn. 3.15, S. 55–58]
+València liegt vor der Stadt in der Ebene. Die NGA beschreibt den kommerziellen Hafen an der früheren Turia-Mündung und den verlegten Flusslauf weiter südwestlich. Marinaanlagen und Kleinfahrzeugzugänge sind vom Handelshafen zu unterscheiden. Nord- und Südreede liegen seewärts und sind für zugewiesene Schifffahrt bestimmt. Die großen Container-, Fähr- und Tankerkais ergeben keine frei verfügbare Yachtfläche.

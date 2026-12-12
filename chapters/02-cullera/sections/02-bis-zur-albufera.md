@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bis zur Albufera.
 
 ## Kurzbeschreibung
 
-Bis zur Albufera nach der Originalquelle und den genannten Ergänzungsquellen.
+Bis zur Albufera.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nordwestlich folgen die Untiefen Penas del Moro, El Perelló und die hinter Sandbänken liegende flache Albufera. Die niedrige Küste ist mit der felsigen Ausnahme Culleras nicht gleichförmig frei. Die allgemeine NGA-Angabe eines Küstenabstands von etwa 1 sm ersetzt keine Freihaltung der ausdrücklich genannten Riffe und Mündungsschwellen. Bei Ostwind kann zudem im Golf starker landwärts setzender Strom entstehen. [@src-nga-pub131-2025, Abschn. 3.1, 3.14, S. 48, 55]
+Nordwestlich folgen die Untiefen Penas del Moro, El Perelló und die hinter Sandbänken liegende flache Albufera. Die niedrige Küste ist mit der felsigen Ausnahme Culleras nicht gleichförmig frei. Die allgemeine NGA-Angabe eines Küstenabstands von etwa 1 sm ersetzt keine Freihaltung der ausdrücklich genannten Riffe und Mündungsschwellen. Bei Ostwind kann zudem im Golf starker landwärts setzender Strom entstehen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Schwere See und Schutzstatus.
 
 ## Kurzbeschreibung
 
-Schwere See und Schutzstatus nach der Originalquelle und den genannten Ergänzungsquellen.
+Schwere See und Schutzstatus.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nordostwind erzeugt nach NGA häufig schwere See um den Archipel. Placer de la Barra Alta südwestlich Illa Grossas besitzt 9,3 m. Die Vorlage rät von enger Annäherung an die Gruppen ab und beschreibt ein Meeresschutzgebiet mit Anker- und Fischereiverbot. Mangels in diesem Entwurf zusätzlich geprüfter aktueller Bojen- und Besuchsordnung wird keine Ausnahme als heutige Freigabe ergänzt. Der Inselbesuch bleibt getrennt von der großräumigen Passage vor dem Golf. [@src-nga-pub131-2025, Abschn. 3.1–3.2, S. 48]
+Nordostwind erzeugt nach NGA häufig schwere See um den Archipel. Placer de la Barra Alta südwestlich Illa Grossas besitzt 9,3 m. Die NGA-Unterlagen rät von enger Annäherung an die Gruppen ab und beschreibt ein Meeresschutzgebiet mit Anker- und Fischereiverbot. Mangels in diesem Entwurf zusätzlich geprüfter aktueller Bojen- und Besuchsordnung wird keine Ausnahme als heutige Freigabe ergänzt. Der Inselbesuch bleibt getrennt von der großräumigen Passage vor dem Golf.
