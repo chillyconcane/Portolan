@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/provence-und-golfe-du-lion.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Côte Vermeille und Roussillon: Kapitel 1 – Cerbère und Banyuls-sur-Mer; Kapitel 2 – Port-Vendres und Collioure; Kapitel 3 – Argelès, Saint-Cyprien und Canet-en-Roussillon; Kapitel 4 – Port-Barcarès.'
+  description: 'Côte Vermeille und Roussillon: Kapitel 1 – Cerbère und Banyuls-sur-Mer; Kapitel 2 – Port-Vendres und Collioure; Kapitel 3 – Argelès, Saint-Cyprien und Canet-en-Roussillon; Kapitel 4 – Port-Barcarès und Port Leucate. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

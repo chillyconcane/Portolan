@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Barcarès und Leucate.
 
 ## Kurzbeschreibung
 
-Barcarès und Leucate nach der Originalquelle und den genannten Ergänzungsquellen.
+Barcarès und Leucate.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA führt Barcarès, Grau Saint-Ange und Port Leucate als Fischerei- und Yachthäfen. Ein gestrandetes, weiß gestrichenes und nachts beleuchtetes Schiff nördlich Barcarès’ ist eine Landmarke und darf nicht als fahrendes oder ankerndes Schiff missverstanden werden. Cap Leucate ist ein weißlicher, oben flacher, steil aus dem Meer steigender Vorsprung mit Feuer südlich der eigentlichen Kapspitze. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]
+Die NGA führt Barcarès, Grau Saint-Ange und Port Leucate als Fischerei- und Yachthäfen. Ein gestrandetes, weiß gestrichenes und nachts beleuchtetes Schiff nördlich Barcarès’ ist eine Landmarke und darf nicht als fahrendes oder ankerndes Schiff missverstanden werden. Cap Leucate ist ein weißlicher, oben flacher, steil aus dem Meer steigender Vorsprung mit Feuer südlich der eigentlichen Kapspitze.

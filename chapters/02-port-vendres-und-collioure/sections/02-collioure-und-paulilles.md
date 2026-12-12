@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Collioure und Paulilles.
 
 ## Kurzbeschreibung
 
-Collioure und Paulilles nach der Originalquelle und den genannten Ergänzungsquellen.
+Collioure und Paulilles.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Collioures Bucht ist durch Kapelle und Zitadelle erkennbar. Sie bietet kleinen ortskundigen Fahrzeugen nur vorübergehenden Schutz bei Südwest bis Nord; Nordost bis Ostsüdost macht sie gefährlich. Die NGA nennt 6 m. Paulilles südlich Béars bietet Nordwindschutz, ist aber schwerer Dünung ausgesetzt. Roche La Lioze liegt mit 4,7 m mitten in der Bucht. Die historische Fabriknennung der NGA beschreibt das Uferbild und ist keine Aussage über heutigen Industriebetrieb. [@src-nga-pub131-2025, Abschn. 9.4, 9.6, S. 155–156]
+Collioures Bucht ist durch Kapelle und Zitadelle erkennbar. Sie bietet kleinen ortskundigen Fahrzeugen nur vorübergehenden Schutz bei Südwest bis Nord; Nordost bis Ostsüdost macht sie gefährlich. Die NGA nennt 6 m. Paulilles südlich Béars bietet Nordwindschutz, ist aber schwerer Dünung ausgesetzt. Roche La Lioze liegt mit 4,7 m mitten in der Bucht. Die historische Fabriknennung der NGA beschreibt das Uferbild und ist keine Aussage über heutigen Industriebetrieb.
