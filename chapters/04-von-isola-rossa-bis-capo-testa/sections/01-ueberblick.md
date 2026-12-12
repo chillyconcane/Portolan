@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Isola Rossa bis Capo Testa.
 
 ## Kurzbeschreibung
 
-Isola Rossa bis Capo Testa nach der Originalquelle und den genannten Ergänzungsquellen.
+Isola Rossa bis Capo Testa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Isola Rossa ist niedrig, rötlich und von Felsen umgeben; südlich liegt eine 7,9-m-Stelle. Weiter nordöstlich folgen Punta Vignola mit einem abgesetzten 9,4-m-Kopf und das rötliche Capo Monte Russu. Westlich des Kaps liegen weitere Köpfe von 6,5 und 7,5 m, auf denen bei rauer Nordwestsee schwere Brandung steht. Capo Testa schließt den Küstenbogen als hoher zerklüfteter Vorsprung ab. Seine südöstlichen Buchten können Nordostschutz bieten, doch bleibt die nördliche und westliche Außenküste offen. Felsen, Reservats- und Kampfmittelbereiche verlangen eine vom jeweiligen Wind abhängige Routenwahl. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.50–12.51, S. 293]
+Isola Rossa ist niedrig, rötlich und von Felsen umgeben; südlich liegt eine 7,9-m-Stelle. Weiter nordöstlich folgen Punta Vignola mit einem abgesetzten 9,4-m-Kopf und das rötliche Capo Monte Russu. Westlich des Kaps liegen weitere Köpfe von 6,5 und 7,5 m, auf denen bei rauer Nordwestsee schwere Brandung steht. Capo Testa schließt den Küstenbogen als hoher zerklüfteter Vorsprung ab. Seine südöstlichen Buchten können Nordostschutz bieten, doch bleibt die nördliche und westliche Außenküste offen. Felsen, Reservats- und Kampfmittelbereiche verlangen eine vom jeweiligen Wind abhängige Routenwahl. Stand Juli 2025.
