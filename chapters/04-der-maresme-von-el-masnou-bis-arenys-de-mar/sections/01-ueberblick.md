@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt El Masnou bis Mataró.
 
 ## Kurzbeschreibung
 
-El Masnou bis Mataró nach der Originalquelle und den genannten Ergänzungsquellen.
+El Masnou bis Mataró.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-El Masnou besitzt einen Yachthafen vor dem markanten Turó de Mona. Los Colls bildet seewärts eine Sandbank mit 6 bis 9 m. Premià besitzt einen eigenen Hafen; vor Vilassar liegt felsiger Grund und ein Kabelgebiet mit Anker- und Fischereiverbot. Matarós Reede bietet nach NGA örtlichen Südwestschutz, ist aber vollständig gegen Nordost ausgesetzt. Die alte Reihe offener Reeden darf nicht als durchgehend geschützte Küstenroute gelesen werden. [@src-nga-pub131-2025, Abschn. 3.31–3.33, S. 74–75]
+El Masnou besitzt einen Yachthafen vor dem markanten Turó de Mona. Los Colls bildet seewärts eine Sandbank mit 6 bis 9 m. Premià besitzt einen eigenen Hafen; vor Vilassar liegt felsiger Grund und ein Kabelgebiet mit Anker- und Fischereiverbot. Matarós Reede bietet nach NGA örtlichen Südwestschutz, ist aber vollständig gegen Nordost ausgesetzt. Die alte Reihe offener Reeden darf nicht als durchgehend geschützte Küstenroute gelesen werden.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Wasserstand und Ansteuerungsverkehr.
 
 ## Kurzbeschreibung
 
-Wind, Wasserstand und Ansteuerungsverkehr nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Wasserstand und Ansteuerungsverkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Von Herbst bis Winter erzeugen Winde zwischen Nord über Ost bis Süd schwere See an der Einfahrt und Dünung im Außenbecken. Plötzliche Winddrehungen verursachen gefährliche Kreuzsee für kleine Fahrzeuge. Südostwind kann wechselnde Strömungen in der Einfahrt erzeugen. Auflandiger Wind hebt nach NGA den Wasserstand um bis 0,9 m, ablandiger senkt ihn um 0,3 m. Die Reede schützt nur gegen ablandigen Wind und ist im Winter gefährlich. Zugangskanäle, Reedezuweisung und Kabelverbote sind keine frei wählbare Außenliegefläche. [@src-nga-pub131-2025, Abschn. 3.30, S. 68–73]
+Von Herbst bis Winter erzeugen Winde zwischen Nord über Ost bis Süd schwere See an der Einfahrt und Dünung im Außenbecken. Plötzliche Winddrehungen verursachen gefährliche Kreuzsee für kleine Fahrzeuge. Südostwind kann wechselnde Strömungen in der Einfahrt erzeugen. Auflandiger Wind hebt nach NGA den Wasserstand um bis 0,9 m, ablandiger senkt ihn um 0,3 m. Die Reede schützt nur gegen ablandigen Wind und ist im Winter gefährlich. Zugangskanäle, Reedezuweisung und Kabelverbote sind keine frei wählbare Außenliegefläche.

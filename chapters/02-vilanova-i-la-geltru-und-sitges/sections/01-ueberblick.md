@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vilanova i la Geltrú.
 
 ## Kurzbeschreibung
 
-Vilanova i la Geltrú nach der Originalquelle und den genannten Ergänzungsquellen.
+Vilanova i la Geltrú.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Küste östlich Tarragonas wechselt zunächst zwischen Hügeln, Sandstränden und Felsspitzen. Bei starkem auflandigem Wind bricht See über Felsgrund weit draußen. Vilanova besitzt einen durch Wellenbrecher geschützten Hafen für Freizeitboote, Fischerei und kleinere Küstenschiffe. Die NGA nennt bei ablandigem Wind außen 7 bis 11 m über Sand. Süd-südöstlich liegt die isolierte Untiefe El Montanazo mit 17,7 m. Kirchen und industrielle Schornsteine bilden das Stadtbild. [@src-nga-pub131-2025, Abschn. 3.29, S. 67–68]
+Die Küste östlich Tarragonas wechselt zunächst zwischen Hügeln, Sandstränden und Felsspitzen. Bei starkem auflandigem Wind bricht See über Felsgrund weit draußen. Vilanova besitzt einen durch Wellenbrecher geschützten Hafen für Freizeitboote, Fischerei und kleinere Küstenschiffe. Die NGA nennt bei ablandigem Wind außen 7 bis 11 m über Sand. Süd-südöstlich liegt die isolierte Untiefe El Montanazo mit 17,7 m. Kirchen und industrielle Schornsteine bilden das Stadtbild.

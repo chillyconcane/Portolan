@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt El Balís, Caldetes und Arenys.
 
 ## Kurzbeschreibung
 
-El Balís, Caldetes und Arenys nach der Originalquelle und den genannten Ergänzungsquellen.
+El Balís, Caldetes und Arenys.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-El Balís ist ein durch Wellenbrecher geschützter Yachthafen; süd-südöstlich liegt die steinige Bank El Vell mit 15,7 m. Caldetes und Arenys folgen nordöstlich. Die NGA nennt vor Arenys 6 m für kleine Fahrzeuge, warnt für größere aber vor sandbedeckten Felsbänken bis 1,5 sm vom Ufer. Nordöstlich Richtung Calella und Malgrat wird die flache Küste durch weitere Bänke und Hindernisse begleitet; sie gehört nur mit eigener Kartenprüfung zu einer Fortsetzung des Törns. [@src-nga-pub131-2025, Abschn. 3.33, S. 75]
+El Balís ist ein durch Wellenbrecher geschützter Yachthafen; süd-südöstlich liegt die steinige Bank El Vell mit 15,7 m. Caldetes und Arenys folgen nordöstlich. Die NGA nennt vor Arenys 6 m für kleine Fahrzeuge, warnt für größere aber vor sandbedeckten Felsbänken bis 1,5 sm vom Ufer. Nordöstlich Richtung Calella und Malgrat wird die flache Küste durch weitere Bänke und Hindernisse begleitet; sie gehört nur mit eigener Kartenprüfung zu einer Fortsetzung des Törns.

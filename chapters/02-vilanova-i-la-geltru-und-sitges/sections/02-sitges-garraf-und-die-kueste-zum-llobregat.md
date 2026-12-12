@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sitges, Garraf und die Küste zum Llobregat.
 
 ## Kurzbeschreibung
 
-Sitges, Garraf und die Küste zum Llobregat nach der Originalquelle und den genannten Ergänzungsquellen.
+Sitges, Garraf und die Küste zum Llobregat.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sitges ist an der Kirche auf einem Felsvorsprung erkennbar. Die NGA nennt bei Nordwestwind 10 bis 12 m über Sand; der Yachthafen liegt östlich des Ortes. Garraf ist versandungsanfällig. Vor der langen Vallbona-Küste brechen schwere See und landwärts setzender Strom; die NGA verlangt Abstand. Beim Runden nahe der Llobregat-Mündung nennt sie mindestens 2 sm. Rohrleitungen und Mündungsablagerungen sind von den separaten Marinaeinfahrten zu unterscheiden. [@src-nga-pub131-2025, Abschn. 3.29, S. 68]
+Sitges ist an der Kirche auf einem Felsvorsprung erkennbar. Die NGA nennt bei Nordwestwind 10 bis 12 m über Sand; der Yachthafen liegt östlich des Ortes. Garraf ist versandungsanfällig. Vor der langen Vallbona-Küste brechen schwere See und landwärts setzender Strom; die NGA verlangt Abstand. Beim Runden nahe der Llobregat-Mündung nennt sie mindestens 2 sm. Rohrleitungen und Mündungsablagerungen sind von den separaten Marinaeinfahrten zu unterscheiden.
