@@ -36,7 +36,7 @@ Freies Ankern ist im ganzen Schutzgebiet verboten. Mit Genehmigung darf nur in d
 
 Zum Schutz der Nistplätze der Unechten Karettschildkröte (Caretta caretta) sind vom 1. Juni bis 30. September zwischen 19:30 und 7:30 Uhr vor der Isola dei Conigli auf Lampedusa und vor dem Strand Pozzolana di Ponente auf Linosa Fahren, Ankern und Liegen verboten.
 
-Die Zonenkarte stellt die Verwaltung nur als Bild bereit. Die Grenzen der Zonen A bis C stehen dagegen mit Koordinaten im Gründungsdekret vom 21. Oktober 2002 [@src-decree-amp-pelagie-2002, Art. 2 und Art. 4]; die beigefügte eigene Karte ist aus diesen Angaben gezeichnet. Das Disciplinare wird jährlich neu erlassen und regelt die Nutzung, nicht die Grenzen. Vor dem Besuch Zonenkarte und geltende Fassung bei der Verwaltung einholen.
+Die Zonenkarte stellt die Verwaltung nur als Bild bereit. Die Grenzen der Zonen A bis C stehen dagegen mit Koordinaten im Gründungsdekret vom 21. Oktober 2002; die beigefügte eigene Karte ist aus diesen Angaben gezeichnet. Das Disciplinare wird jährlich neu erlassen und regelt die Nutzung, nicht die Grenzen. Vor dem Besuch Zonenkarte und geltende Fassung bei der Verwaltung einholen.
 
 ### Linosa
 
@@ -48,23 +48,23 @@ Bei schlechtem Wetter dürfen Sportboote nach dem Regolamento des Schutzgebiets 
 
 ### Isolotto Lampione
 
-Lampione (Scoglio Lampione, 35°33′N 12°19′E) liegt 32 sm südwestlich von Linosa. Die unbewohnte, 40 m hohe Insel hat eine flache Oberseite und steile Klippen; aus Nordwesten wirkt sie wie eine Mauer im Meer. Das Feuer an ihrer Westseite zeigt Fl(2) W 10s, Feuerhöhe 40 m, Tragweite 7 sm (Stand 2025).
+Lampione (Scoglio Lampione, 35°33′N 12°19′E) liegt 32 sm südwestlich von Linosa. Die unbewohnte, 40 m hohe Insel hat eine flache Oberseite und steile Klippen; aus Nordwesten wirkt sie wie eine Mauer im Meer. Das Feuer an ihrer Westseite zeigt Fl(2) W 10s, Feuerhöhe 40 m, Tragweite 7 sm.
 
 ### Lampedusa
 
 Lampedusa (35°30′N 12°36′E), die größte und südlichste Insel der Gruppe, liegt 10 sm ostsüdöstlich von Lampione. Sie ist flach, tafelförmig und kahl; an ihrer Nordwestseite fällt Monte Albero Sole (133 m) auf. Dicht vorgelagerte Gefahren gibt es nicht.
 
-Capo Grecale an der Nordostspitze trägt das Hauptfeuer auf einem weißen achteckigen Turm mit Wohnhaus: Fl W 5s, Feuerhöhe 82 m, Tragweite 22 sm (Stand 2025). Dicht westlich davon stehen zwei hohe Masten. Etwa 1 sm südlich des Kaps liegt vor der Einfahrt der Cala Creta eine Fischzuchtanlage, bezeichnet durch eine Leuchttonne. Capo Ponente an der Südwestspitze zeigt Fl(3) W 15s, Feuerhöhe 110 m, Tragweite 8 sm (Stand 2025); 0,4 sm östlich davon steht auf einem Hügel ein auffälliger Funkmast.
+Capo Grecale an der Nordostspitze trägt das Hauptfeuer auf einem weißen achteckigen Turm mit Wohnhaus: Fl W 5s, Feuerhöhe 82 m, Tragweite 22 sm. Dicht westlich davon stehen zwei hohe Masten. Etwa 1 sm südlich des Kaps liegt vor der Einfahrt der Cala Creta eine Fischzuchtanlage, bezeichnet durch eine Leuchttonne. Capo Ponente an der Südwestspitze zeigt Fl(3) W 15s, Feuerhöhe 110 m, Tragweite 8 sm; 0,4 sm östlich davon steht auf einem Hügel ein auffälliger Funkmast.
 
 Um die Isola dei Conigli an der Südküste darf in Zone B vom 1. Juni bis 30. Oktober nur parallel zur Küste gefahren werden. Bei schlechtem Wetter dürfen Sportboote nach dem Regolamento und nach Bekanntgabe des Hafenamts die Anlegestelle Cala Creta in Zone C anlaufen.
 
 #### Hafen von Lampedusa
 
-Der Ort Lampedusa, Hauptort der Insel, liegt an ihrer Südostseite. Sein Hafen besteht aus drei Buchten, ist nach Süden offen und wird zwischen Punta Guitgia und der 0,2 sm östlich gelegenen Punta Maccaferri angelaufen. Feuer (Stand 2025): Punta Guitgia Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm; Punta Maccaferri Fl G 3s, Feuerhöhe 17 m, Tragweite 8 sm; Kopf des Wellenbrechers an Punta Favaloro Fl R 5s, Feuerhöhe 7 m, Tragweite 7 sm; Molenkopf am Gesundheitsamt F R, Feuerhöhe 7 m, Tragweite 3 sm. Nahe der Einfahrt liegt ein gefährliches Wrack.
+Der Ort Lampedusa, Hauptort der Insel, liegt an ihrer Südostseite. Sein Hafen besteht aus drei Buchten, ist nach Süden offen und wird zwischen Punta Guitgia und der 0,2 sm östlich gelegenen Punta Maccaferri angelaufen. Feuer: Punta Guitgia Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm; Punta Maccaferri Fl G 3s, Feuerhöhe 17 m, Tragweite 8 sm; Kopf des Wellenbrechers an Punta Favaloro Fl R 5s, Feuerhöhe 7 m, Tragweite 7 sm; Molenkopf am Gesundheitsamt F R, Feuerhöhe 7 m, Tragweite 3 sm. Nahe der Einfahrt liegt ein gefährliches Wrack.
 
 Eine Mole schützt den Innenhafen. Er eignet sich nur für Fahrzeuge unter 30 m Länge und bis 3 m Tiefgang. Kleine Küstenmotorschiffe und Fischereifahrzeuge bis 80 m ankern vor Punta Maccaferri und liegen mit dem Heck zum Land. Vor der Hafeneinfahrt findet sich Ankergrund auf 14 m über Sand und Seegras; ob diese Fläche im Schutzgebiet liegt, ist für diesen Stand nicht geprüft. Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar.
 
-Fahrzeuge unter fremder Flagge melden sich beim Einlaufen in den Bezirk des Hafenamts Lampedusa (Ufficio Circondariale Marittimo) auf UKW-Kanal 16 mit Registriernummer und Heimathafen, letztem und nächstem Hafen, Art und Menge der Ladung, Name des Schiffsführers und Zahl der Besatzung; beim Verlassen des Bezirks melden sie sich wieder ab. Ob diese Meldepflicht auch für ausländische Sportboote gilt, ist für diesen Stand nicht amtlich bestätigt; im Zweifel melden. Das Hafenamt ist außerdem unter Tel. +39 0922 970141 und uclampedusa@mit.gov.it erreichbar (Stand 2025).
+Fahrzeuge unter fremder Flagge melden sich beim Einlaufen in den Bezirk des Hafenamts Lampedusa (Ufficio Circondariale Marittimo) auf UKW-Kanal 16 mit Registriernummer und Heimathafen, letztem und nächstem Hafen, Art und Menge der Ladung, Name des Schiffsführers und Zahl der Besatzung; beim Verlassen des Bezirks melden sie sich wieder ab. Ob diese Meldepflicht auch für ausländische Sportboote gilt, ist für diesen Stand nicht amtlich bestätigt; im Zweifel melden. Das Hafenamt ist außerdem unter Tel. +39 0922 970141 und uclampedusa@mit.gov.it erreichbar.
 
 Liegeplätze für Yachten, Betreiber, Tiefen an den Stegen und Versorgung im Hafen sind für diesen Stand nicht aus Behörden- oder Betreiberquellen belegt.
 
