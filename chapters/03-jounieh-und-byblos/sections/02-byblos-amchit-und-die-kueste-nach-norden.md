@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Byblos, Amchit und die Küste nach Norden.
 
 ## Kurzbeschreibung
 
-Byblos, Amchit und die Küste nach Norden nach der Originalquelle und den genannten Ergänzungsquellen.
+Byblos, Amchit und die Küste nach Norden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nördlich der Mündung des Nahr Ibrahim steht in Jubayl (Byblos) ein auffälliger Turm. Weiter nördlich folgt Ras Aamchite; die steile Spitze Ras Selata trägt wiederum einen Turm. Die NGA behandelt in diesem Abschnitt mehrere Industrie- und Tankerliegeplätze, darunter Zouk und Selaata. Deren Tiefen und Einrichtungen sind nicht auf den kleinen historischen Hafen von Byblos übertragbar. Für Byblos selbst enthält die ausgewertete Passage keine hinreichende Einfahrts- oder Liegeplatzbeschreibung. [@src-nga-pub132-2020-stand2024, Abschn. 3.17–3.18, S. 60]
+Nördlich der Mündung des Nahr Ibrahim steht in Jubayl (Byblos) ein auffälliger Turm. Weiter nördlich folgt Ras Aamchite; die steile Spitze Ras Selata trägt wiederum einen Turm. Die NGA behandelt in diesem Abschnitt mehrere Industrie- und Tankerliegeplätze, darunter Zouk und Selaata. Deren Tiefen und Einrichtungen sind nicht auf den kleinen historischen Hafen von Byblos übertragbar. Für Byblos selbst enthält die ausgewertete Passage keine hinreichende Einfahrts- oder Liegeplatzbeschreibung.

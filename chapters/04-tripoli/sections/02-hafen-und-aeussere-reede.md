@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen und äußere Reede.
 
 ## Kurzbeschreibung
 
-Hafen und äußere Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen und äußere Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Hafenkomplex besteht aus dem geschützten Güterhafen im Westen und Offshoreöl-Liegeplätzen im Osten. Nordstürme können zwischen Dezember und März den Reedeumschlag über längere Zeit unterbrechen. Die Quelle beschreibt gesonderte Reedeflächen für Güterschiffe und Tanker, unreinen Grund nördlich des äußeren Westwellenbrechers sowie Wracks und Hindernisse in den Zufahrten. Die 2016 bereits veränderte Küstenlinie und widersprüchlich wirkende Tiefenangaben verschiedener Liegeplätze verlangen eine aktuelle Hafenbestätigung statt eines einheitlichen maximalen Tiefgangswerts. [@src-nga-pub132-2020-stand2024, Abschn. 3.20, S. 61–63]
+Der Hafenkomplex besteht aus dem geschützten Güterhafen im Westen und Offshoreöl-Liegeplätzen im Osten. Nordstürme können zwischen Dezember und März den Reedeumschlag über längere Zeit unterbrechen. Die Quelle beschreibt gesonderte Reedeflächen für Güterschiffe und Tanker, unreinen Grund nördlich des äußeren Westwellenbrechers sowie Wracks und Hindernisse in den Zufahrten. Die 2016 bereits veränderte Küstenlinie und widersprüchlich wirkende Tiefenangaben verschiedener Liegeplätze verlangen eine aktuelle Hafenbestätigung statt eines einheitlichen maximalen Tiefgangswerts.
