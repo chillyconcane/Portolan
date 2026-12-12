@@ -3,11 +3,25 @@ places:
   name: "Gemiler Adası"
   kind: "Insel"
   short: "Insel vor Ölüdeniz am Westrand des Bandes."
+  position:
+    lat: 36.5533
+    lon: 29.0699
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
 - id: pl-oeluedeniz
   name: "Ölüdeniz"
   kind: "Bucht"
   short: "Bucht am Westrand des Bandes."
+  position:
+    lat: 36.5709
+    lon: 29.1403
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
 - id: pl-kalkan
   name: "Kalkan"
@@ -18,6 +32,13 @@ places:
   name: "Kaş"
   kind: "Ort und Hafen"
   short: "Ort mit Stadthafen und Marina östlich von Kalkan."
+  position:
+    lat: 36.1994
+    lon: 29.6413
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-kas-und-liman-agzi]
 - id: pl-uecagiz
   name: "Üçağız"
@@ -40,6 +61,13 @@ places:
   aliases: ["Çayağzı"]
   kind: "Ort und Marina"
   short: "Ort am Ostende des Bandes."
+  position:
+    lat: 36.2446
+    lon: 29.9876
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-demre]
 - id: pl-kekova-adasi
   name: "Kekova Adası"
