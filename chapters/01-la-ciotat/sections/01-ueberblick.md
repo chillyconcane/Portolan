@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Ciotat und Île Verte.
 
 ## Kurzbeschreibung
 
-La Ciotat und Île Verte nach der Originalquelle und den genannten Ergänzungsquellen.
+La Ciotat und Île Verte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Bec de l’Aigle bildet hohe, kahle, gelbliche Kliffs; nördlich schließen sich rötliche Steilwände an. Östlich liegt Île Verte, westlich davon eine 0,9-m-Untiefe. La Ciotat liegt im Westteil der Bucht, Les Lecques im Nordosten. Die NGA beschreibt Werft, Yacht- und Fischereiverkehr und bezeichnet den Hafen als für kommerziellen Umschlag geschlossen. Die Formulierung ist der Stand Juli 2025, keine Aussage über den heutigen Werftbetrieb. [@src-nga-pub131-2025, Abschn. 9.30–9.31, S. 178–179]
+Bec de l’Aigle bildet hohe, kahle, gelbliche Kliffs; nördlich schließen sich rötliche Steilwände an. Östlich liegt Île Verte, westlich davon eine 0,9-m-Untiefe. La Ciotat liegt im Westteil der Bucht, Les Lecques im Nordosten. Die NGA beschreibt Werft, Yacht- und Fischereiverkehr und bezeichnet den Hafen als für kommerziellen Umschlag geschlossen. Die Formulierung ist der Stand Juli 2025, keine Aussage über den heutigen Werftbetrieb.

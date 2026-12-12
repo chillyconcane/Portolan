@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Les Lecques.
 
 ## Kurzbeschreibung
 
-Les Lecques nach der Originalquelle und den genannten Ergänzungsquellen.
+Les Lecques.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Les Lecques besitzt zwei durch einen Wellenbrecher geschützte Becken und umfangreiche Yachtanlagen. Die NGA nennt für ortskundige Fahrzeuge 9 m zum Ankern südöstlich des Hafens. Pointe du Deffend fällt mit weißen Kliffs auf; östlich folgt die rötliche Baie de la Moutte mit eigener Wasserflugzeugfläche und seewärtiger Rohrleitung. Die geschützte Marina und die offenen Zwischenbuchten sind unterschiedliche Liegesituationen. [@src-nga-pub131-2025, Abschn. 9.30, S. 178]
+Les Lecques besitzt zwei durch einen Wellenbrecher geschützte Becken und umfangreiche Yachtanlagen. Die NGA nennt für ortskundige Fahrzeuge 9 m zum Ankern südöstlich des Hafens. Pointe du Deffend fällt mit weißen Kliffs auf; östlich folgt die rötliche Baie de la Moutte mit eigener Wasserflugzeugfläche und seewärtiger Rohrleitung. Die geschützte Marina und die offenen Zwischenbuchten sind unterschiedliche Liegesituationen.

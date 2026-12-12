@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sanary und La Coudoulière.
 
 ## Kurzbeschreibung
 
-Sanary und La Coudoulière nach der Originalquelle und den genannten Ergänzungsquellen.
+Sanary und La Coudoulière.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sanarys Bucht schützt nach NGA gegen Nordwest über Nordost bis Südost. Starker West- oder Südwestwind schickt dagegen schwere See hinein. Süd-südwestlich der Einfahrt nennt die Quelle 10 bis 12 m über gut haltendem Sand und Seegras, westlich des Hafens eine Abwasserleitung. La Coudoulière ist ein eigener Kleinfahrzeughafen; vor seiner west-nordwestlichen Zufahrt liegt ein gemeldetes Hindernis. Süd-südwestlich Cride besteht ein wegen Minen ausgewiesenes Anker-, Fischerei- und Tauchverbot. [@src-nga-pub131-2025, Abschn. 9.33, S. 179]
+Sanarys Bucht schützt nach NGA gegen Nordwest über Nordost bis Südost. Starker West- oder Südwestwind schickt dagegen schwere See hinein. Süd-südwestlich der Einfahrt nennt die Quelle 10 bis 12 m über gut haltendem Sand und Seegras, westlich des Hafens eine Abwasserleitung. La Coudoulière ist ein eigener Kleinfahrzeughafen; vor seiner west-nordwestlichen Zufahrt liegt ein gemeldetes Hindernis. Süd-südwestlich Cride besteht ein wegen Minen ausgewiesenes Anker-, Fischerei- und Tauchverbot.

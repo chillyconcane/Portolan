@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Le Brusc, Embiez und Rouveau.
 
 ## Kurzbeschreibung
 
-Le Brusc, Embiez und Rouveau nach der Originalquelle und den genannten Ergänzungsquellen.
+Le Brusc, Embiez und Rouveau.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Le Bruscs Einfahrt ist nach NGA 46 m breit. Westlich ziehen Bänke und Inseln bis Grand Rouveau und zu den Magnons-Riffen vor. Die Passage zwischen Embiez und Grand Rouveau ist durch zahlreiche Felsen versperrt. Port Saint-Pierre an Embiez’ Nordseite wird über ein markiertes Fahrwasser erreicht. Die Reede von Brusc schützt gegen Ost über Süd bis Westsüdwest, hält aber besonders im Norden schlecht. Die NGA nennt 11 bis 13 m als örtlich besseren Liegeraum; Kabel- und militärische Übungsgebiete südlich der Inseln begrenzen die Nutzung zusätzlich. [@src-nga-pub131-2025, Abschn. 9.34–9.35, S. 179–180]
+Le Bruscs Einfahrt ist nach NGA 46 m breit. Westlich ziehen Bänke und Inseln bis Grand Rouveau und zu den Magnons-Riffen vor. Die Passage zwischen Embiez und Grand Rouveau ist durch zahlreiche Felsen versperrt. Port Saint-Pierre an Embiez’ Nordseite wird über ein markiertes Fahrwasser erreicht. Die Reede von Brusc schützt gegen Ost über Süd bis Westsüdwest, hält aber besonders im Norden schlecht. Die NGA nennt 11 bis 13 m als örtlich besseren Liegeraum; Kabel- und militärische Übungsgebiete südlich der Inseln begrenzen die Nutzung zusätzlich.
