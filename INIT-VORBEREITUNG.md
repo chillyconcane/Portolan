@@ -8,7 +8,8 @@ Offene INITIAL-Issues der gewählten Serie. Die Serie und ihre Band-Issues stehe
 
 ## 1. Auftrag wählen
 
-- Nimm genau einen Band, dessen INITIAL-Issue `Noch nicht initialisiert` sagt oder dessen Übersicht `Initialisiert: nein` zeigt.
+- Nimm genau einen Band, dessen INITIAL-Issue `Noch nicht initialisiert` sagt. Steht im Body `1. Lauf erledigt` oder ist ein Initialisierungs-PR gemergt, ist die Vorbereitung vorbei; dann nicht erneut vorbereiten, sondern NACHLAUF oder NACHARBEIT.
+- Die Übersicht `Initialisiert: nein` allein genügt nicht, wenn der Body den 1. Lauf schon als erledigt zeigt.
 - Prüfe die Kommentare des Issues: Gibt es für dieselbe Band-ID einen `INIT-VOR-CLAIM` ohne späteres `INIT-VOR-FERTIG` oder `INIT-VOR-FREI`, nimm den nächsten Band.
 - Band-ID: `initial-<issue-nummer>`, zum Beispiel `initial-1771`.
 - Ist die Queue leer, warte. Lege keine neuen Bände an.
