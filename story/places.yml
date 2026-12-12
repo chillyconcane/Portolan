@@ -1,0 +1,166 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-port-la-nouvelle
+  name: "Port-La-Nouvelle"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.0204
+    lon: 3.0465
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gruissan
+  name: "Gruissan"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-gruissan-und-die-zwischenkueste
+  position:
+    lat: 43.1070
+    lon: 3.0865
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-narbonne-plage
+  name: "Narbonne-Plage"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.1600
+    lon: 3.1644
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-d-agde
+  name: "Cap d’Agde"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-cap-dagde-und-brescou
+  position:
+    lat: 43.2845
+    lon: 3.5118
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-brescou
+  name: "Brescou"
+  kind: "Ort"
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+  position:
+    lat: 43.4732
+    lon: 3.3194
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sete
+  name: "Sète"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.4014
+    lon: 3.6960
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-etang-de-thau
+  name: "Étang de Thau"
+  kind: "Ort"
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  position:
+    lat: 43.3923
+    lon: 3.6032
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hafennutzung
+  name: "Hafennutzung"
+  kind: "Hafen"
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+- id: pl-frontignan
+  name: "Frontignan"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.4489
+    lon: 3.7531
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-grande-motte
+  name: "La Grande-Motte"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-la-grande-motte
+  position:
+    lat: 43.5603
+    lon: 4.0860
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-palavas
+  name: "Palavas"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.5278
+    lon: 3.9315
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-camargue
+  name: "Port-Camargue"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.5230
+    lon: 4.1412
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-le-grau-du-roi
+  name: "Le Grau-du-Roi"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.5360
+    lon: 4.1372
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-espiguette
+  name: "Espiguette"
+  kind: "Ort"
+  sections:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste
+  position:
+    lat: 43.4877
+    lon: 4.1418
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
