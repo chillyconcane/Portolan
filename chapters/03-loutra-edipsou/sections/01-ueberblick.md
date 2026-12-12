@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Loutra Edipsou und Atalanti.
 
 ## Kurzbeschreibung
 
-Loutra Edipsou und Atalanti nach der Originalquelle und den genannten Ergänzungsquellen.
+Loutra Edipsou und Atalanti.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Loutra Edipsou liegt nahe der östlichen Einfahrtsspitze seiner Bucht und besitzt einen kleinen Fährhafen. Die NGA nennt im nordwestlichen Buchtenkopf einen geschützten Ankerplatz auf 35 m für ortskundige Fahrzeuge. Gegenüber im Atalanti-Raum liegen günstigere flache Ankergründe auf 11–18 m festem Sand zwischen Insel und Westufer. Diese Reede ist nach Norden offen, wird aber vor den heftigsten Fallböen von Euböas Bergen abgeschirmt. [@src-nga-pub132-2020-stand2024, Abschn. 15.22, S. 241]
+Loutra Edipsou liegt nahe der östlichen Einfahrtsspitze seiner Bucht und besitzt einen kleinen Fährhafen. Die NGA nennt im nordwestlichen Buchtenkopf einen geschützten Ankerplatz auf 35 m für ortskundige Fahrzeuge. Gegenüber im Atalanti-Raum liegen günstigere flache Ankergründe auf 11–18 m festem Sand zwischen Insel und Westufer. Diese Reede ist nach Norden offen, wird aber vor den heftigsten Fallböen von Euböas Bergen abgeschirmt.

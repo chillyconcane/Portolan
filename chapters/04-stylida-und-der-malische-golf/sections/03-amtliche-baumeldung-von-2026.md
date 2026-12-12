@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Amtliche Baumeldung von 2026.
 
 ## Kurzbeschreibung
 
-Amtliche Baumeldung von 2026 nach der Originalquelle und den genannten Ergänzungsquellen.
+Amtliche Baumeldung von 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die HNHS-NAVWARN-Übersicht führt für den 23.09.2026 die Warnung1146/2026 zu Vertiefungsarbeiten im Stylida-Kanal und einem Verbot von Durchfahrt, Ankern und weiteren Tätigkeiten für Schiffe und Sportboote. Die hier gelesene Übersicht weist keine Aufhebung nach; der jeweils gültige Volltext und eine etwaige spätere Aufhebung müssen vor einer Anfahrt geprüft werden. Der alte NGA-Fahrwasserwert darf diese Baumeldung nicht verdrängen. [@src-hnhs-stylida-1146-2026]
+Die HNHS-NAVWARN-Übersicht führt für den 23.09.2026 die Warnung1146/2026 zu Vertiefungsarbeiten im Stylida-Kanal und einem Verbot von Durchfahrt, Ankern und weiteren Tätigkeiten für Schiffe und Sportboote. Die hier gelesene Übersicht weist keine Aufhebung nach; der jeweils gültige Volltext und eine etwaige spätere Aufhebung müssen vor einer Anfahrt geprüft werden. Der alte NGA-Fahrwasserwert darf diese Baumeldung nicht verdrängen.

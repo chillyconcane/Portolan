@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Larymna und die südwestlichen Buchten.
 
 ## Kurzbeschreibung
 
-Larymna und die südwestlichen Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Larymna und die südwestlichen Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Larymna liegt an der Nordseite des Kopfs der Larmes-Bucht. Ein kleines Inselchen mit Kapelle steht nahe dem Nordufer; zwischen ihm und der südlichen Einfahrt nennt die NGA 27–37 m als Ankerraum. An der Südseite liegen Erzschmelze, auffälliger Schornstein, Kai und Festmachetonnen. Weiter südöstlich bietet Skroponeri unter hohem Land geschützte Ankerflächen auf 9–37 m, günstiger im südwestlichen Winkel. Beide Buchten sind unterschiedliche Hafenräume und keine einheitliche Industriebucht. [@src-nga-pub132-2020-stand2024, Abschn. 15.21, S. 241]
+Larymna liegt an der Nordseite des Kopfs der Larmes-Bucht. Ein kleines Inselchen mit Kapelle steht nahe dem Nordufer; zwischen ihm und der südlichen Einfahrt nennt die NGA 27–37 m als Ankerraum. An der Südseite liegen Erzschmelze, auffälliger Schornstein, Kai und Festmachetonnen. Weiter südöstlich bietet Skroponeri unter hohem Land geschützte Ankerflächen auf 9–37 m, günstiger im südwestlichen Winkel. Beide Buchten sind unterschiedliche Hafenräume und keine einheitliche Industriebucht.

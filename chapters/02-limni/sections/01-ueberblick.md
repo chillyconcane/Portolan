@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Limni und die Ostküste des Golfs.
 
 ## Kurzbeschreibung
 
-Limni und die Ostküste des Golfs nach der Originalquelle und den genannten Ergänzungsquellen.
+Limni und die Ostküste des Golfs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Limni liegt vor steilen Hügeln am Kopf einer kleinen, ausgesetzten Bucht an Euböas Westküste. Südöstlich nennt die NGA eine Fabrik mit auffälligem Schornstein und damaligen Liegeplätzen mit Heckfeste zum Ufer, jedoch keinen vollständigen aktuellen Yachthafenplan. Im nördlichen Euböischen Golf können bei Nord und Nordost schwere Böen vom Kandili-Gebirge einfallen; auch das südwestliche Hochland erzeugt Fallböen. [@src-nga-pub132-2020-stand2024, Abschn. 15.19,15.22, S. 240–241]
+Limni liegt vor steilen Hügeln am Kopf einer kleinen, ausgesetzten Bucht an Euböas Westküste. Südöstlich nennt die NGA eine Fabrik mit auffälligem Schornstein und damaligen Liegeplätzen mit Heckfeste zum Ufer, jedoch keinen vollständigen aktuellen Yachthafenplan. Im nördlichen Euböischen Golf können bei Nord und Nordost schwere Böen vom Kandili-Gebirge einfallen; auch das südwestliche Hochland erzeugt Fallböen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
