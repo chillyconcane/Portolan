@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port-Cros und Bagaud.
 
 ## Kurzbeschreibung
 
-Port-Cros und Bagaud nach der Originalquelle und den genannten Ergänzungsquellen.
+Port-Cros und Bagaud.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und nennt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Maßgeblich sind die genaueren Regeln, die der Park nach den Verordnungen des Seepräfekten mit eigenen Betonnungs- und Zonenplänen veröffentlicht. [@src-portcros-navigation-west] [@src-nga-pub131-2025, Abschn. 9.41, S. 184]
+Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und nennt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Maßgeblich sind die genaueren Regeln, die der Park nach den Verordnungen des Seepräfekten mit eigenen Betonnungs- und Zonenplänen veröffentlicht.
 
-Nach dem Merkblatt des Parks für 2026 dürfen in den Gewässern von Port-Cros nur Fahrzeuge mit Schwarzwassertank ankern, Fahrzeuge über 24 m überhaupt nicht. Innerhalb von 300 m vor der Küste und in der Liegezone (ZMEL) gelten höchstens 5 kn, zwischen 300 und 600 m 12 kn, im Hafen 3 kn. [@src-portcros-reglementation-marine-2026]
+Nach dem Merkblatt des Parks für 2026 dürfen in den Gewässern von Port-Cros nur Fahrzeuge mit Schwarzwassertank ankern, Fahrzeuge über 24 m überhaupt nicht. Innerhalb von 300 m vor der Küste und in der Liegezone (ZMEL) gelten höchstens 5 kn, zwischen 300 und 600 m 12 kn, im Hafen 3 kn.
 
-In der Liegezone bei Bagaud ist Ankern ganzjährig verboten. Vom 15. April bis 15. Oktober liegen dort 68 Bojen aus, an jeder ein Boot. Von 8 bis 18 Uhr sind sie frei und kostenlos, von 18 bis 8 Uhr gebührenpflichtig und nur mit Reservierung. An der Boje muss immer eine Person an Bord bleiben. [@src-portcros-reglementation-marine-2026]
+In der Liegezone bei Bagaud ist Ankern ganzjährig verboten. Vom 15. April bis 15. Oktober liegen dort 68 Bojen aus, an jeder ein Boot. Von 8 bis 18 Uhr sind sie frei und kostenlos, von 18 bis 8 Uhr gebührenpflichtig und nur mit Reservierung. An der Boje muss immer eine Person an Bord bleiben.
 
-Im Hafen von Port-Cros ist das Festmachen von 9 bis 18 Uhr frei, für die Nacht zahlt man beim Hafenbüro. Fahrzeuge über 15 m dürfen nur an den Steinkai; er nimmt Fahrzeuge von 15 bis 30 m nach Reservierung auf. [@src-portcros-reglementation-marine-2026]
+Im Hafen von Port-Cros ist das Festmachen von 9 bis 18 Uhr frei, für die Nacht zahlt man beim Hafenbüro. Fahrzeuge über 15 m dürfen nur an den Steinkai; er nimmt Fahrzeuge von 15 bis 30 m nach Reservierung auf.

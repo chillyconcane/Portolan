@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfe de Giens und die Halbinsel.
 
 ## Kurzbeschreibung
 
-Golfe de Giens und die Halbinsel nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfe de Giens und die Halbinsel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golfe de Giens liegt westlich des niedrigen Isthmus zur Halbinsel. Flachwasser reicht vor dessen Ufer weit seewärts; Inselchen und Felsen säumen die Halbinsel. Die NGA beschreibt Schlamm und Seegras mit gutem Halt und Schutz von Nord über Ost bis Süd, jedoch Offenheit nach Westen. Mehrere Sperrflächen, Leitungen und Unterwasserhindernisse schließen eine pauschale Nutzung des Golfs als Ankerraum aus. [@src-nga-pub131-2025, Abschn. 9.36–9.37, S. 180–181]
+Der Golfe de Giens liegt westlich des niedrigen Isthmus zur Halbinsel. Flachwasser reicht vor dessen Ufer weit seewärts; Inselchen und Felsen säumen die Halbinsel. Die NGA beschreibt Schlamm und Seegras mit gutem Halt und Schutz von Nord über Ost bis Süd, jedoch Offenheit nach Westen. Mehrere Sperrflächen, Leitungen und Unterwasserhindernisse schließen eine pauschale Nutzung des Golfs als Ankerraum aus.

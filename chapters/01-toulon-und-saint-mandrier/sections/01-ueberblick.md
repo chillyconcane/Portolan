@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Große und kleine Reede.
 
 ## Kurzbeschreibung
 
-Große und kleine Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Große und kleine Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Toulons Grande Rade öffnet sich zwischen Cap Cépet und Pointe de Carqueiranne. Die Halbinsel Saint-Mandrier bildet ihre Südwestseite, die Grande Jetée die Grenze zur Petite Rade. Die Haupteinfahrt liegt zwischen deren südlichem Ende und Saint-Mandrier. Die NGA beschreibt guten natürlichen Schutz außer gegen Süd und Südost. Militäranlagen säumen große Teile des Ufers; Handels-, Marine- und Freizeitflächen sind zu unterscheiden. [@src-nga-pub131-2025, Abschn. 9.36–9.38, S. 180–183]
+Toulons Grande Rade öffnet sich zwischen Cap Cépet und Pointe de Carqueiranne. Die Halbinsel Saint-Mandrier bildet ihre Südwestseite, die Grande Jetée die Grenze zur Petite Rade. Die Haupteinfahrt liegt zwischen deren südlichem Ende und Saint-Mandrier. Die NGA beschreibt guten natürlichen Schutz außer gegen Süd und Südost. Militäranlagen säumen große Teile des Ufers; Handels-, Marine- und Freizeitflächen sind zu unterscheiden.
