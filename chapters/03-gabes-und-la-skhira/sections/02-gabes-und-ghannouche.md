@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gabès und Ghannouche.
 
 ## Kurzbeschreibung
 
-Gabès und Ghannouche nach der Originalquelle und den genannten Ergänzungsquellen.
+Gabès und Ghannouche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Handelshafen Ghannouche und der südliche Fischereihafen Gabès sind getrennte Anlagen. Die NGA nennt 12,5 m im gebaggerten Handelszugang und 3 bis 4 m im Fischereibecken. Tidenstrom setzt besonders bei den Wellenbrechern quer über das Fahrwasser. Die Reede südlich des Kanals liegt auf 12 bis 24 m mit sehr schlechtem Halt. Diese Warnung ist bei der Beurteilung einer Warteposition wesentlich; Hafenmolen und große Wassertiefe bieten außerhalb nicht automatisch sicheren Aufenthalt. [@src-nga-pub131-2025, Abschn. 8.32, S. 150–151]
+Der Handelshafen Ghannouche und der südliche Fischereihafen Gabès sind getrennte Anlagen. Die NGA nennt 12,5 m im gebaggerten Handelszugang und 3 bis 4 m im Fischereibecken. Tidenstrom setzt besonders bei den Wellenbrechern quer über das Fahrwasser. Die Reede südlich des Kanals liegt auf 12 bis 24 m mit sehr schlechtem Halt. Diese Warnung ist bei der Beurteilung einer Warteposition wesentlich; Hafenmolen und große Wassertiefe bieten außerhalb nicht automatisch sicheren Aufenthalt.

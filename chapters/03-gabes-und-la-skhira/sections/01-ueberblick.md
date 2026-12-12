@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nordwestlicher Golf und La Skhira.
 
 ## Kurzbeschreibung
 
-Nordwestlicher Golf und La Skhira nach der Originalquelle und den genannten Ergänzungsquellen.
+Nordwestlicher Golf und La Skhira.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf öffnet sich zwischen Ras Yonga und Djerbas Nordwestspitze. Seine Ufer sind überwiegend von Sandbänken gesäumt; zwischen Yonga und Skhira el Kedima reicht trockenfallender Schlamm- und Bewuchsgrund weit hinaus. Kneiss liegt auf dieser Bank. La Skhira ist ein Ölterminal in der Baie des Sur-Kenis mit langem Landungssteg und Dalben. Die NGA nennt Reeden auf 18 beziehungsweise 23 m süd-südöstlich der Anlage, warnt aber vor Weststürmen. Die OMMP bestätigt im Abrufstand den spezialisierten Öl- und Chemieterminalcharakter. [@src-ommp-skhira-west] [@src-nga-pub131-2025, Abschn. 8.29–8.31, S. 149–150]
+Der Golf öffnet sich zwischen Ras Yonga und Djerbas Nordwestspitze. Seine Ufer sind überwiegend von Sandbänken gesäumt; zwischen Yonga und Skhira el Kedima reicht trockenfallender Schlamm- und Bewuchsgrund weit hinaus. Kneiss liegt auf dieser Bank. La Skhira ist ein Ölterminal in der Baie des Sur-Kenis mit langem Landungssteg und Dalben. Die NGA nennt Reeden auf 18 beziehungsweise 23 m süd-südöstlich der Anlage, warnt aber vor Weststürmen. Die OMMP bestätigt im Abrufstand den spezialisierten Öl- und Chemieterminalcharakter.

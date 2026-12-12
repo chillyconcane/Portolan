@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kleine Häfen und Offshore-Anlagen.
 
 ## Kurzbeschreibung
 
-Kleine Häfen und Offshore-Anlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Kleine Häfen und Offshore-Anlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Chergui besitzt Fischereianlagen im Norden und bei El Attaia, dessen markierter Kanal Ortskenntnis verlangt. Rass Sidi Youssef liegt am Westende Gharbis und ist mit Sfax durch Fährverkehr verbunden. Ein Anker- und Fischereiverbotsgebiet kreuzt den Kanal zwischen Insel und Festland; gefährliche Wracks liegen in den südlichen Zugängen. Weiter südlich liegt der Ashtart-Ölterminal mit Plattform, Lager- und Einpunktliegeplatz. Seine Warte- und Sperrräume sind von der Inselnavigation getrennt und bilden keine allgemeinen Außenliegeplätze. [@src-nga-pub131-2025, Abschn. 8.26–8.27, S. 147–148]
+Chergui besitzt Fischereianlagen im Norden und bei El Attaia, dessen markierter Kanal Ortskenntnis verlangt. Rass Sidi Youssef liegt am Westende Gharbis und ist mit Sfax durch Fährverkehr verbunden. Ein Anker- und Fischereiverbotsgebiet kreuzt den Kanal zwischen Insel und Festland; gefährliche Wracks liegen in den südlichen Zugängen. Weiter südlich liegt der Ashtart-Ölterminal mit Plattform, Lager- und Einpunktliegeplatz. Seine Warte- und Sperrräume sind von der Inselnavigation getrennt und bilden keine allgemeinen Außenliegeplätze.

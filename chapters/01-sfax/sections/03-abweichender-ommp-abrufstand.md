@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Abweichender OMMP-Abrufstand.
 
 ## Kurzbeschreibung
 
-Abweichender OMMP-Abrufstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Abweichender OMMP-Abrufstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Hafenbehörde beschreibt im Abrufstand 04.12.2026 einen längeren, auf 11 m unter hydrographischem Bezugsniveau gebaggerten Kanal: auf der hafennahen Strecke 60 m breit, seewärts bis 150 m aufweitend. Sie nennt Querströmung beim Kanalpassieren und Tidenströme unter 1,5 kn. Diese Angaben weichen von der NGA-Zusammenfassung ab und bleiben als eigener undatierter Betreiberstand getrennt. Für die Ankunft sind aktuelle Kanalweisung und Peilung maßgeblich. [@src-ommp-sfax-west]
+Die Hafenbehörde beschreibt im Abrufstand 04.12.2026 einen längeren, auf 11 m unter hydrographischem Bezugsniveau gebaggerten Kanal: auf der hafennahen Strecke 60 m breit, seewärts bis 150 m aufweitend. Sie nennt Querströmung beim Kanalpassieren und Tidenströme unter 1,5 kn. Diese Angaben weichen von der NGA-Zusammenfassung ab und bleiben als eigener undatierter Betreiberstand getrennt. Für die Ankunft sind aktuelle Kanalweisung und Peilung maßgeblich.

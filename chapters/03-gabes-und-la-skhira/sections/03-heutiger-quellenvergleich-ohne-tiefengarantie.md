@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Heutiger Quellenvergleich ohne Tiefengarantie.
 
 ## Kurzbeschreibung
 
-Heutiger Quellenvergleich ohne Tiefengarantie nach der Originalquelle und den genannten Ergänzungsquellen.
+Heutiger Quellenvergleich ohne Tiefengarantie.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die OMMP beschreibt Gabès im Abrufstand 04.12.2026 als industriell geprägten Hafen für Chemikalien und Massengüter. Die Zugangsbeschreibung unterscheidet einen äußeren Kanal mit 13,50 m und eine auf 12,50 m gebaggerte Einfahrt. Einzelne Kai- und Gezeitenwerte der Seite sind uneinheitlich dargestellt; sie werden nicht zu einer eigenen garantierten Tiefe oder Gezeitenvorhersage kombiniert. Der Industriehafen ist zudem kein aus der Quelle belegter Yachtstützpunkt. [@src-ommp-gabes-west]
+Die OMMP beschreibt Gabès im Abrufstand 04.12.2026 als industriell geprägten Hafen für Chemikalien und Massengüter. Die Zugangsbeschreibung unterscheidet einen äußeren Kanal mit 13,50 m und eine auf 12,50 m gebaggerte Einfahrt. Einzelne Kai- und Gezeitenwerte der Seite sind uneinheitlich dargestellt; sie werden nicht zu einer eigenen garantierten Tiefe oder Gezeitenvorhersage kombiniert. Der Industriehafen ist zudem kein aus der Quelle belegter Yachtstützpunkt.

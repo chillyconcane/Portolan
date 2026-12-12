@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Zarzis: Handelszugang und Becken.
 
 ## Kurzbeschreibung
 
-Zarzis: Handelszugang und Becken nach der Originalquelle und den genannten Ergänzungsquellen.
+Zarzis: Handelszugang und Becken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Zarzis wird durch einen langen Wellenbrecher geschützt und über einen weiten markierten Kanal erreicht. Die NGA nennt 13 m im gebaggerten Zugang, 12 m im Hafenbecken und getrennte kommerzielle, Tanker- und Fischereifunktionen. Diese Angaben gelten als Quellenstand Juli 2025; eine Marina oder ein allgemein zugänglicher Gastkai wird damit nicht belegt. Die OMMP führt Zarzis weiterhin im Netz der Handelshäfen. [@src-ommp-netz-west] [@src-nga-pub131-2025, Abschn. 8.37, S. 152]
+Zarzis wird durch einen langen Wellenbrecher geschützt und über einen weiten markierten Kanal erreicht. Die NGA nennt 13 m im gebaggerten Zugang, 12 m im Hafenbecken und getrennte kommerzielle, Tanker- und Fischereifunktionen. Diese Angaben gelten als Quellenstand Juli 2025; eine Marina oder ein allgemein zugänglicher Gastkai wird damit nicht belegt. Die OMMP führt Zarzis weiterhin im Netz der Handelshäfen.
