@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Das amtlich verwaltete Schutzgebiet Costa degli Infreschi e della Masseta reicht von Torre dello Zancale bei Marina di Camerota bis Scario. Die Nationalparkverwaltung veröffentlicht die Zonierung und ergänzende Nutzungsregeln, darunter die Fassung 2026. Hydrographisch beschriebene Buchten und Reedeplätze sind daher gegen den amtlichen Zonenplan und die geltenden Ankerberechtigungen zu prüfen. [@src-parco-infreschi-2026]
+Das amtlich verwaltete Schutzgebiet Costa degli Infreschi e della Masseta reicht von Torre dello Zancale bei Marina di Camerota bis Scario. Die Nationalparkverwaltung veröffentlicht die Zonierung und ergänzende Nutzungsregeln, darunter die Fassung 2026. Hydrographisch beschriebene Buchten und Reedeplätze sind daher gegen den amtlichen Zonenplan und die geltenden Ankerberechtigungen zu prüfen.
