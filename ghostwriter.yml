@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Golf von Gökova mit Nord- und Südufer, von der Nordküste der Datça-Halbinsel bis zur Südküste der Bodrum-Halbinsel östlich von Bodrum."   # ein Satz
-  description: "Golf von Gökova mit Nord- und Südufer, von der Nordküste der Datça-Halbinsel bis zur Südküste der Bodrum-Halbinsel östlich von Bodrum. West: Bodrum ausgenommen (Folgeband). Süd: Datça-Halbinsel. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Golf von Gökova": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln..'
+  description: "Golf von Gökova mit Nord- und Südufer, von der Nordküste der Datça-Halbinsel bis zur Südküste der Bodrum-Halbinsel östlich von Bodrum. West: Bodrum ausgenommen (Folgeband). Süd: Datça-Halbinsel; deren Westen steht im Band Bozburun-Halbinsel und Datça. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Akyaka und Gökova İskelesi über die Südbuchten bis Ören und den Golfkopf."
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,45 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-golf-von-goekova
+    public: true
+    title: "Golf von Gökova"
+    path: chapters/01-golf-von-goekova
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Golf von Gökova"
+      path: chapters/01-golf-von-goekova/sections/01-ueberblick.md
+    - id: sec-01-02-akyaka-und-goekova-iskelesi
+      public: false
+      title: "Akyaka und Gökova İskelesi"
+      path: chapters/01-golf-von-goekova/sections/02-akyaka-und-goekova-iskelesi.md
+    - id: sec-01-03-english-harbour
+      public: false
+      title: "English Harbour (İngiliz Limanı)"
+      path: chapters/01-golf-von-goekova/sections/03-english-harbour.md
+    - id: sec-01-04-soeguet-limani
+      public: false
+      title: "Söğüt Limanı"
+      path: chapters/01-golf-von-goekova/sections/04-soeguet-limani.md
+    - id: sec-01-05-sedir-adasi
+      public: false
+      title: "Sedir Adası"
+      path: chapters/01-golf-von-goekova/sections/05-sedir-adasi.md
+    - id: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+      public: false
+      title: "Değirmen Bükü, Yedi Adalar und Mersincik"
+      path: chapters/01-golf-von-goekova/sections/06-degirmen-buekue-yedi-adalar-und-mersincik.md
+    - id: sec-01-07-oeren-und-der-golfkopf
+      public: false
+      title: "Ören und der Golfkopf"
+      path: chapters/01-golf-von-goekova/sections/07-oeren-und-der-golfkopf.md
+    - id: sec-01-08-coekertme-kargicik-und-alakisla
+      public: false
+      title: "Çökertme, Kargıcık und Alakışla"
+      path: chapters/01-golf-von-goekova/sections/08-coekertme-kargicik-und-alakisla.md
 
 public:
   show: true

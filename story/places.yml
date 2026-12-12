@@ -1,0 +1,62 @@
+places:
+- id: pl-akyaka
+  name: "Akyaka"
+  kind: "Ort"
+  short: "Ort am Ostende des Golfs von Gökova."
+  sections: [sec-01-02-akyaka-und-goekova-iskelesi]
+- id: pl-goekova-iskelesi
+  name: "Gökova İskelesi"
+  kind: "Erzterminal"
+  short: "Erzterminal an der Nordseite des Golfkopfs."
+  sections: [sec-01-02-akyaka-und-goekova-iskelesi]
+- id: pl-ingiliz-limani
+  name: "English Harbour"
+  aliases: ["İngiliz Limanı"]
+  kind: "Bucht"
+  short: "Bucht an der Südküste des Golfs."
+  sections: [sec-01-03-english-harbour]
+- id: pl-soeguet-limani-goekova
+  name: "Söğüt Limanı"
+  kind: "Bucht"
+  short: "Bucht im Golf von Gökova."
+  sections: [sec-01-04-soeguet-limani]
+- id: pl-sedir-adasi
+  name: "Sedir Adası"
+  kind: "Insel"
+  short: "Insel im Golf von Gökova."
+  sections: [sec-01-05-sedir-adasi]
+- id: pl-degirmen-buekue
+  name: "Değirmen Bükü"
+  kind: "Bucht"
+  short: "Bucht an der Südküste des Golfs."
+  sections: [sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik]
+- id: pl-yedi-adalar
+  name: "Yedi Adalar"
+  kind: "Inselgruppe"
+  short: "Inselgruppe an der Südküste des Golfs."
+  sections: [sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik]
+- id: pl-mersincik
+  name: "Mersincik"
+  kind: "Bucht"
+  short: "Bucht an der Südküste des Golfs."
+  sections: [sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik]
+- id: pl-oeren-goekova
+  name: "Ören"
+  kind: "Ort und Marina"
+  short: "Ort am Kopf des Golfs von Gökova."
+  sections: [sec-01-07-oeren-und-der-golfkopf]
+- id: pl-coekertme
+  name: "Çökertme"
+  kind: "Ort"
+  short: "Ort an der Südküste des Golfs."
+  sections: [sec-01-08-coekertme-kargicik-und-alakisla]
+- id: pl-kargicik
+  name: "Kargıcık"
+  kind: "Bucht"
+  short: "Bucht an der Südküste des Golfs."
+  sections: [sec-01-08-coekertme-kargicik-und-alakisla]
+- id: pl-alakisla
+  name: "Alakışla"
+  kind: "Bucht"
+  short: "Bucht an der Südküste des Golfs."
+  sections: [sec-01-08-coekertme-kargicik-und-alakisla]
