@@ -52,6 +52,8 @@ An der Secca di Campobello sperrt die Verordnung 32/2025 des Hafenamts bis zum 1
 
 ### Punta Spadillo und Gadir
 
+
+![](bild:img-punta-spadillo-light-aufnahme-aus-der-qu)
 Punta Spadillo (36°49,3′N 12°00,7′E), 1,2 sm östlich von Punta Pozzolana, ist das felsige Nordostende eines Vorgebirges mit einer Bucht an seiner Westseite. Das Feuer steht auf einem weißen Rundturm von 21 m Höhe: Fl(2) W 10s, Feuerhöhe 50 m, Tragweite 24 sm.
 
 Dicht vor Punta del Gadir, rund 1 sm südöstlich von Punta Spadillo, liegt ein Sperrgebiet; seine Grenzen stehen in der Seekarte.

@@ -40,6 +40,8 @@ Die Zonenkarte stellt die Verwaltung nur als Bild bereit. Die Grenzen der Zonen 
 
 ### Linosa
 
+
+![](bild:img-punta-beppe-tuccio-auf-linosa-schematisc)
 Linosa (35°52′N 12°52′E), die nordöstliche Insel der Gruppe, liegt 66 sm südöstlich von Pantelleria. Drei Kegel prägen ihr Bild: Monte Vulcano (195 m) an der Südseite, Monte Rosso (186 m) 0,5 sm nördlich davon und Monte di Ponente (107 m) im Westen. Einzige vorgelagerte Gefahr ist eine Felsstelle mit 3,9 m etwa 0,2 sm östlich von Punta Calcarella, der Südostspitze. An der Nordseite finden sich 0,2 sm vor der Küste 14 m.
 
 Auf Punta Beppe Tuccio, der Nordostspitze, steht ein auffälliger weißer Rundturm mit Wohnhaus, 17 m hoch; das Feuer zeigt Fl(4) W 20s, Feuerhöhe 32 m, Tragweite 16 sm. Dicht nordöstlich von Punta Arena Bianca, der Südwestspitze, steht ein zweites Feuer: Fl W 5s, Feuerhöhe 9 m, Tragweite 9 sm (beide Stand 2025).
@@ -52,6 +54,8 @@ Lampione (Scoglio Lampione, 35°33′N 12°19′E) liegt 32 sm südwestlich von 
 
 ### Lampedusa
 
+
+![](bild:img-zonierung-der-amp-isole-pelagie-lampedus)
 Lampedusa (35°30′N 12°36′E), die größte und südlichste Insel der Gruppe, liegt 10 sm ostsüdöstlich von Lampione. Sie ist flach, tafelförmig und kahl; an ihrer Nordwestseite fällt Monte Albero Sole (133 m) auf. Dicht vorgelagerte Gefahren gibt es nicht.
 
 Capo Grecale an der Nordostspitze trägt das Hauptfeuer auf einem weißen achteckigen Turm mit Wohnhaus: Fl W 5s, Feuerhöhe 82 m, Tragweite 22 sm. Dicht westlich davon stehen zwei hohe Masten. Etwa 1 sm südlich des Kaps liegt vor der Einfahrt der Cala Creta eine Fischzuchtanlage, bezeichnet durch eine Leuchttonne. Capo Ponente an der Südwestspitze zeigt Fl(3) W 15s, Feuerhöhe 110 m, Tragweite 8 sm; 0,4 sm östlich davon steht auf einem Hügel ein auffälliger Funkmast.
