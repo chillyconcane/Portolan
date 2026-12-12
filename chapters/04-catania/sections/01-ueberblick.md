@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Catania.
 
 ## Kurzbeschreibung
 
-Catania nach der Originalquelle und den genannten Ergänzungsquellen.
+Catania.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Catania liegt im Nordwestwinkel seines Golfs unter dem Ätna. Wellenbrecher schützen zwei Hafenbecken. Vor dem Hafen bestehen gesondert bezeichnete Ankerplätze östlich der Außenmole; eine südlich gelegene Verbotsfläche für Ankern und Schleppnetzfischerei reicht weit hinaus. Kleine Fahrzeuge können nur außerhalb des Einfahrtsraums liegen. Weiter nördlich prägen dunkle Basaltfelsen bei Aci Castello und den Ciclopi-Inseln die Küste, südlich folgt längerer Sandstrand bis Brucoli. Der Vulkan ist ein großräumiges Merkmal, keine verlässliche Sichtmarke bei Wolken. Die historischen Handelsanlagen und inneren Yachtliegeflächen sind getrennt zu beurteilen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.41–15.43, S. 395–396]
+Catania liegt im Nordwestwinkel seines Golfs unter dem Ätna. Wellenbrecher schützen zwei Hafenbecken. Vor dem Hafen bestehen gesondert bezeichnete Ankerplätze östlich der Außenmole; eine südlich gelegene Verbotsfläche für Ankern und Schleppnetzfischerei reicht weit hinaus. Kleine Fahrzeuge können nur außerhalb des Einfahrtsraums liegen. Weiter nördlich prägen dunkle Basaltfelsen bei Aci Castello und den Ciclopi-Inseln die Küste, südlich folgt längerer Sandstrand bis Brucoli. Der Vulkan ist ein großräumiges Merkmal, keine verlässliche Sichtmarke bei Wolken. Die historischen Handelsanlagen und inneren Yachtliegeflächen sind getrennt zu beurteilen. Quellenstand Juli 2025.
