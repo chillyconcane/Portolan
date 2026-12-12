@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-revier-lykien-und-zypern-alanya-bis-iskenderun-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-side-und-manavgat
+  art: fakt
+  schweregrad: mittel
+  befund: "Side und Manavgat sind in Pub. 132 nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-002
+  abschnitt: sec-01-04-gazipasa
+  art: fakt
+  schweregrad: mittel
+  befund: "Gazipaşa und seine Marina sind nicht beschrieben."
+  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  art: fakt
+  schweregrad: mittel
+  befund: "Die Orte Anamur und Bozyazı sind nicht beschrieben; belegt ist nur das Kap."
+  richtung: "Hafenangaben im Nachlauf erheben."
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  art: fakt
+  schweregrad: mittel
+  befund: "Aydıncık und Soğuksu Limanı sind nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-005
+  abschnitt: sec-02-05-kizkalesi-und-erdemli
+  art: fakt
+  schweregrad: mittel
+  befund: "Kızkalesi und Erdemli sind nicht beschrieben."
+  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
+  status: offen
+- id: b-006
+  abschnitt: sec-02-06-mersin
+  art: fakt
+  schweregrad: mittel
+  befund: "Angaben zu Yachtliegeplätzen und Abfertigung in Mersin fehlen."
+  richtung: "Marina und Hafenbehörde im Nachlauf prüfen."
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
+  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  status: offen

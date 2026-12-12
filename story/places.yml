@@ -1,0 +1,77 @@
+places:
+- id: pl-side
+  name: "Side"
+  kind: "Ort"
+  short: "Ort an der Ostküste des Golfs von Antalya."
+  sections: [sec-01-02-side-und-manavgat]
+- id: pl-manavgat
+  name: "Manavgat"
+  kind: "Ort"
+  short: "Ort an der Ostküste des Golfs von Antalya."
+  sections: [sec-01-02-side-und-manavgat]
+- id: pl-alanya
+  name: "Alanya"
+  kind: "Stadt und Hafen"
+  short: "Hafenstadt auf einem 230 m hohen Vorsprung."
+  sections: [sec-01-03-alanya]
+- id: pl-gazipasa
+  name: "Gazipaşa"
+  kind: "Ort und Marina"
+  short: "Ort an der Küste östlich von Alanya."
+  sections: [sec-01-04-gazipasa]
+- id: pl-anamur
+  name: "Anamur"
+  kind: "Ort und Kap"
+  short: "Ort beim Anamur Burnu, dem Osteingang des Golfs von Antalya."
+  sections: [sec-02-02-anamur-und-bozyazi]
+- id: pl-bozyazi
+  name: "Bozyazı"
+  kind: "Ort"
+  short: "Ort an der kilikischen Küste."
+  sections: [sec-02-02-anamur-und-bozyazi]
+- id: pl-aydincik
+  name: "Aydıncık"
+  kind: "Ort"
+  short: "Ort mit Soğuksu Limanı an der kilikischen Küste."
+  sections: [sec-02-03-aydincik-und-soguksu]
+- id: pl-tasucu
+  name: "Taşucu"
+  kind: "Hafen"
+  short: "Hafen von Silifke im Golf von Taşucu."
+  sections: [sec-02-04-tasucu-und-silifke]
+- id: pl-kizkalesi
+  name: "Kızkalesi"
+  kind: "Ort"
+  short: "Ort an der kilikischen Küste."
+  sections: [sec-02-05-kizkalesi-und-erdemli]
+- id: pl-erdemli
+  name: "Erdemli"
+  kind: "Ort"
+  short: "Ort an der kilikischen Küste."
+  sections: [sec-02-05-kizkalesi-und-erdemli]
+- id: pl-mersin
+  name: "Mersin"
+  kind: "Stadt und Hafen"
+  short: "Großer Hafen am Kopf des Golfs von Mersin."
+  sections: [sec-02-06-mersin]
+- id: pl-karatas
+  name: "Karataş"
+  kind: "Ort und Hafen"
+  short: "Ort am Nordwesteingang des Golfs von İskenderun."
+  sections: [sec-03-02-karatas]
+- id: pl-yumurtalik
+  name: "Yumurtalık"
+  kind: "Ort und Ölterminal"
+  short: "Ort mit Ölterminal am Nordende des Golfs von İskenderun."
+  sections: [sec-03-03-yumurtalik]
+- id: pl-iskenderun
+  name: "İskenderun"
+  kind: "Stadt und Hafen"
+  short: "Hafenstadt am Südostende des Golfs."
+  sections: [sec-03-04-iskenderun]
+- id: pl-arsuz
+  name: "Arsuz"
+  aliases: ["Ulucinar"]
+  kind: "Ort"
+  short: "Dorf an der Ostseite des Golfs von İskenderun."
+  sections: [sec-03-05-arsuz]

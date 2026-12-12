@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Lykien und Zypern: Ostküste des Golfs von Antalya, Kilikien und der Golf von İskenderun bis zur syrischen Grenze."   # ein Satz
-  description: "Ostküste des Golfs von Antalya, Kilikien und der Golf von İskenderun bis zur syrischen Grenze. West: östlich von Antalya (Side, Manavgat). Ost: syrische Grenze; Syrien im Band Ägypten und Levante. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Alanya bis İskenderun": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
+  description: "Ostküste des Golfs von Antalya, Kilikien und der Golf von İskenderun bis zur syrischen Grenze. West: östlich von Antalya (Side, Manavgat); Antalya steht im Band Finike bis Antalya. Ost: syrische Grenze; Syrien im Band Ägypten und Levante. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Side und Alanya über Anamur, Taşucu und Mersin bis Karataş, Yumurtalık, İskenderun und Arsuz."
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,85 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-golf-von-antalya-side-bis-alanya
+    public: true
+    title: "Golf von Antalya: Side bis Alanya"
+    path: chapters/01-golf-von-antalya-side-bis-alanya
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Ostküste des Golfs von Antalya"
+      path: chapters/01-golf-von-antalya-side-bis-alanya/sections/01-ueberblick.md
+    - id: sec-01-02-side-und-manavgat
+      public: false
+      title: "Side und Manavgat"
+      path: chapters/01-golf-von-antalya-side-bis-alanya/sections/02-side-und-manavgat.md
+    - id: sec-01-03-alanya
+      public: false
+      title: "Alanya"
+      path: chapters/01-golf-von-antalya-side-bis-alanya/sections/03-alanya.md
+    - id: sec-01-04-gazipasa
+      public: false
+      title: "Gazipaşa"
+      path: chapters/01-golf-von-antalya-side-bis-alanya/sections/04-gazipasa.md
+  - id: ch-02-kilikien-anamur-bis-mersin
+    public: true
+    title: "Kilikien: Anamur bis Mersin"
+    path: chapters/02-kilikien-anamur-bis-mersin
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Küste von Anamur bis Mersin"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/01-ueberblick.md
+    - id: sec-02-02-anamur-und-bozyazi
+      public: false
+      title: "Anamur und Bozyazı"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/02-anamur-und-bozyazi.md
+    - id: sec-02-03-aydincik-und-soguksu
+      public: false
+      title: "Aydıncık und Soğuksu Limanı"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/03-aydincik-und-soguksu.md
+    - id: sec-02-04-tasucu-und-silifke
+      public: false
+      title: "Taşucu und Silifke"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/04-tasucu-und-silifke.md
+    - id: sec-02-05-kizkalesi-und-erdemli
+      public: false
+      title: "Kızkalesi und Erdemli"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/05-kizkalesi-und-erdemli.md
+    - id: sec-02-06-mersin
+      public: false
+      title: "Mersin"
+      path: chapters/02-kilikien-anamur-bis-mersin/sections/06-mersin.md
+  - id: ch-03-golf-von-iskenderun
+    public: true
+    title: "Golf von İskenderun"
+    path: chapters/03-golf-von-iskenderun
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: "Überblick: Golf von İskenderun"
+      path: chapters/03-golf-von-iskenderun/sections/01-ueberblick.md
+    - id: sec-03-02-karatas
+      public: false
+      title: "Karataş"
+      path: chapters/03-golf-von-iskenderun/sections/02-karatas.md
+    - id: sec-03-03-yumurtalik
+      public: false
+      title: "Yumurtalık"
+      path: chapters/03-golf-von-iskenderun/sections/03-yumurtalik.md
+    - id: sec-03-04-iskenderun
+      public: false
+      title: "İskenderun"
+      path: chapters/03-golf-von-iskenderun/sections/04-iskenderun.md
+    - id: sec-03-05-arsuz
+      public: false
+      title: "Arsuz"
+      path: chapters/03-golf-von-iskenderun/sections/05-arsuz.md
 
 public:
   show: true
