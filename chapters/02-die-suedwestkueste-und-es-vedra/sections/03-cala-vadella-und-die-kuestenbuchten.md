@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cala Vadella und die Küstenbuchten.
 
 ## Kurzbeschreibung
 
-Cala Vadella und die Küstenbuchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Cala Vadella und die Küstenbuchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.7,
 
 ## Manuskript
 
-Cap Llentrisca bildet ein weißes Kliff; Monte Llentrisca steht dahinter. Nördlich Cap Blanch liegt der gerundete Puig Pelat. In Cala Badella, der Schreibweise der NGA für Cala Vadella, nimmt die angegebene Tiefe von 21 m im Eingang zum Scheitel hin stetig ab. Vor der nördlichen Eingangsspitze liegt eine Untiefe. Die Vorlage nennt die Bucht nur für kleine, ortskundige Fahrzeuge. Zwischen dort und Punta Embarcado folgen weitere kleine Buchten; ihre bloße Erwähnung ist keine ausgewiesene Ankermöglichkeit. [@src-nga-pub131-2025, Abschn. 4.7, S. 83]
+Cap Llentrisca bildet ein weißes Kliff; Monte Llentrisca steht dahinter. Nördlich Cap Blanch liegt der gerundete Puig Pelat. In Cala Badella, der Schreibweise der NGA für Cala Vadella, nimmt die angegebene Tiefe von 21 m im Eingang zum Scheitel hin stetig ab. Vor der nördlichen Eingangsspitze liegt eine Untiefe. Die NGA-Unterlagen nennt die Bucht nur für kleine, ortskundige Fahrzeuge. Zwischen dort und Punta Embarcado folgen weitere kleine Buchten; ihre bloße Erwähnung ist keine ausgewiesene Ankermöglichkeit.

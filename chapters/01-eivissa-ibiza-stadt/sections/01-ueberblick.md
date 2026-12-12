@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafenraum und Ansteuerungsbild.
 
 ## Kurzbeschreibung
 
-Hafenraum und Ansteuerungsbild nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafenraum und Ansteuerungsbild.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.11
 
 ## Manuskript
 
-Eivissa liegt in einer Bucht zwischen Botafoch und Punta Marloca. Zwei Molen schützen den Hafen. Die NGA ordnet die Marina dem Ostteil, weitere Kleinfahrzeuganlagen dem Nordostteil und das Fischereibecken dem Nordwestteil zu. Über dem südwestlichen Innenhafen steigen die Stadt, die Burg und die Kathedrale auf. Die historische Silhouette dient der Orientierung; die zahlreichen Anlagen innerhalb des Hafenraums haben unterschiedliche Verkehrsfunktionen. [@src-nga-pub131-2025, Abschn. 4.11, S. 84–85]
+Eivissa liegt in einer Bucht zwischen Botafoch und Punta Marloca. Zwei Molen schützen den Hafen. Die NGA ordnet die Marina dem Ostteil, weitere Kleinfahrzeuganlagen dem Nordostteil und das Fischereibecken dem Nordwestteil zu. Über dem südwestlichen Innenhafen steigen die Stadt, die Burg und die Kathedrale auf. Die historische Silhouette dient der Orientierung; die zahlreichen Anlagen innerhalb des Hafenraums haben unterschiedliche Verkehrsfunktionen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Es Vedrà und die westlichen Inseln.
 
 ## Kurzbeschreibung
 
-Es Vedrà und die westlichen Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Es Vedrà und die westlichen Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14
 
 ## Manuskript
 
-Es Vedrà liegt westlich Cap Jueus, rötlich, steil und nahezu unzugänglich. Ein Fels nördlich bis nordwestlich seines Westendes bricht nach der NGA bereits bei geringer See stark. Weiter nördlich liegen s’Espartar, die Bledes, es Bosc und sa Conillera. Die Passage zwischen es Bosc und Eivissa ist unrein; die NGA bezeichnet sie als ungeeignet. Zwischen es Bosc und sa Conillera nennt sie 3 bis 4 m und beschränkt ihre Empfehlung auf ortskundige Fahrzeuge. Die Inselabstände allein erlauben keine Aussage über sichere Durchfahrten. [@src-nga-pub131-2025, Abschn. 4.14, S. 86]
+Es Vedrà liegt westlich Cap Jueus, rötlich, steil und nahezu unzugänglich. Ein Fels nördlich bis nordwestlich seines Westendes bricht nach der NGA bereits bei geringer See stark. Weiter nördlich liegen s’Espartar, die Bledes, es Bosc und sa Conillera. Die Passage zwischen es Bosc und Eivissa ist unrein; die NGA bezeichnet sie als ungeeignet. Zwischen es Bosc und sa Conillera nennt sie 3 bis 4 m und beschränkt ihre Empfehlung auf ortskundige Fahrzeuge. Die Inselabstände allein erlauben keine Aussage über sichere Durchfahrten.

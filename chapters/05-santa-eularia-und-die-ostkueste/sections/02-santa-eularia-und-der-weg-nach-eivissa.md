@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Santa Eulària und der Weg nach Eivissa.
 
 ## Kurzbeschreibung
 
-Santa Eulària und der Weg nach Eivissa nach der Originalquelle und den genannten Ergänzungsquellen.
+Santa Eulària und der Weg nach Eivissa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.10
 
 ## Manuskript
 
-Vor Punta Arabí liegen vier kleine Inseln. Rund 1 sm südöstlich nennt die NGA eine felsige Stelle mit 1,6 m und ein beleuchtetes Seezeichen; dessen aktueller Betrieb ist mit der amtlichen Feuerliste abzugleichen. Die Ensenada de Santa Eulalia reicht bis zur Flussmündung; die Vorlage beschreibt sie bei ablandigem Wind als geschützt und nennt den nördlichen, küstennahen Bereich für ortskundige Fahrzeuge. Nordöstlich des Ortes liegt der Yachthafen. Weiter südwestlich folgen die weißlichen Kliffs des Cap Escolo Llibrell und Cap Martinet mit zwei vorgelagerten, steil abfallenden Inselchen. [@src-nga-pub131-2025, Abschn. 4.10, S. 84]
+Vor Punta Arabí liegen vier kleine Inseln. Rund 1 sm südöstlich nennt die NGA eine felsige Stelle mit 1,6 m und ein beleuchtetes Seezeichen; dessen aktueller Betrieb ist mit der amtlichen Feuerliste abzugleichen. Die Ensenada de Santa Eulalia reicht bis zur Flussmündung; die NGA-Unterlagen beschreibt sie bei ablandigem Wind als geschützt und nennt den nördlichen, küstennahen Bereich für ortskundige Fahrzeuge. Nordöstlich des Ortes liegt der Yachthafen. Weiter südwestlich folgen die weißlichen Kliffs des Cap Escolo Llibrell und Cap Martinet mit zwei vorgelagerten, steil abfallenden Inselchen.
