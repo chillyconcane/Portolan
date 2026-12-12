@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Molen, Wirbel und Reedezuweisung.
 
 ## Kurzbeschreibung
 
-Molen, Wirbel und Reedezuweisung nach der Originalquelle und den genannten Ergänzungsquellen.
+Molen, Wirbel und Reedezuweisung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Starke Wirbel vor den Molenköpfen erfordern besondere Vorsicht; bei schwerer See rät die NGA vom Einlaufen ab. Die Reede liegt östlich des Wellenbrechers und wird mit dem Lotsendienst abgestimmt. Rohrleitungen begründen zusätzliche Ankerverbote. Die Quelle nennt Ausbauarbeiten ohne heutigen Abschlussnachweis; aus diesen Meldungen wird kein aktueller Baustand abgeleitet. Fähr-, Fracht-, Öl- und Yachtanlagen bleiben getrennte betriebliche Bereiche. [@src-nga-pub131-2025, Abschn. 3.28, S. 66–67]
+Starke Wirbel vor den Molenköpfen erfordern besondere Vorsicht; bei schwerer See rät die NGA vom Einlaufen ab. Die Reede liegt östlich des Wellenbrechers und wird mit dem Lotsendienst abgestimmt. Rohrleitungen begründen zusätzliche Ankerverbote. Die Quelle nennt Ausbauarbeiten ohne heutigen Abschlussnachweis; aus diesen Meldungen wird kein aktueller Baustand abgeleitet. Fähr-, Fracht-, Öl- und Yachtanlagen bleiben getrennte betriebliche Bereiche.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tarragona: Hafen und Witterung.
 
 ## Kurzbeschreibung
 
-Tarragona: Hafen und Witterung nach der Originalquelle und den genannten Ergänzungsquellen.
+Tarragona: Hafen und Witterung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Tarragona liegt nordöstlich Cap Salous und umfasst den großen Handelshafen sowie vorgelagerte Ölterminals. Kathedrale und Befestigungsreste auf dem Stadthügel, Silos und Raffinerie prägen das Ansteuerungsbild. Die NGA beschreibt guten Ostwindschutz, aber fehlenden Westwindschutz. Südwest kann direkt in die Einfahrt blasen und schwere See heben. Der Wasserstand kann windabhängig um 0,9 m steigen oder fallen. [@src-nga-pub131-2025, Abschn. 3.28, S. 64–67]
+Tarragona liegt nordöstlich Cap Salous und umfasst den großen Handelshafen sowie vorgelagerte Ölterminals. Kathedrale und Befestigungsreste auf dem Stadthügel, Silos und Raffinerie prägen das Ansteuerungsbild. Die NGA beschreibt guten Ostwindschutz, aber fehlenden Westwindschutz. Südwest kann direkt in die Einfahrt blasen und schwere See heben. Der Wasserstand kann windabhängig um 0,9 m steigen oder fallen.

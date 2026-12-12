@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Barcelona: Hafen und Großlandmarken.
 
 ## Kurzbeschreibung
 
-Barcelona: Hafen und Großlandmarken nach der Originalquelle und den genannten Ergänzungsquellen.
+Barcelona: Hafen und Großlandmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Barcelona liegt hinter einem ausgedehnten Wellenbrechersystem. Montjuïc bildet die Nahlandmarke, Montserrat und Montseny das entfernte Gebirgsbild. Die NGA warnt, dass Molenfeuer in Stadtlichtern und tagsüber zwischen Hafenbauten schwer auszumachen sind. Port Vell und seine Freizeitflächen sind von Container-, Fähr-, Kreuzfahrt-, Tanker- und Werftbecken zu unterscheiden. Die angegebenen kommerziellen Tiefen sind gebaggert und bedürfen aktueller Bestätigung. [@src-nga-pub131-2025, Abschn. 3.30, S. 68–72]
+Barcelona liegt hinter einem ausgedehnten Wellenbrechersystem. Montjuïc bildet die Nahlandmarke, Montserrat und Montseny das entfernte Gebirgsbild. Die NGA warnt, dass Molenfeuer in Stadtlichtern und tagsüber zwischen Hafenbauten schwer auszumachen sind. Port Vell und seine Freizeitflächen sind von Container-, Fähr-, Kreuzfahrt-, Tanker- und Werftbecken zu unterscheiden. Die angegebenen kommerziellen Tiefen sind gebaggert und bedürfen aktueller Bestätigung.
