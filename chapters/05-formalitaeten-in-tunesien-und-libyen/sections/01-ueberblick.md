@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Einklarieren, Port of Entry, Visa und Bootspapiere, Ausklarieren; Besonderheiten
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
-Die Vorlage beschreibt Vorschriften aus der Sicht der Berufsschifffahrt: Lotsenpflicht, Fristen für die Ankunftsmeldung, Ladungsvorschriften. Regeln für die Einreise mit einer Yacht enthält sie nicht. Dieser Abschnitt nennt deshalb nur das, was sich aus der Vorlage ableiten lässt, und zeigt, welche Fragen vor dem Törn zu klären sind.
+Die NGA-Unterlagen beschreiben Vorschriften aus der Sicht der Berufsschifffahrt: Lotsenpflicht, Fristen für die Ankunftsmeldung, Ladungsvorschriften. Regeln für die Einreise mit einer Yacht enthält sie nicht. Dieser Abschnitt nennt deshalb nur das, was sich aus den NGA-Unterlagen ableiten lässt, und zeigt, welche Fragen vor dem Törn zu klären sind.

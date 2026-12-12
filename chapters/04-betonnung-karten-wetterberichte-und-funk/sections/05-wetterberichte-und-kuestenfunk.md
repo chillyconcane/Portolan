@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wetterberichte und Küstenfunk.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ IALA-Region A, Seekarten und ihre Genauigkeit, Wetterberichte und Küstenfunkste
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
-Zu Wetterberichten, Navtex und Küstenfunkstellen enthält die Vorlage keine Angaben; sie verweist auf die Planungsbände der NGA.
+Zu Wetterberichten, Navtex und Küstenfunkstellen enthält die NGA-Unterlagen keine Angaben; sie verweist auf die Planungsbände der NGA.
 
 An der nordafrikanischen Küste ist das Navtex-Netz lückenhaft. Der tunesische Sender Kélibia (Kennung T, 518 kHz) ist vorübergehend außer Betrieb; seine Kennung nutzt übergangsweise Malta. Der libysche Sender Surt (S) ist geplant und nach dem Bericht der IHO von 2024 noch im Bau. Die IHO nennt die Lage in Nordafrika selbst dringend verbesserungsbedürftig (ITU 2021; IHO 2024).
 

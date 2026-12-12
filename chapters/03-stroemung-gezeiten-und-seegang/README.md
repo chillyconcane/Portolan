@@ -25,4 +25,4 @@ Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt d
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

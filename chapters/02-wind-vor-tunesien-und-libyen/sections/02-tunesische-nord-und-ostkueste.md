@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Tunesische Nord- und Ostküste.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,13 @@ Mistral-Ausläufer an der Nordküste, Scirocco und Ghibli aus der Sahara, Gewitt
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
 An der Nordküste wehen die Winde überwiegend aus West oder Ost. Rund um Cap Serrat ist der Wind oft von Dunst begleitet, sodass das Land erst spät auszumachen ist; wer von See ansteuert, sollte das bei der Landfallplanung berücksichtigen.
 
-Im Golf von Tunis kann das Wetter auf der Reede binnen kurzer Zeit umschlagen. Die Vorlage führt das auf Tiefdruckgebiete zurück, die sich über dem Bergland südlich von Tunis bilden; eine längere Vorwarnung gibt es dabei kaum.
+Im Golf von Tunis kann das Wetter auf der Reede binnen kurzer Zeit umschlagen. Die NGA-Unterlagen führt das auf Tiefdruckgebiete zurück, die sich über dem Bergland südlich von Tunis bilden; eine längere Vorwarnung gibt es dabei kaum.
 
 Im Golf von Hammamet kommen die Winde im Winter vorwiegend aus Nordwest bis Südwest, im Sommer aus Nord bis Nordost. Von den Bergen hinter Sousse fallen zeitweise harte Nordwestböen auf das Wasser. Starker Nordwind erzeugt vor Sousse einen Strom, der die Einfahrt in den Hafen erschwert.
 
