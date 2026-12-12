@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/nordaegaeis.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des.'
+  description: 'Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs. Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten. Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen. Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind. Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste. Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos. Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.'
   target_audience: ''
   book_type: ''
   status: concept
