@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ostküste Euböas und Sporaden.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,12 @@ Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei No
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-nordaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 247 = PDF-S. 236, S. 250 = PDF-S. 239). Zitate 16.1, 16.2, 16.14, 16.16 bestätigt; Zahlen 1,2 kn, 2 kn, 3 kn, 1 bis 2 kn bestätigt. Eingepflegt: Teilung des Stroms in Süd- und Ostarm, Beobachtungen zwischen Skyros und Kap Kafireas (16.2), Strom bei Prasoudha (16.4), 2 kn Ostsüdost an der Südeinfahrt des Skiathos-Kanals (16.1). Schreibvariante Alonissos/Alonnisos ohne Befund. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: im Abschnitt keine Feuerangaben. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
 
 ## Manuskript
 
-Wer an der Ostküste Euböas entlangfährt, muss damit rechnen, besonders bei Nordostwind gegen die Küste versetzt zu werden [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]. Zwischen Kap Ochthonia und Kap Kafireas wurde ein südsüdwestsetzender Strom von 1,2 kn beobachtet, der zum Kap hin auf 2 kn zunimmt; dort teilt er sich in einen Süd- und einen Ostarm und läuft zeitweise mit 3 kn um das Kap herum. Zwischen Skyros und Kap Kafireas wurden im Herbst 0,7 bis 1 kn nach Südsüdwest bis Südost gemessen, bei leichtem Wind im September gar kein Strom [@src-nga-pub132-2020-stand2024, Abschn. 16.2, S. 247]. Nordwestlich des Inselchens Prasoudha vor Kymi setzte bei starkem Nordwind ein ostsetzender Strom von 1 kn [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247].
+Wer an der Ostküste Euböas entlangfährt, muss damit rechnen, besonders bei Nordostwind gegen die Küste versetzt zu werden. Zwischen Kap Ochthonia und Kap Kafireas wurde ein südsüdwestsetzender Strom von 1,2 kn beobachtet, der zum Kap hin auf 2 kn zunimmt; dort teilt er sich in einen Süd- und einen Ostarm und läuft zeitweise mit 3 kn um das Kap herum. Zwischen Skyros und Kap Kafireas wurden im Herbst 0,7 bis 1 kn nach Südsüdwest bis Südost gemessen, bei leichtem Wind im September gar kein Strom. Nordwestlich des Inselchens Prasoudha vor Kymi setzte bei starkem Nordwind ein ostsetzender Strom von 1 kn.
 
-Im Skiathos-Kanal zwischen Skiathos und der Magnesia-Halbinsel ist der Strom wechselhaft und windabhängig, setzt aber meist mit 1 bis 2 kn nach Norden; nahe der Südeinfahrt wurden im Januar bei Windstille 2 kn nach Ostsüdost beobachtet [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]. In der Straße zwischen Skopelos und Alonissos hängt der Strom stark vom Wind ab und erreicht zeitweise beachtliche Geschwindigkeit [@src-nga-pub132-2020-stand2024, Abschn. 16.14, S. 250]; in der Durchfahrt bei Gioura richtet er sich nach Richtung und Stärke des Windes [@src-nga-pub132-2020-stand2024, Abschn. 16.16, S. 250].
+Im Skiathos-Kanal zwischen Skiathos und der Magnesia-Halbinsel ist der Strom wechselhaft und windabhängig, setzt aber meist mit 1 bis 2 kn nach Norden; nahe der Südeinfahrt wurden im Januar bei Windstille 2 kn nach Ostsüdost beobachtet. In der Straße zwischen Skopelos und Alonissos hängt der Strom stark vom Wind ab und erreicht zeitweise beachtliche Geschwindigkeit; in der Durchfahrt bei Gioura richtet er sich nach Richtung und Stärke des Windes.
