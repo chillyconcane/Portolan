@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Wasserstand und Ansteuerungsgrenzen.
 
 ## Kurzbeschreibung
 
-Wind, Wasserstand und Ansteuerungsgrenzen nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Wasserstand und Ansteuerungsgrenzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Winter kann schlechtes Wetter den Hafenbetrieb unterbrechen. Starker Westwind kann den Wasserstand um etwa 0,5 m erhöhen; kräftiger Nordwind erzeugt kurze See im Außenhafen. Bei starkem Nordwestwind ist quer vor der Einfahrt mit nördlichem Stromversatz zu rechnen. Außerhalb der Zufahrtskanäle warnt die NGA vor dem raschen Flachwerden zur Küste und vor freiliegenden Unterwasserleitungen. Sperrflächen, militärisch genutzte Bereiche, Wracks und Ankerverbotszonen begrenzen die nutzbaren Wasserflächen. Die Hafenbehörde ist ausdrücklich als Stelle für die aktuellen Tiefen genannt. [@src-nga-pub132-2020-stand2024, Abschn. 2.11, S. 30, 35]
+Im Winter kann schlechtes Wetter den Hafenbetrieb unterbrechen. Starker Westwind kann den Wasserstand um etwa 0,5 m erhöhen; kräftiger Nordwind erzeugt kurze See im Außenhafen. Bei starkem Nordwestwind ist quer vor der Einfahrt mit nördlichem Stromversatz zu rechnen. Außerhalb der Zufahrtskanäle warnt die NGA vor dem raschen Flachwerden zur Küste und vor freiliegenden Unterwasserleitungen. Sperrflächen, militärisch genutzte Bereiche, Wracks und Ankerverbotszonen begrenzen die nutzbaren Wasserflächen. Die Hafenbehörde ist ausdrücklich als Stelle für die aktuellen Tiefen genannt.

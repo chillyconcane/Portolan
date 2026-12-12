@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Die drei Hafenräume.
 
 ## Kurzbeschreibung
 
-Die drei Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Die drei Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Alexandria erstreckt sich über eine niedrige Küste und gliedert sich in Ad Dukhaylah im Südwesten, den mittleren Handelshafen und den Eastern Harbor im Nordosten. Vor den inneren Zufahrten liegt ein etwa 1 sm breiter Gürtel aus Riffen und Flachstellen, der nur in den bezeichneten Fahrwassern passiert wird. Die NGA nennt Great Pass als Hauptzufahrt und beschreibt getrennte Zufahrten und Verbindungskanäle innerhalb des großen Hafenkomplexes. [@src-nga-pub132-2020-stand2024, Abschn. 2.11, S. 30–31]
+Alexandria erstreckt sich über eine niedrige Küste und gliedert sich in Ad Dukhaylah im Südwesten, den mittleren Handelshafen und den Eastern Harbor im Nordosten. Vor den inneren Zufahrten liegt ein etwa 1 sm breiter Gürtel aus Riffen und Flachstellen, der nur in den bezeichneten Fahrwassern passiert wird. Die NGA nennt Great Pass als Hauptzufahrt und beschreibt getrennte Zufahrten und Verbindungskanäle innerhalb des großen Hafenkomplexes.

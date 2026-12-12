@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ergänzende amtliche Einordnung.
 
 ## Kurzbeschreibung
 
-Ergänzende amtliche Einordnung nach der Originalquelle und den genannten Ergänzungsquellen.
+Ergänzende amtliche Einordnung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die am 04.12.2026 recherchierte Hafeninformation der Alexandria Port Authority beschreibt Lotsenpflicht für äußere und innere Reedegebiete, Fahrwasser sowie Bewegungen zwischen Liegeplätzen. Die Anker- und Kanalangaben der NGA sind deshalb zusammen mit der aktuellen Zuweisung und Lotsenanordnung zu verwenden. Eine eigenständige freie Yachtzufahrt ist durch diese Information nicht belegt. [@src-apa-alexandria-navigation]
+Die am 04.12.2026 recherchierte Hafeninformation der Alexandria Port Authority beschreibt Lotsenpflicht für äußere und innere Reedegebiete, Fahrwasser sowie Bewegungen zwischen Liegeplätzen. Die Anker- und Kanalangaben der NGA sind deshalb zusammen mit der aktuellen Zuweisung und Lotsenanordnung zu verwenden. Eine eigenständige freie Yachtzufahrt ist durch diese Information nicht belegt.
