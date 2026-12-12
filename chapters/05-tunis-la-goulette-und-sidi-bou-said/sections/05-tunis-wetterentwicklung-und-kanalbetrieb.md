@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tunis: Wetterentwicklung und Kanalbetrieb.
 
 ## Kurzbeschreibung
 
-Tunis: Wetterentwicklung und Kanalbetrieb nach der Originalquelle und den genannten Ergänzungsquellen.
+Tunis: Wetterentwicklung und Kanalbetrieb.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Ein sich in den Bergen südlich von Tunis bildendes Tiefdruckgebiet kann nach der NGA mit nur geringer Vorwarnung raues Wetter auf der Reede auslösen. Die offene Reede vor La Goulette und die im See liegenden Hafenbecken sind deshalb meteorologisch und räumlich getrennt zu betrachten; der Schutz eines inneren Beckens beschreibt nicht automatisch die Bedingungen während der äußeren Anfahrt. [@src-nga-pub131-2025, Abschn. 8.10–8.11, S. 143–144]
+Ein sich in den Bergen südlich von Tunis bildendes Tiefdruckgebiet kann nach der NGA mit nur geringer Vorwarnung raues Wetter auf der Reede auslösen. Die offene Reede vor La Goulette und die im See liegenden Hafenbecken sind deshalb meteorologisch und räumlich getrennt zu betrachten; der Schutz eines inneren Beckens beschreibt nicht automatisch die Bedingungen während der äußeren Anfahrt.
 
-Die Vorlage nennt für den Canal de Tunis und den inneren Hafen Lotsenpflicht sowie Hörwache auf UKW 10 während der Kanalpassage. Die zulässige Geschwindigkeit im Kanal ist nach Tonnage gestaffelt; konkrete Werte enthält Abschn. 8.11 nicht. Die für den Hafen La Goulette genannte Grenze von 5 kn wird deshalb nicht ungeprüft zur allgemeinen Kanalgeschwindigkeit erklärt. Lotsenannahme und Abwicklung werden in der Quelle mit La Goulette verknüpft. Diese Betriebsangaben geben den Stand Juli 2025 wieder und bedürfen der heutigen örtlichen Abstimmung. [@src-nga-pub131-2025, Abschn. 8.10–8.11, S. 143–144]
+Die NGA-Unterlagen nennt für den Canal de Tunis und den inneren Hafen Lotsenpflicht sowie Hörwache auf UKW 10 während der Kanalpassage. Die zulässige Geschwindigkeit im Kanal ist nach Tonnage gestaffelt; konkrete Werte enthält dem entsprechenden Abschnitt nicht. Die für den Hafen La Goulette genannte Grenze von 5 kn wird deshalb nicht ungeprüft zur allgemeinen Kanalgeschwindigkeit erklärt. Lotsenannahme und Abwicklung werden in der Quelle mit La Goulette verknüpft. Diese Betriebsangaben geben den Stand Juli 2025 wieder und bedürfen der heutigen örtlichen Abstimmung.

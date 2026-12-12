@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Verkehr, Reede und örtliche Beschränkungen.
 
 ## Kurzbeschreibung
 
-Verkehr, Reede und örtliche Beschränkungen nach der Originalquelle und den genannten Ergänzungsquellen.
+Verkehr, Reede und örtliche Beschränkungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Nach der NGA ist das Ansteuerungsfahrwasser über seine gesamte Länge einzuhalten. Die Vorlage nennt Lotsenpflicht über 100 BRZ, Voranmeldung mindestens 12 Stunden vor Ankunft, Hörwache im Kanal auf UKW 10 und höchstens 5 kn im Hafen. Für Tanker und Erzfrachter nennt sie Tageslichtbeschränkungen. Diese betrieblichen Angaben tragen den Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 8.10, S. 143]
+Nach der NGA ist das Ansteuerungsfahrwasser über seine gesamte Länge einzuhalten. Die NGA-Unterlagen nennt Lotsenpflicht über 100 BRZ, Voranmeldung mindestens 12 Stunden vor Ankunft, Hörwache im Kanal auf UKW 10 und höchstens 5 kn im Hafen. Für Tanker und Erzfrachter nennt sie Tageslichtbeschränkungen. Diese betrieblichen Angaben tragen den Quellenstand Juli 2025.
 
-Die Reede ist nur gegen Winde zwischen Süd und West geschützt. Als günstig beschreibt die Quelle Sandgrund auf 12 bis 14 m nördlich der äußeren Ansteuerungstonne; kleinere Fahrzeuge werden auf 7 bis 9 m beiderseits des Fahrwassers erwähnt, ohne den Verkehr behindern zu dürfen. Eine Fähre quert den Hafen. Kabelgebiete unterliegen Anker- und Fischereiverboten; außerdem überspannen Hochspannungsleitungen den Kanal im Bereich Radès. Für die Leitungen nennt die Vorlage 42 m Durchfahrtshöhe. [@src-nga-pub131-2025, Abschn. 8.10, S. 143]
+Die Reede ist nur gegen Winde zwischen Süd und West geschützt. Als günstig beschreibt die Quelle Sandgrund auf 12 bis 14 m nördlich der äußeren Ansteuerungstonne; kleinere Fahrzeuge werden auf 7 bis 9 m beiderseits des Fahrwassers erwähnt, ohne den Verkehr behindern zu dürfen. Eine Fähre quert den Hafen. Kabelgebiete unterliegen Anker- und Fischereiverboten; außerdem überspannen Hochspannungsleitungen den Kanal im Bereich Radès. Für die Leitungen nennt die NGA-Unterlagen 42 m Durchfahrtshöhe.

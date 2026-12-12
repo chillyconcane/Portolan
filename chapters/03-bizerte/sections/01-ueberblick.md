@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafengliederung und Zufahrt.
 
 ## Kurzbeschreibung
 
-Hafengliederung und Zufahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafengliederung und Zufahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Der Hafen von Bizerte gliedert sich in Avant Port, den beidseits mit Kais besetzten Canal de Bizerte, Goulet du Lac, den See von Bizerte und Sidi Abdallah bei Menzel Bourguiba. Er enthält Handels-, Industrie-, Fischerei- und Marineanlagen. Die Stadt liegt überwiegend nordwestlich des Kanals. [@src-nga-pub131-2025, Abschn. 8.5, S. 139–141]
+Der Hafen von Bizerte gliedert sich in Avant Port, den beidseits mit Kais besetzten Canal de Bizerte, Goulet du Lac, den See von Bizerte und Sidi Abdallah bei Menzel Bourguiba. Er enthält Handels-, Industrie-, Fischerei- und Marineanlagen. Die Stadt liegt überwiegend nordwestlich des Kanals.
 
-Drei Wellenbrecher schützen Avant Port. Die Hauptzufahrt liegt zwischen Jetée Est und dem freistehenden äußeren Wellenbrecher. Für die nördliche Öffnung zwischen Außenwellenbrecher und Jetée Nord verzeichnet die NGA ein seit 2018 bestehendes Befahrungsverbot und weist auf starke Gezeitenströme hin. Der Kanalstrom wurde 1997 mit 1 bis 2 kn gemeldet; diese alte Messangabe ist keine aktuelle Stromvorhersage. [@src-nga-pub131-2025, Abschn. 8.5, S. 139–140]
+Drei Wellenbrecher schützen Avant Port. Die Hauptzufahrt liegt zwischen Jetée Est und dem freistehenden äußeren Wellenbrecher. Für die nördliche Öffnung zwischen Außenwellenbrecher und Jetée Nord verzeichnet die NGA ein seit 2018 bestehendes Befahrungsverbot und weist auf starke Gezeitenströme hin. Der Kanalstrom wurde 1997 mit 1 bis 2 kn gemeldet; diese alte Messangabe ist keine aktuelle Stromvorhersage.

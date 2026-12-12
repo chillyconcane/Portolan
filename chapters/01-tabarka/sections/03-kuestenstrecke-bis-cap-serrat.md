@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küstenstrecke bis Cap Serrat.
 
 ## Kurzbeschreibung
 
-Küstenstrecke bis Cap Serrat nach der Originalquelle und den genannten Ergänzungsquellen.
+Küstenstrecke bis Cap Serrat.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Die Küste setzt sich über Cap Negro und Cap Kavansur nach Nordosten fort. Cap Negro selbst ist nach der NGA wenig auffällig; der 474 m hohe Kef Budmah dahinter dient als bessere Landmarke. Anse Budmah auf der Südseite des Kaps ist gegen Wind von Nordnordwest über Ost bis Süd abgeschirmt, besitzt aber überwiegend Felsgrund, nur mäßigen Halt und felsige Ränder. [@src-nga-pub131-2025, Abschn. 7.26, S. 137]
+Die Küste setzt sich über Cap Negro und Cap Kavansur nach Nordosten fort. Cap Negro selbst ist nach der NGA wenig auffällig; der 474 m hohe Kef Budmah dahinter dient als bessere Landmarke. Anse Budmah auf der Südseite des Kaps ist gegen Wind von Nordnordwest über Ost bis Süd abgeschirmt, besitzt aber überwiegend Felsgrund, nur mäßigen Halt und felsige Ränder.
 
-Hinter Cap Kavansur steht der kegelförmige Kef En Nsoor. Weiter östlich liegt Anse de Sidi Mechrig, erkennbar an einer kleinen felsigen Spitze mit Ruine sowie einem Monument und einem Maraboutturm im Hinterland. Cap Serrat bildet den nächsten deutlich ausgeprägten Vorsprung. [@src-nga-pub131-2025, Abschn. 7.27, S. 137]
+Hinter Cap Kavansur steht der kegelförmige Kef En Nsoor. Weiter östlich liegt Anse de Sidi Mechrig, erkennbar an einer kleinen felsigen Spitze mit Ruine sowie einem Monument und einem Maraboutturm im Hinterland. Cap Serrat bildet den nächsten deutlich ausgeprägten Vorsprung.

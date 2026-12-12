@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reeden und Windabhängigkeit.
 
 ## Kurzbeschreibung
 
-Reeden und Windabhängigkeit nach der Originalquelle und den genannten Ergänzungsquellen.
+Reeden und Windabhängigkeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,10 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 ## Manuskript
 
-Beiderseits der Insel liegen offene Reeden. Die westliche Reede wird teilweise durch die Insel abgeschirmt, ist bei schlechtem Wetter aber gefährlich. Die östliche Reede wird in der NGA als Sommerankerplatz für ortskundige Fahrzeuge beschrieben. Für beide werden unzureichender Schutz und schlechter Haltegrund hervorgehoben. Aus ihrer Lage neben dem Hafen ergibt sich daher kein verlässlicher Ersatzliegeplatz bei auflandigem Wind. [@src-nga-pub131-2025, Abschn. 7.26, S. 137]
+Beiderseits der Insel liegen offene Reeden. Die westliche Reede wird teilweise durch die Insel abgeschirmt, ist bei schlechtem Wetter aber gefährlich. Die östliche Reede wird in der NGA als Sommerankerplatz für ortskundige Fahrzeuge beschrieben. Für beide werden unzureichender Schutz und schlechter Haltegrund hervorgehoben. Aus ihrer Lage neben dem Hafen ergibt sich daher kein verlässlicher Ersatzliegeplatz bei auflandigem Wind.
 
-Im südlichen Hinterland stehen die auffälligen Berge Djebel Adissa und Djebel Bir. Östlich Tabarkas folgt Djebel Moruna mit zwei Monumenten am Nordosthang. Diese Merkmale gehören zur überlieferten Küstenorientierung; sie ersetzen nicht die Identifikation der Hafeneinfahrt und ihrer aktuellen Bauwerke. [@src-nga-pub131-2025, Abschn. 7.26, S. 137]
+Im südlichen Hinterland stehen die auffälligen Berge Djebel Adissa und Djebel Bir. Östlich Tabarkas folgt Djebel Moruna mit zwei Monumenten am Nordosthang. Diese Merkmale gehören zur überlieferten Küstenorientierung; sie ersetzen nicht die Identifikation der Hafeneinfahrt und ihrer aktuellen Bauwerke.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
