@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ragusa und Pozzallo.
 
 ## Kurzbeschreibung
 
-Ragusa und Pozzallo nach der Originalquelle und den genannten Ergänzungsquellen.
+Ragusa und Pozzallo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Marina di Ragusa liegt östlich Capo Scaramia. Die NGA beschreibt hier nur Ort und Pier; eine hinreichende Beschreibung der neueren großen Marina fehlt in der ausgewerteten Passage und wird nicht durch geschätzte Tiefen ersetzt. Pozzallo besitzt dagegen einen kleinen Fischereihafen und einen gesonderten neuen Handelsbereich mit laut Vorlage bis 9,3 m Grenztiefgang. Verkehrstrennung, Einfahrtsfahrwasser und zugewiesene Reeden ordnen den Anlauf. Vorherrschende Winde sind West und Nordwest. Diese Handelsangaben gelten nicht für jeden Kleinfahrzeugliegeplatz. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.34–14.35, S. 367–368]
+Marina di Ragusa liegt östlich Capo Scaramia. Die NGA beschreibt hier nur Ort und Pier; eine hinreichende Beschreibung der neueren großen Marina fehlt in der ausgewerteten Passage und wird nicht durch geschätzte Tiefen ersetzt. Pozzallo besitzt dagegen einen kleinen Fischereihafen und einen gesonderten neuen Handelsbereich mit nach den NGA-Unterlagen bis 9,3 m Grenztiefgang. Verkehrstrennung, Einfahrtsfahrwasser und zugewiesene Reeden ordnen den Anlauf. Vorherrschende Winde sind West und Nordwest. Diese Handelsangaben gelten nicht für jeden Kleinfahrzeugliegeplatz. Stand Juli 2025.

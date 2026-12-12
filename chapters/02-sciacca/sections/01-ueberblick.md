@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sciacca und Capo San Marco.
 
 ## Kurzbeschreibung
 
-Sciacca und Capo San Marco nach der Originalquelle und den genannten Ergänzungsquellen.
+Sciacca und Capo San Marco.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Sciacca liegt östlich des rötlichen Capo San Marco unter niedrigen Kliffs und Hügeln. Sein durch Wellenbrecher geschützter Hafen dient Fischerei und Yachten. Die NGA nennt in den Becken 4,5–10 m, weist jedoch vor dem Hafen eine Ankerverbotsfläche aus. Die Tiefen sind nicht auf jede Liegestelle übertragbar. An der gesamten südlichen Küste liegen örtlich Kampfmittel und technische Offshoreeinrichtungen. Der Marrobbio kann auch bei sonst ungestörtem Wetter rasche Wasserstandsänderungen und gefährliche Strömungen in engen Hafenräumen auslösen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.29–14.30, 15.1, S. 364, 370]
+Sciacca liegt östlich des rötlichen Capo San Marco unter niedrigen Kliffs und Hügeln. Sein durch Wellenbrecher geschützter Hafen dient Fischerei und Yachten. Die NGA nennt in den Becken 4,5–10 m, weist jedoch vor dem Hafen eine Ankerverbotsfläche aus. Die Tiefen sind nicht auf jede Liegestelle übertragbar. An der gesamten südlichen Küste liegen örtlich Kampfmittel und technische Offshoreeinrichtungen. Der Marrobbio kann auch bei sonst ungestörtem Wetter rasche Wasserstandsänderungen und gefährliche Strömungen in engen Hafenräumen auslösen. Stand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

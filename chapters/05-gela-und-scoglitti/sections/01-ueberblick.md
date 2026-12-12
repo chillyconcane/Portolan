@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gela und Scoglitti.
 
 ## Kurzbeschreibung
 
-Gela und Scoglitti nach der Originalquelle und den genannten Ergänzungsquellen.
+Gela und Scoglitti.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Gelas Kleinfahrzeughafen und das südöstlich gelegene Ölterminal Porto Isola sind getrennte Anlagen. Die NGA meldet 2024 strukturelle Schäden und Nichtnutzung bestimmter Tankerliegeplätze. Leitungen verbinden äußere Förderplattformen mit Land; die Umgebung besitzt ausgedehnte Anker- und Fischereiverbote sowie eine vollständige Sperrfläche südwestlich. Scoglitti liegt weiter südöstlich mit einem kleinen durch zwei Molen geschützten Hafen. Die folgende Küste bis Scaramia ist felsgesäumt; das Kap verlangt Abstand. Historische Terminaltiefen Gelas dürfen nicht zur Beurteilung einer Yachtanlage übertragen werden. [@src-nga-pub131-2025, Abschn. 14.33–14.34, S. 366–367]
+Gelas Kleinfahrzeughafen und das südöstlich gelegene Ölterminal Porto Isola sind getrennte Anlagen. Die NGA meldet 2024 strukturelle Schäden und Nichtnutzung bestimmter Tankerliegeplätze. Leitungen verbinden äußere Förderplattformen mit Land; die Umgebung besitzt ausgedehnte Anker- und Fischereiverbote sowie eine vollständige Sperrfläche südwestlich. Scoglitti liegt weiter südöstlich mit einem kleinen durch zwei Molen geschützten Hafen. Die folgende Küste bis Scaramia ist felsgesäumt; das Kap verlangt Abstand. Historische Terminaltiefen Gelas dürfen nicht zur Beurteilung einer Yachtanlage übertragen werden.

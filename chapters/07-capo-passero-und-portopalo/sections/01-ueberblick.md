@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Capo Passero und Portopalo.
 
 ## Kurzbeschreibung
 
-Capo Passero und Portopalo nach der Originalquelle und den genannten Ergänzungsquellen.
+Capo Passero und Portopalo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Capo Passero bildet die Ostspitze einer küstennahen Insel und den südöstlichen Abschluss Siziliens. Westlich verbindet flacher Grund Insel und Festland, die übrigen Seiten fallen steiler ab. Burg und Leuchtfeuer prägen die Ansteuerung. Die NGA nennt nordnordwestlich 16–18 m mit Schutz bei Westwind. Portopalo liegt unter dem markanten Cozzo-Spadaro-Feuer auf der Festlandseite. Ein gestrandetes Wrack liegt südlich des Inselfeuers. Der flache Inselzwischenraum ist keine aus der bloßen Küstenanordnung ableitbare sichere Durchfahrt. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.53, S. 401]
+Capo Passero bildet die Ostspitze einer küstennahen Insel und den südöstlichen Abschluss Siziliens. Westlich verbindet flacher Grund Insel und Festland, die übrigen Seiten fallen steiler ab. Burg und Leuchtfeuer prägen die Ansteuerung. Die NGA nennt nordnordwestlich 16–18 m mit Schutz bei Westwind. Portopalo liegt unter dem markanten Cozzo-Spadaro-Feuer auf der Festlandseite. Ein gestrandetes Wrack liegt südlich des Inselfeuers. Der flache Inselzwischenraum ist keine aus der bloßen Küstenanordnung ableitbare sichere Durchfahrt. Stand Juli 2025.
