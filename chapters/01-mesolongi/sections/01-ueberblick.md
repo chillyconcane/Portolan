@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lagune und Zugang von Mesolongi.
 
 ## Kurzbeschreibung
 
-Lagune und Zugang von Mesolongi nach der Originalquelle und den genannten Ergänzungsquellen.
+Lagune und Zugang von Mesolongi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Nordseite des Golfs von Patras wird zwischen Oxia und Evinos von niedrigen Sandinseln und der dahinterliegenden Lagune von Mesolongi geprägt. Vor der Küste liegt eine weite flache Bank. Der Hafen liegt innerhalb der Lagune und wird durch ein schmales, bezeichnetes Fahrwasser erreicht. Die NGA nennt für dieses 40 m Breite und 5,5 m Baggertiefe ausdrücklich mit Stand 1993. Häufige Versandung betrifft sowohl Fahrwasser als auch Hafen, sodass dieser Wert keine heutige Durchfahrtstiefe bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 7.19–7.20, S. 126]
+Die Nordseite des Golfs von Patras wird zwischen Oxia und Evinos von niedrigen Sandinseln und der dahinterliegenden Lagune von Mesolongi geprägt. Vor der Küste liegt eine weite flache Bank. Der Hafen liegt innerhalb der Lagune und wird durch ein schmales, bezeichnetes Fahrwasser erreicht. Die NGA nennt für dieses 40 m Breite und 5,5 m Baggertiefe ausdrücklich mit Stand 1993. Häufige Versandung betrifft sowohl Fahrwasser als auch Hafen, sodass dieser Wert keine heutige Durchfahrtstiefe bezeichnet.

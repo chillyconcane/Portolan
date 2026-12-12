@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Verkehrsregelung und Fähren.
 
 ## Kurzbeschreibung
 
-Verkehrsregelung und Fähren nach der Originalquelle und den genannten Ergänzungsquellen.
+Verkehrsregelung und Fähren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nach dem in der NGA beschriebenen Verfahren meldet sich ein von Westen kommendes Fahrzeug bei Patrai Traffic, eines von Osten bei Rio Traffic, jeweils in 12, 5 und 2 sm Abstand. Die Quelle nennt Anker- und Fischereiverbote im Bereich der Enge sowie häufig querende Fähren. Diese Regeln sind als Stand 2024 dokumentiert. Die Küstenwache führt am 04.12.2026 weiterhin eine VTS-Stelle Antirrio und UKW 14/13; dies bestätigt die zuständige Stelle, ersetzt aber keine individuelle Passageanweisung. [@src-hcg-vts-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 7.21, S. 126–127]
+Nach dem in der NGA beschriebenen Verfahren meldet sich ein von Westen kommendes Fahrzeug bei Patrai Traffic, eines von Osten bei Rio Traffic, jeweils in 12, 5 und 2 sm Abstand. Die Quelle nennt Anker- und Fischereiverbote im Bereich der Enge sowie häufig querende Fähren. Diese Regeln sind als Stand 2024 dokumentiert. Die Küstenwache führt am 04.12.2026 weiterhin eine VTS-Stelle Antirrio und UKW 14/13; dies bestätigt die zuständige Stelle, ersetzt aber keine individuelle Passageanweisung.

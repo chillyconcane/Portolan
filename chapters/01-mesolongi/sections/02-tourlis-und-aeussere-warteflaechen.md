@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tourlis und äußere Warteflächen.
 
 ## Kurzbeschreibung
 
-Tourlis und äußere Warteflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Tourlis und äußere Warteflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die äußeren Fahrwassertonnen liegen im Quellenstand rund 0,5 sm südwestlich von Tourlis. Dieses kleine Inselchen ist über einen Damm nahe der Ostseite des Fahrwassers mit dem Hafen verbunden. Südlich des Zugangs nennt die NGA 10–13 m als Ankerraum. Agios Sostis liegt weiter westlich vor dem flachen Inselufer. Auch am Kap Evinos verändern Ablagerungen das flache Vorfeld laufend. Die äußere Reede und der enge Lagunenkanal erfordern daher getrennte Betrachtung. [@src-nga-pub132-2020-stand2024, Abschn. 7.19–7.20, S. 126]
+Die äußeren Fahrwassertonnen liegen im Quellenstand rund 0,5 sm südwestlich von Tourlis. Dieses kleine Inselchen ist über einen Damm nahe der Ostseite des Fahrwassers mit dem Hafen verbunden. Südlich des Zugangs nennt die NGA 10–13 m als Ankerraum. Agios Sostis liegt weiter westlich vor dem flachen Inselufer. Auch am Kap Evinos verändern Ablagerungen das flache Vorfeld laufend. Die äußere Reede und der enge Lagunenkanal erfordern daher getrennte Betrachtung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
