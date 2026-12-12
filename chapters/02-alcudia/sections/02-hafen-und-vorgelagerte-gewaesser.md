@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen und vorgelagerte Gewässer.
 
 ## Kurzbeschreibung
 
-Hafen und vorgelagerte Gewässer nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen und vorgelagerte Gewässer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Hafen liegt am nordwestlichen Ende der Bucht. Die NGA unterscheidet kommerzielle Kais und einen weitläufigen Sportboothafen im Nordwestteil. Punta del Castillo, ein alter Turm und zwei Schornsteine nahe dem Ansatz des Schutzdamms sind beschriebene Landmarken. Die aus der Bucht sichtbare Stadt zeigt nur Teile ihrer Mauern und hohe Gebäude. Die Quelle nennt mehrere Ankerplätze südlich des Hafens, daneben jedoch Wasserflugzeugnutzung, U-Bootübungen, Einlaufleitungen und ein küstennahes Verbotsgebiet mit Hindernissen. Diese Nutzungshinweise sind als Stand Juli 2025 zu prüfen, bevor aus der Tiefenangabe ein Liegeplatz abgeleitet wird. [@src-nga-pub131-2025, Abschn. 4.25, S. 90]
+Der Hafen liegt am nordwestlichen Ende der Bucht. Die NGA unterscheidet kommerzielle Kais und einen weitläufigen Sportboothafen im Nordwestteil. Punta del Castillo, ein alter Turm und zwei Schornsteine nahe dem Ansatz des Schutzdamms sind beschriebene Landmarken. Die aus der Bucht sichtbare Stadt zeigt nur Teile ihrer Mauern und hohe Gebäude. Die Quelle nennt mehrere Ankerplätze südlich des Hafens, daneben jedoch Wasserflugzeugnutzung, U-Bootübungen, Einlaufleitungen und ein küstennahes Verbotsgebiet mit Hindernissen. Diese Nutzungshinweise sind als Stand Juli 2025 zu prüfen, bevor aus der Tiefenangabe ein Liegeplatz abgeleitet wird.
