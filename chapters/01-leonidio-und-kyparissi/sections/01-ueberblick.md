@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Leonidio und Kyparissi.
 
 ## Kurzbeschreibung
 
-Leonidio und Kyparissi nach der Originalquelle und den genannten Ergänzungsquellen.
+Leonidio und Kyparissi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kyparissi liegt in der kleinen Bucht Ormos Kiparissiou zwischen Akra Nisaki (36°58'N, 23°00'E) im Süden und Akra Kortia 0,8 sm nördlich davon. Beide Kaps tragen ein Feuer; vor der Ostseite von Akra Nisaki stehen Felsen. Der Ort liegt nahe der Südwestecke der Bucht. Kleine Fahrzeuge mit Ortskenntnis ankern innerhalb der Bucht auf 11–25 m. Die Feuerliste von 2011 nennt für die Südseite der Einfahrt Fl.R 1,5 s, 8 m, 3 sm, und weiter nördlich das Feuer Akra Aspro Khorti, Fl.W 4 s, 42 m, 7 sm. [@src-nga-pub132-2020-stand2024, Abschn. 12.16, S. 199] [@src-nga-pub113-2011, Nr. 15108–15112, S. 262]
+Kyparissi liegt in der kleinen Bucht Ormos Kiparissiou zwischen Akra Nisaki (36°58'N, 23°00'E) im Süden und Akra Kortia 0,8 sm nördlich davon. Beide Kaps tragen ein Feuer; vor der Ostseite von Akra Nisaki stehen Felsen. Der Ort liegt nahe der Südwestecke der Bucht. Kleine Fahrzeuge mit Ortskenntnis ankern innerhalb der Bucht auf 11–25 m. Die Feuerliste von 2011 nennt für die Südseite der Einfahrt Fl.R 1,5 s, 8 m, 3 sm, und weiter nördlich das Feuer Akra Aspro Khorti, Fl.W 4 s, 42 m, 7 sm.
 
-Akra Sambateki (37°11'N, 22°55'E), 14 sm nordnordwestlich von Akra Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs, von Felsen gesäumt und befeuert (Feuerliste 2011: L.Fl.W 7,5 s, 22 m, 6 sm). Plaka (Skala Leonidhion), der Hafen von Leonidio, liegt an der Nordwestseite der Poulithra-Bucht, 3 sm südsüdwestlich des Kaps. Eine Mole schützt die Kais mit bis 6 m; Fahrzeuge bis 4,5 m Tiefgang können hier anlegen. In der Poulithra-Bucht liegen 9–27 m Ankertiefen. Ein weißer Sandstrand zieht sich 1,3 sm nach Norden, im Ort steht eine markante weiße Kirche. [@src-nga-pub132-2020-stand2024, Abschn. 12.16, S. 199] [@src-nga-pub113-2011, Nr. 15116–15120, S. 262]
+Akra Sambateki (37°11'N, 22°55'E), 14 sm nordnordwestlich von Akra Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs, von Felsen gesäumt und befeuert (Feuerliste 2011: L.Fl.W 7,5 s, 22 m, 6 sm). Plaka (Skala Leonidhion), der Hafen von Leonidio, liegt an der Nordwestseite der Poulithra-Bucht, 3 sm südsüdwestlich des Kaps. Eine Mole schützt die Kais mit bis 6 m; Fahrzeuge bis 4,5 m Tiefgang können hier anlegen. In der Poulithra-Bucht liegen 9–27 m Ankertiefen. Ein weißer Sandstrand zieht sich 1,3 sm nach Norden, im Ort steht eine markante weiße Kirche.
 
-Am Südrand der Bucht steht an der Mole von Poulithra ein rotes Festfeuer (Feuerliste 2011: F.R, 8 m, 3 sm). Der Hydrographische Dienst meldet es seit 2025 als außer Betrieb (Warnung 53/2025, 37°06'59"N, 22°54'09"E; Stand 05.12.2026). [@src-nga-pub113-2011, Nr. 15117, S. 262] [@src-web-hnhs-navwarn-53-2025]
+Am Südrand der Bucht steht an der Mole von Poulithra ein rotes Festfeuer (Feuerliste 2011: F.R, 8 m, 3 sm). Der Hydrographische Dienst meldet es seit 2025 als außer Betrieb (Warnung 53/2025, 37°06'59"N, 22°54'09"E; Stand 05.12.2026).
 
-**Rund 16 sm südöstlich von Akra Sambateki liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte.** [@src-nga-pub132-2020-stand2024, Abschn. 12.16, S. 199]
+**Rund 16 sm südöstlich von Akra Sambateki liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte.**
 
-Zuständig ist das Hafenamt Leonidio (Limeniko Tmima Leonidiou) der Hellenischen Küstenwache, Telefon +30 27570 22387, leonidio@hcg.gr (Stand 05.12.2026). [@src-web-hcg-limenikes-arxes]
+Zuständig ist das Hafenamt Leonidio (Limeniko Tmima Leonidiou) der Hellenischen Küstenwache, Telefon +30 27570 22387, leonidio@hcg.gr (Stand 05.12.2026).

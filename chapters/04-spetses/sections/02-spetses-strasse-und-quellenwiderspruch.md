@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Spetses-Straße und Quellenwiderspruch.
 
 ## Kurzbeschreibung
 
-Spetses-Straße und Quellenwiderspruch nach der Originalquelle und den genannten Ergänzungsquellen.
+Spetses-Straße und Quellenwiderspruch.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Straße von Spetses (Steno Spetson, 37°17'N, 23°08'E) trennt die Insel vom Festland an der Südostseite des Golfs und wird vor allem von Küstenfahrzeugen benutzt. Sie ist mindestens etwa 1 sm breit und frei von Gefahren. **Im südöstlichen Zugang liegen die einzelne Felsuntiefe Aimilianos mit 7 m, etwa 1,3 sm südlich von Akra Aimilianos, und die Untiefe Trikeri mit 5 m, etwa 1,2 sm ostsüdöstlich davon.** Der Strom kann bei diesen Untiefen zeitweise kräftig setzen; Richtung und Stärke hängen vor allem von Richtung und Stärke der vorangegangenen Winde ab. [@src-nga-pub132-2020-stand2024, Abschn. 12.24, S. 201]
+Die Straße von Spetses (Steno Spetson, 37°17'N, 23°08'E) trennt die Insel vom Festland an der Südostseite des Golfs und wird vor allem von Küstenfahrzeugen benutzt. Sie ist mindestens etwa 1 sm breit und frei von Gefahren. **Im südöstlichen Zugang liegen die einzelne Felsuntiefe Aimilianos mit 7 m, etwa 1,3 sm südlich von Akra Aimilianos, und die Untiefe Trikeri mit 5 m, etwa 1,2 sm ostsüdöstlich davon.** Der Strom kann bei diesen Untiefen zeitweise kräftig setzen; Richtung und Stärke hängen vor allem von Richtung und Stärke der vorangegangenen Winde ab.
 
-**Wegen Unterseekabeln ist das Ankern in einem in der Seekarte bezeichneten Gebiet verboten, das sich von der Nordostseite von Spetses nach Norden zum Festland erstreckt.** [@src-nga-pub132-2020-stand2024, Abschn. 12.24, S. 201]
+**Wegen Unterseekabeln ist das Ankern in einem in der Seekarte bezeichneten Gebiet verboten, das sich von der Nordostseite von Spetses nach Norden zum Festland erstreckt.**
 
-Die gedruckte Spetsopoula-Position 37°32'N, 22°49'E passt nicht zur im selben Abschnitt beschriebenen Südostlage vor Spetses; sie liegt am Kopf des Golfs bei Nafplio und steht so schon in der Ausgabe 2011. Sie wird nicht für die Gebietsskizze verwendet. Die relative Beschreibung bleibt erhalten, die widersprüchliche Zahl bleibt offen. [@src-nga-pub132-2020-stand2024, Abschn. 12.25, S. 201] [@src-nga-pub132-2011, Abschn. 12.25, S. 153]
+Die gedruckte Spetsopoula-Position 37°32'N, 22°49'E passt nicht zur im selben Abschnitt beschriebenen Südostlage vor Spetses; sie liegt am Kopf des Golfs bei Nafplio und steht so schon in der Ausgabe 2011. Sie wird nicht für die Gebietsskizze verwendet. Die relative Beschreibung bleibt erhalten, die widersprüchliche Zahl bleibt offen.

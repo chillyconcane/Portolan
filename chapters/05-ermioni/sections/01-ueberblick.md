@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ermioni und Kapari.
 
 ## Kurzbeschreibung
 
-Ermioni und Kapari nach der Originalquelle und den genannten Ergänzungsquellen.
+Ermioni und Kapari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Mouzaki (37°21'N, 23°17'E) ist das befeuerte Ende einer kleinen, 207 m hohen Halbinsel; die Feuerliste von 2011 nennt L.Fl.W 7,5 s, 23 m, 4 sm. Akra Steno, die Ostspitze einer kleinen Halbinsel, liegt 1,4 sm nordwestlich davon. **Das Inselchen Kapari und mehrere Felsen liegen auf einer Bank, die bis etwa 0,8 sm ostnordöstlich von Akra Steno reicht; eine abgesetzte Untiefe mit 9 m liegt etwa 1,1 sm ostnordöstlich des Kaps.** [@src-nga-pub132-2020-stand2024, Abschn. 12.30, S. 202] [@src-nga-pub113-2011, Nr. 15192, S. 263]
+Akra Mouzaki (37°21'N, 23°17'E) ist das befeuerte Ende einer kleinen, 207 m hohen Halbinsel; die Feuerliste von 2011 nennt L.Fl.W 7,5 s, 23 m, 4 sm. Akra Steno, die Ostspitze einer kleinen Halbinsel, liegt 1,4 sm nordwestlich davon. **Das Inselchen Kapari und mehrere Felsen liegen auf einer Bank, die bis etwa 0,8 sm ostnordöstlich von Akra Steno reicht; eine abgesetzte Untiefe mit 9 m liegt etwa 1,1 sm ostnordöstlich des Kaps.**
 
-Die Bucht Kapari (Ormos Kapari, 37°23'N, 23°15'E) öffnet sich zwischen Akra Steno und Akra Kastri, 1 sm nördlich. Ermioni mit mehreren auffälligen weißen Gebäuden zieht sich über die niedrige Landzunge, deren Ostspitze das befeuerte Akra Kastri bildet (Feuerliste 2011: Fl.W 1,5 s, 22 m, 4 sm). An der Nordseite der Landzunge liegt die kleine Bucht Kastri mit 5–15 m. Ein Kai und zwei Piers an ihrer Südseite haben nur 1–3,5 m und dienen Fähren und kleinen Fahrzeugen mit Ortskenntnis. Im Südteil der Bucht Kapari wird auf 16–24 m in festem Schlick mit gutem Halt geankert. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub132-2020-stand2024, Abschn. 12.30, S. 202] [@src-nga-pub113-2011, Nr. 15212, S. 264]
+Die Bucht Kapari (Ormos Kapari, 37°23'N, 23°15'E) öffnet sich zwischen Akra Steno und Akra Kastri, 1 sm nördlich. Ermioni mit mehreren auffälligen weißen Gebäuden zieht sich über die niedrige Landzunge, deren Ostspitze das befeuerte Akra Kastri bildet (Feuerliste 2011: Fl.W 1,5 s, 22 m, 4 sm). An der Nordseite der Landzunge liegt die kleine Bucht Kastri mit 5–15 m. Ein Kai und zwei Piers an ihrer Südseite haben nur 1–3,5 m und dienen Fähren und kleinen Fahrzeugen mit Ortskenntnis. Im Südteil der Bucht Kapari wird auf 16–24 m in festem Schlick mit gutem Halt geankert. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
 
-In Ermioni sitzt ein Hafenamt der Küstenwache (Limeniko Tmima Ermionis), Telefon +30 27540 31243, ermioni@hcg.gr (Stand 05.12.2026). [@src-web-hcg-limenikes-arxes]
+In Ermioni sitzt ein Hafenamt der Küstenwache (Limeniko Tmima Ermionis), Telefon +30 27540 31243, ermioni@hcg.gr (Stand 05.12.2026).
