@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Cavo liegt in einer kleinen Bucht südöstlich von Capo Castello. Die NGA nennt am Fähr- und Kleinfahrzeugpier 2–7 m Tiefe. Nördlich von Capo Vita liegt eine abgesetzte 6-m-Stelle.
 
-Rio Marina liegt unter rötlichen Bergen und besitzt einen geschützten, aber versandungsanfälligen Hafen mit allgemeinen Tiefen von 6 m. Davor nennt die Quelle 30 m über gut haltendem Schlamm. Die Küste südlich des Orts ist felsig; Isolotto d’Ortano ist durch einen Felsrücken mit der Küste verbunden. Alte Erzpiers bilden keine allgemeinen Gastliegeplätze. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.34–10.35, S. 239]
+Rio Marina liegt unter rötlichen Bergen und besitzt einen geschützten, aber versandungsanfälligen Hafen mit allgemeinen Tiefen von 6 m. Davor nennt die Quelle 30 m über gut haltendem Schlamm. Die Küste südlich des Orts ist felsig; Isolotto d’Ortano ist durch einen Felsrücken mit der Küste verbunden. Alte Erzpiers bilden keine allgemeinen Gastliegeplätze. Stand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

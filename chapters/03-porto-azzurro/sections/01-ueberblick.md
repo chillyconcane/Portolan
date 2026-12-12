@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Der Golf von Porto Azzurro liegt zwischen Punta dello Stendardo und Capo Focardo unter einer großen Zitadelle. Der kleine Hafen befindet sich unmittelbar westlich des Zitadellenvorsprungs und wird durch eine Mole geschützt. Für ortskundige Fahrzeuge nennt die NGA bis zu 80 m Länge und 5 m Tiefgang. Diese Quellenwerte ersetzen keine aktuelle Zufahrts- oder Liegeplatzfreigabe.
 
-Im Umfeld von Porto Azzurro warnt die NGA mit Stand Juli 2025 vor möglicher Minengefahr beim Ankern in weniger als 50 m Tiefe. An Punta dello Stendardo weist sie auf Küstenabbrüche hin. Die heute freigegebenen Flächen sind den aktuellen amtlichen Karten und Bekanntmachungen zu entnehmen. [@src-nga-pub131-2025, Abschn. 10.35, S. 239]
+Im Umfeld von Porto Azzurro warnt die NGA mit Stand Juli 2025 vor möglicher Minengefahr beim Ankern in weniger als 50 m Tiefe. An Punta dello Stendardo weist sie auf Küstenabbrüche hin. Die heute freigegebenen Flächen sind den aktuellen amtlichen Karten und Bekanntmachungen zu entnehmen.

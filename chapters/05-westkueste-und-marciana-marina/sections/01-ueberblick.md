@@ -30,4 +30,4 @@ Im Golf von Procchio liegt eine Sandreede auf 24 m.
 
 Viticcio bietet einen nur vorübergehenden Platz auf 10 m über Fels und Seegras an der Südseite des Enfola-Isthmus. Nördlich und östlich davon liegen Santa-Lucia- und Capo-Bianco-Untiefen sowie Scoglietto.
 
-Westlich Elbas verzeichnet die NGA ein großräumiges Anker- und Fischereiverbot um ein Wrack; dessen aktuelle Geltung und Grenze bedürfen der amtlichen Kartenprüfung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.37–10.38, S. 240]
+Westlich Elbas verzeichnet die NGA ein großräumiges Anker- und Fischereiverbot um ein Wrack; dessen aktuelle Geltung und Grenze bedürfen der amtlichen Kartenprüfung. Quellenstand Juli 2025.
