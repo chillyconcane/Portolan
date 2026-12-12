@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Zonierung der Meeresnutzung.
 
 ## Kurzbeschreibung
 
-Zonierung der Meeresnutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Zonierung der Meeresnutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die amtliche Nationalparkseite stellt eigene Betonnungs- und Nutzungspläne für Porquerolles und Port-Cros bereit. Sie regeln Verkehr, Geschwindigkeit und Festmachen beziehungsweise Ankern. Im Abrufstand 04.12.2026 ist deshalb der örtliche Plan maßgeblich; die NGA-Ankerbeschreibungen von Juli 2025 bezeichnen weder eine heutige Freifläche noch eine pauschale Erlaubnis. [@src-portcros-navigation-west]
+Die amtliche Nationalparkseite stellt eigene Betonnungs- und Nutzungspläne für Porquerolles und Port-Cros bereit. Sie regeln Verkehr, Geschwindigkeit und Festmachen beziehungsweise Ankern. Im Abrufstand 04.12.2026 ist deshalb der örtliche Plan maßgeblich; die NGA-Ankerbeschreibungen von Juli 2025 bezeichnen weder eine heutige Freifläche noch eine pauschale Erlaubnis.

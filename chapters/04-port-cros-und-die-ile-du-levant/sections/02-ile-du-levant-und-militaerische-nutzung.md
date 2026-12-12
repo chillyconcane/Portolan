@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Île du Levant und militärische Nutzung.
 
 ## Kurzbeschreibung
 
-Île du Levant und militärische Nutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Île du Levant und militärische Nutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Le Levant ist bewaldet und trägt an Pointe du Titan ein Feuer. Östlich liegt eine flache felsige Stelle mit 1,4 m. Rund um die Insel beschreibt die NGA Zielanlagen und Bojen, militärische Sperrflächen, Anker- und Fischereiverbote sowie Schieß- und Bombenübungsräume. Eine in der Quelle genannte saisonale Ausnahme darf nicht ohne aktuelle amtliche Aktivitätsmeldung als freie Passage verstanden werden. Der westliche zivile Zugang ist von den militärischen Uferbereichen zu trennen. [@src-nga-pub131-2025, Abschn. 9.41, S. 184]
+Le Levant ist bewaldet und trägt an Pointe du Titan ein Feuer. Östlich liegt eine flache felsige Stelle mit 1,4 m. Rund um die Insel beschreibt die NGA Zielanlagen und Bojen, militärische Sperrflächen, Anker- und Fischereiverbote sowie Schieß- und Bombenübungsräume. Eine in der Quelle genannte saisonale Ausnahme darf nicht ohne aktuelle amtliche Aktivitätsmeldung als freie Passage verstanden werden. Der westliche zivile Zugang ist von den militärischen Uferbereichen zu trennen.

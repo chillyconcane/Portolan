@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inselgestalt und nördliche Zufahrten.
 
 ## Kurzbeschreibung
 
-Inselgestalt und nördliche Zufahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Inselgestalt und nördliche Zufahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Porquerolles besitzt eine klippige Südküste mit Cap d’Armes; der höchste Rücken liegt im Ostteil. Vor dem Nordwestende liegen Inselchen, eine flache Bank und ein gefährliches Wrack nordöstlich ihrer Begrenzung. Die NGA nennt in der dortigen Bucht 7 m über Seegras. Der Hafen liegt mittig an der Nordküste; nördlich seines Piers nennt die Quelle 10 m. Auch das Nordost- und Südostende sind von Felsen beziehungsweise Inselchen gesäumt. Die gedruckte Position eines weit südlichen Hindernisses enthält eine unplausible Länge und wird nicht übernommen. [@src-nga-pub131-2025, Abschn. 9.40, S. 184]
+Porquerolles besitzt eine klippige Südküste mit Cap d’Armes; der höchste Rücken liegt im Ostteil. Vor dem Nordwestende liegen Inselchen, eine flache Bank und ein gefährliches Wrack nordöstlich ihrer Begrenzung. Die NGA nennt in der dortigen Bucht 7 m über Seegras. Der Hafen liegt mittig an der Nordküste; nördlich seines Piers nennt die Quelle 10 m. Auch das Nordost- und Südostende sind von Felsen beziehungsweise Inselchen gesäumt. Die gedruckte Position eines weit südlichen Hindernisses enthält eine unplausible Länge und wird nicht übernommen.

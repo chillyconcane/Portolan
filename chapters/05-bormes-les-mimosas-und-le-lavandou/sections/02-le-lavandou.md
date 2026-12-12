@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Le Lavandou.
 
 ## Kurzbeschreibung
 
-Le Lavandou nach der Originalquelle und den genannten Ergänzungsquellen.
+Le Lavandou.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt einen älteren Hafen mit 1 bis 4 m und ein großes südöstliches Yachtbecken. Im alten Becken verbieten Grundketten das Ankern; Kaibereiche dienen örtlichen Fähren. Vor dem Hafen nennt die Quelle 15 bis 20 m über schlammigem Sand mit gutem Halt. Bei Cap Nègre endet die dunkle Küste in steilen Kliffs; ein Haus mit zwei Türmen hebt sich ab. Kabelbedingte Verbote nördlich Bormes und die heutige Seegraszonierung bleiben beim Außenliegen zusätzlich zu beachten. [@src-nga-pub131-2025, Abschn. 9.44–9.45, S. 185]
+Die NGA beschreibt einen älteren Hafen mit 1 bis 4 m und ein großes südöstliches Yachtbecken. Im alten Becken verbieten Grundketten das Ankern; Kaibereiche dienen örtlichen Fähren. Vor dem Hafen nennt die Quelle 15 bis 20 m über schlammigem Sand mit gutem Halt. Bei Cap Nègre endet die dunkle Küste in steilen Kliffs; ein Haus mit zwei Türmen hebt sich ab. Kabelbedingte Verbote nördlich Bormes und die heutige Seegraszonierung bleiben beim Außenliegen zusätzlich zu beachten.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Untiefen und Hafenbetrieb.
 
 ## Kurzbeschreibung
 
-Wind, Untiefen und Hafenbetrieb nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Untiefen und Hafenbetrieb.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Mistral und Westwind überwiegen und erreichen nach NGA sehr große Stärke. Der Strom ist schwach, unregelmäßig und meist windabhängig. Banc de l’Ane begrenzt den östlichen Südteil der Petite Rade mit weniger als 11 m; Kabel und Leitungen kreuzen die Einfahrt. Anker- und Fischereiverbote, Abstände zu Militäranlagen und Bojen sowie der geregelte Zugangskanal bestimmen die Nutzung. Wasserflugzeuge können die Grande Rade für Löschwasseraufnahme beanspruchen; während solcher Einsätze beschreibt die NGA ein Navigationsverbot. [@src-nga-pub131-2025, Abschn. 9.37–9.38, S. 180–183]
+Mistral und Westwind überwiegen und erreichen nach NGA sehr große Stärke. Der Strom ist schwach, unregelmäßig und meist windabhängig. Banc de l’Ane begrenzt den östlichen Südteil der Petite Rade mit weniger als 11 m; Kabel und Leitungen kreuzen die Einfahrt. Anker- und Fischereiverbote, Abstände zu Militäranlagen und Bojen sowie der geregelte Zugangskanal bestimmen die Nutzung. Wasserflugzeuge können die Grande Rade für Löschwasseraufnahme beanspruchen; während solcher Einsätze beschreibt die NGA ein Navigationsverbot.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

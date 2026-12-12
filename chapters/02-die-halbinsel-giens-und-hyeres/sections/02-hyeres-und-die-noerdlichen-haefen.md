@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hyères und die nördlichen Häfen.
 
 ## Kurzbeschreibung
 
-Hyères und die nördlichen Häfen nach der Originalquelle und den genannten Ergänzungsquellen.
+Hyères und die nördlichen Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Rade d’Hyères wird von den Inseln abgeschirmt. Port d’Hyères-Plage dient Yachten, kleineren Marinefahrzeugen und Fähren. Vor dem Hafen nennt die NGA 15 m; nördlich beginnt jedoch ein Ankerverbotsbereich. Ayguade-Ceinturon wird als versandungsanfällig beschrieben. Port Pothuau besitzt getrennte Marine-, Fischerei- und Freizeitbereiche; Miramar ist klein und flach. Die niedrigen Ufer, die Stadt am Berghang und Le Fenouillet prägen das Ansteuerungsbild. [@src-nga-pub131-2025, Abschn. 9.42–9.43, S. 184–185]
+Die Rade d’Hyères wird von den Inseln abgeschirmt. Port d’Hyères-Plage dient Yachten, kleineren Marinefahrzeugen und Fähren. Vor dem Hafen nennt die NGA 15 m; nördlich beginnt jedoch ein Ankerverbotsbereich. Ayguade-Ceinturon wird als versandungsanfällig beschrieben. Port Pothuau besitzt getrennte Marine-, Fischerei- und Freizeitbereiche; Miramar ist klein und flach. Die niedrigen Ufer, die Stadt am Berghang und Le Fenouillet prägen das Ansteuerungsbild.
