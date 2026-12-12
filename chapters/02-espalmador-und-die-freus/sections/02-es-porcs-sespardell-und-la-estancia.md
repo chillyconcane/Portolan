@@ -16,14 +16,30 @@ Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Es Porcs, s’Espardell und La Estancia nach der Originalquelle und den genannten Ergänzungsquellen.
+Die Inseln nördlich von s’Espalmador und der Kanal La Estancia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschnitte 4.2–4.5, gedruckte Seiten 82–83, PDF-Seiten 91–92. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.5, S. 83, PDF 92. Feuer nach der vorliegenden List of Lights, Ausgabestand ungeklärt.
+
+**Initialisierung 12.12.2026:** Abschnitt nach den Inseln und dem Kanal gegliedert. Feuerkennungen aus der vorliegenden Liste; der Ausgabestand ist ungeklärt und im Nachlauf zu prüfen. Keine Freigabe.
 
 ## Manuskript
 
-Es Porcs liegt nördlich von s’Espalmador und ist über Untiefen mit dessen Nordende verbunden. Seewärts setzt sich unreiner Grund fort. Die NGA nennt ein Leuchtfeuer an der Nordwestseite; für dessen Betriebszustand ist die aktuelle amtliche Feuerliste heranzuziehen. [@src-nga-pub131-2025, Abschn. 4.5, S. 83]
+### Es Porcs
 
-S’Espardell liegt etwa 2,3 sm östlich von s’Espalmador und erreicht nach der NGA 29 m Höhe. Nord- und Ostseite sind steil und klippig, die Westseite fällt flacher ab. Der Wasserraum zwischen s’Espardell und s’Espalmador wird in der Vorlage La Estancia genannt. [@src-nga-pub131-2025, Abschn. 4.5, S. 83]
+Es Porcs, auch Isla de los Puercos, ist eine niedrige Insel nördlich von s’Espalmador. Untiefen verbinden sie mit dem Nordende von s’Espalmador; seewärts setzt sich unreiner Grund fort. Die Insel liegt etwa 38°47,9′ N, 1°25,3′ E.
+
+An der Nordwestspitze steht ein Feuer auf einem 25 m hohen Turm. Die vorliegende Liste nennt drei weiße Blitze und einen weiteren weißen Blitz in 20 s, Feuerhöhe 28 m, Tragweite 11 sm. Die Kennung ist vor der Nutzung an der aktuellen Liste zu prüfen. Der seewärtige Bereich der Insel ist wegen der Untiefen nicht als Passage zu nutzen.
+
+### s’Espardell
+
+s’Espardell liegt etwa 2,3 sm östlich von s’Espalmador, bei 38°48′ N, 1°29′ E. Die Insel erreicht 29 m Höhe und ist unbewohnt. Nord- und Ostseite sind steil und klippig; die Westseite fällt flacher ab und ist zugänglich.
+
+Nahe der Nordspitze steht ein Feuer auf einem 16 m hohen Turm. Die vorliegende Liste nennt drei weiße Blitze in 7,5 s, Feuerhöhe 35 m, Tragweite 8 sm. Die Kennung ist vor der Nutzung an der aktuellen Liste zu prüfen. s’Espardell grenzt an die Kernzone des Meeresschutzgebiets; Ankern, Sportfischerei und Tauchen sind dort ohne ausdrückliche Erlaubnis nicht zulässig.
+
+### La Estancia
+
+La Estancia ist der Kanal zwischen s’Espardell und s’Espalmador. Die Quelle nennt keine Tiefen und keine Kennzeichnung für die Durchfahrt. Für die Passage sind die Seekarte und die aktuellen Berichtigungen maßgeblich; die Inseln und die umgebenden Untiefen lassen keinen Rückschluss auf eine sichere Fahrrinne zu.
+
+Der Kanal liegt im Bereich der Meeresschutzgebiete. Die Regeln der Reserva Marina des Freus und die Kernzone an s’Espardell sind vor der Durchfahrt zu prüfen. Ein Ankern im Kanal ist nicht belegt und nach den Schutzregeln nicht ohne Weiteres zulässig.

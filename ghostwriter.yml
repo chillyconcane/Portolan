@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/balearen.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierband Formentera: La Savina, s’Espalmador, die Freus und die Küsten der Insel.'
+  description: 'Eigenständige Revierbeschreibung Formenteras mit La Savina, den vorgelagerten Inseln, den Freus-Kanälen und den Küstenabschnitten. Die Textfassung ist für die Initialisierung ausgearbeitet; fachliche Restpunkte stehen im INITIAL-Issue und im Prüfbericht.'
   target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-la-savina
     public: true

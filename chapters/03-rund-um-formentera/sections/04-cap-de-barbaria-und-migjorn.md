@@ -16,14 +16,30 @@ Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Cap de Barbaria und Migjorn nach der Originalquelle und den genannten Ergänzungsquellen.
+Die Südwestspitze und die Bucht von Migjorn.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschnitte 4.2–4.5, gedruckte Seiten 82–83, PDF-Seiten 91–92. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.4, S. 82–83, PDF 91–92. Feuer nach der vorliegenden List of Lights, Ausgabestand ungeklärt.
+
+**Initialisierung 12.12.2026:** Abschnitt nach Kap, Bucht und Landmarke gegliedert. Die gemeldete Hindernisstelle bleibt als Meldung gekennzeichnet. Feuerkennung aus der vorliegenden Liste; der Ausgabestand ist ungeklärt. Keine Freigabe.
 
 ## Manuskript
 
-Cap de Barbaria bildet die Südwestspitze Formenteras. Das Kap fällt steil und klippig ins Meer ab. Die Ensenada de Mitjorn liegt zwischen diesem Kap und Punta Grava. Die NGA beschreibt dort einen gemischten Grund aus Sand, Seegras und Steinen und nennt, abhängig vom Tiefgang und der Lage, Ankertiefen von 5 bis 40 m. [@src-nga-pub131-2025, Abschn. 4.4, S. 82–83]
+### Cap de Barbaria
 
-Die Vorlage verzeichnet außerdem ein gemeldetes Hindernis etwa 3,5 sm nordöstlich des Kaps. Die Angabe bleibt als Meldung der Quelle gekennzeichnet. Torre de Català steht am inneren Rand der Bucht auf einer niedrigen Erhebung etwas landeinwärts. Die räumliche Beschreibung ersetzt weder die aktuelle Hinderniskarte noch die Prüfung der örtlichen Schutz- und Ankerregeln. [@src-nga-pub131-2025, Abschn. 4.4, S. 83]
+Cap de Barbaria bildet die Südwestspitze Formenteras, etwa 38°38′ N, 1°23′ E. Das Kap fällt steil und klippig ins Meer ab. Auf dem Kap steht ein Feuer auf einem 19 m hohen Turm. Die vorliegende Liste nennt zwei weiße Blitze in 15 s, Feuerhöhe 78 m, Tragweite 18 sm. Die Kennung ist vor der Nutzung an der aktuellen Liste zu prüfen.
+
+Etwa 3,5 sm nordöstlich des Kaps ist ein Hindernis gemeldet. Die Angabe stammt aus einer Meldung und ist keine vermessene Position. Für die Passage ist der Bereich großräumig zu meiden; die aktuelle Seekarte und die Berichtigungen sind maßgeblich.
+
+### Ensenada de Mitjorn
+
+Die Ensenada de Mitjorn liegt zwischen Cap de Barbaria und Punta Grava. Die Bucht ist nach Süden offen. Der Grund besteht aus Sand, Seegras und Steinen; die Ankertiefen liegen je nach Tiefgang und Lage zwischen 5 und 40 m.
+
+Die Tiefenangabe umfasst den Bereich der Bucht und bezeichnet keine einzelne empfohlene Position. Bei auflandigem Wind und Seegang bleibt die Bucht offen. Vor dem Ankern sind die örtlichen Schutz- und Ankerregeln sowie die Seekarte zu prüfen.
+
+### Torre de Català
+
+Torre de Català steht am Kopf der Bucht auf einer niedrigen Anhöhe von 23 m, etwa 0,2 sm landeinwärts. Der Turm ist 9 m hoch und von See zu erkennen. Die Playa de Mitjorn erstreckt sich zwischen Torre de Català und Punta Grava am Südwestrand des Isthmus; am südöstlichen Ende liegt eine weiße Düne.
+
+Der Turm ist eine Landmarke, kein Seezeichen. Die Positionen von Turm und Düne sind aus der Seekarte zu prüfen. Für die Ansteuerung der Bucht sind die Klippen am Cap de Barbaria und die offene Südseite zu beachten.

@@ -1,0 +1,425 @@
+places:
+- id: pl-formentera
+  name: Formentera
+  kind: Insel
+  short: Kleinste der vier großen Baleareninseln, von Süden wie zwei Inseln wirkend
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7
+    lon: 1.4333
+    accuracy: 2
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: 38°42''N, 1°26''E; Inselmitte grob'
+- id: pl-la-savina
+  name: La Savina
+  kind: Hafen
+  short: Hafenort an der Nordwestseite Formenteras mit Marina und Fährverkehr
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  position:
+    lat: 38.7333
+    lon: 1.4167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: Isla Sabina 38°44''N, 1°25''E; Hafenbereich'
+- id: pl-isla-sabina
+  name: Isla Sabina
+  kind: Insel
+  short: Flache Insel vor La Savina, durch einen Wellenbrecher mit Formentera verbunden
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  position:
+    lat: 38.7333
+    lon: 1.4167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: 38°44''N, 1°25''E'
+- id: pl-cala-sabina
+  name: Cala Sabina
+  kind: Bucht
+  short: Hafenraum zwischen Isla Sabina und Formentera
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  position:
+    lat: 38.7333
+    lon: 1.4167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: Cala Sabina bei Isla Sabina'
+- id: pl-punta-sabina
+  name: Punta Sabina
+  kind: Kap
+  short: Ostbegrenzung der Ensenada del Cabrito
+  sections:
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  position:
+    lat: 38.7224
+    lon: 1.4163
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: 0,7 sm östlich Punta Pedreras; aus Pub131 (2025) Abschn. 4.2 abgeleitet
+- id: pl-punta-pedreras
+  name: Punta Pedreras
+  kind: Kap
+  short: Klippige Landspitze zwischen Ensenada del Cabrito und Los Trocados
+  sections:
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.7224
+    lon: 1.4014
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: 1,2 sm nordöstlich Punta Gavina; aus Pub131 (2025) Abschn. 4.2 abgeleitet
+- id: pl-punta-gavina
+  name: Punta Gavina
+  kind: Kap
+  short: Landspitze mit 9 m hohem Turm an der Westküste
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7083
+    lon: 1.3833
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: 1,5 sm nördlich Punta Rasa; aus Pub131 (2025) Abschn. 4.2 abgeleitet
+- id: pl-punta-rasa
+  name: Punta Rasa
+  kind: Kap
+  short: Westspitze Formenteras mit steil abfallender Küste
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.6833
+    lon: 1.3833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: 38°41''N, 1°23''E'
+- id: pl-ensenada-del-cabrito
+  name: Ensenada del Cabrito
+  kind: Bucht
+  short: Bucht zwischen Punta Pedreras und Punta Sabina mit Ankerplatz auf 7 m
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  position:
+    lat: 38.7224
+    lon: 1.4088
+    accuracy: 1
+    accuracy_unit: sm
+    source: estimate
+    note: zwischen Punta Pedreras und Punta Sabina; aus Pub131 (2025) Abschn. 4.2 abgeleitet
+- id: pl-los-trocados
+  name: Los Trocados
+  kind: Landzunge
+  short: Schmale, niedrige Sandzunge nördlich von La Savina
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.7667
+    lon: 1.4333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.2: 38°46''N, 1°26''E'
+- id: pl-espalmador
+  name: s’Espalmador
+  kind: Insel
+  short: Insel nördlich von Los Trocados mit roten Klippen an der Westseite
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.7833
+    lon: 1.4333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.5: 38°47''N, 1°26''E'
+- id: pl-es-porcs
+  name: Es Porcs
+  kind: Insel
+  short: Niedrige Insel mit Untiefen nördlich von s’Espalmador
+  sections:
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  position:
+    lat: 38.7983
+    lon: 1.4217
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Pub113 (Ausgabestand ungeklärt) Nr. 4772: 38°47,9''N 1°25,3''E'
+- id: pl-espardell
+  name: s’Espardell
+  kind: Insel
+  short: Unbewohnte Insel 2,3 sm östlich von s’Espalmador
+  sections:
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.8033
+    lon: 1.4767
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Pub113 (Ausgabestand ungeklärt) Nr. 4768: 38°48,2''N 1°28,6''E'
+- id: pl-la-estancia
+  name: La Estancia
+  kind: Kanal
+  short: Kanal zwischen s’Espalmador und s’Espardell
+  sections:
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  position:
+    lat: 38.7933
+    lon: 1.455
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Kanalmitte zwischen s’Espalmador und s’Espardell; aus Pub131 (2025) Abschn. 4.5 abgeleitet
+- id: pl-freu-grande
+  name: Freu Grande
+  kind: Kanal
+  short: Südlicher und tiefster Kanal der Los Freus zwischen Es Porcs und Isla Ahorcados
+  sections:
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.81
+    lon: 1.42
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Kanalmitte zwischen Los Puercos und Ahorcados; aus Pub131 (2025) Abschn. 4.13 abgeleitet
+- id: pl-ahorcados
+  name: Isla Ahorcados
+  kind: Insel
+  short: Kleine felsige Insel südöstlich von Punta Portas
+  sections:
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.8167
+    lon: 1.4167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.13: 38°49''N, 1°25''E'
+- id: pl-punta-prima
+  name: Punta Prima
+  kind: Kap
+  short: Niedrige Landspitze an der Nordostküste mit Turm auf 33 m hoher Anhöhe
+  sections:
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  position:
+    lat: 38.7333
+    lon: 1.4667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.3: 38°44''N, 1°28''E'
+- id: pl-es-pujols
+  name: Es Pujols
+  kind: Bucht
+  short: Nach Norden offene Bucht westlich von Punta Prima
+  sections:
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  position:
+    lat: 38.7333
+    lon: 1.45
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Bucht westlich Punta Prima; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-ensenada-de-tramontana
+  name: Ensenada de Tramontana
+  kind: Bucht
+  short: Bucht zwischen Punta Prima und Punta de la Creu mit Ankertiefen 12 bis 15 m
+  sections:
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  position:
+    lat: 38.715
+    lon: 1.52
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: zwischen Punta Prima und Punta de la Creu; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-punta-de-la-creu
+  name: Punta de la Creu
+  kind: Kap
+  short: Östliche Begrenzung der Ensenada de Tramontana
+  sections:
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  position:
+    lat: 38.7014
+    lon: 1.5594
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: 5 sm ostsüdöstlich Punta Prima; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-punta-del-faro
+  name: Punta del Faro
+  kind: Kap
+  short: Ostspitze Formenteras mit dem Leuchtturm der Insel
+  sections:
+  - sec-03-03-la-mola-und-die-ostspitze
+  position:
+    lat: 38.6667
+    lon: 1.5833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.3: 38°40''N, 1°35''E; Pub113 Nr. 4744: 38°39,7''N 1°35,0''E'
+- id: pl-la-mola
+  name: La Mola
+  kind: Hochfläche
+  short: Flach gipfelndes Vorgebirge im Osten Formenteras, 195 m hoch
+  sections:
+  - sec-03-03-la-mola-und-die-ostspitze
+  position:
+    lat: 38.66
+    lon: 1.55
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Hochfläche nordöstlich Punta Grava; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-punta-rotja
+  name: Punta Rotja
+  kind: Kap
+  short: Landspitze zwischen Punta del Faro und Punta Grava
+  sections:
+  - sec-03-03-la-mola-und-die-ostspitze
+  position:
+    lat: 38.6549
+    lon: 1.5682
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: 1 sm südwestlich Punta del Faro; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-punta-grava
+  name: Punta Grava
+  kind: Kap
+  short: Landspitze am Westrand von La Mola
+  sections:
+  - sec-03-03-la-mola-und-die-ostspitze
+  position:
+    lat: 38.6549
+    lon: 1.5256
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: 2 sm westlich Punta Rotja; aus Pub131 (2025) Abschn. 4.3 abgeleitet
+- id: pl-cabo-berberia
+  name: Cabo Berberia
+  kind: Kap
+  short: Südwestspitze Formenteras mit steil abfallender Küste
+  sections:
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  position:
+    lat: 38.64
+    lon: 1.3883
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Pub113 (Ausgabestand ungeklärt) Nr. 4748: 38°38,4''N 1°23,3''E; Pub131 38°38''N 1°23''E'
+- id: pl-ensenada-de-mitjorn
+  name: Ensenada de Mitjorn
+  kind: Bucht
+  short: Offene Bucht zwischen Cap de Barbaria und Punta Grava
+  sections:
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  position:
+    lat: 38.65
+    lon: 1.45
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: zwischen Cabo Berberia und Punta Grava; aus Pub131 (2025) Abschn. 4.4 abgeleitet
+- id: pl-torre-de-catala
+  name: Torre de Català
+  kind: Turm
+  short: 9 m hoher Turm am Kopf der Ensenada de Mitjorn
+  sections:
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  position:
+    lat: 38.652
+    lon: 1.45
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: am Kopf der Bucht, 0,2 sm landeinwärts; aus Pub131 (2025) Abschn. 4.4 abgeleitet
+- id: pl-banco-del-emile-baudot
+  name: Banco del Emile Baudot
+  kind: Bank
+  short: Tiefe Bank 43 sm östlich von Formentera
+  sections:
+  - sec-03-05-vorgelagerte-baenke
+  position:
+    lat: 38.7167
+    lon: 2.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Pub131 (2025) Abschn. 4.5: 38°43''N, 2°30''E'
+- id: pl-bank-ost
+  name: Bank östlich der Insel
+  kind: Bank
+  short: Tiefe Bank 11 sm ostnordöstlich der Ostspitze
+  sections:
+  - sec-03-05-vorgelagerte-baenke
+  position:
+    lat: 38.737
+    lon: 1.817
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: 11 sm ostnordöstlich der Ostspitze; aus Pub131 (2025) Abschn. 4.5 abgeleitet
+- id: pl-reserva-marina-des-freus
+  name: Reserva Marina des Freus
+  kind: Schutzgebiet
+  short: Meeresschutzgebiet zwischen Eivissa und Formentera
+  sections:
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.78
+    lon: 1.43
+    accuracy: 5
+    accuracy_unit: sm
+    source: estimate
+    note: Gesamtgebiet zwischen Eivissa und Formentera; Mitte grob
+- id: pl-kernzone-espardell
+  name: Kernzone an s’Espardell
+  kind: Schutzgebiet
+  short: Besonders geschützte Zone an der Ostseite s’Espardells
+  sections:
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.803
+    lon: 1.49
+    accuracy: 2
+    accuracy_unit: sm
+    source: estimate
+    note: Ostseite s’Espardell; aus der Consell-Angabe abgeleitet
+- id: pl-ankerverbote-freus
+  name: Ankerverbote im Freus-Raum
+  kind: Schutzgebiet
+  short: Kabel- und Ankerverbotsbereich zwischen Ibiza und Formentera
+  sections:
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  position:
+    lat: 38.78
+    lon: 1.43
+    accuracy: 5
+    accuracy_unit: sm
+    source: estimate
+    note: Grenzen nach Seekarte; Mitte grob

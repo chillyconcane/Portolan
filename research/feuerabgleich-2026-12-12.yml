@@ -1,0 +1,102 @@
+date: '2026-12-12'
+zweck: Abgleich der im Band genannten Leuchtfeuer mit der vorliegenden List of Lights.
+quelle: src-nga-pub113-ausgabestand-ungeklaert
+methode:
+- Liste elektronisch aus dem Projektordner gelesen (04-pub113/ausgabestand-ungeklaert/pub113.json).
+- Feuer über Lage und Namen ausgewählt; Kennung, Feuerhöhe, Bauwerkshöhe und Tragweite mit dem Manuskript verglichen.
+- Der Ausgabestand der Liste ist ungeklärt; der Abgleich ist eine Vorprüfung, keine Bestätigung des aktuellen Betriebszustands.
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei einigen Feuer ist die Bauwerkshöhe in der Liste nicht eindeutig lesbar.
+zusammenfassung:
+  geprueft: 6
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Punta del Faro
+  nr: '4744'
+  abschnitt: sec-03-03-la-mola-und-die-ostspitze
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°39,7′N 1°35,0′E
+    feuerhoehe_m: 142
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 23
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Feuerhöhe und Tragweite im Text genannt; Bauwerkshöhe 22 m nach Pub131.'
+- id: fa-02
+  ort: Cabo Berberia
+  nr: '4748'
+  abschnitt: sec-03-04-cap-de-barbaria-und-migjorn
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 38°38,4′N 1°23,3′E
+    feuerhoehe_m: 78
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(2)W 15s
+  status: uebereinstimmend
+  hinweis: 'Bauwerkshöhe im Text 19 m nach Pub131.'
+- id: fa-03
+  ort: Punta Cala Sabina
+  nr: '4752'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 16s
+    position: 38°44,1′N 1°24,9′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(4)W 16s
+  status: uebereinstimmend
+  hinweis: 'Bauwerkshöhe im Text 10 m nach Pub131; Liste 11 m.'
+- id: fa-04
+  ort: Puerto de La Sabina, breakwater, head
+  nr: '4756'
+  abschnitt: sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 38°44,1′N 1°25,1′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Im Text nur als rotes Blinkfeuer am Pantalán genannt; Kennung nicht übernommen.'
+- id: fa-05
+  ort: Es Porcs
+  nr: '4772'
+  abschnitt: sec-02-02-es-porcs-sespardell-und-la-estancia
+  liste:
+    kennung: Fl.(3+1)W. 20s
+    position: 38°47,9′N 1°25,3′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 11
+  text_kennung:
+  - Fl(3+1)W 20s
+  status: uebereinstimmend
+  hinweis: 'Bauwerkshöhe im Text 25 m nach Pub131.'
+- id: fa-06
+  ort: s’Espardell
+  nr: '4768'
+  abschnitt: sec-02-02-es-porcs-sespardell-und-la-estancia
+  liste:
+    kennung: Fl.(3)W. 7.5s
+    position: 38°48,2′N 1°28,6′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 16.2
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(3)W 7.5s
+  status: uebereinstimmend
+  hinweis: 'Bauwerkshöhe im Text 16 m nach Pub131.'

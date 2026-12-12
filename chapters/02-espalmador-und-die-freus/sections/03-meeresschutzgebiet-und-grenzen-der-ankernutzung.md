@@ -16,14 +16,36 @@ Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiet und Grenzen der Ankernutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Reserva Marina des Freus, Kernzone an s’Espardell und die Ankerverbote im Freus-Raum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschnitte 4.2–4.5, gedruckte Seiten 82–83, PDF-Seiten 91–92. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+Consell Insular de Formentera, Reserva Marina des Freus, abgerufen am 04.12.2026. Pub. 131, 19. Auflage 2025, Abschn. 4.5, S. 83, PDF 92. Die Grenzen sind dem amtlichen Plan des Consell zu entnehmen; der Text gibt sie nicht abschließend wieder.
+
+**Initialisierung 12.12.2026:** Abschnitt nach Schutzgebiet, Kernzone und Freu Grande gegliedert. Die Anker- und Tauchverbote sind aus der amtlichen Inselinformation übernommen; die Grenzen bleiben dem Plan vorbehalten. Keine Freigabe.
 
 ## Manuskript
 
-Das Meeresschutzgebiet des Freus erstreckt sich zwischen Eivissa und Formentera. Es umfasst neben dem verbindenden Meeresraum die Südspitze Eivissas und Teile der Westseite Formenteras. Die amtliche Inselinformation unterscheidet dieses Gesamtgebiet von der engeren, besonders geschützten Zone an der Ostseite s’Espardells. [@src-consell-formentera-freus]
+### Reserva Marina des Freus
 
-Für diese engere Zone nennt der Consell ein vollständiges Verbot des Ankerns, der Sportfischerei und des Gerätetauchens. Unterwasserjagd ist nach derselben Information im gesamten Schutzgebiet untersagt. Die Grenzen sind dem verlinkten amtlichen Plan zu entnehmen; das Ankerverbot der Kernzone darf weder auf den ganzen Freus-Raum verallgemeinert noch dort übersehen werden. [@src-consell-formentera-freus]
+Das Meeresschutzgebiet des Freus erstreckt sich zwischen Eivissa und Formentera. Es umfasst den verbindenden Meeresraum, die Südspitze Eivissas und Teile der Westseite Formenteras. Die amtliche Inselinformation unterscheidet das Gesamtgebiet von der engeren, besonders geschützten Zone an der Ostseite s’Espardells.
+
+Im gesamten Schutzgebiet ist die Unterwasserjagd untersagt. Für die Kernzone nennt der Consell zusätzlich ein vollständiges Verbot des Ankerns, der Sportfischerei und des Gerätetauchens. Die Verbote gelten nicht unterschiedslos im ganzen Freus-Raum; die Grenzen sind dem amtlichen Plan zu entnehmen.
+
+### Kernzone an s’Espardell
+
+Die Kernzone liegt an der Ostseite s’Espardells. Dort sind Ankern, Sportfischerei und Gerätetauchen ohne ausdrückliche Erlaubnis nicht zulässig. Die Insel selbst und der Kanal La Estancia liegen am Rand dieses Bereichs; für die Durchfahrt und einen möglichen Stopp sind die Grenzen und die Bedingungen des Schutzgebiets zu prüfen.
+
+Die Quelle beschreibt außerdem integrale und marine Schutzflächen entlang der Nord-, Ost- und Südseite Formenteras. Unterwasseraktivitäten sind dort ohne ausdrückliche Erlaubnis nicht gestattet. Aus der Lage einer Bucht oder Insel folgt keine Freigabe für Ankern oder Tauchen.
+
+### Freu Grande
+
+Los Freus ist der Sammelname für drei Kanäle über einen Rücken, der von der Isla de los Puercos bis zum Südende Eivissas reicht. Der Freu Grande ist der südliche Kanal zwischen Isla de los Puercos und Isla Ahorcados. Er ist der tiefste und breiteste der drei Kanäle.
+
+Ein einzelner Felsfleck mit mindestens 4,5 m Wassertiefe liegt etwa 0,2 sm südwestlich von Isla Ahorcados. Eine Untiefe mit 6,1 m liegt etwa 0,5 sm nordnordwestlich von Isla de los Puercos und ist durch ein beleuchtetes Zeichen markiert. Bei Stürmen sind die Strömungen im Freu Grande stark und unregelmäßig; sie können gegen den Wind setzen und schwere See erzeugen.
+
+### Kabel und Ankerverbote
+
+Zwischen Ibiza und Formentera liegen Unterwasserkabel. Für den Bereich ist ein Fang- und Ankerverbot ausgewiesen; die Grenzen stehen in der Seekarte. Die Meeresschutzgebiete zwischen den Inseln verbieten außerdem Fischfang und die Entnahme von Flora und Fauna ohne vorherige Genehmigung.
+
+Für die Durchfahrt sind die Kabel und die ausgewiesenen Verbotsflächen getrennt von den Schutzgebietsgrenzen zu prüfen. Ein Ankerplatz außerhalb der Kernzone bleibt ein Platz innerhalb des Freus-Raums; die allgemeinen Regeln und die aktuellen Bekanntmachungen gelten dort weiter.
