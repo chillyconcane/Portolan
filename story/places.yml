@@ -1,0 +1,132 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-sfax
+  name: "Sfax"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 34.7394
+    lon: 10.7604
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-wracks
+  name: "Wracks"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reede-wracks-und-kabel
+- id: pl-abweichender-ommp-abrufstand
+  name: "Abweichender OMMP-Abrufstand"
+  kind: "Ort"
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+- id: pl-kerkennah-inseln
+  name: "Kerkennah-Inseln"
+  kind: "Insel"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-offshore-anlagen
+  name: "Offshore-Anlagen"
+  kind: "Ort"
+  sections:
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+- id: pl-gabes
+  name: "Gabès"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-gabes-und-ghannouche
+  position:
+    lat: 33.8878
+    lon: 10.1004
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-skhira
+  name: "La Skhira"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 34.3332
+    lon: 10.1236
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-nordwestlicher-golf
+  name: "Nordwestlicher Golf"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ghannouche
+  name: "Ghannouche"
+  kind: "Ort"
+  sections:
+  - sec-03-02-gabes-und-ghannouche
+  position:
+    lat: 33.8990
+    lon: 10.0738
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-heutiger-quellenvergleich-ohne-tiefengarantie
+  name: "Heutiger Quellenvergleich ohne Tiefengarantie"
+  kind: "Ort"
+  sections:
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+- id: pl-djerba
+  name: "Djerba"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.7736
+    lon: 10.8862
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-adjim
+  name: "Adjim"
+  kind: "Ort"
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  position:
+    lat: 33.7248
+    lon: 10.7485
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bahiret-el-bou-grara
+  name: "Bahiret el Bou Grara"
+  kind: "Ort"
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+- id: pl-zarzis
+  name: "Zarzis"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 33.5037
+    lon: 11.1097
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-ajdir
+  name: "Ras Ajdir"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-bis-ras-ajdir
+  name: "Bis Ras Ajdir"
+  kind: "Ort"
+  sections:
+  - sec-05-02-bis-ras-ajdir
