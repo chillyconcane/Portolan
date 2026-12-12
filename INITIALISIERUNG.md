@@ -9,6 +9,7 @@ Offene INITIAL-Issues der Serie, Beispiel Marmarameer: #1771–#1775, Übersicht
 ## 1. Auftrag wählen
 
 - Nimm genau einen Band, dessen INITIAL-Issue vorbereitet ist und noch nicht initialisiert wurde.
+- Steht im Body `1. Lauf erledigt` oder ist ein Initialisierungs-PR gemergt, nicht erneut initialisieren; dann NACHLAUF oder NACHARBEIT.
 - Prüfe die Kommentare: Gibt es für dieselbe Band-ID einen `INIT-CLAIM` ohne späteres `INIT-FERTIG` oder `INIT-FREI`, nimm den nächsten Band.
 - Band-ID: `initial-<issue-nummer>`, zum Beispiel `initial-1771`.
 
