@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Von ses Portes bis Llentrisca.
 
 ## Kurzbeschreibung
 
-Von ses Portes bis Llentrisca nach der Originalquelle und den genannten Ergänzungsquellen.
+Von ses Portes bis Llentrisca.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.6,
 
 ## Manuskript
 
-Punta Portas ist die niedrige Südspitze Eivissas und trägt einen auffälligen Turm. Westlich schließen sich unreiner Grund bei Punta Rama und das hohe, klippige Cap Falcó an. Die Ensenada de Codola zwischen Cap Falcó und Punta Yondal besitzt nach der NGA überwiegend Sandgrund, an den Eingangsspitzen jedoch Fels. Die Vorlage beschreibt Schutz gegen Nordost- und Südostwind; dies ist eine örtliche Quellenangabe und keine allgemeine Schlechtwetterzusage. Punta Yondal ist einem Riff vorgelagert. [@src-nga-pub131-2025, Abschn. 4.6, S. 83]
+Punta Portas ist die niedrige Südspitze Eivissas und trägt einen auffälligen Turm. Westlich schließen sich unreiner Grund bei Punta Rama und das hohe, klippige Cap Falcó an. Die Ensenada de Codola zwischen Cap Falcó und Punta Yondal besitzt nach der NGA überwiegend Sandgrund, an den Eingangsspitzen jedoch Fels. Die NGA-Unterlagen beschreiben Schutz gegen Nordost- und Südostwind; dies ist eine örtliche Quellenangabe und keine allgemeine Schlechtwetterzusage. Punta Yondal ist einem Riff vorgelagert.

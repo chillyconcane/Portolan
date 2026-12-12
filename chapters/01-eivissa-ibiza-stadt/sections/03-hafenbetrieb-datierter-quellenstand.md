@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafenbetrieb: datierter Quellenstand.
 
 ## Kurzbeschreibung
 
-Hafenbetrieb: datierter Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafenbetrieb: datierter Quellenstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.11
 
 ## Manuskript
 
-Die NGA nennt im Juli 2025 eine Lotsenpflicht ab 500 BRZ für Einlaufen und Ankern sowie eine Voranmeldung. Die Tabelle unterscheidet Fähr-, Ro-Ro-, Kreuzfahrt- und Kleinfahrzeugliegeplätze. Diese Angaben belegen die betriebliche Trennung des Hafens; aus ihnen folgt keine Verfügbarkeit eines Gastliegeplatzes. Auch die ausgewiesenen Ankerbereiche, darunter Bereiche für Explosivstoffladung, sind keine allgemeinen Yachtankerplätze. Aktuelle Zuweisung und Verkehrsanweisungen bleiben vor der Einfahrt bei Hafenbehörde und Liegeplatzbetreiber zu klären. [@src-nga-pub131-2025, Abschn. 4.11, S. 84–85]
+Die NGA nennt im Juli 2025 eine Lotsenpflicht ab 500 BRZ für Einlaufen und Ankern sowie eine Voranmeldung. Die Tabelle unterscheidet Fähr-, Ro-Ro-, Kreuzfahrt- und Kleinfahrzeugliegeplätze. Diese Angaben belegen die betriebliche Trennung des Hafens; aus ihnen folgt keine Verfügbarkeit eines Gastliegeplatzes. Auch die ausgewiesenen Ankerbereiche, darunter Bereiche für Explosivstoffladung, sind keine allgemeinen Yachtankerplätze. Aktuelle Zuweisung und Verkehrsanweisungen bleiben vor der Einfahrt bei Hafenbehörde und Liegeplatzbetreiber zu klären.

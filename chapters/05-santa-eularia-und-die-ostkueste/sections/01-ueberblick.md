@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nordöstliche Kaps und Tagomago.
 
 ## Kurzbeschreibung
 
-Nordöstliche Kaps und Tagomago nach der Originalquelle und den genannten Ergänzungsquellen.
+Nordöstliche Kaps und Tagomago.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.10
 
 ## Manuskript
 
-Vor Punta del Escullet liegen die markanten Islas Hormigas. Westlich der Punta del Escullet liegt Escull de Pas, ein in der NGA als auffällig beschriebenes Inselchen. [@src-nga-pub131-2025, Abschn. 4.10, S. 84] Über Punta Grosa und Punta Valls folgt Cap Roig als östlichster Inselvorsprung. Unmittelbar östlich davon verzeichnet die NGA ein gefährliches Wrack. Tagomago liegt östlich Punta Valls; seine Nordseite ist niedrig und felsig, seine Südseite hoch und klippig. Das Leuchtfeuer wird an der Südostspitze beschrieben. Betriebszustand und Kennung sind mit der aktuellen amtlichen Feuerliste abzugleichen. [@src-nga-pub131-2025, Abschn. 4.10, 4.14, S. 84, 86]
+Vor Punta del Escullet liegen die markanten Islas Hormigas. Westlich der Punta del Escullet liegt Escull de Pas, ein in der NGA als auffällig beschriebenes Inselchen. Über Punta Grosa und Punta Valls folgt Cap Roig als östlichster Inselvorsprung. Unmittelbar östlich davon verzeichnet die NGA ein gefährliches Wrack. Tagomago liegt östlich Punta Valls; seine Nordseite ist niedrig und felsig, seine Südseite hoch und klippig. Das Leuchtfeuer wird an der Südostspitze beschrieben. Betriebszustand und Kennung sind mit der aktuellen amtlichen Feuerliste abzugleichen.

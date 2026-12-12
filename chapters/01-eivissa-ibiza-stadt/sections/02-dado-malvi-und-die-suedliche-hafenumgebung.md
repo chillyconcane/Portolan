@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Dado, Malví und die südliche Hafenumgebung.
 
 ## Kurzbeschreibung
 
-Dado, Malví und die südliche Hafenumgebung nach der Originalquelle und den genannten Ergänzungsquellen.
+Dado, Malví und die südliche Hafenumgebung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14
 
 ## Manuskript
 
-Südlich Botafochs liegen die beiden Dado-Inselchen. Die NGA warnt ausdrücklich vor der Passage zwischen ihnen und verzeichnet ein Wrack südlich Dado Grande. Weiter südwestlich liegen Malví del Nord und Malví del Sud mit kleineren Felsen; westlich Malví del Sud nennt die Vorlage eine felsige Stelle mit 8 m. La Esponja ist von unreinem Grund und Untiefen umgeben. Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden. [@src-nga-pub131-2025, Abschn. 4.14, S. 86–87]
+Südlich Botafochs liegen die beiden Dado-Inselchen. Die NGA warnt ausdrücklich vor der Passage zwischen ihnen und verzeichnet ein Wrack südlich Dado Grande. Weiter südwestlich liegen Malví del Nord und Malví del Sud mit kleineren Felsen; westlich Malví del Sud nennt die NGA-Unterlagen eine felsige Stelle mit 8 m. La Esponja ist von unreinem Grund und Untiefen umgeben. Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
