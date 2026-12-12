@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fiskardo und die nördlichen Kaps.
 
 ## Kurzbeschreibung
 
-Fiskardo und die nördlichen Kaps nach der Originalquelle und den genannten Ergänzungsquellen.
+Fiskardo und die nördlichen Kaps.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Das Kap Fiskardo an Kefalonias Nordostseite ist durch einen Rundturm und zwei ruinöse viereckige Türme gekennzeichnet. Die kleine Bucht öffnet sich unmittelbar südlich davon; das Dorf liegt an ihrem Westufer und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Für Küstenfahrzeuge mit Ortskenntnis nennt die NGA am Buchtenkopf 14 m und guten Halt. Sie beschreibt damit eine historische Reede, keine heutige Belegungs- oder Liegeplatzgarantie. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]
+Das Kap Fiskardo an Kefalonias Nordostseite ist durch einen Rundturm und zwei ruinöse viereckige Türme gekennzeichnet. Die kleine Bucht öffnet sich unmittelbar südlich davon; das Dorf liegt an ihrem Westufer und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Für Küstenfahrzeuge mit Ortskenntnis nennt die NGA am Buchtenkopf 14 m und guten Halt. Sie beschreibt damit eine historische Reede, keine heutige Belegungs- oder Liegeplatzgarantie.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vathi und Frikes.
 
 ## Kurzbeschreibung
 
-Vathi und Frikes nach der Originalquelle und den genannten Ergänzungsquellen.
+Vathi und Frikes.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Vor Vathi liegt eine kleine Insel mit einem auffälligen früheren Gefängnisgebäude. Zwischen ihr und dem Westufer nennt die NGA 14 m auf Schlick und Sand, östlich davon 16–18 m. Der kleine Handelspier besitzt im Quellenstand 7 m und dient unter anderem Fähren. Frikes an der Nordostseite liegt an einer offenen Bucht mit kleinem Hafen; die Vorlage nennt 3–6 m für den Ankerraum. In der südöstlichen Anfahrt liegt eine abgesetzte Stelle mit 9,1 m. Der offene Golf Afales im Nordwesten ist nach der NGA für sicheren Ankerhalt zu tief. [@src-nga-pub132-2020-stand2024, Abschn. 8.6–8.7, S. 134–135]
+Vor Vathi liegt eine kleine Insel mit einem auffälligen früheren Gefängnisgebäude. Zwischen ihr und dem Westufer nennt die NGA 14 m auf Schlick und Sand, östlich davon 16–18 m. Der kleine Handelspier besitzt im Quellenstand 7 m und dient unter anderem Fähren. Frikes an der Nordostseite liegt an einer offenen Bucht mit kleinem Hafen; die NGA-Unterlagen nennt 3–6 m für den Ankerraum. In der südöstlichen Anfahrt liegt eine abgesetzte Stelle mit 9,1 m. Der offene Golf Afales im Nordwesten ist nach der NGA für sicheren Ankerhalt zu tief.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
