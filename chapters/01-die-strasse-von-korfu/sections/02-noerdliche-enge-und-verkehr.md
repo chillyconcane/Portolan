@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nördliche Enge und Verkehr.
 
 ## Kurzbeschreibung
 
-Nördliche Enge und Verkehr nach der Originalquelle und den genannten Ergänzungsquellen.
+Nördliche Enge und Verkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Nordteil verengt sich die Straße bei Kep i Skales auf der albanischen Seite. Auf der griechischen Seite liegt die weißliche Insel Peristerai bei 39°48′N, 19°58′E. Etwa 0,5 sm östlich davon liegt Barketa, ein fast überspülter Felsen auf einer Bank. Die NGA beschreibt außerdem ein Sperrgebiet entlang der Nordostküste Korfus und weitere militärische Beschränkungen auf der gegenüberliegenden Küste. Deren damalige Darstellung ist keine heutige Einlaufgenehmigung. [@src-nga-pub132-2020-stand2024, Abschn. 8.28, 8.30–8.31, S. 143–144]
+Im Nordteil verengt sich die Straße bei Kep i Skales auf der albanischen Seite. Auf der griechischen Seite liegt die weißliche Insel Peristerai bei 39°48′N, 19°58′E. Etwa 0,5 sm östlich davon liegt Barketa, ein fast überspülter Felsen auf einer Bank. Die NGA beschreibt außerdem ein Sperrgebiet entlang der Nordostküste Korfus und weitere militärische Beschränkungen auf der gegenüberliegenden Küste. Deren damalige Darstellung ist keine heutige Einlaufgenehmigung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

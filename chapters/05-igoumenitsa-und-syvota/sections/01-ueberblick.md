@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Igoumenitsa: Zugang und Fahrwasser.
 
 ## Kurzbeschreibung
 
-Igoumenitsa: Zugang und Fahrwasser nach der Originalquelle und den genannten Ergänzungsquellen.
+Igoumenitsa: Zugang und Fahrwasser.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Igoumenitsa liegt hinter einer Barre und gehört nach der NGA zu den geschütztesten Buchten dieser Küste. Ein betonntes Fahrwasser führt über die Barre. Die dort angegebene geringste Tiefe von 7,9 m trägt ausdrücklich den Messstand 1993; sie ist keine aktuelle Solltiefe. Westlich der Einfahrt liegt eine abgesetzte Stelle mit 5,5 m. In der Bucht nennt die Quelle überwiegend 16–26 m. Begegnungen im engen Zugang sind nach dem beschriebenen Verkehrsregime ausgeschlossen; die Verkehrsführung erfolgt über VTS. [@src-nga-pub132-2020-stand2024, Abschn. 8.29, S. 143]
+Die Bucht von Igoumenitsa liegt hinter einer Barre und gehört nach der NGA zu den geschütztesten Buchten dieser Küste. Ein betonntes Fahrwasser führt über die Barre. Die dort angegebene geringste Tiefe von 7,9 m trägt ausdrücklich den Messstand 1993; sie ist keine aktuelle Solltiefe. Westlich der Einfahrt liegt eine abgesetzte Stelle mit 5,5 m. In der Bucht nennt die Quelle überwiegend 16–26 m. Begegnungen im engen Zugang sind nach dem beschriebenen Verkehrsregime ausgeschlossen; die Verkehrsführung erfolgt über VTS.

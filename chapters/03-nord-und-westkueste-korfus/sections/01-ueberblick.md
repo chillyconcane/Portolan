@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Westküste und nordwestliche Inseln.
 
 ## Kurzbeschreibung
 
-Westküste und nordwestliche Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Westküste und nordwestliche Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Westküste zwischen Asprokavos und Arilla besitzt wenige aus See deutlich erkennbare Landmarken. Felsen, Inselchen und Untiefen liegen nach der NGA innerhalb eines 1,5 sm breiten Küstenstreifens. Liapades bietet bei Nord- und Ostwind eine beschriebene Ankerstelle auf 18 m feinem Sand; im Nordteil von Agios Georgios nennt die Vorlage 10–14 m Sand. Das 91 m hohe Kap Arilla bildet den Abschluss einer Halbinsel. Zwischen ihm und Drastis setzt sich ein unübersichtliches Feld aus Felsen und flachen Stellen fort. [@src-nga-pub132-2020-stand2024, Abschn. 8.24, S. 139]
+Die Westküste zwischen Asprokavos und Arilla besitzt wenige aus See deutlich erkennbare Landmarken. Felsen, Inselchen und Untiefen liegen nach der NGA innerhalb eines 1,5 sm breiten Küstenstreifens. Liapades bietet bei Nord- und Ostwind eine beschriebene Ankerstelle auf 18 m feinem Sand; im Nordteil von Agios Georgios nennt die NGA-Unterlagen 10–14 m Sand. Das 91 m hohe Kap Arilla bildet den Abschluss einer Halbinsel. Zwischen ihm und Drastis setzt sich ein unübersichtliches Feld aus Felsen und flachen Stellen fort.

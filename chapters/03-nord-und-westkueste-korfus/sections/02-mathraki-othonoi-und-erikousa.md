@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mathraki, Othonoi und Erikousa.
 
 ## Kurzbeschreibung
 
-Mathraki, Othonoi und Erikousa nach der Originalquelle und den genannten Ergänzungsquellen.
+Mathraki, Othonoi und Erikousa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Mathraki ist stellenweise bis 1,5 sm vor der Küste von unreinem Grund umgeben. Eine abgesetzte Stelle mit 3,2 m liegt etwa 1,7 sm nordwestlich seines Nordendes. Die NGA rät ohne Ortskenntnis von der Durchfahrt zwischen Mathraki und Korfu ab. Othonoi hat im Westen steile Kliffs, Erikousa hohe Nord- und Westufer; beide Inseln besitzen vorgelagerte Gefahren bis etwa 1 sm Abstand. Unterseekabel verbinden die Inseln mit Korfu. [@src-nga-pub132-2020-stand2024, Abschn. 8.25, S. 139–140]
+Mathraki ist stellenweise bis 1,5 sm vor der Küste von unreinem Grund umgeben. Eine abgesetzte Stelle mit 3,2 m liegt etwa 1,7 sm nordwestlich seines Nordendes. Die NGA rät ohne Ortskenntnis von der Durchfahrt zwischen Mathraki und Korfu ab. Othonoi hat im Westen steile Kliffs, Erikousa hohe Nord- und Westufer; beide Inseln besitzen vorgelagerte Gefahren bis etwa 1 sm Abstand. Unterseekabel verbinden die Inseln mit Korfu.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küstenbogen nach Garitsa.
 
 ## Kurzbeschreibung
 
-Küstenbogen nach Garitsa nach der Originalquelle und den genannten Ergänzungsquellen.
+Küstenbogen nach Garitsa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nördlich der Lefkimmi-Bucht weicht die Küste nach Westen und Norden zurück. Mehrere Orte besitzen kleineren Fahrzeugen dienende Ankerstellen, die in der NGA jedoch nicht einzeln mit Liegeflächen und Tiefen ausarbeitet sind. Garitsa nördlich von Anemomilos ist flach und wird dort als Fischereibucht beschrieben. Die befestigte Halbinsel Sidhero begrenzt sie im Norden und unterscheidet den Küstenraum deutlich vom Handelshafen westlich davon. [@src-nga-pub132-2020-stand2024, Abschn. 8.26, S. 140]
+Nördlich der Lefkimmi-Bucht weicht die Küste nach Westen und Norden zurück. Mehrere Orte besitzen kleineren Fahrzeugen dienende Ankerstellen, die in der NGA jedoch nicht einzeln mit Liegeflächen und Tiefen ausarbeitet sind. Garitsa nördlich von Anemomilos ist flach und wird dort als Fischereibucht beschrieben. Die befestigte Halbinsel Sidhero begrenzt sie im Norden und unterscheidet den Küstenraum deutlich vom Handelshafen westlich davon.

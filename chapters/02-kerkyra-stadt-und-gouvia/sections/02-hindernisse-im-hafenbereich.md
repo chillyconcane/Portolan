@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hindernisse im Hafenbereich.
 
 ## Kurzbeschreibung
 
-Hindernisse im Hafenbereich nach der Originalquelle und den genannten Ergänzungsquellen.
+Hindernisse im Hafenbereich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zwischen Vidos Südostende und Agios Nikolaos sowie am Südwestende Vidos liegen unreine Flächen mit versunkenen Sperranlagen. Ein Kabel verbindet Vido mit Agios Nikolaos. Südöstlich von Lazaretto verzeichnet die NGA ein Wrack mit 16,4 m Wasser darüber. Hinzu kommen dichter Fährverkehr, Wasserflugzeugflächen und im Jahr 2023 gemeldete Bauarbeiten am nördlichen Stadtufer. Weder eine ältere Kartenskizze noch die Tiefenangabe allein legt deshalb eine freie Liegefläche fest. [@src-nga-pub132-2020-stand2024, Abschn. 8.27, S. 143]
+Zwischen Vidos Südostende und Agios Nikolaos sowie am Südwestende Vidos liegen unreine Flächen mit versunkenen Sperranlagen. Ein Kabel verbindet Vido mit Agios Nikolaos. Südöstlich von Lazaretto verzeichnet die NGA ein Wrack mit 16,4 m Wasser darüber. Hinzu kommen dichter Fährverkehr, Wasserflugzeugflächen und im Jahr 2023 gemeldete Bauarbeiten am nördlichen Stadtufer. Weder eine ältere Kartenskizze noch die Tiefenangabe allein legt deshalb eine freie Liegefläche fest.
