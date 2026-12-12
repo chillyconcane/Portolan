@@ -3,6 +3,13 @@ places:
   name: "Marmaris"
   kind: "Stadt und Hafen"
   short: "Stadt am Kopf der Bucht von Marmaris mit Hafen und Marina."
+  position:
+    lat: 36.8523
+    lon: 28.2743
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-marmaris]
 - id: pl-turunc
   name: "Turunç"
@@ -68,6 +75,13 @@ places:
   name: "Dalyan"
   kind: "Delta"
   short: "Delta mit Kaunos im Hinterland des Köyceğiz Limanı."
+  position:
+    lat: 36.8350
+    lon: 28.6424
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-dalyan-delta]
 - id: pl-baba-adasi
   name: "Baba Adası"
@@ -100,4 +114,11 @@ places:
   name: "Fethiye"
   kind: "Stadt und Hafen"
   short: "Hafenstadt an der Südostseite des Golfs."
+  position:
+    lat: 36.6221
+    lon: 29.1153
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-04-fethiye]
