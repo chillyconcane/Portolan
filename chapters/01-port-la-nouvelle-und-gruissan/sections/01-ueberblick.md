@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port-la-Nouvelle: Kanal und Wetter.
 
 ## Kurzbeschreibung
 
-Port-la-Nouvelle: Kanal und Wetter nach der Originalquelle und den genannten Ergänzungsquellen.
+Port-la-Nouvelle: Kanal und Wetter.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Hafen ist in der NGA als Kanal mit offenen Becken zwischen Meer und Étang de Sigean beschrieben. Nordwestwind senkt, Südostwind hebt den Wasserstand; bei anhaltendem starkem Südost werden erhebliche Abweichungen gemeldet. Auflandiger Wind bewirkt Versandung und veränderliche Kanaltiefen. Die als Warteflächen ausgewiesenen Reeden nordöstlich des Kanals sind bei auf Ost oder Südost drehendem Wind unverzüglich zu verlassen. See kann nahe der Einfahrt brechen. Die Tiefenwerte der Ausgabe beschreiben den Stand Juli 2025, keinen bestätigten Ausbauzustand 2026. [@src-nga-pub131-2025, Abschn. 9.7, S. 156–157]
+Der Hafen ist in der NGA als Kanal mit offenen Becken zwischen Meer und Étang de Sigean beschrieben. Nordwestwind senkt, Südostwind hebt den Wasserstand; bei anhaltendem starkem Südost werden erhebliche Abweichungen gemeldet. Auflandiger Wind bewirkt Versandung und veränderliche Kanaltiefen. Die als Warteflächen ausgewiesenen Reeden nordöstlich des Kanals sind bei auf Ost oder Südost drehendem Wind unverzüglich zu verlassen. See kann nahe der Einfahrt brechen. Die Tiefenwerte der Ausgabe beschreiben den Stand Juli 2025, keinen bestätigten Ausbauzustand 2026.

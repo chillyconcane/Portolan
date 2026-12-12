@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Étang de Thau und Hafennutzung.
 
 ## Kurzbeschreibung
 
-Étang de Thau und Hafennutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Étang de Thau und Hafennutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ein betonntes Fahrwasser verbindet den Hafen mit der industriell genutzten Ostseite des Étang de Thau. Die NGA nennt hierfür 7,5 m, jedoch nur 2 m im Kanal vom Hafen Marseillan-Plage zur Lagune. Diese unterschiedlichen Zugänge sind nicht austauschbar. Brücken, Fahrwasserbreiten und Lotsen- beziehungsweise Hafenfreigaben begrenzen die Passage. Vor Sète liegen außerdem Kabel, beschränkte Reeden und Wrackmeldungen. Die allgemeinen Handelskais ergeben keine frei verfügbare Freizeitbelegung. [@src-nga-pub131-2025, Abschn. 9.9–9.10, S. 158–161]
+Ein betonntes Fahrwasser verbindet den Hafen mit der industriell genutzten Ostseite des Étang de Thau. Die NGA nennt hierfür 7,5 m, jedoch nur 2 m im Kanal vom Hafen Marseillan-Plage zur Lagune. Diese unterschiedlichen Zugänge sind nicht austauschbar. Brücken, Fahrwasserbreiten und Lotsen- beziehungsweise Hafenfreigaben begrenzen die Passage. Vor Sète liegen außerdem Kabel, beschränkte Reeden und Wrackmeldungen. Die allgemeinen Handelskais ergeben keine frei verfügbare Freizeitbelegung.

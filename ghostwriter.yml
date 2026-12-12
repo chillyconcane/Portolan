@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 3 des Quellbands buch/provence-und-golfe-du-lion.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Die Küste des Languedoc: Kapitel 1 – Port-La-Nouvelle und Gruissan; Kapitel 2 – Von Narbonne-Plage bis Cap d’Agde; Kapitel 3 – Sète und der Étang de Thau; Kapitel 4 – Von Frontignan bis La.'
+  description: 'Die Küste des Languedoc: Kapitel 1 – Port-La-Nouvelle und Gruissan; Kapitel 2 – Von Narbonne-Plage bis Cap d’Agde; Kapitel 3 – Sète und der Étang de Thau; Kapitel 4 – Von Frontignan bis La Grande-Motte; Kapitel 5 – Port-Camargue und Le Grau-du-Roi. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

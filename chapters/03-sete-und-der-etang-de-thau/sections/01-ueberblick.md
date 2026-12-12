@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sète: Strömung und Einfahrten.
 
 ## Kurzbeschreibung
 
-Sète: Strömung und Einfahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Sète: Strömung und Einfahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sète liegt am Fuß des Mont Saint-Clair. Der Hafen umfasst Außenhafen, Kanalbecken, Industrieanlagen im Étang de Thau und einen Offshore-Terminal. Vor dem Eingang setzt Strom gewöhnlich südwestlich mit 1 bis 3 kn; im Hafen können durch Wasseraustausch mit der Lagune 3 bis 4 kn auftreten. Nordwestwind verstärkt den Ausstrom, Seewind gewöhnlich den Einstrom. Die westliche Einfahrt ist flach und teilweise versperrt; die NGA nennt sie nur für kleine ortskundige Fahrzeuge. Die östliche Haupteinfahrt wird betrieblich geregelt. [@src-nga-pub131-2025, Abschn. 9.10, S. 158–161]
+Sète liegt am Fuß des Mont Saint-Clair. Der Hafen umfasst Außenhafen, Kanalbecken, Industrieanlagen im Étang de Thau und einen Offshore-Terminal. Vor dem Eingang setzt Strom gewöhnlich südwestlich mit 1 bis 3 kn; im Hafen können durch Wasseraustausch mit der Lagune 3 bis 4 kn auftreten. Nordwestwind verstärkt den Ausstrom, Seewind gewöhnlich den Einstrom. Die westliche Einfahrt ist flach und teilweise versperrt; die NGA nennt sie nur für kleine ortskundige Fahrzeuge. Die östliche Haupteinfahrt wird betrieblich geregelt.

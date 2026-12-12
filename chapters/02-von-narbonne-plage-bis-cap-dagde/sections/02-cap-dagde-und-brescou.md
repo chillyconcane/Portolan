@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap d’Agde und Brescou.
 
 ## Kurzbeschreibung
 
-Cap d’Agde und Brescou nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap d’Agde und Brescou.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap d’Agde ist niedrig und felsig; der isolierte kegelförmige Mont d’Agde bildet die Landmarke. Zwischen Kap und Hérault-Mündung liegen Felsen und Felsspitzen. Brescou ist von Gefahren und unreinem Grund umgeben. Die NGA nennt östlich bis nordöstlich des Kaps bei West und Nordwest 5 bis 6 m über Sand und Fels mit schlechtem Halt. Fischhabitate und Ankerverbotsflächen liegen zusätzlich vor der Küste. Die Marina westlich des Kaps und Ambonne nordöstlich sind getrennte Anlagen. [@src-nga-pub131-2025, Abschn. 9.9, S. 158]
+Cap d’Agde ist niedrig und felsig; der isolierte kegelförmige Mont d’Agde bildet die Landmarke. Zwischen Kap und Hérault-Mündung liegen Felsen und Felsspitzen. Brescou ist von Gefahren und unreinem Grund umgeben. Die NGA nennt östlich bis nordöstlich des Kaps bei West und Nordwest 5 bis 6 m über Sand und Fels mit schlechtem Halt. Fischhabitate und Ankerverbotsflächen liegen zusätzlich vor der Küste. Die Marina westlich des Kaps und Ambonne nordöstlich sind getrennte Anlagen.

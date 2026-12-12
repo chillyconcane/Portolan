@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Gruissan und die Zwischenküste.
 
 ## Kurzbeschreibung
 
-Gruissan und die Zwischenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Gruissan und die Zwischenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Gruissan liegt nordöstlich an der niedrigen Küste hinter Schutzmolen. Südöstlich der Einfahrt verzeichnet die NGA ein Verbotsgebiet; weiter nordöstlich zieht eine Rohrleitung seewärts, nahebei liegt die Untiefe Pech Rouge. Vor Grau de la Vieille Nouvelle liegt eine Hindernisfläche mit 8 m. Die NGA nennt außerdem Löschflugzeugbetrieb und das 2024 in Entwicklung befindliche schwimmende Windprojekt Folmed vor Port-la-Nouvelle. Dessen damaliger Bauhinweis ist keine heutige Betriebs- oder Freigabemeldung. [@src-nga-pub131-2025, Abschn. 9.7–9.8, S. 157]
+Gruissan liegt nordöstlich an der niedrigen Küste hinter Schutzmolen. Südöstlich der Einfahrt verzeichnet die NGA ein Verbotsgebiet; weiter nordöstlich zieht eine Rohrleitung seewärts, nahebei liegt die Untiefe Pech Rouge. Vor Grau de la Vieille Nouvelle liegt eine Hindernisfläche mit 8 m. Die NGA nennt außerdem Löschflugzeugbetrieb und das 2024 in Entwicklung befindliche schwimmende Windprojekt Folmed vor Port-la-Nouvelle. Dessen damaliger Bauhinweis ist keine heutige Betriebs- oder Freigabemeldung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

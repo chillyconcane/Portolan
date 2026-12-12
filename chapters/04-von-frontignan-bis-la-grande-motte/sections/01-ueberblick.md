@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Frontignan und Palavas.
 
 ## Kurzbeschreibung
 
-Frontignan und Palavas nach der Originalquelle und den genannten Ergänzungsquellen.
+Frontignan und Palavas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Frontignan-Le Peyrade bildet den Zugang zum Rhône-Sète-Kanal, während die große Marina Frontignan separat nordöstlich liegt. Dazwischen und weiter vor der Küste liegen künstliche Fischhabitate und Hindernisflächen. Palavas ist ein Kleinfahrzeug- und Yachthafen vor markanten Uferbauten. Die Kirche Maguelonne im Pinienbestand und die hinterliegenden Höhen dienen der Orientierung an der niedrigen Küste. Ein als ungefähr 6 m tief gemeldetes Wrack liegt süd-südöstlich der Leitung vor Palavas. [@src-nga-pub131-2025, Abschn. 9.11, S. 162]
+Frontignan-Le Peyrade bildet den Zugang zum Rhône-Sète-Kanal, während die große Marina Frontignan separat nordöstlich liegt. Dazwischen und weiter vor der Küste liegen künstliche Fischhabitate und Hindernisflächen. Palavas ist ein Kleinfahrzeug- und Yachthafen vor markanten Uferbauten. Die Kirche Maguelonne im Pinienbestand und die hinterliegenden Höhen dienen der Orientierung an der niedrigen Küste. Ein als ungefähr 6 m tief gemeldetes Wrack liegt süd-südöstlich der Leitung vor Palavas.

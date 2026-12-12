@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Narbonne-Plage bis zur Orb-Mündung.
 
 ## Kurzbeschreibung
 
-Narbonne-Plage bis zur Orb-Mündung nach der Originalquelle und den genannten Ergänzungsquellen.
+Narbonne-Plage bis zur Orb-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Narbonne-Plage ist ein großer Yachthafen zwischen Wellenbrechern. Östlich liegen beschränkte Flächen; Rocher Saint-Pierre ist eine auffällige niedrige Landmarke. Valras besitzt Hafenanlagen innerhalb der Orb-Mündung, erkennbar an großen Uferbauten und Wasserturm. Die Quelle beschreibt diese Mündungshäfen, gibt aber keine verlässlich heutige Barren- oder Gastliegetiefe an. Die Lage zwischen niedriger Küste und Mündungsablagerungen verlangt eigene Hafeninformationen. [@src-nga-pub131-2025, Abschn. 9.8, S. 157–158]
+Narbonne-Plage ist ein großer Yachthafen zwischen Wellenbrechern. Östlich liegen beschränkte Flächen; Rocher Saint-Pierre ist eine auffällige niedrige Landmarke. Valras besitzt Hafenanlagen innerhalb der Orb-Mündung, erkennbar an großen Uferbauten und Wasserturm. Die Quelle beschreibt diese Mündungshäfen, gibt aber keine verlässlich heutige Barren- oder Gastliegetiefe an. Die Lage zwischen niedriger Küste und Mündungsablagerungen verlangt eigene Hafeninformationen.
