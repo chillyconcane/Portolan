@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Plemmirio.
 
 ## Kurzbeschreibung
 
-Plemmirio nach der Originalquelle und den genannten Ergänzungsquellen.
+Plemmirio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Südlich der Hafenzufahrt umfasst das Meeresschutzgebiet Plemmirio die felsige Halbinsel um Capo Murro di Porco. Das amtliche ergänzende Reglement 2025 verbietet freies Ankern in den nördlichen und südlichen Teilen der Zone C zugunsten eingerichteter Festmachefelder. Diese konkrete Neuregelung geht über eine allgemeine NGA-Küstenbeschreibung hinaus und ist bei der Auswahl der Reede zu berücksichtigen. [@src-plemmirio-disciplinare-2025]
+Südlich der Hafenzufahrt umfasst das Meeresschutzgebiet Plemmirio die felsige Halbinsel um Capo Murro di Porco. Das amtliche ergänzende Reglement 2025 verbietet freies Ankern in den nördlichen und südlichen Teilen der Zone C zugunsten eingerichteter Festmachefelder. Diese konkrete Neuregelung geht über eine allgemeine NGA-Küstenbeschreibung hinaus und ist bei der Auswahl der Reede zu berücksichtigen.
