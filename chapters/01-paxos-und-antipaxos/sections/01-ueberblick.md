@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Paxos: Küstenbild und Gefahren.
 
 ## Kurzbeschreibung
 
-Paxos: Küstenbild und Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Paxos: Küstenbild und Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist eine eigenständige Gefahr im sonst tieferen äußeren Inselraum. [@src-nga-pub132-2020-stand2024, Abschn. 8.22, S. 139]
+Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist eine eigenständige Gefahr im sonst tieferen äußeren Inselraum.

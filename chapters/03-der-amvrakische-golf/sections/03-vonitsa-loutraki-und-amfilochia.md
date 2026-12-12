@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vonitsa, Loutraki und Amfilochia.
 
 ## Kurzbeschreibung
 
-Vonitsa, Loutraki und Amfilochia nach der Originalquelle und den genannten Ergänzungsquellen.
+Vonitsa, Loutraki und Amfilochia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt 10–14 m nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt mit 4–6 m vor dem Dorf; an der Westseite liegt Palaiomilos mit 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die Vorlage 15–20 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.20, S. 138]
+Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt 10–14 m nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt mit 4–6 m vor dem Dorf; an der Westseite liegt Palaiomilos mit 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die NGA-Unterlagen 15–20 m.

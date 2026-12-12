@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nationalpark und Nutzung.
 
 ## Kurzbeschreibung
 
-Nationalpark und Nutzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Nationalpark und Nutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die zuständige NECCA-Verwaltung beschreibt den Amvrakikos als Nationalpark mit abgestuften Schutzzonen, darunter strengere Naturzonen und Bereiche besonderer Nutzungsregelung. Die alte nautische Beschreibung einzelner Ankerstellen belegt deshalb keine heutige Erlaubnis in einer bestimmten Parkzone. Maßgeblich sind die konkrete Zonengrenze und die zuständige Parkverwaltung. [@src-necca-amvrakikos-20261204]
+Die zuständige NECCA-Verwaltung beschreibt den Amvrakikos als Nationalpark mit abgestuften Schutzzonen, darunter strengere Naturzonen und Bereiche besonderer Nutzungsregelung. Die alte nautische Beschreibung einzelner Ankerstellen belegt deshalb keine heutige Erlaubnis in einer bestimmten Parkzone. Maßgeblich sind die konkrete Zonengrenze und die zuständige Parkverwaltung.

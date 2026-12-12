@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Strom und Hafen.
 
 ## Kurzbeschreibung
 
-Strom und Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Strom und Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Strom ist trotz überwiegenden Gezeiteneinflusses unregelmäßig. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf des Kanals. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; Aktion steht auf der gegenüberliegenden Seite. Die Handelskais besitzen im Quellenstand 4–13 m; vor dem Ort nennt die Vorlage 12 m Schlick als Ankergrund. Kabel und Leitungen queren die Straße, in deren Nähe Ankern untersagt ist. [@src-nga-pub132-2020-stand2024, Abschn. 8.17, S. 138]
+Der Strom ist trotz überwiegenden Gezeiteneinflusses unregelmäßig. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf des Kanals. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; Aktion steht auf der gegenüberliegenden Seite. Die Handelskais besitzen im Quellenstand 4–13 m; vor dem Ort nennt die NGA-Unterlagen 12 m Schlick als Ankergrund. Kabel und Leitungen queren die Straße, in deren Nähe Ankern untersagt ist.
