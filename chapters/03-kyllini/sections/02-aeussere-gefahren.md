@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Äußere Gefahren.
 
 ## Kurzbeschreibung
 
-Äußere Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Äußere Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Das Mesokanali-Riff liegt nach der NGA 7 sm nordwestlich von Tripiti und besitzt eine geringste Tiefe von 5 m. Ein Munitionsversenkungsgebiet liegt etwa 4 sm nordnordwestlich von Kyllini; seine Grenzen ergeben sich aus der amtlichen Karte. Nördlich von Tripiti zieht außerdem ein Unterseekabel seewärts. Diese voneinander getrennten Gefahrenflächen lassen sich nicht mit einer einzigen Küstenabstandslinie abdecken. [@src-nga-pub132-2020-stand2024, Abschn. 7.13–7.14, S. 124]
+Das Mesokanali-Riff liegt nach der NGA 7 sm nordwestlich von Tripiti und besitzt eine geringste Tiefe von 5 m. Ein Munitionsversenkungsgebiet liegt etwa 4 sm nordnordwestlich von Kyllini; seine Grenzen ergeben sich aus der amtlichen Karte. Nördlich von Tripiti zieht außerdem ein Unterseekabel seewärts. Diese voneinander getrennten Gefahrenflächen lassen sich nicht mit einer einzigen Küstenabstandslinie abdecken.

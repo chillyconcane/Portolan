@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nationalpark: zuständige Stelle.
 
 ## Kurzbeschreibung
 
-Nationalpark: zuständige Stelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Nationalpark: zuständige Stelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Für den Meeresnationalpark und die übrigen Schutzgebiete der Ionischen Inseln führt NECCA am 04.12.2026 eine eigene Verwaltungseinheit für Zakynthos und Ainos. Für die Wahl eines Aufenthalts- oder Ankerplatzes in Laganas sind die aktuelle Zonierung und die Regeln der Parkverwaltung heranzuziehen. Die hier gelesene amtliche Kontaktseite enthält keine vollständige Seekarte der zulässigen Liegeflächen; daraus wird keine pauschale Ankererlaubnis abgeleitet. [@src-necca-contact-20261204]
+Für den Meeresnationalpark und die übrigen Schutzgebiete der Ionischen Inseln führt NECCA am 04.12.2026 eine eigene Verwaltungseinheit für Zakynthos und Ainos. Für die Wahl eines Aufenthalts- oder Ankerplatzes in Laganas sind die aktuelle Zonierung und die Regeln der Parkverwaltung heranzuziehen. Die hier gelesene amtliche Kontaktseite enthält keine vollständige Seekarte der zulässigen Liegeflächen; daraus wird keine pauschale Ankererlaubnis abgeleitet.

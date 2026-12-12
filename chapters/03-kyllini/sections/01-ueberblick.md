@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kyllini und das flache Vorfeld.
 
 ## Kurzbeschreibung
 
-Kyllini und das flache Vorfeld nach der Originalquelle und den genannten Ergänzungsquellen.
+Kyllini und das flache Vorfeld.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kyllini liegt östlich des niedrigen, felsigen Kaps Killinis hinter einem Wellenbrecher. Westlich des Kaps liegt das niedrige Inselchen Kafkalida. Die NGA beschreibt Tiefen unter 10 m bis 0,8 sm nordwestlich und nordöstlich des Kaps sowie unreinen Grund bis 1,2 sm nach Norden. Für kleine Fahrzeuge nennt sie eine Außenreede etwa 0,8 sm östlich des Wellenbrechers auf 9–11 m. Das Kap ist daher mit deutlichem Abstand zu runden. [@src-nga-pub132-2020-stand2024, Abschn. 7.13, S. 124]
+Kyllini liegt östlich des niedrigen, felsigen Kaps Killinis hinter einem Wellenbrecher. Westlich des Kaps liegt das niedrige Inselchen Kafkalida. Die NGA beschreibt Tiefen unter 10 m bis 0,8 sm nordwestlich und nordöstlich des Kaps sowie unreinen Grund bis 1,2 sm nach Norden. Für kleine Fahrzeuge nennt sie eine Außenreede etwa 0,8 sm östlich des Wellenbrechers auf 9–11 m. Das Kap ist daher mit deutlichem Abstand zu runden.
