@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ro, Strongyli und die äußeren Zugänge.
 
 ## Kurzbeschreibung
 
-Ro, Strongyli und die äußeren Zugänge nach der Originalquelle und den genannten Ergänzungsquellen.
+Ro, Strongyli und die äußeren Zugänge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Kastellorizo-Golf (Kolpos Kastellorizon) ist ein kleiner Golf, begrenzt von Ulu Burnu und den Inselchen südwestlich davon, von der Vathi-Halbinsel im Norden und von Kastellorizo (Meyisti) im Westen. Mehrere Kanäle führen hinein; am günstigsten ist der Vathi-Kanal zwischen der Vathi-Halbinsel und Kastellorizo. Am Kopf des Golfs, östlich der Vathi-Halbinsel, liegen zwei Buchten mit Ankerplätzen: Die nördliche nutzen ortskundige kleine Küstenschiffe, die südliche ist geschützter, aber sehr tief. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Der Kastellorizo-Golf (Kolpos Kastellorizon) ist ein kleiner Golf, begrenzt von Ulu Burnu und den Inselchen südwestlich davon, von der Vathi-Halbinsel im Norden und von Kastellorizo (Meyisti) im Westen. Mehrere Kanäle führen hinein; am günstigsten ist der Vathi-Kanal zwischen der Vathi-Halbinsel und Kastellorizo. Am Kopf des Golfs, östlich der Vathi-Halbinsel, liegen zwei Buchten mit Ankerplätzen: Die nördliche nutzen ortskundige kleine Küstenschiffe, die südliche ist geschützter, aber sehr tief.
 
-Strongyli (Vrakhonisis Strongili) bildet das äußere Glied einer Kette kleiner Inseln, Inselchen und Felsen, die von Ulu Burnu nach Südwesten zieht. Die Insel ist 197 m hoch und fällt steil ab. Nahe ihrem Südwestende steht ein Feuer auf einem auffälligen, 10 m hohen Bauwerk. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Strongyli (Vrakhonisis Strongili) bildet das äußere Glied einer Kette kleiner Inseln, Inselchen und Felsen, die von Ulu Burnu nach Südwesten zieht. Die Insel ist 197 m hoch und fällt steil ab. Nahe ihrem Südwestende steht ein Feuer auf einem auffälligen, 10 m hohen Bauwerk.
 
-Auf türkischer Seite liegt Port Vathi, ein Einschnitt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach Westsüdwesten bis Ada Burnu erstreckt. Er ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Ortskundige Fahrzeuge ankern am Kopf in 12 m. Der Platz ist geschützt, doch fallen zeitweise sehr starke Nordostwinde von den Bergen. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Auf türkischer Seite liegt Port Vathi, ein Einschnitt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach Westsüdwesten bis Ada Burnu erstreckt. Er ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Ortskundige Fahrzeuge ankern am Kopf in 12 m. Der Platz ist geschützt, doch fallen zeitweise sehr starke Nordostwinde von den Bergen.
 
-Ro (Nisis Ro), 3,5 sm westlich von Kastellorizo, fällt überall steil ab außer an der Ostseite, vor der zwei kleine Inselchen liegen. Eine Einbuchtung an der Südseite hat 10–15 m und bietet ortskundigen kleinen Fahrzeugen bis 300 t Schutz. Kormenli Adasi, ein 30 m hohes Inselchen, liegt 2,4 sm nordöstlich von Ro; 1 sm südsüdöstlich davon liegen mehrere niedrige, steil abfallende Felsen. [@src-nga-pub132-2020-stand2024, Abschn. 5.27, S. 98]
+Ro (Nisis Ro), 3,5 sm westlich von Kastellorizo, fällt überall steil ab außer an der Ostseite, vor der zwei kleine Inselchen liegen. Eine Einbuchtung an der Südseite hat 10–15 m und bietet ortskundigen kleinen Fahrzeugen bis 300 t Schutz. Kormenli Adasi, ein 30 m hohes Inselchen, liegt 2,4 sm nordöstlich von Ro; 1 sm südsüdöstlich davon liegen mehrere niedrige, steil abfallende Felsen.

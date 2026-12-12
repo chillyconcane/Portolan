@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kasos und die nordwestlichen Inseln.
 
 ## Kurzbeschreibung
 
-Kasos und die nordwestlichen Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Kasos und die nordwestlichen Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kasos ist die südlichste Insel des Dodekanes, aus Kalkstein und sehr bergig; der Gipfel Priona an der Südostseite erreicht 590 m. Zwischen Kasos und Kreta führt die Kasos-Straße (Dhiavlos Kasou) nach Norden. Sie ist in ihrem mittleren Teil tief und frei von Gefahren; in der Mitte liegt etwa 18 sm südöstlich von Akra Sidheros eine Bank mit 67 m. Der Strom setzt meist nach Süden, Wind aus Süd oder Südwest kann ihn verstärken. [@src-nga-pub132-2020-stand2024, Abschn. 6.10, S. 106; @src-nga-pub132-2020-stand2024, Abschn. 6.14, S. 107]
+Kasos ist die südlichste Insel des Dodekanes, aus Kalkstein und sehr bergig; der Gipfel Priona an der Südostseite erreicht 590 m. Zwischen Kasos und Kreta führt die Kasos-Straße (Dhiavlos Kasou) nach Norden. Sie ist in ihrem mittleren Teil tief und frei von Gefahren; in der Mitte liegt etwa 18 sm südöstlich von Akra Sidheros eine Bank mit 67 m. Der Strom setzt meist nach Süden, Wind aus Süd oder Südwest kann ihn verstärken.
 
-Akra Avlaki, die Südwestspitze, ist befeuert. Vor dem Südwestende liegen mehrere Inselchen und Felsen; das äußerste, Nisis Plati, 1,5 sm nordwestlich von Akra Avlaki, trägt an seinem Westende ein Feuer. Dicht vor Kavo Aktis, der Nordostspitze, liegt 0,3 sm nordnordöstlich das befeuerte Inselchen Vrakhonisis Strongili. Der Überwasserfels Vrakhonisis Kolofonos, von Unterwasserfelsen gesäumt, liegt etwa 0,6 sm vor der Küste, 2,2 sm westlich von Vrakhonisis Strongili. [@src-nga-pub132-2020-stand2024, Abschn. 6.14, S. 107]
+Akra Avlaki, die Südwestspitze, ist befeuert. Vor dem Südwestende liegen mehrere Inselchen und Felsen; das äußerste, Nisis Plati, 1,5 sm nordwestlich von Akra Avlaki, trägt an seinem Westende ein Feuer. Dicht vor Kavo Aktis, der Nordostspitze, liegt 0,3 sm nordnordöstlich das befeuerte Inselchen Vrakhonisis Strongili. Der Überwasserfels Vrakhonisis Kolofonos, von Unterwasserfelsen gesäumt, liegt etwa 0,6 sm vor der Küste, 2,2 sm westlich von Vrakhonisis Strongili.
 
-Fri (Khorion Ophris) liegt am Kopf einer kleinen Bucht an der Nordseite, 4,5 sm westsüdwestlich von Vrakhonisis Strongili. Der kleine, flache Hafen vor dem Ort wird von einem Wellenbrecher geschützt, der von der Westseite der Bucht ausgeht. Bei gutem Wetter nennt die NGA einen Ankerplatz in 6 m etwa 0,5 sm nördlich eines kleinen Inselchens, das 0,7 sm vor der Küste im Südteil der Bucht liegt. [@src-nga-pub132-2020-stand2024, Abschn. 6.14, S. 107]
+Fri (Khorion Ophris) liegt am Kopf einer kleinen Bucht an der Nordseite, 4,5 sm westsüdwestlich von Vrakhonisis Strongili. Der kleine, flache Hafen vor dem Ort wird von einem Wellenbrecher geschützt, der von der Westseite der Bucht ausgeht. Bei gutem Wetter nennt die NGA einen Ankerplatz in 6 m etwa 0,5 sm nördlich eines kleinen Inselchens, das 0,7 sm vor der Küste im Südteil der Bucht liegt.
 
-Die Kasonisia-Inseln liegen bis 2,2 sm vor der Nordwestküste und annähernd parallel zu ihr. Armathia, 106 m hoch, ist die größte und liegt 3,2 sm nordwestlich von Fri; das 81 m hohe Makronisi, 1 sm ostnordöstlich davon, ist auffällig. Kaso Rock (Ifalos Kasou) mit nur 4,6 m liegt im Westteil der Durchfahrt zwischen Kasos und den Kasonisia, 1 sm südlich von Armathia. Im Lee der Inselchen ist bei Nordwest Ankern möglich; die NGA nennt als günstigste Stelle 18–22 m vor der Mitte Makronisis. [@src-nga-pub132-2020-stand2024, Abschn. 6.15, S. 107]
+Die Kasonisia-Inseln liegen bis 2,2 sm vor der Nordwestküste und annähernd parallel zu ihr. Armathia, 106 m hoch, ist die größte und liegt 3,2 sm nordwestlich von Fri; das 81 m hohe Makronisi, 1 sm ostnordöstlich davon, ist auffällig. Kaso Rock (Ifalos Kasou) mit nur 4,6 m liegt im Westteil der Durchfahrt zwischen Kasos und den Kasonisia, 1 sm südlich von Armathia. Im Lee der Inselchen ist bei Nordwest Ankern möglich; die NGA nennt als günstigste Stelle 18–22 m vor der Mitte Makronisis.

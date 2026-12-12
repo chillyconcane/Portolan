@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Karpathos: Pigadia und Ostküste.
 
 ## Kurzbeschreibung
 
-Karpathos: Pigadia und Ostküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Karpathos: Pigadia und Ostküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Karpathos wird über die ganze Länge von einer hohen Gebirgskette durchzogen; die Küsten sind steil und stark gegliedert. Der Gipfel Kalolimni (Lastra) steht 12 sm nördlich der Südspitze und ist 1.215 m hoch. Zwischen Karpathos und Saria im Westen und Rhodos im Osten führt die Karpathos-Straße (Dhiavlos Karpathou) nach Norden; sie ist in ihrem mittleren Teil tief und frei von Gefahren. Der Strom setzt dort meist nach Süden. Wind aus Süd oder Südwest kann im Süden der Ägäis einen nach Osten setzenden Strom erzeugen, der den Strom durch die Straße verstärkt. [@src-nga-pub132-2020-stand2024, Abschn. 6.10–6.11, S. 106]
+Karpathos wird über die ganze Länge von einer hohen Gebirgskette durchzogen; die Küsten sind steil und stark gegliedert. Der Gipfel Kalolimni (Lastra) steht 12 sm nördlich der Südspitze und ist 1.215 m hoch. Zwischen Karpathos und Saria im Westen und Rhodos im Osten führt die Karpathos-Straße (Dhiavlos Karpathou) nach Norden; sie ist in ihrem mittleren Teil tief und frei von Gefahren. Der Strom setzt dort meist nach Süden. Wind aus Süd oder Südwest kann im Süden der Ägäis einen nach Osten setzenden Strom erzeugen, der den Strom durch die Straße verstärkt.
 
-Von Akra Kastellos, der Südspitze, bis Akra Liki (Lingi) 2,5 sm nordöstlich ist die Ostküste von Untiefen mit 3–5 m gesäumt, die bis etwa 0,4 sm hinausreichen. Ormos Makris Yialos dicht nördlich von Akra Liki und Ormos Amorfos dicht südwestlich von Akra Volakas bieten Ankerplätze in mäßiger Tiefe etwa 0,3 sm vor dem Ufer, geschützt gegen Nord- und Westwind. Dazwischen liegt Vrakhonis Moira, ein von Felsen gesäumtes Inselchen, etwa 0,4 sm vor der Küste und 1,7 sm nördlich von Akra Liki. Auch Akra Volakas, 4 sm nordöstlich von Akra Liki, ist von Felsen gesäumt. [@src-nga-pub132-2020-stand2024, Abschn. 6.13, S. 107]
+Von Akra Kastellos, der Südspitze, bis Akra Liki (Lingi) 2,5 sm nordöstlich ist die Ostküste von Untiefen mit 3–5 m gesäumt, die bis etwa 0,4 sm hinausreichen. Ormos Makris Yialos dicht nördlich von Akra Liki und Ormos Amorfos dicht südwestlich von Akra Volakas bieten Ankerplätze in mäßiger Tiefe etwa 0,3 sm vor dem Ufer, geschützt gegen Nord- und Westwind. Dazwischen liegt Vrakhonis Moira, ein von Felsen gesäumtes Inselchen, etwa 0,4 sm vor der Küste und 1,7 sm nördlich von Akra Liki. Auch Akra Volakas, 4 sm nordöstlich von Akra Liki, ist von Felsen gesäumt.
 
-Pigadia liegt an der Südseite von Ormos Pigadia, einer Bucht 3 sm nördlich von Akra Volakas. Vor dem Ort liegt ein durch einen Wellenbrecher geschützter Hafen für kleine Fahrzeuge. In der Südwestecke der Bucht liegen mehrere Felsinselchen; auf dem größten und äußersten steht ein Feuer. Die NGA nennt als gewöhnlichen Ankerplatz 20–28 m etwa 200 m östlich dieses Inselchens, bei Nordwestwind 9–18 m im Nordwestteil der Bucht. Gerade dort liegt jedoch wegen Seekabeln ein Ankerverbotsgebiet, das bis 1,5 sm vom Ufer nach Nordosten reicht; außerdem führen von einem Kraftwerk im Nordwestteil zwei betonnte Unterwasserleitungen bis 300 m hinaus. Wer dort ankern will, prüft vorher die Grenzen des Sperrgebiets in der Seekarte. [@src-nga-pub132-2020-stand2024, Abschn. 6.13, S. 107]
+Pigadia liegt an der Südseite von Ormos Pigadia, einer Bucht 3 sm nördlich von Akra Volakas. Vor dem Ort liegt ein durch einen Wellenbrecher geschützter Hafen für kleine Fahrzeuge. In der Südwestecke der Bucht liegen mehrere Felsinselchen; auf dem größten und äußersten steht ein Feuer. Die NGA nennt als gewöhnlichen Ankerplatz 20–28 m etwa 200 m östlich dieses Inselchens, bei Nordwestwind 9–18 m im Nordwestteil der Bucht. Gerade dort liegt jedoch wegen Seekabeln ein Ankerverbotsgebiet, das bis 1,5 sm vom Ufer nach Nordosten reicht; außerdem führen von einem Kraftwerk im Nordwestteil zwei betonnte Unterwasserleitungen bis 300 m hinaus. Wer dort ankern will, prüft vorher die Grenzen des Sperrgebiets in der Seekarte.
 
-Nördlich von Pigadia bis Diafani, 14,7 sm weiter nördlich, besteht die Ostküste meist aus hohen Klippen mit zahlreichen Einbuchtungen und ist von Felsen und unreinem Grund gesäumt. [@src-nga-pub132-2020-stand2024, Abschn. 6.13, S. 107]
+Nördlich von Pigadia bis Diafani, 14,7 sm weiter nördlich, besteht die Ostküste meist aus hohen Klippen mit zahlreichen Einbuchtungen und ist von Felsen und unreinem Grund gesäumt.

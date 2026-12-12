@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kastellorizo und der geschützte Hafen.
 
 ## Kurzbeschreibung
 
-Kastellorizo und der geschützte Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Kastellorizo und der geschützte Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kastellorizo, in der NGA Nisos Meyisti, ist die größte Insel im Kastellorizo-Golf und liegt 4 sm westlich von Ulu Burnu vor der türkischen Küste. Sie erreicht 273 m und trägt an ihrer Nordspitze ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Kastellorizo, in der NGA Nisos Meyisti, ist die größte Insel im Kastellorizo-Golf und liegt 4 sm westlich von Ulu Burnu vor der türkischen Küste. Sie erreicht 273 m und trägt an ihrer Nordspitze ein Feuer.
 
-Der Hafen Meyisti (Kastellorizon) ist ein kleiner Einschnitt in der Reede Limin Kastellorizon an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal angelaufen, der im mittleren Teil 6–12 m hat. Auf der Reede ankern ortskundige Fahrzeuge in 6–13 m. Der Ankerplatz im Hafen selbst ist beengt; die NGA rät zu Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Der Hafen Meyisti (Kastellorizon) ist ein kleiner Einschnitt in der Reede Limin Kastellorizon an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal angelaufen, der im mittleren Teil 6–12 m hat. Auf der Reede ankern ortskundige Fahrzeuge in 6–13 m. Der Ankerplatz im Hafen selbst ist beengt; die NGA rät zu Ortskenntnis.
 
-Auf halbem Weg zwischen der Nordostseite der Insel und dem Festland liegen zwei Gruppen von Inseln und Felsen; zwischen ihnen stehen mindestens 10,1 m. Der Überwasserfels Besmi Adasi liegt in der Mitte der Durchfahrt zwischen diesen Gruppen und den Gefahren, die sich von Kastellorizo nach Osten erstrecken. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]
+Auf halbem Weg zwischen der Nordostseite der Insel und dem Festland liegen zwei Gruppen von Inseln und Felsen; zwischen ihnen stehen mindestens 10,1 m. Der Überwasserfels Besmi Adasi liegt in der Mitte der Durchfahrt zwischen diesen Gruppen und den Gefahren, die sich von Kastellorizo nach Osten erstrecken.
