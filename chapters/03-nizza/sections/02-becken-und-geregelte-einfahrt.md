@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Becken und geregelte Einfahrt.
 
 ## Kurzbeschreibung
 
-Becken und geregelte Einfahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Becken und geregelte Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt vier Becken mit getrennten Yacht-, Kleinfahrzeug-, Fähr- und Handelsschifffunktionen. Ihre Tiefenangaben liegen im allgemeinen Beschreibungstext teils unter den Werten der beigesetzten Kaitabelle und werden nicht zu einer eigenen garantierten Tiefe verdichtet. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung der Ausgabe gilt als datierter Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 9.67, S. 195–196]
+Die NGA beschreibt vier Becken mit getrennten Yacht-, Kleinfahrzeug-, Fähr- und Handelsschifffunktionen. Ihre Tiefenangaben liegen im allgemeinen Beschreibungstext teils unter den Werten der beigesetzten Kaitabelle und werden nicht zu einer eigenen garantierten Tiefe verdichtet. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung der Ausgabe gilt als datierter Stand Juli 2025.

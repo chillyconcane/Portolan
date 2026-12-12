@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Saint-Jean-Cap-Ferrat und Beaulieu.
 
 ## Kurzbeschreibung
 
-Saint-Jean-Cap-Ferrat und Beaulieu nach der Originalquelle und den genannten Ergänzungsquellen.
+Saint-Jean-Cap-Ferrat und Beaulieu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Halbinsel Saint-Hospice trägt Kapelle und Turm. Die NGA nennt vor Scaletta 6 bis 13 m über Sand mit Schlamm und Seegras, für den Hafen Saint-Jean damalige Tiefgänge bis 4 m. Beaulieu besitzt den sehr kleinen, flachen Port des Fourmis und den größeren, durch einen abgesetzten Wellenbrecher geschützten Hafen. Sperrflächen, Seegrasschutz und möglicher Löschflugzeugbetrieb begrenzen die praktische Nutzung der umliegenden Reeden. [@src-nga-pub131-2025, Abschn. 9.70, S. 197]
+Die Halbinsel Saint-Hospice trägt Kapelle und Turm. Die NGA nennt vor Scaletta 6 bis 13 m über Sand mit Schlamm und Seegras, für den Hafen Saint-Jean damalige Tiefgänge bis 4 m. Beaulieu besitzt den sehr kleinen, flachen Port des Fourmis und den größeren, durch einen abgesetzten Wellenbrecher geschützten Hafen. Sperrflächen, Seegrasschutz und möglicher Löschflugzeugbetrieb begrenzen die praktische Nutzung der umliegenden Reeden.

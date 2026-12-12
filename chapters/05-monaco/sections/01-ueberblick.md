@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Monaco und seine Hafenräume.
 
 ## Kurzbeschreibung
 
-Monaco und seine Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Monaco und seine Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Monaco steht auf dem Vorsprung südlich des Haupthafens; La Condamine liegt westlich, Monte-Carlo nördlich. Fontvieille und das benachbarte Cap-d’Ail-Becken sind vom Haupthafen zu unterscheiden. Tête de Chien, Mont Agel, das Ozeanografische Museum und das Casino bilden auffällige Landmarken. Ost- bis Südoststürme verursachen nach NGA schwere See im Hafen. [@src-nga-pub131-2025, Abschn. 9.71–9.72, S. 197–198]
+Monaco steht auf dem Vorsprung südlich des Haupthafens; La Condamine liegt westlich, Monte-Carlo nördlich. Fontvieille und das benachbarte Cap-d’Ail-Becken sind vom Haupthafen zu unterscheiden. Tête de Chien, Mont Agel, das Ozeanografische Museum und das Casino bilden auffällige Landmarken. Ost- bis Südoststürme verursachen nach NGA schwere See im Hafen.
