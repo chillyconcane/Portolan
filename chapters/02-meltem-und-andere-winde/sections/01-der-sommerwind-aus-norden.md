@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Der Sommerwind aus Norden.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,12 @@ Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzm
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Der Meltem, wie die Etesien an der türkischen Küste meist heißen, prägt das Revier von Mai bis September. Die Winde kommen aus nördlichen Richtungen, unmittelbar an der Küste oft aus NW; in den Golfen verändert die Landform ihre Richtung. Für die nördliche Ägäis nennt die Vorlage zeitweise kräftigen bis stürmischen Wind. Hohe Inseln und Steilküsten lenken ihn in beschleunigte Böen ab, die im Lee der Berge oft unvermittelt auf das Wasser fallen.
+Der Meltem, wie die Etesien an der türkischen Küste meist heißen, prägt das Revier von Mai bis September. Die Winde kommen aus nördlichen Richtungen, unmittelbar an der Küste oft aus NW; in den Golfen verändert die Landform ihre Richtung. Für die nördliche Ägäis nennt die NGA-Unterlagen zeitweise kräftigen bis stürmischen Wind. Hohe Inseln und Steilküsten lenken ihn in beschleunigte Böen ab, die im Lee der Berge oft unvermittelt auf das Wasser fallen.
 
-Typische Fallböenlagen nennt die Vorlage für die Reede von Kalymnos und die Täler am Kopf mancher Buchten im Golf von Güllük, etwa bei Türkbükü. Für die Straße von Samos heißt es, die Böen bei Nordwind seien dort schwächer als vor dem Westende von Samos. (Stand 2011.)
+Typische Fallböenlagen nennt die NGA-Unterlagen für die Reede von Kalymnos und die Täler am Kopf mancher Buchten im Golf von Güllük, etwa bei Türkbükü. Für die Straße von Samos heißt es, die Böen bei Nordwind seien dort schwächer als vor dem Westende von Samos.
 
 Nach Revierportalen weht der Meltem an der türkischen Ägäisküste vor allem von Juni bis August, einzelne Tage gibt es auch im Mai und Oktober. Er kommt aus N bis NW und folgt dem Verlauf der Küste. Meist setzt er gegen Mittag oder am frühen Nachmittag mit 4 bis 5 Beaufort ein und schläft gegen Sonnenuntergang ein. An manchen Tagen erreicht er 6 bis 7 Beaufort, weht dann auch nachts durch und hält mehrere Tage an. In den Durchlässen zwischen der türkischen Küste und den griechischen Inseln wird er wie in einer Düse beschleunigt, und die See steht dort deutlich höher als auf freiem Wasser; an Hängen fallen die Böen stärker ein als draußen.

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Weitere Hinweise der Vorlage.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Vor der Küste stoßen Yachten immer wieder auf Rohrleitungen, Kabel und Ankerverbotszonen, die in der Seekarte eingetragen sind. Vor den Häfen gelten oft Geschwindigkeitsgrenzen; in Bodrum sind es 3 kn. (Stand 2011.)
+Vor der Küste stoßen Yachten immer wieder auf Rohrleitungen, Kabel und Ankerverbotszonen, die in der Seekarte eingetragen sind. Vor den Häfen gelten oft Geschwindigkeitsgrenzen; in Bodrum sind es 3 kn.

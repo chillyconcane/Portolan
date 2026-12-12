@@ -25,4 +25,4 @@ Aufbau, Grundlage, Einheiten und Grenzen des Buchs erklären.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

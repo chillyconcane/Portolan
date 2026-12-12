@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ortsnamen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgr
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Türkische Namen stehen in der amtlichen Schreibweise mit allen Sonderzeichen (ç, ğ, ı, ö, ş, ü), die in der englischen Vorlage fehlen. Wo die Vorlage einen anderen Namen benutzt, etwa „Kerme Körfezi“ für den Golf von Gökova, wird er beim ersten Auftreten in Klammern genannt, ebenso gebräuchliche deutsche Namen. Die Schreibweise eines Namens ist keine Aussage über Hoheitsrechte.
+Türkische Namen stehen in der amtlichen Schreibweise mit allen Sonderzeichen (ç, ğ, ı, ö, ş, ü), die in der englischen Vorlage fehlen. Wo die NGA-Unterlagen einen anderen Namen benutzt, etwa „Kerme Körfezi“ für den Golf von Gökova, wird er beim ersten Auftreten in Klammern genannt, ebenso gebräuchliche deutsche Namen. Die Schreibweise eines Namens ist keine Aussage über Hoheitsrechte.

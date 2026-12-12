@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/tuerkische-aegaeis.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur.'
+  description: 'Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“. Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzmir und Çandarlı, NO-Winde vor den Dardanellen, Winterwinde. Ausstrom der Dardanellen, Strom im Kanal von Bozcaada und in der Straße von Samos, Gezeit und Wasserstand, Seegang bei Meltem. IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, Wetterberichte und Funk. Einklarieren und Transitlog, Abwasser, Grenze zu den griechischen Inseln, Anlandeverbote. Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung, Umweltschutzgebiete.'
   target_audience: 'Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

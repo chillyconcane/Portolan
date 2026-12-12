@@ -23,4 +23,4 @@ Gebiete nennen, die gesperrt oder geschützt sind oder besondere Vorsicht verlan
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
