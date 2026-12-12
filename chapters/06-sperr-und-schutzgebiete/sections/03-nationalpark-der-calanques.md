@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Nationalpark der Calanques.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von F
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 

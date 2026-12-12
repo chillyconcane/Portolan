@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/provence-und-golfe-du-lion.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die.'
+  description: 'Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände. Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter. Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen. IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle. Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang aus Spanien. Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

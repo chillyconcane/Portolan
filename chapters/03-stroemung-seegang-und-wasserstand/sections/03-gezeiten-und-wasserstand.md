@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Gezeiten und Wasserstand.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasse
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Die Gezeit ist schwach. In Port-Vendres steigt das Wasser bei Springzeit um etwa 0,4 m, bei Nippzeit um 0,3 m; in Marseille ist der Hub zu vernachlässigen (Stand 2011).
+Die Gezeit ist schwach. In Port-Vendres steigt das Wasser bei Springzeit um etwa 0,4 m, bei Nippzeit um 0,3 m; in Marseille ist der Hub zu vernachlässigen.
 
 Der Wind verändert den Wasserstand stärker:
 
@@ -36,4 +36,4 @@ Der Wind verändert den Wasserstand stärker:
 | Port-Saint-Louis-du-Rhône | bis 0,5 m bei Nord und Nordwest | bei Südost |
 | Marseille | | bis 0,2 m bei starkem auflandigem Wind |
 
-Im Étang de Berre liegt der Wasserstand im Oktober, November und Dezember 0,2 bis 0,4 m über dem Mittel und fällt im Februar etwa um denselben Betrag darunter. (Alle Angaben Stand 2011.)
+Im Étang de Berre liegt der Wasserstand im Oktober, November und Dezember 0,2 bis 0,4 m über dem Mittel und fällt im Februar etwa um denselben Betrag darunter.

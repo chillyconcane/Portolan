@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Künstliche Riffe und Fischgründe.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von F
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-An der Küste des Golfe du Lion liegen viele künstliche Fischgründe, vor allem vor Gruissan, der Mündung der Aude, dem Cap d’Agde, Palavas-les-Flots und dem Étang de Thau. Nordöstlich des Cap d’Agde sind sie mit Leuchttonnen bezeichnet. Zwischen dem Cap Couronne und dem Cap Méjean stehen bis 2 sm vor der Küste Reihen von Pfählen unter Wasser. Vor Marseille wurden 2007 Arbeiten an künstlichen Riffen südöstlich des Château d’If und in der Rade d’Endoume gemeldet; dort ist besondere Vorsicht geboten (Stand 2011).
+An der Küste des Golfe du Lion liegen viele künstliche Fischgründe, vor allem vor Gruissan, der Mündung der Aude, dem Cap d’Agde, Palavas-les-Flots und dem Étang de Thau. Nordöstlich des Cap d’Agde sind sie mit Leuchttonnen bezeichnet. Zwischen dem Cap Couronne und dem Cap Méjean stehen bis 2 sm vor der Küste Reihen von Pfählen unter Wasser. Vor Marseille wurden 2007 Arbeiten an künstlichen Riffen südöstlich des Château d’If und in der Rade d’Endoume gemeldet; dort ist besondere Vorsicht geboten.
