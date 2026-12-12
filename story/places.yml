@@ -1,0 +1,63 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-kap-spartel
+  name: "Kap Spartel"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.7915
+    lon: -5.9257
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-quellenstand
+  name: "Quellenstand"
+  kind: "Ort"
+  sections:
+  - sec-01-03-stadthafen-und-quellenstand
+- id: pl-tanger-med
+  name: "Tanger Med"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  position:
+    lat: 35.5567
+    lon: -5.4042
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ksar-es-seghir
+  name: "Ksar es-Seghir"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.8427
+    lon: -5.5586
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ceuta
+  name: "Ceuta"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.8709
+    lon: -5.3546
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-halbinsel-almina
+  name: "Halbinsel Almina"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
