@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Licata.
 
 ## Kurzbeschreibung
 
-Licata nach der Originalquelle und den genannten Ergänzungsquellen.
+Licata.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Licata liegt westlich der Salso-Mündung. Molen und Wellenbrecher schützen den Hafen; eine Leitwand soll Sedimentablagerung im Liegebereich mindern. Die NGA nennt 6,4 m über der Barre und 6,1 m am Hauptkai. Außen wird ein Platz auf 13 m über gut haltendem Schlamm und Sand genannt, bei Südost- und Südwestwind wegen schwerer See ungeeignet. Nordwestwind kann im Außenhafen bis 3 kn ostsetzenden Strom erzeugen. Versandung und zahlreiche Änderungen an Hydrographie und Anlagen sind ausdrücklich verzeichnet. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.32, S. 365–366]
+Licata liegt westlich der Salso-Mündung. Molen und Wellenbrecher schützen den Hafen; eine Leitwand soll Sedimentablagerung im Liegebereich mindern. Die NGA nennt 6,4 m über der Barre und 6,1 m am Hauptkai. Außen wird ein Platz auf 13 m über gut haltendem Schlamm und Sand genannt, bei Südost- und Südwestwind wegen schwerer See ungeeignet. Nordwestwind kann im Außenhafen bis 3 kn ostsetzenden Strom erzeugen. Versandung und zahlreiche Änderungen an Hydrographie und Anlagen sind ausdrücklich verzeichnet. Stand Juli 2025.
