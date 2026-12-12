@@ -1,0 +1,165 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-golfe-juan
+  name: "Golfe-Juan"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.5688
+    lon: 7.0741
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-d-antibes
+  name: "Cap d’Antibes"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  position:
+    lat: 43.5548
+    lon: 7.1284
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-antibes
+  name: "Antibes"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.5814
+    lon: 7.1237
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-vauban
+  name: "Port Vauban"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.5868
+    lon: 7.1287
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-baie-des-anges
+  name: "Baie des Anges"
+  kind: "Ort"
+  sections:
+  - sec-02-02-baie-des-anges-und-var-muendung
+  position:
+    lat: 43.6291
+    lon: 7.1972
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-var-muendung
+  name: "Var-Mündung"
+  kind: "Ort"
+  sections:
+  - sec-02-02-baie-des-anges-und-var-muendung
+- id: pl-nizza
+  name: "Nizza"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.7009
+    lon: 7.2684
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-villefranche
+  name: "Villefranche"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.7042
+    lon: 7.3100
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-saint-jean-cap-ferrat
+  name: "Saint-Jean-Cap-Ferrat"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  position:
+    lat: 43.6900
+    lon: 7.3327
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rade-de-villefranche
+  name: "Rade de Villefranche"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.7050
+    lon: 7.3208
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-beaulieu
+  name: "Beaulieu"
+  kind: "Ort"
+  sections:
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  position:
+    lat: 43.7088
+    lon: 7.3338
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-monaco
+  name: "Monaco"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.7528
+    lon: 7.4433
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-menton
+  name: "Menton"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 43.7753
+    lon: 7.5029
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-martin
+  name: "Cap Martin"
+  kind: "Kap"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 43.7559
+    lon: 7.4777
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
