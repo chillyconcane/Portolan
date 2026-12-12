@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt El Alamein und die Ölterminals.
 
 ## Kurzbeschreibung
 
-El Alamein und die Ölterminals nach der Originalquelle und den genannten Ergänzungsquellen.
+El Alamein und die Ölterminals.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der weite Khalij al Arab reicht von Ras ad Dabah bis Alexandria. Riffe und Untiefen erstrecken sich stellenweise 5 sm vor das Ufer; die NGA warnt außerdem vor einem in den Golf setzenden Strom. El Hamra bei El Alamein und Sidi Kerir sind Ölterminals mit seewärtigen Festmacheeinrichtungen und Unterwasserleitungen, keine allgemeinen Ankerbuchten. Im Umfeld von El Hamra liegen Wrack- und Gefahrenstellen sowie Ankerverbotsflächen. Vor Sidi Kerir beschreibt die Quelle einen ausgewiesenen Wartebereich westlich der Offshoreliegeplätze. Terminalgrenzen und Meldeverfahren bedürfen aktueller Bestätigung. [@src-nga-pub132-2020-stand2024, Abschn. 2.8–2.10, S. 28–30]
+Der weite Khalij al Arab reicht von Ras ad Dabah bis Alexandria. Riffe und Untiefen erstrecken sich stellenweise 5 sm vor das Ufer; die NGA warnt außerdem vor einem in den Golf setzenden Strom. El Hamra bei El Alamein und Sidi Kerir sind Ölterminals mit seewärtigen Festmacheeinrichtungen und Unterwasserleitungen, keine allgemeinen Ankerbuchten. Im Umfeld von El Hamra liegen Wrack- und Gefahrenstellen sowie Ankerverbotsflächen. Vor Sidi Kerir beschreibt die Quelle einen ausgewiesenen Wartebereich westlich der Offshoreliegeplätze. Terminalgrenzen und Meldeverfahren bedürfen aktueller Bestätigung.

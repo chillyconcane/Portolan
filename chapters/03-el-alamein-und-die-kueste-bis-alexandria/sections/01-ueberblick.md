@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras al Hikmah und Khalij al Arab.
 
 ## Kurzbeschreibung
 
-Ras al Hikmah und Khalij al Arab nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras al Hikmah und Khalij al Arab.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Östlich von Ras Alam ar Rum folgen sandige Einbuchtungen mit vorgelagerten Riffen. Bei Marsa Baqqush bilden Felsketten einen kleinen Naturhafen mit drei engen Durchlässen; die Vorlage nennt innen nur 1–5 m und beschränkt die Beschreibung auf ortskundige Kleinfahrzeuge. Ras al Hikmah ist durch eine auffällige Geländelücke erkennbar und erscheint aus der Ferne inselartig. Ein Sperrgebiet umgibt das Kap. Bis Ras ad Dabah liegen Inselchen, Felsen und Riffe stellenweise 1,5 sm vor der Küste. [@src-nga-pub132-2020-stand2024, Abschn. 2.6–2.7, S. 28]
+Östlich von Ras Alam ar Rum folgen sandige Einbuchtungen mit vorgelagerten Riffen. Bei Marsa Baqqush bilden Felsketten einen kleinen Naturhafen mit drei engen Durchlässen; die NGA-Unterlagen nennt innen nur 1–5 m und beschränkt die Beschreibung auf ortskundige Kleinfahrzeuge. Ras al Hikmah ist durch eine auffällige Geländelücke erkennbar und erscheint aus der Ferne inselartig. Ein Sperrgebiet umgibt das Kap. Bis Ras ad Dabah liegen Inselchen, Felsen und Riffe stellenweise 1,5 sm vor der Küste.

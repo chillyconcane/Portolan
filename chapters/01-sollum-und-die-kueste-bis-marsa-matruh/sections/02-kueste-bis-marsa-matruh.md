@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küste bis Marsa Matruh.
 
 ## Kurzbeschreibung
 
-Küste bis Marsa Matruh nach der Originalquelle und den genannten Ergänzungsquellen.
+Küste bis Marsa Matruh.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Bei Ras Hulaymah steht der Küstenort Sidi Barrani. Seine schmale Einbuchtung bietet nach der Vorlage nur ortskundigen Kleinfahrzeugen Schutz gegen nördliche Dünung; die Außenreede bleibt vollständig offen. Bis Ras Abu Lahw säumen zahlreiche Riffe, Untiefen und Felsen die Küste, stellenweise bis 4 sm vor dem Ufer. Marsa Umm ar Rakham liegt innerhalb einer unterbrochenen Riffkette. Der dort beschriebene Schutz gegen Nord- und Westwind ist mit schwieriger Ansteuerung verbunden; die Quelle verlangt Ortskenntnis und vorausgehendes Loten. [@src-nga-pub132-2020-stand2024, Abschn. 2.3–2.4, S. 27–28]
+Bei Ras Hulaymah steht der Küstenort Sidi Barrani. Seine schmale Einbuchtung bietet nach den NGA-Unterlagen nur ortskundigen Kleinfahrzeugen Schutz gegen nördliche Dünung; die Außenreede bleibt vollständig offen. Bis Ras Abu Lahw säumen zahlreiche Riffe, Untiefen und Felsen die Küste, stellenweise bis 4 sm vor dem Ufer. Marsa Umm ar Rakham liegt innerhalb einer unterbrochenen Riffkette. Der dort beschriebene Schutz gegen Nord- und Westwind ist mit schwieriger Ansteuerung verbunden; die Quelle verlangt Ortskenntnis und vorausgehendes Loten.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

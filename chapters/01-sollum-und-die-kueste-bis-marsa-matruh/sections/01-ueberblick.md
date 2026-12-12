@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Sollum und Sidi Barrani.
 
 ## Kurzbeschreibung
 
-Golf von Sollum und Sidi Barrani nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Sollum und Sidi Barrani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Golf von Sollum öffnet sich zwischen Ras al Muraysah und Ras Hulaymah. Die Westseite ist hoch und klippig, die Südseite niedrig und sandig mit einzelnen Felsvorsprüngen. In der inneren Bucht liegt As Sallum. Die NGA beschreibt dort einen kleinen Pier bei Observatory Point und felsige Stellen südlich davon; Yorke Patches besitzt in der Vorlage eine geringste Tiefe von 5,5 m. Die ebenfalls genannten Ankerplätze auf Sand und Seegras setzen keinen freien Zugang voraus: Die Nutzerfassung verzeichnet ausdrücklich eine seit 1974 bestehende Schließung der Bucht bis auf Weiteres. Eine aktuelle Aufhebung ist hier nicht belegt. [@src-nga-pub132-2020-stand2024, Abschn. 2.2, S. 27]
+Der Golf von Sollum öffnet sich zwischen Ras al Muraysah und Ras Hulaymah. Die Westseite ist hoch und klippig, die Südseite niedrig und sandig mit einzelnen Felsvorsprüngen. In der inneren Bucht liegt As Sallum. Die NGA beschreibt dort einen kleinen Pier bei Observatory Point und felsige Stellen südlich davon; Yorke Patches besitzt in den NGA-Unterlagen eine geringste Tiefe von 5,5 m. Die ebenfalls genannten Ankerplätze auf Sand und Seegras setzen keinen freien Zugang voraus: Die Nutzerfassung verzeichnet ausdrücklich eine seit 1974 bestehende Schließung der Bucht bis auf Weiteres. Eine aktuelle Aufhebung ist hier nicht belegt.
