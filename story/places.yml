@@ -1,0 +1,139 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-tyros
+  name: "Tyros"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 33.2721
+    lon: 35.1964
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sidon
+  name: "Sidon"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-sidon-und-zahrani
+  position:
+    lat: 33.5642
+    lon: 35.3753
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-zahrani
+  name: "Zahrani"
+  kind: "Ort"
+  sections:
+  - sec-01-02-sidon-und-zahrani
+  position:
+    lat: 33.4428
+    lon: 35.4592
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-beirut
+  name: "Beirut"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 33.8892
+    lon: 35.5026
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-bayrut
+  name: "Ras Bayrut"
+  kind: "Golf"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 33.8936
+    lon: 35.4752
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hafenbecken
+  name: "Hafenbecken"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-grenzen-aelterer-hafenangaben
+  name: "Grenzen älterer Hafenangaben"
+  kind: "Hafen"
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: pl-jounieh
+  name: "Jounieh"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 33.9742
+    lon: 35.6201
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-byblos
+  name: "Byblos"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  position:
+    lat: 34.1237
+    lon: 35.6494
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bucht-von-jounieh
+  name: "Bucht von Jounieh"
+  kind: "Bucht"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-amchit
+  name: "Amchit"
+  kind: "Ort"
+  sections:
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  position:
+    lat: 34.1421
+    lon: 35.6466
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tripoli
+  name: "Tripoli"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 34.4374
+    lon: 35.8349
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-al-mina
+  name: "Al Mina"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.6857
+    lon: 35.4179
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
