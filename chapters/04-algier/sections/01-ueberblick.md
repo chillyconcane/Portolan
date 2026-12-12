@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht und Hafenbecken.
 
 ## Kurzbeschreibung
 
-Bucht und Hafenbecken nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht und Hafenbecken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht von Algier öffnet sich zwischen Pointe Pescade und Cap Matifou. Die hohen westlichen Landmassen und das niedrige östliche Kap können aus der Ferne wie Inseln erscheinen. Der Hafen liegt an der Westseite und umfasst Vieux Port, Mustapha und den zwischen beiden erreichbaren Agha-Hafen. Handel und Marine teilen den großen Anlagenraum. Die NGA nennt für Nord- und Südzufahrt unterschiedliche Breiten und Tiefen; diese sind kein beliebig austauschbarer Yachtzugang. [@src-nga-pub131-2025, Abschn. 6.25–6.26, S. 120]
+Die Bucht von Algier öffnet sich zwischen Pointe Pescade und Cap Matifou. Die hohen westlichen Landmassen und das niedrige östliche Kap können aus der Ferne wie Inseln erscheinen. Der Hafen liegt an der Westseite und umfasst Vieux Port, Mustapha und den zwischen beiden erreichbaren Agha-Hafen. Handel und Marine teilen den großen Anlagenraum. Die NGA nennt für Nord- und Südzufahrt unterschiedliche Breiten und Tiefen; diese sind kein beliebig austauschbarer Yachtzugang.

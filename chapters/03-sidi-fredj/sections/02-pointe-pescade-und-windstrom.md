@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pointe Pescade und Windstrom.
 
 ## Kurzbeschreibung
 
-Pointe Pescade und Windstrom nach der Originalquelle und den genannten Ergänzungsquellen.
+Pointe Pescade und Windstrom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Pointe Pescade ist doppelt ausgeprägt, mit fast uferverbundenem westlichen Inselchen und zwei östlichen Inselchen. Unter ihrem Lee nennt die NGA Westwindschutz für kleine ortskundige Fahrzeuge. Nordwestwind kann vor der Küste zwischen Mazafran und Sidi Fredj kräftige Strömungen erzeugen. Die Buchten liegen im Übergang zur großen Bucht von Algier und bieten daher keine aus dem Kartenumriss ableitbare allseitige Sicherheit. [@src-nga-pub131-2025, Abschn. 6.1, 6.24, S. 105, 119–120]
+Pointe Pescade ist doppelt ausgeprägt, mit fast uferverbundenem westlichen Inselchen und zwei östlichen Inselchen. Unter ihrem Lee nennt die NGA Westwindschutz für kleine ortskundige Fahrzeuge. Nordwestwind kann vor der Küste zwischen Mazafran und Sidi Fredj kräftige Strömungen erzeugen. Die Buchten liegen im Übergang zur großen Bucht von Algier und bieten daher keine aus dem Kartenumriss ableitbare allseitige Sicherheit.

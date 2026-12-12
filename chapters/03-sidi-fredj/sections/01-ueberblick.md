@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sidi Fredj und die Nachbarhäfen.
 
 ## Kurzbeschreibung
 
-Sidi Fredj und die Nachbarhäfen nach der Originalquelle und den genannten Ergänzungsquellen.
+Sidi Fredj und die Nachbarhäfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Sidi Ferruch, heute Sidi Fredj, bildet eine kleine, von Inselchen gesäumte Halbinsel mit Kleinfahrzeughafen an der Nordostseite. Die NGA nennt südwestlich des äußeren Felsens 18 m zum Ankern. Ras Acrata ist felsengesäumt; nahebei liegen weitere kleine Häfen und Aïn Benian. Vor Cap Caxine liegt eine Messboje, nördlich davon ein Wrack. Die äußeren Tiefen und markanten Kaps sind von den separaten, teils flachen Einfahrten zu unterscheiden. [@src-nga-pub131-2025, Abschn. 6.23–6.24, S. 119]
+Cap Sidi Ferruch, heute Sidi Fredj, bildet eine kleine, von Inselchen gesäumte Halbinsel mit Kleinfahrzeughafen an der Nordostseite. Die NGA nennt südwestlich des äußeren Felsens 18 m zum Ankern. Ras Acrata ist felsengesäumt; nahebei liegen weitere kleine Häfen und Aïn Benian. Vor Cap Caxine liegt eine Messboje, nördlich davon ein Wrack. Die äußeren Tiefen und markanten Kaps sind von den separaten, teils flachen Einfahrten zu unterscheiden.
