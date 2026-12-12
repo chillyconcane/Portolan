@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sourpi und das niedrige Westufer.
 
 ## Kurzbeschreibung
 
-Sourpi und das niedrige Westufer nach der Originalquelle und den genannten Ergänzungsquellen.
+Sourpi und das niedrige Westufer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Almyros öffnet sich zwischen Kap Almyros, der Nordspitze der Almyros-Halbinsel, und dem 7 sm nordnordöstlich gelegenen Kap Angistri. Ihr Westufer ist niedrig und sumpfig; in der Nordwestecke steht die auffällige Stadt Nea Anchialos. Dicht westlich von Kap Angistri führt eine Unterwasserleitung 0,4 sm nach Süden. Ein Zementwerk steht 0,5 sm westlich des Kaps, davor ein Ladeplatz aus Dalben und Festmachertonnen. [@src-nga-pub132-2020-stand2024, Abschn. 16.20, S. 251]
+Die Bucht von Almyros öffnet sich zwischen Kap Almyros, der Nordspitze der Almyros-Halbinsel, und dem 7 sm nordnordöstlich gelegenen Kap Angistri. Ihr Westufer ist niedrig und sumpfig; in der Nordwestecke steht die auffällige Stadt Nea Anchialos. Dicht westlich von Kap Angistri führt eine Unterwasserleitung 0,4 sm nach Süden. Ein Zementwerk steht 0,5 sm westlich des Kaps, davor ein Ladeplatz aus Dalben und Festmachertonnen.
 
-Die Bucht von Sourpi im Südwestteil der Almyros-Bucht wird westlich der Halbinsel angelaufen. Die Siedlung Tsingeli an ihrer Südwestseite erkennt man an einem Haus mit auffälligem rotem Dach; vor ihr liegt ein Anleger mit 3,5 m am Kopf. Rund 0,4 sm östlich davon nennt die NGA 12 m als Ankertiefe. Ein Wrack mit 7 m Wasser darüber liegt 0,4 sm, eine Untiefe mit 8 m 0,7 sm ostnordöstlich des Anlegerkopfs. Dicht nördlich von Tsingeli soll eine Fabrik einen 500 m langen Pier haben. Eine küstennahe Ankerstelle lässt sich hier nicht allein nach der Uferform wählen. [@src-nga-pub132-2020-stand2024, Abschn. 16.20, S. 251]
+Die Bucht von Sourpi im Südwestteil der Almyros-Bucht wird westlich der Halbinsel angelaufen. Die Siedlung Tsingeli an ihrer Südwestseite erkennt man an einem Haus mit auffälligem rotem Dach; vor ihr liegt ein Anleger mit 3,5 m am Kopf. Rund 0,4 sm östlich davon nennt die NGA 12 m als Ankertiefe. Ein Wrack mit 7 m Wasser darüber liegt 0,4 sm, eine Untiefe mit 8 m 0,7 sm ostnordöstlich des Anlegerkopfs. Dicht nördlich von Tsingeli soll eine Fabrik einen 500 m langen Pier haben. Eine küstennahe Ankerstelle lässt sich hier nicht allein nach der Uferform wählen.
 
-Die Feuerliste in der Ausgabe 2025 führt in der Bucht von Sourpi zwei Pierfeuer: am Pier von Myloi Fl.R. 4s, 7 m, 3 sm, und an einem zweiten Pierkopf Fl.G. 3s, 8 m, 5 sm. [@src-nga-pub113-2025, Nr. 16529–16530, S. 257]
+Die Feuerliste in der Ausgabe 2025 führt in der Bucht von Sourpi zwei Pierfeuer: am Pier von Myloi Fl.R. 4s, 7 m, 3 sm, und an einem zweiten Pierkopf Fl.G. 3s, 8 m, 5 sm.

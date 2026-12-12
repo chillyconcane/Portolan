@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Platanias, Chondri Ammos und Pteleos.
 
 ## Kurzbeschreibung
 
-Platanias, Chondri Ammos und Pteleos nach der Originalquelle und den genannten Ergänzungsquellen.
+Platanias, Chondri Ammos und Pteleos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Platanias öffnet sich 1,5 sm westlich von Kap Arapis an der Südseite der Trikeri-Halbinsel. Sie gibt kleinen Fahrzeugen bei Nordwind Schutz; in der Buchtmitte nennt die NGA guten Ankergrund auf 11–18 m. Chondri Ammos (Andriami) folgt 4 sm westsüdwestlich von Kap Arapis. Die große Bucht ist überwiegend zu tief zum Ankern; kleine Fahrzeuge können in einer Nebenbucht an der Nordseite auf 5–8 m festmachen. Rund 2,5 sm westlich des Buchtkopfs erreicht der auffällige Höhenzug an der Nordseite der Durchfahrt 620 m. [@src-nga-pub132-2020-stand2024, Abschn. 16.18, S. 250–251]
+Die Bucht von Platanias öffnet sich 1,5 sm westlich von Kap Arapis an der Südseite der Trikeri-Halbinsel. Sie gibt kleinen Fahrzeugen bei Nordwind Schutz; in der Buchtmitte nennt die NGA guten Ankergrund auf 11–18 m. Chondri Ammos (Andriami) folgt 4 sm westsüdwestlich von Kap Arapis. Die große Bucht ist überwiegend zu tief zum Ankern; kleine Fahrzeuge können in einer Nebenbucht an der Nordseite auf 5–8 m festmachen. Rund 2,5 sm westlich des Buchtkopfs erreicht der auffällige Höhenzug an der Nordseite der Durchfahrt 620 m.
 
-Die Feuerliste in der Ausgabe 2025 führt für die Bucht von Platanias ein Feuer Fl.G. 3s mit 9 m Feuerhöhe und 3 sm Tragweite auf einem Metallgerüst mit grünem Band. [@src-nga-pub113-2025, Nr. 16526, S. 256]
+Die Feuerliste in der Ausgabe 2025 führt für die Bucht von Platanias ein Feuer Fl.G. 3s mit 9 m Feuerhöhe und 3 sm Tragweite auf einem Metallgerüst mit grünem Band.
 
-Die Bucht von Pteleos schneidet in die Südwestseite der Volos-Straße ein, also ans Festlandufer gegenüber Kap Kavoulia. Sie ist Nordostwind und Dünung ausgesetzt. Kleine Fahrzeuge ankern auf 18 m vor dem Dorf Pigadi, das am Kopf eines Einschnitts an der Nordseite der Bucht liegt; ein auffälliger Turm steht auf dem Hügel dicht südwestlich davon. Vor Achillion am Südwestende der Bucht nennt die NGA 13–24 m. Die nutzbaren Nischen an der Südseite der Halbinsel und die offene Bucht am Festland sind daher getrennt zu beurteilen. [@src-nga-pub132-2020-stand2024, Abschn. 16.18, S. 251]
+Die Bucht von Pteleos schneidet in die Südwestseite der Volos-Straße ein, also ans Festlandufer gegenüber Kap Kavoulia. Sie ist Nordostwind und Dünung ausgesetzt. Kleine Fahrzeuge ankern auf 18 m vor dem Dorf Pigadi, das am Kopf eines Einschnitts an der Nordseite der Bucht liegt; ein auffälliger Turm steht auf dem Hügel dicht südwestlich davon. Vor Achillion am Südwestende der Bucht nennt die NGA 13–24 m. Die nutzbaren Nischen an der Südseite der Halbinsel und die offene Bucht am Festland sind daher getrennt zu beurteilen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

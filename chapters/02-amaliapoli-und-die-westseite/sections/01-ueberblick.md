@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Amaliapoli und Nies.
 
 ## Kurzbeschreibung
 
-Amaliapoli und Nies nach der Originalquelle und den genannten Ergänzungsquellen.
+Amaliapoli und Nies.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Amaliapoli, auf älteren Karten Mitzellas, liegt an der Ostseite der Almyros-Halbinsel, die von der Südwestseite des Golfs nach Norden vorspringt. Das dicht vor der Küste liegende Inselchen Agios Nikolaos schützt sie von Osten. Der auffällige Ferienort Amaliapoli steht am Westende des Buchtkopfs, davor ein flacher Pier. Vor dem Pier nennt die NGA 16–29 m auf Schlick, Sand und Bewuchs. Die Bucht von Nies, 3,8 sm südsüdöstlich, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt. [@src-nga-pub132-2020-stand2024, Abschn. 16.19–16.20, S. 251]
+Die Bucht von Amaliapoli, auf älteren Karten Mitzellas, liegt an der Ostseite der Almyros-Halbinsel, die von der Südwestseite des Golfs nach Norden vorspringt. Das dicht vor der Küste liegende Inselchen Agios Nikolaos schützt sie von Osten. Der auffällige Ferienort Amaliapoli steht am Westende des Buchtkopfs, davor ein flacher Pier. Vor dem Pier nennt die NGA 16–29 m auf Schlick, Sand und Bewuchs. Die Bucht von Nies, 3,8 sm südsüdöstlich, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt.
 
-Im westlichen Teil des Golfs liegt ein für die Schifffahrt gesperrtes Gebiet, das bis zu 4 sm vom Ufer nach Osten reicht. Seine Grenzen zeigt die Seekarte; befahren werden darf es nur mit Genehmigung der Marinebehörden. [@src-nga-pub132-2020-stand2024, Abschn. 16.19, S. 251]
+Im westlichen Teil des Golfs liegt ein für die Schifffahrt gesperrtes Gebiet, das bis zu 4 sm vom Ufer nach Osten reicht. Seine Grenzen zeigt die Seekarte; befahren werden darf es nur mit Genehmigung der Marinebehörden.

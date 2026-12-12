@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Milina, Alatas und Vathoudi.
 
 ## Kurzbeschreibung
 
-Milina, Alatas und Vathoudi nach der Originalquelle und den genannten Ergänzungsquellen.
+Milina, Alatas und Vathoudi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die kleine Bucht Vathoudi liegt an der Südostseite des Golfs und schneidet in den Nordostteil der Trikeri-Halbinsel ein. Ihr Eingang liegt 5,6 sm östlich des Nordostendes von Palaio Trikeri; nach Westen schützt sie die lange, schmale Insel Alatas. Das Dorf Milina mit einem Pier liegt am Nordostufer, ein auffälliges verlassenes Kloster an der Südostseite von Alatas. In der Mitte des südlichen Buchtteils nennt die NGA 30 m als Ankertiefe. [@src-nga-pub132-2020-stand2024, Abschn. 16.20, S. 251]
+Die kleine Bucht Vathoudi liegt an der Südostseite des Golfs und schneidet in den Nordostteil der Trikeri-Halbinsel ein. Ihr Eingang liegt 5,6 sm östlich des Nordostendes von Palaio Trikeri; nach Westen schützt sie die lange, schmale Insel Alatas. Das Dorf Milina mit einem Pier liegt am Nordostufer, ein auffälliges verlassenes Kloster an der Südostseite von Alatas. In der Mitte des südlichen Buchtteils nennt die NGA 30 m als Ankertiefe.
 
-Westlich davon schneidet die große Bucht von Trikeri in den Westteil der Nordseite der Halbinsel ein; ihr Eingang liegt 3 sm südöstlich des Nordostendes von Palaio Trikeri. Die Bucht ist allgemein zu tief zum Ankern, kleine Fahrzeuge können aber nahe dem Buchtkopf festmachen. Dicht vor ihrem Ostufer liegt das 13 m hohe Inselchen Prasouda, dem Untiefen vorgelagert sind. [@src-nga-pub132-2020-stand2024, Abschn. 16.20, S. 251]
+Westlich davon schneidet die große Bucht von Trikeri in den Westteil der Nordseite der Halbinsel ein; ihr Eingang liegt 3 sm südöstlich des Nordostendes von Palaio Trikeri. Die Bucht ist allgemein zu tief zum Ankern, kleine Fahrzeuge können aber nahe dem Buchtkopf festmachen. Dicht vor ihrem Ostufer liegt das 13 m hohe Inselchen Prasouda, dem Untiefen vorgelagert sind.
