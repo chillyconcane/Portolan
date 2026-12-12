@@ -1,0 +1,239 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-tabarka
+  name: "Tabarka"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.9546
+    lon: 8.7574
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ansteuerungsbild
+  name: "Ansteuerungsbild"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-windabhaengigkeit
+  name: "Windabhängigkeit"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reeden-und-windabhaengigkeit
+- id: pl-kuestenstrecke
+  name: "Küstenstrecke"
+  kind: "Ort"
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+- id: pl-cap-serrat
+  name: "Cap Serrat"
+  kind: "Kap"
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.2404
+    lon: 9.2172
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bizerte
+  name: "Bizerte"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.2721
+    lon: 9.8709
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-les-fratelli
+  name: "Les Fratelli"
+  kind: "Ort"
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+- id: pl-ras-ennghela
+  name: "Ras Ennghela"
+  kind: "Ort"
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+- id: pl-wasserstaende
+  name: "Wasserstände"
+  kind: "Ort"
+  sections:
+  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+- id: pl-verkehr-vor-bizerte
+  name: "Verkehr vor Bizerte"
+  kind: "Ort"
+  sections:
+  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+- id: pl-hafengliederung
+  name: "Hafengliederung"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-verbindung-zum-see
+  name: "Verbindung zum See"
+  kind: "Ort"
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+- id: pl-betrieb
+  name: "Betrieb"
+  kind: "Ort"
+  sections:
+  - sec-03-03-betrieb-ankerplaetze-und-gefahren
+- id: pl-ankerplaetze
+  name: "Ankerplätze"
+  kind: "Ort"
+  sections:
+  - sec-03-03-betrieb-ankerplaetze-und-gefahren
+- id: pl-ghar-el-melh
+  name: "Ghar el Melh"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.1454
+    lon: 10.0939
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-zebib
+  name: "Cap Zebib"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.2683
+    lon: 10.0683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cani
+  name: "Cani"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.3562
+    lon: 10.1256
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-farina
+  name: "Cap Farina"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.1778
+    lon: 10.2805
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-lagune-von-ghar-el-melh
+  name: "Lagune von Ghar el Melh"
+  kind: "Ort"
+  sections:
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+- id: pl-medjerda-delta
+  name: "Medjerda-Delta"
+  kind: "Ort"
+  sections:
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+- id: pl-cap-gammarth
+  name: "Cap Gammarth"
+  kind: "Kap"
+  sections:
+  - sec-04-03-cap-gammarth-und-westlicher-golf
+  position:
+    lat: 36.9144
+    lon: 10.3176
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tunis
+  name: "Tunis"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
+  position:
+    lat: 36.8002
+    lon: 10.1858
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-goulette
+  name: "La Goulette"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  position:
+    lat: 36.8159
+    lon: 10.3042
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sidi-bou-said
+  name: "Sidi Bou Saïd"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.8711
+    lon: 10.3491
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-carthage
+  name: "Cap Carthage"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.9228
+    lon: 10.2821
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rades
+  name: "Radès"
+  kind: "Ort"
+  sections:
+  - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  position:
+    lat: 36.7679
+    lon: 10.2725
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-canal-de-tunis
+  name: "Canal de Tunis"
+  kind: "Ort"
+  sections:
+  - sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+  position:
+    lat: 36.8810
+    lon: 10.3117
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
