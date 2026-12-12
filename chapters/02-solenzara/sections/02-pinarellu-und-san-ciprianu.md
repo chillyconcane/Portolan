@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pinarellu und San Ciprianu.
 
 ## Kurzbeschreibung
 
-Pinarellu und San Ciprianu nach der Originalquelle und den genannten Ergänzungsquellen.
+Pinarellu und San Ciprianu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Den Golfe de Pinarellu begrenzen im Süden die Insel und ihr auffälliger Turm. In der Einfahrt liegen die Roscana-Felsen. Die NGA nennt im mittleren Golf 12–15 m, schlechten Halt und fehlenden Schutz gegen Ostwind. San Ciprianu besitzt Inseln vor seiner Nordseite; die Quelle beschreibt für kleine Fahrzeuge 6 m und Schutz von West über Nord bis Nordost, aber ebenfalls keinen guten Haltegrund. Diese Angaben sind Stand Juli 2025 und setzen die Beachtung örtlicher Anker- und Seegrasschutzregeln voraus. [@src-nga-pub131-2025, Abschn. 11.10, S. 250–251]
+Den Golfe de Pinarellu begrenzen im Süden die Insel und ihr auffälliger Turm. In der Einfahrt liegen die Roscana-Felsen. Die NGA nennt im mittleren Golf 12–15 m, schlechten Halt und fehlenden Schutz gegen Ostwind. San Ciprianu besitzt Inseln vor seiner Nordseite; die Quelle beschreibt für kleine Fahrzeuge 6 m und Schutz von West über Nord bis Nordost, aber ebenfalls keinen guten Haltegrund. Diese Angaben sind Stand Juli 2025 und setzen die Beachtung örtlicher Anker- und Seegrasschutzregeln voraus.
