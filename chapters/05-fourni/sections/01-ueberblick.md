@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fourni: Inseln und Strom.
 
 ## Kurzbeschreibung
 
-Fourni: Inseln und Strom nach der Originalquelle und den genannten Ergänzungsquellen.
+Fourni: Inseln und Strom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Fourni-Inseln sind eine Gruppe aus Inseln, Inselchen und Felsen, die kleinen Fahrzeugen mit Ortskenntnis Schutz bieten. Vom Südwestende von Samos trennt sie die Meerenge Stenon Fournon; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]
+Die Fourni-Inseln sind eine Gruppe aus Inseln, Inselchen und Felsen, die kleinen Fahrzeugen mit Ortskenntnis Schutz bieten. Vom Südwestende von Samos trennt sie die Meerenge Stenon Fournon; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See.
 
-Fourni, die größte Insel, besteht aus zwei Teilen, die eine schmale Landenge verbindet. Ihr 514 m hoher Gipfel steht nahe dem Nordende, und von Kap Alonaki, der Nordspitze, wird ein Feuer gezeigt. Thymaina, in der NGA Fimaina, ist mit 470 m die westliche Insel der Gruppe und trägt an ihrer Westspitze, Kap Trachili, ebenfalls ein Feuer. Das 142 m hohe Alatonisi liegt 3,8 sm südsüdöstlich dieses Feuers als äußerstes Inselchen an der Südwestseite der Gruppe; etwa 0,6 sm westsüdwestlich davon liegt eine einzelne flache Untiefe. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]
+Fourni, die größte Insel, besteht aus zwei Teilen, die eine schmale Landenge verbindet. Ihr 514 m hoher Gipfel steht nahe dem Nordende, und von Kap Alonaki, der Nordspitze, wird ein Feuer gezeigt. Thymaina, in der NGA Fimaina, ist mit 470 m die westliche Insel der Gruppe und trägt an ihrer Westspitze, Kap Trachili, ebenfalls ein Feuer. Das 142 m hohe Alatonisi liegt 3,8 sm südsüdöstlich dieses Feuers als äußerstes Inselchen an der Südwestseite der Gruppe; etwa 0,6 sm westsüdwestlich davon liegt eine einzelne flache Untiefe.
 
-Fourni mit Thymaina, Alatonisi und den umliegenden Inselchen samt Meeresgebiet ist Natura-2000-Gebiet (GR4120006), ebenso Ikaria und Fourni mit ihrer Küstenzone (GR4120004); zuständig ist die Schutzgebietsverwaltung Nordostägäis der NECCA. [@src-web-necca-nordostaegaeis]
+Fourni mit Thymaina, Alatonisi und den umliegenden Inselchen samt Meeresgebiet ist Natura-2000-Gebiet (GR4120006), ebenso Ikaria und Fourni mit ihrer Küstenzone (GR4120004); zuständig ist die Schutzgebietsverwaltung Nordostägäis der NECCA.
 
-Die Feuerliste (Ausgabe 2025) führt an der Nordspitze von Fourni Kap Malaki mit Fl.(2)W. 12s, 40 m, 8 sm, Kap Trachilas auf Thymaina mit Fl.(2)W. 15s, 37 m, 7 sm und die Molenköpfe von Chrysomilia mit Fl.G. und Fl.R. 3s, je 3 sm. [@src-nga-pub113-2025, Nr. 20058–20064, S. 315]
+Die Feuerliste (Ausgabe 2025) führt an der Nordspitze von Fourni Kap Malaki mit Fl.(2)W. 12s, 40 m, 8 sm, Kap Trachilas auf Thymaina mit Fl.(2)W. 15s, 37 m, 7 sm und die Molenköpfe von Chrysomilia mit Fl.G. und Fl.R. 3s, je 3 sm.

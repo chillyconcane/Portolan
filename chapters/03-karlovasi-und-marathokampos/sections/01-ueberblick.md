@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Karlovasi.
 
 ## Kurzbeschreibung
 
-Karlovasi nach der Originalquelle und den genannten Ergänzungsquellen.
+Karlovasi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Hafen von Karlovasi, in der NGA „Limin Kalovasi“, liegt an der Nordwestküste von Samos und ist durch zwei Wellenbrecher geschützt; die Stadt steht 1 sm östlich davon. Im Hafen nennt die NGA allgemein bis 4 m Wassertiefe, am 80 m langen Hauptkai 3,6–5,6 m. Kleine Schiffe bis 5,5 m finden Platz, gemeint ist nach dem Zusammenhang der Tiefgang. Bauarbeiten im Hafen sind mit Stand 2007 gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 19.2, S. 279]
+Der Hafen von Karlovasi, in der NGA „Limin Kalovasi“, liegt an der Nordwestküste von Samos und ist durch zwei Wellenbrecher geschützt; die Stadt steht 1 sm östlich davon. Im Hafen nennt die NGA allgemein bis 4 m Wassertiefe, am 80 m langen Hauptkai 3,6–5,6 m. Kleine Schiffe bis 5,5 m finden Platz, gemeint ist nach dem Zusammenhang der Tiefgang. Bauarbeiten im Hafen sind mit Stand 2007 gemeldet.
 
-Die Einfahrt ist 145 m breit, das für den größten Tiefgang als sicher geltende Fahrwasser aber nur 55 m. Lotsen sind nicht vorgeschrieben, aber verfügbar, und Ortskenntnis wird empfohlen. Geankert werden kann etwa 0,2 sm nordwestlich des Kopfs des Westwellenbrechers auf 27–37 m, Sand und Seegras. [@src-nga-pub132-2020-stand2024, Abschn. 19.2, S. 279]
+Die Einfahrt ist 145 m breit, das für den größten Tiefgang als sicher geltende Fahrwasser aber nur 55 m. Lotsen sind nicht vorgeschrieben, aber verfügbar, und Ortskenntnis wird empfohlen. Geankert werden kann etwa 0,2 sm nordwestlich des Kopfs des Westwellenbrechers auf 27–37 m, Sand und Seegras.
 
-Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Karlovasi (Λιμενικός Σταθμός Καρλοβασίου). [@src-web-hcg-limenikes-arxes]
+Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Karlovasi (Λιμενικός Σταθμός Καρλοβασίου).
 
-Die Feuerliste (Ausgabe 2025) führt den Kopf des Nordwellenbrechers mit Fl.G. 4s, 9 m, 3 sm und Kap Pangosi an der Westseite der Einfahrt mit Fl.W. 5s, 28 m, 11 sm; das Feuer am Kopf des Südwellenbrechers ist in der Ausgabe 2025 nicht mehr geführt. [@src-nga-pub113-2025, Nr. 20019–20028, S. 314]
+Die Feuerliste (Ausgabe 2025) führt den Kopf des Nordwellenbrechers mit Fl.G. 4s, 9 m, 3 sm und Kap Pangosi an der Westseite der Einfahrt mit Fl.W. 5s, 28 m, 11 sm; das Feuer am Kopf des Südwellenbrechers ist in der Ausgabe 2025 nicht mehr geführt.
 
-Karlovasi ist nur im Sommer Grenzübergangsstelle der EU; sonst klariert man in Vathy oder Pythagorio ein [@src-web-eu-grenzuebergangsstellen-2025].
+Karlovasi ist nur im Sommer Grenzübergangsstelle der EU; sonst klariert man in Vathy oder Pythagorio ein.

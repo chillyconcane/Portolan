@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Vathy: tiefer Einschnitt an der Nordküste.
 
 ## Kurzbeschreibung
 
-Vathy: tiefer Einschnitt an der Nordküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Vathy: tiefer Einschnitt an der Nordküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Vathy schneidet am Ostende der Nordküste von Samos ein. Ihre Einfahrt liegt zwischen Kap Kendron im Westen und Kap Kotzikas, 1 sm weiter nordöstlich; 0,3 sm östlich von Kap Kotzikas zeigt ein 5 m hohes Bauwerk ein Feuer. Bewaldete Hügel säumen die Ufer, das Land am Kopf der Bucht ist niedrig. Die Stadt Vathy zieht sich an der Ostseite des Buchtkopfs entlang und weit landeinwärts. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+Die Bucht von Vathy schneidet am Ostende der Nordküste von Samos ein. Ihre Einfahrt liegt zwischen Kap Kendron im Westen und Kap Kotzikas, 1 sm weiter nordöstlich; 0,3 sm östlich von Kap Kotzikas zeigt ein 5 m hohes Bauwerk ein Feuer. Bewaldete Hügel säumen die Ufer, das Land am Kopf der Bucht ist niedrig. Die Stadt Vathy zieht sich an der Ostseite des Buchtkopfs entlang und weit landeinwärts.
 
-Vor der Stadt liegt ein kleiner Hafen mit Kais, den eine Mole schützt. Die NGA nennt 2–8 m an den Kais und vermerkt, dass ihn vor allem kleine Fahrzeuge und Fähren nutzen; nach dem Quellenstand hört der Hafen UKW-Kanal 12 ab. Geankert wird meist vor dem Hafen auf 5–18 m Schlick, im inneren Teil der Bucht auf 10–38 m bei gutem Halt. Von März bis Oktober herrscht Nordwestwind vor und schickt häufig schweren Schwell in die Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+Vor der Stadt liegt ein kleiner Hafen mit Kais, den eine Mole schützt. Die NGA nennt 2–8 m an den Kais und vermerkt, dass ihn vor allem kleine Fahrzeuge und Fähren nutzen; nach dem Quellenstand hört der Hafen UKW-Kanal 12 ab. Geankert wird meist vor dem Hafen auf 5–18 m Schlick, im inneren Teil der Bucht auf 10–38 m bei gutem Halt. Von März bis Oktober herrscht Nordwestwind vor und schickt häufig schweren Schwell in die Bucht.
 
-1,5 sm westnordwestlich von Kap Kendron steht dicht östlich des Dorfes Kokkari ein Kraftwerk. Davor liegt ein Tankerliegeplatz aus mehreren Festmachertonnen, der durch eine Unterwasserleitung mit dem Ufer verbunden ist. Östlich der Bucht endet eine zerklüftete, steil abfallende Halbinsel, die bis 373 m ansteigt, in Kap Prason; etwa 0,2 sm östlich davon liegt eine Untiefe mit mindestens 11 m Wassertiefe. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+1,5 sm westnordwestlich von Kap Kendron steht dicht östlich des Dorfes Kokkari ein Kraftwerk. Davor liegt ein Tankerliegeplatz aus mehreren Festmachertonnen, der durch eine Unterwasserleitung mit dem Ufer verbunden ist. Östlich der Bucht endet eine zerklüftete, steil abfallende Halbinsel, die bis 373 m ansteigt, in Kap Prason; etwa 0,2 sm östlich davon liegt eine Untiefe mit mindestens 11 m Wassertiefe.
 
-Zuständige Hafenbehörde ist nach dem Verzeichnis der Küstenwache das Hafenamt Samos (Λιμεναρχείο Σάμου) in Vathy. [@src-web-hcg-limenikes-arxes]
+Zuständige Hafenbehörde ist nach dem Verzeichnis der Küstenwache das Hafenamt Samos (Λιμεναρχείο Σάμου) in Vathy.
 
-Die Feuerliste (Ausgabe 2025) führt den Molenkopf von Vathy mit Fl.R. 3s, 10 m und 4 sm, die Köpfe der Wellenbrecher des Stadthafens mit F.R. (Ost) und F.G. (West), je 6 m und 3 sm, Kap Kokkari mit Fl.G. 3s, 6 m, 3 sm, das Feuer östlich von Kap Kotzikas (Nr. 20032.1, neu in der Ausgabe 2025) mit Fl.R. 3s, 14 m, 4 sm und den Felsen Prasonisi mit Fl.(2)W. 7s, 16 m und 7 sm. [@src-nga-pub113-2025, Nr. 20030–20033, S. 314]
+Die Feuerliste (Ausgabe 2025) führt den Molenkopf von Vathy mit Fl.R. 3s, 10 m und 4 sm, die Köpfe der Wellenbrecher des Stadthafens mit F.R. (Ost) und F.G. (West), je 6 m und 3 sm, Kap Kokkari mit Fl.G. 3s, 6 m, 3 sm, das Feuer östlich von Kap Kotzikas (Nr. 20032.1, neu in der Ausgabe 2025) mit Fl.R. 3s, 14 m, 4 sm und den Felsen Prasonisi mit Fl.(2)W. 7s, 16 m und 7 sm.
 
-Samos (Vathy) ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Samos (Vathy) ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.

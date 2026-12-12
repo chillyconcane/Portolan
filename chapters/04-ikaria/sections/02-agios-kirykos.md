@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Agios Kirykos.
 
 ## Kurzbeschreibung
 
-Agios Kirykos nach der Originalquelle und den genannten Ergänzungsquellen.
+Agios Kirykos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Agios Kirykos schneidet 6 sm südwestlich von Kap Drapano in die Südseite Ikarias ein. Am Ufer steht das Dorf mit einer auffälligen, blau gekuppelten Kirche, die als Landmarke dient. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Die Bucht von Agios Kirykos schneidet 6 sm südwestlich von Kap Drapano in die Südseite Ikarias ein. Am Ufer steht das Dorf mit einer auffälligen, blau gekuppelten Kirche, die als Landmarke dient.
 
-Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6–7 m Wassertiefe und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7–9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]
+Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6–7 m Wassertiefe und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7–9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist.
 
-Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Agios Kirykos (Λιμενικός Σταθμός Αγίου Κηρύκου). [@src-web-hcg-limenikes-arxes]
+Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Agios Kirykos (Λιμενικός Σταθμός Αγίου Κηρύκου).
 
-Die Feuerliste (Ausgabe 2025) führt den Molenkopf mit Fl.R. 3s, 9 m und 4 sm. [@src-nga-pub113-2025, Nr. 20070, S. 315]
+Die Feuerliste (Ausgabe 2025) führt den Molenkopf mit Fl.R. 3s, 9 m und 4 sm.

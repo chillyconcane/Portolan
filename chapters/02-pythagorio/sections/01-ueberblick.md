@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pythagorio und die südöstliche Anfahrt.
 
 ## Kurzbeschreibung
 
-Pythagorio und die südöstliche Anfahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Pythagorio und die südöstliche Anfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,16 +26,20 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kap Gatos, die Südostspitze von Samos, ist befeuert, ebenso Kap Fonias, 5,7 sm westsüdwestlich davon. 4,3 sm südwestlich von Kap Fonias liegt Kap Asprokavos; ihm sind ein Inselchen, ein Überwasserfelsen und mehrere Untiefen vorgelagert, die bis 0,7 sm seewärts reichen. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+Kap Gatos, die Südostspitze von Samos, ist befeuert, ebenso Kap Fonias, 5,7 sm westsüdwestlich davon. 4,3 sm südwestlich von Kap Fonias liegt Kap Asprokavos; ihm sind ein Inselchen, ein Überwasserfelsen und mehrere Untiefen vorgelagert, die bis 0,7 sm seewärts reichen.
 
-Pythagorio, in der NGA auch Tigani genannt, liegt dicht westlich von Kap Fonias und ist von Südwesten durch einen Wellenbrecher geschützt. Ein auffälliges befestigtes Kloster und eine Kirche stehen nahe dem Ufer dicht westlich seiner Wurzel. Die Nordseite des Wellenbrechers ist als Kai ausgebaut und hat 5–8 m Wassertiefe; der Hafen nimmt kleine Fahrzeuge und Küstenschiffe bis 500 tdw auf. Bei Nordwind nennt die NGA Ankerraum in den Buchten östlich und westlich des Hafens. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]
+Pythagorio, in der NGA auch Tigani genannt, liegt dicht westlich von Kap Fonias und ist von Südwesten durch einen Wellenbrecher geschützt. Ein auffälliges befestigtes Kloster und eine Kirche stehen nahe dem Ufer dicht westlich seiner Wurzel. Die Nordseite des Wellenbrechers ist als Kai ausgebaut und hat 5–8 m Wassertiefe; der Hafen nimmt kleine Fahrzeuge und Küstenschiffe bis 500 tdw auf. Bei Nordwind nennt die NGA Ankerraum in den Buchten östlich und westlich des Hafens.
 
-Östlich trennt die Samos-Straße, türkisch Dilek Boğazı, die Insel vom großen Vorgebirge des Samsun Dağı. Die Südwesteinfahrt liegt zwischen Kap Asprokavos und Tavşan Adası, 5,6 sm östlich; die Nordosteinfahrt zwischen Kap Gatos und Zeytin Burnu, 1,8 sm südlich. 3 sm östlich von Kap Fonias liegt in der Straße das 16 m hohe Inselchen Baytak Adası mit einem Feuer auf auffälligem, 7 m hohem Turm. Man kann es nördlich oder südlich passieren. Der breitere Nordweg wird meist vorgezogen, hat aber starke Stromkabbelungen, und 0,5 sm nordöstlich des Inselchens liegt eine Untiefe mit 9 m. [@src-nga-pub132-2020-stand2024, Abschn. 19.4, S. 280]
+Östlich trennt die Samos-Straße, türkisch Dilek Boğazı, die Insel vom großen Vorgebirge des Samsun Dağı. Die Südwesteinfahrt liegt zwischen Kap Asprokavos und Tavşan Adası, 5,6 sm östlich; die Nordosteinfahrt zwischen Kap Gatos und Zeytin Burnu, 1,8 sm südlich. 3 sm östlich von Kap Fonias liegt in der Straße das 16 m hohe Inselchen Baytak Adası mit einem Feuer auf auffälligem, 7 m hohem Turm. Man kann es nördlich oder südlich passieren. Der breitere Nordweg wird meist vorgezogen, hat aber starke Stromkabbelungen, und 0,5 sm nordöstlich des Inselchens liegt eine Untiefe mit 9 m.
 
-Der Strom setzt in der Enge meist nach Osten, zuweilen mit 3–4 kn; südlich von Baytak Adası setzt er gelegentlich nach Westen. Fallböen bei Nordwind sollen in der Straße schwächer sein als vor dem Westende von Samos. Die griechisch-türkische Grenze verläuft in der Nähe der Straße und nördlich von Baytak Adası. [@src-nga-pub132-2020-stand2024, Abschn. 19.4, S. 280]
+Der Strom setzt in der Enge meist nach Osten, zuweilen mit 3–4 kn; südlich von Baytak Adası setzt er gelegentlich nach Westen. Fallböen bei Nordwind sollen in der Straße schwächer sein als vor dem Westende von Samos. Die griechisch-türkische Grenze verläuft in der Nähe der Straße und nördlich von Baytak Adası.
 
-Für Pythagorio ist nach dem Verzeichnis der Küstenwache ein eigenes Hafenamt (Λιμενικό Τμήμα Πυθαγορείου) zuständig. [@src-web-hcg-limenikes-arxes]
+Für Pythagorio ist nach dem Verzeichnis der Küstenwache ein eigenes Hafenamt (Λιμενικό Τμήμα Πυθαγορείου) zuständig.
 
-Die Feuerliste (Ausgabe 2025) führt Kap Gatos mit Fl.(3)W. 14s, 16 m, 7 sm, Kap Fonias mit Fl.W. 4s, 15 m, 5 sm, in Pythagorio den Kopf des Südwellenbrechers mit Fl.R. 2s und den Molenkopf des Innenhafens mit Fl.G. 2s, je 3 sm, sowie Baytak Adası mit Fl.W. 5s, 23 m, 8 sm und Tavşan Adası mit Fl.(2)W. 10s, 30 m, 9 sm. [@src-nga-pub113-2025, Nr. 20016–20018, 20036–20048, S. 314]
+Die Feuerliste (Ausgabe 2025) führt Kap Gatos mit Fl.(3)W. 14s, 16 m, 7 sm, Kap Fonias mit Fl.W. 4s, 15 m, 5 sm, in Pythagorio den Kopf des Südwellenbrechers mit Fl.R. 2s und den Molenkopf des Innenhafens mit Fl.G. 2s, je 3 sm, sowie Baytak Adası mit Fl.W. 5s, 23 m, 8 sm und Tavşan Adası mit Fl.(2)W. 10s, 30 m, 9 sm.
 
-Pythagorio ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren [@src-web-eu-grenzuebergangsstellen-2025].
+Pythagorio ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
