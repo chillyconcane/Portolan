@@ -1,0 +1,173 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-paros
+  name: "Paros"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.0651
+    lon: 25.1920
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-antiparos
+  name: "Antiparos"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.9944
+    lon: 25.0482
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-naoussa
+  name: "Naoussa"
+  kind: "Ort"
+  sections:
+  - sec-01-02-naoussa-und-despotiko
+  position:
+    lat: 37.1235
+    lon: 25.2387
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-despotiko
+  name: "Despotiko"
+  kind: "Ort"
+  sections:
+  - sec-01-02-naoussa-und-despotiko
+  position:
+    lat: 36.9631
+    lon: 25.0027
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-naxos
+  name: "Naxos"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.0600
+    lon: 25.4708
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-suedliche-buchten
+  name: "Südliche Buchten"
+  kind: "Bucht"
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+- id: pl-chapman-rock
+  name: "Chapman Rock"
+  kind: "Ort"
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+- id: pl-kleinen-kykladen
+  name: "Kleinen Kykladen"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-koufonisia
+  name: "Koufonisia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.9284
+    lon: 25.5805
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-keros
+  name: "Keros"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8917
+    lon: 25.6413
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-schinoussa
+  name: "Schinoussa"
+  kind: "Ort"
+  sections:
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  position:
+    lat: 36.8730
+    lon: 25.5178
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-iraklia
+  name: "Iraklia"
+  kind: "Ort"
+  sections:
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  position:
+    lat: 36.8453
+    lon: 25.4562
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-donoussa
+  name: "Donoussa"
+  kind: "Ort"
+  sections:
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  position:
+    lat: 37.1116
+    lon: 25.8084
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-amorgos
+  name: "Amorgos"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.8525
+    lon: 25.8985
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-nikouria
+  name: "Nikouria"
+  kind: "Ort"
+  sections:
+  - sec-04-02-nikouria-und-aigiali
+  position:
+    lat: 36.8851
+    lon: 25.9077
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-aigiali
+  name: "Aigiali"
+  kind: "Ort"
+  sections:
+  - sec-04-02-nikouria-und-aigiali
+  position:
+    lat: 36.9007
+    lon: 25.9769
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
