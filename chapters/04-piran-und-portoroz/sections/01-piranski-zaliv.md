@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-piranski-zaliv-piran-portoroz-savudrija)
+
 ### Piranski zaliv – Überblick
 
 Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Savudrija im Südwesten und Rt Madona, 3 sm nordöstlich davon, nach Nordwesten zum Golf von Triest. Das Nordostufer mit Piran (4.2) und Portorož (4.3) ist hügelig und mit Oliven und Zypressen bestanden, das Südwestufer flach und spärlich bewachsen. Im Südosten mündet die Dragonja; an ihrer Mündung liegen die Salinen von Sečovlje, die als Landschaftspark geschützt sind. Die Südseite der Bucht mit Rt Savudrija beschreibt Kapitel 5.

@@ -2,11 +2,11 @@
 id: sec-05-02-umag
 number: '5.2'
 title: Umag
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Umag
@@ -32,6 +32,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Ansteuerung unter Luka Umag zusammengeführt, Marina-Angaben entdoppelt, Kanäle an einer Stelle (b-004, b-005); Feuerteil (b-008) nach Pub. 113 (Nov. 2025) Nr. 11872, 11876, 11880; Lotsen nach Pub. 131 (2025) Abschn. 20.17, S. 472. Lage der Paklena: Die Marina-Seite nennt „eine halbe Meile NO der Einfahrt“, nach den Feuerpositionen (11872 zu 11876) liegt das Feuer aber rund 0,5 sm NW des Molenkopfs; im Lesetext nur die Richtung aus den Feuerpositionen. Die Marina nennt für den Wellenbrecher Fl(3)R 3 s, Pub. 113 für den Molenkopf Fl.G 5 s; nicht in den Lesetext übernommen, Faktenpunkt für den INITIAL-Issue #1305. Feuer Nr. 11884 (Molenkopf 45°25,4'N) keinem Ort sicher zuzuordnen, nicht aufgenommen.
 
 ## Manuskript
+
+![](bild:img-umag-stadthafen-und-aci-marina-im-noerdl)
 
 ### Luka Umag
 
