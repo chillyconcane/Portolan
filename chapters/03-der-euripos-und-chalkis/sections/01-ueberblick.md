@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Südliche Euripos-Zugänge.
 
 ## Kurzbeschreibung
 
-Südliche Euripos-Zugänge nach der Originalquelle und den genannten Ergänzungsquellen.
+Südliche Euripos-Zugänge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die südliche Zufahrt nach Chalkis besteht aus Avlida-Straße, Steno-Kanal und dem Becken Notios Limin. Zwischen den flachen Randbänken ist das Fahrwasser zunächst rund 400 m, im Steno nur rund 60 m breit. Die NGA nennt eine Brücke mit 36 m und eine Freileitung mit 37 m lichter Höhe. Passandassi bildet eine markierte steile Felsstelle. Kabel und Leitungen queren die Zufahrt; Ankern und Fischerei sind in den entsprechenden Bereichen ausgeschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 15.13–15.16, S. 238–239]
+Die südliche Zufahrt nach Chalkis besteht aus Avlida-Straße, Steno-Kanal und dem Becken Notios Limin. Zwischen den flachen Randbänken ist das Fahrwasser zunächst rund 400 m, im Steno nur rund 60 m breit. Die NGA nennt eine Brücke mit 36 m und eine Freileitung mit 37 m lichter Höhe. Passandassi bildet eine markierte steile Felsstelle. Kabel und Leitungen queren die Zufahrt; Ankern und Fischerei sind in den entsprechenden Bereichen ausgeschlossen.

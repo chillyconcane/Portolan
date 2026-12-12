@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Chalkis: Stromsystem und engste Stelle.
 
 ## Kurzbeschreibung
 
-Chalkis: Stromsystem und engste Stelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Chalkis: Stromsystem und engste Stelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die engste Euripos-Stelle besitzt bei der Schiebebrücke nur 39 m Breite. Unterschiedliche Wasserstandsphasen nördlich und südlich verursachen laut NGA bis 7 kn Strom bei Springzeit. Eigenschwingungen der beiden Becken können zusätzliche unregelmäßige Richtungswechsel bewirken. Stillwasser dauert unter Umständen nur zehn Minuten und kann von der Vorhersage um etwa 15 Minuten abweichen. Die Passage setzt deshalb neben passendem Strom eine Freigabe und geöffnete Brücke voraus. [@src-nga-pub132-2020-stand2024, Abschn. 15.17, S. 239]
+Die engste Euripos-Stelle besitzt bei der Schiebebrücke nur 39 m Breite. Unterschiedliche Wasserstandsphasen nördlich und südlich verursachen laut NGA bis 7 kn Strom bei Springzeit. Eigenschwingungen der beiden Becken können zusätzliche unregelmäßige Richtungswechsel bewirken. Stillwasser dauert unter Umständen nur zehn Minuten und kann von der Vorhersage um etwa 15 Minuten abweichen. Die Passage setzt deshalb neben passendem Strom eine Freigabe und geöffnete Brücke voraus.
