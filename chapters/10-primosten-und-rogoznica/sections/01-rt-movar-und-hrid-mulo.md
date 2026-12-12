@@ -2,11 +2,11 @@
 id: sec-10-01-rt-movar-und-hrid-mulo
 number: '10.1'
 title: Rt Movar und Hrid Mulo
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.1 Rt Movar und Hrid Mulo
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-04-10-primosten-abschnittsuebersicht)
 Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split; hier beginnt der Band Mitteldalmatien. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Bei Scirocco und Libeccio steht vor Rt Movar hohe See mit kräftigem Ebbstrom; Wetterlagen und Winde beschreibt der Grundlagenband „Adria Ost – Das Revier im Überblick“.
 
 ### Hrid Mulo

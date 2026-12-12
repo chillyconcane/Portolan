@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-04-06-telascica-abschnittsuebersicht)
 Dugi otok (43°59'N, 15°04'E) besteht aus einer Kette aschgrauer, felsiger Hügel. Wer sich der Seeseite von Westen nähert, sieht zuerst die Vela Straža, 338 m, den höchsten Punkt dicht südlich der Inselmitte. Das Nordwestende ist flach und weißlich. Die Südspitze mit der Luka Telašćica und Sali steht in 6.4.
 
 Grenzabfertigung: Božava und Sali sind nach der kroatischen Grenzübergangsverordnung (2013) und der Polizeiverwaltung Zadar saisonale Seegrenzübergänge. Gebraucht werden sie nur von Yachten, die von außerhalb des Schengenraums kommen; Öffnungszeiten vorher erfragen. Ganzjährig ist Zadar zuständig (4.2).
