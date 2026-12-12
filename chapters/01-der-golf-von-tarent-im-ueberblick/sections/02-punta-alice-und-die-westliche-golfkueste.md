@@ -31,6 +31,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ### Punta Alice
 
+
+![](bild:img-tarent-punta-alice-foto)
 Punta Alice ist niedrig und fällt steil ab, sodass tiefes Wasser dicht unter der Spitze steht. Das Feuer steht auf einem weißen Turm mit Gebäude, 27 m hoch, 0,3 sm südwestlich der Spitze: Fl(2) W 10s, Feuerhöhe 31 m, Tragweite 16 sm (Stand 2025). Als Landmarken dienen der Ort Cirò auf einem grünen Hügel 4 sm westsüdwestlich, die weiße Signalstation auf der kahlen Kuppe der Serra Sanguigna daneben und die kleine Kirche Madonna di Mare 1,5 sm westnordwestlich der Spitze.
 
 An der Nordseite der Spitze liegt ein T-förmiger Industrieanleger mit vorgelagerten Dalben. Sein 140 m langer Kopf hat 10 m Wassertiefe und dient der Verladung von Mineralsalz; einen Liegeplatz für Yachten bietet er nicht. Für die Berufsschifffahrt des Hafens Crotone sind Ankerplätze 1,7 sm nordwestlich und 2 sm südlich der Spitze festgelegt.
@@ -39,6 +41,8 @@ Nordwestlich folgt Torre Policaretto auf Punta Fiumenica, zwei getrennte Turmrui
 
 ### Capo Trionto
 
+
+![](bild:img-tarent-capo-trionto-bauwerkschema)
 Capo Trionto ist niedrig, steil und bewachsen; der Fiume Trionto mündet durch das Kap. Das Feuer steht auf einem weißen Kegelturm von 18 m dicht westlich der Mündung: Fl W 5s, Feuerhöhe 21 m, Tragweite 12 sm (Stand 2025). Rund 1,7 sm westlich des Kaps liegt eine Fischzucht, die mit Leuchttonnen bezeichnet ist.
 
 ### San Angelo di Rossano
