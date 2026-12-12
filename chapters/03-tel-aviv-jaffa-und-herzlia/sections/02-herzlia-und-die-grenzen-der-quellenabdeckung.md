@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Herzlia und die Grenzen der Quellenabdeckung.
 
 ## Kurzbeschreibung
 
-Herzlia und die Grenzen der Quellenabdeckung nach der Originalquelle und den genannten Ergänzungsquellen.
+Herzlia und die Grenzen der Quellenabdeckung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Herzlia gehört zum behandelten Küstenabschnitt nördlich Tel Avivs. Die hier ausgewerteten NGA-Passagen beschreiben die dortige Marina nicht gesondert. Belastbare aktuelle Einfahrtsmaße, Liegeplatztiefen, Funkverfahren und Einreiseabfertigung sind damit für diesen Ort nicht nachgewiesen; solche Zahlen werden nicht aus den Verhältnissen benachbarter Häfen übertragen. Die aktuelle Sicherheitslage des Landes und eine erforderliche gesonderte Einlaufbestätigung bleiben für die gesamte Küste maßgeblich. [@src-fcdo-israel-regional-2026]
+Herzlia gehört zum behandelten Küstenabschnitt nördlich Tel Avivs. Die hier ausgewerteten NGA-Passagen beschreiben die dortige Marina nicht gesondert. Belastbare aktuelle Einfahrtsmaße, Liegeplatztiefen, Funkverfahren und Einreiseabfertigung sind damit für diesen Ort nicht nachgewiesen; solche Zahlen werden nicht aus den Verhältnissen benachbarter Häfen übertragen. Die aktuelle Sicherheitslage des Landes und eine erforderliche gesonderte Einlaufbestätigung bleiben für die gesamte Küste maßgeblich.

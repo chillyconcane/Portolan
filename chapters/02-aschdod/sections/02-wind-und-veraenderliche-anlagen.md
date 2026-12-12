@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind und veränderliche Anlagen.
 
 ## Kurzbeschreibung
 
-Wind und veränderliche Anlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind und veränderliche Anlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-West- und Südwestwind können den Wasserstand um etwa 0,6 m erhöhen, Ostwind ihn entsprechend senken. Nach anhaltendem starkem Westwind nennt die Vorlage nordsetzenden Strom von 1–1,5 kn; vor Anker können Fahrzeuge stark rollen. Schon die Nutzerfassung berichtet erhebliche Erweiterungsarbeiten im Nordteil und eine durch Wellenbrecherbau verengte Einfahrt. Ältere Kanalbreiten, Tiefen und Seezeichen sind daher keine ausreichende Ansteuerungsgrundlage. Aktuelle Hafen- und Sicherheitsanweisungen sind gesondert einzuholen. [@src-nga-pub132-2020-stand2024, Abschn. 3.4, S. 49–50]
+West- und Südwestwind können den Wasserstand um etwa 0,6 m erhöhen, Ostwind ihn entsprechend senken. Nach anhaltendem starkem Westwind nennt die NGA-Unterlagen nordsetzenden Strom von 1–1,5 kn; vor Anker können Fahrzeuge stark rollen. Schon die Nutzerfassung berichtet erhebliche Erweiterungsarbeiten im Nordteil und eine durch Wellenbrecherbau verengte Einfahrt. Ältere Kanalbreiten, Tiefen und Seezeichen sind daher keine ausreichende Ansteuerungsgrundlage. Aktuelle Hafen- und Sicherheitsanweisungen sind gesondert einzuholen.
