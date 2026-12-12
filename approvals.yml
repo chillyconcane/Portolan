@@ -1,1 +1,33 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-04-04-wetterberichte
+  action: granted
+  at: '2026-12-07T23:31:20+01:00'
+  by: chillyconcane
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  note: 'Im Chat ausdrücklich bestätigt: Schreiben für diese vier Abschnitte erlauben. Keine Abschnitts-
+    oder Veröffentlichungsfreigabe.'
+- kind: writing
+  id: sec-04-05-funk-und-seenotrettung
+  action: granted
+  at: '2026-12-07T23:31:20+01:00'
+  by: chillyconcane
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  note: 'Im Chat ausdrücklich bestätigt: Schreiben für diese vier Abschnitte erlauben. Keine Abschnitts-
+    oder Veröffentlichungsfreigabe.'
+- kind: writing
+  id: sec-05-03-steuern-und-abgaben
+  action: granted
+  at: '2026-12-07T23:31:20+01:00'
+  by: chillyconcane
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  note: 'Im Chat ausdrücklich bestätigt: Schreiben für diese vier Abschnitte erlauben. Keine Abschnitts-
+    oder Veröffentlichungsfreigabe.'
+- kind: writing
+  id: sec-05-01-einreise-und-papiere
+  action: granted
+  at: '2026-12-07T23:31:20+01:00'
+  by: chillyconcane
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  note: 'Im Chat ausdrücklich bestätigt: Schreiben für diese vier Abschnitte erlauben. Keine Abschnitts-
+    oder Veröffentlichungsfreigabe.'

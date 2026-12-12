@@ -15,3 +15,263 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-eu-ucc-da-consolidated-20261101
+  title: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+  URL: https://publications.europa.eu/resource/celex/02015R2446-20261101
+  note: Amtlicher Publikationsdienst, englischer XHTML-Volltext. Art. 81, 136, 139, 141, 163, 165, 212–218
+    elektronisch gelesen. Konsolidierung ist Dokumentationshilfe; authentische Änderungsrechtsakte gehen
+    vor.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-schengen-consolidated-20251012
+  title: Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+  URL: https://publications.europa.eu/resource/celex/02016R0399-20251012
+  note: Amtlicher XHTML-Volltext; Art. 5 und Anhang VI Nr. 3.2.4–3.2.6. Kein Nachweis örtlicher balearischer
+    Öffnungszeiten oder elektronischer Yacht-Meldewege.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-pleasure-craft-guidance-20260430
+  title: Guidance Note for Pleasure Craft – 30 April 2026
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  note: EU-Kommission TAXUD, PDF-Seiten 7 und 13–15; Fragen 16–21 und 26. Erläuternder, nicht rechtsverbindlicher
+    Leitfaden; gegen UZK-DA-Konsolidierung gegengeprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-navtex-web-20261207
+  title: NAVTEX y avisos a navegantes – veröffentlichter Stationsplan
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/control-y-servicios-en-la-mar/navtex-y-avisos-a-navegantes
+  note: Amtliches Original vom heutigen Balearen-/Costa-Abgleich wiederverwendet; Valencia/Cabo la Nao,
+    KennungenX/M,518/490kHz, Wetter-/Warnungszeiten und Vorhersagegebiete. Kein Live-Betriebsnachweis.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-tiempo-web-20261207
+  title: El tiempo – Küstenfunk- und NAVTEX-Sendepläne
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/navegacion-de-recreo/antes-de-zarpar/el-tiempo
+  note: Vollständige amtliche Webseite bereits am07.12.2026 direkt gelesen, Original wiederverwendet;
+    UKW-Tabelle für Cartagena/Cabo la Nao/Castellón/Tarragona/Barcelona/Begur/Cadaqués. Kein ausgewiesenes
+    fachliches Ausgabedatum. Küstenfunk ist kein CCS-Dienst.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-aeat-temp-transport-2026
+  title: Importaciones temporales de bienes de viajeros – Medios de transporte
+  URL: https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/importaciones-temporales-bienes-viajeros/medios-transporte.html
+  note: Aktuelle Fachseite, kein ausgewiesenes Fassungsdatum. Anmeldeformen und mögliche Sicherheiten;
+    Frist gegen EU-Kommissionsleitfaden und AEAT NI GA 17/2022 geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-boe-rd875-2014
+  type: legislation
+  title: 'Real Decreto 875/2014: titulaciones náuticas para el gobierno de las embarcaciones de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2014/10/10/875/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung, letzte ausgewiesene Aktualisierung 30. Dezember 2025; zusätzliche Bestimmungen
+    4/5 und Anhang IX.
+  issued:
+    date-parts:
+    - - 2014
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 875/2014: titulaciones náuticas para el gobierno
+      de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2014/10/10/875/con'
+    version_date: '2025-12-30'
+- id: src-boe-ley38-1992
+  type: legislation
+  title: Ley 38/1992, de Impuestos Especiales
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/1992/12/28/38/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung mit letzter ausgewiesener Aktualisierung 30. September 2026; besonders Art.
+    65–66 und 69–70.
+  issued:
+    date-parts:
+    - - 1992
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 38/1992, de Impuestos Especiales; https://www.boe.es/eli/es/l/1992/12/28/38/con
+    version_date: '2026-09-30'
+- id: src-boe-ley35-2006
+  type: legislation
+  title: Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/2006/11/28/35/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung, letzte ausgewiesene Aktualisierung 25. November 2026; Art. 9 zur steuerlichen
+    Ansässigkeit.
+  issued:
+    date-parts:
+    - - 2006
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 35/2006, del Impuesto sobre la Renta de las Personas
+      Físicas; https://www.boe.es/eli/es/l/2006/11/28/35/con
+    version_date: '2026-11-25'
+- id: src-boe-puertos-2011
+  type: legislation
+  title: 'Real Decreto Legislativo 2/2011: Ley de Puertos del Estado y de la Marina Mercante'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rdlg/2011/09/05/2/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung inhaltlich gelesen; gesetzliche Abgaben T-0 und T-5, keine behauptete
+    Einbeziehung in jedes Marinaangebot.
+  issued:
+    date-parts:
+    - - 2011
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto Legislativo 2/2011: Ley de Puertos del Estado
+      y de la Marina Mercante; https://www.boe.es/eli/es/rdlg/2011/09/05/2/con'
+    version_date: '2026-11-21'
+- id: src-boe-rd339-2021
+  type: legislation
+  title: 'Real Decreto 339/2021: equipo de seguridad y de prevención de la contaminación de las embarcaciones
+    de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2021/05/18/339/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidiert, letzte ausgewiesene Aktualisierung 20. Juli 2022. Anwendungsbereich Art. 2, Abwasser
+    Art. 23.
+  issued:
+    date-parts:
+    - - 2021
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 339/2021: equipo de seguridad y de prevención
+      de la contaminación de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2021/05/18/339/con'
+    version_date: '2022-07-20'
+- id: src-sasemar-safety-guide
+  title: Guía de Seguridad Náutica – amtlich bereitgestellter Leitfaden
+  URL: https://www.salvamentomaritimo.es/statics/multimedia/documents/2025/10/08/Guia_Seguridad_N_utica_%28alta_RES%29_compressed.pdf
+  note: Bereits in den heutigen Abgleichen verwendeter amtlicher Leitfaden; allgemeine Unterscheidung
+    Not-/Anrufsprechfunk16 und digitaler DSC-Alarm70. Kein neuer SAR-Vollabgleich der Ostküste.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-gibraltar-provisional-20261001
+  type: webpage
+  title: Ministry for Transport represents Gibraltar at Connecting Europe Days 2026 – 732/2026
+  author:
+  - literal: HM Government of Gibraltar
+  URL: https://www.gibraltar.gov.gi/press-releases/ministry-for-transport-represents-gibraltar-at-connecting-europe-days-2026-7322026-12404
+  issued:
+    date-parts:
+    - - 2026
+      - 10
+      - 1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Vollständiger Mitteilungstext gelesen: vorläufige Anwendung seit 15.07.2026. Kein vollständiger
+    Yacht-Grenzablauf.'
+- id: src-gibraltar-customs-start-20260904
+  type: webpage
+  title: 'Transitional Arrangements: Refunds for Goods Dispatched Before 15 July 2026'
+  author:
+  - literal: HM Government of Gibraltar
+  URL: https://www.gibraltar.gov.gi/press-releases/transitional-arrangements-refunds-for-goods-dispatched-before-15-july-2026-12311
+  issued:
+    date-parts:
+    - - 2026
+      - 9
+      - 4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Mitteilung vollständig gelesen: Beginn des neuen Zoll-/Steuerregimes 15.07.2026, Art.269(1) und
+    Waren-Rückerstattungsverfahren. Keine pauschale Übertragung auf die vorübergehende Verwendung von
+    Yachten.'
+- id: src-aeat-gibraltar-transition2026
+  title: Acuerdo de Gibraltar – Cuestiones generales und Yacht-FAQ
+  URL: https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/cuestiones-generales.html
+  note: 'Aktuelle Behördenauslegung mit bedingter Übergangsphase. Yachtfrage zusätzlich https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/detalles-acuerdo/movimiento-mercancias-periodo-transitorio/otras-faq-sobre-acuerdo-gibraltar.html?faqId=b4a21ad7957af910VgnVCM100000dc381e0aRCRD
+    ; keine Bestätigung konkreter Betriebsphase durch Abrufdatum. Hauptseite erneut vollständig abgerufen:
+    Seitenstand 22.07.2026. Vorläufige Abkommensanwendung seit 15.07.2026 durch gesonderte spätere Regierungsmitteilung
+    belegt, endgültige Zollphase dadurch nicht bewiesen.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
