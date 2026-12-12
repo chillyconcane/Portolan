@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Betreiberbeschreibung Ras Lanuf.
 
 ## Kurzbeschreibung
 
-Betreiberbeschreibung Ras Lanuf nach der Originalquelle und den genannten Ergänzungsquellen.
+Betreiberbeschreibung Ras Lanuf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Harouge Oil Operations beschreibt Ras Lanuf weiterhin als Ölexportterminal mit vier Offshore-Ladeplätzen: zwei konventionellen und zwei Einpunktliegeplätzen. Diese undatierte Betreiberseite, abgerufen am 04.12.2026, bestätigt den spezialisierten Terminalcharakter. Einzelne Schiffsgrößen sind dort widersprüchlich und werden nicht als heutige Betriebsgrenzen übernommen. [@src-harouge-lanuf-west]
+Harouge Oil Operations beschreibt Ras Lanuf weiterhin als Ölexportterminal mit vier Offshore-Ladeplätzen: zwei konventionellen und zwei Einpunktliegeplätzen. Diese undatierte Betreiberseite, abgerufen am 04.12.2026, bestätigt den spezialisierten Terminalcharakter. Einzelne Schiffsgrößen sind dort widersprüchlich und werden nicht als heutige Betriebsgrenzen übernommen.

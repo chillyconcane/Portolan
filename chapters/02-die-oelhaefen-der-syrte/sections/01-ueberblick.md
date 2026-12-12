@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Es Sider: offene Ladereede.
 
 ## Kurzbeschreibung
 
-Es Sider: offene Ladereede nach der Originalquelle und den genannten Ergänzungsquellen.
+Es Sider: offene Ladereede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Es Sider, in der NGA As Sidr, ist ein Offshore-Ölterminal vor einem kleinen Betriebsbootshafen. Rohrleitungen verbinden die Ladeplätze mit Land. Zwei ältere Plätze sind in der Vorlage bereits als aufgegeben beziehungsweise 2019 geschlossen geführt, obwohl Bojen verbleiben. Der historische Warteplatz liegt auf 27 bis 33 m über Sand. Die offenen Ladeplätze sind bei Starkwind unhaltbar; die Maschinen müssen einsatzbereit bleiben. Zeitweise gezeigte Terminalrichtfeuer dienen den Mooringmastern und sind keine allgemeine Ansteuerungslinie. [@src-nga-pub132-2020-stand2024, Abschn. 1.17, S. 11–13]
+Es Sider, in der NGA As Sidr, ist ein Offshore-Ölterminal vor einem kleinen Betriebsbootshafen. Rohrleitungen verbinden die Ladeplätze mit Land. Zwei ältere Plätze sind in den NGA-Unterlagen bereits als aufgegeben beziehungsweise 2019 geschlossen geführt, obwohl Bojen verbleiben. Der historische Warteplatz liegt auf 27 bis 33 m über Sand. Die offenen Ladeplätze sind bei Starkwind unhaltbar; die Maschinen müssen einsatzbereit bleiben. Zeitweise gezeigte Terminalrichtfeuer dienen den Mooringmastern und sind keine allgemeine Ansteuerungslinie.

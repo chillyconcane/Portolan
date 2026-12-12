@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Al-Buwairat und Sirte.
 
 ## Kurzbeschreibung
 
-Al-Buwairat und Sirte nach der Originalquelle und den genannten Ergänzungsquellen.
+Al-Buwairat und Sirte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Bu’ayrat al Hasun wird in der NGA als kleiner Küstenort mit weißem Fort und Kuppeldenkmal beschrieben. Nordöstlich nennt sie 6 m zum Ankern; vor der Zwischenküste liegen gefährliche Wracks. Bei winterlichem Nordwest setzt der Strom südöstlich mit 1 bis 2 kn, im Sommer überwiegend nordwestlich schwächer. Sirtes Hafen besitzt in der Vorlage einen 150 m breiten Kanal mit 10,5 m, ein auf 9,5 m gebaggertes Becken und 8 m neben dem inneren Pier. Die Quelle warnt ausdrücklich vor Versandung und geringeren als kartierten Tiefen. [@src-nga-pub132-2020-stand2024, Abschn. 1.16, S. 11]
+Bu’ayrat al Hasun wird in der NGA als kleiner Küstenort mit weißem Fort und Kuppeldenkmal beschrieben. Nordöstlich nennt sie 6 m zum Ankern; vor der Zwischenküste liegen gefährliche Wracks. Bei winterlichem Nordwest setzt der Strom südöstlich mit 1 bis 2 kn, im Sommer überwiegend nordwestlich schwächer. Sirtes Hafen besitzt in den NGA-Unterlagen einen 150 m breiten Kanal mit 10,5 m, ein auf 9,5 m gebaggertes Becken und 8 m neben dem inneren Pier. Die Quelle warnt ausdrücklich vor Versandung und geringeren als kartierten Tiefen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

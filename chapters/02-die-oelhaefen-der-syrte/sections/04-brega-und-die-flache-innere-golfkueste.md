@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Brega und die flache innere Golfküste.
 
 ## Kurzbeschreibung
 
-Brega und die flache innere Golfküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Brega und die flache innere Golfküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Zwischen Lanuf und Brega liegen niedrige, teilweise unreine Kaps und offene Liegeräume. Die NGA nennt Al Uqaylah auf 16 bis 18 m nur als Tagesankerplatz. Brega, in der Vorlage Marsa al Burayqah, umfasst Innenhafen und vorgelagerte Ölplätze. Reste außer Betrieb genommener Grundketten, Bojenverankerungen und Rohrleitungen liegen nach Quelle noch im Wasser. Felsiger unreiner Grund und eine flache Küstenbank begrenzen den Zugang. Die historische Reede auf 36 m liegt außerhalb der östlichen Richtlinie; der Terminalbereich ist für fremde Nutzung beschränkt. [@src-nga-pub132-2020-stand2024, Abschn. 1.19–1.20, S. 14–16]
+Zwischen Lanuf und Brega liegen niedrige, teilweise unreine Kaps und offene Liegeräume. Die NGA nennt Al Uqaylah auf 16 bis 18 m nur als Tagesankerplatz. Brega, in den NGA-Unterlagen Marsa al Burayqah, umfasst Innenhafen und vorgelagerte Ölplätze. Reste außer Betrieb genommener Grundketten, Bojenverankerungen und Rohrleitungen liegen nach Quelle noch im Wasser. Felsiger unreiner Grund und eine flache Küstenbank begrenzen den Zugang. Die historische Reede auf 36 m liegt außerhalb der östlichen Richtlinie; der Terminalbereich ist für fremde Nutzung beschränkt.

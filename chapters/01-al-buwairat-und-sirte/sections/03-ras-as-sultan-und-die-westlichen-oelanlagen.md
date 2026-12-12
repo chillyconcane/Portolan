@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras as Sultan und die westlichen Ölanlagen.
 
 ## Kurzbeschreibung
 
-Ras as Sultan und die westlichen Ölanlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras as Sultan und die westlichen Ölanlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Westlich Sirtes beschreibt die NGA einen Kraftwerks- und Entsalzungsbereich mit eigenem Einpunktliegeplatz, Manövrierraum und Leitungen. Weiter östlich reicht ein Riff von Ras as Sultan hinaus; kleine Fahrzeuge können laut historischer Quelle unter dessen Lee auf 9 m liegen. Ras al’Uwayja ist hoch und felsig; sein Riff zieht weit ost-südöstlich vor. Die kleine Bucht mit 9 bis 14 m verlangt Ortskenntnis. Plattformen, Bohrgeräte und Versorgungsschiffe können den Übergang zu Es Sider weit vor der Küste beanspruchen. [@src-nga-pub132-2020-stand2024, Abschn. 1.16, S. 11]
+Westlich Sirtes beschreibt die NGA einen Kraftwerks- und Entsalzungsbereich mit eigenem Einpunktliegeplatz, Manövrierraum und Leitungen. Weiter östlich reicht ein Riff von Ras as Sultan hinaus; kleine Fahrzeuge können laut historischer Quelle unter dessen Lee auf 9 m liegen. Ras al’Uwayja ist hoch und felsig; sein Riff zieht weit ost-südöstlich vor. Die kleine Bucht mit 9 bis 14 m verlangt Ortskenntnis. Plattformen, Bohrgeräte und Versorgungsschiffe können den Übergang zu Es Sider weit vor der Küste beanspruchen.
