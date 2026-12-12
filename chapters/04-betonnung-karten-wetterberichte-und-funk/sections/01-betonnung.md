@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Betonnung.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ IALA-Region A, Seekarten und ihre Genauigkeit, Wetterberichte und Küstenfunkste
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
 Tunesien und Libyen betonnen nach dem IALA-System, Region A: Steuerbordseite grün, Backbordseite rot, jeweils von See kommend. Das Leuchtfeuerverzeichnis der NGA erläutert das System und die Kennungen.
 
-Schwimmende Seezeichen sind an dieser Küste mit Vorsicht zu nutzen. Die Vorlage meldet für den Zufahrtskanal von Abu Kammash in Tripolitanien, dass die Tonnen leicht vertreiben oder verloren gehen. Der Seeraum um die Kerkennah-Bänke ist an seinen Rändern mit Leuchttonnen bezeichnet, die äußerste liegt rund 40 sm südöstlich von Ras Kaboudia. Eine Tonne allein ist keine sichere Standortangabe.
+Schwimmende Seezeichen sind an dieser Küste mit Vorsicht zu nutzen. Die NGA-Unterlagen meldet für den Zufahrtskanal von Abu Kammash in Tripolitanien, dass die Tonnen leicht vertreiben oder verloren gehen. Der Seeraum um die Kerkennah-Bänke ist an seinen Rändern mit Leuchttonnen bezeichnet, die äußerste liegt rund 40 sm südöstlich von Ras Kaboudia. Eine Tonne allein ist keine sichere Standortangabe.

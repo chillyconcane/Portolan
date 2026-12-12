@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Libysche Küste.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Mistral-Ausläufer an der Nordküste, Scirocco und Ghibli aus der Sahara, Gewitt
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
@@ -31,4 +31,4 @@ In der Großen Syrte kommen die vorherrschenden Winde aus Nordwest und Nordost. 
 
 Vor Bengasi herrschen im Winter Nordwest- und Südwestwinde vor, die nur selten Sturmstärke erreichen. Landwind und Gelände lenken den Wind örtlich deutlich ab. Weiter östlich, bei Tobruk, ist der Wind meist schwach und frischt nur im Winter auf; starke Winde sind dort selten.
 
-Die Vorlage rät, im Winter auf den offenen Reeden vor der libyschen Küste für die Nacht weiter draußen zu ankern. In dieser Jahreszeit treten häufig starke Winde und vereinzelt Stürme aus Nordwest auf.
+Die NGA-Unterlagen rät, im Winter auf den offenen Reeden vor der libyschen Küste für die Nacht weiter draußen zu ankern. In dieser Jahreszeit treten häufig starke Winde und vereinzelt Stürme aus Nordwest auf.

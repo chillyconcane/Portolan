@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Sperr- und Gefahrengebiete vor Tunesien.
 
 ## Kurzbeschreibung
 
@@ -21,14 +21,14 @@ Lage in Libyen und an der Grenze, Ölfelder und Terminals vor der Küste, milit�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
 - **Les Fratelli (Rashadat al Akhawat):** Um die Felsgruppe vor der Nordküste, etwa 2,5 sm NNO von Ras el Golea, liegt ein in der Karte bezeichnetes Gefahrengebiet.
 - **Bizerte:** Der Hafen hat Marineanlagen. Wegen Seekabeln ist Ankern im Goulet du Lac und vor der Hafeneinfahrt verboten.
-- **Karthago:** Vor dem Präsidentenpalast ist ein Gebiet bis etwa 0,2 sm vor der Küste für die Schifffahrt gesperrt und mit orangefarbenen Schwimmern bezeichnet. Ankern und Fischen sind in einem Umkreis von etwa 0,3 sm verboten. (Stand 2011.)
-- **Zembra:** Die Insel ist militärisches Gebiet, Anlanden ist verboten, Fischen innerhalb von 1,5 sm ebenfalls. (Stand 2011.)
+- **Karthago:** Vor dem Präsidentenpalast ist ein Gebiet bis etwa 0,2 sm vor der Küste für die Schifffahrt gesperrt und mit orangefarbenen Schwimmern bezeichnet. Ankern und Fischen sind in einem Umkreis von etwa 0,3 sm verboten.
+- **Zembra:** Die Insel ist militärisches Gebiet, Anlanden ist verboten, Fischen innerhalb von 1,5 sm ebenfalls.
 - **Cap Bon:** Zwischen Ras ed Drek und Ras el Melah kommen zwei Gasleitungen aus Sizilien an Land. Ankern und Fischen sind dort verboten; ein beschädigtes Rohr kann Brand oder Explosion auslösen und das Schiff durch Gasaustritt Auftrieb verlieren lassen.
 - **Weitere Rohrleitungen und Kabel** liegen vor mehreren Häfen der Ostküste; Ankerverbote sind in der Karte eingetragen.
 - **Kerkennah:** Quer über den Kanal von Kerkennah verläuft zwischen der Westspitze von Gharbi und dem Festland ein Gebiet, in dem Ankern und Fischen verboten sind.

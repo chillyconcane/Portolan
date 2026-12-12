@@ -23,4 +23,4 @@ Formalitäten in Tunesien und Libyen so beschreiben, dass der Skipper den Abschn
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/tunesien-und-libyen.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht.'
+  description: 'Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt. Mistral-Ausläufer an der Nordküste, Scirocco und Ghibli aus der Sahara, Gewitter und Böen im Golf von Gabès und in der Großen Syrte, jahreszeitliche Verteilung. Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang. IALA-Region A, Seekarten und ihre Genauigkeit, Wetterberichte und Küstenfunkstellen Tunesiens und Libyens, Navtex. Einklarieren, Port of Entry, Visa und Bootspapiere, Ausklarieren; Besonderheiten der Einreise nach Libyen. Lage in Libyen und an der Grenze, Ölfelder und Terminals vor der Küste, militärische Sperrgebiete, Fischfarmen und Schutzgebiete.'
   target_audience: 'Skipper, die einen Törn an der tunesischen Küste oder eine Überführung entlang der nordafrikanischen Küste selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
