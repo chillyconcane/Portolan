@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Maße und Richtungen.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angab
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, mi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Die Vorlage nennt um Korsika mehrere Naturreservate, militärische Sperrbereiche und Verbotszonen über Kabeln und Leitungen. Die genauen Grenzen stehen in den Seekarten. Seit 2011 können Schutzgebiete hinzugekommen oder erweitert worden sein; die Liste ist deshalb nicht vollständig.
+Die NGA-Unterlagen nennt um Korsika mehrere Naturreservate, militärische Sperrbereiche und Verbotszonen über Kabeln und Leitungen. Die genauen Grenzen stehen in den Seekarten. Seit 2011 können Schutzgebiete hinzugekommen oder erweitert worden sein; die Liste ist deshalb nicht vollständig.

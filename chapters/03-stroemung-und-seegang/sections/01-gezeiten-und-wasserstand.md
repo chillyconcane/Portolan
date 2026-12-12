@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Gezeiten und Wasserstand.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Für Bastia und Ajaccio beschreibt die Vorlage Wasserstandsschwankungen vor allem als Folge des Windes. Länger anhaltender Starkwind kann den Pegel merklich heben oder senken. Der Tidenhub um Korsika ist dagegen so gering, dass die Gezeit für die Navigation keine Rolle spielt (Stand 2011).
+Für Bastia und Ajaccio beschreibt die NGA-Unterlagen Wasserstandsschwankungen vor allem als Folge des Windes. Länger anhaltender Starkwind kann den Pegel merklich heben oder senken. Der Tidenhub um Korsika ist dagegen so gering, dass die Gezeit für die Navigation keine Rolle spielt.

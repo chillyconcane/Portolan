@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Kabel, Leitungen und Wracks.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, mi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Über Kabeln und Rohrleitungen sind Ankern und Fischen verboten. Solche Gebiete liegen nach der Vorlage:
+Über Kabeln und Rohrleitungen sind Ankern und Fischen verboten. Solche Gebiete liegen nach den NGA-Unterlagen:
 
 - vor Bastia und südlich davon vor dem Gasterminal,
 - in der Straße von Bonifacio und zwischen den Îles Lavezzi und der Südküste Korsikas,
@@ -33,4 +33,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - bei Calvi im Umkreis von 0,6 sm nördlich der Pointe Saint-François,
 - an der Einfahrt in den Golf von Saint-Florent.
 
-Um ein gefährliches Wrack 0,7 sm nordöstlich der Punta di Rondinara sind Ankern, Fischen und Tauchen in 300 m Umkreis verboten. (Alle Angaben Stand 2011.)
+Um ein gefährliches Wrack 0,7 sm nordöstlich der Punta di Rondinara sind Ankern, Fischen und Tauchen in 300 m Umkreis verboten.

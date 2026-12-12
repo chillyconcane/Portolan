@@ -25,4 +25,4 @@ Wind um Korsika: Mistral, Libeccio und Tramontane so beschreiben, dass der Skipp
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

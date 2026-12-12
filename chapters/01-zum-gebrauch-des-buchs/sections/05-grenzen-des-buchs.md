@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Grenzen des Buchs.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,8 @@ Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angab
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
 Das Buch nennt nur die wichtigsten Leuchtfeuer und keine Sektorgrenzen. Für die Navigation gelten die amtlichen französischen Seekarten, das aktuelle Leuchtfeuerverzeichnis, die Nachrichten für Seefahrer und die Bekanntmachungen der Hafen- und Seebehörden. Wer einen Törn plant, besorgt sich diese Unterlagen in der aktuellen Fassung. Die Verantwortung an Bord trägt der Skipper.
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), Sektor 11, Plan und 11.1.
-- NGA, Pub. 113 (2011), Titel und Einführung.

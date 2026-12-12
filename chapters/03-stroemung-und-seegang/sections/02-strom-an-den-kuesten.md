@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Strom an den Küsten.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Einen regelmäßigen Küstenstrom gibt es nach der Vorlage rund um die Insel nicht. Der Strom an der Küste folgt dem Wind und ist meist schwach (Stand 2011).
+Einen regelmäßigen Küstenstrom gibt es nach den NGA-Unterlagen rund um die Insel nicht. Der Strom an der Küste folgt dem Wind und ist meist schwach.

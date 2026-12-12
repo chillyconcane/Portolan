@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Naturreservate.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, mi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
@@ -30,5 +30,3 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - **Les Moines** an der Südwestküste: Das Reservat um die Felsgruppe darf nicht befahren werden.
 - **Pointe de la Revellata** bei Calvi: Nordwestlich der Spitze ist ein Gebiet für die Fischerei gesperrt.
 - **Tour de Farinole** im Golf von Saint-Florent: Bis 2,3 sm vor der Küste sind Fischen und Tauchen verboten.
-
-(Alle Angaben Stand 2011.)

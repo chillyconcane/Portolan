@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/korsika.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des.'
+  description: 'Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des Buchs. Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und in der Straße von Bonifacio, Fallböen unter hohen Küsten, Gewitter. Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an der Westküste, Schwell in offenen Buchten. IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle. Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang nach Sardinien. Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, militärische Übungsgebiete.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Libeccio.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-Der Libeccio kommt aus West bis Südwest. Nach der Vorlage ist er bei Bastia das ganze Jahr über der häufigste Wind und weht dort im Sommer am öftesten. Gerade an dieser Küste kann er sehr heftig werden (Stand 2011).
+Der Libeccio kommt aus West bis Südwest. Nach den NGA-Unterlagen ist er bei Bastia das ganze Jahr über der häufigste Wind und weht dort im Sommer am öftesten. Gerade an dieser Küste kann er sehr heftig werden.
 
 Nach einem Beitrag von Figaro Nautisme (Juni 2026) reagieren bei Libeccio vor allem die Balagne, das Cap Corse, die Westküste mit ihren offenen Golfen und die Straße von Bonifacio empfindlich. An den Kaps fallen harte Böen ein. Bei Bastia kann der Wind nach dem Übergang über die Berge als Föhn heiß und sehr heftig werden. Im Herbst und Winter bringt er lange Dünung aus West an die West- und Nordküste; im Sommer ist er meist trocken und warm. Belastbare Zahlen zu Häufigkeit und Stärke an der Westküste sind nicht ermittelt.

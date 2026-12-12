@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Militärische Gebiete.
 
 ## Kurzbeschreibung
 
@@ -21,12 +21,10 @@ Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, mi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
 - Rund um den Fliegerhorst Solenzara reicht ein Sperrgebiet 300 m weit.
 - Im Golf von Ajaccio sind die Bereiche bei der Marinebasis an der Pointe d’Aspretto und am Appontement Saint-Joseph ohne Erlaubnis gesperrt; ein weiteres Sperrgebiet liegt am Appontement Jeanne d’Arc. Über der Bucht üben Flugzeuge des Marinefliegerstützpunkts.
 - In Bonifacio sind einzelne Kais und Wasserflächen der Marine vorbehalten.
-
-(Alle Angaben Stand 2011.)

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Missweisung und magnetische Störungen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
-An der Ostküste zwischen 42°17' N und 41°35' N sind wiederholt Ablenkungen des Kompasses bis zu 5° beobachtet worden. Innerhalb von 1 sm um die Stromkabel, die 2 sm südlich von Bastia an Land gehen, kann die Ablenkung bis zu 2,5° betragen; auch über den Kabeln in der Straße von Bonifacio ist mit Störungen zu rechnen (Stand 2011). Auf diesen Strecken lohnt der Abgleich des Kompasskurses mit GPS.
+An der Ostküste zwischen 42°17' N und 41°35' N sind wiederholt Ablenkungen des Kompasses bis zu 5° beobachtet worden. Innerhalb von 1 sm um die Stromkabel, die 2 sm südlich von Bastia an Land gehen, kann die Ablenkung bis zu 2,5° betragen; auch über den Kabeln in der Straße von Bonifacio ist mit Störungen zu rechnen. Auf diesen Strecken lohnt der Abgleich des Kompasskurses mit GPS.

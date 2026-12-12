@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wind in der Straße von Bonifacio.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
 
 ## Manuskript
 
@@ -32,7 +32,5 @@ Die Straße zwischen Korsika und Sardinien wirkt wie eine Düse. Der Wind nimmt 
 - Südwestwind ist im Sommer im Westteil der Straße selten. Im Winter geht er häufig schweren Stürmen voraus.
 - Nordwestwind kann sich sehr schnell entwickeln.
 - In der Regel flaut der Wind nachts ab und erreicht um die Mittagszeit seine größte Stärke.
-
-(Alle Angaben Stand 2011.)
 
 Für eine Durchfahrt in Ost-West-Richtung bei Westwind folgt daraus, dass der frühe Morgen meist ruhiger ist als der Nachmittag.

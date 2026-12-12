@@ -1,0 +1,20 @@
+bericht: editorial/initialisierung-revier-korsika-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-03-mistral-und-tramontane
+  art: fakt
+  schweregrad: mittel
+  befund: Nicht ermittelt sind Zahlen zur Stärke des Mistral an der korsischen Westküste,
+    zur Tramontane am Cap Corse und in der Straße von Bonifacio und zu den Fallböen
+    an der West- und Nordwestküste.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-03-einreise-und-papiere
+  art: fakt
+  schweregrad: mittel
+  befund: Nicht ermittelt sind die Regeln zur Mehrwertsteuer und zur vorübergehenden
+    Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische
+    Yachten und die Anerkennung ausländischer Führerscheine.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
