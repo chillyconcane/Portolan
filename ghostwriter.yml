@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Lykien und Zypern: Lykische Küste von Gemiler Adası und Ölüdeniz über Kalkan und Kaş bis Kekova und Demre, mit dem Übergang nach Kastellorizo."   # ein Satz
-  description: "Lykische Küste von Gemiler Adası und Ölüdeniz über Kalkan und Kaş bis Kekova und Demre, mit dem Übergang nach Kastellorizo. West: Ölüdeniz. Ost: Demre (Çayağzı). Kastellorizo selbst steht im Band Südägäis. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Ölüdeniz bis Kekova": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
+  description: "Lykische Küste von Gemiler Adası und Ölüdeniz über Kalkan und Kaş bis Kekova und Demre, mit dem Übergang nach Kastellorizo. West: Ölüdeniz; die Bucht von Fethiye steht im Band Marmaris bis Fethiye. Ost: Demre (Çayağzı); die Küste bis Antalya im Folgeband. Kastellorizo selbst steht im Band Südägäis. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von der lykischen Küste über Kalkan und Kaş bis Kekova, Gökkaya und Demre sowie den Übergang in den Golf von Kastellorizo."
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,55 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-von-oeluedeniz-bis-kas
+    public: true
+    title: "Von Ölüdeniz bis Kaş"
+    path: chapters/01-von-oeluedeniz-bis-kas
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Lykische Küste zwischen Ölüdeniz und Kaş"
+      path: chapters/01-von-oeluedeniz-bis-kas/sections/01-ueberblick.md
+    - id: sec-01-02-gemiler-adasi-und-oeluedeniz
+      public: false
+      title: "Gemiler Adası und Ölüdeniz"
+      path: chapters/01-von-oeluedeniz-bis-kas/sections/02-gemiler-adasi-und-oeluedeniz.md
+    - id: sec-01-03-kalkan
+      public: false
+      title: "Kalkan"
+      path: chapters/01-von-oeluedeniz-bis-kas/sections/03-kalkan.md
+    - id: sec-01-04-kas-und-liman-agzi
+      public: false
+      title: "Kaş und Liman Ağzı"
+      path: chapters/01-von-oeluedeniz-bis-kas/sections/04-kas-und-liman-agzi.md
+  - id: ch-02-kekova-demre-und-kastellorizo
+    public: true
+    title: "Kekova, Demre und der Übergang nach Kastellorizo"
+    path: chapters/02-kekova-demre-und-kastellorizo
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Kekova"
+      path: chapters/02-kekova-demre-und-kastellorizo/sections/01-ueberblick.md
+    - id: sec-02-02-uecagiz-und-kalekoey
+      public: false
+      title: "Üçağız und Kaleköy"
+      path: chapters/02-kekova-demre-und-kastellorizo/sections/02-uecagiz-und-kalekoey.md
+    - id: sec-02-03-goekkaya-limani
+      public: false
+      title: "Gökkaya Limanı"
+      path: chapters/02-kekova-demre-und-kastellorizo/sections/03-goekkaya-limani.md
+    - id: sec-02-04-demre
+      public: false
+      title: "Demre (Çayağzı)"
+      path: chapters/02-kekova-demre-und-kastellorizo/sections/04-demre.md
+    - id: sec-02-05-uebergang-kastellorizo
+      public: false
+      title: "Übergang nach Kastellorizo"
+      path: chapters/02-kekova-demre-und-kastellorizo/sections/05-uebergang-kastellorizo.md
 
 public:
   show: true
