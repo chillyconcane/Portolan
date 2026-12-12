@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Nea Moudania und Potidea.
 
 ## Kurzbeschreibung
 
-Nea Moudania und Potidea nach der Originalquelle und den genannten Ergänzungsquellen.
+Nea Moudania und Potidea.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Potidea-Kanal durchschneidet die Landenge am Nordende der Halbinsel Kassandra und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Golfs von Kassandra; genutzt wird er vor allem von Fischern. Die NGA nennt eine geringste Breite an der Wasserlinie von 35 m und eine gebaggerte Solltiefe von 2,7 m; der Kanal ist versandungsanfällig. Eine Brücke mit 18 m Durchfahrtshöhe überspannt das Ostende, dicht südlich davon stehen Reste einer antiken Mauer, die einst quer über die Landenge lief. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 257]
+Der Potidea-Kanal durchschneidet die Landenge am Nordende der Halbinsel Kassandra und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Golfs von Kassandra; genutzt wird er vor allem von Fischern. Die NGA nennt eine geringste Breite an der Wasserlinie von 35 m und eine gebaggerte Solltiefe von 2,7 m; der Kanal ist versandungsanfällig. Eine Brücke mit 18 m Durchfahrtshöhe überspannt das Ostende, dicht südlich davon stehen Reste einer antiken Mauer, die einst quer über die Landenge lief.
 
-Nea Moudania, 3,2 sm nordnordwestlich der Westeinfahrt des Kanals, besitzt einen kleinen, durch eine Mole geschützten Hafen, der nach dem Quellenstand die UKW-Kanäle 12 und 19 abhört. Vollständige Liegeplatztiefen gibt die NGA für diesen Hafen nicht, und die Kanalmaße lassen sich nicht auf ihn übertragen. Ob die Solltiefe im Kanal gegenwärtig gehalten wird, ist vor der Durchfahrt zu erfragen. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 257–258]
+Nea Moudania, 3,2 sm nordnordwestlich der Westeinfahrt des Kanals, besitzt einen kleinen, durch eine Mole geschützten Hafen, der nach dem Quellenstand die UKW-Kanäle 12 und 19 abhört. Vollständige Liegeplatztiefen gibt die NGA für diesen Hafen nicht, und die Kanalmaße lassen sich nicht auf ihn übertragen. Ob die Solltiefe im Kanal gegenwärtig gehalten wird, ist vor der Durchfahrt zu erfragen.
 
-Behördlich ist Nea Moudania nach einer parlamentarischen Anfrage von 2022 eine Außenstelle des Zentralen Hafenamts Thessaloniki. [@src-web-parlament-moudania-2022]
+Behördlich ist Nea Moudania nach einer parlamentarischen Anfrage von 2022 eine Außenstelle des Zentralen Hafenamts Thessaloniki.

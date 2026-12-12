@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Epanomi und Emvolo.
 
 ## Kurzbeschreibung
 
-Epanomi und Emvolo nach der Originalquelle und den genannten Ergänzungsquellen.
+Epanomi und Emvolo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Epanomi ist eine sehr niedrige, befeuerte Spitze mit nach Südsüdwesten vorspringender Sandzunge, die eine Leuchttonne bezeichnet. Die NGA empfiehlt mindestens 2 sm Abstand. In der Nähe liegen zwei auffällige gestrandete Wracks; eine weiße Steinhütte dicht nordöstlich des Feuers soll besser zu sehen sein als das Feuergerüst selbst. 3,2 sm westnordwestlich und 5,2 sm nordwestlich von Epanomi liegen Wracks mit 22 und 25 m Wasser darüber. Tourla, 7,1 sm nordwestlich, ist eine niedrige Sandnehrung, die nur von Norden oder Süden gut auszumachen ist; 0,5 sm nordöstlich ihrer Spitze stehen eine Hütte und mehrere Radarreflektoren. Das klippige Megalo Emvolo mit seiner alten Befestigung und dem 1 sm südöstlich liegenden Angelohori hebt sich dagegen deutlich ab. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 258]
+Epanomi ist eine sehr niedrige, befeuerte Spitze mit nach Südsüdwesten vorspringender Sandzunge, die eine Leuchttonne bezeichnet. Die NGA empfiehlt mindestens 2 sm Abstand. In der Nähe liegen zwei auffällige gestrandete Wracks; eine weiße Steinhütte dicht nordöstlich des Feuers soll besser zu sehen sein als das Feuergerüst selbst. 3,2 sm westnordwestlich und 5,2 sm nordwestlich von Epanomi liegen Wracks mit 22 und 25 m Wasser darüber. Tourla, 7,1 sm nordwestlich, ist eine niedrige Sandnehrung, die nur von Norden oder Süden gut auszumachen ist; 0,5 sm nordöstlich ihrer Spitze stehen eine Hütte und mehrere Radarreflektoren. Das klippige Megalo Emvolo mit seiner alten Befestigung und dem 1 sm südöstlich liegenden Angelohori hebt sich dagegen deutlich ab.
 
-Eine Leuchttonne etwa 0,8 sm südwestlich von Megalo Emvolo bezeichnet den Rand der Küstenbank. Als weitere Landmarken nennt die NGA einen Wasserturm aus schwarzem Gerüst 1,8 sm südöstlich des Kaps und in Nea Michaniona, 3 sm südöstlich, eine Kirche mit zwei roten Glockentürmen. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 258]
+Eine Leuchttonne etwa 0,8 sm südwestlich von Megalo Emvolo bezeichnet den Rand der Küstenbank. Als weitere Landmarken nennt die NGA einen Wasserturm aus schwarzem Gerüst 1,8 sm südöstlich des Kaps und in Nea Michaniona, 3 sm südöstlich, eine Kirche mit zwei roten Glockentürmen.
 
-Südwestlich des Orts Epanomi stehen die Lagune von Epanomi, ein rund 6,5 km langer Küstenstreifen und die Sandzunge Mytikas als Natura-2000-Gebiet unter Schutz. Auch die 377 ha große Lagune von Angelohori auf der Landseite der Kaps Megalo Karabournou und Tuzla, nördlich von Epanomi, ist Schutzgebiet. [@src-web-necca-thermaikos]
+Südwestlich des Orts Epanomi stehen die Lagune von Epanomi, ein rund 6,5 km langer Küstenstreifen und die Sandzunge Mytikas als Natura-2000-Gebiet unter Schutz. Auch die 377 ha große Lagune von Angelohori auf der Landseite der Kaps Megalo Karabournou und Tuzla, nördlich von Epanomi, ist Schutzgebiet.
 
-Die Feuerliste (Ausgabe 2025) führt Epanomi mit Fl.(3)W. 18s, 11 m und 12 sm, Megalo Emvolo mit Fl.W. 10s, 31 m und 15 sm auf einem runden Turm mit Wohnhaus, dazu in Nea Michaniona ein Feuer am Pierkopf (F.G.) und die Molen- und Wellenbrecherköpfe des Fischereihafens. [@src-nga-pub113-2025, Nr. 16568, 16576 und 16580, S. 257; @src-nga-pub113-2025, Nr. 16580.5–16581.5, S. 258]
+Die Feuerliste (Ausgabe 2025) führt Epanomi mit Fl.(3)W. 18s, 11 m und 12 sm, Megalo Emvolo mit Fl.W. 10s, 31 m und 15 sm auf einem runden Turm mit Wohnhaus, dazu in Nea Michaniona ein Feuer am Pierkopf (F.G.) und die Molen- und Wellenbrecherköpfe des Fischereihafens.
