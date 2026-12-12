@@ -1,0 +1,122 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-kea-strasse
+  name: "Kea-Straße"
+  kind: "Ort"
+  sections:
+  - sec-01-02-kea-strasse-und-strom
+  - sec-01-01-ueberblick
+- id: pl-kythnos
+  name: "Kythnos"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.3912
+    lon: 24.4260
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-loutra
+  name: "Loutra"
+  kind: "Ort"
+  sections:
+  - sec-02-02-loutra-und-agios-stefanos
+  position:
+    lat: 37.4420
+    lon: 24.4249
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-agios-stefanos
+  name: "Agios Stefanos"
+  kind: "Ort"
+  sections:
+  - sec-02-02-loutra-und-agios-stefanos
+- id: pl-serifos
+  name: "Serifos"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.1594
+    lon: 24.4735
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sifnos
+  name: "Sifnos"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.9714
+    lon: 24.7081
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-faros
+  name: "Faros"
+  kind: "Ort"
+  sections:
+  - sec-04-02-faros-und-platy-gialos
+  position:
+    lat: 36.9444
+    lon: 24.7511
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-platy-gialos
+  name: "Platy Gialos"
+  kind: "Ort"
+  sections:
+  - sec-04-02-faros-und-platy-gialos
+  position:
+    lat: 37.1983
+    lon: 24.5054
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-milos
+  name: "Milos"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.7093
+    lon: 24.5068
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kimolos
+  name: "Kimolos"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.8093
+    lon: 24.5561
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-polyaigos
+  name: "Polyaigos"
+  kind: "Ort"
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.7663
+    lon: 24.6387
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
