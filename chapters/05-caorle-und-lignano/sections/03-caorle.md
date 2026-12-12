@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-05-03-caorle-ansicht)
 Porto Santa Margherita di Caorle (45°35'N, 12°52'E) liegt an der Mündung der Livenza zwischen zwei Molen. Zugang haben nur kleine Boote mit weniger als 2 m Tiefgang. Die Molenköpfe zeigen Fl R 3s (West) und Fl G 3s (Ost), Stand 2025.
 
 Die kleine Stadt Caorle, 1 sm nordöstlich der Mündung, ist auffällig und durch eine Steinmauer gegen die See geschützt. In der Stadt steht ein markanter Campanile. Dicht nordöstlich davon steht auf einer Landspitze die Kirche Madonna dell'Angelo mit einem weiteren Campanile; von ihr zeigt ein Feuer Fl(2) W 6s, Feuerhöhe 12 m, Tragweite 14 sm (Stand 2025).
