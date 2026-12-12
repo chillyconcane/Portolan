@@ -1,0 +1,90 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cherchell
+  name: "Cherchell"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.6075
+    lon: 2.1902
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tipasa
+  name: "Tipasa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-chenoua-und-tipasa
+  position:
+    lat: 36.5272
+    lon: 2.1672
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-chenoua
+  name: "Chenoua"
+  kind: "Ort"
+  sections:
+  - sec-02-02-chenoua-und-tipasa
+  position:
+    lat: 36.6033
+    lon: 2.4085
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sidi-fredj
+  name: "Sidi Fredj"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.7611
+    lon: 2.8443
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pointe-pescade
+  name: "Pointe Pescade"
+  kind: "Kap"
+  sections:
+  - sec-03-02-pointe-pescade-und-windstrom
+  position:
+    lat: 36.8174
+    lon: 3.0115
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-windstrom
+  name: "Windstrom"
+  kind: "Ort"
+  sections:
+  - sec-03-02-pointe-pescade-und-windstrom
+- id: pl-algier
+  name: "Algier"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.7729
+    lon: 3.0588
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hafenbecken
+  name: "Hafenbecken"
+  kind: "Hafen"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-wasserstand
+  name: "Wasserstand"
+  kind: "Ort"
+  sections:
+  - sec-04-02-wasserstand-reeden-und-verkehr
