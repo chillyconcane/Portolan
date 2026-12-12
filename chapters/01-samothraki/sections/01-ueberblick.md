@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Samothraki und Kamariotissa.
 
 ## Kurzbeschreibung
 
-Samothraki und Kamariotissa nach der Originalquelle und den genannten Ergänzungsquellen.
+Samothraki und Kamariotissa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Samothraki liegt im Nordosten der Ägäis in der Anfahrt auf Alexandroupolis. Die Insel besteht aus Marmor, ist zum Teil bewaldet und gipfelt fast in der Mitte im 1.611 m hohen Oros Fengari. [@src-nga-pub132-2020-stand2024, Abschn. 20.28, S. 299]
+Samothraki liegt im Nordosten der Ägäis in der Anfahrt auf Alexandroupolis. Die Insel besteht aus Marmor, ist zum Teil bewaldet und gipfelt fast in der Mitte im 1.611 m hohen Oros Fengari.
 
-Das Westende, Akra Akrotiri, ist dagegen niedrig. Dicht südöstlich seiner Spitze steht ein Gittermast mit Feuer; die Feuerliste in der Ausgabe 2025 gibt Fl.W. 5s, 12 m Feuerhöhe und 10 sm an. [@src-nga-pub132-2020-stand2024, Abschn. 20.28, S. 299; @src-nga-pub113-2025, Nr. 16848, S. 263]
+Das Westende, Akra Akrotiri, ist dagegen niedrig. Dicht südöstlich seiner Spitze steht ein Gittermast mit Feuer; die Feuerliste in der Ausgabe 2025 gibt Fl.W. 5s, 12 m Feuerhöhe und 10 sm an.
 
-Kamariotissa, ein kleiner Hafen mit Kais, liegt am Südostende der Bucht Ormos Kamariotissa, die gleich östlich des Feuers in die Küste greift. Wellenbrecher schützen ihn, an den Kais sind es 2,2–7 m. Den Hafen nutzen vor allem Fischer und die örtlichen Fähren. Ankern kann man auf 25–30 m, rund 200 m westnordwestlich des Wellenbrecherkopfs. Der Kopf trägt laut Feuerliste (Ausgabe 2025) ein Feuer Fl.R. 3s. [@src-nga-pub132-2020-stand2024, Abschn. 20.28, S. 299; @src-nga-pub113-2025, Nr. 16852, S. 263]
+Kamariotissa, ein kleiner Hafen mit Kais, liegt am Südostende der Bucht Ormos Kamariotissa, die gleich östlich des Feuers in die Küste greift. Wellenbrecher schützen ihn, an den Kais sind es 2,2–7 m. Den Hafen nutzen vor allem Fischer und die örtlichen Fähren. Ankern kann man auf 25–30 m, rund 200 m westnordwestlich des Wellenbrecherkopfs. Der Kopf trägt laut Feuerliste (Ausgabe 2025) ein Feuer Fl.R. 3s.
 
-Akra Pirgos liegt 4,5 sm ostnordöstlich von Akra Akrotiri und trägt einen auffälligen verfallenen mittelalterlichen Turm. Weitere 6 sm östlich folgt Akra Pirgo Fonia, dicht westlich davon steht eine auffällige Kapelle. [@src-nga-pub132-2020-stand2024, Abschn. 20.28, S. 299]
+Akra Pirgos liegt 4,5 sm ostnordöstlich von Akra Akrotiri und trägt einen auffälligen verfallenen mittelalterlichen Turm. Weitere 6 sm östlich folgt Akra Pirgo Fonia, dicht westlich davon steht eine auffällige Kapelle.
 
-An der Nordküste führt die Feuerliste (Ausgabe 2025) zusätzlich den kleinen Hafen Therma (Limenisko Therma) mit einem Feuer Fl.R. 3s am Kopf der Nordmole. Die NGA beschreibt diesen Hafen nicht; Tiefen und Liegeplätze sind amtlich nicht belegt. [@src-nga-pub113-2025, Nr. 16846, S. 263]
+An der Nordküste führt die Feuerliste (Ausgabe 2025) zusätzlich den kleinen Hafen Therma (Limenisko Therma) mit einem Feuer Fl.R. 3s am Kopf der Nordmole. Die NGA beschreibt diesen Hafen nicht; Tiefen und Liegeplätze sind amtlich nicht belegt.
 
-Der Fengari mit den Ostkaps der Insel, Zourafa und dem umgebenden Meer bildet das Natura-2000-Gebiet GR1110004, rund 16.400 ha groß; knapp ein Drittel davon ist Meer mit Seegraswiesen. [@src-web-filotis-gr1110004]
+Der Fengari mit den Ostkaps der Insel, Zourafa und dem umgebenden Meer bildet das Natura-2000-Gebiet GR1110004, rund 16.400 ha groß; knapp ein Drittel davon ist Meer mit Seegraswiesen.
