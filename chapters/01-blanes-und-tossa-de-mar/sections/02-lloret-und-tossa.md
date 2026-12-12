@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lloret und Tossa.
 
 ## Kurzbeschreibung
 
-Lloret und Tossa nach der Originalquelle und den genannten Ergänzungsquellen.
+Lloret und Tossa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Tossas Kap bildet das Ende einer kleinen, steilen Halbinsel mit Kastell und Feuer. Die Bucht nördlich davon bietet nach NGA Schutz gegen Südwest bis Nord; auf 15 m liegt Sand vor dem südwestlichen Buchtenwinkel. Lloret westlich wird nur mit einem offenen Ankerplatz auf 7 m genannt. Hohe Berge und küstennahe Inselchen begleiten den weiteren Weg nach Sant Feliu; eine geschützte Bucht ist jeweils von der offenen Zwischenküste zu unterscheiden. [@src-nga-pub131-2025, Abschn. 3.34, S. 75]
+Tossas Kap bildet das Ende einer kleinen, steilen Halbinsel mit Kastell und Feuer. Die Bucht nördlich davon bietet nach NGA Schutz gegen Südwest bis Nord; auf 15 m liegt Sand vor dem südwestlichen Buchtenwinkel. Lloret westlich wird nur mit einem offenen Ankerplatz auf 7 m genannt. Hohe Berge und küstennahe Inselchen begleiten den weiteren Weg nach Sant Feliu; eine geschützte Bucht ist jeweils von der offenen Zwischenküste zu unterscheiden.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

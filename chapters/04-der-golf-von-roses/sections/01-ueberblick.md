@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf von Roses und Montgrí-Küste.
 
 ## Kurzbeschreibung
 
-Golf von Roses und Montgrí-Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Roses und Montgrí-Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf liegt zwischen Trenca Braços und Cap Norfeu. Montgó und Cala de la Clota an der Südwestseite sind gegen Nordost ausgesetzt und nach NGA nur für kleine ortskundige Fahrzeuge geeignet. An der Nordwestseite mündet die Muga. Das hohe Hinterland und die Ebenen am Buchtscheitel bilden unterschiedliche Ansteuerungsbilder; offene Strände sind keine allseitigen Liegeplätze. [@src-nga-pub131-2025, Abschn. 3.39, S. 77]
+Der Golf liegt zwischen Trenca Braços und Cap Norfeu. Montgó und Cala de la Clota an der Südwestseite sind gegen Nordost ausgesetzt und nach NGA nur für kleine ortskundige Fahrzeuge geeignet. An der Nordwestseite mündet die Muga. Das hohe Hinterland und die Ebenen am Buchtscheitel bilden unterschiedliche Ansteuerungsbilder; offene Strände sind keine allseitigen Liegeplätze.

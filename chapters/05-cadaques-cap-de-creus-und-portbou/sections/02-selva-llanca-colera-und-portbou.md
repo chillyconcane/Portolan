@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Selva, Llançà, Colera und Portbou.
 
 ## Kurzbeschreibung
 
-Selva, Llançà, Colera und Portbou nach der Originalquelle und den genannten Ergänzungsquellen.
+Selva, Llançà, Colera und Portbou.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Port de la Selvas Reede besitzt nach NGA 10 bis 15 m über Sand mit Schlamm; winterlicher Nord und Nordwest können sie unhaltbar machen. Llançà ist gegen Nordost offen. Colera besitzt guten Halt, bleibt aber Seewind und schweren Fallböen ausgesetzt. Portbou ist trotz Nordwindlee durch schwere See und Grunddünung belastet und wird nur als Notschutz bezeichnet. Für Cap de Creus regelt der 2025 angenommene PRUG Navigation und Ankern nach Zonen; die Parkseite verweist 2026 ausdrücklich auch auf das Verbot, Seegras durch Anker, Kette oder Schwojen zu schädigen. [@src-creus-west] [@src-nga-pub131-2025, Abschn. 3.43, S. 78–79]
+Port de la Selvas Reede besitzt nach NGA 10 bis 15 m über Sand mit Schlamm; winterlicher Nord und Nordwest können sie unhaltbar machen. Llançà ist gegen Nordost offen. Colera besitzt guten Halt, bleibt aber Seewind und schweren Fallböen ausgesetzt. Portbou ist trotz Nordwindlee durch schwere See und Grunddünung belastet und wird nur als Notschutz bezeichnet. Für Cap de Creus regelt der 2025 angenommene PRUG Navigation und Ankern nach Zonen; die Parkseite verweist 2026 ausdrücklich auch auf das Verbot, Seegras durch Anker, Kette oder Schwojen zu schädigen.

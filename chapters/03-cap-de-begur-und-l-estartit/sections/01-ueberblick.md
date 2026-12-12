@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Begur und die felsige Außenküste.
 
 ## Kurzbeschreibung
 
-Begur und die felsige Außenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Begur und die felsige Außenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nordöstlich Palamós liegen die Felsen Hormigas und die Ullastres vor Sant Sebastià. Die innere Hormigas-Passage ist ohne Ortskenntnis nicht zu benutzen. Cap de Begur trägt eine Signalstation; Sa Tuna nördlich bietet kleinen ortskundigen Fahrzeugen Schutz gegen Ost bis Süd auf 16 bis 18 m. Vor dem Strand von Pals ändern Flusshochwasser und wandernder Grund die Tiefen; die NGA verlangt mindestens 0,8 sm Abstand und nennt zusätzliche Fischhabitate. [@src-nga-pub131-2025, Abschn. 3.38–3.39, S. 77]
+Nordöstlich Palamós liegen die Felsen Hormigas und die Ullastres vor Sant Sebastià. Die innere Hormigas-Passage ist ohne Ortskenntnis nicht zu benutzen. Cap de Begur trägt eine Signalstation; Sa Tuna nördlich bietet kleinen ortskundigen Fahrzeugen Schutz gegen Ost bis Süd auf 16 bis 18 m. Vor dem Strand von Pals ändern Flusshochwasser und wandernder Grund die Tiefen; die NGA verlangt mindestens 0,8 sm Abstand und nennt zusätzliche Fischhabitate.

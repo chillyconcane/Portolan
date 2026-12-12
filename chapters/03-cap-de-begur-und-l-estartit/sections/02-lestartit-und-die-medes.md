@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt L’Estartit und die Medes.
 
 ## Kurzbeschreibung
 
-L’Estartit und die Medes nach der Originalquelle und den genannten Ergänzungsquellen.
+L’Estartit und die Medes.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-L’Estartits Hafen liegt westlich Punta Guixeras. Zwischen Festland und Medes beschreibt die NGA tiefes Wasser, zwischen den Inselchen selbst verlangt sie auch von kleinen Fahrzeugen Ortskenntnis. Ihre pauschale Aussage zum Ankerverbot im Reservat ist vom Festmachen an ausgewiesenen Bojen zu unterscheiden: Die Parkverwaltung empfiehlt deren Nutzung im geschützten Meeresraum. Stand ist der Abruf 04.12.2026; daraus folgt keine Erlaubnis zum freien Ankern zwischen den Inseln. [@src-medes-west] [@src-nga-pub131-2025, Abschn. 3.39, S. 77]
+L’Estartits Hafen liegt westlich Punta Guixeras. Zwischen Festland und Medes beschreibt die NGA tiefes Wasser, zwischen den Inselchen selbst verlangt sie auch von kleinen Fahrzeugen Ortskenntnis. Ihre pauschale Aussage zum Ankerverbot im Reservat ist vom Festmachen an ausgewiesenen Bojen zu unterscheiden: Die Parkverwaltung empfiehlt deren Nutzung im geschützten Meeresraum. Stand ist der Abruf 04.12.2026; daraus folgt keine Erlaubnis zum freien Ankern zwischen den Inseln.

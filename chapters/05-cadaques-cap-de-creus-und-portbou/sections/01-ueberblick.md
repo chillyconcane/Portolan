@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cadaqués und Cap de Creus.
 
 ## Kurzbeschreibung
 
-Cadaqués und Cap de Creus nach der Originalquelle und den genannten Ergänzungsquellen.
+Cadaqués und Cap de Creus.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cadaqués liegt zwischen Cala Nans und Arenella. Die NGA nennt für große Fahrzeuge 10 bis 20 m, für kleine 7 m weiter innen; La Entina mit 2,7 m und eine vom Strand vorreichende Bank sind auszusparen. Östlich folgen Oliguera, Masinas und die Inselchen um Cap de Creus. Zahlreiche Felsen und Untiefen begleiten die Nordküste. El Golfet schützt gegen Ost über Süd bis West, ist bei winterlichem Nordwind aber gefährlich. [@src-nga-pub131-2025, Abschn. 3.41–3.42, S. 78]
+Cadaqués liegt zwischen Cala Nans und Arenella. Die NGA nennt für große Fahrzeuge 10 bis 20 m, für kleine 7 m weiter innen; La Entina mit 2,7 m und eine vom Strand vorreichende Bank sind auszusparen. Östlich folgen Oliguera, Masinas und die Inselchen um Cap de Creus. Zahlreiche Felsen und Untiefen begleiten die Nordküste. El Golfet schützt gegen Ost über Süd bis West, ist bei winterlichem Nordwind aber gefährlich.
