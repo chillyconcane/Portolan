@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-piraievs-piraeus-aufnahme-aus-der-quelle)
 Piräus (Piraievs), der Hafen von Athen, liegt in einer Einbuchtung zwischen der Nordseite der Piräus-Halbinsel (Piraikis Khersonisos) und dem Industriegebiet Dhrapetsona. Er umfasst den Außenhafen Prolimin, den Zentralhafen Limin Kendrikos und den inneren Alon-Hafen für örtliche Kleinfahrzeuge und Fähren. Zwei Wellenbrecher mit Feuern, Molos Vasileus Yeoryios und Molos Themistokleous, schützen die Einfahrt, für die die NGA 26 m geringste Tiefe nennt. Dahinter liegen 6.800 m Kaianlagen mit 3,2–18 m für Stückgut-, Container-, Passagier-, Kreuzfahrt- und Ro-Ro-Schiffe. Dieser Hafenkomplex ist von den Yacht- und Bootshäfen weiter östlich zwischen der Halbinsel und Akra Kolias zu unterscheiden.
 
 Aus südlicher Anfahrt sind die Akropolis und die Bebauung Athens, 4,2 sm nordöstlich von Piräus und 2,5 sm landeinwärts, deutlich zu sehen, ebenso die Bebauung der Halbinsel. Deren weiße und rötliche Kliffs lassen sie aus rund 10 sm Süd wie eine Insel erscheinen. Auffällig sind außerdem ein Silo mit Signalstation auf einer Pier an der Nordseite der Hafenmitte und die Containerbrücken. Bei Akra Themistokleous, 0,5 sm nordwestlich des Kopfs des Nordwellenbrechers, steht ein Zementwerk mit hohen Schornsteinen.
