@@ -18,6 +18,13 @@ places:
   name: "Özdere"
   kind: "Ort"
   short: "Ort an der Nordseite des Golfs von Kuşadası."
+  position:
+    lat: 38.0153
+    lon: 27.1275
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-oezdere]
 - id: pl-sigacik
   name: "Sığacık"
@@ -38,11 +45,25 @@ places:
   name: "Dalyan"
   kind: "Ort"
   short: "Ort an der Çeşme-Halbinsel."
+  position:
+    lat: 38.3558
+    lon: 26.3104
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-dalyan-und-ilica]
 - id: pl-ilica
   name: "Ilıca"
   kind: "Ort"
   short: "Ort an der Çeşme-Halbinsel."
+  position:
+    lat: 38.3084
+    lon: 26.3607
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-dalyan-und-ilica]
 - id: pl-golf-von-ildir
   name: "Golf von Ildır"
