@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Östliche Buchten.
 
 ## Kurzbeschreibung
 
-Östliche Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Östliche Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tris Klisies bietet bei Nord- und Westwind Schutz und eine beschriebene 20-m-Ankerstelle auf Schlick und Sand. Kalamos weiter nördlich besitzt zeitweiligen Ankerraum bei Westwind auf 10–18 m, doch Felsen begleiten die Ufer. Die NGA verlangt allgemein mindestens 1 sm Küstenabstand wegen vorgelagerter Inselchen und Felsen; örtliche Buchtenanfahrten erfordern den genaueren Kartenabgleich. [@src-nga-pub132-2020-stand2024, Abschn. 14.17, S. 225]
+Tris Klisies bietet bei Nord- und Westwind Schutz und eine beschriebene 20-m-Ankerstelle auf Schlick und Sand. Kalamos weiter nördlich besitzt zeitweiligen Ankerraum bei Westwind auf 10–18 m, doch Felsen begleiten die Ufer. Die NGA verlangt allgemein mindestens 1 sm Küstenabstand wegen vorgelagerter Inselchen und Felsen; örtliche Buchtenanfahrten erfordern den genaueren Kartenabgleich.

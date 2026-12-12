@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Folegandros und seine Inselpassagen.
 
 ## Kurzbeschreibung
 
-Folegandros und seine Inselpassagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Folegandros und seine Inselpassagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Folegandros besteht aus zwei durch einen schmalen Hals verbundenen hohen Inselteilen. Vathi an der Südwestseite ist nach Südwest offen und wird als Schutz bei Nord- und Ostwind genutzt. Die NGA nennt 15 m Sand und Bewuchs, dazwischen zum Ufer jedoch ein 3,5-m-Riff. Karavostasi im Südosten besitzt einen Kleinfahrzeughafen und 12 m in der Buchtenmitte. Inselchen mit flachen Rändern begleiten beide Seiten seiner Anfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 14.16, S. 225]
+Folegandros besteht aus zwei durch einen schmalen Hals verbundenen hohen Inselteilen. Vathi an der Südwestseite ist nach Südwest offen und wird als Schutz bei Nord- und Ostwind genutzt. Die NGA nennt 15 m Sand und Bewuchs, dazwischen zum Ufer jedoch ein 3,5-m-Riff. Karavostasi im Südosten besitzt einen Kleinfahrzeughafen und 12 m in der Buchtenmitte. Inselchen mit flachen Rändern begleiten beide Seiten seiner Anfahrt.
