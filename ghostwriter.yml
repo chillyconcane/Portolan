@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Karaburun-Halbinsel, Golf von İzmir, Foça, Golf von Çandarlı, Dikili und Ayvalık mit Cunda."   # ein Satz
-  description: "Karaburun-Halbinsel, Golf von İzmir, Foça, Golf von Çandarlı, Dikili und Ayvalık mit Cunda. Süd: Karaburun-Halbinsel. Nord: Ayvalık; der Golf von Edremit im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Golf von İzmir bis Ayvalık": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und.'
+  description: "Karaburun-Halbinsel, Golf von İzmir, Foça, Golf von Çandarlı, Dikili und Ayvalık mit Cunda. Grenzen: Süd: Karaburun-Halbinsel; Nord: Ayvalık; der Golf von Edremit im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Karaburun und Mordoğan über İzmir und Foça bis Çandarlı, Dikili, Ayvalık und Cunda."
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,63 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-karaburun-und-golf-von-izmir
+    public: true
+    title: "Karaburun und Golf von İzmir"
+    path: chapters/01-karaburun-und-golf-von-izmir
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Golf von İzmir"
+      path: chapters/01-karaburun-und-golf-von-izmir/sections/01-ueberblick.md
+    - id: sec-01-02-karaburun-und-mordogan
+      public: false
+      title: "Karaburun und Mordoğan"
+      path: chapters/01-karaburun-und-golf-von-izmir/sections/02-karaburun-und-mordogan.md
+    - id: sec-01-03-urla-iskelesi-und-guelbahce
+      public: false
+      title: "Urla İskele und Gülbahçe"
+      path: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+    - id: sec-01-04-izmir
+      public: false
+      title: "İzmir"
+      path: chapters/01-karaburun-und-golf-von-izmir/sections/04-izmir.md
+    - id: sec-01-05-einfahrt-und-cilazman-burnu
+      public: false
+      title: "Einfahrt und Çilazman Burnu"
+      path: chapters/01-karaburun-und-golf-von-izmir/sections/05-einfahrt-und-cilazman-burnu.md
+  - id: ch-02-foca-candarli-und-ayvalik
+    public: true
+    title: "Foça, Çandarlı und Ayvalık"
+    path: chapters/02-foca-candarli-und-ayvalik
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Küste von Foça bis Ayvalık"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/01-ueberblick.md
+    - id: sec-02-02-eski-foca-und-yeni-foca
+      public: false
+      title: "Eski Foça und Yeni Foça"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/02-eski-foca-und-yeni-foca.md
+    - id: sec-02-03-aliaga
+      public: false
+      title: "Aliağa"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/03-aliaga.md
+    - id: sec-02-04-candarli
+      public: false
+      title: "Çandarlı"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/04-candarli.md
+    - id: sec-02-05-dikili
+      public: false
+      title: "Dikili"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/05-dikili.md
+    - id: sec-02-06-ayvalik-und-cunda
+      public: false
+      title: "Ayvalık und Cunda"
+      path: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
 
 public:
   show: true
