@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-mitilini-mitylene-aufnahme-aus-der-quell)
 Lesbos liegt dicht vor der türkischen Küste und ist durchweg gebirgig, mit teils gut bewaldeten Höhen. Markant sind der 512 m hohe Oros Ordhimnos nahe dem Westende, auf dessen Gipfel ein auffälliges Kloster stehen soll, der Oros Olimbos im Südosten und der Oros Lebetimnos im Norden, beide nach der NGA 968 m hoch. Nach Osten trennt die Meerenge von Mytilini die Insel vom Festland, nach Norden der Muselim-Kanal.
 
 Akra Kastro, das Ostende der kleinen Halbinsel vor der Stadt, trägt ein Feuer auf einem auffälligen Bauwerk; dicht westlich davon steht die auffällige Festung. Die Feuerliste in der Ausgabe 2025 gibt Fl.(3)W. 14s, 21 m Feuerhöhe und 6 sm an, sichtbar von 122° bis 027°. Rund 3,5 sm südsüdöstlich des Feuers stehen nahe dem Ufer mehrere Funkmasten beim Flughafen.
