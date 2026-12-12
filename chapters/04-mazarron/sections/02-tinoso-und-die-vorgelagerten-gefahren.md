@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tiñoso und die vorgelagerten Gefahren.
 
 ## Kurzbeschreibung
 
-Tiñoso und die vorgelagerten Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Tiñoso und die vorgelagerten Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Tiñoso ist hoch, schroff und rötlich. Die NGA meldet häufig starke, gewöhnlich ostsetzende Strömungen. Ein Meeresschutzgebiet umfasst den Küstenraum von Isla Plana über Tiñoso bis Cala Mojarra. Weiter östlich warnt die Vorlage vor geringeren als kartierten Tiefen bei Isla de las Palomas und La Terrosa; um die Insel besteht ein weiteres Schutzgebiet. Übungsräume und ehemalige Munitionsversenkungsflächen liegen vorgelagert. Die Grenzen sind aus aktuellen amtlichen Karten zu entnehmen. [@src-nga-pub131-2025, Abschn. 2.31–2.33, S. 41]
+Cap Tiñoso ist hoch, schroff und rötlich. Die NGA meldet häufig starke, gewöhnlich ostsetzende Strömungen. Ein Meeresschutzgebiet umfasst den Küstenraum von Isla Plana über Tiñoso bis Cala Mojarra. Weiter östlich warnt die NGA-Unterlagen vor geringeren als kartierten Tiefen bei Isla de las Palomas und La Terrosa; um die Insel besteht ein weiteres Schutzgebiet. Übungsräume und ehemalige Munitionsversenkungsflächen liegen vorgelagert. Die Grenzen sind aus aktuellen amtlichen Karten zu entnehmen.

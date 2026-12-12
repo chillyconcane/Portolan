@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Escombreras bis Portmán.
 
 ## Kurzbeschreibung
 
-Escombreras bis Portmán nach der Originalquelle und den genannten Ergänzungsquellen.
+Escombreras bis Portmán.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Im Ansteuerungsraum Escombreras können Tanker die Zufahrt nach Cartagena kreuzen. Bei starkem Ostwind fallen vor Cap del Agua schwere Böen ein. Cala del Gorguel wird von der NGA als örtlicher Schutz vor Nordwind beschrieben. Die frühere Kleinfahrzeugzufahrt Portmáns gilt in der Vorlage wegen wiederholter Rutschungen als geschlossen. Der Fels La Bola liegt vor Punta de la Chapa; die Quelle nennt 2,7 m und Brandung bei auflandigem Wind. [@src-nga-pub131-2025, Abschn. 2.36–2.37, S. 45–46]
+Im Ansteuerungsraum Escombreras können Tanker die Zufahrt nach Cartagena kreuzen. Bei starkem Ostwind fallen vor Cap del Agua schwere Böen ein. Cala del Gorguel wird von der NGA als örtlicher Schutz vor Nordwind beschrieben. Die frühere Kleinfahrzeugzufahrt Portmáns gilt in den NGA-Unterlagen wegen wiederholter Rutschungen als geschlossen. Der Fels La Bola liegt vor Punta de la Chapa; die Quelle nennt 2,7 m und Brandung bei auflandigem Wind.
