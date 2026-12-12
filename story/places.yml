@@ -3,6 +3,13 @@ places:
   name: "Finike"
   kind: "Ort und Hafen"
   short: "Kleiner Hafen hinter zwei Molen."
+  position:
+    lat: 36.3046
+    lon: 30.1445
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-finike]
 - id: pl-kumluca
   name: "Kumluca"
@@ -45,12 +52,26 @@ places:
   aliases: ["Yardımcı Burnu", "Taşlık Burnu"]
   kind: "Kap"
   short: "Kap an der Westeinfahrt des Golfs von Antalya."
+  position:
+    lat: 36.2192
+    lon: 30.4097
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-01-ueberblick]
 - id: pl-suluada
   name: "Suluada"
   aliases: ["Sulu Ada"]
   kind: "Insel"
   short: "Kahle Insel mit natürlichem Durchgang vor der Westeinfahrt."
+  position:
+    lat: 36.2352
+    lon: 30.4755
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-01-ueberblick]
 - id: pl-olympos
   name: "Olympos"
@@ -104,4 +125,11 @@ places:
   name: "Antalya"
   kind: "Stadt und Hafen"
   short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  position:
+    lat: 36.8866
+    lon: 30.7030
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-02-antalya]
