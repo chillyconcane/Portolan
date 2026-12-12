@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Pescadores, Cala Iris und Cap Baba.
 
 ## Kurzbeschreibung
 
-Pescadores, Cala Iris und Cap Baba nach der Originalquelle und den genannten Ergänzungsquellen.
+Pescadores, Cala Iris und Cap Baba.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Pointe des Pêcheurs ist dunkel und klippig mit turmartigem Fels auf dem Gipfel. Die westliche Bucht bietet bei gutem Wetter örtlichen Schutz, doch frische Brisen schicken schwere Dünung hinein. Iris ist über ein Riff mit weniger als 1,8 m ans Festland angebunden; die NGA nennt westlich 6 bis 11 m nur bei ruhigem, beständigem Wetter. Vor Cap Baba kann westsetzender Strom 2 kn erreichen. Kabel bei Vélez de la Gomera begrenzen die vorübergehenden Liegeplätze. [@src-nga-pub131-2025, Abschn. 5.7–5.8, S. 97]
+Pointe des Pêcheurs ist dunkel und klippig mit turmartigem Fels auf dem Gipfel. Die westliche Bucht bietet bei gutem Wetter örtlichen Schutz, doch frische Brisen schicken schwere Dünung hinein. Iris ist über ein Riff mit weniger als 1,8 m ans Festland angebunden; die NGA nennt westlich 6 bis 11 m nur bei ruhigem, beständigem Wetter. Vor Cap Baba kann westsetzender Strom 2 kn erreichen. Kabel bei Vélez de la Gomera begrenzen die vorübergehenden Liegeplätze.

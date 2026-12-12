@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Moulouya und Saïdia.
 
 ## Kurzbeschreibung
 
-Moulouya und Saïdia nach der Originalquelle und den genannten Ergänzungsquellen.
+Moulouya und Saïdia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ras el Ma ist ein flaches, von Gebäuden und Befestigungen geprägtes Kap mit Fischerei- und Yachthafen an der Ostseite. Östlich mündet die große Moulouya. Saïdia liegt nahe der Grenzmündung Oued Kiss und wird in der NGA nur als Ort mit auffälligen Türmen beschrieben. Eine Beschreibung der heutigen Marina, ihrer Einfahrtsmaße oder Dienstleistungen fehlt in dieser Fundstelle und wird nicht aus der Ortsnennung ergänzt. [@src-nga-pub131-2025, Abschn. 5.15, S. 102–103]
+Ras el Ma ist ein flaches, von Gebäuden und Befestigungen geprägtes Kap mit Fischerei- und Yachthafen an der Ostseite. Östlich mündet die große Moulouya. Saïdia liegt nahe der Grenzmündung Oued Kiss und wird in der NGA nur als Ort mit auffälligen Türmen beschrieben. Eine Beschreibung der heutigen Marina, ihrer Einfahrtsmaße oder Dienstleistungen fehlt in dieser Fundstelle und wird nicht aus der Ortsnennung ergänzt.

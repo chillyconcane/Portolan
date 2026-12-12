@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mazari, Oued Laou und Banco Cotelle.
 
 ## Kurzbeschreibung
 
-Mazari, Oued Laou und Banco Cotelle nach der Originalquelle und den genannten Ergänzungsquellen.
+Mazari, Oued Laou und Banco Cotelle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Mazaris Bucht besitzt nach NGA 13 bis 15 m über Sand; auflandiger Wind baut schwere See auf. Vor Oued Laou liegen mehrere Kabel, darunter ein als unkartiert gemeldetes. Banco Cotelle östlich Targa ist eine ununtersuchte Meldung von etwa 1,5 m, ohne verlässliche Brandungsanzeige. Die NGA verlangt hier 2 bis 3 sm Abstand. Die Meldung bleibt als ungesicherte Quellenangabe kenntlich und wird nicht in eine genaue Kartenposition umgerechnet. [@src-nga-pub131-2025, Abschn. 5.6–5.7, S. 96–97]
+Mazaris Bucht besitzt nach NGA 13 bis 15 m über Sand; auflandiger Wind baut schwere See auf. Vor Oued Laou liegen mehrere Kabel, darunter ein als unkartiert gemeldetes. Banco Cotelle östlich Targa ist eine ununtersuchte Meldung von etwa 1,5 m, ohne verlässliche Brandungsanzeige. Die NGA verlangt hier 2 bis 3 sm Abstand. Die Meldung bleibt als ungesicherte Quellenangabe kenntlich und wird nicht in eine genaue Kartenposition umgerechnet.

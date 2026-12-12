@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Melilla und Nador: ein Zufahrtsraum, getrennte Häfen.
 
 ## Kurzbeschreibung
 
-Melilla und Nador: ein Zufahrtsraum, getrennte Häfen nach der Originalquelle und den genannten Ergänzungsquellen.
+Melilla und Nador: ein Zufahrtsraum, getrennte Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nador-Beni Enzar grenzt unmittelbar an Melilla; die NGA beschreibt eine gemeinsame äußere Zufahrt, aber getrennte Hafenräume und Behörden. Melillas Reede östlich der Einfahrt liegt auf 25 bis 40 m über Schlamm und Sand und ist gegen Nordost und Ost ausgesetzt. Innerhalb 0,5 sm vom Kopf Dique del Nordeste warnt die Quelle vor Wrackresten. Versandung und laufende Baggerung sind ausdrücklich genannt. Nador besitzt kommerzielle, Fähr-, Fischerei- und Tankeranlagen; diese sind kein Ersatz für einen bestätigten Yachtliegeplatz. [@src-nga-pub131-2025, Abschn. 5.13–5.14, S. 100–102]
+Nador-Beni Enzar grenzt unmittelbar an Melilla; die NGA beschreibt eine gemeinsame äußere Zufahrt, aber getrennte Hafenräume und Behörden. Melillas Reede östlich der Einfahrt liegt auf 25 bis 40 m über Schlamm und Sand und ist gegen Nordost und Ost ausgesetzt. Innerhalb 0,5 sm vom Kopf Dique del Nordeste warnt die Quelle vor Wrackresten. Versandung und laufende Baggerung sind ausdrücklich genannt. Nador besitzt kommerzielle, Fähr-, Fischerei- und Tankeranlagen; diese sind kein Ersatz für einen bestätigten Yachtliegeplatz.
