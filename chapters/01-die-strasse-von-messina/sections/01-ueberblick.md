@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Meerenge, Strom und Verkehrswege.
 
 ## Kurzbeschreibung
 
-Meerenge, Strom und Verkehrswege nach der Originalquelle und den genannten Ergänzungsquellen.
+Meerenge, Strom und Verkehrswege.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Straße von Messina verbindet Tyrrhenisches und Ionisches Meer zwischen Sizilien und Kalabrien. Im Winter können Nord- und Nordoststürme mit südlichen Winden zusammentreffen und schwere unregelmäßige See erzeugen. Engstellen, Gegenströme und Wirbel verlangen eine nach Stromphase und Wetter geplante Passage. Im Bereich Punta Pezzo treten besonders kräftige Stromgrenzen auf. Die NGA beschreibt ein Verkehrstrennungsgebiet und einen VTS-Bereich mit Meldepflichten nach Fahrzeugart und Größe. Fähren queren die Meerenge und erzeugen zusätzliche Verkehrskomplexität. Die in der Ausgabe erwähnten Brückenpläne sind kein Nachweis eines tatsächlich vorhandenen Bauhindernisses. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.77–13.78, 15.32, S. 336–339, 389]
+Die Straße von Messina verbindet Tyrrhenisches und Ionisches Meer zwischen Sizilien und Kalabrien. Im Winter können Nord- und Nordoststürme mit südlichen Winden zusammentreffen und schwere unregelmäßige See erzeugen. Engstellen, Gegenströme und Wirbel verlangen eine nach Stromphase und Wetter geplante Passage. Im Bereich Punta Pezzo treten besonders kräftige Stromgrenzen auf. Die NGA beschreibt ein Verkehrstrennungsgebiet und einen VTS-Bereich mit Meldepflichten nach Fahrzeugart und Größe. Fähren queren die Meerenge und erzeugen zusätzliche Verkehrskomplexität. Die in der Ausgabe erwähnten Brückenpläne sind kein Nachweis eines tatsächlich vorhandenen Bauhindernisses. Quellenstand Juli 2025.

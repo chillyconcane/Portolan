@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Patti und Capo d’Orlando.
 
 ## Kurzbeschreibung
 
-Patti und Capo d’Orlando nach der Originalquelle und den genannten Ergänzungsquellen.
+Patti und Capo d’Orlando.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Patti ist eine große offene Bucht mit überwiegend steil abfallenden Ufern zwischen Capo Calavà und Capo Milazzo. Kleine Felsen säumen Calavàs Ostseite. Capo d’Orlando ist ein markanter, etwa 100 m hoher Felsvorsprung mit Kirche und Feuer; Riffe reichen bis etwa 0,5 sm hinaus. Zwischen den Kaps liegen sandige Küstenstrecken unter hohen Bergen. Die offene Bucht bietet keinen allseitigen Wetterschutz. Die ausgewertete NGA-Passage nennt für die neueren Freizeitliegeplätze bei Capo d’Orlando keine eigene Tiefenstaffelung; sie wird daher nicht aus Milazzos Handelsanlagen abgeleitet. [@src-nga-pub131-2025, Abschn. 15.26–15.28, S. 386]
+Der Golf von Patti ist eine große offene Bucht mit überwiegend steil abfallenden Ufern zwischen Capo Calavà und Capo Milazzo. Kleine Felsen säumen Calavàs Ostseite. Capo d’Orlando ist ein markanter, etwa 100 m hoher Felsvorsprung mit Kirche und Feuer; Riffe reichen bis etwa 0,5 sm hinaus. Zwischen den Kaps liegen sandige Küstenstrecken unter hohen Bergen. Die offene Bucht bietet keinen allseitigen Wetterschutz. Die ausgewertete NGA-Passage nennt für die neueren Freizeitliegeplätze bei Capo d’Orlando keine eigene Tiefenstaffelung; sie wird daher nicht aus Milazzos Handelsanlagen abgeleitet.
