@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cala Figuera, Toro und Santa Ponça.
 
 ## Kurzbeschreibung
 
-Cala Figuera, Toro und Santa Ponça nach der Originalquelle und den genannten Ergänzungsquellen.
+Cala Figuera, Toro und Santa Ponça.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap de Cala Figuera fällt steil ab und ist von einem kleinen Riff gesäumt. Westnordwestlich folgen die schmale Punta de Sas Barbinas und die vorgelagerten Toro-Inselchen. Die Ensenada de Santa Ponsa liegt zwischen Cap Malgrats und Cap Andritxol. Die NGA beschreibt einen Ankerplatz mit 10 m im Nordwestteil und einen durch Wellenbrecher geschützten Yachthafen im Südosten. Kabel und künstliche Riffe werden auch in diesem Küstenraum ausdrücklich genannt. Die Beschreibungen belegen den Quellenstand, keine heutige Ankererlaubnis. [@src-nga-pub131-2025, Abschn. 4.18–4.19, S. 89]
+Cap de Cala Figuera fällt steil ab und ist von einem kleinen Riff gesäumt. Westnordwestlich folgen die schmale Punta de Sas Barbinas und die vorgelagerten Toro-Inselchen. Die Ensenada de Santa Ponsa liegt zwischen Cap Malgrats und Cap Andritxol. Die NGA beschreibt einen Ankerplatz mit 10 m im Nordwestteil und einen durch Wellenbrecher geschützten Yachthafen im Südosten. Kabel und künstliche Riffe werden auch in diesem Küstenraum ausdrücklich genannt. Die Beschreibungen belegen den Quellenstand, keine heutige Ankererlaubnis.

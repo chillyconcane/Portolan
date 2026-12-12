@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Wasserstand und Ansteuerung.
 
 ## Kurzbeschreibung
 
-Wind, Wasserstand und Ansteuerung nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Wasserstand und Ansteuerung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt sommerliche Nordost- und Südwestwinde sowie im Winter Nordost- und Nordwestwinde. Sehr heftige Nordwestböen kommen vor. Süd- und Südwestwind kann im Winter erhebliche See aufbauen; die Dünung wird mitunter vor dem verursachenden Wind bemerkt. Der astronomische Tidenhub ist klein. Lotsen- und Hafenangaben der Quelle gelten als Stand Juli 2025; eine Ansteuerung zwischen kommerziellen Verkehrsflächen und Marinas bedarf aktueller Zuweisung. [@src-nga-pub131-2025, Abschn. 4.17, S. 87]
+Die NGA nennt sommerliche Nordost- und Südwestwinde sowie im Winter Nordost- und Nordwestwinde. Sehr heftige Nordwestböen kommen vor. Süd- und Südwestwind kann im Winter erhebliche See aufbauen; die Dünung wird mitunter vor dem verursachenden Wind bemerkt. Der astronomische Tidenhub ist klein. Lotsen- und Hafenangaben der Quelle gelten als Stand Juli 2025; eine Ansteuerung zwischen kommerziellen Verkehrsflächen und Marinas bedarf aktueller Zuweisung.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

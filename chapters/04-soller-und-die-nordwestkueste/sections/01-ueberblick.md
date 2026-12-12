@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Die klippige Nordwestküste.
 
 ## Kurzbeschreibung
 
-Die klippige Nordwestküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Die klippige Nordwestküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Zwischen dem Westende Mallorcas und Sóller folgt eine hohe, klippige Küste mit einzelnen vorgelagerten Inselchen. Sa Foradada ragt als durchbrochene Halbinsel vor; das große Felsfenster ist ihr Erkennungsmerkmal. Cap Gros bildet einen massigen Vorsprung am westlichen Eingang von Sóller, Punta de sa Creu den östlichen. Bei starkem auflandigem Wind verlangt die allgemeine NGA-Revierbeschreibung für die Nordwestküste besonders großen Abstand. [@src-nga-pub131-2025, Abschn. 4.1, 4.20, S. 82, 89]
+Zwischen dem Westende Mallorcas und Sóller folgt eine hohe, klippige Küste mit einzelnen vorgelagerten Inselchen. Sa Foradada ragt als durchbrochene Halbinsel vor; das große Felsfenster ist ihr Erkennungsmerkmal. Cap Gros bildet einen massigen Vorsprung am westlichen Eingang von Sóller, Punta de sa Creu den östlichen. Bei starkem auflandigem Wind verlangt die allgemeine NGA-Revierbeschreibung für die Nordwestküste besonders großen Abstand.
