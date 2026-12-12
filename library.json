@@ -4765,7 +4765,7 @@
       "chapters_total": 10,
       "chapters_approved": 6,
       "sections_total": 38,
-      "sections_approved": 17,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4776,14 +4776,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 0,
         "chat": 0,
         "claude": 0,
-        "other": 2
+        "other": 1
       },
-      "updated_at": "2026-12-12T07:25:39Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-12T14:29:10Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
