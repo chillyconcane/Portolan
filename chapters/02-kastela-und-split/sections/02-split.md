@@ -35,6 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Hafen Split
 
+
 Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und besteht aus drei Teilen:
 
 - **Gradska luka**, der Südhafen an der Südseite der Stadt, ist vom Brački kanal aus zu erreichen und durch Wellenbrecher geschützt. Er dient vor allem Fahrgastschiffen und Fähren; an der Außenseite der Ostmole liegen zwei Kais mit 9,5 bis 11 m.
@@ -74,5 +75,7 @@ Die Einfahrt in den Stadthafen zwischen dem Kopf der Ostmole und dem Wellenbrech
 Die ACI Marina Split liegt im Südwestteil des Stadthafens: rund 320 bis 355 Plätze, UKW-Kanal 17, Tel. +385 21 398 599; eine Tankstelle liegt 100 m nördlich. Die Fähren laufen schnell ein und aus.
 
 ### Stadtkai, Marina Zenta, Spinut und Poljud
+
+![](bild:img-split-harbor-croatia-aufnahme-aus-der-qu)
 
 Am Stadtkai im Haupthafen ist es laut. Die Marina Zenta liegt 1 sm östlich; die Vereinshäfen Spinut und Poljud an der Nordseite der Halbinsel nehmen Gäste, wenn Platz ist.

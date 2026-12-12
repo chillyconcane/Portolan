@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+
+![](bild:img-05-01-mitteldalmatien-uebersicht)
 ### Gebrauch und Redaktionsstand
 
 Dieser Band behandelt Mitteldalmatien vom Rt Ploča bis Gradac mit den vorgelagerten Inseln Čiovo, Šolta, Brač, Hvar und Vis sowie den Außeninseln bis Jabuka. Er beschreibt ausgewählte Küstenabschnitte, Häfen, Marinas, Buchten und Gefahren; ein vollständiges Liegeplatzverzeichnis ist er nicht. Wetter, Strom, Funk, Seekarten und Einreise stehen im Grundlagenband der Serie, „Adria Ost – Das Revier im Überblick“.
