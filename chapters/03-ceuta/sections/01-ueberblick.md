@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Halbinsel Almina und Gefahren.
 
 ## Kurzbeschreibung
 
-Halbinsel Almina und Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Halbinsel Almina und Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ceuta liegt auf dem Isthmus zur Halbinsel Almina. Monte Hacho mit Fort bestimmt das Bild. Die nördliche Bucht öffnet sich nach Norden. Vor Santa Catalina liegt Bajo Isabel mit 3,6 m und kräftiger Stromkabbelung; westlich folgen zahlreiche felsige Untiefen bei Punta Blanca und Benzú. Unter dem scheinbar klaren Wasser sichtbare Riffe sind keine verlässliche Abstandsmessung. [@src-nga-pub131-2025, Abschn. 1.21–1.22, S. 22]
+Ceuta liegt auf dem Isthmus zur Halbinsel Almina. Monte Hacho mit Fort bestimmt das Bild. Die nördliche Bucht öffnet sich nach Norden. Vor Santa Catalina liegt Bajo Isabel mit 3,6 m und kräftiger Stromkabbelung; westlich folgen zahlreiche felsige Untiefen bei Punta Blanca und Benzú. Unter dem scheinbar klaren Wasser sichtbare Riffe sind keine verlässliche Abstandsmessung.

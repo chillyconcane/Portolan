@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ksar es-Seghir und die Zwischenküste.
 
 ## Kurzbeschreibung
 
-Ksar es-Seghir und die Zwischenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Ksar es-Seghir und die Zwischenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Küste östlich Malabatas ist durch steile Kaps und Buchten gegliedert. Für Cala Grande nennt die NGA vorübergehendes Ankern auf 16 bis 18 m, zugleich starken Tidenstrom und fehlenden Schutz gegen ablandigen Wind. Punta de Alcazar bei Ksar es-Seghir ist hoch und felsengesäumt. Die offene Küstenreede ist von den geregelten Reeden des Großhafens Tanger Med zu unterscheiden. [@src-nga-pub131-2025, Abschn. 1.18, S. 19]
+Die Küste östlich Malabatas ist durch steile Kaps und Buchten gegliedert. Für Cala Grande nennt die NGA vorübergehendes Ankern auf 16 bis 18 m, zugleich starken Tidenstrom und fehlenden Schutz gegen ablandigen Wind. Punta de Alcazar bei Ksar es-Seghir ist hoch und felsengesäumt. Die offene Küstenreede ist von den geregelten Reeden des Großhafens Tanger Med zu unterscheiden.

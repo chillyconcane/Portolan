@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Stadthafen und Quellenstand.
 
 ## Kurzbeschreibung
 
-Stadthafen und Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Stadthafen und Quellenstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die offizielle Hafenkarte des Tanger City Port zeigt den Stadthafen und die Tanja Marina Bay als eigene, von Wellenbrechern eingeschlossene Bereiche. Sie wird als Planstand 2025 geführt. Die NGA-Kaitabelle enthält mehrere als geschlossen bezeichnete ältere Anlagen; diese Angaben werden nicht zu einer aktuellen Liegeplatzliste umgedeutet. Die NGA-Meldung von 1993 über unzuverlässige Seezeichen ist eine alte Meldung, keine bestätigte heutige Zustandsbeschreibung. [@src-tanger-chart-west] [@src-nga-pub131-2025, Abschn. 1.17, S. 17–18]
+Die offizielle Hafenkarte des Tanger City Port zeigt den Stadthafen und die Tanja Marina Bay als eigene, von Wellenbrechern eingeschlossene Bereiche. Sie wird als Planstand 2025 geführt. Die NGA-Kaitabelle enthält mehrere als geschlossen bezeichnete ältere Anlagen; diese Angaben werden nicht zu einer aktuellen Liegeplatzliste umgedeutet. Die NGA-Meldung von 1993 über unzuverlässige Seezeichen ist eine alte Meldung, keine bestätigte heutige Zustandsbeschreibung.
