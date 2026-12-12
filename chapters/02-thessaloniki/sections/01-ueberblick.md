@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-port-of-thessaloniki-aufnahme-aus-der-qu)
 Die innere Bucht wird zwischen Vardaris und Megalo Emvolo erreicht, die 3 sm auseinanderliegen. Trübes Flusswasser kann quer über den Zugang stehen. Eine empfohlene, in der Karte dargestellte Route führt nordnordwestlich und dann nordöstlich zum Hafen. Die NGA warnt vor fast dauernder Luftspiegelung über dem niedrigen Nordwestufer, die schon viele Unfälle verursacht hat. Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel mit vielen großen Gebäuden liegen tiefer und ziehen sich bis Mikro Emvolo. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum.
 
 Auf der Ostseite der Bucht liegt das 26 m hohe, steile und befeuerte Kap Mikro Emvolo; nördlich davon führt die Reede von Thessaloniki zum Hafen. Als Landmarken nennt die NGA eine Mühle mit hohem Schornstein 1,1 sm nordöstlich, einen Funkmast 0,4 sm südöstlich und eine Kirche mit auffälliger Kuppel 0,6 sm östlich des Kaps. Leuchttonnen mit Racon liegen etwa 0,6 und 2,2 sm westlich des Kaps an den Rändern der Küstenbänke. 1,7 sm nordnordöstlich des Kaps zeigt ein Turm ein Leitfeuer mit Racon für die Ansteuerung des Hafens.
