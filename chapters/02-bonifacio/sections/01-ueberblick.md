@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fjordartiger Hafen unter den Kalkkliffs.
 
 ## Kurzbeschreibung
 
-Fjordartiger Hafen unter den Kalkkliffs nach der Originalquelle und den genannten Ergänzungsquellen.
+Fjordartiger Hafen unter den Kalkkliffs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Bonifacio liegt in einer schmalen, tief ins Land reichenden Bucht an der Nordseite der Meerenge. Die Stadt steht auf der felsigen südlichen Halbinsel; überhängende weiße Kalkkliffs mit dunklen Spalten und Festungsmauern prägen die Ansteuerung. Die Einfahrt kann aus größerer Entfernung schwer zu erkennen sein. Innen bietet die Bucht ausgezeichneten Schutz und wird durch Fähren, Fischereifahrzeuge und Freizeitboote genutzt. [@src-nga-pub131-2025, Abschn. 11.19, S. 254]
+Bonifacio liegt in einer schmalen, tief ins Land reichenden Bucht an der Nordseite der Meerenge. Die Stadt steht auf der felsigen südlichen Halbinsel; überhängende weiße Kalkkliffs mit dunklen Spalten und Festungsmauern prägen die Ansteuerung. Die Einfahrt kann aus größerer Entfernung schwer zu erkennen sein. Innen bietet die Bucht ausgezeichneten Schutz und wird durch Fähren, Fischereifahrzeuge und Freizeitboote genutzt.

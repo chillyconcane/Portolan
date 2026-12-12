@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Windstrom und Verkehrsführung.
 
 ## Kurzbeschreibung
 
-Windstrom und Verkehrsführung nach der Originalquelle und den genannten Ergänzungsquellen.
+Windstrom und Verkehrsführung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Gezeitenstrom ist schwach und wechselnd, der Windstrom dagegen erheblich: Die Vorlage nennt bei Nordwestwind bis 2 kn nach Osten, bei Westwind bis 4 kn nach Osten und bei Ostwind bis 3 kn nach Westen. Das sind beschriebene Bedingungen, keine Vorhersage. BONIFREP erfasst Schiffe ab 300 BRZ; die kartierten Zweirichtungswege sind laut NGA für Fahrzeuge ab 20 m Länge verbindlich. Kabelgebiete und die Einstufung als besonders empfindliches Meeresgebiet begrenzen die Nutzung zusätzlich. Quellenstand: Juli 2025. [@src-nga-pub131-2025, Abschn. 11.16, 11.18, S. 252–254]
+Der Gezeitenstrom ist schwach und wechselnd, der Windstrom dagegen erheblich: Die NGA-Unterlagen nennt bei Nordwestwind bis 2 kn nach Osten, bei Westwind bis 4 kn nach Osten und bei Ostwind bis 3 kn nach Westen. Das sind beschriebene Bedingungen, keine Vorhersage. BONIFREP erfasst Schiffe ab 300 BRZ; die kartierten Zweirichtungswege sind laut NGA für Fahrzeuge ab 20 m Länge verbindlich. Kabelgebiete und die Einstufung als besonders empfindliches Meeresgebiet begrenzen die Nutzung zusätzlich. Quellenstand: Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Figari und die Olmeto-Gefahren.
 
 ## Kurzbeschreibung
 
-Figari und die Olmeto-Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Figari und die Olmeto-Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Westlich Bonifacios folgt Cap de Feno mit einer dreigipfligen Höhenrippe. Ventilegne besitzt felsige Bänke am Nord- und Ostufer. Figari bietet nach der NGA guten Schutz außer bei Südwestwind und setzt Ortskenntnis voraus. Als günstigen Platz nennt sie 16 m nahe Tour de Figari; der Grund besteht aus Sand, Schlamm und Seegras mit mäßig gutem Halt. Vor Tour d’Olmeto erstrecken sich drei getrennte Gefahrengruppen bis etwa 2 sm südwestlich: Petit Ecueil 3,9 m, Grand Ecueil 0,2 m und Ecueil du Pretre 0,8 m. [@src-nga-pub131-2025, Abschn. 11.20, S. 254–255]
+Westlich Bonifacios folgt Cap de Feno mit einer dreigipfligen Höhenrippe. Ventilegne besitzt felsige Bänke am Nord- und Ostufer. Figari bietet nach der NGA guten Schutz außer bei Südwestwind und setzt Ortskenntnis voraus. Als günstigen Platz nennt sie 16 m nahe Tour de Figari; der Grund besteht aus Sand, Schlamm und Seegras mit mäßig gutem Halt. Vor Tour d’Olmeto erstrecken sich drei getrennte Gefahrengruppen bis etwa 2 sm südwestlich: Petit Ecueil 3,9 m, Grand Ecueil 0,2 m und Ecueil du Pretre 0,8 m.

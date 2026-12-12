@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafenräume und Ankerflächen.
 
 ## Kurzbeschreibung
 
-Hafenräume und Ankerflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafenräume und Ankerflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der 60 m lange Handelskai besitzt nach der NGA 7 m Wassertiefe; die für größere Fahrzeuge genannten Grenzmaße betragen 100 m Länge und 6 m Tiefgang. Diese Werte betreffen den Handelsliegeplatz. Mehrere kleinräumige Ankerflächen sind ausgewiesen, und einzelne Wasserflächen sowie Kais bleiben der Marine vorbehalten. Der Hafen liegt innerhalb eines geregelten Bereichs. [@src-nga-pub131-2025, Abschn. 11.19, S. 254]
+Der 60 m lange Handelskai besitzt nach der NGA 7 m Wassertiefe; die für größere Fahrzeuge genannten Grenzmaße betragen 100 m Länge und 6 m Tiefgang. Diese Werte betreffen den Handelsliegeplatz. Mehrere kleinräumige Ankerflächen sind ausgewiesen, und einzelne Wasserflächen sowie Kais bleiben der Marine vorbehalten. Der Hafen liegt innerhalb eines geregelten Bereichs.
 
-Die Hafenverwaltung veröffentlicht eigene Vorschriften für La Catena sowie gesonderte Anker- und Stoppregeln für Fahrzeuge über 24 m. Die jeweilige Kategorie und der amtliche Zonenplan sind ausschlaggebend; eine freie Wahl irgendeiner Fläche in der Hafenbucht folgt aus den NGA-Reedeangaben nicht. [@src-bonifacio-reglements]
+Die Hafenverwaltung veröffentlicht eigene Vorschriften für La Catena sowie gesonderte Anker- und Stoppregeln für Fahrzeuge über 24 m. Die jeweilige Kategorie und der amtliche Zonenplan sind ausschlaggebend; eine freie Wahl irgendeiner Fläche in der Hafenbucht folgt aus den NGA-Reedeangaben nicht.
