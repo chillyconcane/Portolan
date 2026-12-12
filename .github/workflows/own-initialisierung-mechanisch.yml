@@ -156,7 +156,8 @@ jobs:
             echo "</details>"
           } >> "$GITHUB_STEP_SUMMARY"
           if [ "$STUFE" != "bericht" ]; then
-            git add -A approvals.yml chapters sources
+            git add -A approvals.yml
+            for d in chapters sources; do [ -d "$d" ] && git add -A "$d"; done
             if git diff --cached --quiet; then
               echo "geaendert=nein" >> "$GITHUB_OUTPUT"
             else
