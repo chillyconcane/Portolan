@@ -1,0 +1,115 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-porto-cervo
+  name: "Porto Cervo"
+  kind: "Hafen"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.1319
+    lon: 9.5354
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cala-di-volpe
+  name: "Cala di Volpe"
+  kind: "Bucht"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.0814
+    lon: 9.5336
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-rotondo
+  name: "Porto Rotondo"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.0283
+    lon: 9.5477
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfo-aranci
+  name: "Golfo Aranci"
+  kind: "Golf"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.0065
+    lon: 9.6145
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-figari
+  name: "Capo Figari"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.9981
+    lon: 9.6546
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-olbia
+  name: "Olbia"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.9233
+    lon: 9.5027
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tavolara
+  name: "Tavolara"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.9078
+    lon: 9.7170
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-coda-cavallo
+  name: "Capo Coda Cavallo"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.8390
+    lon: 9.7132
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-teodoro
+  name: "San Teodoro"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.7716
+    lon: 9.6704
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-caletta
+  name: "La Caletta"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
