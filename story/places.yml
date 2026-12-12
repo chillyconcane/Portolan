@@ -27,6 +27,13 @@ places:
   name: "Alanya"
   kind: "Stadt und Hafen"
   short: "Hafenstadt auf einem 230 m hohen Vorsprung."
+  position:
+    lat: 36.5437
+    lon: 32.0019
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-alanya]
 - id: pl-gazipasa
   name: "Gazipaşa"
@@ -44,11 +51,25 @@ places:
   name: "Anamur"
   kind: "Ort und Kap"
   short: "Ort beim Anamur Burnu, dem Osteingang des Golfs von Antalya."
+  position:
+    lat: 36.0803
+    lon: 32.8312
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-anamur-und-bozyazi]
 - id: pl-bozyazi
   name: "Bozyazı"
   kind: "Ort"
   short: "Ort an der kilikischen Küste."
+  position:
+    lat: 36.1048
+    lon: 32.9743
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-anamur-und-bozyazi]
 - id: pl-aydincik
   name: "Aydıncık"
@@ -66,6 +87,13 @@ places:
   name: "Taşucu"
   kind: "Hafen"
   short: "Hafen von Silifke im Golf von Taşucu."
+  position:
+    lat: 36.3196
+    lon: 33.8813
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-tasucu-und-silifke]
 - id: pl-kizkalesi
   name: "Kızkalesi"
@@ -95,25 +123,60 @@ places:
   name: "Mersin"
   kind: "Stadt und Hafen"
   short: "Großer Hafen am Kopf des Golfs von Mersin."
+  position:
+    lat: 36.7978
+    lon: 34.6298
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-06-mersin]
 - id: pl-karatas
   name: "Karataş"
   kind: "Ort und Hafen"
   short: "Ort am Nordwesteingang des Golfs von İskenderun."
+  position:
+    lat: 36.5646
+    lon: 35.3841
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-02-karatas]
 - id: pl-yumurtalik
   name: "Yumurtalık"
   kind: "Ort und Ölterminal"
   short: "Ort mit Ölterminal am Nordende des Golfs von İskenderun."
+  position:
+    lat: 36.7676
+    lon: 35.7916
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-03-yumurtalik]
 - id: pl-iskenderun
   name: "İskenderun"
   kind: "Stadt und Hafen"
   short: "Hafenstadt am Südostende des Golfs."
+  position:
+    lat: 36.5902
+    lon: 36.1710
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-04-iskenderun]
 - id: pl-arsuz
   name: "Arsuz"
   aliases: ["Ulucinar"]
   kind: "Ort"
   short: "Dorf an der Ostseite des Golfs von İskenderun."
+  position:
+    lat: 36.4196
+    lon: 35.9905
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-03-05-arsuz]
