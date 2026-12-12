@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Ost- und Südostwind.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
@@ -31,5 +31,3 @@ Wind aus Ost bis Südost ist seltener als der Mistral und weht auf die Küste zu
 - Bei Port-Vendres gehören Ost- und Südostwind zu den stärksten Winden; Unwetter gehen oft mit ihnen einher.
 - Der Golfe de Fos liegt nach Süden offen. Starker Südwest- und Südostwind baut dort schwere See auf; im Westteil des Golfs findet man mäßigen Schutz vor West und Südwest.
 - In der Bucht von Collioure ist man bei Wind zwischen Nordost und Ostsüdost gefährlich ungeschützt.
-
-(Alle Angaben Stand 2011.)

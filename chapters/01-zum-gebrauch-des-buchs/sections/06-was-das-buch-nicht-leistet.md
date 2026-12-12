@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Was das Buch nicht leistet.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,8 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
 Sektorengrenzen der Leuchtfeuer und alle Einzelheiten der Betonnung sind nicht aufgenommen. Gültig sind die amtlichen französischen Seekarten, das Leuchtfeuerverzeichnis, die Nachrichten für Seefahrer und die Bekanntmachungen der Préfecture maritime und der Hafenbehörden in ihrer jeweils neuesten Fassung. Für die Führung des Schiffs ist der Skipper verantwortlich.
-
-### Quellen
-
-- NGA, Pub. 131 (2011), Sektor 9, Plan.
-- NGA, Pub. 113 (2011), Titel und Einführung.

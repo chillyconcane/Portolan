@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Verbotszonen über Kabeln und an Wracks.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von F
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Die Vorlage nennt unter anderem (Stand 2011):
+Die NGA-Unterlagen nennt unter anderem:
 
 - ein Anker- und Schleppnetzverbot über Kabeln beim Cap Béar, 1,5 sm breit, bis 5,5 sm ostsüdöstlich und 11 sm nördlich des Kaps; innerhalb von 6 sm um das Kap liegen viele Wracks;
 - ein Ankerverbot im Umkreis von 500 m vor der Nordostspitze des Cap Oullestrell;

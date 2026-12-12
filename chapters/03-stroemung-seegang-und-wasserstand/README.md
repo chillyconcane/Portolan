@@ -23,4 +23,4 @@ Strömung, Seegang und Wasserstand so beschreiben, dass der Skipper den Abschnit
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

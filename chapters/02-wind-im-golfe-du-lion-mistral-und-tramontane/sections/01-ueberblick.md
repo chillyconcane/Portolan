@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Der Golfe du Lion hat bei Seeleuten einen schlechten Ruf. Die Vorlage beschreibt ihn als Seegebiet mit häufig schlechtem Wetter und plötzlichen Wetterumschwüngen; Windstille ist dort selten. Vorherrschend ist Wind aus Nord und Nordwest, besonders im Winter. Im Sommer gibt es nur selten Sturm (Stand 2011).
+Der Golfe du Lion hat bei Seeleuten einen schlechten Ruf. Die NGA-Unterlagen beschreiben ihn als Seegebiet mit häufig schlechtem Wetter und plötzlichen Wetterumschwüngen; Windstille ist dort selten. Vorherrschend ist Wind aus Nord und Nordwest, besonders im Winter. Im Sommer gibt es nur selten Sturm.

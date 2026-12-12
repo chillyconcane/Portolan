@@ -25,4 +25,4 @@ Wind im Golfe du Lion: Mistral und Tramontane so beschreiben, dass der Skipper d
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

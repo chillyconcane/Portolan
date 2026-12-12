@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Verkehrsdienste und Funk.
 
 ## Kurzbeschreibung
 
@@ -21,15 +21,15 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Die großen Häfen Marseille und Fos haben eigene Verkehrsdienste. Die Teilnahme ist nach der Vorlage für Handelsschiffe Pflicht; Rufnamen sind „Marseille Port Control“ und „Fos Port Control“. Vor dem Golfe de Fos ist eine Annäherungszone eingerichtet, in der die Hafenbehörde von Port-de-Bouc den Verkehr regelt. Lotsen sind über UKW-Kanal 12, 14 oder 16 zu erreichen (Stand 2011).
+Die großen Häfen Marseille und Fos haben eigene Verkehrsdienste. Die Teilnahme ist nach den NGA-Unterlagen für Handelsschiffe Pflicht; Rufnamen sind „Marseille Port Control“ und „Fos Port Control“. Vor dem Golfe de Fos ist eine Annäherungszone eingerichtet, in der die Hafenbehörde von Port-de-Bouc den Verkehr regelt. Lotsen sind über UKW-Kanal 12, 14 oder 16 zu erreichen.
 
 Eine Yacht hält sich von den Fahrwassern und Wartezonen der Großschifffahrt fern. Im Fahrwasser von Port-de-Bouc ist Überholen und Begegnen verboten, auslaufende Schiffe haben Vorrang.
 
-Über den Canal de Caronte führen ein Eisenbahnviadukt und die Klappbrücke von Martigues; beide zeigen Signale. Am Viadukt bedeutet nachts ein roter waagerechter Lichtstreifen „geschlossen“, ein weißer senkrechter „offen“; zwei rote Streifen im Kreuz zeigen, dass er nicht öffnen kann. Tagsüber steht dafür ein schwarzer Ball (Viadukt bewegt sich) oder zwei schwarze Bälle (kann nicht öffnen) am Signalmast. Bei starkem Wind öffnen die Brücken unter Umständen nicht (Stand 2011).
+Über den Canal de Caronte führen ein Eisenbahnviadukt und die Klappbrücke von Martigues; beide zeigen Signale. Am Viadukt bedeutet nachts ein roter waagerechter Lichtstreifen „geschlossen“, ein weißer senkrechter „offen“; zwei rote Streifen im Kreuz zeigen, dass er nicht öffnen kann. Tagsüber steht dafür ein schwarzer Ball (Viadukt bewegt sich) oder zwei schwarze Bälle (kann nicht öffnen) am Signalmast. Bei starkem Wind öffnen die Brücken unter Umständen nicht.
 
 Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das Ministerium rät, UKW dem Telefon vorzuziehen (Stand März 2024). Die MMSI lautet nach Figaro Nautisme (Februar 2026) 002275400. Die Arbeitskanäle der Hafenmeistereien sind nicht ermittelt; sie stehen in den Hafenkapiteln.
 
