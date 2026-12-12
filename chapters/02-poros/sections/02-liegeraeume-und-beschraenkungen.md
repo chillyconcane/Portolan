@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Liegeräume und Beschränkungen.
 
 ## Kurzbeschreibung
 
-Liegeräume und Beschränkungen nach der Originalquelle und den genannten Ergänzungsquellen.
+Liegeräume und Beschränkungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-In Pogonos nennt die NGA guten Ankergrund auf 15–28 m. Die östliche Bucht Ormos Porou bietet guten Ankergrund auf 27–34 m Sand; an ihrem Nordostufer steht dicht landeinwärts ein auffälliges Kloster. Das Westende von Pogonos bildet die kleine, flache Bucht Vidhi mit einem Wasserterminal und schwimmender Leitung am Kopf. [@src-nga-pub132-2020-stand2024, Abschn. 13.3–13.4, S. 205–206]
+In Pogonos nennt die NGA guten Ankergrund auf 15–28 m. Die östliche Bucht Ormos Porou bietet guten Ankergrund auf 27–34 m Sand; an ihrem Nordostufer steht dicht landeinwärts ein auffälliges Kloster. Das Westende von Pogonos bildet die kleine, flache Bucht Vidhi mit einem Wasserterminal und schwimmender Leitung am Kopf.
 
-Die Stadt Poros (37°30'N, 23°27'E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang, gegenüber auf dem Festland liegt Galatas. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor. [@src-nga-pub132-2020-stand2024, Abschn. 13.4, S. 206]
+Die Stadt Poros (37°30'N, 23°27'E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang, gegenüber auf dem Festland liegt Galatas. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor.
 
-**Ein 50 m breiter Uferstreifen an der Bucht Ormos Porou und an der Halbinsel ist für die Schifffahrt gesperrt; einfahren nur mit Erlaubnis der Marinebehörden. Am Westende des südlichen Kanals ist Ankern wegen Kabeln und Leitungen verboten.** Die tiefen Naturhafenflächen sind deshalb nicht überall frei nutzbar. [@src-nga-pub132-2020-stand2024, Abschn. 13.3, S. 205–206]
+**Ein 50 m breiter Uferstreifen an der Bucht Ormos Porou und an der Halbinsel ist für die Schifffahrt gesperrt; einfahren nur mit Erlaubnis der Marinebehörden. Am Westende des südlichen Kanals ist Ankern wegen Kabeln und Leitungen verboten.** Die tiefen Naturhafenflächen sind deshalb nicht überall frei nutzbar.

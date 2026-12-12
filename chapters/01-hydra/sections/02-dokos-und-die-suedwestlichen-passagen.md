@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Dokos und die südwestlichen Passagen.
 
 ## Kurzbeschreibung
 
-Dokos und die südwestlichen Passagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Dokos und die südwestlichen Passagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Dokos (Nisis Dhokos, 37°20'N, 23°20'E) ist felsig und kahl, im Westteil 268 m, nahe der Südostspitze 293 m hoch; dort steht ein Leuchtfeuer. Die Skindos-Bucht an der Nordküste bietet sicheren Ankergrund auf 13–40 m. [@src-nga-pub132-2020-stand2024, Abschn. 12.28, S. 202]
+Dokos (Nisis Dhokos, 37°20'N, 23°20'E) ist felsig und kahl, im Westteil 268 m, nahe der Südostspitze 293 m hoch; dort steht ein Leuchtfeuer. Die Skindos-Bucht an der Nordküste bietet sicheren Ankergrund auf 13–40 m.
 
-Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts die Nordseite halten. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Die Dokos-Passage (Stenon Dhokou) zwischen dem Westende von Dokos und dem Festland ist mit rund 0,4 sm die engere, aber frei von vorgelagerten Gefahren. Dort ist der Wind fast immer umlaufend, unter dem hohen, kahlen Land von Dokos herrscht oft Flaute. Bei starkem Nordost fallen im ganzen Golf von Hydra wegen des hohen Landes schwere Böen aus allen Richtungen ein; die östliche Seebrise flaut oft gerade bei Dokos ab. [@src-nga-pub132-2020-stand2024, Abschn. 12.26, 12.29, S. 201–202]
+Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts die Nordseite halten. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Die Dokos-Passage (Stenon Dhokou) zwischen dem Westende von Dokos und dem Festland ist mit rund 0,4 sm die engere, aber frei von vorgelagerten Gefahren. Dort ist der Wind fast immer umlaufend, unter dem hohen, kahlen Land von Dokos herrscht oft Flaute. Bei starkem Nordost fallen im ganzen Golf von Hydra wegen des hohen Landes schwere Böen aus allen Richtungen ein; die östliche Seebrise flaut oft gerade bei Dokos ab.
 
-Südlich und südwestlich Hydras liegen zahlreiche kleine Inseln, Felsen und Untiefen. Trikeri (127 m) ist die größte einer Kette, die vom Westende Hydras nach Westsüdwest reicht. 1,8 sm östlich ihres Südendes liegen die Dhrapi-Felsen, 0,6 sm nordöstlich davon eine 7-m-Stelle. Karteli ist im Norden von einem Riff gesäumt; dicht nordöstlich der Felsgruppe Dhisaki liegt eine Untiefe mit 3,9 m, und Alexandos (73 m) liegt 0,6 sm vor dem Südende Hydras. Vor Akra Bisti, der Westspitze Hydras, liegen Pondikonisi und das auffällige Petasi, weiter nordöstlich Kivotos und Palamidhas; 0,6 sm nordwestlich von Palamidhas liegt eine Stelle mit 14,9 m. [@src-nga-pub132-2020-stand2024, Abschn. 12.27, S. 201]
+Südlich und südwestlich Hydras liegen zahlreiche kleine Inseln, Felsen und Untiefen. Trikeri (127 m) ist die größte einer Kette, die vom Westende Hydras nach Westsüdwest reicht. 1,8 sm östlich ihres Südendes liegen die Dhrapi-Felsen, 0,6 sm nordöstlich davon eine 7-m-Stelle. Karteli ist im Norden von einem Riff gesäumt; dicht nordöstlich der Felsgruppe Dhisaki liegt eine Untiefe mit 3,9 m, und Alexandos (73 m) liegt 0,6 sm vor dem Südende Hydras. Vor Akra Bisti, der Westspitze Hydras, liegen Pondikonisi und das auffällige Petasi, weiter nordöstlich Kivotos und Palamidhas; 0,6 sm nordwestlich von Palamidhas liegt eine Stelle mit 14,9 m.
 
-**Ifalos Stavros, eine gefährliche Untiefe mit 0,6 m, liegt rund 0,8 sm südsüdwestlich der Insel Stavros.** Stavros ist die äußerste Insel in der südlichen Ansteuerung des Golfs von Hydra, 100 m hoch, steil und mit einer markanten Kapelle. [@src-nga-pub132-2020-stand2024, Abschn. 12.29, S. 202]
+**Ifalos Stavros, eine gefährliche Untiefe mit 0,6 m, liegt rund 0,8 sm südsüdwestlich der Insel Stavros.** Stavros ist die äußerste Insel in der südlichen Ansteuerung des Golfs von Hydra, 100 m hoch, steil und mit einer markanten Kapelle.
 
-Die Feuerliste von 2011 führt für die Nordseite der Petasi-Passage auf Dokos Fl(2)WR 12 s, 23 m, weiß 6 sm, rot 4 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 15196, S. 262]
+Die Feuerliste von 2011 führt für die Nordseite der Petasi-Passage auf Dokos Fl(2)WR 12 s, 23 m, weiß 6 sm, rot 4 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

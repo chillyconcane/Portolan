@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hydra: enger Hafen und tiefe Außenbucht.
 
 ## Kurzbeschreibung
 
-Hydra: enger Hafen und tiefe Außenbucht nach der Originalquelle und den genannten Ergänzungsquellen.
+Hydra: enger Hafen und tiefe Außenbucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Hydras Hafen (Idhra, 37°21'N, 23°28'E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den umgebenden Hügeln an. Die NGA nennt 60 m Einfahrtsbreite und 8 m im Zugang; im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen den engen Raum. Bei gutem Wetter ist vorübergehendes Ankern in der Bucht und dicht vor dem Hafen möglich, auf 30–60 m. Ankergeschirr und Schwojraum auf diese Tiefe auslegen. [@src-nga-pub132-2020-stand2024, Abschn. 12.27–12.28, S. 201]
+Hydras Hafen (Idhra, 37°21'N, 23°28'E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den umgebenden Hügeln an. Die NGA nennt 60 m Einfahrtsbreite und 8 m im Zugang; im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen den engen Raum. Bei gutem Wetter ist vorübergehendes Ankern in der Bucht und dicht vor dem Hafen möglich, auf 30–60 m. Ankergeschirr und Schwojraum auf diese Tiefe auslegen.
 
-Die Insel ist fast durchgehend kahl und gebirgig; der Gipfel Oros Eros (Klimakion) in der Inselmitte erreicht 564 m. Das Inselchen Kamini mit kleiner Kapelle liegt 0,7 sm westlich der Hafenbucht, etwa 0,2 sm vor der Küste, 0,4 sm westsüdwestlich davon der ebenfalls mit einer Kapelle besetzte Fels Vliko, 0,3 sm vor der Küste. [@src-nga-pub132-2020-stand2024, Abschn. 12.27–12.28, S. 201]
+Die Insel ist fast durchgehend kahl und gebirgig; der Gipfel Oros Eros (Klimakion) in der Inselmitte erreicht 564 m. Das Inselchen Kamini mit kleiner Kapelle liegt 0,7 sm westlich der Hafenbucht, etwa 0,2 sm vor der Küste, 0,4 sm westsüdwestlich davon der ebenfalls mit einer Kapelle besetzte Fels Vliko, 0,3 sm vor der Küste.
 
-Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Akra Zourvas, der steilen Ostspitze Hydras, und Akra Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Auf Akra Zourvas steht ein Leuchtfeuer auf einem markanten Bauwerk. Nachts das Nordufer der Passage weit meiden. **Zwischen Akra Metokhion auf dem Festland und der Nordküste Hydras sind wegen Seekabeln Ankern und Fischen in einem Gebiet verboten, das in der Seekarte eingetragen ist.** [@src-nga-pub132-2020-stand2024, Abschn. 12.27, 12.30–12.31, S. 201–202]
+Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Akra Zourvas, der steilen Ostspitze Hydras, und Akra Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Auf Akra Zourvas steht ein Leuchtfeuer auf einem markanten Bauwerk. Nachts das Nordufer der Passage weit meiden. **Zwischen Akra Metokhion auf dem Festland und der Nordküste Hydras sind wegen Seekabeln Ankern und Fischen in einem Gebiet verboten, das in der Seekarte eingetragen ist.**
 
-Die Feuerliste von 2011 führt an der Hafeneinfahrt Fl.R 1,5 s, 10 m, 3 sm (Ostmole), F.G, 5 m, 2 sm (Kopf der Westmole) und F.R, 6 m, 2 sm (Kopf des östlichen Wellenbrechers), auf Akra Zourvas Fl(3)W 20 s, 36 m, 17 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 15200–15216, S. 263]
+Die Feuerliste von 2011 führt an der Hafeneinfahrt Fl.R 1,5 s, 10 m, 3 sm (Ostmole), F.G, 5 m, 2 sm (Kopf der Westmole) und F.R, 6 m, 2 sm (Kopf des östlichen Wellenbrechers), auf Akra Zourvas Fl(3)W 20 s, 36 m, 17 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.

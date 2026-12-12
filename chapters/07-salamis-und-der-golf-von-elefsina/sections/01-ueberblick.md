@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Salamis und der östliche Zugang nach Elefsina.
 
 ## Kurzbeschreibung
 
-Salamis und der östliche Zugang nach Elefsina nach der Originalquelle und den genannten Ergänzungsquellen.
+Salamis und der östliche Zugang nach Elefsina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Salamis (Nisos Salamis, auch Salamina) ist eine große, überwiegend felsige und hügelige Insel bis 390 m Höhe. Lange, gewundene Durchfahrten an ihrer Nordost- und Nordwestseite trennen sie vom Festland und führen in den Golf von Elefsina. Die Südspitze Akra Konkhi trägt ein Feuer auf einem 12 m hohen Bauwerk; 0,5 sm östlich liegen auf einer Küstenbank die Peristeria-Inselchen, im Süden von einem Riff gesäumt. [@src-nga-pub132-2020-stand2024, Abschn. 13.17–13.18, S. 213]
+Salamis (Nisos Salamis, auch Salamina) ist eine große, überwiegend felsige und hügelige Insel bis 390 m Höhe. Lange, gewundene Durchfahrten an ihrer Nordost- und Nordwestseite trennen sie vom Festland und führen in den Golf von Elefsina. Die Südspitze Akra Konkhi trägt ein Feuer auf einem 12 m hohen Bauwerk; 0,5 sm östlich liegen auf einer Küstenbank die Peristeria-Inselchen, im Süden von einem Riff gesäumt.
 
-Die Salamis-Straße (Stenon Salaminos) an der Nordostseite besteht aus der Bucht Keratsini (Ormos Keratsiniou) und der Navstathmos-Enge. Keratsini öffnet sich zwischen Akra Kinosoura, der Ostspitze von Salamis mit Feuer, und Akra Keos 1,2 sm östlich; angesteuert wird sie über Poros Themistokleous östlich oder Poros Aiyiniton nordwestlich von Psittalia. An der Nordseite liegen Perama mit Werften, Öllager und Fischerhafen sowie der Containerterminal von Piräus, im Südwestwinkel die Marinebucht Ambelakia. [@src-nga-pub132-2020-stand2024, Abschn. 13.18–13.19, S. 213]
+Die Salamis-Straße (Stenon Salaminos) an der Nordostseite besteht aus der Bucht Keratsini (Ormos Keratsiniou) und der Navstathmos-Enge. Keratsini öffnet sich zwischen Akra Kinosoura, der Ostspitze von Salamis mit Feuer, und Akra Keos 1,2 sm östlich; angesteuert wird sie über Poros Themistokleous östlich oder Poros Aiyiniton nordwestlich von Psittalia. An der Nordseite liegen Perama mit Werften, Öllager und Fischerhafen sowie der Containerterminal von Piräus, im Südwestwinkel die Marinebucht Ambelakia.
 
-**Im Südwestteil von Keratsini ist Ankern verboten; eine Unterwasserleitung kreuzt das Nordwestende der Bucht nahe der Südeinfahrt der Enge. Ein gefährliches Wrack mit befeuerter Tonne liegt rund 0,4 sm nordwestlich von Akra Kinosoura, Wracks mit 18,2 m und 24 m rund 0,3 sm nordnordöstlich; nördlich der Halbinsel Kinosoura liegen mehrere gefährliche Wracks.** Bei Akra Keos ist wegen Seekabeln Ankern in 300 m Umkreis verboten. [@src-nga-pub132-2020-stand2024, Abschn. 13.17–13.19, S. 212–213]
+**Im Südwestteil von Keratsini ist Ankern verboten; eine Unterwasserleitung kreuzt das Nordwestende der Bucht nahe der Südeinfahrt der Enge. Ein gefährliches Wrack mit befeuerter Tonne liegt rund 0,4 sm nordwestlich von Akra Kinosoura, Wracks mit 18,2 m und 24 m rund 0,3 sm nordnordöstlich; nördlich der Halbinsel Kinosoura liegen mehrere gefährliche Wracks.** Bei Akra Keos ist wegen Seekabeln Ankern in 300 m Umkreis verboten.
 
-Die Navstathmos-Enge (Stenon Navstathmou) wird nordöstlich von Akra Pounda angesteuert, 1,4 sm westnordwestlich von Akra Kinosoura; die Küstenbank vor Akra Pounda ist durch eine befeuerte Tonne bezeichnet. Am Südwestende liegt das Inselchen Agios Georgios (9 m) mit auffälligem Tank, über einen Damm mit Salamis verbunden. **0,3 sm nördlich seines Ostendes liegt an der Westseite des Fahrwassers eine Untiefe mit 7,1 m, durch eine befeuerte Tonne bezeichnet.** An der Ostseite von Salamis folgen Staatswerft und Marinestützpunkt. [@src-nga-pub132-2020-stand2024, Abschn. 13.20, S. 213]
+Die Navstathmos-Enge (Stenon Navstathmou) wird nordöstlich von Akra Pounda angesteuert, 1,4 sm westnordwestlich von Akra Kinosoura; die Küstenbank vor Akra Pounda ist durch eine befeuerte Tonne bezeichnet. Am Südwestende liegt das Inselchen Agios Georgios (9 m) mit auffälligem Tank, über einen Damm mit Salamis verbunden. **0,3 sm nördlich seines Ostendes liegt an der Westseite des Fahrwassers eine Untiefe mit 7,1 m, durch eine befeuerte Tonne bezeichnet.** An der Ostseite von Salamis folgen Staatswerft und Marinestützpunkt.
 
-Die NGA nennt für die Enge 6 kn Höchstgeschwindigkeit, ein Begegnungsverbot und jederzeit Vorrang für südwärts fahrende Schiffe; den Verkehr regelt die Marine. Ausländische Fahrzeuge sollen die Durchfahrt bei der Hafenbehörde Piräus oder Elefsina beantragen, Nachtfahrten sind unerwünscht. Der höchstzulässige Tiefgang im Fahrwasser ist mit 10,9 m (1998) angegeben. **Beiderseits des Fahrwassers liegen Sperrgebiete, das Betreten von Agios Georgios ist verboten, eine Fähre quert den Südteil der Enge, und mehrere Kabel und Leitungen liegen quer zum Fahrwasser.** Die Regeln stehen so in der NGA (Stand 2024); vor einer Durchfahrt bei der Hafenbehörde den aktuellen Stand erfragen. [@src-nga-pub132-2020-stand2024, Abschn. 13.20, S. 214]
+Die NGA nennt für die Enge 6 kn Höchstgeschwindigkeit, ein Begegnungsverbot und jederzeit Vorrang für südwärts fahrende Schiffe; den Verkehr regelt die Marine. Ausländische Fahrzeuge sollen die Durchfahrt bei der Hafenbehörde Piräus oder Elefsina beantragen, Nachtfahrten sind unerwünscht. Der höchstzulässige Tiefgang im Fahrwasser ist mit 10,9 m (1998) angegeben. **Beiderseits des Fahrwassers liegen Sperrgebiete, das Betreten von Agios Georgios ist verboten, eine Fähre quert den Südteil der Enge, und mehrere Kabel und Leitungen liegen quer zum Fahrwasser.** Die Regeln stehen so in der NGA; vor einer Durchfahrt bei der Hafenbehörde den aktuellen Stand erfragen.
 
-Die Feuerliste von 2011 führt für Akra Konkhi (dort Kokhi) Fl.W 4 s, 34 m, 9 sm, für Akra Kinosoura Fl.R 3 s, 12 m, 4 sm, für den Molenkopf bei Akra Keos Fl(2)G 10 s, 14 m, 9 sm, für Akra Filatouri Fl(2)W 14 s, 13 m, 5 sm, und für Megali Kira am Nordostende der Enge Fl.W 2,5 s, 7 m, 5 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 15324, 15384–15388, 15460, 15476, S. 264–266]
+Die Feuerliste von 2011 führt für Akra Konkhi (dort Kokhi) Fl.W 4 s, 34 m, 9 sm, für Akra Kinosoura Fl.R 3 s, 12 m, 4 sm, für den Molenkopf bei Akra Keos Fl(2)G 10 s, 14 m, 9 sm, für Akra Filatouri Fl(2)W 14 s, 13 m, 5 sm, und für Megali Kira am Nordostende der Enge Fl.W 2,5 s, 7 m, 5 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
