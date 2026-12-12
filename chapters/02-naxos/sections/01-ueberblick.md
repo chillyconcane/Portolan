@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Naxos: Stadt und Westküste.
 
 ## Kurzbeschreibung
 
-Naxos: Stadt und Westküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Naxos: Stadt und Westküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Naxos ist die größte Kykladeninsel und gebirgig. Die Stadt an der Westseite liegt auf einem Kegelhügel; die vorgelagerte, dammverbundene Apollon-Insel trägt den sichtbaren Tempelrest. Die NGA nennt bis 7 m am Hauptpier. Die Außenbucht ist nach Norden offen; zeitweise macht Dünung die Reede unsicher. Frouros vor Moungri ist fast überspült, weitere flache Felsstellen liegen daneben. Der Weg nördlich dieser Gefahren wird gegenüber dem engen Zwischenraum empfohlen. [@src-nga-pub132-2020-stand2024, Abschn. 14.23–14.24, S. 227]
+Naxos ist die größte Kykladeninsel und gebirgig. Die Stadt an der Westseite liegt auf einem Kegelhügel; die vorgelagerte, dammverbundene Apollon-Insel trägt den sichtbaren Tempelrest. Die NGA nennt bis 7 m am Hauptpier. Die Außenbucht ist nach Norden offen; zeitweise macht Dünung die Reede unsicher. Frouros vor Moungri ist fast überspült, weitere flache Felsstellen liegen daneben. Der Weg nördlich dieser Gefahren wird gegenüber dem engen Zwischenraum empfohlen.

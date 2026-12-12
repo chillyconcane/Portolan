@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Paros und Antiparos.
 
 ## Kurzbeschreibung
 
-Paros und Antiparos nach der Originalquelle und den genannten Ergänzungsquellen.
+Paros und Antiparos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Paros besitzt zwei hohe Gipfel und stark gegliederte, von Inseln und Riffen begleitete Ufer. Parikia liegt an der Nordwestseite; die Anfahrt von Westen führt nach der NGA nördlich der Portes-Felsen. Zahlreiche Riffe mit mindestens 6,6 m begleiten die Inselkette südwestlich der Bucht. Antiparos ist im engen Zwischenraum zu Paros durch Felsen und Untiefen getrennt; die Quelle beschreibt dort zwei flache örtliche Bootskanäle. Die äußeren Tiefen sind keine Aussage zur Passierbarkeit dieser inneren Wege. [@src-nga-pub132-2020-stand2024, Abschn. 14.20,14.22, S. 226–227]
+Paros besitzt zwei hohe Gipfel und stark gegliederte, von Inseln und Riffen begleitete Ufer. Parikia liegt an der Nordwestseite; die Anfahrt von Westen führt nach der NGA nördlich der Portes-Felsen. Zahlreiche Riffe mit mindestens 6,6 m begleiten die Inselkette südwestlich der Bucht. Antiparos ist im engen Zwischenraum zu Paros durch Felsen und Untiefen getrennt; die Quelle beschreibt dort zwei flache örtliche Bootskanäle. Die äußeren Tiefen sind keine Aussage zur Passierbarkeit dieser inneren Wege.

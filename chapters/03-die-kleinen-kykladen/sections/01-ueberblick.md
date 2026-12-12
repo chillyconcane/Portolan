@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Koufonisia und Keros.
 
 ## Kurzbeschreibung
 
-Koufonisia und Keros nach der Originalquelle und den genannten Ergänzungsquellen.
+Koufonisia und Keros.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Kleinen Kykladen bilden ein unübersichtliches Feld aus Inseln, Felsen und einzelnen flachen Verbindungen. Zwischen Ano und Kato Koufonisi nennt die NGA 5–7 m; bei günstigen Bedingungen sind im südöstlichen Zugang 11–15 m auf festem Sand als Ankerraum beschrieben. Südöstlich liegt Keros mit weiteren vorgelagerten Inselchen. Drima und Antikaros weiter südlich besitzen zwischen sich nur rund 3 m. Diese Wege setzen Ortskenntnis und die konkrete Tiefgangsprüfung voraus. [@src-nga-pub132-2020-stand2024, Abschn. 14.25, S. 228]
+Die Kleinen Kykladen bilden ein unübersichtliches Feld aus Inseln, Felsen und einzelnen flachen Verbindungen. Zwischen Ano und Kato Koufonisi nennt die NGA 5–7 m; bei günstigen Bedingungen sind im südöstlichen Zugang 11–15 m auf festem Sand als Ankerraum beschrieben. Südöstlich liegt Keros mit weiteren vorgelagerten Inselchen. Drima und Antikaros weiter südlich besitzen zwischen sich nur rund 3 m. Diese Wege setzen Ortskenntnis und die konkrete Tiefgangsprüfung voraus.
