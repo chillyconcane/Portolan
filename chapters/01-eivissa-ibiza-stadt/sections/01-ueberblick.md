@@ -26,4 +26,6 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.11
 
 ## Manuskript
 
+
+![](bild:img-puerto-de-ibiza-aufnahme-aus-der-quellen)
 Eivissa liegt in einer Bucht zwischen Botafoch und Punta Marloca. Zwei Molen schützen den Hafen. Die NGA ordnet die Marina dem Ostteil, weitere Kleinfahrzeuganlagen dem Nordostteil und das Fischereibecken dem Nordwestteil zu. Über dem südwestlichen Innenhafen steigen die Stadt, die Burg und die Kathedrale auf. Die historische Silhouette dient der Orientierung; die zahlreichen Anlagen innerhalb des Hafenraums haben unterschiedliche Verkehrsfunktionen.
