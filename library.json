@@ -434,6 +434,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:31:29+01:00",
       "last_commit": "Merge PR #2012: GhostWriter: Initialisierungs-PR – Balearen Band 7 – Menorca",
       "editions": [],
@@ -614,6 +621,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:31:49+01:00",
       "last_commit": "Merge PR #2020: GhostWriter: Initialisierungs-PR – Côte d'Azur Band 5 – Antibes, Nizza, Monaco und Menton",
       "editions": [],
@@ -1124,6 +1138,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:32:16+01:00",
       "last_commit": "Merge PR #2030: GhostWriter: Initialisierungs-PR – Korsika Band 3 – Die Ostküste",
       "editions": [],
@@ -1863,6 +1884,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:32:46+01:00",
       "last_commit": "Merge PR #2042: GhostWriter: Initialisierungs-PR – Marokko und Algerien Band 3 – Marokkanische Mittelmeerküste",
       "editions": [],
@@ -2463,6 +2491,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:57:05+01:00",
       "last_commit": "Merge PR #2059: GhostWriter: Initialisierungs-PR – Provence und Golfe du Lion Band 5 – Marseille und die Calanques",
       "editions": [],
@@ -2553,6 +2588,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T12:57:19+01:00",
       "last_commit": "Merge PR #2064: GhostWriter: Initialisierungs-PR – Rund um Athen Band 5 – Attika und der Petalische Golf",
       "editions": [],
@@ -2763,6 +2805,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T13:07:49+01:00",
       "last_commit": "Merge PR #2068: GhostWriter: Initialisierungs-PR – Sardinien Band 3 – Costa Smeralda und Gallura",
       "editions": [],
@@ -3303,6 +3352,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T13:08:34+01:00",
       "last_commit": "Merge PR #2086: GhostWriter: Initialisierungs-PR – Spaniens Ostküste Band 7 – Costa Brava",
       "editions": [],
@@ -3520,6 +3576,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T13:08:56+01:00",
       "last_commit": "Merge PR #2095: GhostWriter: Initialisierungs-PR – Südägäis Band 10 – Kreta: Nordküste",
       "editions": [],
@@ -3760,6 +3823,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T13:08:36+01:00",
       "last_commit": "Merge PR #2087: GhostWriter: Initialisierungs-PR – Südägäis Band 2 – Westkykladen",
       "editions": [],
