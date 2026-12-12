@@ -24,4 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Chiavari liegt nordwestlich, Lavagna südöstlich der Entella-Mündung. Beide besitzen gesonderte Häfen; Lavagnas große Yachtanlage wird von zwei Molen geschützt und trägt einen auffälligen gläsernen Kontrollturm. Vor Lavagna liegt eine Aquakulturanlage, vor Zoagli ein Bereich versenkter Schuten. Sestri Levante liegt auf und hinter einer kleinen, durch einen schmalen Isthmus verbundenen Halbinsel. Die NGA nennt nordwestlich der Hafenmole 11–13 m über Schlamm und für kleinere Fahrzeuge weiter innen 9 m. Sedimente des Gromolo verändern die Tiefen fortlaufend. Östlich Punta Manara bietet die offene Bucht 9 m über gut haltendem Sand, außerhalb des Auslasses. [@src-nga-pub131-2025, Abschn. 10.19–10.20, S. 221]
+Chiavari liegt nordwestlich, Lavagna südöstlich der Entella-Mündung. Beide besitzen gesonderte Häfen; Lavagnas große Yachtanlage wird von zwei Molen geschützt und trägt einen auffälligen gläsernen Kontrollturm. Vor Lavagna liegt eine Aquakulturanlage, vor Zoagli ein Bereich versenkter Schuten. Sestri Levante liegt auf und hinter einer kleinen, durch einen schmalen Isthmus verbundenen Halbinsel. Die NGA nennt nordwestlich der Hafenmole 11–13 m über Schlamm und für kleinere Fahrzeuge weiter innen 9 m. Sedimente des Gromolo verändern die Tiefen fortlaufend.
+
+Östlich von Punta Manara bietet die offene Bucht 9 m über gut haltendem Sand, außerhalb des Auslasses. [@src-nga-pub131-2025, Abschn. 10.19–10.20, S. 221]
