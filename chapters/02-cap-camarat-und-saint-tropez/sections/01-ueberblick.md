@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Camarat und Pampelonne.
 
 ## Kurzbeschreibung
 
-Camarat und Pampelonne nach der Originalquelle und den genannten Ergänzungsquellen.
+Camarat und Pampelonne.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Camarat endet in rötlichem Fels. Über- und Unterwasserfelsen ziehen bis 0,7 sm ostwärts. Das Feuer steht etwas westlich der Spitze; Ramatuelle und Mont Paillas bilden Landmarken im Hinterland. Pampelonne besitzt ein niedriges Sandufer, küstennah jedoch versenkte Felsen und im Süden eine Abwasserleitung. Die Bucht schützt nach NGA gegen Nordwest, ist bei Ostwind unbrauchbar. Der fein sandige Grund besitzt Seegrasstellen; die Quelle bezeichnet mehrere Teilflächen ausdrücklich als beschränkt nutzbar. [@src-nga-pub131-2025, Abschn. 9.47, S. 186]
+Cap Camarat endet in rötlichem Fels. Über- und Unterwasserfelsen ziehen bis 0,7 sm ostwärts. Das Feuer steht etwas westlich der Spitze; Ramatuelle und Mont Paillas bilden Landmarken im Hinterland. Pampelonne besitzt ein niedriges Sandufer, küstennah jedoch versenkte Felsen und im Süden eine Abwasserleitung. Die Bucht schützt nach NGA gegen Nordwest, ist bei Ostwind unbrauchbar. Der fein sandige Grund besitzt Seegrasstellen; die Quelle bezeichnet mehrere Teilflächen ausdrücklich als beschränkt nutzbar.

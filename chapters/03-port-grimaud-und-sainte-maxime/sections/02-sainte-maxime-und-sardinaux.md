@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Sainte-Maxime und Sardinaux.
 
 ## Kurzbeschreibung
 
-Sainte-Maxime und Sardinaux nach der Originalquelle und den genannten Ergänzungsquellen.
+Sainte-Maxime und Sardinaux.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sainte-Maxime schützt vor Mistral, liegt aber gegen Ost und Südost offen. Vor dem Südmolenansatz reicht eine felsige Bank mit 6 m südsüdöstlich vor; ein Wrack liegt daneben, weiter östlich ein trockenfallender Fels. Sardinaux ist von einer weit ostwärts reichenden Felsbank gesäumt. Les Sardinaux und Sèche à l’Huile begrenzen ihre äußeren Enden. Im ganzen Golf beschreibt die NGA Anker- und Fischereiverbote sowie Muschelkulturflächen. Die Reedenlisten sind daher als örtliche Einzelangaben zu lesen, nicht als lückenlos freier Ankerraum. [@src-nga-pub131-2025, Abschn. 9.49–9.50, S. 186–187]
+Sainte-Maxime schützt vor Mistral, liegt aber gegen Ost und Südost offen. Vor dem Südmolenansatz reicht eine felsige Bank mit 6 m südsüdöstlich vor; ein Wrack liegt daneben, weiter östlich ein trockenfallender Fels. Sardinaux ist von einer weit ostwärts reichenden Felsbank gesäumt. Les Sardinaux und Sèche à l’Huile begrenzen ihre äußeren Enden. Im ganzen Golf beschreibt die NGA Anker- und Fischereiverbote sowie Muschelkulturflächen. Die Reedenlisten sind daher als örtliche Einzelangaben zu lesen, nicht als lückenlos freier Ankerraum.

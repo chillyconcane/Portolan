@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Saint-Tropez und die äußeren Gefahren.
 
 ## Kurzbeschreibung
 
-Saint-Tropez und die äußeren Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Saint-Tropez und die äußeren Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Das Cap de Saint-Tropez ist östlich und nordöstlich unrein. Über Basse du Verhuge mit 13,7 m bricht die See bei schwerem Wetter heftig; weitere Untiefen reichen von der Küste ab. Vor Rabiou liegt ein Fels mit 6,2 m. Saint-Tropez selbst liegt an der südlichen Golfseite. Die NGA nennt im Innenbecken 6 m in der Mitte und 2,4 bis 4 m an den Kais. Ein Wrack mit 3 m liegt west-südwestlich der Einfahrt; Verbotsflächen reichen vom Ufer in den Golf. [@src-nga-pub131-2025, Abschn. 9.48, 9.51, S. 186–187]
+Das Cap de Saint-Tropez ist östlich und nordöstlich unrein. Über Basse du Verhuge mit 13,7 m bricht die See bei schwerem Wetter heftig; weitere Untiefen reichen von der Küste ab. Vor Rabiou liegt ein Fels mit 6,2 m. Saint-Tropez selbst liegt an der südlichen Golfseite. Die NGA nennt im Innenbecken 6 m in der Mitte und 2,4 bis 4 m an den Kais. Ein Wrack mit 3 m liegt west-südwestlich der Einfahrt; Verbotsflächen reichen vom Ufer in den Golf.

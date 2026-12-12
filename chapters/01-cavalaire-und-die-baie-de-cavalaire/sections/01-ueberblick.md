@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cavalaire und Cap Lardier.
 
 ## Kurzbeschreibung
 
-Cavalaire und Cap Lardier nach der Originalquelle und den genannten Ergänzungsquellen.
+Cavalaire und Cap Lardier.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht liegt zwischen Cap de Cavalaire und Cap Lardier vor allmählich abfallenden Hügeln. Der Hafen nördlich Pointe de Cavalaire besitzt nach NGA 4 bis 8 m und ausgedehnte Yachtanlagen. Die offene Bucht bietet Mistralschutz, ist aber bei Wind von Ost über Süd bis Südwest unhaltbar. Schlamm und Seegras halten gut, solange nicht auf der steilen Bodenböschung zu tief geankert wird. Vor Cap Lardier liegt ein Fels mit 7,1 m. Rohrleitung, Verbotszone und Wasserflugzeugbetrieb begrenzen weitere Teile der Bucht. [@src-nga-pub131-2025, Abschn. 9.46, S. 185–186]
+Die Bucht liegt zwischen Cap de Cavalaire und Cap Lardier vor allmählich abfallenden Hügeln. Der Hafen nördlich Pointe de Cavalaire besitzt nach NGA 4 bis 8 m und ausgedehnte Yachtanlagen. Die offene Bucht bietet Mistralschutz, ist aber bei Wind von Ost über Süd bis Südwest unhaltbar. Schlamm und Seegras halten gut, solange nicht auf der steilen Bodenböschung zu tief geankert wird. Vor Cap Lardier liegt ein Fels mit 7,1 m. Rohrleitung, Verbotszone und Wasserflugzeugbetrieb begrenzen weitere Teile der Bucht.
