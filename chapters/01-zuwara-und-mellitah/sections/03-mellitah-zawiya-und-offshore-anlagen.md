@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mellitah, Zawiya und Offshore-Anlagen.
 
 ## Kurzbeschreibung
 
-Mellitah, Zawiya und Offshore-Anlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Mellitah, Zawiya und Offshore-Anlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Mellitah ist in der Vorlage ein Gas-, Schwefel-, Rohöl- und Kondensathafen mit Schlepperbecken, kein beschriebener Yachtstützpunkt. Einpunktliegeplätze, Rohrleitungen und betriebliche Warteflächen liegen davor. Zawiyas Ladeplätze liegen offen; starke Winde können den Betrieb unterbrechen, die Maschine muss im dargestellten Verfahren einsatzbereit bleiben. Die Reede wird auf 25 m über Sand auf Fels genannt. Bouri und Al Jurf liegen weit draußen mit eigenen Plattform-, Lade- und Sperrräumen. Deren damalige Schiffsmaße begründen keine heutige Betriebsbestätigung. [@src-nga-pub132-2020-stand2024, Abschn. 1.4–1.6, S. 4–5]
+Mellitah ist in den NGA-Unterlagen ein Gas-, Schwefel-, Rohöl- und Kondensathafen mit Schlepperbecken, kein beschriebener Yachtstützpunkt. Einpunktliegeplätze, Rohrleitungen und betriebliche Warteflächen liegen davor. Zawiyas Ladeplätze liegen offen; starke Winde können den Betrieb unterbrechen, die Maschine muss im dargestellten Verfahren einsatzbereit bleiben. Die Reede wird auf 25 m über Sand auf Fels genannt. Bouri und Al Jurf liegen weit draußen mit eigenen Plattform-, Lade- und Sperrräumen. Deren damalige Schiffsmaße begründen keine heutige Betriebsbestätigung.

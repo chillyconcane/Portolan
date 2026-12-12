@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küstenraum und Quellenstand.
 
 ## Kurzbeschreibung
 
-Küstenraum und Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Küstenraum und Quellenstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die niedrige Küste von Ras Ajdir bis Zuwara ist im NGA-Quellenstand von flachen Bänken gesäumt. Bei Ras Ajdir und Ras at Talijah reichen Untiefen bis 6 sm nach Norden und Osten. Küstennah setzt starker Strom südöstlich. Die Beschreibung der libyschen Küste warnt allgemein vor nur kleinmaßstäblich erfassten und teilweise unkartierten Hindernissen, Thunfischnetzen und Kabelschutzzonen. Diese Hinweise werden als Grenzen der historischen Vorlage geführt; eine heutige Freihaltung des Küstenwassers ist nicht belegt. [@src-nga-pub132-2020-stand2024, Abschn. 1.1–1.2, S. 3]
+Die niedrige Küste von Ras Ajdir bis Zuwara ist im NGA-Quellenstand von flachen Bänken gesäumt. Bei Ras Ajdir und Ras at Talijah reichen Untiefen bis 6 sm nach Norden und Osten. Küstennah setzt starker Strom südöstlich. Die Beschreibung der libyschen Küste warnt allgemein vor nur kleinmaßstäblich erfassten und teilweise unkartierten Hindernissen, Thunfischnetzen und Kabelschutzzonen. Diese Hinweise werden als Grenzen der historischen Vorlage geführt; eine heutige Freihaltung des Küstenwassers ist nicht belegt.

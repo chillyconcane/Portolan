@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Al-Chums und die westliche Zwischenküste.
 
 ## Kurzbeschreibung
 
-Al-Chums und die westliche Zwischenküste nach der Originalquelle und den genannten Ergänzungsquellen.
+Al-Chums und die westliche Zwischenküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Zwischen Tripolis und Al-Chums beschreibt die NGA niedrige Kaps, vorgelagerte Felsen, Kabel und verminte beziehungsweise gesperrte Küstenflächen. Die Entfernungsangabe zwischen Tajura und Hallab ist in der Vorlage offensichtlich widersprüchlich und wird nicht übernommen. Al-Chums wird als künstlicher Handels- und Marinehafen mit 150 m Einfahrtsbreite beschrieben. Die angegebenen 8 bis 12 m an den älteren Kais und der damalige Tageslichtbetrieb sind historische Betriebsangaben, keine heutige Zusage. Eine Offshore-Reede liegt außerhalb der Kabelbereiche. [@src-nga-pub132-2020-stand2024, Abschn. 1.9–1.12, S. 7–9]
+Zwischen Tripolis und Al-Chums beschreibt die NGA niedrige Kaps, vorgelagerte Felsen, Kabel und verminte beziehungsweise gesperrte Küstenflächen. Die Entfernungsangabe zwischen Tajura und Hallab ist in den NGA-Unterlagen offensichtlich widersprüchlich und wird nicht übernommen. Al-Chums wird als künstlicher Handels- und Marinehafen mit 150 m Einfahrtsbreite beschrieben. Die angegebenen 8 bis 12 m an den älteren Kais und der damalige Tageslichtbetrieb sind historische Betriebsangaben, keine heutige Zusage. Eine Offshore-Reede liegt außerhalb der Kabelbereiche.

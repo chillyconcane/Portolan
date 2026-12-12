@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wind, Refraktion und Marrobbio.
 
 ## Kurzbeschreibung
 
-Wind, Refraktion und Marrobbio nach der Originalquelle und den genannten Ergänzungsquellen.
+Wind, Refraktion und Marrobbio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die NGA beschreibt im Winter vorherrschenden Nord- und Nordwestwind, im Sommer Nordost. Heißer, staubiger Südwind beeinträchtigt im Frühjahr und Herbst die Sicht. Refraktion kann Entfernungen stark verfälschen. Nordwind oder Marrobbio, eine Folge von Wellen und Schwingungen, kann den Wasserstand um 1 m heben. Der zugehörige Oberflächenstrom kann mit über 3 kn quer oder durch die Einfahrt setzen, sich nach kurzer Zeit kräftig umkehren und Wirbel sowie Kabbelung verursachen. Diese historische Beobachtung ersetzt keine aktuelle Wasserstands- oder Strommeldung. [@src-nga-pub132-2020-stand2024, Abschn. 1.8, S. 5–6]
+Die NGA beschreibt im Winter vorherrschenden Nord- und Nordwestwind, im Sommer Nordost. Heißer, staubiger Südwind beeinträchtigt im Frühjahr und Herbst die Sicht. Refraktion kann Entfernungen stark verfälschen. Nordwind oder Marrobbio, eine Folge von Wellen und Schwingungen, kann den Wasserstand um 1 m heben. Der zugehörige Oberflächenstrom kann mit über 3 kn quer oder durch die Einfahrt setzen, sich nach kurzer Zeit kräftig umkehren und Wirbel sowie Kabbelung verursachen. Diese historische Beobachtung ersetzt keine aktuelle Wasserstands- oder Strommeldung.

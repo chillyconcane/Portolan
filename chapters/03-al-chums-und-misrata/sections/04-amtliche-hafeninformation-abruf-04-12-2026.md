@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Amtliche Hafeninformation, Abruf 04.12.2026.
 
 ## Kurzbeschreibung
 
-Amtliche Hafeninformation, Abruf 04.12.2026 nach der Originalquelle und den genannten Ergänzungsquellen.
+Amtliche Hafeninformation, Abruf 04.12.2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die libysche Hafenbehörde führt Misrata als aktiven Hafen mit Freizonen- und Umschlagfunktionen. Ihre undatierte Übersicht nennt 13 m als „Draft Depth“, vierzehn Liegeplätze und insgesamt 2.400 m Kailänge. Diese zusammenfassenden Betreiberwerte bilden einen eigenen Abrufstand; sie bestätigen keine einzelne NGA-Kaitiefe und keinen Zugang für Freizeitfahrzeuge. [@src-lpma-misrata-west]
+Die libysche Hafenbehörde führt Misrata als aktiven Hafen mit Freizonen- und Umschlagfunktionen. Ihre undatierte Übersicht nennt 13 m als „Draft Depth“, vierzehn Liegeplätze und insgesamt 2.400 m Kailänge. Diese zusammenfassenden Betreiberwerte bilden einen eigenen Abrufstand; sie bestätigen keine einzelne NGA-Kaitiefe und keinen Zugang für Freizeitfahrzeuge.

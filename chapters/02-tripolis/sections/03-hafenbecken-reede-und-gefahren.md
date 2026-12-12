@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafenbecken, Reede und Gefahren.
 
 ## Kurzbeschreibung
 
-Hafenbecken, Reede und Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafenbecken, Reede und Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Die Vorlage nennt gebaggerte Zufahrten mit 12 m über mindestens 150 m Breite sowie getrennte innere und äußere Hafenräume mit Marineanlagen. Die Reede nordwestlich der Nordmole gilt als gut haltend, enthält aber Wracks an ihren Rändern und weitere Wracks östlich davon. Plötzliche Böen, besonders zwischen Oktober und Februar, können Ankern sehr gefährlich machen. Östlich der Nordmole bestehen Kabelverbote; die Quelle bezeichnet weitere Ansteuerungsflächen als vermint. Dieser Quellenstand darf weder als heutiger Minenplan noch als Nachweis geräumter Gewässer ausgelegt werden. [@src-nga-pub132-2020-stand2024, Abschn. 1.8–1.9, S. 6–8]
+Die NGA-Unterlagen nennt gebaggerte Zufahrten mit 12 m über mindestens 150 m Breite sowie getrennte innere und äußere Hafenräume mit Marineanlagen. Die Reede nordwestlich der Nordmole gilt als gut haltend, enthält aber Wracks an ihren Rändern und weitere Wracks östlich davon. Plötzliche Böen, besonders zwischen Oktober und Februar, können Ankern sehr gefährlich machen. Östlich der Nordmole bestehen Kabelverbote; die Quelle bezeichnet weitere Ansteuerungsflächen als vermint. Dieser Quellenstand darf weder als heutiger Minenplan noch als Nachweis geräumter Gewässer ausgelegt werden.

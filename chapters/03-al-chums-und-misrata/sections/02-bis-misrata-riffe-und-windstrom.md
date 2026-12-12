@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bis Misrata: Riffe und Windstrom.
 
 ## Kurzbeschreibung
 
-Bis Misrata: Riffe und Windstrom nach der Originalquelle und den genannten Ergänzungsquellen.
+Bis Misrata: Riffe und Windstrom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 ## Manuskript
 
-Östlich Al-Chums folgen Kraftwerksanlagen, kleine Küstenreeden und der flache Felsvorsprung Ras al Barq bei Qasr Ahmad. Riffe reichen abschnittsweise weit vor; die NGA nennt gestrandete und gefährliche Wracks. Zwischen Al-Chums und Misrata ist der Strom stark windabhängig: Bei winterlichem Nordwest wird südwestlicher beziehungsweise an Misrata südöstlicher Strom bis 4 kn beschrieben. Die örtlichen Aussagen gelten jeweils für ihren Küstenabschnitt und dürfen nicht zu einer einzigen gleichgerichteten Küstenströmung zusammengefasst werden. [@src-nga-pub132-2020-stand2024, Abschn. 1.12–1.15, S. 8–10]
+Östlich Al-Chums folgen Kraftwerksanlagen, kleine Küstenreeden und der flache Felsvorsprung Ras al Barq bei Qasr Ahmad. Riffe reichen abschnittsweise weit vor; die NGA nennt gestrandete und gefährliche Wracks. Zwischen Al-Chums und Misrata ist der Strom stark windabhängig: Bei winterlichem Nordwest wird südwestlicher beziehungsweise an Misrata südöstlicher Strom bis 4 kn beschrieben. Die örtlichen Aussagen gelten jeweils für ihren Küstenabschnitt und dürfen nicht zu einer einzigen gleichgerichteten Küstenströmung zusammengefasst werden.
