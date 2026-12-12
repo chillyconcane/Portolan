@@ -1,0 +1,41 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-05-wetterzeichen-an-der-meerenge
+  art: fakt
+  schweregrad: mittel
+  befund: Wie oft das im Sommer geschieht, war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-05-wetterberichte
+  art: fakt
+  schweregrad: mittel
+  befund: Feste Sendezeiten der Küstenfunkstellen oder der Guardia Costiera waren
+    ebenfalls nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-04-einreise
+  art: fakt
+  schweregrad: mittel
+  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
+    besondere Regel für Yachtcrews war nicht zu ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Ob die Durchführungsbestimmungen inzwischen in Kraft sind, war nicht zu
+    ermitteln.
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: '- **Parco sommerso di Gaiola (Neapel):** Das Unterwasserschutzgebiet ist
+    bekannt; Regeln für Sportboote ließen sich in den zugänglichen Quellen nicht ermitteln.'
+  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen

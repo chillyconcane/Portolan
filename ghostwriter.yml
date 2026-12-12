@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Revierhandbuch für die tyrrhenische Küste von der Toskana-Grenze bis Capo Spartivento. Grundlagen zu Wind, Strom, Betonnung, Formalitäten und Schutzgebieten.
-  description: Der Band beruht auf NGA Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 19. Auflage 2025, und den im Quellenverzeichnis genannten ergänzenden Quellen. Er beschreibt die tyrrhenische Küste von der Toskana-Grenze bis Capo Spartivento, ordnet Wind, Strömung und Seegang und erklärt Betonnung, Seekarten, Wetterberichte, Funk, Formalitäten sowie Schutz- und Sperrgebiete. Die Angaben sind für die Törnplanung gedacht; sie ersetzen keine Seekarte, keine Nachrichten für Seefahrer und keine Hafenverordnung.
+  description_short: 'Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 (19. Auflage 2025) und wie geprüfte Angaben gekennzeichnet.'
+  description: 'Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 (19. Auflage 2025) und wie geprüfte Angaben gekennzeichnet sind. Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer. Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste. IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen. Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten. Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
