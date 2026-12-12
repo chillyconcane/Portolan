@@ -25,4 +25,4 @@ Interne Sammlung der Belege je Abschnitt; im Lesetext stehen keine Einzelzitate.
 Navily- und OSM-Zählungen aus der Ortsplanung dienen nur der Umfangsprüfung, nicht als Beleg für Tiefen, Liegeplätze oder Betrieb.
 ## Positionen im Ortsregister
 
-Abruf 12.12.2026 über OpenStreetMap (Nominatim, ODbL 1.0). Eingetragen ist die Ortsmitte mit 500 m oder 1000 m Genauigkeit; die Koordinaten sind nicht gegen die Seekarte geprüft. Mit Position: 3 von 12 Orten. Ohne Position bleiben: Akyaka, Gökova İskelesi, Söğüt Limanı, Değirmen Bükü, Yedi Adalar, Mersincik, Ören, Kargıcık, Alakışla.
+Abruf 12.12.2026 über OpenStreetMap (Nominatim, ODbL 1.0). Eingetragen ist die Ortsmitte mit 500 m oder 1000 m Genauigkeit; die Koordinaten sind nicht gegen die Seekarte geprüft. Mit Position: 6 von 12 Orten. Ohne Position bleiben: Söğüt Limanı, Değirmen Bükü, Yedi Adalar, Mersincik, Kargıcık, Alakışla.

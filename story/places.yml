@@ -3,11 +3,25 @@ places:
   name: "Akyaka"
   kind: "Ort"
   short: "Ort am Ostende des Golfs von Gökova."
+  position:
+    lat: 37.0580
+    lon: 28.3271
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-akyaka-und-goekova-iskelesi]
 - id: pl-goekova-iskelesi
   name: "Gökova İskelesi"
   kind: "Erzterminal"
   short: "Erzterminal an der Nordseite des Golfkopfs."
+  position:
+    lat: 37.0556
+    lon: 28.3651
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-akyaka-und-goekova-iskelesi]
 - id: pl-ingiliz-limani
   name: "English Harbour"
@@ -58,6 +72,13 @@ places:
   name: "Ören"
   kind: "Ort und Marina"
   short: "Ort am Kopf des Golfs von Gökova."
+  position:
+    lat: 37.0411
+    lon: 27.9575
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-07-oeren-und-der-golfkopf]
 - id: pl-coekertme
   name: "Çökertme"
