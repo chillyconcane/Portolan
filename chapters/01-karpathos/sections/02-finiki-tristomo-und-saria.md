@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Finiki, Tristomo und Saria.
 
 ## Kurzbeschreibung
 
-Finiki, Tristomo und Saria nach der Originalquelle und den genannten Ergänzungsquellen.
+Finiki, Tristomo und Saria.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,14 +26,18 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Dicht nordwestlich von Akra Kastellos, der befeuerten Südspitze, gibt Ormos Elaaris (Kastellos) in 18–36 m Schutz vor Nord- und Nordostwind, ist aber nach Südwesten offen. Akra Ayioi Theodhoroi, 4 sm nordwestlich, ist von unreinem Grund gesäumt; die Küste dazwischen ist felsig und gegliedert. Etwa 1,5 sm westlich des Kaps liegt Ifalos Karpathos, eine flache, felsige Untiefe auf einer steil abfallenden Bank mit allgemein weniger als 18 m. Eine einzelne Untiefe mit 3,7 m liegt etwa 0,4 sm nordnordwestlich von Akra Ayioi Theodhoroi. [@src-nga-pub132-2020-stand2024, Abschn. 6.12, S. 106]
+Dicht nordwestlich von Akra Kastellos, der befeuerten Südspitze, gibt Ormos Elaaris (Kastellos) in 18–36 m Schutz vor Nord- und Nordostwind, ist aber nach Südwesten offen. Akra Ayioi Theodhoroi, 4 sm nordwestlich, ist von unreinem Grund gesäumt; die Küste dazwischen ist felsig und gegliedert. Etwa 1,5 sm westlich des Kaps liegt Ifalos Karpathos, eine flache, felsige Untiefe auf einer steil abfallenden Bank mit allgemein weniger als 18 m. Eine einzelne Untiefe mit 3,7 m liegt etwa 0,4 sm nordnordwestlich von Akra Ayioi Theodhoroi.
 
-Akra Palaiokastron, 2 sm nordöstlich davon, ist die Westspitze einer Halbinsel, die 0,5 sm vorspringt; 0,4 sm südwestlich ihres Endes liegt der Überwasserfels Vrakhonisis Khalkias. Bei ablandigem Wind können ortskundige kleine Fahrzeuge dicht südlich von Akra Palaiokastron in 11–18 m ankern. An der Nordseite der Halbinsel liegt die kleine Bucht von Arkasa, die nur ortskundige Kleinfahrzeuge nutzen. Finiki (in der NGA Ormiskos Foiniki) dicht nördlich davon ist durch einen Wellenbrecher geschützt, der vom westlichen Einfahrtspunkt ausgeht; der Kai an der Westseite dient ortskundigen Kleinfahrzeugen. [@src-nga-pub132-2020-stand2024, Abschn. 6.12, S. 107]
+Akra Palaiokastron, 2 sm nordöstlich davon, ist die Westspitze einer Halbinsel, die 0,5 sm vorspringt; 0,4 sm südwestlich ihres Endes liegt der Überwasserfels Vrakhonisis Khalkias. Bei ablandigem Wind können ortskundige kleine Fahrzeuge dicht südlich von Akra Palaiokastron in 11–18 m ankern. An der Nordseite der Halbinsel liegt die kleine Bucht von Arkasa, die nur ortskundige Kleinfahrzeuge nutzen. Finiki (in der NGA Ormiskos Foiniki) dicht nördlich davon ist durch einen Wellenbrecher geschützt, der vom westlichen Einfahrtspunkt ausgeht; der Kai an der Westseite dient ortskundigen Kleinfahrzeugen.
 
-Akra Sokastro, die Westspitze der Insel, liegt 7,6 sm nordnordwestlich von Akra Palaiokastron; ein kleines Inselchen dicht davor ist durch einen Felsrücken mit ihr verbunden. Angali Ayia Irini, 5 sm nordöstlich davon, ist nach West und Südwest offen und dient ortskundigen kleinen Fahrzeugen als Nothafen. Akra Vourgounda, die Nordwestspitze, liegt 8,2 sm nordnordöstlich von Akra Sokastro. [@src-nga-pub132-2020-stand2024, Abschn. 6.12, S. 107]
+Akra Sokastro, die Westspitze der Insel, liegt 7,6 sm nordnordwestlich von Akra Palaiokastron; ein kleines Inselchen dicht davor ist durch einen Felsrücken mit ihr verbunden. Angali Ayia Irini, 5 sm nordöstlich davon, ist nach West und Südwest offen und dient ortskundigen kleinen Fahrzeugen als Nothafen. Akra Vourgounda, die Nordwestspitze, liegt 8,2 sm nordnordöstlich von Akra Sokastro.
 
-Tristomo (Ormos Tristoma), 2,5 sm nordöstlich von Akra Vourgounda, ist ein natürlicher Hafen mit ausgezeichnetem Schutz. An der Südseite der Einfahrt steht ein Feuer. Auf der Barre stehen im Quellenstand nur 4,9 m; kleine Fahrzeuge bis 64 m Länge können einlaufen. Die NGA beschreibt den Zugang von Juni bis Mitte September als allgemein geschlossen, weil der Nordwestwind dann eine anhaltend schwere See und starken Strom erzeugt. [@src-nga-pub132-2020-stand2024, Abschn. 6.12, S. 107]
+Tristomo (Ormos Tristoma), 2,5 sm nordöstlich von Akra Vourgounda, ist ein natürlicher Hafen mit ausgezeichnetem Schutz. An der Südseite der Einfahrt steht ein Feuer. Auf der Barre stehen im Quellenstand nur 4,9 m; kleine Fahrzeuge bis 64 m Länge können einlaufen. Die NGA beschreibt den Zugang von Juni bis Mitte September als allgemein geschlossen, weil der Nordwestwind dann eine anhaltend schwere See und starken Strom erzeugt.
 
-Saria liegt dicht nördlich von Karpathos und erreicht nahe ihrem Südende 629 m. Die Ostküste bildet die Westseite der Karpathos-Straße und besteht überwiegend aus Felsklippen. Sie fällt überall steil ab außer bei Ormiskos Palatia, einer kleinen Sandbucht 1,2 sm südlich von Akra Alimounda, der Nordostspitze. Auf Akra Paraspori, der Nordspitze 1 sm westnordwestlich von Akra Alimounda, steht ein Feuer auf einem auffälligen Bauwerk. [@src-nga-pub132-2020-stand2024, Abschn. 6.14, S. 107]
+Saria liegt dicht nördlich von Karpathos und erreicht nahe ihrem Südende 629 m. Die Ostküste bildet die Westseite der Karpathos-Straße und besteht überwiegend aus Felsklippen. Sie fällt überall steil ab außer bei Ormiskos Palatia, einer kleinen Sandbucht 1,2 sm südlich von Akra Alimounda, der Nordostspitze. Auf Akra Paraspori, der Nordspitze 1 sm westnordwestlich von Akra Alimounda, steht ein Feuer auf einem auffälligen Bauwerk.
 
-Diafani (Dhiafana) liegt an der Ostseite am Südwestufer einer kleinen Bucht, 14,7 sm nördlich von Ormos Pigadia. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, dicht südöstlich davon ein Feuer. Etwa 1 sm nordnordöstlich von Diafani liegt ein gefährliches Wrack. [@src-nga-pub132-2020-stand2024, Abschn. 6.13, S. 107]
+Diafani (Dhiafana) liegt an der Ostseite am Südwestufer einer kleinen Bucht, 14,7 sm nördlich von Ormos Pigadia. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, dicht südöstlich davon ein Feuer. Etwa 1 sm nordnordöstlich von Diafani liegt ein gefährliches Wrack.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
