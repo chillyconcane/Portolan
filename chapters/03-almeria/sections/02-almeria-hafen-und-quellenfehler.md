@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Almería: Hafen und Quellenfehler.
 
 ## Kurzbeschreibung
 
-Almería: Hafen und Quellenfehler nach der Originalquelle und den genannten Ergänzungsquellen.
+Almería: Hafen und Quellenfehler.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Almería liegt am Golfscheitel hinter einem langen Schutzdamm. Die Alcazaba und ein benachbartes Denkmal bilden auffällige Landmarken. Östlich liegt die sedimentgeprägte Andarax-Mündung; die NGA warnt vor dem Passieren nördlich der dort beschriebenen Fahrwasserbegrenzung. Ein abgesetzter Wellenbrecher liegt südwestlich des Handelshafens. Die abgedruckte Lotsenposition passt geografisch zu Sacratif statt Almería und wird nicht übernommen. Die heutige Lotsenübernahme und Hafenzuweisung bleiben amtlich zu bestätigen. [@src-nga-pub131-2025, Abschn. 2.21, S. 36–37]
+Almería liegt am Golfscheitel hinter einem langen Schutzdamm. Die Alcazaba und ein benachbartes Denkmal bilden auffällige Landmarken. Östlich liegt die sedimentgeprägte Andarax-Mündung; die NGA warnt vor dem Passieren nördlich der dort beschriebenen Fahrwasserbegrenzung. Ein abgesetzter Wellenbrecher liegt südwestlich des Handelshafens. Die abgedruckte Lotsenposition passt geografisch zu Sacratif statt Almería und wird nicht übernommen. Die heutige Lotsenübernahme und Hafenzuweisung bleiben amtlich zu bestätigen.

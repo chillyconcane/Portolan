@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Almerimar und die flache Küste.
 
 ## Kurzbeschreibung
 
-Almerimar und die flache Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Almerimar und die flache Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Östlich Adras beginnt die niedrige Ebene Campo de Dalías. Ihre scheinbare Verschmelzung mit dem Horizont vor höherem Hinterland kann die Entfernungsschätzung täuschen. Almerimar ist ein durch Wellenbrecher geschützter großer Yachthafen. Bei Punta de los Baños liegt das Riff Bajo Culo de Perros; bei Punta de las Entinas setzen sich Untiefen nach Süden und Südosten fort. Die NGA verzeichnet dort auch ein gefährliches Wrack. Eine unauffällige Küstenlinie ist hier kein Hinweis auf freies Wasser. [@src-nga-pub131-2025, Abschn. 2.19, S. 35–36]
+Östlich Adras beginnt die niedrige Ebene Campo de Dalías. Ihre scheinbare Verschmelzung mit dem Horizont vor höherem Hinterland kann die Entfernungsschätzung täuschen. Almerimar ist ein durch Wellenbrecher geschützter großer Yachthafen. Bei Punta de los Baños liegt das Riff Bajo Culo de Perros; bei Punta de las Entinas setzen sich Untiefen nach Süden und Südosten fort. Die NGA verzeichnet dort auch ein gefährliches Wrack. Eine unauffällige Küstenlinie ist hier kein Hinweis auf freies Wasser.

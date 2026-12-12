@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Motril und Sacratif.
 
 ## Kurzbeschreibung
 
-Motril und Sacratif nach der Originalquelle und den genannten Ergänzungsquellen.
+Motril und Sacratif.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Motril liegt nordöstlich der durch Sedimente wachsenden Punta del Río. Zwei Wellenbrecher schützen den Handelshafen, ein Yachtbecken liegt im Nordwesten. Die Reede östlich des Hafens ist flach und von Brandung gesäumt. Die NGA verzeichnet außerdem ein gefährliches Wrack südöstlich des Westmolenkopfes. Ihre Lotsenposition trägt irrtümlich Ostlänge; auch bei Sacratif erscheint eine unplausible Ostlänge. Beide werden hier nicht als Kartenposition übernommen. Die Warnung vor Untiefen südöstlich Sacratifs bleibt vom Koordinatenfehler unabhängig. [@src-nga-pub131-2025, Abschn. 2.15–2.16, S. 34–35]
+Motril liegt nordöstlich der durch Sedimente wachsenden Punta del Río. Zwei Wellenbrecher schützen den Handelshafen, ein Yachtbecken liegt im Nordwesten. Die Reede östlich des Hafens ist flach und von Brandung gesäumt. Die NGA verzeichnet außerdem ein gefährliches Wrack südöstlich des Westmolenkopfes. Ihre Lotsenposition trägt irrtümlich Ostlänge; auch bei Sacratif erscheint eine unplausible Ostlänge. Beide werden hier nicht als Kartenposition übernommen. Die Warnung vor Untiefen südöstlich Sacratifs bleibt vom Koordinatenfehler unabhängig.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
