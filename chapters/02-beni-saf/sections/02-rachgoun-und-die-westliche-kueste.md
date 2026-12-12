@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rachgoun und die westliche Küste.
 
 ## Kurzbeschreibung
 
-Rachgoun und die westliche Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Rachgoun und die westliche Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Île Leila beziehungsweise Rachgoun liegt vor Cap d’Acra und ist felsengesäumt. Die NGA beschreibt den breiten Kanal südlich der Insel mit meist ostsetzendem Strom und Schutz gegen Nord und Nordwest. Sand und Schlamm wechseln mit zahlreichen Felsstellen. Honaïne weiter westlich bietet kleinen ortskundigen Fahrzeugen auf 6 m Schutz, bleibt aber nach Nordwest offen. Die Passage landwärts der Île de Mokrane ist durch Felsen versperrt. [@src-nga-pub131-2025, Abschn. 6.2, 6.5, S. 105, 107]
+Île Leila beziehungsweise Rachgoun liegt vor Cap d’Acra und ist felsengesäumt. Die NGA beschreibt den breiten Kanal südlich der Insel mit meist ostsetzendem Strom und Schutz gegen Nord und Nordwest. Sand und Schlamm wechseln mit zahlreichen Felsstellen. Honaïne weiter westlich bietet kleinen ortskundigen Fahrzeugen auf 6 m Schutz, bleibt aber nach Nordwest offen. Die Passage landwärts der Île de Mokrane ist durch Felsen versperrt.
