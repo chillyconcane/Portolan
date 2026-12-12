@@ -85,6 +85,24 @@ It uses the merged book version. Merge pending changes first if you want them in
 **Emoji in the PDF:** The PDF typesetting fonts have no emoji. Since 1.8.9 the PDF typesetting leaves out emoji and symbols in headings and table rows (table of contents, work status) and reports them in a message instead of setting empty boxes. In running text, and in EPUB and Word, they stay unchanged; if you need them in the PDF, write them as a word.
 
 **Public website, draft view and license:** With `public.content: draft` in the book, the library website shows every section with text; unfinished ones are marked “Entwurf” (draft), no approval entries are created, and downloads and editions stay unchanged. Without it the default `approved` applies (only finished sections). The license from the book’s `public.license` appears in the footer of the book page and the reading pages. If you delete a book branch, the bookshelf restarts the website so the book disappears; `site.yml` still decides whether anything is published. Details: [Data model](DATA-MODEL.md).
+**RSS feed and change history:** Once the site is published, `scripts/build_site.py` writes `rss.xml` and `aenderungen.html` next to the shelf and points to the feed from every page head via `<link rel="alternate">`. The feed reports changes, not books: an entry appears when the visible text of a book differs from the last published state; several changed sections of one run share a single message. A plain rebuild creates no message, a failed deploy does not count, and hidden sections or books with `public.show: false` never appear. The ID hangs on the content and the date stays stable; when a book returns to earlier text, no new message appears. The feed keeps at most 30 messages. The build reads the last published state from the site's `feed-state.json` (`--feed-state-url`); if it is unreachable, the first run applies and announces the visible volumes once as new. Locally: `python3 scripts/build_site.py . -o _site --base-url https://… --feed-state previous.json`. Without `--base-url` the feed stays off. **Per-series feeds (stage 2):** Every series with a published volume gets its own feed at `reihe/reihe-<id>/rss.xml`, linked from the home page below the shelf. It lists only that series' messages, with the volume reference (“Volume 2: …”), drawn from the same history as the library feed. The state keeps up to 30 matching events per series so a quiet series does not drop out of its feed.
+
+
+## Choose a PDF style
+
+A PDF style bundles font, margins, header and footer, colours, background and frame. The `pdf-gestaltung` plugin ships two styles: `klassisch` and `modern`.
+
+In the chat:
+
+```
+python3 scripts/pdf_styles.py <book> --list          # available styles and the current choice
+python3 scripts/pdf_styles.py <book> --style modern  # choose a style for the book
+python3 scripts/pdf_styles.py <book> --off           # drop the choice and inherit again
+```
+
+In the web app the project overview shows a **PDF style** card with the current choice, where it comes from and a button to change it; "Inherit again" removes only the book's own choice.
+
+The choice lives in the book's `plugins/pdf-gestaltung/style.yml`; the library and a series may keep the same file as a preset, and the book overrides only what it sets explicitly. Your own values in that file survive a style change. The next proof shows the style. Screen backgrounds do not reach the print PDF without an explicit print variant.
 
 ## 9. Create the first edition
 
