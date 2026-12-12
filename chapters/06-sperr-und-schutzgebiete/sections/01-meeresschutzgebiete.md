@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Meeresschutzgebiete.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Hafensperrgebiete, Meeresschutzgebiete wie Columbretes, Illes Medes und Cap de C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Entlang dieser Küste liegen mehrere Meeresschutzgebiete, in denen Fischen und Ankern verboten oder stark eingeschränkt sind. Die Vorlage nennt 2011:
+Entlang dieser Küste liegen mehrere Meeresschutzgebiete, in denen Fischen und Ankern verboten oder stark eingeschränkt sind. Die NGA-Unterlagen nennt 2011:
 
 - **Islas Hormigas und Cabo de Palos:** Ein Schutzgebiet umgibt die Inseln vor dem Kap und ist mit Leuchttonnen markiert; es soll gemieden werden. Etwa 1,2 sm nördlich des Kaps liegt ein weiteres Gebiet mit Anker- und Fischereiverbot.
 - **Illa de Tabarca:** Die Gewässer um die Insel sind Schutzgebiet, die Grenzen mit Leuchttonnen bezeichnet.

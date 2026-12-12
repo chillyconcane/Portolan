@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Levante.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Levante und Garbí, Mistral und Tramontana im Golf von Roses, Gewitter und Stark
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 

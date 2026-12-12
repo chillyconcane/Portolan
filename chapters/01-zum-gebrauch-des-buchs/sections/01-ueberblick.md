@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Überblick.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Ang
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Das Buch beschreibt die spanische Mittelmeerküste von Cabo de Palos bis zur französischen Grenze bei Cap Cerbère. Es folgt der Vorlage von Südwest nach Nordost: Auf den Süden der Costa Blanca mit dem Mar Menor folgen die Steilküste zwischen Alicante und Dénia, der Golf von Valencia mit den Columbretes, die Costa del Azahar mit dem Ebrodelta, die Küste um Tarragona und Barcelona und zuletzt die Costa Brava. Kapitel 1 fasst zusammen, was für die ganze Küste gilt; die Kapitel 2 bis 7 beschreiben die Häfen und Ankerplätze.
+Das Buch beschreibt die spanische Mittelmeerküste von Cabo de Palos bis zur französischen Grenze bei Cap Cerbère. Es folgt den NGA-Unterlagen von Südwest nach Nordost: Auf den Süden der Costa Blanca mit dem Mar Menor folgen die Steilküste zwischen Alicante und Dénia, der Golf von Valencia mit den Columbretes, die Costa del Azahar mit dem Ebrodelta, die Küste um Tarragona und Barcelona und zuletzt die Costa Brava. Kapitel 1 fasst zusammen, was für die ganze Küste gilt; die Kapitel 2 bis 7 beschreiben die Häfen und Ankerplätze.
 
 Die Küste westlich von Cabo de Palos bis zur Straße von Gibraltar steht im Band Costa del Sol, die Balearen in einem eigenen Band.
