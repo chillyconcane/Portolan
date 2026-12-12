@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Strofaden und vorgelagerte Inseln.
 
 ## Kurzbeschreibung
 
-Strofaden und vorgelagerte Inseln nach der Originalquelle und den genannten Ergänzungsquellen.
+Strofaden und vorgelagerte Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Strofaden bestehen aus zwei niedrigen Inseln, die ein Rücken unterseeischer Felsen verbindet. Die südliche, größere Insel besitzt bis 11 m hohe Kliffs und ein auffälliges steinernes Kloster am Nordufer. Die geringe Inselhöhe unterscheidet diese Gruppe deutlich von den hohen Ionischen Hauptinseln. Weiter südöstlich liegt Proti vor Kap Marathos; die Durchfahrt zwischen Proti und Festland beschreibt die NGA als flach und nur für kleine Fahrzeuge geeignet. [@src-nga-pub132-2020-stand2024, Abschn. 7.9, S. 123]
+Die Strofaden bestehen aus zwei niedrigen Inseln, die ein Rücken unterseeischer Felsen verbindet. Die südliche, größere Insel besitzt bis 11 m hohe Kliffs und ein auffälliges steinernes Kloster am Nordufer. Die geringe Inselhöhe unterscheidet diese Gruppe deutlich von den hohen Ionischen Hauptinseln. Weiter südöstlich liegt Proti vor Kap Marathos; die Durchfahrt zwischen Proti und Festland beschreibt die NGA als flach und nur für kleine Fahrzeuge geeignet.

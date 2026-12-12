@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Katakolo und seine Reede.
 
 ## Kurzbeschreibung
 
-Katakolo und seine Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Katakolo und seine Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Katakolo liegt östlich des langen, nach Süden vorspringenden Kaps Katakolou an der Westseite einer Bucht. Der Ort besitzt einen durch Wellenbrecher geschützten Hafen. Im Quellenstand nennt die NGA 600 m Handelsliegeplätze mit 3–8 m Wassertiefe. Südöstlich der Molenköpfe ist auf rund 9 m eine Ankerstelle beschrieben. Der markierte südliche Kapvorsprung und das erhöhte Pyrgos im Hinterland bilden größere Orientierungspunkte. Die alten Tiefen und Kaiangaben sind keine aktuelle Liegeplatzzusage. [@src-nga-pub132-2020-stand2024, Abschn. 7.9–7.10, S. 123]
+Katakolo liegt östlich des langen, nach Süden vorspringenden Kaps Katakolou an der Westseite einer Bucht. Der Ort besitzt einen durch Wellenbrecher geschützten Hafen. Im Quellenstand nennt die NGA 600 m Handelsliegeplätze mit 3–8 m Wassertiefe. Südöstlich der Molenköpfe ist auf rund 9 m eine Ankerstelle beschrieben. Der markierte südliche Kapvorsprung und das erhöhte Pyrgos im Hinterland bilden größere Orientierungspunkte. Die alten Tiefen und Kaiangaben sind keine aktuelle Liegeplatzzusage.

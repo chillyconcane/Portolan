@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Außenreede und Kabel.
 
 ## Kurzbeschreibung
 
-Außenreede und Kabel nach der Originalquelle und den genannten Ergänzungsquellen.
+Außenreede und Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nordöstlich des nördlichen Wellenbrecherkopfs nennt die NGA etwa 0,5 sm entfernt eine Reede auf 18–22 m. Westlich davon verhindern Unterseekabel das beliebige Verlegen eines Ankerplatzes. In der Hafenanfahrt verzeichnet die Vorlage Wasserflugzeugflächen. Nördlich Krioneri ist außerdem eine 1988 gemeldete Stelle mit 4,8 m genannt. Diese ältere Meldung und die ehemaligen Reedegrenzen werden als Quellenstand wiedergegeben, ohne eine heutige Freigabe zu behaupten. [@src-nga-pub132-2020-stand2024, Abschn. 7.11–7.12, S. 123–124]
+Nordöstlich des nördlichen Wellenbrecherkopfs nennt die NGA etwa 0,5 sm entfernt eine Reede auf 18–22 m. Westlich davon verhindern Unterseekabel das beliebige Verlegen eines Ankerplatzes. In der Hafenanfahrt verzeichnet die NGA-Unterlagen Wasserflugzeugflächen. Nördlich Krioneri ist außerdem eine 1988 gemeldete Stelle mit 4,8 m genannt. Diese ältere Meldung und die ehemaligen Reedegrenzen werden als Quellenstand wiedergegeben, ohne eine heutige Freigabe zu behaupten.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

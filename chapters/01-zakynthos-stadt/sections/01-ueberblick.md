@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen von Zakynthos.
 
 ## Kurzbeschreibung
 
-Hafen von Zakynthos nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen von Zakynthos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zakynthos-Stadt liegt an der Nordwestseite der kleinen Bucht südlich des Kaps Krioneri. Ein Wellenbrecher schützt den Hafen. Die NGA beschreibt allgemeine Hafentiefen von 2–4 m und am damaligen Hauptkai 5–6,7 m. Kirche, Glockenturm nahe der Südmole, Festungsruinen hinter dem Ort und ein roter Schornstein dienen in der Vorlage als Landmarken. Die Handels- und Fähranlagen sind von den für kleine Fahrzeuge nutzbaren Innenräumen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 7.11–7.12, S. 123–124]
+Zakynthos-Stadt liegt an der Nordwestseite der kleinen Bucht südlich des Kaps Krioneri. Ein Wellenbrecher schützt den Hafen. Die NGA beschreibt allgemeine Hafentiefen von 2–4 m und am damaligen Hauptkai 5–6,7 m. Kirche, Glockenturm nahe der Südmole, Festungsruinen hinter dem Ort und ein roter Schornstein dienen in den NGA-Unterlagen als Landmarken. Die Handels- und Fähranlagen sind von den für kleine Fahrzeuge nutzbaren Innenräumen zu unterscheiden.

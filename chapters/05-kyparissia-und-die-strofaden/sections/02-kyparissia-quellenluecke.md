@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kyparissia: Quellenlücke.
 
 ## Kurzbeschreibung
 
-Kyparissia: Quellenlücke nach der Originalquelle und den genannten Ergänzungsquellen.
+Kyparissia: Quellenlücke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Für den Hafen Kyparissia enthält der hier einschlägige NGA-Küstenabschnitt keine eigenständige, vollständige Hafenbeschreibung. Aus den Nachbarorten werden daher weder Einfahrtstiefen noch Liegeplätze übertragen. Die Quelle beschreibt im weiteren Küstenraum vor Marathos 13 m auf Sand und Fels und führt für äußere Plätze bei Proti eine Meldung von 1981 an. Das ist eine räumliche Ergänzung, kein Ersatz für die fehlenden belastbaren Hafendaten Kyparissias. [@src-nga-pub132-2020-stand2024, Abschn. 7.9, S. 123]
+Für den Hafen Kyparissia enthält der hier einschlägige NGA-Küstenabschnitt keine eigenständige, vollständige Hafenbeschreibung. Aus den Nachbarorten werden daher weder Einfahrtstiefen noch Liegeplätze übertragen. Die Quelle beschreibt im weiteren Küstenraum vor Marathos 13 m auf Sand und Fels und führt für äußere Plätze bei Proti eine Meldung von 1981 an. Das ist eine räumliche Ergänzung, kein Ersatz für die fehlenden belastbaren Hafendaten Kyparissias.

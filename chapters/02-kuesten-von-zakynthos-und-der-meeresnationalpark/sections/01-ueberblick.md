@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küstencharakter und Laganas.
 
 ## Kurzbeschreibung
 
-Küstencharakter und Laganas nach der Originalquelle und den genannten Ergänzungsquellen.
+Küstencharakter und Laganas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Westen von Zakynthos ist bergig, der Osten besteht aus einer bewaldeten und kultivierten Ebene. Kap Skinari im Nordwesten bildet ein 61 m hohes, oben flaches Kap; südlich davon steigt das Inselinnere auf 676 m. Laganas schneidet die Südostseite ein. Die NGA bezeichnet die Bucht wegen Felsen, Untiefen und felsigem Grund als wenig genutzt. Diese ältere nautische Bewertung sagt nichts über die dortigen heutigen Naturschutz- und Verkehrsregeln. [@src-nga-pub132-2020-stand2024, Abschn. 7.11, S. 123]
+Der Westen von Zakynthos ist bergig, der Osten besteht aus einer bewaldeten und kultivierten Ebene. Kap Skinari im Nordwesten bildet ein 61 m hohes, oben flaches Kap; südlich davon steigt das Inselinnere auf 676 m. Laganas schneidet die Südostseite ein. Die NGA bezeichnet die Bucht wegen Felsen, Untiefen und felsigem Grund als wenig genutzt. Diese ältere nautische Bewertung sagt nichts über die dortigen heutigen Naturschutz- und Verkehrsregeln.
