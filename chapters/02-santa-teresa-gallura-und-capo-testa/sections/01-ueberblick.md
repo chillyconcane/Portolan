@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Capo Testa und Santa Teresa.
 
 ## Kurzbeschreibung
 
-Capo Testa und Santa Teresa nach der Originalquelle und den genannten Ergänzungsquellen.
+Capo Testa und Santa Teresa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Capo Testa ist ein zerklüfteter Vorsprung, der durch einen niedrigen Sandisthmus mit dem Land verbunden ist. Sein Feuer steht am Nordwestende. Die Südostbucht La Colba bietet Nordostschutz; in Baia Santa Reparata nennt die NGA für kleine Fahrzeuge 16 m über Sand. Zwischen dem Kap und Punta Falcone folgt hohe Felsküste mit vorgelagerten Flachstellen. Porto Longonsardo bei Santa Teresa ist ein schmaler Einschnitt mit Fähr- und Fischereiverkehr. Am äußeren Ende eines Kais nennt die Vorlage 5 m, ohne diesen Wert auf sämtliche Yachtliegeplätze auszudehnen. Ein Explosivstoffversenkungsgebiet liegt weit nordöstlich des Kaps. [@src-nga-pub131-2025, Abschn. 12.51, S. 293]
+Capo Testa ist ein zerklüfteter Vorsprung, der durch einen niedrigen Sandisthmus mit dem Land verbunden ist. Sein Feuer steht am Nordwestende. Die Südostbucht La Colba bietet Nordostschutz; in Baia Santa Reparata nennt die NGA für kleine Fahrzeuge 16 m über Sand. Zwischen dem Kap und Punta Falcone folgt hohe Felsküste mit vorgelagerten Flachstellen. Porto Longonsardo bei Santa Teresa ist ein schmaler Einschnitt mit Fähr- und Fischereiverkehr. Am äußeren Ende eines Kais nennt die NGA-Unterlagen 5 m, ohne diesen Wert auf sämtliche Yachtliegeplätze auszudehnen. Ein Explosivstoffversenkungsgebiet liegt weit nordöstlich des Kaps.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

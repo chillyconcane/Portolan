@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Caprera, Spargi und Budelli.
 
 ## Kurzbeschreibung
 
-Caprera, Spargi und Budelli nach der Originalquelle und den genannten Ergänzungsquellen.
+Caprera, Spargi und Budelli.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Archipel besteht überwiegend aus rotem Granit. Caprera ist höher und zerklüfteter als die übrigen Inseln; Teialone und Messa del Cervo sind markante Gipfel. Der Moneta-Durchlass zur Hauptinsel hat in der NGA nur 1,5 m und ist für ortskundige kleine Fahrzeuge beschrieben. Budelli liegt südlich Razzoli; Cala Giorgio Marino besitzt 22–33 m, bleibt aber Westwind ausgesetzt. Die NGA nennt strenge Zutritts-, Bade- und Ankerbeschränkungen um Budelli. Die Buchten Spargis und Capreras liegen ebenfalls innerhalb des zonierten Nationalparks. Nautische Tiefe und rechtlich nutzbare Fläche sind daher getrennt zu prüfen. [@src-nga-pub131-2025, Abschn. 12.5–12.7, 12.10, S. 266–268]
+Der Archipel besteht überwiegend aus rotem Granit. Caprera ist höher und zerklüfteter als die übrigen Inseln; Teialone und Messa del Cervo sind markante Gipfel. Der Moneta-Durchlass zur Hauptinsel hat in der NGA nur 1,5 m und ist für ortskundige kleine Fahrzeuge beschrieben. Budelli liegt südlich Razzoli; Cala Giorgio Marino besitzt 22–33 m, bleibt aber Westwind ausgesetzt. Die NGA nennt strenge Zutritts-, Bade- und Ankerbeschränkungen um Budelli. Die Buchten Spargis und Capreras liegen ebenfalls innerhalb des zonierten Nationalparks. Nautische Tiefe und rechtlich nutzbare Fläche sind daher getrennt zu prüfen.

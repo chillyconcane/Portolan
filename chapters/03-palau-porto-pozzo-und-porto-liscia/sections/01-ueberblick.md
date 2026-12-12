@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Pozzo, Porto Liscia und Palau.
 
 ## Kurzbeschreibung
 
-Porto Pozzo, Porto Liscia und Palau nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Pozzo, Porto Liscia und Palau.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Porto Pozzo bietet kleinen Fahrzeugen im Südende guten Schutz, hat aber flache und unreine Ufer. Porto Liscia besitzt laut NGA Reeden auf 18 m über Schlamm beziehungsweise Sand und einen bei Nordwind geschützten Westteil. Abgesetzte Köpfe von 9,5 m und 6,5 m begrenzen die nutzbare Fläche; Ortskenntnis ist ratsam. Porto Puddu wird mit 8 m über Seegras beschrieben. Palau liegt in einer nach Osten begrenzten Einbuchtung; der Fährpier besitzt 7 m, während von Punta Nera eine nur 1,4 m tiefe Bank ausgreift. Diese Tiefen sind Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.2–12.3, S. 265–266]
+Porto Pozzo bietet kleinen Fahrzeugen im Südende guten Schutz, hat aber flache und unreine Ufer. Porto Liscia besitzt laut NGA Reeden auf 18 m über Schlamm beziehungsweise Sand und einen bei Nordwind geschützten Westteil. Abgesetzte Köpfe von 9,5 m und 6,5 m begrenzen die nutzbare Fläche; Ortskenntnis ist ratsam. Porto Puddu wird mit 8 m über Seegras beschrieben. Palau liegt in einer nach Osten begrenzten Einbuchtung; der Fährpier besitzt 7 m, während von Punta Nera eine nur 1,4 m tiefe Bank ausgreift. Diese Tiefen sind Stand Juli 2025.

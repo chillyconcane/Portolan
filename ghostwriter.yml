@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/sardinien.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Straße von Bonifacio und La Maddalena: Kapitel 1 – Die Straße von Bonifacio; Kapitel 2 – Santa Teresa Gallura und Capo Testa; Kapitel 3 – Palau, Porto Pozzo und Porto Liscia; Kapitel 4 – La.'
+  description: 'Straße von Bonifacio und La Maddalena: Kapitel 1 – Die Straße von Bonifacio; Kapitel 2 – Santa Teresa Gallura und Capo Testa; Kapitel 3 – Palau, Porto Pozzo und Porto Liscia; Kapitel 4 – La Maddalena; Kapitel 5 – Caprera, Spargi und Budelli; Kapitel 6 – Golf von Arzachena. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
