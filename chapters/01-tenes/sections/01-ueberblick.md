@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ténès und der abgesetzte Wellenbrecher.
 
 ## Kurzbeschreibung
 
-Ténès und der abgesetzte Wellenbrecher nach der Originalquelle und den genannten Ergänzungsquellen.
+Ténès und der abgesetzte Wellenbrecher.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Ténès besitzt einen abgesetzten Schutzdamm und kann von beiden Enden angelaufen werden. Die NGA bevorzugt die westliche Einfahrt; die östliche eignet sich nur für kleine Fahrzeuge. Sie nennt 6 bis 7 m an den Kais und schwierige Manövrierverhältnisse für größere Schiffe. Stadt und auffälliger Getreidesilo bestimmen das Ansteuerungsbild. Wracks liegen nahe der Hafenzufahrt. Die heutige Einlaufweisung hat Vorrang vor den datierten Tiefgangs- und Lotsenangaben. [@src-nga-pub131-2025, Abschn. 6.18, S. 117]
+Ténès besitzt einen abgesetzten Schutzdamm und kann von beiden Enden angelaufen werden. Die NGA bevorzugt die westliche Einfahrt; die östliche eignet sich nur für kleine Fahrzeuge. Sie nennt 6 bis 7 m an den Kais und schwierige Manövrierverhältnisse für größere Schiffe. Stadt und auffälliger Getreidesilo bestimmen das Ansteuerungsbild. Wracks liegen nahe der Hafenzufahrt. Die heutige Einlaufweisung hat Vorrang vor den datierten Tiefgangs- und Lotsenangaben.

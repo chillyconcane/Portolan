@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cherchell und seine exponierte Reede.
 
 ## Kurzbeschreibung
 
-Cherchell und seine exponierte Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Cherchell und seine exponierte Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cherchell liegt zwischen Îlot Joinville und Festland. Die NGA nennt nur 24 m Fahrwasserbreite und 3,5 bis 4,2 m an den Kais. Der graue konische Feuerturm auf Joinville hebt sich vor Himmel beziehungsweise Vegetation ab. Die Außenreede ist vollständig offen; selbst mäßige Brisen heben schwere See. Auf 14 m liegt Sand, doch zahlreiche Felsstellen verlangen Grundprüfung. Im Winter nennt die Quelle größere Entfernung und Bereitschaft, bei ersten Schlechtwetterzeichen auszulaufen. [@src-nga-pub131-2025, Abschn. 6.21, S. 118]
+Cherchell liegt zwischen Îlot Joinville und Festland. Die NGA nennt nur 24 m Fahrwasserbreite und 3,5 bis 4,2 m an den Kais. Der graue konische Feuerturm auf Joinville hebt sich vor Himmel beziehungsweise Vegetation ab. Die Außenreede ist vollständig offen; selbst mäßige Brisen heben schwere See. Auf 14 m liegt Sand, doch zahlreiche Felsstellen verlangen Grundprüfung. Im Winter nennt die Quelle größere Entfernung und Bereitschaft, bei ersten Schlechtwetterzeichen auszulaufen.

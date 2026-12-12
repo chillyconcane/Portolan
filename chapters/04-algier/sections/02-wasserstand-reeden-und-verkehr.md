@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Wasserstand, Reeden und Verkehr.
 
 ## Kurzbeschreibung
 
-Wasserstand, Reeden und Verkehr nach der Originalquelle und den genannten Ergänzungsquellen.
+Wasserstand, Reeden und Verkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Westwind hebt und Ostwind senkt den Wasserstand; die NGA nennt bis 0,9 m Unterschied. Auslaufende Schiffe haben im beschriebenen Verfahren Vorrang; im Zufahrtskanal besteht Ankerverbot. Vier Reeden unterscheiden normale Fracht, Gefahrgut, kleine Fahrzeuge mit Genehmigung und den Bereich bei Matifou. Kabel, Wracks und ein gefährliches Wrack im südlichen Zufahrtsraum sind ausgespart. Der heutige Betreiber bestätigt den großen kommerziellen Hafencharakter, aber keine allgemeine Zulassung von Gastliegeplätzen. [@src-alger-west] [@src-nga-pub131-2025, Abschn. 6.26, S. 120–122]
+Westwind hebt und Ostwind senkt den Wasserstand; die NGA nennt bis 0,9 m Unterschied. Auslaufende Schiffe haben im beschriebenen Verfahren Vorrang; im Zufahrtskanal besteht Ankerverbot. Vier Reeden unterscheiden normale Fracht, Gefahrgut, kleine Fahrzeuge mit Genehmigung und den Bereich bei Matifou. Kabel, Wracks und ein gefährliches Wrack im südlichen Zufahrtsraum sind ausgespart. Der heutige Betreiber bestätigt den großen kommerziellen Hafencharakter, aber keine allgemeine Zulassung von Gastliegeplätzen.
