@@ -24,4 +24,4 @@ Meltemi so beschreiben, dass der Skipper den Abschnitt der Route selbst planen k
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

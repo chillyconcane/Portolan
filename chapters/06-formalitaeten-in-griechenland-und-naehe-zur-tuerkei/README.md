@@ -27,4 +27,4 @@ Formalitäten in Griechenland und Nähe zur Türkei so beschreiben, dass der Ski
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

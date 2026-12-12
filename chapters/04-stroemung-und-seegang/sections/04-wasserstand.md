@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Wasserstand.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Strömungen zwischen den Inseln, kurzer steiler Seegang bei Meltemi, Kaps und Me
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-suedaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Grundlage: NGA Pub. 132, 16. Aufl. 2020, Stand 6. April 2024 (PDF-Textebene); Zitate von der Ausgabe 2011 auf die Ausgabe 2020 mit Abschnitt und gedruckter Seite umgestellt. Bestätigt (Abschn. 6.9, S. 105).
 
 ## Manuskript
 
-Südwind kann den Wasserstand im Hafen von Rhodos leicht anheben, Nordwind ihn senken [@src-nga-pub132-2020-stand2024, Abschn. 6.9, S. 105]. Bei knapper Wassertiefe an der Pier ist das zu bedenken.
+Südwind kann den Wasserstand im Hafen von Rhodos leicht anheben, Nordwind ihn senken. Bei knapper Wassertiefe an der Pier ist das zu bedenken.

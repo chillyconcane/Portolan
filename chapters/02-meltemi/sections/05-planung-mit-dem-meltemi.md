@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Planung mit dem Meltemi.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Zeit, Stärke und Verlauf des Meltemi, Düseneffekte zwischen den Inseln, Planun
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-suedaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Planungshinweise ohne Quellenangabe, aus den Abschnitten 2.2 bis 2.4 abgeleitet. Keine Änderung.
 

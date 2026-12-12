@@ -24,4 +24,4 @@ Weitere Winde, Gewitter und Winterstürme so beschreiben, dass der Skipper den A
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
