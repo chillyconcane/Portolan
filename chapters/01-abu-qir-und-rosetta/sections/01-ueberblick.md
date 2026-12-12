@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Abu Qir und seine vorgelagerten Gefahren.
 
 ## Kurzbeschreibung
 
-Abu Qir und seine vorgelagerten Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
+Abu Qir und seine vorgelagerten Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Abu Qir reicht von Burg Fort bis zur Rosetta-Mündung. Ihre Ufer sind sehr niedrig und sandig. Im Südwesten liegen um Nelson Island zahlreiche Riffe, Felsen und unreiner Grund; die Mitte der Bucht nimmt ein Gasfeld mit Plattformen, Bohrköpfen und Leitungen ein. Die NGA nennt gefährliche Wracks nordnordöstlich und nordöstlich von Nelson Island sowie ein ausgedehntes Anker- und Fischereiverbotsgebiet vor der Ostküste der Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 2.12–2.13, S. 35–37]
+Die Bucht von Abu Qir reicht von Burg Fort bis zur Rosetta-Mündung. Ihre Ufer sind sehr niedrig und sandig. Im Südwesten liegen um Nelson Island zahlreiche Riffe, Felsen und unreiner Grund; die Mitte der Bucht nimmt ein Gasfeld mit Plattformen, Bohrköpfen und Leitungen ein. Die NGA nennt gefährliche Wracks nordnordöstlich und nordöstlich von Nelson Island sowie ein ausgedehntes Anker- und Fischereiverbotsgebiet vor der Ostküste der Bucht.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port Said und die beiden Kanalzugänge.
 
 ## Kurzbeschreibung
 
-Port Said und die beiden Kanalzugänge nach der Originalquelle und den genannten Ergänzungsquellen.
+Port Said und die beiden Kanalzugänge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Port Said liegt am Nordende des Suezkanals. Die Stadt befindet sich westlich, Port Fouad östlich der Wasserstraße. Mehrere Hafenbecken schließen an den Hauptwasserweg an; östlich der Stadt liegt der gesonderte Bypasszugang. Die NGA beschreibt unterschiedliche Verkehrsführungen für Hauptkanal und Bypass. Bei längerem Nord- oder Nordwestwind nennt sie in den Zufahrten südöstlichen Strom mit 0,5–1,5 kn und örtlich plötzlich einsetzenden starken Querstrom. Die damalige Kanalführung ersetzt keine aktuelle Anordnung der Suez Canal Authority. [@src-nga-pub132-2020-stand2024, Abschn. 2.23, S. 41]
+Port Said liegt am Nordende des Suezkanals. Die Stadt befindet sich westlich, Port Fouad östlich der Wasserstraße. Mehrere Hafenbecken schließen an den Hauptwasserweg an; östlich der Stadt liegt der gesonderte Bypasszugang. Die NGA beschreibt unterschiedliche Verkehrsführungen für Hauptkanal und Bypass. Bei längerem Nord- oder Nordwestwind nennt sie in den Zufahrten südöstlichen Strom mit 0,5–1,5 kn und örtlich plötzlich einsetzenden starken Querstrom. Die damalige Kanalführung ersetzt keine aktuelle Anordnung der Suez Canal Authority.

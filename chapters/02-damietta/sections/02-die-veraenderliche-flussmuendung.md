@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Die veränderliche Flussmündung.
 
 ## Kurzbeschreibung
 
-Die veränderliche Flussmündung nach der Originalquelle und den genannten Ergänzungsquellen.
+Die veränderliche Flussmündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Masabb Dumyat liegt zwischen Ras al Barr und Kawa Burun. Eine teilweise überspülte Sandbank versperrt den größten Teil der Mündung; die beiden sehr engen Durchlässe weisen nach der Vorlage höchstens 2,4 m beziehungsweise 1,2 m über der wandernden Barre auf. Nach schweren Stürmen ändern sich Lage und Tiefe. Die NGA verlangt selbst für Boote einen örtlichen Lotsen. Auf der Barre bricht häufig schwere Brandung. Das Flusswasser wird innerhalb der Barre deutlich tiefer; das erlaubt keinen Rückschluss auf die gerade verfügbare Einfahrtstiefe. [@src-nga-pub132-2020-stand2024, Abschn. 2.20–2.21, S. 40]
+Masabb Dumyat liegt zwischen Ras al Barr und Kawa Burun. Eine teilweise überspülte Sandbank versperrt den größten Teil der Mündung; die beiden sehr engen Durchlässe weisen nach den NGA-Unterlagen höchstens 2,4 m beziehungsweise 1,2 m über der wandernden Barre auf. Nach schweren Stürmen ändern sich Lage und Tiefe. Die NGA verlangt selbst für Boote einen örtlichen Lotsen. Auf der Barre bricht häufig schwere Brandung. Das Flusswasser wird innerhalb der Barre deutlich tiefer; das erlaubt keinen Rückschluss auf die gerade verfügbare Einfahrtstiefe.

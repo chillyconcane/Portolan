@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Seehafen und Nilarm sind getrennte Zufahrten.
 
 ## Kurzbeschreibung
 
-Seehafen und Nilarm sind getrennte Zufahrten nach der Originalquelle und den genannten Ergänzungsquellen.
+Seehafen und Nilarm sind getrennte Zufahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Tiefwasserhafen Damietta liegt rund 5 sm westlich der Nilarmmündung und ist über einen Binnenschifffahrtskanal mit dem Fluss verbunden. Zwei Wellenbrecher schützen das Hafenbecken. Das befeuerte und betonnte Einlaufwasser beginnt weit vor der Küste; ein Verkehrstrennungsgebiet besitzt westliche und östliche Äste. Die Nutzerfassung nennt für die Hafenzufahrt 250–300 m Breite und 15 m Baggertiefe. Westlich liegen die Damietta Banks mit 2,8–9,8 m und einer Ausdehnung bis 8,5 sm vor die Küste. Diese Tiefen sind Stand April 2024. [@src-nga-pub132-2020-stand2024, Abschn. 2.19, S. 39–40]
+Der Tiefwasserhafen Damietta liegt rund 5 sm westlich der Nilarmmündung und ist über einen Binnenschifffahrtskanal mit dem Fluss verbunden. Zwei Wellenbrecher schützen das Hafenbecken. Das befeuerte und betonnte Einlaufwasser beginnt weit vor der Küste; ein Verkehrstrennungsgebiet besitzt westliche und östliche Äste. Die Nutzerfassung nennt für die Hafenzufahrt 250–300 m Breite und 15 m Baggertiefe. Westlich liegen die Damietta Banks mit 2,8–9,8 m und einer Ausdehnung bis 8,5 sm vor die Küste. Diese Tiefen sind Stand April 2024.
