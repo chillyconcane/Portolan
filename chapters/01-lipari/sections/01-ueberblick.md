@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lipari: Küsten und Reede.
 
 ## Kurzbeschreibung
 
-Lipari: Küsten und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Lipari: Küsten und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Lipari ist die größte der Äolischen Inseln. Ihre Westseite ist steil, von Schluchten durchzogen und überwiegend kahl; im Süden stehen markante Felsspitzen und vorgelagerte Felsen. Der Hauptort liegt an der Westseite seiner östlichen Reede unter einer alten Burg auf vulkanischem Felssporn. Die NGA nennt vor Monte Rosa 29–40 m über Sand und nördlich Punta Scaliddi 20–26 m. Fährkais und kleine Molen besitzen sehr unterschiedliche Tiefen. Historische Wracks um die Insel haben eigene Anker-, Fischerei- und Unterwasserarbeitsverbote. Die tiefen offenen Reeden sind von geschützten Yachtliegeflächen zu unterscheiden. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.21–15.23, S. 382–383]
+Lipari ist die größte der Äolischen Inseln. Ihre Westseite ist steil, von Schluchten durchzogen und überwiegend kahl; im Süden stehen markante Felsspitzen und vorgelagerte Felsen. Der Hauptort liegt an der Westseite seiner östlichen Reede unter einer alten Burg auf vulkanischem Felssporn. Die NGA nennt vor Monte Rosa 29–40 m über Sand und nördlich Punta Scaliddi 20–26 m. Fährkais und kleine Molen besitzen sehr unterschiedliche Tiefen. Historische Wracks um die Insel haben eigene Anker-, Fischerei- und Unterwasserarbeitsverbote. Die tiefen offenen Reeden sind von geschützten Yachtliegeflächen zu unterscheiden. Stand Juli 2025.

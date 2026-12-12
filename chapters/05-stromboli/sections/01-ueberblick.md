@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Stromboli: tiefe Küste und Vulkanrisiko.
 
 ## Kurzbeschreibung
 
-Stromboli: tiefe Küste und Vulkanrisiko nach der Originalquelle und den genannten Ergänzungsquellen.
+Stromboli: tiefe Küste und Vulkanrisiko.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Strombolis steile Flanken fallen zu großen Wassertiefen ab. Die Küstenorte am Nordost- und Ostrand besitzen offene Anlegestellen und Strände; die NGA bezeichnet keinen Ankerplatz als sicher. Kabelgebiete vor Punta della Lena tragen zusätzliche Anker- und Fischereiverbote. Der hohe Felsen Strombolicchio liegt nordnordöstlich davor. [@src-nga-pub131-2025, Abschn. 15.25, S. 384–385]
+Strombolis steile Flanken fallen zu großen Wassertiefen ab. Die Küstenorte am Nordost- und Ostrand besitzen offene Anlegestellen und Strände; die NGA bezeichnet keinen Ankerplatz als sicher. Kabelgebiete vor Punta della Lena tragen zusätzliche Anker- und Fischereiverbote. Der hohe Felsen Strombolicchio liegt nordnordöstlich davor.
 
-Die italienische Zivilschutzbehörde behandelt Stromboli ausdrücklich als Vulkan- und Tsunamirisikogebiet. Ein Hangsturz an der Sciara del Fuoco löst 2002 einen Tsunami aus; daraus folgt die Notwendigkeit eigener Warn- und Evakuierungsplanung. Aktuelle Alarmstufe und Seesperrflächen sind unmittelbar vor dem Aufenthalt amtlich zu prüfen. Die ältere nautische Küstenbeschreibung ist dafür kein Freigabenachweis. [@src-dpc-stromboli]
+Die italienische Zivilschutzbehörde behandelt Stromboli ausdrücklich als Vulkan- und Tsunamirisikogebiet. Ein Hangsturz an der Sciara del Fuoco löst 2002 einen Tsunami aus; daraus folgt die Notwendigkeit eigener Warn- und Evakuierungsplanung. Aktuelle Alarmstufe und Seesperrflächen sind unmittelbar vor dem Aufenthalt amtlich zu prüfen. Die ältere nautische Küstenbeschreibung ist dafür kein Freigabenachweis.
