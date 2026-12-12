@@ -1,0 +1,105 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-ghazaouet
+  name: "Ghazaouet"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.0939
+    lon: -1.8632
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-habibas
+  name: "Habibas"
+  kind: "Ort"
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+  position:
+    lat: 35.7305
+    lon: -1.1222
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-beni-saf
+  name: "Beni Saf"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.3025
+    lon: -1.3820
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rachgoun
+  name: "Rachgoun"
+  kind: "Ort"
+  sections:
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  position:
+    lat: 35.2986
+    lon: -1.4667
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-oran
+  name: "Oran"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  position:
+    lat: 35.7044
+    lon: -0.6503
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mers-el-kebir
+  name: "Mers el-Kébir"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.7277
+    lon: -0.7085
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-arzew
+  name: "Arzew"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.8563
+    lon: -0.3137
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mostaganem
+  name: "Mostaganem"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+- id: pl-bethioua
+  name: "Bethioua"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.8058
+    lon: -0.2679
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
