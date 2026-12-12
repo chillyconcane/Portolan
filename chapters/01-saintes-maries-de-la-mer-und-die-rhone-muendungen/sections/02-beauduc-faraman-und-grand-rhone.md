@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Beauduc, Faraman und Grand Rhône.
 
 ## Kurzbeschreibung
 
-Beauduc, Faraman und Grand Rhône nach der Originalquelle und den genannten Ergänzungsquellen.
+Beauduc, Faraman und Grand Rhône.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nördlich Pointe de Beauducs nennt die NGA bei Ostwind 10 bis 12 m über gut haltendem Sand mit Schlamm, verlangt aber Ortskenntnis. Ein Anker- und Baggerverbotsgebiet schließt sich nordwestlich an. Bis zur Rhône-Mündung liegen gefährliche Wracks. Nach starkem Ost- oder Südostwind kann westsetzender Küstenstrom über 3 kn erreichen. Die Rhône verfärbt das Meer weit hinaus; ihre Barren und Sedimentbänke ändern sich. Historische Vorbauraten werden nicht als heutige Küstenposition extrapoliert. [@src-nga-pub131-2025, Abschn. 9.15–9.16, S. 163]
+Nördlich Pointe de Beauducs nennt die NGA bei Ostwind 10 bis 12 m über gut haltendem Sand mit Schlamm, verlangt aber Ortskenntnis. Ein Anker- und Baggerverbotsgebiet schließt sich nordwestlich an. Bis zur Rhône-Mündung liegen gefährliche Wracks. Nach starkem Ost- oder Südostwind kann westsetzender Küstenstrom über 3 kn erreichen. Die Rhône verfärbt das Meer weit hinaus; ihre Barren und Sedimentbänke ändern sich. Historische Vorbauraten werden nicht als heutige Küstenposition extrapoliert.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

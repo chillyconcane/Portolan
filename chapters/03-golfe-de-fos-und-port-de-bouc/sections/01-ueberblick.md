@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Fos: tiefe Industrieanlagen vor niedrigen Ufern.
 
 ## Kurzbeschreibung
 
-Fos: tiefe Industrieanlagen vor niedrigen Ufern nach der Originalquelle und den genannten Ergänzungsquellen.
+Fos: tiefe Industrieanlagen vor niedrigen Ufern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf ist nach Süden offen; starker Südwest und Südost verursachen schwere See. Nord- und Westufer sind niedrig und veränderlich, die Ostküste steigt zu Fels an. Container-, Erz-, Öl- und Gasanlagen beanspruchen getrennte, tiefe Becken und Zugangskanäle. Die NGA warnt vor verzerrter Entfernungsschätzung, weil große Industrieanlagen deutlicher erscheinen als der Ufersaum. Der tief gebaggerte Handelszugang ist kein allgemeiner Yachtliegeraum. [@src-nga-pub131-2025, Abschn. 9.17, 9.19, S. 163–167]
+Der Golf ist nach Süden offen; starker Südwest und Südost verursachen schwere See. Nord- und Westufer sind niedrig und veränderlich, die Ostküste steigt zu Fels an. Container-, Erz-, Öl- und Gasanlagen beanspruchen getrennte, tiefe Becken und Zugangskanäle. Die NGA warnt vor verzerrter Entfernungsschätzung, weil große Industrieanlagen deutlicher erscheinen als der Ufersaum. Der tief gebaggerte Handelszugang ist kein allgemeiner Yachtliegeraum.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Die Côte Bleue und ihre kleinen Häfen.
 
 ## Kurzbeschreibung
 
-Die Côte Bleue und ihre kleinen Häfen nach der Originalquelle und den genannten Ergänzungsquellen.
+Die Côte Bleue und ihre kleinen Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Östlich Couronne folgen niedrige Felsen und markante Viadukte. Vor Aragnon besteht keine sichere uferseitige Passage. Sausset-les-Pins, Carry-le-Rouet und Méjean liegen in getrennten kleinen Buchten. Die NGA nennt Carry für ortskundige Fahrzeuge bis 3 m Tiefgang, während Méjean vorwiegend der Fischerei dient. Die Unterwasserfelsen und künstlichen Habitate vor dieser Küste sind nicht vollständig durch die sichtbaren Inselchen erklärt. [@src-nga-pub131-2025, Abschn. 9.23–9.24, S. 169]
+Östlich Couronne folgen niedrige Felsen und markante Viadukte. Vor Aragnon besteht keine sichere uferseitige Passage. Sausset-les-Pins, Carry-le-Rouet und Méjean liegen in getrennten kleinen Buchten. Die NGA nennt Carry für ortskundige Fahrzeuge bis 3 m Tiefgang, während Méjean vorwiegend der Fischerei dient. Die Unterwasserfelsen und künstlichen Habitate vor dieser Küste sind nicht vollständig durch die sichtbaren Inselchen erklärt.

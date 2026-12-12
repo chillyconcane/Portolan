@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Canal Saint-Louis statt Flussbarre.
 
 ## Kurzbeschreibung
 
-Canal Saint-Louis statt Flussbarre nach der Originalquelle und den genannten Ergänzungsquellen.
+Canal Saint-Louis statt Flussbarre.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Port-Saint-Louis liegt an der Westseite des Golfe de Fos. Der Canal Saint-Louis verbindet über eine Schleuse den Golf mit dem Grand Rhône. Wegen der Barre an der eigentlichen Flussmündung beschreibt die NGA diesen Kanal als üblichen Zugang. Nord- und Nordwestwind können den Kanalwasserstand um 0,5 m senken; Südost hebt ihn. Kanal, Hafenbecken und Schleuse besitzen unterschiedliche Querschnitte und Tiefen. [@src-nga-pub131-2025, Abschn. 9.17–9.18, S. 163–166]
+Port-Saint-Louis liegt an der Westseite des Golfe de Fos. Der Canal Saint-Louis verbindet über eine Schleuse den Golf mit dem Grand Rhône. Wegen der Barre an der eigentlichen Flussmündung beschreibt die NGA diesen Kanal als üblichen Zugang. Nord- und Nordwestwind können den Kanalwasserstand um 0,5 m senken; Südost hebt ihn. Kanal, Hafenbecken und Schleuse besitzen unterschiedliche Querschnitte und Tiefen.

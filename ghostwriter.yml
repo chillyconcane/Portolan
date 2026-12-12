@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 4 des Quellbands buch/provence-und-golfe-du-lion.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Camargue, Golfe de Fos und Côte Bleue: Kapitel 1 – Saintes-Maries-de-la-Mer und die Rhône-Mündungen; Kapitel 2 – Port-Saint-Louis-du-Rhône; Kapitel 3 – Golfe de Fos und Port-de-Bouc; Kapitel 4 – Die.'
+  description: 'Camargue, Golfe de Fos und Côte Bleue: Kapitel 1 – Saintes-Maries-de-la-Mer und die Rhône-Mündungen; Kapitel 2 – Port-Saint-Louis-du-Rhône; Kapitel 3 – Golfe de Fos und Port-de-Bouc; Kapitel 4 – Die Côte Bleue. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
