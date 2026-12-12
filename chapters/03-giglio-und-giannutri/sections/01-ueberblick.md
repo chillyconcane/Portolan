@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Giglio ist granitisch mit hohen überwiegend steil abfallenden Küsten. Das hoch liegende Giglio Castello und die Feuer an Fenaio und Capel Rosso bilden weithin sichtbare Merkmale. Giglio Marina liegt östlich und besitzt einen kleinen, nach Norden offenen Hafen zwischen zwei Molen. Die NGA nennt 50 m Einfahrtsbreite und 4 m im Hafen. Ein Kampfmittelhinweis betrifft tieferes Wasser südlich des Hafens. Westlich der Insel besteht außerdem ein gesondertes beschränktes Gebiet. Die Tiefenangaben entsprechen Juli 2025. [@src-nga-pub131-2025, Abschn. 10.43, S. 242]
+Giglio ist granitisch mit hohen überwiegend steil abfallenden Küsten. Das hoch liegende Giglio Castello und die Feuer an Fenaio und Capel Rosso bilden weithin sichtbare Merkmale. Giglio Marina liegt östlich und besitzt einen kleinen, nach Norden offenen Hafen zwischen zwei Molen. Die NGA nennt 50 m Einfahrtsbreite und 4 m im Hafen. Ein Kampfmittelhinweis betrifft tieferes Wasser südlich des Hafens. Westlich der Insel besteht außerdem ein gesondertes beschränktes Gebiet. Die Tiefenangaben entsprechen Juli 2025.

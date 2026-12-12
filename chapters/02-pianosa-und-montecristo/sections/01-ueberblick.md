@@ -24,6 +24,10 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Pianosa unterscheidet sich durch ihre flache gleichförmige Silhouette von den übrigen Inseln. Vor Punta del Marchese reicht unreiner Grund weit nach Osten, vor Brigantina liegen weniger als 3 m. La Scola ist höher als die Hauptinsel und liegt in einem felsigen Flachwassergebiet. Die NGA beschreibt historische Reedeplätze bei Cala Ruta auf 18 m und in Golfo della Botte auf 10 m, weist jedoch zugleich auf Aufenthaltsbeschränkungen hin. [@src-nga-pub131-2025, Abschn. 10.41, S. 241–242]
+Pianosa unterscheidet sich durch ihre flache gleichförmige Silhouette von den übrigen Inseln. Vor Punta del Marchese reicht unreiner Grund weit nach Osten, vor Brigantina liegen weniger als 3 m. La Scola ist höher als die Hauptinsel und liegt in einem felsigen Flachwassergebiet. Die NGA beschreibt historische Reedeplätze bei Cala Ruta auf 18 m und in Golfo della Botte auf 10 m, weist jedoch zugleich auf Aufenthaltsbeschränkungen hin.
 
-Der Nationalpark bestätigt das Meer um Pianosa bis 1 sm Abstand als besonders geschützte Zone 1. Die hydrographischen Ankerbeschreibungen sind deshalb keine Erlaubnis zur freien Nutzung. Für die Zugänge gelten die konkreten amtlichen Ausnahmen und organisierten Verfahren. [@src-pnat-faq]
+Der Nationalpark bestätigt das Meer um Pianosa bis 1 sm Abstand als besonders geschützte Zone 1. Die hydrographischen Ankerbeschreibungen sind deshalb keine Erlaubnis zur freien Nutzung. Für die Zugänge gelten die konkreten amtlichen Ausnahmen und organisierten Verfahren.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
