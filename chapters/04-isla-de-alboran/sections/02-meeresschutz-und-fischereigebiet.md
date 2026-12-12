@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Meeresschutz und Fischereigebiet.
 
 ## Kurzbeschreibung
 
-Meeresschutz und Fischereigebiet nach der Originalquelle und den genannten Ergänzungsquellen.
+Meeresschutz und Fischereigebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA unterscheidet einen Fischereischutzraum und ein engeres Meeresschutzgebiet. Die amtliche spanische Veröffentlichung führt Alborán weiterhin als Reserva Marina. Die Fischereiregeln werden 2025 geändert; damit kann die Übersicht von Juli 2025 nicht als vollständiger heutiger Regelstand gelten. [@src-boe-alboran-west]
+Die NGA unterscheidet einen Fischereischutzraum und ein engeres Meeresschutzgebiet. Die amtliche spanische Veröffentlichung führt Alborán weiterhin als Reserva Marina. Die Fischereiregeln werden 2025 geändert; damit kann die Übersicht von Juli 2025 nicht als vollständiger heutiger Regelstand gelten.
 
-Die örtlichen Schutzgrenzen, zulässige Nutzung und jede Erlaubnis zum Aufenthalt sind vor einem Besuch anhand der geltenden amtlichen Unterlagen zu klären. Die Reedenbeschreibung aus der NGA stellt weder eine Landgangs- noch eine Ankererlaubnis dar. [@src-nga-pub131-2025, Abschn. 2.2, S. 26]
+Die örtlichen Schutzgrenzen, zulässige Nutzung und jede Erlaubnis zum Aufenthalt sind vor einem Besuch anhand der geltenden amtlichen Unterlagen zu klären. Die Reedenbeschreibung aus der NGA stellt weder eine Landgangs- noch eine Ankererlaubnis dar.

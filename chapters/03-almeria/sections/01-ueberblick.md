@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf und Ansteuerungsbild.
 
 ## Kurzbeschreibung
 
-Golf und Ansteuerungsbild nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf und Ansteuerungsbild.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf von Almería liegt zwischen Punta Elena und Cap de Gata. Sein westliches Ufer ist klippig, das östliche niedrig und flach. Die Sierra de Gádor prägt das Hinterland. Roquetas de Mar und Aguadulce besitzen eigene Kleinfahrzeuganlagen. Die NGA nennt Kabel sowie küstennahe Aquakulturflächen. Die allgemeine Aussage über die zugänglichen Golfufer darf nicht auf diese belegten oder gesperrten Flächen übertragen werden. [@src-nga-pub131-2025, Abschn. 2.20, S. 36]
+Der Golf von Almería liegt zwischen Punta Elena und Cap de Gata. Sein westliches Ufer ist klippig, das östliche niedrig und flach. Die Sierra de Gádor prägt das Hinterland. Roquetas de Mar und Aguadulce besitzen eigene Kleinfahrzeuganlagen. Die NGA nennt Kabel sowie küstennahe Aquakulturflächen. Die allgemeine Aussage über die zugänglichen Golfufer darf nicht auf diese belegten oder gesperrten Flächen übertragen werden.

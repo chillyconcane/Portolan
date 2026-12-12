@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Insel, Felsgürtel und Reede.
 
 ## Kurzbeschreibung
 
-Insel, Felsgürtel und Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Insel, Felsgürtel und Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Alborán ist flach, rötlich und von unter Wasser liegenden Felsen gesäumt. Nordöstlich liegt das kleine Islote de la Nube. Die NGA nennt in mehreren Richtungen weniger als 11 m innerhalb von 0,2 sm zur Insel. Der nur vorübergehend nutzbare Ankerplatz östlich des Feuers bietet etwas Schutz gegen West und Nordwest; zugleich meldet die Quelle dort mehrere unmarkierte Kabel. Eine Ansteuerung ist deshalb nicht aus der scheinbar einfachen Inselgestalt abzuleiten. [@src-nga-pub131-2025, Abschn. 2.2, S. 26]
+Alborán ist flach, rötlich und von unter Wasser liegenden Felsen gesäumt. Nordöstlich liegt das kleine Islote de la Nube. Die NGA nennt in mehreren Richtungen weniger als 11 m innerhalb von 0,2 sm zur Insel. Der nur vorübergehend nutzbare Ankerplatz östlich des Feuers bietet etwas Schutz gegen West und Nordwest; zugleich meldet die Quelle dort mehrere unmarkierte Kabel. Eine Ansteuerung ist deshalb nicht aus der scheinbar einfachen Inselgestalt abzuleiten.

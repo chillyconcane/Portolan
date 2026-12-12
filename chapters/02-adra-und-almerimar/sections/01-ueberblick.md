@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Adra.
 
 ## Kurzbeschreibung
 
-Adra nach der Originalquelle und den genannten Ergänzungsquellen.
+Adra.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Adra wird durch zwei Schüttsteinwellenbrecher und innere Molen geschützt. Torre de los Perdigones hebt sich als kegelstumpfförmige, zweifarbige Landmarke von anderen Türmen ab. Die NGA warnt vor häufig wechselnden Tiefen durch Versandung und verlangt Ortskenntnis für die Einfahrt. Auch der äußere Ankerplatz ist bei auflandigem Wind gefährlich. Die Böschung der Schüttsteinköpfe reicht unter Wasser über die sichtbaren Molen hinaus. [@src-nga-pub131-2025, Abschn. 2.18, S. 35]
+Adra wird durch zwei Schüttsteinwellenbrecher und innere Molen geschützt. Torre de los Perdigones hebt sich als kegelstumpfförmige, zweifarbige Landmarke von anderen Türmen ab. Die NGA warnt vor häufig wechselnden Tiefen durch Versandung und verlangt Ortskenntnis für die Einfahrt. Auch der äußere Ankerplatz ist bei auflandigem Wind gefährlich. Die Böschung der Schüttsteinköpfe reicht unter Wasser über die sichtbaren Molen hinaus.

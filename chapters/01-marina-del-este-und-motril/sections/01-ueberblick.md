@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt La Herradura und Marina del Este.
 
 ## Kurzbeschreibung
 
-La Herradura und Marina del Este nach der Originalquelle und den genannten Ergänzungsquellen.
+La Herradura und Marina del Este.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-La Herradura liegt zwischen Cerro Gordo und Punta de la Mona. Die NGA beschreibt Sand mit Schlamm und stellenweise Fels; die Reede gilt im Winter als gefährlich. Nordöstlich Punta de la Mona liegt ein geschützter Yachthafen, die im Kapitel gemeinte Marina del Este. Almuñécar steht über der riffgesäumten Punta de San Cristóbal. Mehrere Abwasserleitungen reichen vor die Küste. [@src-nga-pub131-2025, Abschn. 2.14, S. 33]
+La Herradura liegt zwischen Cerro Gordo und Punta de la Mona. Die NGA beschreibt Sand mit Schlamm und stellenweise Fels; die Reede gilt im Winter als gefährlich. Nordöstlich Punta de la Mona liegt ein geschützter Yachthafen, die im Kapitel gemeinte Marina del Este. Almuñécar steht über der riffgesäumten Punta de San Cristóbal. Mehrere Abwasserleitungen reichen vor die Küste.
