@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Partheni und Alinda.
 
 ## Kurzbeschreibung
 
-Partheni und Alinda nach der Originalquelle und den genannten Ergänzungsquellen.
+Partheni und Alinda.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Partheni im Nordwesten bietet laut NGA Schutz vor allen Winden und guten Halt; für große Fahrzeuge ist es der beste Ankerplatz der Insel. Ein auffälliger Schornstein steht nahe dem Strand am Buchtkopf, geankert wird nach Belieben nahe dem Kopf. Der Zugang führt aus Südwest durch den Dhiavlos Farios oder aus Nordost durch den Dhiavlos Arkhangelos zwischen der Nordküste und den vorgelagerten Inselchen und Felsen. Von Nordost kommend passiert man das äußere Inselchen Tripiti (24 m) dicht westlich und läuft in den Dhiavlos Arkhangelos ein. Archangelos, mit 127 m die größte Insel der westlichen Gruppe, trägt eine auffällige Mühlenruine. [@src-nga-pub132-2020-stand2024, Abschn. 18.22, S. 272]
+Partheni im Nordwesten bietet laut NGA Schutz vor allen Winden und guten Halt; für große Fahrzeuge ist es der beste Ankerplatz der Insel. Ein auffälliger Schornstein steht nahe dem Strand am Buchtkopf, geankert wird nach Belieben nahe dem Kopf. Der Zugang führt aus Südwest durch den Dhiavlos Farios oder aus Nordost durch den Dhiavlos Arkhangelos zwischen der Nordküste und den vorgelagerten Inselchen und Felsen. Von Nordost kommend passiert man das äußere Inselchen Tripiti (24 m) dicht westlich und läuft in den Dhiavlos Arkhangelos ein. Archangelos, mit 127 m die größte Insel der westlichen Gruppe, trägt eine auffällige Mühlenruine.
 
-Alinda im Nordosten schützt bei Nordwind, bleibt nach Osten offen. Der Ort Alinda liegt am Westufer; der kleine Hafen von Agia Marina liegt dicht innerhalb der Einfahrt am Südufer. Vor dem Hafen nennt die NGA 18–33 m als Ankertiefe. Unreiner Grund liegt quer über dem Zugang, Wracks im Innenraum; Ortskenntnis ist erforderlich. Agia Kyriaki, 76 m hoch, liegt 0,6 sm vor der Ostküste und trägt an ihrem Ostende ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 18.22, S. 272] Marineanlagen und ein ufernahes Beschränkungsgebiet begrenzen zusätzlich die Nutzung von Lakki (Abschnitt 3.1). [@src-nga-pub132-2020-stand2024, Abschn. 18.23, S. 272]
+Alinda im Nordosten schützt bei Nordwind, bleibt nach Osten offen. Der Ort Alinda liegt am Westufer; der kleine Hafen von Agia Marina liegt dicht innerhalb der Einfahrt am Südufer. Vor dem Hafen nennt die NGA 18–33 m als Ankertiefe. Unreiner Grund liegt quer über dem Zugang, Wracks im Innenraum; Ortskenntnis ist erforderlich. Agia Kyriaki, 76 m hoch, liegt 0,6 sm vor der Ostküste und trägt an ihrem Ostende ein Feuer. Marineanlagen und ein ufernahes Beschränkungsgebiet begrenzen zusätzlich die Nutzung von Lakki (Abschnitt 3.1).

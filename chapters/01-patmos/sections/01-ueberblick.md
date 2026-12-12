@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Patmos und Skala.
 
 ## Kurzbeschreibung
 
-Patmos und Skala nach der Originalquelle und den genannten Ergänzungsquellen.
+Patmos und Skala.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Patmos besteht aus drei kahlen, zerklüfteten Landmassen, verbunden durch zwei niedrige schmale Landhälse. Die Küsten sind überwiegend steil und kliffig, stellenweise von Felsen und kleinen Inseln gesäumt. Auf dem 272 m hohen Gipfel im Südwestteil der mittleren Landmasse steht eine auffällige weiße Kirche; weitere markante Gipfel sind Korifi Prasso (243 m) im Süden und Korifi Grosso (228 m) im Nordosten. Akra Ilias, die Südostspitze, trägt ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]
+Patmos besteht aus drei kahlen, zerklüfteten Landmassen, verbunden durch zwei niedrige schmale Landhälse. Die Küsten sind überwiegend steil und kliffig, stellenweise von Felsen und kleinen Inseln gesäumt. Auf dem 272 m hohen Gipfel im Südwestteil der mittleren Landmasse steht eine auffällige weiße Kirche; weitere markante Gipfel sind Korifi Prasso (243 m) im Süden und Korifi Grosso (228 m) im Nordosten. Akra Ilias, die Südostspitze, trägt ein Feuer.
 
-Skala liegt in einem inneren Einschnitt an der Westseite der Bucht zwischen Akra Yermanos und Akra Tragos; über dem Ort steht das auffällige Kloster. Der Grund der Einbuchtung ist Sand und Seegras, der Hafen durch einen Wellenbrecher geschützt. Die NGA nennt am 200 m langen Hauptkai, den Kreuzfahrtschiffe und Fähren nutzen, 7,5 m, vor dem Molenkopf 26 m und für größere Fahrzeuge nahe der nördlichen Einfahrt 40 m Sand. Weitere äußere Reeden liegen im Norden des größeren Buchtenraums, rund 1,8 sm westlich von Akra Yermanos, auf 29–37 m. Die Hafenbehörde hört im Quellenstand UKW-Kanal 12; Lotsen gibt es nicht. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]
+Skala liegt in einem inneren Einschnitt an der Westseite der Bucht zwischen Akra Yermanos und Akra Tragos; über dem Ort steht das auffällige Kloster. Der Grund der Einbuchtung ist Sand und Seegras, der Hafen durch einen Wellenbrecher geschützt. Die NGA nennt am 200 m langen Hauptkai, den Kreuzfahrtschiffe und Fähren nutzen, 7,5 m, vor dem Molenkopf 26 m und für größere Fahrzeuge nahe der nördlichen Einfahrt 40 m Sand. Weitere äußere Reeden liegen im Norden des größeren Buchtenraums, rund 1,8 sm westlich von Akra Yermanos, auf 29–37 m. Die Hafenbehörde hört im Quellenstand UKW-Kanal 12; Lotsen gibt es nicht.

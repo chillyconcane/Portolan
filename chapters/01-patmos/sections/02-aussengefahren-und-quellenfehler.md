@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Außengefahren und Quellenfehler.
 
 ## Kurzbeschreibung
 
-Außengefahren und Quellenfehler nach der Originalquelle und den genannten Ergänzungsquellen.
+Außengefahren und Quellenfehler.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Akra Yermanos, die Ostspitze von Patmos, trägt ein Feuer. Rund 2 sm südsüdwestlich davon liegt Chelia, eine 114 m hohe Felsinsel auf einer Bank. 0,6 sm südlich ihrer Südseite liegt ein flaches Riff, 0,7 sm nördlich ihrer Nordseite eine Gruppe von Überwasserfelsen und Untiefen. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]
+Akra Yermanos, die Ostspitze von Patmos, trägt ein Feuer. Rund 2 sm südsüdwestlich davon liegt Chelia, eine 114 m hohe Felsinsel auf einer Bank. 0,6 sm südlich ihrer Südseite liegt ein flaches Riff, 0,7 sm nördlich ihrer Nordseite eine Gruppe von Überwasserfelsen und Untiefen.
 
-Anydros, 103 m hoch, liegt 2,5 sm nordwestlich der Nordwestspitze von Patmos; auf dem Gipfel steht ein Feuer, dicht südwestlich davon eine Bake. Die Felsgruppe Petrokaravo, 70 m hoch, liegt 2 sm westlich von Anydros, das Fournoi-Riff mit mindestens 8,8 m rund 3,5 sm nördlich davon. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]
+Anydros, 103 m hoch, liegt 2,5 sm nordwestlich der Nordwestspitze von Patmos; auf dem Gipfel steht ein Feuer, dicht südwestlich davon eine Bake. Die Felsgruppe Petrokaravo, 70 m hoch, liegt 2 sm westlich von Anydros, das Fournoi-Riff mit mindestens 8,8 m rund 3,5 sm nördlich davon.
 
-**Vorsicht:** 0,2 sm südsüdöstlich von Akra Koumana liegt ein rechteckiger Korridor für Start und Landung von Wasserflugzeugen, 850 m lang, 60 m breit, ausgerichtet 130°–310°. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]
+**Vorsicht:** 0,2 sm südsüdöstlich von Akra Koumana liegt ein rechteckiger Korridor für Start und Landung von Wasserflugzeugen, 850 m lang, 60 m breit, ausgerichtet 130°–310°.
 
-Die in 18.25 gedruckte Position des Ostkaps Germanos 37°20′N, 26°45′E steht im Widerspruch zur beschriebenen Insellage und wird für die Skizze ausgeschlossen. Die relative Küstenbeschreibung wird dadurch nicht stillschweigend in eine korrigierte Position umgewandelt. Die Ausgabe 2011 druckt dieselbe Position. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273; @src-nga-pub132-2011, Abschn. 18.23, S. 216]
+Die in 18.25 gedruckte Position des Ostkaps Germanos 37°20′N, 26°45′E steht im Widerspruch zur beschriebenen Insellage und wird für die Skizze ausgeschlossen. Die relative Küstenbeschreibung wird dadurch nicht stillschweigend in eine korrigierte Position umgewandelt. Die Ausgabe 2011 druckt dieselbe Position.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

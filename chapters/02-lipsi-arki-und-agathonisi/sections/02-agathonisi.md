@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Agathonisi.
 
 ## Kurzbeschreibung
 
-Agathonisi nach der Originalquelle und den genannten Ergänzungsquellen.
+Agathonisi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Agathonisi heißt in der NGA auch Gaidharos. Die kleine, bis 201 m hohe Insel liegt 9 sm westlich von Menderes Burnu vor der türkischen Küste und ist von Inselchen und felsigen Untiefen umgeben. Kouneli liegt rund 0,9 sm südlich und hebt sich mit 56 m deutlich ab. Die Vorlage nennt ein Feuer an der Südwestseite, liefert hier jedoch keine vollständige Hafen- oder Ankerplatzbeschreibung. Liegeplatztiefen werden deshalb nicht von Lipsi oder Arki übertragen. [@src-nga-pub132-2020-stand2024, Abschn. 18.31, S. 274]
+Agathonisi heißt in der NGA auch Gaidharos. Die kleine, bis 201 m hohe Insel liegt 9 sm westlich von Menderes Burnu vor der türkischen Küste und ist von Inselchen und felsigen Untiefen umgeben. Kouneli liegt rund 0,9 sm südlich und hebt sich mit 56 m deutlich ab. Die NGA-Unterlagen nennt ein Feuer an der Südwestseite, liefert hier jedoch keine vollständige Hafen- oder Ankerplatzbeschreibung. Liegeplatztiefen werden deshalb nicht von Lipsi oder Arki übertragen.

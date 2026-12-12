@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Astypalea: Skala und Livadi.
 
 ## Kurzbeschreibung
 
-Astypalea: Skala und Livadi nach der Originalquelle und den genannten Ergänzungsquellen.
+Astypalea: Skala und Livadi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Astypalea besitzt zwei felsige, durch einen schmalen Isthmus verbundene Hauptteile und wirkt aus der Ferne wie zwei Inseln. Die Küsten sind meist hoch und von zahlreichen kleinen Buchten eingeschnitten; im Südwestteil erreicht der Monte Vardia 482 m, im Nordostteil der Monte Castelano 366 m. Akra Flouda, die Nordspitze, trägt ein Feuer. [@src-nga-pub132-2020-stand2024, Abschn. 18.4, S. 267]
+Astypalea besitzt zwei felsige, durch einen schmalen Isthmus verbundene Hauptteile und wirkt aus der Ferne wie zwei Inseln. Die Küsten sind meist hoch und von zahlreichen kleinen Buchten eingeschnitten; im Südwestteil erreicht der Monte Vardia 482 m, im Nordostteil der Monte Castelano 366 m. Akra Flouda, die Nordspitze, trägt ein Feuer.
 
-Die Stadt mit zahlreichen Kirchen und ihrer auffälligen Burg liegt auf einem Vorgebirge und trennt Livadi von Skala. Skala besitzt im Quellenstand einen 100 m langen Fährkai mit 5–5,9 m. Innen nennt die NGA 10 m mit gutem Halt, warnt jedoch bei Nord und Nordwest vor gefährlichen Fallböen von den umliegenden Hügeln. Livadi ist als ortskundig nutzbarer Kleinfahrzeugraum beschrieben. [@src-nga-pub132-2020-stand2024, Abschn. 18.5, S. 267–268]
+Die Stadt mit zahlreichen Kirchen und ihrer auffälligen Burg liegt auf einem Vorgebirge und trennt Livadi von Skala. Skala besitzt im Quellenstand einen 100 m langen Fährkai mit 5–5,9 m. Innen nennt die NGA 10 m mit gutem Halt, warnt jedoch bei Nord und Nordwest vor gefährlichen Fallböen von den umliegenden Hügeln. Livadi ist als ortskundig nutzbarer Kleinfahrzeugraum beschrieben.
