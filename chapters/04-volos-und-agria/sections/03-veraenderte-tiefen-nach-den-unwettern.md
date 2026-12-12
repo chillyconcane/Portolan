@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Veränderte Tiefen nach den Unwettern.
 
 ## Kurzbeschreibung
 
-Veränderte Tiefen nach den Unwettern nach der Originalquelle und den genannten Ergänzungsquellen.
+Veränderte Tiefen nach den Unwettern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Das griechische Schifffahrtsministerium berichtet 2026 über wiederhergestellte Betriebstiefen in Volos nach den Schäden der Unwetter Daniel und Elias. [@src-ynanp-hafenprojekte-2026]
+Das griechische Schifffahrtsministerium berichtet 2026 über wiederhergestellte Betriebstiefen in Volos nach den Schäden der Unwetter Daniel und Elias.
 
-Die Überschwemmungen vom September 2023 hatten nach Angaben der Hafengesellschaft rund 700.000 m³ Sediment in das Hafenbecken getragen; Kreuzfahrtanläufe mussten abgesagt werden. Im Frühjahr 2025 meldete sie, dass der Kreuzfahrtanleger freigebaggert sei und an den Anlegestellen wieder 11 m nutzbare Tiefe biete. Der Hydrographische Dienst nahm danach eine neue Vermessung für eine neue Tiefenkarte auf. [@src-web-medcruise-volos-2025]
+Die Überschwemmungen vom September 2023 hatten nach Angaben der Hafengesellschaft rund 700.000 m³ Sediment in das Hafenbecken getragen; Kreuzfahrtanläufe mussten abgesagt werden. Im Frühjahr 2025 meldete sie, dass der Kreuzfahrtanleger freigebaggert sei und an den Anlegestellen wieder 11 m nutzbare Tiefe biete. Der Hydrographische Dienst nahm danach eine neue Vermessung für eine neue Tiefenkarte auf.
 
-Die Kai- und Einfahrtstiefen der NGA beschreiben damit den Stand vor den Unwettern und gelten nicht als heutiger Vermessungsstand. Maßgeblich sind die neue amtliche Seekarte und die Angaben des Hafenamts. [@src-web-medcruise-volos-2025; @src-nga-pub132-2020-stand2024, Abschn. 16.22, S. 252]
+Die Kai- und Einfahrtstiefen der NGA beschreiben damit den Stand vor den Unwettern und gelten nicht als heutiger Vermessungsstand. Maßgeblich sind die neue amtliche Seekarte und die Angaben des Hafenamts.

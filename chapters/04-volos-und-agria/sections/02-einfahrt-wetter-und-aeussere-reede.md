@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Einfahrt, Wetter und äußere Reede.
 
 ## Kurzbeschreibung
 
-Einfahrt, Wetter und äußere Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Einfahrt, Wetter und äußere Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Winter überwiegen Nordnordost-, im Sommer Südsüdostwinde; Herbst und Winter bringen zeitweise starken Nordwest. Querwind oder Strom können die Hafeneinfahrt nach Meldungen erschweren. Etwa 0,8 sm südöstlich des Wellenbrecherkopfs nennt die NGA Ankergrund auf mehr als 20 m; große Schiffe ankern meist rund 2 sm südöstlich auf 35–40 m. Eine abgesetzte Stelle mit 10,2 m liegt 0,6 sm südöstlich von Kap Sesklo. An der Nordseite des Fahrwassers, 0,2 sm südöstlich des Wellenbrecherkopfs, liegen Wrackreste mit mindestens 9 m. [@src-nga-pub132-2020-stand2024, Abschn. 16.22, S. 252–253]
+Im Winter überwiegen Nordnordost-, im Sommer Südsüdostwinde; Herbst und Winter bringen zeitweise starken Nordwest. Querwind oder Strom können die Hafeneinfahrt nach Meldungen erschweren. Etwa 0,8 sm südöstlich des Wellenbrecherkopfs nennt die NGA Ankergrund auf mehr als 20 m; große Schiffe ankern meist rund 2 sm südöstlich auf 35–40 m. Eine abgesetzte Stelle mit 10,2 m liegt 0,6 sm südöstlich von Kap Sesklo. An der Nordseite des Fahrwassers, 0,2 sm südöstlich des Wellenbrecherkopfs, liegen Wrackreste mit mindestens 9 m.
 
-Zwei Landeflächen für Wasserflugzeuge sind in der Seekarte eingetragen. Die eine liegt mitten in der Zufahrt unmittelbar vor den Wellenbrechern und erstreckt sich von Nordwest nach Südost, die andere innerhalb des geschützten Beckens am Südrand der gebaggerten Fläche, innerhalb der 10-m-Linie. [@src-nga-pub132-2020-stand2024, Abschn. 16.22, S. 253]
+Zwei Landeflächen für Wasserflugzeuge sind in der Seekarte eingetragen. Die eine liegt mitten in der Zufahrt unmittelbar vor den Wellenbrechern und erstreckt sich von Nordwest nach Südost, die andere innerhalb des geschützten Beckens am Südrand der gebaggerten Fläche, innerhalb der 10-m-Linie.
 
-Der Tidenhub ist gering: Die NGA nennt für Volos 0,7 m bei mittlerem Springhochwasser und 0,1 m bei mittlerem Springniedrigwasser über Kartennull. Lotsenpflicht besteht für griechische Schiffe über 1.000 und ausländische über 500 BRZ; Lotsen sind über UKW-Kanal 6 erreichbar und kommen rund 1 sm südöstlich der Einfahrt an Bord. Das Hafenamt hört nach dem Quellenstand UKW-Kanal 12 ab. [@src-nga-pub132-2020-stand2024, Abschn. 16.22, S. 252]
+Der Tidenhub ist gering: Die NGA nennt für Volos 0,7 m bei mittlerem Springhochwasser und 0,1 m bei mittlerem Springniedrigwasser über Kartennull. Lotsenpflicht besteht für griechische Schiffe über 1.000 und ausländische über 500 BRZ; Lotsen sind über UKW-Kanal 6 erreichbar und kommen rund 1 sm südöstlich der Einfahrt an Bord. Das Hafenamt hört nach dem Quellenstand UKW-Kanal 12 ab.
 
-Die Feuerliste in der Ausgabe 2025 führt Kap Sesklo mit Fl.W. 1.5s, 21 m Feuerhöhe und 7 sm Tragweite, den Kopf des Wellenbrechers mit Fl.G. 3s und den Nordostkopf eines abgesetzten Wellenbrechers mit Fl.R. 3s. Den abgesetzten Wellenbrecher erwähnt die NGA-Beschreibung nicht. [@src-nga-pub113-2025, Nr. 16544, 16556–16557, S. 257]
+Die Feuerliste in der Ausgabe 2025 führt Kap Sesklo mit Fl.W. 1.5s, 21 m Feuerhöhe und 7 sm Tragweite, den Kopf des Wellenbrechers mit Fl.G. 3s und den Nordostkopf eines abgesetzten Wellenbrechers mit Fl.R. 3s. Den abgesetzten Wellenbrecher erwähnt die NGA-Beschreibung nicht.
