@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Saint-Florent und innere Liegeflächen.
 
 ## Kurzbeschreibung
 
-Saint-Florent und innere Liegeflächen nach der Originalquelle und den genannten Ergänzungsquellen.
+Saint-Florent und innere Liegeflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Saint-Florent liegt am östlichen inneren Golfrand unter seiner Zitadelle und besitzt einen großen, durch Wellenbrecher geschützten Yacht- und Kleinfahrzeughafen. Vor der Stadt liegt der teilweise fast überspülte Felsengürtel Tegnosa; nordöstlich der Bake befindet sich eine 1,7-m-Stelle. Südöstlich von Cap Fornali nennt die NGA 11–12 m mit Schutz außer gegen Nordwind; ortskundige kleinere Fahrzeuge finden südlich der Tegnosa-Bake 6 m über Sand und Seegras. Kabelgebiete und die Wasseraufnahme durch Löschflugzeuge schränken die freie Nutzung ein. [@src-nga-pub131-2025, Abschn. 11.41, S. 262–263]
+Saint-Florent liegt am östlichen inneren Golfrand unter seiner Zitadelle und besitzt einen großen, durch Wellenbrecher geschützten Yacht- und Kleinfahrzeughafen. Vor der Stadt liegt der teilweise fast überspülte Felsengürtel Tegnosa; nordöstlich der Bake befindet sich eine 1,7-m-Stelle. Südöstlich von Cap Fornali nennt die NGA 11–12 m mit Schutz außer gegen Nordwind; ortskundige kleinere Fahrzeuge finden südlich der Tegnosa-Bake 6 m über Sand und Seegras. Kabelgebiete und die Wasseraufnahme durch Löschflugzeuge schränken die freie Nutzung ein.
 
-Der Meeresnaturpark Cap Corse et Agriate veröffentlicht zusätzliche Hinweise zu Seegrasschutz, Navigation und örtlichen Schutzflächen. Der jeweilige amtliche Zonenplan bleibt maßgeblich; die nautische Reedecharakteristik ersetzt ihn nicht. [@src-pnm-cap-corse-navigation]
+Der Meeresnaturpark Cap Corse et Agriate veröffentlicht zusätzliche Hinweise zu Seegrasschutz, Navigation und örtlichen Schutzflächen. Der jeweilige amtliche Zonenplan bleibt maßgeblich; die nautische Reedecharakteristik ersetzt ihn nicht.

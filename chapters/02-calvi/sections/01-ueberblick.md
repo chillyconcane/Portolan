@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Galeria und die westliche Ansteuerung von Calvi.
 
 ## Kurzbeschreibung
 
-Galeria und die westliche Ansteuerung von Calvi nach der Originalquelle und den genannten Ergänzungsquellen.
+Galeria und die westliche Ansteuerung von Calvi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Galeria bietet bei gutem Wetter eine Reede auf 13–17 m über Sand, Schlamm und Seegras nordwestlich des Turms. Bei westlicher Dünung wird sie unhaltbar. Die NGA nennt Nebel südwestlich des Capu Tondu als mögliches Vorzeichen aufkommender Dünung. Vor Capo al Cavallo liegt die Bank Cavallo mit mindestens 31 m; bei schlechtem Wetter bricht dort schwere See. Die senkrechten Westkliffs der Revellata-Halbinsel und ihr Leuchtturm markieren anschließend die Ansteuerung von Calvi. [@src-nga-pub131-2025, Abschn. 11.33–11.34, S. 260]
+Galeria bietet bei gutem Wetter eine Reede auf 13–17 m über Sand, Schlamm und Seegras nordwestlich des Turms. Bei westlicher Dünung wird sie unhaltbar. Die NGA nennt Nebel südwestlich des Capu Tondu als mögliches Vorzeichen aufkommender Dünung. Vor Capo al Cavallo liegt die Bank Cavallo mit mindestens 31 m; bei schlechtem Wetter bricht dort schwere See. Die senkrechten Westkliffs der Revellata-Halbinsel und ihr Leuchtturm markieren anschließend die Ansteuerung von Calvi.

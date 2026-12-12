@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Inselgruppe, Hafen und Außenreede.
 
 ## Kurzbeschreibung
 
-Inselgruppe, Hafen und Außenreede nach der Originalquelle und den genannten Ergänzungsquellen.
+Inselgruppe, Hafen und Außenreede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die gelblichen Iles Rousses sind durch Dämme teilweise untereinander und mit dem Festland verbunden. Der Hafen wird durch eine von dieser Verbindung nach Südosten reichende Mole nur teilweise geschützt und dient vorwiegend Fähren. Die NGA nennt an zwei Kais 4,6 m beziehungsweise 7,2 m. Nordöstlich der Stadt liegt die Außenreede auf 14–27 m, offen gegen Wind von Nordwest bis Nordost. Kleine Fahrzeuge können näher innen südlich des Molenkopfs liegen. [@src-nga-pub131-2025, Abschn. 11.38–11.39, S. 261–262]
+Die gelblichen Iles Rousses sind durch Dämme teilweise untereinander und mit dem Festland verbunden. Der Hafen wird durch eine von dieser Verbindung nach Südosten reichende Mole nur teilweise geschützt und dient vorwiegend Fähren. Die NGA nennt an zwei Kais 4,6 m beziehungsweise 7,2 m. Nordöstlich der Stadt liegt die Außenreede auf 14–27 m, offen gegen Wind von Nordwest bis Nordost. Kleine Fahrzeuge können näher innen südlich des Molenkopfs liegen.
