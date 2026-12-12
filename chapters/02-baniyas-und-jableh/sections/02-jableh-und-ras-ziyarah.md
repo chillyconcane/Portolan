@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Jableh und Ras Ziyarah.
 
 ## Kurzbeschreibung
 
-Jableh und Ras Ziyarah nach der Originalquelle und den genannten Ergänzungsquellen.
+Jableh und Ras Ziyarah.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Bei Ras Baldat al Malik nördlich des Terminals reichen Felsen und Untiefen bis etwa 0,8 sm hinaus. Jableh (Jablah) liegt weiter nördlich inmitten von Gärten und besitzt einen Kleinfahrzeughafen. Eine Moschee mit drei Kuppeln und Minarett ist als Landmarke beschrieben. Südlich des Orts liegt der 40 m hohe Küstenhügel Tall Sukas. Ras Ziyarah bildet weiter nordwestlich den südlichen Rand der Ansteuerung von Latakia. Für Jableh nennt die Passage keine verlässlich nutzbare heutige Einfahrtstiefe. [@src-nga-pub132-2020-stand2024, Abschn. 3.24, S. 67]
+Bei Ras Baldat al Malik nördlich des Terminals reichen Felsen und Untiefen bis etwa 0,8 sm hinaus. Jableh (Jablah) liegt weiter nördlich inmitten von Gärten und besitzt einen Kleinfahrzeughafen. Eine Moschee mit drei Kuppeln und Minarett ist als Landmarke beschrieben. Südlich des Orts liegt der 40 m hohe Küstenhügel Tall Sukas. Ras Ziyarah bildet weiter nordwestlich den südlichen Rand der Ansteuerung von Latakia. Für Jableh nennt die Passage keine verlässlich nutzbare heutige Einfahrtstiefe.

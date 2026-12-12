@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Betreiberwechsel und heutige Nutzbarkeit.
 
 ## Kurzbeschreibung
 
-Betreiberwechsel und heutige Nutzbarkeit nach der Originalquelle und den genannten Ergänzungsquellen.
+Betreiberwechsel und heutige Nutzbarkeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-DP World meldet die Betriebsaufnahme in Tartus zum 12.11.2025 nach Übergabe durch die syrische Hafenbehörde. Damit ist ein wesentlicher organisatorischer Wandel gegenüber der Nutzerfassung der NGA dokumentiert. Die Mitteilung betrifft den Handelshafen und die Modernisierung; sie ist keine allgemeine Einlaufgenehmigung für ausländische Sportfahrzeuge. Aktuelle Tiefen, Lotsenverfahren und Sicherheitsfreigaben bleiben gesondert zu klären. [@src-dpw-tartus-2025]
+DP World meldet die Betriebsaufnahme in Tartus zum 12.11.2025 nach Übergabe durch die syrische Hafenbehörde. Damit ist ein wesentlicher organisatorischer Wandel gegenüber der Nutzerfassung der NGA dokumentiert. Die Mitteilung betrifft den Handelshafen und die Modernisierung; sie ist keine allgemeine Einlaufgenehmigung für ausländische Sportfahrzeuge. Aktuelle Tiefen, Lotsenverfahren und Sicherheitsfreigaben bleiben gesondert zu klären.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

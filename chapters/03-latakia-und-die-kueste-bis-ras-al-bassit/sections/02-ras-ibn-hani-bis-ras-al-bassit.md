@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras Ibn Hani bis Ras al Bassit.
 
 ## Kurzbeschreibung
 
-Ras Ibn Hani bis Ras al Bassit nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras Ibn Hani bis Ras al Bassit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Ras Ibn Hani ist die Nordwestspitze einer niedrigen Halbinsel. Ihre flachen Buchten sind durch Riffe beeinträchtigt. Weiter nördlich liegt Minet El Beida, ein kleiner durch Wellenbrecher geschützter Hafen; die NGA nennt weniger als 5,5 m an den Liegestellen. Ras al Fasuri bildet eine auffällige steile Kliffspitze mit tiefem Wasser nahe davor. Ras al Bassit ist dagegen ein niedriger Vorsprung unter einem flachen Kalkhügel. Die syrisch-türkische Küstengrenze liegt weiter nordöstlich nahe Kassab Bay. Angaben zu Häfen und Zugängen sind nicht als Bestätigung ziviler Nutzbarkeit im Dezember 2026 zu verstehen. [@src-nga-pub132-2020-stand2024, Abschn. 3.26, S. 68–69]
+Ras Ibn Hani ist die Nordwestspitze einer niedrigen Halbinsel. Ihre flachen Buchten sind durch Riffe beeinträchtigt. Weiter nördlich liegt Minet El Beida, ein kleiner durch Wellenbrecher geschützter Hafen; die NGA nennt weniger als 5,5 m an den Liegestellen. Ras al Fasuri bildet eine auffällige steile Kliffspitze mit tiefem Wasser nahe davor. Ras al Bassit ist dagegen ein niedriger Vorsprung unter einem flachen Kalkhügel. Die syrisch-türkische Küstengrenze liegt weiter nordöstlich nahe Kassab Bay. Angaben zu Häfen und Zugängen sind nicht als Bestätigung ziviler Nutzbarkeit im Dezember 2026 zu verstehen.

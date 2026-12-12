@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tartus und Arwad.
 
 ## Kurzbeschreibung
 
-Tartus und Arwad nach der Originalquelle und den genannten Ergänzungsquellen.
+Tartus und Arwad.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Tartus liegt nordöstlich der rötlich erscheinenden Insel Arwad. Die Küste südlich der Insel ist von Felsen und Untiefen gesäumt, die örtlich 2 sm seewärts reichen. Arwad trägt eine große alte Festung; nordöstlich nennt die NGA einen Reedegrund aus Sand und Schlamm. Tartus selbst besitzt einen Handelshafen mit ausgedehnten Wellenbrechern und mehrere Becken. Der Ort ist zugleich Marinebasis. Wracks und ein Ankerverbot bei den Offshoreöl-Liegeplätzen begrenzen die Ansteuerung. [@src-nga-pub132-2020-stand2024, Abschn. 3.21–3.22, S. 63–65]
+Tartus liegt nordöstlich der rötlich erscheinenden Insel Arwad. Die Küste südlich der Insel ist von Felsen und Untiefen gesäumt, die örtlich 2 sm seewärts reichen. Arwad trägt eine große alte Festung; nordöstlich nennt die NGA einen Reedegrund aus Sand und Schlamm. Tartus selbst besitzt einen Handelshafen mit ausgedehnten Wellenbrechern und mehrere Becken. Der Ort ist zugleich Marinebasis. Wracks und ein Ankerverbot bei den Offshoreöl-Liegeplätzen begrenzen die Ansteuerung.

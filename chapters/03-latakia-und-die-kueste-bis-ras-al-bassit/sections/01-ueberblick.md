@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Latakia und die Hafenansteuerung.
 
 ## Kurzbeschreibung
 
-Latakia und die Hafenansteuerung nach der Originalquelle und den genannten Ergänzungsquellen.
+Latakia und die Hafenansteuerung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Latakia liegt auf dem Vorsprung Ras Ziyarah. Sein Hafen schließt nördlich der Stadt an und wird westlich durch einen Wellenbrecher geschützt. Im Winter können schwere See und mehrtägiger Regen den Außenbetrieb unterbrechen und den Zugang zeitweilig verhindern. Der Tidenhub ist klein; die Nutzerfassung beschreibt den Einfahrtsstrom als schwach. Westlich und südwestlich liegen ausgewiesene Warteflächen, nahe dem Wellenbrecherkopf jedoch ein Ankerverbot. Gefährliche Wracks liegen in den äußeren Ansteuerungen. [@src-nga-pub132-2020-stand2024, Abschn. 3.25, S. 67–68]
+Latakia liegt auf dem Vorsprung Ras Ziyarah. Sein Hafen schließt nördlich der Stadt an und wird westlich durch einen Wellenbrecher geschützt. Im Winter können schwere See und mehrtägiger Regen den Außenbetrieb unterbrechen und den Zugang zeitweilig verhindern. Der Tidenhub ist klein; die Nutzerfassung beschreibt den Einfahrtsstrom als schwach. Westlich und südwestlich liegen ausgewiesene Warteflächen, nahe dem Wellenbrecherkopf jedoch ein Ankerverbot. Gefährliche Wracks liegen in den äußeren Ansteuerungen.
