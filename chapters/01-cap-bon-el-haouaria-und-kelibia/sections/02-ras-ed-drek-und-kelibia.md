@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Ras ed Drek und Kélibia.
 
 ## Kurzbeschreibung
 
-Ras ed Drek und Kélibia nach der Originalquelle und den genannten Ergänzungsquellen.
+Ras ed Drek und Kélibia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Bei Ras ed Drek landen Gasleitungen aus Richtung Sizilien. Die NGA beschreibt dort Anker- und Fischereiverbote; die markierte Leitungszone ist von der freien Küstenpassage zu unterscheiden. Südlich folgen Ras el Melah mit vorgelagerter Bank und Ras Mostefa mit der auffälligen Festung von Kélibia. Vor dem Kap liegen Kabel und süd-südwestlich ein gefährliches Wrack. Kélibias sehr kleiner Hafen besitzt nach Quelle eine 55 m breite Einfahrt, 5 bis 7 m im Südwestteil und flaches Wasser im Nordosten. Die Reede südwestlich des Kaps bietet bei West und Nord Sandhalt auf 11 bis 15 m. [@src-nga-pub131-2025, Abschn. 8.15–8.17, S. 144–145]
+Bei Ras ed Drek landen Gasleitungen aus Richtung Sizilien. Die NGA beschreibt dort Anker- und Fischereiverbote; die markierte Leitungszone ist von der freien Küstenpassage zu unterscheiden. Südlich folgen Ras el Melah mit vorgelagerter Bank und Ras Mostefa mit der auffälligen Festung von Kélibia. Vor dem Kap liegen Kabel und süd-südwestlich ein gefährliches Wrack. Kélibias sehr kleiner Hafen besitzt nach Quelle eine 55 m breite Einfahrt, 5 bis 7 m im Südwestteil und flaches Wasser im Nordosten. Die Reede südwestlich des Kaps bietet bei West und Nord Sandhalt auf 11 bis 15 m.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Port Yasmine: eigener Betreiberstand.
 
 ## Kurzbeschreibung
 
-Port Yasmine: eigener Betreiberstand nach der Originalquelle und den genannten Ergänzungsquellen.
+Port Yasmine: eigener Betreiberstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Port Yasmine ist ein gesonderter Sportboothafen und nicht mit der NGA-Reede vor der Altstadt gleichzusetzen. Der Betreiber nennt im Abrufstand 04.12.2026 704 Liegeplätze und Wassertiefen von 2,30 bis 4,00 m. Vor der Einfahrt soll die Capitainerie auf UKW-Kanal 9 gerufen werden; nach dem Empfang werden Liegeplatz und Formalitäten zugewiesen. Die örtliche Tiefenangabe ist keine garantierte Durchfahrtstiefe für jedes Fahrzeug. [@src-yasmine-west]
+Port Yasmine ist ein gesonderter Sportboothafen und nicht mit der NGA-Reede vor der Altstadt gleichzusetzen. Der Betreiber nennt im Abrufstand 04.12.2026 704 Liegeplätze und Wassertiefen von 2,30 bis 4,00 m. Vor der Einfahrt soll die Capitainerie auf UKW-Kanal 9 gerufen werden; nach dem Empfang werden Liegeplatz und Formalitäten zugewiesen. Die örtliche Tiefenangabe ist keine garantierte Durchfahrtstiefe für jedes Fahrzeug.

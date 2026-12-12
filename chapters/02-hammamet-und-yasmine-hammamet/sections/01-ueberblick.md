@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hammamet und die offene Reede.
 
 ## Kurzbeschreibung
 
-Hammamet und die offene Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Hammamet und die offene Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf von Hammamet öffnet sich zwischen Maamoura und der Halbinsel Monastir. Maamoura ist niedrig, mit Fischereihafen und gefährlichem Wrack unmittelbar südlich. Vorgelagerte Bänke mit 26 bis 28 m können besonders bei Nordoststurm schwere See entwickeln. Hammamets Altstadt steht auf einem niedrigen Sandvorsprung. Die NGA nennt vor dem Ort 14 m über Sand und Seegras mit mäßigem Halt und Schutz gegen Nord und Nordwest; dennoch fallen zeitweise kräftige Nordwestböen vom Gebirge ein. Ein Wrack westnordwestlich des Kaps und Kabel südwestlich begrenzen Teilflächen. [@src-nga-pub131-2025, Abschn. 8.18–8.19, S. 145]
+Der Golf von Hammamet öffnet sich zwischen Maamoura und der Halbinsel Monastir. Maamoura ist niedrig, mit Fischereihafen und gefährlichem Wrack unmittelbar südlich. Vorgelagerte Bänke mit 26 bis 28 m können besonders bei Nordoststurm schwere See entwickeln. Hammamets Altstadt steht auf einem niedrigen Sandvorsprung. Die NGA nennt vor dem Ort 14 m über Sand und Seegras mit mäßigem Halt und Schutz gegen Nord und Nordwest; dennoch fallen zeitweise kräftige Nordwestböen vom Gebirge ein. Ein Wrack westnordwestlich des Kaps und Kabel südwestlich begrenzen Teilflächen.
