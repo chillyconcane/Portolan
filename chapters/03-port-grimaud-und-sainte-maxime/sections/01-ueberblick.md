@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golf und getrennte Hafenräume.
 
 ## Kurzbeschreibung
 
-Golf und getrennte Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf und getrennte Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf öffnet sich zwischen Rabiou und Sardinaux und zieht west-südwestlich ein. Die Giscle mündet am Scheitel; südlich liegt Marines de Cogolin, nördlich Port Grimaud mit einem verzweigten Kanalnetz. Die NGA nennt im Quellenstand Tiefgänge bis 4 m für Cogolin und bis 3,5 m für Grimaud. Die Reede nördlich der Einfahrt Grimauds besitzt harten Schlamm, bleibt aber gegen Ostwind ausgesetzt. [@src-nga-pub131-2025, Abschn. 9.49–9.50, S. 186–187]
+Der Golf öffnet sich zwischen Rabiou und Sardinaux und zieht west-südwestlich ein. Die Giscle mündet am Scheitel; südlich liegt Marines de Cogolin, nördlich Port Grimaud mit einem verzweigten Kanalnetz. Die NGA nennt im Quellenstand Tiefgänge bis 4 m für Cogolin und bis 3,5 m für Grimaud. Die Reede nördlich der Einfahrt Grimauds besitzt harten Schlamm, bleibt aber gegen Ostwind ausgesetzt.

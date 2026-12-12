@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 3 des Quellbands buch/cote-d-azur.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Die Küste der Maures und der Golf von Saint-Tropez: Kapitel 1 – Cavalaire und die Baie de Cavalaire; Kapitel 2 – Cap Camarat und Saint-Tropez; Kapitel 3 – Port Grimaud und Sainte-Maxime. Der Band.'
+  description: 'Die Küste der Maures und der Golf von Saint-Tropez: Kapitel 1 – Cavalaire und die Baie de Cavalaire; Kapitel 2 – Cap Camarat und Saint-Tropez; Kapitel 3 – Port Grimaud und Sainte-Maxime. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
