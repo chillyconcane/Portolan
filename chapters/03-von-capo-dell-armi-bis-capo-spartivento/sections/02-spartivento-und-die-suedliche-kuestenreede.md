@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Capo Spartivento ist an weißlichen, dünenartig wirkenden Geländespornflächen erkennbar. Wegen felsiger Stellen verlangt die NGA mindestens 0,5 sm Abstand vom Kap. Westlich davon beschreibt sie zwischen Torre Mozza und Punta di Spropoli Nordwindschutz auf 10 m rund 500 m vor dem Ufer oder 15–20 m weiter außen. Der Strand wächst seewärts; zusätzlich bestehen Wracks und eine kreisförmige Sperrfläche südlich Torre Mozza. Diese Tiefen und Gefahrenangaben entsprechen Juli 2025. [@src-nga-pub131-2025, Abschn. 13.85, S. 342]
+Capo Spartivento ist an weißlichen, dünenartig wirkenden Geländespornflächen erkennbar. Wegen felsiger Stellen verlangt die NGA mindestens 0,5 sm Abstand vom Kap. Westlich davon beschreibt sie zwischen Torre Mozza und Punta di Spropoli Nordwindschutz auf 10 m rund 500 m vor dem Ufer oder 15–20 m weiter außen. Der Strand wächst seewärts; zusätzlich bestehen Wracks und eine kreisförmige Sperrfläche südlich Torre Mozza. Diese Tiefen und Gefahrenangaben entsprechen Juli 2025.
