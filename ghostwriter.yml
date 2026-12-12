@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/ionisches-meer.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet.'
+  description: 'Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind. Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps. Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen. IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk. Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord. Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Kanal von Korinth.
 
 ## Kurzbeschreibung
 
@@ -21,10 +21,10 @@ Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-ionisches-meer-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 7.27: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 2 (Abschn. 7.27). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
 ## Manuskript
 
-Im Kanal wechselt der Strom etwa alle sechs Stunden die Richtung und erreicht rund 2,5 kn, je nach Wind auch mehr oder weniger. Am günstigsten ist die Durchfahrt gegen den Strom, weil das Schiff dann besser steuert. Bei Nordwind ist an der Nordwesteinfahrt besondere Vorsicht geboten [@src-nga-pub132-2011, Abs. 7.27]. Einzelheiten zur Durchfahrt in Kapitel 11.
+Im Kanal wechselt der Strom etwa alle sechs Stunden die Richtung und erreicht rund 2,5 kn, je nach Wind auch mehr oder weniger. Am günstigsten ist die Durchfahrt gegen den Strom, weil das Schiff dann besser steuert. Bei Nordwind ist an der Nordwesteinfahrt besondere Vorsicht geboten. Einzelheiten zur Durchfahrt in Kapitel 11.
