@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rhodos-Stadt: drei Hafenbecken.
 
 ## Kurzbeschreibung
 
-Rhodos-Stadt: drei Hafenbecken nach der Originalquelle und den genannten Ergänzungsquellen.
+Rhodos-Stadt: drei Hafenbecken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,10 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Hafen von Rhodos (Limin Rodhou, 36°27'N, 28°14'E) besteht aus drei durch Wellenbrecher geschützten Becken. Mandraki (Limenas Mandhraki) ist das westliche, innere Becken mit 720 m Kai und 3–6 m Wassertiefe längsseits; es dient vorwiegend kleinen Fahrzeugen und Yachten. Emborikos bildet den zentralen Handelshafen für Fahrzeuge bis 9,7 m Tiefgang. Akandia ist das östliche, äußere Becken: außen 7–18 m, ufernäher weniger als 9 m; der Innenbereich ist versandungsanfällig. [@src-nga-pub132-2020-stand2024, Abschn. 6.9, S. 105]
+Der Hafen von Rhodos (Limin Rodhou, 36°27'N, 28°14'E) besteht aus drei durch Wellenbrecher geschützten Becken. Mandraki (Limenas Mandhraki) ist das westliche, innere Becken mit 720 m Kai und 3–6 m Wassertiefe längsseits; es dient vorwiegend kleinen Fahrzeugen und Yachten. Emborikos bildet den zentralen Handelshafen für Fahrzeuge bis 9,7 m Tiefgang. Akandia ist das östliche, äußere Becken: außen 7–18 m, ufernäher weniger als 9 m; der Innenbereich ist versandungsanfällig.
 
-Die ummauerte Altstadt steigt wie ein Amphitheater vom Ufer an, die Neustadt umschließt sie. Bei der Ansteuerung fallen das Marktgebäude mit grünem Dach und Mittelkuppel an der Südwestseite von Mandraki auf, ein Glockenturm 250 m nördlich davon, das Fort Agios Nikolaos auf dem südöstlichen Wellenbrecher von Mandraki, der 27 m hohe Turm Agios Angelos 0,4 sm südöstlich des Forts und drei Windmühlen auf dem Wellenbrecher 200 m südlich des Forts. Das Hafenfeuer steht auf einem Turm des Forts. [@src-nga-pub132-2020-stand2024, Abschn. 6.9, S. 106]
+Die ummauerte Altstadt steigt wie ein Amphitheater vom Ufer an, die Neustadt umschließt sie. Bei der Ansteuerung fallen das Marktgebäude mit grünem Dach und Mittelkuppel an der Südwestseite von Mandraki auf, ein Glockenturm 250 m nördlich davon, das Fort Agios Nikolaos auf dem südöstlichen Wellenbrecher von Mandraki, der 27 m hohe Turm Agios Angelos 0,4 sm südöstlich des Forts und drei Windmühlen auf dem Wellenbrecher 200 m südlich des Forts. Das Hafenfeuer steht auf einem Turm des Forts.
 
-Die Feuerliste von 2011 führt für Agios Nikolaos Fl(2)W 12 s, 24 m, 11 sm, für die Molenköpfe von Mandraki F.G (West) und F.R (Ost), je 6 m, 2 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen. [@src-nga-pub113-2011, Nr. 20416–20424, S. 351]
+Die Feuerliste von 2011 führt für Agios Nikolaos Fl(2)W 12 s, 24 m, 11 sm, für die Molenköpfe von Mandraki F.G (West) und F.R (Ost), je 6 m, 2 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
 
-Zuständig ist das Zentrale Hafenamt Rhodos (Kentriko Limenarchio Rodou) der Hellenischen Küstenwache, nach der NGA auf UKW-Kanal 12. Die Küstenwache nennt Telefon +30 22410 28666 und rodos@hcg.gr (Stand 05.12.2026); die Rufnummer in der NGA trägt die Landesvorwahl 90 statt 30. [@src-nga-pub132-2020-stand2024, Abschn. 6.9, S. 106] [@src-web-hcg-limenikes-arxes]
+Zuständig ist das Zentrale Hafenamt Rhodos (Kentriko Limenarchio Rodou) der Hellenischen Küstenwache, nach der NGA auf UKW-Kanal 12. Die Küstenwache nennt Telefon +30 22410 28666 und rodos@hcg.gr (Stand 05.12.2026); die Rufnummer in der NGA trägt die Landesvorwahl 90 statt 30.
