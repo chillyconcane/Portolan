@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Schutzgebiete.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Die Vorlage nennt 2011 nur wenige Schutzgebiete und verweist für die Grenzen auf die Seekarte:
+Die NGA-Unterlagen nennt 2011 nur wenige Schutzgebiete und verweist für die Grenzen auf die Seekarte:
 
 - **Caprera:** Um die Insel liegen Gebiete mit Anker- und Fischverbot und, im Süden der Insel, Sperrgebiete.
 - **Tavolara:** Bei der Insel ist ein Naturschutzgebiet eingerichtet. Um Isola Molarotto liegt ein Sperrgebiet, durch befeuerte Baken bezeichnet.

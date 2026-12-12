@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Verkehrsregeln in der Straße von Bonifacio.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wet
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
@@ -29,4 +29,4 @@ In der Meerenge besteht ein Verkehrstrennungsgebiet mit einem Meldesystem für d
 
 Seit dem 1. Dezember 1998 gilt in der Meerenge ein von der IMO empfohlener Weg für Fahrzeuge über 20 m. Meldepflichtig bei Bonifacio Traffic sind Schiffe ab 300 BRZ, sobald sie in eines der Vorsichtsgebiete an den Enden der Straße einlaufen; sie halten danach ständige Hörbereitschaft. Für Yachten unter dieser Größe besteht keine Meldepflicht. Das Verbot für Tanker und Schiffe mit gefährlicher Ladung gilt seit 1993 nur für die italienische und die französische Flagge. 2013 hat die IMO die Meerenge als besonders empfindliches Meeresgebiet (PSSA) ausgewiesen; seit 2015 wird ein Lotsendienst angeboten, der aber nicht vorgeschrieben ist (Ricci, Revue Maritime 517, 2020). Eine aktuelle Bestätigung des Meldekanals 10 fand sich in dieser Quelle nicht. Wer die Straße quert, hört am besten Kanal 10 mit, um die Berufsschifffahrt zu verfolgen.
 
-Weitere Verkehrstrennungsgebiete liegen in der Ansteuerung von Olbia und Golfo Aranci, vor Cagliari und vor den Ölterminals von Sarroch (Stand 2011).
+Weitere Verkehrstrennungsgebiete liegen in der Ansteuerung von Olbia und Golfo Aranci, vor Cagliari und vor den Ölterminals von Sarroch.

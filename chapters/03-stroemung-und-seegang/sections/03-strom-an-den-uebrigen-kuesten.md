@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Strom an den übrigen Küsten.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Strömung in der Straße von Bonifacio und an der Westküste, Seegang bei Mistra
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
@@ -29,5 +29,3 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - **Cagliari:** Die Ströme sind schwach und windabhängig. Bei Nordwestlagen ist ein Strom nach E deutlich; nach Starkregen treibt er Seegras in den Hafen.
 - **Oristano:** Die Lagune von San Giusta ist durch einen Kanal mit dem Hafen verbunden. Bei steigendem Wasser läuft der Strom zum Hafen hin, bei fallendem von ihm weg.
 - **Portovesme:** Gezeitenströme sind ohne Bedeutung, bei starkem Wind aber spürbar.
-
-(Alle Angaben Stand 2011.)

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Gezeiten.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Strömung in der Straße von Bonifacio und an der Westküste, Seegang bei Mistra
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Rund um Sardinien hebt und senkt sich das Wasser nur wenig. Cagliari, Porto Torres und Sant'Antioco haben bei Springzeit etwa 0,3 m Tidenhub, Portovesme meist ebenso viel und von Dezember bis April bis zu 0,6 m, Olbia bis 0,6 m. Auflandiger Wind kann den Pegel in Cagliari um weitere 0,3 m heben. In Sant'Antioco senkt Nordwest das Wasser, Südost hebt es (Stand 2011).
+Rund um Sardinien hebt und senkt sich das Wasser nur wenig. Cagliari, Porto Torres und Sant'Antioco haben bei Springzeit etwa 0,3 m Tidenhub, Portovesme meist ebenso viel und von Dezember bis April bis zu 0,6 m, Olbia bis 0,6 m. Auflandiger Wind kann den Pegel in Cagliari um weitere 0,3 m heben. In Sant'Antioco senkt Nordwest das Wasser, Südost hebt es.

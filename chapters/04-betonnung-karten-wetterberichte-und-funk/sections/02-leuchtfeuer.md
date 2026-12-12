@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Leuchtfeuer.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,11 @@ IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wet
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Die Feuer Sardiniens stehen in Sektion 6 des Leuchtfeuerverzeichnisses Pub. 113. Ausgewählte Landfallfeuer (Stand 2011):
+Die Feuer Sardiniens stehen in Sektion 6 des Leuchtfeuerverzeichnisses Pub. 113. Ausgewählte Landfallfeuer:
 
 | Feuer | Lage | Kennung | Höhe | Tragweite |
 |---|---|---|--:|--:|
