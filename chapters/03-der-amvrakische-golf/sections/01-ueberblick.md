@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Küsten und innere Aufteilung.
 
 ## Kurzbeschreibung
 
-Küsten und innere Aufteilung nach der Originalquelle und den genannten Ergänzungsquellen.
+Küsten und innere Aufteilung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Bei Akra Akra reichen zahlreiche Untiefen und Flächen unter 5 m in den Übergang zum Hauptbecken. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken. [@src-nga-pub132-2020-stand2024, Abschn. 8.18, S. 138]
+Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Bei Akra Akra reichen zahlreiche Untiefen und Flächen unter 5 m in den Übergang zum Hauptbecken. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken.

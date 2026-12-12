@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Salaora und die Nordseite.
 
 ## Kurzbeschreibung
 
-Salaora und die Nordseite nach der Originalquelle und den genannten Ergänzungsquellen.
+Salaora und die Nordseite.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Südlich des Kaps Salaora nennt die NGA 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen. [@src-nga-pub132-2020-stand2024, Abschn. 8.19, S. 138]
+In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Südlich des Kaps Salaora nennt die NGA 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen.

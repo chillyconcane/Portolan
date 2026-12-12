@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Mongonisi, Longos und Antipaxos.
 
 ## Kurzbeschreibung
 
-Mongonisi, Longos und Antipaxos nach der Originalquelle und den genannten Ergänzungsquellen.
+Mongonisi, Longos und Antipaxos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka gibt die gelesene Vorlage keine vollständigen inneren Hafenpläne. [@src-nga-pub132-2020-stand2024, Abschn. 8.22–8.23, S. 139]
+Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka gibt die gelesene Vorlage keine vollständigen inneren Hafenpläne.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
