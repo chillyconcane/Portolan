@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Azeffoun und die felsige Küste.
 
 ## Kurzbeschreibung
 
-Azeffoun und die felsige Küste nach der Originalquelle und den genannten Ergänzungsquellen.
+Azeffoun und die felsige Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Östlich Dellys begleitet ein Gürtel aus Felsen, Riffen und Untiefen die Küste. Die NGA rät bis Cap Sigli von Wassertiefen unter 37 m ab. Bei Sidi Khaled bieten die Felsen örtlichen Westwindschutz, aber schlechten Halt. Azeffoun liegt im Südostteil der Bucht westlich Cap Corbelins; für ortskundige Fahrzeuge nennt die Quelle westlich des Piers 7 bis 10 m mit Ostwindschutz. Vor Mers el Farm reichen überspülte Felsen und Untiefen bis 1 sm hinaus. [@src-nga-pub131-2025, Abschn. 7.4, 7.6, S. 126–127]
+Östlich Dellys begleitet ein Gürtel aus Felsen, Riffen und Untiefen die Küste. Die NGA rät bis Cap Sigli von Wassertiefen unter 37 m ab. Bei Sidi Khaled bieten die Felsen örtlichen Westwindschutz, aber schlechten Halt. Azeffoun liegt im Südostteil der Bucht westlich Cap Corbelins; für ortskundige Fahrzeuge nennt die Quelle westlich des Piers 7 bis 10 m mit Ostwindschutz. Vor Mers el Farm reichen überspülte Felsen und Untiefen bis 1 sm hinaus.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

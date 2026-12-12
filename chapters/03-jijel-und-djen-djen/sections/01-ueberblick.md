@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Jijel.
 
 ## Kurzbeschreibung
 
-Jijel nach der Originalquelle und den genannten Ergänzungsquellen.
+Jijel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt Jijel als ehemaligen Handelshafen, der im Stand Juli 2025 nur von Marine- und Fischereifahrzeugen benutzt wird. Sie nennt 10 bis 11 m in einem 120 m breiten Ansteuerungskanal, warnt jedoch vor Felsen am Nordufer und Nordwellenbrecher. Nordwestwind kann Brandung im Hafen erzeugen und das Anlegen erschweren. Die Reede liegt 0,5 bis 1 sm nördlich auf 21 bis 36 m. Die industrielle Kaitabelle ist deshalb keine Empfehlung zum Yachtbesuch. [@src-nga-pub131-2025, Abschn. 7.10, S. 129]
+Die NGA beschreibt Jijel als ehemaligen Handelshafen, der im Stand Juli 2025 nur von Marine- und Fischereifahrzeugen benutzt wird. Sie nennt 10 bis 11 m in einem 120 m breiten Ansteuerungskanal, warnt jedoch vor Felsen am Nordufer und Nordwellenbrecher. Nordwestwind kann Brandung im Hafen erzeugen und das Anlegen erschweren. Die Reede liegt 0,5 bis 1 sm nördlich auf 21 bis 36 m. Die industrielle Kaitabelle ist deshalb keine Empfehlung zum Yachtbesuch.

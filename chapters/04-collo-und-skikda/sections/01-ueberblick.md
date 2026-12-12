@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bougaroun und Collo.
 
 ## Kurzbeschreibung
 
-Bougaroun und Collo nach der Originalquelle und den genannten Ergänzungsquellen.
+Bougaroun und Collo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Vor Cap Bougaroun kann nordsetzender Strom bei Nordwind wirre See erzeugen. Die Buchten südöstlich des Kaps bieten örtlichen Westwindschutz; Beni Saïd enthält jedoch ein flaches Riff. Collo liegt im Nordwesten seiner Bucht. Die NGA bezeichnet die offene Reede als gut gegen West und Nord geschützt und nennt für große Schiffe 27 m, für kleine 6 bis 10 m küstennäher. Meist ist der Halt sehr gut. Der kleine Hafen besitzt nach Quelle 4,2 bis 5 m an den Kais. [@src-nga-pub131-2025, Abschn. 7.1, 7.14–7.15, S. 125, 130–131]
+Vor Cap Bougaroun kann nordsetzender Strom bei Nordwind wirre See erzeugen. Die Buchten südöstlich des Kaps bieten örtlichen Westwindschutz; Beni Saïd enthält jedoch ein flaches Riff. Collo liegt im Nordwesten seiner Bucht. Die NGA bezeichnet die offene Reede als gut gegen West und Nord geschützt und nennt für große Schiffe 27 m, für kleine 6 bis 10 m küstennäher. Meist ist der Halt sehr gut. Der kleine Hafen besitzt nach Quelle 4,2 bis 5 m an den Kais.

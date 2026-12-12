@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Béjaïa: Reede, Hafen und Schwell.
 
 ## Kurzbeschreibung
 
-Béjaïa: Reede, Hafen und Schwell nach der Originalquelle und den genannten Ergänzungsquellen.
+Béjaïa: Reede, Hafen und Schwell.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Hafen ist in drei Becken gegliedert; die NGA nennt 13,5 m im gebaggerten Eingang und einen schmaleren Übergang zu den inneren Becken. Im Außenraum setzt gewöhnlich ein kräftiger Gegenstrom nordwärts. Die Reede auf 20 bis 30 m schützt außer gegen Nord bis Nordost; harter Schlamm hält gut, weicher schlecht. Zwischen Dezember und März dringt bei und nach anhaltendem Nordwestwind zeitweise schwere Dünung ein und verursacht heftiges Längsschwojen. Eine heutige Betreiberinformation bestätigt die doppelte Funktion für Stückgut und Kohlenwasserstoffe. [@src-bejaia-west] [@src-nga-pub131-2025, Abschn. 7.9, S. 127–129]
+Der Hafen ist in drei Becken gegliedert; die NGA nennt 13,5 m im gebaggerten Eingang und einen schmaleren Übergang zu den inneren Becken. Im Außenraum setzt gewöhnlich ein kräftiger Gegenstrom nordwärts. Die Reede auf 20 bis 30 m schützt außer gegen Nord bis Nordost; harter Schlamm hält gut, weicher schlecht. Zwischen Dezember und März dringt bei und nach anhaltendem Nordwestwind zeitweise schwere Dünung ein und verursacht heftiges Längsschwojen. Eine heutige Betreiberinformation bestätigt die doppelte Funktion für Stückgut und Kohlenwasserstoffe.
