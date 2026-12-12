@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Verkehrstrennung und Großschifffahrt.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 

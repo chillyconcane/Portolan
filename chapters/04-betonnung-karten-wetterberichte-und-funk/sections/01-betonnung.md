@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Betonnung.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, W
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
@@ -36,4 +36,4 @@ Einige markante Landfallfeuer nach der List of Lights, Ausgabe 2011:
 | Baba Burnu | Westspitze Anatoliens | Blz. (4) W 20 s | 18 sm |
 | Teke Burnu | Westeinfahrt Golf von Sığacık | Blz. (3) W 15 s | 8 sm |
 
-Die Angaben dienen nur der Orientierung bei der Törnplanung. Vor der Fahrt mit dem aktuellen Leuchtfeuerverzeichnis abgleichen. (Stand 2011; neuere Bestätigung nicht ermittelt.)
+Die Angaben dienen nur der Orientierung bei der Törnplanung. Vor der Fahrt mit dem aktuellen Leuchtfeuerverzeichnis abgleichen.

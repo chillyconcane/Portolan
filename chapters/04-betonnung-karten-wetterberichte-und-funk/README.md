@@ -23,4 +23,4 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper die 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

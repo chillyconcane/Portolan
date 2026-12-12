@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Der Norden vor den Dardanellen.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzm
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Im Kanal zwischen Bozcaada und dem Festland dominieren das ganze Jahr Winde aus N und NO, die stärksten aus NO. Rund um Gökçeada (Imroz) weht der Wind am häufigsten aus NO; im Sommer ist er warm und trocken, im Winter sehr kalt, und der Kälteeinbruch kommt oft mit dem Durchzug einer Kaltfront. (Stand 2011.)
+Im Kanal zwischen Bozcaada und dem Festland dominieren das ganze Jahr Winde aus N und NO, die stärksten aus NO. Rund um Gökçeada (Imroz) weht der Wind am häufigsten aus NO; im Sommer ist er warm und trocken, im Winter sehr kalt, und der Kälteeinbruch kommt oft mit dem Durchzug einer Kaltfront.

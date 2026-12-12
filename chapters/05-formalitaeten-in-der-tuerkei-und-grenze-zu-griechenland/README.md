@@ -24,4 +24,4 @@ Einreise und Grenzfragen so darstellen, dass der Skipper weiß, was vor dem Tör
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

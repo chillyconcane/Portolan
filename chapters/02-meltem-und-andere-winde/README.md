@@ -23,4 +23,4 @@ Die Windverhältnisse im Revier so beschreiben, dass der Skipper Tagesetappen da
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

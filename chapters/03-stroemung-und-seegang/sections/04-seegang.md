@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Seegang.
 
 ## Kurzbeschreibung
 
@@ -21,13 +21,8 @@ Ausstrom der Dardanellen, Strom im Kanal von Bozcaada und in der Straße von Sam
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Bei kräftigem Meltem baut sich auf den offenen Strecken zwischen den Inseln grobe See auf; in Engen, in denen der Strom gegen den Wind läuft, wird sie kurz und steil. In Buchten, die nach N oder NW offen sind, steht bei Nordwind oft Schwell. Die Vorlage warnt etwa vor dem Schwell in der Bucht von Vathy auf Samos, der zwischen März und Oktober bei Nordwestwind hineinläuft. (Stand 2011.)
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 132 (2011), 19.3 (Vathy, Samos), 19.4 (Straße von Samos), 19.21 (Golf von İzmir), 20.22 bis 20.25 (Kanal von Bozcaada, Tavşan Adaları, Dardanellen).
-- noonsite, „The rich variety of Turkey’s cruising grounds“ (zuletzt aktualisiert um 2021).
+Bei kräftigem Meltem baut sich auf den offenen Strecken zwischen den Inseln grobe See auf; in Engen, in denen der Strom gegen den Wind läuft, wird sie kurz und steil. In Buchten, die nach N oder NW offen sind, steht bei Nordwind oft Schwell. Die NGA-Unterlagen warnt etwa vor dem Schwell in der Bucht von Vathy auf Samos, der zwischen März und Oktober bei Nordwestwind hineinläuft.

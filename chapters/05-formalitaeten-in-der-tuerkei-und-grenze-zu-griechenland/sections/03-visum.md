@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt Visum.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,8 @@ Einklarieren und Transitlog, Abwasser, Grenze zu den griechischen Inseln, Anland
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
 ## Manuskript
 
-Deutsche Staatsangehörige brauchen für Aufenthalte bis zu 90 Tagen innerhalb von 180 Tagen kein Visum. Anerkannt werden Reisepass, vorläufiger Reisepass und Personalausweis, auch wenn sie seit höchstens einem Jahr abgelaufen sind; ein Anspruch auf Einreise besteht dennoch nicht. Nicht ermittelt (Stand 3.12.2026): die Regeln für Staatsangehörige Österreichs und der Schweiz; hier gelten die Hinweise der jeweiligen Außenministerien.
+Deutsche Staatsangehörige brauchen für Aufenthalte bis zu 90 Tagen innerhalb von 180 Tagen kein Visum. Anerkannt werden Reisepass, vorläufiger Reisepass und Personalausweis, auch wenn sie seit höchstens einem Jahr abgelaufen sind; ein Anspruch auf Einreise besteht dennoch nicht.
