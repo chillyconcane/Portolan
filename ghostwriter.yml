@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Lykien und Zypern: Ganz Zypern rund um die Insel: Republik Zypern, die britischen Hoheitsgebiete Akrotiri und Dhekelia und der türkisch verwaltete Norden."   # ein Satz
-  description: "Ganz Zypern rund um die Insel: Republik Zypern, die britischen Hoheitsgebiete Akrotiri und Dhekelia und der türkisch verwaltete Norden. Die Insel Zypern. Einreise und Wechsel zwischen den Landesteilen nach Kapitel 5 der Reviergrundlagen. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: '"Zypern": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er.'
+  description: "Ganz Zypern rund um die Insel: Republik Zypern, die britischen Hoheitsgebiete Akrotiri und Dhekelia und der türkisch verwaltete Norden. Grenzen: die Insel Zypern. Einreise und Wechsel zwischen den Landesteilen nach Kapitel 5 der Reviergrundlagen. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Paphos und Limassol über Larnaca und Kap Greco bis Famagusta, Boğaz, Kyrenia und die Morphou-Bucht."
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,85 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-suedkueste-paphos-bis-limassol
+    public: true
+    title: "Südküste: Paphos bis Limassol"
+    path: chapters/01-suedkueste-paphos-bis-limassol
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Zypern"
+      path: chapters/01-suedkueste-paphos-bis-limassol/sections/01-ueberblick.md
+    - id: sec-01-02-latsi-polis-und-agios-georgios
+      public: false
+      title: "Latsi, Polis und Agios Georgios Pegeias"
+      path: chapters/01-suedkueste-paphos-bis-limassol/sections/02-latsi-polis-und-agios-georgios.md
+    - id: sec-01-03-paphos
+      public: false
+      title: "Paphos"
+      path: chapters/01-suedkueste-paphos-bis-limassol/sections/03-paphos.md
+    - id: sec-01-04-limassol-und-st-raphael
+      public: false
+      title: "Limassol und St Raphael"
+      path: chapters/01-suedkueste-paphos-bis-limassol/sections/04-limassol-und-st-raphael.md
+  - id: ch-02-suedostkueste-vasilikos-bis-kap-greco
+    public: true
+    title: "Südostküste: Vasilikos bis Kap Greco"
+    path: chapters/02-suedostkueste-vasilikos-bis-kap-greco
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Akrotiri, Vasilikos und Kap Kiti"
+      path: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/01-ueberblick.md
+    - id: sec-02-02-zygi
+      public: false
+      title: "Zygi"
+      path: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/02-zygi.md
+    - id: sec-02-03-larnaca
+      public: false
+      title: "Larnaca"
+      path: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/03-larnaca.md
+    - id: sec-02-04-agia-napa-paralimni-und-protaras
+      public: false
+      title: "Agia Napa, Paralimni und Protaras"
+      path: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/04-agia-napa-paralimni-und-protaras.md
+    - id: sec-02-05-kap-greco-und-blue-lagoon
+      public: false
+      title: "Kap Greco und Blue Lagoon"
+      path: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/05-kap-greco-und-blue-lagoon.md
+  - id: ch-03-ost-und-nordkueste-famagusta-bis-morphou
+    public: true
+    title: "Ost- und Nordküste: Famagusta bis Morphou"
+    path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: "Überblick: Bucht von Famagusta"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/01-ueberblick.md
+    - id: sec-03-02-famagusta
+      public: false
+      title: "Famagusta (Gazimağusa)"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/02-famagusta.md
+    - id: sec-03-03-bogaz-und-salamis
+      public: false
+      title: "Boğaz und Salamis"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/03-bogaz-und-salamis.md
+    - id: sec-03-04-karpaz-gate-und-esentepe
+      public: false
+      title: "Karpaz Gate und Esentepe"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/04-karpaz-gate-und-esentepe.md
+    - id: sec-03-05-kyrenia
+      public: false
+      title: "Kyrenia (Girne)"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/05-kyrenia.md
+    - id: sec-03-06-morphou-bucht
+      public: false
+      title: "Morphou-Bucht"
+      path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
 
 public:
   show: true
