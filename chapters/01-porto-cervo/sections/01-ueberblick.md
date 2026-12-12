@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto Cervo.
 
 ## Kurzbeschreibung
 
-Porto Cervo nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto Cervo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Porto Cervo liegt in einem Einschnitt südlich Punta Cervo. Vor der Spitze reicht Secca del Cervo mit nur 2,3 m rund 0,6 sm nordostwärts hinaus. Das Einlaufwasser wird durch Richtfeuer bezeichnet. Die NGA nennt am Kai im Südostteil 3–7,3 m und eine Hafengeschwindigkeit von 3 kn. Diese Angaben gehören zum Stand Juli 2025. Nördlich und östlich liegen weitere isolierte Gefahren: Secca dei Monaci besitzt 2,8 m, Secca delle Bisce 4,5 m. Die großen freien Wasserflächen des äußeren Golfs dürfen daher nicht als durchgehend hindernisfrei betrachtet werden. [@src-nga-pub131-2025, Abschn. 12.11–12.12, S. 269]
+Porto Cervo liegt in einem Einschnitt südlich Punta Cervo. Vor der Spitze reicht Secca del Cervo mit nur 2,3 m rund 0,6 sm nordostwärts hinaus. Das Einlaufwasser wird durch Richtfeuer bezeichnet. Die NGA nennt am Kai im Südostteil 3–7,3 m und eine Hafengeschwindigkeit von 3 kn. Diese Angaben gehören zum Stand Juli 2025. Nördlich und östlich liegen weitere isolierte Gefahren: Secca dei Monaci besitzt 2,8 m, Secca delle Bisce 4,5 m. Die großen freien Wasserflächen des äußeren Golfs dürfen daher nicht als durchgehend hindernisfrei betrachtet werden.

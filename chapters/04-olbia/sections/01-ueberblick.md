@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Olbia und sein langer Innenzugang.
 
 ## Kurzbeschreibung
 
-Olbia und sein langer Innenzugang nach der Originalquelle und den genannten Ergänzungsquellen.
+Olbia und sein langer Innenzugang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Olbia liegt am Westende einer langen schmalen Einbuchtung und ist aus offener See schwer zu erkennen. Der innere Fährhafen wird über ein ausgebaggertes Fahrwasser erreicht; die lange Mole zur Stazione Marittima ist dem Fährverkehr vorbehalten. Im Hafen ist der Strom meist gering, nahe dem Eingang können nach der NGA zeitweise 3–4 kn auftreten. Außenreeden liegen im Golfo Aranci oder in gesonderten zugewiesenen Flächen. Anker- und Fischereiverbote schützen die Zufahrten; nördlich Capo Ceraso liegt eine Sperrfläche mit Kampfmitteln. Die ausgewertete Hafenbeschreibung gilt Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.16, 12.18, S. 270–273]
+Olbia liegt am Westende einer langen schmalen Einbuchtung und ist aus offener See schwer zu erkennen. Der innere Fährhafen wird über ein ausgebaggertes Fahrwasser erreicht; die lange Mole zur Stazione Marittima ist dem Fährverkehr vorbehalten. Im Hafen ist der Strom meist gering, nahe dem Eingang können nach der NGA zeitweise 3–4 kn auftreten. Außenreeden liegen im Golfo Aranci oder in gesonderten zugewiesenen Flächen. Anker- und Fischereiverbote schützen die Zufahrten; nördlich Capo Ceraso liegt eine Sperrfläche mit Kampfmitteln. Die ausgewertete Hafenbeschreibung gilt Stand Juli 2025.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfo Aranci und Capo Figari.
 
 ## Kurzbeschreibung
 
-Golfo Aranci und Capo Figari nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfo Aranci und Capo Figari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Capo Figari erhebt sich als steil abfallende felsige Halbinsel mit hohen Kliffs und Höhlen. Bei starkem Nordwestwind treten heftige Fallböen auf. Der Fährhafen Golfo Aranci liegt am inneren Golfende und besitzt getrennte Becken; die NGA nennt 7,7 m im Südbecken und 5,3–7,2 m im Nordbecken. Ein eigener kleiner Fischerei- und Yachthafen liegt nördlich des Handelskais. Die Reede ist als zugewiesene Fläche für Handelsschiffe beschrieben. Geschwindigkeits-, Zufahrts- und Ankerregeln sind vom Fährbetrieb geprägt. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.15, 12.17, S. 270–271]
+Capo Figari erhebt sich als steil abfallende felsige Halbinsel mit hohen Kliffs und Höhlen. Bei starkem Nordwestwind treten heftige Fallböen auf. Der Fährhafen Golfo Aranci liegt am inneren Golfende und besitzt getrennte Becken; die NGA nennt 7,7 m im Südbecken und 5,3–7,2 m im Nordbecken. Ein eigener kleiner Fischerei- und Yachthafen liegt nördlich des Handelskais. Die Reede ist als zugewiesene Fläche für Handelsschiffe beschrieben. Geschwindigkeits-, Zufahrts- und Ankerregeln sind vom Fährbetrieb geprägt. Quellenstand Juli 2025.
