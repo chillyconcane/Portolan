@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Prasouda und die Küstenfortsetzung.
 
 ## Kurzbeschreibung
 
-Prasouda und die Küstenfortsetzung nach der Originalquelle und den genannten Ergänzungsquellen.
+Prasouda und die Küstenfortsetzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,16 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Prasouda (Nisis Prasoudha, 38°40'N, 24°15'E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an; auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk. Nordwestlich davon wurde im September bei starkem Nord ein Oststrom von 1 kn beobachtet, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn. Die Feuerliste in der Ausgabe 2025 gibt das Feuer mit Fl.W. 5s, 42 m Feuerhöhe und 13 sm Tragweite an. [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247; @src-nga-pub113-2025, Nr. 16432, S. 254]
+Prasouda (Nisis Prasoudha, 38°40'N, 24°15'E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an; auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk. Nordwestlich davon wurde im September bei starkem Nord ein Oststrom von 1 kn beobachtet, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn. Die Feuerliste in der Ausgabe 2025 gibt das Feuer mit Fl.W. 5s, 42 m Feuerhöhe und 13 sm Tragweite an.
 
-Lithari (auch Glaros), 24 m hoch, steht auf einer abgesetzten Bank 3,5 sm südsüdwestlich von Prasouda. Es ist auffällig, aber unbefeuert; die NGA rät, östlich an Lithari und an Prasouda vorbeizugehen. Platia und Koili, zwei Inselchen, liegen je etwa 0,2 sm vor der Küste, 0,5 sm nordnordwestlich und 1,5 sm nordwestlich von Akra Kymi. [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247]
+Lithari (auch Glaros), 24 m hoch, steht auf einer abgesetzten Bank 3,5 sm südsüdwestlich von Prasouda. Es ist auffällig, aber unbefeuert; die NGA rät, östlich an Lithari und an Prasouda vorbeizugehen. Platia und Koili, zwei Inselchen, liegen je etwa 0,2 sm vor der Küste, 0,5 sm nordnordwestlich und 1,5 sm nordwestlich von Akra Kymi.
 
-Weiter nordwestlich öffnet sich die Bucht von Mandoudi zwischen Akra Yero und einer Spitze 1 sm südöstlich; ein Dorf liegt 2 sm westlich des Buchtkopfs. Im Südostteil liegt der Erzterminal Kymassi (38°49'N, 23°31'E) mit einem Y-förmigen Pier, an dem 10,7 m Wasser stehen, und zwei Festmachertonnen. In der Bucht soll ein Ankerplatz mit mehreren Festmachertonnen auf 30 m liegen, an dem aus Leichtern geladen wird. Fahrzeuge ankern auf 27–33 m rund 0,7 sm südöstlich von Akra Yero. Wegen der großen Tiefen und des schlechten Haltegrunds in der äußeren Ansteuerung rät die NGA, in Fahrt zu bleiben, wenn sich das Einlaufen verzögert. Bei Nord- und Südostwind läuft Schwell in die Bucht, und der Liegeplatz wird unhaltbar. Hafenbehörde (während der Dienstzeit) und Lotsen sind auf UKW-Kanal 12 zu erreichen. [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247–248]
+Weiter nordwestlich öffnet sich die Bucht von Mandoudi zwischen Akra Yero und einer Spitze 1 sm südöstlich; ein Dorf liegt 2 sm westlich des Buchtkopfs. Im Südostteil liegt der Erzterminal Kymassi (38°49'N, 23°31'E) mit einem Y-förmigen Pier, an dem 10,7 m Wasser stehen, und zwei Festmachertonnen. In der Bucht soll ein Ankerplatz mit mehreren Festmachertonnen auf 30 m liegen, an dem aus Leichtern geladen wird. Fahrzeuge ankern auf 27–33 m rund 0,7 sm südöstlich von Akra Yero. Wegen der großen Tiefen und des schlechten Haltegrunds in der äußeren Ansteuerung rät die NGA, in Fahrt zu bleiben, wenn sich das Einlaufen verzögert. Bei Nord- und Südostwind läuft Schwell in die Bucht, und der Liegeplatz wird unhaltbar. Hafenbehörde (während der Dienstzeit) und Lotsen sind auf UKW-Kanal 12 zu erreichen.
 
-Den Pierkopf bezeichnen nach der Feuerliste in der Ausgabe 2025 zwei waagerecht angeordnete feste rote Lichter, ein Privatfeuer. Der Terminal ist in Betrieb: Im September 2025 lief dort ein Frachter nach der Beladung mit Magnesit auf Grund. [@src-nga-pub113-2025, Nr. 16508, S. 256; @src-web-tovima-mantoudi-2025]
+Den Pierkopf bezeichnen nach der Feuerliste in der Ausgabe 2025 zwei waagerecht angeordnete feste rote Lichter, ein Privatfeuer. Der Terminal ist in Betrieb: Im September 2025 lief dort ein Frachter nach der Beladung mit Magnesit auf Grund.
 
-Akra Agios Vasilios (38°53'N, 23°27'E) ist ein steiles Kap, das über einen niedrigen, schmalen Sandhals mit dem Land verbunden ist; von weitem wirkt es wie ein felsiges Inselchen. 0,2 sm westlich der Spitze steht eine weiße Hütte. Ankern kann man auf 22 m rund 0,5 sm südwestlich des Ostendes, etwa 0,4 sm vom Ufer. [@src-nga-pub132-2020-stand2024, Abschn. 16.5, S. 248]
+Akra Agios Vasilios (38°53'N, 23°27'E) ist ein steiles Kap, das über einen niedrigen, schmalen Sandhals mit dem Land verbunden ist; von weitem wirkt es wie ein felsiges Inselchen. 0,2 sm westlich der Spitze steht eine weiße Hütte. Ankern kann man auf 22 m rund 0,5 sm südwestlich des Ostendes, etwa 0,4 sm vom Ufer.
 
-Levkonisia, 4,5 sm nördlich von Agios Vasilios, ist eine Gruppe von Inselchen und Felsen auf einer Bank, die bis 1,5 sm vor die Küste reicht. Das nordöstliche Inselchen ist 21 m hoch und trägt ein Feuer (Feuerliste, Ausgabe 2025: Fl.(3)W. 15s, 21 m, 10 sm). Zwischen der Gruppe und der Küste führt eine schmale Durchfahrt mit mindestens 14,6 m Wasser, die nur kleine Fahrzeuge mit Ortskenntnis benutzen sollten. Mirmingonisia, eine Felsgruppe mit nur einem Felsen über Wasser, liegt etwa 0,8 sm vor der Küste, 4,3 sm nordwestlich von Levkonisia; die Durchfahrt zwischen ihr und der Küste ist tief und frei. [@src-nga-pub132-2020-stand2024, Abschn. 16.5, S. 248; @src-nga-pub113-2025, Nr. 16512, S. 256]
+Levkonisia, 4,5 sm nördlich von Agios Vasilios, ist eine Gruppe von Inselchen und Felsen auf einer Bank, die bis 1,5 sm vor die Küste reicht. Das nordöstliche Inselchen ist 21 m hoch und trägt ein Feuer (Feuerliste, Ausgabe 2025: Fl.(3)W. 15s, 21 m, 10 sm). Zwischen der Gruppe und der Küste führt eine schmale Durchfahrt mit mindestens 14,6 m Wasser, die nur kleine Fahrzeuge mit Ortskenntnis benutzen sollten. Mirmingonisia, eine Felsgruppe mit nur einem Felsen über Wasser, liegt etwa 0,8 sm vor der Küste, 4,3 sm nordwestlich von Levkonisia; die Durchfahrt zwischen ihr und der Küste ist tief und frei.
 
-Akra Artemision (39°02'N, 23°19'E), 4 sm nordwestlich von Mirmingonisia, ist die Nordostspitze Euböas. 1 sm nordöstlich davon liegt das 72 m hohe Pondikonisi mit einem Feuer auf einem auffälligen, 17 m hohen Bauwerk an der Nordseite; auf einer Bank 0,5 sm südöstlich seines Ostendes liegt ein kleines Inselchen. Die Feuerliste in der Ausgabe 2025 führt dieses Feuer als „Akra Artemision“ mit Fl.(2)WR. 15s, 62 m Feuerhöhe, weiß 15 sm und rot 12 sm. [@src-nga-pub132-2020-stand2024, Abschn. 16.5, S. 248; @src-nga-pub113-2025, Nr. 16516, S. 256]
+Akra Artemision (39°02'N, 23°19'E), 4 sm nordwestlich von Mirmingonisia, ist die Nordostspitze Euböas. 1 sm nordöstlich davon liegt das 72 m hohe Pondikonisi mit einem Feuer auf einem auffälligen, 17 m hohen Bauwerk an der Nordseite; auf einer Bank 0,5 sm südöstlich seines Ostendes liegt ein kleines Inselchen. Die Feuerliste in der Ausgabe 2025 führt dieses Feuer als „Akra Artemision“ mit Fl.(2)WR. 15s, 62 m Feuerhöhe, weiß 15 sm und rot 12 sm.
