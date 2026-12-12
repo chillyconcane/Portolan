@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Insel, Untiefe und Serra Gelada.
 
 ## Kurzbeschreibung
 
-Insel, Untiefe und Serra Gelada nach der Originalquelle und den genannten Ergänzungsquellen.
+Insel, Untiefe und Serra Gelada.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Das kahle, rötliche Inselchen vor Benidorm ist klippig; südlich liegt eine flache felsige Stelle mit 5,8 m. Die Serra Gelada fällt seewärts steil ab und landeinwärts sanfter. Die küstennahe Illa Mitjana kann vor dem Kliffhintergrund schwer auszumachen sein. Die NGA weist auf das Meeresschutzgebiet und jahreszeitliche Thunfischnetze im Ostteil der Bucht hin. Die natürliche Leeangabe ist damit von der rechtlich zulässigen Liegenutzung zu trennen. [@src-nga-pub131-2025, Abschn. 3.9–3.10, S. 52]
+Das kahle, rötliche Inselchen vor Benidorm ist klippig; südlich liegt eine flache felsige Stelle mit 5,8 m. Die Serra Gelada fällt seewärts steil ab und landeinwärts sanfter. Die küstennahe Illa Mitjana kann vor dem Kliffhintergrund schwer auszumachen sein. Die NGA weist auf das Meeresschutzgebiet und jahreszeitliche Thunfischnetze im Ostteil der Bucht hin. Die natürliche Leeangabe ist damit von der rechtlich zulässigen Liegenutzung zu trennen.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

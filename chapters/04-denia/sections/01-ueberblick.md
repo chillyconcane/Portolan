@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Dénia und die Einfahrt.
 
 ## Kurzbeschreibung
 
-Dénia und die Einfahrt nach der Originalquelle und den genannten Ergänzungsquellen.
+Dénia und die Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Dénia liegt westnordwestlich Sant Antonis hinter zwei Wellenbrechern. Kastell, Kirchtürme und hohe Stadtbauten bilden die Landmarken. Die NGA nennt einen auf 5 m gebaggerten Kanal, warnt aber vor Bajo la Androna mit 3,4 m nahe dem Südmolenkopf, der in die Einfahrt hineinragt. Die gedruckte Lotsenposition mit über 8° Ost passt nicht zum Hafen und wird nicht übernommen. Fähr-, Yacht- und Freizeitverkehr erfordern getrennte aktuelle Zuweisungen. [@src-nga-pub131-2025, Abschn. 3.12, S. 53–54]
+Dénia liegt westnordwestlich Sant Antonis hinter zwei Wellenbrechern. Kastell, Kirchtürme und hohe Stadtbauten bilden die Landmarken. Die NGA nennt einen auf 5 m gebaggerten Kanal, warnt aber vor Bajo la Androna mit 3,4 m nahe dem Südmolenkopf, der in die Einfahrt hineinragt. Die gedruckte Lotsenposition mit über 8° Ost passt nicht zum Hafen und wird nicht übernommen. Fähr-, Yacht- und Freizeitverkehr erfordern getrennte aktuelle Zuweisungen.
