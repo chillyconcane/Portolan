@@ -1,0 +1,51 @@
+places:
+- id: pl-guezelcamli
+  name: "Güzelçamlı"
+  kind: "Ort"
+  short: "Ort am Südrand des Golfs von Kuşadası."
+  sections: [sec-01-02-guezelcamli-und-davutlar]
+- id: pl-davutlar
+  name: "Davutlar"
+  kind: "Ort"
+  short: "Ort am Südrand des Golfs von Kuşadası."
+  sections: [sec-01-02-guezelcamli-und-davutlar]
+- id: pl-kusadasi
+  name: "Kuşadası"
+  kind: "Stadt und Hafen"
+  short: "Stadt mit Handelshafen, Fischerbecken und Yachtmarina."
+  sections: [sec-01-03-kusadasi]
+- id: pl-oezdere
+  name: "Özdere"
+  kind: "Ort"
+  short: "Ort an der Nordseite des Golfs von Kuşadası."
+  sections: [sec-01-04-oezdere]
+- id: pl-sigacik
+  name: "Sığacık"
+  kind: "Ort und Hafen"
+  short: "Dorf am Kopf eines engen Einschnitts mit Burg."
+  sections: [sec-02-02-sigacik]
+- id: pl-alacati
+  name: "Alaçatı"
+  kind: "Ort und Bucht"
+  short: "Großer Einschnitt mit gutem Ankergrund."
+  sections: [sec-02-03-alacati]
+- id: pl-cesme
+  name: "Çeşme"
+  kind: "Ort und Hafen"
+  short: "Kleiner Hafen am Südostkopf der Bucht von Çeşme."
+  sections: [sec-02-04-cesme]
+- id: pl-dalyan-cesme
+  name: "Dalyan"
+  kind: "Ort"
+  short: "Ort an der Çeşme-Halbinsel."
+  sections: [sec-02-05-dalyan-und-ilica]
+- id: pl-ilica
+  name: "Ilıca"
+  kind: "Ort"
+  short: "Ort an der Çeşme-Halbinsel."
+  sections: [sec-02-05-dalyan-und-ilica]
+- id: pl-golf-von-ildir
+  name: "Golf von Ildır"
+  kind: "Golf"
+  short: "Golf an der Straße von Chios mit Marinas und Hotels."
+  sections: [sec-02-06-golf-von-ildir]
