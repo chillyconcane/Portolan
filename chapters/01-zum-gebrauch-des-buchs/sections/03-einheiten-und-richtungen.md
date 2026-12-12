@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die im Buch verwendeten Einheiten und Richtungsangaben erklären.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Zypern, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Rechtweisende Kurse, Wind- und Stromrichtung, Distanzen, Tiefen und Höhen, Positionen, Raumgehalt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Reine Formvorgabe; keine Quellen nötig.
 
 ## Manuskript
 
@@ -30,3 +30,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - Distanzen stehen in Seemeilen (sm), kurze Strecken in Metern oder Kabellängen.
 - Tiefen beziehen sich auf das Kartennull, Höhen auf die Bezugshöhe der Seekarte, beide in Metern.
 - Positionen werden als Breite und Länge in Grad und Minuten angegeben.
+- Der Raumgehalt von Schiffen steht in BRZ (Bruttoraumzahl).

@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Das Einklarieren in der Türkei und die Pflichten für ausländische Yachten darstellen.
 
 ## Kurzbeschreibung
 
-Einklarieren und Transitlog, Kastellorizo, die Teilung Zyperns und ihre Folgen für Yachten, britische Hoheitsgebiete.
+Grenzhafen, Transitlog, gelbe Flagge Q, Eignerpflicht, Marina, ICC, Grenzhäfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen das türkische Ministerium für Kultur und Tourismus (3.12.2026) und RYA-Länderhinweise (19.8.2025). Offen (Nachlauf): aktuelles elektronisches Verfahren, Gebühren und Gültigkeitsdauer des Transitlogs.
 
 ## Manuskript
 
@@ -30,5 +30,3 @@ Eine Yacht unter fremder Flagge darf nur in einem Grenzhafen einreisen. Beim Ein
 Eine ausländische Privatyacht darf in türkischen Gewässern nur fahren, wenn der Eigner an Bord ist; bei mehreren Eignern können je Jahr bis zu vier benannt werden. Gäste sind erlaubt, eine gewerbliche Nutzung ist es nicht. In einer zugelassenen Marina darf die Yacht ohne Eigner zurückbleiben; das Ministerium nennt dafür zwei Jahre, bei Bewegung mindestens alle zwei Jahre bis zu fünf Jahre. Als Befähigungsnachweis empfiehlt der britische Seglerverband RYA den Internationalen Bootsführerschein (ICC).
 
 Grenzhäfen in diesem Revier sind nach der Liste des Ministeriums Marmaris, Fethiye, Kaş, Finike, Kemer, Antalya, Alanya, Anamur, Taşucu, Mersin, Botaş und İskenderun.
-
-Nicht ermittelt (Stand 3.12.2026): das heutige elektronische Verfahren, Gebühren und Gültigkeitsdauer des Transitlogs; die Seiten des Ministeriums nennen dazu nichts.

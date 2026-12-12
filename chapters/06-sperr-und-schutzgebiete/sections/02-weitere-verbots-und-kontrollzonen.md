@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Weitere Verbots- und Kontrollzonen sowie Hindernisse im Revier nennen.
 
 ## Kurzbeschreibung
 
-Übungs- und Schießgebiete um Zypern und im Golf von Antalya, Karaağaç, Kontrollzonen, Schutzgebiete und Schildkrötenstrände.
+Kap Gata, Marmaris, Ankergebiete vor Großhäfen, Messgeräte, Unterwasserpipeline.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 5.5 ff., 5.9, 5.13, 5.14, 5.22, 5.31, 5.34.
 
 ## Manuskript
 
@@ -29,5 +29,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - **Marmaris:** In der Umgebung der Ost- und Westdurchfahrt zur Bucht sind Ankern und Fischen verboten.
 - **Häfen der Großschifffahrt:** Vor İskenderun, der Ölverladung bei Botaş, Mersin und Antalya liegen ausgewiesene Ankergebiete und Ankerverbotszonen; außerhalb der ausgewiesenen Flächen ist Ankern teils untersagt.
 - **Nahe Ayaskahvesi:** Vor der Küste sind Messgeräte verankert, etwa 8 sm NO des Orts.
-
-(Alle Angaben Stand 2011.)
+- **Unterwasserpipeline:** Zwischen Anamur Burnu und der Bucht von Ayios Yeoryios an der Nordwestküste Zyperns liegt eine Pipeline in mindestens 250 m Tiefe. Auf 500 m Abstand darf nicht geankert, gebaggert oder geschleppt werden.

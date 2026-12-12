@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Grenzen des behandelten Umfangs benennen.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Zypern, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Leuchtfeuer nur ausnahmsweise, keine Funknavigationshilfen, Großschifffahrtshäfen nur für Yachten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Reine Formvorgabe; keine Quellen nötig.
 
 ## Manuskript
 

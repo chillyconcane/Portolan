@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Abwasserpflichten für Yachten in türkischen Gewässern darstellen.
 
 ## Kurzbeschreibung
 
-Einklarieren und Transitlog, Kastellorizo, die Teilung Zyperns und ihre Folgen für Yachten, britische Hoheitsgebiete.
+Digitale Anwendung für Schiffsabfälle, Kennung und QR-Code, Übergabeformular, Abpumpintervalle, Grauwasser, Kontrollen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen noonsite (Grau-/Schwarzwasser, 2022, ergänzt bis Oktober 2025; Blue Card 2013). Offen (Nachlauf): Gebühren und aktuelle Details der digitalen Anwendung.
 
 ## Manuskript
 

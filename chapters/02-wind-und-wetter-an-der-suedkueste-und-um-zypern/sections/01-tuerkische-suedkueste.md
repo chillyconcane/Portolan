@@ -13,22 +13,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Wind- und Wetterlage an der türkischen Südküste so beschreiben, dass Tagesetappen danach planbar sind.
 
 ## Kurzbeschreibung
 
-Jahreszeitlicher Wind an der Südküste, Golf von İskenderun, Mersin, Antalya, Klima und Wind um Zypern, Nebel und Dunst.
+Jahreszeitliche Windrichtungen, örtliche Ablenkung, Golf von İskenderun, Mersin, Golf von Antalya, Aksaz, Meltem.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.1, 5.4, 5.5, 5.13, 5.22, 5.31. Offen (Nachlauf): Fallböen am Kap Gelidonya und am Kap Anamur; genaue Reichweite des Meltem.
 
 ## Manuskript
 
-Im äußersten Nordosten des Mittelmeers ist der Wind unstet. Von November bis Februar überwiegt nach der Vorlage Nordwind, von März bis September Südwind. Meist weht es schwach bis mäßig, Flauten sind häufig; im Winter kann aus NO Sturm kommen. Berge und Täler lenken den Wind stark ab, sodass er schon zwischen benachbarten Orten deutlich verschieden sein kann. Der Golf von İskenderun gilt als Revier für heftige Unwetter, die ohne lange Vorwarnung aufziehen. (Stand 2011.)
+Im äußersten Nordosten des Mittelmeers ist der Wind unstet. Von November bis Februar überwiegt Nordwind, von März bis September Südwind. Meist weht es schwach bis mäßig, Flauten sind häufig; im Winter kann aus Nordost Sturm kommen. Berge und Täler lenken den Wind stark ab, sodass er sich schon zwischen benachbarten Orten deutlich unterscheidet.
 
-Bei İskenderun bleibt es im Frühwinter meist ruhig, unterbrochen von Böen und Nordstürmen. Im März nehmen Winde aus S und SO zu, zeitweise mit starkem SW. Von Mai bis September herrschen leichter SW und ein Wechsel von Land- und Seewind. Vor Mersin sind Starkwind und Sturm im Winter häufig; im Sommer liegt morgens oft Dunst oder Nebel, der den Verkehr selten behindert. (Stand 2011.)
+### Golf von İskenderun
 
-Im Golf von Antalya kommt der Sommerwind mäßig aus N und W. Im Herbst und Winter weht es öfter mit bis zu Stärke 6 aus S bis OSO; dann wird die Reede unruhig und Schwell läuft in den Hafen. Für den Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, beschreibt die Vorlage das Wetter als das ganze Jahr gut, mit gelegentlich kräftigem Wind im Winter. (Stand 2011.)
+Der Golf von İskenderun gilt als Revier für heftige Unwetter, die ohne lange Vorwarnung aufziehen. Bei İskenderun bleibt es im Frühwinter meist ruhig, unterbrochen von Böen und Nordstürmen. Im März nehmen Winde aus Süd und Südost zu, zeitweise mit starkem Südwest. Von Mai bis September herrschen leichter Südwest und ein Wechsel von Land- und Seewind.
 
-Der Meltem der Ägäis reicht nach Revierportalen an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf. Nicht ermittelt (Stand 3.12.2026): Fallböen am Kap Gelidonya und am Kap Anamur.
+### Mersin
+
+Vor Mersin sind Starkwind und Sturm im Winter häufig; im Sommer liegt morgens oft Dunst oder Nebel, der den Verkehr selten behindert.
+
+### Golf von Antalya
+
+Im Golf von Antalya kommt der Sommerwind mäßig aus Nord und West. Im Herbst und Winter weht es öfter mit bis zu Stärke 6 aus Süd bis Ostsüdost; dann wird die Reede unruhig und Schwell läuft in den Hafen.
+
+### Aksaz
+
+Für den Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, ist das Wetter das ganze Jahr über gut, mit gelegentlich kräftigem Wind im Winter.
+
+### Meltem
+
+Der Meltem der Ägäis reicht an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf.

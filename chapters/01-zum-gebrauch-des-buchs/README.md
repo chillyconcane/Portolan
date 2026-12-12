@@ -25,4 +25,4 @@ Aufbau, Grundlage, Einheiten und Grenzen des Buchs erklären.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Sechs Abschnitte redaktionell gefasst. Grundlage, Stand und Redaktionsstand (Dezember 2026) stehen in Abschnitt 1.2; die Abschnittsfreigaben stehen aus.

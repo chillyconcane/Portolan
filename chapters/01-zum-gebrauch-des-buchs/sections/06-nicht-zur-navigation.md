@@ -13,21 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Klarstellen, dass das Buch eine Planungshilfe ist und amtliche Unterlagen nicht ersetzt.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Zypern, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Planungshilfe, amtliche Seekarten und Verzeichnisse, Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Formvorgabe und Verlagshinweis; keine Fachquellen.
 
 ## Manuskript
 
 Dieses Buch ist eine Planungshilfe. Es ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher oder Nachrichten für Seefahrer. Vor dem Törn gehören die aktuellen amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden an Bord. Für die Schiffsführung bleibt der Skipper verantwortlich.
-
-### Quellen
-
-- NGA, Pub. 132 (2011), Preface; Sektor 4 und Sektor 5, Plan.
-- NGA, Pub. 113, List of Lights (2011), Titelblatt und Einleitung.

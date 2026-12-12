@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/lykien-und-zypern.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierweite Grundlagen für die türkische Südküste und Zypern: Wetter, Strom, Betonnung, Funk, Formalitäten und Schutzgebiete.'
+  description: 'Der Grundlagenband der Serie Lykien und Zypern behandelt die türkische Mittelmeerküste und Zypern in sechs Kapiteln: Aufbau und Grundlagen des Buchs, Wind und Wetter an der Südküste und um Zypern, Strömung, Wasserstand und Seegang, Betonnung, Seekarten, Wetterberichte und Funk, die Formalitäten in der Türkei und auf Zypern einschließlich des Wechsels zwischen den Landesteilen sowie Sperr- und Schutzgebiete. Der Band ergänzt die ortsbezogenen Revierbände um die revierweiten Grundlagen; einzelne Häfen und Ankerplätze stehen in den Folgebänden.'
   target_audience: 'Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

@@ -23,4 +23,4 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper die 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vier Abschnitte neu gefasst. Landfallfeuer nach List of Lights (2011), an der aktuellen Fassung zu prüfen; offene Punkte im Bericht.

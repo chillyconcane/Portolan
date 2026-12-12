@@ -23,4 +23,4 @@ Die Wasserbewegungen im Revier beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vier Abschnitte neu gefasst und gegen Pub. 132 (16. Aufl. 2020) abgeglichen. Offene Punkte stehen im Initialisierungsbericht.

@@ -11,7 +11,229 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich
+    Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand
+    ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener
+    Angaben. Für die Initialisierung wurden die Sektoren 4 (Zypern) und 5 (türkische
+    Südküste) aus der Textebene ausgewertet.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2011
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe 2011. Ältere Grundlage für die Landfallfeuer; für dieses Revier lag
+    keine neuere Fassung vor. Vor der Fahrt am aktuellen Leuchtfeuerverzeichnis prüfen.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-mgm-seewetter
+  type: webpage
+  title: Broadcasts for Shipping
+  author:
+  - literal: Meteoroloji Genel Müdürlüğü (MGM), Türkei
+  URL: https://www.mgm.gov.tr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-cyprus-met
+  type: webpage
+  title: Forecast for the sea area of Cyprus
+  author:
+  - literal: Cyprus Department of Meteorology
+  URL: https://www.dom.org.cy
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-tuerkei-kultur-tourismus
+  type: webpage
+  title: Entry and Exit of Foreign Flagged Yachts; Yacht Registration Form (Transit Log); Cabotage Laws; Leaving Yachts in Turkish Marinas
+  author:
+  - literal: Ministry of Culture and Tourism, Türkei
+  URL: https://www.ktb.gov.tr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-rya-turkey
+  type: webpage
+  title: 'Country specific advice: Turkey'
+  author:
+  - literal: Royal Yachting Association (RYA)
+  URL: https://www.rya.org.uk
+  note: Stand 19. August 2025.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-turkey
+  type: webpage
+  title: 'Turkey: Grey Water and Black Water Disposal Requirements; Blue Card scheme rolled out to all Turkish waters'
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  note: Abwasserangaben 2022, ergänzt bis Oktober 2025; Blue-Card-Meldung vom 30. Oktober 2013.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-cyprus
+  type: webpage
+  title: 'Cyprus: Formalities and Customs'
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  note: Länderseite Zypern, Formalitäten Stand 2019, Nordzypern 7/2023; Zoll 10/2023.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-kastellorizo
+  type: webpage
+  title: 'Kastellorizo: Clearance'
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  note: Stand 2016, ergänzt Juni 2025.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-turkey-sar
+  type: webpage
+  title: 'Turkish Search and Rescue'
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  note: Stand 2016; Notruf 158, MRCC Ankara.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-dipae-cyprus
+  type: webpage
+  title: Legal ports of entry in the Republic of Cyprus
+  author:
+  - literal: DIPAE, Zypern
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-meis
+  type: webpage
+  title: Meis (Kastellorizo)
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-cyprus
+  type: webpage
+  title: Cyprus
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-goecek-mooring
+  type: webpage
+  title: Türkiye introduces controlled mooring to protect Göcek's fragile bays
+  author:
+  - literal: Hürriyet Daily News
+  URL: https://www.hurriyetdailynews.com
+  note: 22. Februar 2026; ergänzend Yachting Magazine, 16. Februar 2026.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-cyprus-mail-turtles
+  type: webpage
+  title: 'Sea turtles nesting: public urged to be considerate'
+  author:
+  - literal: Cyprus Mail
+  URL: https://cyprus-mail.com
+  note: 16. Mai 2025.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-coe-akamas
+  type: webpage
+  title: Berner Konvention, Akte 1995/6 Akamas-Halbinsel
+  author:
+  - literal: Europarat
+  URL: https://www.coe.int
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-navtex
+  type: webpage
+  title: List of Navtex stations
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/List_of_Navtex_stations
+  note: Nicht amtliche Liste; nur zum Abgleich der Sendezeiten.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web

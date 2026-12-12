@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Lotsen- und Hafenverkehr sowie Verkehrsdienste im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Landfallfeuer, Fischfarmen, Seekarten, Funk und Wetterberichte.
+UKW-Erreichbarkeit, Lotsenpflicht in Marmaris und Famagusta, VTS Limassol.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.6, 4.12, 5.34.
 
 ## Manuskript
 
-Lotsen und Hafenbehörden der großen Häfen sind nach der Vorlage über UKW erreichbar, in Marmaris etwa auf Kanal 14 oder 16. Lotsenpflicht besteht in Marmaris für ausländische Schiffe über 150 BRZ; die meisten Yachten liegen darunter. Limassol hat einen Verkehrsdienst (VTS). (Stand 2011.)
+Lotsen und Hafenbehörden der großen Häfen sind über UKW erreichbar, in Marmaris etwa auf Kanal 14 oder 16. Lotsenpflicht besteht in Marmaris für ausländische Schiffe über 150 BRZ (Bruttoraumzahl); die meisten Yachten liegen darunter. In Famagusta ist der Lotse für alle Schiffe über 300 BRZ vorgeschrieben; er ist auf Kanal 6 oder 16 zu erreichen. Limassol hat einen Verkehrsdienst (VTS).

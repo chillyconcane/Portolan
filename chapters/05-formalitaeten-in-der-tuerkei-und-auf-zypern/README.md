@@ -24,4 +24,4 @@ Einreise und Grenzfragen so darstellen, dass der Skipper weiß, was vor dem Tör
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Fünf Abschnitte neu gefasst; Formalitäten nach Ministerium, RYA und noonsite. Offene Punkte im Bericht.

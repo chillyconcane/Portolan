@@ -22,4 +22,4 @@ Gebiete nennen, die gesperrt oder geschützt sind oder besondere Vorsicht verlan
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Drei Abschnitte neu gefasst; Schutzgebiete nach Presse und Berner Konvention. Offene Punkte im Bericht.

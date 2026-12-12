@@ -1,0 +1,93 @@
+bericht: editorial/initialisierung-lykien-und-zypern-grundlagen-2026-12-12.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-tuerkische-suedkueste
+  art: fakt
+  schweregrad: mittel
+  befund: Fallböen am Kap Gelidonya und am Kap Anamur sowie die genaue Reichweite des Meltem sind nicht belegt.
+  richtung: Amtliche oder ergänzende Quelle mit Stand für die beiden Kaps und die Meltem-Grenze suchen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-strom-an-der-tuerkischen-suedkueste
+  art: fakt
+  schweregrad: gering
+  befund: Der Strom bei Aksaz mit etwa 0,5 kn nach SW steht nur in der älteren NGA-Fassung; die 16. Auflage 2020 führt ihn an dieser Stelle nicht.
+  richtung: An einer neueren amtlichen oder ergänzenden Quelle bestätigen oder die Angabe mit Stand versehen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-betonnung
+  art: fakt
+  schweregrad: mittel
+  befund: Die Landfallfeuer beruhen auf der List of Lights 2011; für dieses Revier lag keine neuere Fassung vor.
+  richtung: Kennungen und Tragweiten an der aktuellen List of Lights prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-seekarten
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Seekarten der Republik Zypern und ihre Bezugsquellen sind nicht ermittelt.
+  richtung: Zuständige Stelle und Bezug klären.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: mittel
+  befund: Navtex-Kennbuchstaben, die Seenotleitstelle der Republik Zypern und die Zuständigkeit vor Nordzypern sind offen.
+  richtung: Amtliche Funk- und Rettungsunterlagen prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-einreise-in-die-tuerkei
+  art: fakt
+  schweregrad: mittel
+  befund: Elektronisches Verfahren, Gebühren und Gültigkeitsdauer des Transitlogs sind nicht belegt.
+  richtung: Aktuelle Seiten des zuständigen Ministeriums prüfen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-02-abwasser
+  art: fakt
+  schweregrad: gering
+  befund: Gebühren und aktuelle Details der digitalen Abwasseranwendung DAU sind offen.
+  richtung: Betreiberseite der Anwendung prüfen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-03-kastellorizo
+  art: fakt
+  schweregrad: mittel
+  befund: Eine vereinfachte Tagesbesuchsregelung zwischen Kaş und Kastellorizo ist nicht geklärt.
+  richtung: Griechische Hafenpolizei oder amtliche griechische Stelle prüfen.
+  status: offen
+- id: b-009
+  abschnitt: sec-05-04-zypern-eine-geteilte-insel
+  art: fakt
+  schweregrad: wesentlich
+  befund: Ob eine Yacht direkt aus der Türkei in die Republik Zypern einreisen darf, ist nicht eindeutig belegt; die genaue Rechtsgrundlage der genannten Strafen fehlt.
+  richtung: Amtliche zyprische Stelle und belastbare Rechtsquelle prüfen.
+  status: offen
+- id: b-010
+  abschnitt: sec-05-05-britische-hoheitsgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Besondere Regeln für Yachten in den britischen Hoheitsgebieten sind nicht ermittelt.
+  richtung: Bekanntmachungen der britischen Verwaltung prüfen.
+  status: offen
+- id: b-011
+  abschnitt: sec-06-01-militaerische-sperr-und-uebungsgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Die heutigen Sperr- und Übungsgebiete an der türkischen Südküste und um Zypern, auch vor Nordzypern, sind nicht belegt.
+  richtung: Aktuelle Seekarten und Navigationswarnungen prüfen.
+  status: offen
+- id: b-012
+  abschnitt: sec-06-03-schutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Grenzen und Regeln der Schutzgebiete Kaş-Kekova, Patara und Köyceğiz-Dalyan sind offen.
+  richtung: Amtliche türkische Schutzgebietsangaben prüfen.
+  status: offen
+- id: b-013
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: fakt
+  schweregrad: gering
+  befund: Die Web-Quellen stammen aus dem vorhandenen Recherchestand und wurden im 1. Lauf nicht erneut abgerufen.
+  richtung: Im Nachlauf Abrufdatum und Inhalt erneut prüfen.
+  status: offen
