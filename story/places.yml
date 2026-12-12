@@ -1,0 +1,121 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-marina-del-este
+  name: "Marina del Este"
+  kind: "Hafen"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7274
+    lon: -3.7275
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-motril
+  name: "Motril"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-motril-und-sacratif
+  position:
+    lat: 36.7451
+    lon: -3.5208
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-herradura
+  name: "La Herradura"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7346
+    lon: -3.7379
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sacratif
+  name: "Sacratif"
+  kind: "Ort"
+  sections:
+  - sec-01-02-motril-und-sacratif
+  position:
+    lat: 36.6938
+    lon: -3.4682
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-adra
+  name: "Adra"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.7488
+    lon: -3.0204
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-almerimar
+  name: "Almerimar"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-almerimar-und-die-flache-kueste
+  position:
+    lat: 36.7079
+    lon: -2.8075
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-almeria
+  name: "Almería"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-almeria-hafen-und-quellenfehler
+  position:
+    lat: 36.8686
+    lon: -2.3120
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ansteuerungsbild
+  name: "Ansteuerungsbild"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-isla-de-alboran
+  name: "Isla de Alborán"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.9396
+    lon: -3.0352
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-felsguertel
+  name: "Felsgürtel"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-meeresschutz
+  name: "Meeresschutz"
+  kind: "Ort"
+  sections:
+  - sec-04-02-meeresschutz-und-fischereigebiet
+- id: pl-fischereigebiet
+  name: "Fischereigebiet"
+  kind: "Ort"
+  sections:
+  - sec-04-02-meeresschutz-und-fischereigebiet
