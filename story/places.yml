@@ -1,0 +1,130 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-strasse-von-bonifacio
+  name: "Straße von Bonifacio"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-passage
+  name: "Passage"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-santa-teresa-gallura
+  name: "Santa Teresa Gallura"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.2414
+    lon: 9.1885
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capo-testa
+  name: "Capo Testa"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.2437
+    lon: 9.1442
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-palau
+  name: "Palau"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.1811
+    lon: 9.3820
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-pozzo
+  name: "Porto Pozzo"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.1934
+    lon: 9.2684
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-liscia
+  name: "Porto Liscia"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.1970
+    lon: 9.3073
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-maddalena
+  name: "La Maddalena"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.2128
+    lon: 9.4055
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-caprera
+  name: "Caprera"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.2071
+    lon: 9.4649
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-spargi
+  name: "Spargi"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.2409
+    lon: 9.3467
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-budelli
+  name: "Budelli"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.2826
+    lon: 9.3463
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golf-von-arzachena
+  name: "Golf von Arzachena"
+  kind: "Golf"
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-tre-monti
+  name: "Tre Monti"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
