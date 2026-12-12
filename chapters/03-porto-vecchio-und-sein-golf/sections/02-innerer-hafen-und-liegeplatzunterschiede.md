@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Innerer Hafen und Liegeplatzunterschiede.
 
 ## Kurzbeschreibung
 
-Innerer Hafen und Liegeplatzunterschiede nach der Originalquelle und den genannten Ergänzungsquellen.
+Innerer Hafen und Liegeplatzunterschiede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Porto-Vecchio liegt am südwestlichen Golfende. Der Yachthafen vor der Stadt und der Handelskai bei den Salinen sind getrennte Anlagen. Für den Handelskai nennt die NGA insgesamt 250 m Liegelänge und 5,5 m Tiefe, entsprechend einem in der Vorlage genannten Höchsttiefgang von 5,2 m. Das ist keine Tiefenangabe für jeden Yachtliegeplatz. Bei Ilot Ziglione nennt sie eine innere Reede auf etwa 6 m über Schlamm und Seegras. Löschflugzeuge können im Golf Wasser aufnehmen. Quellenstand: Juli 2025. [@src-nga-pub131-2025, Abschn. 11.11–11.12, S. 251]
+Porto-Vecchio liegt am südwestlichen Golfende. Der Yachthafen vor der Stadt und der Handelskai bei den Salinen sind getrennte Anlagen. Für den Handelskai nennt die NGA insgesamt 250 m Liegelänge und 5,5 m Tiefe, entsprechend einem in den NGA-Unterlagen genannten Höchsttiefgang von 5,2 m. Das ist keine Tiefenangabe für jeden Yachtliegeplatz. Bei Ilot Ziglione nennt sie eine innere Reede auf etwa 6 m über Schlamm und Seegras. Löschflugzeuge können im Golf Wasser aufnehmen. Quellenstand: Juli 2025.

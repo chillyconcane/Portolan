@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 3 des Quellbands buch/korsika.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Die Ostküste: Kapitel 1 – Von Bastia bis Campoloro; Kapitel 2 – Solenzara; Kapitel 3 – Porto-Vecchio und sein Golf; Kapitel 4 – Die Cerbicale-Inseln, Rondinara und Santa Manza. Der Band begleitet die.'
+  description: 'Die Ostküste: Kapitel 1 – Von Bastia bis Campoloro; Kapitel 2 – Solenzara; Kapitel 3 – Porto-Vecchio und sein Golf; Kapitel 4 – Die Cerbicale-Inseln, Rondinara und Santa Manza. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

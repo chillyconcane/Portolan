@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Rondinara und Santa Manza.
 
 ## Kurzbeschreibung
 
-Rondinara und Santa Manza nach der Originalquelle und den genannten Ergänzungsquellen.
+Rondinara und Santa Manza.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die rötliche Punta di Rondinara gehört zu einer erhöhten Halbinsel mit niedrigem Isthmus. Südlich öffnet sich Santa Manza bis zur Punta di u Capicciolu. Weiße, 46 m hohe Kliffs am inneren Golf kontrastieren mit den übrigen Küstenformen. Nordöstlich von Rondinara verzeichnet die NGA ein gefährliches Wrack mit einer umgebenden Verbotsfläche für Ankern, Fischerei und Tauchen von 300 m Radius. Im Golf liegt außerdem ein Einsatzbereich für Wasserflugzeuge. Die Passage enthält keine pauschale Freigabe sämtlicher Buchten zum Ankern. [@src-nga-pub131-2025, Abschn. 11.14, S. 251]
+Die rötliche Punta di Rondinara gehört zu einer erhöhten Halbinsel mit niedrigem Isthmus. Südlich öffnet sich Santa Manza bis zur Punta di u Capicciolu. Weiße, 46 m hohe Kliffs am inneren Golf kontrastieren mit den übrigen Küstenformen. Nordöstlich von Rondinara verzeichnet die NGA ein gefährliches Wrack mit einer umgebenden Verbotsfläche für Ankern, Fischerei und Tauchen von 300 m Radius. Im Golf liegt außerdem ein Einsatzbereich für Wasserflugzeuge. Die Passage enthält keine pauschale Freigabe sämtlicher Buchten zum Ankern.

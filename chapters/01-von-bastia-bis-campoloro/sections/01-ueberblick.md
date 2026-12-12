@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Lagunen, offene Küste und Campoloro.
 
 ## Kurzbeschreibung
 
-Lagunen, offene Küste und Campoloro nach der Originalquelle und den genannten Ergänzungsquellen.
+Lagunen, offene Küste und Campoloro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Südlich Bastias begleitet eine schmale bewachsene Nehrung den Étang de Biguglia. Bis Alistro ist die Küste überwiegend niedrig; die Berge stehen weiter landeinwärts. Die Mündung des Golo und die Ebene beim Fium’Alto unterbrechen das Gebirgsbild. Campoloro ist ein durch zwei Wellenbrecher geschützter Yachthafen südlich von Marine de Padulella. Zwischen Alistro und Solenzara folgt dagegen eine niedrige, sumpfige Küste ohne geschützten Ankerplatz. Die bei Arco beschriebenen 20 m über Sand und Seegras bezeichnen eine offene Reede, keinen Hafen. [@src-nga-pub131-2025, Abschn. 11.6–11.8, S. 249–250]
+Südlich Bastias begleitet eine schmale bewachsene Nehrung den Étang de Biguglia. Bis Alistro ist die Küste überwiegend niedrig; die Berge stehen weiter landeinwärts. Die Mündung des Golo und die Ebene beim Fium’Alto unterbrechen das Gebirgsbild. Campoloro ist ein durch zwei Wellenbrecher geschützter Yachthafen südlich von Marine de Padulella. Zwischen Alistro und Solenzara folgt dagegen eine niedrige, sumpfige Küste ohne geschützten Ankerplatz. Die bei Arco beschriebenen 20 m über Sand und Seegras bezeichnen eine offene Reede, keinen Hafen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cerbicale und Toro.
 
 ## Kurzbeschreibung
 
-Cerbicale und Toro nach der Originalquelle und den genannten Ergänzungsquellen.
+Cerbicale und Toro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Cerbicale-Inseln bestehen aus mehreren Inseln mit dazwischenliegenden Untiefen und Felsen. Östlich liegt Rocher de la Vacca; südöstlich davon besitzt Danger de la Vacca zwei Köpfe von 4–4,5 m. Weiter südlich liegt die kompakte Felsgruppe Toro; Hautfond du Toro östlich davon weist nur 2,7 m auf. Die NGA warnt vor dem gesamten umgebenden unreinen Grund. Die Inselgruppe ist Naturschutzgebiet; die in der NGA wiedergegebene saisonale Landungsbeschränkung ersetzt keine Prüfung des aktuellen Reservatsreglements. [@src-nga-pub131-2025, Abschn. 11.13, S. 251]
+Die Cerbicale-Inseln bestehen aus mehreren Inseln mit dazwischenliegenden Untiefen und Felsen. Östlich liegt Rocher de la Vacca; südöstlich davon besitzt Danger de la Vacca zwei Köpfe von 4–4,5 m. Weiter südlich liegt die kompakte Felsgruppe Toro; Hautfond du Toro östlich davon weist nur 2,7 m auf. Die NGA warnt vor dem gesamten umgebenden unreinen Grund. Die Inselgruppe ist Naturschutzgebiet; die in der NGA wiedergegebene saisonale Landungsbeschränkung ersetzt keine Prüfung des aktuellen Reservatsreglements.

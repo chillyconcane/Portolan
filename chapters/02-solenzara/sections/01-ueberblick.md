@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Solenzara und die Buchten nach Süden.
 
 ## Kurzbeschreibung
 
-Solenzara und die Buchten nach Süden nach der Originalquelle und den genannten Ergänzungsquellen.
+Solenzara und die Buchten nach Süden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Ort Solenzara steht südlich der gleichnamigen Flussmündung. Der 1.124 m hohe Sommet de Mozza im Westen wirkt wie eine große Säule. Südlich verändert sich die Küste: felsige Ufer werden von pinienbewachsenen Bergen begleitet. Cannella ist an roten Kliffs über dem Strand erkennbar, Favone an einer Kapelle auf der nördlichen Einfahrtsspitze. Die NGA-Passage beschreibt diese Küstenmerkmale, enthält aber keine belastbare Tiefenstaffelung für die Yachtliegeplätze von Solenzara. Das weiter nördlich gelegene Ölterminal und seine beschränkte Wartefläche dürfen damit nicht verwechselt werden. [@src-nga-pub131-2025, Abschn. 11.9–11.10, S. 250]
+Der Ort Solenzara steht südlich der gleichnamigen Flussmündung. Der 1.124 m hohe Sommet de Mozza im Westen wirkt wie eine große Säule. Südlich verändert sich die Küste: felsige Ufer werden von pinienbewachsenen Bergen begleitet. Cannella ist an roten Kliffs über dem Strand erkennbar, Favone an einer Kapelle auf der nördlichen Einfahrtsspitze. Die NGA-Passage beschreibt diese Küstenmerkmale, enthält aber keine belastbare Tiefenstaffelung für die Yachtliegeplätze von Solenzara. Das weiter nördlich gelegene Ölterminal und seine beschränkte Wartefläche dürfen damit nicht verwechselt werden.

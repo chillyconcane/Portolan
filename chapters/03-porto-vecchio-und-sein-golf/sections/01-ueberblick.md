@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Golfzufahrt und äußere Reede.
 
 ## Kurzbeschreibung
 
-Golfzufahrt und äußere Reede nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfzufahrt und äußere Reede.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Porto-Vecchio öffnet sich zwischen Punta San Ciprianu und Punta de la Chiappa. Die Roches de Pecorella liegen mitten im vorgelagerten Gefahrenraum, weitere Felsen und Untiefen schließen an. Der nördliche und der östliche Durchlass führen auf unterschiedlichen Seiten daran vorbei. Östlich von Punta di Benedettu beschreibt die NGA 10–20 m über Schlamm und Seegras mit gutem Halt, aber offener Lage gegen Ostwind. Die Sandzunge vor Punta di l’Arena verlangt Abstand. [@src-nga-pub131-2025, Abschn. 11.11, S. 251]
+Der Golf von Porto-Vecchio öffnet sich zwischen Punta San Ciprianu und Punta de la Chiappa. Die Roches de Pecorella liegen mitten im vorgelagerten Gefahrenraum, weitere Felsen und Untiefen schließen an. Der nördliche und der östliche Durchlass führen auf unterschiedlichen Seiten daran vorbei. Östlich von Punta di Benedettu beschreibt die NGA 10–20 m über Schlamm und Seegras mit gutem Halt, aber offener Lage gegen Ostwind. Die Sandzunge vor Punta di l’Arena verlangt Abstand.
