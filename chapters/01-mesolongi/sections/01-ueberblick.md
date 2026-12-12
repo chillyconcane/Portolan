@@ -26,4 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+
+![](bild:img-akra-oxia-light-aufnahme-aus-der-quellen)
 Die Nordseite des Golfs von Patras wird zwischen Oxia und Evinos von niedrigen Sandinseln und der dahinterliegenden Lagune von Mesolongi geprägt. Vor der Küste liegt eine weite flache Bank. Der Hafen liegt innerhalb der Lagune und wird durch ein schmales, bezeichnetes Fahrwasser erreicht. Die NGA nennt für dieses 40 m Breite und 5,5 m Baggertiefe ausdrücklich mit Stand 1993. Häufige Versandung betrifft sowohl Fahrwasser als auch Hafen, sodass dieser Wert keine heutige Durchfahrtstiefe bezeichnet.
