@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Reede, Fallböen und Schwemmland.
 
 ## Kurzbeschreibung
 
-Reede, Fallböen und Schwemmland nach der Originalquelle und den genannten Ergänzungsquellen.
+Reede, Fallböen und Schwemmland.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nordnordwestlich des Kranai-Feuers nennt die NGA eine Ankerstelle auf 31 m; nördlich des Feuers liegt jedoch unreiner Grund. Starker Ostwind setzt Dünung auf die Reede. Weiter südlich an der Mani beschreibt die Vorlage Skoutari mit geschützter 20-m-Ankerstelle und Kolokythia mit schlechtem Schutz und häufigen Böen. Am Golfkopf ist die Evrotas-Küste niedrig und sumpfig; die Quelle verlangt dort mindestens 1 sm Abstand. Vor Elaia sind die Tiefen unregelmäßig und eine Sandzunge ragt in die Reede. [@src-nga-pub132-2020-stand2024, Abschn. 12.5–12.7, S. 196]
+Nordnordwestlich des Kranai-Feuers nennt die NGA eine Ankerstelle auf 31 m; nördlich des Feuers liegt jedoch unreiner Grund. Starker Ostwind setzt Dünung auf die Reede. Weiter südlich an der Mani beschreibt die NGA-Unterlagen Skoutari mit geschützter 20-m-Ankerstelle und Kolokythia mit schlechtem Schutz und häufigen Böen. Am Golfkopf ist die Evrotas-Küste niedrig und sumpfig; die Quelle verlangt dort mindestens 1 sm Abstand. Vor Elaia sind die Tiefen unregelmäßig und eine Sandzunge ragt in die Reede.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

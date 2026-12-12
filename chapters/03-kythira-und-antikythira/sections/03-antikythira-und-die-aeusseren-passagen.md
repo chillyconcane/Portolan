@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Antikythira und die äußeren Passagen.
 
 ## Kurzbeschreibung
 
-Antikythira und die äußeren Passagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Antikythira und die äußeren Passagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Zwischen Kythira und Antikythira liegen Avgo, Kofinidia, Pori und weitere Felsen mit kräftigen, unregelmäßigen Strömen in den engen Zwischenräumen. Antikythira besitzt steile, kaum zugängliche Ufer. Potamos am Nordende ist der einzige in der NGA beschriebene Schutzraum; am Kopf liegen 11–18 m. Bei starkem Nordwind rollt jedoch schwere gefährliche Dünung hinein. Die optisch auffälligen horizontalen Felsmarken über dem Meer sind geologische Merkmale und keine aktuelle Wasserstandsmarkierung. [@src-nga-pub132-2020-stand2024, Abschn. 12.12–12.14, S. 198]
+Zwischen Kythira und Antikythira liegen Avgo, Kofinidia, Pori und weitere Felsen mit kräftigen, unregelmäßigen Strömen in den engen Zwischenräumen. Antikythira besitzt steile, kaum zugängliche Ufer. Potamos am Nordende ist der einzige in der NGA beschriebene Schutzraum; am Kopf liegen 11–18 m. Bei starkem Nordwind rollt jedoch schwere gefährliche Dünung hinein. Die optisch auffälligen horizontalen Felsmarken über dem Meer sind geologische Merkmale und keine aktuelle Wasserstandsmarkierung.

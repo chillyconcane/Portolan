@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kythira: westliche und südliche Buchten.
 
 ## Kurzbeschreibung
 
-Kythira: westliche und südliche Buchten nach der Originalquelle und den genannten Ergänzungsquellen.
+Kythira: westliche und südliche Buchten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kythiras Nordkap Spathi ist steil, riffgesäumt und nach der NGA mit mindestens 0,5 sm Abstand zu runden. An der Westseite bietet Fana Kopia eine 29-m-Ankerstelle, doch von den Kliffs zurücklaufende Dünung erzeugt unruhige See. Kapsali an der Südseite ist bei Starkwind zwischen Südost und Südwest unsicher; die NGA nennt 29 m Schlick und Sand südwestlich des Kleinhafens. Bei Kap Kapello setzt Nord- und Nordostwind schwere Dünung. [@src-nga-pub132-2020-stand2024, Abschn. 12.10, S. 197]
+Kythiras Nordkap Spathi ist steil, riffgesäumt und nach der NGA mit mindestens 0,5 sm Abstand zu runden. An der Westseite bietet Fana Kopia eine 29-m-Ankerstelle, doch von den Kliffs zurücklaufende Dünung erzeugt unruhige See. Kapsali an der Südseite ist bei Starkwind zwischen Südost und Südwest unsicher; die NGA nennt 29 m Schlick und Sand südwestlich des Kleinhafens. Bei Kap Kapello setzt Nord- und Nordostwind schwere Dünung.

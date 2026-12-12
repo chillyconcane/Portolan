@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Monemvasia: Felsinsel und Hafenräume.
 
 ## Kurzbeschreibung
 
-Monemvasia: Felsinsel und Hafenräume nach der Originalquelle und den genannten Ergänzungsquellen.
+Monemvasia: Felsinsel und Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Monemvasia bildet eine 199 m hohe schmale Felsinsel mit Burg und ummauerter Stadt an der Südseite. Damm und Brücke verbinden sie im Westen mit dem Festland; unter der Brücke können nur Boote passieren. Die nördliche Bucht bietet nach der NGA Schutz gegen Nord, Nordwest und Nordost sowie 9–18 m Sand. Der kleine Hafen an der Nordwestseite besitzt 4–5 m; Gephyra am Festland hat einen weiteren Fischereihafen. [@src-nga-pub132-2020-stand2024, Abschn. 12.15, S. 198]
+Monemvasia bildet eine 199 m hohe schmale Felsinsel mit Burg und ummauerter Stadt an der Südseite. Damm und Brücke verbinden sie im Westen mit dem Festland; unter der Brücke können nur Boote passieren. Die nördliche Bucht bietet nach der NGA Schutz gegen Nord, Nordwest und Nordost sowie 9–18 m Sand. Der kleine Hafen an der Nordwestseite besitzt 4–5 m; Gephyra am Festland hat einen weiteren Fischereihafen.
