@@ -26,4 +26,6 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14
 
 ## Manuskript
 
+
+![](bild:img-es-vedra-und-es-vedranell-von-see-blick)
 Es Vedrà liegt westlich Cap Jueus, rötlich, steil und nahezu unzugänglich. Ein Fels nördlich bis nordwestlich seines Westendes bricht nach der NGA bereits bei geringer See stark. Weiter nördlich liegen s’Espartar, die Bledes, es Bosc und sa Conillera. Die Passage zwischen es Bosc und Eivissa ist unrein; die NGA bezeichnet sie als ungeeignet. Zwischen es Bosc und sa Conillera nennt sie 3 bis 4 m und beschränkt ihre Empfehlung auf ortskundige Fahrzeuge. Die Inselabstände allein erlauben keine Aussage über sichere Durchfahrten.
