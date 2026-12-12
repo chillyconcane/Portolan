@@ -1,0 +1,121 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-golfe-de-porto
+  name: "Golfe de Porto"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.2741
+    lon: 8.6327
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-girolata
+  name: "Girolata"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.3497
+    lon: 8.6125
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-scandola
+  name: "Scandola"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  position:
+    lat: 42.3569
+    lon: 8.5613
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-calvi
+  name: "Calvi"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-calvi-golfreede-und-hafen
+  position:
+    lat: 42.5677
+    lon: 8.7589
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-galeria
+  name: "Galeria"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.4085
+    lon: 8.6479
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfreede
+  name: "Golfreede"
+  kind: "Ort"
+  sections:
+  - sec-02-02-calvi-golfreede-und-hafen
+- id: pl-l-ile-rousse
+  name: "L’Île-Rousse"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.6345
+    lon: 8.9381
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-inselgruppe
+  name: "Inselgruppe"
+  kind: "Insel"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-aussenreede
+  name: "Außenreede"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-vorgelagerte-untiefen
+  name: "Vorgelagerte Untiefen"
+  kind: "Ort"
+  sections:
+  - sec-03-02-vorgelagerte-untiefen
+- id: pl-saint-florent
+  name: "Saint-Florent"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  position:
+    lat: 47.6909
+    lon: 2.4746
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-agriates
+  name: "Agriates"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.6961
+    lon: 9.1656
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
