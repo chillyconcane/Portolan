@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Türkische Ägäis: Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos."   # ein Satz
-  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu; die Ostseite der Bozburun-Halbinsel mit der Bucht von Marmaris steht im Band „Marmaris bis Fethiye“ der Serie Lykien und Zypern. Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu; die Ostseite der Bozburun-Halbinsel mit der Bucht von Marmaris steht im Band „Marmaris bis Fethiye“ der Serie Lykien und Zypern. Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt die Ansteuerung, Buchten und Ankerplätze von Bozukkale über Serçe Limanı und Söğüt bis Bozburun, Selimiye, Orhaniye und Hisarönü sowie die Datça-Halbinsel mit Datça, Körmen, Palamutbükü und Knidos."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,81 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-suedkueste-bozukkale-serce-und-soeguet
+    public: true
+    title: "Südküste: Bozukkale, Serçe Limanı und Söğüt"
+    path: chapters/01-suedkueste-bozukkale-serce-und-soeguet
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick: Alobi Burnu bis Boz Burnu"
+      path: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/01-ueberblick.md
+    - id: sec-01-02-bozukkale
+      public: false
+      title: "Bozukkale"
+      path: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/02-bozukkale.md
+    - id: sec-01-03-serce-limani
+      public: false
+      title: "Serçe Limanı"
+      path: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/03-serce-limani.md
+    - id: sec-01-04-soeguet
+      public: false
+      title: "Söğüt"
+      path: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/04-soeguet.md
+  - id: ch-02-golf-von-hisaroenue
+    public: true
+    title: "Golf von Hisarönü: Bozburun, Selimiye, Orhaniye und Hisarönü"
+    path: chapters/02-golf-von-hisaroenue
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: "Überblick: Sombeki Körfezi und Golf von Hisarönü"
+      path: chapters/02-golf-von-hisaroenue/sections/01-ueberblick.md
+    - id: sec-02-02-bozburun
+      public: false
+      title: "Bozburun"
+      path: chapters/02-golf-von-hisaroenue/sections/02-bozburun.md
+    - id: sec-02-03-selimiye
+      public: false
+      title: "Selimiye"
+      path: chapters/02-golf-von-hisaroenue/sections/03-selimiye.md
+    - id: sec-02-04-orhaniye-und-keci-buekue
+      public: false
+      title: "Orhaniye und Keçi Bükü"
+      path: chapters/02-golf-von-hisaroenue/sections/04-orhaniye-und-keci-buekue.md
+    - id: sec-02-05-hisaroenue
+      public: false
+      title: "Hisarönü"
+      path: chapters/02-golf-von-hisaroenue/sections/05-hisaroenue.md
+  - id: ch-03-datca-halbinsel
+    public: true
+    title: "Datça-Halbinsel: Datça, Körmen, Palamutbükü und Knidos"
+    path: chapters/03-datca-halbinsel
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: "Überblick: Datça-Halbinsel"
+      path: chapters/03-datca-halbinsel/sections/01-ueberblick.md
+    - id: sec-03-02-datca
+      public: false
+      title: "Datça"
+      path: chapters/03-datca-halbinsel/sections/02-datca.md
+    - id: sec-03-03-koermen
+      public: false
+      title: "Körmen"
+      path: chapters/03-datca-halbinsel/sections/03-koermen.md
+    - id: sec-03-04-palamutbuekue
+      public: false
+      title: "Palamutbükü"
+      path: chapters/03-datca-halbinsel/sections/04-palamutbuekue.md
+    - id: sec-03-05-knidos
+      public: false
+      title: "Knidos"
+      path: chapters/03-datca-halbinsel/sections/05-knidos.md
 
 public:
   show: true
