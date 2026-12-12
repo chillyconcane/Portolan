@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Tanger Med und die östlichen Kaps.
 
 ## Kurzbeschreibung
 
-Tanger Med und die östlichen Kaps nach der Originalquelle und den genannten Ergänzungsquellen.
+Tanger Med und die östlichen Kaps.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Tanger Med umfasst die Containerbecken und einen getrennten Passagier- und Ro-Ro-Hafen. Die NGA meldet 2019 geringere als kartierte Tiefen in Med 1 und Med 2. Die alten Bauhinweise von 2017 sind nicht als heutiger Baustand zu lesen. Östlich folgen Ras Cires mit scharfem Bergrücken und Felsinseln, Almansa sowie Perejil. Der Kanal zwischen Perejil und Festland ist durch Felsen versperrt; den südöstlichen Liegeraum nennt die NGA nur für Notfälle. [@src-nga-pub131-2025, Abschn. 1.19–1.20, S. 19–22]
+Tanger Med umfasst die Containerbecken und einen getrennten Passagier- und Ro-Ro-Hafen. Die NGA meldet 2019 geringere als kartierte Tiefen in Med 1 und Med 2. Die alten Bauhinweise von 2017 sind nicht als heutiger Baustand zu lesen. Östlich folgen Ras Cires mit scharfem Bergrücken und Felsinseln, Almansa sowie Perejil. Der Kanal zwischen Perejil und Festland ist durch Felsen versperrt; den südöstlichen Liegeraum nennt die NGA nur für Notfälle.

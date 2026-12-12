@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Hafen und Reeden.
 
 ## Kurzbeschreibung
 
-Hafen und Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Hafen und Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Poniente und Levante schließen den Hafen ein; die NGA nennt 300 m Einfahrtsbreite. Neben Fracht- und Fährverkehr bestehen umfangreiche Fischereianlagen. Nördlich Ponientes beschreibt sie einen etwas exponierten Sandankerplatz auf 26 m, ausdrücklich nicht östlich des Molenkopfes. Südöstlicher Starkwind baut schwere See auf, Westwind schwere Fallböen vom Berg. Die südliche Reede ist deshalb kein bedenkenloser Ausweichplatz. Lotsen- und Anmeldeverfahren gelten als Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 1.23, S. 22–23]
+Poniente und Levante schließen den Hafen ein; die NGA nennt 300 m Einfahrtsbreite. Neben Fracht- und Fährverkehr bestehen umfangreiche Fischereianlagen. Nördlich Ponientes beschreibt sie einen etwas exponierten Sandankerplatz auf 26 m, ausdrücklich nicht östlich des Molenkopfes. Südöstlicher Starkwind baut schwere See auf, Westwind schwere Fallböen vom Berg. Die südliche Reede ist deshalb kein bedenkenloser Ausweichplatz. Lotsen- und Anmeldeverfahren gelten als Quellenstand Juli 2025.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Cap Spartel und die südliche Straße.
 
 ## Kurzbeschreibung
 
-Cap Spartel und die südliche Straße nach der Originalquelle und den genannten Ergänzungsquellen.
+Cap Spartel und die südliche Straße.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Cap Spartel bildet die Nordwestspitze Afrikas. Der schwarze, höckerartige Fels am Kap kann wie ein Inselchen erscheinen. Die NGA warnt vor der nächtlichen Verwechslung einer Landsenke südlich des Kaps mit der Einfahrt in die Straße und verlangt beim Runden mindestens 1 sm Küstenabstand. Westlich liegen die häufig brechenden Lajas de Spartel; weiter nordöstlich ist Banco de Fénix mit 15,3 m die wesentliche vorgelagerte Gefahr. [@src-nga-pub131-2025, Abschn. 1.14–1.16, S. 16]
+Cap Spartel bildet die Nordwestspitze Afrikas. Der schwarze, höckerartige Fels am Kap kann wie ein Inselchen erscheinen. Die NGA warnt vor der nächtlichen Verwechslung einer Landsenke südlich des Kaps mit der Einfahrt in die Straße und verlangt beim Runden mindestens 1 sm Küstenabstand. Westlich liegen die häufig brechenden Lajas de Spartel; weiter nordöstlich ist Banco de Fénix mit 15,3 m die wesentliche vorgelagerte Gefahr.
