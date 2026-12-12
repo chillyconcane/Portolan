@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Marbella und Cabopino.
 
 ## Kurzbeschreibung
 
-Marbella und Cabopino nach der Originalquelle und den genannten Ergänzungsquellen.
+Marbella und Cabopino.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA unterscheidet den Fischereihafen, den städtischen Yachthafen und weitere kleine Schutzmolen. Sie nennt für den städtischen Yachthafen nur geringe Tiefen; vorgelagert liegen zahlreiche künstliche Fischhabitate. Der als sandig beschriebene Ankergrund vor dem Fischereihafen gilt ausdrücklich für ablandigen Wind. Cabopino weiter östlich ist flach und wird der Vorlage zufolge zeitweise wegen Versandung geschlossen. Eine solche Quellenmeldung belegt weder heutige Öffnung noch Sperre. [@src-nga-pub131-2025, Abschn. 2.7–2.8, S. 28–29]
+Die NGA unterscheidet den Fischereihafen, den städtischen Yachthafen und weitere kleine Schutzmolen. Sie nennt für den städtischen Yachthafen nur geringe Tiefen; vorgelagert liegen zahlreiche künstliche Fischhabitate. Der als sandig beschriebene Ankergrund vor dem Fischereihafen gilt ausdrücklich für ablandigen Wind. Cabopino weiter östlich ist flach und wird den NGA-Unterlagen zufolge zeitweise wegen Versandung geschlossen. Eine solche Quellenmeldung belegt weder heutige Öffnung noch Sperre.

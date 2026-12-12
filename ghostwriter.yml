@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 3 des Quellbands buch/costa-del-sol.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Costa del Sol: Kapitel 1 – Sotogrande und Estepona; Kapitel 2 – Puerto Banús und Marbella; Kapitel 3 – Fuengirola und Benalmádena; Kapitel 4 – Málaga; Kapitel 5 – Caleta de Vélez und Nerja. Der Band.'
+  description: 'Costa del Sol: Kapitel 1 – Sotogrande und Estepona; Kapitel 2 – Puerto Banús und Marbella; Kapitel 3 – Fuengirola und Benalmádena; Kapitel 4 – Málaga; Kapitel 5 – Caleta de Vélez und Nerja. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept

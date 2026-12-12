@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Bucht und Hafenbild.
 
 ## Kurzbeschreibung
 
-Bucht und Hafenbild nach der Originalquelle und den genannten Ergänzungsquellen.
+Bucht und Hafenbild.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Bucht von Málaga liegt zwischen Torremolinos und Punta de los Cantales vor hohem Hinterland. Der Hafen wird durch zwei Wellenbrecher geschützt und umfasst zwei Hauptbecken sowie den Innenhafen. Kathedrale, Stierkampfarena und Castillo de Gibralfaro bilden die markanten Gebäude im Stadtbild. Südostwind kann nach NGA schwere Dünung im Außenhafen verursachen. [@src-nga-pub131-2025, Abschn. 2.10–2.12, S. 29–31]
+Die Bucht von Málaga liegt zwischen Torremolinos und Punta de los Cantales vor hohem Hinterland. Der Hafen wird durch zwei Wellenbrecher geschützt und umfasst zwei Hauptbecken sowie den Innenhafen. Kathedrale, Stierkampfarena und Castillo de Gibralfaro bilden die markanten Gebäude im Stadtbild. Südostwind kann nach NGA schwere Dünung im Außenhafen verursachen.

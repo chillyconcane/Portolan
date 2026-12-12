@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Zufahrten und Reeden.
 
 ## Kurzbeschreibung
 
-Zufahrten und Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Zufahrten und Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA beschreibt kommerzielle, Fähr-, Kreuzfahrt-, Fischerei- und Ro-Ro-Anlagen getrennt. Ihre zugewiesenen Reeden liegen östlich und südöstlich des Wellenbrechers. Im Ansteuerungsraum liegen Kabel, gefährliche Wracks und eine Rohrleitung vor der Guadalmedina-Mündung. Südwestlich der Einfahrt sind Verbotsbereiche zu meiden. Diese Industrie- und Verkehrsflächen sind keine frei verfügbaren Yachtliegeplätze; Hafen- und Marinaweisung bleiben mit aktuellem Stand zu klären. [@src-nga-pub131-2025, Abschn. 2.11–2.12, S. 30–32]
+Die NGA beschreibt kommerzielle, Fähr-, Kreuzfahrt-, Fischerei- und Ro-Ro-Anlagen getrennt. Ihre zugewiesenen Reeden liegen östlich und südöstlich des Wellenbrechers. Im Ansteuerungsraum liegen Kabel, gefährliche Wracks und eine Rohrleitung vor der Guadalmedina-Mündung. Südwestlich der Einfahrt sind Verbotsbereiche zu meiden. Diese Industrie- und Verkehrsflächen sind keine frei verfügbaren Yachtliegeplätze; Hafen- und Marinaweisung bleiben mit aktuellem Stand zu klären.
