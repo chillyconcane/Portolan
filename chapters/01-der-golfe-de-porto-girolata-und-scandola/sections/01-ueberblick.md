@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Porto und Girolata.
 
 ## Kurzbeschreibung
 
-Porto und Girolata nach der Originalquelle und den genannten Ergänzungsquellen.
+Porto und Girolata.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Der Golf von Porto öffnet sich zwischen Cap Rosso und Cap Senino. Steile Ufer und hohe Berge bestimmen das Revier; rote Granitkliffs und der Turm von Turghio über Cap Rosso sind auffällig. Porto liegt am inneren Golfende hinter einem Felsvorsprung mit Turm, an dessen Nordseite eine kleine Anlegestelle liegt. Girolata schließt nordwestlich von Cap Senino an. Die befestigte nördliche Einfahrtsspitze markiert die innere Bucht; die NGA nennt darin 20–29 m Ankertiefe. Das ist eine hydrographische Angabe mit Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 11.32, S. 259]
+Der Golf von Porto öffnet sich zwischen Cap Rosso und Cap Senino. Steile Ufer und hohe Berge bestimmen das Revier; rote Granitkliffs und der Turm von Turghio über Cap Rosso sind auffällig. Porto liegt am inneren Golfende hinter einem Felsvorsprung mit Turm, an dessen Nordseite eine kleine Anlegestelle liegt. Girolata schließt nordwestlich von Cap Senino an. Die befestigte nördliche Einfahrtsspitze markiert die innere Bucht; die NGA nennt darin 20–29 m Ankertiefe. Das ist eine hydrographische Angabe mit Stand Juli 2025.

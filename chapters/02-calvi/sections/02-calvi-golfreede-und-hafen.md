@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Calvi, Golfreede und Hafen.
 
 ## Kurzbeschreibung
 
-Calvi, Golfreede und Hafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Calvi, Golfreede und Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Calvi liegt südöstlich seiner markanten Zitadelle. Der Hafen besitzt eine geschützte Yachtanlage und einen gesonderten Fährliegeplatz. Für Quai Nord nennt die NGA 140 m Länge und die Aufnahme von Fahrzeugen bis 7,5 m Tiefgang. Der Golf bietet bei West- und Südwestwind gute Ankerbedingungen; Nord- und Nordostwind erzeugen raue See. Östlich des Hafens bestehen geregelte Ankerflächen. Vor Punta San Francesco landen Seekabel an; im zugehörigen Bereich sind Ankern, Schleppnetzfischerei und Baggern verboten. Im Sommer können Löschflugzeuge den Golf nutzen. [@src-nga-pub131-2025, Abschn. 11.35–11.36, S. 260–261]
+Calvi liegt südöstlich seiner markanten Zitadelle. Der Hafen besitzt eine geschützte Yachtanlage und einen gesonderten Fährliegeplatz. Für Quai Nord nennt die NGA 140 m Länge und die Aufnahme von Fahrzeugen bis 7,5 m Tiefgang. Der Golf bietet bei West- und Südwestwind gute Ankerbedingungen; Nord- und Nordostwind erzeugen raue See. Östlich des Hafens bestehen geregelte Ankerflächen. Vor Punta San Francesco landen Seekabel an; im zugehörigen Bereich sind Ankern, Schleppnetzfischerei und Baggern verboten. Im Sommer können Löschflugzeuge den Golf nutzen.
