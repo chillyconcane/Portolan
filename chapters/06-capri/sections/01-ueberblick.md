@@ -24,4 +24,4 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Capri liegt zwischen dem Golf von Neapel und dem Golf von Salerno. Der tiefe Bocca-Piccola-Durchlass trennt die Insel von Punta Campanella. Monte Solaro erreicht 589 m. Marina Grande an der Nordseite ist der Haupthafen mit Wellenbrechern, Fährverkehr und Yachtliegeplätzen. Schon rund 320 m vor der Küste liegen mehr als 29 m. Die NGA beschreibt Nordostexposition und kabbelige See bei Nordost- wie Südwestwind. Die in der Vorlage genannten 5 kn im Hafen sind Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.38–13.39, S. 322]
+Capri liegt zwischen dem Golf von Neapel und dem Golf von Salerno. Der tiefe Bocca-Piccola-Durchlass trennt die Insel von Punta Campanella. Monte Solaro erreicht 589 m. Marina Grande an der Nordseite ist der Haupthafen mit Wellenbrechern, Fährverkehr und Yachtliegeplätzen. Schon rund 320 m vor der Küste liegen mehr als 29 m. Die NGA beschreibt Nordostexposition und kabbelige See bei Nordost- wie Südwestwind. Die in den NGA-Unterlagen genannten 5 kn im Hafen sind Quellenstand Juli 2025.
