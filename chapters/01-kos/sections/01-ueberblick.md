@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Kos-Stadt und die nördlichen Flachgründe.
 
 ## Kurzbeschreibung
 
-Kos-Stadt und die nördlichen Flachgründe nach der Originalquelle und den genannten Ergänzungsquellen.
+Kos-Stadt und die nördlichen Flachgründe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,12 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kos ist gebirgig und sehr fruchtbar. Der Gipfel Oros Dikeo (846 m) steht etwa in der Mitte eines Rückens, der vom Ostende 13 sm nach Südwesten an der Südseite entlangläuft; von seiner Nordseite fallen Ausläufer allmählich zu einer Ebene mit Sandküste ab. Auch das Westende trägt einen nach Süden verlaufenden Bergrücken. Die Insel teilt die Zufahrt zum Golf von Kerme (Gökova Körfezi) in zwei Wege: den Kos-Kanal im Norden zwischen Kos und dem türkischen Festland und den Südweg zwischen der Südostseite der Insel und der Halbinsel Reşadiye (Datça). [@src-nga-pub132-2020-stand2024, Abschn. 18.13, S. 269]
+Kos ist gebirgig und sehr fruchtbar. Der Gipfel Oros Dikeo (846 m) steht etwa in der Mitte eines Rückens, der vom Ostende 13 sm nach Südwesten an der Südseite entlangläuft; von seiner Nordseite fallen Ausläufer allmählich zu einer Ebene mit Sandküste ab. Auch das Westende trägt einen nach Süden verlaufenden Bergrücken. Die Insel teilt die Zufahrt zum Golf von Kerme (Gökova Körfezi) in zwei Wege: den Kos-Kanal im Norden zwischen Kos und dem türkischen Festland und den Südweg zwischen der Südostseite der Insel und der Halbinsel Reşadiye (Datça).
 
-Akra Agios Fokas, die Ostspitze, ist befeuert; 1,7 sm westlich davon steht ein auffälliger Funkmast auf einem Hügel. 2 sm nordnordwestlich folgt das niedrige, sandige und befeuerte Akra Louros, weitere 3,2 sm nordwestlich das ebenfalls niedrige und befeuerte Akra Ammoglossa (NGA: Akra Skandharion). Dicht südlich dieses Feuers soll ein markantes Hotel stehen. Bei Südoststurm wird westsüdwestlich des Feuers ein sehr guter Ankerplatz auf 15–18 m Schlick und Seegras gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 18.13, S. 269]
+Akra Agios Fokas, die Ostspitze, ist befeuert; 1,7 sm westlich davon steht ein auffälliger Funkmast auf einem Hügel. 2 sm nordnordwestlich folgt das niedrige, sandige und befeuerte Akra Louros, weitere 3,2 sm nordwestlich das ebenfalls niedrige und befeuerte Akra Ammoglossa (NGA: Akra Skandharion). Dicht südlich dieses Feuers soll ein markantes Hotel stehen. Bei Südoststurm wird westsüdwestlich des Feuers ein sehr guter Ankerplatz auf 15–18 m Schlick und Seegras gemeldet.
 
-Kos-Stadt liegt am Nordostende der Insel, 2,5 sm westnordwestlich von Akra Louros, hinter einer engen Hafeneinfahrt von rund 70 m. Vom äußeren Ende der östlichen Einfahrtsspitze läuft ein 200 m langer Kai nach Südosten; die NGA nennt dort 5,6–9,1 m am äußeren Kai. Dicht südöstlich der Einfahrt liegt ein gesonderter kleiner Tragflügelbootpier mit 5,2 m am Kopf, der etwas ungeschützt ist. Den Hafen nutzen vor allem Kleinfahrzeuge, Fähren und Küstenmotorschiffe. Als Landmarken dienen ein Schornstein an der Westseite und die markante Burg an der Ostseite. Die Hafenbehörde hört im Quellenstand UKW-Kanal 12. Die Marina liegt, durch Molen geschützt, 0,7 sm südöstlich des alten Hafenbeckens. [@src-nga-pub132-2020-stand2024, Abschn. 18.14, S. 269]
+Kos-Stadt liegt am Nordostende der Insel, 2,5 sm westnordwestlich von Akra Louros, hinter einer engen Hafeneinfahrt von rund 70 m. Vom äußeren Ende der östlichen Einfahrtsspitze läuft ein 200 m langer Kai nach Südosten; die NGA nennt dort 5,6–9,1 m am äußeren Kai. Dicht südöstlich der Einfahrt liegt ein gesonderter kleiner Tragflügelbootpier mit 5,2 m am Kopf, der etwas ungeschützt ist. Den Hafen nutzen vor allem Kleinfahrzeuge, Fähren und Küstenmotorschiffe. Als Landmarken dienen ein Schornstein an der Westseite und die markante Burg an der Ostseite. Die Hafenbehörde hört im Quellenstand UKW-Kanal 12. Die Marina liegt, durch Molen geschützt, 0,7 sm südöstlich des alten Hafenbeckens.
 
-Die weitere Nordküste besitzt ebenfalls breite flache Säume: Zwischen Akra Ammoglossa und dem 10,7 sm südwestlich gelegenen Mastichari reicht eine Flachbank stellenweise bis rund 0,6 sm seewärts. Mastichari hat einen kleinen Hafen für Kleinfahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 18.14, S. 269]
+Die weitere Nordküste besitzt ebenfalls breite flache Säume: Zwischen Akra Ammoglossa und dem 10,7 sm südwestlich gelegenen Mastichari reicht eine Flachbank stellenweise bis rund 0,6 sm seewärts. Mastichari hat einen kleinen Hafen für Kleinfahrzeuge.
 
-**Vorsicht:** Vor Ammoglossa reicht eine Bank unter 9 m bis 0,8 sm nach Norden; die NGA rät, sie weiträumig zu runden. Ein gefährliches Wrack liegt am südöstlichen Ende der nordöstlichen Kaifront von Kos-Stadt. [@src-nga-pub132-2020-stand2024, Abschn. 18.13–18.14, S. 269]
+**Vorsicht:** Vor Ammoglossa reicht eine Bank unter 9 m bis 0,8 sm nach Norden; die NGA rät, sie weiträumig zu runden. Ein gefährliches Wrack liegt am südöstlichen Ende der nordöstlichen Kaifront von Kos-Stadt.
