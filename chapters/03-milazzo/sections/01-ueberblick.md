@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Milazzo: Fähr- und Industriehafen.
 
 ## Kurzbeschreibung
 
-Milazzo: Fähr- und Industriehafen nach der Originalquelle und den genannten Ergänzungsquellen.
+Milazzo: Fähr- und Industriehafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,6 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Milazzo liegt an der Basis einer schmalen felsigen Halbinsel, deren nördliches Kap aus Westen oder Osten inselartig wirkt. Zwei Molen schützen das Hauptbecken; östlich liegen gesonderte Tanker- und LPG-Piers. Sommerlicher Ostsüdostwind erschwert gelegentlich das Liegen, kurze Nordoststürme können Reedefahrzeuge gefährden. Die NGA nennt für Fährliegeplätze unterschiedliche Grenztiefgänge von etwa 7–12 m. Vor der Hafeneinfahrt besteht ein Ankerverbot; größere Schiffe erhalten zugewiesene äußere Plätze. Unterseeische Vorsprünge reichen an einzelnen Molen bis 18 m vor den Kai. [@src-nga-pub131-2025, Abschn. 15.28–15.29, S. 386–388]
+Milazzo liegt an der Basis einer schmalen felsigen Halbinsel, deren nördliches Kap aus Westen oder Osten inselartig wirkt. Zwei Molen schützen das Hauptbecken; östlich liegen gesonderte Tanker- und LPG-Piers. Sommerlicher Ostsüdostwind erschwert gelegentlich das Liegen, kurze Nordoststürme können Reedefahrzeuge gefährden. Die NGA nennt für Fährliegeplätze unterschiedliche Grenztiefgänge von etwa 7–12 m. Vor der Hafeneinfahrt besteht ein Ankerverbot; größere Schiffe erhalten zugewiesene äußere Plätze. Unterseeische Vorsprünge reichen an einzelnen Molen bis 18 m vor den Kai.
 
-Messina und Milazzo gehören zur Autorità di Sistema Portuale dello Stretto. Hafen- und Terminalangaben sind anhand ihrer aktuellen örtlichen Verfügungen zu prüfen. [@src-adsp-stretto]
+Messina und Milazzo gehören zur Autorità di Sistema Portuale dello Stretto. Hafen- und Terminalangaben sind anhand ihrer aktuellen örtlichen Verfügungen zu prüfen.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Der Abschnitt beschreibt Messina und die nördlichen Reeden.
 
 ## Kurzbeschreibung
 
-Messina und die nördlichen Reeden nach der Originalquelle und den genannten Ergänzungsquellen.
+Messina und die nördlichen Reeden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,4 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Messinas Hafen liegt hinter der gekrümmten Halbinsel San Raineri. Er ist nach Norden offen; starker Nord- und Nordostwind trägt Schwell hinein. Springzeitlicher nordsetzender Strom kann außen schwere See erzeugen. Die Reede Paradiso nördlich des Hafens besitzt laut NGA 50–70 m und guten Halt, aber gesondert bezeichnete Plätze; ein Platz ist wegen eines Wracks nicht verfügbar. Küstenkabel, Fährfahrwasser und Hafenbewegungen begrenzen die nutzbaren Flächen. Capo Peloro nördlich davon ist niedrig und sandig, mit vorliegenden Bänken und starkem Strömungseinfluss. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.31–15.35, S. 388–389]
+Messinas Hafen liegt hinter der gekrümmten Halbinsel San Raineri. Er ist nach Norden offen; starker Nord- und Nordostwind trägt Schwell hinein. Springzeitlicher nordsetzender Strom kann außen schwere See erzeugen. Die Reede Paradiso nördlich des Hafens besitzt laut NGA 50–70 m und guten Halt, aber gesondert bezeichnete Plätze; ein Platz ist wegen eines Wracks nicht verfügbar. Küstenkabel, Fährfahrwasser und Hafenbewegungen begrenzen die nutzbaren Flächen. Capo Peloro nördlich davon ist niedrig und sandig, mit vorliegenden Bänken und starkem Strömungseinfluss. Stand Juli 2025.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
