@@ -3,55 +3,132 @@ places:
   name: "Karaburun"
   kind: "Ort und Halbinsel"
   short: "Ort an der Karaburun-Halbinsel."
+  position:
+    lat: 38.6354
+    lon: 26.5098
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-karaburun-und-mordogan]
 - id: pl-mordogan
   name: "Mordoğan"
   kind: "Ort"
   short: "Ort an der Karaburun-Halbinsel."
+  position:
+    lat: 38.5148
+    lon: 26.6218
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-02-karaburun-und-mordogan]
 - id: pl-urla-iskelesi
   name: "Urla İskele"
   kind: "Ort und Hafen"
   short: "Ort am Golf von Urla."
+  position:
+    lat: 38.3228
+    lon: 26.7673
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-03-urla-iskelesi-und-guelbahce]
 - id: pl-izmir
   name: "İzmir"
   kind: "Stadt und Hafen"
   short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  position:
+    lat: 38.4193
+    lon: 27.1285
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-01-04-izmir]
 - id: pl-eski-foca
   name: "Eski Foça"
   kind: "Ort und Hafen"
   short: "Stadt an der Bucht von Foça."
+  position:
+    lat: 38.6689
+    lon: 26.7548
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-eski-foca-und-yeni-foca]
 - id: pl-yeni-foca
   name: "Yeni Foça"
   kind: "Ort"
   short: "Ort an der Küste nördlich von Foça."
+  position:
+    lat: 38.7405
+    lon: 26.8382
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-02-eski-foca-und-yeni-foca]
 - id: pl-aliaga
   name: "Aliağa"
   kind: "Hafen"
   short: "Kleiner Hafen mit Raffinerie."
+  position:
+    lat: 38.8034
+    lon: 26.9714
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-03-aliaga]
 - id: pl-candarli
   name: "Çandarlı"
   kind: "Ort und Hafen"
   short: "Ort am Golf von Çandarlı mit Festung."
+  position:
+    lat: 38.9375
+    lon: 26.9329
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-04-candarli]
 - id: pl-dikili
   name: "Dikili"
   kind: "Ort und Hafen"
   short: "Kleiner Hafen am Kopf einer Bucht."
+  position:
+    lat: 39.0750
+    lon: 26.8892
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-05-dikili]
 - id: pl-ayvalik
   name: "Ayvalık"
   kind: "Stadt und Hafen"
   short: "Stadt am Ayvalık Limanı."
+  position:
+    lat: 39.3181
+    lon: 26.6917
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-06-ayvalik-und-cunda]
 - id: pl-cunda
   name: "Cunda"
   aliases: ["Alibey Adası"]
   kind: "Insel und Ort"
   short: "Insel mit Ferienort Alibey im Ayvalık Limanı."
+  position:
+    lat: 39.3604
+    lon: 26.6473
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections: [sec-02-06-ayvalik-und-cunda]
