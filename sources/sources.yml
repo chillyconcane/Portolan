@@ -54,3 +54,14 @@ references:
       - 12
       - 5
   note: Amtliche Hafenbetreiberseite, Abruf 05.12.2026; Betriebsangaben vor der Anreise erneut prüfen.
+- id: src-caib-posidonia-karte
+  type: webpage
+  title: "Cartografía Posidonia"
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/cuidamposidonia/es/cartografia_posidonia/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
