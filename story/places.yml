@@ -10,6 +10,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-zourafa-und-entfernungstaeuschung
+  position:
+    lat: 40.4512
+    lon: 25.5857
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-oros-fengari
   name: Oros Fengari
   aliases:
@@ -103,6 +110,13 @@ places:
   - sec-02-01-ueberblick
   - sec-03-01-ueberblick
   - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 39.9089
+    lon: 25.1500
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-tigani
   name: Akra Tigani
   aliases: []
@@ -183,6 +197,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-03-01-ueberblick
+  position:
+    lat: 39.9713
+    lon: 25.2933
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-moudhrou
   name: Ormos Moudhrou
   aliases:
@@ -234,6 +255,13 @@ places:
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 39.8753
+    lon: 25.2705
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-aspros-kavos
   name: Aspros Kavos
   aliases: []
@@ -308,6 +336,13 @@ places:
   short: Kleine Insel, von Felsen und Untiefen gesäumt, bis 298 m hoch.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.5123
+    lon: 25.0062
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-tripiti-agios-efstratios
   name: Akra Tripiti
   aliases: []
