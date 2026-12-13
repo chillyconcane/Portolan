@@ -11,6 +11,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-kavanas-stavros-und-strymon
+  position:
+    lat: 40.6749
+    lon: 23.8778
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-elevthera
   name: Akra Elevthera
   aliases:
@@ -34,6 +41,13 @@ places:
   short: Ostkap am Eingang des Strymonischen Golfs, von Untiefen umgeben.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.7178
+    lon: 24.0672
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-marmari
   name: Bucht Marmari
   aliases:
@@ -175,6 +189,13 @@ places:
   short: 112 m hohes Inselchen mit Feuer in der Thasos-Straße.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 40.8280
+    lon: 24.7096
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-ammodhis
   name: Akra Ammodhis
   aliases:
@@ -230,6 +251,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-limenaria-und-prinos
+  position:
+    lat: 40.6844
+    lon: 24.6512
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-pakhis
   name: Akra Pakhis
   aliases:
