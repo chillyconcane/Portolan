@@ -1,0 +1,152 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cerbere
+  name: "Cerbère"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.4413
+    lon: 3.1647
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-banyuls-sur-mer
+  name: "Banyuls-sur-Mer"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  position:
+    lat: 42.4794
+    lon: 3.1276
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-vendres
+  name: "Port-Vendres"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.5204
+    lon: 3.1056
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-collioure
+  name: "Collioure"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-collioure-und-paulilles
+  position:
+    lat: 42.5251
+    lon: 3.0832
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bear
+  name: "Béar"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-paulilles
+  name: "Paulilles"
+  kind: "Ort"
+  sections:
+  - sec-02-02-collioure-und-paulilles
+  position:
+    lat: 42.5054
+    lon: 3.1209
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-argeles
+  name: "Argelès"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.0893
+    lon: 0.1965
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-saint-cyprien
+  name: "Saint-Cyprien"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.6176
+    lon: 3.0044
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-canet-en-roussillon
+  name: "Canet-en-Roussillon"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+  position:
+    lat: 42.7044
+    lon: 3.0105
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-uebergang-zur-niedrigen-sandkueste
+  name: "Übergang zur niedrigen Sandküste"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-port-barcares
+  name: "Port-Barcarès"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.8316
+    lon: 3.0389
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-leucate
+  name: "Port Leucate"
+  kind: "Hafen"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.8557
+    lon: 3.0401
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-barcares
+  name: "Barcarès"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.7947
+    lon: 3.0335
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-quellenumfang
+  name: "Quellenumfang"
+  kind: "Ort"
+  sections:
+  - sec-04-02-wetter-und-quellenumfang
