@@ -27,3 +27,25 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-portsib-campos-boyas
+  type: webpage
+  title: "Campos de boyas"
+  author:
+  - literal: Ports de les Illes Balears
+  URL: https://www.portsib.es/fondeo/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-caib-fornells-zonificacion
+  type: webpage
+  title: "Reserva Marina del Norte de Menorca: plano de situación y zonificación"
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://caib.es/sites/reservesmarines/es/plano_de_situacion_y_zonificacion-868/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
