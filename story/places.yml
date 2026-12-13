@@ -1,0 +1,84 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-lavrio
+  name: "Lavrio"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.7143
+    lon: 24.0548
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-makronisos-strasse
+  name: "Makronisos-Straße"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-porto-rafti
+  name: "Porto Rafti"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.8841
+    lon: 24.0106
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rafina
+  name: "Rafina"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  position:
+    lat: 38.0204
+    lon: 24.0073
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-karystos
+  name: "Karystos"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.0049
+    lon: 23.8223
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-marmari
+  name: "Marmari"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-marmari-und-die-xero-passage
+  position:
+    lat: 38.0466
+    lon: 24.3216
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-petalii-inseln
+  name: "Petalii-Inseln"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-verdougi
+  name: "Verdougi"
+  kind: "Ort"
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+- id: pl-agia-marina
+  name: "Agia Marina"
+  kind: "Hafen"
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
