@@ -9,6 +9,13 @@ places:
   - Ormos Navarinou
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.9138
+    lon: 21.6964
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-sakouli-kap
   name: Sakouli
   kind: Kap
