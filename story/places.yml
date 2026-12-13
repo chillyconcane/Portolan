@@ -1,0 +1,110 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cabo-trafalgar
+  name: "Cabo Trafalgar"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.1816
+    lon: -6.0341
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-barbate
+  name: "Barbate"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-barbate-und-die-buchten-bis-bolonia
+  position:
+    lat: 36.1924
+    lon: -5.9193
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bolonia
+  name: "Bolonia"
+  kind: "Ort"
+  sections:
+  - sec-01-02-barbate-und-die-buchten-bis-bolonia
+  position:
+    lat: 36.0887
+    lon: -5.7739
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tarifa
+  name: "Tarifa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.0129
+    lon: -5.6050
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-paloma
+  name: "Paloma"
+  kind: "Ort"
+  sections:
+  - sec-02-02-paloma-und-valdevaqueros
+- id: pl-valdevaqueros
+  name: "Valdevaqueros"
+  kind: "Ort"
+  sections:
+  - sec-02-02-paloma-und-valdevaqueros
+  position:
+    lat: 36.0662
+    lon: -5.6814
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-algeciras
+  name: "Algeciras"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-algeciras-und-die-verkehrsflaechen
+  position:
+    lat: 36.1312
+    lon: -5.4474
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-punta-carnero
+  name: "Punta Carnero"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.0737
+    lon: -5.4361
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gibraltar
+  name: "Gibraltar"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.9497
+    lon: -5.6367
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-felsen
+  name: "Felsen"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
