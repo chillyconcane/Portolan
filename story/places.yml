@@ -10,6 +10,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.7937
+    lon: 27.0848
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kos-stadt
   name: Kos-Stadt
   kind: Hafen
@@ -63,6 +70,13 @@ places:
   - Mastikhari
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.8493
+    lon: 27.0764
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-krikellos-kap
   name: Akra Krikellos
   kind: Kap
@@ -84,6 +98,13 @@ places:
   - Ormos Kefalou
   sections:
   - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.7450
+    lon: 26.9595
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kardamena-hafen
   name: Kardamena
   kind: Hafen
@@ -92,6 +113,13 @@ places:
   - Cardamena
   sections:
   - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.7824
+    lon: 27.1433
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kos-kanal
   name: Kos-Kanal
   kind: Durchfahrt
@@ -136,6 +164,13 @@ places:
   - Nisos Nisiros
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.5890
+    lon: 27.1692
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-mandraki-nisyros-ort
   name: Mandraki
   kind: Ort
@@ -143,6 +178,13 @@ places:
   - Mandrakion
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.6109
+    lon: 27.1319
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-paloi-hafen
   name: Paloi
   kind: Hafen
@@ -150,6 +192,13 @@ places:
   - Palos
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.6193
+    lon: 27.1707
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-giali-insel
   name: Giali
   kind: Insel
@@ -164,6 +213,13 @@ places:
   - Nisos Tilos
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.4293
+    lon: 27.3163
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-livadia-tilos-bucht
   name: Livadia
   kind: Bucht
@@ -185,6 +241,13 @@ places:
   - Ayios Andonios
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.6632
+    lon: 27.1361
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-gaidaros-insel
   name: Gaidaros
   kind: Insel
@@ -192,6 +255,13 @@ places:
   - Nisis Gaidharos
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.4816
+    lon: 27.2904
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-symi-insel
   name: Symi
   kind: Insel
@@ -228,6 +298,13 @@ places:
   - Limin Panormitis
   sections:
   - sec-04-02-panormitis-und-nimos
+  position:
+    lat: 37.0414
+    lon: 26.9481
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-nimos-insel
   name: Nimos
   kind: Insel
