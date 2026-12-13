@@ -22,6 +22,10 @@ Zonierung der Meeresnutzung.
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.36–9.45, gedruckte S. 180–185, PDF-S. 189–194. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+Amtlicher Nachlauf am 13.12.2026: Porquerolles: amtliche Ankerzonen und Planungsverfahren abgeglichen. Belege @src-pnpc-porquerolles-regelplan-2026, @src-pnpc-porquerolles-enquete-2026.
+
 ## Manuskript
 
-Die amtliche Nationalparkseite stellt eigene Betonnungs- und Nutzungspläne für Porquerolles und Port-Cros bereit. Sie regeln Verkehr, Geschwindigkeit und Festmachen beziehungsweise Ankern. Im Abrufstand 04.12.2026 ist deshalb der örtliche Plan maßgeblich; die NGA-Ankerbeschreibungen von Juli 2025 bezeichnen weder eine heutige Freifläche noch eine pauschale Erlaubnis.
+Für Porquerolles veröffentlicht der Nationalpark einen eigenen Regelungsplan. Die Karte für 2026 weist ganzjährig gesperrte Ankerzonen, besondere Tauchbojen und saisonale Landungsverbote aus. Im 300-Meter-Streifen gelten höchstens 5 kn, im Hafen 3 kn. Für die Wahl eines Ankerplatzes sind die zum Reisetag geltenden Zonen und die örtliche Betonnung maßgeblich.
+
+Der Nationalpark plant zusätzliche geregelte Festmachezonen zum Schutz der Posidoniawiesen. Die öffentliche Anhörung läuft vom 11. Dezember 2026 bis zum 14. Januar 2027. Bis zu einer verbindlichen Neuregelung gelten die veröffentlichten Anordnungen.
