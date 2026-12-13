@@ -51,3 +51,25 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-caib-cabrera-reservas
+  type: webpage
+  title: "Central de reservas del Parque Nacional de Cabrera"
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://caib.es/rescabfront/?lang=es
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-caib-cabrera-reglas
+  type: webpage
+  title: "Condiciones de navegación y fondeo en Cabrera"
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://caib.es/rescabfront/mostrarForm?ID_INSTANCIA=7d93bbc9fa2fce5d8992db106d6b9eec
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
