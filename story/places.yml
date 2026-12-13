@@ -11,6 +11,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-aussengefahren-und-quellenfehler
+  position:
+    lat: 37.3247
+    lon: 26.5382
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skala-patmos-hafen
   name: Skala
   kind: Hafen
@@ -53,6 +60,13 @@ places:
   - Nisis Anidhro
   sections:
   - sec-01-02-aussengefahren-und-quellenfehler
+  position:
+    lat: 37.4100
+    lon: 26.4926
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-lipsi-insel
   name: Lipsi
   kind: Insel
@@ -61,6 +75,13 @@ places:
   - Lipso
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.2956
+    lon: 26.7687
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-arki-insel
   name: Arki
   kind: Insel
@@ -68,6 +89,13 @@ places:
   - Nisis Arkoi
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.3868
+    lon: 26.7341
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-agathonisi-insel
   name: Agathonisi
   kind: Insel
@@ -76,6 +104,13 @@ places:
   - Agathonisis
   sections:
   - sec-02-02-agathonisi
+  position:
+    lat: 37.4605
+    lon: 26.9677
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-leros-insel
   name: Leros
   kind: Insel
@@ -84,6 +119,13 @@ places:
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-partheni-und-alinda
+  position:
+    lat: 37.0079
+    lon: 26.4676
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-lakki-bucht
   name: Lakki
   kind: Bucht
@@ -93,6 +135,13 @@ places:
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-partheni-und-alinda
+  position:
+    lat: 37.1332
+    lon: 26.8532
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-partheni-bucht
   name: Partheni
   kind: Bucht
@@ -100,6 +149,13 @@ places:
   - Ormos Partheni
   sections:
   - sec-03-02-partheni-und-alinda
+  position:
+    lat: 37.1882
+    lon: 26.8084
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-alinda-bucht
   name: Alinda
   kind: Bucht
@@ -108,6 +164,13 @@ places:
   - Alindha
   sections:
   - sec-03-02-partheni-und-alinda
+  position:
+    lat: 37.1635
+    lon: 26.8346
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kalymnos-insel
   name: Kalymnos
   kind: Insel
@@ -116,6 +179,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-westkueste-und-pserimos
+  position:
+    lat: 37.0026
+    lon: 26.9923
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kalymnos-hafen
   name: Kalymnos-Hafen
   kind: Hafen
@@ -138,6 +208,13 @@ places:
   - Ormos Argano
   sections:
   - sec-04-02-westkueste-und-pserimos
+  position:
+    lat: 37.0151
+    lon: 26.9695
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-pserimos-insel
   name: Pserimos
   kind: Insel
@@ -145,6 +222,13 @@ places:
   - Nisis Pserimos
   sections:
   - sec-04-02-westkueste-und-pserimos
+  position:
+    lat: 36.9396
+    lon: 27.1401
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-telendos-insel
   name: Telendos
   kind: Insel
@@ -152,6 +236,13 @@ places:
   - Nisis Telendhos
   sections:
   - sec-04-02-westkueste-und-pserimos
+  position:
+    lat: 37.0039
+    lon: 26.9134
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-astypalea-insel
   name: Astypalea
   kind: Insel
@@ -160,6 +251,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-maltezana-und-aeussere-inseln
+  position:
+    lat: 36.5761
+    lon: 26.3029
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-astypalea-stadt
   name: Astypalea (Stadt)
   kind: Stadt
@@ -195,6 +293,13 @@ places:
   - Ormos Maltezana
   sections:
   - sec-05-02-maltezana-und-aeussere-inseln
+  position:
+    lat: 36.5742
+    lon: 26.3870
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-poulari-kap
   name: Akra Poulari
   kind: Kap
