@@ -10,6 +10,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-flussmuendungen-und-ankerangaben
+  position:
+    lat: 40.3833
+    lon: 22.7833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-dermatas
   name: Kap Dermatas
   aliases:
@@ -34,6 +41,13 @@ places:
   short: Dorf 6,8 sm nordwestlich von Kap Dermatas mit Ankerstellen davor.
   sections:
   - sec-01-02-flussmuendungen-und-ankerangaben
+  position:
+    lat: 39.8677
+    lon: 22.7312
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-pinios
   name: Pinios
   aliases:
@@ -52,6 +66,13 @@ places:
   short: Niedriges Kap mit Festungsruinen und Dorf auf felsiger Höhe.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.9779
+    lon: 22.6305
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-atherida
   name: Kap Atherida
   aliases:
@@ -102,6 +123,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-02-02-vardaris-wasserstand-und-reede
+  position:
+    lat: 40.7821
+    lon: 22.6415
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-thessaloniki
   name: Thessaloniki
   aliases:
@@ -128,6 +156,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-vardaris-wasserstand-und-reede
+  position:
+    lat: 40.5295
+    lon: 22.8101
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-mikro-emvolo
   name: Mikro Emvolo
   aliases:
@@ -170,6 +205,13 @@ places:
   short: Küstenort mit umweltempfindlichem Seegebiet davor.
   sections:
   - sec-02-02-vardaris-wasserstand-und-reede
+  position:
+    lat: 40.6418
+    lon: 22.8567
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-epanomi
   name: Epanomi
   aliases:
@@ -204,6 +246,13 @@ places:
   short: Auffälliges Dorf 1 sm südöstlich von Megalo Emvolo.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 40.4973
+    lon: 22.8346
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-nea-michaniona
   name: Nea Michaniona
   aliases:
@@ -213,6 +262,13 @@ places:
   short: Ort mit Kirche mit zwei roten Glockentürmen und Fischereihafen.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 40.4649
+    lon: 22.8612
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-potidea-kanal
   name: Potidea-Kanal
   aliases:
