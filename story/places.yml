@@ -1,0 +1,187 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-oliva
+  name: "Oliva"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.9202
+    lon: -0.1209
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gandia
+  name: "Gandia"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-gandia
+  position:
+    lat: 38.9676
+    lon: -0.1803
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cullera
+  name: "Cullera"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.1647
+    lon: -0.2542
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bis-zur-albufera
+  name: "Bis zur Albufera"
+  kind: "Ort"
+  sections:
+  - sec-02-02-bis-zur-albufera
+- id: pl-valencia
+  name: "Valencia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.4697
+    lon: -0.3763
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-niedrige-kueste
+  name: "Niedrige Küste"
+  kind: "Ort"
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+- id: pl-stromversatz
+  name: "Stromversatz"
+  kind: "Ort"
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+- id: pl-sagunto
+  name: "Sagunto"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.6793
+    lon: -0.2786
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sagunt
+  name: "Sagunt"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.6793
+    lon: -0.2786
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-canet
+  name: "Cap Canet"
+  kind: "Kap"
+  sections:
+  - sec-04-02-cap-canet-und-la-llosa
+  position:
+    lat: 39.6722
+    lon: -0.2027
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-llosa
+  name: "La Llosa"
+  kind: "Ort"
+  sections:
+  - sec-04-02-cap-canet-und-la-llosa
+  position:
+    lat: 39.7687
+    lon: -0.2060
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-burriana
+  name: "Burriana"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.8877
+    lon: -0.0846
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-castellon
+  name: "Castellón"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-borriana
+  name: "Borriana"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.8877
+    lon: -0.0846
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-castello
+  name: "Castelló"
+  kind: "Ort"
+  sections:
+  - sec-05-02-castello-und-offshore-terminal
+  position:
+    lat: 39.0796
+    lon: -0.5124
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-offshore-terminal
+  name: "Offshore-Terminal"
+  kind: "Ort"
+  sections:
+  - sec-05-02-castello-und-offshore-terminal
+- id: pl-islas-columbretes
+  name: "Islas Columbretes"
+  kind: "Insel"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 39.8751
+    lon: 0.6701
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-vulkanische-inselgruppen
+  name: "Vulkanische Inselgruppen"
+  kind: "Insel"
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-schwere-see
+  name: "Schwere See"
+  kind: "Ort"
+  sections:
+  - sec-06-02-schwere-see-und-schutzstatus
+- id: pl-schutzstatus
+  name: "Schutzstatus"
+  kind: "Ort"
+  sections:
+  - sec-06-02-schwere-see-und-schutzstatus
