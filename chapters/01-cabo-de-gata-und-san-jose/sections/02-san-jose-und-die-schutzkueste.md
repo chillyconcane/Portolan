@@ -22,9 +22,13 @@ San José und die Schutzküste.
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.22–2.37, gedruckte S. 37–46, PDF-S. 47–56. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+Amtlicher Nachlauf am 13.12.2026: Schutz- und Ankerregeln vor San José abgeglichen. Belege @src-boe-cabo-gata-reserva, @src-mapa-cabo-gata-zonas.
+
 ## Manuskript
 
 Monte del Fortín trennt Genoveses von San José. Am Nordende der Bucht liegt ein durch Wellenbrecher geschützter Yachthafen. Weiter nordöstlich folgen los Escullos, Los Frailes und Punta de la Polacra. Die NGA weist ein Meeresschutzgebiet bis Punta de los Muertos aus; nautisch beschriebener Schutz in einer Bucht ist daher von der rechtlich zulässigen Nutzung zu trennen. Die andalusische Hafenübersicht führt San José im Abrufstand 04.12.2026 als Sportboothafen.
+
+Zur Orientierung an der Schutzküste weist das spanische Fischereiministerium unter anderem Kernzonen an Morrón de Genoveses, Punta de Loma Pelada und Punta de la Polacra aus. Für die vom Staat geregelten Außengewässer untersagt die Verordnung ARM/1744/2011 gewöhnliches Ankern in der Meeresreserve. In den Kernzonen schreibt sie weniger als zehn Knoten vor, vorbehaltlich der genannten Notfall- und Kontrollausnahmen. Parkgewässer der Junta de Andalucía können eigenen Regeln unterliegen. Für einen konkreten Aufenthalt sind daher die amtliche Zonierung und die Regeln der zuständigen Verwaltung maßgeblich.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

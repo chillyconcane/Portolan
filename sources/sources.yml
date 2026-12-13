@@ -39,3 +39,25 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-boe-cabo-gata-reserva
+  type: webpage
+  title: "Orden ARM/1744/2011, reserva marina de Cabo de Gata-Níjar"
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/buscar/act.php?id=BOE-A-2011-10923
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-mapa-cabo-gata-zonas
+  type: webpage
+  title: "Reserva Marina de Cabo de Gata-Níjar: características"
+  author:
+  - literal: Ministerio de Agricultura, Pesca y Alimentación
+  URL: https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/cabo-de-gata-nijar/caracteristicas/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
