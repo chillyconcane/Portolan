@@ -47,6 +47,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Chronologie (verbindlich, #354)](chronologie.md)
 - [Illustrationen (verbindlich, #54)](illustrationen.md)
 - [Fotos colorieren (#452)](fotos-colorieren.md)
+- [Sprachnotiz (#644)](sprachnotiz.md)
 - [KI-Angabe im Buch (verbindlich, #78)](ki-angabe-im-buch.md)
 - [Neue Auflage (verbindlich, ab v0.5)](neue-auflage.md)
 - [Ausgecheckte Bereiche (#572)](ausgecheckte-bereiche.md)
