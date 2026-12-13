@@ -400,3 +400,16 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-levante-ferries-patras-sami-pisaetos
+  type: webpage
+  title: 'Patra – Kefalonia – Ithaca: Fahrplan 03.09.2026–08.01.2027'
+  author:
+  - literal: Levante Ferries
+  URL: https://www.levanteferries.com/en/routes/patra-sami-ithaki/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  gw:
+    kind: web
