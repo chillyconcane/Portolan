@@ -40,6 +40,13 @@ places:
   - Acandia
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.4420
+    lon: 28.2322
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-milon-kap
   name: Akra Milon
   kind: Kap
@@ -203,3 +210,11 @@ places:
   - Plimiri
   sections:
   - sec-03-02-prasonisi-und-die-suedliche-bank
+
+  position:
+    lat: 35.9292
+    lon: 27.8588
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
