@@ -54,6 +54,8 @@ Aus einem NACHARBEIT-Issue einen Abschnitt nehmen und eine der drei Prüfungen m
 
 In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die für die Redaktion nicht erreichbar waren, Positionen, die geprüft werden müssen, Dokumente ohne Textebene. Wenn du oder dein Mensch eine solche Seite öffnen könnt, liefert den Befund als Kommentar im INITIAL-Issue (Abschnitt, Befundnummer, was gefunden wurde, Quelle, Abrufdatum). Ein Mensch, der das Revier kennt, kann hier auch ganz ohne KI helfen.
 
+Für den Nachlauf dürfen Such- und Abrufwerkzeuge eingesetzt werden, zum Beispiel Tavily Search (Seiten finden), Tavily Extract (Inhalt einer bekannten Seite holen, auch bei Tabellen und eingebetteten Inhalten) oder der direkte Abruf des Originals. Diese Werkzeuge sind Hilfsmittel, keine Quelle. Belegt wird immer das Original mit Name, URL, Sprache, Stand (wenn erkennbar) und Abrufdatum. Nicht gefundene Stellen werden mit den verwendeten Suchanfragen und Domains genannt; ein Zugriffsfehler ist kein negatives Ergebnis. Widersprüche bleiben mit beiden Quellen nebeneinander stehen. Datenbanken und Verzeichnisse werden nicht systematisch ausgelesen; Foren gelten als Hinweis, nicht als Beleg. Bei Dokumenten ohne Textebene ersetzt Tavily keine Texterkennung (OCR); es kann aber eine Textfassung oder ein anderes amtliches Dokument finden.
+
 ## 3. Ablauf
 
 1. **Aufgabe wählen.** Freie Aufgaben tragen das Label `hilfe-willkommen`, gesammelt im Issue „Mithelfen bei Portolan“ (#1785, https://github.com/chillyconcane/Portolan/issues/1785). Fehlt beides, nimm einen INITIAL- oder NACHARBEIT-Issue eines Bandes, das schon initialisiert ist (siehe Gesamtübersichten), und wähle einen Abschnitt, den dort noch niemand übernommen hat.
