@@ -1,0 +1,91 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-marsa-matruh
+  name: "Marsa Matruh"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-kueste-bis-marsa-matruh
+  - sec-02-01-ueberblick
+  position:
+    lat: 31.3529
+    lon: 27.2395
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sidi-barrani
+  name: "Sidi Barrani"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 31.6113
+    lon: 25.9258
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ausbauangaben
+  name: "Ausbauangaben"
+  kind: "Ort"
+  sections:
+  - sec-02-02-tiefen-und-ausbauangaben
+- id: pl-el-alamein
+  name: "El Alamein"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-el-alamein-und-die-oelterminals
+  position:
+    lat: 30.8339
+    lon: 28.9493
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-alexandria
+  name: "Alexandria"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  position:
+    lat: 31.1992
+    lon: 29.8952
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-al-hikmah
+  name: "Ras al Hikmah"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-khalij-al-arab
+  name: "Khalij al Arab"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 30.9167
+    lon: 29.0833
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-wasserstand
+  name: "Wasserstand"
+  kind: "Ort"
+  sections:
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+- id: pl-ansteuerungsgrenzen
+  name: "Ansteuerungsgrenzen"
+  kind: "Ort"
+  sections:
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+- id: pl-ergaenzende-amtliche-einordnung
+  name: "Ergänzende amtliche Einordnung"
+  kind: "Ort"
+  sections:
+  - sec-04-03-ergaenzende-amtliche-einordnung
