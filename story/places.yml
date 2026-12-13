@@ -1,0 +1,88 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-eretria
+  name: "Eretria"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.3923
+    lon: 23.7953
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-oropos
+  name: "Oropos"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.3044
+    lon: 23.7533
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-aliveri
+  name: "Aliveri"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.4091
+    lon: 24.0380
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-karavos
+  name: "Karavos"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.3979
+    lon: 24.0455
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-euripos
+  name: "Euripos"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.4615
+    lon: 23.5897
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-chalkis
+  name: "Chalkis"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+- id: pl-suedliche-euripos-zugaenge
+  name: "Südliche Euripos-Zugänge"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-bruecke
+  name: "Brücke"
+  kind: "Ort"
+  sections:
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+- id: pl-wartebecken
+  name: "Wartebecken"
+  kind: "Ort"
+  sections:
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+- id: pl-quellenstand
+  name: "Quellenstand"
+  kind: "Ort"
+  sections:
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
