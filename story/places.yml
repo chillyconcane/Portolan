@@ -1,0 +1,104 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-palma
+  name: "Palma"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.5696
+    lon: 2.6501
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-erkennung
+  name: "Erkennung"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-wasserstand
+  name: "Wasserstand"
+  kind: "Ort"
+  sections:
+  - sec-01-02-wind-wasserstand-und-ansteuerung
+- id: pl-bucht-von-palma
+  name: "Bucht von Palma"
+  kind: "Bucht"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-offene-bucht-zwischen-den-kaps
+  name: "Offene Bucht zwischen den Kaps"
+  kind: "Bucht"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-cala-figuera
+  name: "Cala Figuera"
+  kind: "Bucht"
+  sections:
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+- id: pl-toro
+  name: "Toro"
+  kind: "Ort"
+  sections:
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+- id: pl-santa-ponca
+  name: "Santa Ponça"
+  kind: "Ort"
+  sections:
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+  position:
+    lat: 39.5148
+    lon: 2.4820
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-andratx
+  name: "Andratx"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.5746
+    lon: 2.4202
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-dragonera
+  name: "Dragonera"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.5209
+    lon: 2.4675
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-d-andratx
+  name: "Port d’Andratx"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.5455
+    lon: 2.3912
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sa-dragonera
+  name: "Sa Dragonera"
+  kind: "Ort"
+  sections:
+  - sec-03-02-sa-dragonera-und-der-freu
+  position:
+    lat: 39.5852
+    lon: 2.3197
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
