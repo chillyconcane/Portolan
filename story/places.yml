@@ -1,0 +1,119 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-propriano
+  name: "Propriano"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  position:
+    lat: 41.6759
+    lon: 8.9040
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfe-de-valinco
+  name: "Golfe de Valinco"
+  kind: "Golf"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.6852
+    lon: 8.8341
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ajaccio
+  name: "Ajaccio"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.9264
+    lon: 8.7376
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfkuesten
+  name: "Golfküsten"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-hafenraeume-von-ajaccio
+  name: "Hafenräume von Ajaccio"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-schwell
+  name: "Schwell"
+  kind: "Ort"
+  sections:
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+- id: pl-ergaenzende-amtliche-einordnung
+  name: "Ergänzende amtliche Einordnung"
+  kind: "Ort"
+  sections:
+  - sec-02-03-ergaenzende-amtliche-einordnung
+- id: pl-iles-sanguinaires
+  name: "Îles Sanguinaires"
+  kind: "Insel"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.8780
+    lon: 8.5934
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sanguinaires
+  name: "Sanguinaires"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.8780
+    lon: 8.5934
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-parata
+  name: "La Parata"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.9021
+    lon: 8.6188
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-lava
+  name: "Lava"
+  kind: "Ort"
+  sections:
+  - sec-03-02-lava-und-sagone
+  position:
+    lat: 41.9925
+    lon: 8.6722
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sagone
+  name: "Sagone"
+  kind: "Ort"
+  sections:
+  - sec-03-02-lava-und-sagone
+  position:
+    lat: 42.1161
+    lon: 8.6965
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
