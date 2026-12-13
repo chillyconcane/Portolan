@@ -846,7 +846,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 1,
+      "pending": 0,
       "updated_at": "2026-12-13T15:23:16Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.2 (cbfa489)",
       "editions": [],
