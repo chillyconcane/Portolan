@@ -1,5 +1,6 @@
 {
   "_hinweis": "Gesamt-Issues je Serie (site/werkzeug/serien_gesamtuebersicht.py). Neue Serie: Eintrag mit Serien-ID, Gesamt-Issue und den Band-Issues in Bandfolge ergänzen, optional „nacharbeit“ mit den NACHARBEIT-Issues in derselben Folge (0 = Band noch ohne Abschnitte, kein NACHARBEIT-Issue). Die Serie Archiv bekommt keinen.",
+  "sammelissue": 2244,
   "serien": [
     {
       "id": "ser-revier-adria",

@@ -9,9 +9,16 @@ name: Serien-Gesamtübersichten nachziehen
 # Auslöser: Änderung, Schließen oder Wiederöffnen eines Issues, dessen Titel mit „INITIAL“ oder
 # „NACHARBEIT“ beginnt (das Skript nimmt nur die Serie, zu der es gehört), täglich einmal alle
 # Serien, von Hand.
+# Danach wird das Sammelissue aus den erzeugten Tabellen der Serienissues aktualisiert.
 # Änderungen mit GITHUB_TOKEN lösen keine weiteren Läufe aus.
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/own-serien-gesamtuebersicht.yml'
+      - 'site/werkzeug/serien-gesamtuebersicht.json'
+      - 'site/werkzeug/serien_gesamtuebersicht.py'
   issues:
     types: [edited, closed, reopened]
   schedule:
