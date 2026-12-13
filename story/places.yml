@@ -23,6 +23,13 @@ places:
   - sec-03-01-ueberblick
   - sec-03-02-loutraki-und-kabelgebiet
   - sec-04-01-ueberblick
+  position:
+    lat: 37.9385
+    lon: 22.9274
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-korinth
   name: Korinth
   kind: Ort
