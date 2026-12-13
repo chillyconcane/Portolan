@@ -342,6 +342,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:54:21Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -936,6 +943,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:56:30Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -966,6 +980,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:56:37Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -996,6 +1017,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:56:46Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -1026,6 +1054,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:56:54Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -1056,6 +1091,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:57:01Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -1116,6 +1158,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:57:18Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -1740,6 +1789,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T21:59:43Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2195,6 +2251,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:01:24Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2225,6 +2288,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:01:32Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2285,6 +2355,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:01:49Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2315,6 +2392,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:01:57Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2345,6 +2429,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:05Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2375,6 +2466,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:13Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2405,6 +2503,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:21Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2435,6 +2540,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:29Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2465,6 +2577,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:37Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2495,6 +2614,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:02:45Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2740,6 +2866,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:03:39Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -2911,6 +3044,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:04:19Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3350,6 +3490,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:06:00Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3380,6 +3527,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:06:08Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3410,6 +3564,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:06:17Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3440,6 +3601,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:06:24Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3819,6 +3987,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:07:53Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -3997,6 +4172,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:08:33Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -4027,6 +4209,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:08:41Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -4094,6 +4283,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:08:57Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
@@ -4258,6 +4454,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-12T22:09:33Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.21 (7e75d6f)",
       "editions": [],
