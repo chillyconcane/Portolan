@@ -1,0 +1,145 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cap-bon
+  name: "Cap Bon"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7406
+    lon: 10.7337
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-el-haouaria
+  name: "El Haouaria"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kelibia
+  name: "Kélibia"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-ras-ed-drek-und-kelibia
+  position:
+    lat: 36.8457
+    lon: 11.0936
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-ed-drek
+  name: "Ras ed Drek"
+  kind: "Ort"
+  sections:
+  - sec-01-02-ras-ed-drek-und-kelibia
+- id: pl-hammamet
+  name: "Hammamet"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.4007
+    lon: 10.6191
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-yasmine-hammamet
+  name: "Yasmine Hammamet"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+  position:
+    lat: 36.3747
+    lon: 10.5411
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sousse
+  name: "Sousse"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-sousse-hafen-boeen-und-reede
+  position:
+    lat: 35.8288
+    lon: 10.6405
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-el-kantaoui
+  name: "Port El-Kantaoui"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.8937
+    lon: 10.5965
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hergla
+  name: "Hergla"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.0317
+    lon: 10.5065
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-monastir
+  name: "Monastir"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.7708
+    lon: 10.8281
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bucht-von-monastir
+  name: "Bucht von Monastir"
+  kind: "Bucht"
+  sections:
+  - sec-04-02-bucht-von-monastir
+- id: pl-mahdia
+  name: "Mahdia"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.5036
+    lon: 11.0682
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-afrique
+  name: "Cap Afrique"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.5097
+    lon: 11.0823
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-suedlicher-uebergang-nach-salakta
+  name: "Südlicher Übergang nach Salakta"
+  kind: "Ort"
+  sections:
+  - sec-05-02-suedlicher-uebergang-nach-salakta
