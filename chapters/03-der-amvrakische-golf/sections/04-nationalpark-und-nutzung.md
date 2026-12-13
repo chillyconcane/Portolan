@@ -24,6 +24,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht automatisch geprüft: @src-necca-amvrakikos-20261204. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+Amtlicher Nachlauf am 13.12.2026: Amvrakikos: Schutzzonen und zuständige Parkverwaltung belegt. Belege @src-necca-amvrakikos-rechtsrahmen.
+
 ## Manuskript
 
-Die zuständige NECCA-Verwaltung beschreibt den Amvrakikos als Nationalpark mit abgestuften Schutzzonen, darunter strengere Naturzonen und Bereiche besonderer Nutzungsregelung. Die alte nautische Beschreibung einzelner Ankerstellen belegt deshalb keine heutige Erlaubnis in einer bestimmten Parkzone. Maßgeblich sind die konkrete Zonengrenze und die zuständige Parkverwaltung.
+Der Nationalpark reicht vom Golf in die Lagunen und Flussmündungen an seinem Nordufer. Die Parkverwaltung unterscheidet vier Schutzstufen. Zur strengeren Zone A gehören neben Landflächen auch Teile des Meeres und der Lagunen. Für Tätigkeiten in Zone A und in den besonders geregelten Bereichen der Zone B verlangt die Verwaltung ihre Zustimmung.
+
+Wer im Golf einen Ankerplatz sucht, klärt dessen Lage zur Schutzgrenze vorab mit der zuständigen NECCA-Stelle in Salaora bei Arta. Die in älteren Revierangaben genannten Ankerstellen geben dafür eine Orientierung. Welche Nutzung am jeweiligen Ort zulässig ist, ergibt sich aus der geltenden Zonierung.
