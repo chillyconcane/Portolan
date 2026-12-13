@@ -10,6 +10,13 @@ places:
   short: Gebirgige Insel dicht vor der türkischen Küste.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.1758
+    lon: 25.9989
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-oros-ordhimnos
   name: Oros Ordhimnos
   aliases: []
@@ -72,6 +79,13 @@ places:
   short: Marina im Südteil des Außenhafens von Mytilini.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.2071
+    lon: 26.4799
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-skamnia
   name: Akra Skamnia
   aliases:
@@ -250,6 +264,13 @@ places:
   short: Ort am Kopf des Golfs von Kalloni, Sitz der Hafenabteilung.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.2061
+    lon: 26.2107
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skala-polichnitou
   name: Skala Polichnitou
   aliases:
@@ -306,6 +327,13 @@ places:
   short: Dorf mit kleinem Fischerhafen an der Ostseite von Ormos Sigri.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.2115
+    lon: 25.8521
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-kopanos
   name: Akra Kopanos
   aliases: []
@@ -321,6 +349,13 @@ places:
   short: Anlandeplatz vor einem Strand mit Inselchen am Ostende.
   sections:
   - sec-04-02-skala-eresou-und-offene-suedkueste
+  position:
+    lat: 39.1351
+    lon: 25.9313
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-molivos
   name: Akra Molivos
   aliases: []
