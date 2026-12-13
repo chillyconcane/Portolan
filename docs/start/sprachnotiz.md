@@ -1,0 +1,4 @@
+### Sprachnotiz (#644)
+
+Der Autor spricht eine Notiz in die Diktierfunktion des Chats oder Geräts. GhostWriter hört nicht selbst zu und ruft keinen Sprachdienst auf; ohne Abschrift den Weg nennen (Gerät, Chat-Diktat, eigener Dienst), keinen Dienst erfinden und keine Aufnahme hochladen. Die Abschrift wird nur bereinigt (Interpunktion, Absätze, offensichtliche Hörfehler), nie umgeschrieben; unklare Stellen als `[unverständlich: …]` markieren. Namen gegen `characters/`, `places.yml` und `glossary.yml` prüfen und Abweichungen nennen. Ablage: `notizen/sprachnotiz-<JJJJ-MM-TT>-<thema>.md` mit Kopf (`datum`, `quelle`, `dauer`, `ziel`), Abschrift und `## Auswertung` mit Vorschlägen (Anekdote, Figur, Abschnitt, Recherche). Nichts automatisch übernehmen, keine Audiodatei committen, keine Freigabe. Skill `ghostwriter-sprachnotiz` (Befehl „Sprachnotiz“, Kürzel SN).
+
