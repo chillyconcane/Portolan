@@ -25,6 +25,13 @@ places:
   short: Vendicari im Revier Sizilien und Malta.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.7916
+    lon: 15.1051
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-siracusa
   name: Siracusa
   aliases:
@@ -63,6 +70,13 @@ places:
   short: Plemmirio im Revier Sizilien und Malta.
   sections:
   - sec-02-02-plemmirio
+  position:
+    lat: 37.0082
+    lon: 15.3256
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-augusta
   name: Augusta
   aliases:
