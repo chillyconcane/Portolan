@@ -13,6 +13,13 @@ places:
   - sec-03-01-ueberblick
   - sec-04-01-ueberblick
   - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.3758
+    lon: 26.0647
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-pelinaion
   name: Pelinaion
   aliases:
@@ -425,6 +432,13 @@ places:
   - sec-02-01-ueberblick
   - sec-01-01-ueberblick
   - sec-03-01-ueberblick
+  position:
+    lat: 38.5236
+    lon: 26.2274
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-pasas
   name: Pasas
   aliases:
@@ -434,6 +448,13 @@ places:
   short: Östliche Insel von Oinousses mit Feuer am Südostende.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 38.5068
+    lon: 26.2853
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-feuer-pasas
   name: Feuer Pasas
   aliases: []
@@ -456,6 +477,13 @@ places:
   short: 43 m hohes Inselchen südlich von Pasas.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 38.4887
+    lon: 26.2847
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-hafen-oinousses
   name: Hafen Oinousses
   aliases:
@@ -510,6 +538,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-antipsara-lageangabe-der-quelle
+  position:
+    lat: 38.5707
+    lon: 25.5855
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-ayios-yeoryios-psara
   name: Akra Ayios Yeoryios
   aliases:
@@ -556,3 +591,11 @@ places:
   short: 150 m hohe Insel westlich von Psara; NGA-Koordinaten widersprüchlich.
   sections:
   - sec-05-02-antipsara-lageangabe-der-quelle
+
+  position:
+    lat: 38.5418
+    lon: 25.5114
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
