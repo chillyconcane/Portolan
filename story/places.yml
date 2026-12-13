@@ -1,0 +1,103 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cavalaire
+  name: "Cavalaire"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.1723
+    lon: 6.5319
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-lardier
+  name: "Cap Lardier"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.1579
+    lon: 6.6210
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-briande
+  name: "Briande"
+  kind: "Ort"
+  sections:
+  - sec-01-02-briande-und-taillat
+- id: pl-taillat
+  name: "Taillat"
+  kind: "Ort"
+  sections:
+  - sec-01-02-briande-und-taillat
+- id: pl-cap-camarat
+  name: "Cap Camarat"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.1999
+    lon: 6.6812
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-saint-tropez
+  name: "Saint-Tropez"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  position:
+    lat: 43.2727
+    lon: 6.6405
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pampelonne
+  name: "Pampelonne"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-port-grimaud
+  name: "Port Grimaud"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.2718
+    lon: 6.5820
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sainte-maxime
+  name: "Sainte-Maxime"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-sainte-maxime-und-sardinaux
+  position:
+    lat: 43.3087
+    lon: 6.6377
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-sardinaux
+  name: "Sardinaux"
+  kind: "Ort"
+  sections:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  position:
+    lat: 43.3146
+    lon: 6.6871
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
