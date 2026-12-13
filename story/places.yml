@@ -63,6 +63,13 @@ places:
   kind: "Inselgruppe"
   short: "Inselgruppe an der Südküste des Golfs."
   sections: [sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik]
+  position:
+    lat: 36.8752
+    lon: 28.0596
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-mersincik
   name: "Mersincik"
   kind: "Bucht"
