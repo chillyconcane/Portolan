@@ -453,3 +453,14 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-premar-ramatuelle-266-2025
+  type: webpage
+  title: "Arrêté préfectoral nº 266/2025: navigation et mouillage au droit de Ramatuelle"
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  URL: https://www.premar-mediterranee.gouv.fr/uploads/mediterranee/arretes/26221362e63e8a1a31211775d62a3961.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
