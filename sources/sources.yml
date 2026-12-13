@@ -27,3 +27,14 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-portsib-reservas-transito
+  type: webpage
+  title: "Reserva de amarres de tránsito"
+  author:
+  - literal: Ports de les Illes Balears
+  URL: https://reservas.portsib.es/reservas/es/moorings/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
