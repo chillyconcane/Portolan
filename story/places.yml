@@ -1,0 +1,115 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-kueste-vor-gaza
+  name: "Küste vor Gaza"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-aschkelon
+  name: "Aschkelon"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-aschkelon-und-die-terminalgewaesser
+  position:
+    lat: 31.6653
+    lon: 34.5650
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gaza
+  name: "Gaza"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-aschdod
+  name: "Aschdod"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 31.7977
+    lon: 34.6530
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-handelshafen
+  name: "Handelshafen"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-tel-aviv
+  name: "Tel Aviv"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.0853
+    lon: 34.7818
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-jaffa
+  name: "Jaffa"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.0443
+    lon: 34.7510
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-herzlia
+  name: "Herzlia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+  position:
+    lat: 32.1656
+    lon: 34.8469
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-haifa
+  name: "Haifa"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 32.8191
+    lon: 34.9984
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-akko
+  name: "Akko"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-akko-und-rosch-hanikra
+  position:
+    lat: 32.9282
+    lon: 35.0756
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rosch-hanikra
+  name: "Rosch haNikra"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-akko-und-rosch-hanikra
+- id: pl-kap-karmel
+  name: "Kap Karmel"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
