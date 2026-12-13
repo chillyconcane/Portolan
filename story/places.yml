@@ -1,0 +1,133 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-andros
+  name: "Andros"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.8408
+    lon: 24.8624
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gavrio
+  name: "Gavrio"
+  kind: "Ort"
+  sections:
+  - sec-01-02-gavrio-und-batsi
+  position:
+    lat: 37.8846
+    lon: 24.7376
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-batsi
+  name: "Batsi"
+  kind: "Ort"
+  sections:
+  - sec-01-02-gavrio-und-batsi
+  position:
+    lat: 37.8562
+    lon: 24.7870
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tinos
+  name: "Tinos"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.6017
+    lon: 25.1540
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-panormos
+  name: "Panormos"
+  kind: "Ort"
+  sections:
+  - sec-02-02-panormos-und-disvato
+- id: pl-disvato
+  name: "Disvato"
+  kind: "Ort"
+  sections:
+  - sec-02-02-panormos-und-disvato
+- id: pl-syros
+  name: "Syros"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.4385
+    lon: 24.9124
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ermoupolis
+  name: "Ermoupolis"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.4446
+    lon: 24.9423
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-finikas
+  name: "Finikas"
+  kind: "Ort"
+  sections:
+  - sec-03-02-reeden-und-finikas
+  position:
+    lat: 37.3994
+    lon: 24.8789
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mykonos
+  name: "Mykonos"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.4514
+    lon: 25.3923
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-delos
+  name: "Delos"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.3909
+    lon: 25.2717
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ornos
+  name: "Ornos"
+  kind: "Ort"
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.4236
+    lon: 25.3230
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
