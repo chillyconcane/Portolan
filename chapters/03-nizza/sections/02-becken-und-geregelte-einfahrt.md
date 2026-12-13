@@ -22,6 +22,10 @@ Becken und geregelte Einfahrt.
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.60–9.74, gedruckte S. 192–199, PDF-S. 201–208. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+Amtlicher Nachlauf am 13.12.2026: Nizza: Funkanmeldung und Einfahrtsignale belegt. Belege @src-port-nice-acces, @src-port-nice-reglement.
+
 ## Manuskript
 
 Die NGA beschreibt vier Becken mit getrennten Yacht-, Kleinfahrzeug-, Fähr- und Handelsschifffunktionen. Ihre Tiefenangaben liegen im allgemeinen Beschreibungstext teils unter den Werten der beigesetzten Kaitabelle und werden nicht zu einer eigenen garantierten Tiefe verdichtet. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung der Ausgabe gilt als datierter Stand Juli 2025.
+
+Sportboote melden sich vor der Einfahrt bei der Sportbootstelle auf UKW-Kanal 9. Die staatliche Hafenbehörde arbeitet auf Kanal 12. Bei roten Einfahrtsignalen, gleich ob fest oder blinkend, sind Ein- und Ausfahrt gesperrt.
