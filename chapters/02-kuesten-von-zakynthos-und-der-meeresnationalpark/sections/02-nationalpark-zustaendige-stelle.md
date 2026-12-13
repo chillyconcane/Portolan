@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht automatisch geprüft: @src-necca-contact-20261204. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Nachlauf 13.12.2026:** NECCA führt die Verwaltungseinheit mit Sitz auf Zakynthos. Die frühere Parkverwaltung nennt als Grundlage ihrer Eingliederung den Beschluss vom 14.02.2022 (FEK 800/B/23.02.2022) und kennzeichnet ihre Website ausdrücklich als Archiv. Belege: src-necca-zakynthos-ionian-unit und src-zakynthos-park-archiv, Abruf 13.12.2026. Aktuelle räumliche Abgrenzung und saisonale Regeln für Einfahrt und Ankern bleiben zu prüfen.
+
 ## Manuskript
 
-Für den Meeresnationalpark und die übrigen Schutzgebiete der Ionischen Inseln führt NECCA am 04.12.2026 eine eigene Verwaltungseinheit für Zakynthos und Ainos. Für die Wahl eines Aufenthalts- oder Ankerplatzes in Laganas sind die aktuelle Zonierung und die Regeln der Parkverwaltung heranzuziehen. Die hier gelesene amtliche Kontaktseite enthält keine vollständige Seekarte der zulässigen Liegeflächen; daraus wird keine pauschale Ankererlaubnis abgeleitet.
+Für den Meeresnationalpark ist die Verwaltungseinheit der griechischen Naturschutzbehörde NECCA mit Sitz auf Zakynthos zuständig. Die Website der früheren Parkverwaltung wird seit ihrer Eingliederung in NECCA nur noch als Archiv geführt. Für die Wahl eines Ankerplatzes in der Bucht von Laganas sind die aktuelle Zonierung und die geltenden Ankerregeln bei der zuständigen Stelle zu prüfen.
