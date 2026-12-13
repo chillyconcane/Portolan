@@ -10,6 +10,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-dokos-und-die-suedwestlichen-passagen
+  position:
+    lat: 37.3321
+    lon: 23.4664
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-hydra-hafen
   name: Hydra (Hafen)
   kind: Hafen
@@ -51,6 +58,13 @@ places:
   - Nisis Kamini
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 38.2756
+    lon: 23.2589
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-dokos-insel
   name: Dokos
   kind: Insel
@@ -58,6 +72,13 @@ places:
   - Nisis Dhokos
   sections:
   - sec-01-02-dokos-und-die-suedwestlichen-passagen
+  position:
+    lat: 37.3354
+    lon: 23.3072
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-dokos-petasi-feuer
   name: Dokos, Nordseite der Petasi-Passage
   kind: Feuer
@@ -99,6 +120,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-liegeraeume-und-beschraenkungen
+  position:
+    lat: 37.5269
+    lon: 23.4752
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-poros-stadt
   name: Poros (Stadt)
   kind: Hafen
@@ -132,6 +160,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-liegeraeume-und-beschraenkungen
+  position:
+    lat: 37.4965
+    lon: 23.4481
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-dana-kap
   name: Akra Dana
   kind: Kap
@@ -151,6 +186,13 @@ places:
   - Khersonisos Methanon
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 37.6076
+    lon: 23.3715
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-methana-hafen
   name: Methana (Hafen)
   kind: Hafen
@@ -206,6 +248,13 @@ places:
   - sec-04-01-ueberblick
   - sec-04-02-angistri-moni-und-die-engen
   - sec-03-01-ueberblick
+  position:
+    lat: 37.7244
+    lon: 23.4938
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-aegina-hafen
   name: Ägina (Hafen)
   kind: Hafen
@@ -239,6 +288,13 @@ places:
   - Ormos Marathona
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 38.1533
+    lon: 23.9621
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-agia-marina-aegina
   name: Agia Marina (Ägina)
   kind: Hafen
@@ -276,6 +332,13 @@ places:
   sections:
   - sec-04-02-angistri-moni-und-die-engen
   - sec-03-01-ueberblick
+  position:
+    lat: 37.6937
+    lon: 23.3501
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-moni-insel
   name: Moni
   kind: Insel
@@ -283,6 +346,13 @@ places:
   - Nisis Moni
   sections:
   - sec-04-02-angistri-moni-und-die-engen
+  position:
+    lat: 37.6909
+    lon: 23.4347
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-moni-feuer
   name: Moni, Westspitze
   kind: Feuer
@@ -304,6 +374,13 @@ places:
   - Nisis Metopi
   sections:
   - sec-04-02-angistri-moni-und-die-engen
+  position:
+    lat: 37.7228
+    lon: 23.3812
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-spalathronisi-feuer
   name: Spalathronisi
   kind: Feuer
@@ -398,6 +475,13 @@ places:
   - Ormos Legrainon
   sections:
   - sec-06-01-ueberblick
+  position:
+    lat: 37.6661
+    lon: 23.9939
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-patroklos-insel
   name: Patroklos
   kind: Insel
@@ -406,6 +490,13 @@ places:
   - Gaidhouronisi
   sections:
   - sec-06-01-ueberblick
+  position:
+    lat: 37.6507
+    lon: 23.9490
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-patroklos-feuer
   name: Patroklos, Nordseite
   kind: Feuer
@@ -442,6 +533,13 @@ places:
   - Ormos Anavissou
   sections:
   - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.7376
+    lon: 23.9522
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-vouliagmeni-bucht
   name: Vouliagmeni
   kind: Bucht
@@ -449,6 +547,13 @@ places:
   - Ormos Vouliagmenis
   sections:
   - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.8140
+    lon: 23.7821
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-vouliagmeni-feuer
   name: Vouliagmeni, Inselchen
   kind: Feuer
@@ -511,6 +616,13 @@ places:
   - Ormos Falirou
   sections:
   - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.9451
+    lon: 23.6653
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-salamis-insel
   name: Salamis
   kind: Insel
@@ -520,6 +632,13 @@ places:
   sections:
   - sec-07-01-ueberblick
   - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 37.9384
+    lon: 23.5084
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-konkhi-kap
   name: Akra Konkhi
   kind: Kap
@@ -553,6 +672,13 @@ places:
   - Ormos Keratsiniou
   sections:
   - sec-07-01-ueberblick
+  position:
+    lat: 37.9650
+    lon: 23.6208
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-navstathmos-enge
   name: Navstathmos-Enge
   kind: Meeresstraße
