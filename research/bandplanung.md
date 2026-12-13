@@ -25,3 +25,9 @@ Kein Ortsband. Fachquellen: Pub. 132 (Sektoren zum Marmarameer, Dardanellen und 
 A = Ankerplätze, M = Häfen und Marinas. Navily ist Gemeinschaftsdatenbestand und nur ein Maß für den Umfang, kein Beleg.
 
 Herleitung: Projektordner `serienplanung/navily-kandidaten-2026-12-08.md` und Issue #1626.
+
+## Stand 13.12.2026
+
+Die Gliederung ist angelegt: sieben Kapitel mit 23 Abschnitten in `ghostwriter.yml`. Die Themenliste oben ist damit abgelöst. Der erste Fachabgleich und die offenen Punkte stehen in `research/marmarameer-fachabgleich-2026-12-13.md`; der Prüfbericht in `editorial/initialisierung-2026-12-13.md`.
+
+Wichtig für die weitere Arbeit: NGA Pub. 132 (2020) behandelt nur die Annäherung an die Dardanellen, nicht den Innenbereich des Marmarameers und den Bosporus. Die Angabe „Pub. 132 (Sektoren zum Marmarameer, Dardanellen und Bosporus)“ im Abschnitt „Umfang in den Verzeichnissen“ ist zu berichtigen.
