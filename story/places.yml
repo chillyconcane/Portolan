@@ -77,6 +77,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1600
+    lon: 23.0798
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-platanias
   name: Bucht von Platanias
   aliases:
@@ -94,6 +101,13 @@ places:
   short: Große, meist zu tiefe Bucht mit Nebenbucht an der Nordseite.
   sections:
   - sec-01-02-platanias-chondri-ammos-und-pteleos
+  position:
+    lat: 39.1324
+    lon: 23.2205
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-pteleou
   name: Bucht von Pteleos
   aliases:
@@ -110,6 +124,13 @@ places:
   short: Dorf am Kopf eines Einschnitts an der Nordseite der Bucht von Pteleos.
   sections:
   - sec-01-02-platanias-chondri-ammos-und-pteleos
+  position:
+    lat: 39.0374
+    lon: 22.9785
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-achillion
   name: Achillion
   aliases:
@@ -136,6 +157,13 @@ places:
   short: Ferienort am Kopf der Bucht mit flachem Pier.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 39.1673
+    lon: 22.8890
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-nies
   name: Bucht von Nies
   aliases:
@@ -160,6 +188,13 @@ places:
   short: Auffällige Stadt in der Nordwestecke der Almyros-Bucht.
   sections:
   - sec-02-02-sourpi-und-das-niedrige-westufer
+  position:
+    lat: 39.2802
+    lon: 22.8186
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-angistri
   name: Kap Angistri
   aliases:
@@ -192,6 +227,13 @@ places:
   short: Kleine Bucht an der Südostseite des Golfs, von Alatas geschützt.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1520
+    lon: 23.2080
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-alatas
   name: Alatas
   aliases:
@@ -200,12 +242,26 @@ places:
   short: Lange, schmale Insel mit verlassenem Kloster.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1612
+    lon: 23.2059
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-milina
   name: Milina
   kind: Dorf
   short: Dorf mit Pier am Nordostufer von Vathoudi.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1713
+    lon: 23.2204
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-trikkeri
   name: Bucht von Trikeri
   aliases:
@@ -222,6 +278,13 @@ places:
   short: 13 m hohes Inselchen mit Untiefen vor dem Ostufer der Bucht von Trikeri.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1461
+    lon: 23.1654
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-volou
   name: Bucht von Volos
   aliases:
@@ -238,6 +301,13 @@ places:
   short: Kleiner Ort mit mehreren Piers an der Ostseite der Volos-Bucht.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.3377
+    lon: 23.0157
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-volos
   name: Volos
   kind: Hafen
