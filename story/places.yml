@@ -1,0 +1,120 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-zuwara
+  name: "Zuwara"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-zuwara-und-die-offenen-buchten
+  position:
+    lat: 32.9328
+    lon: 12.0806
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mellitah
+  name: "Mellitah"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  position:
+    lat: 32.8547
+    lon: 12.2395
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kuestenraum
+  name: "Küstenraum"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-quellenstand
+  name: "Quellenstand"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-zawiya
+  name: "Zawiya"
+  kind: "Ort"
+  sections:
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  position:
+    lat: 32.7597
+    lon: 12.7356
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-offshore-anlagen
+  name: "Offshore-Anlagen"
+  kind: "Ort"
+  sections:
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+- id: pl-laenderhinweis-vom-04-12-2026
+  name: "Länderhinweis vom 04.12.2026"
+  kind: "Ort"
+  sections:
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+- id: pl-tripolis
+  name: "Tripolis"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 32.8967
+    lon: 13.1778
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-refraktion
+  name: "Refraktion"
+  kind: "Ort"
+  sections:
+  - sec-02-02-wind-refraktion-und-marrobbio
+- id: pl-marrobbio
+  name: "Marrobbio"
+  kind: "Ort"
+  sections:
+  - sec-02-02-wind-refraktion-und-marrobbio
+- id: pl-hafenbecken
+  name: "Hafenbecken"
+  kind: "Hafen"
+  sections:
+  - sec-02-03-hafenbecken-reede-und-gefahren
+- id: pl-al-chums
+  name: "Al-Chums"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.6522
+    lon: 14.2680
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-misrata
+  name: "Misrata"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-03-misrata-und-getrennte-quellenstaende
+- id: pl-bis-misrata
+  name: "Bis Misrata"
+  kind: "Ort"
+  sections:
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+- id: pl-amtliche-hafeninformation
+  name: "Amtliche Hafeninformation"
+  kind: "Hafen"
+  sections:
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+- id: pl-abruf-04-12-2026
+  name: "Abruf 04.12.2026"
+  kind: "Ort"
+  sections:
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
