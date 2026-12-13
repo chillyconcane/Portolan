@@ -10,6 +10,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-skiathos-strasse-und-lefteris
+  position:
+    lat: 39.1693
+    lon: 23.4553
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skiathos-hafen
   name: Skiathos (Stadt und Hafen)
   aliases:
@@ -40,6 +47,13 @@ places:
   short: Inselchen mit Feuer, äußere Gefahr an der Ostseite der Bucht von Skiathos.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.1474
+    lon: 23.5282
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-tsougria
   name: Tsougria
   aliases:
@@ -48,6 +62,13 @@ places:
   short: 89 m hohe äußere Gefahr in der südlichen Anfahrt nach Skiathos.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.1231
+    lon: 23.4988
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skiathos-strasse
   name: Skiathos-Straße
   aliases:
@@ -109,6 +130,13 @@ places:
   - sec-02-01-ueberblick
   - sec-02-02-westkueste-und-inselpassagen
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1402
+    lon: 23.6814
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skopelos-hafen
   name: Skopelos (Stadt und Hafen)
   aliases:
@@ -166,6 +194,13 @@ places:
   short: 38 m hohes Inselchen westsüdwestlich von Dhasia.
   sections:
   - sec-02-02-westkueste-und-inselpassagen
+  position:
+    lat: 39.1138
+    lon: 23.6260
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kasidha
   name: Kasidha
   aliases:
@@ -182,6 +217,13 @@ places:
   short: Kahles Inselchen mit Unterwasserfelsen, äußere Gefahr vor der Westküste von Skopelos.
   sections:
   - sec-02-02-westkueste-und-inselpassagen
+  position:
+    lat: 39.1476
+    lon: 23.5917
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skopelos-strasse
   name: Skopelos-Straße
   aliases:
@@ -225,12 +267,26 @@ places:
   short: Dorf mit auffälliger Kirche auf dem Hügel über Loutraki.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1756
+    lon: 23.6156
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-klima
   name: Klima
   kind: Dorf
   short: Dorf südöstlich von Loutraki.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.1609
+    lon: 23.6255
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-neo-klima
   name: Neo Klima
   kind: Hafen
@@ -269,6 +325,13 @@ places:
   short: Befeuertes Inselchen in der Alonnisos-Straße.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.1411
+    lon: 23.8093
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-alonnisos
   name: Alonnisos
   aliases:
@@ -280,6 +343,13 @@ places:
   - sec-04-02-patitiri-und-nationalpark
   - sec-05-01-ueberblick
   - sec-06-01-ueberblick
+  position:
+    lat: 39.1498
+    lon: 23.8446
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-telion
   name: Akra Telion
   kind: Kap
@@ -331,6 +401,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.2020
+    lon: 23.9804
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-likorema
   name: Likorema
   kind: Insel
@@ -353,6 +430,13 @@ places:
   short: 178 m hohes Inselchen mit einer Kette von Gefahren nach Nordnordosten.
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.1141
+    lon: 23.9808
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kyra-panagia
   name: Kyra Panagia
   aliases:
@@ -364,6 +448,13 @@ places:
   - sec-05-02-kyra-panagia-gioura-und-psathoura
   - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
   - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.3312
+    lon: 24.0725
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-pelerissa
   name: Pelerissa
   aliases:
@@ -372,6 +463,13 @@ places:
   short: Befeuertes Inselchen in der Anfahrt zur Bucht Kyra Panagia.
   sections:
   - sec-05-02-kyra-panagia-gioura-und-psathoura
+  position:
+    lat: 39.3131
+    lon: 24.0379
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-bucht-kyra-panagia
   name: Bucht Kyra Panagia
   aliases:
@@ -468,6 +566,13 @@ places:
   - sec-06-01-ueberblick
   - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
   - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.0798
+    lon: 24.1110
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-korakas
   name: Korakas
   aliases:
@@ -476,3 +581,11 @@ places:
   short: 23 m hohes äußeres Inselchen der Skantzoura-Gruppe mit Untiefe davor.
   sections:
   - sec-06-01-ueberblick
+
+  position:
+    lat: 39.0347
+    lon: 24.0615
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
