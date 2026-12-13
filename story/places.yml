@@ -1,0 +1,67 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-gorgona
+  name: "Gorgona"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.2338
+    lon: 11.8792
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-capraia
+  name: "Capraia"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.6034
+    lon: 11.7533
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pianosa
+  name: "Pianosa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.5873
+    lon: 10.0986
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-montecristo
+  name: "Montecristo"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-montecristo-und-scoglio-daffrica
+- id: pl-scoglio-d-affrica
+  name: "Scoglio d’Affrica"
+  kind: "Ort"
+  sections:
+  - sec-02-02-montecristo-und-scoglio-daffrica
+- id: pl-giglio
+  name: "Giglio"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.5282
+    lon: 11.5643
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-giannutri
+  name: "Giannutri"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
