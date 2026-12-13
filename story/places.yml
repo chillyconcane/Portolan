@@ -4,6 +4,13 @@ places:
   aliases: []
   kind: Insel
   short: Insel mit den beschriebenen Küstenabschnitten.
+  position:
+    lat: 42.7527
+    lon: 10.2406
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
   - sec-04-01-ueberblick
@@ -13,6 +20,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Hafenort an der Nordküste Elbas.
+  position:
+    lat: 42.7612
+    lon: 10.2338
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-rada-di-portoferraio
@@ -20,6 +34,13 @@ places:
   aliases: []
   kind: Bucht/Reede
   short: Bucht und Außenreede vor Portoferraio.
+  position:
+    lat: 42.8015
+    lon: 10.3256
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-punta-falcone
@@ -34,6 +55,13 @@ places:
   aliases: []
   kind: Kap
   short: Östlicher Punkt am Eingang der Bucht von Portoferraio.
+  position:
+    lat: 42.8178
+    lon: 10.3323
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-darsena-di-portoferraio
@@ -41,6 +69,13 @@ places:
   aliases: []
   kind: Hafenbecken
   short: Altes Hafenbecken von Portoferraio.
+  position:
+    lat: 42.8134
+    lon: 10.3301
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-forte-falcone
@@ -48,6 +83,13 @@ places:
   aliases: []
   kind: Fort
   short: Von See sichtbares Fort bei Portoferraio.
+  position:
+    lat: 42.8167
+    lon: 10.3286
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-forte-stella
@@ -55,6 +97,13 @@ places:
   aliases: []
   kind: Fort
   short: Von See sichtbares Fort bei Portoferraio.
+  position:
+    lat: 42.8159
+    lon: 10.3335
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-01-01-ueberblick
 - id: pl-cavo
@@ -62,6 +111,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Ort in einer kleinen Bucht an Elbas Ostküste.
+  position:
+    lat: 42.8003
+    lon: 10.4011
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
 - id: pl-capo-castello
@@ -69,6 +125,13 @@ places:
   aliases: []
   kind: Kap
   short: Kap nordwestlich von Cavo.
+  position:
+    lat: 42.8677
+    lon: 10.4237
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
 - id: pl-capo-vita
@@ -76,6 +139,13 @@ places:
   aliases: []
   kind: Kap
   short: Kap im nördlichen Bereich Elbas.
+  position:
+    lat: 42.8730
+    lon: 10.4129
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
 - id: pl-rio-marina
@@ -83,6 +153,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Geschützter Hafenort unter rötlichen Bergen.
+  position:
+    lat: 42.8167
+    lon: 10.4132
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
 - id: pl-isolotto-dortano
@@ -90,6 +167,13 @@ places:
   aliases: []
   kind: Felseninsel
   short: Felseninsel südlich von Rio Marina, durch einen Felsrücken mit der Küste verbunden.
+  position:
+    lat: 42.7902
+    lon: 10.4336
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-02-01-ueberblick
 - id: pl-golfo-di-porto-azzurro
@@ -104,6 +188,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Kleiner Hafenort am gleichnamigen Golf.
+  position:
+    lat: 42.7769
+    lon: 10.3899
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-03-01-ueberblick
 - id: pl-punta-dello-stendardo
@@ -111,6 +202,13 @@ places:
   aliases: []
   kind: Kap
   short: Punkt am Eingang des Golfo di Porto Azzurro.
+  position:
+    lat: 42.7634
+    lon: 10.4062
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-03-01-ueberblick
 - id: pl-capo-focardo
@@ -118,6 +216,13 @@ places:
   aliases: []
   kind: Kap
   short: Kap am Eingang des Golfo di Porto Azzurro.
+  position:
+    lat: 42.7543
+    lon: 10.4098
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-03-01-ueberblick
 - id: pl-golfo-stella
@@ -125,6 +230,13 @@ places:
   aliases: []
   kind: Golf
   short: Golf an Elbas Südküste.
+  position:
+    lat: 42.7580
+    lon: 10.3260
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-04-01-ueberblick
 - id: pl-golfo-della-lacona
@@ -132,6 +244,13 @@ places:
   aliases: []
   kind: Golf
   short: Geschützter Golf an Elbas Südküste.
+  position:
+    lat: 42.7524
+    lon: 10.3033
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-04-01-ueberblick
 - id: pl-marina-di-campo
@@ -139,6 +258,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Kleiner Hafenort am Golfo di Campo.
+  position:
+    lat: 42.7613
+    lon: 10.2392
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-04-01-ueberblick
 - id: pl-golfo-di-campo
@@ -146,6 +272,13 @@ places:
   aliases: []
   kind: Golf
   short: Golf an Elbas Südküste bei Marina di Campo.
+  position:
+    lat: 42.7493
+    lon: 10.2454
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-04-01-ueberblick
 - id: pl-isolotti-gemini
@@ -160,6 +293,13 @@ places:
   aliases: []
   kind: Kap
   short: Punkt am Südwestende Elbas.
+  position:
+    lat: 42.7257
+    lon: 10.1590
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-04-01-ueberblick
 - id: pl-marciana-marina
@@ -167,6 +307,13 @@ places:
   aliases: []
   kind: Hafenort
   short: Hafenort an Elbas Nordwestküste.
+  position:
+    lat: 42.8001
+    lon: 10.1955
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
 - id: pl-torre-medicea
@@ -181,6 +328,13 @@ places:
   aliases: []
   kind: Golf
   short: Golf östlich von Marciana Marina.
+  position:
+    lat: 42.7915
+    lon: 10.2437
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
 - id: pl-golfo-di-viticcio
@@ -188,6 +342,13 @@ places:
   aliases: []
   kind: Golf
   short: Kleiner Golf bei Capo d’Enfola.
+  position:
+    lat: 42.8181
+    lon: 10.2709
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
 - id: pl-capo-denfola
@@ -195,6 +356,13 @@ places:
   aliases: []
   kind: Kap
   short: Kap an der Nordküste Elbas.
+  position:
+    lat: 42.8298
+    lon: 10.2630
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
 - id: pl-secca-di-santa-lucia
@@ -216,6 +384,13 @@ places:
   aliases: []
   kind: Felseninsel
   short: Felseninsel nordöstlich von Capo Bianco.
+  position:
+    lat: 42.8286
+    lon: 10.3309
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
 - id: pl-capo-bianco
@@ -223,5 +398,12 @@ places:
   aliases: []
   kind: Kap
   short: Kap an Elbas Nordküste.
+  position:
+    lat: 42.7671
+    lon: 10.4105
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
   sections:
   - sec-05-01-ueberblick
