@@ -240,6 +240,71 @@ def update(repo, serie, now, dry_run):
           f'{sum(b["total"] for b in bands)} Abschnitten.')
 
 
+def series_rows(serie, body):
+    """Übernimmt die Bandzeilen aus dem erzeugten Teil eines Serien-Issues."""
+    auto = body.partition(START)[2].partition(END)[0]
+    rows = []
+    for line in auto.splitlines():
+        if not line.startswith('|'):
+            continue
+        cells = [cell.strip() for cell in re.split(r'(?<!\\)\|', line.strip())[1:-1]]
+        if not cells or not cells[0].isdigit():
+            continue
+        if len(cells) not in (5, 6):
+            raise ValueError(f'Ungültige Bandzeile in #{serie["gesamt"]}: {line}')
+        if len(cells) == 5:
+            cells.append('–')
+        rows.append(cells)
+    expected = {f'#{number}' for number in serie['baende']}
+    actual = {row[4] for row in rows}
+    if actual != expected or len(rows) != len(expected):
+        raise ValueError(f'Bandliste in #{serie["gesamt"]} stimmt nicht mit der Konfiguration überein.')
+    return rows
+
+
+def render_library(series, bodies, now):
+    data = [(serie, series_rows(serie, bodies[serie['gesamt']])) for serie in series]
+    lines = [
+        START,
+        f'**Stand:** {now:%d.%m.%Y, %H:%M} Uhr · aus den Gesamtissues der Serien.',
+        '',
+        f'**{len(data)} Serien · {sum(len(rows) for _, rows in data)} Bände**',
+        '',
+        'Die Spalte Nacharbeit zählt laut Serienissue die Abschnitte mit allen drei Lektoraten.',
+        'Ein Strich bedeutet, dass das Serienissue für den Band keine Nacharbeit ausweist.',
+        '',
+        '| Serie | Bände | Initialisiert | Abschnitte abgeschlossen | Gesamtissue |',
+        '|---|---:|---:|---:|---|',
+    ]
+    for serie, rows in data:
+        counts = [tuple(map(int, row[2].split(' von '))) for row in rows]
+        done = sum(pair[0] for pair in counts)
+        total = sum(pair[1] for pair in counts)
+        initialized = sum(row[3].split(',')[0] == 'ja' for row in rows)
+        lines.append(f"| {serie['titel']} | {len(rows)} | {initialized} | "
+                     f"{done} von {total} | #{serie['gesamt']} |")
+    for serie, rows in data:
+        lines += [
+            '', f"### {serie['titel']} · #{serie['gesamt']}", '',
+            '| Band | Name | Abschnitte abgeschlossen | Initialisiert | Band-Issue | Nacharbeit |',
+            '|---|---|---|---|---|---|',
+        ]
+        lines.extend('| ' + ' | '.join(row) + ' |' for row in rows)
+    return '\n'.join([*lines, END])
+
+
+def update_library(repo, number, series, now, dry_run):
+    bodies = {s['gesamt']: gh(f'repos/{repo}/issues/{s["gesamt"]}').get('body') or '' for s in series}
+    old = gh(f'repos/{repo}/issues/{number}').get('body') or ''
+    new = merge(old, render_library(series, bodies, now))
+    if dry_run:
+        print(f'===== Portolan → #{number}\\n{new}')
+    elif strip_stand(new) != strip_stand(old):
+        gh('-X', 'PATCH', f'repos/{repo}/issues/{number}', '--input', '-',
+           data=json.dumps({'body': new}))
+        print(f'Portolan: #{number} aktualisiert.')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--repo', default=REPO)
@@ -249,12 +314,16 @@ def main():
     ap.add_argument('--dry-run', action='store_true', help='nur ausgeben, nicht schreiben')
     args = ap.parse_args()
 
-    series = json.loads(Path(args.config).read_text(encoding='utf-8'))['serien']
+    config = json.loads(Path(args.config).read_text(encoding='utf-8'))
+    all_series = config['serien']
+    series = all_series
     if args.serie:
         series = [s for s in series if args.serie in (s['id'], s['titel'])]
     if args.issue:
         series = [s for s in series if args.issue in s['baende'] + s.get('nacharbeit', [])]
-    if not series:
+    library_issue = config.get('sammelissue')
+    refresh_library = library_issue and (series or any(args.issue == s['gesamt'] for s in all_series))
+    if not series and not refresh_library:
         print('Keine passende Serie, nichts zu tun.')
         return
     try:
@@ -264,6 +333,8 @@ def main():
         now = dt.datetime.now()
     for serie in series:
         update(args.repo, serie, now, args.dry_run)
+    if refresh_library:
+        update_library(args.repo, library_issue, all_series, now, args.dry_run)
 
 
 if __name__ == '__main__':
