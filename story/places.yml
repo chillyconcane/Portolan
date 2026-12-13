@@ -62,6 +62,13 @@ places:
   short: Monte Pellegrino im Revier Sizilien und Malta.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.1661
+    lon: 13.3538
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ustica
   name: Ustica
   aliases:
