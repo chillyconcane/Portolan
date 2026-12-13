@@ -452,3 +452,18 @@ references:
   note: 'Räumlicher Anwendungsbereich von EU-Zoll-, Umsatzsteuer- und Verbrauchsteuerregeln einschließlich Sondergebieten; EU-Gebiet, Zollgebiet und Steuergebiet unterscheiden.'
   gw:
     kind: web
+- id: src-nga-pub132-2026
+  type: book
+  edition: "17"
+  issued:
+    date-parts:
+    - - 2026
+  title: "Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132"
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub132bk.pdf#page=142
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
