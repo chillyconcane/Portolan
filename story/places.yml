@@ -13,6 +13,13 @@ places:
   - sec-03-01-ueberblick
   - sec-03-02-marathokampos-und-fallboeen
   - sec-05-01-ueberblick
+  position:
+    lat: 37.7246
+    lon: 26.8193
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-bucht-von-vathy
   name: Bucht von Vathy
   aliases:
@@ -63,6 +70,13 @@ places:
   short: Dorf mit Kraftwerk und Tankerliegeplatz westlich der Bucht von Vathy.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.7785
+    lon: 26.8915
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-prason
   name: Kap Prason
   aliases:
@@ -86,6 +100,13 @@ places:
   short: Befeuerter Felsen nördlich der Bucht von Vathy.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.2671
+    lon: 26.5595
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-gatos
   name: Kap Gatos
   aliases:
@@ -213,6 +234,13 @@ places:
   short: Höchster Berg von Samos (1.434 m) mit drei weißen Gipfeln.
   sections:
   - sec-03-02-marathokampos-und-fallboeen
+  position:
+    lat: 37.7264
+    lon: 26.6221
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-karvounis
   name: Karvounis
   aliases:
@@ -254,6 +282,13 @@ places:
   short: Dorf auf einem Hügel mit kleinem Hafen davor.
   sections:
   - sec-03-02-marathokampos-und-fallboeen
+  position:
+    lat: 37.7272
+    lon: 26.6895
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ikaria
   name: Ikaria
   aliases:
@@ -263,6 +298,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-agios-kirykos
+  position:
+    lat: 37.5999
+    lon: 26.1517
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-drapano
   name: Kap Drapano
   aliases:
@@ -353,6 +395,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.5912
+    lon: 26.5127
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-stenon-fournon
   name: Stenon Fournon
   kind: Meerenge
@@ -368,6 +417,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.5768
+    lon: 26.4800
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-alonaki
   name: Kap Alonaki
   aliases:
@@ -409,6 +465,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.5830
+    lon: 26.4294
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-trachili
   name: Kap Trachili
   aliases:
@@ -433,6 +496,13 @@ places:
   short: Äußerstes Inselchen an der Südwestseite der Gruppe.
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 37.5321
+    lon: 26.4157
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-korseon
   name: Korseon
   aliases:
@@ -442,6 +512,13 @@ places:
   short: Bucht im Südteil von Fourni mit dem Hauptort am Kopf.
   sections:
   - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.5830
+    lon: 26.4294
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kap-sbistokamiyos
   name: Kap Sbistokamiyos
   aliases:
