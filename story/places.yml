@@ -55,6 +55,13 @@ places:
   short: Bucht 7,6 sm südsüdwestlich von Akra Ochthonia, Schutz gegen Nordost.
   sections:
   - sec-01-02-petries-und-das-noerdliche-vorfeld
+  position:
+    lat: 38.3960
+    lon: 24.2031
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-feuer-petries
   name: Feuer Petries
   aliases:
@@ -120,6 +127,13 @@ places:
   sections:
   - sec-01-02-petries-und-das-noerdliche-vorfeld
   - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.6649
+    lon: 24.2502
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-feuer-prasoudha
   name: Feuer Prasouda
   kind: Feuer
@@ -143,6 +157,13 @@ places:
   sections:
   - sec-01-02-petries-und-das-noerdliche-vorfeld
   - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.6112
+    lon: 24.2219
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-mandoudhi
   name: Bucht von Mandoudi
   aliases:
@@ -242,6 +263,13 @@ places:
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.8730
+    lon: 24.5245
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skiropoula
   name: Skyropoula
   aliases:
@@ -250,6 +278,13 @@ places:
   short: 188 m hohes Inselchen vor der Westseite von Skyros.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.8379
+    lon: 24.3575
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-kalamitsas
   name: Bucht Kalamitsa
   aliases:
@@ -331,6 +366,13 @@ places:
   short: 131 m hohes Inselchen vor Tris Boukes, Feuer am Nordostende.
   sections:
   - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.7558
+    lon: 24.6111
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-nisis-plati-skyros
   name: Plati (Skyros)
   aliases:
