@@ -13,7 +13,7 @@ name: GhostWriter
 
 # Programmversion. Wird beim Merge eines Versionsschritts nach main erhöht.
 # Ein Buch wird nie auf eine ältere Version zurückgesetzt.
-version: 1.8.21
+version: 1.9.0
 
 upstream:
   repo: ploeffler/GhostWriter
@@ -35,6 +35,7 @@ managed:
   - .claude/skills/ghostwriter-figurenbild/  # Figurenbild-Assistent (#540)
   - .claude/skills/ghostwriter-kurz-und-klar/  # Antwortstil „Kurz und klar“ (#698)
   - .claude/skills/ghostwriter-anekdoten/  # Anekdoten erfassen und einbauen (#643)
+  - .claude/skills/ghostwriter-sprachnotiz/  # Sprachnotiz bereinigen und ablegen (#644)
   - ghostwriter-manifest.yml
   - ghostwriter-skills.yml     # festgelegte Quelle und Prüfsummen allgemeiner Skills
   - workflow.yml
