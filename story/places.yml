@@ -1,0 +1,143 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cala-rajada
+  name: "Cala Rajada"
+  kind: "Bucht"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.7106
+    lon: 3.4602
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-capdepera
+  name: "Cap de Capdepera"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.7158
+    lon: 3.4787
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porto-cristo
+  name: "Porto Cristo"
+  kind: "Hafen"
+  sections:
+  - sec-01-02-suedlich-bis-porto-cristo
+  position:
+    lat: 39.5423
+    lon: 3.3344
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-portocolom
+  name: "Portocolom"
+  kind: "Hafen"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.4261
+    lon: 3.2647
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-landmarken
+  name: "Landmarken"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-portopetro
+  name: "Portopetro"
+  kind: "Hafen"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-portopetro
+  position:
+    lat: 39.3612
+    lon: 3.2092
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cala-d-or
+  name: "Cala d'Or"
+  kind: "Bucht"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.3711
+    lon: 3.2300
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cala-llonga
+  name: "Cala Llonga"
+  kind: "Bucht"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-cap-de-ses-salines
+  name: "Cap de ses Salines"
+  kind: "Kap"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.2648
+    lon: 3.0531
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cala-figuera
+  name: "Cala Figuera"
+  kind: "Bucht"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.3287
+    lon: 3.1683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cabrera
+  name: "Cabrera"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.1453
+    lon: 2.9467
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-inselgruppe
+  name: "Inselgruppe"
+  kind: "Insel"
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-es-port
+  name: "Es Port"
+  kind: "Ort"
+  sections:
+  - sec-05-02-es-port-und-genehmigungen
+  position:
+    lat: 39.1475
+    lon: 2.9319
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-genehmigungen
+  name: "Genehmigungen"
+  kind: "Ort"
+  sections:
+  - sec-05-02-es-port-und-genehmigungen
