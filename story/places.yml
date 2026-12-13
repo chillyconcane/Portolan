@@ -98,6 +98,13 @@ places:
   - Ormos Zaritsi
   sections:
   - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  position:
+    lat: 37.2757
+    lon: 22.8446
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-paralion-astros-hafen
   name: Paralion Astros
   kind: Hafen
@@ -153,6 +160,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.5698
+    lon: 22.7906
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-palamidi-festung
   name: Palamidi
   kind: Berg
@@ -160,6 +174,13 @@ places:
   - Lofos Palamidhion
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.5611
+    lon: 22.8037
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-navplion-bucht
   name: Bucht von Nafplio
   kind: Bucht
@@ -172,11 +193,25 @@ places:
   kind: Ort
   sections:
   - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.5237
+    lon: 22.7295
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-miloi-ort
   name: Miloi
   kind: Ort
   sections:
   - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.5556
+    lon: 22.7169
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-nea-kios-hafen
   name: Nea Kios
   kind: Hafen
@@ -208,6 +243,13 @@ places:
   - Ormos Karathona
   sections:
   - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.5414
+    lon: 22.8191
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-nisis-tolo-insel
   name: Insel Tolo
   kind: Insel
@@ -243,6 +285,13 @@ places:
   - Limin Dhrepanon
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 37.5403
+    lon: 22.8924
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-platia-insel
   name: Platia
   kind: Insel
@@ -250,6 +299,13 @@ places:
   - Nisis Platia
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 37.4949
+    lon: 22.9184
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-iria-kap
   name: Akra Iria
   kind: Kap
@@ -326,6 +382,13 @@ places:
   - Nisis Khinitsa
   sections:
   - sec-03-02-porto-cheli-und-koilada
+  position:
+    lat: 37.3015
+    lon: 23.1402
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-aimilianos-kap
   name: Akra Aimilianos
   kind: Kap
@@ -349,6 +412,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  position:
+    lat: 37.2587
+    lon: 23.1397
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-spetses-ort
   name: Spetses (Ort)
   kind: Ort
@@ -384,6 +454,13 @@ places:
   - Nisis Petrokaravo
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 37.6139
+    lon: 23.4779
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-fanari-kap
   name: Akra Fanari
   kind: Kap
@@ -397,6 +474,13 @@ places:
   - Ormos Balitza
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 37.3217
+    lon: 23.1407
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-spetsopoula-insel
   name: Spetsopoula
   kind: Insel
@@ -405,6 +489,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  position:
+    lat: 37.2236
+    lon: 23.1669
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-steno-spetson-strasse
   name: Straße von Spetses
   kind: Meeresstraße
@@ -442,6 +533,13 @@ places:
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-baumeldung-und-oestliche-kueste
+  position:
+    lat: 37.3856
+    lon: 23.2479
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-kastri-kap
   name: Akra Kastri
   kind: Kap
@@ -463,6 +561,13 @@ places:
   - Dartouzas
   sections:
   - sec-05-02-baumeldung-und-oestliche-kueste
+  position:
+    lat: 37.4047
+    lon: 23.2653
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-metochi-kap
   name: Akra Metochi
   kind: Kap
