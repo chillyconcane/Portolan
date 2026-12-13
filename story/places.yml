@@ -69,6 +69,13 @@ places:
   - Ormos Gouvion
   sections:
   - sec-02-03-gouvia-und-ipsos
+  position:
+    lat: 39.6517
+    lon: 19.8443
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ipsos-bucht
   name: Ipsos
   kind: Bucht
@@ -76,6 +83,13 @@ places:
   - Ormos Ipsou
   sections:
   - sec-02-03-gouvia-und-ipsos
+  position:
+    lat: 39.6949
+    lon: 19.8374
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-arilla-kap
   name: Arilla
   kind: Kap
@@ -97,6 +111,13 @@ places:
   - Nisos Mathraki
   sections:
   - sec-03-02-mathraki-othonoi-und-erikousa
+  position:
+    lat: 39.7711
+    lon: 19.5208
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-othonoi-insel
   name: Othonoi
   kind: Insel
@@ -104,6 +125,13 @@ places:
   - Nisos Othonoi
   sections:
   - sec-03-02-mathraki-othonoi-und-erikousa
+  position:
+    lat: 39.8523
+    lon: 19.3957
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-erikousa-insel
   name: Erikousa
   kind: Insel
@@ -111,6 +139,13 @@ places:
   - Nisos Erikousa
   sections:
   - sec-03-02-mathraki-othonoi-und-erikousa
+  position:
+    lat: 39.8804
+    lon: 19.5808
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-serpa-riff
   name: Serpa
   kind: Riff
@@ -133,3 +168,11 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-05-02-hafenbecken-und-syvota
+
+  position:
+    lat: 39.4078
+    lon: 20.2452
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
