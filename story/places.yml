@@ -161,6 +161,13 @@ places:
   short: Küstenpunkt mit beschriebenem Ankerplatz.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.7997
+    lon: 12.0514
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-porto-dietro-isola
   name: Porto Dietro Isola
   aliases: []
@@ -175,6 +182,13 @@ places:
   short: Küstenbereich Pantellerias mit Verbotsfläche.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.8123
+    lon: 12.0254
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-bue-marino
   name: Punta Bue Marino
   aliases: []
@@ -182,6 +196,13 @@ places:
   short: Küstenpunkt Pantellerias nahe einer Verbotsfläche.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.8394
+    lon: 11.9546
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-spadillo
   name: Punta Spadillo
   aliases: []
@@ -219,6 +240,13 @@ places:
   short: Küstenpunkt bei einer Felsstelle östlich Linosas.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.8544
+    lon: 12.8814
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-beppe-tuccio
   name: Punta Beppe Tuccio
   aliases: []
@@ -226,6 +254,13 @@ places:
   short: Nordöstlicher Küstenpunkt Linosas mit Leuchtfeuer.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.8731
+    lon: 12.8809
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-isola-di-lampedusa
   name: Isola di Lampedusa
   aliases: []
@@ -263,6 +298,13 @@ places:
   short: Nordöstlicher Küstenpunkt Lampedusas mit Leuchtfeuer.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.5168
+    lon: 12.6332
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-isolotto-lampione
   name: Isolotto Lampione
   aliases: []
@@ -283,3 +325,11 @@ places:
   kind: Hafen
   sections:
   - sec-02-01-ueberblick
+
+  position:
+    lat: 36.7688
+    lon: 11.9635
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
