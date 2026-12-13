@@ -22,8 +22,10 @@ Meeresschutz und Fischereigebiet.
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.2, 2.14–2.21, gedruckte S. 26, 33–37, PDF-S. 36, 43–47. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+Amtlicher Nachlauf am 13.12.2026: Ankerverbot in beiden Reservaten und Ausnahmen nach Art. 11 abgeglichen. @src-boe-alboran-reservas-1998.
+
 ## Manuskript
 
-Die NGA unterscheidet einen Fischereischutzraum und ein engeres Meeresschutzgebiet. Die amtliche spanische Veröffentlichung führt Alborán weiterhin als Reserva Marina. Die Fischereiregeln werden 2025 geändert; damit kann die Übersicht von Juli 2025 nicht als vollständiger heutiger Regelstand gelten.
+Um Alborán liegen zwei getrennt abgegrenzte Schutzräume, die Reserva Marina und die Reserva de Pesca. In beiden gilt nach Artikel 11 der spanischen Schutzverordnung ein Ankerverbot. Ausnahmen betreffen Notfälle im Zusammenhang mit der Sicherheit von Menschenleben auf See, der nationalen Sicherheit oder der öffentlichen Ordnung. Für einen geplanten Stopp scheidet die Reede daher als Ankerplatz aus.
 
-Die örtlichen Schutzgrenzen, zulässige Nutzung und jede Erlaubnis zum Aufenthalt sind vor einem Besuch anhand der geltenden amtlichen Unterlagen zu klären. Die Reedenbeschreibung aus der NGA stellt weder eine Landgangs- noch eine Ankererlaubnis dar.
+Vor einer Annäherung sind die amtlichen Schutzgrenzen und die Zugangsregeln für die Insel zu prüfen.
