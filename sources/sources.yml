@@ -453,3 +453,25 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-port-nice-acces
+  type: webpage
+  title: "Accès au port de Nice"
+  author:
+  - literal: "Port de Nice"
+  URL: https://leportdenice.com/acces/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-port-nice-reglement
+  type: webpage
+  title: "Réglementation maritime"
+  author:
+  - literal: "Port de Nice"
+  URL: https://leportdenice.com/reglementation-maritime/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
