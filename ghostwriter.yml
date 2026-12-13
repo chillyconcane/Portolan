@@ -90,7 +90,141 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-zum-gebrauch-des-buchs
+    public: true
+    title: "Zum Gebrauch des Buchs"
+    path: chapters/01-zum-gebrauch-des-buchs
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: "Überblick"
+      path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+    - id: sec-01-02-reviergrenzen-und-nachbarbaende
+      public: false
+      title: "Reviergrenzen und Nachbarbände"
+      path: chapters/01-zum-gebrauch-des-buchs/sections/02-reviergrenzen-und-nachbarbaende.md
+    - id: sec-01-03-grundlage-quellen-und-stand
+      public: false
+      title: "Grundlage, Quellen und Stand"
+      path: chapters/01-zum-gebrauch-des-buchs/sections/03-grundlage-quellen-und-stand.md
+    - id: sec-01-04-einheiten-und-positionsangaben
+      public: false
+      title: "Einheiten und Positionsangaben"
+      path: chapters/01-zum-gebrauch-des-buchs/sections/04-einheiten-und-positionsangaben.md
+  - id: ch-02-dardanellen
+    public: true
+    title: "Dardanellen"
+    path: chapters/02-dardanellen
+    status: in_progress
+    sections:
+    - id: sec-02-01-annaeherung-und-einfahrt
+      public: false
+      title: "Annäherung und Einfahrt"
+      path: chapters/02-dardanellen/sections/01-annaeherung-und-einfahrt.md
+    - id: sec-02-02-verkehrstrennung-und-vts
+      public: false
+      title: "Verkehrstrennung, VTS und Meldungen"
+      path: chapters/02-dardanellen/sections/02-verkehrstrennung-und-vts.md
+    - id: sec-02-03-strom-durchfahrt-und-beschraenkungen
+      public: false
+      title: "Strom, Durchfahrt und Beschränkungen"
+      path: chapters/02-dardanellen/sections/03-strom-durchfahrt-und-beschraenkungen.md
+  - id: ch-03-bosporus
+    public: true
+    title: "Bosporus"
+    path: chapters/03-bosporus
+    status: in_progress
+    sections:
+    - id: sec-03-01-annaeherung-und-einfahrt
+      public: false
+      title: "Annäherung und Einfahrt"
+      path: chapters/03-bosporus/sections/01-annaeherung-und-einfahrt.md
+    - id: sec-03-02-verkehrstrennung-und-vts
+      public: false
+      title: "Verkehrstrennung, VTS und Meldungen"
+      path: chapters/03-bosporus/sections/02-verkehrstrennung-und-vts.md
+    - id: sec-03-03-strom-und-wasserstand
+      public: false
+      title: "Strom und Wasserstand"
+      path: chapters/03-bosporus/sections/03-strom-und-wasserstand.md
+    - id: sec-03-04-durchfahrt-bruecken-und-beschraenkungen
+      public: false
+      title: "Durchfahrt, Brücken und Beschränkungen"
+      path: chapters/03-bosporus/sections/04-durchfahrt-bruecken-und-beschraenkungen.md
+  - id: ch-04-wind-und-wetter
+    public: true
+    title: "Wind und Wetter"
+    path: chapters/04-wind-und-wetter
+    status: in_progress
+    sections:
+    - id: sec-04-01-winde-und-wetterlagen
+      public: false
+      title: "Winde und Wetterlagen"
+      path: chapters/04-wind-und-wetter/sections/01-winde-und-wetterlagen.md
+    - id: sec-04-02-poyraz-und-lodos
+      public: false
+      title: "Poyraz und Lodos"
+      path: chapters/04-wind-und-wetter/sections/02-poyraz-und-lodos.md
+    - id: sec-04-03-seewetterberichte-gewitter-und-sicht
+      public: false
+      title: "Seewetterberichte, Gewitter und Sicht"
+      path: chapters/04-wind-und-wetter/sections/03-seewetterberichte-gewitter-und-sicht.md
+  - id: ch-05-seezeichen-karten-und-funk
+    public: true
+    title: "Seezeichen, Karten und Funk"
+    path: chapters/05-seezeichen-karten-und-funk
+    status: in_progress
+    sections:
+    - id: sec-05-01-betonnung-und-seezeichen
+      public: false
+      title: "Betonnung und Seezeichen"
+      path: chapters/05-seezeichen-karten-und-funk/sections/01-betonnung-und-seezeichen.md
+    - id: sec-05-02-seekarten-und-bekanntmachungen
+      public: false
+      title: "Seekarten und Bekanntmachungen"
+      path: chapters/05-seezeichen-karten-und-funk/sections/02-seekarten-und-bekanntmachungen.md
+    - id: sec-05-03-funk-ais-und-rettung
+      public: false
+      title: "Funk, AIS und Rettung"
+      path: chapters/05-seezeichen-karten-und-funk/sections/03-funk-ais-und-rettung.md
+  - id: ch-06-einreise-haefen-und-formalitaeten
+    public: true
+    title: "Einreise, Häfen und Formalitäten"
+    path: chapters/06-einreise-haefen-und-formalitaeten
+    status: in_progress
+    sections:
+    - id: sec-06-01-einreise-und-grenzformalitaeten
+      public: false
+      title: "Einreise und Grenzformalitäten"
+      path: chapters/06-einreise-haefen-und-formalitaeten/sections/01-einreise-und-grenzformalitaeten.md
+    - id: sec-06-02-haefen-zum-einklarieren
+      public: false
+      title: "Häfen zum Einklarieren"
+      path: chapters/06-einreise-haefen-und-formalitaeten/sections/02-haefen-zum-einklarieren.md
+    - id: sec-06-03-transitlog-und-seyir-izin-belgesi
+      public: false
+      title: "Transitlog und Seyir İzin Belgesi"
+      path: chapters/06-einreise-haefen-und-formalitaeten/sections/03-transitlog-und-seyir-izin-belgesi.md
+    - id: sec-06-04-gebuehren-gesundheit-und-zoll
+      public: false
+      title: "Gebühren, Gesundheit und Zoll"
+      path: chapters/06-einreise-haefen-und-formalitaeten/sections/04-gebuehren-gesundheit-und-zoll.md
+  - id: ch-07-sperr-und-schutzgebiete
+    public: true
+    title: "Sperr- und Schutzgebiete"
+    path: chapters/07-sperr-und-schutzgebiete
+    status: in_progress
+    sections:
+    - id: sec-07-01-verkehrstrennung-und-sperrzonen
+      public: false
+      title: "Verkehrstrennung und Sperrzonen"
+      path: chapters/07-sperr-und-schutzgebiete/sections/01-verkehrstrennung-und-sperrzonen.md
+    - id: sec-07-02-militaer-kabel-und-umwelt
+      public: false
+      title: "Militär, Kabel und Umwelt"
+      path: chapters/07-sperr-und-schutzgebiete/sections/02-militaer-kabel-und-umwelt.md
 
 public:
   show: true

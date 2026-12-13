@@ -1,0 +1,201 @@
+belege:
+- id: bel-001
+  src: src-nga-pub132-2020
+  locator: Sector 20, Abschnitt 20.25 (PDF-S. 298–299)
+  claim: Die Dardanellen werden zwischen Kumkale Burnu und İlyasbaba Burnu (Mehmetçik), 2,5 Seemeilen nordnordwestlich von Kumkale Burnu, angelaufen.
+  certainty: confirmed
+  sections:
+  - sec-02-01-annaeherung-und-einfahrt
+- id: bel-002
+  src: src-nga-pub132-2020
+  locator: Sector 20, Abschnitt 20.25
+  claim: Die seewärtige Grenze des Verkehrstrennungsgebiets vor den Dardanellen liegt etwa 10 Seemeilen westsüdwestlich von İlyas Burnu; einlaufende Fahrzeuge bleiben südlich der Trennzone.
+  certainty: confirmed
+  sections:
+  - sec-02-01-annaeherung-und-einfahrt
+- id: bel-003
+  src: src-nga-pub132-2020
+  locator: Sector 20, Abschnitt 20.25
+  claim: Vor der Einfahrt zu den Dardanellen liegt ein Sperrgebiet, in dem Ankern, Tauchen und Arbeiten am Meeresboden verboten sind; zwischen Gökçeada und Bozcaada liegt ein Munitionsgebiet mit Anker-, Fischerei- und Tauchverbot.
+  certainty: confirmed
+  sections:
+  - sec-02-01-annaeherung-und-einfahrt
+  - sec-07-01-verkehrstrennung-und-sperrzonen
+- id: bel-004
+  src: src-nga-pub132-2020
+  locator: Sector 20, Abschnitt 20.25
+  claim: Die Hauptströmung im Eingang der Dardanellen setzt westsüdwestlich mit durchschnittlich 1,5 Knoten und kann 3 Knoten erreichen; an der Südseite ist sie stärker.
+  certainty: confirmed
+  sections:
+  - sec-02-01-annaeherung-und-einfahrt
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+- id: bel-005
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 4.2, Tabelle 3
+  claim: VTS Çanakkale ist in die Sektoren Gelibolu (VHF 11), Nara (VHF 12) und Kumkale (VHF 13) gegliedert.
+  certainty: confirmed
+  sections:
+  - sec-02-02-verkehrstrennung-und-vts
+- id: bel-006
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 4.1, Tabelle 2
+  claim: VTS İstanbul ist in die Sektoren Türkeli (VHF 11), Kandilli (VHF 12), Kadıköy (VHF 13) und Marmara (VHF 14) gegliedert.
+  certainty: confirmed
+  sections:
+  - sec-03-02-verkehrstrennung-und-vts
+- id: bel-007
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitte 1.10 und 1.11
+  claim: Fahrzeuge ab 20 Metern Länge und Fahrzeuge mit gefährlicher Ladung sind aktive Teilnehmer und melden nach TUBRAP; Fahrzeuge unter 20 Metern und der örtliche Verkehr sind passive Teilnehmer und hören den Sektorkanal ständig ab.
+  certainty: confirmed
+  sections:
+  - sec-02-02-verkehrstrennung-und-vts
+  - sec-03-02-verkehrstrennung-und-vts
+- id: bel-008
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitte 2.2 bis 2.6
+  claim: Das Meldeverfahren umfasst SP-1, SP-2, Position Report, Call Point Report und MARRAP; die Positionsmeldung erfolgt fünf Seemeilen vor der Einfahrt für Fahrzeuge ab 20 Metern Länge.
+  certainty: confirmed
+  sections:
+  - sec-02-02-verkehrstrennung-und-vts
+  - sec-03-02-verkehrstrennung-und-vts
+- id: bel-009
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 3.1 und Anhang 9
+  claim: Die Verkehrszentrale arbeitet auf VHF 11 bis 14; Kanal 06 ist Notfall-, Kanal 67 Wetter- und Kanal 71 Lotsenkanal; für Yachten sind 72 und 73 genannt, Kanal 74 ist dem Hafenlotsen in İstanbul zugeordnet.
+  certainty: confirmed
+  sections:
+  - sec-02-02-verkehrstrennung-und-vts
+  - sec-03-02-verkehrstrennung-und-vts
+  - sec-05-03-funk-ais-und-rettung
+- id: bel-010
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.4
+  claim: Die Geschwindigkeit über Grund in den Meerengen beträgt 10 Knoten; eine Überschreitung ist nur bei fehlender Steuerfähigkeit und nach Information der Verkehrszentrale zulässig.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-04-durchfahrt-bruecken-und-beschraenkungen
+- id: bel-011
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.5
+  claim: Überholen ist nur bei zwingender Notwendigkeit und mit Erlaubnis der Verkehrszentrale zulässig; zwischen Nara und Kilitbahir, zwischen Vaniköy und Kanlıca und im Bereich der Brückenpfeiler ist es verboten.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-04-durchfahrt-bruecken-und-beschraenkungen
+- id: bel-012
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.18
+  claim: Fahrzeuge mit einem Lufttiefgang ab 58 Metern dürfen den Bosporus nicht passieren, ab 70 Metern nicht die Dardanellen; für 54 bis 58 Meter beziehungsweise 66 bis 70 Meter ist Schlepperbegleitung vorgeschrieben.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-04-durchfahrt-bruecken-und-beschraenkungen
+- id: bel-013
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.8
+  claim: Bei Sichtweiten von 2 Seemeilen und weniger ist Radar mit klarem Bild zu führen; bei 1 Seemeile und weniger wird der Verkehr einbahnig geführt, bei einer halben Seemeile und weniger in beide Richtungen geschlossen.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-04-durchfahrt-bruecken-und-beschraenkungen
+  - sec-04-03-seewetterberichte-gewitter-und-sicht
+- id: bel-014
+  src: src-uab-tbdtyuy-2025
+  locator: Artikel 14
+  claim: Die geltende Durchführungsanweisung regelt die Strömung in Stufen bis 4 Knoten, 4 bis 6 Knoten, 6 bis 7 Knoten und ab 7 Knoten; ab 7 Knoten wird der Verkehr in beide Richtungen ausgesetzt.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-03-strom-und-wasserstand
+- id: bel-015
+  src: src-uab-tbdtyuy-2025
+  locator: Artikel 14 Absatz 1 Buchstabe b und c
+  claim: Zwischen 4 und 6 Knoten werden Fahrzeuge mit gefährlicher Ladung, tiefgehende und große Fahrzeuge mit einer Manövriergeschwindigkeit unter 10 Knoten nicht aufgenommen; zwischen 6 und 7 Knoten wird der Verkehr auf eine Richtung beschränkt und nur Fahrzeuge mit mindestens 12 Knoten Manövriergeschwindigkeit passieren.
+  certainty: confirmed
+  sections:
+  - sec-02-03-strom-durchfahrt-und-beschraenkungen
+  - sec-03-03-strom-und-wasserstand
+- id: bel-016
+  src: src-mgm-windrichtungen
+  locator: FAQ-Seite, Tabelle der Windrichtungen
+  claim: Die türkische Windrose ordnet Nord Yıldız, Nordost Poyraz, Ost Gündoğusu, Südost Keşişleme, Süd Kıble, Südwest Lodos, West Günbatısı und Nordwest Karayel zu.
+  certainty: confirmed
+  sections:
+  - sec-04-01-winde-und-wetterlagen
+  - sec-04-02-poyraz-und-lodos
+- id: bel-017
+  src: src-mgm-seewetter-marmara
+  locator: Regionaler Seewetterbericht Marmara, Abruf 13.12.2026
+  claim: Der regionale Seewetterbericht für das Marmarameer nennt für einen Gültigkeitszeitraum Sturmwarnung, Wetter, Wind, Seegang und Sicht in sechsstündigen Abschnitten.
+  certainty: confirmed
+  sections:
+  - sec-04-01-winde-und-wetterlagen
+  - sec-04-03-seewetterberichte-gewitter-und-sicht
+- id: bel-018
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.7
+  claim: Starker Südwestwind (Lodos) kann im Bosporus Gegen- und Wechselströmungen erzeugen; die Verkehrszentrale berücksichtigt sie in der Verkehrsregelung.
+  certainty: confirmed
+  sections:
+  - sec-04-02-poyraz-und-lodos
+  - sec-03-03-strom-und-wasserstand
+- id: bel-019
+  src: src-ktb-grenzhaefen
+  locator: Abschnitt „Entry and Exit of Foreign Flagged Yachts“
+  claim: Ausländische Yachten müssen über einen Grenzhafen ein- und ausreisen; als Grenzhäfen sind unter anderem Tekirdağ, İstanbul, Çanakkale, Bandırma, Gemlik, Mudanya und Derince genannt.
+  certainty: confirmed
+  sections:
+  - sec-06-01-einreise-und-grenzformalitaeten
+  - sec-06-02-haefen-zum-einklarieren
+- id: bel-020
+  src: src-ktb-grenzhaefen
+  locator: Abschnitt „Entry and Exit of Foreign Flagged Yachts“
+  claim: Die Zollbehörden vermerken die eingereiste Yacht im Pass des Eigentümers oder Kapitäns und löschen den Vermerk bei der Ausreise oder Winterlagerung.
+  certainty: confirmed
+  sections:
+  - sec-06-01-einreise-und-grenzformalitaeten
+- id: bel-021
+  src: src-uab-deniz-turizmi-yonetmeligi
+  locator: PDF-Seiten 20–21, Seyir İzin Belgesi
+  claim: Die Seetourismus-Verordnung sieht für ausländische Privatfahrzeuge ein Seyir İzin Belgesi nach der Grenzabfertigung mit eingetragener Route vor.
+  certainty: likely
+  sections:
+  - sec-06-03-transitlog-und-seyir-izin-belgesi
+- id: bel-022
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.13
+  claim: Für die Durchfahrt durch die Türkischen Meerengen sind Sanitätskontrollen nach der Montreux-Konvention von 1936 vorgesehen.
+  certainty: confirmed
+  sections:
+  - sec-06-04-gebuehren-gesundheit-und-zoll
+- id: bel-023
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 7.2
+  claim: In den Meerengen darf außerhalb der festgelegten Ankergebiete nicht geankert werden, außer in zwingenden Fällen; ein Abstand von weniger als 2,5 Kabellängen zur Küste ist verboten.
+  certainty: confirmed
+  sections:
+  - sec-07-01-verkehrstrennung-und-sperrzonen
+- id: bel-024
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitte 2.1 und 7.16, 7.17
+  claim: In den Meerengen und Annäherungen gilt ein Verkehrstrennungsgebiet nach Regel 10 der Kollisionsverhütungsregeln; Fischen sowie Segeln, Rudern und Schwimmen im Verkehrstrennungsgebiet sind untersagt.
+  certainty: confirmed
+  sections:
+  - sec-07-01-verkehrstrennung-und-sperrzonen
+- id: bel-025
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 1.9
+  claim: Die Verkehrszentrale verwendet elektronische Karten auf WGS 84; Nutzer anderer Bezugssysteme müssen ihre Positionen umrechnen.
+  certainty: confirmed
+  sections:
+  - sec-01-04-einheiten-und-positionsangaben
+  - sec-05-02-seekarten-und-bekanntmachungen
+- id: bel-026
+  src: src-tsvts-user-guide-2020
+  locator: Abschnitt 1.8
+  claim: Die Lotsenannahme ist unter anderem für Fahrzeuge mit gefährlicher Ladung, für Atomantrieb, für LPG-Tanker ab 150 Metern Länge und für ausländische Fahrzeuge, die einen Hafen im Marmarameer anlaufen oder verlassen, vorgeschrieben.
+  certainty: confirmed
+  sections:
+  - sec-03-01-annaeherung-und-einfahrt

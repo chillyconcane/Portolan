@@ -1,0 +1,163 @@
+references:
+- id: src-tsvts-user-guide-2020
+  type: report
+  title: User's Guide of Turkish Straits Vessel Traffic Service
+  author:
+  - literal: Republic of Turkey, Ministry of Transport and Infrastructure, Directorate General of Coastal Safety
+  issued:
+    date-parts:
+    - - 2020
+      - 5
+      - 21
+  URL: https://kiyiemniyeti.gov.tr/Data/1/Files/Document/Documents/9S/6R/yY/wu/TSVTS_User_Guide_21.05.20.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: en
+  note: Englische Ausgabe vom 21.05.2020, gestützt auf die Verordnung von 2019 und die Durchführungsanweisung
+    von 2020. Für Sektoren, Kanäle, Meldeverfahren, Geschwindigkeit, Strömungs- und Sichtstufen sowie
+    Ankergebiete ausgewertet. Vor Übernahme veränderlicher Angaben die aktuelle Fassung prüfen.
+  gw:
+    kind: web
+- id: src-uab-tbdtyuy-2025
+  type: regulation
+  title: Türk Boğazları Deniz Trafik Düzeni Yönetmeliği Uygulama Yönergesi
+  author:
+  - literal: Republic of Türkiye, Ministry of Transport and Infrastructure
+  issued:
+    date-parts:
+    - - 2025
+      - 10
+      - 7
+  URL: https://denizcilik.uab.gov.tr/media/denizcilik/rf0f5d1u/antetli-tbdtyuy-ve-tum-ekleri-07-10-2025.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: tr
+  note: Durchführungsanweisung zur Seeverkehrsordnung der Türkischen Meerengen, Fassung 07.10.2025.
+    Für die aktuellen Strömungsschwellen und Verkehrsregeln ausgewertet; die Sichtstufen sind in dieser
+    Fassung nicht enthalten.
+  gw:
+    kind: decree
+    version_date: '2025-10-07'
+    license: Amtliches Werk, im Internet veröffentlicht
+    attribution: Republik Türkei, Ministerium für Verkehr und Infrastruktur
+- id: src-nga-pub132-2020
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: en
+  note: 16. Auflage 2020, laut Vorwort berichtigt bis 6. April 2024 (NtM 14/2024). Sector 20 behandelt
+    die Annäherung an die Dardanellen und die angrenzende Küste; für Marmarameer und Bosporus verweist
+    der Band auf andere Veröffentlichungen.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-lol-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/NGALOL
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: en
+  note: Verzeichnis der Leuchtfeuer und Funkfeuer, Ausgabe November 2025, Informationsstand 15.11.2025.
+    Als Verzeichnis genannt; einzelne Kennungen wurden für diesen Band noch nicht ausgewertet.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-mgm-seewetter-marmara
+  type: webpage
+  title: Deniz Raporu, Bölge Marmara
+  author:
+  - literal: Meteoroloji Genel Müdürlüğü
+  URL: https://www.mgm.gov.tr/deniz/exBolgeGoster.aspx?bolge=2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: tr
+  note: Regionaler Seewetterbericht für das Marmarameer mit Gültigkeitszeitraum, Sturmwarnung, Wetter,
+    Wind, Seegang und Sicht in sechsstündigen Abschnitten. Laufender Bericht; Prognosewerte nur mit
+    Gültigkeitszeitraum verwenden.
+  gw:
+    kind: web
+- id: src-mgm-windrichtungen
+  type: webpage
+  title: Denizcilikte Kullanılan Rüzgar Yön İsimleri
+  author:
+  - literal: Meteoroloji Genel Müdürlüğü
+  URL: https://mgm.gov.tr/genel/sss.aspx?s=denizicilikteruzgarisimleri
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: tr
+  note: Nautische Windrose mit den türkischen Windnamen und ihrer Zuordnung zu Nord, Nordost, Ost,
+    Südost, Süd, Südwest, West und Nordwest.
+  gw:
+    kind: web
+- id: src-ktb-grenzhaefen
+  type: webpage
+  title: Entry and Exit of Foreign Flagged Yachts
+  author:
+  - literal: Republic of Türkiye, Ministry of Culture and Tourism
+  URL: https://www.ktb.gov.tr/EN-99341/entry-and-exit-of-foreign-flagged-yachts.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  language: en
+  note: Liste der Grenzhäfen für ausländische Yachten und Hinweis auf den Passvermerk der Zollbehörden.
+    Ohne Angaben zu Abfertigungsstellen, Öffnungszeiten oder Gebühren.
+  gw:
+    kind: web
+- id: src-uab-deniz-turizmi-yonetmeligi
+  type: regulation
+  title: Deniz Turizmi Yönetmeliği
+  author:
+  - literal: Republic of Türkiye, Ministry of Transport and Infrastructure
+  URL: https://www.uab.gov.tr/uploads/legislations/deniz-turizmi-yonetmeligi/deniz-turizmi-yonetmeligi.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 12
+  language: tr
+  note: Seetourismus-Verordnung, ausgewertet im Recherchestand vom 12.12.2026 (PDF-Seiten 20–21 zum
+    Seyir İzin Belgesi). Der Direktabruf war am 13.12.2026 nicht erreichbar; die aktuelle Fassung und
+    die örtliche Praxis sind vor einer Nutzung zu prüfen.
+  gw:
+    kind: decree
+    license: Amtliches Werk, im Internet veröffentlicht
+    attribution: Republik Türkei, Ministerium für Verkehr und Infrastruktur
