@@ -39,3 +39,25 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-puerto-banus-anreise
+  type: webpage
+  title: "Arrival Instructions at Puerto José Banús"
+  author:
+  - literal: Puerto José Banús S.A.
+  URL: https://puerto-banus.com/wp-content/uploads/2026/05/Arrival-Instructions-at-Puerto-Banus.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-marbella-puerto-banus
+  type: webpage
+  title: "Puerto Banús"
+  author:
+  - literal: Ayuntamiento de Marbella
+  URL: https://turismo.marbella.es/vive/mar/puertos/puerto-banus.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
