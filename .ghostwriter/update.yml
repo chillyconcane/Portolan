@@ -1,5 +1,5 @@
-upstream: ploeffler/GhostWriter@v1.9
-version: 1.9.0
-commit: a130024fd922c4ce430fc68cf88772d02fcd6276
-updated_at: '2026-12-13T09:40:16Z'
+upstream: ploeffler/GhostWriter@v1.9.2
+version: 1.9.2
+commit: cbfa4895fd5f8162cbf7148d18b466b1ce3672b9
+updated_at: '2026-12-13T15:41:02Z'
 skipped_workflows: []
