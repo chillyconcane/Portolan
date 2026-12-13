@@ -400,3 +400,25 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-dmarin-gouvia
+  type: webpage
+  title: "Marina Gouvia"
+  author:
+  - literal: D-Marin
+  URL: https://www.d-marin.com/en/marinas/gouvia/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-dmarin-gouvia-hafenordnung
+  type: webpage
+  title: "Gouvia Marina Regulation, Abschnitt 3"
+  author:
+  - literal: D-Marin
+  URL: https://cdn.d-marin.com/site/media/uploads/gouvia_marina_regulation_bilingual.pdf#page=16
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
