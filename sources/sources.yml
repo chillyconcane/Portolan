@@ -453,3 +453,14 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-cannes-pierre-canto
+  type: webpage
+  title: "Port Pierre Canto"
+  author:
+  - literal: Ville de Cannes
+  URL: https://www.cannes.com/fr/cadre-de-vie/plages-mer-nautisme/ports-de-cannes/port-canto.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
