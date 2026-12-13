@@ -1,0 +1,173 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-toulon
+  name: "Toulon"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.1257
+    lon: 5.9305
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-saint-mandrier
+  name: "Saint-Mandrier"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.0782
+    lon: 5.9277
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-untiefen
+  name: "Untiefen"
+  kind: "Ort"
+  sections:
+  - sec-01-02-wind-untiefen-und-hafenbetrieb
+- id: pl-hafenbetrieb
+  name: "Hafenbetrieb"
+  kind: "Hafen"
+  sections:
+  - sec-01-02-wind-untiefen-und-hafenbetrieb
+- id: pl-halbinsel-giens
+  name: "Halbinsel Giens"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-hyeres
+  name: "Hyères"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-hyeres-und-die-noerdlichen-haefen
+  position:
+    lat: 43.1203
+    lon: 6.1302
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfe-de-giens
+  name: "Golfe de Giens"
+  kind: "Golf"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.0645
+    lon: 6.0930
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-porquerolles
+  name: "Porquerolles"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.0002
+    lon: 6.2023
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-inselgestalt
+  name: "Inselgestalt"
+  kind: "Insel"
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-zonierung-der-meeresnutzung
+  name: "Zonierung der Meeresnutzung"
+  kind: "Ort"
+  sections:
+  - sec-03-02-zonierung-der-meeresnutzung
+- id: pl-port-cros
+  name: "Port-Cros"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.0065
+    lon: 6.3968
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bagaud
+  name: "Bagaud"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.0113
+    lon: 6.3621
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ile-du-levant
+  name: "Île du Levant"
+  kind: "Insel"
+  sections:
+  - sec-04-02-ile-du-levant-und-militaerische-nutzung
+  position:
+    lat: 43.0283
+    lon: 6.4684
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bormes-les-mimosas
+  name: "Bormes-les-Mimosas"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.1507
+    lon: 6.3419
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-le-lavandou
+  name: "Le Lavandou"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-le-lavandou
+  position:
+    lat: 43.1384
+    lon: 6.3701
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bregancon
+  name: "Brégançon"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.0928
+    lon: 6.3218
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-benat
+  name: "Cap Bénat"
+  kind: "Kap"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 43.0895
+    lon: 6.3689
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
