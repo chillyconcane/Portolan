@@ -88,6 +88,13 @@ places:
   kind: "Insel"
   short: "Insel mit Feuer westlich von Fethiye."
   sections: [sec-02-04-baba-adasi-und-kursunlu]
+  position:
+    lat: 36.6936
+    lon: 28.6945
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kursunlu
   name: "Kurşunlu"
   kind: "Ort"
