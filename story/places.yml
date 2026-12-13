@@ -1,0 +1,111 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-marseille
+  name: "Marseille"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.2964
+    lon: 5.3778
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-endoume
+  name: "Endoume"
+  kind: "Ort"
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+  position:
+    lat: 43.2815
+    lon: 5.3526
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-frioul-inseln
+  name: "Frioul-Inseln"
+  kind: "Insel"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.2755
+    lon: 5.3066
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pomegues
+  name: "Pomègues"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.2687
+    lon: 5.2971
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ratonneau
+  name: "Ratonneau"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.2829
+    lon: 5.3102
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-calanques
+  name: "Calanques"
+  kind: "Bucht"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  position:
+    lat: 43.1522
+    lon: 5.4291
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-riou
+  name: "Riou"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.1767
+    lon: 5.3839
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cassis
+  name: "Cassis"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.2140
+    lon: 5.5396
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-miou
+  name: "Port-Miou"
+  kind: "Ort"
+  sections:
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  position:
+    lat: 43.2099
+    lon: 5.5221
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
