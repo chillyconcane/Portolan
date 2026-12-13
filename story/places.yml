@@ -1,0 +1,139 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-saint-raphael
+  name: "Saint-Raphaël"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  position:
+    lat: 45.3043
+    lon: 1.0747
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-frejus
+  name: "Fréjus"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.4330
+    lon: 6.7360
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-agay
+  name: "Agay"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.4314
+    lon: 6.8565
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-dramont
+  name: "Dramont"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.4140
+    lon: 6.8527
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-rote-kaps
+  name: "Rote Kaps"
+  kind: "Ort"
+  sections:
+  - sec-02-02-rote-kaps-bis-theoule
+- id: pl-theoule
+  name: "Théoule"
+  kind: "Ort"
+  sections:
+  - sec-02-02-rote-kaps-bis-theoule
+  position:
+    lat: 43.5061
+    lon: 6.9399
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mandelieu
+  name: "Mandelieu"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.5439
+    lon: 6.9359
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cannes
+  name: "Cannes"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  position:
+    lat: 43.5515
+    lon: 7.0134
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golfe-de-la-napoule
+  name: "Golfe de la Napoule"
+  kind: "Golf"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.5221
+    lon: 6.9846
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-pierre-canto
+  name: "Pierre Canto"
+  kind: "Ort"
+  sections:
+  - sec-03-02-cannes-und-pierre-canto
+  position:
+    lat: 43.5415
+    lon: 7.0328
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-iles-de-lerins
+  name: "Îles de Lérins"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.5194
+    lon: 7.0493
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-inseln-auf-felsiger-bank
+  name: "Inseln auf felsiger Bank"
+  kind: "Insel"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-zwischenraum
+  name: "Zwischenraum"
+  kind: "Ort"
+  sections:
+  - sec-04-02-zwischenraum-und-kabel
