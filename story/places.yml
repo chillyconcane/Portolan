@@ -59,6 +59,13 @@ places:
   - Kolpos Kassandras (Toronaios Kolpos)
   sections:
   - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 40.0977
+    lon: 23.6070
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-skala-gerakini
   name: Skala Gerakini
   kind: Hafen
@@ -80,6 +87,13 @@ places:
   - Limin Koufo
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.9698
+    lon: 23.9212
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-singitischer-golf
   name: Singitischer Golf
   kind: Golf
@@ -88,6 +102,13 @@ places:
   sections:
   - sec-04-02-sykia-und-adolo
   - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.2232
+    lon: 24.0399
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-psevdokavos-kap
   name: Psevdokavos
   kind: Kap
@@ -109,6 +130,13 @@ places:
   - Nisis Dhiaporos
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 40.2150
+    lon: 23.7811
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-arkouda-kap
   name: Arkouda
   kind: Kap
@@ -158,6 +186,13 @@ places:
   - Nisis Ammouliani
   sections:
   - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.3250
+    lon: 23.9096
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-arapis-kap
   name: Arapis
   kind: Kap
@@ -187,6 +222,13 @@ places:
   - Kolpos Ierissou
   sections:
   - sec-06-01-ueberblick
+  position:
+    lat: 40.4475
+    lon: 23.8960
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-elefthera-kap
   name: Elefthera
   kind: Kap
