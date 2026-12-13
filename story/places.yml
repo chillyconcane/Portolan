@@ -10,6 +10,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-nationalpark-zustaendige-stelle
+  position:
+    lat: 37.7829
+    lon: 20.8962
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-tripiti-kap
   name: Tripiti
   kind: Kap
