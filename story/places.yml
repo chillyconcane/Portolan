@@ -9,6 +9,13 @@ places:
   aliases:
   - Nisis Karpathos
   - Nisos Karpathos
+  position:
+    lat: 35.6137
+    lon: 27.1193
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kalolimni
   name: Kalolimni
   kind: Berg
@@ -26,6 +33,13 @@ places:
   - sec-01-01-ueberblick
   aliases:
   - Pigadhia
+  position:
+    lat: 35.5066
+    lon: 27.2127
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ormos-pigadia
   name: Ormos Pigadia
   kind: Bucht
@@ -44,6 +58,13 @@ places:
   aliases:
   - Foiniki
   - Ormiskos Foiniki
+  position:
+    lat: 35.4926
+    lon: 27.1170
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-arkasa
   name: Arkasa
   kind: Küstenort
@@ -52,6 +73,13 @@ places:
   - sec-01-02-finiki-tristomo-und-saria
   aliases:
   - Ormiskos Arkasa
+  position:
+    lat: 35.4776
+    lon: 27.1204
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-tristomo
   name: Tristomo
   kind: Hafenbucht
@@ -61,6 +89,13 @@ places:
   aliases:
   - Tristoma
   - Ormos Tristoma
+  position:
+    lat: 35.8225
+    lon: 27.2221
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-saria
   name: Saria
   kind: Insel
@@ -70,6 +105,13 @@ places:
   - sec-01-01-ueberblick
   aliases:
   - Nisis Saria
+  position:
+    lat: 35.8676
+    lon: 27.2192
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-diafani
   name: Diafani
   kind: Küstenort
@@ -79,6 +121,13 @@ places:
   - sec-01-01-ueberblick
   aliases:
   - Dhiafana
+  position:
+    lat: 35.7563
+    lon: 27.2092
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kasos
   name: Kasos
   kind: Insel
@@ -87,6 +136,13 @@ places:
   - sec-02-01-ueberblick
   aliases:
   - Nisos Kasos
+  position:
+    lat: 35.3872
+    lon: 26.9117
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-fri
   name: Fri
   kind: Hafenort
@@ -96,6 +152,13 @@ places:
   aliases:
   - Khorion Ophris
   - Ophris
+  position:
+    lat: 35.4169
+    lon: 26.9228
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kasonisia
   name: Kasonisia
   kind: Inselgruppe
@@ -110,12 +173,26 @@ places:
   - sec-02-01-ueberblick
   aliases:
   - Nisis Armathia
+  position:
+    lat: 35.4372
+    lon: 26.8601
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-makronisi
   name: Makronisi
   kind: Insel
   short: Insel der Kasonisia-Gruppe, vor deren Mitte die NGA einen Ankerraum nennt.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.4529
+    lon: 26.8966
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kaso-rock
   name: Kaso Rock
   kind: Untiefe
@@ -134,6 +211,13 @@ places:
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  position:
+    lat: 36.1486
+    lon: 29.5897
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-hafen-kastellorizo
   name: Hafen Kastellorizo
   aliases:
@@ -168,6 +252,13 @@ places:
   aliases:
   - Vrakhonisis Strongili
   - Nisis Strongili
+  position:
+    lat: 36.1139
+    lon: 29.6368
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ulu-burnu
   name: Ulu Burnu
   kind: Kap
@@ -200,6 +291,13 @@ places:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
   aliases:
   - Nisis Ro
+  position:
+    lat: 36.1551
+    lon: 29.4996
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-karpathos-strasse
   name: Karpathos-Straße
   aliases:
