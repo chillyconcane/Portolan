@@ -39,3 +39,25 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-sasemar-navtex-tarifa
+  type: webpage
+  title: NAVTEX y avisos a navegantes
+  author:
+  - literal: Salvamento Marítimo
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/control-y-servicios-en-la-mar/navtex-y-avisos-a-navegantes
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+- id: src-aemet-meteorologia-maritima
+  type: webpage
+  title: Guía de meteorología marítima
+  author:
+  - literal: Agencia Estatal de Meteorología
+  URL: https://repositorio.aemet.es/bitstream/20.500.11765/1492/1/guiamaritima_AEMET.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
