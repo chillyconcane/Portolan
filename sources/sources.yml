@@ -400,3 +400,14 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-necca-amvrakikos-rechtsrahmen
+  type: webpage
+  title: "Management Unit of Acheloos Valley and Amvrakikos Gulf Protected Areas – Legal Framework"
+  author:
+  - literal: "Natural Environment & Climate Change Agency (NECCA)"
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-acheloos-valley-and-amvrakikos-gulf-protected-areas/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
