@@ -1,0 +1,136 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-dellys
+  name: "Dellys"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.9141
+    lon: 3.9130
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-azeffoun
+  name: "Azeffoun"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  position:
+    lat: 36.8931
+    lon: 4.4204
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bejaia
+  name: "Béjaïa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  position:
+    lat: 36.7512
+    lon: 5.0644
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-carbon
+  name: "Cap Carbon"
+  kind: "Kap"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.7761
+    lon: 5.1029
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-jijel
+  name: "Jijel"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8167
+    lon: 5.7715
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-djen-djen
+  name: "Djen Djen"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  position:
+    lat: 36.8239
+    lon: 5.8908
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-collo
+  name: "Collo"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.0054
+    lon: 6.5604
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-skikda
+  name: "Skikda"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  position:
+    lat: 36.8801
+    lon: 6.9077
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bougaroun
+  name: "Bougaroun"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.0822
+    lon: 6.4681
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-port-methanier
+  name: "Port Méthanier"
+  kind: "Hafen"
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+- id: pl-el-kala
+  name: "El Kala"
+  kind: "Ort"
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.8961
+    lon: 8.4431
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-bis-zur-grenze
+  name: "Bis zur Grenze"
+  kind: "Ort"
+  sections:
+  - sec-06-02-bis-zur-grenze
