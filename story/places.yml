@@ -1,0 +1,106 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
+places:
+- id: pl-ciutadella
+  name: "Ciutadella"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.0004
+    lon: 3.8352
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-d-artrutx
+  name: "Cap d’Artrutx"
+  kind: "Kap"
+  sections:
+  - sec-01-02-westseite-und-cap-dartrutx
+  position:
+    lat: 39.9280
+    lon: 3.8248
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-fornells
+  name: "Fornells"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-fornells
+  position:
+    lat: 40.0548
+    lon: 4.1297
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cavalleria
+  name: "Cavalleria"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.0893
+    lon: 4.0914
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-addaia
+  name: "Addaia"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.0082
+    lon: 4.1968
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-favaritx
+  name: "Cap de Favàritx"
+  kind: "Kap"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-favaritx-und-die-ostkueste
+  position:
+    lat: 39.9965
+    lon: 4.2693
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-mao-mahon
+  name: "Maó"
+  aliases: ["Mahón"]
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.8895
+    lon: 4.2662
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-illa-de-l-aire
+  name: "Illa de l’Aire"
+  kind: "Insel"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.8014
+    lon: 4.2917
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-freu-de-menorca
+  name: "Freu de Menorca"
+  kind: "Ort"
+  sections:
+  - sec-05-02-freu-de-menorca
