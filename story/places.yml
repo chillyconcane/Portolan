@@ -1,0 +1,115 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-larymna
+  name: "Larymna"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5645
+    lon: 23.2852
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-limni
+  name: "Limni"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.3739
+    lon: 23.6333
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-loutra-edipsou
+  name: "Loutra Edipsou"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.8574
+    lon: 23.0423
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-atalanti
+  name: "Atalanti"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9352
+    lon: 23.5725
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-stylida
+  name: "Stylida"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  position:
+    lat: 38.9139
+    lon: 22.6150
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-malischer-golf
+  name: "Malischer Golf"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8679
+    lon: 22.6338
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-lichaden
+  name: "Lichaden"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-amtliche-baumeldung-von-2026
+  name: "Amtliche Baumeldung von 2026"
+  kind: "Ort"
+  sections:
+  - sec-04-03-amtliche-baumeldung-von-2026
+- id: pl-oreoi-kanal
+  name: "Oreoi-Kanal"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+- id: pl-glyfa
+  name: "Glyfa"
+  kind: "Ort"
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  position:
+    lat: 38.9531
+    lon: 22.9666
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-gardiki
+  name: "Gardiki"
+  kind: "Ort"
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  position:
+    lat: 37.9373
+    lon: 23.7531
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
