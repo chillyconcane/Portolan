@@ -8,12 +8,26 @@ places:
   - sec-02-02-es-vedra-und-die-westlichen-inseln
   - sec-04-02-punta-de-la-creu-bis-moscarter
   - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  position:
+    lat: 38.9744
+    lon: 1.4197
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-puerto-de-ibiza
   name: Puerto de Ibiza
   kind: Hafen
   sections:
   - sec-01-01-ueberblick
   - sec-01-03-hafenbetrieb-datierter-quellenstand
+  position:
+    lat: 38.9445
+    lon: 1.2339
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-islote-botafoch
   name: Islote Botafoch
   kind: Inselchen
@@ -105,6 +119,13 @@ places:
   - sec-02-02-es-vedra-und-die-westlichen-inseln
   aliases:
   - Islote Vedra
+  position:
+    lat: 38.8667
+    lon: 1.1979
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cap-jueus
   name: Cap Jueus
   kind: Kap
@@ -117,6 +138,13 @@ places:
   - sec-02-02-es-vedra-und-die-westlichen-inseln
   aliases:
   - Isla del Esparto
+  position:
+    lat: 38.9317
+    lon: 1.2585
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-islas-bledas
   name: Islas Bledas
   kind: Inselgruppe
@@ -138,6 +166,13 @@ places:
   - sec-02-02-es-vedra-und-die-westlichen-inseln
   aliases:
   - Isla Conejera
+  position:
+    lat: 38.9857
+    lon: 1.2103
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cap-llentrisca
   name: Cap Llentrisca
   kind: Kap
@@ -166,6 +201,13 @@ places:
   kind: Berg
   sections:
   - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  position:
+    lat: 38.9036
+    lon: 1.2184
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cala-vadella
   name: Cala Vadella
   kind: Bucht
@@ -173,6 +215,13 @@ places:
   - sec-02-03-cala-vadella-und-die-kuestenbuchten
   aliases:
   - Cala Badella
+  position:
+    lat: 38.9186
+    lon: 1.2619
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-embarcado
   name: Punta Embarcado
   kind: Kap
@@ -186,6 +235,13 @@ places:
   - sec-03-02-ankern-und-aeussere-bucht
   aliases:
   - Sant Antoni
+  position:
+    lat: 38.9831
+    lon: 1.3009
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-chincho
   name: Punta Chincho
   kind: Kap
@@ -216,6 +272,13 @@ places:
   kind: Kap
   sections:
   - sec-03-02-ankern-und-aeussere-bucht
+  position:
+    lat: 39.1167
+    lon: 1.5141
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-margalides
   name: Margalides
   kind: Inselgruppe
@@ -282,21 +345,49 @@ places:
   kind: Kap
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.0760
+    lon: 1.5961
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-valls
   name: Punta Valls
   kind: Kap
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.0367
+    lon: 1.6201
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cap-roig
   name: Cap Roig
   kind: Kap
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.0922
+    lon: 1.4490
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-tagomago
   name: Tagomago
   kind: Insel
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.0367
+    lon: 1.6430
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-punta-arabi
   name: Punta Arabí
   kind: Kap
@@ -304,6 +395,13 @@ places:
   - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
   aliases:
   - Punta Arabi
+  position:
+    lat: 38.9894
+    lon: 1.5812
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-ensenada-de-santa-eulalia
   name: Ensenada de Santa Eulalia
   kind: Bucht
@@ -314,6 +412,13 @@ places:
   kind: Ort und Hafen
   sections:
   - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  position:
+    lat: 38.9860
+    lon: 1.5336
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cap-escolo-llibrell
   name: Cap Escolo Llibrell
   kind: Kap
@@ -324,6 +429,13 @@ places:
   kind: Kap
   sections:
   - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  position:
+    lat: 38.9130
+    lon: 1.4767
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-cap-blanch-sant-antoni
   name: Cap Blanch
   kind: Kap
