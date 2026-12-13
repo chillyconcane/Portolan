@@ -39,3 +39,15 @@ references:
       - 12
       - 4
   note: Amtliche Änderung vom 21.10.2025; Abruf 04.12.2026. Keine vollständige Prüfung aller örtlichen Aufenthaltsregeln.
+- id: src-boe-alboran-reservas-1998
+  type: webpage
+  title: 'Orden de 8 de septiembre de 1998: reserva marina y reserva de pesca de la isla de Alborán (texto consolidado)'
+  author:
+  - literal: Gobierno de España
+  URL: https://www.boe.es/buscar/act.php?id=BOE-A-1998-22628
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  note: Art. 2 zur Abgrenzung und Art. 11 zum Ankerverbot.
