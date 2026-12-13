@@ -54,6 +54,13 @@ places:
   short: Capo Milazzo im Revier Sizilien und Malta.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.2702
+    lon: 15.2245
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-golf-von-patti
   name: Golf von Patti
   aliases:
@@ -99,3 +106,11 @@ places:
   short: Capo Calavà im Revier Sizilien und Malta.
   sections:
   - sec-04-01-ueberblick
+
+  position:
+    lat: 38.1927
+    lon: 14.9157
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
