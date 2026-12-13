@@ -1,0 +1,132 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-bengasi
+  name: "Bengasi"
+  kind: "Ort"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 32.1200
+    lon: 20.0812
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-riffe
+  name: "Riffe"
+  kind: "Ort"
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+- id: pl-aktuelle-behoerdendarstellung
+  name: "Aktuelle Behördendarstellung"
+  kind: "Ort"
+  sections:
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+- id: pl-laenderhinweis
+  name: "Länderhinweis"
+  kind: "Ort"
+  sections:
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+- id: pl-tocra
+  name: "Tocra"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 32.5322
+    lon: 20.5722
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tolmeita
+  name: "Tolmeita"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 32.7038
+    lon: 20.9387
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-marsa-susa
+  name: "Marsa Susa"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  position:
+    lat: 32.8978
+    lon: 21.9651
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-derna
+  name: "Derna"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-derna-historischer-hafenstand
+  position:
+    lat: 32.7594
+    lon: 22.6383
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-ras-al-hilal
+  name: "Ras al Hilal"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.8812
+    lon: 22.1904
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-golf-von-bomba
+  name: "Golf von Bomba"
+  kind: "Golf"
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-tobruk
+  name: "Tobruk"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-tobruk-und-hariga
+  position:
+    lat: 32.0774
+    lon: 23.9600
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-hariga
+  name: "Hariga"
+  kind: "Ort"
+  sections:
+  - sec-04-02-tobruk-und-hariga
+- id: pl-bardia
+  name: "Bardia"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-bardia-und-die-landesgrenze
+  position:
+    lat: 31.7560
+    lon: 25.0818
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-kueste-oestlich-tobruks
+  name: "Küste östlich Tobruks"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
