@@ -1,0 +1,137 @@
+# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
+places:
+- id: pl-cabo-de-palos
+  name: "Cabo de Palos"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.6333
+    lon: -0.6931
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-islas-hormigas
+  name: "Islas Hormigas"
+  kind: "Insel"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.6558
+    lon: -0.6491
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cap-de-palos
+  name: "Cap de Palos"
+  kind: "Kap"
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.6350
+    lon: -0.6900
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-getrennte-schutzgebietsregelungen
+  name: "Getrennte Schutzgebietsregelungen"
+  kind: "Ort"
+  sections:
+  - sec-01-02-getrennte-schutzgebietsregelungen
+- id: pl-mar-menor
+  name: "Mar Menor"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.7259
+    lon: -0.7984
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-san-pedro-del-pinatar
+  name: "San Pedro del Pinatar"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-san-pedro-del-pinatar
+  position:
+    lat: 37.8315
+    lon: -0.7855
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-la-manga
+  name: "La Manga"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-estacio
+  name: "Estacio"
+  kind: "Ort"
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-torrevieja
+  name: "Torrevieja"
+  kind: "Ort"
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9775
+    lon: -0.6828
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-cervera
+  name: "Cervera"
+  kind: "Ort"
+  sections:
+  - sec-03-02-cervera-und-guardamar
+- id: pl-guardamar
+  name: "Guardamar"
+  kind: "Ort"
+  sections:
+  - sec-03-02-cervera-und-guardamar
+- id: pl-santa-pola
+  name: "Santa Pola"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.1924
+    lon: -0.5555
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-tabarca
+  name: "Tabarca"
+  kind: "Ort"
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-tabarca-und-der-freu
+  position:
+    lat: 38.1665
+    lon: -0.4821
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+- id: pl-alicante
+  name: "Alicante"
+  kind: "Ort"
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.3436
+    lon: -0.4882
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
