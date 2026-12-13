@@ -31,6 +31,13 @@ places:
   - Nisos Skorpios
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 38.6918
+    lon: 20.7424
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-vlycho-bucht
   name: Vlycho
   kind: Bucht
@@ -39,6 +46,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  position:
+    lat: 38.6816
+    lon: 20.6975
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-meganisi-insel
   name: Meganisi
   kind: Insel
@@ -46,6 +60,13 @@ places:
   - Nisos Meganisi
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.6345
+    lon: 20.7473
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-meganisis-durchfahrt
   name: Meganisis
   kind: Durchfahrt
@@ -61,6 +82,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-formikoula-und-kabel
+  position:
+    lat: 38.5727
+    lon: 20.9121
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-kalamos-insel
   name: Kalamos
   kind: Insel
@@ -69,6 +97,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-formikoula-und-kabel
+  position:
+    lat: 38.6158
+    lon: 20.9010
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-formikoula-inselchen
   name: Formikoula
   kind: Inselchen
@@ -97,6 +132,13 @@ places:
   - Ormos Astakou
   sections:
   - sec-05-02-astakos-mytikas-und-palairos
+  position:
+    lat: 38.5355
+    lon: 21.0815
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-vourkos-bucht
   name: Vourkos
   kind: Bucht
@@ -125,3 +167,11 @@ places:
   - Ormos Palairou
   sections:
   - sec-05-02-astakos-mytikas-und-palairos
+
+  position:
+    lat: 38.7889
+    lon: 20.9347
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
