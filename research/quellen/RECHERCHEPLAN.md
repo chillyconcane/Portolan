@@ -20,7 +20,8 @@ Stand: 14.12.2026. Leitfaden für die Bibliothek Portolan. Er ergänzt [`README.
 
 Die NGA-Reihe *Sailing Directions (Enroute)* ist über die offizielle Übersicht erreichbar:
 
-`https://msi.nga.mil/Publications/NGAPublications`
+- Startseite: `https://msi.nga.mil/home`
+- Publikationen: `https://msi.nga.mil/Publications/NGAPublications`
 
 Ist das Portal in Wartung (HTTP 503), die Ersatzliste auf derselben Seite und bekannte Spiegel prüfen. Die vollständige Bandliste steht im Anhang; sie ist ein Startpunkt und vor jeder Nutzung gegen die NGA-Übersicht zu prüfen.
 
