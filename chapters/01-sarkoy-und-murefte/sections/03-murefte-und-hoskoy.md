@@ -2,10 +2,10 @@
 id: sec-01-03-murefte-und-hoskoy
 number: "1.3"
 title: "Mürefte und Hoşköy"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

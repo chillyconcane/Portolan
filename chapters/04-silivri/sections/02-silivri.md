@@ -2,10 +2,10 @@
 id: sec-04-02-silivri
 number: "4.2"
 title: "Silivri"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

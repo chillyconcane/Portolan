@@ -2,10 +2,10 @@
 id: sec-03-02-kanli-liman
 number: "3.2"
 title: "Kanlı Liman"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

@@ -2,10 +2,10 @@
 id: sec-07-03-west-istanbul-marina
 number: "7.3"
 title: "West Istanbul Marina"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

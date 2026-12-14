@@ -2,10 +2,10 @@
 id: sec-05-02-guzelce
 number: "5.2"
 title: "Güzelce"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

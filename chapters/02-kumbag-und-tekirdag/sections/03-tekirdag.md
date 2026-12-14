@@ -2,10 +2,10 @@
 id: sec-02-03-tekirdag
 number: "2.3"
 title: "Tekirdağ"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
