@@ -56,3 +56,5 @@ Grundlage der Orte sind die Ortsliste oben und die nach Bänden aufgeteilte Navi
 Überlappung Bandırma–Mudanya: Band 2 führt Bandırma, Çayağzı und Fener Adası; dieser Band führt Mudanya und die Orte östlich davon. Die Küste zwischen Bandırma und Mudanya wird im Text mit Verweis behandelt, ohne die Orte doppelt in den Registern zu führen.
 
 Kein Navily-Eintrag für Darıca, Hereke, Gölcük, Karamürsel, Kumla und Zeytinbağı; diese Orte stammen aus der Ortsliste oben und bleiben bis zum Fachabgleich ungeprüft.
+
+Community-Hinweise: `research/community-hinweise-2026-12-14.md` (Navily-Noten, Ankergrund, Windschutz und Prüfflags; keine Zitate, keine Nutzernamen).
