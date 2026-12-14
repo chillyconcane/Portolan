@@ -48,6 +48,20 @@ The historical plan delegates creation of edition tags and releases and attachme
 
 The same rules apply as in the chat. Everything goes to the working branch as one commit per action. Changes reach the book only through “apply changes” with confirmation, and every approval needs its own confirmation. Private repositories need the GitHub App “Claude Github MCP Connector” installed on the owner account. The app is not part of the v1.0 scope ([D06](ENTSCHEIDUNGEN-v1.0.md#d06--eigene-web-app-ohne-integrierten-modellaufruf)). Its files are not copied into libraries by the update. The app is currently German only. Setup, limits and maintenance: [apps/claude/README.md](https://github.com/ploeffler/GhostWriter/blob/main/apps/claude/README.md) (German).
 
+## Own web app: “Gleich jetzt” (#1159)
+
+The own web app offers a direct path for short jobs: “Gleich jetzt” in the checks table. Sources are tried in this order: local server/proxy, key in the browser, loaded WebGPU model. Without a source the button is greyed out and names the reason. Editing and summaries run per section or chapter; whole-book runs stay with the queue (#1160). The modal shows source, model and context limit (12,000 characters), blocks navigation and can be cancelled; cancelling discards the partial result without history or storage. A result is a proposal with old/new text; “Apply” puts it into the form, and it is saved only with “Save”. A personal copy can be imported from GitHub into Google AI Studio; rules and storage are in [`apps/web/AGENTS.md`](https://github.com/ploeffler/GhostWriter/blob/main/apps/web/AGENTS.md), the guide in [Your own web app in Google AI Studio](AI-STUDIO.en.md).
+
+## AI configuration: repository → series → book (#1162)
+
+The settings show the effective AI configuration with the origin of each field. The canonical repository level is `ai.yml` on the library's default branch (`ai.default_provider`, `ai.default_model`, `ai.roles.<task>`, `ai.limits`). `series/<ser-id>/series.yml` may carry `ai_providers` with the same roles and `limits`; `ghostwriter.yml` remains the book level. Resolution is field by field, book → series → repository → programme, and a model is never inherited from a different provider. Older values in `ghostwriter.yml` are still read, but they are book level. Missing files do not block anything; broken YAML and unknown fields appear as a warning. No key is stored in any of these files, only secret names.
+
+## Editorial findings and fact check (#1161)
+
+The “Lektorat” tab in the AI actions reads the latest language run `analysis/language/run-NNN.json` as a structured list. Each finding shows the place, the finding, the old quote and the decision; “Apply” stores it as a hint in `story/hints.yml`, “Discard” leaves it. The manuscript text is never changed automatically. Contradictions from `analysis/continuity` are shown separately. The fact check is its own row: it starts only with a provider that has web search and shows sources; without one, the queue remains the path.
+
+
+
 ## Reading copy next to the view (#289)
 
 For the chapter and section views the assistant creates the text as a Markdown file with `scripts/assemble.py … reading N` or `N.M` and hands it over next to the view, again after every change (`START.md`, "Lesefassung"). As of 15 November 2026:
@@ -67,6 +81,22 @@ The [official OpenAI file documentation](https://learn.chatgpt.com/docs/artifact
 
 The `lesefassung/<book>` branch only holds the latest reading copies per chapter or section and is never merged. The file shows the state when the action started; after a change it is only refreshed if the action runs again. Each run costs about one Actions minute (no TeX).
 
+## OpenHands without a provider key (#1173)
+
+OpenHands tasks use the library's provider configuration from `ai.yml` (`ai.default_provider`, `ai.default_model`). The app derives `llm_model` in the form `provider/model` and sends it at start; no provider key is taken from the browser, and the start carries no `secrets`. The OpenHands key for the account connection stays separate in `gw.ki.openhands`; `gw.ki.keys` is for other AI services and is not read by OpenHands. If `ai.yml`, the provider or the model is missing, the app states the reason and starts nothing. The interface shows only the resolved model, never a key; history, logs and the sandbox receive no provider key.
+
+## Milkdown as an optional editor (#1154)
+Milkdown 7.25.0 is vendored as a bundled IIFE in `vendor/milkdown.min.js`, with `vendor/milkdown.css`, `vendor/milkdown.LICENSE` and `vendor/milkdown.NOTICE`. No CDN and no third-party host at runtime; the service worker adds bundle and style to the offline shell. The bundle is built with esbuild from the MIT packages `@milkdown/core`, `preset-commonmark`, `preset-gfm`, `plugin-listener`, `plugin-history`, `plugin-clipboard` and `plugin-cursor`.
+`?editor=milkdown` starts the section editor in Milkdown mode; without the parameter the local setting applies (EasyMDE by default), and `?editor=text` keeps the plain textarea. The adapter `milkdown-editor-web.js` writes every change into the existing textarea; save, outbox, lock/read-only and section switching keep running through it. The running editor is released on a switch. The “This device → Editor” setting (#1155) is stored locally under `gw.editor` and takes effect on the next section: EasyMDE (default), Milkdown or the plain textarea. A link with `?editor=milkdown`, `?editor=easymde` or `?editor=text` takes precedence and is not stored. The setting writes nothing to `ghostwriter.yml`; it applies to this device only.
+Markdown stays canonical. Since #1156 a round-trip guard checks before showing: if the Milkdown serializer does not return the exact source text (only one final newline is reconciled), the plain textarea stays in place and states why; the text is never changed silently. Simple paragraphs, headings, lists, quotes, code blocks, `<!-- gw:q -->`, `bild:` references and `<!-- gw:block … -->` metadata pass through unchanged. The block JSON `{id,type,text,meta,source}` with exact `source` is available in the adapter for later phases; unknown blocks are preserved. `ghostwriter.yml` is not changed. Tests: `tests/milkdown.test.cjs` checks bundle, licence, service worker and wiring; `tests/milkdown-flow.html` and `tests/milkdown-mode.html` check loading, textarea sync, lock and section switching in a browser (optional with Chrome).
+
+### Parity and acceptance (#1157)
+
+The adapter provides the same small CodeMirror surface that the marker bar, blocks and notes already use: selection and cursor, `replaceRange`, locking, focus and jump to a position. Markers, blocks and notes therefore work in Milkdown mode too; a jump from the notes list marks the position. Text changes from these forms go through the textarea and are checked again by the round-trip guard. Typing, undo/redo and paste run natively through ProseMirror; the browser test checks them without data loss.
+
+Measured in the headless check (`tests/milkdown-parity.html`): 40,891 characters in 1,000 paragraphs, heap around 25 MB; the test page stays below the 5 s limit. The mobile test (`tests/milkdown-mobile.html`, 390 px) checks viewport, editor width and marker bar without horizontal scrolling.
+
+**Decision:** Milkdown remains a permanent **extra mode**; EasyMDE stays the default. Reasons: the source stays canonical, unknown GhostWriter syntax falls back to the textarea without data loss, and Milkdown mode still has no formatting toolbar of its own and no marker highlighting in the text. The “This device → Editor” setting allows switching at any time without changing `ghostwriter.yml`.
 ## Handing over files in the chat (#260)
 
 "Export manuscript" builds the PDF in the "Manuskript ausgeben" action; the chat fetches it with `scripts/fetch_artifact.py` and hands it over as a file. As of 11 November 2026, **not yet tested in every app**:
@@ -174,7 +204,7 @@ The local state comparison covers the entire `.claude/skills/` directory in the 
 Claude picks a skill from the skill descriptions. Users normally do not see that choice, and similar descriptions make it ambiguous. GhostWriter therefore asks (`CLAUDE.md`, `AGENTS.md`):
 
 - **Name the choice:** at the start of a task, Claude states in one sentence which skill it uses, or that none fits.
-- **General skills and their job:** `ghostwriter-lektorat` (review requests), `ghostwriter-buchgedaechtnis` (facts and continuity), `ghostwriter-gegenlesen` (check out for proofreading, check in the return, end checkout; shortcuts `AC`, `EC`, `CB`, #572/#573) `ghostwriter-material` (add material, shortcut `ME`, also on an upload without a command, #574) and `ghostwriter-anekdoten` (capture personal experiences and build them in anonymised, shortcut `AN`, also at an anecdote placeholder, #643). A return as photo or scan belongs to `ghostwriter-gegenlesen`, which refers to `ghostwriter-material` for storing and preparing.
+- **General skills and their job:** `ghostwriter-lektorat` (review requests), `ghostwriter-buchgedaechtnis` (facts and continuity), `ghostwriter-gegenlesen` (check out for proofreading, check in the return, end checkout; shortcuts `AC`, `EC`, `CB`, #572/#573) `ghostwriter-material` (add material, shortcut `ME`, also on an upload without a command, #574), `ghostwriter-leserfeedback` (reader feedback from the printed book, check and resolve the `GWF1-…` code, create an issue in the book repository after confirmation; command "Capture reader feedback", shortcut `FE`, #1073) and `ghostwriter-anekdoten` (capture personal experiences and build them in anonymised, shortcut `AN`, also at an anecdote placeholder, #643). A return as photo or scan belongs to `ghostwriter-gegenlesen`, which refers to `ghostwriter-material` for storing and preparing.
 - **Specific before general:** the repository's personal skill (`assistant.yml` → `skill`) comes before the general skills. The book skills are meant for book and library repositories, not for program work on the main repository. Claude asks once only if the choice is genuinely ambiguous.
 - **Do not load twice:** each load puts the whole instructions into the conversation again, which costs context and makes summarising happen sooner. If the instructions are still in the conversation, Claude does not reload them; if they were lost when a long conversation was summarised, Claude reloads them and says so briefly.
 
@@ -198,6 +228,16 @@ Open WebUI needs GitHub tool 1.8.0 with personal UserValves for writing. The Cla
 ## Network access for sources and services (#958)
 
 In a cloud environment with restricted network access, allow the service's hosts: Claude → project settings → cloud environment → gear → allowed domains; ChatGPT/Codex likewise. Subdomains need `*.`; keep "Allow package managers" checked. The table is in [AI services](AI-SERVICES.en.md).
+
+### fal in a cloud session (#803)
+
+For fal in a Claude cloud session, **one** network secret with the fal key
+(preset `API`) and the hosts `queue.fal.run`, `api.fal.ai`, `fal.run` and
+`*.fal.media` is enough. Header `Authorization`, prefix `Key`. The proxy sends
+the secret only to these hosts; result files from `*.fal.media` also need the
+network access entry. Start a new session after changes. Details and the free
+self-test are in
+[AI services](AI-SERVICES.en.md#setting-up-fal-in-a-cloud-session-803).
 
 ---
 
