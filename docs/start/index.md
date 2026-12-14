@@ -40,6 +40,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Vor- und Nachspann (verbindlich, #57, #58)](vor-und-nachspann.md)
 - [Figuren (verbindlich, #53)](figuren.md)
 - [Figurenbild-Assistent (#540)](figurenbild-assistent.md)
+- [Schnittplan produzieren (#802)](schnittplan-produzieren.md)
 - [Übersetzung des Buchs (#75, Grundlagen)](ubersetzung-des-buchs.md)
 - [Analysen im Hintergrund (verbindlich, #123, #124)](analysen-im-hintergrund.md)
 - [Visuelle Referenzbilder (projektweit)](visuelle-referenzbilder.md)
