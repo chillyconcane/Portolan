@@ -2,7 +2,7 @@
 
 Gemeinsame Quellenliste für alle Revierbücher dieser Bibliothek. Eingetragen sind sie in [`quellen.yml`](quellen.yml): Name, Link, Art der Quelle, Verlässlichkeit und, soweit bekannt, Nutzungsbedingungen. Buchtexte stehen hier nicht.
 
-Wie ein neues Seegebiet systematisch erschlossen und geprüft wird, steht in [`RECHERCHEPLAN.md`](RECHERCHEPLAN.md). Der Plan ist ein Leitfaden; das Register bleibt `quellen.yml`.
+Wie ein neues Seegebiet systematisch erschlossen und geprüft wird, steht in [`RECHERCHEPLAN.md`](RECHERCHEPLAN.md). Die konkrete Tavily-Bedienung steht in [`TAVILY.md`](TAVILY.md). Der Plan ist ein Leitfaden; das Register bleibt `quellen.yml`.
 
 Die Erstfassung stammt aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026), ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026). `used_in` zählt, in wie vielen Abschnitten eines Buchs die Quelle genannt ist; „+n“ heißt: zusätzlich in n Abschnitten nur in den Recherchedateien.
 
