@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar."   # ein Satz
-  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Gelibolu (Ort und Golf von Saros im Band 7 der Türkischen Ägäis); die Marmara-Küste der Gelibolu-Halbinsel zwischen Gelibolu und Şarköy gehört noch hierher. Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Şarköy. Gelibolu, der Golf von Saros und die Marmara-Küste der Gelibolu-Halbinsel gehören zum Band 7 der Türkischen Ägäis (entschieden 14.12.2026). Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit sieben Kapiteln und 20 Abschnitten angelegt (14.12.2026); Manuskripte noch nicht begonnen, Fachabgleich folgt im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,131 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+structure:
+  subsections: true
+  chapters:
+  - id: ch-01-sarkoy-und-murefte
+    public: true
+    title: Şarköy und Mürefte
+    path: chapters/01-sarkoy-und-murefte
+    status: planned
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/01-sarkoy-und-murefte/sections/01-ueberblick.md
+    - id: sec-01-02-sarkoy
+      public: false
+      title: Şarköy
+      path: chapters/01-sarkoy-und-murefte/sections/02-sarkoy.md
+    - id: sec-01-03-murefte-und-hoskoy
+      public: false
+      title: Mürefte und Hoşköy
+      path: chapters/01-sarkoy-und-murefte/sections/03-murefte-und-hoskoy.md
+  - id: ch-02-kumbag-und-tekirdag
+    public: true
+    title: Kumbağ und Tekirdağ
+    path: chapters/02-kumbag-und-tekirdag
+    status: planned
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/02-kumbag-und-tekirdag/sections/01-ueberblick.md
+    - id: sec-02-02-kumbag
+      public: false
+      title: Kumbağ
+      path: chapters/02-kumbag-und-tekirdag/sections/02-kumbag.md
+    - id: sec-02-03-tekirdag
+      public: false
+      title: Tekirdağ
+      path: chapters/02-kumbag-und-tekirdag/sections/03-tekirdag.md
+  - id: ch-03-kanli-liman-und-marmara-ereglisi
+    public: true
+    title: Kanlı Liman und Marmara Ereğlisi
+    path: chapters/03-kanli-liman-und-marmara-ereglisi
+    status: planned
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/03-kanli-liman-und-marmara-ereglisi/sections/01-ueberblick.md
+    - id: sec-03-02-kanli-liman
+      public: false
+      title: Kanlı Liman
+      path: chapters/03-kanli-liman-und-marmara-ereglisi/sections/02-kanli-liman.md
+    - id: sec-03-03-marmara-ereglisi
+      public: false
+      title: Marmara Ereğlisi
+      path: chapters/03-kanli-liman-und-marmara-ereglisi/sections/03-marmara-ereglisi.md
+  - id: ch-04-silivri
+    public: true
+    title: Silivri
+    path: chapters/04-silivri
+    status: planned
+    sections:
+    - id: sec-04-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/04-silivri/sections/01-ueberblick.md
+    - id: sec-04-02-silivri
+      public: false
+      title: Silivri
+      path: chapters/04-silivri/sections/02-silivri.md
+  - id: ch-05-guzelce-und-mimarsinan
+    public: true
+    title: Güzelce und Mimarsinan
+    path: chapters/05-guzelce-und-mimarsinan
+    status: planned
+    sections:
+    - id: sec-05-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/05-guzelce-und-mimarsinan/sections/01-ueberblick.md
+    - id: sec-05-02-guzelce
+      public: false
+      title: Güzelce
+      path: chapters/05-guzelce-und-mimarsinan/sections/02-guzelce.md
+    - id: sec-05-03-mimarsinan
+      public: false
+      title: Mimarsinan
+      path: chapters/05-guzelce-und-mimarsinan/sections/03-mimarsinan.md
+  - id: ch-06-buyukcekmece
+    public: true
+    title: Büyükçekmece
+    path: chapters/06-buyukcekmece
+    status: planned
+    sections:
+    - id: sec-06-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/06-buyukcekmece/sections/01-ueberblick.md
+    - id: sec-06-02-buyukcekmece
+      public: false
+      title: Büyükçekmece und Baba Burnu
+      path: chapters/06-buyukcekmece/sections/02-buyukcekmece.md
+    - id: sec-06-03-kiyi-istanbul-marina
+      public: false
+      title: Kıyı İstanbul Marina
+      path: chapters/06-buyukcekmece/sections/03-kiyi-istanbul-marina.md
+  - id: ch-07-beylikduzu-und-west-istanbul-marina
+    public: true
+    title: Beylikdüzü und West Istanbul Marina
+    path: chapters/07-beylikduzu-und-west-istanbul-marina
+    status: planned
+    sections:
+    - id: sec-07-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/07-beylikduzu-und-west-istanbul-marina/sections/01-ueberblick.md
+    - id: sec-07-02-dereagzi-und-gurpinar
+      public: false
+      title: Dereağzı und Gürpınar
+      path: chapters/07-beylikduzu-und-west-istanbul-marina/sections/02-dereagzi-und-gurpinar.md
+    - id: sec-07-03-west-istanbul-marina
+      public: false
+      title: West Istanbul Marina
+      path: chapters/07-beylikduzu-und-west-istanbul-marina/sections/03-west-istanbul-marina.md
 
 public:
   show: true

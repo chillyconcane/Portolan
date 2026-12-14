@@ -1,0 +1,129 @@
+# Ortsregister (#124) für Band 3, angelegt mit der Ortsgliederung am 14.12.2026.
+# Nur Orte, die im Band behandelt werden sollen; Namen und Zuordnung aus research/bandplanung.md
+# und der Navily-Kandidatenliste (#1626), ungeprüft. Keine Position eingetragen: für keinen Ort
+# liegt bei der Initialisierung ein belegter Ausgangswert vor; Lücken in research/positionsluecken.yml.
+places:
+- id: pl-sarkoy
+  name: Şarköy
+  kind: Hafen
+  aliases:
+  - Port Sarkoy
+  - Sarkoi West
+  sections:
+  - sec-01-02-sarkoy
+- id: pl-murefte
+  name: Mürefte
+  kind: Hafen
+  aliases:
+  - Murefte Harbour
+  sections:
+  - sec-01-03-murefte-und-hoskoy
+- id: pl-hoskoy
+  name: Hoşköy
+  kind: Hafen
+  aliases:
+  - Hoskoy
+  sections:
+  - sec-01-03-murefte-und-hoskoy
+- id: pl-kumbag
+  name: Kumbağ
+  kind: Hafen
+  aliases:
+  - Kumbag
+  sections:
+  - sec-02-02-kumbag
+- id: pl-tekirdag
+  name: Tekirdağ
+  kind: Hafen
+  aliases:
+  - Tekirdag Old Port
+  - Tekirdag Yat Limani
+  sections:
+  - sec-02-03-tekirdag
+- id: pl-pier-and-old-marina
+  name: Pier und alter Hafen
+  kind: Ankerplatz
+  aliases:
+  - Pier And Old Marina
+  sections:
+  - sec-02-03-tekirdag
+- id: pl-kanli-liman
+  name: Kanlı Liman
+  kind: Ankerplatz
+  aliases:
+  - Kanli Liman
+  sections:
+  - sec-03-02-kanli-liman
+- id: pl-marmara-ereglisi
+  name: Marmara Ereğlisi
+  kind: Ankerplatz
+  aliases:
+  - Marmara Ereglisi
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: pl-silivri
+  name: Silivri
+  kind: Hafen
+  aliases:
+  - Silivri Limani
+  - Silivri Southern Anchorage
+  sections:
+  - sec-04-02-silivri
+- id: pl-guzelce
+  name: Güzelce
+  kind: Marina
+  aliases:
+  - Guzelce Marina
+  - Guzelce
+  sections:
+  - sec-05-02-guzelce
+- id: pl-mimarsinan
+  name: Mimarsinan
+  kind: Hafen
+  aliases:
+  - Mimarsinan Balikci Barinagi
+  sections:
+  - sec-05-03-mimarsinan
+- id: pl-buyukcekmece
+  name: Büyükçekmece
+  kind: Ankerplatz
+  aliases:
+  - Buyucekmece
+  - Buyukcekmece Koyu
+  sections:
+  - sec-06-02-buyukcekmece
+- id: pl-baba-burnu
+  name: Baba Burnu
+  kind: Ankerplatz
+  aliases:
+  - Baba Burnu
+  sections:
+  - sec-06-02-buyukcekmece
+- id: pl-kiyi-istanbul-marina
+  name: Kıyı İstanbul Marina
+  kind: Marina
+  aliases:
+  - Kiyi Istanbul Marina
+  sections:
+  - sec-06-03-kiyi-istanbul-marina
+- id: pl-dereagzi
+  name: Dereağzı
+  kind: Ankerplatz
+  aliases:
+  - Dereagzi
+  sections:
+  - sec-07-02-dereagzi-und-gurpinar
+- id: pl-gurpinar
+  name: Gürpınar
+  kind: Hafen
+  aliases:
+  - Gurpinar
+  sections:
+  - sec-07-02-dereagzi-und-gurpinar
+- id: pl-west-istanbul-marina
+  name: West Istanbul Marina
+  kind: Marina
+  aliases:
+  - West Istanbul Marina
+  sections:
+  - sec-07-03-west-istanbul-marina
