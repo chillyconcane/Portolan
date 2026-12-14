@@ -2885,3 +2885,16 @@ checks:
   report: editorial/strukturlektorat-kapitel-5-2026-12-11.md
   note: Umfang und Zuschnitt offen (b-001, b-002); Teilung nur mit Autorenentscheidung.
   notes: 2
+- id: pr-202
+  kind: analysis:fact_check
+  scope:
+  - sec-03-01-kuestenstroeme
+  date: '2026-12-14'
+  result: passed_with_notes
+  time: 05:08
+  commit: 11b110b75c9ed8a801b2440fc199bae206a6dc8f
+  digests:
+    sec-03-01-kuestenstroeme: sha256:19a7465837fdddb6
+  report: research/kapitel-2-faktenabgleich-2026-12-11.md
+  note: Editionsgenauer NGA-Abgleich von 2.1 am Original (14.12.2026); alle Aussagen bestätigt, frühere Fundstellen berichtigt, keine Manuskriptänderung.
+  notes: 1

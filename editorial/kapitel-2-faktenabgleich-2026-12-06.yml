@@ -6,9 +6,14 @@ befunde:
   schweregrad: mittel
   befund: Erneuter editionsgenauer Originalabgleich der lokalen NGA-Stromangaben und
     der Stromast-Aussage nicht abgeschlossen.
-  richtung: Zugängliche Originalausgaben mit Fundstellen abgleichen; dokumentierte
-    Pub.-140-Rechercheentscheidung beibehalten.
-  status: offen
+  richtung: 'Am 14.12.2026 editionsgenau am Original geprüft: Pub. 132 §9.1/§9.2,
+    gedruckte S. 147; Pub. 132 §11.1, gedruckte S. 177; Pub. 131 §17.4, gedruckte
+    S. 421; Pub. 131 §17.12, gedruckte S. 427; Pub. 140, gedruckte S. 429. Alle
+    Aussagen bestätigt, keine Manuskriptänderung; frühere Fundstellen berichtigt.
+    Die Pub.-140-Rechercheentscheidung bleibt. Ein Hinweis ohne Textänderung offen
+    (Otranto als eintrittsseitig formuliert), Entscheidung bei Peter. Bericht:
+    research/kapitel-2-faktenabgleich-2026-12-11.md, Nachtrag 14.12.2026.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
   art: fakt
