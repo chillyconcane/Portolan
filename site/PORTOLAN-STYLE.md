@@ -72,7 +72,7 @@ Immer: Die Rohgrafik bleibt als Beleg mit Herkunft erhalten. Das Buchfoto muss d
 
 ## Website-Skin
 
-`theme.css` nutzt den vorgesehenen projektspezifischen Überschreibungsweg des vorhandenen Templates `templates/site/base.html`, aufbauend auf dem Thema `revier`. Die verwalteten Programmtemplates bleiben unangetastet. Die frühere Musterseite `portolan.html` (21 Bände der entfernten XX-Serien) ist entfallen; die Website entsteht aus `scripts/build_site.py`. Der Filter verwendet das vorhandene `site.js`.
+`theme.css` nutzt den vorgesehenen projektspezifischen Überschreibungsweg des vorhandenen Templates `templates/site/base.html`, aufbauend auf dem Thema `revier`. Die verwalteten Programmtemplates bleiben unangetastet. Die frühere Musterseite `portolan.html` ist entfallen; die Website entsteht aus `scripts/build_site.py`. Der Filter verwendet das vorhandene `site.js`.
 
 Der Stil ist bewusst hell; die dunkle Systemeinstellung ändert die Papierfarben nicht. Die Seite bleibt ohne JavaScript vollständig lesbar. 
 

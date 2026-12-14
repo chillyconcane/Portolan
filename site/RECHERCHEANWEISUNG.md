@@ -8,7 +8,7 @@ Stand 07.12.2026. Gilt für jeden Recherche-, Abgleichs- und Prüflauf an Portol
 
 ## Umfang und Ablauf
 
-1. **Umfang:** Jeder Abschnitt in allen Bänden, ausgenommen Serien mit „XX-“ am Titelanfang. Bände vor dem Start frisch aus `library.json` zählen; PR-Stände, #265 und #556 neu lesen.
+1. **Umfang:** Jeder Abschnitt in allen Bänden. Bände vor dem Start frisch aus `library.json` zählen; PR-Stände, #265 und #556 neu lesen.
 2. **In den Quellen finden:** Jeden Abschnitt in den Quellen finden, über die Daten der PDFs (Textebene und eingebettete Bildobjekte), nicht optisch. Werkzeuge aus den Projektdateien `quellenabgleich-test/werkzeuge/`: `sh lauf.sh <pdf-ordner> <band-checkout> "<Bandname>" [bilderordner]` (Voraussetzungen: python3, pymupdf, pyyaml, poppler-utils). Seitenzahlen mit `seiten.py` aus der Kopfzeile lesen; Bände ohne Zitate mit `zuordnung.py --seiten=…` zuordnen (Anleitung `LIESMICH-zitate.md`).
 3. **Einpflegen:** Die Beschreibungen aus den Quellen ziehen, gegen die anderen Quellen prüfen und in den Buchtext des jeweiligen Abschnitts einpflegen. Erzählstimme aus `assistant.yml`, KI-typische Muster meiden, nichts erfinden.
 4. **Geschlossene Kapitel und Abschnitte** dürfen dafür geöffnet werden.
