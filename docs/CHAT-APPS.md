@@ -53,6 +53,40 @@ Welcher Weg für v0.5 gilt, wird am Ende von v0.2 entschieden.
 
 Es gelten dieselben Regeln wie im Chat. Alles kommt auf den Arbeits-Branch, als ein Commit je Aktion. Ins Buch kommt es nur über „Änderungen übernehmen“ mit Bestätigung, und jede Freigabe braucht eine eigene Bestätigung. Für private Repositorys muss die GitHub-App „Claude Github MCP Connector“ auf dem Besitzerkonto installiert sein. Die App gehört nicht zum Lieferumfang von v1.0 ([D06](ENTSCHEIDUNGEN-v1.0.md#d06--eigene-web-app-ohne-integrierten-modellaufruf)). Ihre Dateien kommen mit dem Update nicht in die Bibliotheken. Einrichtung, Grenzen und Nachziehen: [apps/claude/README.md](https://github.com/ploeffler/GhostWriter/blob/main/apps/claude/README.md).
 
+## Eigene Web-App: „Gleich jetzt“ (#1159)
+
+Die eigene Web-App hat für kurze Aufträge einen direkten Weg: „Gleich jetzt“ in der Prüfungen-Tabelle. Quellen in dieser Reihenfolge: lokaler Server/Proxy, Schlüssel im Browser, geladenes WebGPU-Modell. Ohne Quelle ist der Knopf ausgegraut und nennt den Grund. Lektorat und Zusammenfassungen laufen je Abschnitt bzw. Kapitel; ganze Buch-Läufe bleiben der Warteschlange vorbehalten (#1160). Das Modal zeigt Quelle, Modell und Kontextgrenze (12.000 Zeichen), blockiert die Navigation und lässt sich abbrechen; ein Abbruch verwirft das Teilergebnis, ohne Verlauf oder Speicher. Ein Ergebnis ist ein Vorschlag mit Alt/Neu; „Übernehmen“ setzt ihn ins Formular, gespeichert wird erst mit „Speichern“. Eine persönliche Kopie lässt sich aus GitHub in Google AI Studio importieren; Regeln und Ablage stehen in [`apps/web/AGENTS.md`](https://github.com/ploeffler/GhostWriter/blob/main/apps/web/AGENTS.md), die Anleitung in [Eigene Web-App in Google AI Studio](AI-STUDIO.md).
+
+## KI-Konfiguration: Repository → Serie → Buch (#1162)
+
+Die Einstellungen zeigen die geltende KI-Konfiguration mit Herkunft je Feld. Kanonisch ist `ai.yml` auf dem Standard-Branch der Bibliothek (`ai.default_provider`, `ai.default_model`, `ai.roles.<aufgabe>`, `ai.limits`). `series/<ser-id>/series.yml` darf `ai_providers` mit denselben Rollen und `limits` führen, `ghostwriter.yml` bleibt die Buch-Ebene. Aufgelöst wird feldweise Buch → Serie → Repository → Programm; ein Modell wird nur vom selben Anbieter geerbt. Ältere Angaben in `ghostwriter.yml` werden weiter gelesen, sind aber Buch-Ebene. Fehlende Dateien blockieren nichts; kaputtes YAML und unbekannte Felder erscheinen als Warnung. Schlüssel stehen in keiner dieser Dateien, nur Secret-Namen.
+
+## Lektorat-Fundstellen und Faktencheck (#1161)
+
+Der Tab „Lektorat“ in den KI-Aktionen liest den neuesten Sprachlauf `analysis/language/run-NNN.json` als strukturierte Liste. Jede Fundstelle zeigt Stelle, Befund, ALT-Zitat und die Entscheidung; „Übernehmen“ legt sie als Hinweis in `story/hints.yml` ab, „Verwerfen“ lässt sie stehen. Der Manuskripttext wird nie automatisch geändert. Widersprüche aus `analysis/continuity` stehen getrennt. Der Faktencheck ist eine eigene Zeile: Er startet nur mit einem Anbieter mit Websuche und weist Quellen aus; ohne einen solchen bleibt der Weg über die Warteschlange.
+
+
+
+## OpenHands ohne Anbieterschlüssel (#1173)
+
+OpenHands-Aufträge nutzen die Anbieter-Konfiguration der Bibliothek aus `ai.yml` (`ai.default_provider`, `ai.default_model`). Die App bildet daraus `llm_model` im Format `provider/model` und übergibt es beim Start; ein Anbieterschlüssel wird nicht aus dem Browser mitgegeben, und der Start enthält keine `secrets`. Der OpenHands-Schlüssel für die Verbindung zum Konto bleibt davon getrennt in `gw.ki.openhands`; `gw.ki.keys` ist für andere KI-Dienste da und wird von OpenHands nicht gelesen. Fehlt `ai.yml`, der Anbieter oder das Modell, nennt die App den Grund und startet nichts. Die Oberfläche zeigt nur das aufgelöste Modell, nie einen Schlüssel; Verlauf, Log und Sandbox erhalten keinen Anbieterschlüssel.
+
+## Milkdown als optionaler Editor (#1154)
+
+Milkdown 7.25.0 liegt als gebündeltes IIFE unter `vendor/milkdown.min.js`, dazu `vendor/milkdown.css`, `vendor/milkdown.LICENSE` und `vendor/milkdown.NOTICE`. Kein CDN, keine fremde Adresse zur Laufzeit; der Service Worker nimmt Bundle und Stil in die Offline-Hülle auf. Der Bundle wird mit esbuild aus den MIT-Paketen `@milkdown/core`, `preset-commonmark`, `preset-gfm`, `plugin-listener`, `plugin-history`, `plugin-clipboard`, `plugin-cursor` gebaut.
+
+Mit `?editor=milkdown` startet der Abschnittseditor im Milkdown-Modus; ohne Parameter gilt die lokale Einstellung (Standard EasyMDE), `?editor=text` bleibt das einfache Textfeld. Der Adapter `milkdown-editor-web.js` schreibt jede Änderung in das vorhandene Textfeld; Speichern, Outbox, Sperren/Lesen und Abschnittswechsel laufen unverändert darüber. Beim Wechsel wird der laufende Editor freigegeben. Die Einstellung „Dieses Gerät → Editor“ (#1155) liegt lokal unter `gw.editor` und wirkt beim nächsten Abschnitt: EasyMDE (Standard), Milkdown oder einfaches Textfeld. Ein Link mit `?editor=milkdown`, `?editor=easymde` oder `?editor=text` hat Vorrang und wird nicht gespeichert. Die Einstellung schreibt nichts nach `ghostwriter.yml`; sie gilt nur auf diesem Gerät.
+
+Markdown bleibt kanonisch. Seit #1156 prüft ein Roundtrip-Guard vor dem Anzeigen: Ergibt der Milkdown-Serializer nicht exakt den Ausgangstext (nur ein abschließender Zeilenumbruch wird ausgeglichen), bleibt das normale Textfeld stehen und nennt den Grund; der Text wird nie still verändert. Einfache Absätze, Überschriften, Listen, Zitate, Codeblöcke, `<!-- gw:q -->`, `bild:`-Verweise und `<!-- gw:block … -->`-Metadaten laufen unverändert durch. Das Block-JSON `{id,type,text,meta,source}` und der exakte `source` liegen im Adapter für spätere Phasen bereit; unbekannte Blöcke bleiben erhalten. `ghostwriter.yml` wird nicht geändert. Tests: `tests/milkdown.test.cjs` prüft Bundle, Lizenz, Service Worker und Einbindung; `tests/milkdown-flow.html` und `tests/milkdown-mode.html` prüfen Laden, Textfeld-Sync, Sperre und Abschnittswechsel im Browser (optional mit Chrome).
+
+### Parität und Abnahme (#1157)
+
+Der Adapter stellt für Milkdown dieselbe kleine CodeMirror-Schnittstelle bereit, die Markerleiste, Bausteine und Hinweise schon nutzen: Auswahl und Cursor, `replaceRange`, Sperren, Fokus und Sprung zur Stelle. Marker, Bausteine und Hinweise funktionieren damit auch im Milkdown-Modus; ein Sprung aus der Hinweisliste markiert die Stelle. Textänderungen aus diesen Formularen laufen über das Textfeld und werden vom Roundtrip-Guard erneut geprüft. Eingabe, Undo/Redo und Einfügen laufen nativ über ProseMirror; der Browser-Test prüft sie ohne Datenverlust.
+
+Gemessen in der Kopflauf-Prüfung (`tests/milkdown-parity.html`): 40.891 Zeichen in 1.000 Absätzen, Heap rund 25 MB; die Prüfseite bleibt unter der 5-s-Grenze. Der Mobil-Test (`tests/milkdown-mobile.html`, 390 px) prüft Viewport, Editorbreite und Markerleiste ohne waagerechtes Scrollen.
+
+**Entscheidung:** Milkdown bleibt dauerhaft ein **Zusatzmodus**; EasyMDE bleibt Standard. Gründe: Der Quelltext bleibt kanonisch, unbekannte GhostWriter-Syntax fällt ohne Datenverlust auf das Textfeld zurück, und der Milkdown-Modus hat noch keine eigene Formatierungsleiste und keine Marker-Hervorhebung im Text. Die Einstellung „Dieses Gerät → Editor“ macht den Wechsel jederzeit möglich, ohne `ghostwriter.yml` zu ändern.
+
 ## Dateien im Chat übergeben (#260)
 
 „Manuskript ausgeben“ baut das PDF in der Action „Manuskript ausgeben“; der Chat holt es mit `scripts/fetch_artifact.py` ab und übergibt es als Datei. Stand 11.11.2026, **noch nicht in allen Apps praktisch geprüft**:
@@ -194,7 +228,7 @@ Der lokale Standabgleich berücksichtigt den gesamten Ordner `.claude/skills/` i
 Welcher Skill zu einer Aufgabe passt, entscheidet Claude anhand der Skill-Beschreibungen. Der Benutzer sieht das sonst nicht, und bei ähnlichen Beschreibungen ist die Wahl nicht eindeutig. Deshalb gilt für GhostWriter (`CLAUDE.md`, `AGENTS.md`):
 
 - **Wahl nennen:** Zu Beginn einer Aufgabe nennt Claude in einem Satz, welchen Skill es verwendet, oder dass keiner passt.
-- **Allgemeine Skills und ihre Aufgabe:** `ghostwriter-lektorat` (Prüfaufträge), `ghostwriter-buchgedaechtnis` (Fakten und Kontinuität), `ghostwriter-gegenlesen` (Auschecken zum Gegenlesen, Einchecken der Rückgabe, Checkout beenden; Kürzel `AC`, `EC`, `CB`, #572/#573) `ghostwriter-material` (Material einbringen, Kürzel `ME`, auch bei einem Upload ohne Befehl, #574) und `ghostwriter-anekdoten` (eigene Erlebnisse erfassen und anonymisiert einbauen, Kürzel `AN`, auch bei einem `[PLATZHALTER-ANEKDOTE]`, #643). Bei einer Rückgabe als Foto oder Scan gilt `ghostwriter-gegenlesen`, das für Ablage und Aufbereiten auf `ghostwriter-material` verweist.
+- **Allgemeine Skills und ihre Aufgabe:** `ghostwriter-lektorat` (Prüfaufträge), `ghostwriter-buchgedaechtnis` (Fakten und Kontinuität), `ghostwriter-gegenlesen` (Auschecken zum Gegenlesen, Einchecken der Rückgabe, Checkout beenden; Kürzel `AC`, `EC`, `CB`, #572/#573) `ghostwriter-material` (Material einbringen, Kürzel `ME`, auch bei einem Upload ohne Befehl, #574), `ghostwriter-leserfeedback` (Leser-Feedback aus dem gedruckten Buch, Kennung `GWF1-…` prüfen und auflösen, Issue im Buch-Repo nach Bestätigung; Befehl „Feedback erfassen“, Kürzel `FE`, #1073) und `ghostwriter-anekdoten` (eigene Erlebnisse erfassen und anonymisiert einbauen, Kürzel `AN`, auch bei einem `[PLATZHALTER-ANEKDOTE]`, #643). Bei einer Rückgabe als Foto oder Scan gilt `ghostwriter-gegenlesen`, das für Ablage und Aufbereiten auf `ghostwriter-material` verweist.
 - **Spezifischer vor allgemein:** Der persönliche Skill des Repositorys (`assistant.yml` → `skill`) geht vor den allgemeinen Skills. Die Buch-Skills sind für Buch- und Bibliotheks-Repositorys gedacht, nicht für Programmarbeit am Hauptrepository. Nur bei echter Mehrdeutigkeit fragt Claude einmal kurz nach.
 - **Nicht doppelt laden:** Jeder Ladevorgang setzt die ganze Anleitung erneut in den Verlauf. Das kostet Kontext, und der Verlauf wird früher zusammengefasst. Liegt die Anleitung im Gespräch noch vor, lädt Claude sie nicht erneut. Fehlt sie nach dem Zusammenfassen eines langen Verlaufs, lädt Claude sie neu und sagt das kurz.
 
@@ -218,6 +252,16 @@ Open WebUI benötigt GitHub-Werkzeug 1.8.0 mit persönlichen Benutzer-Valves fü
 ## Netzfreigaben für Quellen und Dienste (#958)
 
 In einer Cloud-Umgebung mit eingeschränktem Netz die Hosts des Dienstes eintragen: Claude → Projekteinstellungen → Cloud-Umgebung → Zahnrad → Allowed domains; ChatGPT/Codex sinngemäß. Unteradressen brauchen `*.`, „Allow package managers“ bleibt angehakt. Die Tabelle steht in [Dienste nutzen](DIENSTE-NUTZEN.md).
+
+### fal in einer Cloud-Sitzung (#803)
+
+Für fal in einer Claude-Cloud-Sitzung genügt **ein** Netzwerk-Secret mit dem
+fal-Schlüssel (Preset `API`) und den Hosts `queue.fal.run`, `api.fal.ai`,
+`fal.run` und `*.fal.media`. Header `Authorization`, Prefix `Key`. Der Proxy
+schickt das Secret nur an diese Hosts; Ergebnisdateien von `*.fal.media` brauchen
+zusätzlich die Netzwerkfreigabe. Nach Änderungen eine neue Sitzung starten.
+Einzelheiten und der kostenlose Selbsttest stehen in
+[Dienste nutzen](DIENSTE-NUTZEN.md#fal-in-einer-cloud-sitzung-einrichten-803).
 
 ---
 
