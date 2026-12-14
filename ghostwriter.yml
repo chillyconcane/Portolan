@@ -105,10 +105,6 @@ structure:
       public: false
       title: Çardak
       path: chapters/01-uebergang-von-den-dardanellen/sections/02-cardak.md
-    - id: sec-01-03-gueneyli
-      public: false
-      title: Güneyli
-      path: chapters/01-uebergang-von-den-dardanellen/sections/03-gueneyli.md
   - id: ch-02-kuste-von-biga
     public: true
     title: Küste von Biga

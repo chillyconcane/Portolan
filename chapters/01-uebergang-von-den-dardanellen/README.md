@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Der Übergang aus den Dardanellen nach Osten: Çardak und Güneyli als erste Anlaufpunkte im Marmarameer.
+Der Übergang aus den Dardanellen nach Osten mit Çardak als erstem Anlaufpunkt im Marmarameer.
 
 ## Ziel des Kapitels
 
@@ -14,7 +14,6 @@ Der Leser kennt die Reviergrenze zum Dardanellen-Band, die ersten Anlaufpunkte n
 |---|---|---|
 | 1.1 | Überblick | `planned` |
 | 1.2 | Çardak | `planned` |
-| 1.3 | Güneyli | `planned` |
 
 ## Kapitelstatus
 

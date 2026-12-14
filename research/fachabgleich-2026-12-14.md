@@ -20,7 +20,7 @@ Bibliografie in `sources/sources.yml`, Aussage-zu-Quelle in `sources/belege.yml`
 
 ### Kapitel 1 · Übergang von den Dardanellen
 
-Çardak ist eine Belde des Kreises Lapseki in der Provinz Çanakkale (bel-001). Damit ist die Zuordnung zum asiatischen Ufer der Dardanellen bestätigt; die Durchfahrt selbst bleibt im Band Dardanellen. Für Güneyli gibt es keinen eigenen Artikel; Name und Lage stammen bisher nur aus der Navily-Liste.
+Çardak ist eine Belde des Kreises Lapseki in der Provinz Çanakkale (bel-001). Damit ist die Zuordnung zum asiatischen Ufer der Dardanellen bestätigt; die Durchfahrt selbst bleibt im Band Dardanellen. Güneyli ist nach dem Korrekturlauf entfallen: Der Ort liegt am europäischen Ufer im Kreis Gelibolu und gehört nicht zu diesem Band (`research/korrekturlauf-2026-12-14.md`).
 
 ### Kapitel 2 · Küste von Biga
 

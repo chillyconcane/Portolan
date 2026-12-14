@@ -17,7 +17,7 @@ Behandelt Çardak mit Ansteuerung, Liegeplätzen und örtlichen Verfahren.
 
 ## Kurzbeschreibung
 
-Çardak als erster Hafen östlich der Dardanellen; Verweis auf die Durchfahrt selbst im Dardanellen-Band.
+Çardak als erster Hafen auf der asiatischen Seite östlich der Dardanellen; Verweis auf die Durchfahrt selbst im Dardanellen-Band.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

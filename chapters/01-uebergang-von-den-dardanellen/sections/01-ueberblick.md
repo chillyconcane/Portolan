@@ -17,7 +17,7 @@ Nennt die Grenze zwischen Dardanellen-Band und diesem Band und die Orte, die hie
 
 ## Kurzbeschreibung
 
-Reviergrenze, Übergang aus den Dardanellen, Verweis auf Band 7 der Türkischen Ägäis, Verkehrslage vor Çardak.
+Reviergrenze, Übergang aus den Dardanellen, Verweis auf Band 7 der Türkischen Ägäis, Verkehrslage vor Çardak. Güneyli liegt am europäischen Ufer im Kreis Gelibolu und gehört nicht zu diesem Band.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
