@@ -1,0 +1,64 @@
+references:
+- id: src-tr-wikipedia-ortsartikel-2026
+  type: entry-encyclopedia
+  title: Orts- und Verwaltungsartikel zu den Orten des Bandes (türkische Wikipedia)
+  author:
+  - literal: Wikipedia-Autoren
+  container-title: Wikipedia, die freie Enzyklopädie
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://tr.wikipedia.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: tr
+  note: 'Ausgewertet am 14.12.2026: Bandırma, Erdek, Kapıdağ Yarımadası, Marmara Adası,
+    Marmara (Balıkesir), Avşa, Paşalimanı Adası, Ekinlik Adası, Asmalı, Saraylar,
+    Topağaç, Çınarlı, Yiğitler, Tatlısu, Ormanlı, Çakılköy, Çardak, Karabiga, Kemer,
+    Değirmencik. Nur Verwaltungszugehörigkeit, Lage im Revier und Fährverbindungen
+    entnommen, keine nautischen Angaben. Gemeinschaftslexikon: vor Übernahme in den
+    Lesetext gegen amtliche Stellen prüfen.'
+  gw:
+    kind: web
+- id: src-nga-pub132-2020
+  type: document
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency (NGA)
+  edition: 16
+  issued:
+    date-parts:
+    - - 2020
+  URL: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Am 14.12.2026 im Volltext durchsucht (301 Seiten). Der Band beschreibt die
+    Dardanellen nur bis zur Einfahrt und nennt Marmara Denizi als Ziel; Çardak, Lapseki,
+    Karabiga, Kemer und Değirmencik kommen nicht vor. Für die Orte dieses Bandes liefert
+    Pub. 132 keine Angaben.'
+  gw:
+    kind: file
+- id: src-mgm-seewetter-marmara
+  type: document
+  title: Deniz Suhu ve Rüzgar, Bölge Marmara (Seewetterbericht Marmarameer)
+  author:
+  - literal: T.C. Tarım ve Orman Bakanlığı, Meteoroloji Genel Müdürlüğü (MGM)
+  URL: https://www.mgm.gov.tr/deniz/exBolgeGoster.aspx?bolge=2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: tr
+  note: 'Bereichsseite am 14.12.2026 erreichbar. Für diesen Band nicht ausgewertet,
+    weil Wetter und Wind im Band Reviergrundlagen stehen; nur als Fundstelle für
+    örtliche Wetterabschnitte vorgemerkt.'
+  gw:
+    kind: web

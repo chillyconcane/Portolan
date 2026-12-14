@@ -1,0 +1,125 @@
+belege:
+- id: bel-001
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Çardak, Lapseki“, Einleitung
+  claim: Çardak ist eine Belde (Gemeinde unterhalb der Kreisebene) des Kreises Lapseki in der Provinz Çanakkale.
+  certainty: confirmed
+  sections:
+  - sec-01-02-cardak
+- id: bel-002
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Karabiga“, Einleitung
+  claim: Karabiga ist eine Belde des Kreises Biga in der Provinz Çanakkale.
+  certainty: confirmed
+  sections:
+  - sec-02-04-karabiga
+- id: bel-003
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Kemer, Biga“ und „Değirmencik, Biga“, Einleitung
+  claim: Kemer und Değirmencik sind Dörfer des Kreises Biga in der Provinz Çanakkale.
+  certainty: confirmed
+  sections:
+  - sec-02-02-kemer
+  - sec-02-03-degirmencik
+- id: bel-004
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Marmara Adası“, Einleitung
+  claim: Marmara Adası ist die größte Insel der Marmara-Inseln und nach Gökçeada die zweitgrößte Insel der Türkei.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-005
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Marmara Adası“, Abschnitt zu den Fährverbindungen
+  claim: In der Sommersaison fahren täglich zwei bis drei Seebusse und RoRo-Schiffe der İDO von Istanbul nach Marmara Adası.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-006
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Marmara (Balıkesir)“, Einleitung
+  claim: Der Kreis Marmara umfasst Marmara Adası und die umliegenden kleinen Inseln; Paşalimanı gehört zum Kreis Erdek.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  - sec-05-01-ueberblick
+- id: bel-007
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Saraylar, Marmara“, „Topağaç, Marmara“ und „Çınarlı, Marmara“, Einleitung
+  claim: Saraylar, Topağaç und Çınarlı sind Mahalles des Kreises Marmara in der Provinz Balıkesir.
+  certainty: confirmed
+  sections:
+  - sec-03-03-saraylar
+  - sec-03-04-cinarli-und-topagac
+- id: bel-008
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Asmalı, Marmara“, Einleitung
+  claim: Asmalı ist ein Fischer-Mahalle auf Marmara Adası; der frühere Name lautet Aftoni.
+  certainty: confirmed
+  sections:
+  - sec-03-05-asmali
+- id: bel-009
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Avşa“, Einleitung
+  claim: Avşa gehört zum Kreis Marmara; die Überfahrt von Istanbul dauert mit dem Seebus etwa zweieinhalb Stunden, die von Erdek mit dem Schiff etwa 1 Stunde 50 Minuten.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-010
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Paşalimanı Adası“, Einleitung
+  claim: Paşalimanı liegt südlich von Marmara Adası und östlich von Avşa, gehört zum Kreis Erdek und hat die fünf Dörfer Paşalimanı, Poyrazlı, Harmanlı, Balıklı und Tuzla.
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-pasalimani
+- id: bel-011
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Ekinlik Adası“, Einleitung
+  claim: Ekinlik ist eine kleine Insel nordwestlich von Avşa und südwestlich von Marmara Adası und ein Mahalle des Kreises Marmara.
+  certainty: confirmed
+  sections:
+  - sec-05-03-ekinlik
+- id: bel-012
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Kapıdağ Yarımadası“, Einleitung
+  claim: Die Kapıdağ-Halbinsel gehört zum Kreis Erdek in der Provinz Balıkesir, ist über einen Isthmus mit dem Festland verbunden und war in früheren Zeiten eine Insel.
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-013
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Erdek“, Einleitung
+  claim: Erdek ist ein Kreis der Provinz Balıkesir am Golf von Erdek auf der Kapıdağ-Halbinsel und seit langem ein Ferienort.
+  certainty: confirmed
+  sections:
+  - sec-06-02-erdek
+- id: bel-014
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Tatlısu, Erdek“, „Ormanlı, Erdek“ und „Çakılköy, Erdek“, Einleitung
+  claim: Tatlısu, Ormanlı und Çakılköy sind Mahalles des Kreises Erdek.
+  certainty: confirmed
+  sections:
+  - sec-06-03-ormanli-tatlisu-kum-limani
+  - sec-06-04-cakil
+- id: bel-015
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Bandırma“, Einleitung
+  claim: Bandırma ist ein Kreis der Provinz Balıkesir am inneren Ende des Golfes von Bandırma; der Ort hat einen der größten Häfen der Türkei, und von Istanbul verkehren täglich Fähren.
+  certainty: confirmed
+  sections:
+  - sec-07-02-bandirma
+- id: bel-016
+  src: src-tr-wikipedia-ortsartikel-2026
+  locator: Artikel „Yiğitler, Marmara“, Einleitung
+  claim: Yiğitler ist ein Mahalle des Kreises Marmara in der Provinz Balıkesir.
+  certainty: confirmed
+  sections:
+  - sec-04-03-yigitler
+- id: bel-017
+  src: src-nga-pub132-2020
+  locator: Sector 20, Abschnitt 20.25 (PDF-S. 280)
+  claim: Pub. 132 beschreibt die Dardanellen bis zur Einfahrt in das Marmarameer; die Orte dieses Bandes kommen im Text nicht vor.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
