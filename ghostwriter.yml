@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Südküste des Marmarameers von Lapseki über Bandırma bis Mudanya mit Karabiga, der Kapıdağ-Halbinsel und Erdek, dazu die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik."   # ein Satz
-  description: "Südküste des Marmarameers von Lapseki über Bandırma bis Mudanya mit Karabiga, der Kapıdağ-Halbinsel und Erdek, dazu die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik. West: Lapseki und Gelibolu (Dardanellen im Band 7 der Türkischen Ägäis). Ost: bis Mudanya; der Streifen zwischen Bandırma und Mudanya wird in diesem Band und in Band 5 behandelt (Überlappung, entschieden 11.12.2026), Mudanya selbst und der Golf von Gemlik haben ihren Schwerpunkt in Band 5. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Südküste des Marmarameers von Lapseki über Bandırma bis Mudanya mit Karabiga, der Kapıdağ-Halbinsel und Erdek, dazu die Marmara-Inseln Marmara, Avşa, Paşalimanı und Ekinlik. West: Lapseki und Gelibolu (Dardanellen im Band 7 der Türkischen Ägäis). Ost: bis Mudanya; der Streifen zwischen Bandırma und Mudanya wird in diesem Band und in Band 5 behandelt (Überlappung, entschieden 11.12.2026), Mudanya selbst und der Golf von Gemlik haben ihren Schwerpunkt in Band 5. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit sieben Kapiteln und 26 Abschnitten angelegt (14.12.2026); Manuskripte noch nicht begonnen, Fachabgleich folgt im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,153 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-uebergang-von-den-dardanellen
+    public: true
+    title: Übergang von den Dardanellen
+    path: chapters/01-uebergang-von-den-dardanellen
+    status: planned
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/01-uebergang-von-den-dardanellen/sections/01-ueberblick.md
+    - id: sec-01-02-cardak
+      public: false
+      title: Çardak
+      path: chapters/01-uebergang-von-den-dardanellen/sections/02-cardak.md
+    - id: sec-01-03-gueneyli
+      public: false
+      title: Güneyli
+      path: chapters/01-uebergang-von-den-dardanellen/sections/03-gueneyli.md
+  - id: ch-02-kuste-von-biga
+    public: true
+    title: Küste von Biga
+    path: chapters/02-kuste-von-biga
+    status: planned
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/02-kuste-von-biga/sections/01-ueberblick.md
+    - id: sec-02-02-kemer
+      public: false
+      title: Kemer und Uzundere
+      path: chapters/02-kuste-von-biga/sections/02-kemer.md
+    - id: sec-02-03-degirmencik
+      public: false
+      title: Değirmencik
+      path: chapters/02-kuste-von-biga/sections/03-degirmencik.md
+    - id: sec-02-04-karabiga
+      public: false
+      title: Karabiga und Klarya Koyu
+      path: chapters/02-kuste-von-biga/sections/04-karabiga.md
+  - id: ch-03-marmara-adasi
+    public: true
+    title: Marmara Adası
+    path: chapters/03-marmara-adasi
+    status: planned
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/03-marmara-adasi/sections/01-ueberblick.md
+    - id: sec-03-02-port-marmara
+      public: false
+      title: Port Marmara
+      path: chapters/03-marmara-adasi/sections/02-port-marmara.md
+    - id: sec-03-03-saraylar
+      public: false
+      title: Saraylar
+      path: chapters/03-marmara-adasi/sections/03-saraylar.md
+    - id: sec-03-04-cinarli-und-topagac
+      public: false
+      title: Çınarlı und Topağaç
+      path: chapters/03-marmara-adasi/sections/04-cinarli-und-topagac.md
+    - id: sec-03-05-asmali
+      public: false
+      title: Asmalı und die Ostküste
+      path: chapters/03-marmara-adasi/sections/05-asmali.md
+  - id: ch-04-avsa
+    public: true
+    title: Avşa
+    path: chapters/04-avsa
+    status: planned
+    sections:
+    - id: sec-04-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/04-avsa/sections/01-ueberblick.md
+    - id: sec-04-02-mavikoy
+      public: false
+      title: Mavikoy und die Westbucht
+      path: chapters/04-avsa/sections/02-mavikoy.md
+    - id: sec-04-03-yigitler
+      public: false
+      title: Yiğitler
+      path: chapters/04-avsa/sections/03-yigitler.md
+  - id: ch-05-pasalimani-und-ekinlik
+    public: true
+    title: Paşalimanı und Ekinlik
+    path: chapters/05-pasalimani-und-ekinlik
+    status: planned
+    sections:
+    - id: sec-05-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/05-pasalimani-und-ekinlik/sections/01-ueberblick.md
+    - id: sec-05-02-pasalimani
+      public: false
+      title: Paşalimanı-Bucht, Harmanlı und Balıklı
+      path: chapters/05-pasalimani-und-ekinlik/sections/02-pasalimani.md
+    - id: sec-05-03-ekinlik
+      public: false
+      title: Ekinlik
+      path: chapters/05-pasalimani-und-ekinlik/sections/03-ekinlik.md
+  - id: ch-06-kapidag-halbinsel
+    public: true
+    title: Kapıdağ-Halbinsel
+    path: chapters/06-kapidag-halbinsel
+    status: planned
+    sections:
+    - id: sec-06-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/06-kapidag-halbinsel/sections/01-ueberblick.md
+    - id: sec-06-02-erdek
+      public: false
+      title: Erdek
+      path: chapters/06-kapidag-halbinsel/sections/02-erdek.md
+    - id: sec-06-03-ormanli-tatlisu-kum-limani
+      public: false
+      title: Ormanlı, Tatlısu und Kum Limanı
+      path: chapters/06-kapidag-halbinsel/sections/03-ormanli-tatlisu-kum-limani.md
+    - id: sec-06-04-cakil
+      public: false
+      title: Çakıl
+      path: chapters/06-kapidag-halbinsel/sections/04-cakil.md
+  - id: ch-07-bandirma-und-die-kueste-bis-mudanya
+    public: true
+    title: Bandırma und die Küste bis Mudanya
+    path: chapters/07-bandirma-und-die-kueste-bis-mudanya
+    status: planned
+    sections:
+    - id: sec-07-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/01-ueberblick.md
+    - id: sec-07-02-bandirma
+      public: false
+      title: Bandırma
+      path: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/02-bandirma.md
+    - id: sec-07-03-cayagzi-und-fener-adasi
+      public: false
+      title: Çayağzı und Fener Adası
+      path: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/03-cayagzi-und-fener-adasi.md
+    - id: sec-07-04-kueste-bis-mudanya
+      public: false
+      title: Die Küste bis Mudanya
+      path: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/04-kueste-bis-mudanya.md
 
 public:
   show: true
