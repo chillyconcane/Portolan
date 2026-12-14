@@ -1,0 +1,106 @@
+# Begleitdatei zur Ortsgliederung (#124): Orts-IDs zu Abschnitt, Dateipfad und Überschrift.
+# Kein natives Unterabschnittsmodell; die ###-Überschriften je Ort folgen mit der Ausarbeitung.
+format: 1
+stand: '2026-12-14'
+zuordnungen:
+- section: sec-01-02-cardak
+  pfad: chapters/01-uebergang-von-den-dardanellen/sections/02-cardak.md
+  ueberschrift: 1.2 Çardak
+  orte:
+  - pl-cardak
+- section: sec-01-03-gueneyli
+  pfad: chapters/01-uebergang-von-den-dardanellen/sections/03-gueneyli.md
+  ueberschrift: 1.3 Güneyli
+  orte:
+  - pl-gueneyli
+- section: sec-02-02-kemer
+  pfad: chapters/02-kuste-von-biga/sections/02-kemer.md
+  ueberschrift: 2.2 Kemer und Uzundere
+  orte:
+  - pl-kemer-ankerplatz
+  - pl-kemer-fischerhafen
+  - pl-uzundere
+- section: sec-02-03-degirmencik
+  pfad: chapters/02-kuste-von-biga/sections/03-degirmencik.md
+  ueberschrift: 2.3 Değirmencik
+  orte:
+  - pl-degirmencik
+- section: sec-02-04-karabiga
+  pfad: chapters/02-kuste-von-biga/sections/04-karabiga.md
+  ueberschrift: 2.4 Karabiga und Klarya Koyu
+  orte:
+  - pl-karabiga-hafen
+  - pl-karabiga-rede
+  - pl-klarya-koyu
+- section: sec-03-02-port-marmara
+  pfad: chapters/03-marmara-adasi/sections/02-port-marmara.md
+  ueberschrift: 3.2 Port Marmara
+  orte:
+  - pl-port-marmara
+- section: sec-03-03-saraylar
+  pfad: chapters/03-marmara-adasi/sections/03-saraylar.md
+  ueberschrift: 3.3 Saraylar
+  orte:
+  - pl-saraylar
+- section: sec-03-04-cinarli-und-topagac
+  pfad: chapters/03-marmara-adasi/sections/04-cinarli-und-topagac.md
+  ueberschrift: 3.4 Çınarlı und Topağaç
+  orte:
+  - pl-cinarli
+  - pl-topagac
+- section: sec-03-05-asmali
+  pfad: chapters/03-marmara-adasi/sections/05-asmali.md
+  ueberschrift: 3.5 Asmalı und die Ostküste
+  orte:
+  - pl-asmali
+- section: sec-04-02-mavikoy
+  pfad: chapters/04-avsa/sections/02-mavikoy.md
+  ueberschrift: 4.2 Mavikoy und die Westbucht
+  orte:
+  - pl-mavikoy-marina
+  - pl-avsa-westbucht
+- section: sec-04-03-yigitler
+  pfad: chapters/04-avsa/sections/03-yigitler.md
+  ueberschrift: 4.3 Yiğitler
+  orte:
+  - pl-yigitler
+- section: sec-05-02-pasalimani
+  pfad: chapters/05-pasalimani-und-ekinlik/sections/02-pasalimani.md
+  ueberschrift: 5.2 Paşalimanı-Bucht, Harmanlı und Balıklı
+  orte:
+  - pl-pasalimani-bucht
+  - pl-harmanli
+  - pl-balikli
+- section: sec-05-03-ekinlik
+  pfad: chapters/05-pasalimani-und-ekinlik/sections/03-ekinlik.md
+  ueberschrift: 5.3 Ekinlik
+  orte:
+  - pl-ekinlik
+- section: sec-06-02-erdek
+  pfad: chapters/06-kapidag-halbinsel/sections/02-erdek.md
+  ueberschrift: 6.2 Erdek
+  orte:
+  - pl-erdek
+- section: sec-06-03-ormanli-tatlisu-kum-limani
+  pfad: chapters/06-kapidag-halbinsel/sections/03-ormanli-tatlisu-kum-limani.md
+  ueberschrift: 6.3 Ormanlı, Tatlısu und Kum Limanı
+  orte:
+  - pl-ormanli
+  - pl-tatlisu
+  - pl-kum-limani
+- section: sec-06-04-cakil
+  pfad: chapters/06-kapidag-halbinsel/sections/04-cakil.md
+  ueberschrift: 6.4 Çakıl
+  orte:
+  - pl-cakil
+- section: sec-07-02-bandirma
+  pfad: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/02-bandirma.md
+  ueberschrift: 7.2 Bandırma
+  orte:
+  - pl-bandirma
+- section: sec-07-03-cayagzi-und-fener-adasi
+  pfad: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/03-cayagzi-und-fener-adasi.md
+  ueberschrift: 7.3 Çayağzı und Fener Adası
+  orte:
+  - pl-cayagzi
+  - pl-fener-adasi

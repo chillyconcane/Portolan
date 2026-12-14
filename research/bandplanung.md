@@ -31,3 +31,21 @@ Navily (Abruf 08.12.2026, Kandidatenliste in #1626): 28 A, 15 M. OpenSeaMap, my-
 A = Ankerplätze, M = Häfen und Marinas. Navily ist Gemeinschaftsdatenbestand und nur ein Maß für den Umfang, kein Beleg.
 
 Herleitung: Projektordner `serienplanung/navily-kandidaten-2026-12-08.md` und Issue #1626.
+
+## Ortsgliederung (angelegt 14.12.2026)
+
+Sieben Kapitel mit 26 Abschnitten, alle `planned`, Manuskript noch nicht begonnen:
+
+| Kapitel | Abschnitte |
+|---|--:|
+| 1 Übergang von den Dardanellen | 3 |
+| 2 Küste von Biga | 4 |
+| 3 Marmara Adası | 5 |
+| 4 Avşa | 3 |
+| 5 Paşalimanı und Ekinlik | 3 |
+| 6 Kapıdağ-Halbinsel | 4 |
+| 7 Bandırma und die Küste bis Mudanya | 4 |
+
+29 Orte im Ortsregister (`story/places.yml`). Keine Position eingetragen, weil bei der Initialisierung für keinen Ort ein belegter Ausgangswert vorlag; die Lücken stehen mit Begründung in `research/positionsluecken.yml`. Die Zuordnung der Orte zu Abschnitten und Überschriften führt `research/orter-zuordnung.yml`.
+
+Aus der Navily-Liste nicht übernommen, weil Name oder Art unklar bleibt: Villapark, Akin Villa, Alonya Park, Abrouz Beach, Motto Beach, Avize Bay, Baba Bay, Sahmelek Plajı, Saraylar Fisher's Harbour (als Saraylar geführt). Vor einer Aufnahme Identität und Ortstyp klären.
