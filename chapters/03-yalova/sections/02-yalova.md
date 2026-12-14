@@ -2,10 +2,10 @@
 id: sec-03-02-yalova
 number: "3.2"
 title: "Yalova"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

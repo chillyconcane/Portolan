@@ -2,10 +2,10 @@
 id: sec-05-02-gemlik-und-kursunlu
 number: "5.2"
 title: "Gemlik und Kurşunlu"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

@@ -2,10 +2,10 @@
 id: sec-02-02-darica-und-hereke
 number: "2.2"
 title: "Darıca und Hereke"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

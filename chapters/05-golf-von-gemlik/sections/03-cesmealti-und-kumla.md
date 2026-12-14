@@ -2,10 +2,10 @@
 id: sec-05-03-cesmealti-und-kumla
 number: "5.3"
 title: "Çeşmealtı und Kumla"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

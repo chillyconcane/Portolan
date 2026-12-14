@@ -2,10 +2,10 @@
 id: sec-02-01-ueberblick
 number: "2.1"
 title: "Überblick"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

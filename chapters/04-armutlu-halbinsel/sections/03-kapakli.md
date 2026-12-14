@@ -2,10 +2,10 @@
 id: sec-04-03-kapakli
 number: "4.3"
 title: "Kapaklı"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

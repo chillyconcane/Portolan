@@ -2,10 +2,10 @@
 id: sec-03-03-cinarcik-und-esenkoy
 number: "3.3"
 title: "Çınarcık und Esenköy"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

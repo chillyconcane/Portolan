@@ -2,10 +2,10 @@
 id: sec-01-02-pendik
 number: "1.2"
 title: "Pendik"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
