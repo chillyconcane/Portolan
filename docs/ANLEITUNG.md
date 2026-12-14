@@ -127,6 +127,17 @@ Den gesamten redaktionellen Kreislauf und die Git-Wege – einschließlich der A
 - **Mit anderen am Buch arbeiten (#455):** Lade weitere Personen in GitHub als Collaborators ein (Repository → Settings → Collaborators; Leser mit „Read“, Bearbeiter mit „Write“). Im Buch legst du in `ghostwriter.yml` unter `team` fest, wer Eigentümer, Bearbeiter oder Leser ist und welcher Bearbeiter abschließen darf (`approve: true`); mit `name` und `email` erscheinen die Commits einer Person unter ihrem Namen statt unter deinem. Der Assistent nennt jedem seine Rolle und bietet nur erlaubte Aktionen an. Die GitHub-Rechte bleiben die eigentliche Grenze: Wer „Write“ hat, kann Dateien auch selbst ändern. Wer das ausschließen will, richtet zusätzlich eine Regel mit Pflicht-Review ein (Settings → Rules). Die Prüfung im Änderungspaket lehnt Abschlüsse und Auflagen von Personen ohne Freigaberecht ab, ebenso Änderungen an der Team-Liste durch Nicht-Eigentümer. Maßgeblich ist die Team-Liste vor der Änderung, und geprüft wird, wer den Pull Request angelegt bzw. gepusht hat.
 - **Schon ein Buch aus v0.5?** Es läuft unverändert weiter. Wer mehrere Bücher möchte, wandelt das Repository einmal in eine Bibliothek um ([Updates → Von v0.5 auf v0.6](UPDATES.md#von-v05-auf-v06)).
 
+## Repository umbenannt
+
+Benennst du dein Buch- oder Bibliotheks-Repository auf GitHub um, leitet GitHub alte Adressen weiter. GhostWriter merkt sich den Namen aber an mehreren Stellen. Diese erste Stufe erkennt die Umbenennung und meldet sie:
+
+- **Web-App:** Beim nächsten Öffnen fragt sie den aktuellen Namen ab, aktualisiert `gw.repo` und meldet die Umbenennung. Prüfe danach die GitHub-Pages-Adresse; alte Links werden von GitHub nicht weitergeleitet.
+- **Einchecken:** QR-Codes auf Ausdrucken von vor der Umbenennung werden angenommen, wenn der alte Name auf das aktuelle Repository zeigt. Die Rückgabe nennt die Umbenennung. Ohne Netz bleibt die bisherige Ablehnung mit klarer Meldung.
+- **Profil und Skill:** `python scripts/assistant.py . rename-repo owner/neuer-name` zieht `assistant.yml`, den Skill-Namen und `START.md` nach. Die Kopie des persönlichen Skills im Claude-Konto musst du dort von Hand ersetzen.
+- **Tagesbericht:** Das Update meldet, wenn `assistant.yml`, `library.json` oder `origin` noch einen anderen Namen nennen.
+
+Nichts wird dabei automatisch auf den Standard-Branch geschrieben; Profil und Skill änderst du bewusst.
+
 ## Grafische Cover gestalten
 
 Sage im Chat beispielsweise: „Übernimm das Cremeweiß oben aus dem Coverbild für Rücken und Rückseite. Setze Titel, Untertitel und Autor in den freien oberen Bereich.“ Der Assistent zeigt den Farbwert, die betroffenen Flächen und einen Einstellungsvorschlag. Prüfe die Vorschau mit den aktuellen Buchtexten; erst nach deinem Speicherauftrag werden die Einstellungen für dieses Buch übernommen. Bildanalyse und Vorschau allein speichern nichts. Ein grafischer Verschiebeeditor ist nicht enthalten; die Textbereiche werden im Chat mit Zahlen eingestellt.
@@ -195,7 +206,11 @@ Jeder Schritt lässt sich überspringen, „Einrichtung beenden“ führt zur bi
 
 ## OpenHands-Aufträge aus der Web-App
 
-In **Einstellungen › KI** findest du den Abschnitt **OpenHands (Cloud)**. Trag den Schlüssel ein (er bleibt im Browser), prüfe die Verbindung und öffne das Buch, für das der Auftrag gilt. Beim ersten Start bestätigst du, dass Buchinhalte und Auftrag an OpenHands Cloud gehen; ohne diese Zustimmung startet nichts. Nach dem Start zeigt der Abschnitt den Status und die letzten Nachrichten, „Neu laden“ holt den neuen Stand, und der Verweis öffnet die Sitzung in der Oberfläche. Jede Sitzung startet einen eigenen Sandkasten und verbraucht Guthaben (#1126).
+In **Einstellungen › KI** findest du den Abschnitt **OpenHands (Cloud)**. Trag den Schlüssel ein (er bleibt im Browser), prüfe die Verbindung und öffne das Buch, für das der Auftrag gilt. Beim ersten Start bestätigst du, dass Buchinhalte und Auftrag an OpenHands Cloud gehen; ohne diese Zustimmung startet nichts. Nach dem Start zeigt der Abschnitt den Status, den Verlauf der letzten 50 Nachrichten und die Kosten der Sitzung, „Neu laden“ holt den neuen Stand, und der Verweis öffnet die Sitzung in der Oberfläche. Ein weiterer Auftrag geht in dieselbe Sitzung des Buchs; Werkzeugschritte erscheinen nur als kurze Zeile, nie mit Rohdaten. Jede Bibliothek hat eine Sandbox; weitere Aufträge laufen in einem eigenen Ordner und verbrauchen Guthaben (#1126, #1143, #1173).
+
+**Modell und Anbieter:** Sie kommen aus `ai.yml` auf dem Standard-Branch der Bibliothek (`ai.default_provider`, `ai.default_model`); die App übergibt daraus `llm_model` beim Start. Ein Anbieterschlüssel wird **nicht** aus dem Browser mitgegeben und es gehen keine `secrets` an die Sandbox. Fehlt `ai.yml`, Anbieter oder Modell, nennt die App den Grund und startet nichts. Der OpenHands-Schlüssel für die Verbindung zum Konto bleibt getrennt davon im Browser (`gw.ki.openhands`). Das Guthaben aus `GET /api/billing/credits` steht nur im Abschnitt, nicht im Kopf der App.
+
+**Kontingent:** Ist ein Schlüssel gespeichert, zeigt der Kopf „16 von 20 Läufen heute“ mit der Zurücksetzzeit als Tooltip; ab drei übrigen Läufen wird die Anzeige rot. Bei 0 ist der Startknopf gesperrt und nennt die Zurücksetzzeit sowie die Warteschlange. Die App liest das Kontingent nach jedem Start und beim Zurückkehren in den Tab neu, nicht im Sekundentakt.
 
 ## Plugins im Buch ein- und ausschalten
 
@@ -237,6 +252,10 @@ Unter **Bevollmächtigungen** können persönliche Bearbeiter-Konten mit GitHub-
 ## Manuskript-Editor in der Web-App
 
 Auf der Abschnittsseite steht ein Markdown-Editor mit Formatierknöpfen und Vorschau. Bearbeitet wird der Markdown-Quelltext: Überschriften bleiben in normaler Textgröße, Syntaxzeichen sind dezent abgeschwächt und GhostWriter-Marker bleiben lesbar. „Vorschau“ zeigt den formatierten Text. Speichern und Schreibsperren bleiben bei GhostWriter. Die Vorschau zeigt keine Bilder und entspricht nicht dem Buchsatz. Mit `?editor=text` in der App-Adresse bleibt das einfache Textfeld verfügbar. Vor einem Abschnittswechsel speichern. Echte Handy-Tastatur und Speichern in einem echten Buch sind noch nicht praktisch abgenommen.
+
+Markierst du Text, erscheint über dem Editor eine Leiste mit „Marker setzen“ und drei KI-Aufträgen: **KI: Recherche**, **KI: Umformulieren** und **KI: Prüfen**. Eine optionale Anweisung steuert den Auftrag. Kurzes Umformulieren läuft sofort, wenn in der App ein Modell erreichbar ist; sonst und für Recherche und Prüfen geht der Auftrag in die Hintergrund-Warteschlange, die Kosten werden erfasst. Dafür muss im Buch ein KI-Anbieter mit Websuche eingestellt sein; ohne Internet nutzt du den Chat. Das Ergebnis erscheint als Vorschlag mit **Alt** und **Neu** (dazu Befund und Kosten); übernommen wird nur nach deinem Klick, Stelle für Stelle. KI-Änderungen brauchen das Schreibrecht am Abschnitt, abgeschlossene Abschnitte sind gesperrt. Die Fundstelle wird vor dem Übernehmen erneut geprüft; ist sie nicht mehr eindeutig, wird nichts geändert.
+
+Ab 1400 px Breite steht unter dem Abschnittstext und dem Anfang des nächsten Absatzes ein **Chat zum Abschnitt** (OpenHands Cloud); auf schmalen Geräten steht dasselbe Panel unter dem Editor und lädt erst beim Aufklappen. Er kennt nur den geöffneten Abschnitt und seine Nachbarabsätze, nie das ganze Buch; die Zeile darüber nennt den Kontext. Beim Abschnittswechsel bleibt der Verlauf der Sitzung erhalten, der Kontext wechselt sichtbar. Kosten und Guthaben stehen vor dem Absenden; höchstens fünf Sitzungen laufen gleichzeitig. Antworten mit `ALT`/`NEU` oder einer markierten Stelle erscheinen als Vorschlag und werden nur nach deinem Klick übernommen. Ohne Schlüssel, Zustimmung oder erreichbare Sitzung nennt der Chat den Grund und verweist auf Einstellungen bzw. Warteschlange; ohne ausdrückliche Zustimmung geht nichts an OpenHands.
 
 
 ---
