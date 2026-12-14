@@ -49,3 +49,5 @@ Sieben Kapitel mit 25 Abschnitten, alle `planned`, Manuskript noch nicht begonne
 28 Orte im Ortsregister (`story/places.yml`). 21 davon tragen seit dem Korrekturlauf vom 14.12.2026 eine geschätzte Position aus OSM (Genauigkeit und Herkunft am Ort vermerkt); die sieben übrigen stehen mit Begründung in `research/positionsluecken.yml`. Güneyli ist entfallen, weil der Ort am europäischen Ufer liegt. Die Zuordnung der Orte zu Abschnitten und Überschriften führt `research/orter-zuordnung.yml`.
 
 Aus der Navily-Liste nicht übernommen, weil Name oder Art unklar bleibt: Villapark, Akin Villa, Alonya Park, Abrouz Beach, Motto Beach, Avize Bay, Baba Bay, Sahmelek Plajı, Saraylar Fisher's Harbour (als Saraylar geführt). Vor einer Aufnahme Identität und Ortstyp klären.
+
+Community-Hinweise: `research/community-hinweise-2026-12-14.md` (Navily-Noten, Ankergrund, Windschutz und Prüfflags; keine Zitate, keine Nutzernamen).
