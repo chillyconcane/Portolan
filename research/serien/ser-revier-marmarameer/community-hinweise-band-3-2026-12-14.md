@@ -67,9 +67,9 @@ Die folgenden Anteile beziehen sich auf alle 242 ausgewerteten Bewertungstexte i
 - Nächster Schritt: die genannten Themen je Ort gegen Pub. 132, List of Lights, Behörden- und Betreiberangaben prüfen; Positionen erst im Korrekturlauf über OSM/OpenSeaMap zuordnen.
 - Die vollständige Auswertung mit Zitaten und Nutzernamen bleibt außerhalb des Repos und wird nicht übernommen.
 
-## Grenzfall Gelibolu
+## Gelibolu (Band 7, nicht dieser Band)
 
-Die folgenden vier Einträge liegen laut Navily unter Gelibolu (europäisches Ufer). Ob die Marmara-Küste der Gelibolu-Halbinsel zu Band 3 oder zu Band 7 der Türkischen Ägäis gehört, ist noch offen. Sie sind deshalb nicht in die Tabelle oben eingepflegt.
+Die folgenden vier Einträge liegen laut Navily unter Gelibolu (europäisches Ufer). Die Marmara-Küste der Gelibolu-Halbinsel gehört seit der Entscheidung vom 14.12.2026 zu Band 7 der Türkischen Ägäis. Die Einträge sind deshalb nicht in die Tabelle oben eingepflegt.
 
 | Ort | Art | Note (n) | Letzte Bewertung |
 |---|---|---|---|

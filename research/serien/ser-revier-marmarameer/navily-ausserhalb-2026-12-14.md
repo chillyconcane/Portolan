@@ -23,7 +23,7 @@ Stand: 14. Dezember 2026. Einträge aus [navily-links-2026-12-14.md](navily-link
 | Paradise Beach Cennet Koyu | Ankerplatz | Çanakkale > Eceabat | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/paradise-beach-cennet-koyu/61238) |
 | Gelibolou Askari Campi Plaj | Ankerplatz | Çanakkale > Gelibolu | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/gelibolou-askari-campi-plaj/53558) |
 | Gelibolu West | Ankerplatz | Çanakkale > Gelibolu | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/gelibolu-west/55913) |
-| Guneyli | Hafen/Marina | Çanakkale > Gelibolu | Gelibolu, europäisches Ufer; Westgrenze Band 3 offen | [Hafen/Marina](https://www.navily.com/port/guneyli/35277) |
+| Guneyli | Hafen/Marina | Çanakkale > Gelibolu | Gelibolu, europäisches Ufer; Band 7 der Türkischen Ägäis (entschieden 14.12.2026) | [Hafen/Marina](https://www.navily.com/port/guneyli/35277) |
 | Villapark | Ankerplatz | Çanakkale > Gelibolu | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/villapark/55911) |
 | (Name im Link nicht lesbar) | Ankerplatz | Çanakkale > Çanakkale Merkez | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/in-front-of-guzelyali-coast-guard/64894) |
 | Canakkale | Ankerplatz | Çanakkale > Çanakkale Merkez | Dardanellen, Band 7 der Serie Türkische Ägäis | [Ankerplatz](https://www.navily.com/mouillage/canakkale/46013) |
