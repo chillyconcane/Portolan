@@ -72,6 +72,15 @@ site:{FORUM} "{ORT}"
 3. Ersatzwege testen: Ersatzliste der NGA, Internet Archive, GovInfo, offizielle Spiegelserver.
 4. Erst danach Community-Quellen suchen.
 
+### Tavily nutzen
+
+Die konkrete Bedienung von Search, Extract und Research steht in [`TAVILY.md`](TAVILY.md). Kurz:
+
+- **Search** liefert Kandidaten; `content` ist ein Snippet, kein Beleg.
+- **Extract** prüft den Volltext; unter ca. 1.000 Zeichen gilt die Seite als nicht im Volltext geprüft.
+- **Research** liefert eine Synthese; jede übernommene Aussage am Original prüfen.
+- `failed_results` und Negativbefunde kommen mit Datum in `quellen.yml`.
+
 ### Beispiel Marmarameer (14.12.2026)
 
 | Suchanfrage | Zweck |
