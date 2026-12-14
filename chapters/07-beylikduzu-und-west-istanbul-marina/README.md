@@ -12,14 +12,14 @@ Der Leser kann die Anlagen bei Beylikdüzü einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `planned` |
-| 7.2 | Dereağzı und Gürpınar | `planned` |
-| 7.3 | West Istanbul Marina | `planned` |
+| 7.1 | Überblick | `writing` |
+| 7.2 | Dereağzı und Gürpınar | `writing` |
+| 7.3 | West Istanbul Marina | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.

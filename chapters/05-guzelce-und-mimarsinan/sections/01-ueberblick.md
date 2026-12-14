@@ -13,16 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Ordnet das Kapitel ein und führt zu den Ortsabschnitten.
+Güzelce und Mimarsinan einordnen und Marina und Fischerhafen unterscheiden.
 
 ## Kurzbeschreibung
 
-Überblick über Güzelce und Mimarsinan.
+Güzelce und Mimarsinan; Marina mit 250 Liegeplätzen und Fischerhafen an offener Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Werden in separaten Laufdateien dokumentiert.
+Grundlage: Recherchelauf 001 und Brainstorminglauf 001. Quellen und Belege: `sources/sources.yml` und `sources/belege.yml`.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Güzelce und Mimarsinan liegen an der Nordküste des Marmarameers im Distrikt Büyükçekmece der Provinz Istanbul. Die Küste ist zunehmend städtisch geprägt; zwischen den Orten liegen Marina- und Fischerhafenanlagen. Der Abschnitt führt von der offenen Küste in den Bereich der Großstadt Istanbul.
+
+Güzelce hat eine Marina mit 250 Liegeplätzen; Mimarsinan einen Fischerhafen. Beide Anlagen liegen an einer offenen Küste. Bei Wind aus südlichen Richtungen kann Schwell in die Häfen laufen. Die Marina wird von einem Betreiber bewirtschaftet; der Fischerhafen dient der örtlichen Fischerei.
+
+Tiefen, Gebühren und Funkkanäle sind nicht für alle Anlagen belegt. Auskunft erteilen Betreiber oder Hafenmeister. Für die Einfahrt ist die aktuelle Seekarte maßgeblich.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

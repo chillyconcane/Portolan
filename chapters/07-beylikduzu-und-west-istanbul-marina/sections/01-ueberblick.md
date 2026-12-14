@@ -13,16 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Ordnet das Kapitel ein und führt zu den Ortsabschnitten.
+Beylikdüzü mit Dereağzı, Gürpınar und West Istanbul Marina einordnen.
 
 ## Kurzbeschreibung
 
-Überblick über Beylikdüzü und West Istanbul Marina.
+Beylikdüzü mit Dereağzı, Gürpınar und West Istanbul Marina; östlichster Abschnitt des Bands.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Werden in separaten Laufdateien dokumentiert.
+Grundlage: Recherchelauf 001 und Brainstorminglauf 001. Quellen und Belege: `sources/sources.yml` und `sources/belege.yml`.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Beylikdüzü ist ein Distrikt der Provinz Istanbul an der Nordküste des Marmarameers, östlich von Büyükçekmece. Der Abschnitt behandelt die Küste bei Dereağzı und Gürpınar sowie die West Istanbul Marina. Er ist der östlichste Abschnitt des Bands; Istanbul ab Küçükçekmece folgt in Band 4.
+
+Die Küste ist städtisch geprägt. Dereağzı und Gürpınar sind Küstenorte mit kleinen Ankerplätzen und einem Fischerhafen. Die West Istanbul Marina ist die größte Marina des Abschnitts; sie hat eine Zollabfertigung und ist ein Port of Entry. Für die Durchfahrt nach Osten ist mit Berufsschifffahrt und Marinaverkehr zu rechnen.
+
+Tiefen, Liegeplätze und Gebühren sind nicht für alle Plätze belegt. Vor dem Anlaufen ist der Betreiber zu fragen. Maßgeblich für die Einfahrt ist die aktuelle Seekarte.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

@@ -12,14 +12,14 @@ Der Leser kann Kumbağ und Tekirdağ mit ihren Häfen einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `planned` |
-| 2.2 | Kumbağ | `planned` |
-| 2.3 | Tekirdağ | `planned` |
+| 2.1 | Überblick | `writing` |
+| 2.2 | Kumbağ | `writing` |
+| 2.3 | Tekirdağ | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.

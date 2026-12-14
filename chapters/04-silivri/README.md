@@ -12,13 +12,13 @@ Der Leser kann Silivri und seine Liegemöglichkeiten einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `planned` |
-| 4.2 | Silivri | `planned` |
+| 4.1 | Überblick | `writing` |
+| 4.2 | Silivri | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.

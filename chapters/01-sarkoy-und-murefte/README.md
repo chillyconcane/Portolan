@@ -12,14 +12,14 @@ Der Leser kann Şarköy, Mürefte und Hoşköy einordnen und die Häfen untersch
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `planned` |
-| 1.2 | Şarköy | `planned` |
-| 1.3 | Mürefte und Hoşköy | `planned` |
+| 1.1 | Überblick | `writing` |
+| 1.2 | Şarköy | `writing` |
+| 1.3 | Mürefte und Hoşköy | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.

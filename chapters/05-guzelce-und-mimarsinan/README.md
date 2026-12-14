@@ -12,14 +12,14 @@ Der Leser kann Güzelce und Mimarsinan unterscheiden.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `planned` |
-| 5.2 | Güzelce | `planned` |
-| 5.3 | Mimarsinan | `planned` |
+| 5.1 | Überblick | `writing` |
+| 5.2 | Güzelce | `writing` |
+| 5.3 | Mimarsinan | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.

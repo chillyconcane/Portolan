@@ -8,10 +8,10 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar."   # ein Satz
-  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Şarköy. Gelibolu, der Golf von Saros und die Marmara-Küste der Gelibolu-Halbinsel gehören zum Band 7 der Türkischen Ägäis (entschieden 14.12.2026). Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit sieben Kapiteln und 20 Abschnitten angelegt (14.12.2026); Manuskripte noch nicht begonnen, Fachabgleich folgt im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Nordküste des Marmarameers von Şarköy über Tekirdağ, Marmara Ereğlisi und Silivri bis Büyükçekmece und Avcılar. West: Şarköy. Gelibolu, der Golf von Saros und die Marmara-Küste der Gelibolu-Halbinsel gehören zum Band 7 der Türkischen Ägäis (entschieden 14.12.2026). Ost: Avcılar; Istanbul ab Küçükçekmece in Band 4. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit sieben Kapiteln und 20 Abschnitten angelegt (14.12.2026); Manuskripte als Arbeitsfassung begonnen (14.12.2026); Fachabgleich der Ortsangaben steht aus."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
-  status: "concept"
+  status: "in_progress"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
 ai_settings:
@@ -56,7 +56,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -83,13 +83,11 @@ typesetting:
 #   - id: ch-01-einleitung
 #     title: "Einleitung"
 #     path: chapters/01-einleitung
-#     status: planned
+#     status: in_progress
 #     sections:
 #       - id: sec-01-01-zielsetzung
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
-structure:
-  subsections: true
 structure:
   subsections: true
   chapters:
@@ -97,7 +95,7 @@ structure:
     public: true
     title: Şarköy und Mürefte
     path: chapters/01-sarkoy-und-murefte
-    status: planned
+    status: in_progress
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -115,7 +113,7 @@ structure:
     public: true
     title: Kumbağ und Tekirdağ
     path: chapters/02-kumbag-und-tekirdag
-    status: planned
+    status: in_progress
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -133,7 +131,7 @@ structure:
     public: true
     title: Kanlı Liman und Marmara Ereğlisi
     path: chapters/03-kanli-liman-und-marmara-ereglisi
-    status: planned
+    status: in_progress
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -151,7 +149,7 @@ structure:
     public: true
     title: Silivri
     path: chapters/04-silivri
-    status: planned
+    status: in_progress
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -165,7 +163,7 @@ structure:
     public: true
     title: Güzelce und Mimarsinan
     path: chapters/05-guzelce-und-mimarsinan
-    status: planned
+    status: in_progress
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -183,7 +181,7 @@ structure:
     public: true
     title: Büyükçekmece
     path: chapters/06-buyukcekmece
-    status: planned
+    status: in_progress
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -201,7 +199,7 @@ structure:
     public: true
     title: Beylikdüzü und West Istanbul Marina
     path: chapters/07-beylikduzu-und-west-istanbul-marina
-    status: planned
+    status: in_progress
     sections:
     - id: sec-07-01-ueberblick
       public: false

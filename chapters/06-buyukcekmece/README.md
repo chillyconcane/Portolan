@@ -12,14 +12,14 @@ Der Leser kann Büyükçekmece und die umliegenden Anlagen einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `planned` |
-| 6.2 | Büyükçekmece und Baba Burnu | `planned` |
-| 6.3 | Kıyı İstanbul Marina | `planned` |
+| 6.1 | Überblick | `writing` |
+| 6.2 | Büyükçekmece und Baba Burnu | `writing` |
+| 6.3 | Kıyı İstanbul Marina | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 14.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben steht aus.
