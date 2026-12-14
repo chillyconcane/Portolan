@@ -6,6 +6,23 @@
   "required": ["project", "ai_settings", "ai_providers", "workflow", "structure"],
   "properties": {
     "data_version": {"type": "integer", "minimum": 0, "description": "Datenstruktur-Version des Buchs; setzt scripts/migrate_project.py (#59), fehlt = 0"},
+    "feedback": {
+      "type": "object",
+      "description": "Leser-Feedback aus dem gedruckten Buch (#1073, Teil A): Kennung je Kapitel und Auflage; fehlt = aus. Die Zuordnung steht in feedback/kapitel-ids.yml",
+      "additionalProperties": false,
+      "properties": {
+        "modus": {"enum": ["kennung", "link"], "description": "kennung = Code trägt nur GWF1-…; link = QR mit feedback.link; fehlt = kennung"},
+        "code": {"enum": ["qr", "text"], "description": "Darstellung im Druck (Teil B, #1074); fehlt = text"},
+        "link": {"type": "string", "maxLength": 180, "pattern": "^[^\\\\\\r\\n\\x00-\\x1f]*$",
+                 "description": "Nur bei modus link: Muster mit {kennung} oder {id}; kein erfundener Standardlink"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"modus": {"const": "link"}}, "required": ["modus"]},
+          "then": {"required": ["link"]}
+        }
+      ]
+    },
     "interface": {
       "type": "object",
       "description": "Bediensprache unabhängig vom Manuskript (#74); optional, sonst Assistenten-Profil bzw. Deutsch",
@@ -765,7 +782,8 @@
           "description": "Literaturverzeichnis als erzeugter Nachspann (Q26): nach dem Glossar, vor der Danksagung; ohne eigene Datei und Freigabe",
           "properties": {
             "enabled": {"type": "boolean", "description": "false schaltet das Verzeichnis ab (Fußnoten bleiben); Vorgabe true"},
-            "scope": {"enum": ["cited", "all"], "description": "cited = nur zitierte Werke (Vorgabe), all = alle Quellen des Verzeichnisses"},
+            "scope": {"enum": ["cited", "all"], "description": "cited = nur zitierte Werke (Vorgabe), all = alle Quellen des Verzeichnisses; bei group chapter gilt nur cited"},
+            "group": {"enum": ["book", "chapter"], "description": "book = ein Verzeichnis am Buchende (Vorgabe), chapter = je Kapitel die dort zitierten Werke (#1113)"},
             "title": {"type": "string", "description": "Überschrift; Vorgabe Literaturverzeichnis bzw. Bibliography je nach Buchsprache"}
           },
           "additionalProperties": false
@@ -785,7 +803,44 @@
         "properties": {
           "id": {"type": "string", "pattern": "^char-[a-z0-9][a-z0-9-]*$"},
           "name": {"type": "string", "minLength": 1},
-          "path": {"type": "string", "pattern": "^characters/[^/]+\\.md$"}
+          "path": {"type": "string", "pattern": "^characters/[^/]+\\.md$"},
+          "age_stages": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Altersstufen der Figur mit eigenem Referenzbild (#801); der Auftrag wählt die Stufe, z. B. Kind oder Erwachsener",
+            "items": {
+              "type": "object",
+              "required": ["id", "label", "reference"],
+              "properties": {
+                "id": {"type": "string", "pattern": "^age-[a-z0-9][a-z0-9-]*$"},
+                "label": {"type": "string", "minLength": 1},
+                "age": {"type": "integer", "minimum": 0, "maximum": 150},
+                "reference": {"type": "string", "pattern": "^ref-img-[a-z0-9][a-z0-9-]*$", "description": "freigegebenes Referenzbild (visual_reference) mit Link person:<char-id>"},
+                "note": {"type": "string"}
+              },
+              "additionalProperties": false
+            }
+          },
+          "provider_names": {
+            "type": "object",
+            "description": "Kennungen der Figur bei Bild- und Stimmdiensten (#801), Schlüssel = Anbieter-ID (z. B. fal, elevenlabs); keine Schlüssel oder Zugangsdaten",
+            "propertyNames": {"pattern": "^[a-z0-9][a-z0-9_-]*$"},
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["name", "kind"],
+                "properties": {
+                  "name": {"type": "string", "minLength": 1},
+                  "kind": {"enum": ["character", "lora", "voice", "style"]},
+                  "stage": {"type": "string", "pattern": "^age-[a-z0-9][a-z0-9-]*$", "description": "optional: gilt nur für diese Altersstufe; fehlt = alle Stufen"},
+                  "note": {"type": "string"}
+                },
+                "additionalProperties": false
+              }
+            }
+          }
         },
         "additionalProperties": false
       }
