@@ -2,10 +2,10 @@
 id: sec-04-03-yigitler
 number: "4.3"
 title: "Yiğitler"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

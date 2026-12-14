@@ -2,10 +2,10 @@
 id: sec-01-02-cardak
 number: "1.2"
 title: "Çardak"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

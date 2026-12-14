@@ -2,10 +2,10 @@
 id: sec-03-03-saraylar
 number: "3.3"
 title: "Saraylar"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

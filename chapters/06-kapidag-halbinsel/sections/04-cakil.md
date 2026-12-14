@@ -2,10 +2,10 @@
 id: sec-06-04-cakil
 number: "6.4"
 title: "Çakıl"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

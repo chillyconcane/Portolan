@@ -2,10 +2,10 @@
 id: sec-04-02-mavikoy
 number: "4.2"
 title: "Mavikoy und die Westbucht"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

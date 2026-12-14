@@ -2,10 +2,10 @@
 id: sec-07-03-cayagzi-und-fener-adasi
 number: "7.3"
 title: "Çayağzı und Fener Adası"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

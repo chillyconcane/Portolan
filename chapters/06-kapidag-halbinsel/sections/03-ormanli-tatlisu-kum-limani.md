@@ -2,10 +2,10 @@
 id: sec-06-03-ormanli-tatlisu-kum-limani
 number: "6.3"
 title: "Ormanlı, Tatlısu und Kum Limanı"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

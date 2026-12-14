@@ -2,10 +2,10 @@
 id: sec-02-02-kemer
 number: "2.2"
 title: "Kemer und Uzundere"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

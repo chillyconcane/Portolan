@@ -2,10 +2,10 @@
 id: sec-05-03-ekinlik
 number: "5.3"
 title: "Ekinlik"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

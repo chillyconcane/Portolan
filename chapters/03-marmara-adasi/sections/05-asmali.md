@@ -2,10 +2,10 @@
 id: sec-03-05-asmali
 number: "3.5"
 title: "Asmalı und die Ostküste"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

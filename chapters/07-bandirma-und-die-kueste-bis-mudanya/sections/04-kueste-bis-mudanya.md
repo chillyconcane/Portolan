@@ -2,10 +2,10 @@
 id: sec-07-04-kueste-bis-mudanya
 number: "7.4"
 title: "Die Küste bis Mudanya"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

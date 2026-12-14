@@ -2,10 +2,10 @@
 id: sec-03-04-cinarli-und-topagac
 number: "3.4"
 title: "Çınarlı und Topağaç"
-status: planned
+status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
