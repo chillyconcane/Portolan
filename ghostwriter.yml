@@ -22,7 +22,7 @@ ai_settings:
 ai_providers:
   available: []
   default:
-    provider: chat
+    provider: anthropic
     model: ''
   research:
     provider: ''
