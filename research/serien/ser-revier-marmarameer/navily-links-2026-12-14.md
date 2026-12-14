@@ -1,0 +1,206 @@
+# Navily-Links Marmarameer
+
+Stand: 14. Dezember 2026. Reine Linkliste: nur Namen, Hierarchie und URLs, keine Buchtexte.
+
+Quelle: Navily (navily.com), nutzergenerierte ergänzende Quelle, kein amtlicher Beleg. Vor der Übernahme von Angaben gegen amtliche Quellen oder die Hauptquellen prüfen. Quellenkennung `navily` in [`research/quellen/quellen.yml`](../../quellen/quellen.yml).
+
+Hierarchie: Ebene 1 Land, 2 Provinz, 3 Bezirk, 4 Unterbezirk, darunter Orte (Ankerplatz/Hafen). Ortsnamen aus dem Link abgeleitet. Kursive Zusätze sind Navily-Zuordnungen und Hinweise zur Abgrenzung.
+
+Abgrenzung: Die Serie Marmarameer umfasst das Binnenmeer zwischen Dardanellen und Bosporus in fünf Bänden (`series/ser-revier-marmarameer/series.yml`). Die Dardanellen mit Çanakkale, Lapseki und Gelibolu als Ortskapitel stehen im Band 7 der Serie Türkische Ägäis; Gökçeada, Bozcaada und Ayvacık sind Ägäis. Die Liste ist daher breiter als die Serie und ungeprüfte Bestandsaufnahme.
+
+## Liste
+
+- [Türkiye / Turkey](https://www.navily.com/region/turkey/3752) _Land_
+  - [Marmara (Navily-Sammelregion, 10542; mischt Ägäis-/Marmara-Orte)](https://www.navily.com/region/marmara/10542) _Hinweis: nicht deckungsgleich mit dem Marmarameer_
+  - [Çanakkale](https://www.navily.com/region/canakkale/912) _gemischt (Dardanellen + Ägäis)_
+    - [Cardak Kum Adasi](https://www.navily.com/mouillage/cardak-kum-adasi/62470) _Ankerplatz_
+    - [Lapseki](https://www.navily.com/mouillage/lapseki/39690) _Ankerplatz_
+    - [Karabiga](https://www.navily.com/port/karabiga/1603) _Hafen/Marina_
+    - [Kuzu Limani](https://www.navily.com/port/kuzu-limani/1601) _Hafen/Marina_
+    - [Kalekoy](https://www.navily.com/port/kalekoy/25511) _Hafen/Marina_
+    - [Yenikoy Balikci Barinagi](https://www.navily.com/port/yenikoy-balikci-barinagi/26427) _Hafen/Marina_
+    - [Çanakkale Merkez](https://www.navily.com/region/canakkale-merkez/915) _Dardanellen_
+      - [Canakkale](https://www.navily.com/mouillage/canakkale/46013) _Ankerplatz_
+      - [Kepez Anchorage](https://www.navily.com/mouillage/kepez-anchorage/53272) _Ankerplatz_
+      - [Halk Plaji](https://www.navily.com/mouillage/halk-plaji/75269) _Ankerplatz_
+      - [Kumkale](https://www.navily.com/mouillage/kumkale/75571) _Ankerplatz_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/mouillage/in-front-of-guzelyali-coast-guard/64894) _Ankerplatz_
+      - [Canakkale Sud](https://www.navily.com/mouillage/canakkale-sud/71516) _Ankerplatz_
+      - [Mooring Canakkale Aqualand](https://www.navily.com/mouillage/mooring-canakkale-aqualand/64899) _Ankerplatz_
+      - [Canakkale Municipality Marina](https://www.navily.com/port/canakkale-municipality-marina/1602) _Hafen/Marina_
+      - [Kumkale](https://www.navily.com/port/kumkale/26196) _Hafen/Marina_
+      - [Nara Kalesi](https://www.navily.com/port/nara-kalesi/36680) _Hafen/Marina_
+    - [Eceabat](https://www.navily.com/region/eceabat/4794) _Dardanellen_
+      - [Morto Bay](https://www.navily.com/mouillage/morto-bay/43962) _Ankerplatz_
+      - [Kilye Kalesi](https://www.navily.com/mouillage/kilye-kalesi/53319) _Ankerplatz_
+      - [Anafartalar Bay Suvla Bay](https://www.navily.com/mouillage/anafartalar-bay-suvla-bay/50929) _Ankerplatz_
+      - [Anzac Cove](https://www.navily.com/mouillage/anzac-cove/61226) _Ankerplatz_
+      - [Paradise Beach Cennet Koyu](https://www.navily.com/mouillage/paradise-beach-cennet-koyu/61238) _Ankerplatz_
+      - [Anzak Koyu Beach](https://www.navily.com/mouillage/anzak-koyu-beach/61228) _Ankerplatz_
+      - [Canakkale Bogazi](https://www.navily.com/mouillage/canakkale-bogazi/61239) _Ankerplatz_
+      - [Kabatepe Limani](https://www.navily.com/port/kabatepe-limani/11988) _Hafen/Marina_
+      - [Eceabat](https://www.navily.com/port/eceabat/32258) _Hafen/Marina_
+    - [Gelibolu](https://www.navily.com/region/gelibolu/17259) _Dardanellen / Marmara_
+      - [Gelibolou Askari Campi Plaj](https://www.navily.com/mouillage/gelibolou-askari-campi-plaj/53558) _Ankerplatz_
+      - [Gelibolu West](https://www.navily.com/mouillage/gelibolu-west/55913) _Ankerplatz_
+      - [Villapark](https://www.navily.com/mouillage/villapark/55911) _Ankerplatz_
+      - [Guneyli](https://www.navily.com/port/guneyli/35277) _Hafen/Marina_
+    - [Biga](https://www.navily.com/region/biga/916) _Marmara (Südküste)_
+      - [Kemer](https://www.navily.com/mouillage/kemer/50684) _Ankerplatz_
+      - [Kemer](https://www.navily.com/mouillage/kemer/56172) _Ankerplatz_
+      - [Karabiga](https://www.navily.com/mouillage/karabiga/40688) _Ankerplatz_
+      - [Klarya Koyu](https://www.navily.com/mouillage/klarya-koyu/78453) _Ankerplatz_
+      - [Sahmelek Plagi](https://www.navily.com/mouillage/sahmelek-plagi/75515) _Ankerplatz_
+      - [Uzundere Piknik Alani](https://www.navily.com/mouillage/uzundere-piknik-alani/70360) _Ankerplatz_
+      - [Kemer Fishing Port](https://www.navily.com/port/kemer-fishing-port/21132) _Hafen/Marina_
+      - [Degirmencik Barinak](https://www.navily.com/port/degirmencik-barinak/26185) _Hafen/Marina_
+      - [Karabiga Belediyesi](https://www.navily.com/region/karabiga-belediyesi/917) _Marmara (Südküste)_
+        - [Karabiga](https://www.navily.com/port/karabiga/1603) _Hafen/Marina_
+  - [Balıkesir](https://www.navily.com/region/balikesir/918) _gemischt (Marmara + Ägäis)_
+    - [Setur Ayvalik Marina](https://www.navily.com/port/setur-ayvalik-marina/1621) _Hafen/Marina_
+    - [Alibey](https://www.navily.com/port/alibey/1620) _Hafen/Marina_
+    - [Burhaniye Marina](https://www.navily.com/port/burhaniye-marina/2417) _Hafen/Marina_
+    - [Altinoluk Balikci Barinagi](https://www.navily.com/port/altinoluk-balikci-barinagi/8893) _Hafen/Marina_
+    - [Erdek](https://www.navily.com/region/erdek/919) _Marmara (Kapıdağ/Erdek)_
+      - [Pasalimani Bay](https://www.navily.com/mouillage/pasalimani-bay/50988) _Ankerplatz_
+      - [Balikli](https://www.navily.com/mouillage/balikli/40738) _Ankerplatz_
+      - [Erdek Balikesir](https://www.navily.com/mouillage/erdek-balikesir/53816) _Ankerplatz_
+      - [Harmanli](https://www.navily.com/mouillage/harmanli/53438) _Ankerplatz_
+      - [Tatlisu](https://www.navily.com/mouillage/tatlisu/40751) _Ankerplatz_
+      - [Kum Limani](https://www.navily.com/mouillage/kum-limani/41162) _Ankerplatz_
+      - [Turan](https://www.navily.com/mouillage/turan/62973) _Ankerplatz_
+      - [Pasalimani Harmanli Koyu](https://www.navily.com/mouillage/pasalimani-harmanli-koyu/58305) _Ankerplatz_
+      - [Cakiloy](https://www.navily.com/mouillage/cakiloy/54024) _Ankerplatz_
+      - [Fener Adasi](https://www.navily.com/mouillage/fener-adasi/47811) _Ankerplatz_
+      - [Motto Beach](https://www.navily.com/mouillage/motto-beach/71350) _Ankerplatz_
+      - [Alonya Park](https://www.navily.com/mouillage/alonya-park/67984) _Ankerplatz_
+      - [Ormanli](https://www.navily.com/mouillage/ormanli/70665) _Ankerplatz_
+      - [Erdek](https://www.navily.com/port/erdek/1604) _Hafen/Marina_
+      - [Cayagzi](https://www.navily.com/port/cayagzi/26261) _Hafen/Marina_
+      - [Pasalimani Adasi](https://www.navily.com/port/pasalimani-adasi/1605) _Hafen/Marina_
+    - [Marmara](https://www.navily.com/region/marmara/920) _Marmara (Marmara-Inseln, Avşa)_
+      - [Mavikoy](https://www.navily.com/mouillage/mavikoy/44165) _Ankerplatz_
+      - [Abrouz Beach](https://www.navily.com/mouillage/abrouz-beach/39746) _Ankerplatz_
+      - [Baba Bay](https://www.navily.com/mouillage/baba-bay/67956) _Ankerplatz_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/mouillage/outside-avsa-port-mavikoy-marina/41980) _Ankerplatz_
+      - [Keyif Beach](https://www.navily.com/mouillage/keyif-beach/67980) _Ankerplatz_
+      - [Topagac](https://www.navily.com/mouillage/topagac/58777) _Ankerplatz_
+      - [Akin Villa](https://www.navily.com/mouillage/akin-villa/54734) _Ankerplatz_
+      - [Avize Bay](https://www.navily.com/mouillage/avize-bay/70882) _Ankerplatz_
+      - [Cinarli](https://www.navily.com/mouillage/cinarli/70677) _Ankerplatz_
+      - [Asmali](https://www.navily.com/mouillage/asmali/56871) _Ankerplatz_
+      - [Cinarli Harbour](https://www.navily.com/mouillage/cinarli-harbour/51947) _Ankerplatz_
+      - [Ekinlik Adasi](https://www.navily.com/mouillage/ekinlik-adasi/65696) _Ankerplatz_
+      - [Asmali Koy](https://www.navily.com/port/asmali-koy/1608) _Hafen/Marina_
+      - [Port Marmara](https://www.navily.com/port/port-marmara/3383) _Hafen/Marina_
+      - [Mavikoy Marina](https://www.navily.com/port/mavikoy-marina/4082) _Hafen/Marina_
+      - [Yigitlar](https://www.navily.com/port/yigitlar/1606) _Hafen/Marina_
+      - [Saraylar Fishers Harbour](https://www.navily.com/port/saraylar-fishers-harbour/10602) _Hafen/Marina_
+      - [Topagac](https://www.navily.com/port/topagac/36448) _Hafen/Marina_
+    - [Bandırma](https://www.navily.com/region/bandirma/923) _Marmara_
+      - [Bandirma Central](https://www.navily.com/mouillage/bandirma-central/64290) _Ankerplatz_
+      - [Bandirma](https://www.navily.com/port/bandirma/1609) _Hafen/Marina_
+      - [Bandirma](https://www.navily.com/port/bandirma/34849) _Hafen/Marina_
+  - [Tekirdağ](https://www.navily.com/region/tekirdag/921) _Marmara (Nordküste)_
+    - [Kanli Liman](https://www.navily.com/mouillage/kanli-liman/41741) _Ankerplatz_
+    - [Marmara Ereglisi](https://www.navily.com/mouillage/marmara-ereglisi/40899) _Ankerplatz_
+    - [Marmara Ereglisi](https://www.navily.com/mouillage/marmara-ereglisi/75354) _Ankerplatz_
+    - [Pier And Old Marina](https://www.navily.com/mouillage/pier-and-old-marina/53479) _Ankerplatz_
+    - [Tekirdag Yat Limani](https://www.navily.com/port/tekirdag-yat-limani/19917) _Hafen/Marina_
+    - [Tekirdag Old Port](https://www.navily.com/port/tekirdag-old-port/35680) _Hafen/Marina_
+    - [Kumbag](https://www.navily.com/port/kumbag/30303) _Hafen/Marina_
+    - [Şarköy](https://www.navily.com/region/sarkoy/922) _Marmara (Nordküste)_
+      - [Sarkoi West](https://www.navily.com/mouillage/sarkoi-west/55950) _Ankerplatz_
+      - [Hoskoy](https://www.navily.com/mouillage/hoskoy/62225) _Ankerplatz_
+      - [Port Sarkoy](https://www.navily.com/port/port-sarkoy/1607) _Hafen/Marina_
+      - [Hoskoy](https://www.navily.com/port/hoskoy/9991) _Hafen/Marina_
+      - [Murefte Harbour](https://www.navily.com/port/murefte-harbour/29954) _Hafen/Marina_
+  - [Yalova](https://www.navily.com/region/yalova/924) _Marmara (Golf von İzmit/Gemlik-Nordseite)_
+    - [Bayir](https://www.navily.com/mouillage/bayir/40839) _Ankerplatz_
+    - [Igde Alti Pilaji](https://www.navily.com/mouillage/igde-alti-pilaji/54089) _Ankerplatz_
+    - [Fistikli Koyu](https://www.navily.com/mouillage/fistikli-koyu/40820) _Ankerplatz_
+    - [Armutlu](https://www.navily.com/mouillage/armutlu/71807) _Ankerplatz_
+    - [Armutlu](https://www.navily.com/mouillage/armutlu/77545) _Ankerplatz_
+    - [Esenkoy Taka Beach](https://www.navily.com/mouillage/esenkoy-taka-beach/40889) _Ankerplatz_
+    - [Cinarcik Tasliman](https://www.navily.com/mouillage/cinarcik-tasliman/60753) _Ankerplatz_
+    - [Armutlu](https://www.navily.com/port/armutlu/3094) _Hafen/Marina_
+    - [Esenkoy](https://www.navily.com/port/esenkoy/32719) _Hafen/Marina_
+    - [Yalova Merkez](https://www.navily.com/region/yalova-merkez/925) _Marmara_
+      - [Setur Yalova Marina](https://www.navily.com/port/setur-yalova-marina/1610) _Hafen/Marina_
+    - [Kapaklı](https://www.navily.com/region/kapakli/3368) _Marmara (Unterbezirk von Armutlu)_
+      - [Kapakli](https://www.navily.com/port/kapakli/3004) _Hafen/Marina_
+  - [İstanbul](https://www.navily.com/region/istanbul/926) _Marmara + Bosporus_
+    - [Poyraz](https://www.navily.com/mouillage/poyraz/41280) _Ankerplatz_
+    - [Yenikapi](https://www.navily.com/mouillage/yenikapi/59260) _Ankerplatz_
+    - [Uzunya Beach](https://www.navily.com/mouillage/uzunya-beach/47539) _Ankerplatz_
+    - [Idealtepe](https://www.navily.com/mouillage/idealtepe/52309) _Ankerplatz_
+    - [Sile](https://www.navily.com/port/sile/7744) _Hafen/Marina_
+    - [Poyraz](https://www.navily.com/port/poyraz/2972) _Hafen/Marina_
+    - [Tuzla](https://www.navily.com/region/tuzla/927) _Marmara_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/mouillage/d169e16da608a6a8d61bc64a2d333e8a/14435) _Ankerplatz_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/mouillage/2053816a7f21edb8c302ed31b0bafa1f/14386) _Ankerplatz_
+      - [Viaport Marina](https://www.navily.com/port/viaport-marina/1611) _Hafen/Marina_
+      - [Acar](https://www.navily.com/port/acar/32965) _Hafen/Marina_
+    - [Pendik](https://www.navily.com/region/pendik/928) _Marmara_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/port/marinturk-istanbul-city-port-pendik/1612) _Hafen/Marina_
+    - [Bakırköy](https://www.navily.com/region/bakirkoy/929) _Marmara_
+      - [Baruthane Atakoy](https://www.navily.com/mouillage/baruthane-atakoy/53404) _Ankerplatz_
+      - [Atakoy Marina](https://www.navily.com/port/atakoy-marina/1613) _Hafen/Marina_
+      - [Atakoy Megayatch](https://www.navily.com/port/atakoy-megayatch/35978) _Hafen/Marina_
+      - [Yesilkoy](https://www.navily.com/port/yesilkoy/7809) _Hafen/Marina_
+    - [Kadıköy](https://www.navily.com/region/kadikoy/930) _Marmara_
+      - [Moda Istanbul Kiziltoprak](https://www.navily.com/mouillage/moda-istanbul-kiziltoprak/59259) _Ankerplatz_
+      - [Goztepe Bay](https://www.navily.com/mouillage/goztepe-bay/41007) _Ankerplatz_
+      - [Caddebostan](https://www.navily.com/mouillage/caddebostan/68963) _Ankerplatz_
+      - [Setur Kalamis Marina](https://www.navily.com/port/setur-kalamis-marina/1614) _Hafen/Marina_
+      - [Fenerbahce](https://www.navily.com/port/fenerbahce/13542) _Hafen/Marina_
+      - [Ozeller Marina](https://www.navily.com/port/ozeller-marina/12474) _Hafen/Marina_
+    - [Beylikdüzü](https://www.navily.com/region/beylikduzu/931) _Marmara_
+      - [Buyukcekmece Koyu](https://www.navily.com/mouillage/buyukcekmece-koyu/41662) _Ankerplatz_
+      - [Dereagzi](https://www.navily.com/mouillage/dereagzi/51963) _Ankerplatz_
+      - [Gurpinar](https://www.navily.com/port/gurpinar/20747) _Hafen/Marina_
+      - [Beylikdüzü Organize Sanayi Bölgesi](https://www.navily.com/region/beylikduzu-organize-sanayi-bolgesi/932) _Marmara_
+        - [West Istanbul Marina](https://www.navily.com/port/west-istanbul-marina/1615) _Hafen/Marina_
+    - [Büyükçekmece](https://www.navily.com/region/buyukcekmece/933) _Marmara_
+      - [Buyucekmece](https://www.navily.com/mouillage/buyucekmece/53434) _Ankerplatz_
+      - [Buyukcekmece Koyu](https://www.navily.com/mouillage/buyukcekmece-koyu/41662) _Ankerplatz_
+      - [Mimarsinan](https://www.navily.com/mouillage/mimarsinan/75369) _Ankerplatz_
+      - [Guzelce](https://www.navily.com/mouillage/guzelce/54852) _Ankerplatz_
+      - [Baba Burnu](https://www.navily.com/mouillage/baba-burnu/55875) _Ankerplatz_
+      - [Kiyi Istanbul Marina](https://www.navily.com/port/kiyi-istanbul-marina/2746) _Hafen/Marina_
+      - [Guzelce Marina](https://www.navily.com/port/guzelce-marina/1616) _Hafen/Marina_
+      - [Mimarsinan Balikci Barinagi](https://www.navily.com/port/mimarsinan-balikci-barinagi/26355) _Hafen/Marina_
+    - [Silivri](https://www.navily.com/region/silivri/934) _Marmara_
+      - [Silivri](https://www.navily.com/mouillage/silivri/41722) _Ankerplatz_
+      - [Silivri Southern Anchorage](https://www.navily.com/mouillage/silivri-southern-anchorage/65722) _Ankerplatz_
+      - [(Name im Link nicht lesbar)](https://www.navily.com/mouillage/a9db15913897019149a2807337f4a0f8/14394) _Ankerplatz_
+      - [Silivri Limani](https://www.navily.com/port/silivri-limani/1617) _Hafen/Marina_
+    - [Adalar (Prinzeninseln)](https://www.navily.com/region/adalar/1362) _Marmara_
+      - [Ada Beach Club](https://www.navily.com/mouillage/ada-beach-club/39725) _Ankerplatz_
+      - [Kasik Adasi South](https://www.navily.com/mouillage/kasik-adasi-south/14478) _Ankerplatz_
+      - [Eskibag](https://www.navily.com/mouillage/eskibag/70316) _Ankerplatz_
+      - [Kalpazankaya Plaji](https://www.navily.com/mouillage/kalpazankaya-plaji/61374) _Ankerplatz_
+      - [Dilburnu](https://www.navily.com/mouillage/dilburnu/54349) _Ankerplatz_
+      - [Kinaliada Ferry Port](https://www.navily.com/mouillage/kinaliada-ferry-port/51224) _Ankerplatz_
+      - [Kasik Adasi](https://www.navily.com/mouillage/kasik-adasi/67408) _Ankerplatz_
+      - [Heybeliada Harbour](https://www.navily.com/mouillage/heybeliada-harbour/52308) _Ankerplatz_
+      - [Sivri Ada](https://www.navily.com/mouillage/sivri-ada/53259) _Ankerplatz_
+      - [Buyukada Belediye Tesisi](https://www.navily.com/mouillage/buyukada-belediye-tesisi/67409) _Ankerplatz_
+      - [Burgazadasi](https://www.navily.com/mouillage/burgazadasi/60860) _Ankerplatz_
+      - [Dolci Buyukada](https://www.navily.com/mouillage/dolci-buyukada/77338) _Ankerplatz_
+      - [Mezarlic](https://www.navily.com/mouillage/mezarlic/77865) _Ankerplatz_
+      - [Buyukada Marina](https://www.navily.com/port/buyukada-marina/26214) _Hafen/Marina_
+  - [Bursa](https://www.navily.com/region/bursa/3361) _Marmara (Golf von Gemlik)_
+    - [Gemlik](https://www.navily.com/port/gemlik/36592) _Hafen/Marina_
+    - [Gemlik](https://www.navily.com/port/gemlik/27032) _Hafen/Marina_
+    - [Kursunlu Marina](https://www.navily.com/port/kursunlu-marina/6739) _Hafen/Marina_
+    - [Cesmealti](https://www.navily.com/port/cesmealti/26726) _Hafen/Marina_
+    - [Mudanya](https://www.navily.com/region/mudanya/3362) _Marmara (Golf von Gemlik)_
+      - [Midye Ciftligi](https://www.navily.com/mouillage/midye-ciftligi/61956) _Ankerplatz_
+      - [Trilye Marina](https://www.navily.com/port/trilye-marina/3382) _Hafen/Marina_
+      - [Mudanya Marina](https://www.navily.com/port/mudanya-marina/2959) _Hafen/Marina_
+      - [Kumyaka Balikci Barinagi](https://www.navily.com/port/kumyaka-balikci-barinagi/30675) _Hafen/Marina_
+      - [Guzelyali Marina](https://www.navily.com/port/guzelyali-marina/25421) _Hafen/Marina_
+  - [Gökçeada, Bozcaada, Ayvacık: Ägäis](https://www.navily.com/region/gokceada/913) _Randfund_
+    - [Bozcaada](https://www.navily.com/region/bozcaada/935) _Ägäis, nicht Marmara_
+    - [Ayvacık](https://www.navily.com/region/ayvacik/936) _Ägäis, nicht Marmara_
