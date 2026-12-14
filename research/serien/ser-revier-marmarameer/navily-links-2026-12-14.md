@@ -8,6 +8,8 @@ Hierarchie: Ebene 1 Land, 2 Provinz, 3 Bezirk, 4 Unterbezirk, darunter Orte (Ank
 
 Abgrenzung: Die Serie Marmarameer umfasst das Binnenmeer zwischen Dardanellen und Bosporus in fünf Bänden (`series/ser-revier-marmarameer/series.yml`). Die Dardanellen mit Çanakkale, Lapseki und Gelibolu als Ortskapitel stehen im Band 7 der Serie Türkische Ägäis; Gökçeada, Bozcaada und Ayvacık sind Ägäis. Die Liste ist daher breiter als die Serie und ungeprüfte Bestandsaufnahme.
 
+Aufteilung und Doppelungen: [Band 2](navily-band-2-2026-12-14.md) · [Band 3](navily-band-3-2026-12-14.md) · [Band 4](navily-band-4-2026-12-14.md) · [Band 5](navily-band-5-2026-12-14.md) · [außerhalb der Bände](navily-ausserhalb-2026-12-14.md). Die Auszüge fassen gleiche Orte zusammen und führen jeden Navily-Link nur einmal.
+
 ## Liste
 
 - [Türkiye / Turkey](https://www.navily.com/region/turkey/3752) _Land_
