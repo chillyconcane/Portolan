@@ -37,6 +37,10 @@ Das Feuer Marmara Ereğlisi steht bei 40°58,0′ N 27°57,7′ E und zeigt Fl.W
 
 Östlich des Ortes liegen die Terminals von Opet und Botaş. Am Opet-Terminal sind die Südwestmole bei 40°58,9′ N 27°59,0′ E und 40°58,9′ N 27°58,8′ E mit gelbem Feuer Fl.Y 3s bezeichnet; die Nordmole bei 40°59,1′ N 27°59,0′ E und 40°59,1′ N 27°58,9′ E mit Fl(2)Y 6s. Das Botaş-Erdgasterminal bei 40°59,7′ N 27°59,2′ E trägt ein gelbes Feuer Fl(4)Y 10s. Die Feuer markieren Molen und Anlagen, nicht die Hafeneinfahrt. Für die Durchfahrt sind die Sicherheitsabstände zu den Terminals und die Bekanntmachungen zu beachten.
 
+#### Sicherheitsbereiche
+
+Westlich des Ortes liegt die Orencik Kayasi Naval Security Area; östlich erstreckt sich die Marmara Ereğlisi Special Security Area über den Küstenstreifen und die Wasserfläche vor den Terminals. Die Special Security Area reicht nach Pub. 140 (2025) von 40°59,2′ N bis 41°00,3′ N und von 27°58,8′ E bis 27°59,5′ E. Die vollständigen Eckpositionen stehen in Pub. 140 (2025); maßgeblich sind die aktuelle Seekarte und die Bekanntmachungen. Die Zonen sind zu meiden; die operativen Anlaufregeln sind beim Betreiber oder der Hafenbehörde zu erfragen.
+
 #### Liegemöglichkeiten
 
 Die Erfahrungshinweise nennen für Marmara Ereğlisi zwei Ankerplätze mit Sand und Schlamm als Ankergrund und Schutz bei Nord, Nordost, Südwest, West und Nordwest (3,0 aus zwei und 5,0 aus einer Bewertung, letzte Bewertung 17.05.2026). Die Angaben sind schwach belegt und nicht repräsentativ. Tiefen, Liegeplätze, Gebühren und Funkkanal sind nicht belegt.

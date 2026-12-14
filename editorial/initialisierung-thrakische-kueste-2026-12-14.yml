@@ -32,9 +32,9 @@ befunde:
   abschnitt: sec-03-03-marmara-ereglisi
   art: fakt
   schweregrad: wesentlich
-  befund: "Die Grenzen der Terminals von Opet und Botas und ihre Sicherheitszonen sind nicht aus amtlichen Quellen geprüft."
-  richtung: "Aktuelle Seekarte, Hafenbehörde und Betreiber im Nachlauf prüfen."
-  status: offen
+  befund: "Die Marmara Ereğlisi Special Security Area und die Orencik Kayasi Naval Security Area sind aus Pub. 140 (2025) mit Eckpositionen belegt."
+  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  status: erledigt
 - id: b-006
   abschnitt: sec-04-02-silivri
   art: fakt
@@ -60,7 +60,7 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: "NGA Pub. 132 (2020) beschreibt die Nordküste des Marmarameers nicht; für die Ortsdarstellung fehlt eine amtliche Seehandbuchquelle."
+  befund: "NGA Pub. 132 (17. Auflage 2026) beschreibt die Nordküste des Marmarameers weiterhin nicht; Pub. 140 (2025) liefert Planungs- und Sicherheitsbereichsdaten, aber keine Enroute-Beschreibung. Für die Ortsdarstellung fehlt eine amtliche Seehandbuchquelle."
   richtung: "Aktuelle türkische oder britische Seehandbücher und Seekarten im Nachlauf auswerten."
   status: offen
 - id: b-010
@@ -69,4 +69,39 @@ befunde:
   schweregrad: gering
   befund: "Die Positionen aus dem Leuchtfeuerverzeichnis sind Feuerpositionen, keine Hafenpositionen; OSM-Koordinaten wurden nicht als Buchposition übernommen."
   richtung: "Hafenpositionen nur mit belegter Quelle ergänzen."
+  status: offen
+- id: b-011
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: "Die U-Boot-Übungsgebiete im Marmarameer sind aus Pub. 140 (2025) belegt; das Manuskript nennt sie allgemein in 1.1 und M-31 konkret in 4.2."
+  richtung: "Grenzen bei der Seekartenprüfung abgleichen; Bekanntmachungen beachten."
+  status: erledigt
+- id: b-012
+  abschnitt: sec-04-02-silivri
+  art: fakt
+  schweregrad: mittel
+  befund: "Die Silivri Maritime Special Security Area ist aus Pub. 140 (2025) mit vier Eckpositionen belegt und in 4.2 beschrieben."
+  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  status: erledigt
+- id: b-013
+  abschnitt: sec-03-03-marmara-ereglisi
+  art: fakt
+  schweregrad: mittel
+  befund: "Die Orencik Kayasi Naval Security Area ist aus Pub. 140 (2025) mit fünf Eckpositionen belegt und in 3.3 beschrieben."
+  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  status: erledigt
+- id: b-014
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: "Die Verkehrstrennungsanlage für die Südausfahrt des Istanbul-Bosporus ist in Pub. 140 (2025) als IMO-adopted genannt und in 7.1 als Grenzhinweis erwähnt; die Regelungen gehören zu Band 4."
+  richtung: "In Band 4 vollständig behandeln."
+  status: erledigt
+- id: b-015
+  abschnitt: sec-03-03-marmara-ereglisi
+  art: fakt
+  schweregrad: mittel
+  befund: "Die operativen Anlauf- und Liegeregeln der Terminals von Opet und Botaş sind nicht beim Betreiber oder der Hafenbehörde erfragt."
+  richtung: "Betreiber und Hafenbehörde im Nachlauf fragen."
   status: offen

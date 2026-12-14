@@ -37,6 +37,14 @@ Das Feuer am mittleren Wellenbrecher steht bei 41°04,4′ N 28°14,3′ E und z
 
 Die Erfahrungshinweise nennen für den Hafen Silivri eine Bewertung von 2,0 aus vier Bewertungen (letzte Bewertung 26.05.2026). Für den Ankerplatz Silivri werden Schlamm als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest genannt (3,5 aus zwei Bewertungen, letzte Bewertung 22.06.2025). Der südliche Ankerplatz wird mit Sand und Schutz bei Nord, Nordost, Ost und Nordwest beschrieben (4,0 aus einer Bewertung, letzte Bewertung 22.06.2024). Die Angaben sind ungeprüfte Erfahrungswerte. Tiefen, Liegeplätze und Gebühren sind nicht bestätigt.
 
+#### Sicherheitsbereich
+
+Westlich des Hafens liegt die Silivri Maritime Special Security Area. Sie reicht von 41°02,4′ N bis 41°04,5′ N und von 28°10,8′ E bis 28°11,8′ E. Die Zone ist zu meiden; die Grenzen sind der aktuellen Seekarte und den Bekanntmachungen zu entnehmen.
+
+#### Übungsgebiet
+
+Südlich des Hafens liegt das U-Boot-Übungsgebiet M-31 (Silivri). Es reicht von 40°55′ N bis zur Küste zwischen 28°05′ E und 28°30′ E. Beim Queren des Seegebiets sind die Bekanntmachungen zu beachten.
+
 #### Betrieb und Versorgung
 
 Silivri bietet Grundversorgung. Ganzjähriger Yachtservice ist nicht belegt. Vor dem Anlaufen ist der Betreiber zu fragen.

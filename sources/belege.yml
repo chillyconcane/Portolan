@@ -107,3 +107,48 @@ belege:
   - sec-05-02-guzelce
   - sec-06-03-kiyi-istanbul-marina
   - sec-07-03-west-istanbul-marina
+- id: bel-b3-015
+  src: src-nga-pub132-2026
+  locator: Inhaltsverzeichnis und Sector 20 (PDF-Seiten 1–5, 291–338)
+  claim: NGA Pub. 132 (17. Auflage 2026, berichtigt bis 29.10.2026) beschreibt in Sector 20 die Annäherung an die Dardanellen und die angrenzende Küste. Die Nordküste des Marmarameers von Şarköy bis Avcılar wird auch in dieser Ausgabe nicht beschrieben.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-06-01-ueberblick
+- id: bel-b3-016
+  src: src-nga-pub140-2025
+  locator: Appendix III, Marmara Ereglisi Special Security Area (PDF-Seite 774)
+  claim: Die Marmara Ereğlisi Special Security Area ist ein durch die Küste und sechs Eckpositionen begrenztes Gebiet. Die Eckpositionen reichen von 40°59'13.8"N 27°58'49.2"E an der Küste über 40°59'31.2"N 27°59'30.0"E und 40°59'52.2"N 27°59'25.2"E bis 41°00'15.0"N 27°59'00.0"E an der Küste.
+  certainty: confirmed
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: bel-b3-017
+  src: src-nga-pub140-2025
+  locator: Appendix III, Silivri Maritime Special Security Area (PDF-Seite 775)
+  claim: Die Silivri Maritime Special Security Area ist ein durch die Küste und vier Eckpositionen begrenztes Gebiet. Die Eckpositionen liegen bei 41°04'30"N 28°11'06"E, 41°02'54"N 28°10'48"E, 41°03'00"N 28°11'18"E und 41°02'24"N 28°11'45"E.
+  certainty: confirmed
+  sections:
+  - sec-04-02-silivri
+- id: bel-b3-018
+  src: src-nga-pub140-2025
+  locator: Appendix III, Orencik Kayasi Naval Security Area (PDF-Seite 774)
+  claim: Die Orencik Kayasi Naval Security Area liegt westlich von Marmara Ereğlisi und ist durch die Küste und fünf Eckpositionen begrenzt; die Positionen reichen von 40°58'05.4"N 27°52'54.6"E bis 40°58'12.0"N 27°54'07.2"E.
+  certainty: confirmed
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: bel-b3-019
+  src: src-nga-pub140-2025
+  locator: Sea of Marmara, Area No. M-31 (Silivri) (PDF-Seite 764)
+  claim: Das U-Boot-Übungsgebiet M-31 (Silivri) ist durch den Breitenkreis 40°55'N, die Längen 28°05'E und 28°30'E sowie die Küste begrenzt.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-02-silivri
+- id: bel-b3-020
+  src: src-nga-pub140-2025
+  locator: Traffic Separation Schemes, Turkey, Nr. 3 (PDF-Seite 765)
+  claim: In der Türkei ist die Verkehrstrennungsanlage „Strait of Istanbul—South Approach and the Sea of Marmara“ IMO-adopted; sie liegt östlich des Abschnitts und gehört zu Band 4.
+  certainty: confirmed
+  sections:
+  - sec-07-01-ueberblick
