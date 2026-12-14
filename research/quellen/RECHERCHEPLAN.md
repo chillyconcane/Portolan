@@ -173,7 +173,27 @@ action: <prüfen | ergänzen | korrigieren | beobachten>
 status: <offen | bestätigt | geändert | verworfen>
 ```
 
-Die Themen M1–M11 und Prioritäten P1–P3 bleiben wie im laufenden Quellenabgleich. Es werden **keine Einträge in #1083 oder eine Seegebiets-Queue geschrieben**; der Abgleich bleibt eine eigene, dokumentierte Prüfung.
+### Themen und Prioritäten
+
+Die Kürzel sind eine Arbeitslegende, aus den Abgleichdateien rekonstruiert und am 14.12.2026 bestätigt:
+
+| Code | Thema |
+| --- | --- |
+| M1 | Zugang |
+| M2 | Häfen |
+| M3 | Marinas |
+| M4 | Tiefen/Liegeplätze |
+| M5 | Navigation/Feuer |
+| M6 | Regeln/Behörden |
+| M7 | Wind und Wetter |
+| M8 | Seezeichen |
+| M9 | Karten und Funk |
+| M10 | Sperr- und Schutzgebiete |
+| M11 | Versorgung und Preise |
+
+Prioritäten: **P1** = harter oder wichtiger Befund, **P2** = mittel, **P3** = niedrig.
+
+Es werden **keine Einträge in #1083 oder eine Seegebiets-Queue geschrieben**; der Abgleich bleibt eine eigene, dokumentierte Prüfung.
 
 ## 6. Aktualisierung
 
