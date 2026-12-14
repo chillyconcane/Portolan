@@ -168,9 +168,14 @@ Die Themen M1–M11 und Prioritäten P1–P3 bleiben wie im laufenden Quellenabg
 
 ## 6. Aktualisierung
 
-- Amtliche Bände: Notice to Mariners und NGA-Änderungen prüfen.
-- Spiegelserver: monatlich Status und Prüfsumme erneut testen; Dateien verschwinden.
-- Community-Preise: nur mit Datum übernehmen; älter als 24 Monate als historisch markieren.
+| Was | Rhythmus | Wo |
+| --- | --- | --- |
+| NGA Notice to Mariners für das aktive Revier | wöchentlich | manuell, nur für den Band in Arbeit |
+| NGA Pub. 113 (List of Lights), NGA-Publikationsübersicht, Spiegellinks | monatlich | `quellen.yml` und Prüfvermerk |
+| Neue Auflagen Pub. 131/132/140, nationale Seehandbücher | vierteljährlich | `quellen.yml` |
+| Vollprüfung eines Bandes, Community-Preise und -Regeln | jährlich bzw. vor jeder neuen Auflage | Buchprüfung |
+
+Die Wochenprüfung gilt nur für das Revier, an dem gerade gearbeitet wird (aktuell Band 3), nicht für alle 155 Bände. Spiegelserver: monatlich Status und Prüfsumme erneut testen; Dateien verschwinden. Community-Preise nur mit Datum übernehmen; älter als 24 Monate als historisch markieren.
 
 Diese Rhythmen laufen nicht als Queue-Aufträge. Sie gehören in die bestehende Beobachtung #1083 oder bleiben manuell.
 
