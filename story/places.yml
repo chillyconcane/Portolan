@@ -1,0 +1,185 @@
+# Ortsregister (#124) für Band 5, angelegt mit der Ortsgliederung am 14.12.2026.
+# Nur Orte, die im Band behandelt werden sollen; Namen und Zuordnung aus research/bandplanung.md
+# und der Navily-Kandidatenliste (#1626), ungeprüft. Keine Position eingetragen: für keinen Ort
+# liegt bei der Initialisierung ein belegter Ausgangswert vor; Lücken in research/positionsluecken.yml.
+places:
+- id: pl-pendik
+  name: Pendik
+  kind: Marina
+  aliases:
+  - Marinturk Istanbul City Port
+  sections:
+  - sec-01-02-pendik
+- id: pl-tuzla
+  name: Tuzla
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-01-03-tuzla
+- id: pl-viaport-marina
+  name: Viaport Marina
+  kind: Marina
+  aliases: []
+  sections:
+  - sec-01-03-tuzla
+- id: pl-acar
+  name: Acar
+  kind: Hafen
+  aliases:
+  - Acar Marina
+  sections:
+  - sec-01-03-tuzla
+- id: pl-darica
+  name: Darıca
+  kind: Hafen
+  aliases:
+  - Darica
+  sections:
+  - sec-02-02-darica-und-hereke
+- id: pl-hereke
+  name: Hereke
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-02-02-darica-und-hereke
+- id: pl-golcuk
+  name: Gölcük
+  kind: Hafen
+  aliases:
+  - Golcuk
+  sections:
+  - sec-02-03-golcuk-und-karamursel
+- id: pl-karamursel
+  name: Karamürsel
+  kind: Hafen
+  aliases:
+  - Karamursel
+  sections:
+  - sec-02-03-golcuk-und-karamursel
+- id: pl-yalova
+  name: Yalova
+  kind: Marina
+  aliases:
+  - Setur Yalova Marina
+  sections:
+  - sec-03-02-yalova
+- id: pl-cinarcik
+  name: Çınarcık
+  kind: Hafen
+  aliases:
+  - Cinarcik
+  - Cinarcik Tasliman
+  sections:
+  - sec-03-03-cinarcik-und-esenkoy
+- id: pl-esenkoy
+  name: Esenköy
+  kind: Hafen
+  aliases:
+  - Esenkoy
+  - Esenkoy Taka Beach
+  sections:
+  - sec-03-03-cinarcik-und-esenkoy
+- id: pl-armutlu
+  name: Armutlu
+  kind: Hafen
+  aliases:
+  - Armutlu Limanı
+  sections:
+  - sec-04-02-armutlu-und-fistikli
+- id: pl-fistikli
+  name: Fıstıklı
+  kind: Ankerplatz
+  aliases:
+  - Fistikli Koyu
+  sections:
+  - sec-04-02-armutlu-und-fistikli
+- id: pl-bayir
+  name: Bayır
+  kind: Ankerplatz
+  aliases:
+  - Bayir
+  sections:
+  - sec-04-02-armutlu-und-fistikli
+- id: pl-igde-alti
+  name: İğdealtı
+  kind: Ankerplatz
+  aliases:
+  - Igde Alti Pilaji
+  sections:
+  - sec-04-02-armutlu-und-fistikli
+- id: pl-kapakli
+  name: Kapaklı
+  kind: Hafen
+  aliases:
+  - Kapakli
+  sections:
+  - sec-04-03-kapakli
+- id: pl-gemlik
+  name: Gemlik
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-05-02-gemlik-und-kursunlu
+- id: pl-kursunlu
+  name: Kurşunlu
+  kind: Marina
+  aliases:
+  - Kursunlu Marina
+  sections:
+  - sec-05-02-gemlik-und-kursunlu
+- id: pl-cesmealti
+  name: Çeşmealtı
+  kind: Hafen
+  aliases:
+  - Cesmealti
+  sections:
+  - sec-05-03-cesmealti-und-kumla
+- id: pl-kumla
+  name: Kumla
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-05-03-cesmealti-und-kumla
+- id: pl-mudanya
+  name: Mudanya
+  kind: Marina
+  aliases:
+  - Mudanya Marina
+  sections:
+  - sec-06-02-mudanya
+- id: pl-midye-ciftligi
+  name: Midye Çiftliği
+  kind: Ankerplatz
+  aliases:
+  - Midye Ciftligi
+  sections:
+  - sec-06-02-mudanya
+- id: pl-trilye
+  name: Trilye
+  kind: Marina
+  aliases:
+  - Trilye Marina
+  - Tirilye
+  sections:
+  - sec-06-03-trilye-und-zeytinbagi
+- id: pl-zeytinbagi
+  name: Zeytinbağı
+  kind: Hafen
+  aliases:
+  - Zeytinbagi
+  sections:
+  - sec-06-03-trilye-und-zeytinbagi
+- id: pl-guzelyali
+  name: Güzelyalı
+  kind: Marina
+  aliases:
+  - Guzelyali Marina
+  sections:
+  - sec-07-02-guzelyali-und-kumyaka
+- id: pl-kumyaka
+  name: Kumyaka
+  kind: Hafen
+  aliases:
+  - Kumyaka Balikci Barinagi
+  sections:
+  - sec-07-02-guzelyali-und-kumyaka

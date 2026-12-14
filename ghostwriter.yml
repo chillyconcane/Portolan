@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel und den Golf von Gemlik über Mudanya hinaus bis Bandırma."   # ein Satz
-  description: "Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel und den Golf von Gemlik über Mudanya hinaus bis Bandırma. West: Pendik, das ganz zu diesem Band gehört (Band 4 endet davor); der Streifen zwischen Bandırma und Mudanya wird in Band 2 und in diesem Band behandelt (Überlappung, entschieden 11.12.2026), Mudanya mit Schwerpunkt hier. Der Golf von İzmit ist ganz enthalten. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel und den Golf von Gemlik über Mudanya hinaus bis Bandırma. West: Pendik, das ganz zu diesem Band gehört (Band 4 endet davor); der Streifen zwischen Bandırma und Mudanya wird in Band 2 und in diesem Band behandelt (Überlappung, entschieden 11.12.2026), Mudanya mit Schwerpunkt hier. Der Golf von İzmit ist ganz enthalten. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit sieben Kapiteln und 20 Abschnitten angelegt (14.12.2026); Manuskripte noch nicht begonnen, Fachabgleich folgt im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,7 +90,131 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+structure:
+  subsections: true
+  chapters:
+  - id: ch-01-pendik-und-tuzla
+    public: true
+    title: Pendik und Tuzla
+    path: chapters/01-pendik-und-tuzla
+    status: planned
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/01-pendik-und-tuzla/sections/01-ueberblick.md
+    - id: sec-01-02-pendik
+      public: false
+      title: Pendik
+      path: chapters/01-pendik-und-tuzla/sections/02-pendik.md
+    - id: sec-01-03-tuzla
+      public: false
+      title: Tuzla
+      path: chapters/01-pendik-und-tuzla/sections/03-tuzla.md
+  - id: ch-02-golf-von-izmit
+    public: true
+    title: Golf von İzmit
+    path: chapters/02-golf-von-izmit
+    status: planned
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/02-golf-von-izmit/sections/01-ueberblick.md
+    - id: sec-02-02-darica-und-hereke
+      public: false
+      title: Darıca und Hereke
+      path: chapters/02-golf-von-izmit/sections/02-darica-und-hereke.md
+    - id: sec-02-03-golcuk-und-karamursel
+      public: false
+      title: Gölcük und Karamürsel
+      path: chapters/02-golf-von-izmit/sections/03-golcuk-und-karamursel.md
+  - id: ch-03-yalova
+    public: true
+    title: Yalova
+    path: chapters/03-yalova
+    status: planned
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/03-yalova/sections/01-ueberblick.md
+    - id: sec-03-02-yalova
+      public: false
+      title: Yalova
+      path: chapters/03-yalova/sections/02-yalova.md
+    - id: sec-03-03-cinarcik-und-esenkoy
+      public: false
+      title: Çınarcık und Esenköy
+      path: chapters/03-yalova/sections/03-cinarcik-und-esenkoy.md
+  - id: ch-04-armutlu-halbinsel
+    public: true
+    title: Armutlu-Halbinsel
+    path: chapters/04-armutlu-halbinsel
+    status: planned
+    sections:
+    - id: sec-04-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/04-armutlu-halbinsel/sections/01-ueberblick.md
+    - id: sec-04-02-armutlu-und-fistikli
+      public: false
+      title: Armutlu und Fıstıklı
+      path: chapters/04-armutlu-halbinsel/sections/02-armutlu-und-fistikli.md
+    - id: sec-04-03-kapakli
+      public: false
+      title: Kapaklı
+      path: chapters/04-armutlu-halbinsel/sections/03-kapakli.md
+  - id: ch-05-golf-von-gemlik
+    public: true
+    title: Golf von Gemlik
+    path: chapters/05-golf-von-gemlik
+    status: planned
+    sections:
+    - id: sec-05-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/05-golf-von-gemlik/sections/01-ueberblick.md
+    - id: sec-05-02-gemlik-und-kursunlu
+      public: false
+      title: Gemlik und Kurşunlu
+      path: chapters/05-golf-von-gemlik/sections/02-gemlik-und-kursunlu.md
+    - id: sec-05-03-cesmealti-und-kumla
+      public: false
+      title: Çeşmealtı und Kumla
+      path: chapters/05-golf-von-gemlik/sections/03-cesmealti-und-kumla.md
+  - id: ch-06-mudanya
+    public: true
+    title: Mudanya
+    path: chapters/06-mudanya
+    status: planned
+    sections:
+    - id: sec-06-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/06-mudanya/sections/01-ueberblick.md
+    - id: sec-06-02-mudanya
+      public: false
+      title: Mudanya
+      path: chapters/06-mudanya/sections/02-mudanya.md
+    - id: sec-06-03-trilye-und-zeytinbagi
+      public: false
+      title: Trilye und Zeytinbağı
+      path: chapters/06-mudanya/sections/03-trilye-und-zeytinbagi.md
+  - id: ch-07-kueste-bis-bandirma
+    public: true
+    title: Küste bis Bandırma
+    path: chapters/07-kueste-bis-bandirma
+    status: planned
+    sections:
+    - id: sec-07-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/07-kueste-bis-bandirma/sections/01-ueberblick.md
+    - id: sec-07-02-guzelyali-und-kumyaka
+      public: false
+      title: Güzelyalı und Kumyaka
+      path: chapters/07-kueste-bis-bandirma/sections/02-guzelyali-und-kumyaka.md
 
 public:
   show: true
