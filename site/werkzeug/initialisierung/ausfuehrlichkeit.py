@@ -184,8 +184,6 @@ def uebersicht(repo, remote="origin"):
     res = {}
     for b, secs in baende.items():
         s_id = serie.get(b, "ohne Serie")
-        if s_id == "ser-archiv":
-            continue
         res[b] = (s_id, secs, pruefe(secs, sm.get(s_id)))
     return res, sm
 
@@ -201,7 +199,7 @@ def bericht_git(res, sm):
                     "Ort knapp" if x.startswith("Ort unter") else "Aufzählung" if "Aufzählung" in x else
                     "leer" if x.startswith("kein") else "Auszug"] += 1
     L = [f"# Vorprüfung Ausführlichkeit: alle Buchbranches", "",
-         f"{len(res)} Bände (ohne Archiv), {n_sec} Abschnitte, davon {n_bef} mit Hinweis "
+         f"{len(res)} Bände, {n_sec} Abschnitte, davon {n_bef} mit Hinweis "
          f"({', '.join(f'{k} {v}' for k, v in art.most_common())}). Hinweise, keine Fehler.", "",
          "| Serie | Median Wörter | Bände | Abschnitte | mit Hinweis |", "|---|---|---|---|---|"]
     per = collections.defaultdict(lambda: [0, 0, 0])

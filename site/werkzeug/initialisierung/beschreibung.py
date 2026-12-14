@@ -116,16 +116,9 @@ def _git(repo, *args):
 def uebersicht_git(repo, remote="origin"):
     """Alle Buchbranches eines Checkouts lesen (git show, nichts auschecken)."""
     refs = [r for r in _git(repo, "for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}/buch").split() if r]
-    archiv = set()
-    for f in glob.glob(os.path.join(repo, "series", "*", "series.yml")):
-        d = yaml.safe_load(open(f, encoding="utf-8")) or {}
-        if d.get("id") == "ser-archiv":
-            archiv.update(d.get("volumes") or [])
     ergebnis = {}
     for ref in refs:
         branch = ref.split("/", 1)[1]
-        if branch in archiv:
-            continue
         try:
             cfg = yaml.safe_load(_git(repo, "show", f"{ref}:ghostwriter.yml")) or {}
         except yaml.YAMLError:
@@ -135,8 +128,7 @@ def uebersicht_git(repo, remote="origin"):
     serien = {}
     for f in sorted(glob.glob(os.path.join(repo, "series", "*", "series.yml"))):
         d = yaml.safe_load(open(f, encoding="utf-8")) or {}
-        if d.get("id") != "ser-archiv":
-            serien[d.get("id") or f] = pruefe_serie(d)
+        serien[d.get("id") or f] = pruefe_serie(d)
     return ergebnis, serien
 
 

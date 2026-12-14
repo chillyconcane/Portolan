@@ -2766,48 +2766,6 @@ auftraege:
       merge_commit: d182653177dace23923a1f27f083860bb87e500e
     geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
       getrennt prüfen.
-  - buchbranch: buch/test-adria-ost-reviergrundlagen
-    titel: Adria Ost – Das Revier im Überblick
-    serie: ser-revier-adria
-    betroffenheit: zu_pruefen
-    pruefstatus: pruefung_offen
-    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem
-      EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
-    lokale_vormerkung:
-      status: uebernommen
-      datum: '2026-12-07'
-      arbeitsbranch: ghostwriter/buch/test-adria-ost-reviergrundlagen
-      commit: 2b2a985cbb4f3b207441c3226950645877ea9f2a
-      aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1234
-      befundliste: editorial/banduebergreifende-nachpruefungen.yml
-      befund_id: b-001
-      bericht: editorial/banduebergreifende-nachpruefungen.md
-      hinweis: Lokaler Verweis in den Buchbranch übernommen; fachlicher Prüfstatus unverändert. Kein neuer Fachabgleich
-        durch die reine Vormerkung.
-      merge_commit: ee2622488dfd7b22055eb687d2b6b3df68ac22e2
-    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
-      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
-  - buchbranch: buch/test-adria-west-reviergrundlagen
-    titel: Adria West – Das Revier im Überblick
-    serie: ser-revier-adria
-    betroffenheit: zu_pruefen
-    pruefstatus: pruefung_offen
-    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem
-      EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
-    lokale_vormerkung:
-      status: uebernommen
-      datum: '2026-12-07'
-      arbeitsbranch: ghostwriter/buch/test-adria-west-reviergrundlagen
-      commit: 203b0a93b5b6063e1290d475983308d1c799d285
-      aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1235
-      befundliste: editorial/banduebergreifende-nachpruefungen.yml
-      befund_id: b-001
-      bericht: editorial/banduebergreifende-nachpruefungen.md
-      hinweis: Lokaler Verweis in den Buchbranch übernommen; fachlicher Prüfstatus unverändert. Kein neuer Fachabgleich
-        durch die reine Vormerkung.
-      merge_commit: 19102e7831a754873116a071a8db6b90a78423f4
-    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
-      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
   - buchbranch: buch/test-albanien
     titel: Albanien
     serie: ser-revier-adria
