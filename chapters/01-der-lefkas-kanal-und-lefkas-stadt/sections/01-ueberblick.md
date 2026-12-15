@@ -24,7 +24,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.15, S. 137: 5 von 5 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Preveza (nicht im zitierten Abschnitt). Nicht übernommene Hinweise der Quelle: 1 (Abschn. 8.15). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.15, S. 137; 8.14, S. 137; 8.17, S. 138; Feuer Pub. 113 (Nov. 2025) Nr. 14560, 14564, 14584, 14518, 14520, 14504, 14508. Wortlaut zu 8.15 in Pub. 132 (17. Aufl. 2026) unverändert. Marina Lefkas (Liegeplätze, Versorgung, Preise) ohne Beleg, nicht beschrieben; Nachlauf. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.15, S. 137; 8.14, S. 137; 8.17, S. 138; Feuer Pub. 113 (Nov. 2025) Nr. 14560, 14584, 14518, 14520, 14504, 14508. Wortlaut zu 8.15 in Pub. 132 (17. Aufl. 2026) unverändert. Marina Lefkas (Liegeplätze, Versorgung, Preise) ohne Beleg, nicht beschrieben; Nachlauf. Keine Freigabe.
 
 ## Manuskript
 
@@ -32,7 +32,7 @@ Der Lefkas-Kanal trennt die Nordostspitze von Lefkas vom akarnanischen Festland.
 
 ### Nordeinfahrt und Zitadelle
 
-An der Ostseite der Nordeinfahrt steht die Zitadelle Santa Maura, von See aus gut auszumachen. Ihr Feuer steht auf einem weißen, viereckigen Turm: Fl(2) WR 12s, Feuerhöhe 17 m, Tragweite weiß 8 sm, rot 5 sm, roter Sektor 075° bis 120° (Stand 2025). Der Molenkopf der Nordeinfahrt zeigt Fl G 1,5s, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025). Dicht westlich der Zitadelle quert eine schwimmende Drehbrücke den Kanal; ihre Hauptöffnung ist 30 m breit. Freileitungen spannen sich mit 40 m lichter Höhe über den Kanal. Die Nordeinfahrt versandet; die Tiefe hier ist kein fester Wert, sondern der Stand der letzten Baggerung.
+An der Ostseite der Nordeinfahrt steht die Zitadelle Santa Maura, von See aus gut auszumachen. Ihr Feuer steht auf einem weißen, viereckigen Turm: Fl(2) WR 12s, Feuerhöhe 17 m, Tragweite weiß 8 sm, rot 5 sm, roter Sektor 075° bis 120° (Stand 2025). Dicht westlich der Zitadelle quert eine schwimmende Drehbrücke den Kanal; ihre Hauptöffnung ist 30 m breit. Freileitungen spannen sich mit 40 m lichter Höhe über den Kanal. Die Nordeinfahrt versandet; die Tiefe hier ist kein fester Wert, sondern der Stand der letzten Baggerung.
 
 ### Lefkas-Stadt
 
@@ -40,7 +40,7 @@ Die kleine Stadt liegt an der Westseite des Kanals, kurz südlich der Nordeinfah
 
 ### Südeinfahrt
 
-Die Südeinfahrt öffnet sich zur Bucht von Drepanou. An ihrer Ostseite liegt die 5 m hohe Insel Volios mit einem Feuer auf einem Haus: Fl WR 1,5s, Feuerhöhe 8 m, Tragweite weiß 5 sm, rot 3 sm (Stand 2025). Eine auffällige Festung steht 0,3 sm östlich davon auf einem Hügel. Die Ansteuerung von Süden mit Kap Kefali und dem Riff Miaouli beschreibt Abschnitt 1.3.
+Die Südeinfahrt öffnet sich zur Bucht von Drepanou. An ihrer Ostseite liegt die 5 m hohe Insel Volios mit einem Feuer auf einem Haus: Fl WR 1,5s, Feuerhöhe 10 m, Tragweite weiß 5 sm, rot 3 sm (Stand 2025). Eine auffällige Festung steht 0,3 sm östlich davon auf einem Hügel. Die Ansteuerung von Süden mit Kap Kefali und dem Riff Miaouli beschreibt Abschnitt 1.3.
 
 ### Meerenge von Preveza
 

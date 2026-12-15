@@ -32,7 +32,7 @@ Kalamos und Kastos liegen vor der akarnanischen Festlandküste südöstlich von 
 
 ### Kalamos
 
-Kalamos ist bergig; ein auffälliger Gipfel mit flacher Kuppe steht in der Inselmitte. Die Ostspitze, Kap Astroyiali, trägt ein Feuer: Fl W 10s, Feuerhöhe 14 m, Tragweite 5 sm (Stand 2025). Der Ort Kalamos liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher, der einen kleinen Hafen schützt; sein Feuer zeigt Fl R 3s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Etwa 0,2 sm nordöstlich des Wellenbrechers kann man auf 14 bis 16 m ankern. An der Nordseite liegt Episkopi mit einem Molenfeuer Fl R 3s, Feuerhöhe 7 m (Stand 2025). Liegeplätze und Versorgung in beiden Häfen sind noch nicht belegt.
+Kalamos ist bergig; ein auffälliger Gipfel mit flacher Kuppe steht in der Inselmitte. Die Ostspitze, Kap Astroyiali, trägt ein Feuer: Fl W 10s, Feuerhöhe 13 m, Tragweite 5 sm (Stand 2025). Der Ort Kalamos liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher, der einen kleinen Hafen schützt; sein Feuer zeigt Fl R 3s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025). Etwa 0,2 sm nordöstlich des Wellenbrechers kann man auf 14 bis 16 m ankern. An der Nordseite liegt Episkopi mit einem Molenfeuer Fl R 3s, Feuerhöhe 8 m, Tragweite 8 sm (Stand 2025). Liegeplätze und Versorgung in beiden Häfen sind noch nicht belegt.
 
 ### Kastos
 
