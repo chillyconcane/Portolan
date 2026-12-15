@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-revier-marokko-und-algerien-von-tenes-bis-algier-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 113 (Nov. 2025) führt das Hafenfeuer Sidi Ferruch (Nr. 22434) unter ALGER und das Feuer der Île Colombi (Nr.
+    22516) unter TENES. Zuordnung im Text nach Position.
+  richtung: Zuordnung in der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 131 (6.17) gibt für Cap Kalah dieselbe Position an wie für Cap Kramis (36°20'N, 0°40'E); die Lage 4 sm ostnordöstlich
+    von Pointe Rouge passt nicht dazu. Cap Kalah bleibt ohne Position.
+  richtung: Position von Cap Kalah aus aktueller Karte ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Die Kleinfahrzeughäfen Sidi Fredj, Ras Acrata und Tipasa sowie das Becken Vieux Port in Algier sind nur genannt;
+    Angaben zu Gastliegeplätzen, Tiefen und Versorgung für Sportboote fehlen.
+  richtung: Im Nachlauf Hafenseiten und weitere Quellen zu Sportboothäfen und Gastliegeplätzen prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
+  art: fakt
+  schweregrad: wesentlich
+  befund: Aussetzung der Durchfahrt bis 10 sm zwischen 3°15'E und 4°10'E ist ohne Datum belegt; Geltung für Yachten und heutiger
+    Stand offen.
+  richtung: Aktuelle Navigationswarnungen (NAVAREA III) und algerische Bekanntmachungen prüfen; mit Band Ostalgerien und Grundlagenband
+    abstimmen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
+  art: fakt
+  schweregrad: gering
+  befund: Bauarbeiten an den Wellenbrecherköpfen und in der Bucht (Stand 2021) sowie Grundangabe Ankergebiet Nr. 3 (2001)
+    ohne neueren Beleg.
+  richtung: Hafenseite Algier und aktuelle Karte prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
+  art: fakt
+  schweregrad: mittel
+  befund: 'Feuer Cap Matifou: Pub. 131 (7.3) nennt ein 11 m hohes Bauwerk 1 sm östlich des Kaps, Pub. 113 Nr. 22368 einen
+    weißen quadratischen Turm mit Wohnhaus, Feuerhöhe 74 m, mit dem Zusatz Luftfahrtfeuer im Namen.'
+  richtung: Feuer mit amtlicher Liste oder Karte abgleichen und Text bei Bedarf anpassen.
+  status: offen

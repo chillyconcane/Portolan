@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ténès und der abgesetzte Wellenbrecher | `revision` |
-| 1.2 | Reede und Cap Ténès | `revision` |
+| 1.1 | Von Cap Ivi bis Ténès | `revision` |
+| 1.2 | Von Cap Ténès bis Novi | `revision` |
 
 ## Kapitelstatus
 

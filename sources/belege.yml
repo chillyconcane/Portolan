@@ -1,0 +1,119 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Von Cap Ivi bis Ténès: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.17, S. 116–117; 6.18, S. 117
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Von Cap Ivi bis Ténès: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22492
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Von Cap Ténès bis Novi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.2, S. 105; 6.19, S. 117–118; 6.20, S. 118
+  certainty: likely
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Von Cap Ténès bis Novi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22486, 22488
+  certainty: confirmed
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Cherchell: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.21, S. 118
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Cherchell: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22468, 22472, 22476, 22480, 22484
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Chenoua, Tipasa und Bou Haroun: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.22, S. 118–119; 6.23, S. 119
+  certainty: likely
+  sections:
+  - sec-02-02-chenoua-und-tipasa
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Chenoua, Tipasa und Bou Haroun: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22438, 22444, 22448, 22452
+  certainty: confirmed
+  sections:
+  - sec-02-02-chenoua-und-tipasa
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Sidi Fredj, Ras Acrata und Aïn Benian: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.1, S. 105; 6.23, S. 119; 6.24, S. 119
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Sidi Fredj, Ras Acrata und Aïn Benian: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22432, 22434
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Cap Caxine und Pointe Pescade: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.24, S. 119–120
+  certainty: likely
+  sections:
+  - sec-03-02-pointe-pescade-und-windstrom
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Caxine und Pointe Pescade: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22424
+  certainty: confirmed
+  sections:
+  - sec-03-02-pointe-pescade-und-windstrom
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Bucht und Hafen Algier: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.25, S. 120; 6.26, S. 120–122
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht und Hafen Algier: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22376
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Algier: Lotsen, Reeden und Cap Matifou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.26, S. 120–123; 7.3, S. 125–126
+  certainty: likely
+  sections:
+  - sec-04-02-wasserstand-reeden-und-verkehr
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Algier: Lotsen, Reeden und Cap Matifou: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22368
+  certainty: confirmed
+  sections:
+  - sec-04-02-wasserstand-reeden-und-verkehr
+- id: bel-0017
+  src: src-nga-pub140-2025
+  claim: 'Algier: Lotsen, Reeden und Cap Matifou: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-wasserstand-reeden-und-verkehr

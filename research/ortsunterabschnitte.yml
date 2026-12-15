@@ -1,0 +1,174 @@
+datum: '2026-12-15'
+quellcommit: 9de908206b70867e890df0078c7d2460fb6b55fd
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-cap-ivi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tenes/sections/01-ueberblick.md
+  ueberschrift: Cap Ivi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kef-el-asfer-bis-cap-kramis
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tenes/sections/01-ueberblick.md
+  ueberschrift: Kef el Asfer bis Cap Kramis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-colombi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tenes/sections/01-ueberblick.md
+  ueberschrift: Pointe Colombi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-rouge-und-cap-kalah
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tenes/sections/01-ueberblick.md
+  ueberschrift: Pointe Rouge und Cap Kalah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tenes
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tenes/sections/01-ueberblick.md
+  ueberschrift: Ténès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-tenes
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Cap Ténès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-de-terarenia
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Baie de Terarenia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-souhalia
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Souhalia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-des-beni-haoua
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Baie des Beni Haoua
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rocher-djilari-und-oued-damous
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Rocher Djilari und Oued Damous
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-villebourg-und-ilot-tokikt-indich
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Villebourg und Îlot Tokikt Indich
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gouraya-und-pointe-teska
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Gouraya und Pointe Teska
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilot-taourira-und-novi
+  abschnitt: sec-01-02-reede-und-cap-tenes
+  pfad: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
+  ueberschrift: Îlot Taourira und Novi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cherchell
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cherchell-und-tipasa/sections/01-ueberblick.md
+  ueberschrift: Cherchell
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-blanc
+  abschnitt: sec-02-02-chenoua-und-tipasa
+  pfad: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
+  ueberschrift: Cap Blanc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chenoua
+  abschnitt: sec-02-02-chenoua-und-tipasa
+  pfad: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
+  ueberschrift: Chenoua
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tipasa
+  abschnitt: sec-02-02-chenoua-und-tipasa
+  pfad: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
+  ueberschrift: Tipasa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bou-haroun-und-chiffalo
+  abschnitt: sec-02-02-chenoua-und-tipasa
+  pfad: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
+  ueberschrift: Bou Haroun und Chiffalo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oued-mazafran
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sidi-fredj/sections/01-ueberblick.md
+  ueberschrift: Oued Mazafran
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-fredj
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sidi-fredj/sections/01-ueberblick.md
+  ueberschrift: Sidi Fredj
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-acrata
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sidi-fredj/sections/01-ueberblick.md
+  ueberschrift: Ras Acrata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ain-benian
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sidi-fredj/sections/01-ueberblick.md
+  ueberschrift: Aïn Benian
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-caxine
+  abschnitt: sec-03-02-pointe-pescade-und-windstrom
+  pfad: chapters/03-sidi-fredj/sections/02-pointe-pescade-und-windstrom.md
+  ueberschrift: Cap Caxine
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-pescade
+  abschnitt: sec-03-02-pointe-pescade-und-windstrom
+  pfad: chapters/03-sidi-fredj/sections/02-pointe-pescade-und-windstrom.md
+  ueberschrift: Pointe Pescade
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-d-alger
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-algier/sections/01-ueberblick.md
+  ueberschrift: Baie d'Alger
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-algier
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-algier/sections/01-ueberblick.md
+  ueberschrift: Algier
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-algier
+  abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
+  pfad: chapters/04-algier/sections/02-wasserstand-reeden-und-verkehr.md
+  ueberschrift: Algier
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-matifou
+  abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
+  pfad: chapters/04-algier/sections/02-wasserstand-reeden-und-verkehr.md
+  ueberschrift: Cap Matifou
+  ebene: 3
+  bezug: ausgearbeitet

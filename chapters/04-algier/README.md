@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Bucht und Hafenbecken | `revision` |
-| 4.2 | Wasserstand, Reeden und Verkehr | `revision` |
+| 4.1 | Bucht und Hafen Algier | `revision` |
+| 4.2 | Algier: Lotsen, Reeden und Cap Matifou | `revision` |
 
 ## Kapitelstatus
 

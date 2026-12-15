@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-cherchell
-  name: "Cherchell"
-  kind: "Ort"
+  name: Cherchell
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tipasa
-  name: "Tipasa"
-  kind: "Ort"
+  name: Tipasa
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-chenoua-und-tipasa
@@ -24,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-chenoua
-  name: "Chenoua"
-  kind: "Ort"
+  name: Chenoua
+  kind: Ort
   sections:
   - sec-02-02-chenoua-und-tipasa
   position:
@@ -36,10 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sidi-fredj
-  name: "Sidi Fredj"
-  kind: "Ort"
+  name: Sidi Fredj
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -48,10 +47,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-pointe-pescade
-  name: "Pointe Pescade"
-  kind: "Kap"
+  name: Pointe Pescade
+  kind: Kap
   sections:
   - sec-03-02-pointe-pescade-und-windstrom
   position:
@@ -60,31 +59,234 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-windstrom
-  name: "Windstrom"
-  kind: "Ort"
-  sections:
-  - sec-03-02-pointe-pescade-und-windstrom
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-algier
-  name: "Algier"
-  kind: "Ort"
+  name: Algier
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
+  - sec-04-02-wasserstand-reeden-und-verkehr
   position:
     lat: 36.7729
     lon: 3.0588
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-hafenbecken
-  name: "Hafenbecken"
-  kind: "Hafen"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-cap-ivi
+  name: Cap Ivi
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.115
+    lon: 0.22833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22520, S. 387, PDF-S. -: 36° 06.9'' N, 0° 13.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kef-el-asfer-bis-cap-kramis
+  name: Kef el Asfer bis Cap Kramis
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.33333
+    lon: 0.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.17, S. 116, PDF-S. 125: 36°20''N., 0°40''E. Punktzweck: Übersichtspunkt (Cap Kramis);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-colombi
+  name: Pointe Colombi
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.445
+    lon: 0.94167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22512, S. 387, PDF-S. -: 36° 26.7'' N, 0° 56.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-rouge-und-cap-kalah
+  name: Pointe Rouge und Cap Kalah
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-tenes
+  name: Ténès
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.53333
+    lon: 1.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.18, S. 117, PDF-S. 126: 36°32''N., 1°19''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-tenes
+  name: Cap Ténès
+  kind: Kap
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+  position:
+    lat: 36.55
+    lon: 1.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.19, S. 117, PDF-S. 126: 36°33''N., 1°22''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-baie-de-terarenia
+  name: Baie de Terarenia
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: pl-souhalia
+  name: Souhalia
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: pl-baie-des-beni-haoua
+  name: Baie des Beni Haoua
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+  position:
+    lat: 36.53333
+    lon: 1.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.20, S. 118, PDF-S. 127: 36°32''N., 1°35''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-rocher-djilari-und-oued-damous
+  name: Rocher Djilari und Oued Damous
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: pl-villebourg-und-ilot-tokikt-indich
+  name: Villebourg und Îlot Tokikt Indich
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+  position:
+    lat: 36.55
+    lon: 1.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.20, S. 118, PDF-S. 127: 36°33''N., 1°48''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-gouraya-und-pointe-teska
+  name: Gouraya und Pointe Teska
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+  position:
+    lat: 36.58333
+    lon: 1.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.20, S. 118, PDF-S. 127: 36°35''N., 1°55''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ilot-taourira-und-novi
+  name: Îlot Taourira und Novi
+  kind: Ort
+  sections:
+  - sec-01-02-reede-und-cap-tenes
+- id: pl-cap-blanc
+  name: Cap Blanc
+  kind: Kap
+  sections:
+  - sec-02-02-chenoua-und-tipasa
+  position:
+    lat: 36.61667
+    lon: 2.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.22, S. 118, PDF-S. 127: 36°37''N., 2°14''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bou-haroun-und-chiffalo
+  name: Bou Haroun und Chiffalo
+  kind: Ort
+  sections:
+  - sec-02-02-chenoua-und-tipasa
+  position:
+    lat: 36.62333
+    lon: 2.65667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22438, S. 386, PDF-S. -: 36° 37.4'' N, 2° 39.4'' E. Punktzweck: Feuer (Bou Haroun);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-oued-mazafran
+  name: Oued Mazafran
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ras-acrata
+  name: Ras Acrata
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ain-benian
+  name: Aïn Benian
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 2.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.23, S. 119, PDF-S. 128: 36°48''N., 2°56''E. Punktzweck: Übersichtspunkt (Ort); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-caxine
+  name: Cap Caxine
+  kind: Kap
+  sections:
+  - sec-03-02-pointe-pescade-und-windstrom
+  position:
+    lat: 36.81667
+    lon: 2.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.24, S. 119, PDF-S. 128: 36°49''N., 2°57''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-baie-d-alger
+  name: Baie d'Alger
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
-- id: pl-wasserstand
-  name: "Wasserstand"
-  kind: "Ort"
+  position:
+    lat: 36.76667
+    lon: 3.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.26, S. 120, PDF-S. 129: 36°46''N., 3°04''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-matifou
+  name: Cap Matifou
+  kind: Kap
   sections:
   - sec-04-02-wasserstand-reeden-und-verkehr
+  position:
+    lat: 36.81667
+    lon: 3.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.3, S. 125, PDF-S. 134: 36°49''N., 3°14''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

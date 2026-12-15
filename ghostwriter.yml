@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Von Ténès bis Algier: Kapitel 1 – Ténès; Kapitel 2 – Cherchell und Tipasa; Kapitel 3 – Sidi Fredj; Kapitel 4 – Algier. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung,.'
-  description: 'Von Ténès bis Algier: Kapitel 1 – Ténès; Kapitel 2 – Cherchell und Tipasa; Kapitel 3 – Sidi Fredj; Kapitel 4 – Algier. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Algeriens Küste von Cap Ivi bis Algier: Häfen, Buchten, Kaps, Ankerplätze, Reeden und Feuer.'
+  description: 'Der Band führt entlang der algerischen Küste von Cap Ivi über Pointe Colombi und den Hafen Ténès, Cap Ténès und die Buchten von Terarenia und Beni Haoua, Villebourg und Gouraya nach Cherchell, um den Djebel Chenoua nach Tipasa und Bou Haroun, über Sidi Fredj, Ras Acrata und Cap Caxine bis Pointe Pescade und in die Bucht von Algier mit dem größten Hafen des Landes und Cap Matifou. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Ténès und der abgesetzte Wellenbrecher
+      title: Von Cap Ivi bis Ténès
       path: chapters/01-tenes/sections/01-ueberblick.md
     - id: sec-01-02-reede-und-cap-tenes
       public: false
-      title: Reede und Cap Ténès
+      title: Von Cap Ténès bis Novi
       path: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
   - id: ch-02-cherchell-und-tipasa
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Cherchell und seine exponierte Reede
+      title: Cherchell
       path: chapters/02-cherchell-und-tipasa/sections/01-ueberblick.md
     - id: sec-02-02-chenoua-und-tipasa
       public: false
-      title: Chenoua und Tipasa
+      title: Chenoua, Tipasa und Bou Haroun
       path: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
   - id: ch-03-sidi-fredj
     public: true
@@ -116,11 +116,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Sidi Fredj und die Nachbarhäfen
+      title: Sidi Fredj, Ras Acrata und Aïn Benian
       path: chapters/03-sidi-fredj/sections/01-ueberblick.md
     - id: sec-03-02-pointe-pescade-und-windstrom
       public: false
-      title: Pointe Pescade und Windstrom
+      title: Cap Caxine und Pointe Pescade
       path: chapters/03-sidi-fredj/sections/02-pointe-pescade-und-windstrom.md
   - id: ch-04-algier
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Bucht und Hafenbecken
+      title: Bucht und Hafen Algier
       path: chapters/04-algier/sections/01-ueberblick.md
     - id: sec-04-02-wasserstand-reeden-und-verkehr
       public: false
-      title: Wasserstand, Reeden und Verkehr
+      title: 'Algier: Lotsen, Reeden und Cap Matifou'
       path: chapters/04-algier/sections/02-wasserstand-reeden-und-verkehr.md
 public:
   show: true

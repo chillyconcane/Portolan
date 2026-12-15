@@ -1,27 +1,45 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: Sidi Fredj und die Nachbarhäfen
+title: Sidi Fredj, Ras Acrata und Aïn Benian
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.1 Sidi Fredj und die Nachbarhäfen
+# 3.1 Sidi Fredj, Ras Acrata und Aïn Benian
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sidi Fredj und die Nachbarhäfen.
+Der Abschnitt beschreibt die Küste von der Mündung des Oued Mazafran über Cap Sidi Ferruch (Sidi Fredj) mit Hafen und Ankerplatz bis Ras Acrata und Aïn Benian mit Feuern.
 
 ## Kurzbeschreibung
 
-Sidi Fredj und die Nachbarhäfen.
+Oued Mazafran, Strom bei Nordwestwind, Cap Sidi Ferruch als Halbinsel mit Inselchen, Feuer und Kleinfahrzeughafen, Ankerplatz auf 18 m, Ras Acrata mit Hafen, Aïn Benian mit Fischerhafen und Ankerplatz für Ortskundige, Flugplatzfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.1, S. 105; 6.23, S. 119; 6.24, S. 119; Feuer Pub. 113 (Nov. 2025) Nr. 22432, 22434. Keine Freigabe.
+
 ## Manuskript
 
-Cap Sidi Ferruch, heute Sidi Fredj, bildet eine kleine, von Inselchen gesäumte Halbinsel mit Kleinfahrzeughafen an der Nordostseite. Die NGA nennt südwestlich des äußeren Felsens 18 m zum Ankern. Ras Acrata ist felsengesäumt; nahebei liegen weitere kleine Häfen und Aïn Benian. Vor Cap Caxine liegt eine Messboje, nördlich davon ein Wrack. Die äußeren Tiefen und markanten Kaps sind von den separaten, teils flachen Einfahrten zu unterscheiden.
+### Oued Mazafran
+
+Der Oued Mazafran mündet 4,5 sm südwestlich von Cap Sidi Ferruch. Nordwestwind erzeugt zuweilen kräftige Ströme vor der Küste zwischen der Mündung und Cap Sidi Ferruch.
+
+### Sidi Fredj
+
+Cap Sidi Ferruch (Sidi Fredj) wird von einer kleinen Halbinsel gebildet, der mehrere Inselchen vorgelagert sind. An der Nordostseite der Halbinsel liegt ein Hafen für Kleinfahrzeuge. Etwa 0,5 sm südwestlich eines großen Felsens dicht vor der Westspitze des Kaps wird auf 18 m geankert.
+
+Feuer (alle Stand 2025): Sidi Ferruch Fl(3) W 12s, Feuerhöhe 42 m, Tragweite 17 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso WG 4s, Feuerhöhe 14 m, Tragweite weiß 11 sm, grün 8 sm, weiß 190°–129°, grün 129°–190°.
+
+### Ras Acrata
+
+Ras Acrata, 3,5 sm nordöstlich von Cap Sidi Ferruch, ist das Westende eines großen Vorgebirges und von Felsen gesäumt. 0,5 sm südöstlich liegt ein Hafen für Kleinfahrzeuge. Vom Turm eines Flugplatzes 22,5 sm südlich von Ras Acrata wird zeitweise ein Luftfahrtfeuer gezeigt.
+
+### Aïn Benian
+
+Der kleine Fischerhafen Aïn Benian (Guyotville) liegt 1 sm östlich von Ras Acrata. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Ort.

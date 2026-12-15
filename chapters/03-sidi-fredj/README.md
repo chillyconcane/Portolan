@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Sidi Fredj und die Nachbarhäfen | `revision` |
-| 3.2 | Pointe Pescade und Windstrom | `revision` |
+| 3.1 | Sidi Fredj, Ras Acrata und Aïn Benian | `revision` |
+| 3.2 | Cap Caxine und Pointe Pescade | `revision` |
 
 ## Kapitelstatus
 
