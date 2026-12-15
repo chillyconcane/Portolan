@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Ithaka ist hoch, gebirgig und fällt fast überall steil ins Wasser ab. Der Golf von Molos schneidet von Osten so tief ein, dass er die Insel beinahe in zwei Teile trennt. Die Ostküste ist deutlich stärker gegliedert als die Westküste; ihre kleinen Buchten und Einschnitte bieten Fahrzeugen mit Ortskenntnis Schutz. Zwischen Ithaka und Kefalonia liegt die tiefe Meerenge von Ithaka.
 
-Das Südostkap Agios Ioannis ist von unreinem Grund gesäumt, dicht dahinter steigt ein hoher Gipfel auf; sein Feuer zeigt Fl W 10s, Feuerhöhe 12 m, Tragweite 10 sm (Stand 2025). Die Südspitze der Insel, Kap Agios Andreas, liegt 11,7 sm südöstlich des Nordwestkaps Exogi. An der Westseite zur Meerenge steht das Feuer Kap Pisaetos, Fl W 5s, Feuerhöhe 20 m, Tragweite 6 sm; im Norden das Feuer Kap Agios Nikolaos, Fl(3) W 15s, Feuerhöhe 15 m, Tragweite 7 sm, sichtbar von 147° bis 335° (beide Stand 2025).
+Das Südostkap Agios Ioannis ist von unreinem Grund gesäumt, dicht dahinter steigt ein hoher Gipfel auf; sein Feuer zeigt Fl W 10s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025). Die Südspitze der Insel, Kap Agios Andreas, liegt 11,7 sm südöstlich des Nordwestkaps Exogi. An der Westseite zur Meerenge steht das Feuer Kap Pisaetos, Fl W 5s, Feuerhöhe 19 m, Tragweite 6 sm; im Norden das Feuer Kap Agios Nikolaos, Fl(3) W 15s, Feuerhöhe 15 m, Tragweite 7 sm, sichtbar von 147° bis 335° (beide Stand 2025).
 
 ### Golf von Molos
 

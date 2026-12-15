@@ -34,7 +34,7 @@ Vathi, der Hauptort von Ithaka, liegt am Ende der Bucht von Vathi, die an der S�
 
 Der beste Ankerplatz liegt zwischen dieser Insel und dem Westufer auf 14 m Schlick und Sand; östlich der Insel ankert man auf 16 bis 18 m. Im Winter fallen in Vathi häufig kräftige Böen aus West und Nordwest ein.
 
-Feuer (alle Stand 2025): Limin Vathi Fl W 3s, Feuerhöhe 25 m, Tragweite 5 sm; Skartsoumbonisi Fl G 4s, Feuerhöhe 9 m, Tragweite 3 sm, sichtbar von 018° bis 322°; Nisis Loimokathartirion Q G, Feuerhöhe 8 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Limin Vathi Fl W 3s, Feuerhöhe 20 m, Tragweite 5 sm; Skartsoumbonisi Fl G 4s, Feuerhöhe 8 m, Tragweite 3 sm, sichtbar von 018° bis 322°; Nisis Loimokathartirion Q G, Feuerhöhe 8 m, Tragweite 2 sm.
 
 ### Frikes
 
