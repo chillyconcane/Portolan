@@ -1,0 +1,156 @@
+date: '2026-12-11'
+queue: 265
+new_image_drafts: 29
+new_book_draft_prs:
+- title: Ibiza
+  branch: buch/revier-balearen-ibiza
+  work_branch: ghostwriter/buch/revier-balearen-ibiza
+  count: 4
+  sha: 1e06529d1ac6775d6fdfa46bba4ddb71cff53781
+  url: https://github.com/chillyconcane/Portolan/pull/1901
+- title: Golf von Patras
+  branch: buch/revier-ionisches-meer-golf-von-patras
+  work_branch: ghostwriter/buch/revier-ionisches-meer-golf-von-patras
+  count: 2
+  sha: f02cfca0cce9d333d27b4820c16584c287d28c53
+  url: https://github.com/chillyconcane/Portolan/pull/1902
+- title: Elba
+  branch: buch/revier-ligurien-und-toskana-elba
+  work_branch: ghostwriter/buch/revier-ligurien-und-toskana-elba
+  count: 2
+  sha: bfdb6b1a713013a273a2f1fc126450e442b29fa4
+  url: https://github.com/chillyconcane/Portolan/pull/1903
+- title: Lesbos
+  branch: buch/revier-nordaegaeis-lesbos
+  work_branch: ghostwriter/buch/revier-nordaegaeis-lesbos
+  count: 1
+  sha: d426e6d5626b0ca039be6a96206406e86924cd8e
+  url: https://github.com/chillyconcane/Portolan/pull/1904
+- title: Pagasitischer Golf
+  branch: buch/revier-nordaegaeis-pagasitischer-golf
+  work_branch: ghostwriter/buch/revier-nordaegaeis-pagasitischer-golf
+  count: 1
+  sha: 32eefdd152ce19dd2a2346454e8ec0f42faa918c
+  url: https://github.com/chillyconcane/Portolan/pull/1905
+- title: Thermaischer Golf und Thessaloniki
+  branch: buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki
+  work_branch: ghostwriter/buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki
+  count: 1
+  sha: dfa80baedf01bc9abdb9fb9a2c9beb4023f662ea
+  url: https://github.com/chillyconcane/Portolan/pull/1906
+- title: Saronischer Golf
+  branch: buch/revier-rund-um-athen-saronischer-golf
+  work_branch: ghostwriter/buch/revier-rund-um-athen-saronischer-golf
+  count: 3
+  sha: 09075f2d5464ee861ece6243bd6bd52aa9459003
+  url: https://github.com/chillyconcane/Portolan/pull/1907
+- title: Pantelleria und die Pelagischen Inseln
+  branch: buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
+  work_branch: ghostwriter/buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
+  count: 3
+  sha: 661d20c6f3b0822ac6fac2ae2c3c03acebf23284
+  url: https://github.com/chillyconcane/Portolan/pull/1908
+- title: Rhodos
+  branch: buch/revier-suedaegaeis-rhodos
+  work_branch: ghostwriter/buch/revier-suedaegaeis-rhodos
+  count: 1
+  sha: 5883e7fcb6539038720ff47828a8d8f765df3cf9
+  url: https://github.com/chillyconcane/Portolan/pull/1909
+- title: Südlicher Dodekanes
+  branch: buch/revier-suedaegaeis-suedlicher-dodekanes
+  work_branch: ghostwriter/buch/revier-suedaegaeis-suedlicher-dodekanes
+  count: 1
+  sha: cdb678d4e7e086680f51602245c69fd80609880d
+  url: https://github.com/chillyconcane/Portolan/pull/1910
+- title: Apulien
+  branch: buch/test-apulien
+  work_branch: ghostwriter/buch/test-apulien
+  count: 1
+  sha: ea189a35eda3f90b37d9f46411a3a22805234e55
+  url: https://github.com/chillyconcane/Portolan/pull/1911
+- title: Golf von Venedig
+  branch: buch/test-golf-von-venedig
+  work_branch: ghostwriter/buch/test-golf-von-venedig
+  count: 5
+  sha: 52dbc7bd0ba2a9e3a2bbfff1d5516567d3273a69
+  url: https://github.com/chillyconcane/Portolan/pull/1912
+- title: Mitteldalmatien
+  branch: buch/test-mitteldalmatien
+  work_branch: ghostwriter/buch/test-mitteldalmatien
+  count: 1
+  sha: edbeeb2a5e604c6fe3b5b36485c01aa32e3e832f
+  url: https://github.com/chillyconcane/Portolan/pull/1913
+- title: Golf von Triest, Slowenien und Westistrien
+  branch: buch/test-golf-von-triest-slowenien-und-westistrien
+  work_branch: ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien
+  count: 3
+  sha: 08b2163f37d4c2955857df6c48d2ceea8e69c2ea
+  url: https://github.com/chillyconcane/Portolan/pull/1914
+prior_drafts:
+- pr: 1888
+  images: 5
+  queue_tasks: 6
+- pr: 1250
+  images: 6
+  queue_tasks: 6
+already_completed_rt_zub:
+  book: buch/test-golf-von-triest-slowenien-und-westistrien
+  image: img-02-06-rt-zub-leuchtfeuer-foto
+  source_commit: 02d000529d68de7ed6e5cffd258a55b7e7a789c9
+  status: approved
+  sha256: 4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16
+production_remaining:
+- task: Islets off SW Ibiza from S
+  book: buch/revier-balearen-ibiza
+  reason: Eine neue Küstensilhouette benötigt Sichtpunkt, Inselreihenfolge und belegte Höhen; NGA-Vektoransicht darf nicht abgepaust werden.
+  next: Geografisch belegte Südansicht mit OSM und belastbaren Höhen-/Ansichtsquellen konstruieren; geografische Zuordnung zum Abschnitt2.2 bestätigen.
+  sources: []
+- task: Zonierung AMP Pelagische Inseln
+  book: buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
+  reason: Amtlicher Karten-PDF-Download und Disciplinare2026 gefunden; Veröffentlichungsrecht der Kartengrafik und vollständiger Abgleich von Grenzen/Legende noch offen.
+  next: 2026-Regelung vollständig gegen amtliche Grenzgeometrie prüfen; Nutzungsrecht klären oder eigene Karte aus rechtlich belegten Koordinaten zeichnen.
+  sources:
+  - https://www.ampisolepelagie.it/zonazione/
+  - https://www.ampisolepelagie.it/wp-content/uploads/2026/02/Zonazione_AMP_Isole_Pelagie.pdf
+  - https://www.ampisolepelagie.it/wp-content/uploads/2026/06/disciplinare_2026_MASE.pdf
+- task: Durrës from SSW
+  book: buch/test-albanien
+  reason: Küstensilhouette des bestehenden Stadthafens verlangt aktuelle Landmarken- und Höhenbelege; Porto-Romano-Projekt ist kein gleiches Motiv.
+  next: Belegte Landmarken und Sichtpunkt für bestehenden Stadthafen bestimmen; keine geplanten Hafenanlagen als gebaut zeichnen.
+  sources:
+  - https://durresport.al/en/information-on-the-commercial-port-project-porto-romano-durres/
+- task: Ormos Ierakos bearing204°
+  book: buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia
+  reason: Queue-Zuordnung Argolischer Golf ist falsch; Objekt Gerakas/Ierakas liegt in Lakonien. Neuer Zielabschnitt und belastbare Profilgeometrie noch festzulegen.
+  next: Auftrag nach Abgleich mit library.json dem tatsächlichen Lakonien-Abschnitt zuordnen und eigene belegte Ansicht konstruieren.
+  sources:
+  - https://gtp.gr/PortPage.asp?id=9623
+  - https://www.visitpeloponnese.com/en/prdct/port-gerakas
+approvals_granted: true
+merged: false
+queue_boxes_changed: false
+image_drafts_approved: 40
+approval_date: '2026-12-11'
+approval_note: Bildfreigabe auf ausdrückliche Anweisung im Chat; je Bild PNG-Prüfsumme im Freigabeprotokoll.
+production_completed:
+- task: Capo San Vito, Taranto
+  book: buch/test-golf-von-tarent
+  section: '1.7'
+  image: img-capo-san-vito-taranto-vereinfachtes-bauw
+  pr: 1888
+  status: approved
+  inserted: true
+- task: Brindisi VTS
+  book: buch/test-apulien
+  section: '3.3'
+  image: img-vts-gebiet-brindisi-grundpolygon-nach-de
+  pr: 1911
+  status: approved
+  inserted: true
+- task: Bari VTS
+  book: buch/test-apulien
+  section: '5.5'
+  image: img-vts-gebiet-bari-grundpolygon-nach-dem-de
+  pr: 1911
+  status: approved
+  inserted: true
