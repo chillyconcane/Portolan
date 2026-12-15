@@ -1,0 +1,96 @@
+datum: '2026-12-15'
+quellcommit: 6e5e34a37719522a09e211a0cbdfa37d4c4afc8d
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-scoglio-ferale
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
+  ueberschrift: Scoglio Ferale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palmaria
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
+  ueberschrift: Isola Palmaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-del-tino
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
+  ueberschrift: Isola del Tino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portovenere
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
+  ueberschrift: Portovenere
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-la-spezia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
+  ueberschrift: Golf von La Spezia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-spezia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
+  ueberschrift: La Spezia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lerici
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
+  ueberschrift: Lerici
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-corvo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
+  ueberschrift: Capo Corvo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-bianca
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marina-di-carrara/sections/01-ueberblick.md
+  ueberschrift: Punta Bianca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-magra-muendung
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marina-di-carrara/sections/01-ueberblick.md
+  ueberschrift: Magra-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-carrara
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marina-di-carrara/sections/01-ueberblick.md
+  ueberschrift: Marina di Carrara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-massa
+  abschnitt: sec-03-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Marina di Massa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cinquale-muendung
+  abschnitt: sec-03-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Cinquale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-forte-dei-marmi
+  abschnitt: sec-03-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Forte dei Marmi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-viareggio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-viareggio/sections/01-ueberblick.md
+  ueberschrift: Viareggio
+  ebene: 3
+  bezug: ausgearbeitet
