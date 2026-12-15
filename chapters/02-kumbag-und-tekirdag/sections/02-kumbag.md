@@ -31,7 +31,7 @@ Kumbağ liegt westlich von Tekirdağ an der Nordküste des Marmarameers und geh�
 
 #### Ansteuerung
 
-Das Feuer am Kopf der Fischerhafenmole steht bei 40°51,9′ N 27°27,7′ E und zeigt F.R. Der Betonturm ist 7 m hoch, die Feuerhöhe 7 m, die Nenntragweite 8 sm. Das rote Feuer markiert die Mole; die Einfahrt erfolgt nach Sicht und Seekarte. Die Küste liegt offen zum Marmarameer.
+Das Feuer am Kopf der Fischerhafenmole steht bei 40°51,9′ N 27°27,7′ E und zeigt F.R. Der Betonturm ist 2 m hoch, die Feuerhöhe 7 m, die Nenntragweite 8 sm. Das rote Feuer markiert die Mole; die Einfahrt erfolgt nach Sicht und Seekarte. Die Küste liegt offen zum Marmarameer.
 
 #### Liegemöglichkeiten
 

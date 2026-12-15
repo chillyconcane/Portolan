@@ -31,7 +31,7 @@ Büyükçekmece liegt an einer weiten Bucht an der Nordküste des Marmarameers i
 
 #### Ansteuerung
 
-Das Feuer Değirmen Burnu steht bei 40°57,6′ N 28°37,3′ E und zeigt Fl.W 5s. Der weiße Betonturm ist 26 m hoch, die Feuerhöhe 20 m, die Nenntragweite 10 sm; das Feuer trägt die AIS-Kennung 992711044. Westlich davon sind ein grünes Feuer bei 40°57,7′ N 28°39,5′ E und ein rotes Feuer bei 40°57,7′ N 28°39,6′ E verzeichnet. Sie markieren die Einfahrt in den westlichen Teil der Bucht.
+Das Feuer Değirmen Burnu steht bei 40°57,7′ N 28°37,3′ E und zeigt Fl.W 5s. Der weiße Betonturm ist 8 m hoch, die Feuerhöhe 20 m, die Nenntragweite 10 sm; das Feuer trägt die AIS-Kennung 992711044. Östlich davon sind ein grünes Feuer bei 40°57,7′ N 28°39,5′ E und ein rotes Feuer bei 40°57,7′ N 28°39,6′ E verzeichnet; welche Einfahrt sie bezeichnen, ist an der aktuellen Seekarte zu prüfen.
 
 #### Liegemöglichkeiten
 

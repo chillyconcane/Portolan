@@ -31,11 +31,11 @@ Marmara Ereğlisi ist ein Distrikt der Provinz Tekirdağ an der Nordküste des M
 
 #### Ansteuerung
 
-Das Feuer Marmara Ereğlisi steht bei 40°58,0′ N 27°57,7′ E und zeigt Fl.W 10s. Der weiße Metallturm ist 85 m hoch, die Feuerhöhe beträgt 52 m, die Nenntragweite 16 sm. Das Feuer trägt die AIS-Kennung 992711100. Rund 0,65 km in 034° vom Feuer liegt auf einer Untiefe ein Ostkardinalzeichen mit Q(3)W 10s (AIS 992711102). Östlich des Ortes stehen die gelben Feuer der Opet- und Botaş-Terminals; sie markieren Molen und Anlagen, nicht die Hafeneinfahrt.
+Das Feuer Marmara Ereğlisi steht bei 40°58,0′ N 27°57,7′ E und zeigt Fl.W 10s. Der weiße Metallturm ist 26 m hoch, die Feuerhöhe beträgt 52 m, die Nenntragweite 16 sm. Das Feuer trägt die AIS-Kennung 992711100. Rund 0,65 km in 034° vom Feuer liegt auf einer Untiefe ein Ostkardinalzeichen mit Q(3)W 10s (AIS 992711102). Östlich des Ortes stehen die gelben Feuer der Opet- und Botaş-Terminals; sie markieren Molen und Anlagen, nicht die Hafeneinfahrt.
 
 #### Industrieanlagen
 
-Östlich des Ortes liegen die Terminals von Opet und Botaş. Am Opet-Terminal sind die Südwestmole bei 40°58,9′ N 27°59,0′ E und 40°58,9′ N 27°58,8′ E mit gelbem Feuer Fl.Y 3s bezeichnet; die Nordmole bei 40°59,1′ N 27°59,0′ E und 40°59,1′ N 27°58,9′ E mit Fl(2)Y 6s. Das Botaş-Erdgasterminal bei 40°59,7′ N 27°59,2′ E trägt ein gelbes Feuer Fl(4)Y 10s. Die Feuer markieren Molen und Anlagen, nicht die Hafeneinfahrt. Für die Durchfahrt sind die Sicherheitsabstände zu den Terminals und die Bekanntmachungen zu beachten.
+Östlich des Ortes liegen die Terminals von Opet und Botaş. Am Opet-Terminal sind die Südwestmole bei 40°58,9′ N 27°59,0′ E und 40°58,9′ N 27°58,8′ E mit gelbem Feuer Fl.Y 3s bezeichnet; die Nordmole bei 40°59,1′ N 27°59,0′ E und 40°59,1′ N 27°58,9′ E mit Fl(2)Y 6s. Das Botaş-Erdgasterminal bei 40°59,5′ N 27°59,1′ E trägt ein gelbes Feuer Fl(4)Y 10s. Die Feuer markieren Molen und Anlagen, nicht die Hafeneinfahrt. Für die Durchfahrt sind die Sicherheitsabstände zu den Terminals und die Bekanntmachungen zu beachten.
 
 #### Sicherheitsbereiche
 

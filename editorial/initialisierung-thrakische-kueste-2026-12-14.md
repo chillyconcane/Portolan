@@ -44,3 +44,12 @@ Bearbeitet wurden alle sieben Kapitel und 20 Abschnitte des Bands. Die Manuskrip
 ## Ergebnisstufe
 
 Redaktionell bearbeitete Arbeitsfassung mit amtlichen Sicherheitsbereichsdaten. Keine Abschnitts-, Kapitel- oder Buchfreigabe. Vor einer Freigabe sind der Fachabgleich, die Quellenprüfung und die örtliche Verifikation nachzuholen.
+
+## Nacharbeit 15.12.2026 (Stufe gering)
+
+Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlossen.
+
+- Vorwort `matter/vorwort.md` mit Redaktionsstand und Pflichtsatz zu Positionsangaben angelegt, in `structure.front_matter` eingetragen.
+- Feuer nach Pub. 113 (November 2025): Bauwerkshöhen standen als Fußwerte in Metern; berichtigt bei Hoşköy (17060, 22 m), Kumbağ (17061, 2 m), Marmara Ereğlisi (17072, 26 m), Silivri (17080, 5 m), Değirmen Burnu (17092, 8 m), dazu kleine Lagekorrekturen (Hoşköy, Silivri, Değirmen Burnu, Botaş 17078).
+- Ohne Änderung: Kumbağ F.R und Tekirdağ (17064) werden ohne Widerspruch genannt.
+- Offen: Büyükçekmece, grünes und rotes Feuer bei 40°57,7′ N 28°39,5′/28°39,6′ E stehen nicht in Pub. 113 (nächste Einträge Soyak 17093/17093.1 bei 28°40,3′/28°41,1′ E). Richtung im Text von „westlich“ auf „östlich“ berichtigt; Zuordnung an Seekarte oder Nachlauf prüfen.
