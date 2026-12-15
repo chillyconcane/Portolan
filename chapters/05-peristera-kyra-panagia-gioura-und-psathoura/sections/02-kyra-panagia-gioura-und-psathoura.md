@@ -50,4 +50,4 @@ Piperi, die östliche Insel der Nördlichen Sporaden, liegt 6,5 sm östlich von 
 
 ### Psathoura
 
-Psathoura (39°30′N 24°10′E), die nördliche Insel der Gruppe, ist niedrig und von Untiefen gesäumt. Dicht südsüdwestlich des Nordendes, bei Resten einer Befestigung, steht ein auffälliger, 25 m hoher Rundturm mit Wohnhaus und Fl W 10s, 40 m, 17 sm (Stand 2025). Das Inselchen Miga liegt 0,6 sm südlich des Südendes, von Felsen und Untiefen umgeben; die Durchfahrt zwischen Miga und Psathoura ist unrein und wird nicht benutzt. Bei Nordwind und bei Windstille setzt der Strom kräftig auf Psathoura zu; er hat schon viele Unglücke verursacht.
+Psathoura (39°30′N 24°10′E), die nördliche Insel der Gruppe, ist niedrig und von Untiefen gesäumt. Dicht südsüdwestlich des Nordendes, bei Resten einer Befestigung, steht ein auffälliger, 25 m hoher Rundturm mit Wohnhaus und Fl W 10s, 41 m, 17 sm (Stand 2025). Das Inselchen Miga liegt 0,6 sm südlich des Südendes, von Felsen und Untiefen umgeben; die Durchfahrt zwischen Miga und Psathoura ist unrein und wird nicht benutzt. Bei Nordwind und bei Windstille setzt der Strom kräftig auf Psathoura zu; er hat schon viele Unglücke verursacht.

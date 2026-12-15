@@ -26,7 +26,7 @@ Akra Gourouni mit großem Feuer und Untiefe; Hafen Loutraki hinter Wellenbrecher
 
 ### Akra Gourouni
 
-Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen viereckigen Turm mit Wohnhaus, 0,5 sm westsüdwestlich des Kaps, und zeigt Fl(3) W 30s, 70 m, 20 sm (Stand 2025).
+Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen viereckigen Turm mit Wohnhaus, 0,5 sm westsüdwestlich des Kaps, und zeigt Fl(3) W 30s, 69 m, 20 sm (Stand 2025).
 
 ### Loutraki
 
