@@ -1,0 +1,33 @@
+bericht: editorial/initialisierung-levante-syrien-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sicherheitslage, Sperrgebiete bis 12 sm und Meldepflichten nur nach Pub. 140, FCDO und Noonsite; aktuelle Warnnachrichten
+    nicht geprüft.
+  richtung: NAVAREA-III-Warnungen und aktuelle Reiseinformation vor jeder Auflage abrufen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Einklarieren von Yachten und Marinabecken Latakia (Tiefen, Liegeplätze, Funk) ohne Beleg; Noonsite führt Syrien
+    als inaktiv.
+  richtung: Hafenbehörde Latakia, Marina oder aktuelle Seglerberichte im Browser prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+  art: fakt
+  schweregrad: gering
+  befund: 'Tartus nach Betreiberwechsel (DP World, 2025): heutige Tiefen, Lotsenverfahren, Hafenseite tartousport.com nicht
+    geprüft.'
+  richtung: Hafenseiten DP World und tartousport.com im Browser prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-jableh-und-ras-ziyarah
+  art: fakt
+  schweregrad: gering
+  befund: 'Kleinfahrzeughafen Jableh: Tiefen und Liegeplätze nicht belegt.'
+  richtung: Seglerberichte oder Hafeninformation suchen.
+  status: offen

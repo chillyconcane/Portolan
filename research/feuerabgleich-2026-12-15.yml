@@ -1,0 +1,189 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 11
+  uebereinstimmend: 6
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 2
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: Ra's al Basit
+  nr: '20988'
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  liste:
+    kennung: Fl.W. 4s
+    position: 35°51,8′N 35°48,0′E
+    feuerhoehe_m: 75
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 14
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 50, 75 m; Liste: Feuerhöhe 75 m, Bauwerk 11.9 m'
+- id: fa-02
+  ort: Ra's al Fasuri
+  nr: '20992'
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  liste:
+    kennung: Q.(3)W. 5s
+    position: 35°40,3′N 35°46,3′E
+    feuerhoehe_m: 74
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Q(3) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 74 m; Liste: Feuerhöhe 74 m, Bauwerk ? m'
+- id: fa-03
+  ort: BANIYAS / Boat harbor, W. breakwater, head
+  nr: '21020'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 35°13,4′N 35°56,6′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(3) WR 17s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16,1, 98 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-04
+  ort: BANIYAS / E. breakwater, head
+  nr: '21024'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 10s
+    position: 35°13,4′N 35°56,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) WR 17s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16,1, 98 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-05
+  ort: Baniyas
+  nr: '21032'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.R. 17s
+    position: 35°08,8′N 35°55,2′E
+    feuerhoehe_m: 98
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Baniyas
+  nr: '21032'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.R. 17s
+    position: 35°08,8′N 35°55,2′E
+    feuerhoehe_m: 98
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) WR 17s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16,1, 98 m; Liste: Feuerhöhe 98 m, Bauwerk 11.0 m'
+- id: fa-07
+  ort: TARTUS / W. breakwater, head
+  nr: '21039'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 34°54,6′N 35°51,3′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-08
+  ort: TARTUS / E. breakwater, head
+  nr: '21040'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 34°54,6′N 35°51,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-09
+  ort: Jazirat Arwad
+  nr: '21044'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 34°51,4′N 35°51,3′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung:
+  - Fl W 5s
+  - Q G
+  - Q R
+  - Fl W 5s
+  - Q G
+  - Q R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 20, 24, 7 m; Liste: Feuerhöhe 20 m, Bauwerk 4.0 m'
+- id: fa-10
+  ort: Jazirat Arwad / E. jetty, head
+  nr: '21045'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.G.
+    position: 34°51,4′N 35°51,7′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 1
+  text_kennung:
+  - Fl W 5s
+  - Q G
+  - Q R
+  - Fl W 5s
+  - Q G
+  - Q R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 20, 24, 7 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'
+- id: fa-11
+  ort: Jazirat Arwad / S. jetty, head
+  nr: '21045.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.R.
+    position: 34°51,4′N 35°51,7′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 1
+  text_kennung:
+  - Fl W 5s
+  - Q G
+  - Q R
+  - Fl W 5s
+  - Q G
+  - Q R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 20, 24, 7 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'

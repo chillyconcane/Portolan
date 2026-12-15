@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Jableh und Ras Ziyarah.
+Die Küste von Ras Baldat al Malik über Jableh bis Ras Ziyarah mit Gefahren, Landmarken und Feuern beschreiben.
 
 ## Kurzbeschreibung
 
-Jableh und Ras Ziyarah.
+Untiefen bis 0,8 sm vor Ras Baldat al Malik, der Gartenort Jableh mit Kleinfahrzeughafen und Moschee, der Hügel Tall Sukas und das Felskap Ras Ziyarah mit Feuer und Wrack.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 63–69; PDF-Seiten 73–79.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.24, S. 67. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.25: keine Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21006 (im Verzeichnis als El Burj unter Al Ladhiqiyah), 21012, 21016. Keine Freigabe.
 
 ## Manuskript
 
-Bei Ras Baldat al Malik nördlich des Terminals reichen Felsen und Untiefen bis etwa 0,8 sm hinaus. Jableh (Jablah) liegt weiter nördlich inmitten von Gärten und besitzt einen Kleinfahrzeughafen. Eine Moschee mit drei Kuppeln und Minarett ist als Landmarke beschrieben. Südlich des Orts liegt der 40 m hohe Küstenhügel Tall Sukas. Ras Ziyarah bildet weiter nordwestlich den südlichen Rand der Ansteuerung von Latakia. Für Jableh nennt die Passage keine verlässlich nutzbare heutige Einfahrtstiefe.
+Ras Baldat al Malik liegt an der Südseite der Mündung des Nahr Sinn, dicht nördlich des Ölterminals Baniyas. Felsen und Untiefen reichen hier bis 0,8 sm hinaus und sind durch eine Leuchttonne bezeichnet.
+
+### Jableh
+
+Jableh (Jablah) liegt 6 sm nördlich von Ras Baldat al Malik inmitten von Gärten. An der Nordseite des Orts steht eine auffällige Moschee mit drei Kuppeln und einem Minarett. Vor dem Ort liegt ein kleiner Hafen für Kleinfahrzeuge; seine Wellenbrecherköpfe zeigen Q G, 7 m, 4 sm im Westen und Q R, 6 m, 5 sm im Osten (Stand 2025). Tiefen und Liegeplätze des Hafens sind für diesen Stand nicht belegt. 3,2 sm südlich von Jableh steht der 40 m hohe Küstenhügel Tall Sukas, der von See gut auszumachen ist.
+
+### Ras Ziyarah
+
+Das felsige Vorgebirge Ras Ziyarah bildet die Südseite der Ansteuerung von Latakia. Auf seiner Südspitze steht das Feuer Fl(2) W 9s, 22 m, 10 sm (Stand 2025). Rund 0,2 sm südwestlich davon wurde 1983 ein gestrandetes Wrack gemeldet.

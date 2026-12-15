@@ -1,0 +1,121 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Tartus und Arwad: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, S. 64–65
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Tartus und Arwad: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Tartus und Arwad: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-fcdo-syria-2026
+  claim: 'Tartus und Arwad: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0005
+  src: src-web-noonsite-syria
+  claim: 'Tartus und Arwad: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Betreiberwechsel und heutige Nutzbarkeit: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, S. 64–65
+  certainty: likely
+  sections:
+  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Betreiberwechsel und heutige Nutzbarkeit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+- id: bel-0008
+  src: src-dpw-tartus-2025
+  claim: 'Betreiberwechsel und heutige Nutzbarkeit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Baniyas: Industrie- und Terminalküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.23, S. 65–67
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Baniyas: Industrie- und Terminalküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Baniyas: Industrie- und Terminalküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Jableh und Ras Ziyarah: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.24, S. 67
+  certainty: likely
+  sections:
+  - sec-02-02-jableh-und-ras-ziyarah
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Jableh und Ras Ziyarah: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-jableh-und-ras-ziyarah
+- id: bel-0014
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Latakia und die Hafenansteuerung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.25, S. 67–68
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Latakia und die Hafenansteuerung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub140-2025
+  claim: 'Latakia und die Hafenansteuerung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0017
+  src: src-web-noonsite-syria
+  claim: 'Latakia und die Hafenansteuerung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ras Ibn Hani bis Ras al Bassit: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.26, S. 68–69
+  certainty: likely
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Ras Ibn Hani bis Ras al Bassit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
