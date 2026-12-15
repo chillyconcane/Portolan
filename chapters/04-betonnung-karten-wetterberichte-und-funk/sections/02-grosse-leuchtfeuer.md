@@ -29,13 +29,13 @@ Die folgenden Feuer bezeichnen die Ansteuerung der Insel und die Straße von Bon
 
 | Feuer | Position | Kennung | Höhe | Tragweite |
 |---|---|---|---|---|
-| Cap Corse (Île de la Giraglia) | 43°01,6′N 9°24,4′E | Fl W 5s | 85 m | 28 sm |
+| Cap Corse (Île de la Giraglia) | 43°01,3′N 9°24,4′E | Fl W 5s | 80 m | 15 sm |
 | Ruisseau d'Alistro | 42°15,6′N 9°32,5′E | Fl(2) W 10s | 93 m | 22 sm |
 | Pointe de la Chiappa | 41°35,7′N 9°22,0′E | Fl(3+1) W 15s | 65 m | 23 sm |
 | Cap Pertusato | 41°22,0′N 9°11,2′E | Fl(2) W 10s | 100 m | 25 sm |
-| Île Lavezzi | 41°20,1′N 9°15,5′E | Oc(2) WR 6s | 27 m | W 17, R 14 sm |
+| Île Lavezzi | 41°20,1′N 9°15,5′E | Iso WR 4s | 27 m | W 18, R 14 sm |
 | Écueil de Lavezzi | 41°19,0′N 9°15,3′E | Fl(2) W 6s | 18 m | 9 sm |
-| Cap de Feno (Bonifacio) | 41°23,5′N 9°05,8′E | Dir Fl(4) W 15s | 21 m | 21 sm |
+| Cap de Feno (Bonifacio) | 41°23,5′N 9°05,8′E | Dir Fl(4) WR 15s | 23 m | 10/7 sm |
 | Isola Razzoli (Sardinien) | 41°18,4′N 9°20,4′E | Fl WR 2,5s | 77 m | W 19, R 15 sm |
 | Capo Testa (Sardinien) | 41°14,6′N 9°08,7′E | Fl(3) W 12s | 67 m | 22 sm |
 | Pointe de Senetosa | 41°33,5′N 8°47,9′E | Fl WR 5s | 54 m | W 20, R 16 sm |
