@@ -1,0 +1,120 @@
+datum: '2026-12-15'
+quellcommit: 43aaad1b74dd5420d8179a86ca4c235da50a4298
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-as-sallum
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/01-ueberblick.md
+  ueberschrift: As Sallum
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-barrani
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/01-ueberblick.md
+  ueberschrift: Sidi Barrani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gezirat-ishaila
+  abschnitt: sec-01-02-kueste-bis-marsa-matruh
+  pfad: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/02-kueste-bis-marsa-matruh.md
+  ueberschrift: Gezirat Ishaila
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-abu-lahw
+  abschnitt: sec-01-02-kueste-bis-marsa-matruh
+  pfad: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/02-kueste-bis-marsa-matruh.md
+  ueberschrift: Ras Abu Lahw
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-umm-ar-rakham
+  abschnitt: sec-01-02-kueste-bis-marsa-matruh
+  pfad: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/02-kueste-bis-marsa-matruh.md
+  ueberschrift: Marsa Umm ar Rakham
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-alam-ar-rum
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-marsa-matruh/sections/01-ueberblick.md
+  ueberschrift: Ras Alam ar Rum
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-matruh
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-marsa-matruh/sections/01-ueberblick.md
+  ueberschrift: Marsa Matruh
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-khalij-abu-hasha-ifah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Khalij Abu Hasha’ifah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-al-fallih
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Marsa Al Fallih
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-abu-hasha-ifah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Ras Abu Hasha’ifah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-baqqush
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Marsa Baqqush
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-hikmah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Ras al Hikmah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-khalij-al-hikmah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: Khalij al Hikmah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-dabaa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+  ueberschrift: El Dabaa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-hamra-el-alamein
+  abschnitt: sec-03-02-el-alamein-und-die-oelterminals
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/02-el-alamein-und-die-oelterminals.md
+  ueberschrift: El Hamra (El Alamein)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-kerir
+  abschnitt: sec-03-02-el-alamein-und-die-oelterminals
+  pfad: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/02-el-alamein-und-die-oelterminals.md
+  ueberschrift: Sidi Kerir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ad-dukhaylah
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alexandria/sections/01-ueberblick.md
+  ueberschrift: Ad Dukhaylah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alexandria
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alexandria/sections/01-ueberblick.md
+  ueberschrift: Handelshafen Al Iskandariyah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-eastern-harbour
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alexandria/sections/01-ueberblick.md
+  ueberschrift: Eastern Harbour
+  ebene: 3
+  bezug: ausgearbeitet

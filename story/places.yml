@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-marsa-matruh
-  name: "Marsa Matruh"
-  kind: "Ort"
+  name: Marsa Matruh
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-kueste-bis-marsa-matruh
@@ -13,10 +12,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sidi-barrani
-  name: "Sidi Barrani"
-  kind: "Ort"
+  name: Sidi Barrani
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -25,15 +24,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-ausbauangaben
-  name: "Ausbauangaben"
-  kind: "Ort"
-  sections:
-  - sec-02-02-tiefen-und-ausbauangaben
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-el-alamein
-  name: "El Alamein"
-  kind: "Ort"
+  name: El Alamein
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-el-alamein-und-die-oelterminals
@@ -43,10 +37,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-alexandria
-  name: "Alexandria"
-  kind: "Ort"
+  name: Alexandria
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-04-01-ueberblick
@@ -56,15 +50,15 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-al-hikmah
-  name: "Ras al Hikmah"
-  kind: "Ort"
+  name: Ras al Hikmah
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
 - id: pl-khalij-al-arab
-  name: "Khalij al Arab"
-  kind: "Ort"
+  name: Khalij al Arab
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -73,19 +67,111 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-wasserstand
-  name: "Wasserstand"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-as-sallum
+  name: As Sallum
+  kind: Ort
   sections:
-  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
-- id: pl-ansteuerungsgrenzen
-  name: "Ansteuerungsgrenzen"
-  kind: "Ort"
+  - sec-01-01-ueberblick
+  position:
+    lat: 31.55
+    lon: 25.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.2, S. 27, PDF-S. 37: 31°33''N., 25°10''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-gezirat-ishaila
+  name: Gezirat Ishaila
+  kind: Ort
   sections:
-  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
-- id: pl-ergaenzende-amtliche-einordnung
-  name: "Ergänzende amtliche Einordnung"
-  kind: "Ort"
+  - sec-01-02-kueste-bis-marsa-matruh
+- id: pl-ras-abu-lahw
+  name: Ras Abu Lahw
+  kind: Ort
   sections:
-  - sec-04-03-ergaenzende-amtliche-einordnung
+  - sec-01-02-kueste-bis-marsa-matruh
+  position:
+    lat: 31.45
+    lon: 26.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.4, S. 27, PDF-S. 37: 31°27''N., 26°59''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-marsa-umm-ar-rakham
+  name: Marsa Umm ar Rakham
+  kind: Ort
+  sections:
+  - sec-01-02-kueste-bis-marsa-matruh
+- id: pl-ras-alam-ar-rum
+  name: Ras Alam ar Rum
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 31.36667
+    lon: 27.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.6, S. 28, PDF-S. 38: 31°22''N., 27°14''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-khalij-abu-hasha-ifah
+  name: Khalij Abu Hasha’ifah
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-marsa-al-fallih
+  name: Marsa Al Fallih
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ras-abu-hasha-ifah
+  name: Ras Abu Hasha’ifah
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-marsa-baqqush
+  name: Marsa Baqqush
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-khalij-al-hikmah
+  name: Khalij al Hikmah
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-el-dabaa
+  name: El Dabaa
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-el-hamra-el-alamein
+  name: El Hamra (El Alamein)
+  kind: Ort
+  sections:
+  - sec-03-02-el-alamein-und-die-oelterminals
+- id: pl-sidi-kerir
+  name: Sidi Kerir
+  kind: Ort
+  sections:
+  - sec-03-02-el-alamein-und-die-oelterminals
+  position:
+    lat: 31.1
+    lon: 29.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.10, S. 29, PDF-S. 39: 31°06''N., 29°37''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ad-dukhaylah
+  name: Ad Dukhaylah
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-eastern-harbour
+  name: Eastern Harbour
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick

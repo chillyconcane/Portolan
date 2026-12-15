@@ -1,0 +1,122 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Golf von Sollum und Sidi Barrani: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.2, S. 27; 2.3, S. 27
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Sollum und Sidi Barrani: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21428, 21424
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Küste bis Marsa Matruh: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.3, S. 27; 2.4, S. 27–28
+  certainty: likely
+  sections:
+  - sec-01-02-kueste-bis-marsa-matruh
+- id: bel-0004
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Bucht, Zufahrt und Hafen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.5, S. 28; 2.6, S. 28
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht, Zufahrt und Hafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21420, 21422, 21422.1
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-book-nga-pub132-2026
+  claim: 'Bucht, Zufahrt und Hafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Tiefen und Ausbauangaben: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.5, S. 28
+  certainty: likely
+  sections:
+  - sec-02-02-tiefen-und-ausbauangaben
+- id: bel-0008
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ras al Hikmah und Khalij al Arab: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.6, S. 28; 2.7, S. 28
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-book-nga-pub132-2026
+  claim: 'Ras al Hikmah und Khalij al Arab: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2020-stand2024
+  claim: 'El Alamein und die Ölterminals: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.8, S. 28–29; 2.9, S. 29; 2.10, S. 29–30
+  certainty: likely
+  sections:
+  - sec-03-02-el-alamein-und-die-oelterminals
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'El Alamein und die Ölterminals: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21418
+  certainty: confirmed
+  sections:
+  - sec-03-02-el-alamein-und-die-oelterminals
+- id: bel-0012
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Die drei Hafenräume: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.11, S. 30–34
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Die drei Hafenräume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21344, 21370, 21412.5, 21332, 21336, 21340, 21413, 21413.5
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-web-noonsite-alexandria
+  claim: 'Die drei Hafenräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Wind, Wasserstand und Ansteuerungsgrenzen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.11, S. 30, 34–35
+  certainty: likely
+  sections:
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+- id: bel-0016
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ergänzende amtliche Einordnung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.11, S. 34–35
+  certainty: likely
+  sections:
+  - sec-04-03-ergaenzende-amtliche-einordnung
+- id: bel-0017
+  src: src-apa-alexandria-navigation
+  claim: 'Ergänzende amtliche Einordnung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-ergaenzende-amtliche-einordnung
+- id: bel-0018
+  src: src-web-noonsite-alexandria
+  claim: 'Ergänzende amtliche Einordnung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-ergaenzende-amtliche-einordnung

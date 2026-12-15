@@ -12,16 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Golf von Sollum und Sidi Barrani.
+Den Golf von Sollum mit der Bucht von As Sallum und den Küstenort Sidi Barrani so beschreiben, dass Lage, Landmarken, Gefahren und die Sperrung der Bucht vor der Planung klar sind.
 
 ## Kurzbeschreibung
 
-Golf von Sollum und Sidi Barrani.
+Golf von Sollum an der libyschen Grenze, die seit 1974 gesperrte Bucht von As Sallum mit Pier, Feuer und Ankerplätzen, dazu Ras Hulaymah und Sidi Barrani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 27–35; PDF-Seiten 37–45.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.2, S. 27; 2.3, S. 27. Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.2 und 2.3: keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21428, 21424. Sperrung der Bucht von As Sallum (1974) nur nach Pub. 132; aktueller Stand bei ägyptischen Behörden offen (Nachlauf). Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Sollum öffnet sich zwischen Ras al Muraysah und Ras Hulaymah. Die Westseite ist hoch und klippig, die Südseite niedrig und sandig mit einzelnen Felsvorsprüngen. In der inneren Bucht liegt As Sallum. Die NGA beschreibt dort einen kleinen Pier bei Observatory Point und felsige Stellen südlich davon; Yorke Patches besitzt in den NGA-Unterlagen eine geringste Tiefe von 5,5 m. Die ebenfalls genannten Ankerplätze auf Sand und Seegras setzen keinen freien Zugang voraus: Die Nutzerfassung verzeichnet ausdrücklich eine seit 1974 bestehende Schließung der Bucht bis auf Weiteres. Eine aktuelle Aufhebung ist hier nicht belegt.
+Der Golf von Sollum ist die westlichste Bucht der ägyptischen Mittelmeerküste. Er öffnet sich zwischen Ras al Muraysah an der libyschen Grenze und Ras Hulaymah, 48 sm ostsüdöstlich. Das Westufer ist hoch, steil und klippig; hier endet das libysche Hochplateau. Das Südufer ist niedrig und sandig, nur gelegentlich unterbrochen von felsigen Spitzen. Häfen, die einer Yacht auf dem Weg nach Osten offenstehen, gibt es in diesem Golf nicht.
+
+### As Sallum
+
+Die Bucht von As Sallum liegt am Kopf des Golfs, das kleine Dorf an ihrem Westufer. Beacon Point, die Nordspitze der Bucht, trägt eine Bake und ist an der Südseite von einer Untiefe gesäumt. Gut zu erkennen sind ein kegelförmiger Pagodenbau von 6 m Höhe dicht westlich der Bake und Fort Sallum, ein weißes Fort mit Kaserne 1,2 sm westlich von Beacon Point, das von Osten kommend besonders auffällt.
+
+Observatory Point, 1 sm südwestlich von Beacon Point, ist das Südende eines 23 m hohen Plateaus mit Gebäuden. Von hier reicht eine kleine Pier mit 4 bis 6 m Wassertiefe nach Südwest; sie taugt nur für kleine Fahrzeuge. Ihr Kopf zeigt Fl(3) W 20s, Feuerhöhe 14 m, Tragweite 12 sm (Stand 2025), dazu ein Racon. Rund 0,3 sm südlich von Observatory Point liegen die Yorke Patches, eine Felsgruppe mit mindestens 5,5 m Wasser.
+
+Ankergrund beschreibt das Seehandbuch auf 8 m, Sand und Seegras, etwa 200 m südsüdöstlich der Pier, und auf 11 bis 16 m rund 0,5 sm nordöstlich davon. Diese Angaben sind nur von Belang, wenn die Bucht wieder geöffnet wird: Die ägyptischen Behörden haben sie 1974 für die Schifffahrt geschlossen, bis auf Weiteres. Eine Aufhebung ist nicht bekannt. Wer hier anlaufen will, braucht vorher eine ausdrückliche Genehmigung; ein Notanlauf bleibt davon unberührt.
+
+### Sidi Barrani
+
+Ras Hulaymah, die Ostecke des Golfs, liegt 38 sm östlich der Bucht von As Sallum. Das Land steigt dahinter allmählich an; eine auffällige Bake steht 0,5 sm östlich des Feuers im Hinterland. Das Feuer Sidi Barrani zeigt Fl(2) W 15s, Feuerhöhe 20 m, Tragweite 12 sm (Stand 2025), mit Racon.
+
+Das Dorf Sidi Barrani liegt dicht südöstlich des Feuers, eine Küstenwachstation daneben ist gut auszumachen. Vor dem Dorf öffnet sich eine nur 37 m breite Bucht, die ortskundigen Kleinfahrzeugen Schutz vor nördlicher Dünung gibt. Für eine fremde Yacht ist sie keine Zuflucht. Die Reede rund 0,2 sm nördlich der Bucht auf 16 m ist nach allen Seiten offen.
