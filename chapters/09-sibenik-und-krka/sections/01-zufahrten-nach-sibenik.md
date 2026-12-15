@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Lotsenkanal und Anforderung nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 11.6, PDF-S. 187–188).
+
 ## Manuskript
 
 
@@ -56,4 +58,4 @@ Der Verkehrsdienst teilt das Gebiet in zwei Sektoren (Stand 2024):
 - **VTS Šibenik**, Leitsektor, UKW-Kanal 14 und 60: Südostteil des Murterski kanal und die Inseln vor Šibenik.
 - **Šibenik Traffic**, Manövriersektor, UKW-Kanal 9: Luka Šibenik, Südteil der Krka, Kanal Sveti Ante, Uvala Grebaštica, die Zufahrt durch den Šibenski kanal und die Inselchen SO von Zlarin.
 
-Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind über UKW-Kanal 12 erreichbar und sollen 24 Stunden vorher angefordert werden.
+Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind nach der Küstenbeschreibung von 2026 über UKW-Kanal 8 erreichbar; sie sollen 24 Stunden vorher angefordert und 2 Stunden vorher bestätigt werden.

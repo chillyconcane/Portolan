@@ -2,11 +2,11 @@
 id: sec-01-05-ostseite-und-bora
 number: '1.5'
 title: 'Westküste: Šimuni und Novalja'
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.5 Westküste: Šimuni und Novalja
@@ -27,11 +27,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Anker- und Fischereiverbot Škrda nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025, PDF-S. 186); vorhandener Text unverändert.
+
 ## Manuskript
 
 ### Šimuni und Ankerplätze an der Westküste
 
 An der Westküste von Pag laufen die meisten Yachten die ACI Marina Šimuni an. Ankerbuchten liegen von Süd nach Nord vor Povljana, Košljun, Novalja, Jakišnica und Tovarnele; an der Südspitze der Uvala Tovarnele steht ein Feuer (Fl WR, Stand 2025).
+
+Nordwestlich des Feuers auf Otočić Škrda, zwischen Pag und Maun, sind nach dem Planungshandbuch Pub. 140 (Stand 2026) Ankern und Fischen in einem Umkreis von 0,5 sm verboten, weil am Grund Minen liegen. Die genaue Lage zeigt die aktuelle Seekarte.
 
 Zwischen Šimuni und Novalja liegt der kleine Hafen Mandre, an seiner Einfahrt ein Feuer (Fl W 3s, Stand 2025). Nach Verzeichnisangaben ist die innere Bucht weitgehend mit Booten der Einheimischen belegt; an einem kleinen Steg an der Ostseite stehen etwa 3 m Wasser, ein freier Platz ist selten (Stand 2026).
 

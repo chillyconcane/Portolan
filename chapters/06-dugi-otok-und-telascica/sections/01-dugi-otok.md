@@ -29,13 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Sperrgebiete Kroatien PDF-S. 188. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-4.md`.
 
+Korrektur aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang nach Uredba o graničnim prijelazima, NN 79/2013 in der Fassung NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
+
 ## Manuskript
 
 
 ![](bild:img-04-06-telascica-abschnittsuebersicht)
 Dugi otok (43°59'N, 15°04'E) besteht aus einer Kette aschgrauer, felsiger Hügel. Wer sich der Seeseite von Westen nähert, sieht zuerst die Vela Straža, 338 m, den höchsten Punkt dicht südlich der Inselmitte. Das Nordwestende ist flach und weißlich. Die Südspitze mit der Luka Telašćica und Sali steht in 6.4.
 
-Grenzabfertigung: Božava und Sali sind nach der kroatischen Grenzübergangsverordnung (2013) und der Polizeiverwaltung Zadar saisonale Seegrenzübergänge. Gebraucht werden sie nur von Yachten, die von außerhalb des Schengenraums kommen; Öffnungszeiten vorher erfragen. Ganzjährig ist Zadar zuständig (4.2).
+Grenzabfertigung: Božava und Sali sind seit 2023 keine Seegrenzübergänge mehr; die saisonalen Übergänge wurden mit der Änderung der kroatischen Grenzübergangsverordnung gestrichen. Yachten, die von außerhalb des Schengenraums kommen, klarieren im nächsten ständigen Übergang Zadar ein (4.2).
 
 ### Rt Veli Rat
 
