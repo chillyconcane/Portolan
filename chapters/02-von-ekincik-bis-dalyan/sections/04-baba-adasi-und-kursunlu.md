@@ -26,7 +26,7 @@ Baba Adası mit Ziegelpyramide und Feuer vor der Küste; Akça Burun mit dem mar
 
 ### Baba Adası
 
-Das Inselchen Baba Adası liegt etwa 0,5 sm vor der Küste, 3,2 sm östlich des Disbilmez Burnu. Sein Gipfel trägt eine auffällige Ziegelpyramide; daneben zeigt ein 8 m hoher weißer Gittermast Fl(2) W 5s, 58 m, 9 sm (Stand 2025).
+Das Inselchen Baba Adası liegt etwa 0,5 sm vor der Küste, 3,2 sm östlich des Disbilmez Burnu. Sein Gipfel trägt eine auffällige Ziegelpyramide; daneben zeigt ein 8 m hoher weißer Gittermast Fl(2) W 5s, 58 m, 10 sm (Stand 2025).
 
 ### Akça Burun
 

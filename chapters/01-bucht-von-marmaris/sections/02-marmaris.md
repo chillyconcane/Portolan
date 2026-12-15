@@ -26,7 +26,7 @@ Stadt auf felsiger Anhöhe mit Minarett und rotem Hügel; 305-m-Kai für Kreuzfa
 
 ### Marmaris
 
-Marmaris (36°51′N 28°16′E) steht auf einer felsigen Anhöhe am Kopf der Bucht, mit einem auffälligen Minarett im Nordteil und dicht nördlich davon einem roten, 66 m hohen Hügel. 1,7 sm südwestlich der Stadt fällt ein Hotel auf. Vor der Stadt liegt ein kleiner Hafen; ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen. Die Wellenbrecher der Häfen an der Nordseite der Bucht sind befeuert, unter anderem Fl G und Fl(2) R 6s am Stadthafen und Fl(2) G am äußeren Wellenbrecher von Delihurma (Stand 2025).
+Marmaris (36°51′N 28°16′E) steht auf einer felsigen Anhöhe am Kopf der Bucht, mit einem auffälligen Minarett im Nordteil und dicht nördlich davon einem roten, 66 m hohen Hügel. 1,7 sm südwestlich der Stadt fällt ein Hotel auf. Vor der Stadt liegt ein kleiner Hafen; ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen. Die Wellenbrecher der Häfen an der Nordseite der Bucht sind befeuert, unter anderem Fl G 4s und Fl(2) R 6s am Stadthafen und Fl(2) G am äußeren Wellenbrecher von Delihurma (Stand 2025).
 
 Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) und türkische ab 1.000 BRZ besteht Lotsenpflicht. Der Lotse steigt außen bei 36°47,0′N 28°16,6′E oder innen bei 36°49,5′N 28°15,9′E über; man ruft ihn eine Stunde vor Ankunft als „Marmaris Pilot“ auf UKW 14 oder 16, die Ankunftszeit geht 24 Stunden vorher an den Hafen. Der Hafen hört auf UKW 16.
 
