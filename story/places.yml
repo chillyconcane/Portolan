@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-kap-spartel
-  name: "Kap Spartel"
-  kind: "Kap"
+  name: Kap Spartel
+  kind: Kap
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,15 +10,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-quellenstand
-  name: "Quellenstand"
-  kind: "Ort"
-  sections:
-  - sec-01-03-stadthafen-und-quellenstand
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tanger-med
-  name: "Tanger Med"
-  kind: "Ort"
+  name: Tanger Med
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-tanger-med-und-die-oestlichen-kaps
@@ -31,10 +25,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ksar-es-seghir
-  name: "Ksar es-Seghir"
-  kind: "Ort"
+  name: Ksar es-Seghir
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -43,21 +37,175 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ceuta
-  name: "Ceuta"
-  kind: "Ort"
+  name: Ceuta
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
   position:
     lat: 35.8709
     lon: -5.3546
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-halbinsel-almina
-  name: "Halbinsel Almina"
-  kind: "Ort"
+  name: Halbinsel Almina
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.9
+    lon: -5.28
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22840, S. 392, PDF-S. -: 35° 54.0'' N, 5° 16.8'' W. Punktzweck: Feuer (Punta
+      Almina); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-bousaboun
+  name: Ras Bousaboun
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.8
+    lon: -5.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.16, S. 16, PDF-S. 26: 35°48''N., 5°51''W. Punktzweck: Übersichtspunkt (Spitze); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-banco-de-fenix
+  name: Banco de Fénix
+  kind: Untiefe
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.86667
+    lon: -5.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.14, S. 16, PDF-S. 26: 35°52''N., 5°43''W. Punktzweck: Übersichtspunkt (Bank); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bucht-von-tanger
+  name: Bucht von Tanger
+  kind: Bucht
+  sections:
+  - sec-01-02-tanger-bucht-und-hafen
+  position:
+    lat: 35.8
+    lon: -5.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.16, S. 17, PDF-S. 27: 35°48''N., 5°47''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-malabata
+  name: Pointe Malabata
+  kind: Kap
+  sections:
+  - sec-01-02-tanger-bucht-und-hafen
+  position:
+    lat: 35.81667
+    lon: -5.74833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22872, S. 393, PDF-S. -: 35° 49.0'' N, 5° 44.9'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-tanger
+  name: Tanger
+  kind: Hafenort
+  sections:
+  - sec-01-03-stadthafen-und-quellenstand
+  position:
+    lat: 35.79167
+    lon: -5.79333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22888, S. 393, PDF-S. -: 35° 47.5'' N, 5° 47.6'' W. Punktzweck: Feuer (Außenwellenbrecher);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-altares-und-punta-alboassa
+  name: Punta Altares und Punta Alboassa
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.83333
+    lon: -5.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.18, S. 19, PDF-S. 29: 35°50''N., 5°43''W. Punktzweck: Übersichtspunkt (Punta Altares);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cala-grande
+  name: Cala Grande
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ras-cires
+  name: Ras Cires
+  kind: Kap
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  position:
+    lat: 35.90833
+    lon: -5.48167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22864, S. 393, PDF-S. -: 35° 54.5'' N, 5° 28.9'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-almansa
+  name: Almansa
+  kind: Bucht
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+- id: pl-isla-perejil
+  name: Isla Perejil
+  kind: Insel
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+- id: pl-jebel-moussa-und-punta-benzu
+  name: Jebel Moussa und Punta Benzú
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.91667
+    lon: -5.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.21, S. 22, PDF-S. 32: 35°55''N., 5°23''W. Punktzweck: Übersichtspunkt (Punta Benzú);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-blanca
+  name: Punta Blanca
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.91667
+    lon: -5.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.21, S. 22, PDF-S. 32: 35°55''N., 5°22''W. Punktzweck: Übersichtspunkt (Spitze); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bucht-von-ceuta
+  name: Bucht von Ceuta
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.9
+    lon: -5.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.22, S. 22, PDF-S. 32: 35°54''N., 5°19''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
