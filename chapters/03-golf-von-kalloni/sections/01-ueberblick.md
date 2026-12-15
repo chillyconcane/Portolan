@@ -12,26 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kalloni: enger Eingang.
+Den Golf von Kalloni mit Einfahrt, Inselchen, Fahrwassern, Lotsen, Feuer und Behörde beschreiben.
 
 ## Kurzbeschreibung
 
-Kalloni: enger Eingang.
+Landumschlossener Golf mit Fallböen; Einfahrt zwischen Kap Vromousa und Kap Makara, eingeengt durch Bank und Inselchen; nördlicher Weg 200 m breit mit 6,7 m, Hauptzufahrt östlich 64 m breit mit 17 m, betonnt; Lotsen auf Anmeldung; Feuer Garbia; Hafenabteilung Skala Kallonis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.4, gedr. S. 291 (PDF-S. 273), vollständig gelesen und eingepflegt (Lage, Fallböen, Einfahrt, Lowestoft Hill, beide Wege, Betonnung, Lotsen). Gestrichen: der zusammenfassende Schlusssatz ohne eigenen Beleg. Ausgabe 2011, Abschn. 20.4, S. 231: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 19720, S. 307 („Nisos Garbia, N. end of island“, 2025: 39° 04,6' N, 26° 04,8' E; 2011: 39° 04,7' N, 26° 04,7' E). 2011: sichtbar 355°–330° → 2025: keine Sichtbarkeitsangabe mehr; im Text gestrichen. Kennung, Feuerhöhe und Tragweite unverändert. Die NGA nennt den Namen Garbia nicht; die Zuordnung zum Feuer auf Vrakhonisis Kalloni beruht auf der Position und ist offen, in #556. Skriptbefund „Position Kolpos Kallonis 4,1 sm von LoL 19724“: Fehlzuordnung zum Hafenfeuer Skala Polichnitou. Amtlich: Verzeichnis der Hafenbehörden (hcg.gr), am 05.12.2026 direkt gelesen: Hafenabteilung Skala Kallonis. Ergänzend als Hinweis, nicht übernommen: Noonsite „Lesvos – Docking“ (Stand 10/2016): starker Strom in der Einfahrt, keine Nachteinfahrt, bei Meltemi kräftige Böen im Golf. Nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.4, S. 295. Feuer Pub. 113 (Nov. 2025) Nr. 19720. Pub. 113 führt das Feuer als „Nisos Garbia“; Gleichsetzung mit Vrachonisis Kalloni nach der Position. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Kalloni greift als landumschlossener Golf in die Südwestküste von Lesbos. Hügel, vielerorts mit Olivenhainen, umgeben ihn. Der Golf bietet guten Schutz, ist aber schweren Fallböen vom hohen Land ausgesetzt.
+### Golf von Kalloni
 
-Die Einfahrt liegt zwischen Akra Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Akra Makara. Eine große flache Bank und das Inselchen Vrakhonisis Kalloni engen sie ein; die Insel ist von Felsen umgeben und durch ein Feuer bezeichnet. 1 sm ostnordöstlich von Akra Vromousa steht der runde, auffällige Lowestoft Hill.
+Der Golf von Kalloni (39°05′N 26°05′E) greift als landumschlossener Golf in die Südwestküste von Lesbos. Hügel, vielerorts mit Olivenhainen, umgeben ihn. Der Golf bietet guten Schutz, ist aber schweren Fallböen vom hohen Land ausgesetzt. Zuständig ist die Hafenabteilung Skala Kallonis.
+
+### Einfahrt von Kalloni
+
+Die Einfahrt liegt zwischen Kap Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Kap Makara. Eine große flache Bank und das Inselchen Garbia (Vrachonisis Kalloni) engen sie ein; die Insel ist von Felsen umgeben, und an ihrem Nordende zeigt ein Feuer Fl W 3s, 23 m, 6 sm (Stand 2025). 1 sm ostnordöstlich von Kap Vromousa steht der runde, auffällige Lowestoft Hill.
 
 Nördlich der Insel führt ein 200 m breiter Weg mit mindestens 6,7 m im Fahrwasser. Die Hauptzufahrt verläuft östlich der Insel; ihr Fahrwasser ist an der engsten Stelle nur 64 m breit, aber mindestens 17 m tief und durch Tonnen und Baken bezeichnet. Nach Voranmeldung stehen örtliche Lotsen bereit; sie steigen rund 0,3 sm südwestlich der Einfahrt zu.
-
-Dicht an der Einfahrt führt die Feuerliste (Ausgabe 2025) ein Feuer am Nordende der Insel Garbia: Fl.W. 3s, 23 m, 6 sm. Die Position spricht dafür, dass es das Feuer auf Vrakhonisis Kalloni ist; die Feuerliste verwendet den Namen der NGA nicht.
-
-Zuständig für den Golf ist die Hafenabteilung (Limeniko Tmima) Skala Kallonis.

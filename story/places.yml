@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
-# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten und Berge.
 places:
 - id: pl-lesbos
   name: Lesbos
@@ -16,7 +14,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-oros-ordhimnos
   name: Oros Ordhimnos
   aliases: []
@@ -42,6 +40,7 @@ places:
 - id: pl-mytilini
   name: Mytilini
   aliases:
+  - Hafen Mytilini
   - Mitilini
   - Notio Limin
   - Vorio Limin
@@ -85,10 +84,11 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-skamnia
   name: Akra Skamnia
   aliases:
+  - Kap Skamnia
   - Akra Korakas
   - Akra Skamia
   kind: Kap
@@ -111,6 +111,13 @@ places:
   short: Tiefes, freies Fahrwasser zwischen Lesbos und dem türkischen Festland.
   sections:
   - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 39.1667
+    lon: 26.6667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 20.6, Minutenangabe"
 - id: pl-maltepe-burnu
   name: Maltepe Burnu
   aliases: []
@@ -133,6 +140,14 @@ places:
   short: Nordwestliche Insel der Gruppe vor der türkischen Küste, Nordeinfahrt der Meerenge.
   sections:
   - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 39.38333
+    lon: 26.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.14, S. 296, PDF-S. 278: 39°23''N., 26°35''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-yumurta-adasi
   name: Yumurta Adasi
   aliases: []
@@ -140,6 +155,14 @@ places:
   short: Kleines, steiles Inselchen mit Feuer vor der Nordostausfahrt der Meerenge.
   sections:
   - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 39.31667
+    lon: 26.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.14, S. 296, PDF-S. 278: 39°19''N., 26°31''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-gunes-kayasi
   name: Gunes Kayasi
   aliases: []
@@ -150,6 +173,7 @@ places:
 - id: pl-golf-von-gera
   name: Golf von Gera
   aliases:
+  - Inneres Becken von Gera
   - Kolpos Yeras
   - Kolpos Geras
   kind: Bucht
@@ -157,6 +181,13 @@ places:
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  position:
+    lat: 39.0167
+    lon: 26.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 20.5, Minutenangabe"
 - id: pl-akra-valvi
   name: Akra Valvi
   aliases: []
@@ -195,15 +226,25 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 19776, S. 336, Kopf des Anlegers
 - id: pl-nisis-profilaki
   name: Nisis Profilaki
-  aliases: []
+  aliases:
+  - Profilaki
   kind: Insel
   short: Inselchen mit Feuer, äußerste Gefahr vor der Südostküste.
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  position:
+    lat: 38.96667
+    lon: 26.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.5, S. 292, PDF-S. 274: 38°58''N., 26°32''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-akra-malea-lesbos
   name: Akra Malea
   aliases:
+  - Kap Malea
   - Agrilia
   - Akra Malea (Aghrilios)
   kind: Kap
@@ -222,12 +263,21 @@ places:
 - id: pl-golf-von-kalloni
   name: Golf von Kalloni
   aliases:
+  - Einfahrt von Kalloni
+  - Inneres Becken von Kalloni
   - Kolpos Kallonis
   kind: Bucht
   short: Landumschlossener Golf an der Südwestküste mit enger Einfahrt.
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-strom-und-ankerraum
+  position:
+    lat: 39.0833
+    lon: 26.0833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 20.3, Minutenangabe"
 - id: pl-akra-vromousa
   name: Akra Vromousa
   aliases:
@@ -270,7 +320,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skala-polichnitou
   name: Skala Polichnitou
   aliases:
@@ -289,7 +339,8 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 19724, S. 335
 - id: pl-akra-saratsina
   name: Akra Saratsina
-  aliases: []
+  aliases:
+  - Kap Saratsina
   kind: Kap
   short: Westende von Lesbos, steiler Klippenvorsprung mit Feuer.
   sections:
@@ -305,20 +356,37 @@ places:
 - id: pl-nisis-megalonisi
   name: Nisis Megalonisi
   aliases:
+  - Megalonisi
   - Nisiopi
   - Nisis Sigri
   kind: Insel
   short: 62 m hohe Insel mit weißen Klippen und Feuerturm vor Sigri.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.21667
+    lon: 25.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.3, S. 291, PDF-S. 273: 39°13''N., 25°50''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-nisis-sedousa
   name: Nisis Sedousa
   aliases:
+  - Sedousa
   - Nisis Sedhousa
   kind: Insel
   short: 43 m hohes Inselchen südwestlich von Megalonisi, von Bank und Felsen umgeben.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.201
+    lon: 25.817
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "0,9 sm SW von Megalonisi nach NGA Pub. 132 (2026) Abschn. 20.8, genähert"
 - id: pl-sigri
   name: Sigri
   aliases:
@@ -333,10 +401,11 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-kopanos
   name: Akra Kopanos
-  aliases: []
+  aliases:
+  - Kap Kopanos
   kind: Kap
   short: Auffällige Klippenspitze mit Riff und Überwasserfelsen.
   sections:
@@ -355,10 +424,11 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-molivos
   name: Akra Molivos
-  aliases: []
+  aliases:
+  - Kap Molyvos
   kind: Kap
   short: Klippiges, unregelmäßiges Kap mit Feuer.
   sections:
@@ -395,6 +465,14 @@ places:
   short: Inselchen 0,5 sm vor der Küste, Felsen mit 3,5 m nördlich davon.
   sections:
   - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.33333
+    lon: 26.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.8, S. 293, PDF-S. 275: 39°20''N., 26°09''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-nisis-gavadhas
   name: Nisis Gavadhas
   aliases:
@@ -404,9 +482,17 @@ places:
   short: Felsiges Inselchen mit Feuer vor der Nordwestküste.
   sections:
   - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.3017
+    lon: 26.025
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 19748"
 - id: pl-akra-fournia
   name: Akra Fournia
   aliases:
+  - Kap Fournia
   - Ordhimnos
   kind: Kap
   short: Nordwestende der klippigen Nordwestküste.
@@ -427,6 +513,13 @@ places:
   short: Große Bucht an der östlichen Nordküste.
   sections:
   - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.25
+    lon: 26.44
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "7,5 sm SO von Kap Skamnia und nördlich des Funkfeuers nach NGA Pub. 132 (2026) Abschn. 20.16, genähert"
 - id: pl-nisis-prassologos
   name: Nisis Prassologos
   aliases: []
@@ -437,12 +530,20 @@ places:
 - id: pl-nisoi-tokmakia
   name: Nisoi Tokmakia
   aliases:
+  - Tokmakia
   - Nisis Panayia
   - Nisis Panagia
   kind: Inselgruppe
   short: Inseln und Felsen im Nordteil von Ormos Makris Yialos, mit Nisis Panayia.
   sections:
   - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.3133
+    lon: 26.4483
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 19754, Feuer Panagia"
 - id: pl-muselim-kanal
   name: Muselim-Kanal
   aliases:
@@ -451,6 +552,14 @@ places:
   short: Durchfahrt zwischen der Nordseite von Lesbos und der türkischen Küste.
   sections:
   - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.41667
+    lon: 26.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.15, S. 296, PDF-S. 278: 39°25''N., 26°10''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-muselim-rock
   name: Muselim Rock
   aliases: []
@@ -468,6 +577,7 @@ places:
 - id: pl-akra-ayios-fokas-lesbos
   name: Akra Ayios Fokas
   aliases:
+  - Kap Agios Fokas
   - Agios Fokas
   kind: Kap
   short: Landspitze mit Riff bis 0,5 sm, weißes Haus nördlich davon.

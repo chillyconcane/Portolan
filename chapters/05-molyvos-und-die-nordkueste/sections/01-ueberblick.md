@@ -12,26 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Molyvos und Mithymna.
+Kap Molyvos mit Feuer, den Bootshafen und die Reede von Mithymna, die Abwasserleitung und die Behörde beschreiben.
 
 ## Kurzbeschreibung
 
-Molyvos und Mithymna.
+Klippiges Kap mit Sektorenfeuer; Bootshafen hinter gebogenem Wellenbrecher; Reede vor Mithymna bei Ostwind auf 18 bis 37 m, im Sommer Schwell; Abwasserleitung; Hafenstation; kein Grenzübergang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.8, gedr. S. 293 (PDF-S. 275), vollständig gelesen und eingepflegt (Akra Molivos, Feuer, Bootshafen, Reede, Abwasserleitung). Skriptbefund „330 m, Ortsbezug offen“: Angabe steht im zitierten Absatz (Leitung 0,6 sm südwestlich von Akra Molivos). Ausgabe 2011, Abschn. 20.8, S. 232: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 19740 und 19744, S. 307. Nr. 19744 (Mithimna, Bucht) 2011: F.R., 12 m, 3 sm → 2025: Fl.R. 3s, 7 m, 3 sm; im Text berichtigt. Nr. 19740 unverändert. Amtlich: Verzeichnis der Hafenbehörden (hcg.gr), am 05.12.2026 direkt gelesen: Hafenstation Mithymna. Ergänzend als Hinweis, nicht übernommen: Noonsite (Stand 10/2016), direkt gelesen: Liegeplätze am Außenwellenbrecher, schlechter Ankergrund, Innenhafen mit sehr enger Einfahrt nur für sehr kleine Yachten; mySea „Mithimna“ (Suchauszug): bis 3 m am Stadtkai, bis 4 m an der Mole, Einfahrt Innenbecken rund 10 m. Tiefen amtlich nicht belegt, in #556. Nicht vollständig geprüft. Nachrecherche 08.12.2026 (#556): Mithymna kein Seegrenzübergang, Petra nur im Sommer, nach ABl. C/2025/2756 (Volltext im Browser gelesen) ergänzt. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.8, S. 297. Feuer Pub. 113 (Nov. 2025) Nr. 19740, 19744. Keine Freigabe.
 
 ## Manuskript
 
-Akra Molivos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps. Die Feuerliste (Ausgabe 2025) gibt L.Fl.W.G. 10s, 27 m, weiß 12 und grün 8 sm an: weiß von 068° bis 219°, grün bis 239°, weiß bis 263°.
+### Kap Molyvos
 
-An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf führt die Feuerliste (Ausgabe 2025) ein rotes Blitzfeuer Fl.R. 3s, 7 m, 3 sm. Bei Ostwind kann man auf der Reede vor Mithymna ankern, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18–37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede.
+Kap Molyvos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps und zeigt LFl WG 10s, 27 m, 12/8 sm: weiß von 068° bis 219°, grün bis 239°, weiß bis 263° (Stand 2025). Eine Abwasserleitung beginnt 0,6 sm südwestlich des Kaps am Ufer und reicht 330 m nach Westen unter Wasser.
 
-Eine Abwasserleitung beginnt 0,6 sm südwestlich von Akra Molivos am Ufer und reicht 330 m nach Westen unter Wasser.
+### Mithymna
 
-Zuständig ist die Hafenstation (Limenikos Stathmos) Mithymna.
-
-Mithymna ist keine Grenzübergangsstelle der EU. Einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini.
+An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf zeigt ein Feuer Fl R 3s, 7 m, 3 sm (Stand 2025). Bei Ostwind ankert man auf der Reede vor Mithymna, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18 bis 37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede. Zuständig ist die Hafenstation Mithymna. Mithymna ist keine Grenzübergangsstelle der EU; einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini.

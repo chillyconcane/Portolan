@@ -12,30 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sigri hinter den Inseln.
+Kap Saratsina, die Inseln Megalonisi und Sedousa, die Bucht und das Dorf Sigri mit Zufahrten und Ankerplatz sowie Schutzgebiet und Versteinerten Wald beschreiben.
 
 ## Kurzbeschreibung
 
-Sigri hinter den Inseln.
+Kap Saratsina steil mit Feuer, von Westen schwer auszumachen; Megalonisi mit weißen Klippen und großem Feuer; Sedousa mit Bank und Felsen; Bucht Sigri mit Zufahrt südlich der Insel, Ankerplatz auf 20 m; Natura 2000, Versteinerter Wald, Meerespark Nisiopi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.2–20.3, gedr. S. 291 (PDF-S. 273), vollständig gelesen und eingepflegt (Akra Saratsina, Nisis Megalonisi, Nisis Sedhousa, Ormos Sigri, Zufahrten, Ankerplatz). Namensform: Band „Sedousa“, NGA „Sedhousa“ (griechische Umschrift), bekannt. Ausgabe 2011, Abschn. 20.2–20.3, S. 231: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 19732 („Nisis Sigri“) und 19736, S. 307; Angaben im Text unverändert. Höhenfrage geklärt: Die Ausgabe 2025 nennt wie 2011 einen Rundturm von 43 Fuß (rund 13 m), Wikipedia 13,4 m; die 15 m der NGA weichen ab. Der Skriptbefund „kein Feuer zugeordnet“ (S. 291) lag am Namen „Nisis Sigri“ in der Feuerliste. Amtlich: Verzeichnis der Hafenbehörden (hcg.gr), am 05.12.2026 direkt gelesen: Hafenstation Sigri. Natura-2000-Gebiet GR4110003 über Filotis (Stand 01.05.2009), direkt gelesen: 20.817,04 ha, davon 19.630,27 ha Land; Fossilfundstelle Akrotirio Sigri als Naturdenkmal geschützt; Mönchsrobbe. Naturkundemuseum des Versteinerten Waldes, Seite „Nissiopi Park“, am 05.12.2026 direkt gelesen. Ergänzend: Wikipedia „Megalonisi Lighthouse“ (Namensform Nisiopi). Als Hinweis, nicht übernommen: Noonsite (Stand 10/2020) meldet Bauarbeiten im Hafen Sigri seit Sommer 2020 und Ankern südlich des Orts; heutiger Stand des Hafens offen, in #556. Nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.3, S. 295. Feuer Pub. 113 (Nov. 2025) Nr. 19732, 19736. Turmhöhe Megalonisi: Pub. 132 nennt 15 m, Pub. 113 13,1 m (Befund). Keine Freigabe.
 
 ## Manuskript
 
-Akra Saratsina, das Westende von Lesbos, ist ein steiler, 53 m hoher Klippenvorsprung mit Feuer. Von Süden fällt das Kap durch seinen jähen Abbruch auf; von Westen verschmilzt es mit dem hohen Land dahinter und ist schwer auszumachen. Die See hat es stellenweise unterspült, vor seinem Nordwestende liegt Geröll abgestürzter Klippen. Die Feuerliste (Ausgabe 2025) gibt Fl.W.R. 3s, 23 m, weiß 5 und rot 3 sm an.
+### Kap Saratsina
 
-Nisis Megalonisi ist 62 m hoch, ihre Westseite bilden auffällige weiße Klippen. Dort steht ein auffälliger Turm mit Feuer, nach der NGA 15 m hoch. Die Feuerliste (Ausgabe 2025) führt ihn als „Nisis Sigri“ mit Fl.(2)W. 15s, 53 m Feuerhöhe und 21 sm, runder Turm mit Wohnhaus. Nisis Sedousa (NGA: Sedhousa), 43 m hoch, liegt 0,9 sm südwestlich davon und ist von einer flachen Bank und zahlreichen Felsen umgeben.
+Kap Saratsina, das Westende von Lesbos, ist ein steiler, 53 m hoher Klippenvorsprung. Von Süden fällt das Kap durch seinen jähen Abbruch auf; von Westen verschmilzt es mit dem hohen Land dahinter und ist schwer auszumachen. Die See hat es stellenweise unterspült, vor seinem Nordwestende liegt Geröll abgestürzter Klippen. Das Feuer zeigt Fl WR 3s, 23 m, 5/3 sm (Stand 2025).
 
-Örtlich heißt Megalonisi auch Nisiopi.
+### Megalonisi
 
-Ormos Sigri greift zwischen Akra Saratsina und einer Landspitze 2,5 sm nördlich in die Küste; Megalonisi und Sedousa schützen die Bucht nach Westen. Ein schmaler Weg führt nördlich um Megalonisi herum hinein. Die Hauptzufahrt verläuft südlich der Insel und lässt sich beiderseits von Sedousa ansteuern. Das Dorf Sigri steht an der Ostseite der Bucht hinter einem kleinen Fischerhafen. Mit Ortskenntnis ankert man in der Bucht auf 20 m, etwa 0,3 sm westnordwestlich einer Festungsruine am Westende des Orts.
+Megalonisi (Nisiopi, 39°13′N 25°50′E) ist 62 m hoch, ihre Westseite bilden auffällige weiße Klippen. Dort steht ein auffälliger runder Turm mit Wohnhaus und dem Feuer Fl(2) W 15s, 53 m, 21 sm (Stand 2025). Die Insel bildet mit dem umgebenden Seegebiet das Westende des Versteinerten Waldes; das Naturkundemuseum in Sigri betreibt hier den Meerespark Nisiopi, den ersten marinen Fossilpark Griechenlands.
 
-Zuständig ist die Hafenstation (Limenikos Stathmos) Sigri.
+### Sedousa
+
+Sedousa, 43 m hoch, liegt 0,9 sm südwestlich von Megalonisi und ist von einer flachen Bank und zahlreichen Felsen umgeben.
+
+### Sigri
+
+Die Bucht von Sigri greift zwischen Kap Saratsina und einer Landspitze 2,5 sm nördlich in die Küste; Megalonisi und Sedousa schützen sie nach Westen. Ein schmaler Weg führt nördlich um Megalonisi herum hinein. Die Hauptzufahrt verläuft südlich der Insel und lässt sich beiderseits von Sedousa ansteuern. Das Dorf Sigri steht an der Ostseite der Bucht hinter einem kleinen Fischerhafen. Mit Ortskenntnis ankert man in der Bucht auf 20 m, etwa 0,3 sm westnordwestlich einer Festungsruine am Westende des Orts. Zuständig ist die Hafenstation Sigri.
 
 Die Westhalbinsel mit Sigri, Eresos und Antissa bildet das Natura-2000-Gebiet GR4110003 von rund 20.800 ha. Es umfasst den Versteinerten Wald; die Fossilfundstelle am Kap von Sigri ist als Naturdenkmal geschützt, und vor der Küste kommt die Mittelmeer-Mönchsrobbe vor.
-
-Megalonisi umschließt die Bucht von Sigri nach Westen und bildet mit dem umgebenden Seegebiet das Westende des Versteinerten Waldes. Das Naturkundemuseum in Sigri betreibt hier den Meerespark Nisiopi, den ersten marinen Fossilpark Griechenlands.

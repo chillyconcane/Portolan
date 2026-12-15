@@ -1,0 +1,44 @@
+bericht: editorial/initialisierung-nordaegaeis-lesbos-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-strom-und-ankerraum
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Skala Polichnitou: Tiefen und Liegeplätze fehlen; nur die Hafenfeuer sind beschrieben.'
+  richtung: Hafenangaben aus Hafenhandbuch oder Hafenabteilung ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Petra: Hafen, Tiefen und Liegeplätze des Orts fehlen.'
+  richtung: Aus Hafenhandbuch oder Luftbild ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Megalonisi: Turmhöhe im Seehandbuch 15 m, im Feuerverzeichnis 13,1 m; im Text nicht genannt.'
+  frage: Welche Turmhöhe gilt?
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer Garbia: Feuerverzeichnis nennt Nisos Garbia; Gleichsetzung mit Vrachonisis Kalloni nur nach der Position.'
+  richtung: Name an Seekarte prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marina Mytilini: Liegeplätze, Länge, Tiefe und Kanal nur nach Betreiberangabe.'
+  richtung: Mit Hafenhandbuch oder Hafenamt abgleichen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Plomari: Tiefen und Liegeplätze im Fischerhafen fehlen.'
+  richtung: Aus Hafenhandbuch oder Hafenstation ergänzen.
+  status: offen
