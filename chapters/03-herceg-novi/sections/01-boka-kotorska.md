@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiete P-9 und P-10 PDF-S. 184–185. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-5.md`.
+
 ## Manuskript
 
 ### Boka Kotorska
@@ -34,6 +36,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Die Boka Kotorska (42°23'N, 18°32'E) ist ein großer Golf aus einem Einfahrtskanal und drei miteinander verbundenen Becken: dem Topaljski zaliv im Westen, dem Tivatski zaliv in der Mitte und dem Kotorski zaliv mit dem Morinjski zaliv im Osten. Die Becken geben Schiffen jeder Größe ausgezeichneten Schutz. In ihrer Mitte besteht der Grund meist aus Schlick, nahe den Ufern aus Sand, Schlick und Muscheln. Hohes Land umgibt die Becken; bei klarem Wetter sind einzelne Gipfel gut zu erkennen, etwa der Radostak, 1.446 m, 6,3 sm nördlich von Rt Oštro, und die Dobroštica, 1.570 m, 1 sm WNW davon.
 
 Die Seegrenze zwischen Kroatien und Montenegro verläuft im Bereich der Einfahrt in die Boka Kotorska. Für die Küste von Montenegro gilt eine Warnung des Seehandbuchs: Lotungen und Küstenlinie der Seekarten sind nicht überall zuverlässig, und Anleger in einzelnen Häfen können verfallen sein. Vor dem Anlaufen unbekannter Anleger fragt man die Hafenbehörde.
+
+#### Schießgebiete vor der Küste
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt in der offenen See zwei militärische Schießgebiete: P-9 südlich und südwestlich der Einfahrt in die Boka Kotorska und P-10 südlich von Budva. Beide stehen im Handbuch in einer Liste kroatischer Gebiete, liegen aber vor der montenegrinischen Küste; die Liste stammt zum Teil aus der Zeit vor der Trennung der beiden Staaten. Ob die Gebiete heute genutzt werden, ist hier nicht belegt. Vor der Fahrt die nautischen Warnnachrichten abhören und bei VTS Montenegro oder der Hafenbehörde nachfragen.
 
 #### VTS Montenegro
 
