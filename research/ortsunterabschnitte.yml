@@ -1,0 +1,96 @@
+datum: '2026-12-15'
+quellcommit: 495a8a9d7eaae33f24f187ee6e725bcb0fbd4771
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-gaza
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-kueste-vor-gaza-und-aschkelon/sections/01-ueberblick.md
+  ueberschrift: Gaza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aschkelon
+  abschnitt: sec-01-02-aschkelon-und-die-terminalgewaesser
+  pfad: chapters/01-die-kueste-vor-gaza-und-aschkelon/sections/02-aschkelon-und-die-terminalgewaesser.md
+  ueberschrift: Aschkelon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mari-b
+  abschnitt: sec-01-02-aschkelon-und-die-terminalgewaesser
+  pfad: chapters/01-die-kueste-vor-gaza-und-aschkelon/sections/02-aschkelon-und-die-terminalgewaesser.md
+  ueberschrift: Mari-B
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aschdod
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aschdod/sections/01-ueberblick.md
+  ueberschrift: Aschdod
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-aschdod
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aschdod/sections/01-ueberblick.md
+  ueberschrift: Marina Aschdod
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tel-aviv
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tel-aviv-jaffa-und-herzlia/sections/01-ueberblick.md
+  ueberschrift: Tel Aviv
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jaffa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tel-aviv-jaffa-und-herzlia/sections/01-ueberblick.md
+  ueberschrift: Jaffa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-herzlia
+  abschnitt: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+  pfad: chapters/03-tel-aviv-jaffa-und-herzlia/sections/02-herzlia-und-die-grenzen-der-quellenabdeckung.md
+  ueberschrift: Herzlia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hadera
+  abschnitt: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+  pfad: chapters/03-tel-aviv-jaffa-und-herzlia/sections/02-herzlia-und-die-grenzen-der-quellenabdeckung.md
+  ueberschrift: Hadera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atlit
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/01-ueberblick.md
+  ueberschrift: Atlit
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-karmel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/01-ueberblick.md
+  ueberschrift: Kap Karmel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-haifa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/01-ueberblick.md
+  ueberschrift: Haifa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akko
+  abschnitt: sec-04-02-akko-und-rosch-hanikra
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/02-akko-und-rosch-hanikra.md
+  ueberschrift: Akko
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nahariyya
+  abschnitt: sec-04-02-akko-und-rosch-hanikra
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/02-akko-und-rosch-hanikra.md
+  ueberschrift: Nahariyya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rosch-hanikra
+  abschnitt: sec-04-02-akko-und-rosch-hanikra
+  pfad: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/02-akko-und-rosch-hanikra.md
+  ueberschrift: Rosch haNikra
+  ebene: 3
+  bezug: ausgearbeitet

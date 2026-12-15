@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Herzlia und die Grenzen der Quellenabdeckung.
+Die Marina Herzlia als wichtigsten Einklarierungshafen der mittleren Küste beschreiben, soweit Quellen sie tragen, und die Küste bis Hadera anschließen.
 
 ## Kurzbeschreibung
 
-Herzlia und die Grenzen der Quellenabdeckung.
+Marina Herzlia mit Feuer und Einklarierung nach Seglerberichten, das Kraftwerksterminal Hadera mit Schornsteinen und Sperrflächen, das Feuer Mikhmoret.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47–54; PDF-Seiten 57–64.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Herzlia ist in Pub. 132 nicht beschrieben; Feuer Pub. 113 (Nov. 2025) Nr. 21238, 21236, 21234, 21234.2, 21234.4; Einklarierung nach Noonsite (`src-web-noonsite-israel`), Stand 2017 bis 2022. Hadera nach NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.7, PDF-S. 61. Einfahrtstiefen und Liegeplätze der Marina offen (Nachlauf). Keine Freigabe.
 
 ## Manuskript
 
-Herzlia gehört zum behandelten Küstenabschnitt nördlich Tel Avivs. Die hier ausgewerteten NGA-Passagen beschreiben die dortige Marina nicht gesondert. Belastbare aktuelle Einfahrtsmaße, Liegeplatztiefen, Funkverfahren und Einreiseabfertigung sind damit für diesen Ort nicht nachgewiesen; solche Zahlen werden nicht aus den Verhältnissen benachbarter Häfen übertragen. Die aktuelle Sicherheitslage des Landes und eine erforderliche gesonderte Einlaufbestätigung bleiben für die gesamte Küste maßgeblich.
+### Herzlia
+
+Die Marina Herzlia liegt rund 8 sm nördlich von Jaffa. Ihr Wellenbrecher trägt ein Feuer Fl G 5s, Feuerhöhe 15 m, Tragweite 12 sm (Stand 2025). Seglerberichte nennen sie den günstigsten Einklarierungshafen für Yachten, die von Norden kommen, und den, den Besucher statt Tel Aviv anlaufen; sie raten, Marina und Marine vorab per E-Mail zu benachrichtigen und nicht am Schabbat anzukommen. Das amerikanische Seehandbuch beschreibt die Marina nicht. Einfahrtstiefe, Liegeplätze, Funkkanal und Abfertigungszeiten sind daher vor der Ansteuerung bei der Marina zu erfragen.
+
+### Hadera
+
+Vor dem Kraftwerk Hadera liegt ein Terminal aus einem Tankerliegeplatz an Festmachetonnen und einem 2.000 m langen Kohlesteg mit 20,5 m Wasser am Kopf; dazu kommt ein Flüssiggasterminal an einer Tonne. Zwei 254 m hohe Schornsteine am Kraftwerk sind weithin zu sehen, die kleine Stadt liegt 2 sm südöstlich. Der Stegkopf zeigt F R, die Köpfe zweier Wellenbrecher Fl G 2s und Fl R 5s (Stand 2025). Es besteht Lotsenpflicht, Lotsen auf UKW-Kanal 10 und 16. Zwei Ankerplätze liegen 1,4 und 2,4 sm nordnordwestlich des Stegkopfs, ein Ankerplatz für Gastanker 4,8 sm südwestlich. Südlich des Terminals liegen mehrere Sperrgebiete vor der Küste.
+
+Bei Mikhmoret, an der Seefahrtsschule zwischen Herzlia und Hadera, steht ein Wechselfeuer Al Fl W R 15s, Feuerhöhe 14 m, Tragweite 10 sm (Stand 2025).

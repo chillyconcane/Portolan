@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Israel und die Küste vor Gaza: Kapitel 1 – Die Küste vor Gaza und Aschkelon; Kapitel 2 – Aschdod; Kapitel 3 – Tel Aviv, Jaffa und Herzlia; Kapitel 4 – Haifa, Akko und die Küste bis Rosch haNikra. Der.'
-  description: 'Israel und die Küste vor Gaza: Kapitel 1 – Die Küste vor Gaza und Aschkelon; Kapitel 2 – Aschdod; Kapitel 3 – Tel Aviv, Jaffa und Herzlia; Kapitel 4 – Haifa, Akko und die Küste bis Rosch haNikra. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Küste Israels und des Gazastreifens von Rafah bis Rosch haNikra: die gesperrte Seezone vor Gaza, Aschkelon, Aschdod, Tel Aviv-Jaffa, Herzlia, Hadera, Kap Karmel, Haifa und Akko, mit Feuern, Reeden, Sperrgebieten und den Meldepflichten gegenüber der Marine.'
+  description: 'Der Band beschreibt die Küste der südlichen Levante von der ägyptischen Grenze bis zum Libanon. Vor Gaza liegt eine gesperrte Seezone, die die israelische Marine blockiert; vor der übrigen Küste gelten Sicherheits- und Schießgebiete, Annäherungswege, eine Höchstgeschwindigkeit und eine Meldepflicht für kleine Fahrzeuge 25 sm vor der Küste. Der Band nennt die Feuer mit Stand, Landmarken, Riffe, Gasplattformen mit Meldepflicht, die Häfen Aschdod und Haifa mit Lotsen, Reeden und Sperrflächen sowie die Marinas, in denen Yachten nach Seglerberichten einklarieren: Aschkelon, Herzlia und Haifa. Er ergänzt die Reviergrundlagen der Serie, die Einreise, Wetter und Funk behandeln. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben und die Sicherheitslage sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-die-kueste-vor-gaza-und-aschkelon
     public: true

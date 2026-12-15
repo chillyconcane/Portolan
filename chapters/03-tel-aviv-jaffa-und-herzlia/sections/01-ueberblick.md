@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Tel Aviv und Jaffa.
+Tel Aviv-Jaffa mit Hafenbecken, Marinas, Feuern, Reeden und Sperrflächen beschreiben.
 
 ## Kurzbeschreibung
 
-Tel Aviv und Jaffa.
+Zusammengewachsene Küstenstadt mit Marina im Norden und Kleinfahrzeug- und Yachthafen bei Jaffa im Süden, offenen Reeden, Anker- und Fischereiverbot vor der Stadtmitte und Fahrverbot am Flughafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47–54; PDF-Seiten 57–64.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.6, S. 50–51; 3.5 nach NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`). Feuer Pub. 113 (Nov. 2025) Nr. 21240, 21252, 21256, 21257, 21258. Marina Tel Aviv kein Einklarierungshafen nach Noonsite (`src-web-noonsite-israel`). Keine Freigabe.
 
 ## Manuskript
 
-Tel Aviv und Yafo (Jaffa) bilden eine zusammenhängende Küstenstadt. Die NGA-Unterlagen unterscheidet den nördlichen Bereich mit kleinem Hafenbecken und Marina vom ausgedehnten Kleinfahrzeug- und Yachthafen am Südende. Die Außenreeden bleiben offene Küstenliegeplätze; die in der NGA genannten 12–18 m sind historische Tiefenangaben und keine aktuelle Ankerzulassung. Vor dem mittleren Stadtabschnitt verzeichnet sie eine weit seewärts reichende Anker- und Fischereiverbotsfläche.
+Zwischen Aschdod und Tel Aviv ist die Küste niedrig, mit Feldern und Weideland; 25 sm landeinwärts zieht sich ein Gebirgszug mit vielen Dörfern an den Hängen. Der Nahal Soreq mündet 7,5 sm nordnordöstlich von Aschdod. Vor diesem Küstenstück liegen Gebiete mit Fahrverbot.
+
+### Tel Aviv
+
+Tel Aviv und Jaffa (Yafo) sind zu einer Stadt zusammengewachsen. Seit Aschdod in Betrieb ist, ist der Hafen von Tel Aviv für die Handelsschifffahrt geschlossen. Vor dem Nordende der Stadt liegen zwei Tankerliegeplätze aus mehreren Festmachetonnen, über Leitungen mit dem Land verbunden, dazu ein kleines Leichterbecken und eine Marina; deren Wellenbrecher zeigt Fl(5) G 20s, der Wellenbrecher am Kraftwerk Fl(2) R 5s (Stand 2025). Die Marina ist nach Seglerberichten kein Einklarierungshafen; Besucher aus dem Ausland klarieren in Herzlia ein.
+
+Vor der Stadtmitte liegt ein Gebiet mit Anker- und Fischereiverbot, das bis 10 sm seewärts reicht. Dicht nördlich des Nordendes, am Flughafen, liegt ein Gebiet mit Fahrverbot bis 0,7 sm vor der Küste. Auf den Reeden vor dem Nord- und dem Südende der Stadt ist auf 12 bis 18 m Platz genug zum Ankern; beide sind offen.
+
+### Jaffa
+
+Vor dem Südende der Stadt liegt ein ausgedehnter Hafen für Kleinfahrzeuge und Yachten. Der Wellenbrecherkopf von Jaffa zeigt Fl G 4s, eine Richtfeuerlinie aus zwei festen roten Feuern führt in 129° hinein, und die Felsgruppe Andromeda ist mit einem gelben Funkelfeuer bezeichnet (Stand 2025).

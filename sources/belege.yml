@@ -1,0 +1,205 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Gaza: Küstenform und Zugangslage: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.2, S. 47; 3.1, S. 47
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Gaza: Küstenform und Zugangslage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Gaza: Küstenform und Zugangslage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-fcdo-israel-regional-2026
+  claim: 'Gaza: Küstenform und Zugangslage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Aschkelon und die Terminalgewässer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21272, 21272.1, 21272.1, 21272.2, 21272.3, 21273
+  certainty: confirmed
+  sections:
+  - sec-01-02-aschkelon-und-die-terminalgewaesser
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Aschkelon und die Terminalgewässer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-aschkelon-und-die-terminalgewaesser
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Aschkelon und die Terminalgewässer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-aschkelon-und-die-terminalgewaesser
+- id: bel-0008
+  src: src-web-noonsite-israel
+  claim: 'Aschkelon und die Terminalgewässer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-aschkelon-und-die-terminalgewaesser
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Handelshafen und separate Kleinfahrzeuganlage: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.4, S. 49–50
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Handelshafen und separate Kleinfahrzeuganlage: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21260, 21264, 21268, 21269
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Handelshafen und separate Kleinfahrzeuganlage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0012
+  src: src-web-noonsite-israel
+  claim: 'Handelshafen und separate Kleinfahrzeuganlage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Wind und veränderliche Anlagen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.1, S. 47; 3.4, S. 49; 3.10, S. 52
+  certainty: likely
+  sections:
+  - sec-02-02-wind-und-veraenderliche-anlagen
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Wind und veränderliche Anlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-wind-und-veraenderliche-anlagen
+- id: bel-0015
+  src: src-nga-pub140-2025
+  claim: 'Wind und veränderliche Anlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-wind-und-veraenderliche-anlagen
+- id: bel-0016
+  src: src-web-noonsite-israel
+  claim: 'Wind und veränderliche Anlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-wind-und-veraenderliche-anlagen
+- id: bel-0017
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Tel Aviv und Jaffa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.6, S. 50–51; 3.5 nach NGA Pub. 132, 17
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Tel Aviv und Jaffa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21240, 21252, 21256, 21257, 21258
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Tel Aviv und Jaffa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0020
+  src: src-web-noonsite-israel
+  claim: 'Tel Aviv und Jaffa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub113-2025-11
+  claim: 'Herzlia und die Grenzen der Quellenabdeckung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21238, 21236, 21234, 21234.2, 21234.4
+  certainty: confirmed
+  sections:
+  - sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+- id: bel-0022
+  src: src-web-noonsite-israel
+  claim: 'Herzlia und die Grenzen der Quellenabdeckung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+- id: bel-0023
+  src: src-nga-pub132-2026
+  claim: 'Herzlia und die Grenzen der Quellenabdeckung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+- id: bel-0024
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Haifa und Kap Karmel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.8, S. 51; 3.10, S. 52–54
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0025
+  src: src-nga-pub113-2025-11
+  claim: 'Haifa und Kap Karmel: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21212, 21216, 21220, 21228, 21232
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0026
+  src: src-nga-pub132-2026
+  claim: 'Haifa und Kap Karmel: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0027
+  src: src-web-noonsite-israel
+  claim: 'Haifa und Kap Karmel: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0028
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Akko und Rosch haNikra: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.9, S. 51–52; 3.11, S. 54
+  certainty: likely
+  sections:
+  - sec-04-02-akko-und-rosch-hanikra
+- id: bel-0029
+  src: src-nga-pub113-2025-11
+  claim: 'Akko und Rosch haNikra: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21204, 21208, 21209
+  certainty: confirmed
+  sections:
+  - sec-04-02-akko-und-rosch-hanikra
+- id: bel-0030
+  src: src-nga-pub132-2026
+  claim: 'Akko und Rosch haNikra: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-akko-und-rosch-hanikra
+- id: bel-0031
+  src: src-nga-pub140-2025
+  claim: 'Akko und Rosch haNikra: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-akko-und-rosch-hanikra
+- id: bel-0032
+  src: src-fcdo-israel-regional-2026
+  claim: 'Akko und Rosch haNikra: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-akko-und-rosch-hanikra

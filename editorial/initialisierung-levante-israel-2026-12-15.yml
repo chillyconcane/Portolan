@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-levante-israel-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina Herzlia in Pub. 132 nicht beschrieben; Einfahrtstiefe, Liegeplätze, Funkkanal und Abfertigung nur nach Noonsite
+    (Stand bis 2022).
+  richtung: 'Nachlauf: Marina Herzlia und israelische Behörden (Grenzpolizei, Marine) über den Browser.'
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-wind-und-veraenderliche-anlagen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Meldepflicht und Einklarierung für Yachten: amtlich nur Pub. 140 (Meldung 25 sm), Einklarierungshäfen und Zeiten
+    nur nach Noonsite.'
+  richtung: 'Nachlauf: amtliche israelische Quelle (Verkehrsministerium, Shipping and Ports Authority).'
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-aschkelon-und-die-terminalgewaesser
+  art: fakt
+  schweregrad: gering
+  befund: 'Marina Aschkelon: Liegeplätze und Tiefen nicht belegt; Sicherheitszone der Gasplattform nur nach Seglerbericht.'
+  richtung: 'Nachlauf: Marina Aschkelon.'
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sicherheitslage Gaza und libanesischer Grenzraum ändert sich laufend; Stand der FCDO-Information 04.12.2026.
+  richtung: Vor jeder Auflage neu prüfen; Sperrgebiete K, L, M aus Pub. 140 mit Koordinaten gegen aktuelle NtM abgleichen.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 6 Orte ohne Position (u. a. Gaza, Kap Karmel, Rosch haNikra, Mari-B).
+  richtung: Positionen im Korrekturlauf ergänzen (Mari-B 31°44′N 34°18′E aus Pub. 140).
+  status: offen
