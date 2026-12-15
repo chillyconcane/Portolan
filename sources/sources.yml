@@ -1,0 +1,157 @@
+references:
+- id: src-nga-lol-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Ausgabe November 2025, Informationsstand 15.11.2025. Für Band 4 ausgewertet: Nr. 17096 bis 17108
+    (Küçükçekmece bis Kumkapı), 17300.5 bis 17369 (Prinzeninseln, asiatische Küste, Haydarpaşa, Kadıköy,
+    Harem) und 17371 bis 17457 (Bosporus bis Beykoz und Umur-Bänke).'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1SFddli_35GunwLhF1mVhpxHlm4mRJXzT/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: '17. Auflage 2026, berichtigt bis 29.10.2026. Für Band 4 geprüft (Q3d, 15.12.2026): Sector 20
+    endet mit der Annäherung an die Dardanellen; Istanbul, Bosporus und Prinzeninseln werden nicht beschrieben.
+    Nur als Nachweis der Lücke geführt.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1PUS4CftLvkwXqm2pl46SRkHxJ1gkQ0-c/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: '18. Auflage 2025, berichtigt bis 24.09.2026. Für Band 4 ausgewertet: Turkey, Bridges (Bosporus-Brücken,
+    PDF-Seite 749 f.), Ice (PDF-Seite 755), Pilotage (Lotsenpflicht Galata, innerer Hafen, Selviburnu,
+    Çubuklu, Dolmabahçe; Lotsenposition Südeinfahrt, PDF-Seite 757), Submarine Exercise Areas M-24 (PDF-Seite
+    764), Traffic Separation Schemes (PDF-Seite 764) und Appendix IV (Fenerbahçe Naval Prohibited Area;
+    Yeşilköy Maritime Special Security Area mit offensichtlich fehlerhafter Breite 41°58′, PDF-Seite 774
+    f.).'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-navily-2026-12-14
+  type: webpage
+  title: Navily – strukturierte Community-Hinweise Marmarameer
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Nutzergenerierte Angaben, keine amtliche Quelle und kein Buchbeleg (Evidenz C). Nur strukturierte
+    Felder aus research/community-hinweise-2026-12-14.md und die Kandidatenliste #1626 verwendet; im Manuskript
+    als Seglerhinweise gekennzeichnet; keine Zitate, keine Nutzernamen.'
+  gw:
+    kind: web
+    license: Nutzungsbedingungen am 14.12.2026 nicht abschließend geklärt
+- id: src-dockwalk-2026-12-15
+  type: webpage
+  title: 'Dockwalk Superports: Marina-Einträge Türkei'
+  author:
+  - literal: Dockwalk
+  URL: https://www.dockwalk.com/superports/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Branchenverzeichnis, Suchvorschau am 15.12.2026 ausgewertet (Ataköy Marina, Setur Yalova Marina,
+    Viaport Marina). Evidenz B; Angaben nicht vom Betreiber bestätigt.
+  gw:
+    kind: web
+- id: src-predictwind-2026-12-15
+  type: webpage
+  title: 'PredictWind Marinas: Türkiye'
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com/marinas/trkiye/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Marinaverzeichnis, Suchvorschau am 15.12.2026 (Ataköy, Setur Kalamış-Fenerbahçe, Setur Yalova).
+    Evidenz B.
+  gw:
+    kind: web
+- id: src-cruiserswiki-2026-12-15
+  type: webpage
+  title: 'CruisersWiki: Atakoy Marina; Kalamıs and Fenerbahce Marinas'
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Kalam%C4%B1s_and_Fenerbahce_Marinas
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Gemeinschaftswiki, Direktabruf am 15.12.2026 mit HTTP 403 abgewiesen; nur Suchvorschau gelesen.
+    Evidenz B/C; einzelne Felder offensichtlich vertauscht (Länge/Tiefgang).
+  gw:
+    kind: web
+- id: src-tyha-2026-12-15
+  type: webpage
+  title: 'TYHA: Ataköy Marina'
+  author:
+  - literal: The Yacht Harbour Association
+  URL: https://www.tyha.co.uk/marina-details/atakoy-marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Verbandsverzeichnis, Suchvorschau am 15.12.2026 (865 Plätze, 100 m). Evidenz B.
+  gw:
+    kind: web

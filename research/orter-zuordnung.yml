@@ -1,0 +1,109 @@
+# Begleitdatei zur Ortsgliederung (#124): Orts-IDs zu Abschnitt, Dateipfad und Überschrift.
+# Kein natives Unterabschnittsmodell; die ###-Überschriften je Ort stehen im Manuskript.
+format: 1
+stand: '2026-12-15'
+zuordnungen:
+- section: sec-01-01-ueberblick
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/01-ueberblick.md
+  ueberschrift: 1.1 Überblick
+  orte:
+  - pl-kuecuekcekmece
+- section: sec-01-02-yesilkoey-und-atakoey
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+  ueberschrift: 1.2 Yeşilköy und Ataköy
+  orte:
+  - pl-atakoey-marina
+  - pl-atakoey-megayacht
+  - pl-baruthane
+  - pl-yesilkoey
+- section: sec-01-03-zeyport-yenikapi-und-kumkapi
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/03-zeyport-yenikapi-und-kumkapi.md
+  ueberschrift: 1.3 Zeyport, Yenikapı und Kumkapı
+  orte:
+  - pl-zeyport
+  - pl-yenikapi
+  - pl-kumkapi
+- section: sec-02-01-ueberblick
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/01-ueberblick.md
+  ueberschrift: 2.1 Überblick
+  orte:
+  - pl-ahirkapi
+  - pl-kiz-kulesi
+- section: sec-02-02-karakoey-und-goldenes-horn
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/02-karakoey-und-goldenes-horn.md
+  ueberschrift: 2.2 Karaköy und Goldenes Horn
+  orte:
+  - pl-karakoey
+  - pl-goldenes-horn
+- section: sec-02-03-haydarpasa-kadikoey-und-harem
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/03-haydarpasa-kadikoey-und-harem.md
+  ueberschrift: 2.3 Haydarpaşa, Kadıköy und Harem
+  orte:
+  - pl-haydarpasa
+  - pl-kadikoey
+  - pl-harem
+- section: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: 3.2 Europäisches Ufer bis Tarabya
+  orte:
+  - pl-bebek
+  - pl-rumelihisari
+  - pl-istinye
+  - pl-yenikoey
+  - pl-tarabya
+- section: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: 3.3 Asiatisches Ufer bis Beykoz
+  orte:
+  - pl-kandilli
+  - pl-kanlica
+  - pl-pasabahce
+  - pl-beykoz
+  - pl-selviburnu
+- section: sec-04-01-ueberblick
+  pfad: chapters/04-moda-bis-kartal/sections/01-ueberblick.md
+  ueberschrift: 4.1 Überblick
+  orte:
+  - pl-fener-burnu
+- section: sec-04-02-moda-kalamis-und-fenerbahce
+  pfad: chapters/04-moda-bis-kartal/sections/02-moda-kalamis-und-fenerbahce.md
+  ueberschrift: 4.2 Moda, Kalamış und Fenerbahçe
+  orte:
+  - pl-moda
+  - pl-setur-kalamis
+  - pl-fenerbahce
+  - pl-oezeller-marina
+- section: sec-04-03-caddebostan-bis-kartal
+  pfad: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  ueberschrift: 4.3 Caddebostan bis Kartal
+  orte:
+  - pl-goeztepe
+  - pl-caddebostan
+  - pl-bostanci
+  - pl-kuecuekyali
+  - pl-idealtepe
+  - pl-kartal
+- section: sec-05-01-ueberblick
+  pfad: chapters/05-prinzeninseln/sections/01-ueberblick.md
+  ueberschrift: 5.1 Überblick
+  orte:
+  - pl-sivriada
+- section: sec-05-02-kinaliada-und-burgazada
+  pfad: chapters/05-prinzeninseln/sections/02-kinaliada-und-burgazada.md
+  ueberschrift: 5.2 Kınalıada und Burgazada
+  orte:
+  - pl-kinaliada
+  - pl-burgazada
+  - pl-kasik-adasi
+- section: sec-05-03-heybeliada
+  pfad: chapters/05-prinzeninseln/sections/03-heybeliada.md
+  ueberschrift: 5.3 Heybeliada
+  orte:
+  - pl-heybeliada
+- section: sec-05-04-bueyuekada-und-sedef-adasi
+  pfad: chapters/05-prinzeninseln/sections/04-bueyuekada-und-sedef-adasi.md
+  ueberschrift: 5.4 Büyükada und Sedef Adası
+  orte:
+  - pl-bueyuekada
+  - pl-dil-burnu-adalar
+  - pl-sedef-adasi

@@ -1,0 +1,298 @@
+belege:
+- id: bel-b4-001
+  src: src-nga-lol-2025
+  locator: No. 17096, 17100, 17104
+  claim: Abwasserleitung Fl.Y 5s bei 40°58,8′ N 28°45,4′ E; Luftfahrtfeuer Yeşilköy Al.Fl.W.G 8s; Yeşilköy
+    Burnu Fl(2)W 10s, 23 m, 15 sm.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: paraphrase
+- id: bel-b4-002
+  src: src-nga-pub140-2025
+  locator: Traffic Separation Schemes, Turkey, Nr. 3 (PDF-Seite 764)
+  claim: Die Verkehrstrennung im südlichen Anlauf zum Bosporus und im Marmarameer ist bei der IMO angenommen.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: paraphrase
+- id: bel-b4-003
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Yesilkoy Maritime Special Security Area (PDF-Seite 775)
+  claim: Eckpunkte mit 41°58′ N angegeben; Breite offensichtlich fehlerhaft, Lage ungeklärt.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: paraphrase
+- id: bel-b4-004
+  src: src-nga-lol-2025
+  locator: No. 17105, 17105.1
+  claim: Ataköy Marina Anleger Fl.R 3s, Kai Fl.G 3s, 5 sm.
+  certainty: confirmed
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  use: paraphrase
+- id: bel-b4-005
+  src: src-dockwalk-2026-12-15
+  locator: Ataköy Marina
+  claim: UKW 73; 232 Plätze für Megayachten von 25 bis 100 m; Höchstlänge 75 m, Tiefgang 6 m.
+  certainty: likely
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  use: paraphrase
+- id: bel-b4-006
+  src: src-cruiserswiki-2026-12-15
+  locator: Atakoy Marina
+  claim: 700 Liegeplätze, Höchstlänge 40 m, Tiefgang 5 m, Anruf auf UKW 73.
+  certainty: likely
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  use: paraphrase
+- id: bel-b4-007
+  src: src-tyha-2026-12-15
+  locator: Ataköy Marina
+  claim: 865 Liegeplätze, Plätze bis 100 m.
+  certainty: likely
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  use: paraphrase
+- id: bel-b4-008
+  src: src-predictwind-2026-12-15
+  locator: Atakoy Marina
+  claim: Wassertiefe bei mittlerem Niedrigwasser über 3 m.
+  certainty: likely
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  use: paraphrase
+- id: bel-b4-009
+  src: src-navily-2026-12-14
+  locator: 'community-hinweise-2026-12-14.md und Kandidatenliste #1626 (Band 4, Kapitel 1)'
+  claim: Ataköy Marina (n=8, 2026), Ataköy Megayacht, Baruthane (Schlamm, n=3), Yeşilköy, Yenikapı (Schlamm,
+    n=4), Yenikapı Sahili.
+  certainty: uncertain
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+  use: paraphrase
+- id: bel-b4-010
+  src: src-nga-lol-2025
+  locator: No. 17105.2 bis 17108
+  claim: Zeyport Fl.R 3s und Fl.G 3s; Yenikapı Wellenbrecher Fl(2)R 5s, 9 m, 8 sm, Ostpier Fl(4)Y 15s;
+    Kumkapı Fl.R 3s, 8 m, 5 sm.
+  certainty: confirmed
+  sections:
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+  use: paraphrase
+- id: bel-b4-011
+  src: src-nga-lol-2025
+  locator: No. 17340, 17372
+  claim: Ahırkapı Burnu Fl.W 6s, 36 m, 15 sm, Horn; Leanderturm Fl.WR 3s, W 14 sm, R 11 sm, W 000°–030°,
+    Verkehrsüberwachungsstation.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-b4-012
+  src: src-nga-pub140-2025
+  locator: Pilotage, Turkish Straits (PDF-Seite 757)
+  claim: Lotsen für den Bosporus empfohlen, Pflicht u. a. für Galata und den inneren Hafen, Selviburnu,
+    Çubuklu und die Reede Dolmabahçe; Lotsen steigen 5 sm südlich Ahırkapı zu; Lotsenstation 41°00′42″
+    N 29°00′38″ E.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-karakoey-und-goldenes-horn
+  - sec-03-01-ueberblick
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  use: paraphrase
+- id: bel-b4-013
+  src: src-nga-lol-2025
+  locator: No. 17388, 17389
+  claim: Salıpazarı Fl(3)G 10s, 13 m, 10 sm; Kabataş Fl(4)Y 12s.
+  certainty: confirmed
+  sections:
+  - sec-02-02-karakoey-und-goldenes-horn
+  use: paraphrase
+- id: bel-b4-014
+  src: src-navily-2026-12-14
+  locator: 'Kandidatenliste #1626 (Karaköy, Ayvansaray, Camiikebir)'
+  claim: Je ein Ankerplatz mit einer Bewertung.
+  certainty: uncertain
+  sections:
+  - sec-02-02-karakoey-und-goldenes-horn
+  use: paraphrase
+- id: bel-b4-015
+  src: src-nga-lol-2025
+  locator: No. 17344 bis 17369
+  claim: Haydarpaşa innerer und äußerer Wellenbrecher mit Racon G und C, Glocke; Kadıköy Iso.W 4s, 14
+    m, 13 sm; Fähranleger; Harem.
+  certainty: confirmed
+  sections:
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+  use: paraphrase
+- id: bel-b4-016
+  src: src-nga-pub140-2025
+  locator: Turkey, Bridges, Istanbul Bogazi (PDF-Seite 749 f.)
+  claim: Sichere Durchfahrtshöhen 58 m (15.-Juli-Brücke) und 64 m (Fatih-Sultan-Mehmet-Brücke); Verbot
+    ab 58 m Lufttiefgang, Schlepperbegleitung 54 bis 58 m.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-b4-017
+  src: src-nga-lol-2025
+  locator: No. 17376 bis 17384, 17422 bis 17422.6
+  claim: Brückenfeuer Oc.G, Oc.R, Oc.Y und Oc.W an beiden Bosporus-Brücken.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-b4-018
+  src: src-nga-pub140-2025
+  locator: Ice (PDF-Seite 755)
+  claim: Treibeis aus dem Schwarzen Meer kann in strengen Wintern Teile des Bosporus blockieren.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-b4-019
+  src: src-nga-lol-2025
+  locator: No. 17396 bis 17420, 17424, 17436, 17438, 17452
+  claim: Feuer am europäischen Ufer von Defterdar Burnu bis Kireç Burnu; Bebek-Bank mit Bootsfahrwasser;
+    Ostkardinal Yeniköy.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+  use: paraphrase
+- id: bel-b4-020
+  src: src-navily-2026-12-14
+  locator: 'Kandidatenliste #1626 (Bebek Koyu, İstinye İşpark, Istmarin Tarabya, Mia, Beykoz)'
+  claim: Kandidaten ohne oder mit einer Bewertung.
+  certainty: uncertain
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  use: paraphrase
+- id: bel-b4-021
+  src: src-nga-lol-2025
+  locator: No. 17392, 17400, 17412 bis 17457
+  claim: Feuer am asiatischen Ufer von Beylerbeyi bis Beykoz, Selviburnu und Südkardinal Umur-Bänke.
+  certainty: confirmed
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  use: paraphrase
+- id: bel-b4-022
+  src: src-nga-lol-2025
+  locator: No. 17304, 17320, 17328, 17336
+  claim: Dilek Kayalığı Südkardinal mit Racon B und Hinweis auf das Stromkabel; Yıldız Kayalığı Einzelgefahr;
+    Fener Burnu Fl(2)W 12s, 25 m, 15 sm; Öreke Taşı Q(2)W 5s.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  use: paraphrase
+- id: bel-b4-023
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Fenerbahce Naval Prohibited Area (PDF-Seite 774)
+  claim: Sechs Eckpunkte zwischen 40°57′51″ und 40°58′14″ N sowie 29°01′23″ und 29°01′59″ E.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  use: paraphrase
+- id: bel-b4-024
+  src: src-nga-lol-2025
+  locator: No. 17337 bis 17339.1
+  claim: Fenerbahçe Molenfeuer Fl(2)G 10s und Fl(2)R 10s; Marina Fl.G 10s und Fl.R 10s; Moda F.R.
+  certainty: confirmed
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  use: paraphrase
+- id: bel-b4-025
+  src: src-cruiserswiki-2026-12-15
+  locator: Kalamıs and Fenerbahce Marinas
+  claim: 1069 Liegeplätze; UKW 72 oder 16, Rufname Setur Marina; Reservierung im Sommer empfohlen.
+  certainty: likely
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  use: paraphrase
+- id: bel-b4-026
+  src: src-predictwind-2026-12-15
+  locator: Setur Kalamış Fenerbahçe Marinas
+  claim: Arbeitskanal UKW 72.
+  certainty: likely
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  use: paraphrase
+- id: bel-b4-027
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md (Band 4, Kapitel 4)
+  claim: Moda-Kızıltoprak (Schlamm, n=9, 2025), Setur Kalamış (n=9), Fenerbahçe (n=2), Özeller (n=1, 2022),
+    Göztepe (2019), Caddebostan, İdealtepe (n=2, 2023), Küçükyalı.
+  certainty: uncertain
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  - sec-04-03-caddebostan-bis-kartal
+  use: paraphrase
+- id: bel-b4-028
+  src: src-nga-lol-2025
+  locator: No. 17324, 17324.5
+  claim: Bostancı Südwellenbrecher Fl.R 2s, Pierkopf Fl.G 3s.
+  certainty: confirmed
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+  use: paraphrase
+- id: bel-b4-029
+  src: src-nga-lol-2025
+  locator: No. 17316
+  claim: Sivriada Fl.W 3s, 95 m, 13 sm, Racon O.
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: paraphrase
+- id: bel-b4-030
+  src: src-nga-pub140-2025
+  locator: Submarine Exercise Areas, M-24 (PDF-Seite 764)
+  claim: Gebiet M-24 zwischen 40°41′12″ und 40°49′12″ N sowie 28°51′54″ und 29°06′36″ E.
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: paraphrase
+- id: bel-b4-031
+  src: src-nga-lol-2025
+  locator: No. 17317, 17303, 17303.5
+  claim: Kınalıada Iso.Y 2s; Burgaz Adası Fl.R 3s, 4 m, 3 sm; Pier Fl(4)Y 15s.
+  certainty: confirmed
+  sections:
+  - sec-05-02-kinaliada-und-burgazada
+  use: paraphrase
+- id: bel-b4-032
+  src: src-nga-lol-2025
+  locator: No. 17301 bis 17302
+  claim: Heybeliada Südmole Fl.R 3s, Nordmole Fl.G 3s; Bootshafen Fl.G 3s, 7 sm.
+  certainty: confirmed
+  sections:
+  - sec-05-03-heybeliada
+  use: paraphrase
+- id: bel-b4-033
+  src: src-nga-lol-2025
+  locator: No. 17300.5 bis 17300.65
+  claim: Büyükada Fl(4)Y 10s, Fähranleger Iso.Y 3s, Bank Nordseite Fl(3)Y 8s.
+  certainty: confirmed
+  sections:
+  - sec-05-04-bueyuekada-und-sedef-adasi
+  use: paraphrase
+- id: bel-b4-034
+  src: src-navily-2026-12-14
+  locator: 'community-hinweise-2026-12-14.md und Kandidatenliste #1626 (Prinzeninseln)'
+  claim: Ankerplätze und Häfen auf Kınalıada, Burgazada, Kaşık Adası, Heybeliada, Büyükada und Sedef Adası
+    mit Grund, Windschutz und letzter Bewertung.
+  certainty: uncertain
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-kinaliada-und-burgazada
+  - sec-05-03-heybeliada
+  - sec-05-04-bueyuekada-und-sedef-adasi
+  use: paraphrase
