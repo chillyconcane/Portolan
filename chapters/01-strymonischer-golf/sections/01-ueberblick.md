@@ -12,22 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Strymonischer Golf.
+Den Strymonischen Golf mit Eingang, Landmarken, Kap Apollonias, der Bucht Marmari und Olympiada beschreiben.
 
 ## Kurzbeschreibung
 
-Strymonischer Golf.
+Eingang zwischen Kap Elefthera und Kap Apollonias, 13 sm; gebirgiger, bewaldeter Golfkopf mit Ebene; Kap Apollonias mit gefährlichen Untiefen; Bucht Marmari frei mit 12 m am Kopf und flachem Inselchen; Olympiada mit Schutzbuchten und Hafenfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.15–17.26; gedruckte S.261–264, PDF-S.248–251.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 17.15, gedr. S. 261 (PDF-S. 248), vollständig gelesen und eingepflegt (Kolpos Orfanou, Akra Apollonias mit Turm, Akra/Ormos Marmari, Olimbias). Ausgabe 2011, Abschn. 17.15, S. 204–205: gleichlautend. Korrektur: „vor Olympiada“ war ungenau, die zwei Buchten liegen am Südufer der Bucht von Olympiada. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16710 (Olimbias), S. 260; unverändert. Amtliche Zweitquelle: Küstenwache, Verzeichnis der Hafenbehörden (Hafenstation Stavros zuständig, nicht bestätigt); ergänzende Quelle: keine gefunden. Offen: amtliche und ergänzende Zweitquelle für den Golf; Namensform Elefthera/Elevthera. Nachprüfung 05.12.2026 nach Netzfreigabe: Hafengesellschaften Kavala und Alexandroupolis, NECCA und HNHS (Navwarns, alle 38 Listenseiten nach Orten des Bands durchsucht) direkt abgerufen; Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe, dort nur Suchauszüge; EEA-Natura-2000-Datenbogen nicht erreichbar (503); OpenSeaMap/Overpass brach ab. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.11, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 16710. Keine Freigabe.
 
 ## Manuskript
 
-Der Strymonische Golf, in der NGA Kolpos Orfanou, öffnet sich zwischen Akra Elevthera und Akra Apollonias, 13 sm weiter nordnordöstlich. Aus der Ferne wirkt das Kopfende gebirgig und bewaldet; die recht ausgedehnte Ebene zwischen Küste und Vorbergen zeigt sich erst wenige Meilen vor dem Ufer. Akra Apollonias ist von gefährlichen Untiefen umgeben und wird in weitem Abstand gerundet. 3,7 sm ostnordöstlich des Kaps steht nahe der Küste ein auffälliger Turm.
+### Strymonischer Golf
 
-Akra Marmari, ein vorspringender Punkt 2,4 sm nordwestlich von Akra Elevthera, deckt die kleine Bucht Marmari. Sie ist frei von Gefahren und hat nahe ihrem Kopf 12 m. An ihrer Westseite liegt rund 0,3 sm vor dem Ufer ein Inselchen, nur 1 m hoch und schwer auszumachen.
+Der Strymonische Golf (Golf von Orfanou, 40°39′N 23°54′E) öffnet sich zwischen Kap Elefthera und Kap Apollonias, 13 sm nordnordöstlich. Aus der Ferne wirkt der Golfkopf gebirgig und bewaldet; die recht ausgedehnte Ebene zwischen Küste und Vorbergen zeigt sich erst wenige Meilen vor dem Ufer.
 
-Olympiada (in der NGA Olimbias) liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Die Feuerliste in der Ausgabe 2025 führt bei Olympiada ein Feuer Fl.R. 3s.
+### Kap Apollonias
+
+Kap Apollonias ist von gefährlichen Untiefen umgeben und wird weiträumig gerundet. 3,7 sm ostnordöstlich des Kaps steht nahe der Küste ein auffälliger Turm.
+
+### Marmari
+
+Kap Marmari, ein vorspringender Punkt 2,4 sm nordwestlich von Kap Elefthera, deckt die kleine Bucht Marmari dicht nördlich davon. Sie ist frei von Gefahren und hat nahe ihrem Kopf 12 m. An ihrer Westseite liegt rund 0,3 sm vor dem Ufer ein Inselchen, nur 1 m hoch und schwer auszumachen.
+
+### Olympiada
+
+Olympiada liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Das Hafenfeuer zeigt Fl R 3s, 8 m, 3 sm (Stand 2025).

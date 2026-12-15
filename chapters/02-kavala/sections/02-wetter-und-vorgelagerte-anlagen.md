@@ -12,26 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Wetter und vorgelagerte Anlagen.
+Den Golf von Kavala mit Ufern, Wetter im Hafen, Nea Karvali, dem Prinos-Ölterminal, der Bucht Eleftheron und Nea Iraklitsa beschreiben.
 
 ## Kurzbeschreibung
 
-Wetter und vorgelagerte Anlagen.
+Golf zwischen Kap Ammodis und Kap Vrasidas; Xeronisi 85 m; Südwind bringt See in den Hafen, Wind hebt oder senkt den Wasserstand um 0,5 m; Nea Karvali mit Pier und Handelshafen; Prinos-Terminal mit Annäherungsverbot; Bucht Eleftheron als Schutz bei Südwind; Schwimmplattformen gemeldet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.15–17.26; gedruckte S.261–264, PDF-S.248–251.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 17.20–17.22, gedr. S. 262–263 (PDF-S. 249–250), vollständig gelesen und eingepflegt (Golf von Kavala, Xeronisi, Limin Neas Karvalis, Massengutterminal, Prinos-Ölterminal, Ormos Elevtheron). Korrektur: Die Bucht heißt Ormos Elevtheron; Nea Peramos ist der Ort an ihrem Westufer. Ausgabe 2011: Prinos-Ölterminal unter Abschn. 17.23, Inhalt gleich; Bauarbeiten 2016 erst in 2020. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Amtlich: Ο.Λ.Κ., „Port system“ (vier Häfen: Apostolos Pavlos, Filippos B' in Nea Karvali, Eleftheres, Keramoti) und „Marinas“. Ergänzend: keine. Nachprüfung 05.12.2026 nach Netzfreigabe: Hafengesellschaften Kavala und Alexandroupolis, NECCA und HNHS (Navwarns, alle 38 Listenseiten nach Orten des Bands durchsucht) direkt abgerufen; Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe, dort nur Suchauszüge; EEA-Natura-2000-Datenbogen nicht erreichbar (503); OpenSeaMap/Overpass brach ab. Amtlich nachgeprüft: HNHS Navwarn 1444/2024 und 368/2025 (Schwimmplattformen Bucht Eleftheron). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.15, S. 268, und Abschn. 17.16, S. 269. Neu aus der Ausgabe 2026: Pier Nea Karvali 300 m mit 5,1 bis 9,3 m, Tanker bis 100.000 tdw und Lotsenpflicht am Prinos-Terminal. Feuer Pub. 113 (Nov. 2025) Nr. 16720, 16728, 16732, 16749, 16749.5, 16752, 16756. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Kavala liegt im teilweisen Schutz von Thasos und öffnet sich zwischen Akra Ammodhis und Akra Vrasidhas, 13,2 sm westsüdwestlich. Das Westufer ist gebirgig, das Nordufer niedrig und sandig vor hohen Bergen, das Ostufer niedrig und sumpfig mit Lagunen, die im Winter oft übertreten. An der Westseite liegt das 85 m hohe Inselchen Xeronisi, 2,5 sm nördlich von Akra Vrasidhas.
+### Golf von Kavala
 
-Bei Südwind läuft mitunter schwere See in den Haupthafen von Kavala. Starker Südwind hebt, starker Nordwind senkt den Wasserstand um bis zu 0,5 m. Die NGA führt Bauarbeiten im Nordostteil des Hafens (Meldung 2016) und südlich des Wellenbrechers (2011) noch als laufend; die Hafengesellschaft hat inzwischen Schwimmstege für Sportboote eingerichtet. Die Kaiangaben der NGA sind deshalb kein aktueller Bestandsplan.
+Der Golf von Kavala (40°52′N 24°30′E) liegt im teilweisen Schutz von Thasos und öffnet sich zwischen Kap Ammodis und Kap Vrasidas, 13,2 sm westsüdwestlich. Das Westufer ist gebirgig, das Nordufer niedrig und sandig vor hohen Bergen, das Ostufer niedrig und sumpfig mit Lagunen, die im Winter oft übertreten. An der Westseite liegt das 85 m hohe Inselchen Xeronisi, 2,5 sm nördlich von Kap Vrasidas.
 
-Am Kopf des Golfs liegt Nea Karvali mit einem kleinen Hafen vor einem Düngemittelwerk; zwei silberne Tanks östlich des Werks fallen auf. Dicht westlich davon wurde 1995 ein Massengutterminal mit 400 m langem Pier und 12 m Wassertiefe gemeldet; die Hafengesellschaft betreibt dort heute den Handelshafen „Filippos B'“. Das Prinos-Ölterminal liegt 1,5 sm vor der Küste im Nordostteil des Golfkopfs, eine Gruppe von Festmachetonnen auf 25 m. Ohne Erlaubnis der Behörden darf man sich ihm nicht nähern.
+Bei Südwind läuft mitunter schwere See in den Haupthafen von Kavala. Starker Südwind hebt, starker Nordwind senkt den Wasserstand um bis 0,5 m. Im Nordostteil des Hafens und südlich des Wellenbrechers waren Bauarbeiten gemeldet (Stand 2016 und 2011); die Hafengesellschaft hat inzwischen Schwimmstege für Sportboote eingerichtet. Östlich der Landzunge liegt der kleine Hafen von Perigiali mit Fl R 3s an der Südmole und Fl G 3s an der Nordmole, 7 und 8 m, je 3 sm (Stand 2025).
 
-Die Bucht Eleftheron (Ormos Elevtheron) zwischen Akra Vrasidhas und Akra Irakliteas, 0,8 sm nördlich, ist der Schutzplatz bei Südwind und wird dann oft aufgesucht. Gezeitenstrom gibt es kaum, der Wasserstand hängt aber stark vom Wind ab. Ein auffälliges Fort steht nahe dem Ufer in der Südwestecke, Nea Peramos liegt am Westufer. Man ankert nach Belieben auf 9–21 m Schlick; nach Osten bleibt die Bucht offen. In ihrer Nordecke liegt ein kleiner Hafen mit Kais und bis zu 7,5 m Wasser.
+### Nea Karvali
 
-In der Bucht Eleftheron wurden 2024 und 2025 losgerissene und verholte Schwimmplattformen gemeldet, eine davon bei 40°50,95'N, 24°19,15'E.
+Am Kopf des Golfs liegt Nea Karvali (40°57′N 24°29′E) mit einem kleinen Hafen vor einem Düngemittelwerk; zwei silberne Tanks östlich des Werks fallen auf. Ein Pier reicht rund 300 m nach Süden und hat 5,1 bis 9,3 m Wassertiefe; an seiner Westseite liegen Schiffe bis 8 m Tiefgang. Lotsen kommen aus Kavala. Dicht westlich davon liegt der Handelshafen „Filippos B'“ der Hafengesellschaft, ursprünglich als Massengutterminal mit 400 m langem Pier und 12 m Wassertiefe gemeldet (Stand 1995). Der Wellenbrecher zeigt Fl G 4s, 10 m, 7 sm, der Pierkopf weiter östlich drei rote Festfeuer, 10 m, 3 sm (Stand 2025).
+
+### Prinos-Ölterminal
+
+Das Prinos-Ölterminal (40°56′N 24°31′E) liegt 1,5 sm vor der Küste im Nordostteil des Golfkopfs, eine Gruppe von Festmachetonnen auf 25 m für Tanker bis 100.000 tdw. Es besteht Lotsenpflicht. Ohne Erlaubnis der Behörden darf man sich dem Liegeplatz nicht nähern.
+
+### Bucht Eleftheron
+
+Die Bucht Eleftheron (40°50′N 24°19′E) zwischen Kap Vrasidas und Kap Iraklitsa, 0,8 sm nördlich, ist der Schutzplatz bei Südwind und wird dann oft aufgesucht. Gezeitenstrom gibt es kaum, der Wasserstand hängt aber stark vom Wind ab. Ein auffälliges Fort steht nahe dem Ufer in der Südwestecke, Nea Peramos liegt am Westufer. Man ankert nach Belieben auf 9 bis 21 m Schlick; nach Osten bleibt die Bucht offen. In ihrer Nordecke liegt ein kleiner Hafen mit Kais und bis 7,5 m Wasser; ein Feuer an der Nordseite zeigt Fl W 3s, 20 m, 5 sm (Stand 2025). 2024 und 2025 wurden in der Bucht losgerissene und verholte Schwimmplattformen gemeldet, eine davon bei 40°50,95′N 24°19,15′E.
+
+### Nea Iraklitsa
+
+Nea Iraklitsa nördlich der Bucht hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.

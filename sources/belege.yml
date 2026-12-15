@@ -1,0 +1,137 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Strymonischer Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16710
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Strymonischer Golf: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Kavanas, Stavros und Strymon: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16712, 16716, 16716.1
+  certainty: confirmed
+  sections:
+  - sec-01-02-kavanas-stavros-und-strymon
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Kavanas, Stavros und Strymon: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-kavanas-stavros-und-strymon
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Kavala: Hafen und Landmarken: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16736, 16744, 16748
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Kavala: Hafen und Landmarken: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Wetter und vorgelagerte Anlagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16720, 16728, 16732, 16749, 16749.5, 16752, 16756
+  certainty: confirmed
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Wetter und vorgelagerte Anlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Keramoti und Thasos-Straße: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16764, 16768, 16772
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Keramoti und Thasos-Straße: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Nestos und Küstenbänke: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16760
+  certainty: confirmed
+  sections:
+  - sec-03-02-nestos-und-kuestenbaenke
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Nestos und Küstenbänke: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-nestos-und-kuestenbaenke
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Thasos-Stadt und Nordküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16776, 16780, 16781, 16781.1
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Thasos-Stadt und Nordküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Limenaria und Prinos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16775, 16782, 16782.5, 16784, 16785, 16785.5, 16786, 16786.5, 16787, 16788, 16792
+  certainty: confirmed
+  sections:
+  - sec-04-02-limenaria-und-prinos
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Limenaria und Prinos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-limenaria-und-prinos
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Lagos und Fanari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16793, 16794, 16796, 16800, 16808, 16812, 16824, 16830, 16830.1, 16832, 16834, 16835
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Porto Lagos und Fanari: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Alexandroupolis: Hafen vor flacher Küste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16836, 16840, 16844
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Alexandroupolis: Hafen vor flacher Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub132-2026
+  claim: 'Reede und unsichere Wetterlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-02-reede-und-unsichere-wetterlagen

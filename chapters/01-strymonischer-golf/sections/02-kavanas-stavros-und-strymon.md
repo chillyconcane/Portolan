@@ -12,28 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kavanas, Stavros und Strymon.
+Die Insel Kavkanas, die Bucht und den Ort Stavros, die Strymonmündung und die versandenden Fischerhäfen am Golfkopf beschreiben.
 
 ## Kurzbeschreibung
 
-Kavanas, Stavros und Strymon.
+Kavkanas 54 m mit Feuer und Riff, Durchfahrt 0,6 sm breit mit 16 m; Stavros mit Hafen, Kirche und Ankerplatz auf 25 m; Landmarken Felsmasse, Brücke, Kirche Asprovalta; Strymon versandet (1986); Warnungen für Asprovalta und Karyani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.15–17.26; gedruckte S.261–264, PDF-S.248–251.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 17.16, gedr. S. 261 (PDF-S. 248), vollständig gelesen und eingepflegt; Skriptbefund „nur in anderem Quellabschnitt“ für 0,6 sm, 16 m und 25 m ist ein Zuordnungsfehler (Abschnittsnummer steht im PDF-Text am Absatzende), die Zahlen stehen in 17.16. Ergänzt: Kavanas 54 m mit Feuer, Riff bis 0,3 sm WNW, Ankerplatz 0,4 sm NNE des Hafens Stavros, Landmarken. Ausgabe 2011, Abschn. 17.16, S. 205: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16712 („Nisis Kavkanas“), 16716 (Stavros), S. 260. Nr. 16712 Tragweite 2011: 6 sm → 2025: 7 sm, im Text berichtigt; Nr. 16716 unverändert. Amtliche Zweitquelle: nicht gefunden (Hafenstation Stavros nur in einem Hafenverzeichnis). Offen: aktueller Zustand der Strymon-Mündung (Meldung 1986), Namensform Kavkanas/Kavanas. Nachprüfung 05.12.2026 nach Netzfreigabe: Hafengesellschaften Kavala und Alexandroupolis, NECCA und HNHS (Navwarns, alle 38 Listenseiten nach Orten des Bands durchsucht) direkt abgerufen; Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe, dort nur Suchauszüge; EEA-Natura-2000-Datenbogen nicht erreichbar (503); OpenSeaMap/Overpass brach ab. Amtlich nachgeprüft: HNHS Navwarn 1421/2019 (Asprovalta) und 1620/2022 (Karyani). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen, Wiederholungstexte entfernt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.11, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 16712, 16716, 16716.1. Warnnachrichten wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Nisis Kavanas liegt 4,8 sm nordwestlich von Akra Marmari rund 1 sm vor dem Westufer des Golfs. Das Inselchen ist 54 m hoch und trägt an seinem Ostende ein Feuer. Von seiner Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m. Die Feuerliste in der Ausgabe 2025 schreibt die Insel „Nisis Kavkanas“ und gibt das Feuer mit Fl.(3)W. 18s, 23 m Feuerhöhe und 7 sm Tragweite an.
+### Kavkanas
 
-Die Bucht Stavros liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Kleinfahrzeughafen und eine auffällige Kirche. Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Als Landmarken nennt die NGA eine 130 m hohe graue Felsmasse am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche, die markante Brücke über diesen Fluss 1 sm nordnordwestlich der Kirche und die Kirche von Asprovalta nahe dem Ufer, 3,2 sm nördlich von Stavros. Der Molenkopf von Stavros trägt laut Feuerliste (Ausgabe 2025) ein Feuer Fl.R. 3s.
+Die Insel Kavkanas (Kavanas, 40°37′N 23°48′E) liegt 4,8 sm nordwestlich von Kap Marmari rund 1 sm vor dem Westufer des Golfs. Sie ist 54 m hoch und trägt an ihrem Ostende ein Feuer mit Fl(3) W 18s, 23 m, 7 sm (Stand 2025). Von ihrer Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m.
 
-Der Strymon mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 wurde gemeldet, dass der Fluss bis auf einen flachen Bootskanal versandet war und vor der Mündung Austernkulturen lagen. Eine neuere Angabe zur Mündung fand sich weder in der Ausgabe 2020 noch in den geprüften amtlichen Stellen.
+### Stavros
 
-Die kleinen Fischerhäfen am Golf versanden. Für die Einfahrt von Asprovalta besteht seit 2019 eine nautische Warnnachricht wegen unzuverlässiger Tiefen. In der Einfahrt von Karyani wurden 2022 links 3,5 m, in der Mitte 0,5 m und rechts 0,2 m gemeldet. (Stand der Warnnachrichten 05.12.2026)
+Die Bucht Stavros (40°40′N 23°42′E) liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Hafen für kleine Fahrzeuge und eine auffällige Kirche; der Molenkopf zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Eine 130 m hohe graue Felsmasse steht am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche; 1 sm nordnordwestlich der Kirche überspannt eine markante Brücke diesen Fluss.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Asprovalta
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Asprovalta liegt 3,2 sm nördlich von Stavros; eine auffällige Kirche steht nahe dem Ufer. Für die Einfahrt des kleinen Fischerhafens besteht seit 2019 eine Warnung wegen unzuverlässiger Tiefen (Stand 05.12.2026).
+
+### Strymon
+
+Der Strymon (40°47′N 23°51′E) mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 war der Fluss bis auf einen flachen Bootskanal versandet, und vor der Mündung lagen Austernkulturen. In der Bucht von Stomio nahe der Mündung zeigt ein Feuer Fl G 2s, 5 m, 3 sm (Stand 2025). Der heutige Zustand der Mündung ist hier noch nicht beschrieben.
+
+### Karyani
+
+Auch die übrigen kleinen Fischerhäfen am Golf versanden. In der Einfahrt von Karyani wurden 2022 an der linken Seite 3,5 m, in der Mitte 0,5 m und an der rechten Seite 0,2 m gemeldet (Stand 05.12.2026).

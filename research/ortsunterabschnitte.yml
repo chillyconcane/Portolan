@@ -1,0 +1,252 @@
+datum: '2026-12-15'
+quellcommit: 8011f1744985485b336630f572c70f9b5b3fdddb
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-strymonischer-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-strymonischer-golf/sections/01-ueberblick.md
+  ueberschrift: Strymonischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-apollonias
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-strymonischer-golf/sections/01-ueberblick.md
+  ueberschrift: Kap Apollonias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-marmari
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-strymonischer-golf/sections/01-ueberblick.md
+  ueberschrift: Marmari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olympiada
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-strymonischer-golf/sections/01-ueberblick.md
+  ueberschrift: Olympiada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-kavanas
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  pfad: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
+  ueberschrift: Kavkanas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stavros
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  pfad: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
+  ueberschrift: Stavros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-asprovalta
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  pfad: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
+  ueberschrift: Asprovalta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strymon-muendung
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  pfad: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
+  ueberschrift: Strymon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karyani
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  pfad: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
+  ueberschrift: Karyani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kavala
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kavala/sections/01-ueberblick.md
+  ueberschrift: Kavala
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-kavala
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  pfad: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
+  ueberschrift: Golf von Kavala
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-karvali
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  pfad: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
+  ueberschrift: Nea Karvali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prinos-oelterminal
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  pfad: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
+  ueberschrift: Prinos-Ölterminal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-elevtheron
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  pfad: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
+  ueberschrift: Bucht Eleftheron
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-iraklitsa
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  pfad: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
+  ueberschrift: Nea Iraklitsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thasos-strasse
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-keramoti/sections/01-ueberblick.md
+  ueberschrift: Thasos-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thasopoula
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-keramoti/sections/01-ueberblick.md
+  ueberschrift: Thasopoula
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-keramoti
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-keramoti/sections/01-ueberblick.md
+  ueberschrift: Keramoti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ammodhis
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  pfad: chapters/03-keramoti/sections/02-nestos-und-kuestenbaenke.md
+  ueberschrift: Kap Ammodis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-nestos
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  pfad: chapters/03-keramoti/sections/02-nestos-und-kuestenbaenke.md
+  ueberschrift: Kap Nestos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nestosdelta
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  pfad: chapters/03-keramoti/sections/02-nestos-und-kuestenbaenke.md
+  ueberschrift: Nestosdelta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thasos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-thasos/sections/01-ueberblick.md
+  ueberschrift: Thasos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-pakhis
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-thasos/sections/01-ueberblick.md
+  ueberschrift: Kap Pachis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-panagia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-thasos/sections/01-ueberblick.md
+  ueberschrift: Bucht Panagia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-limenas
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-thasos/sections/01-ueberblick.md
+  ueberschrift: Thasos-Stadt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-boumboras
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Kap Boumboras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-salonikios
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Kap Salonikios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-atspas
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Kap Atspas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-limenaria
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Limenaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-westkueste-von-thasos
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Westküste von Thasos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-prinos
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Kap Prinos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelfeld-prinos
+  abschnitt: sec-04-02-limenaria-und-prinos
+  pfad: chapters/04-thasos/sections/02-limenaria-und-prinos.md
+  ueberschrift: Ölfeld Prinos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-vistonia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Bucht Vistonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-baloustra
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Kap Baloustra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-fanari
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Fanari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-lagos
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Porto Lagos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-kourousmilou
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Kap Kourousmilou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-maronia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Maronia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-makri
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
+  ueberschrift: Makri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alexandroupolis
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-alexandroupolis/sections/01-ueberblick.md
+  ueberschrift: Alexandroupolis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-alexandroupolis
+  abschnitt: sec-06-02-reede-und-unsichere-wetterlagen
+  pfad: chapters/06-alexandroupolis/sections/02-reede-und-unsichere-wetterlagen.md
+  ueberschrift: Reede von Alexandroupolis
+  ebene: 3
+  bezug: ausgearbeitet
