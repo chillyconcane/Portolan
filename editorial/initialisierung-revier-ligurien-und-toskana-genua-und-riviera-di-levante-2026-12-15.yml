@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Genua: Yachthäfen (Porto Antico, Duca degli Abruzzi u. a.) und Regeln für Sportboote in Pub. 131 nicht beschrieben;
+    Enddatum Zone 6 in der Quelle abgeschnitten; Baustelle neuer Wellenbrecher verändert die Zufahrt.'
+  richtung: 'Nachlauf: Hafenamt Genua (Ordinanze), Yachthäfen, aktuelle Arbeitsgebiete.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Hafenfeuer Chiavari in Pub. 113 unter „Portofino“ gruppiert, nicht übernommen; Liegeplätze Chiavari, Lavagna, Sestri
+    Levante ohne Beleg.
+  richtung: 'Nachlauf: amtliche Feuerliste, Hafenbetreiber.'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Yachtbecken Rapallo und Hafen Santa Margherita: Liegeplätze und Tiefen ohne aktuellen Beleg.'
+  richtung: 'Nachlauf: Hafenbetreiber.'
+  status: offen
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Levanto Kleinhafen und Boothäfen der Cinque Terre ohne Liegeplatzangaben; Zonen des Schutzgebiets nicht im Einzelnen.
+  richtung: 'Nachlauf: Reglement 2026, Gemeinde Levanto.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; 9 Orte ohne Position (San Fruttuoso, Schutzgebiet Portofino, Zoagli, Punta
+    Manara, Bonassola, Monterosso, Vernazza, Corniglia, Capo di Monte Negro).
+  richtung: 'Nachlauf: amtliche Zweitquellen, Positionen.'
+  status: offen

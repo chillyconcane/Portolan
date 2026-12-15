@@ -1,0 +1,180 @@
+datum: '2026-12-15'
+quellcommit: 9f4683760676ebedf4c25c0d92c94e01183ed3b6
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-arenzano
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-genua/sections/01-ueberblick.md
+  ueberschrift: Arenzano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-voltri-pra
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-genua/sections/01-ueberblick.md
+  ueberschrift: Voltri und Pra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-genua
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-genua/sections/01-ueberblick.md
+  ueberschrift: Genua
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nervi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-genua/sections/01-ueberblick.md
+  ueberschrift: Nervi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-camogli
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Camogli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vorgebirge-portofino
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Vorgebirge von Portofino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-della-chiappa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Punta della Chiappa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-fruttuoso
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: San Fruttuoso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-portofino
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Punta di Portofino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portofino
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Portofino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-pedale
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+  ueberschrift: Punta del Pedale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meeresschutzgebiet-portofino
+  abschnitt: sec-02-02-schutzgebiet-und-festmachefelder
+  pfad: chapters/02-camogli-und-portofino/sections/02-schutzgebiet-und-festmachefelder.md
+  ueberschrift: Meeresschutzgebiet Portofino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-marconi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
+  ueberschrift: Golfo Marconi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-margherita-ligure
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
+  ueberschrift: Santa Margherita Ligure
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rapallo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
+  ueberschrift: Rapallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zoagli
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
+  ueberschrift: Zoagli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chiavari
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Chiavari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lavagna
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Lavagna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sestri-levante
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Sestri Levante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-manara
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Punta Manara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-moneglia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Moneglia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bonassola
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
+  ueberschrift: Bonassola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-levanto
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Levanto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-mesco
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Punta del Mesco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cinque-terre
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Cinque Terre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-monterosso-al-mare
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Monterosso al Mare
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vernazza
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Vernazza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-corniglia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Corniglia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-monte-negro
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
+  ueberschrift: Capo di Monte Negro
+  ebene: 3
+  bezug: ausgearbeitet

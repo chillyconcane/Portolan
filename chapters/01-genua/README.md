@@ -12,7 +12,7 @@ Das Kapitel beschreibt Genua und die großen Hafenbereiche so, dass der Skipper 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Genua und die großen Hafenbereiche | `revision` |
+| 1.1 | Arenzano, Genua und Nervi | `revision` |
 
 ## Kapitelstatus
 
