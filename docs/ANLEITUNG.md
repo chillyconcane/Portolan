@@ -124,7 +124,7 @@ Die Wahl steht in `plugins/pdf-gestaltung/style.yml` im Buch; Bibliothek und Ser
 
 ## 9. Erste Auflage
 
-Sind die gewünschten Kapitel abgeschlossen, öffne **Neue Auflage**: Name, Erscheinungsdatum, Formate (PDF, Word, E-Book) und Release Notes. Mindestens ein Kapitel muss abgeschlossen sein; die enthaltenen Abschnitte müssen ebenfalls abgeschlossen und frei von offenen Markern sein. Offene Buchänderungen zuerst übernehmen.
+Sind die gewünschten Kapitel abgeschlossen, öffne **Neue Auflage**: Name, Erscheinungsdatum, Formate (PDF, Word, E-Book) und Release Notes. Mindestens ein Kapitel muss abgeschlossen sein; die enthaltenen Abschnitte müssen ebenfalls abgeschlossen und frei von offenen Markern sein. Offene Buchänderungen zuerst übernehmen. Vor der Auflage prüft der Assistent mit `scripts/rechte.py` die vorhandenen Angaben zu Personen, Zitaten, Liedtexten, Marken und Bildern. Das ist keine Rechtsberatung; Befunde sind Hinweise, der Autor entscheidet. Mit `rights.block: true` sperren hohe Befunde die Auflage ([Rechte-Prüfung](QUALITAETSSICHERUNG.md#rechte-prüfung-650)).
 
 Der Assistent zeigt die Release Notes zur Freigabe und bereitet ein eigenes Änderungspaket für die Auflage vor. Dessen Übernahme bestätigst du ausdrücklich, auch bei eingeschaltetem „sofort übernehmen“. Erst danach baut GitHub die Dateien und veröffentlicht das Release mit Tag. Ein fehlgeschlagener Aufbau ist noch keine fertige Auflage. Veröffentlichte Auflagen bleiben unverändert; Korrekturen kommen in die nächste. Den Gesamtweg zeigt der [Buchablauf](BUCHABLAUF.md).
 
@@ -223,7 +223,7 @@ In **Einstellungen › KI** findest du den Abschnitt **OpenHands (Cloud)**. Trag
 
 **Modell und Anbieter:** Sie kommen aus `ai.yml` auf dem Standard-Branch der Bibliothek (`ai.default_provider`, `ai.default_model`); die App übergibt daraus `llm_model` beim Start. Ein Anbieterschlüssel wird **nicht** aus dem Browser mitgegeben und es gehen keine `secrets` an die Sandbox. Fehlt `ai.yml`, Anbieter oder Modell, nennt die App den Grund und startet nichts. Der OpenHands-Schlüssel für die Verbindung zum Konto bleibt getrennt davon im Browser (`gw.ki.openhands`). Das Guthaben aus `GET /api/billing/credits` steht nur im Abschnitt, nicht im Kopf der App.
 
-**Kontingent:** Ist ein Schlüssel gespeichert, zeigt der Kopf „16 von 20 Läufen heute“ mit der Zurücksetzzeit als Tooltip; ab drei übrigen Läufen wird die Anzeige rot. Bei 0 ist der Startknopf gesperrt und nennt die Zurücksetzzeit sowie die Warteschlange. Die App liest das Kontingent nach jedem Start und beim Zurückkehren in den Tab neu, nicht im Sekundentakt.
+**Kontingent:** Ist ein Schlüssel gespeichert, zeigt der Kopf „16 von 20 Sandbox-Starts heute“ mit der Zurücksetzzeit als Tooltip; ab drei übrigen Läufen wird die Anzeige rot. Bei 0 ist nur eine neue Sandbox gesperrt; bestehende Sitzungen und Sandboxes bleiben nutzbar, der Hinweis nennt die Zurücksetzzeit sowie die Warteschlange. Die App liest das Kontingent nach jedem Start und beim Zurückkehren in den Tab neu, nicht im Sekundentakt.
 
 ## Plugins im Buch ein- und ausschalten
 
