@@ -4114,16 +4114,9 @@
         ],
         "goals": {}
       },
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T14:39:45Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.12 (1142f60)",
+      "pending": 0,
+      "updated_at": "2026-12-15T16:27:50+01:00",
+      "last_commit": "Merge pull request #2298 from chillyconcane/ghostwriter/buch/revier-marmarameer-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4311,32 +4304,47 @@
       "title_short": "Thrakische Küste",
       "slug": "thrakische-kueste",
       "language": "de",
-      "status": "setup",
+      "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/revier-marmarameer-thrakische-kueste",
       "author": "Peter Löffler",
-      "chapters_total": 0,
+      "chapters_total": 7,
       "chapters_approved": 0,
-      "sections_total": 0,
+      "sections_total": 20,
       "sections_approved": 0,
       "cost": {
-        "amount": 0.0,
+        "amount": null,
         "estimated": false,
-        "text": "0,00 €"
+        "text": "–"
       },
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 5,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
+      "progress": {
+        "words": 4722,
+        "sections": {
+          "total": 20,
+          "open": 0,
+          "written": 20,
+          "approved": 0
+        },
+        "history": [
+          {
+            "date": "2026-12-14",
+            "words": 4722,
+            "sections": {
+              "total": 20,
+              "open": 0,
+              "written": 20,
+              "approved": 0
+            }
+          }
+        ],
+        "goals": {}
       },
-      "updated_at": "2026-12-15T14:40:18Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.12 (1142f60)",
+      "pending": 0,
+      "updated_at": "2026-12-15T15:28:06Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
