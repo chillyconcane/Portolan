@@ -1,0 +1,168 @@
+datum: '2026-12-15'
+quellcommit: fcefa5ae838cdebcc684b8d2f131d9e2a4055351
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-port-la-nouvelle
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-port-la-nouvelle-und-gruissan/sections/01-ueberblick.md
+  ueberschrift: Port-la-Nouvelle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-grau-de-la-vieille-nouvelle
+  abschnitt: sec-01-02-gruissan-und-die-zwischenkueste
+  pfad: chapters/01-port-la-nouvelle-und-gruissan/sections/02-gruissan-und-die-zwischenkueste.md
+  ueberschrift: Grau de la Vieille Nouvelle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gruissan
+  abschnitt: sec-01-02-gruissan-und-die-zwischenkueste
+  pfad: chapters/01-port-la-nouvelle-und-gruissan/sections/02-gruissan-und-die-zwischenkueste.md
+  ueberschrift: Gruissan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-narbonne-plage
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
+  ueberschrift: Narbonne-Plage
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aude-muendung
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
+  ueberschrift: Aude-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-valras-plage
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
+  ueberschrift: Valras-Plage
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vias
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
+  ueberschrift: Vias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-d-agde
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
+  ueberschrift: Cap d'Agde
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-herault-muendung-und-agde
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
+  ueberschrift: Hérault-Mündung und Agde
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-du-cap-d-agde
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
+  ueberschrift: Port du Cap d'Agde
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-brescou
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
+  ueberschrift: Îlot Brescou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-ambonne
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  pfad: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
+  ueberschrift: Port Ambonne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sete
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sete-und-der-etang-de-thau/sections/01-ueberblick.md
+  ueberschrift: Sète
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marseillan-plage
+  abschnitt: sec-03-02-etang-de-thau-und-hafennutzung
+  pfad: chapters/03-sete-und-der-etang-de-thau/sections/02-etang-de-thau-und-hafennutzung.md
+  ueberschrift: Marseillan-Plage
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-quilles
+  abschnitt: sec-03-02-etang-de-thau-und-hafennutzung
+  pfad: chapters/03-sete-und-der-etang-de-thau/sections/02-etang-de-thau-und-hafennutzung.md
+  ueberschrift: Les Quilles
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-etang-de-thau
+  abschnitt: sec-03-02-etang-de-thau-und-hafennutzung
+  pfad: chapters/03-sete-und-der-etang-de-thau/sections/02-etang-de-thau-und-hafennutzung.md
+  ueberschrift: Étang de Thau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-frontignan-le-peyrade
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
+  ueberschrift: Frontignan-Le Peyrade
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-frontignan
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
+  ueberschrift: Frontignan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-maguelone
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
+  ueberschrift: Maguelone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palavas
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
+  ueberschrift: Palavas-les-Flots
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-d-aigues-mortes
+  abschnitt: sec-04-02-la-grande-motte
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/02-la-grande-motte.md
+  ueberschrift: Golfe d'Aigues-Mortes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-grau-de-perols
+  abschnitt: sec-04-02-la-grande-motte
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/02-la-grande-motte.md
+  ueberschrift: Grau de Pérols
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-grande-motte
+  abschnitt: sec-04-02-la-grande-motte
+  pfad: chapters/04-von-frontignan-bis-la-grande-motte/sections/02-la-grande-motte.md
+  ueberschrift: La Grande-Motte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-le-grau-du-roi
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-port-camargue-und-le-grau-du-roi/sections/01-ueberblick.md
+  ueberschrift: Le Grau-du-Roi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-camargue
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-port-camargue-und-le-grau-du-roi/sections/01-ueberblick.md
+  ueberschrift: Port-Camargue
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-espiguette
+  abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
+  pfad: chapters/05-port-camargue-und-le-grau-du-roi/sections/02-espiguette-und-die-wandernde-flachkueste.md
+  ueberschrift: Pointe de l'Espiguette
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-zum-golfe-de-fos
+  abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
+  pfad: chapters/05-port-camargue-und-le-grau-du-roi/sections/02-espiguette-und-die-wandernde-flachkueste.md
+  ueberschrift: Küste bis zum Golfe de Fos
+  ebene: 3
+  bezug: ausgearbeitet

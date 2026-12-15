@@ -1,30 +1,42 @@
 ---
 id: sec-01-02-gruissan-und-die-zwischenkueste
 number: '1.2'
-title: Gruissan und die Zwischenküste
+title: Grau de la Vieille Nouvelle und Gruissan
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Gruissan und die Zwischenküste
+# 1.2 Grau de la Vieille Nouvelle und Gruissan
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Gruissan und die Zwischenküste.
+Der Abschnitt beschreibt die Küste von Grau de la Vieille Nouvelle mit ihrer Hindernisfläche bis Gruissan-Plage mit Verbotsgebiet, Rohrleitung, der Untiefe Le Pech Rouge und den Feuern.
 
 ## Kurzbeschreibung
 
-Gruissan und die Zwischenküste.
+Grau de la Vieille Nouvelle mit altem Turm und Hindernisfläche auf 8 m, Gruissan-Plage als großer Yachthafen zwischen zwei Molen, betonntes Verbotsgebiet, Rohrleitung, Le Pech Rouge mit Leuchtbake, Feuer Gruissan und Canal du Grazel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.7–9.13, gedruckte S. 156–163, PDF-S. 165–172. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Windprojekt nach 1.1 übernommen. Belege: Pub. 131 (2025) Abschn. 9.8, S. 157; Feuer Pub. 113 (Nov. 2025) Nr. 6106, 6106.5, 6107, 6120. Keine Freigabe.
+
 ## Manuskript
 
-Gruissan liegt nordöstlich an der niedrigen Küste hinter Schutzmolen. Südöstlich der Einfahrt verzeichnet die NGA ein Verbotsgebiet; weiter nordöstlich zieht eine Rohrleitung seewärts, nahebei liegt die Untiefe Pech Rouge. Vor Grau de la Vieille Nouvelle liegt eine Hindernisfläche mit 8 m. Die NGA nennt außerdem Löschflugzeugbetrieb und das 2024 in Entwicklung befindliche schwimmende Windprojekt Folmed vor Port-la-Nouvelle. Dessen damaliger Bauhinweis ist keine heutige Betriebs- oder Freigabemeldung.
+### Grau de la Vieille Nouvelle
+
+Die Mündung 2,7 sm nordnordöstlich von Port-la-Nouvelle ist an einem alten Turm und einigen Häusern zu erkennen. Etwa 0,6 sm südöstlich davon liegt eine Fläche mit Hindernissen auf 8 m.
+
+### Gruissan
+
+Der große Yachthafen Gruissan-Plage liegt 3,5 sm nordnordöstlich von Grau de la Vieille Nouvelle zwischen zwei Molen. Ein Verbotsgebiet mit Mitte 1,5 sm südöstlich der Hafeneinfahrt ist durch Tonnen begrenzt. 1,2 sm nordnordöstlich des Hafens führt eine Rohrleitung 2 sm nach Ostsüdost seewärts. Knapp 1 sm nordöstlich ihrer Landwurzel liegt die Untiefe Le Pech Rouge; eine Leuchtbake bezeichnet sie.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Gruissan Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 6 sm, grauer Bau mit rotem Kopf; Nordmole, Kopf Fl G 4s, Feuerhöhe 12 m, Tragweite 6 sm; Canal du Grazel, Südmole Oc R 4s, Feuerhöhe 6 m, Tragweite 4 sm; Nordmole Oc(2) G 6s, Feuerhöhe 6 m, Tragweite 3 sm.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

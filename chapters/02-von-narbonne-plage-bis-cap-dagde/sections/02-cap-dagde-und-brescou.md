@@ -1,27 +1,71 @@
 ---
 id: sec-02-02-cap-dagde-und-brescou
 number: '2.2'
-title: Cap d’Agde und Brescou
+title: Cap d'Agde und Brescou
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.2 Cap d’Agde und Brescou
+# 2.2 Cap d'Agde und Brescou
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Cap d’Agde und Brescou.
+Der Abschnitt beschreibt Cap d'Agde mit seinen Landmarken, die felsige Küste bis zur Hérault-Mündung mit Agde, Port du Cap d'Agde, die Insel Brescou, Port Ambonne sowie Ankerplatz, Fischereiriffe und Ankerverbot vor dem Kap.
 
 ## Kurzbeschreibung
 
-Cap d’Agde und Brescou.
+Niedriges felsiges Kap, Mont d'Agde und Montagne du Gros Frère, Pointe de Roche Longue mit Batterie und Funkmasten, Hérault mit Agde und Abwasserleitung, Port du Cap d'Agde, Bake La Lauze, Îlot Brescou mit Fort und Feuer, Port Ambonne, Ankerplatz bei West und Nordwest, betonnte Fischereiriffe, Ankerverbot.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.7–9.13, gedruckte S. 156–163, PDF-S. 165–172. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.9, S. 158; Feuer Pub. 113 (Nov. 2025) Nr. 6124, 6128, 6132, 6136, 6140, 6144, 6148, 6152. Keine Freigabe.
+
 ## Manuskript
 
-Cap d’Agde ist niedrig und felsig; der isolierte kegelförmige Mont d’Agde bildet die Landmarke. Zwischen Kap und Hérault-Mündung liegen Felsen und Felsspitzen. Brescou ist von Gefahren und unreinem Grund umgeben. Die NGA nennt östlich bis nordöstlich des Kaps bei West und Nordwest 5 bis 6 m über Sand und Fels mit schlechtem Halt. Fischhabitate und Ankerverbotsflächen liegen zusätzlich vor der Küste. Die Marina westlich des Kaps und Ambonne nordöstlich sind getrennte Anlagen.
+### Cap d'Agde
+
+Das niedrige, felsige Kap liegt 9,5 sm ostnordöstlich von Valras-Plage. 1,5 sm nordnordwestlich steht der 115 m hohe Mont d'Agde, ein einzelner Kegel, der auf 12 sm leicht auszumachen ist. Bei klarem Wetter ist von Süden auch die 848 m hohe Montagne du Gros Frère, 29 sm nördlich des Kaps, von weit her zu sehen.
+
+#### Ankern
+
+Bei West- und Nordwestwind kann ostnordöstlich des Kaps auf 5 bis 6 m über Sand und Fels geankert werden; der Grund hält schlecht.
+
+#### Gefahren
+
+Nordöstlich des Kaps liegen mehrere Verbotsgebiete mit künstlichen Fischereiriffen, die durch Leuchttonnen bezeichnet sind. Etwa 1,2 sm südöstlich der Hafeneinfahrt liegt ein durch Leuchttonnen bezeichnetes Ankerverbotsgebiet. Die Grenzen zeigt die Seekarte.
+
+### Hérault-Mündung und Agde
+
+Zwischen dem Kap und der Mündung des Hérault, 3 sm westlich, säumen Felsen und Felsspitzen die Küste. Auf der Pointe de Roche Longue in der Mitte dieser Strecke steht eine alte Batterie, 1 sm nördlich davon zwei auffällige Funkmasten. Die Stadt Agde liegt 2 sm flussaufwärts; vor ihr sind 3 bis 6 m Wasser. Kleine ortskundige Fahrzeuge befahren den Fluss. Eine Abwasserleitung reicht von einem Punkt 0,5 sm östlich der Mündung 2 sm nach Süden.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Ostmole, Kopf Q G, Feuerhöhe 14 m, Tragweite 6 sm; Westmole, Kopf Q R, Feuerhöhe 14 m, Tragweite 6 sm.
+
+### Port du Cap d'Agde
+
+Der kleine Hafen dicht westlich des Kaps liegt zwischen zwei Wellenbrechern und dient Yachten und Fischereifahrzeugen.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Ostmole Fl(3) G 12s, Feuerhöhe 8 m, Tragweite 6 sm; Westmole Fl(3) R 12s, Feuerhöhe 8 m, Tragweite 6 sm, beide synchron; Bake La Lauze Fl G 4s, Feuerhöhe 10 m, Tragweite 5 sm, weißer Kegelstumpfturm mit grünem Kopf.
+
+### Îlot Brescou
+
+Die flache Felsinsel 1 sm südwestlich von Cap d'Agde trägt den grauen Bau des Fort Brescou; das Feuer steht an dessen Südecke. Gefahren und unreiner Grund umgeben die Insel.
+
+#### Feuer
+
+Brescou Fl(2) WR 6s, Feuerhöhe 22 m, Tragweite weiß 13 sm, rot 10 sm, Rotsektor 113°–190°, weißer Turm mit rotem Kopf (Stand 2025).
+
+### Port Ambonne
+
+Der kleine Yachthafen 1,2 sm nordnordöstlich von Cap d'Agde liegt zwischen zwei Wellenbrechern.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Nordostmole, Kopf Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 4 sm; Südwestmole, Kopf Fl(2) R 6s, Feuerhöhe 9 m, Tragweite 6 sm, beide synchron.

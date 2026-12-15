@@ -1,27 +1,55 @@
 ---
 id: sec-04-01-ueberblick
 number: '4.1'
-title: Frontignan und Palavas
+title: Frontignan, Maguelone und Palavas
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.1 Frontignan und Palavas
+# 4.1 Frontignan, Maguelone und Palavas
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Frontignan und Palavas.
+Der Abschnitt beschreibt den Fischereihafen Frontignan-Le Peyrade am Rhône-Sète-Kanal, den Yachthafen Frontignan mit Fischereiriff, die Landmarken bei Maguelone und Palavas-les-Flots mit Feuern und Gefahren vor der Einfahrt.
 
 ## Kurzbeschreibung
 
-Frontignan und Palavas.
+Frontignan-Le Peyrade als Einfahrt zum Canal du Rhône à Sète, Yachthafen Frontignan, betonntes Fischereiriff, Kirchenruine Maguelone im Pinienwald, Mont Bauzille mit Kapellenruine, Palavas-les-Flots mit Gebäudegruppe, Flughafenfeuer, Fläche mit treibenden und versunkenen Objekten, Wrack auf 6 m, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.7–9.13, gedruckte S. 156–163, PDF-S. 165–172. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.11, S. 162; Feuer Pub. 113 (Nov. 2025) Nr. 6221, 6222, 6260, 6264, 6268, 6269, 6270. Keine Freigabe.
+
 ## Manuskript
 
-Frontignan-Le Peyrade bildet den Zugang zum Rhône-Sète-Kanal, während die große Marina Frontignan separat nordöstlich liegt. Dazwischen und weiter vor der Küste liegen künstliche Fischhabitate und Hindernisflächen. Palavas ist ein Kleinfahrzeug- und Yachthafen vor markanten Uferbauten. Die Kirche Maguelonne im Pinienbestand und die hinterliegenden Höhen dienen der Orientierung an der niedrigen Küste. Ein als ungefähr 6 m tief gemeldetes Wrack liegt süd-südöstlich der Leitung vor Palavas.
+### Frontignan-Le Peyrade
+
+Der kleine Fischereihafen 1,5 sm nordöstlich der Haupteinfahrt von Sète liegt hinter Wellenbrechern und bildet die Einfahrt zum Canal du Rhône à Sète.
+
+### Frontignan
+
+Der große Yachthafen 3 sm nordöstlich der Hafeneinfahrt von Sète liegt hinter Wellenbrechern. Ein Verbotsgebiet mit künstlichem Fischereiriff liegt mit Mitte 4 sm ostnordöstlich des Hafens; Leuchttonnen bezeichnen es.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Westdeich, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 6 sm; Ostdeich, Kopf Fl G 4s, Feuerhöhe 9 m, Tragweite 8 sm.
+
+### Maguelone
+
+6,7 sm nordöstlich von Frontignan steht die Ruine einer Kirche in einem Pinienwald, von See aus gut sichtbar. 3,5 sm westnordwestlich davon erhebt sich der 197 m hohe Mont Bauzille mit einer auffälligen Kapellenruine.
+
+### Palavas-les-Flots
+
+Der kleine Hafen (Grau de Palavas) 2,3 sm nordöstlich von Maguelone liegt hinter einem Wellenbrecher und dient vor allem Kleinfahrzeugen und Yachten. Eine auffällige Gebäudegruppe umgibt die Einfahrt. 3,5 sm nordnordöstlich zeigt der Kontrollturm des Flughafens Montpellier ein Flughafenfeuer.
+
+#### Gefahren
+
+2 sm südöstlich der Hafeneinfahrt liegt eine Fläche mit treibenden und versunkenen Objekten. Etwa 1,2 sm südsüdöstlich des seewärtigen Endes der Abwasserleitung liegt ein Wrack mit geschätzt 6 m Wasser darüber.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Ostmole Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 6 sm; Westmole Fl(2) R 6s, Feuerhöhe 13 m, Tragweite 6 sm, beide synchron; Le Lez Fl R 2.5s, Feuerhöhe 6 m, Tragweite 4 sm; Wellenbrecher, Kopf Fl G 2.5s, Feuerhöhe 8 m, Tragweite 4 sm; Flughafen Montpellier-Fréjorgues Mo(Y) W 12.5s, zeitweise.
