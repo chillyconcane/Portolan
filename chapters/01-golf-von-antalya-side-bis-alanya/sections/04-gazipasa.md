@@ -26,7 +26,7 @@ Selinti Burnu mit Feuer auf einem Gittermast; Ruinen mit großem Mausoleum 2 sm 
 
 ### Selinti Burnu
 
-Der Selinti Burnu (36°14′N 32°19′E) liegt 28 sm westnordwestlich des Anamur Burnu. Auf der Spitze steht ein 8 m hoher Gittermast mit Fl W 3s, 33 m, 8 sm (Stand 2025).
+Der Selinti Burnu (36°14′N 32°19′E) liegt 28 sm westnordwestlich des Anamur Burnu. Auf der Spitze steht ein 8 m hoher Gittermast mit Fl W 3s, 33 m, 10 sm (Stand 2025).
 
 ### Gazipaşa
 

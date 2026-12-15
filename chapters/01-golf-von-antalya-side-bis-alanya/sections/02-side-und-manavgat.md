@@ -26,7 +26,7 @@ Antike Stadt auf einer Halbinsel mit Feuer; trübes Flusswasser südöstlich, we
 
 ### Side
 
-Side (Selimiye, 36°46′N 31°23′E) ist eine antike Stadt auf einer Halbinsel. Auf ihr steht ein Feuer mit Fl W 3s, 14 m, 9 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Side (Selimiye, 36°46′N 31°23′E) ist eine antike Stadt auf einer Halbinsel. Auf ihr steht ein Feuer mit Fl W 3s, 14 m, 10 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
 
 ### Manavgat
 

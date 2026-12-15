@@ -26,7 +26,7 @@ Großer Hafen am Kopf der Bucht von Mersin; VTS-Pflicht und Meldung 24 Stunden v
 
 ### Mersin
 
-Mersin (36°48′N 34°38′E) ist ein großer Hafen am Kopf der Bucht von Mersin, 2 sm westlich von Karaduvar. Die Molenköpfe zeigen Fl R 3s, 9 m, 10 sm am Südwellenbrecher und Fl G 3s, 9 m, 10 sm am Nordwellenbrecher (Stand 2025).
+Mersin (36°48′N 34°38′E) ist ein großer Hafen am Kopf der Bucht von Mersin, 2 sm westlich von Karaduvar. Die Molenköpfe zeigen Fl R 3s, 10 m, 7 sm am Südwellenbrecher und Fl G 3s, 9 m, 7 sm am Nordwellenbrecher (Stand 2025).
 
 Die Teilnahme an Mersin VTS ist für Fahrzeuge über 20 m Länge und für Fahrzeuge mit gefährlicher Ladung vorgeschrieben; ein Fahrtplan (MERSINRAP) geht 24 Stunden vorher ein (Stand 2026). Ein Lotse ist für ausländische Fahrzeuge ab 150 BRZ und türkische ab 1.000 BRZ vorgeschrieben; die Ankunft wird 24 Stunden vorher gemeldet, mit gefährlicher Ladung 48 Stunden.
 
@@ -36,8 +36,8 @@ Im Winter wehen Stürme, im Sommer gibt es morgens Nebel. Der Springtidenhub bet
 
 ### Karaduvar
 
-Karaduvar liegt 11 sm nordwestlich des Deli Burnu und hat zwei Fischerhäfen. Die Molenköpfe zeigen F R und F G, 8 sm (Stand 2025). Kazanlı liegt 3 sm östlich; dort steht ein weißes Denkmal mit silberner Kuppel. 0,8 sm nordöstlich stehen Tanks einer Raffinerie, eine Fackel und ein Mast.
+Karaduvar liegt 11 sm nordwestlich des Deli Burnu und hat zwei Fischerhäfen. Die Molenköpfe zeigen Fl R 4s und Fl G 4s, 5 sm (Stand 2025). Kazanlı liegt 3 sm östlich; dort steht ein weißes Denkmal mit silberner Kuppel. 0,8 sm nordöstlich stehen Tanks einer Raffinerie, eine Fackel und ein Mast.
 
 ### Deli Burnu
 
-Der Deli Burnu trägt ein Feuer auf einem 10 m hohen Turm mit Fl(2) W 5s, 17 m, 10 sm (Stand 2025). Eine Sandzunge reicht 1 sm hinaus. Die Küste bis Karataş, 24 sm südöstlich, ist Strand mit einem Salzsee dahinter.
+Der Deli Burnu trägt ein Feuer auf einem 10 m hohen Turm mit Fl(2) W 5s, 12 m, 8 sm (Stand 2025). Eine Sandzunge reicht 1 sm hinaus. Die Küste bis Karataş, 24 sm südöstlich, ist Strand mit einem Salzsee dahinter.

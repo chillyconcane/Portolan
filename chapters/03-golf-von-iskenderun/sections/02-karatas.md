@@ -30,4 +30,4 @@ Der Karataş Burnu (Fener Burnu, 36°32′N 35°20′E) ist der Nordwesteingang 
 
 ### Karataş
 
-Der Ort Karataş liegt 2,5 sm nordöstlich des Kaps und hat ein auffälliges Zollhaus; 0,5 sm südwestlich steht ein Minarett mit weißer Kuppel. Vor dem Ort liegt ein kleiner Hafen hinter Molen. Die Hauptmole zeigt Fl R 5s, 10 m, 8 sm, die kleine Mole Fl G 5s, 9 m, 7 sm (Stand 2025). Etwa 0,5 sm vor der Küste liegen zwei Inseln. Der Ankergrund ist gut. Tiefen und Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Der Ort Karataş liegt 2,5 sm nordöstlich des Kaps und hat ein auffälliges Zollhaus; 0,5 sm südwestlich steht ein Minarett mit weißer Kuppel. Vor dem Ort liegt ein kleiner Hafen hinter Molen. Die Hauptmole zeigt Fl R 5s, 9 m, 7 sm, die kleine Mole Fl G 5s, 9 m, 7 sm (Stand 2025). Etwa 0,5 sm vor der Küste liegen zwei Inseln. Der Ankergrund ist gut. Tiefen und Liegeplätze im Hafen sind hier noch nicht beschrieben.

@@ -26,7 +26,7 @@ Hoher, steiler Akıncı Burnu mit Feuer; Dorf Arsuz mit weißer Moschee und Maue
 
 ### Akıncı Burnu
 
-Der Akıncı Burnu (36°19′N 35°47′E) ist der Südosteingang des Golfs von İskenderun. Das Kap ist hoch und steil; es ist das Westende des Kızıl Dağlar, das 4 sm ostsüdöstlich 1.698 m erreicht. Am Nordteil des Kaps steht ein 5 m hohes Feuerbauwerk mit Fl(2) W 5s, 109 m, 22 sm (Stand 2025).
+Der Akıncı Burnu (36°19′N 35°47′E) ist der Südosteingang des Golfs von İskenderun. Das Kap ist hoch und steil; es ist das Westende des Kızıl Dağlar, das 4 sm ostsüdöstlich 1.698 m erreicht. Am Nordteil des Kaps steht ein 5 m hohes Feuerbauwerk mit Fl(2) W 5s, 109 m, 20 sm (Stand 2025).
 
 ### Arsuz
 

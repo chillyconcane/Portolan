@@ -26,7 +26,7 @@ Hafen für Silifke mit Fähr- und Frachtbecken; Lotsenpflicht, UKW 16; Ankerplä
 
 ### Taşucu
 
-Taşucu (36°19′N 33°53′E) liegt am Kopf der Bucht und ist der Hafen von Silifke, das 4 sm nördlich liegt. Eine Moschee und ein Schornstein sind gute Landmarken. Der Westhafen hat 1 bis 6 m Wassertiefe und dient den Fähren; an seinem 140 m langen Anleger stehen am Kopf 8 m. Im Osthafen hat die Kaimauer 163 m Länge und 5 bis 7 m Tiefe, für Schiffe bis 8.000 tdw. Der Wellenbrecher zeigt Fl(2) R 10s, 12 m, 6 sm (Stand 2025).
+Taşucu (36°19′N 33°53′E) liegt am Kopf der Bucht und ist der Hafen von Silifke, das 4 sm nördlich liegt. Eine Moschee und ein Schornstein sind gute Landmarken. Der Westhafen hat 1 bis 6 m Wassertiefe und dient den Fähren; an seinem 140 m langen Anleger stehen am Kopf 8 m. Im Osthafen hat die Kaimauer 163 m Länge und 5 bis 7 m Tiefe, für Schiffe bis 8.000 tdw. Der Wellenbrecher zeigt Fl(2) R 10s, 12 m, 2 sm (Stand 2025).
 
 Ein Lotse ist vorgeschrieben (Stand 2026); Hafenamt und Lotsen hören auf UKW 16. Geankert wird im Nordteil der Bucht beiderseits des Fahrwassers. Südlich des Hafens liegen zwei weitere Ankerplätze, der östliche für Sprengstoff.
 
@@ -36,4 +36,4 @@ Dana Adası (36°11′N 33°47′E) ist eine 274 m hohe Insel mit Ruinen im Süd
 
 ### İncekum Burnu
 
-Der İncekum Burnu (36°14′N 33°57′E) ist die Spitze einer langen, flachen Sandzunge mit unreinem Grund. Untiefen mit 7 m reichen bis 2,3 sm südsüdwestlich. An der Ostseite der Spitze steht ein Feuer mit Fl W 10s, 13 m, 10 sm (Stand 2025). Auf 5 sm nordnordwestlich treten Stromkabbelungen und wandernde Untiefen auf.
+Der İncekum Burnu (36°14′N 33°57′E) ist die Spitze einer langen, flachen Sandzunge mit unreinem Grund. Untiefen mit 7 m reichen bis 2,3 sm südsüdwestlich. Auf 5 sm nordnordwestlich treten Stromkabbelungen und wandernde Untiefen auf.

@@ -26,7 +26,7 @@ Südlichste Spitze Kleinasiens mit Feuer; Ankerplatz östlich des Kaps auf feine
 
 ### Anamur Burnu
 
-Der Anamur Burnu (36°01′N 32°48′E) trägt ein 10 m hohes Feuerbauwerk mit Fl(2) W 5s, 68 m, 15 sm (Stand 2025). Dahinter steht ein 318 m hoher Hügel mit zwei Kuppeln. 0,7 sm ostsüdöstlich des Feuers ankert man auf 18 m über feinem Sand; bei Ost- und Nordwind bricht dort die See. Bei Westwind liegt man östlich des Kaps auf 14 m.
+Der Anamur Burnu (36°01′N 32°48′E) trägt ein 10 m hohes Feuerbauwerk mit Fl(2) W 5s, 68 m, 20 sm (Stand 2025). Dahinter steht ein 318 m hoher Hügel mit zwei Kuppeln. 0,7 sm ostsüdöstlich des Feuers ankert man auf 18 m über feinem Sand; bei Ost- und Nordwind bricht dort die See. Bei Westwind liegt man östlich des Kaps auf 14 m.
 
 Am Kap endet eine Wasserleitung. Westlich liegen Fischfarmen auf 35°58,5′N 32°45,3′E und 35°59,4′N 32°43,8′E.
 
