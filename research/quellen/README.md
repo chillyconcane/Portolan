@@ -18,14 +18,14 @@ Für neue Recherche sind die neueren vorhandenen Fassungen zu verwenden:
 
 | Werk | Vorhandene Ausgabe und Stand | Quellenkennung |
 |---|---|---|
-| Pub. 131 | 19. Auflage 2025, berichtigt bis 5.7.2025 | `nga-pub-131-2025` |
-| Pub. 132 | 16. Auflage 2020, berichtigt bis 6.4.2024 | `nga-pub-132-2020` |
-| Pub. 140 | 16. Auflage 2017, berichtigt bis 1.9.2018 | `nga-pub-140-2017` |
+| Pub. 131 | 19. Auflage 2025, berichtigt bis 5.7.2025; Abgleichsfassung mit Berichtigungsstand 27.8.2026 | `nga-pub-131-2025` |
+| Pub. 132 | 17. Auflage 2026, berichtigt bis 29.10.2026 (Vorgänger: 16. Auflage 2020, berichtigt bis 6.4.2024, `nga-pub-132-2020`) | `nga-pub-132-2026` |
+| Pub. 140 | 18. Auflage 2025, Berichtigungsstand 24.9.2026 (Vorgänger: 16. Auflage 2017, berichtigt bis 1.9.2018, `nga-pub-140-2017`) | `nga-pub-140-2025` |
 | Pub. 113 / List of Lights | November 2025, Informationsstand 15.11.2025 | `list-of-lights-2025` |
 
-Die PDFs liegen im Google Drive unter Privat/Segeln; die Ablage von Pub. 140 und der List of Lights wurde vom Benutzer am 7.12.2026 bestätigt. Dateinamen und öffentliche Archivquellen stehen in `quellen.yml`. Die älteren Einträge von 2011 bleiben als historische Belegstände erhalten. Ihre Verwendungszahlen werden nicht auf neue Ausgaben übertragen; eine Quellenaktualisierung ist keine erneute Faktenprüfung der Bücher.
+Die Fassungen von 2026 (Pub. 132, Pub. 140 und der neuere Stand von Pub. 131) liegen als Markdown-Zerlegung im Projektordner, nicht im Repository. Die übrigen PDFs liegen im Google Drive unter Privat/Segeln; die Ablage von Pub. 140 und der List of Lights wurde vom Benutzer am 7.12.2026 bestätigt. Dateinamen und öffentliche Archivquellen stehen in `quellen.yml`. Die älteren Einträge von 2011 bleiben als historische Belegstände erhalten. Ihre Verwendungszahlen werden nicht auf neue Ausgaben übertragen; eine Quellenaktualisierung ist keine erneute Faktenprüfung der Bücher.
 
-Pub. 140 ergänzt die Enroute-Bände mit allgemeinen und länderbezogenen Planungsinformationen. Sein Berichtigungsstand 2018 belegt keine heutigen Vorschriften. Die List of Lights wird laut NGA monatlich aktualisiert; November 2025 ist der hier geprüfte verfügbare Stand, keine bestätigte Ausgabe 2026.
+Pub. 140 ergänzt die Enroute-Bände mit allgemeinen und länderbezogenen Planungsinformationen. Auch der Stand 2026 belegt keine heutigen Vorschriften. Die List of Lights wird laut NGA monatlich aktualisiert; November 2025 ist der hier geprüfte verfügbare Stand, keine bestätigte Ausgabe 2026.
 
  Angaben, die sich ändern (Liegeplätze, Gebühren, Vorschriften, Kontakte), werden mit einer amtlichen oder ergänzenden Quelle neueren Datums abgeglichen. Für Leuchtfeuer und Seezeichen die neuere vorhandene List of Lights heranziehen und mit aktuellen amtlichen Berichtigungen und Warnnachrichten abgleichen.
 
