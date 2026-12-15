@@ -1,0 +1,916 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 64
+  uebereinstimmend: 15
+  ohne_periode: 0
+  abweichend: 5
+  ohne_kennung: 12
+  anderes_feuer: 5
+  nur_name: 27
+befunde:
+- id: fa-01
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Lapseki Limani
+  nr: '17038'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)Y. 8s
+    position: 40°21,0′N 26°41,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-02
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Lapseki Limani
+  nr: '17038'
+  abschnitt: sec-01-02-cardak
+  liste:
+    kennung: Fl.(3)Y. 8s
+    position: 40°21,0′N 26°41,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Limani
+  nr: '17043'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°22,8′N 26°42,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl.G 3s
+  - VQ(9) 10s
+  - Fl.W 5s
+  - Fl.W
+  status: abweichend
+  hinweis: 'Höhen im Satz: 12, 34 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-04
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Limani
+  nr: '17043'
+  abschnitt: sec-01-02-cardak
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°22,8′N 26°42,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - VQ(9) 10s
+  status: abweichend
+  hinweis: null
+- id: fa-05
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Limani
+  nr: '17043'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°22,8′N 26°42,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-06
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl.G 3s
+  - VQ(9) 10s
+  - Fl.W 5s
+  - Fl.W
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 34 m; Liste: Feuerhöhe 12 m, Bauwerk 11.0 m'
+- id: fa-07
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-01-02-cardak
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung:
+  - VQ(9) 10s
+  status: abweichend
+  hinweis: null
+- id: fa-08
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-09
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Banki
+  nr: '17046'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 40°23,6′N 26°42,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl.G 3s
+  - VQ(9) 10s
+  - Fl.W 5s
+  - Fl.W
+  status: abweichend
+  hinweis: 'Höhen im Satz: 12, 34 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-10
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Banki
+  nr: '17046'
+  abschnitt: sec-01-02-cardak
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 40°23,6′N 26°42,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - VQ(9) 10s
+  status: abweichend
+  hinweis: null
+- id: fa-11
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Cardak Banki
+  nr: '17046'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 40°23,6′N 26°42,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-12
+  ort: DARDANELLES (CANAKKALE BOGAZI) / Gelibolu
+  nr: '17048'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°24,6′N 26°41,0′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-13
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Zincirbozan Banki, Sea of Marmara, W. entrance
+  nr: '17052'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°25,3′N 26°45,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 10.4
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Doganaslan Bank
+  nr: '17054'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 40°29,8′N 26°51,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Ince Burnu
+  nr: '17056'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 40°33,4′N 26°59,7′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(3)W 10s
+  - Fl.W 5s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-16
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Ince Burnu
+  nr: '17056'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 40°33,4′N 26°59,7′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2)W 10s
+  - Fl.W 5s
+  - Fl.G 5s
+  - Fl.R 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 18, 40 m; Liste: Feuerhöhe 32 m, Bauwerk 10.1 m'
+- id: fa-17
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Ince Burun, W. entrance point
+  nr: '17112'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°28,5′N 27°17,1′E
+    feuerhoehe_m: 54
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(3)W 10s
+  - Fl.W 5s
+  status: anderes_feuer
+  hinweis: null
+- id: fa-18
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Ince Burun, W. entrance point
+  nr: '17112'
+  abschnitt: sec-02-04-karabiga
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°28,5′N 27°17,1′E
+    feuerhoehe_m: 54
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(3)W 10s
+  - Fl.W 5s
+  - Fl.Y 3s
+  - Fl.G 5s
+  - Fl.R 5s
+  - Fl.Y 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 23, 5, 50 m; Liste: Feuerhöhe 54 m, Bauwerk 11.9 m'
+- id: fa-19
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Ince Burun, W. entrance point
+  nr: '17112'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°28,5′N 27°17,1′E
+    feuerhoehe_m: 54
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2)W 10s
+  - Fl.W 5s
+  - Fl.G 5s
+  - Fl.R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 40 m; Liste: Feuerhöhe 54 m, Bauwerk 11.9 m'
+- id: fa-20
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Tavsan Adasi
+  nr: '17116'
+  abschnitt: sec-06-02-erdek
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°22,6′N 27°47,3′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 12
+  text_kennung:
+  - Fl.W 10s
+  - Fl.R 5s
+  - F.R.
+  - F.R
+  - Iso.Y 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 55, 8, 9 m; Liste: Feuerhöhe 55 m, Bauwerk 5.8 m'
+- id: fa-21
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-25
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-05-02-pasalimani
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-06-02-erdek
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl.R 5s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-28
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-06-04-cakil
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-29
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-07-02-bandirma
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Erdek, breakwater, head
+  nr: '17120'
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°23,2′N 27°48,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-31
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Kale Burnu
+  nr: '17132'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°24,6′N 27°20,0′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl.W 5s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-32
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Kale Burnu
+  nr: '17132'
+  abschnitt: sec-02-04-karabiga
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°24,6′N 27°20,0′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 5 m; Liste: Feuerhöhe 23 m, Bauwerk 7.9 m'
+- id: fa-33
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Karabiga, N. breakwater, head
+  nr: '17134'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°24,1′N 27°18,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Karabiga, N. breakwater, head
+  nr: '17134'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°24,1′N 27°18,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3)W 10s
+  - Fl.W 5s
+  status: anderes_feuer
+  hinweis: null
+- id: fa-35
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Karabiga, N. breakwater, head
+  nr: '17134'
+  abschnitt: sec-02-04-karabiga
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°24,1′N 27°18,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-36
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Karabiga, N. breakwater, head
+  nr: '17134'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°24,1′N 27°18,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Domuz Burnu
+  nr: '17144'
+  abschnitt: sec-03-03-saraylar
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°40,0′N 27°38,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 9
+  text_kennung:
+  - Fl.W 10s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-38
+  ort: Marmara Adasi / Saraylar, shelter mole, head
+  nr: '17148'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°39,5′N 27°39,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: Marmara Adasi / Saraylar, shelter mole, head
+  nr: '17148'
+  abschnitt: sec-03-03-saraylar
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°39,5′N 27°39,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10 m; Liste: Feuerhöhe 11 m, Bauwerk 9.1 m'
+- id: fa-40
+  ort: Marmara Adasi / Asmali (Fener Adasi)
+  nr: '17152'
+  abschnitt: sec-03-05-asmali
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 40°38,0′N 27°45,7′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 8.8
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(3)W 15s
+  - F.G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 40 m; Liste: Feuerhöhe 40 m, Bauwerk 8.8 m'
+- id: fa-41
+  ort: Marmara Adasi / Asmali (Fener Adasi)
+  nr: '17152'
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 40°38,0′N 27°45,7′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 8.8
+    tragweite_sm: 12
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-42
+  ort: Marmara Adasi / Cinarli, Adatas (Pacanoz) Rock
+  nr: '17152.5'
+  abschnitt: sec-03-04-cinarli-und-topagac
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°36,6′N 27°31,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 2
+  text_kennung:
+  - Fl(2)W 10s
+  - Fl(2)W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 9 m, Bauwerk 3.0 m'
+- id: fa-43
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Yigitler, breakwater, head
+  nr: '17159'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°29,9′N 27°31,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-44
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Yigitler, breakwater, head
+  nr: '17159'
+  abschnitt: sec-04-03-yigitler
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°29,9′N 27°31,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-45
+  ort: Marmara Adasi / Ekinlik, Avsar Adasi, off W. side
+  nr: '17160'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°30,8′N 27°28,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-46
+  ort: Marmara Adasi / Ekinlik, Avsar Adasi, off W. side
+  nr: '17160'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°30,8′N 27°28,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-47
+  ort: Marmara Adasi / Ekinlik, Avsar Adasi, off W. side
+  nr: '17160'
+  abschnitt: sec-04-02-mavikoy
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°30,8′N 27°28,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-48
+  ort: Marmara Adasi / Ekinlik, Avsar Adasi, off W. side
+  nr: '17160'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°30,8′N 27°28,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-49
+  ort: Marmara Adasi / Ekinlik, Avsar Adasi, off W. side
+  nr: '17160'
+  abschnitt: sec-05-03-ekinlik
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°30,8′N 27°28,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-50
+  ort: Marmara Adasi / Balyos Burnu, Kapidagi Yarimadasi, W. point
+  nr: '17164'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°29,7′N 27°41,2′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2)W 10s
+  - Fl.W 10s
+  - Fl(2)R 10s
+  - Fl.W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 20, 38, 43, 55 m; Liste: Feuerhöhe 38 m, Bauwerk 11.9 m'
+- id: fa-51
+  ort: Marmara Adasi / Balyos Burnu, Kapidagi Yarimadasi, W. point
+  nr: '17164'
+  abschnitt: sec-06-03-ormanli-tatlisu-kum-limani
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°29,7′N 27°41,2′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-52
+  ort: Marmara Adasi / Balyos Burnu, Kapidagi Yarimadasi, W. point
+  nr: '17164'
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°29,7′N 27°41,2′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2)W 10s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-53
+  ort: Marmara Adasi / Tuzla Burnu, E. point
+  nr: '17168'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°27,7′N 27°40,1′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 12
+  text_kennung:
+  - Fl.W 3s
+  - Fl(2)W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 22, 38 m; Liste: Feuerhöhe 22 m, Bauwerk 7.0 m'
+- id: fa-54
+  ort: Marmara Adasi / Tuzla Burnu, E. point
+  nr: '17168'
+  abschnitt: sec-05-02-pasalimani
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°27,7′N 27°40,1′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-55
+  ort: Bandirma Korfezi / Kapsul Burnu
+  nr: '17172'
+  abschnitt: sec-06-04-cakil
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°28,7′N 28°02,0′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 9.4
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2)R 10s
+  - Fl.W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 20 m; Liste: Feuerhöhe 20 m, Bauwerk 9.4 m'
+- id: fa-56
+  ort: Bandirma Korfezi / Kapsul Burnu
+  nr: '17172'
+  abschnitt: sec-07-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°28,7′N 28°02,0′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 9.4
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-57
+  ort: Bandirma Korfezi / Kapsul Burnu
+  nr: '17172'
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°28,7′N 28°02,0′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 9.4
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2)R 10s
+  - Fl(2)W 10s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-58
+  ort: Bandirma Korfezi / Mola Adalari, Fener Adasi
+  nr: '17188'
+  abschnitt: sec-06-04-cakil
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°27,7′N 28°04,2′E
+    feuerhoehe_m: 43
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl.W 5s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-59
+  ort: Bandirma Korfezi / Mola Adalari, Fener Adasi
+  nr: '17188'
+  abschnitt: sec-07-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°27,7′N 28°04,2′E
+    feuerhoehe_m: 43
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-60
+  ort: Bandirma Korfezi / Mola Adalari, Fener Adasi
+  nr: '17188'
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°27,7′N 28°04,2′E
+    feuerhoehe_m: 43
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-61
+  ort: SEA OF MARMARA (MARMARA DENIZI) / Gemlik Korfezi, Arnavut Burnu
+  nr: '17208'
+  abschnitt: sec-07-04-kueste-bis-mudanya
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°23,2′N 28°51,9′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-62
+  ort: Bandirma Korfezi / Mudanya, mole
+  nr: '17212'
+  abschnitt: sec-07-01-ueberblick
+  liste:
+    kennung: Fl.(3)Y. 9s
+    position: 40°22,5′N 28°53,3′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-63
+  ort: Bandirma Korfezi / Mudanya, mole
+  nr: '17212'
+  abschnitt: sec-07-04-kueste-bis-mudanya
+  liste:
+    kennung: Fl.(3)Y. 9s
+    position: 40°22,5′N 28°53,3′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-64
+  ort: Bandirma Korfezi / Tuzla Burnu
+  nr: '17216'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°25,2′N 29°05,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl.W 3s
+  - Fl(2)W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 22, 38 m; Liste: Feuerhöhe 14 m, Bauwerk 11.9 m'

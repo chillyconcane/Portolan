@@ -1,7 +1,9 @@
 # Offene Positionen zur Ortsgliederung (#707), Stand Korrekturlauf 14.12.2026.
 # Gefüllte Positionen stehen als Schätzung aus OSM in story/places.yml (source: estimate) und sind vor Ort zu prüfen.
+# 15.12.2026: Fener Adası über NGA Pub. 113 Nr. 17188 (Mola Adaları) identifiziert, Position in story/places.yml.
+# Vorlauf 15.12.2026: Stand nach Positionskandidaten aus Pub. 113 und OSM (ungeprüft); verbleibende Lücken:
 format: 1
-stand: '2026-12-14'
+stand: '2026-12-15'
 offene_positionen:
 - ort: pl-kemer-fischerhafen
   name: Fischerhafen Kemer
@@ -21,4 +23,18 @@ offene_positionen:
 - ort: pl-kum-limani
   name: Kum Limanı
   grund: kein OSM-Objekt und keine Quelle; Name nur aus der Navily-Liste
-# 15.12.2026: Fener Adası über NGA Pub. 113 Nr. 17188 (Mola Adaları) identifiziert, Position in story/places.yml.
+- ort: pl-sahmelek-plaj
+  name: Sahmelek Plajı
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-ankerplatz-karabiga
+  name: Ankerplatz Karabiga
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-avize-koyu
+  name: Avize Koyu
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-ankerbucht-vor-mavikoy
+  name: Ankerbucht vor Mavikoy
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-fener-adas-mola-adalar
+  name: Fener Adası (Mola Adaları)
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
