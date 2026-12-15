@@ -22,9 +22,11 @@ Fethiye, Hafenstadt an der Südostseite des Golfs.
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.28, PDF-S. 109 (nummerierte Ankerplätze). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+
 ## Manuskript
 
-Fethiye liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, bietet aber vollständigen Schutz; mehrere Inseln liegen in der Anfahrt. Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf, ein zweiter Kai von 127 m mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse kommt bei 36°39′N 29°05′E an Bord, bestellt wird über Izmir. Der Ankerplatz liegt bei 12 bis 18 m über Schlick und Sand in der Bucht; eine flache Bank vor dem Ostufer ist mit Leuchtbojen bezeichnet.
+Fethiye liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, bietet aber vollständigen Schutz; mehrere Inseln liegen in der Anfahrt. Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf, ein zweiter Kai von 127 m mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse kommt bei 36°39′N 29°05′E an Bord, bestellt wird über Izmir. Der Ankerplatz liegt bei 12 bis 18 m über Schlick und Sand in der Bucht; eine flache Bank vor dem Ostufer ist mit Leuchtbojen bezeichnet. Die Ausgabe 2026 der Pub. 132 weist für Sportboote den Ankerplatz Nr. 4 bei 36°37,8′N 29°06,6′E aus.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
