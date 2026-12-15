@@ -36,7 +36,7 @@ Eine Landsenke südlich des Kaps kann nachts, wenn das niedrige Land nicht zu se
 
 Die Lajas de Spartel, zwei Felsen 0,5 sm westlich und 0,7 sm westsüdwestlich des Kaps, brechen häufig. 7,5 sm nordnordwestlich liegt die ausgedehnte Bank Banco Majuan mit 50 m geringster Tiefe.
 
-Feuer (Stand 2025): Cap Spartel Fl(4) W 20s, Feuerhöhe 95 m, Tragweite 30 sm.
+Feuer (Stand 2025): Cap Spartel Fl(4) W 20s, Feuerhöhe 92 m, Tragweite 30 sm.
 
 ### Ras Bousaboun
 

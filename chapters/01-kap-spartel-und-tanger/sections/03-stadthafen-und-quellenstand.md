@@ -52,4 +52,4 @@ Buoree Rock mit 0,9 m geringster Tiefe liegt etwa 1 sm östlich des Wellenbreche
 
 #### Feuer
 
-Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Fl(3) W 12s, Tragweite 14 sm; Le Charf, Richtfeuer Oc(3) WRG 12s, Feuerhöhe 88 m, Tragweite weiß 16 sm, rot 12 sm, grün 11 sm, grün 140°–174,5°, weiß 174,5°–200°, rot 200°–225°; Südmole (Kai 2) Oc(2) R 6s, Feuerhöhe 7 m, Tragweite 6 sm; Yachtkai Iso G 4s, Feuerhöhe 6 m, Tragweite 6 sm; Innenhafen, Nordmole F G, Feuerhöhe 4 m, Tragweite 6 sm; Innenhafen, Südmole F R, Feuerhöhe 4 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Fl(3) G 12s, Feuerhöhe 20 m, Tragweite 12 sm; Le Charf, Richtfeuer Oc(3) WRG 12s, Feuerhöhe 88 m, Tragweite weiß 16 sm, rot 12 sm, grün 11 sm, grün 140°–174,5°, weiß 174,5°–200°, rot 200°–225°; Südmole (Kai 2) Fl(3) R 12s, Feuerhöhe 12 m, Tragweite 6 sm; Yachtkai Iso G 4s, Feuerhöhe 6 m, Tragweite 6 sm; Innenhafen, Nordmole Fl(2) G 5s, Feuerhöhe 9 m, Tragweite 6 sm; Innenhafen, Südmole Fl(2) R 5s, Feuerhöhe 9 m, Tragweite 6 sm.

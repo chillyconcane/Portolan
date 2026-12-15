@@ -34,7 +34,7 @@ Der Großhafen liegt südwestlich von Punta Cires an der Mündung des Oued Remel
 
 Die Spitze liegt 5,2 sm nordöstlich von Punta de Alcazar und steigt steil zum Monte Cires an, einem auffällig scharfen Felsgrat, der 0,6 sm nach Süd reicht, 230 m hoch ist und von manchen Positionen dem Felsen von Gibraltar ähnelt. Auf der Spitze steht das Feuer auf einem 8 m hohen Turm. 0,2 sm nördlich liegen die Islotes Cires, zwei Felsen über Wasser mit unreinem Grund davor. Dicht östlich öffnet sich die kleine Bucht Ensenada de Cires mit Sandstrand; kleine Fahrzeuge mit Ortskenntnis finden dort auf 26 m einen vorübergehenden Ankerplatz. 3,5 sm südsüdöstlich steht der 476 m hohe Montaña Haffa de Benatz, ein zerklüfteter Berg mit rundem Gipfel, aus allen Teilen der Straße zu sehen.
 
-Feuer (Stand 2025): Punta Cires Fl(3) W 10s, Feuerhöhe 44 m, Tragweite 18 sm, sichtbar 060°–330°.
+Feuer (Stand 2025): Punta Cires Fl(3) W 12s, Feuerhöhe 44 m, Tragweite 18 sm, sichtbar 060°–330°.
 
 ### Almansa
 
