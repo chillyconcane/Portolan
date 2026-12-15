@@ -32,7 +32,7 @@ Vor den Flussmündungen dieser Küste ändern sich Tiefen und Bänke; man hält 
 
 Der Arno mündet nördlich von Marina di Pisa in die niedrige Küste. Am Kopf der Südmole steht ein Feuer.
 
-Feuer Arno, Südmole: F G, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025).
+Feuer Arno, Südmole: Fl G 3s, Feuerhöhe 8 m, Tragweite 8 sm (Stand 2025).
 
 ### Marina di Pisa
 
