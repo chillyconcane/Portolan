@@ -26,7 +26,7 @@ Hafen an der Nordseite der Stadt hinter einem Westwellenbrecher, Winterstürme b
 
 ### Latakia
 
-Latakia (Al Ladhiqiyah) liegt auf dem Vorgebirge Ras Ziyarah, der Hafen an der Nordseite der Stadt hinter einem Wellenbrecher, der ihn nach Westen schützt. Am Nordende der Stadt liegt ein großes Tanklager, 0,8 sm nordöstlich der Wellenbrecherwurzel steht eine Kathedrale mit zwei Glockentürmen, nahe der Wurzel ein 65 m hoher Silo. Der Wellenbrecherkopf zeigt L.Fl G 4s, 5 sm; eine Richtfeuerlinie Fl(2) R 5s führt auf 115,6° in den Hafen (Stand 2025). Die Wellenbrecher eines Marinabeckens tragen Fl G 5s im Süden und Fl R 3s im Norden (Stand 2025).
+Latakia (Al Ladhiqiyah) liegt auf dem Vorgebirge Ras Ziyarah, der Hafen an der Nordseite der Stadt hinter einem Wellenbrecher, der ihn nach Westen schützt. Am Nordende der Stadt liegt ein großes Tanklager, 0,8 sm nordöstlich der Wellenbrecherwurzel steht eine Kathedrale mit zwei Glockentürmen, nahe der Wurzel ein 65 m hoher Silo. Der Wellenbrecherkopf zeigt L.Fl G 4s, 5 sm; eine Richtfeuerlinie Fl(2) R 5s führt auf 115,6° in den Hafen (Stand 2025). Die Wellenbrecher eines Marinabeckens tragen Fl G 5s im Süden und Fl R 5s im Norden (Stand 2025).
 
 Meist weht der Wind aus Südwest, doch kommen Stürme aus Nordost mit bis zu 55 kn vor. Von November bis März bringen Winterstürme oft zwei bis drei Tage lang schwere See und Regen; dann kann der Hafen unzugänglich sein. Der Tidenhub beträgt bei Springzeit nur 0,6 m, der Strom in der Einfahrt ist schwach.
 
