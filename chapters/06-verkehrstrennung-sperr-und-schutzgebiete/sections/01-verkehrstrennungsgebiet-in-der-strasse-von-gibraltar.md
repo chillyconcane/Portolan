@@ -23,6 +23,8 @@ Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, milit�
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Marokko PDF-S. 484 (Wellen von Schnellfähren). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
+
 ## Manuskript
 
 In der Enge und in der westlichen Zufahrt der Meerenge liegt ein von der IMO angenommenes Verkehrstrennungsgebiet mit Küstenverkehrszonen an beiden Seiten. Der Verkehr wird zwischen 5°15′ W und 5°58′ W von den Zentralen in Tarifa und Tanger überwacht (siehe Abschnitt 1.4).
@@ -32,3 +34,5 @@ Meldepflichtig sind nach den NGA-Unterlagen Schiffe ab 300 BRZ, Schiffe mit gef�
 Ob das Meldesystem GIBREP seit 2011 geändert wurde und welche Regeln heute für Sportboote in den Küstenverkehrszonen gelten, ist nicht ermittelt.
 
 In der Meerenge herrscht sehr dichter Verkehr: Durchgangsschiffe, Fähren zwischen Tarifa, Algeciras und Gibraltar auf der einen und Ceuta, Tanger und Tanger Med auf der anderen Seite, dazu Schnellfähren. Von April bis August halten sich Wale in der Meerenge auf. Die NGA-Unterlagen empfiehlt in dieser Zeit höchstens 13 kn und guten Ausguck.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) warnt, dass manche Schnellfähren in der Meerenge hohe Wellen erzeugen; sie können kleine Fahrzeuge, Boote an ufernahen Liegeplätzen und Fahrzeuge über flachen Bänken gefährden.
