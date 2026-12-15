@@ -1,0 +1,108 @@
+datum: '2026-12-15'
+quellcommit: c6db00c7711d9e373d02ca62ad5d324e12958c6c
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-sarkoy
+  abschnitt: sec-01-02-sarkoy
+  pfad: chapters/01-sarkoy-und-murefte/sections/02-sarkoy.md
+  ueberschrift: Şarköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-murefte
+  abschnitt: sec-01-03-murefte-und-hoskoy
+  pfad: chapters/01-sarkoy-und-murefte/sections/03-murefte-und-hoskoy.md
+  ueberschrift: Mürefte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hoskoy
+  abschnitt: sec-01-03-murefte-und-hoskoy
+  pfad: chapters/01-sarkoy-und-murefte/sections/03-murefte-und-hoskoy.md
+  ueberschrift: Hoşköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kumbag
+  abschnitt: sec-02-02-kumbag
+  pfad: chapters/02-kumbag-und-tekirdag/sections/02-kumbag.md
+  ueberschrift: Kumbağ
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tekirdag
+  abschnitt: sec-02-03-tekirdag
+  pfad: chapters/02-kumbag-und-tekirdag/sections/03-tekirdag.md
+  ueberschrift: Tekirdağ
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pier-and-old-marina
+  abschnitt: sec-02-03-tekirdag
+  pfad: chapters/02-kumbag-und-tekirdag/sections/03-tekirdag.md
+  ueberschrift: Pier und alter Hafen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanli-liman
+  abschnitt: sec-03-02-kanli-liman
+  pfad: chapters/03-kanli-liman-und-marmara-ereglisi/sections/02-kanli-liman.md
+  ueberschrift: Kanlı Liman
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marmara-ereglisi
+  abschnitt: sec-03-03-marmara-ereglisi
+  pfad: chapters/03-kanli-liman-und-marmara-ereglisi/sections/03-marmara-ereglisi.md
+  ueberschrift: Marmara Ereğlisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-silivri
+  abschnitt: sec-04-02-silivri
+  pfad: chapters/04-silivri/sections/02-silivri.md
+  ueberschrift: Silivri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guzelce
+  abschnitt: sec-05-02-guzelce
+  pfad: chapters/05-guzelce-und-mimarsinan/sections/02-guzelce.md
+  ueberschrift: Güzelce
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mimarsinan
+  abschnitt: sec-05-03-mimarsinan
+  pfad: chapters/05-guzelce-und-mimarsinan/sections/03-mimarsinan.md
+  ueberschrift: Mimarsinan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-buyukcekmece
+  abschnitt: sec-06-02-buyukcekmece
+  pfad: chapters/06-buyukcekmece/sections/02-buyukcekmece.md
+  ueberschrift: Büyükçekmece
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baba-burnu
+  abschnitt: sec-06-02-buyukcekmece
+  pfad: chapters/06-buyukcekmece/sections/02-buyukcekmece.md
+  ueberschrift: Baba Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kiyi-istanbul-marina
+  abschnitt: sec-06-03-kiyi-istanbul-marina
+  pfad: chapters/06-buyukcekmece/sections/03-kiyi-istanbul-marina.md
+  ueberschrift: Kıyı İstanbul Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dereagzi
+  abschnitt: sec-07-02-dereagzi-und-gurpinar
+  pfad: chapters/07-beylikduzu-und-west-istanbul-marina/sections/02-dereagzi-und-gurpinar.md
+  ueberschrift: Dereağzı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gurpinar
+  abschnitt: sec-07-02-dereagzi-und-gurpinar
+  pfad: chapters/07-beylikduzu-und-west-istanbul-marina/sections/02-dereagzi-und-gurpinar.md
+  ueberschrift: Gürpınar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-west-istanbul-marina
+  abschnitt: sec-07-03-west-istanbul-marina
+  pfad: chapters/07-beylikduzu-und-west-istanbul-marina/sections/03-west-istanbul-marina.md
+  ueberschrift: West Istanbul Marina
+  ebene: 3
+  bezug: ausgearbeitet
