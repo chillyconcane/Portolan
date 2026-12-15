@@ -33,6 +33,8 @@ Offen (INITIAL #1305, b-004): zugelassene Grenzübergänge für Yachten und aktu
 
 Überarbeitung 09.12.2026 nach Kapitellektorat (editorial/kapitel-03-kapitellektorat-2026-12-09.md): doppelte Nennung von Kanal 69 gestrichen (b-008).
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Meldefristen der Berufsschifffahrt nach Pub. 140, 18. Aufl. 2025 (src-nga-pub140-2025, PDF-S. 693) statt Pub. 131 (2025).
+
 ## Manuskript
 
 Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblicksband der Serie Adria. Hier steht, was beim Anlaufen Sloweniens dazukommt.
@@ -51,7 +53,7 @@ Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Tei
 
 ### Verfahren der Berufsschifffahrt
 
-Handelsschiffe melden Ankunftszeit und Tiefgang 24 Stunden vorher an, bei Gefahrgut 48 Stunden vorher; ab 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
+Handelsschiffe melden Ankunftszeit und Tiefgang nach dem amerikanischen Planungshandbuch Pub. 140 sieben Tage, drei Tage und 48 Stunden vorher und bestätigen 24 Stunden vor der Ankunft; bei Gefahrgut gilt eine Meldung 48 Stunden vorher (Stand 2026). Ab 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
 
 ### Seekarten und Berichtigungen
 

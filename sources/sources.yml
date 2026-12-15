@@ -21,7 +21,7 @@ references:
     Für Abschnitt 3.1 am 15.12.2026 genutzt: Slowenien, gemeinsames Fischereigebiet
     im Golf von Triest (PDF-S. 691–692), Verkehrstrennungsgebiete Slowenien (PDF-S. 694)
     und Italien (PDF-S. 403). Planungsleitfaden für die Berufsschifffahrt, kein Beleg
-    für Yachtverfahren.'
+    für Yachtverfahren. Im Quellenabgleich Q6 (#2308) am 15.12.2026 zusätzlich genutzt: Schießgebiet P-1 (PDF-S. 184–185) für 10.4, Meldefristen Slowenien (PDF-S. 693) für 3.4.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -475,3 +475,26 @@ references:
     kind: web
     license: ODbL1.0
     attribution: © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright; ODbL1.0
+- id: src-hr-uredba-granicni-prijelazi-nn1-2023
+  type: legislation
+  title: Uredba o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske
+  author:
+  - literal: Vlada Republike Hrvatske
+  issued:
+    date-parts:
+    - - 2023
+  container-title: Narodne novine 1/2023
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  note: 'Änderung der Verordnung NN 79/2013 (Art. 4–5): saisonale Seegrenzübergänge gestrichen; ständige
+    Übergänge nur für Personen Umag, Pula, Mali Lošinj, Vis, Ubli, Cavtat. Am 09.12.2026 direkt im Amtsblatt
+    gelesen (Projektunterlage port-of-entry-uebersicht-2026-12-09.md); im Quellenabgleich Q6 (#2308) am 15.12.2026 genutzt.'
+  gw:
+    kind: norm
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 1/2023
+    version_date: '2023-01-02'
