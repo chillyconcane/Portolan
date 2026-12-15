@@ -1315,3 +1315,24 @@ entries:
   by: ploeffler
   commit: 31bb4d8afb01715c4ed59f856dc58bdc4f82c0e1
   note: Bildfreigabe durch Peter im Projekt (08.12.2026, „alle Bilder freigeben“, Merge bei grünem validate) für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=fc06f50b152db387997351bab78f2d6236727627616732d06ec280f02b27124d
+- kind: section
+  action: revoked
+  id: sec-01-03-korculanski-kanal
+  at: '2026-12-15T13:35:38+00:00'
+  by: chat
+  commit: 30554ec1fd10b4d691082cf9b49c95baec6d80d7
+  note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-05-04-lastovski-kanal
+  at: '2026-12-15T13:35:38+00:00'
+  by: chat
+  commit: 30554ec1fd10b4d691082cf9b49c95baec6d80d7
+  note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-04-01-malo-more-und-kanal-malog-stona
+  at: '2026-12-15T13:35:38+00:00'
+  by: chat
+  commit: 30554ec1fd10b4d691082cf9b49c95baec6d80d7
+  note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'

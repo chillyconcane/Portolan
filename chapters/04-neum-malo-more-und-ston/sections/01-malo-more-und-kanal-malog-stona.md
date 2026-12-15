@@ -2,11 +2,11 @@
 id: sec-04-01-malo-more-und-kanal-malog-stona
 number: '4.1'
 title: Malo more und Kanal Malog Stona
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.1 Malo more und Kanal Malog Stona
@@ -27,11 +27,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Sperrgürtel Malo more nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025, PDF-S. 187); vorhandener Text unverändert.
+
 ## Manuskript
 
 ### Malo more
 
 Das Malo more (42°58'N, 17°28'E) setzt den Neretvanski kanal schmal fort. Es öffnet sich 3,5 sm SO der Einfahrt nach Ploče und zieht 4 sm nach SO. Im Malo more und im Kanal Malog Stona liegen Muschelzuchten.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt einen 300 m breiten Sperrgürtel entlang des Nordufers des Malo more von Uvala Vodice bis Rt Međed. Ob er heute gilt, ist hier nicht bestätigt; die aktuelle Seekarte zeigt die Lage.
 
 ### Pelješac-Brücke
 
