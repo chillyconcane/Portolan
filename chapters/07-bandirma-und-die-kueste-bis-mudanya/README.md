@@ -12,15 +12,15 @@ Der Leser kennt Bandırma als Verkehrsknoten, die Ausweichpunkte und die Regelun
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `planned` |
-| 7.2 | Bandırma | `planned` |
-| 7.3 | Çayağzı und Fener Adası | `planned` |
-| 7.4 | Die Küste bis Mudanya | `planned` |
+| 7.1 | Überblick | `writing` |
+| 7.2 | Bandırma | `writing` |
+| 7.3 | Çayağzı und Fener Adası | `writing` |
+| 7.4 | Die Küste bis Mudanya | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Liegeplatzangaben stützen sich weitgehend auf ältere Hafenbeschreibungen und Seglerberichte; der Abgleich mit Hafenmeistern, Betreibern und der aktuellen Seekarte steht aus.

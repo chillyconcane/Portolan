@@ -1,92 +1,24 @@
-# Offene Positionen zur Ortsgliederung (#707): je Ort Begründung, warum keine Position eingetragen ist.
-# Abgleich mit OSM/OpenSeaMap erst im Korrekturlauf, nicht während der Initialisierung.
+# Offene Positionen zur Ortsgliederung (#707), Stand Korrekturlauf 14.12.2026.
+# Gefüllte Positionen stehen als Schätzung aus OSM in story/places.yml (source: estimate) und sind vor Ort zu prüfen.
 format: 1
 stand: '2026-12-14'
 offene_positionen:
-- ort: pl-cardak
-  name: Çardak
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-gueneyli
-  name: Güneyli
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kemer-ankerplatz
-  name: Kemer
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
 - ort: pl-kemer-fischerhafen
   name: Fischerhafen Kemer
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-uzundere
-  name: Uzundere
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-degirmencik
-  name: Değirmencik
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-karabiga-hafen
-  name: Karabiga
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: kein eigenes OSM-Objekt gefunden; Lage des Fischerhafens vor Ort zu prüfen
 - ort: pl-karabiga-rede
   name: Reede Karabiga
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: Reede ist kein kartiertes Objekt; Lage aus der Seekarte zu bestimmen
 - ort: pl-klarya-koyu
   name: Klarya Koyu
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-port-marmara
-  name: Port Marmara
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-saraylar
-  name: Saraylar
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-cinarli
-  name: Çınarlı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-topagac
-  name: Topağaç
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-asmali
-  name: Asmalı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: kein OSM-Objekt und keine Quelle; Name nur aus der Navily-Liste
 - ort: pl-mavikoy-marina
   name: Mavikoy Marina
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: kein OSM-Objekt gefunden; Mavikoy nicht als eigener Ort kartiert
 - ort: pl-avsa-westbucht
   name: Westbucht Avşa
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-yigitler
-  name: Yiğitler
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-pasalimani-bucht
-  name: Paşalimanı-Bucht
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-harmanli
-  name: Harmanlı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-balikli
-  name: Balıklı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-ekinlik
-  name: Ekinlik
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-erdek
-  name: Erdek
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-ormanli
-  name: Ormanlı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-tatlisu
-  name: Tatlısu
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: kein OSM-Objekt; Buchtname nicht belegt
 - ort: pl-kum-limani
   name: Kum Limanı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-cakil
-  name: Çakıl
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-bandirma
-  name: Bandırma
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-cayagzi
-  name: Çayağzı
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-fener-adasi
-  name: Fener Adası
-  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: kein OSM-Objekt und keine Quelle; Name nur aus der Navily-Liste
+# 15.12.2026: Fener Adası über NGA Pub. 113 Nr. 17188 (Mola Adaları) identifiziert, Position in story/places.yml.

@@ -1,0 +1,210 @@
+references:
+- id: src-tr-wikipedia-ortsartikel-2026
+  type: entry-encyclopedia
+  title: Orts- und Verwaltungsartikel zu den Orten des Bandes (türkische Wikipedia)
+  author:
+  - literal: Wikipedia-Autoren
+  container-title: Wikipedia, die freie Enzyklopädie
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://tr.wikipedia.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: tr
+  note: 'Ausgewertet am 14.12.2026: Bandırma, Erdek, Kapıdağ Yarımadası, Marmara Adası,
+    Marmara (Balıkesir), Avşa, Paşalimanı Adası, Ekinlik Adası, Asmalı, Saraylar,
+    Topağaç, Çınarlı, Yiğitler, Tatlısu, Ormanlı, Çakılköy, Çardak, Karabiga, Kemer,
+    Değirmencik. Nur Verwaltungszugehörigkeit, Lage im Revier und Fährverbindungen
+    entnommen, keine nautischen Angaben. Gemeinschaftslexikon: vor Übernahme in den
+    Lesetext gegen amtliche Stellen prüfen.'
+  gw:
+    kind: web
+- id: src-nga-pub132-2020
+  type: document
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency (NGA)
+  edition: 16
+  issued:
+    date-parts:
+    - - 2020
+  URL: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Am 14.12.2026 im Volltext durchsucht (301 Seiten). Der Band beschreibt die
+    Dardanellen nur bis zur Einfahrt und nennt Marmara Denizi als Ziel; Çardak, Lapseki,
+    Karabiga, Kemer und Değirmencik kommen nicht vor. Für die Orte dieses Bandes liefert
+    Pub. 132 keine Angaben.'
+  gw:
+    kind: file
+- id: src-mgm-seewetter-marmara
+  type: document
+  title: Deniz Suhu ve Rüzgar, Bölge Marmara (Seewetterbericht Marmarameer)
+  author:
+  - literal: T.C. Tarım ve Orman Bakanlığı, Meteoroloji Genel Müdürlüğü (MGM)
+  URL: https://www.mgm.gov.tr/deniz/exBolgeGoster.aspx?bolge=2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: tr
+  note: 'Bereichsseite am 14.12.2026 erreichbar. Für diesen Band nicht ausgewertet,
+    weil Wetter und Wind im Band Reviergrundlagen stehen; nur als Fundstelle für
+    örtliche Wetterabschnitte vorgemerkt.'
+  gw:
+    kind: web
+- id: src-nga-lol-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: 'Ausgabe November 2025, Informationsstand 15.11.2025. Für Band 2 ausgewertet: Nr. 17038 bis 17054
+    (Lapseki, Çardak, Gelibolu, Zincirbozan, Doğanaslan; PDF-Seite 295), 17112 bis 17188 (Karabiga,
+    Erdek, Marmara-Inseln, Kapıdağ, Bandırma, Mola Adaları; PDF-Seiten 298 f.) und 17192 bis 17212
+    (İmralı, Karacabey, Mudanya; PDF-Seiten 299 f.).'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1PUS4CftLvkwXqm2pl46SRkHxJ1gkQ0-c/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: '18. Auflage 2025, berichtigt bis 24.09.2026. Für Band 2 ausgewertet: Turkey, Local Magnetic
+    Anomalies (İmralı) und Firing Areas (Ankündigung 3 Tage, PDF-Seite 750), Air to Air Firing Range
+    LT-D5 (PDF-Seite 753), Pilotage Erdek, Bandırma, İçdaş, Mudanya (PDF-Seiten 757 bis 759), Submarine
+    Exercise Areas M-26 und M-32 (PDF-Seite 764), Appendix Erdek und İmralı Naval Prohibited Area,
+    Çankaya Point Naval Prohibited Area (PDF-Seiten 774 f.). Werte vor Übernahme in die Endfassung an
+    der aktuellen türkischen Seekarte prüfen.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1SFddli_35GunwLhF1mVhpxHlm4mRJXzT/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: '17. Auflage 2026, berichtigt bis 29.10.2026. Beschreibt wie die 16. Auflage nur die Dardanellen
+    bis zur Einfahrt; die Marmaraküste fehlt (Quellenabgleich Q3d). Nur als Nachweis der Lücke geführt.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-navily-2026-12-14
+  type: webpage
+  title: Navily – Häfen und Ankerplätze Marmarameer (Community-Daten)
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/region/marmara/10542
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Nutzergenerierte Angaben, keine amtliche Quelle (Evidenz C). Verwendet wurden die strukturierten
+    Felder (Position des Eintrags, Grund, Windschutz, Kapazität, Zahl und Datum der Bewertungen) und der
+    Inhalt der Bewertungstexte in eigenen Worten; Stand der Auswertung 14.12.2026, Nachprüfung in der
+    angemeldeten Webansicht am 14.12.2026. Im Manuskript als Seglerberichte gekennzeichnet; keine Zitate,
+    keine Nutzernamen. Die Auswertung mit Zitaten liegt außerhalb des Repos.'
+  gw:
+    kind: web
+    license: Nutzungsbedingungen am 14.12.2026 nicht abschließend geklärt
+- id: src-cruiserswiki-marmara-2026-12-14
+  type: webpage
+  title: 'CruisersWiki: Marmara Islands; Erdek Harbour; Karabiga Harbour; Kemer (Sea of Marmara); Bandirma'
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Marmara_Islands
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Gemeinschaftswiki (Evidenz B/C). Ausgewertet über die Community-Auswertung vom 14.12.2026
+    (Abschnitt 7.1, außerhalb des Repos): Tiefen und Liegeweise Port Marmara, Saraylar, Asmalı, Yiğitler,
+    Mavikoy (Stand 2013), Ankerplatz Paşalimanı, Erdek, Karabiga; Kemer zuletzt 1998 bestätigt, Bandırma
+    als unvollständig gekennzeichnet.'
+  gw:
+    kind: web
+- id: src-hafenbeschreibungen-marmara-2026-12-14
+  type: document
+  title: Marmarameer – Häfen, Marinas und Ankerplätze (Revierzusammenstellung, Stand 14.12.2026)
+  author:
+  - literal: Projektunterlage Portolan
+  issued:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: de
+  note: 'Projektunterlage außerhalb des Repos (Projektordner navily-marmarameer/zusatz-2026-12-15/).
+    Eigene Beschreibungen aus frei zugänglichen Hafenbeschreibungen, viele aus den Jahren 2016 bis 2018,
+    mit Zuverlässigkeitsstufe je Eintrag (✔ mehrere Angaben decken sich, ◐ eine Quelle oder Widerspruch,
+    ○ ohne Bestätigung). Übernommen wurden nur ✔- und ◐-Einträge, im Text als ältere Hafenbeschreibungen
+    gekennzeichnet; ○-Einträge nicht als Tatsache. Evidenz B.'
+  gw:
+    kind: file
+- id: src-surveyyat-2026-12-14
+  type: webpage
+  title: Survey Yat – türkisches Hafenverzeichnis (Saraylar, Asmalı, Yiğitler)
+  author:
+  - literal: Survey Yat
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: tr
+  note: 'Nur über die Community-Auswertung vom 14.12.2026 (Abschnitt 7.5) ausgewertet; Tiefenangaben
+    weichen vom CruisersWiki ab. Evidenz C.'
+  gw:
+    kind: web

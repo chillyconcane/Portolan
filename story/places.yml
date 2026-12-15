@@ -8,27 +8,37 @@ places:
   kind: Hafen
   aliases:
   - Cardak
+  short: Belde des Kreises Lapseki, Provinz Çanakkale.
   sections:
   - sec-01-02-cardak
-- id: pl-gueneyli
-  name: Güneyli
-  kind: Hafen
-  aliases:
-  - Guneyli
-  sections:
-  - sec-01-03-gueneyli
+  position:
+    lat: 40.375588
+    lon: 26.716611
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Dorfmitte Çardak, Kreis Lapseki (OSM, ungeprüft)
 - id: pl-kemer-ankerplatz
   name: Kemer
   kind: Ankerplatz
   aliases:
   - Kemer (Biga)
+  short: Dorf des Kreises Biga, Provinz Çanakkale.
   sections:
   - sec-02-02-kemer
+  position:
+    lat: 40.417786
+    lon: 27.067106
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Dorfmitte Kemer, Kreis Biga (OSM, ungeprüft)
 - id: pl-kemer-fischerhafen
   name: Fischerhafen Kemer
   kind: Hafen
   aliases:
   - Kemer Fishing Port
+  short: Fischerhafen beim Dorf Kemer, Kreis Biga.
   sections:
   - sec-02-02-kemer
 - id: pl-uzundere
@@ -36,26 +46,51 @@ places:
   kind: Bucht
   aliases:
   - Uzundere Piknik Alanı
+  short: Name aus der Navily-Liste; kein eigener Beleg.
   sections:
   - sec-02-02-kemer
+  position:
+    lat: 40.426332
+    lon: 27.080966
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Flurname Uzundere bei Kemer (OSM, ungeprüft)
 - id: pl-degirmencik
   name: Değirmencik
   kind: Hafen
   aliases:
   - Değirmencik Barınak
+  short: Dorf des Kreises Biga, Provinz Çanakkale.
   sections:
   - sec-02-03-degirmencik
+  position:
+    lat: 40.434879
+    lon: 27.119688
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Dorfmitte Değirmencik, Kreis Biga (OSM, ungeprüft)
 - id: pl-karabiga-hafen
   name: Karabiga
   kind: Hafen
   aliases:
   - Karabiga Limanı
+  short: Belde des Kreises Biga, Provinz Çanakkale.
   sections:
   - sec-02-04-karabiga
+  position:
+    lat: 40.402376
+    lon: 27.303357
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Ortsmitte Karabiga; Hafenlage nicht gesondert belegt (OSM, ungeprüft)
 - id: pl-karabiga-rede
   name: Reede Karabiga
   kind: Ankerplatz
   aliases: []
+  short: Reede vor Karabiga, Kreis Biga.
   sections:
   - sec-02-04-karabiga
 - id: pl-klarya-koyu
@@ -63,6 +98,7 @@ places:
   kind: Bucht
   aliases:
   - Klarya
+  short: Name aus der Navily-Liste; kein eigener Beleg.
   sections:
   - sec-02-04-karabiga
 - id: pl-port-marmara
@@ -70,47 +106,89 @@ places:
   kind: Hafen
   aliases:
   - Marmara
+  short: Hafen an der Westküste von Marmara Adası; Name aus der Navily-Liste.
   sections:
   - sec-03-02-port-marmara
+  position:
+    lat: 40.586153
+    lon: 27.556779
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Ortslage Marmara; Hafen nicht gesondert belegt (OSM, ungeprüft)
 - id: pl-saraylar
   name: Saraylar
   kind: Hafen
   aliases:
   - Saraylar Limanı
+  short: Mahalle des Kreises Marmara, Provinz Balıkesir.
   sections:
   - sec-03-03-saraylar
+  position:
+    lat: 40.652259
+    lon: 27.658796
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Saraylar, Kreis Marmara (OSM, ungeprüft)
 - id: pl-cinarli
   name: Çınarlı
   kind: Hafen
   aliases:
   - Cinarli
+  short: Mahalle des Kreises Marmara, Provinz Balıkesir.
   sections:
   - sec-03-04-cinarli-und-topagac
+  position:
+    lat: 40.616985
+    lon: 27.536362
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Çınarlı, Kreis Marmara; Lage am Westrand der Insel, vor Ort prüfen (OSM)
 - id: pl-topagac
   name: Topağaç
   kind: Hafen
   aliases:
   - Topagac
+  short: Mahalle des Kreises Marmara, Provinz Balıkesir.
   sections:
   - sec-03-04-cinarli-und-topagac
+  position:
+    lat: 40.604495
+    lon: 27.663924
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Topağaç, Kreis Marmara (OSM, ungeprüft)
 - id: pl-asmali
   name: Asmalı
   kind: Bucht
   aliases:
   - Asmalı Koy
+  short: Fischer-Mahalle auf Marmara Adası, früherer Name Aftoni.
   sections:
   - sec-03-05-asmali
+  position:
+    lat: 40.616874
+    lon: 27.706203
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Asmalı, Kreis Marmara (OSM, ungeprüft)
 - id: pl-mavikoy-marina
   name: Mavikoy Marina
   kind: Marina
   aliases:
   - Maviköy
+  short: Anlaufpunkt an der Westküste von Avşa; kein eigener Beleg.
   sections:
   - sec-04-02-mavikoy
 - id: pl-avsa-westbucht
   name: Westbucht Avşa
   kind: Bucht
   aliases: []
+  short: Bucht an der Westküste von Avşa.
   sections:
   - sec-04-02-mavikoy
 - id: pl-yigitler
@@ -118,89 +196,188 @@ places:
   kind: Hafen
   aliases:
   - Yigitlar
+  short: Mahalle des Kreises Marmara; Lage auf Avşa nicht belegt.
   sections:
   - sec-04-03-yigitler
+  position:
+    lat: 40.498801
+    lon: 27.522717
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Yiğitler, Kreis Marmara (OSM, ungeprüft)
 - id: pl-pasalimani-bucht
   name: Paşalimanı-Bucht
   kind: Bucht
   aliases:
   - Paşalimanı Koyu
+  short: Bucht an der Ostseite von Paşalimanı, Kreis Erdek.
   sections:
   - sec-05-02-pasalimani
+  position:
+    lat: 40.485302
+    lon: 27.596759
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Bucht Paşalimanı Koyu (OSM, ungeprüft)
 - id: pl-harmanli
   name: Harmanlı
   kind: Ankerplatz
   aliases:
   - Harmanli
+  short: Dorf auf Paşalimanı, Kreis Erdek.
   sections:
   - sec-05-02-pasalimani
+  position:
+    lat: 40.478658
+    lon: 27.603991
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Harmanlı, Kreis Erdek, auf Paşalimanı (OSM, ungeprüft)
 - id: pl-balikli
   name: Balıklı
   kind: Ankerplatz
   aliases:
   - Balikli
+  short: Dorf auf Paşalimanı, Kreis Erdek.
   sections:
   - sec-05-02-pasalimani
+  position:
+    lat: 40.462528
+    lon: 27.626068
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Balıklı, Kreis Erdek, auf Paşalimanı (OSM, ungeprüft)
 - id: pl-ekinlik
   name: Ekinlik
   kind: Insel
   aliases:
   - Ekinlik Adası
+  short: Kleine Insel nordwestlich von Avşa, Mahalle des Kreises Marmara.
   sections:
   - sec-05-03-ekinlik
+  position:
+    lat: 40.547443
+    lon: 27.48554
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Ekinlik auf der Insel Ekinlik (OSM, ungeprüft)
 - id: pl-erdek
   name: Erdek
   kind: Hafen
   aliases:
   - Erdek Limanı
+  short: Kreisstadt am Golf von Erdek auf der Kapıdağ-Halbinsel.
   sections:
   - sec-06-02-erdek
+  position:
+    lat: 40.397435
+    lon: 27.790987
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Ortsmitte Erdek (OSM, ungeprüft)
 - id: pl-ormanli
   name: Ormanlı
   kind: Ankerplatz
   aliases:
   - Ormanli
+  short: Mahalle des Kreises Erdek.
   sections:
   - sec-06-03-ormanli-tatlisu-kum-limani
+  position:
+    lat: 40.508766
+    lon: 27.839018
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Ormanlı, Kreis Erdek (OSM, ungeprüft)
 - id: pl-tatlisu
   name: Tatlısu
   kind: Ankerplatz
   aliases:
   - Tatlisu
+  short: Mahalle des Kreises Erdek.
   sections:
   - sec-06-03-ormanli-tatlisu-kum-limani
+  position:
+    lat: 40.407315
+    lon: 27.918428
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Tatlısu, Kreis Erdek (OSM, ungeprüft)
 - id: pl-kum-limani
   name: Kum Limanı
   kind: Ankerplatz
   aliases:
   - Kum Limani
+  short: Name aus der Navily-Liste; kein eigener Beleg.
   sections:
   - sec-06-03-ormanli-tatlisu-kum-limani
 - id: pl-cakil
-  name: Çakıl
+  name: Çakılköy
   kind: Ankerplatz
   aliases:
-  - Çakılkoy
+  - Çakıl
+  - Cakil
+  - Cakilkoy
+  short: Mahalle des Kreises Erdek.
   sections:
   - sec-06-04-cakil
+  position:
+    lat: 40.468605
+    lon: 28.025303
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Çakıl, Kreis Erdek; Çakılköy (Bandırma) ist ein anderer Ort (OSM)
 - id: pl-bandirma
   name: Bandırma
   kind: Hafen
   aliases:
   - Bandirma Limanı
+  short: Kreisstadt am inneren Ende des Golfes von Bandırma mit einem der größten Häfen der Türkei.
   sections:
   - sec-07-02-bandirma
+  position:
+    lat: 40.355471
+    lon: 27.96976
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: Ortsmitte Bandırma (OSM, ungeprüft)
 - id: pl-cayagzi
   name: Çayağzı
   kind: Hafen
   aliases:
   - Cayagzi
+  short: Name aus der Navily-Liste; kein eigener Beleg.
   sections:
   - sec-07-03-cayagzi-und-fener-adasi
+  position:
+    lat: 40.489792
+    lon: 27.975828
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Mahalle Çayağzı, Kreis Erdek (OSM, ungeprüft)
 - id: pl-fener-adasi
   name: Fener Adası
   kind: Insel
   aliases:
   - Fener Adasi
+  short: Feuerinsel der Mola Adaları vor der Nordostspitze der Kapıdağ-Halbinsel (List of Lights Nr. 17188); nicht zu verwechseln mit Fener Adası bei Asmalı und der gleichnamigen Insel bei Foça.
   sections:
   - sec-07-03-cayagzi-und-fener-adasi
+  position:
+    lat: 40.461667
+    lon: 28.066667
+    accuracy: 200
+    accuracy_unit: m
+    source: estimate
+    note: Feuerposition 40°27,7′ N 28°04,0′ E nach NGA Pub. 113 (Nr. 17188); als Ortslage übernommen, vor Ort nicht geprüft

@@ -8,11 +8,6 @@ zuordnungen:
   ueberschrift: 1.2 Çardak
   orte:
   - pl-cardak
-- section: sec-01-03-gueneyli
-  pfad: chapters/01-uebergang-von-den-dardanellen/sections/03-gueneyli.md
-  ueberschrift: 1.3 Güneyli
-  orte:
-  - pl-gueneyli
 - section: sec-02-02-kemer
   pfad: chapters/02-kuste-von-biga/sections/02-kemer.md
   ueberschrift: 2.2 Kemer und Uzundere
@@ -55,7 +50,7 @@ zuordnungen:
   - pl-asmali
 - section: sec-04-02-mavikoy
   pfad: chapters/04-avsa/sections/02-mavikoy.md
-  ueberschrift: 4.2 Mavikoy und die Westbucht
+  ueberschrift: 4.2 Mavikoy
   orte:
   - pl-mavikoy-marina
   - pl-avsa-westbucht

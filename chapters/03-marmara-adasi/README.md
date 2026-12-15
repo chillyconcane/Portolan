@@ -12,16 +12,16 @@ Der Leser kennt die Häfen und Buchten der Insel Marmara und kann die Ansteuerun
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `planned` |
-| 3.2 | Port Marmara | `planned` |
-| 3.3 | Saraylar | `planned` |
-| 3.4 | Çınarlı und Topağaç | `planned` |
-| 3.5 | Asmalı und die Ostküste | `planned` |
+| 3.1 | Überblick | `writing` |
+| 3.2 | Port Marmara | `writing` |
+| 3.3 | Saraylar | `writing` |
+| 3.4 | Çınarlı und Topağaç | `writing` |
+| 3.5 | Asmalı und die Ostküste | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Liegeplatzangaben stützen sich weitgehend auf ältere Hafenbeschreibungen und Seglerberichte; der Abgleich mit Hafenmeistern, Betreibern und der aktuellen Seekarte steht aus.
