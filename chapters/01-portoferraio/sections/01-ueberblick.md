@@ -32,7 +32,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Das steile, mäßig hohe Kap liegt 1,2 sm ostsüdöstlich von Punta Acquaviva und trägt auf beiden Seiten weiße Flecken. Die Secca di Capo Bianco, ein felsiger Ausläufer, reicht bis etwa 0,3 sm nordnordöstlich des Kaps und ist mit einer Nord-Kardinalbake gekennzeichnet. Um 42°49,3' N, 10°19,0' E ist ein Kreis von 600 m Radius gesperrt; die Einfahrt ist dort verboten.
 
-Feuer (Stand 2025): Secca di Capo Bianco Q W, Feuerhöhe 5 m, Tragweite 3 sm.
+Feuer (Stand 2025): Secca di Capo Bianco Q W 1s, Feuerhöhe 5 m, Tragweite 3 sm.
 
 ### Scoglietto
 
@@ -68,4 +68,4 @@ Die Reede bietet Fahrzeugen jeder Größe Platz. Der weiche Schlamm hält schlec
 
 #### Feuer
 
-Feuer (alle Stand 2025): Molenkopf 2 F R vert., Feuerhöhe 7 m, Tragweite 3 sm; Pontile G. Massimo 2 F R/G vert., Feuerhöhe 7 m, Tragweite 4 sm; Tower Point, Nordwestecke 2 F G vert., Feuerhöhe 13 m, Tragweite 3 sm; westliche Anlage, Nordmole F G, Feuerhöhe 5 m, Tragweite 3 sm; westliche Anlage, Südmole F R, Feuerhöhe 5 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Molenkopf Fl R 4s, Feuerhöhe 7 m, Tragweite 3 sm; Pontile G. Massimo Fl Y 3s, Feuerhöhe 6 m, Tragweite 4 sm; Tower Point, Nordwestecke Fl G 4s, Feuerhöhe 11 m, Tragweite 4 sm; westliche Anlage, Nordmole F G, Feuerhöhe 5 m, Tragweite 3 sm; westliche Anlage, Südmole F R, Feuerhöhe 5 m, Tragweite 3 sm.

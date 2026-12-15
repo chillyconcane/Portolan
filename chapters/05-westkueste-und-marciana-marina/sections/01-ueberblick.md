@@ -42,7 +42,7 @@ Feuer (Stand 2025): Punta Polveraia LFl(3) W 15s, Feuerhöhe 52 m, Tragweite 16 
 
 Der kleine Hafen liegt 4 sm ostnordöstlich von Punta Polveraia hinter einem Wellenbrecher, hat 3 bis 6 m Wassertiefe und wird von Fischern und Yachten genutzt. Den Ort kennzeichnen der auffällige Torre Medicea am Westende und ein 118 m hoher Hügel am Ostende.
 
-Feuer (Stand 2025): Molenkopf Fl G 4s, Feuerhöhe 11 m, Tragweite 8 sm.
+Feuer (Stand 2025): Molenkopf Fl G 4s, Feuerhöhe 11 m, Tragweite 7 sm.
 
 ### Golfo di Procchio
 

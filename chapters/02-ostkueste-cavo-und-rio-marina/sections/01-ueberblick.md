@@ -22,9 +22,9 @@ Capo Vita mit 6-m-Stelle, Isola dei Topi, Capo Castello, Cavo, Capo Pero, Torre 
 
 NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 239–241; PDF-Seiten 248–250. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe. Quellenabgleich 05.12.2026: Die Ortsnamen Capo Vita und Isolotto d’Ortano sowie der Felsrücken wurden an NGA Pub. 131, Abschn. 10.34–10.35, S. 239/PDF-S. 248 geprüft; die Übertragung im Manuskript wurde präzisiert.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.35, S. 239; Feuer Pub. 113 (Nov. 2025) Nr. 8928, 8932, 8934, 8935, 8936. Nr. 8935 steht in Pub. 113 unter Portoferraio, liegt nach Position aber in Rio Marina (Befund). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.35, S. 239; Feuer Pub. 113 (Nov. 2025) Nr. 8928, 8932, 8935, 8936. Nr. 8935 steht in Pub. 113 unter Portoferraio, liegt nach Position aber in Rio Marina (Befund). Keine Freigabe.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.34, S. 239; 10.35, S. 239; Feuer Pub. 113 (Nov. 2025) Nr. 8928, 8932, 8934, 8935, 8936. Nr. 8935 steht in Pub. 113 unter Portoferraio, liegt nach Position aber in Rio Marina (Befund). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.34, S. 239; 10.35, S. 239; Feuer Pub. 113 (Nov. 2025) Nr. 8928, 8932, 8935, 8936. Nr. 8935 steht in Pub. 113 unter Portoferraio, liegt nach Position aber in Rio Marina (Befund). Keine Freigabe.
 
 ## Manuskript
 
@@ -36,19 +36,17 @@ Das Kap bildet die Nordostspitze Elbas. 0,8 sm nördlich liegt eine abgesetzte S
 
 Der Ort liegt in einer kleinen Bucht südöstlich von Capo Castello. Am Pier für Fähren und kleine Fahrzeuge beträgt die Wassertiefe 2 bis 7 m.
 
-Feuer (alle Stand 2025): Nordmole F G, Feuerhöhe 7 m, Tragweite 3 sm; Ostmole, Kopf der Pierverlängerung 2 F R vert., Feuerhöhe 11 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Nordmole Fl G 4s, Feuerhöhe 6 m, Tragweite 4 sm; Ostmole, Kopf der Pierverlängerung 2 F R vert., Feuerhöhe 11 m, Tragweite 3 sm.
 
 ### Capo Pero und Vigneria
 
 Capo Pero liegt 1,2 sm südöstlich von Cavo, ist steil und felsig und trägt ein auffälliges gelbes Haus. 1,5 sm südwestlich steht auf einem 352 m hohen Kegel der massige, rechteckige Torre del Giove. Er ist die beste Landmarke der Ostküste und aus dem ganzen Kanal von Piombino zu sehen; von Osten wirkt er in der Mitte durchbrochen. 1,7 sm südsüdwestlich von Capo Pero liegt der 80 m lange Erzpier La Mineria di Vigneria (Pontile Vigneria).
 
-Feuer (Stand 2025): Pontile Vigneria Iso W 2s, Feuerhöhe 10 m, Tragweite 5 sm.
-
 ### Rio Marina
 
 Der kleine Hafen liegt am Fuß rötlicher Berge. Von ihm wird Eisenerz aus der Umgebung verschifft, außerdem legen örtliche Fähren an. 1 sm westlich liegt am Hang Rio nell'Elba; ein großes dreistöckiges Gebäude im Nordteil des Orts ist von See aus gut zu sehen. Eine Mole schützt den Hafen; er hat allgemein 6 m Wassertiefe und neigt zur Versandung. Vor dem Hafen ankert man auf 30 m über gut haltendem Schlamm.
 
-Feuer (alle Stand 2025): Wellenbrecherkopf Fl R 3s, Feuerhöhe 9 m, Tragweite 3 sm; Innenmole Fl G 3s, Feuerhöhe 8 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Wellenbrecherkopf Fl R 3s, Feuerhöhe 9 m, Tragweite 4 sm; Innenmole Fl G 3s, Feuerhöhe 8 m, Tragweite 4 sm.
 
 ### Ortano und Punta delle Canelle
 
