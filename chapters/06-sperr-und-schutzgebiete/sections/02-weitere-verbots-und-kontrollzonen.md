@@ -21,6 +21,8 @@ Kap Gata, Marmaris, Ankergebiete vor Großhäfen, Messgeräte, Unterwasserpipeli
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Leitung nach der Neuausgabe genauer gefasst. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.1, 5.13; Pub. 132 (2020) Abschn. 5.13, S. 91. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 5.5 ff., 5.9, 5.13, 5.14, 5.22, 5.31, 5.34.
 
 ## Manuskript
@@ -29,4 +31,4 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 5.5 ff., 5.
 - **Marmaris:** In der Umgebung der Ost- und Westdurchfahrt zur Bucht sind Ankern und Fischen verboten.
 - **Häfen der Großschifffahrt:** Vor İskenderun, der Ölverladung bei Botaş, Mersin und Antalya liegen ausgewiesene Ankergebiete und Ankerverbotszonen; außerhalb der ausgewiesenen Flächen ist Ankern teils untersagt.
 - **Nahe Ayaskahvesi:** Vor der Küste sind Messgeräte verankert, etwa 8 sm NO des Orts.
-- **Unterwasserpipeline:** Zwischen Anamur Burnu und der Bucht von Ayios Yeoryios an der Nordwestküste Zyperns liegt eine Pipeline in mindestens 250 m Tiefe. Auf 500 m Abstand darf nicht geankert, gebaggert oder geschleppt werden.
+- **Unterwasserpipeline:** Zwischen Anamur Burnu und der Bucht von Ayios Yeoryios an der Nordwestküste Zyperns liegt eine schwebend verankerte Wasserleitung, die mindestens 250 m unter der Oberfläche gehalten wird. Auf 500 m Abstand darf nicht geankert, gebaggert oder geschleppt werden.

@@ -21,6 +21,8 @@ Gegen den Uhrzeigersinn, Weststrom, Abstand zur Küste, Golf von Antalya, Aksaz,
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Text geprüft, gegen die Neuausgabe (`src-nga-pub132-2026`) ohne Änderung. Belege: Pub. 132 (2020) Abschn. 5.1, S. 87; 5.4, S. 87; 5.14, S. 94; 5.31, S. 99. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.1, 5.4, 5.14, 5.31.
 
 ## Manuskript

@@ -21,6 +21,8 @@ Gegen den Uhrzeigersinn, Sommerverhältnisse, Kap Greco, Kap Andreas und Klidhes
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Text geprüft, gegen die Neuausgabe (`src-nga-pub132-2026`) ohne Änderung. Belege: Pub. 132 (2020) Abschn. 4.1, S. 73; 4.15, S. 81. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1 und 4.15.
 
 ## Manuskript

@@ -21,6 +21,8 @@ Geringe Gezeit, Springtidenhub, windbedingte Hebung und Senkung, Strom im Hafen 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Text geprüft, gegen die Neuausgabe (`src-nga-pub132-2026`) ohne Änderung. Belege: Pub. 132 (2020) Abschn. 4.12, S. 80; 5.4, S. 87; 5.13, S. 91; 5.22, S. 96. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.12, 5.4, 5.13, 5.22.
 
 ## Manuskript
