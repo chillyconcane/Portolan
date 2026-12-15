@@ -35,7 +35,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications
-  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für die Abschnitte 4.2 und 9.3: Kroatien, magnetische Anomalien (PDF-S. 184), Sperrgebiet Südküste Brač (PDF-S. 187). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für die Abschnitte 4.2 und 9.3: Kroatien, magnetische Anomalien (PDF-S. 184), Sperrgebiet Südküste Brač (PDF-S. 187). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren. Im Quellenabgleich Q6 (#2308) am 15.12.2026 zusätzlich genutzt: Fahrverbot vor Vis (PDF-S. 188) für 8.4.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -56,7 +56,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 genutzt für Abschnitt 6.3: Fahrverbot Pakleni kanal (Abschn. 10.15, PDF-S. 176).'
+  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 genutzt für Abschnitt 6.3: Fahrverbot Pakleni kanal (Abschn. 10.15, PDF-S. 176). Außerdem für 6.4: Luka Hvar, Hauptkai und Lotsen (Abschn. 10.16, PDF-S. 177).'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -323,3 +323,26 @@ references:
   note: Amtliche Seite der Hafenverwaltung Split; am 8. Dezember 2026 im Browser direkt gelesen.
   gw:
     kind: web
+- id: src-hr-uredba-granicni-prijelazi-nn1-2023
+  type: legislation
+  title: Uredba o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske
+  author:
+  - literal: Vlada Republike Hrvatske
+  issued:
+    date-parts:
+    - - 2023
+  container-title: Narodne novine 1/2023
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  note: 'Änderung der Verordnung NN 79/2013 (Art. 4–5): saisonale Seegrenzübergänge gestrichen; ständige
+    Übergänge nur für Personen Umag, Pula, Mali Lošinj, Vis, Ubli, Cavtat. Am 09.12.2026 direkt im Amtsblatt
+    gelesen (Projektunterlage port-of-entry-uebersicht-2026-12-09.md); im Quellenabgleich Q6 (#2308) am 15.12.2026 genutzt.'
+  gw:
+    kind: norm
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 1/2023
+    version_date: '2023-01-02'
