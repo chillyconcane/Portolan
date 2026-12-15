@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Hauptkai und Lotsen nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 10.16, PDF-S. 177).
+
 ## Manuskript
 
 ### Ansteuerung und Hafen
@@ -34,9 +36,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküste von Hvar, liegt an der Nordostseite des Pakleni kanal und ist durch mehrere Inselchen geschützt.
 
 - **Landmarken:** die Kirche Sveti Marko mit hohem, auffälligem Glockenturm an der Westseite der Stadt; die niedrige Kirche Svijećnice auf einem Hügel 1,2 sm nördlich davon; die mächtige Ruine der Festung Španjol am Hang dicht nördlich der Stadt, weit von See aus zu sehen.
-- **Hafen:** an drei Seiten mit Kais. Der östliche Hauptkai ist 200 m lang, bis 6 m tief und wird von Fähren und Kleinfahrzeugen bis 5 m Tiefgang genutzt.
+- **Hafen:** an drei Seiten mit Kais. Der östliche Hauptkai ist 220 m lang, bis 6 m tief und wird von Fähren und Kleinfahrzeugen bis 5,2 m Tiefgang genutzt; Küstenfahrer nutzen zwei kleine Kais am Hafenende.
 - **Ankern:** Größere Schiffe ankern im äußeren Hafen auf 20 bis 35 m, Schlick mit Seegras. Die Reede ist nach Süden offen; wegen des unebenen Grunds ist Vorsicht geboten, Ortskenntnis ist nötig.
-- **Funk:** Der Hafen ist über UKW-Kanal 10 oder 16 erreichbar; örtliche Lotsen sind verfügbar (Stand 2024).
+- **Funk:** Der Hafen ist über UKW-Kanal 10 oder 16 erreichbar; Lotsen kommen aus Split (Stand 2026).
 
 ![](bild:img-05-06-luka-hvar-hafenplan)
 
