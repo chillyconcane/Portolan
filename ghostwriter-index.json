@@ -1,4 +1,7 @@
 {"format":1,"project":{"title":"Thrakische Küste","title_short":"Thrakische Küste","author":"Peter Löffler","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"","current_section_id":""},
+"matter":[
+{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"writing","approvals":{"writing":true,"section":false},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+],
 "chapters":[
 {"id":"ch-01-sarkoy-und-murefte","number":1,"title":"Şarköy und Mürefte","subtitle":"","path":"chapters/01-sarkoy-und-murefte","status":"in_progress","sections_total":3,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
 {"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-sarkoy-und-murefte/sections/01-ueberblick.md","status":"writing","fact_check":"optional","approvals":{"writing":true,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}},
