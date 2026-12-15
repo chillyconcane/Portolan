@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Ténès, 1,7 sm nordöstlich von Ténès, reicht von seiner Westspitze 2 sm nach Osten. Es ist felsig und wird vom 642 m hohen Sidi Merouane überragt. Von West oder Ost wirkt das Kap aus der Ferne steilwandig mit rundem Rücken und scharfer Spitze, von Norden niedriger, als es ist. Der 786 m hohe Djebel Taznount, 4 sm südöstlich, ist auffällig.
 
-Feuer (Stand 2025): Cap Ténès Fl(2) W 10s, Feuerhöhe 89 m, Tragweite 31 sm, weißer quadratischer Turm auf einem Gebäude am Westende des Kaps.
+Feuer (Stand 2025): Cap Ténès Fl(2) W 10s, Feuerhöhe 94 m, Tragweite 30 sm, weißer quadratischer Turm auf einem Gebäude am Westende des Kaps.
 
 ### Baie de Terarenia
 
@@ -52,7 +52,7 @@ Der 8 m hohe Rocher Djilari steht mitten an einem Sandstrand, 6,5 sm östlich vo
 
 Das gut sichtbare Dorf Villebourg liegt 5,5 sm östlich der Mündung des Oued Damous. Kleine Fahrzeuge mit Ortskenntnis ankern bei gutem Wetter vor dem Dorf. Das 3 m hohe, flache und felsige Îlot Tokikt Indich liegt 3 sm nordöstlich des Dorfs, fällt steil ab und trägt ein Feuer; bei schlechtem Wetter ist ihm weiter Abstand zu geben.
 
-Feuer (Stand 2025): Îlot Tokikt Fl(2) W 6s.
+Feuer (Stand 2025): Îlot Tokikt Fl(2) W 6s, Feuerhöhe 12 m, Tragweite 10 sm.
 
 ### Gouraya und Pointe Teska
 

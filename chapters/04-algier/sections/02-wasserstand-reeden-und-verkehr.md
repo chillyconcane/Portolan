@@ -54,7 +54,7 @@ Wegen Bauarbeiten ist den Wellenbrecherköpfen weiter Abstand zu geben. Wegen Se
 
 Cap Matifou (Bordj el Bahri), die östliche Einfahrtsspitze der Bucht, ist das Westende eines niedrigen Vorgebirges. Dessen Nordseite fällt mit Kliffs ab und reicht 1,7 sm nach Osten; der Ostteil steigt zu einem oben flachen Hügel an, der von weitem wie eine Insel wirkt. Ein Ausläufer reicht etwa 0,5 sm westwärts vom Kap und ist mit einer Leuchttonne bezeichnet. Die Banc de Matifou mit mindestens 9 m Wassertiefe liegt etwa 2,2 sm nördlich des Kaps und ist ebenfalls mit einer Leuchttonne bezeichnet; über der Bank laufen starke Ströme, sie ist nicht zu überqueren.
 
-Feuer (Stand 2025): Cap Matifou Fl(3) W 15s, Feuerhöhe 74 m, Tragweite 23 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°.
+Feuer (Stand 2025): Cap Matifou Fl(3) W 15s, Feuerhöhe 74 m, Tragweite 17 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°.
 
 #### Gesperrte Küstenzone
 

@@ -34,7 +34,7 @@ Der Oued Mazafran mündet 4,5 sm südwestlich von Cap Sidi Ferruch. Nordwestwind
 
 Cap Sidi Ferruch (Sidi Fredj) wird von einer kleinen Halbinsel gebildet, der mehrere Inselchen vorgelagert sind. An der Nordostseite der Halbinsel liegt ein Hafen für Kleinfahrzeuge. Etwa 0,5 sm südwestlich eines großen Felsens dicht vor der Westspitze des Kaps wird auf 18 m geankert.
 
-Feuer (alle Stand 2025): Sidi Ferruch Fl(3) W 12s, Feuerhöhe 42 m, Tragweite 17 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso WG 4s, Feuerhöhe 14 m, Tragweite weiß 11 sm, grün 8 sm, weiß 190°–129°, grün 129°–190°.
+Feuer (alle Stand 2025): Sidi Ferruch Fl(3) W 12s, Feuerhöhe 42 m, Tragweite 13 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso WG 4s, Feuerhöhe 14 m, Tragweite weiß 11 sm, grün 8 sm, weiß 190°–129°, grün 129°–190°.
 
 ### Ras Acrata
 
