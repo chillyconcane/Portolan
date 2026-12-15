@@ -25,22 +25,22 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ## Manuskript
 
-### Lage und Grenzen
+#### Lage und Grenzen
 
 Dieser Band beschreibt den Bosporus von der Südeinfahrt bis Tarabya am europäischen und Beykoz am asiatischen Ufer. Der nördliche Teil bis zur Schwarzmeermündung und das Schwarze Meer selbst gehören nicht zum Revier. Wer den Bosporus durchfährt, findet Verkehrstrennung, Meldepflichten bei VTS İstanbul, Geschwindigkeitsgrenze, Überholverbote, Segelverbot im Verkehrstrennungsgebiet und Sichtregeln im Band Reviergrundlagen, Kapitel Bosporus. Hier stehen die örtlichen Feuer, Hindernisse und Liegemöglichkeiten.
 
-### Brücken
+#### Brücken
 
 Im Revier queren zwei Hängebrücken den Bosporus. Die 15.-Juli-Märtyrer-Brücke (früher Bosporus-Brücke) verbindet Ortaköy mit Beylerbeyi; obwohl über 600 m Breite 64 m lichte Höhe bestehen, gilt eine sichere Durchfahrtshöhe von nur 58 m. Die Mitte ist mit einem Feuer Oc.G 3s bezeichnet (41°02,8′ N 29°02,1′ E), die Ränder des Fahrwassers mit Oc.R 3s (Nordwestseite) und Oc.Y 4s (Südostseite). Die Fatih-Sultan-Mehmet-Brücke verbindet Rumelihisarı mit dem Ufer südlich von Kanlıca; die sichere Durchfahrtshöhe beträgt 64 m. Ihre Mitte trägt ein Feuer Oc.G 4s (41°05,5′ N 29°03,7′ E), die Fahrwasserränder Oc.Y 6s (West) und Oc.W 4s (Ost). Schiffe mit 58 m Lufttiefgang und mehr dürfen den Bosporus nicht befahren. Für Segelyachten sind die Höhen kein Hindernis; die Strömung unter den Brücken ist es eher.
 
-### Verkehrsüberwachung und Feuer
+#### Verkehrsüberwachung und Feuer
 
 Die Feuer Kandilli Burnu (Fl.R 3s, 27 m, 12 sm, 41°04,4′ N 29°03,4′ E) und der Leanderturm an der Südeinfahrt sind zugleich Verkehrsüberwachungsstationen. Die Kaps beider Ufer tragen überwiegend rote Feuer auf der asiatischen und grüne Feuer auf der europäischen Seite; die Einzelfeuer stehen in 3.2 und 3.3.
 
-### Hindernisse
+#### Hindernisse
 
 Vor Bebek liegt eine Bank, deren Nordende ein Feuer Fl(2)G 10s bezeichnet; ein Bootsfahrwasser dort ist mit Tonnen Fl.R 3s und Fl.G 3s markiert. Vor Yeniköy steht ein Ostkardinalzeichen Q(3)W 10s, nördlich davon bezeichnet ein Südkardinalzeichen Q(6)+LFl 15s das Südende der Umur-Bänke (siehe 3.2 und 3.3). An den Ölanlagen Selviburnu und Çubuklu besteht Lotsenpflicht für Handelsschiffe; Yachten halten Abstand.
 
-### Winter
+#### Winter
 
 In strengen Wintern kann Treibeis aus dem Schwarzen Meer Teile des Bosporus blockieren.

@@ -35,6 +35,6 @@ Der Hafen von Heybeliada ist durch zwei Molenfeuer bei 40°52,4′ N 29°06,3′
 
 Navily führt im Hafenbereich einen Ankerplatz mit Sand, Seegras und Schlamm, eine Bewertung von 2022. Ob Gastyachten im Molenhafen festmachen dürfen, ist nicht belegt.
 
-### Ankerplätze an der West- und Südseite
+#### Ankerplätze an der West- und Südseite
 
 An der Südwestseite der Insel führt Navily einen Ankerplatz vor einem Strandclub (Ada Beach Club) mit Sandgrund, zehnmal bewertet, zuletzt 2026; als Schutz werden Winde aus Ost bis Nordwest über Süd angegeben, was für die Südwestseite einer Insel nur teilweise plausibel ist. In der Nähe führt Navily einen weiteren Platz an einer Steilküste ohne Bewertung. Bei Südwind laufen diese Plätze voll.
