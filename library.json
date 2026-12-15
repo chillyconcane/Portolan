@@ -11389,7 +11389,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5315,
+        "words": 5373,
         "sections": {
           "total": 26,
           "open": 0,
@@ -11429,7 +11429,7 @@
           },
           {
             "date": "2026-12-15",
-            "words": 5315,
+            "words": 5373,
             "sections": {
               "total": 26,
               "open": 0,
@@ -11441,15 +11441,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T13:43:08Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-15T15:02:18+01:00",
+      "last_commit": "Merge pull request #2412 from chillyconcane/claude/project-thread-m8xtwo",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
