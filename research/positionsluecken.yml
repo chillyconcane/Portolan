@@ -1,0 +1,83 @@
+# Offene Positionen zur Ortsgliederung (#707): je Ort Begründung, warum keine Position eingetragen ist.
+# Abgleich mit OSM/OpenSeaMap erst im Korrekturlauf, nicht während der Initialisierung.
+format: 1
+stand: '2026-12-14'
+offene_positionen:
+- ort: pl-pendik
+  name: Pendik
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-tuzla
+  name: Tuzla
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-viaport-marina
+  name: Viaport Marina
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-acar
+  name: Acar
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-darica
+  name: Darıca
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-hereke
+  name: Hereke
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-golcuk
+  name: Gölcük
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-karamursel
+  name: Karamürsel
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-yalova
+  name: Yalova
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-cinarcik
+  name: Çınarcık
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-esenkoy
+  name: Esenköy
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-armutlu
+  name: Armutlu
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-fistikli
+  name: Fıstıklı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-bayir
+  name: Bayır
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-igde-alti
+  name: İğdealtı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kapakli
+  name: Kapaklı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-gemlik
+  name: Gemlik
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kursunlu
+  name: Kurşunlu
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-cesmealti
+  name: Çeşmealtı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kumla
+  name: Kumla
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-mudanya
+  name: Mudanya
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-midye-ciftligi
+  name: Midye Çiftliği
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-trilye
+  name: Trilye
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-zeytinbagi
+  name: Zeytinbağı
+  grund: kein belegter Ausgangswert bei der Initialisierung; kein Navily-Eintrag, Ortsliste aus der Bandplanung
+- ort: pl-guzelyali
+  name: Güzelyalı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kumyaka
+  name: Kumyaka
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition

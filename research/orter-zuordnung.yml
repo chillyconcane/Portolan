@@ -1,0 +1,85 @@
+# Begleitdatei zur Ortsgliederung (#124): Orts-IDs zu Abschnitt, Dateipfad und Überschrift.
+# Kein natives Unterabschnittsmodell; die ###-Überschriften je Ort folgen mit der Ausarbeitung.
+format: 1
+stand: '2026-12-15'
+zuordnungen:
+- section: sec-01-02-pendik
+  pfad: chapters/01-pendik-und-tuzla/sections/02-pendik.md
+  ueberschrift: "1.2 Pendik"
+  orte:
+  - pl-pendik
+- section: sec-01-03-tuzla
+  pfad: chapters/01-pendik-und-tuzla/sections/03-tuzla.md
+  ueberschrift: "1.3 Tuzla"
+  orte:
+  - pl-tuzla
+  - pl-viaport-marina
+  - pl-acar
+- section: sec-02-02-darica-und-hereke
+  pfad: chapters/02-golf-von-izmit/sections/02-darica-und-hereke.md
+  ueberschrift: "2.2 Darıca und Hereke"
+  orte:
+  - pl-darica
+  - pl-hereke
+  - pl-eskihisar
+- section: sec-02-03-golcuk-und-karamursel
+  pfad: chapters/02-golf-von-izmit/sections/03-golcuk-und-karamursel.md
+  ueberschrift: "2.3 Gölcük und Karamürsel"
+  orte:
+  - pl-golcuk
+  - pl-karamursel
+- section: sec-03-02-yalova
+  pfad: chapters/03-yalova/sections/02-yalova.md
+  ueberschrift: "3.2 Yalova"
+  orte:
+  - pl-yalova
+- section: sec-03-03-cinarcik-und-esenkoy
+  pfad: chapters/03-yalova/sections/03-cinarcik-und-esenkoy.md
+  ueberschrift: "3.3 Çınarcık und Esenköy"
+  orte:
+  - pl-cinarcik
+  - pl-esenkoy
+- section: sec-04-02-armutlu-und-fistikli
+  pfad: chapters/04-armutlu-halbinsel/sections/02-armutlu-und-fistikli.md
+  ueberschrift: "4.2 Armutlu und Fıstıklı"
+  orte:
+  - pl-armutlu
+  - pl-fistikli
+  - pl-bayir
+  - pl-igde-alti
+- section: sec-04-03-kapakli
+  pfad: chapters/04-armutlu-halbinsel/sections/03-kapakli.md
+  ueberschrift: "4.3 Kapaklı"
+  orte:
+  - pl-kapakli
+- section: sec-05-02-gemlik-und-kursunlu
+  pfad: chapters/05-golf-von-gemlik/sections/02-gemlik-und-kursunlu.md
+  ueberschrift: "5.2 Gemlik und Kurşunlu"
+  orte:
+  - pl-gemlik
+  - pl-kursunlu
+- section: sec-05-03-cesmealti-und-kumla
+  pfad: chapters/05-golf-von-gemlik/sections/03-cesmealti-und-kumla.md
+  ueberschrift: "5.3 Çeşmealtı und Kumla"
+  orte:
+  - pl-cesmealti
+  - pl-kumla
+- section: sec-06-02-mudanya
+  pfad: chapters/06-mudanya/sections/02-mudanya.md
+  ueberschrift: "6.2 Mudanya"
+  orte:
+  - pl-mudanya
+  - pl-midye-ciftligi
+  - pl-burgaz-mudanya
+- section: sec-06-03-trilye-und-zeytinbagi
+  pfad: chapters/06-mudanya/sections/03-trilye-und-zeytinbagi.md
+  ueberschrift: "6.3 Trilye und Zeytinbağı"
+  orte:
+  - pl-trilye
+  - pl-zeytinbagi
+- section: sec-07-02-guzelyali-und-kumyaka
+  pfad: chapters/07-kueste-bis-bandirma/sections/02-guzelyali-und-kumyaka.md
+  ueberschrift: "7.2 Güzelyalı und Kumyaka"
+  orte:
+  - pl-guzelyali
+  - pl-kumyaka

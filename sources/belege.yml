@@ -1,0 +1,335 @@
+belege:
+- id: bel-b5-001
+  src: src-nga-lol-2025
+  locator: No. 17286, 17295
+  claim: Feuer Hayırsızada 40°47,3′ N 29°15,7′ E, Fl.W 3s, 18 m, 7 sm; Aydınbey Yarımadası Südkopf 40°51,0′
+    N 29°16,3′ E, Fl.R 5s, 10 sm.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: paraphrase
+- id: bel-b5-002
+  src: src-nga-lol-2025
+  locator: No. 17296, 17297
+  claim: Pendik Burnu Wellenbrecherkopf 40°52,1′ N 29°14,4′ E, Fl.R 3s, 9 m, 3 sm; Pendik breakwater head
+    mit 40°52,8′ N 29°06,0′ E verzeichnet (Länge unplausibel, prüfen).
+  certainty: confirmed
+  sections:
+  - sec-01-02-pendik
+  use: paraphrase
+- id: bel-b5-003
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Pendik Naval Security Area (PDF-Seite 774)
+  claim: Eckpunkte der Pendik Naval Security Area von 40°52′06″ N 29°15′16″ E bis 40°51′25″ N 29°16′04″
+    E; Befahren verboten.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-pendik
+  use: paraphrase
+- id: bel-b5-004
+  src: src-coastguidetr-2026-12-15
+  locator: Marintürk Pendik Marina
+  claim: Rund 752 Liegeplätze an 11 Schwimmstegen, Trockenliegeplatz für 100 Boote, Wassertiefen 7 bis
+    11 m.
+  certainty: likely
+  sections:
+  - sec-01-02-pendik
+  use: paraphrase
+- id: bel-b5-005
+  src: src-portbooker-2026-12-15
+  locator: Marinturk Istanbul City Port
+  claim: 820 Liegeplätze, Yachten bis 100 m, Tiefgang bis 6 m (abweichend).
+  certainty: likely
+  sections:
+  - sec-01-02-pendik
+  use: paraphrase
+- id: bel-b5-006
+  src: src-noonsite-2026-12-15
+  locator: Marinturk Istanbul City Port
+  claim: UKW-Kanal 73, Rufname Marintürk.
+  certainty: likely
+  sections:
+  - sec-01-02-pendik
+  use: paraphrase
+- id: bel-b5-007
+  src: src-nga-lol-2025
+  locator: No. 17287 bis 17294.5
+  claim: Feuer der Tuzla-Bucht, des Außen- und Innenhafens Tuzla, des Hafens Aydınlı und des Kumcular-Piers
+    mit Positionen und Kennungen.
+  certainty: confirmed
+  sections:
+  - sec-01-03-tuzla
+  use: paraphrase
+- id: bel-b5-008
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Tuzla Naval Security Area (PDF-Seite 774)
+  claim: Tuzla Naval Security Area, begrenzt durch die Küste und 16 Eckpunkte zwischen 40°48′10″ N und
+    40°49′12″ N.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-tuzla
+  use: paraphrase
+- id: bel-b5-009
+  src: src-nga-pub140-2025
+  locator: Firing and Training Areas in the Sea of Marmara (PDF-Seite 753)
+  claim: Maritimes Übungsgebiet in der Tuzla-Bucht, begrenzt durch 40°48′57,6″ N 29°17′41,4″ E, 40°48′48,0″
+    N 29°17′52,2″ E und 40°48′43,8″ N 29°17′49,8″ E.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-tuzla
+  use: paraphrase
+- id: bel-b5-010
+  src: src-coastguidetr-2026-12-15
+  locator: Viaport Marina
+  claim: Viaport Marina mit 750 Liegeplätzen für Yachten bis 80 m, UKW-Kanal 72.
+  certainty: likely
+  sections:
+  - sec-01-03-tuzla
+  use: paraphrase
+- id: bel-b5-011
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md, Viaport Marina, Acar, Ankerplätze ohne Namen
+  claim: Viaport Marina gut bewertet (n=6, zuletzt 2025); Acar ohne Angaben; zwei Ankerplätze mit Sandgrund,
+    zuletzt 2014 und 2019 bewertet.
+  certainty: uncertain
+  sections:
+  - sec-01-03-tuzla
+  use: paraphrase
+- id: bel-b5-012
+  src: src-nga-pub140-2025
+  locator: Turkey, Bridges, İzmit Körfezi (PDF-Seite 750)
+  claim: Osman-Gazi-Brücke zwischen Dil Burnu und Kaba Burun; Lufttiefgang ab 64 m verboten, 60 bis 64
+    m nach Rücksprache.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  use: paraphrase
+- id: bel-b5-013
+  src: src-nga-lol-2025
+  locator: No. 17254.5, 17254.6, 17284, 17278.1
+  claim: Brückenfeuer Iso.W 4s, 72 m, Racon B und T; Yelkenkaya Burnu Fl.W 15s, 20 m, 18 sm; Yachthafen
+    İzmit Pierkopf Fl.R 3s bei 40°45,5′ N 29°55,3′ E.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  use: paraphrase
+- id: bel-b5-014
+  src: src-nga-pub140-2025
+  locator: Pilotage, İzmit Körfezi (PDF-Seite 759)
+  claim: Lotsenpflicht im Golf von İzmit für ausländische Schiffe über 500 gt an den genannten Häfen,
+    darunter Darıca, Hereke, Derince, Dilovası, Yarımca und İzmit.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-darica-und-hereke
+  use: paraphrase
+- id: bel-b5-015
+  src: src-nga-pub140-2025
+  locator: Appendix IV, İzmit Bay Naval Prohibited Areas, Körfez Special Energy Security Area, Dil Point
+    (PDF-Seite 774)
+  claim: Lage und Eckpunkte der Sperrgebiete im Golf von İzmit.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-03-golcuk-und-karamursel
+  use: paraphrase
+- id: bel-b5-016
+  src: src-nga-pub140-2025
+  locator: Submarine Exercise Areas, Sea of Marmara, M-21 (PDF-Seite 764)
+  claim: Gebiet M-21 zwischen 40°41′59″ und 40°44′11″ N sowie 29°34′04″ und 29°39′57″ E; im Titel als
+    „Izmir Korfezi“ bezeichnet.
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-03-golcuk-und-karamursel
+  use: paraphrase
+- id: bel-b5-017
+  src: src-nga-lol-2025
+  locator: No. 17281 bis 17283, 17257, 17258.15
+  claim: Eskihisar Fl(2)R 10s, 8 m, 10 sm; Darıca Fl(4)Y 10s; Taş Liman Fl(2)Y 6s; Dilovası Fl(2)Y 6s;
+    Tavşancıl Fl.Y 3s.
+  certainty: confirmed
+  sections:
+  - sec-02-02-darica-und-hereke
+  use: paraphrase
+- id: bel-b5-018
+  src: src-nga-lol-2025
+  locator: No. 17278, 17279.1, 17280 bis 17280.5
+  claim: Gölcük Burnu Fl.W 3s, 8 m, 7 sm; Batak Burun, Kavaklı, Değirmendere, Halıdere, Ulaşlı und Karamürsel
+    mit Positionen und Kennungen.
+  certainty: confirmed
+  sections:
+  - sec-02-03-golcuk-und-karamursel
+  use: paraphrase
+- id: bel-b5-019
+  src: src-nga-lol-2025
+  locator: No. 17236, 17252, 17253
+  claim: Sivrikaya Burnu Fl.W 10s, 20 m, 12 sm; Aksa Fl(3)G 10s; Çavuşçiftliği Fl.Y 5s.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  use: paraphrase
+- id: bel-b5-020
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Yalova Naval Security Area (PDF-Seite 774)
+  claim: Yalova Naval Security Area, begrenzt durch die Küste und vier Eckpunkte um 40°40′ N 29°18′ E.
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-yalova
+  use: paraphrase
+- id: bel-b5-021
+  src: src-nga-lol-2025
+  locator: No. 17240 bis 17249
+  claim: Yalova (Samanlı) Westmole Fl.G 3s, Ostmole Fl.R 3s, je 9 m, 5 sm; zwei Kaifeuer Fl(4)Y 10s.
+  certainty: confirmed
+  sections:
+  - sec-03-02-yalova
+  use: paraphrase
+- id: bel-b5-022
+  src: src-predictwind-2026-12-15
+  locator: Setur Yalova Marina
+  claim: 240 Liegeplätze für Yachten bis 30 m, 80 Trockenliegeplätze, UKW-Kanal 73.
+  certainty: likely
+  sections:
+  - sec-03-02-yalova
+  use: paraphrase
+- id: bel-b5-023
+  src: src-dockwalk-2026-12-15
+  locator: Setur Yalova Marina
+  claim: 240 Liegeplätze, Eröffnung 2010, UKW-Kanal 73.
+  certainty: likely
+  sections:
+  - sec-03-02-yalova
+  use: paraphrase
+- id: bel-b5-024
+  src: src-nga-lol-2025
+  locator: No. 17238
+  claim: Çınarcık Mole Fl(2)G 6s, 8 m, 2 sm, bei 40°38,9′ N 29°07,7′ E.
+  certainty: confirmed
+  sections:
+  - sec-03-03-cinarcik-und-esenkoy
+  use: paraphrase
+- id: bel-b5-025
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md, Çınarcık Taşliman, Esenköy, Taka
+  claim: Ankerplatz Taşliman (Sand, Seegras, ohne Note), Hafen Esenköy (n=2, 2026), Ankerplatz Taka (Sand,
+    n=1, 2019).
+  certainty: uncertain
+  sections:
+  - sec-03-03-cinarcik-und-esenkoy
+  use: paraphrase
+- id: bel-b5-026
+  src: src-nga-lol-2025
+  locator: No. 17225, 17192, 17196
+  claim: Boz Burnu Fl.W 5s, 76 m, 10 sm, Sirene; İmralı Martı Burnu Fl.R 10s, 110 m, 10 sm; Değirmen Burnu
+    Fl.R 3s.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  use: paraphrase
+- id: bel-b5-027
+  src: src-nga-pub140-2025
+  locator: Appendix IV, Imrali Island Naval Prohibited Area (PDF-Seite 774); Local Magnetic Anomalies
+    (PDF-Seite 750)
+  claim: Sperrgebiet zwischen 40°28′ und 40°37′ N sowie 28°27′ und 28°37′ E; Kompassablenkungen bei İmralı
+    und südlich davon.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  - sec-07-01-ueberblick
+  use: paraphrase
+- id: bel-b5-028
+  src: src-nga-pub140-2025
+  locator: Submarine Exercise Areas M-24, M-26, M-28 bis M-30 (PDF-Seite 764)
+  claim: Lage der U-Boot-Übungsgebiete im zentralen und südlichen Marmarameer.
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  - sec-07-01-ueberblick
+  use: paraphrase
+- id: bel-b5-029
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md, Armutlu, İğdealtı, Bayır, Fıstıklı, Kapaklı
+  claim: Strukturierte Felder (Note, Grund, Windschutz, letzte Bewertung) der genannten Orte.
+  certainty: uncertain
+  sections:
+  - sec-04-02-armutlu-und-fistikli
+  - sec-04-03-kapakli
+  use: paraphrase
+- id: bel-b5-030
+  src: src-nga-lol-2025
+  locator: No. 17208, 17216
+  claim: Arnavut Burnu Fl(2)W 10s, 30 m, 10 sm; Tuzla Burnu (Gemlik) Fl.W 10s, 14 m, 10 sm.
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: paraphrase
+- id: bel-b5-031
+  src: src-nga-pub140-2025
+  locator: Pilotage, Gemlik (PDF-Seite 758)
+  claim: Lotsenstation Gemlik für den Golf von Gemlik.
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  use: paraphrase
+- id: bel-b5-032
+  src: src-nga-lol-2025
+  locator: No. 17220, 17213, 17224.1
+  claim: Gemlik Kaikopf Fl(3)Y 8s, 9 m, 3 sm; Roda Fl(3)Y 10s; Küçükkumla Fl(4)Y 15s, 7 m, 3 sm.
+  certainty: confirmed
+  sections:
+  - sec-05-02-gemlik-und-kursunlu
+  - sec-05-03-cesmealti-und-kumla
+  use: paraphrase
+- id: bel-b5-033
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md, Gemlik, Kurşunlu Marina, Midye Çiftliği
+  claim: Gemlik (n=1, 2026), Kurşunlu ohne Angaben, Ankerplatz Midye Çiftliği (Sand, Fels, Seegras; Schutz
+    SO bis SW).
+  certainty: uncertain
+  sections:
+  - sec-05-02-gemlik-und-kursunlu
+  - sec-06-02-mudanya
+  use: paraphrase
+- id: bel-b5-034
+  src: src-nga-lol-2025
+  locator: No. 17212
+  claim: Mudanya Mole Fl(3)Y 9s, 7 m, 3 sm, bei 40°22,5′ N 28°53,3′ E.
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-mudanya
+  use: paraphrase
+- id: bel-b5-035
+  src: src-noonsite-2026-12-15
+  locator: Mudanya, Docking
+  claim: 'Drei Liegemöglichkeiten für Yachten: Zentrum Mudanya, Burgaz rund 1 sm östlich, Trilye rund
+    3 sm westlich; in Trilye Wasser, Strom und Treibstoff.'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-mudanya
+  - sec-06-03-trilye-und-zeytinbagi
+  use: paraphrase
+- id: bel-b5-036
+  src: src-navily-2026-12-14
+  locator: community-hinweise-2026-12-14.md, Mudanya Marina, Trilye Marina, Güzelyalı Marina, Kumyaka
+  claim: Mudanya Marina (n=1, 2019), Trilye Marina (n=4, 2026), Güzelyalı und Kumyaka ohne Angaben.
+  certainty: uncertain
+  sections:
+  - sec-06-02-mudanya
+  - sec-06-03-trilye-und-zeytinbagi
+  - sec-07-02-guzelyali-und-kumyaka
+  use: paraphrase
+- id: bel-b5-037
+  src: src-nga-lol-2025
+  locator: No. 17200
+  claim: Karacabey (Sazlı Kahve Burnu) Fl(3)W 15s, 13 m, 10 sm, bei 40°23,4′ N 28°31,1′ E.
+  certainty: confirmed
+  sections:
+  - sec-07-01-ueberblick
+  use: paraphrase
