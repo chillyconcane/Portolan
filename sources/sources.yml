@@ -1,4 +1,30 @@
 references:
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Für Abschnitt 3.1 am 15.12.2026 genutzt: Slowenien, gemeinsames Fischereigebiet
+    im Golf von Triest (PDF-S. 691–692), Verkehrstrennungsgebiete Slowenien (PDF-S. 694)
+    und Italien (PDF-S. 403). Planungsleitfaden für die Berufsschifffahrt, kein Beleg
+    für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub131-2025
   type: book
   title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
