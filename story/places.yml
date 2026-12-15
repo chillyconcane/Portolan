@@ -2,6 +2,8 @@
 # Nur Orte, die im Band behandelt werden sollen; Namen und Zuordnung aus research/bandplanung.md
 # und der Navily-Kandidatenliste (#1626), ungeprüft. Keine Position eingetragen: für keinen Ort
 # liegt bei der Initialisierung ein belegter Ausgangswert vor; Lücken in research/positionsluecken.yml.
+# Vorlauf 15.12.2026: Positionen als Schätzung (source: estimate) aus NGA Pub. 113 (Feuerlage) bzw. OSM Nominatim (ODbL), alle ungeprüft;
+# Kandidaten und Entscheidungen im Projektordner (bandauszuege/marmarameer/<band>/positionen.yml). Lücken: research/positionsluecken.yml.
 places:
 - id: pl-pendik
   name: Pendik
@@ -10,12 +12,26 @@ places:
   - Marinturk Istanbul City Port
   sections:
   - sec-01-02-pendik
+  position:
+    lat: 40.86
+    lon: 29.25333
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17296 Pendik, breakwater, head (Fl.G. period 5s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-tuzla
   name: Tuzla
   kind: Hafen
   aliases: []
   sections:
   - sec-01-03-tuzla
+  position:
+    lat: 40.81333
+    lon: 29.29333
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17287 Tuzla Korfezi, breakwater, head (Fl.(2)W. period 6s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-viaport-marina
   name: Viaport Marina
   kind: Marina
@@ -29,6 +45,13 @@ places:
   - Acar Marina
   sections:
   - sec-01-03-tuzla
+  position:
+    lat: 40.76001
+    lon: 29.826161
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/residential): Acar Sokak, Pazar Sokağı, Sırrıpaşa Mahallesi, Derince, Koca, ungeprüft'
 - id: pl-darica
   name: Darıca
   kind: Hafen
@@ -36,6 +59,13 @@ places:
   - Darica
   sections:
   - sec-02-02-darica-und-hereke
+  position:
+    lat: 40.791404
+    lon: 29.391909
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): Darıca, İstanbul - Kocaeli Yolu, İstasyon Mahallesi, Gebze, , ungeprüft'
 - id: pl-hereke
   name: Hereke
   kind: Hafen
@@ -49,6 +79,13 @@ places:
   - Golcuk
   sections:
   - sec-02-03-golcuk-und-karamursel
+  position:
+    lat: 40.716925
+    lon: 29.819588
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Gölcük, Kocaeli, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-karamursel
   name: Karamürsel
   kind: Hafen
@@ -56,6 +93,13 @@ places:
   - Karamursel
   sections:
   - sec-02-03-golcuk-und-karamursel
+  position:
+    lat: 40.69125
+    lon: 29.616586
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Karamürsel, Kocaeli, Marmara Bölgesi, 41500, Türkiye, ungeprüft'
 - id: pl-yalova
   name: Yalova
   kind: Marina
@@ -63,6 +107,13 @@ places:
   - Setur Yalova Marina
   sections:
   - sec-03-02-yalova
+  position:
+    lat: 40.66167
+    lon: 29.245
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17240 Yalova (Samanli), W. mole, head (Fl.G. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-cinarcik
   name: Çınarcık
   kind: Hafen
@@ -71,6 +122,13 @@ places:
   - Cinarcik Tasliman
   sections:
   - sec-03-03-cinarcik-und-esenkoy
+  position:
+    lat: 40.65167
+    lon: 29.13
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17238 Cinarcik, on mole (F.G.), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-esenkoy
   name: Esenköy
   kind: Hafen
@@ -79,6 +137,13 @@ places:
   - Esenkoy Taka Beach
   sections:
   - sec-03-03-cinarcik-und-esenkoy
+  position:
+    lat: 40.620311
+    lon: 28.95643
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Esenköy, Çınarcık, Yalova, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-armutlu
   name: Armutlu
   kind: Hafen
@@ -86,6 +151,13 @@ places:
   - Armutlu Limanı
   sections:
   - sec-04-02-armutlu-und-fistikli
+  position:
+    lat: 40.54944
+    lon: 28.987326
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (natural/peninsula): Armutlu Yarımadası, Yalova, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-fistikli
   name: Fıstıklı
   kind: Ankerplatz
@@ -100,6 +172,13 @@ places:
   - Bayir
   sections:
   - sec-04-02-armutlu-und-fistikli
+  position:
+    lat: 40.358631
+    lon: 29.418289
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/village): Bayırköy, Orhangazi, Bursa, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-igde-alti
   name: İğdealtı
   kind: Ankerplatz
@@ -114,6 +193,13 @@ places:
   - Kapakli
   sections:
   - sec-04-03-kapakli
+  position:
+    lat: 40.464267
+    lon: 28.96979
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/village): Kapaklı, Yalova, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-gemlik
   name: Gemlik
   kind: Hafen
@@ -127,6 +213,13 @@ places:
   - Kursunlu Marina
   sections:
   - sec-05-02-gemlik-und-kursunlu
+  position:
+    lat: 40.364532
+    lon: 29.03185
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (leisure/marina): Kurşunlu Yat Limanı, Sahil Yolu Caddesi, Kurşunlu, Gemlik, B, ungeprüft'
 - id: pl-cesmealti
   name: Çeşmealtı
   kind: Hafen
@@ -140,6 +233,13 @@ places:
   aliases: []
   sections:
   - sec-05-03-cesmealti-und-kumla
+  position:
+    lat: 40.470711
+    lon: 29.098077
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/village): Kumla, Gemlik, Bursa, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-mudanya
   name: Mudanya
   kind: Marina
@@ -147,6 +247,13 @@ places:
   - Mudanya Marina
   sections:
   - sec-06-02-mudanya
+  position:
+    lat: 40.301354
+    lon: 28.950192
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/motorway_junction): Mudanya, Begonya Sokak, Nilüferköy Mahallesi, Osmangazi, Bur, ungeprüft'
 - id: pl-midye-ciftligi
   name: Midye Çiftliği
   kind: Ankerplatz
@@ -176,6 +283,13 @@ places:
   - Guzelyali Marina
   sections:
   - sec-07-02-guzelyali-und-kumyaka
+  position:
+    lat: 40.356023
+    lon: 28.930342
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (leisure/marina): Güzelyalı Yat Limani, Marina Bulvarı, Güzelyalı, Güzelyalı B, ungeprüft'
 - id: pl-kumyaka
   name: Kumyaka
   kind: Hafen
@@ -183,6 +297,13 @@ places:
   - Kumyaka Balikci Barinagi
   sections:
   - sec-07-02-guzelyali-und-kumyaka
+  position:
+    lat: 40.82
+    lon: 29.11333
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17300 Balikci Adasi (Fl.(2)W. period 10s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-eskihisar
   name: Eskihisar
   kind: Hafen
@@ -190,9 +311,72 @@ places:
   - Eskihisar Balıkçı Barınağı
   sections:
   - sec-02-02-darica-und-hereke
+  position:
+    lat: 40.771595
+    lon: 29.42863
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Eskihisar Mahallesi, Gebze, Kocaeli, Marmara Bölgesi, Türkiy, ungeprüft'
 - id: pl-burgaz-mudanya
   name: Burgaz (Mudanya)
   kind: Anleger
   aliases: []
+  sections:
+  - sec-06-02-mudanya
+  position:
+    lat: 40.88
+    lon: 29.07167
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17303 Burgaz Adasi (Fl.R. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
+- id: pl-pendik-und-marintuerk-istanbul-city-port
+  name: Pendik und Marintürk Istanbul City Port
+  kind: Küstenabschnitt
+  sections:
+  - sec-01-02-pendik
+- id: pl-degirmendere-haldere-und-ulasl
+  name: Değirmendere, Halıdere und Ulaşlı
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-03-golcuk-und-karamursel
+- id: pl-cnarck-tasliman
+  name: Çınarcık Taşliman
+  kind: Ort
+  sections:
+  - sec-03-03-cinarcik-und-esenkoy
+  position:
+    lat: 40.646546
+    lon: 29.122821
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (amenity/place_of_worship): Taşliman Camii, Turgut Kurt Caddesi, Çınarcık, Yalova, Marma, ungeprüft'
+- id: pl-boz-burnu
+  name: Boz Burnu
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-imral-und-sperrgebiet
+  name: İmralı und Sperrgebiet
+  kind: Küstenabschnitt
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-kumla-kuecuekkumla
+  name: Kumla (Küçükkumla)
+  kind: Ort
+  sections:
+  - sec-05-03-cesmealti-und-kumla
+  position:
+    lat: 40.467299
+    lon: 29.101714
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/square): Küçükkumla İskele Meydanı, Kumla, Gemlik, Bursa, Marmara Böl, ungeprüft'
+- id: pl-burgaz
+  name: Burgaz
+  kind: Ort
   sections:
   - sec-06-02-mudanya
