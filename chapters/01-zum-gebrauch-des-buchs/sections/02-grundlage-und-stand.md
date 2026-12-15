@@ -23,12 +23,16 @@ Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgr
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Pub. 132, 17. Aufl. 2026, und Pub. 140, 18. Aufl. 2025, als Abgleichsausgaben nachgetragen (src-nga-pub140-2025). Befunde `quellen-abgleich/q6-tae-1.md` (V5) und `q6-tae-2.md`.
+
 ## Manuskript
 
 Für die türkische Ägäisküste und die Dardanellenzufahrt ist eine jüngere Fassung von Pub. 132 verfügbar.
 
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+- NGA, Pub. 132, 17. Auflage 2026, berichtigt bis 29. Oktober 2026: für die Sektoren 18 bis 20 am 15. Dezember 2026 abgeglichen; geändert haben sich nur einzelne Angaben, etwa in Bodrum, im Golf von Güllük, in Kuşadası, İzmir und Aliağa und im Golf von Saros.
+- NGA, Pub. 140, *Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas*, 18. Auflage 2025, berichtigt bis 24. September 2026: Sperr-, Schieß- und Landungsregeln, am 15. Dezember 2026 abgeglichen.
 
 **Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
 
