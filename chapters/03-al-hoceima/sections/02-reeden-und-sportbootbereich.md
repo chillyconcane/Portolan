@@ -42,7 +42,7 @@ Die Agence Nationale des Ports hat im Hafen von Al Hoceïma eine Sportbootzone i
 
 Das Kap (Jebel Quilates), 3,5 sm ostnordöstlich von Ras Sidi Chaib, ist das Nordwestende eines niedrigen, runden Vorgebirges, das sanft von einem 443 m hohen Höhenzug an der Ostseite der Bucht abfällt. Das Feuer steht auf einem dreistöckigen, 32 m hohen Turm. Ras Tasemsalt, 3,5 sm südöstlich, ist an steil aufsteigenden Kliffs mit mehreren schwarzen Felsen davor zu erkennen; ein gelber Fleck am Fuß der Kliffs bezeichnet den Eingang einer tiefen Höhle. Südöstlich davon steht auf einem Küstenhügel der auffällige, allein stehende weiße Schrein Sidi Dris.
 
-Feuer (Stand 2025): Cabo Quilates Fl(3) W 12s, Feuerhöhe 62 m, Tragweite 8 sm.
+Feuer (Stand 2025): Cabo Quilates Fl(3) W 12s, Feuerhöhe 82 m, Tragweite 23 sm.
 
 ### Pointe Afraou
 

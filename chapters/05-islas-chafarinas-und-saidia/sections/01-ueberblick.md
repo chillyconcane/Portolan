@@ -22,7 +22,7 @@ Restinga de Tofino, Azrou Ourhioul, Cap de l'Eau mit Feuer, Hafen Ras Kebdana f�
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.2, S. 95–96; 5.15, S. 102; Feuer Pub. 113 (Nov. 2025) Nr. 22720, 22721, 22722, 22724, 22728, 22732. Nr. 22722 steht in Pub. 113 unter Ghazaouet, liegt nach Position in Ras Kebdana (Befund). Liegeplätze Ras Kebdana nicht in Pub. 131; Nachlauf. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.2, S. 95–96; 5.15, S. 102; Feuer Pub. 113 (Nov. 2025) Nr. 22721, 22722, 22724, 22728, 22732. Nr. 22722 steht in Pub. 113 unter Ghazaouet, liegt nach Position in Ras Kebdana (Befund). Liegeplätze Ras Kebdana nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
 ## Manuskript
 
@@ -34,7 +34,7 @@ Die Restinga de Tofino, 11 sm südöstlich von Melilla, ist ein großer, auffäl
 
 Das 40 m hohe Kap (Ras el Ma), 26 sm ostsüdöstlich von Melilla, ist eine flache Landspitze mit mehreren Gebäuden und Befestigungen; das Feuer steht auf einem 8 m hohen Bauwerk. An der Ostseite liegt der kleine Hafen Ras Kebdana hinter Wellenbrechern, den Fischer und Yachten nutzen. Etwa 6,7 sm südöstlich des Kaps steht ein auffälliger Radarturm.
 
-Feuer (alle Stand 2025): Cap de l'Eau Fl(2) W 6s, Feuerhöhe 42 m, Tragweite 8 sm; Ras Kebdana, Nordwellenbrecher Iso G 6s, Feuerhöhe 12 m, Tragweite 10 sm; Ras Kebdana, Ostwellenbrecher Iso R 6s, Feuerhöhe 13 m, Tragweite 10 sm.
+Feuer (alle Stand 2025): Ras Kebdana, Nordwellenbrecher Fl G; Ras Kebdana, Ostwellenbrecher Fl R.
 
 ### Islas Chafarinas
 

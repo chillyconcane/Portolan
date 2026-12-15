@@ -22,7 +22,7 @@ Morro Nuevo (Ras Tarf) mit Feuer, Bucht zwischen Morro Nuevo und Ras Sidi Chaib,
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.9, S. 97–98; 5.10, S. 98; Feuer Pub. 113 (Nov. 2025) Nr. 22788, 22792, 22796, 22800, 22804, 22808, 22812. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.9, S. 97–98; 5.10, S. 98; Feuer Pub. 113 (Nov. 2025) Nr. 22788, 22800, 22804, 22808. Keine Freigabe.
 
 ## Manuskript
 
@@ -54,4 +54,4 @@ Für Handelsschiffe über 100 BRZ und Segelschiffe über 80 BRZ ist das Lotsen P
 
 #### Feuer
 
-Feuer (alle Stand 2025): Richtlinie Nr. 1, Unterfeuer F R, Feuerhöhe 25 m, Tragweite 3 sm; Oberfeuer 90 m in 274° F R, Feuerhöhe 47 m, Tragweite 3 sm; Richtlinie Nr. 2, Unterfeuer F G, Feuerhöhe 27 m, Tragweite 3 sm; Oberfeuer 140 m in 330° F G, Feuerhöhe 46 m, Tragweite 3 sm; Ostwellenbrecher Iso G 4s, Feuerhöhe 14 m, Tragweite 4 sm; Los Islotes Iso R 4s, Feuerhöhe 15 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Richtlinie Nr. 2, Unterfeuer Oc G 6s, Feuerhöhe 27 m, Tragweite 6 sm; Oberfeuer 140 m in 330° Oc G 6s, Feuerhöhe 46 m, Tragweite 6 sm; Ostwellenbrecher Iso G 4s, Feuerhöhe 12 m, Tragweite 6 sm.

@@ -52,7 +52,7 @@ Große Schiffe ankern auf 25 bis 40 m über Schlamm und Sand mit gutem Halt in e
 
 #### Feuer
 
-Feuer (alle Stand 2025): Melilla Oc(2) W 6s, Feuerhöhe 40 m, Tragweite 14 sm; Muelle Nordeste, Südostkopf Fl G 4s, Feuerhöhe 32 m, Tragweite 7 sm; Muelle Nordeste 3 Fl G 4s, Feuerhöhe 7 m, Tragweite 5 sm; Muelle Nordeste 2 Fl(2) G 7s, Feuerhöhe 7 m, Tragweite 3 sm; Muelle de Ribera II Fl(2+1) G 12s, Feuerhöhe 7 m, Tragweite 1 sm; Erzkai Fl(2+1) R 12s, Feuerhöhe 8 m, Tragweite 3 sm; kleiner Anleger Fl R 5s, Feuerhöhe 4 m, Tragweite 5 sm; Muelle de Ribera I Fl(4) G 11s, Feuerhöhe 8 m, Tragweite 1 sm; Dársena Pesquera Fl(4) R 11s, Feuerhöhe 8 m, Tragweite 1 sm.
+Feuer (alle Stand 2025): Melilla Oc(2) W 6s, Feuerhöhe 40 m, Tragweite 14 sm; Muelle Nordeste, Südostkopf Fl G 4s, Feuerhöhe 32 m, Tragweite 7 sm; Muelle Nordeste 3 Fl G 4s, Feuerhöhe 7 m, Tragweite 5 sm; Muelle Nordeste 2 Fl(2) G 7s, Feuerhöhe 7 m, Tragweite 3 sm; Muelle de Ribera II Fl(2+1) G 12s, Feuerhöhe 7 m, Tragweite 1 sm; Erzkai Fl(2+1) R 12s, Feuerhöhe 8 m, Tragweite 3 sm; kleiner Anleger Fl R 5s, Feuerhöhe 4 m, Tragweite 5 sm; Muelle de Ribera I Fl(4) G 11s, Feuerhöhe 8 m, Tragweite 1 sm; Dársena Pesquera Fl(4) R 11s, Feuerhöhe 4 m, Tragweite 1 sm.
 
 ### Nador
 
@@ -60,4 +60,4 @@ Port Nador grenzt an den Hafen von Melilla und ist der wichtigste marokkanische 
 
 Für Fahrzeuge über 100 BRZ ist das Lotsen Pflicht, erreichbar auf UKW-Kanal 16. Bis 150 m Länge kommt der Lotse etwa 0,5 sm nordöstlich des Dique Principal auf 35°17,7' N, 2°54,7' W an Bord, bei größeren Schiffen etwa 1 sm vor der Hauptmole. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; 3 Stunden vor Ankunft meldet man sich bei der Hafenkontrolle auf Kanal 16, beim Lotsen in UKW-Reichweite und mindestens 1 Stunde vorher. 3 sm ostsüdöstlich der Hafeneinfahrt liegt eine befeuerte Wellenmessboje.
 
-Feuer (Stand 2025): Beni Enzar, Kopf Fl(2) R 6s, Feuerhöhe 8 m, Tragweite 5 sm.
+Feuer (Stand 2025): Beni Enzar, Kopf Q(2) R 6s, Feuerhöhe 9 m, Tragweite 8 sm.

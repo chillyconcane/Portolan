@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Den Ort (Rincón El Medik) überragt eine hohe, rötliche, auffällige Kirche; am Hang dicht südlich liegt ein arabischer Friedhof. 0,5 sm östlich des Orts liegt ein kleiner Hafen zwischen Molen, den kleine Küstenfahrzeuge und Yachten nutzen. Der 240 m lange Hauptkai hat 5 m Wassertiefe; Fahrzeuge bis 50 m Länge und 4,8 m Tiefgang können festmachen. Etwa 0,5 sm vor der Küste bei M'diq ankert man auf 10 bis 22 m über Sand, geschützt gegen Süd und Südsüdost, aber offen nach Nord.
 
-Feuer (Stand 2025): Ostmole, Kopf Q W, Feuerhöhe 12 m, Tragweite 13 sm, sichtbar 090°–270°.
+Feuer (Stand 2025): Ostmole, Kopf Oc R, Feuerhöhe 10 m, Tragweite 6 sm, sichtbar 090°–270°.
 
 ### Cabo Negro
 

@@ -46,7 +46,7 @@ Die kleine Ensenada de la Almadraba, 2 sm westsüdwestlich von Punta Almina, bie
 
 Die Anlage auf 35°45' N, 5°20' W ist teils Ferienort, teils Einklarierungshafen. Wellenbrecher schützen sie, in der Einfahrt wurden 3 m gemeldet. Ein- und Auslaufen überwacht die Königliche Marine.
 
-Feuer (Stand 2025): Wellenbrecherkopf Iso G 4s, Feuerhöhe 11 m, Tragweite 4 sm.
+Feuer (Stand 2025): Wellenbrecherkopf Fl G 3s, Feuerhöhe 10 m, Tragweite 6 sm.
 
 ### Marina Kabila
 
