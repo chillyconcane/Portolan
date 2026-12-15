@@ -2,11 +2,11 @@
 id: sec-05-01-gefahren-und-aktuelle-warnungen
 number: '4.1'
 title: 'Gefahren und aktuelle Warnungen'
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.1 Gefahren und aktuelle Warnungen
@@ -22,6 +22,8 @@ Aktuelle Gefahren, Gültigkeit von Warnungen, Ankerverbote und vorübergehende E
 ## Recherche- und Brainstorming-Ergebnisse
 
 Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-4-aussagenabgleich-2026-12-07.md. Aktueller Bericht: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md.
+
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): kroatische Sperr- und Schießgebiete nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025); vorhandener Text unverändert.
 
 ## Manuskript
 
@@ -44,6 +46,8 @@ Bei unklaren oder widersprüchlichen Angaben sind die Verhältnisse vor der Anst
 Ankerverbote sind in den dafür vorgesehenen Karten und Veröffentlichungen des HHI verzeichnet. Für den gewählten Ankerplatz sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen Hafenbehörde beachten. Die genannten Regelungen gelten für Kroatien; für andere Anrainerstaaten sind die dortigen Verordnungen und Schutzgebiete vor der Route zu prüfen.
 
 Vor dem Fallenlassen des Ankers ist der gesamte benötigte Raum zu betrachten: die Lage des Schiffs, der Schwojkreis, der Verlauf der Kette und der Abstand zu Nachbarliegern. Ein freier Platz auf dem Wasser ist keine Zusage, dass der Grund dort zum Ankern freigegeben ist. Schutzgebietsregeln und Verkehrsanordnungen sind zusätzlich zu berücksichtigen.
+
+Kroatien hat außerdem dauerhafte Sperrgebiete ausgewiesen, etwa um die Inseln Palagruža und Goli Otok, vor Teilen der Küsten von Lastovo, Vis und Brač, vor Prevlaka und im Brijuni-Archipel. Dazu kommen militärische Schießgebiete, unter anderem im Korčulanski und Lastovski kanal, südlich von Mljet und vor der Boka Kotorska; wann sie genutzt werden, geben die nautischen Warnnachrichten bekannt. Lage und Grenzen stehen in den Ortsbänden und in der aktuellen Karte (Planungshandbuch Pub. 140, Stand 2026).
 
 ### Veränderungen durch Arbeiten und Veranstaltungen
 
