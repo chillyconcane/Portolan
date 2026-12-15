@@ -1,0 +1,91 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Lykische Küste zwischen Ölüdeniz und Kaş: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20560, 20563, 20564
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Lykische Küste zwischen Ölüdeniz und Kaş: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Gemiler Adası und Ölüdeniz: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20529, 20558
+  certainty: confirmed
+  sections:
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Gemiler Adası und Ölüdeniz: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Kalkan: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20565, 20566
+  certainty: confirmed
+  sections:
+  - sec-01-03-kalkan
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Kalkan: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-kalkan
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Kaş und Liman Ağzı: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20568, 20580
+  certainty: confirmed
+  sections:
+  - sec-01-04-kas-und-liman-agzi
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Kaş und Liman Ağzı: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-kas-und-liman-agzi
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Kekova: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20588, 20592, 20596
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Kekova: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Üçağız und Kaleköy: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-uecagiz-und-kalekoey
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Gökkaya Limanı: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-goekkaya-limani
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Übergang nach Kastellorizo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20572, 20576, 20584
+  certainty: confirmed
+  sections:
+  - sec-02-05-uebergang-kastellorizo
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Übergang nach Kastellorizo: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-uebergang-kastellorizo

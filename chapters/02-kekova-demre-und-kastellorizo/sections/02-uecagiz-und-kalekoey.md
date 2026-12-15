@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Orte Üçağız und Kaleköy an der Kekova-Bucht ein und benennt die offenen Punkte.
+Üçağız und Kaleköy (Simena) am Durchgang hinter Kekova Adası einordnen.
 
 ## Kurzbeschreibung
 
-Üçağız und Kaleköy an der Kekova-Bucht.
+Beide Orte an der geschützten Wasserfläche nördlich der Insel; Zufahrt durch den Durchgang mit gutem Ankergrund; Schutzgebiet Kaş-Kekova; Stege und Tiefen noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.24, S. 107–108. Keine Freigabe.
 
 ## Manuskript
 
-Üçağız und Kaleköy (Simena) liegen an der Bucht von Kekova, Üçağız am Ostende, Kaleköy am Westrand gegenüber der Insel. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Für die Anfahrt gilt der belegte Durchgang zwischen Kekova Adası und dem Festland mit 7 bis 42 m Wassertiefe und gutem Grund. Vor Ort sind die Regeln des Schutzgebiets zu beachten.
+### Üçağız
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Üçağız und Kaleköy (Simena) liegen an der geschützten Wasserfläche hinter Kekova Adası, Kaleköy unter seiner Burg gegenüber der Insel, Üçağız in der Bucht nordwestlich davon. Man erreicht sie durch den Durchgang zwischen Insel und Festland mit 7 bis 42 m Wassertiefe und gutem Ankergrund. Die Küste gehört zum Schutzgebiet Kaş-Kekova, dessen Regeln im Grundlagenband stehen. Stege, Tiefen und Ankerplätze vor den Orten sind hier noch nicht beschrieben.

@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Gemiler Adası und Ölüdeniz ein und benennt die offenen Punkte.
+Gemiler Adası mit Feuer und die Lage von Ölüdeniz am Südausgang des Golfs von Fethiye einordnen.
 
 ## Kurzbeschreibung
 
-Gemiler Adası und Ölüdeniz am Westrand des Bandes.
+Gemiler Adası mit Sektorenfeuer südöstlich des İblis Burnu; Karacaören-Felsen mit Kardinalzeichen; Ölüdeniz an der steilen Küste östlich davon; Ankerplätze noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.26, S. 108. Feuer Pub. 113 (Nov. 2025) Nr. 20529, 20558. Keine Freigabe.
 
 ## Manuskript
 
-Gemiler Adası und Ölüdeniz liegen am Westrand des Bandes, zwischen Fethiye und Kalkan. Beide sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Die Küste ist steil und fällt unmittelbar ins tiefe Wasser, Schutz bieten nur die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Gemiler Adası
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Gemiler Adası (36°33,2′N 29°04,1′E) liegt südöstlich des İblis Burnu dicht vor der Küste. Ein 4 m hohes Bauwerk aus Beton zeigt Fl WR 4s, 97 m, 10 sm (Stand 2025). Etwa 1 sm westlich liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s, 10 m, 5 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Ölüdeniz
+
+Ölüdeniz liegt östlich von Gemiler Adası an der steilen Küste unter dem Babadağ. Tiefen, Ankergrund und die Regeln für Yachten in der Lagune und vor dem Strand sind hier noch nicht beschrieben.

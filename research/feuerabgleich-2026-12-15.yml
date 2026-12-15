@@ -1,0 +1,245 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 15
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 6
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: Ilbiz Burnu
+  nr: '20528'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°32,7′N 29°00,6′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 28, 66, 76 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-02
+  ort: Ilbiz Burnu
+  nr: '20528'
+  abschnitt: sec-01-03-kalkan
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°32,7′N 29°00,6′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl R 5s
+  - Fl G 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 7 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-03
+  ort: Ilbiz Burnu / Gemiler Adasi
+  nr: '20529'
+  abschnitt: sec-01-02-gemiler-adasi-und-oeluedeniz
+  liste:
+    kennung: Fl.W.R. 4s
+    position: 36°33,2′N 29°04,1′E
+    feuerhoehe_m: 97
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 4s
+  - LFl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 4, 97 m; Liste: Feuerhöhe 97 m, Bauwerk 4.0 m'
+- id: fa-04
+  ort: FETHIYE KORFEZI / Pacariz Burnu
+  nr: '20538'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°38,5′N 29°06,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 28, 66, 76 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'
+- id: fa-05
+  ort: FETHIYE KORFEZI / Pacariz Burnu
+  nr: '20538'
+  abschnitt: sec-01-03-kalkan
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°38,5′N 29°06,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 5s
+  - Fl G 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 7 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: Kalkan Limani, S. breakwater
+  nr: '20565'
+  abschnitt: sec-01-03-kalkan
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°15,7′N 29°24,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.7
+    tragweite_sm: 5
+  text_kennung:
+  - Fl R 5s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 7 m; Liste: Feuerhöhe 10 m, Bauwerk 6.7 m'
+- id: fa-07
+  ort: Kalkan Limani, S. breakwater / Entrance, W. side
+  nr: '20566'
+  abschnitt: sec-01-03-kalkan
+  liste:
+    kennung: Fl.G. 5s
+    position: 36°15,8′N 29°24,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl R 5s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 7 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-08
+  ort: NISOS MEYISTI (GR.) / Meyisti, E. side of entrance
+  nr: '20576'
+  abschnitt: sec-02-05-uebergang-kastellorizo
+  liste:
+    kennung: Fl.R. 2.4s
+    position: 36°09,0′N 29°35,6′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung:
+  - Fl WR 4.5s
+  - Fl R 2.4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10,1, 12, 13, 18, 273, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 5.8 m'
+- id: fa-09
+  ort: Kekova Olu Deniz
+  nr: '20588'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 36°10,8′N 29°49,8′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 5s
+  - Fl W 5s
+  - Fl WG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 183, 26, 35, 42, 55 m; Liste: Feuerhöhe 26 m, Bauwerk 6.1 m'
+- id: fa-10
+  ort: Kekova Olu Deniz
+  nr: '20588'
+  abschnitt: sec-02-02-uecagiz-und-kalekoey
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 36°10,8′N 29°49,8′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 42 m; Liste: Feuerhöhe 26 m, Bauwerk 6.1 m'
+- id: fa-11
+  ort: Kekova Olu Deniz
+  nr: '20588'
+  abschnitt: sec-02-03-goekkaya-limani
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 36°10,8′N 29°49,8′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 35 m; Liste: Feuerhöhe 26 m, Bauwerk 6.1 m'
+- id: fa-12
+  ort: Kekova Adasi, SW. point
+  nr: '20592'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°10,3′N 29°50,6′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 5s
+  - Fl W 5s
+  - Fl WG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 183, 26, 35, 42, 55 m; Liste: Feuerhöhe 55 m, Bauwerk ? m'
+- id: fa-13
+  ort: Kekova Adasi, SW. point
+  nr: '20592'
+  abschnitt: sec-02-02-uecagiz-und-kalekoey
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°10,3′N 29°50,6′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 42 m; Liste: Feuerhöhe 55 m, Bauwerk ? m'
+- id: fa-14
+  ort: Kekova Adasi, SW. point
+  nr: '20592'
+  abschnitt: sec-02-03-goekkaya-limani
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°10,3′N 29°50,6′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 35 m; Liste: Feuerhöhe 55 m, Bauwerk ? m'
+- id: fa-15
+  ort: Kekova Adasi, SW. point / E. point
+  nr: '20596'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°11,8′N 29°54,8′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 9
+  text_kennung:
+  - Fl(2) W 5s
+  - Fl W 5s
+  - Fl WG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 183, 26, 35, 42, 55 m; Liste: Feuerhöhe 35 m, Bauwerk 6.1 m'

@@ -1,0 +1,90 @@
+datum: '2026-12-15'
+quellcommit: 9c8b2a1290368f1fa4afa531a8ff03b5da25bf99
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-yedi-burunlar
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/01-ueberblick.md
+  ueberschrift: Yedi Burunlar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yali-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/01-ueberblick.md
+  ueberschrift: Yalı Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gemiler-adasi
+  abschnitt: sec-01-02-gemiler-adasi-und-oeluedeniz
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/02-gemiler-adasi-und-oeluedeniz.md
+  ueberschrift: Gemiler Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oeluedeniz
+  abschnitt: sec-01-02-gemiler-adasi-und-oeluedeniz
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/02-gemiler-adasi-und-oeluedeniz.md
+  ueberschrift: Ölüdeniz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalkan
+  abschnitt: sec-01-03-kalkan
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/03-kalkan.md
+  ueberschrift: Kalkan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kas
+  abschnitt: sec-01-04-kas-und-liman-agzi
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/04-kas-und-liman-agzi.md
+  ueberschrift: Kaş
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-liman-agzi
+  abschnitt: sec-01-04-kas-und-liman-agzi
+  pfad: chapters/01-von-oeluedeniz-bis-kas/sections/04-kas-und-liman-agzi.md
+  ueberschrift: Liman Ağzı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kekova-adasi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/01-ueberblick.md
+  ueberschrift: Kekova Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ic-ada
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/01-ueberblick.md
+  ueberschrift: Ic Ada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uecagiz
+  abschnitt: sec-02-02-uecagiz-und-kalekoey
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/02-uecagiz-und-kalekoey.md
+  ueberschrift: Üçağız
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goekkaya-limani
+  abschnitt: sec-02-03-goekkaya-limani
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/03-goekkaya-limani.md
+  ueberschrift: Gökkaya Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-demre
+  abschnitt: sec-02-04-demre
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/04-demre.md
+  ueberschrift: Demre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strongili
+  abschnitt: sec-02-05-uebergang-kastellorizo
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/05-uebergang-kastellorizo.md
+  ueberschrift: Strongili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kastellorizo
+  abschnitt: sec-02-05-uebergang-kastellorizo
+  pfad: chapters/02-kekova-demre-und-kastellorizo/sections/05-uebergang-kastellorizo.md
+  ueberschrift: Kastellorizo
+  ebene: 3
+  bezug: ausgearbeitet
