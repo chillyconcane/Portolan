@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Trois Fourches und die Ansteuerung Melillas | `revision` |
-| 4.2 | Melilla und Nador: ein Zufahrtsraum, getrennte Häfen | `revision` |
+| 4.1 | Cap des Trois Fourches und Cala Tramontana | `revision` |
+| 4.2 | Melilla und Nador | `revision` |
 
 ## Kapitelstatus
 

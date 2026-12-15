@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-marina-smir
-  name: "Marina Smir"
-  kind: "Hafen"
+  name: Marina Smir
+  kind: Hafen
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kabila
-  name: "Kabila"
-  kind: "Ort"
+  name: Kabila
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-m-diq
-  name: "M’diq"
-  kind: "Ort"
+  name: M’diq
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-mdiq-und-cabo-negro
@@ -36,10 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cabo-negro
-  name: "Cabo Negro"
-  kind: "Kap"
+  name: Cabo Negro
+  kind: Kap
   sections:
   - sec-01-02-mdiq-und-cabo-negro
   position:
@@ -48,37 +47,53 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-mazari
-  name: "Cap Mazari"
-  kind: "Kap"
+  name: Cap Mazari
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.55
+    lon: -5.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.6, S. 96, PDF-S. 105: 35°33''N., 5°13''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-oued-laou
-  name: "Oued Laou"
-  kind: "Ort"
+  name: Oued Laou
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 35.4505
-    lon: -5.0930
+    lon: -5.093
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-banco-cotelle
-  name: "Banco Cotelle"
-  kind: "Ort"
+  name: Banco Cotelle
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
 - id: pl-pescadores
-  name: "Pescadores"
-  kind: "Ort"
+  name: Pescadores
+  kind: Ort
   sections:
   - sec-02-02-pescadores-cala-iris-und-cap-baba
+  position:
+    lat: 35.21667
+    lon: -4.67833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22820, S. 392, PDF-S. -: 35° 13.0'' N, 4° 40.7'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-cala-iris
-  name: "Cala Iris"
-  kind: "Bucht"
+  name: Cala Iris
+  kind: Bucht
   sections:
   - sec-02-02-pescadores-cala-iris-und-cap-baba
   position:
@@ -87,15 +102,23 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-baba
-  name: "Cap Baba"
-  kind: "Kap"
+  name: Cap Baba
+  kind: Kap
   sections:
   - sec-02-02-pescadores-cala-iris-und-cap-baba
+  position:
+    lat: 35.2
+    lon: -4.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.8, S. 97, PDF-S. 106: 35°12''N., 4°17''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-melilla
-  name: "Melilla"
-  kind: "Ort"
+  name: Melilla
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
@@ -105,10 +128,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-nador
-  name: "Nador"
-  kind: "Ort"
+  name: Nador
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
@@ -118,37 +141,216 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-trois-fourches
-  name: "Trois Fourches"
-  kind: "Ort"
+  name: Trois Fourches
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
     lat: 35.4393
-    lon: -2.9590
+    lon: -2.959
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-islas-chafarinas
-  name: "Islas Chafarinas"
-  kind: "Insel"
+  name: Islas Chafarinas
+  kind: Insel
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 35.18667
+    lon: -2.43
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22724, S. 390, PDF-S. -: 35° 11.2'' N, 2° 25.8'' W. Punktzweck: Feuer (Isabel
+      II); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-saidia
-  name: "Saïdia"
-  kind: "Ort"
+  name: Saïdia
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-moulouya-und-saidia
+  position:
+    lat: 35.08333
+    lon: -2.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.15, S. 103, PDF-S. 112: 35°05''N., 2°13''W. Punktzweck: Übersichtspunkt (Ort); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-ras-el-ma
-  name: "Ras el Ma"
-  kind: "Ort"
+  name: Ras el Ma
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 35.14667
+    lon: -2.425
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22720, S. 390, PDF-S. -: 35° 08.8'' N, 2° 25.5'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-moulouya
-  name: "Moulouya"
-  kind: "Ort"
+  name: Moulouya
+  kind: Ort
   sections:
   - sec-05-02-moulouya-und-saidia
+- id: pl-marokkanische-mittelmeerkueste
+  name: Marokkanische Mittelmeerküste
+  kind: Küstenabschnitt
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ensenada-de-ceuta
+  name: Ensenada de Ceuta
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.85
+    lon: -5.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.3, S. 96, PDF-S. 105: 35°51''N., 5°19''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ensenada-de-tamerabel
+  name: Ensenada de Tamerabel
+  kind: Bucht
+  sections:
+  - sec-01-02-mdiq-und-cabo-negro
+- id: pl-punta-jagerschmidt
+  name: Punta Jagerschmidt
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-penon-de-velez-de-la-gomera
+  name: Peñón de Vélez de la Gomera
+  kind: Insel
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  position:
+    lat: 35.175
+    lon: -4.3
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22816, S. 392, PDF-S. -: 35° 10.5'' N, 4° 18.0'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-khalou-und-pointe-boussikour
+  name: Pointe Khalou und Pointe Boussikour
+  kind: Kap
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+- id: pl-morro-nuevo
+  name: Morro Nuevo
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.26167
+    lon: -3.93
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22788, S. 392, PDF-S. -: 35° 15.7'' N, 3° 55.8'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bucht-von-al-hoceima
+  name: Bucht von Al Hoceïma
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.23333
+    lon: -3.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.9, S. 97, PDF-S. 106: 35°14''N., 3°52''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-al-hoceima
+  name: Al Hoceïma
+  kind: Hafenort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.24833
+    lon: -3.91833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22808, S. 392, PDF-S. -: 35° 14.9'' N, 3° 55.1'' W. Punktzweck: Feuer (Ostwellenbrecher);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cabo-quilates
+  name: Cabo Quilates
+  kind: Kap
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+  position:
+    lat: 35.28333
+    lon: -3.68
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22784, S. 392, PDF-S. -: 35° 17.0'' N, 3° 40.8'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-afraou
+  name: Pointe Afraou
+  kind: Kap
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+  position:
+    lat: 35.2
+    lon: -3.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.11, S. 99, PDF-S. 108: 35°12''N., 3°27''W. Punktzweck: Übersichtspunkt (Spitze);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-betoya-und-punta-negri
+  name: Punta Betoya und Punta Negri
+  kind: Kap
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+- id: pl-cala-tramontana
+  name: Cala Tramontana
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.40167
+    lon: -3.01
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22776, S. 391, PDF-S. -: 35° 24.1'' N, 3° 00.6'' W. Punktzweck: Feuer (Ras Baraket);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-los-farallones
+  name: Los Farallones
+  kind: Inseln
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.42833
+    lon: -2.94
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22768, S. 391, PDF-S. -: 35° 25.7'' N, 2° 56.4'' W. Punktzweck: Feuer (Farallón
+      Grande); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-restinga-de-tofino-und-punta-quiviana
+  name: Restinga de Tofino und Punta Quiviana
+  kind: Küstenabschnitt
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.15
+    lon: -2.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 5.15, S. 102, PDF-S. 111: 35°09''N., 2°47''W. Punktzweck: Übersichtspunkt (Restinga
+      de Tofino); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

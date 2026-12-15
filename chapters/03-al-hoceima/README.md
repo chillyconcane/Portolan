@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Bucht und Hafen Al Hoceïma | `revision` |
-| 3.2 | Reeden und Sportbootbereich | `revision` |
+| 3.2 | Ankerplätze, Sportbootzone und Küste bis Punta Negri | `revision` |
 
 ## Kapitelstatus
 
