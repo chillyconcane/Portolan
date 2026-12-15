@@ -25,6 +25,8 @@ Quellenabgleich 07.12.2026: `editorial/costa-quellenabgleich-2026-12-07.md`; int
 
 Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-04-pruefung-2026-12-07.md.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Spanien PDF-S. 696 (Wellen von Schnellfähren) und 708 (Verkehrstrennungsgebiete). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
+
 ## Manuskript
 
 In der Meerenge und ihrer westlichen Zufahrt besteht ein Verkehrstrennungsgebiet mit Küstenverkehrszonen. Lage, Enden und Querungsstellen sind aus der aktuellen Karte zu bestimmen. Kleine Fahrzeuge und Segelfahrzeuge dürfen die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht behindern. Beim erforderlichen Queren soll die Kielrichtung möglichst rechtwinklig zur allgemeinen Verkehrsrichtung liegen; die übrigen Ausweichregeln bleiben bestehen.
@@ -34,3 +36,5 @@ Das Meldesystem GIBREP erfasst nach dem seit 1. Dezember 2010 wirksamen Regelsta
 Das beschriebene Meldegebiet liegt zwischen 5° 15,0′ W und 5° 58,0′ W. Westwärts fahrende meldepflichtige Schiffe wenden sich am östlichen Eintritt an Tarifa Traffic, ostwärts fahrende am westlichen Eintritt an Tanger Traffic. Die zugehörigen Kanäle sind mit Stand Juli 2025 UKW 10 beziehungsweise 69. Zusätzlich sind Meldungen erforderlich bei Abfahrt aus einem Hafen oder Ankerplatz innerhalb des Gebiets an die nähere Station; für Abfahrten aus Tanger-Med und dessen Ankergebieten ist Tanger Traffic zuständig. Änderungen der nautischen Umstände, besonders Schäden oder Mängel, erfordern weitere Meldungen. Zum Meldungsinhalt gehören Schiffsidentität, Zeitpunkt, Position, Kurs, Fahrt, Abfahrts- und Zielhafen mit voraussichtlicher Ankunft, Ladung, relevante Mängel und Personenzahl. Ergänzende Kanäle sind nach diesem Regelstand UKW 67 für Tarifa und 68 für Tanger. Eine vollständige Bestätigung heutiger Änderungen und der getrennten yachtbezogenen Gibraltar-VTS-Regeln liegt noch nicht vor. Vor einer Fahrt müssen heutige Anwendbarkeit, Hörwache und verlangte Meldung für das eigene Fahrzeug amtlich bestätigt werden.
 
 Fähren und Schnellfähren kreuzen die Längswege. Für eine Yacht sind deshalb auch die Küstenverkehrszone und eine Strecke außerhalb des Einbahnwegs keine verkehrsfreien Räume. Eine Bestätigung über Funk ersetzt keine eigene Ausguck- und Kollisionsverhütungspflicht.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt an dieser Küste außer dem Verkehrstrennungsgebiet in der Straße von Gibraltar zwei weitere, von der IMO angenommene Gebiete vor Cabo de Gata und vor Cabo de Palos; ihre Lage zeigt die Seekarte. Es warnt außerdem, dass manche Schnellfähren in der Meerenge hohe Wellen erzeugen, die kleine Fahrzeuge, Boote an Liegeplätzen nahe dem Ufer und Fahrzeuge über flachen Bänken vor der Küste gefährden können.
