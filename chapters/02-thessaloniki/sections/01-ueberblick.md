@@ -42,8 +42,8 @@ Dicht südöstlich von Kap Mikro Emvolo liegt in Kalamaria ein kleiner Hafen mit
 
 ### Thessaloniki
 
-Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel mit vielen großen Gebäuden liegen tiefer und ziehen sich bis Mikro Emvolo. Der Hafen erstreckt sich an der Ost- und Nordseite der Reede und schließt eine Freizone ein. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum; seine Köpfe zeigen Fl R 4s im Südosten und Fl G 4s im Westen, je 7 sm (Stand 2025). An der Südwestecke des Hafenamtsgebäudes auf Pier 1 steht ein Feuer mit Fl G 4s, 19 m, 10 sm (Stand 2025).
+Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel mit vielen großen Gebäuden liegen tiefer und ziehen sich bis Mikro Emvolo. Der Hafen erstreckt sich an der Ost- und Nordseite der Reede und schließt eine Freizone ein. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum; seine Köpfe zeigen Fl R 4s im Südosten und Fl G 4s im Westen, je 7 sm (Stand 2025). An der Südwestecke des Hafenamtsgebäudes auf Pier 1 steht ein Feuer mit Fl G 4s, 17 m, 10 sm (Stand 2025).
 
-Sechs Hauptpiers bieten zusammen 6.200 m Kai mit 27 Liegeplätzen und 3,2 bis 11,3 m Wassertiefe; Schiffe bis 66.000 tdw und 11,5 m Tiefgang können festmachen. Westlich schließen Industrieanlagen mit Seeliegeplätzen an; der Kopf der Ölpier zeigt Fl(3) W 12s, 10 m, 10 sm (Stand 2025). Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden. Das Hafenamt hört UKW-Kanal 7 und 12 ab, die Lotsen Kanal 12, die Hafenboote Kanal 8 (Stand 2026).
+Sechs Hauptpiers bieten zusammen 6.200 m Kai mit 27 Liegeplätzen und 3,2 bis 11,3 m Wassertiefe; Schiffe bis 66.000 tdw und 11,5 m Tiefgang können festmachen. Westlich schließen Industrieanlagen mit Seeliegeplätzen an; der Kopf der Ölpier zeigt Fl(3) W 12s, 9 m, 10 sm (Stand 2025). Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden. Das Hafenamt hört UKW-Kanal 7 und 12 ab, die Lotsen Kanal 12, die Hafenboote Kanal 8 (Stand 2026).
 
 Thessaloniki ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren.
