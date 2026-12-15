@@ -4115,6 +4115,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T16:44:31+01:00",
       "last_commit": "Merge pull request #2413 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-1",
       "editions": [],
@@ -4167,6 +4174,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T16:44:40+01:00",
       "last_commit": "Merge pull request #2416 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-4",
       "editions": [],
@@ -4229,6 +4243,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T16:44:43+01:00",
       "last_commit": "Merge pull request #2417 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-5",
       "editions": [],
@@ -4291,6 +4312,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T16:44:35+01:00",
       "last_commit": "Merge pull request #2414 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-2",
       "editions": [],
@@ -4343,6 +4371,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T16:44:37+01:00",
       "last_commit": "Merge pull request #2415 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-3",
       "editions": [],
