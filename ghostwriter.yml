@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Samos, Ikaria und Fourni: Kapitel 1 – Vathy; Kapitel 2 – Pythagorio; Kapitel 3 – Karlovasi und Marathokampos; Kapitel 4 – Ikaria; Kapitel 5 – Fourni. Der Band begleitet die Planung und Durchführung.'
-  description: 'Samos, Ikaria und Fourni: Kapitel 1 – Vathy; Kapitel 2 – Pythagorio; Kapitel 3 – Karlovasi und Marathokampos; Kapitel 4 – Ikaria; Kapitel 5 – Fourni. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Samos, Ikaria und Fourni: Vathy, Pythagorio, die Samos-Straße, Karlovasi, Marathokampos, Evdilos, Agios Kirykos und die Häfen von Fourni, mit Feuern, Ankerplätzen und Regeln.'
+  description: 'Samos liegt mit seinem Kerkis dicht vor der türkischen Küste, getrennt nur durch die schmale Samos-Straße. Der Band führt von der Bucht von Vathy über Pythagorio und die Straße mit ihrem Oststrom zur Nordwestküste mit Karlovasi und zur böigen Bucht von Marathokampos, dann an die steilen Küsten von Ikaria mit Evdilos und Agios Kirykos und zu den verwinkelten Fourni-Inseln. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-vathy
     public: true

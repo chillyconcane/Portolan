@@ -1,0 +1,54 @@
+bericht: editorial/initialisierung-nordaegaeis-samos-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pythagorio: Ankerhinweis in den Buchten östlich und westlich des Hafens; ein Ankerverbot dicht vor dem Hafen ist
+    gemeldet, amtlich offen.'
+  richtung: Hafenamt Pythagorio oder Hafenordnung prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Samos Marina: Liegeplätze, Kanal und Betrieb fehlen; nur die Molenfeuer sind belegt.'
+  richtung: Betreiber oder Hafenhandbuch.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Karlovasi: Feuerliste führt Nord-, Ost- und Westwellenbrecher, das Seehandbuch einen Hafen mit zwei Wellenbrechern;
+    Bezug, Bauarbeiten (Stand 2007) und aktuelle Tiefen offen.'
+  richtung: Luftbild oder Hafenhandbuch.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marathokampos: Tiefen und Liegeplätze des Hafens fehlen; Feuerhöhe der Hafenfeuer nicht lesbar; Stand des Sprenggebiets
+    offen.'
+  richtung: Hafenhandbuch, Seekarte, Hydrographischer Dienst.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Evdilos: Tiefen und Liegeplätze fehlen; Hafenfeuer laut Navwarn 1489/2026 erloschen (vorübergehend).'
+  richtung: Hafenhandbuch; Navwarn bei der Durchsicht prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Chrysomilia nur nach Feuerliste; Namensform Nordkap Fourni (Alonaki oder Malaki) offen.
+  richtung: Seekarte, Hafenhandbuch.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-02-agios-kirykos
+  art: fakt
+  schweregrad: gering
+  befund: 'Agios Kirykos und Korseon: heutige Anlagen für Yachten (Bootshafen, Wellenbrecher, Liegeplätze) fehlen.'
+  richtung: Hafenhandbuch oder Luftbild.
+  status: offen
