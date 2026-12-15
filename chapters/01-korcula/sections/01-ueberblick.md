@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiete P-6 bis P-8 PDF-S. 184–185, Sperrgebiete Malo more und Stonski kanal PDF-S. 187. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-5.md`.
+
 ## Manuskript
 
 ### Gebrauch und Redaktionsstand
@@ -40,6 +42,10 @@ Fahrverbote, die nur im Seehandbuch verzeichnet sind und für die hier keine gel
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
 
 ![](bild:img-06-01-sueddalmatien-uebersicht)
+
+### Schieß- und Sperrgebiete
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt im Gebiet dieses Bandes drei militärische Schießgebiete: P-6 im Korčulanski kanal zwischen der Südküste von Hvar und der Nordküste von Korčula, P-7 im östlichen Lastovski kanal zwischen der Südostküste von Korčula und dem Westende von Mljet und P-8 in der offenen See südlich von Mljet. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt, die Lage zeigt die aktuelle Seekarte. Als dauerhafte Sperrgebiete nennt das Handbuch außerdem einen 300 m breiten Gürtel am Nordufer des Malo more zwischen Uvala Vodice und Rt Međed und eine Wasserfläche im Stonski kanal (Abschnitt 4.3). Es richtet sich an die Berufsschifffahrt. Ob und in welcher Abgrenzung die Gebiete heute gelten, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.
 
 ### Korčula
 
