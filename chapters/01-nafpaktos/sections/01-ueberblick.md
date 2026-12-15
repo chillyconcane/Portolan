@@ -70,4 +70,4 @@ Feuer Kap Drepano: Fl W 10s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025).
 
 Die Stadt liegt am Kopf der kleinen Bucht von Aigio, gut sichtbar auf der Seeseite eines flachen Hügels. Vor ihr liegen ein 90 m langer Pier mit 5 m Wassertiefe am Kopf und ein 213 m langer Kai mit 5,2 bis 8,5 m. Etwa 0,2 sm nordwestlich des Pierkopfs ankert man auf 27 m über Schlick mit gutem Halt. An der Westseite der Bucht steht eine Papierfabrik mit auffälligem Schornstein. Der Hafen hört UKW-Kanal 12 und 21 ab.
 
-Feuer Aigio, Pierkopf: Fl R 1,5s, Feuerhöhe 8 m, Tragweite 6 sm (Stand 2025).
+Feuer Aigio, Pierkopf: Fl R 1,5s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025).
