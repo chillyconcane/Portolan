@@ -28,7 +28,7 @@ Vom İblis Burnu, der östlichen Eingangsspitze des Golfs von Fethiye, bis Kaş 
 
 ### Yedi Burunlar
 
-Die Yedi Burunlar sind sieben Kaps, die Enden der Ausläufer des Sandak Dağı, eines hohen, rauen Gebirges, das 7 sm landeinwärts parallel zur Küste verläuft. Das Nordkap Yedi Burnu Başı (36°24′N 29°07′E) ist hoch und steil. 1 sm südlich davon zeigt der Kötü Burnu von einem weißen Dreibein Fl(2) W 10s, 28 m, 12 sm (Stand 2025). Das Südkap Zeytin Burnu liegt 7 sm südöstlich.
+Die Yedi Burunlar sind sieben Kaps, die Enden der Ausläufer des Sandak Dağı, eines hohen, rauen Gebirges, das 7 sm landeinwärts parallel zur Küste verläuft. Das Nordkap Yedi Burnu Başı (36°24′N 29°07′E) ist hoch und steil. 1 sm südlich davon zeigt der Kötü Burnu von einem weißen Dreibein Fl(2) W 10s, 28 m, 10 sm (Stand 2025). Das Südkap Zeytin Burnu liegt 7 sm südöstlich.
 
 ### Yalı Burnu
 

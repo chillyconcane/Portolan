@@ -26,8 +26,8 @@ Geschützte, 0,2 sm breite Bucht zwischen Festland und Çukurbağ-Halbinsel mit 
 
 ### Kaş
 
-Kaş liegt an Port Vathi (Bucak, 36°12′N 29°40′E), einer Bucht zwischen dem Festland und der Çukurbağ-Halbinsel, die 2,7 sm nach Westsüdwest bis zum Ada Burnu reicht. Die Bucht ist 0,2 sm breit und bildet einen geschützten Naturhafen mit mindestens 9 m im äußeren und 12 m im inneren Teil. Mit Ortskenntnis ankert man am Buchtende auf 12 m. Zeitweise fallen aus den Bergen sehr heftige Nordostwinde ein. Ein 10 m hoher Turm an der Reede von Bucak zeigt das Sektorenfeuer Fl(2) WRG 10s, 16 m, 5/4/4 sm (Stand 2025). Kaş ist Grenzhafen; das Klarieren nach Kastellorizo behandelt Abschnitt 2.5. Liegeplätze, Tiefen und Funk von Stadthafen und Marina sind hier noch nicht beschrieben.
+Kaş liegt an Port Vathi (Bucak, 36°12′N 29°40′E), einer Bucht zwischen dem Festland und der Çukurbağ-Halbinsel, die 2,7 sm nach Westsüdwest bis zum Ada Burnu reicht. Die Bucht ist 0,2 sm breit und bildet einen geschützten Naturhafen mit mindestens 9 m im äußeren und 12 m im inneren Teil. Mit Ortskenntnis ankert man am Buchtende auf 12 m. Zeitweise fallen aus den Bergen sehr heftige Nordostwinde ein. Ein 10 m hoher Turm an der Reede von Bucak zeigt das Sektorenfeuer Fl(2) WRG 10s, 14 m, 5/4/4 sm (Stand 2025). Kaş ist Grenzhafen; das Klarieren nach Kastellorizo behandelt Abschnitt 2.5. Liegeplätze, Tiefen und Funk von Stadthafen und Marina sind hier noch nicht beschrieben.
 
 ### Liman Ağzı
 
-Am Bayındır Limanı östlich von Kaş zeigt ein weißer Gittermast Fl W 3s, 10 m, 5 sm (Stand 2025). Ankergrund und Tiefen in Liman Ağzı und Bayındır Limanı sind hier noch nicht beschrieben.
+Am Bayındır Limanı östlich von Kaş zeigt ein weißer Gittermast Fl W 3s, 11 m, 5 sm (Stand 2025). Ankergrund und Tiefen in Liman Ağzı und Bayındır Limanı sind hier noch nicht beschrieben.

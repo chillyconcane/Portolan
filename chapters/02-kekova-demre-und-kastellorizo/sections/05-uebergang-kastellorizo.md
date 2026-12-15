@@ -32,6 +32,6 @@ Vrakhonisis Strongili (Nisos Ipsili, 36°07′N 29°38′E), 197 m hoch und stei
 
 ### Kastellorizo
 
-Meyisti (Kastellorizo, 36°09′N 29°35′E), die größte Insel des Golfs, liegt 4 sm westlich des Ulu Burnu und ist 273 m hoch. An ihrer Nordspitze Akra Agios Stefanos steht ein Sektorenfeuer Fl WR 4.5s, 18 m (Stand 2025). Auf der Reede Limin Kastellorizon an der Nordostseite ankert man mit Ortskenntnis auf 6 bis 13 m. Zwischen der Nordostseite der Insel und dem Festland liegen zwei Gruppen von Inseln und Felsen mit mindestens 10,1 m dazwischen; in der Mitte der Durchfahrt südlich davon liegt der Überwasserfelsen Besmi Adası.
+Meyisti (Kastellorizo, 36°09′N 29°35′E), die größte Insel des Golfs, liegt 4 sm westlich des Ulu Burnu und ist 273 m hoch. An ihrer Nordspitze Akra Agios Stefanos steht ein Sektorenfeuer Fl WR 4,5s, 18 m (Stand 2025). Auf der Reede Limin Kastellorizon an der Nordostseite ankert man mit Ortskenntnis auf 6 bis 13 m. Zwischen der Nordostseite der Insel und dem Festland liegen zwei Gruppen von Inseln und Felsen mit mindestens 10,1 m dazwischen; in der Mitte der Durchfahrt südlich davon liegt der Überwasserfelsen Besmi Adası.
 
-Der Hafen Meyisti in einer kleinen Bucht der Reede ist geschützt und wird durch einen engen Kanal mit 6 bis 12 m in der Mitte erreicht; die Ostseite der Einfahrt zeigt Fl R 2.4s, 9 m, 3 sm (Stand 2025). Ortskenntnis ist ratsam.
+Der Hafen Meyisti in einer kleinen Bucht der Reede ist geschützt und wird durch einen engen Kanal mit 6 bis 12 m in der Mitte erreicht; die Ostseite der Einfahrt zeigt Fl R 2,4s, 10 m, 3 sm (Stand 2025). Ortskenntnis ist ratsam.

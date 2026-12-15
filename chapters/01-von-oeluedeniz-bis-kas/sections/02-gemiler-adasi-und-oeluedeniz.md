@@ -26,7 +26,7 @@ Gemiler Adası mit Sektorenfeuer südöstlich des İblis Burnu; Karacaören-Fels
 
 ### Gemiler Adası
 
-Gemiler Adası (36°33,2′N 29°04,1′E) liegt südöstlich des İblis Burnu dicht vor der Küste. Ein 4 m hohes Bauwerk aus Beton zeigt Fl WR 4s, 97 m, 10 sm (Stand 2025). Etwa 1 sm westlich liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s, 10 m, 5 sm (Stand 2025).
+Gemiler Adası (36°33,2′N 29°04,1′E) liegt südöstlich des İblis Burnu dicht vor der Küste. Ein 4 m hohes Bauwerk aus Beton zeigt Fl WR 4s, 97 m, 10/7 sm (Stand 2025). Etwa 1 sm westlich liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s, 6 m, 3 sm (Stand 2025).
 
 ### Ölüdeniz
 
