@@ -4255,7 +4255,7 @@
       "author": "Peter Löffler",
       "chapters_total": 7,
       "chapters_approved": 0,
-      "sections_total": 26,
+      "sections_total": 25,
       "sections_approved": 0,
       "cost": {
         "amount": null,
@@ -4266,37 +4266,40 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 78,
+        "words": 6505,
         "sections": {
-          "total": 26,
+          "total": 25,
           "open": 0,
-          "written": 26,
+          "written": 25,
           "approved": 0
         },
         "history": [
           {
             "date": "2026-12-14",
-            "words": 78,
+            "words": 75,
             "sections": {
-              "total": 26,
+              "total": 25,
               "open": 0,
-              "written": 26,
+              "written": 25,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "words": 6505,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
               "approved": 0
             }
           }
         ],
         "goals": {}
       },
-      "pending": 4,
-      "open_pulls": {
-        "total": 2,
-        "changes": 1,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T01:15:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
+      "pending": 0,
+      "updated_at": "2026-12-15T13:51:46Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
