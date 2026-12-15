@@ -5,7 +5,7 @@ title: "Asiatisches Ufer bis Beykoz"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

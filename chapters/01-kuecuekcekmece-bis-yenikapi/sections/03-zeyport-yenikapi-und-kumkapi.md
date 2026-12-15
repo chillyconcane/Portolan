@@ -5,7 +5,7 @@ title: "Zeyport, Yenikapı und Kumkapı"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

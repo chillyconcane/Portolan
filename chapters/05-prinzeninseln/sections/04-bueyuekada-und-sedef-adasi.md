@@ -5,7 +5,7 @@ title: "Büyükada und Sedef Adası"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

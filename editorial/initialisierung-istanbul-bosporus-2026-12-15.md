@@ -5,7 +5,7 @@ Stand: 15. Dezember 2026. Ausgangscommit: `4cf6c57` (Buchbranch `buch/revier-mar
 ## Umfang
 
 - Ortsgliederung neu: fünf Kapitel, 16 Abschnitte (Küçükçekmece bis Yenikapı; Bosporus-Einfahrt und Goldenes Horn; Bosporus; Moda bis Kartal; Prinzeninseln). Grenzen nach Buchprofil: West Küçükçekmece, Ost Kartal (Pendik in Band 5), Nord Tarabya und Beykoz.
-- Alle 16 Abschnitte als Arbeitsfassung geschrieben (Status `writing`). Die Schreibfreigabe ist in `approvals.yml` nicht eingetragen (`approvals.writing: false`); sie folgt mit Peters Bestätigung.
+- Alle 16 Abschnitte als Arbeitsfassung geschrieben (Status `writing`). Schreibfreigabe für alle Abschnitte von Peter am 15.12.2026 erteilt und in `approvals.yml` eingetragen.
 - `story/places.yml` (44 Orte), `research/orter-zuordnung.yml`, `research/positionsluecken.yml`, `research/community-hinweise-2026-12-14.md`, `sources/sources.yml` (8 Quellen) und `sources/belege.yml` (34 Belege) neu.
 
 ## Quellen und Evidenz

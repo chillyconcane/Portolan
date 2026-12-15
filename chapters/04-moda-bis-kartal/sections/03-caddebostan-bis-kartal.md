@@ -5,7 +5,7 @@ title: "Caddebostan bis Kartal"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

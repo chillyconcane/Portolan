@@ -5,7 +5,7 @@ title: "Kınalıada und Burgazada"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

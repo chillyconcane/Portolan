@@ -5,7 +5,7 @@ title: "Yeşilköy und Ataköy"
 status: writing
 fact_check: optional
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
