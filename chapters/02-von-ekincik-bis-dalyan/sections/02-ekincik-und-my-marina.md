@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Lage von Ekincik und benennt die offenen Punkte der Marina.
+Ekincik im Köyceğiz Limanı mit Zufahrt, Feuer und Ankerplatz einordnen.
 
 ## Kurzbeschreibung
 
-Ekincik mit Marina an der Küste zwischen Marmaris und Fethiye.
+Ekincik im Nordwestteil des Köyceğiz Limanı; Ankerplatz im oberen Teil der Bucht für kleine Fahrzeuge; Feuer bei Karaçay; Marina-Angaben noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.29, S. 109. Feuer Pub. 113 (Nov. 2025) Nr. 20512. Keine Freigabe.
 
 ## Manuskript
 
-Ekincik liegt an der Küste zwischen Marmaris und Fethiye. Die Bucht und die Marina sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb bleiben offen. In der Nachbarschaft sind der Köyceğiz Limanı und der Karaağaç Limanı belegt, beide mit Ankerplätzen, der Karaağaç Limanı jedoch in einem Sperrgebiet. Wer Ekincik einplant, prüft die Zufahrt und die Bedingungen vor Ort.
+### Ekincik
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Ekincik liegt im Nordwestteil des Köyceğiz Limanı, dessen oberer Teil kleinen Fahrzeugen sicheren Ankergrund bietet. An der Westseite der Bucht zeigt ein Gittermast bei Karaçay (36°49,4′N 28°33,0′E) Fl W 5s, 40 m, 5 sm (Stand 2025). Von Ekincik fahren Boote zum Dalyan-Delta. Liegeplätze, Tiefen und Betrieb von My Marina sind hier noch nicht beschrieben.

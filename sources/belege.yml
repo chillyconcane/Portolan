@@ -1,0 +1,144 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Bucht von Marmaris: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20496, 20499, 20500, 20501
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Bucht von Marmaris: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Marmaris: Stadthafen und Marinas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20502, 20502.1, 20503.1, 20503.2, 20503.2, 20503.3
+  certainty: confirmed
+  sections:
+  - sec-01-02-marmaris
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Marmaris: Stadthafen und Marinas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-marmaris
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Turunç, Kumlubük, Çiftlik und İçmeler: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20500.5
+  certainty: confirmed
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Turunç, Kumlubük, Çiftlik und İçmeler: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Küste zwischen Marmaris und Fethiye: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20504, 20506, 20508, 20509, 20510
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Küste zwischen Marmaris und Fethiye: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Ekincik und My Marina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20512
+  certainty: confirmed
+  sections:
+  - sec-02-02-ekincik-und-my-marina
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Ekincik und My Marina: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-ekincik-und-my-marina
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Dalyan-Delta und Kaunos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20516
+  certainty: confirmed
+  sections:
+  - sec-02-03-dalyan-delta
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Dalyan-Delta und Kaunos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-dalyan-delta
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Baba Adası und Kurşunlu: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20520
+  certainty: confirmed
+  sections:
+  - sec-02-04-baba-adasi-und-kursunlu
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Baba Adası und Kurşunlu: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-baba-adasi-und-kursunlu
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Golf von Fethiye: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20528, 20532, 20558
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Golf von Fethiye: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Göcek und die Marinas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20552, 20556
+  certainty: confirmed
+  sections:
+  - sec-03-02-goecek
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Göcek und die Marinas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-goecek
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Skopea Limanı und Zwölf Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20536
+  certainty: confirmed
+  sections:
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Skopea Limanı und Zwölf Inseln: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+- id: bel-0021
+  src: src-nga-pub113-2025-11
+  claim: 'Fethiye: Stadthafen und Marinas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20538, 20540, 20544, 20550, 20551, 20551.1
+  certainty: confirmed
+  sections:
+  - sec-03-04-fethiye
+- id: bel-0022
+  src: src-nga-pub132-2026
+  claim: 'Fethiye: Stadthafen und Marinas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-04-fethiye

@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Hafen von Marmaris mit Kai, Marina, Lotsenverfahren und Anlaufregeln.
+Stadt und Hafen Marmaris mit Landmarken, Kreuzfahrtkai, Marinas, Feuern, Lotsen, Funk und den Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Marmaris, Stadt am Kopf der Bucht mit Hafen und Marina.
+Stadt auf felsiger Anhöhe mit Minarett und rotem Hügel; 305-m-Kai für Kreuzfahrtschiffe; Marinas in der Stadt und an der Ostseite der Bucht; Lotsenpflicht über 500 BRZ, Lotsen auf UKW 14 und 16; drei freie Ankerplätze südöstlich des Kais.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.33, S. 110. Feuer Pub. 113 (Nov. 2025) Nr. 20502, 20502.1, 20503.1, 20503.2, 20503.21, 20503.3. Keine Freigabe.
 
 ## Manuskript
 
-Marmaris liegt am Kopf der Bucht auf einer felsigen Anhöhe; ein auffälliger Minarett und ein roter Hügel von 66 m prägen das Bild. Der kleine Hafen liegt vor der Stadt. Ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen; daneben liegt eine ausgedehnte Marina. Lotsenpflicht besteht für alle ausländischen Fahrzeuge über 500 BRZ (Bruttoraumzahl) und für türkische ab 1.000 BRZ. Der Lotse kommt an der äußeren Position 36°47,0′N 28°16,6′E oder innen bei 36°49,5′N 28°15,9′E an Bord; angefordert wird eine Stunde vorher über UKW 14 oder 16, die ETA 24 Stunden vorher. Angaben zu Liegeplätzen und Preisen der Marinas sind nicht belegt und bleiben offen.
+### Marmaris
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Marmaris (36°51′N 28°16′E) steht auf einer felsigen Anhöhe am Kopf der Bucht, mit einem auffälligen Minarett im Nordteil und dicht nördlich davon einem roten, 66 m hohen Hügel. 1,7 sm südwestlich der Stadt fällt ein Hotel auf. Vor der Stadt liegt ein kleiner Hafen; ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen. Die Wellenbrecher der Häfen an der Nordseite der Bucht sind befeuert, unter anderem Fl G und Fl(2) R 6s am Stadthafen und Fl(2) G am äußeren Wellenbrecher von Delihurma (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) und türkische ab 1.000 BRZ besteht Lotsenpflicht. Der Lotse steigt außen bei 36°47,0′N 28°16,6′E oder innen bei 36°49,5′N 28°15,9′E über; man ruft ihn eine Stunde vor Ankunft als „Marmaris Pilot“ auf UKW 14 oder 16, die Ankunftszeit geht 24 Stunden vorher an den Hafen. Der Hafen hört auf UKW 16.
+
+Südöstlich des Kais liegen drei frei nutzbare Ankerplätze: 36°50,1′N 28°17,1′E, 36°49,7′N 28°17,1′E und 36°50,7′N 28°16,0′E.

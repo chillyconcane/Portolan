@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Skopea Limanı, den Koçek Limanı und die Kızıl Adalar; die Zwölf Inseln bleiben offen.
+Skopea Limanı, die Inselwelt der Westseite und die Kızıl Adalar mit Feuer und Ankerplatz beschreiben.
 
 ## Kurzbeschreibung
 
-Skopea Limanı, Koçek Limanı und die Zwölf Inseln im Golf von Fethiye.
+Skopea Limanı zu tief zum Ankern; Inseln und Untiefen mit tiefen Passagen; Kızıl Adalar mit Feuer und Racon, Ankerplatz nördlich der Insel; Buchten der Zwölf Inseln noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.27, S. 108–109. Feuer Pub. 113 (Nov. 2025) Nr. 20536. Keine Freigabe.
 
 ## Manuskript
 
-Der Skopea Limanı liegt an der Westseite des Golfs, 5,3 sm nordnordöstlich von Kurdoğlu Burnu. Die Tiefen in dieser Bucht sind zu groß für einen Ankerplatz. Im Nordwesten des Golfs liegt der Koçek Limanı, ein kleiner, geschützter Einschnitt mit einer Erzverladung; beladene Schiffe machen mit dem Heck an einem 125 m langen Kai fest, an dem 9 bis 11 m Wassertiefe stehen. Die Zwölf Inseln mit Yassıca, Tersane, Boynuz Bükü und den übrigen Buchten sind nicht einzeln beschrieben; Tiefen und Ankergründe bleiben offen. Die Kızıl Adalar, 5 sm nordwestlich von Fethiye, tragen auf der Südspitze ein Feuer mit Radarantwortbake auf einem 32 m hohen Bauwerk; nördlich der Insel liegt ein Ankerplatz.
+### Skopea Limanı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Skopea Limanı, eine kleine Bucht an der Westseite des Golfs, liegt 5,3 sm nordnordöstlich des Kurdoğlu Burnu; zum Ankern ist er zu tief. Davor liegen die Inseln und Untiefen der Westseite mit tiefen Passagen dazwischen, darunter die Zwölf Inseln mit Yassıca, Tersane und Boynuz Bükü. Ankergründe und Tiefen dieser Buchten sind hier noch nicht einzeln beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kızıl Adalar
+
+Die Insel Kızıl Adalar (36°39′N 29°03′E) liegt 5 sm nordwestlich von Fethiye und schützt einen Ankerplatz nördlich von ihr. Auf ihrer Südspitze zeigt ein 13 m hoher weißer Steinturm mit Galerie Fl W 5s, 32 m, 15 sm, dazu sendet eine Radarantwortbake (Stand 2025).

@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet das Dalyan-Delta am Köyceğiz Limanı ein und benennt die offenen Punkte.
+Die Mündung des Dalyan mit Kaunos und den Ankerplatz vor Delikada beschreiben.
 
 ## Kurzbeschreibung
 
-Dalyan-Delta und Kaunos im Hinterland des Köyceğiz Limanı.
+Fluss mündet dicht nordöstlich von Delikada; Ruinen von Kaunos 2 sm landeinwärts am Westufer; Ankerplatz im Sommer vor Delikada; Durchfahrt ins Delta und Schutzregeln noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.29, S. 109. Feuer Pub. 113 (Nov. 2025) Nr. 20516. Keine Freigabe.
 
 ## Manuskript
 
-Das Dalyan-Delta mit Kaunos liegt im Hinterland des Köyceğiz Limanı. Zur Durchfahrt in das Delta liegt keine Beschreibung vor; Fahrrinne, Tiefen und die Regeln des Schutzgebiets sind vor Ort und bei der zuständigen Stelle zu prüfen. Der Köyceğiz Limanı selbst ist eine offene Bucht mit erheblichen Tiefen, in der kleine Fahrzeuge im oberen Teil Schutz finden; im Sommer liegt ein Ankerplatz über Sand und Schlick bei 5 bis 16 m vor Delikada.
+### Kaunos
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Dicht nordöstlich der Insel Delikada mündet der Dalyan in den Köyceğiz Limanı. 2 sm landeinwärts stehen am Westufer des Flusses die auffälligen Mauern und Gräber der antiken Stadt Kaunos. Die Insel trägt das Feuer Fl(2) W 5s, 35 m, 8 sm (Stand 2025). Im Sommer ankert man vor Delikada auf 5 bis 16 m über Sand und Schlamm. Fahrrinne und Tiefen in der Flussmündung sowie die Regeln des Schutzgebiets Köyceğiz-Dalyan sind vor der Einfahrt bei der zuständigen Stelle zu erfragen.

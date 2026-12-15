@@ -12,24 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Hafen von Fethiye mit Kais, Lotsenverfahren und Ankerplatz.
+Den Hafen Fethiye mit Bucht, Kais, Feuern, Lotsen und Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Fethiye, Hafenstadt an der Südostseite des Golfs.
+Vollständig geschützte Bucht mit Inseln in der Anfahrt; Kai von 193 m mit 10 bis 11 m, Kai von 127 m für Yachten; Lotsenpflicht über 500 BRZ; Ankerplätze Nr. 1 und Nr. 4 für Sportboote; flache Bank mit Leuchttonnen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.28, PDF-S. 109 (nummerierte Ankerplätze). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
-
-Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Ankerplatz Nr. 1 mit Position und 14–18 m: Pub. 132, 17. Aufl. 2026, Abschn. 5.28, PDF-S. 109. Befund `quellen-abgleich/q6-lyk.md`, A2.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.28, S. 109. Feuer Pub. 113 (Nov. 2025) Nr. 20538, 20540, 20544, 20550, 20551, 20551.1. Keine Freigabe.
 
 ## Manuskript
 
-Fethiye liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, bietet aber vollständigen Schutz; mehrere Inseln liegen in der Anfahrt. Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf, ein zweiter Kai von 127 m mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse kommt bei 36°39′N 29°05′E an Bord, bestellt wird über Izmir. Der Ankerplatz Nr. 1 liegt bei 36°38,9′N 29°06,5′E in 14 bis 18 m über Schlick und Sand; eine flache Bank vor dem Ostufer ist mit Leuchtbojen bezeichnet. Die Ausgabe 2026 der Pub. 132 weist für Sportboote den Ankerplatz Nr. 4 bei 36°37,8′N 29°06,6′E aus.
+### Fethiye
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Fethiye (36°38′N 29°06′E) liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, gibt aber vollen Schutz; mehrere Inseln in der tiefen Anfahrt schirmen sie nach Westen ab. Die Zufahrt bezeichnen Feuer auf dem Paçarız Burnu (Fl G 3s, 14 m, 4 sm) und an der Südspitze von Megri Adası (Fl R 3s, 17 m, 3 sm); einen Unterwasserfelsen 1.060 m westlich davon kennzeichnet ein nördliches Kardinalzeichen mit VQ W (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf; ein zweiter, 127 m langer Kai mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Die Wellenbrecherköpfe des Hafens zeigen Fl R 5s und Fl G 5s, 6 m, 4 sm (Stand 2025). Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; der Lotse wird über Izmir bestellt und steigt bei 36°39′N 29°05′E über.
+
+Der Ankerplatz Nr. 1 liegt um 36°38,9′N 29°06,5′E auf 14 bis 18 m über Schlamm und Sand, der Ankerplatz Nr. 4 für Sportboote um 36°37,8′N 29°06,6′E. Vor dem Ostufer liegt eine flache Bank, die mit Leuchttonnen bezeichnet ist.

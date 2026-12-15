@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Buchten südlich von Marmaris ein und benennt die offenen Punkte.
+Die Buchten İçmeler, Turunç, Kumlubük und Çiftlik an der Westseite der Bucht und der Bozburun-Halbinsel einordnen.
 
 ## Kurzbeschreibung
 
-Buchten südlich der Bucht von Marmaris.
+İçmeler am Westufer der Bucht mit gelbem Feuer; Turunç, Kumlubük und Çiftlik an der Ostseite der Bozburun-Halbinsel, steile Küste mit vorgelagerten Inseln; Tiefen und Liegeplätze noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.32, S. 110; 5.34, S. 110–111. Feuer Pub. 113 (Nov. 2025) Nr. 20500.5. Keine Freigabe.
 
 ## Manuskript
 
-Südlich der Bucht von Marmaris liegen mehrere Buchten an der Ostseite der Bozburun-Halbinsel: Turunç, Kumlubük, Çiftlik und İçmeler. Sie werden in der ausgewerteten Ausgabe nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind daher nicht belegt und bleiben offen. Die Küste zwischen Alobi Burnu und Marmaris ist steil und zerrissen, ihr sind mehrere Inseln vorgelagert. Wer eine dieser Buchten anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### İçmeler
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+İçmeler liegt am Westufer der Bucht von Marmaris, westlich von Keçi Adası. Vor dem Ort zeigt eine Marke Fl Y 5s, 8 m, 3 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Turunç
+
+Turunç, Kumlubük und Çiftlik liegen an der Ostseite der Bozburun-Halbinsel zwischen der Bucht von Marmaris und dem Alobi Burnu. Die Küste dort ist steil und zerrissen, ihr sind mehrere Inseln vorgelagert. Ankerplätze, Tiefen und Liegeplätze an den Stegen dieser Buchten sind hier noch nicht beschrieben; Einfahrt und Grund prüft man nach der aktuellen Seekarte.

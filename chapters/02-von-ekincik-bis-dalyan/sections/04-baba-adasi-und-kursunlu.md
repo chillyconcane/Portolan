@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Insel Baba Adası mit Feuer und die Lage von Kurşunlu.
+Baba Adası mit Feuer und die Küste über Akça Burun und Nar Adası bis Kurdoğlu Burnu beschreiben.
 
 ## Kurzbeschreibung
 
-Baba Adası und Kurşunlu an der Küste westlich von Fethiye.
+Baba Adası mit Ziegelpyramide und Feuer vor der Küste; Akça Burun mit dem markanten Eren Tepe; steiles Inselchen Nar Adası; Kurşunlu noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.29, S. 109. Feuer Pub. 113 (Nov. 2025) Nr. 20520. Keine Freigabe.
 
 ## Manuskript
 
-Baba Adası ist eine kleine Insel etwa 0,5 sm vor der Küste, 3,2 sm östlich von Disbilmez Burnu. Auf ihrem Gipfel steht eine auffällige Steinpyramide; ein Feuer brennt auf einem 8 m hohen Gittermast daneben. Die Insel ist von See gut zu erkennen. Der Ort Kurşunlu liegt an der Küste bei der Insel; Häfen, Liegeplätze und Betrieb sind nicht beschrieben und bleiben offen.
+### Baba Adası
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Inselchen Baba Adası liegt etwa 0,5 sm vor der Küste, 3,2 sm östlich des Disbilmez Burnu. Sein Gipfel trägt eine auffällige Ziegelpyramide; daneben zeigt ein 8 m hoher weißer Gittermast Fl(2) W 5s, 58 m, 9 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Akça Burun
+
+Der auffällige Akça Burun liegt 4,7 sm nordwestlich des Kurdoğlu Burnu. 2,5 sm östlich davon steht der 556 m hohe Eren Tepe, der Südgipfel einer nach Norden laufenden Bergkette. Das 32 m hohe, steile Inselchen Nar Adası liegt 2,1 sm südwestlich des Akça Burun. Für Kurşunlu sind Ankerplatz und Liegeplätze hier noch nicht beschrieben.
