@@ -283,6 +283,8 @@ def check_project(project_dir):
     if (base / 'feedback').is_dir() or config.get('feedback'):   # Leser-Feedback (#1073, Teil A)
         import feedback
         errors += [f'{base}/{e}' for e in feedback.problems(base, config)[0]]
+        import feedback_mail   # Feedback aus E-Mail-Stapeln (#657)
+        errors += [f'{base}/{e}' for e in feedback_mail.problems(base, config)[0]]
 
     if (base / 'quellen').is_dir():   # eingebrachtes Material (#574)
         import material
@@ -618,6 +620,8 @@ def check_project(project_dir):
     errors += checks_errors(base, config)
     import section_notes   # Hinweisliste je Abschnitt (#1031)
     errors += section_notes.problems(base, config)
+    import variants   # Varianten je Abschnitt oder Kapitel (#646)
+    errors += variants.problems(base, config)
     import hinweise   # Befunde und Hinweisdurchsicht (#367)
     errors += hinweise.errors(base, config)
     import rules   # Grundregeln: Lockerung nur mit Bestätigung, Untergrenzen (#300)
