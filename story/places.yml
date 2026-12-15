@@ -2,6 +2,8 @@
 # Nur Orte, die im Band behandelt werden sollen; Namen und Zuordnung aus research/bandplanung.md
 # und der Navily-Kandidatenliste (#1626), ungeprüft. Keine Position eingetragen: für keinen Ort
 # liegt bei der Initialisierung ein belegter Ausgangswert vor; Lücken in research/positionsluecken.yml.
+# Vorlauf 15.12.2026: Positionen als Schätzung (source: estimate) aus NGA Pub. 113 (Feuerlage) bzw. OSM Nominatim (ODbL), alle ungeprüft;
+# Kandidaten und Entscheidungen im Projektordner (bandauszuege/marmarameer/<band>/positionen.yml). Lücken: research/positionsluecken.yml.
 places:
 - id: pl-sarkoy
   name: Şarköy
@@ -18,6 +20,13 @@ places:
   - Murefte Harbour
   sections:
   - sec-01-03-murefte-und-hoskoy
+  position:
+    lat: 40.79815
+    lon: 27.36547
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/secondary): Mürefte Barbaros Yolu, Uçmakdere, Uçmakdere Mahallesi, Şarkö, ungeprüft'
 - id: pl-hoskoy
   name: Hoşköy
   kind: Hafen
@@ -25,6 +34,13 @@ places:
   - Hoskoy
   sections:
   - sec-01-03-murefte-und-hoskoy
+  position:
+    lat: 40.70333
+    lon: 27.30667
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17060 Hoskoy (Fl.(2)W. period 10s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-kumbag
   name: Kumbağ
   kind: Hafen
@@ -32,6 +48,13 @@ places:
   - Kumbag
   sections:
   - sec-02-02-kumbag
+  position:
+    lat: 40.865
+    lon: 27.46167
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17061 Kumbag, fishing harbor, breakwater, head (F.R.), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-tekirdag
   name: Tekirdağ
   kind: Hafen
@@ -40,6 +63,13 @@ places:
   - Tekirdag Yat Limani
   sections:
   - sec-02-03-tekirdag
+  position:
+    lat: 40.97333
+    lon: 27.51667
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17064 Tekirdag, on pier (Fl.(4)Y. period 10s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-pier-and-old-marina
   name: Pier und alter Hafen
   kind: Ankerplatz
@@ -61,6 +91,13 @@ places:
   - Marmara Ereglisi
   sections:
   - sec-03-03-marmara-ereglisi
+  position:
+    lat: 40.96937
+    lon: 27.955001
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Marmaraereğlisi, Tekirdağ, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-silivri
   name: Silivri
   kind: Hafen
@@ -69,6 +106,13 @@ places:
   - Silivri Southern Anchorage
   sections:
   - sec-04-02-silivri
+  position:
+    lat: 41.07167
+    lon: 28.23833
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17080 Silivri, center breakwater (Fl.G. period 5s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-guzelce
   name: Güzelce
   kind: Marina
@@ -77,6 +121,13 @@ places:
   - Guzelce
   sections:
   - sec-05-02-guzelce
+  position:
+    lat: 40.999476
+    lon: 28.512085
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Güzelce Mahallesi, Büyükçekmece, İstanbul, Marmara Bölgesi, , ungeprüft'
 - id: pl-mimarsinan
   name: Mimarsinan
   kind: Hafen
@@ -92,6 +143,13 @@ places:
   - Buyukcekmece Koyu
   sections:
   - sec-06-02-buyukcekmece
+  position:
+    lat: 41.021654
+    lon: 28.579757
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Büyükçekmece, İstanbul, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-baba-burnu
   name: Baba Burnu
   kind: Ankerplatz
@@ -113,6 +171,13 @@ places:
   - Dereagzi
   sections:
   - sec-07-02-dereagzi-und-gurpinar
+  position:
+    lat: 40.986396
+    lon: 28.616685
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Dereağzı Mahallesi, Beylikdüzü, İstanbul, Marmara Bölgesi, 3, ungeprüft'
 - id: pl-gurpinar
   name: Gürpınar
   kind: Hafen
@@ -120,6 +185,13 @@ places:
   - Gurpinar
   sections:
   - sec-07-02-dereagzi-und-gurpinar
+  position:
+    lat: 40.989865
+    lon: 28.611049
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Gürpınar Mahallesi, Beylikdüzü, İstanbul, Marmara Bölgesi, 3, ungeprüft'
 - id: pl-west-istanbul-marina
   name: West Istanbul Marina
   kind: Marina
@@ -127,3 +199,10 @@ places:
   - West Istanbul Marina
   sections:
   - sec-07-03-west-istanbul-marina
+  position:
+    lat: 40.962221
+    lon: 28.660029
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (leisure/marina): West İstanbul Marina, Ulusum Caddesi, Marmara Mahallesi, Bey, ungeprüft'
