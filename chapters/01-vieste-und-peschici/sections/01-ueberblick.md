@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Sprengstoffversenkungsgebiete nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025, PDF-S. 379–380, Nr. 14–18, 22–26, 29f); Abstände aus den Mittelpunkten berechnet, keine Koordinaten im Text.
+
 ## Manuskript
 
 ![](bild:img-11-01-gargano-po-delta-uebersicht)
@@ -54,3 +56,5 @@ Das Promontorio del Gargano ist als Meeresschutzgebiet ausgewiesen. Fahrzeugen �
 ### Plattformen und Leitungen
 
 Vor der ganzen Küste dieses Bands stehen zahlreiche Öl- und Gasplattformen mit Bohrköpfen, Leitungen und Versorgungsfahrzeugen, teils bis 35 sm vor Land. In ihrer Nähe sind Fahren, Ankern und Fischen verboten; die Sperrgebiete stehen in der Seekarte. Die Lage der Anlagen ändert sich, deshalb die aktuelle Karte und die Nachrichten für Seefahrer (Avvisi ai naviganti) heranziehen.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) verzeichnet vor diesem Küstenabschnitt außerdem mehrere Gebiete, in denen Sprengstoff und Munition versenkt wurden, meist Kreise mit 5 sm Halbmesser. Sie liegen 25 bis 45 sm vor der Küste: etwa 24 sm NNW der Isole Tremiti, 30 bis 40 sm östlich von San Benedetto del Tronto, etwa 40 sm NE von Ancona, 35 bis 45 sm NE von Pesaro und Rimini und etwa 30 sm ESE der Po-Mündung bei Pila. Regeln für diese Gebiete nennt das Handbuch nicht. Ihre Lage zeigt die Seekarte; dort nicht ankern und nicht fischen.
