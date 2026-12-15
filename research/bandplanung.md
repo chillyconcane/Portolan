@@ -1,10 +1,10 @@
 # Bandplanung: Istanbul, Bosporus und Prinzeninseln
 
-Serie Marmarameer, Band 4. Angelegt am 08.12.2026 als Gerüst ohne Buchtext; Ausarbeitung im Initialisierungs-PR nach `site/PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md` (Standard-Branch).
+Serie Marmarameer, Band 4. Angelegt am 08.12.2026 als Gerüst ohne Buchtext. Ortsgliederung und Arbeitsfassung am 15.12.2026 (fünf Kapitel, 16 Abschnitte, `story/places.yml`, Bericht `editorial/initialisierung-istanbul-bosporus-2026-12-15.md`).
 
 ## Umfang
 
-Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Pendik und die Prinzeninseln.
+Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln.
 
 **Grenzen:** West: Küçükçekmece. Ost: Pendik und Tuzla in Band 5. Nord: Bosporus bis zur Schwarzmeermündung; das Schwarze Meer gehört nicht zum Revier.
 

@@ -1,0 +1,317 @@
+# Ortsregister (#124) für Band 4, angelegt mit der Ortsgliederung am 15.12.2026.
+# Namen aus research/bandplanung.md, der Navily-Kandidatenliste (#1626) und der List of Lights; Lage nicht geprüft.
+# Keine Position eingetragen: Feuerpositionen sind keine Hafen- oder Ankerpositionen; Lücken in research/positionsluecken.yml.
+places:
+- id: pl-kuecuekcekmece
+  name: Küçükçekmece
+  kind: Küstenabschnitt
+  aliases: []
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-atakoey-marina
+  name: Ataköy Marina
+  kind: Marina
+  aliases:
+  - Atakoy Marina
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+- id: pl-atakoey-megayacht
+  name: Ataköy Megayacht
+  kind: Marina
+  aliases:
+  - Ataköy MegaYatch
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+- id: pl-baruthane
+  name: Baruthane
+  kind: Ankerplatz
+  aliases:
+  - Baruthane (Ataköy)
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+- id: pl-yesilkoey
+  name: Yeşilköy
+  kind: Hafen
+  aliases:
+  - Yesilkoy
+  sections:
+  - sec-01-02-yesilkoey-und-atakoey
+- id: pl-zeyport
+  name: Zeyport
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+- id: pl-yenikapi
+  name: Yenikapı
+  kind: Hafen
+  aliases:
+  - Yenikapi
+  sections:
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+- id: pl-kumkapi
+  name: Kumkapı
+  kind: Fischerhafen
+  aliases:
+  - Kumkapı Barınağı
+  sections:
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+- id: pl-ahirkapi
+  name: Ahırkapı
+  kind: Kap
+  aliases:
+  - Ahirkapi Burnu
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-kiz-kulesi
+  name: Kız Kulesi
+  kind: Feuer
+  aliases:
+  - Leanderturm
+  - Leander Tower
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-karakoey
+  name: Karaköy
+  kind: Hafen
+  aliases:
+  - Salıpazarı
+  - Galata
+  sections:
+  - sec-02-02-karakoey-und-goldenes-horn
+- id: pl-goldenes-horn
+  name: Goldenes Horn
+  kind: Gewässer
+  aliases:
+  - Haliç
+  - Ayvansaray
+  - Camiikebir
+  sections:
+  - sec-02-02-karakoey-und-goldenes-horn
+- id: pl-haydarpasa
+  name: Haydarpaşa
+  kind: Hafen
+  aliases:
+  - Haydarpasa
+  sections:
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+- id: pl-kadikoey
+  name: Kadıköy
+  kind: Fähranleger
+  aliases:
+  - Kadikoy
+  sections:
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+- id: pl-harem
+  name: Harem
+  kind: Fähranleger
+  aliases:
+  - Harem Vapur İskelesi
+  sections:
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+- id: pl-bebek
+  name: Bebek
+  kind: Bucht
+  aliases:
+  - Bebek Koyu
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-rumelihisari
+  name: Rumelihisarı
+  kind: Ort
+  aliases:
+  - Balta Limanı
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-istinye
+  name: İstinye
+  kind: Bucht
+  aliases:
+  - İstinye İşpark
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-yenikoey
+  name: Yeniköy
+  kind: Ort
+  aliases: []
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-tarabya
+  name: Tarabya
+  kind: Bucht
+  aliases:
+  - Istmarin Tarabya
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-kandilli
+  name: Kandilli
+  kind: Kap
+  aliases:
+  - Kandilli Burnu
+  - Beylerbeyi
+  - Çengelköy
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-kanlica
+  name: Kanlıca
+  kind: Ort
+  aliases:
+  - Anadoluhisarı
+  - Çubuklu
+  - Mia
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-pasabahce
+  name: Paşabahçe
+  kind: Ort
+  aliases:
+  - İncirköy
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-beykoz
+  name: Beykoz
+  kind: Hafen
+  aliases: []
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-selviburnu
+  name: Selviburnu
+  kind: Ölanlage
+  aliases:
+  - Umur Bankları
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-fener-burnu
+  name: Fener Burnu
+  kind: Kap
+  aliases:
+  - Öreke Taşı
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-moda
+  name: Moda
+  kind: Ankerplatz
+  aliases:
+  - Moda Istanbul Kiziltoprak
+  - Kızıltoprak
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+- id: pl-setur-kalamis
+  name: Setur Kalamış Marina
+  kind: Marina
+  aliases:
+  - Kalamış
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+- id: pl-fenerbahce
+  name: Fenerbahçe
+  kind: Hafen
+  aliases:
+  - Fenerbahçe Marina
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+- id: pl-oezeller-marina
+  name: Özeller Marina
+  kind: Marina
+  aliases: []
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+- id: pl-goeztepe
+  name: Göztepe
+  kind: Ankerplatz
+  aliases:
+  - Goztepe Bay
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-caddebostan
+  name: Caddebostan
+  kind: Ankerplatz
+  aliases: []
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-bostanci
+  name: Bostancı
+  kind: Fähranleger
+  aliases: []
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-kuecuekyali
+  name: Küçükyalı
+  kind: Hafen
+  aliases:
+  - Küçükyalı B.B
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-idealtepe
+  name: İdealtepe
+  kind: Hafen
+  aliases:
+  - Idealtepe
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-kartal
+  name: Kartal
+  kind: Ort
+  aliases: []
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-sivriada
+  name: Sivriada
+  kind: Insel
+  aliases:
+  - Sivri Ada
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-kinaliada
+  name: Kınalıada
+  kind: Insel
+  aliases:
+  - Kinaliada
+  sections:
+  - sec-05-02-kinaliada-und-burgazada
+- id: pl-burgazada
+  name: Burgazada
+  kind: Insel
+  aliases:
+  - Burgaz Adası
+  - Kalpazankaya
+  sections:
+  - sec-05-02-kinaliada-und-burgazada
+- id: pl-kasik-adasi
+  name: Kaşık Adası
+  kind: Insel
+  aliases:
+  - Kasik Adasi
+  sections:
+  - sec-05-02-kinaliada-und-burgazada
+- id: pl-heybeliada
+  name: Heybeliada
+  kind: Insel
+  aliases:
+  - Heybeli
+  - Ada Beach Club
+  sections:
+  - sec-05-03-heybeliada
+- id: pl-bueyuekada
+  name: Büyükada
+  kind: Insel
+  aliases:
+  - Buyukada
+  - Eskibağ
+  - Büyükada Marina
+  sections:
+  - sec-05-04-bueyuekada-und-sedef-adasi
+- id: pl-dil-burnu-adalar
+  name: Dil Burnu (Prinzeninseln)
+  kind: Ankerplatz
+  aliases:
+  - Dilburnu
+  sections:
+  - sec-05-04-bueyuekada-und-sedef-adasi
+- id: pl-sedef-adasi
+  name: Sedef Adası
+  kind: Insel
+  aliases:
+  - Sedef
+  sections:
+  - sec-05-04-bueyuekada-und-sedef-adasi

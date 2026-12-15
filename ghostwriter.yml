@@ -8,10 +8,10 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln."   # ein Satz
-  description: "Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln. West: Küçükçekmece. Ost: ab Pendik (Pendik selbst und Tuzla in Band 5). Nord: Bosporus bis zur Schwarzmeermündung; das Schwarze Meer gehört nicht zum Revier. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln. West: Küçükçekmece. Ost: ab Pendik (Pendik selbst und Tuzla in Band 5). Nord: Bosporus bis zur Schwarzmeermündung; das Schwarze Meer gehört nicht zum Revier. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Ortsgliederung mit fünf Kapiteln und 16 Abschnitten und Arbeitsfassung aller Abschnitte vom 15.12.2026; Fachabgleich mit Betreibern und Hafenbehörden steht aus."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
-  status: "concept"
+  status: "in_progress"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
 ai_settings:
@@ -90,7 +90,101 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
-  chapters: []
+  chapters:
+  - id: ch-01-kuecuekcekmece-bis-yenikapi
+    public: true
+    title: Küçükçekmece bis Yenikapı
+    path: chapters/01-kuecuekcekmece-bis-yenikapi
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/01-kuecuekcekmece-bis-yenikapi/sections/01-ueberblick.md
+    - id: sec-01-02-yesilkoey-und-atakoey
+      public: false
+      title: Yeşilköy und Ataköy
+      path: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+    - id: sec-01-03-zeyport-yenikapi-und-kumkapi
+      public: false
+      title: Zeyport, Yenikapı und Kumkapı
+      path: chapters/01-kuecuekcekmece-bis-yenikapi/sections/03-zeyport-yenikapi-und-kumkapi.md
+  - id: ch-02-bosporus-einfahrt-und-goldenes-horn
+    public: true
+    title: Bosporus-Einfahrt und Goldenes Horn
+    path: chapters/02-bosporus-einfahrt-und-goldenes-horn
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/01-ueberblick.md
+    - id: sec-02-02-karakoey-und-goldenes-horn
+      public: false
+      title: Karaköy und Goldenes Horn
+      path: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/02-karakoey-und-goldenes-horn.md
+    - id: sec-02-03-haydarpasa-kadikoey-und-harem
+      public: false
+      title: Haydarpaşa, Kadıköy und Harem
+      path: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/03-haydarpasa-kadikoey-und-harem.md
+  - id: ch-03-bosporus
+    public: true
+    title: Bosporus
+    path: chapters/03-bosporus
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/03-bosporus/sections/01-ueberblick.md
+    - id: sec-03-02-europaeisches-ufer-bis-tarabya
+      public: false
+      title: Europäisches Ufer bis Tarabya
+      path: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+    - id: sec-03-03-asiatisches-ufer-bis-beykoz
+      public: false
+      title: Asiatisches Ufer bis Beykoz
+      path: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  - id: ch-04-moda-bis-kartal
+    public: true
+    title: Moda bis Kartal
+    path: chapters/04-moda-bis-kartal
+    status: in_progress
+    sections:
+    - id: sec-04-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/04-moda-bis-kartal/sections/01-ueberblick.md
+    - id: sec-04-02-moda-kalamis-und-fenerbahce
+      public: false
+      title: Moda, Kalamış und Fenerbahçe
+      path: chapters/04-moda-bis-kartal/sections/02-moda-kalamis-und-fenerbahce.md
+    - id: sec-04-03-caddebostan-bis-kartal
+      public: false
+      title: Caddebostan bis Kartal
+      path: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  - id: ch-05-prinzeninseln
+    public: true
+    title: Prinzeninseln
+    path: chapters/05-prinzeninseln
+    status: in_progress
+    sections:
+    - id: sec-05-01-ueberblick
+      public: false
+      title: Überblick
+      path: chapters/05-prinzeninseln/sections/01-ueberblick.md
+    - id: sec-05-02-kinaliada-und-burgazada
+      public: false
+      title: Kınalıada und Burgazada
+      path: chapters/05-prinzeninseln/sections/02-kinaliada-und-burgazada.md
+    - id: sec-05-03-heybeliada
+      public: false
+      title: Heybeliada
+      path: chapters/05-prinzeninseln/sections/03-heybeliada.md
+    - id: sec-05-04-bueyuekada-und-sedef-adasi
+      public: false
+      title: Büyükada und Sedef Adası
+      path: chapters/05-prinzeninseln/sections/04-bueyuekada-und-sedef-adasi.md
 
 public:
   show: true
