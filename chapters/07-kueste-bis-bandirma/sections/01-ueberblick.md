@@ -25,14 +25,14 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ## Manuskript
 
-### Lage und Charakter
+#### Lage und Charakter
 
 Westlich von Arnavut Burnu läuft die Südküste des Marmarameers rund 40 sm bis Bandırma. Sie ist flach, nach Norden offen und hat nur kleine Fischerhäfen. Den Streifen zwischen Bandırma und Mudanya beschreibt auch Band 2 (Südküste und Marmara-Inseln, Kapitel 7); dort steht Bandırma selbst.
 
-### Feuer
+#### Feuer
 
 Etwa auf halbem Weg steht das Feuer Karacabey bei Sazlı Kahve Burnu, 40°23,4′ N 28°31,1′ E, Fl(3)W 15s, Feuerhöhe 13 m, Nenntragweite 10 sm. Weiter westlich folgt die Kapıdağ-Halbinsel mit den Feuern, die Band 2 beschreibt.
 
-### Sperr- und Übungsgebiete
+#### Sperr- und Übungsgebiete
 
 Nördlich dieser Küste liegen das Sperrgebiet um İmralı (siehe 4.1) und das U-Boot-Übungsgebiet M-26 zwischen 40°22′ und 40°29′ N sowie 28°02′ und 28°47′ E. Ein Befahrungsverbot gilt nur für das Gebiet um İmralı.

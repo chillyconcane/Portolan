@@ -27,7 +27,7 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Çınarcık
 
-Çınarcık liegt rund 5 sm westlich von Yalova. Auf der Mole steht bei 40°38,9′ N 29°07,7′ E ein Feuer Fl(2)G 6s, Feuerhöhe 8 m, Nenntragweite 2 sm. Die geringe Tragweite macht die Ansteuerung bei Nacht zur Sache genauer Navigation. Tiefen und Liegeplätze im Hafen sind nicht belegt.
+Çınarcık liegt rund 5 sm westlich von Yalova. Auf der Mole steht bei 40°39,1′ N 29°07,8′ E ein Festfeuer F.G, Feuerhöhe 9 m, Nenntragweite 3 sm. Die geringe Tragweite macht die Ansteuerung bei Nacht zur Sache genauer Navigation. Tiefen und Liegeplätze im Hafen sind nicht belegt.
 
 ### Çınarcık Taşliman
 

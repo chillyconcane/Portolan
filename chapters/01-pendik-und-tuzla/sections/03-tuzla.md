@@ -31,7 +31,7 @@ Die Tuzla-Bucht öffnet sich nach Süden zwischen der Aydınbey-Halbinsel im Wes
 
 #### Ansteuerung
 
-Am Kopf des Wellenbrechers in der Tuzla-Bucht (Tuzla Körfezi) steht bei 40°48,7′ N 29°17,8′ E ein Feuer Fl.R 5s, Feuerhöhe 11 m, Nenntragweite 5 sm. Der Außenhafen von Tuzla ist durch zwei Molenfeuer Fl.G 5s (Nordmole, 40°49,1′ N 29°16,0′ E) und Fl.R 5s (Südmole, 40°49,0′ N 29°16,1′ E) bezeichnet; der Innenhafen hat am Südwellenbrecher ein Feuer Fl.R 5s bei 40°48,5′ N 29°15,9′ E. Weiter nördlich liegt der Hafen Aydınlı mit mehreren grünen und roten Molenfeuern zwischen 40°50,2′ und 40°51,6′ N; am Kumcular-Pier steht ein Feuer Fl.R 3s bei 40°51,2′ N 29°16,0′ E. Die Vielzahl ähnlicher Kennungen verlangt bei Nacht Geduld und eine aktuelle Seekarte.
+Am Kopf des Wellenbrechers in der Tuzla-Bucht (Tuzla Körfezi) steht bei 40°48,8′ N 29°17,6′ E ein Feuer Fl(2)W 6s, Feuerhöhe 12 m, Nenntragweite 8 sm. Der Außenhafen von Tuzla ist durch zwei Molenfeuer Fl.G 5s (Nordmole, 40°49,1′ N 29°16,0′ E) und Fl.R 5s (Südmole, 40°49,0′ N 29°16,1′ E) bezeichnet; der Innenhafen hat am Südwellenbrecher ein Feuer Fl.R 5s bei 40°48,5′ N 29°15,9′ E. Weiter nördlich liegt der Hafen Aydınlı mit mehreren grünen und roten Molenfeuern zwischen 40°50,2′ und 40°51,6′ N; am Kumcular-Pier steht ein Feuer Fl.R 3s bei 40°51,2′ N 29°16,0′ E. Die Vielzahl ähnlicher Kennungen verlangt bei Nacht Geduld und eine aktuelle Seekarte.
 
 #### Warnungen
 

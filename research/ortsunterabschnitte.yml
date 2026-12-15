@@ -190,3 +190,15 @@ zuordnungen:
   ueberschrift: Kumyaka
   ebene: 3
   bezug: ausgearbeitet
+- orts_id: pl-yalova
+  abschnitt: sec-03-02-yalova
+  pfad: chapters/03-yalova/sections/02-yalova.md
+  ueberschrift: Setur Yalova Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-midye-ciftligi
+  abschnitt: sec-06-02-mudanya
+  pfad: chapters/06-mudanya/sections/02-mudanya.md
+  ueberschrift: Ankerplatz an der Muschelzucht
+  ebene: 3
+  bezug: ausgearbeitet

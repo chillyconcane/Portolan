@@ -25,7 +25,7 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ## Manuskript
 
-### Lage und Charakter
+#### Lage und Charakter
 
 Die Armutlu-Halbinsel ragt zwischen dem Golf von İzmit im Norden und dem Golf von Gemlik im Süden nach Westen ins Marmarameer. Ihre Nordküste mit Armutlu, Fıstıklı und Kapaklı ist nach Norden und Nordwesten offen. Die Häfen sind klein, die Ankerplätze einfache Buchten vor Strand.
 
@@ -37,6 +37,6 @@ Die Westspitze Boz Burnu trägt ein Feuer bei 40°32,0′ N 28°47,1′ E, Fl.W 
 
 Westlich der Halbinsel liegt die Insel İmralı. Um sie ist eine Naval Prohibited Area ausgewiesen, die zwischen 40°28′ und 40°37′ N sowie 28°27′ und 28°37′ E von der Küste bis zu diesen Linien reicht. Das Gebiet ist nicht zu befahren; seine Ostgrenze liegt nur rund 8 sm westlich von Boz Burnu. Die Feuer auf İmralı (Martı Burnu, Fl.R 10s, 110 m, 10 sm; Değirmen Burnu, Fl.R 3s) bezeichnen die Insel, nicht eine Durchfahrt. Im Bereich von İmralı und in den Gewässern südlich der Insel sind örtliche Kompassablenkungen gemeldet.
 
-### Übungsgebiete
+#### Übungsgebiete
 
 Nördlich und westlich der Halbinsel liegen mehrere Gebiete, in denen getaucht fahrende U-Boote üben können (M-24 und M-28 bis M-30 im zentralen Marmarameer, M-26 südwestlich vor der Südküste). Ein Befahrungsverbot ist damit nicht verbunden; Ausguck und AIS-Wache sind sinnvoll. Grenzen und Einzelheiten stehen im Band Reviergrundlagen.

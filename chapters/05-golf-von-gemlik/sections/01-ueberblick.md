@@ -25,14 +25,14 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ## Manuskript
 
-### Lage und Charakter
+#### Lage und Charakter
 
 Der Golf von Gemlik öffnet sich zwischen Boz Burnu im Norden und dem Kap Arnavut Burnu im Süden nach Westen. Er reicht rund 15 sm nach Osten bis Gemlik. Am Ostende liegen Hafen- und Industrieanlagen, an der Südküste Mudanya (Kapitel 6), an der Nordküste die Orte der Armutlu-Halbinsel.
 
-### Feuer
+#### Feuer
 
-Den Südeingang bezeichnet das Feuer Arnavut Burnu bei 40°23,1′ N 28°51,9′ E, Fl(2)W 10s, Feuerhöhe 30 m, Nenntragweite 10 sm. Im inneren Golf steht das Feuer Tuzla Burnu bei 40°25,1′ N 29°05,7′ E, Fl.W 10s, Feuerhöhe 14 m, Nenntragweite 10 sm. Die Häfen am Ostende tragen gelbe Pier- und Kaifeuer.
+Den Südeingang bezeichnet das Feuer Arnavut Burnu bei 40°23,1′ N 28°51,9′ E, Fl(2)W 10s, Feuerhöhe 30 m, Nenntragweite 10 sm. Im inneren Golf steht das Feuer Tuzla Burnu bei 40°25,2′ N 29°05,7′ E, Fl.W 10s, Feuerhöhe 14 m, Nenntragweite 12 sm. Die Häfen am Ostende tragen gelbe Pier- und Kaifeuer.
 
-### Verkehr und Lotsen
+#### Verkehr und Lotsen
 
 Gemlik ist Lotsenstation für den Golf; Frachtschiffe laufen die Kaianlagen am Ostende an. Yachten sollten das Fahrwasser zu den Kais frei halten.

@@ -27,7 +27,7 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Gemlik
 
-Gemlik liegt am Ostende des Golfs. Am Kopf des Kais steht bei 40°25,9′ N 29°09,1′ E ein Feuer Fl(3)Y 8s, Feuerhöhe 9 m, Nenntragweite 3 sm. Westlich davon trägt der Anleger Roda bei 40°24,8′ N 29°04,5′ E ein Feuer Fl(3)Y 10s.
+Gemlik liegt am Ostende des Golfs. Am Kopf des Kais steht bei 40°26,0′ N 29°09,1′ E ein Festfeuer F.R, Feuerhöhe 12 m, Nenntragweite 3 sm. Westlich davon trägt der Anleger Roda bei 40°24,8′ N 29°04,5′ E ein Feuer Fl(3)Y 10s.
 
 #### Liegemöglichkeiten
 
