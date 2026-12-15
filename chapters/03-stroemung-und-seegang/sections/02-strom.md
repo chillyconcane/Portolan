@@ -21,14 +21,16 @@ Der Abschnitt erklärt die Strömung im Revier und die daraus folgenden Bedingun
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Fehlende Stromangabe Kanal von Piombino aus der Quelle ergänzt. Beleg: Pub. 131 (2025) Abschn. 13.2, S. 295. Keine Freigabe.
+
 Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
-Die Strömung im Revier ist meist schwach und wird von Wind und Wasserstand überlagert. Die folgenden Angaben den NGA-Unterlagen beschreiben die örtlichen Muster; sie ersetzen keine aktuelle Stromtafel.
+Die Strömung im Revier ist meist schwach und wird von Wind und Wasserstand überlagert. Die folgenden Angaben beschreiben örtliche Muster.
 
 - **Vado Ligure:** Der Strom ist meist schwach und setzt nach SW, unter Land läuft ein Gegenstrom. Kehrt sich dieser um, kann er das Anlegen erschweren; das gilt dort zugleich als Zeichen für aufkommenden Südost.
 - **Golf von La Spezia:** Im Golf läuft das Wasser gewöhnlich am Ostufer nach N und am Westufer nach S. Der Wind kann dieses Muster deutlich verändern.
 - **Zwischen der Meloria und der Küste:** Im Sommer kann ein Strom von etwa 0,3 kn nach S setzen. Hält Westwind an, wird er bis 1,5 kn stark.
 
-Für den Kanal von Piombino nennen weder die NGA-Unterlagen noch das neuere Hafenhandbuch Stromstärken oder -richtungen; Angaben dazu waren nicht zu ermitteln.
+- **Kanal von Piombino:** Im Winter ist der Strom nicht sehr stark und folgt dem vorherrschenden Wind. Im Sommer setzt er nach E und erreicht zuweilen 2,5 kn; Südost schwächt ihn ab. Bei Wind aus West ist er bei Palmaiola stark und unter der Küste des Vorgebirges von Piombino schwach.
