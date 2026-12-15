@@ -23,6 +23,8 @@ Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor
 
 Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395 (Grenzen des Schutzgebiets für Meeressäuger). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+
 ## Manuskript
 
 Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor der Küste südöstlich von Ansedonia ist für Fischerei, Ankern, Tauchen und Schleppnetze gesperrt.
@@ -34,3 +36,5 @@ Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor
 **Secche della Meloria.** Die Zone A liegt westlich des Torre della Meloria; Baden und Tauchen sind dort verboten. Tauchboote fahren bis 300 m vor Turm und Feuer höchstens 5 kn, zwischen 300 und 600 m höchstens 10 kn (DM vom 18.4.2014). Nach einer automatischen Auswertung des übrigen Texts ist die Fahrt in der Zone A ganz verboten und Ankern in den Zonen B und C nur mit Genehmigung, bei Tag und auf Sand erlaubt; das ist vor Ort zu prüfen.
 
 **Pelagos-Schutzgebiet für Meeressäuger.** Das gesamte Ligurische Meer gehört zum Schutzgebiet Pelagos, das Italien, Frankreich und Monaco gemeinsam betreuen. Nach seinem Verhaltenskodex fährt man ab der Sichtung von Walen oder Delfinen langsam und gleichmäßig, vor allem innerhalb von 300 m, bleibt mindestens 100 m entfernt und beobachtet höchstens 30 Minuten, 15 Minuten, wenn andere Boote warten. Innerhalb von 300 m soll nur ein Boot sein; Anfassen, Füttern und Mitschwimmen sind tabu (Pelagos, Code de bonne conduite). In der Cinque Terre sind diese Regeln verbindlich und strenger: nie näher als 50 m, im Bereich bis 100 m nur ein Boot für höchstens 30 Minuten, bis 300 m höchstens 5 kn (DM vom 20.7.2011, Art. 5). Rennen mit Motorbooten sind in den italienischen Gewässern des Schutzgebiets verboten (Pelagos, Merkblatt Wassermotorräder, 2025).
+
+Pub. 140 (Stand 2026) beschreibt die Grenzen des Schutzgebiets so: im Norden die Küste zwischen Fosso Chiarone an der Grenze von Toskana und Latium und der Pointe Escampobariou auf der Halbinsel Giens, im Westen die Linie von dort nach Capo Falcone im Nordwesten Sardiniens, im Süden die sardische Nordküste bis Capo Ferro und im Osten die Linie von Capo Ferro zurück nach Fosso Chiarone. Die ganze Küste dieses Bandes und der Toskanische Archipel liegen damit darin.
