@@ -38,3 +38,13 @@ Stand: 15. Dezember 2026. Ausgangscommit: `4cf6c57` (Buchbranch `buch/revier-mar
 - Sachliches Präsens, keine Quellenreferate, keine wörtlichen Übernahmen; KI-Musterliste per Regex geprüft: keine Treffer.
 - `python3 scripts/validate_project.py .`: ✓ Strukturprüfung.
 - Kein Abschnitt abgeschlossen; Abschließen bleibt Peter vorbehalten.
+
+## Nacharbeit 15.12.2026 (Stufe gering)
+
+Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlossen.
+
+- Vorwort `matter/vorwort.md` mit Redaktionsstand und Pflichtsatz zu Positionsangaben angelegt, in `structure.front_matter` eingetragen.
+- Themenüberschriften der Überblicksabschnitte und „Ankerplätze an der West- und Südseite“ (5.3) auf `####`.
+- Feuer nach Pub. 113 (November 2025) berichtigt: Öreke Taşı (Nr. 17336) Fl(2)W 5s statt Q(2)W 5s, mit 5 m und 3 sm; Ahırkapı Burnu (17340) 16 sm; Dilek Kayalığı (17304) Länge 29°05,4′ E.
+- Ohne Änderung: Haydarpaşa (17344), Harem (17364), Beylerbeyi (17392), Umur-Bänke (17457) stimmen; Treffer Maltepe (17308) und Brückenfeuer in 3.1 sind Fehlzuordnungen des Abgleichs.
+- Offen: nichts aus dieser Nacharbeit.
