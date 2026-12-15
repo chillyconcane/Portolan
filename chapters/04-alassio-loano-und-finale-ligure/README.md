@@ -12,7 +12,7 @@ Das Kapitel beschreibt Alassio, Loano und Finale Ligure so, dass der Skipper die
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Alassio, Loano und Finale Ligure | `revision` |
+| 4.1 | Von Capo Mele bis Finale Ligure | `revision` |
 
 ## Kapitelstatus
 

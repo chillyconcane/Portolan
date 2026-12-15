@@ -1,0 +1,41 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Sanremo: Meldepflicht 36 h für Sportboote ab 24 m und Kontakt Küstenwache nur nach Pub. 131 (2025); Wellenbrecherbau
+    (Stand 1996) und Marina Arma di Taggia ohne aktuellen Beleg.'
+  richtung: 'Nachlauf: Küstenwache Sanremo, Hafenverordnung.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Hafenfeuer Alassio (Luca Ferrari), Loano und Finale in Pub. 113 teils unter „Imperia“ gruppiert; nur eindeutige
+    Einträge übernommen. Feuerabgleich meldet 3 Abweichungen durch Namensähnlichkeit („Ligure“), keine im Text.
+  richtung: 'Nachlauf: amtliche Feuerliste (Marina Militare).'
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marinas Alassio, Loano, Finale Ligure: Liegeplätze, Tiefen, Versorgung ohne Beleg; Versandung Porto Luca Ferrari
+    ohne aktuelle Tiefe.'
+  richtung: 'Nachlauf: Marina-Betreiber.'
+  status: offen
+- id: b-004
+  abschnitt: sec-05-02-ergaenzende-amtliche-einordnung
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplätze Savona und Varazze ohne Beleg.
+  richtung: 'Nachlauf: Hafenbehörde, Marina Varazze.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; 10 Orte ohne Position (Ospedaletti, Arma di Taggia, Capo Cervo, Marina
+    di Andora, Isola Gallinara, Albenga, Ceriale, Spotorno, Isola di Bergeggi, Celle Ligure).
+  richtung: 'Nachlauf: amtliche Zweitquellen, Positionen.'
+  status: offen

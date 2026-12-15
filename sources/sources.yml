@@ -27,18 +27,6 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
-- id: src-regione-liguria-diga-2026
-  type: webpage
-  title: 'Nuova diga foranea di Genova: fase B, opere in mare'
-  author:
-  - literal: Regione Liguria
-  URL: https://www.regione.liguria.it/homepage-giunta/giunta-regionale/comunicati-stampa-della-giunta-regionale/item/46539-colonne-diga-foranea.html
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 4
-  note: Amtliche Mitteilung 2026 über Arbeiten im Wasser; abgerufen 04.12.2026.
 - id: src-ihm-savona-vado
   type: webpage
   title: 'Porto di Savona–Vado: carta nautica ufficiale'
@@ -96,3 +84,19 @@ references:
     version_date: '2007-05-07'
     license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Volltextkopie.
     attribution: Ministero dell'Ambiente e della Sicurezza Energetica, DM 7.5.2007
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
