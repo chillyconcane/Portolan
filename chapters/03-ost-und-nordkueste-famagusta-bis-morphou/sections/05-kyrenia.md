@@ -30,6 +30,6 @@ Kyrenia (Girne, 35°20′N 33°19′E) ist eine große Stadt mit vielen weißen 
 
 Der alte Hafen hat 2 bis 3,2 m Wassertiefe und nimmt Yachten bis 35 m Länge und 2,6 m Tiefgang auf. Etwa 0,2 sm nördlich seines Wellenbrechers liegen zwei Festmachertonnen. Östlich liegt der neue Hafen für Fähren und Kreuzfahrtschiffe hinter Wellenbrechern, mit 180 m breiter Einfahrt und 4 bis 8 m am Kai. Der Gezeitenhub bleibt unter 1 m.
 
-Dicht südlich der Wurzel des Hauptwellenbrechers am neuen Hafen steht ein Gittermast auf einem weißen Gebäude mit Fl(3) R 20s, 18 m, 20 sm. Die Wellenbrecher des Fährhafens zeigen Fl G 3s und Fl R 3s, 12 m, 4 sm, ein weiterer Wellenbrecher am Yachthafen Fl G 5s, 10 m, 4 sm (Stand 2025).
+Dicht südlich der Wurzel des Hauptwellenbrechers am neuen Hafen steht ein Gittermast auf einem weißen Gebäude mit Fl(3) W 20s, 18 m, 20 sm. Die Wellenbrecher des Fährhafens zeigen Fl G 3s und Fl R 3s, 12 m, 4 sm, ein weiterer Wellenbrecher am Yachthafen Fl G 5s, 10 m, 4 sm (Stand 2025).
 
 Für Fahrzeuge über 300 BRZ ist ein Lotse vorgeschrieben; Hafen und Lotsen hören auf UKW 16 (Stand 2026). Ostnordöstlich der Stadt liegt das Ankergebiet Nr. 2, nördlich ein Sperrgebiet.

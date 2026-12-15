@@ -26,7 +26,7 @@ Niedriges Kap Arnauti mit Feuer, davor Mazaki-Insel; Latsi mit kurzem Leichterst
 
 ### Kap Arnauti
 
-Das Kap Arnauti (Akamas, 35°06′N 32°17′E) ist die Nordwestspitze Zyperns, ein niedriges Vorgebirge, hinter dem ein mäßig hoher Höhenzug 16 sm nach Südsüdosten zieht. 1 sm südlich steht auf einem Hügel mit Doppelgipfel ein auffälliges verfallenes Gebäude. Das Feuer zeigt Fl(2) W 15s, 211 m, 17 sm (Stand 2025). 0,4 sm nördlich liegt die Insel Mazaki am Ende eines Felsriffs; dicht nordöstlich des Kaps liegt ein gestrandetes Wrack. Zwischen dem Kap und Paphos brechen sich die Seen außer bei sehr ruhigem Wetter ständig an den Riffen und Felsbänken vor der Küste.
+Das Kap Arnauti (Akamas, 35°06′N 32°17′E) ist die Nordwestspitze Zyperns, ein niedriges Vorgebirge, hinter dem ein mäßig hoher Höhenzug 16 sm nach Südsüdosten zieht. 1 sm südlich steht auf einem Hügel mit Doppelgipfel ein auffälliges verfallenes Gebäude. Das Feuer zeigt Fl(2) W 15s, 215 m, 17 sm (Stand 2025). 0,4 sm nördlich liegt die Insel Mazaki am Ende eines Felsriffs; dicht nordöstlich des Kaps liegt ein gestrandetes Wrack. Zwischen dem Kap und Paphos brechen sich die Seen außer bei sehr ruhigem Wetter ständig an den Riffen und Felsbänken vor der Küste.
 
 ### Latsi
 

@@ -28,7 +28,7 @@ Größter Hafen der Insel, 12,5 sm nordwestlich des Kap Greco; Fahrwasser auf 10
 
 Famagusta (Gazimağusa, 35°07′N 33°56′E) liegt in der Bucht von Famagusta, 12,5 sm nordwestlich des Kap Greco. Ein gebogener, 0,5 sm langer Wellenbrecher schützt den Hafen nach Osten. Nordnordwestlich davon reicht eine Kette von Untiefen mit 4 bis 9 m bis 1,1 sm hinaus; westlich dieser Kette liegt geschützt das Zufahrtsfahrwasser, auf 10,2 m gebaggert. Etwa 1,1 sm nordnordwestlich des Wellenbrecherkopfs liegt eine Ansteuerungstonne. Der Innenhafen hat 7,3 m, der Außenhafen 9,7 m am Kai.
 
-Das Famagusta-Feuer steht auf einem 11 m hohen Bauwerk 0,9 sm westnordwestlich des Wellenbrecherkopfs und zeigt Fl WR 7s, 18 m, 15/11 sm; eine Bake 0,2 sm nordöstlich bildet mit ihm eine Leitlinie. Das Feuer auf der Südbastion, ein 11 m hoher Turm im Südwesten des Hafens, zeigt Fl(2) W 15s, 23 m, 16 sm. Am Außenwellenbrecher steht Fl(4) R 5s, am inneren Wellenbrecher Fl G 3s, beide 10 m, 4 sm (Stand 2025).
+Das Famagusta-Feuer steht auf einem 11 m hohen Bauwerk 0,9 sm westnordwestlich des Wellenbrecherkopfs und zeigt Fl WR 7s, 18 m, 15/11 sm; eine Bake 0,2 sm nordöstlich bildet mit ihm eine Leitlinie. Das Feuer auf der Südbastion, ein 11 m hoher Turm im Südwesten des Hafens, zeigt Fl(2) W 15s, 23 m, 16 sm. Am Außenwellenbrecher steht Q(5) R 5s, am inneren Wellenbrecher Fl G 3s, beide 10 m, 4 sm (Stand 2025).
 
 Die Stadt ist von mächtigen Festungsmauern umgeben; in ihrer Mitte steht die St.-Nikolaus-Moschee mit auffälligem Minarett. Das weiße Zollhaus und Lagerhäuser mit roten Dächern südöstlich des Hafens fallen von See auf.
 

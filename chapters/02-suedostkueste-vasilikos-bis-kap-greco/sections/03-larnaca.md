@@ -28,7 +28,7 @@ Großer Hafen und Yachthafen mit 1,8 bis 4,9 m vor der Stadt; Stavrovouni als La
 
 Larnaca (34°55′N 33°39′E) liegt an der Westseite der Bucht von Larnaca, 6,5 sm nördlich des Kap Kiti. Vor der Stadt liegen der Haupthafen, ein großer Yachthafen und ein Öl- und Gasterminal, dessen Liegeplätze nordöstlich des Hafens geschlossen sein sollen (Stand 2026). Larnaca ist Einreisehafen der Republik Zypern (Stand 2025).
 
-Der Yachthafen hat 1,8 bis 4,9 m Wassertiefe und liegt hinter Wellenbrechern vor der Stadt. Der Haupthafen vor dem Nordteil der Stadt hat ein auf 13 m gebaggertes Einfahrtsfahrwasser. Etwa 0,3 sm nordöstlich des Südwellenbrecherkopfs bezeichnet eine Leuchttonne die Einfahrt. Der Südwellenbrecher zeigt Fl WR 5s, 8 m, 10/5 sm, der Nordwellenbrecher F G, 5 m, 3 sm, der Yachthafen F R und F G (Stand 2025). Südlich davon liegt ein Fischerhafen mit Fl(2) R 10s und Fl(2) G 10s, 4 sm (Stand 2025).
+Der Yachthafen hat 1,8 bis 4,9 m Wassertiefe und liegt hinter Wellenbrechern vor der Stadt. Der Haupthafen vor dem Nordteil der Stadt hat ein auf 13 m gebaggertes Einfahrtsfahrwasser. Etwa 0,3 sm nordöstlich des Südwellenbrecherkopfs bezeichnet eine Leuchttonne die Einfahrt. Der Südwellenbrecher zeigt Fl WR 5s, 8 m, 10/5 sm, der Nordwellenbrecher F G, 5 m, 3 sm, der Yachthafen F R und F G (Stand 2025). Südlich davon liegt ein Fischerhafen mit Fl(2) R 6s und Fl(2) G 6s, 3 sm (Stand 2025).
 
 Der Stavrovouni mit seinem Kloster, 10 sm westlich, ist von überall in der Bucht zu sehen. 1,1 sm südsüdwestlich des Südwellenbrechers steht ein 30 m hohes Minarett, dicht östlich davon ein Fort, 0,5 sm nördlich ein Funkmast. 1 sm nördlich des Hafens stehen Tanks und eine Fackel einer Raffinerie.
 

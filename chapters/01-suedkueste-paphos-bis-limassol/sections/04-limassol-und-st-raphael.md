@@ -28,7 +28,7 @@ Haupthafen am Kopf der Akrotiri-Bucht; Richtfeuerlinie in den neuen Hafen; VTS a
 
 Limassol (34°40′N 33°03′E) liegt am Kopf der Akrotiri-Bucht. Der Hafen besteht aus einer offenen Reede mit einem Leichterbecken vor dem Nordende der Stadt und dem neuen Hafen hinter Wellenbrechern am Südwestende. Fahrwasser und Wendebecken sind auf 17 m gebaggert. Hinter der Stadt steigen bewaldete Hügel an; Landmarken sind die blaue Kuppel der Kathedrale, ein hoher Wasserturm, die Doppeltürme einer Kirche, zwei Verladebrücken und Silos am neuen Hafen. Limassol ist Einreisehafen der Republik Zypern (Stand 2025).
 
-Eine Richtfeuerlinie mit F G und Oc G 5s führt in den neuen Hafen. Der Nordwellenbrecher zeigt Oc G 7s, 13 m, 10 sm, der Südwellenbrecher Q(6) R 10s, 9 m, 12 sm (Stand 2025). Der Gezeitenhub beträgt nur wenige Dezimeter.
+Eine Richtfeuerlinie mit Q G und Oc G 5s führt in den neuen Hafen. Der Nordwellenbrecher zeigt Oc G 4s, 13 m, 4 sm, der Südwellenbrecher Oc R 4s, 16 m, 5 sm (Stand 2025). Der Gezeitenhub beträgt nur wenige Dezimeter.
 
 Limassol VTS wird 12 sm vor der Einfahrt auf UKW 9 gerufen. Ein Lotse ist vorgeschrieben (Stand 2026); er wird 6 sm vor der Einfahrt auf UKW 10 gerufen und steigt etwa 1 sm östlich des neuen Außenwellenbrechers auf 34°39,2′N 33°03,2′E über. Die Ankunft wird 24 Stunden vorher über den Agenten gemeldet. Angelegt wird von 6 Uhr bis Sonnenuntergang.
 
