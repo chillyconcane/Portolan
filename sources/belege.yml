@@ -1,0 +1,98 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Westlicher Golf: Nafpaktos bis Psaromita, Aigio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.21, S. 126; 7.22, S. 127; 7.23, S. 127
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Westlicher Golf: Nafpaktos bis Psaromita, Aigio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14792, 14796, 14798, 14798.5, 14800, 14804, 14872, 14876
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Golf von Itea und Itea: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.23, S. 127; 7.24, S. 127–128
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Itea und Itea: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14808, 14808.5, 14812, 14822, 14824, 14828
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Galaxidi und Antikyra: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.24, S. 128; 7.25, S. 128
+  certainty: likely
+  sections:
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Galaxidi und Antikyra: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14816, 14820, 14832, 14833
+  certainty: confirmed
+  sections:
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Südufer, Kiato und Korinth: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.22, S. 127; 7.26, S. 128; 7.27, S. 128
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Südufer, Kiato und Korinth: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14864, 14864.1, 14868
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Loutraki, Kap Melagkavi und Alkyonischer Golf: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.26, S. 128; 7.27, S. 128
+  certainty: likely
+  sections:
+  - sec-03-02-loutraki-und-kabelgebiet
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Loutraki, Kap Melagkavi und Alkyonischer Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14844, 14848
+  certainty: confirmed
+  sections:
+  - sec-03-02-loutraki-und-kabelgebiet
+- id: bel-0011
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Kanal von Korinth: Maße, Wind und Strom: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.28, S. 129) ist im Kapitel abgedeckt
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Einfahrten und Durchfahrtsregeln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.28, S. 129
+  certainty: likely
+  sections:
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Einfahrten und Durchfahrtsregeln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14852, 14856
+  certainty: confirmed
+  sections:
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+- id: bel-0014
+  src: src-aedik-sperre-20261103
+  claim: 'Sperrung seit November 2026: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-betriebsstand-vom-04-12-2026

@@ -1,22 +1,22 @@
 ---
 id: sec-04-03-betriebsstand-vom-04-12-2026
 number: '4.3'
-title: Betriebsstand vom 04.12.2026
+title: Sperrung seit November 2026
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.3 Betriebsstand vom 04.12.2026
+# 4.3 Sperrung seit November 2026
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Betriebsstand vom 04.12.2026.
+Der Abschnitt hält den Betriebsstand des Kanals nach der Sperrmitteilung des Betreibers fest.
 
 ## Kurzbeschreibung
 
-Betriebsstand vom 04.12.2026.
+Sperrmitteilung vom 03.11.2026, Böschungssicherung, Wiedereröffnung offen, Stand des Abrufs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht automatisch geprüft: @src-aedik-sperre-20261103. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt sprachlich geglättet; Titel angepasst. Beleg: Sperrmitteilung des Betreibers vom 03.11.2026 (`src-aedik-sperre-20261103`), Abruf 04.12.2026. Erneuter Abruf am 15.12.2026 scheiterte (HTTP 503); Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Die offizielle Betreiberseite veröffentlicht eine Sperrmitteilung vom 03.11.2026: Die Schifffahrt ist seit diesem Tag, 06:00 Uhr, wegen der abschließenden Böschungssicherungsarbeiten ausgesetzt. Ein genauer Wiedereröffnungstermin soll gesondert bekannt gegeben werden. Damit ist die in der NGA beschriebene reguläre Passage für den Abrufstand 04.12.2026 nicht verfügbar.
+Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die abschließenden Arbeiten zur Sicherung der Böschungen auszuführen. Den Termin der Wiedereröffnung will er gesondert bekanntgeben. Beim Abruf am 04.12.2026 war der Kanal gesperrt; die Durchfahrt nach Abschnitt 4.2 ist damit bis auf Weiteres nicht möglich.

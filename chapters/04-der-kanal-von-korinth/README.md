@@ -4,9 +4,9 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Kanalgeometrie und Strömung | `revision` |
-| 4.2 | Enger Einschnitt und ältere Betriebsregeln | `revision` |
-| 4.3 | Betriebsstand vom 04.12.2026 | `revision` |
+| 4.1 | Kanal von Korinth: Maße, Wind und Strom | `revision` |
+| 4.2 | Einfahrten und Durchfahrtsregeln | `revision` |
+| 4.3 | Sperrung seit November 2026 | `revision` |
 
 ## Kapitelstatus
 

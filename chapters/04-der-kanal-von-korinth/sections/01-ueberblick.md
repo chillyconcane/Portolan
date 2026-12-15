@@ -1,22 +1,22 @@
 ---
 id: sec-04-01-ueberblick
 number: '4.1'
-title: Kanalgeometrie und Strömung
+title: 'Kanal von Korinth: Maße, Wind und Strom'
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.1 Kanalgeometrie und Strömung
+# 4.1 Kanal von Korinth: Maße, Wind und Strom
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kanalgeometrie und Strömung.
+Der Abschnitt beschreibt Lage, Maße, Brücken, Wind, Strom und Wasserstände des Kanals von Korinth nach dem Quellenstand.
 
 ## Kurzbeschreibung
 
-Kanalgeometrie und Strömung.
+Kanal durch den Isthmus, 3 sm lang, Tiefe 8 m, Sohlenbreite 21 m, Brücken mindestens 52 m, Nordwestwind, Strom mit 2,5 kn, Wasserstände, Wegersparnis, Hangrutschungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,20 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.28, S. 128–129: 0 von 6 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: 3 sm (Zahl im Abschnitt, Ortsbezug offen); 21 m (Zahl im Abschnitt, Ortsbezug offen); 8 m (Zahl im Abschnitt, Ortsbezug offen); 50 m (Zahl im Abschnitt, Ortsbezug offen); 52 m (Zahl im Abschnitt, Ortsbezug offen); 2,5 kn (Zahl im Abschnitt, Ortsbezug offen). Nicht übernommene Hinweise der Quelle: 3 (Abschn. 7.28). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Die Warnung der NGA vor Düsenwind an den Kanalwänden (Pub. 132 (2020) Abschn. 7.28, S. 129) ist im Kapitel abgedeckt; der Hinweis auf Hangrutschungen nach Erdbeben wurde am 11.12.2026 ergänzt (die Sperrungen nennt der Grundlagenband, Abschnitt 5.8). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel angepasst. Belege: Pub. 132 (2020) Abschn. 7.28, S. 128–129. Abgleich mit Pub. 132 (17. Aufl. 2026) Abschn. 7.27: gleich. Breite an der Wasseroberfläche (50 m) bewusst nicht übernommen, wie im Altstand. Betreiberseite am 15.12.2026 nicht erreichbar (HTTP 503); Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Der Kanal durchschneidet die schmalste Stelle des Isthmus und verbindet den Golf von Korinth mit dem Saronischen Golf. Die NGA nennt rund 3 sm Länge, 21 m Sohlenbreite und 8 m Unterhaltstiefe. Ihre Angabe von 50 m Breite an der Wasseroberfläche ist ein älterer Quellenwert und wird nicht als heutiges Betriebsmaß übernommen. Brücken besitzen dort mindestens 52 m lichte Höhe. Der Strom wechselt nach den NGA-Unterlagen etwa alle sechs Stunden und erreicht ungefähr 2,5 kn, stark vom Wind beeinflusst. Die NGA warnt außerdem vor Hangrutschungen nach Erdbeben; Sperrungen und Räumungen nennt der Grundlagenband (siehe den entsprechenden Abschnitt).
+### Kanal von Korinth
+
+Der 3 sm lange Kanal durchschneidet den Isthmus an seiner schmalsten Stelle und verbindet den Golf von Korinth mit dem Saronischen Golf. An beiden Enden bilden die abfallenden Hänge die Kanalseiten, im mittleren Teil führt er durch einen tiefen Einschnitt. Wer von der Adria oder aus Italien in die Ägäis will, spart viel Weg; von Brindisi nach Piräus sind es 130 sm weniger als um Kap Tenaro.
+
+Der Kanal wird auf 8 m Tiefe bei 21 m Sohlenbreite gehalten. Mehrere Brücken überspannen ihn mit mindestens 52 m lichter Höhe (Stand 2024).
+
+#### Wind und Strom
+
+Im Kanal weht vorherrschend Nordwest, gelegentlich Ost oder Nord. Der Strom wechselt etwa alle sechs Stunden die Richtung und erreicht etwa 2,5 kn; der Wind beeinflusst ihn stark. Die Wasserstände reichen von 0,0 m (niedrigstes Gezeitenniedrigwasser) bis 0,9 m (höchstes Gezeitenhochwasser) über Kartennull.
+
+#### Hangrutschungen
+
+Erdbeben können die steilen Wände aus Sand- und Kalkstein zum Einsturz bringen; Rutschungen sperren den Kanal immer wieder.

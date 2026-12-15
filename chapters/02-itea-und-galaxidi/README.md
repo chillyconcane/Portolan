@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Itea: innerer Golf und Hafen | `revision` |
-| 2.2 | Galaxidi und seine vorgelagerten Inseln | `revision` |
+| 2.1 | Golf von Itea und Itea | `revision` |
+| 2.2 | Galaxidi und Antikyra | `revision` |
 
 ## Kapitelstatus
 
