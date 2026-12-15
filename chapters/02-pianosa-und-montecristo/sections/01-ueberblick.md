@@ -46,7 +46,7 @@ Punta dei Bagni liegt 1,7 sm südsüdöstlich von Punta del Marchese; dicht süd
 
 Das Isolotto La Scola liegt 0,5 sm ostsüdöstlich des Feuers. Es ist 34 m hoch und damit höher als die Hauptinsel, hat eine flache Kuppe mit einem Pfeiler und liegt in einem Flachwassergebiet mit Felsen und Untiefen, das weit zu meiden ist.
 
-Feuer (alle Stand 2025): Pianosa Fl(2) W 10s, Feuerhöhe 42 m, Tragweite 16 sm; Cala San Giovanni, Molenkopf 2 F R vert., Feuerhöhe 7 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Pianosa Fl(2) W 10s, Feuerhöhe 42 m, Tragweite 16 sm; Cala San Giovanni, Molenkopf Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm.
 
 ### Punta Brigantina und Cala Ruta
 

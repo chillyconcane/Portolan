@@ -38,7 +38,7 @@ Der Parco Nazionale dell'Arcipelago Toscano umfasst Gorgona, Capraia, Elba, Pian
 
 Die nördlichste Insel der Gruppe liegt 22 sm westlich von Punta Castiglioncello und dient als Strafkolonie. Sie ist hügelig und großteils mit niedrigem Buschwerk und lichtem Baumbestand bewachsen. Die Westküste ist felsig und steigt steil zur 255 m hohen Punta Gorgona an, dem Gipfel mit einer aufgegebenen Signalstation. Dicht nördlich steht auf einem 208 m hohen Hügelkamm das alte Fort Torre Vecchia, von Ost und West sehr auffällig. Nord- und Südspitze tragen Feuer. Cala dello Scalo, der Hauptlandeplatz, liegt etwa in der Mitte der Ostseite und ist ebenfalls befeuert. Felsiger Grund und große Tiefen dicht unter Land lassen an den meisten Stellen keinen sicheren Ankerplatz zu.
 
-Feuer (alle Stand 2025): Punta Paratella, Nordspitze LFl W 10s, Feuerhöhe 105 m, Tragweite 9 sm; Cala dello Scalo, Molenkopf Fl R 3s, Feuerhöhe 8 m, Tragweite 2 sm; Punta Cala Scirocco, Südostspitze Fl(2) W 10s, Feuerhöhe 45 m, Tragweite 9 sm.
+Feuer (alle Stand 2025): Punta Paratella, Nordspitze Fl W 5s, Feuerhöhe 105 m, Tragweite 9 sm; Cala dello Scalo, Molenkopf Fl R 3s, Feuerhöhe 8 m, Tragweite 4 sm; Punta Cala Scirocco, Südostspitze Fl(2) W 10s, Feuerhöhe 45 m, Tragweite 9 sm.
 
 ### Capraia
 
