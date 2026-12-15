@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Art. 65 (Mala Proversa) unverändert; Sperrbereich nach Art. 63 (Grenzen unverändert, seit 2026 mit dem Vrgadski kanal im Namen) und Art. 64 (Pašmanski tjesnac, Lotsenpflicht neu) ergänzt. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiet P-5 PDF-S. 184–185. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-4.md`.
+
 ## Manuskript
 
 ### Kornat und Prolaz Proversa
@@ -51,6 +53,10 @@ Für die Durchfahrt Mala Proversa gilt nach der kroatischen Verordnung über die
 ### Sperrbereich für große Schiffe
 
 In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten besteht ein Sperrbereich, der von Žirje im Süden bis Molat im Norden reicht und in der Seekarte eingetragen ist. Die kroatische Verordnung (2025, geändert 2026) regelt darin das Gebiet Sedmovraće, den Srednji kanal, das Murtersko more mit dem Žirjanski und dem Vrgadski kanal sowie den Pašmanski tjesnac. Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ fahren dort nur mit Küstenlotsen oder im Linienverkehr. Das Seehandbuch schließt zusätzlich Fahrzeuge mit gefährlichen Stoffen und nicht gasfreie Fahrzeuge aus; ölbeladene Schiffe dürfen den Bereich danach ausnahmsweise mit Lotsen vom 1. Oktober bis 31. März befahren (Stand 2024).
+
+### Schießgebiet südwestlich von Žirje
+
+Südwestlich von Žirje und vor dem Südteil der Kornaten liegt nach dem Planungshandbuch Pub. 140 (Stand 2026) das militärische Schießgebiet P-5. Es reicht von der See westlich von Žirje nach Südosten bis in die Gegend von Hrid Mulo (10.1). Schießzeiten stehen in den nautischen Warnnachrichten, die Lage in der aktuellen Seekarte. Das Handbuch richtet sich an die Berufsschifffahrt; ob und in welcher Abgrenzung das Gebiet heute gilt, ist vor der Fahrt zu klären.
 
 ### Nationalpark Kornati
 
