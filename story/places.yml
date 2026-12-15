@@ -2,6 +2,8 @@
 # Nur Orte, die im Band behandelt werden sollen; Namen und Zuordnung aus research/bandplanung.md
 # und der Navily-Kandidatenliste (#1626), ungeprüft. Keine Position eingetragen: für keinen Ort
 # liegt bei der Initialisierung ein belegter Ausgangswert vor; Lücken in research/positionsluecken.yml.
+# Vorlauf 15.12.2026: Positionen als Schätzung (source: estimate) aus NGA Pub. 113 (Feuerlage) bzw. OSM Nominatim (ODbL), alle ungeprüft;
+# Kandidaten und Entscheidungen im Projektordner (bandauszuege/marmarameer/<band>/positionen.yml). Lücken: research/positionsluecken.yml.
 places:
 - id: pl-cardak
   name: Çardak
@@ -371,7 +373,8 @@ places:
   kind: Insel
   aliases:
   - Fener Adasi
-  short: Feuerinsel der Mola Adaları vor der Nordostspitze der Kapıdağ-Halbinsel (List of Lights Nr. 17188); nicht zu verwechseln mit Fener Adası bei Asmalı und der gleichnamigen Insel bei Foça.
+  short: Feuerinsel der Mola Adaları vor der Nordostspitze der Kapıdağ-Halbinsel (List of Lights Nr. 17188); nicht zu verwechseln mit Fener Adası
+    bei Asmalı und der gleichnamigen Insel bei Foça.
   sections:
   - sec-07-03-cayagzi-und-fener-adasi
   position:
@@ -381,3 +384,76 @@ places:
     accuracy_unit: m
     source: estimate
     note: Feuerposition 40°27,7′ N 28°04,0′ E nach NGA Pub. 113 (Nr. 17188); als Ortslage übernommen, vor Ort nicht geprüft
+- id: pl-sahmelek-plaj
+  name: Sahmelek Plajı
+  kind: Bucht
+  sections:
+  - sec-02-03-degirmencik
+- id: pl-ankerplatz-karabiga
+  name: Ankerplatz Karabiga
+  kind: Ankerplatz
+  sections:
+  - sec-02-04-karabiga
+- id: pl-keyif-beach
+  name: Keyif Beach
+  kind: Bucht
+  sections:
+  - sec-03-02-port-marmara
+  position:
+    lat: 40.591833
+    lon: 27.547934
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (natural/beach): Keyif Plajı, Cumhuriyet Mahallesi, Marmara, Balıkesir, Marma, ungeprüft'
+- id: pl-avize-koyu
+  name: Avize Koyu
+  kind: Bucht
+  sections:
+  - sec-03-02-port-marmara
+- id: pl-baba-koyu
+  name: Baba Koyu
+  kind: Bucht
+  sections:
+  - sec-03-03-saraylar
+  position:
+    lat: 40.655777
+    lon: 27.609941
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (natural/bay): Baba Koyu, Balıkesir, Marmara Bölgesi, Türkiye, ungeprüft'
+- id: pl-ankerbucht-vor-mavikoy
+  name: Ankerbucht vor Mavikoy
+  kind: Ankerplatz
+  sections:
+  - sec-04-02-mavikoy
+- id: pl-tuzla
+  name: Tuzla
+  kind: Ort
+  sections:
+  - sec-05-02-pasalimani
+  position:
+    lat: 40.461072
+    lon: 27.660518
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Tuzla Mahallesi, Erdek, Balıkesir, Marmara Bölgesi, Türkiye, ungeprüft'
+- id: pl-turan
+  name: Turan
+  kind: Ort
+  sections:
+  - sec-06-03-ormanli-tatlisu-kum-limani
+  position:
+    lat: 40.504063
+    lon: 27.781746
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Turan Mahallesi, Erdek, Balıkesir, Marmara Bölgesi, Türkiye, ungeprüft'
+- id: pl-fener-adas-mola-adalar
+  name: Fener Adası (Mola Adaları)
+  kind: Ort
+  sections:
+  - sec-07-03-cayagzi-und-fener-adasi
