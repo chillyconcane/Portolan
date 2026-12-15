@@ -1,135 +1,201 @@
 places:
 - id: pl-finike
-  name: "Finike"
-  kind: "Ort und Hafen"
-  short: "Kleiner Hafen hinter zwei Molen."
+  name: Finike
+  kind: Ort und Hafen
+  short: Kleiner Hafen hinter zwei Molen.
   position:
     lat: 36.3046
     lon: 30.1445
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-finike]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-finike
 - id: pl-kumluca
-  name: "Kumluca"
-  kind: "Ort"
-  short: "Ort östlich von Finike."
+  name: Kumluca
+  kind: Ort
+  short: Ort östlich von Finike.
   position:
     lat: 36.3669
     lon: 30.2858
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-kumluca-und-karaoez]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-kumluca-und-karaoez
 - id: pl-karaoez
-  name: "Karaöz"
-  kind: "Ort"
-  short: "Ort östlich von Finike."
+  name: Karaöz
+  kind: Ort
+  short: Ort östlich von Finike.
   position:
     lat: 36.2804
     lon: 30.4115
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-kumluca-und-karaoez]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-kumluca-und-karaoez
 - id: pl-adrasan
-  name: "Adrasan"
-  kind: "Bucht"
-  short: "Bucht zwischen Finike und der Westeinfahrt."
+  name: Adrasan
+  kind: Bucht
+  short: Bucht zwischen Finike und der Westeinfahrt.
   position:
     lat: 36.3303
     lon: 30.4325
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-adrasan]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-adrasan
 - id: pl-kap-gelidonya
-  name: "Kap Gelidonya"
-  aliases: ["Yardımcı Burnu", "Taşlık Burnu"]
-  kind: "Kap"
-  short: "Kap an der Westeinfahrt des Golfs von Antalya."
+  name: Kap Gelidonya
+  aliases:
+  - Yardımcı Burnu
+  - Taşlık Burnu
+  kind: Kap
+  short: Kap an der Westeinfahrt des Golfs von Antalya.
   position:
     lat: 36.2192
     lon: 30.4097
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-suluada
-  name: "Suluada"
-  aliases: ["Sulu Ada"]
-  kind: "Insel"
-  short: "Kahle Insel mit natürlichem Durchgang vor der Westeinfahrt."
+  name: Suluada
+  aliases:
+  - Sulu Ada
+  kind: Insel
+  short: Kahle Insel mit natürlichem Durchgang vor der Westeinfahrt.
   position:
     lat: 36.2352
     lon: 30.4755
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-olympos
-  name: "Olympos"
-  kind: "Ort"
-  short: "Ort an der Küste südlich von Kemer."
+  name: Olympos
+  kind: Ort
+  short: Ort an der Küste südlich von Kemer.
   position:
-    lat: 36.3950
+    lat: 36.395
     lon: 30.4736
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-olympos-und-cirali]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-olympos-und-cirali
 - id: pl-cirali
-  name: "Çıralı"
-  kind: "Ort"
-  short: "Ort an der Küste südlich von Kemer."
+  name: Çıralı
+  kind: Ort
+  short: Ort an der Küste südlich von Kemer.
   position:
     lat: 36.4056
     lon: 30.4762
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-olympos-und-cirali]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-olympos-und-cirali
 - id: pl-phaselis
-  name: "Phaselis"
-  kind: "Ruine und Bucht"
-  short: "Antiker Ort an der Küste zwischen Olympos und Kemer."
+  name: Phaselis
+  kind: Ruine und Bucht
+  short: Antiker Ort an der Küste zwischen Olympos und Kemer.
   position:
     lat: 36.5228
     lon: 30.5527
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-phaselis]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-phaselis
 - id: pl-kemer
-  name: "Kemer"
-  kind: "Ort und Marina"
-  short: "Ort an der Westküste des Golfs von Antalya."
+  name: Kemer
+  kind: Ort und Marina
+  short: Ort an der Westküste des Golfs von Antalya.
   position:
     lat: 36.6014
     lon: 30.5639
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-kemer]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-kemer
 - id: pl-antalya
-  name: "Antalya"
-  kind: "Stadt und Hafen"
-  short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  name: Antalya
+  kind: Stadt und Hafen
+  short: Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen.
   position:
     lat: 36.8866
-    lon: 30.7030
+    lon: 30.703
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-antalya]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-antalya
+- id: pl-bunda-burnu
+  name: Bunda Burnu
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-yardimci-burnu
+  name: Yardımcı Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.21667
+    lon: 30.4
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 132 (2026) Abschn. 5.22 (36°13′N 30°24′E)"
+- id: pl-cavus-burnu
+  name: Çavuş Burnu
+  kind: Kap
+  sections:
+  - sec-02-02-olympos-und-cirali
+- id: pl-ucadalar
+  name: Uçadalar
+  kind: Insel
+  sections:
+  - sec-02-03-phaselis
+- id: pl-sican-adasi
+  name: Sıçan Adası
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 30.6
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 132 (2026) Abschn. 5.22 (36°48′N 30°36′E)"
+- id: pl-baba-burnu
+  name: Baba Burnu
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.85
+    lon: 30.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.21, S. 96, PDF-S. 102: 36°51''N., 30°45''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

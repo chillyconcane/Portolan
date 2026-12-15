@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Kemer und die Marina ein und benennt die offenen Punkte.
+Den Av Burnu mit Feuer, die vorgelagerte Felsgefahr und die Marina Kemer beschreiben.
 
 ## Kurzbeschreibung
 
-Kemer mit Marina an der Westküste des Golfs von Antalya.
+Hohes, steiles Kap mit Feuer; flacher Felsen mit Feuer 0,7 sm vor der Küste; Marina hinter Wellenbrechern 0,8 sm westlich des Kaps.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Feuer Pub. 113 (Nov. 2025) Nr. 20628, 20630. Keine Freigabe.
 
 ## Manuskript
 
-Kemer liegt an der Westküste des Golfs von Antalya. Der Ort und die Marina sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser, die offene Bucht bietet keinen Schutz. Wer Kemer anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Kemer
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Av Burnu (Koca Burnu, 36°36′N 30°35′E) ist ein hohes, steiles Kliff, das zu einem 302 m hohen Hügel ansteigt; vor ihm liegt unreiner Grund. Ein Gittermast zeigt Fl W 10s, 140 m, 12 sm (Stand 2025). Etwa 0,7 sm vor der Küste, 1,2 sm nordwestlich des Kaps, liegt ein flacher, von Untiefen gesäumter Felsen; ein Rundturm auf einer Plattform zeigt dort Fl(2) W 10s, 7 m, 8 sm (Stand 2025). 0,8 sm westlich des Kaps liegt hinter Wellenbrechern die Marina von Kemer. Liegeplätze, Tiefen und Funk der Marina sind hier noch nicht beschrieben.

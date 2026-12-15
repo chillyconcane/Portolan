@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Westeinfahrt in den Golf von Antalya mit Yardımcı Burnu, Av Burnu, Uçadalar, Çineviz Adası, Küçükçavuş Burnu und Sulu Ada.
+Die Westeinfahrt in den Golf von Antalya mit Yardımcı Burnu, Gelidonya-Feuer, Beşadalar, Strom und der Insel Suluada beschreiben.
 
 ## Kurzbeschreibung
 
-Westeinfahrt in den Golf von Antalya mit Suluada.
+Steiles Kap als Westeinfahrt mit zwei Feuern; Beşadalar südlich davor; Strom meist 1 kn nach West, stark wechselnd; Suluada kahl und von Riffen umgeben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Feuer Pub. 113 (Nov. 2025) Nr. 20616, 20620. Keine Freigabe.
 
 ## Manuskript
 
-Die Westeinfahrt in den Golf von Antalya bildet der Yardımcı Burnu (Taşlık Burnu), 36°13′N 30°24′E, das Südende eines steil abfallenden Vorsprungs. Ein Feuer steht auf einem 9 m hohen Bauwerk; südlich liegt die Inselgruppe Beşadalar. Vor dem Kap setzt der Strom im Allgemeinen mit 1 kn nach Westen, Abweichungen in Stärke und Richtung sind beobachtet worden. Westlich folgen der Av Burnu (Koca Burnu), eine hohe, bolde Klippe mit 302 m hohem Hügel und vorgelagertem Flachwasser, die Uçadalar, eine Inselgruppe bis 23 m Höhe mit Riffen, und der Çavuş Burnu mit der Çineviz Adası (Karaca Yarımadası), einer kleinen Halbinsel aus weißen Klippen mit je einer Bucht an den Seiten. Der Küçükçavuş Burnu, 3 sm südwestlich, trägt ein Feuer auf 10 m hohem Bauwerk; kleine Fahrzeuge mit Ortskenntnis finden in der Bucht Schutz. Die Sulu Ada, 36°14′N 30°29′E, ist eine raue, kahle Insel 1,2 sm vor der Küste und 165 m hoch, von Riffen umgeben; ein natürlicher Durchgang führt durch die Insel und ist für Boote nutzbar.
+### Yardımcı Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Yardımcı Burnu (Taşlık Burnu, 36°13′N 30°24′E), die westliche Eingangsspitze des Golfs von Antalya, ist das Südende eines steil abfallenden Vorsprungs. Am äußeren Ende zeigt ein 5 m hoher weißer Gittermast Fl R 5s, 36 m, 8 sm; das große Feuer am Gelidonya Burnu (36°12,6′N 30°26,3′E) zeigt von einem weißen Betonturm mit Wohnhaus Fl(3) W 10s, 227 m, 15 sm (Stand 2025). Zwischen 0,5 und 2,5 sm südlich der Spitze liegen die vier Inselchen der Beşadalar. Vor dem Kap setzt der Strom meist mit etwa 1 kn nach West, doch Stärke und Richtung wechseln stark.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Suluada
+
+Suluada (36°14′N 30°29′E), eine raue, kahle, 165 m hohe Insel, liegt 1,2 sm vor der Küste und ist von Riffen umgeben.

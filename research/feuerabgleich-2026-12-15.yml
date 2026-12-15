@@ -1,0 +1,419 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 27
+  uebereinstimmend: 9
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 11
+  nur_name: 7
+befunde:
+- id: fa-01
+  ort: Finike
+  nr: '1250'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: FR
+    position: 36°16,7′N 30°09,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: Finike
+  nr: '1250'
+  abschnitt: sec-01-02-finike
+  liste:
+    kennung: FR
+    position: 36°16,7′N 30°09,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 5s
+  - Fl G 3s
+  - Fl(2) W 7s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 30, 5, 53, 80 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-03
+  ort: Finike
+  nr: '1250'
+  abschnitt: sec-01-03-kumluca-und-karaoez
+  liste:
+    kennung: FR
+    position: 36°16,7′N 30°09,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: FINIKE KORFEZI / Finike
+  nr: '20604'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 36°16,5′N 30°09,1′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: FINIKE KORFEZI / Finike
+  nr: '20604'
+  abschnitt: sec-01-02-finike
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 36°16,5′N 30°09,1′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl R 5s
+  - Fl G 3s
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 30, 5, 53, 80 m; Liste: Feuerhöhe 30 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: FINIKE KORFEZI / Finike
+  nr: '20604'
+  abschnitt: sec-01-03-kumluca-und-karaoez
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 36°16,5′N 30°09,1′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: FINIKE KORFEZI / E. breakwater, head
+  nr: '20608'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°17,6′N 30°09,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: FINIKE KORFEZI / E. breakwater, head
+  nr: '20608'
+  abschnitt: sec-01-02-finike
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°17,6′N 30°09,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 5s
+  - Fl G 3s
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 30, 5, 53, 80 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-09
+  ort: FINIKE KORFEZI / W. breakwater, head
+  nr: '20612'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°17,7′N 30°09,1′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: FINIKE KORFEZI / W. breakwater, head
+  nr: '20612'
+  abschnitt: sec-01-02-finike
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°17,7′N 30°09,1′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 5s
+  - Fl G 3s
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 30, 5, 53, 80 m; Liste: Feuerhöhe 13 m, Bauwerk 13.1 m'
+- id: fa-11
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  - Fl(3) W 10s
+  - Fl(3) W 10s
+  - Fl(3) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 227 m, Bauwerk 9.1 m'
+- id: fa-13
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,6, 35 m; Liste: Feuerhöhe 227 m, Bauwerk 9.1 m'
+- id: fa-14
+  ort: Adrasan Limani, S. side of entrance
+  nr: '20624'
+  abschnitt: sec-01-04-adrasan
+  liste:
+    kennung: Mo.(A)W. 15s
+    position: 36°17,8′N 30°29,0′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung:
+  - Mo(A) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 45 m; Liste: Feuerhöhe 45 m, Bauwerk 10.1 m'
+- id: fa-15
+  ort: Av Burnu
+  nr: '20628'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 36°35,8′N 30°35,3′E
+    feuerhoehe_m: 140
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  - Fl(3) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 140 m, Bauwerk 6.1 m'
+- id: fa-16
+  ort: Antalya Limani, inner basin, W. pier, head
+  nr: '20631'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 4s
+    position: 36°50,0′N 30°36,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-17
+  ort: Antalya Limani, inner basin, W. pier, head
+  nr: '20631'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.(2)R. 4s
+    position: 36°50,0′N 30°36,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-18
+  ort: Antalya Limani, inner basin, W. pier, head / E. pier, head
+  nr: '20631.1'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.(2)G. 4s
+    position: 36°50,0′N 30°36,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-19
+  ort: Antalya (New Harbor), main breakwater
+  nr: '20632'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°50,0′N 30°37,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-20
+  ort: Antalya (New Harbor), main breakwater
+  nr: '20632'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°50,0′N 30°37,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-21
+  ort: Antalya (New Harbor), main breakwater / Lee breakwater
+  nr: '20636'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°50,1′N 30°36,9′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-22
+  ort: Antalya, N. mole
+  nr: '20640'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°53,1′N 30°42,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-23
+  ort: Antalya, N. mole
+  nr: '20640'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°53,1′N 30°42,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-24
+  ort: Antalya, N. mole / S. mole
+  nr: '20644'
+  abschnitt: sec-03-02-antalya
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°53,0′N 30°42,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-25
+  ort: Baba Burnu
+  nr: '20648'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°50,7′N 30°45,5′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 14
+  text_kennung:
+  - Fl R 5s
+  - Fl(3) W 10s
+  - Fl(3) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 227, 36, 5 m; Liste: Feuerhöhe 35 m, Bauwerk 6.1 m'
+- id: fa-26
+  ort: Selinti Burnu
+  nr: '20660'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°14,2′N 32°17,8′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,6, 35 m; Liste: Feuerhöhe 33 m, Bauwerk 7.9 m'
+- id: fa-27
+  ort: Anamur Burnu
+  nr: '20664'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°01,2′N 32°48,1′E
+    feuerhoehe_m: 68
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,6, 35 m; Liste: Feuerhöhe 68 m, Bauwerk 10.1 m'

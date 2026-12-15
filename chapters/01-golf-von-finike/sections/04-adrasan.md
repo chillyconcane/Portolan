@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Adrasan ein und benennt die offenen Punkte.
+Die Bucht von Adrasan mit ihrer Einfahrt, dem Feuer am Küçükçavuş Burnu und der vorgelagerten Insel Suluada beschreiben.
 
 ## Kurzbeschreibung
 
-Adrasan an der Küste zwischen Finike und der Westeinfahrt.
+Kleine Bucht nördlich des Küçükçavuş Burnu mit Morsefeuer an der Südseite der Einfahrt; Suluada 3,6 sm südlich; Ankergrund noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Feuer Pub. 113 (Nov. 2025) Nr. 20624. Keine Freigabe.
 
 ## Manuskript
 
-Adrasan liegt an der Küste zwischen Finike und der Westeinfahrt in den Golf von Antalya. Der Ort und seine Bucht sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser; Schutz bieten nur die Buchten. Wer Adrasan anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Adrasan
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Küçükçavuş Burnu, 3 sm südwestlich des Çavuş Burnu, ist die südliche Eingangsspitze einer kleinen Bucht, des Adrasan Limanı. Auf ihm zeigt ein 10 m hohes weißes Eisengerüst Mo(A) W 15s, 45 m, 8 sm (Stand 2025). Die Insel Suluada liegt 3,6 sm südlich der Spitze. Ankergrund, Tiefen und Stege in der Bucht sind hier noch nicht beschrieben.

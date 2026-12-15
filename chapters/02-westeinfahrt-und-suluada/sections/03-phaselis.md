@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Phaselis ein und benennt die offenen Punkte.
+Die Inselgruppe Uçadalar und die Lage von Phaselis beschreiben.
 
 ## Kurzbeschreibung
 
-Phaselis an der Küste zwischen Olympos und Kemer.
+Uçadalar etwa 2 sm vor der Küste mit Inselchen bis 23 m und Riffen; zwei auffällige braune Felsen südlich des Av Burnu; Phaselis an dieser Küste; Buchten noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Keine Freigabe.
 
 ## Manuskript
 
-Phaselis liegt an der Küste zwischen Olympos und Kemer. Der antike Ort und seine Buchten sind nicht beschrieben; Tiefen, Ankergrund und Liegeplätze sind nicht belegt und bleiben offen. Für die Anfahrt gilt die Küstenform des Golfs: steile Ufer, tiefes Wasser, Schutz nur in den Buchten. Wer Phaselis anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Uçadalar
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Uçadalar liegen etwa 2 sm vor der Küste, 8 sm südsüdwestlich des Av Burnu: mehrere Inselchen bis 23 m Höhe, von Riffen umgeben. 2 sm südsüdöstlich des Av Burnu stehen zwei auffällige braune Felsen von 100 m Höhe.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Phaselis
+
+Die antike Stadt Phaselis liegt an der Küste zwischen dem Çavuş Burnu und dem Av Burnu. Ihre Buchten, Ankergrund und Tiefen sind hier noch nicht beschrieben.

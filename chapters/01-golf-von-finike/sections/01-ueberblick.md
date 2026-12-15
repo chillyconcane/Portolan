@@ -12,20 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Finike zwischen Yardımcı Burnu und Bunda Burnu.
+Den Golf von Finike mit Einfahrt, Landmarken und Schutzlage beschreiben.
 
 ## Kurzbeschreibung
 
-Golf von Finike, offene Bucht zwischen Yardımcı Burnu und Bunda Burnu.
+Offene Bucht zwischen Yardımcı Burnu und Bunda Burnu; hohe, im Winter verschneite Berge im Westen; Burgruine auf dem Kum Burnu; nach Süden offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.23, S. 107. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Finike (Finike Körfezi) ist eine offene Bucht, die zwischen dem Yardımcı Burnu (Taşlık Burnu) und dem Bunda Burnu, 14 sm westnordwestlich, eingefahren wird. An der Ostseite liegt ein kleiner Einschnitt, an der Westseite steht die Stadt Finike. Der Bunda Burnu, der Westeingang, steigt landeinwärts zu hohen, schneebedeckten Gipfeln an; auf dem Kum Burnu, 6 sm westsüdwestlich, steht die Ruine einer Burg. Die Bucht ist nach Süden offen; Schutz bieten nur die Buchten an den Ufern.
+Der Golf von Finike (Finike Körfezi, 36°16′N 30°16′E) ist eine offene Bucht zwischen dem Yardımcı Burnu (Taşlık Burnu) und dem Bunda Burnu, 14 sm westnordwestlich. An seiner Westseite liegt die Stadt Finike, an der Ostseite ein kleiner Einschnitt. Nach Süden ist der Golf offen; Schutz bieten nur der Hafen und die Buchten an den Ufern.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Bunda Burnu
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Bunda Burnu, die westliche Eingangsspitze, steigt landeinwärts zu hohen, aufragenden Gipfeln an, die im Winter Schnee tragen. Auf dem Kum Burnu, 6 sm westsüdwestlich, steht eine Burgruine.

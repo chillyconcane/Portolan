@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Olympos und Çıralı ein und benennt die offenen Punkte.
+Die Küste vom Çavuş Burnu mit der Çineviz-Halbinsel und die Lage von Olympos und Çıralı beschreiben.
 
 ## Kurzbeschreibung
 
-Olympos und Çıralı an der Küste südlich von Kemer.
+Çavuş Burnu mit kahlem Inselchen; Çineviz Adası aus weißen Kliffs mit einer Bucht auf jeder Seite; Olympos und Çıralı nördlich davon; Ankerplätze noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Keine Freigabe.
 
 ## Manuskript
 
-Olympos und Çıralı liegen an der Küste südlich von Kemer. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser, Schutz bieten nur die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Çavuş Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Vor dem Çavuş Burnu, 7,2 sm südsüdwestlich der Uçadalar, liegt ein kleines, kahles Inselchen. 2 sm nordwestlich davon bildet die Çineviz Adası (Karaca Yarımadası) eine kleine Halbinsel aus weißen Kliffs; auf beiden Seiten des Isthmus, der sie mit dem Festland verbindet, liegt eine Bucht.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Olympos
+
+Olympos und der Strand von Çıralı liegen an der Küste nördlich des Çavuş Burnu. Ankergrund und Schutz vor dem Strand sind hier noch nicht beschrieben.

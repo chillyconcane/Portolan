@@ -1,0 +1,103 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Golf von Finike: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Finike: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20604, 20608, 20612
+  certainty: confirmed
+  sections:
+  - sec-01-02-finike
+- id: bel-0003
+  src: src-nga-pub132-2026
+  claim: 'Finike: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-finike
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Kumluca und Karaöz: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-kumluca-und-karaoez
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Adrasan: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20624
+  certainty: confirmed
+  sections:
+  - sec-01-04-adrasan
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Adrasan: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-adrasan
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Westeinfahrt mit Suluada: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20616, 20620
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Westeinfahrt mit Suluada: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Olympos und Çıralı: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-olympos-und-cirali
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Phaselis: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-phaselis
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Kemer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20628, 20630
+  certainty: confirmed
+  sections:
+  - sec-02-04-kemer
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Kemer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-kemer
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Golf von Antalya: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20648
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Golf von Antalya: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Antalya: Alter Hafen und Handelshafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20631, 20631.1, 20632, 20636, 20640, 20644
+  certainty: confirmed
+  sections:
+  - sec-03-02-antalya
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Antalya: Alter Hafen und Handelshafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-antalya
