@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-nordaegaeis-thermaikos-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-flussmuendungen-und-ankerangaben
+  art: fakt
+  schweregrad: gering
+  befund: 'Hafen Stomio: nur Molenfeuer aus Pub. 113 belegt, Tiefen und Liegeplätze fehlen'
+  richtung: Hafen im Nachlauf mit Hafenamt, Hafenhandbuch oder Revierführer beschreiben
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Kalamaria: Zuordnung der Feuer 16600 und 16604 nur nach Position; Tiefen, Plätze und Funkkanal fehlen'
+  richtung: Zuordnung und Marinaangaben amtlich oder beim Betreiber prüfen
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-nea-moudania-und-potidea
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Nea Moudania: Pub. 113 führt kein Hafenfeuer, Navwarn 1491/2026 nennt ein grünes Feuer an der östlichen Innenmole;
+    Hafentiefen und aktuelle Kanaltiefe fehlen'
+  richtung: Hafenfeuer, Hafentiefen und Kanaltiefe beim Hydrographischen Dienst oder Hafenamt klären
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-vardaris-wasserstand-und-reede
+  art: fakt
+  schweregrad: gering
+  befund: 'ESSA vor Kalochori und Kabelsperrgebiet: Grenzen und Auflagen nicht beschrieben'
+  richtung: Grenzen aus der Seekarte oder vom Hafenamt Thessaloniki übernehmen
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Nationalpark Axios-Loudias-Aliakmonas: Auflagen für Yachten (Ankern, Befahren) nicht beschrieben'
+  richtung: Auflagen nach ΦΕΚ 294/Δ/2018 bei NECCA prüfen
+  status: offen

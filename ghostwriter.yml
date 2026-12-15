@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Thermaischer Golf und Thessaloniki: Kapitel 1 – Westküste von Platamonas bis zum Axios; Kapitel 2 – Thessaloniki; Kapitel 3 – Epanomi bis Nea Moudania. Der Band begleitet die Planung und Durchführung.'
-  description: 'Thermaischer Golf und Thessaloniki: Kapitel 1 – Westküste von Platamonas bis zum Axios; Kapitel 2 – Thessaloniki; Kapitel 3 – Epanomi bis Nea Moudania. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der Thermaische Golf: Kap Dermatas, Stomio, Platamon, Axios-Delta, Bucht und Hafen Thessaloniki, Epanomi, Megalo Emvolo, Nea Michaniona, Nea Moudania und Potidea-Kanal, mit Feuern, Ankerplätzen und Regeln.'
+  description: 'Der Golf zieht sich vom Olymp-Ufer bis zur zweitgrößten Stadt Griechenlands. Der Band beschreibt die flache Westküste mit Flussmündungen, Muschelfarmen und Nationalpark, die Zufahrt nach Thessaloniki mit Luftspiegelung, Leitfeuer und Geschwindigkeitsgrenze, die Reede unter dem Vardaris, die niedrigen Kaps der Ostküste und den Kanal durch die Landenge von Kassandra. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-westkueste-von-platamonas-bis-zum-axios
     public: true
