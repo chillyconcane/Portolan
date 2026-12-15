@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Marina Bar nach dem Hafenverzeichnis mySea (my-sea.com) im Browser gelesen; die Domain marina-bar.me ist geparkt. Keine Freigabe.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Lotsenübernahme Bar nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 9.13, PDF-S. 160); Leuchttonne dort nicht mehr genannt.
+
 ## Manuskript
 
 ### Barski zaliv
@@ -43,7 +45,7 @@ Der Barski zaliv liegt zwischen Rt Volujica und Crni Rt, 4 sm NW, vor steilem, g
 Der Hafen von Bar (42°05'N, 19°05'E) liegt dicht NO von Rt Volujica in der Südostecke der Bucht und ist durch Wellenbrecher geschützt. Die Einfahrt ist 200 m breit und 14 m tief. Der Kopf des Westwellenbrechers trägt ein grünes, der Nordmolenkopf ein rotes Feuer. Neben den Kais der Berufsschifffahrt mit 10 bis 13 m gibt es 760 m Kai mit 6 m Wassertiefe für kleine Passagierschiffe und Küstenschiffe. Der Springtidenhub beträgt etwa 0,3 m.
 
 - **Landmarken:** der Petilje, 715 m, 2,3 sm nördlich des Hafens, mit dem Fort Šušanj am Hang 0,5 sm SW des Gipfels; die Altstadt Stari Bar auf einem Hügel 2,5 sm östlich; die Rumija, 1.593 m, 4 sm östlich, der höchste Gipfel der Gegend.
-- **Funk:** Bar Port Control UKW 14 und 16, Hafenamt UKW 12 und 16, VTS Montenegro UKW 11 und 87. Für Schiffe über 500 BRZ besteht Lotsenpflicht; die Lotsen sind auf UKW 14 oder 16 erreichbar und kommen etwa 1 sm NW der Hafeneinfahrt bei der Leuchttonne P an Bord.
+- **Funk:** Bar Port Control UKW 14 und 16, Hafenamt UKW 12 und 16, VTS Montenegro UKW 11 und 87. Für Schiffe über 500 BRZ besteht Lotsenpflicht; die Lotsen sind auf UKW 14 oder 16 erreichbar und kommen etwa 1 sm NW der Hafeneinfahrt an Bord (Seehandbuch 2026).
 
 ### Einklarieren und Marina Bar
 
