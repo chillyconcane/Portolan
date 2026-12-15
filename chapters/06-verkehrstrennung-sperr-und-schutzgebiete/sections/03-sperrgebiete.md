@@ -21,6 +21,8 @@ Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, milit�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Angabe gegen Pub. 131 (2025) Abschn. 7.1, S. 125 bestätigt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Algerien PDF-S. 18 (Aussetzung der Fahrt östlich von Algier, Korridore). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
@@ -29,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- **Östlich von Algier:** Algerien hat die Fahrt in seinen Hoheitsgewässern bis 10 sm vor der Küste zwischen 3°15′ E und 4°10′ E vorübergehend ausgesetzt (nach den NGA-Unterlagen seit 1996, zuletzt Dezember 2019 bestätigt). Schiffe von und nach Zemmouri und Dellys müssen festgelegte Nord-Süd-Korridore benutzen.
+- **Östlich von Algier:** Algerien hat die Fahrt in seinen Hoheitsgewässern bis 10 sm vor der Küste zwischen 3°15′ E und 4°10′ E vorübergehend ausgesetzt (seit 1996, zuletzt Dezember 2019 bestätigt). Schiffe von und nach Zemmouri und Dellys müssen festgelegte Nord-Süd-Korridore benutzen.
 - **Mers el-Kébir:** Der Marinehafen westlich von Oran samt Zufahrt ist für zivile Fahrzeuge gesperrt (siehe Abschnitt 5.5).
 - **Oran:** In der Zufahrt gilt ein nicht von der IMO angenommenes Verkehrstrennungsgebiet, dessen Benutzung für Schiffe nach Oran Pflicht ist; vor der Hafeneinfahrt liegt ein Ankerverbotsgebiet.
 - **Tanger Med:** Um den Großhafen liegen Reeden und Zufahrten der Berufsschifffahrt. Wer den Hafen anläuft, meldet sich vorher bei der Verkehrszentrale auf UKW-Kanal 14.

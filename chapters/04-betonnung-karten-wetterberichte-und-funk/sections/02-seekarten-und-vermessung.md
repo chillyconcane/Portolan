@@ -21,14 +21,16 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Vermessungsstand gegen Pub. 131 (2025) Abschn. 5.1, S. 95 bestätigt; DNC-Angabe nach Pub. 131 (2025) Vorspann, PDF-S. 2 aktualisiert. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Für das Gebiet den NGA-Unterlagen nennt die NGA die elektronischen Karten DNC 8 und 9.
+Die NGA hat ihre elektronischen Karten (DNC) inzwischen vollständig in ENC umgestellt (Stand Oktober 2024).
 
-Die marokkanische Mittelmeerküste war 2011 nach den NGA-Unterlagen nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Für die übrige Küste rät die NGA-Unterlagen zu besonderer Vorsicht bei jeder Annäherung. Seither sind an dieser Küste Häfen neu gebaut und erweitert worden.
+Die marokkanische Mittelmeerküste ist nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Der übrigen Küste nähert man sich nur mit besonderer Vorsicht. Seither sind an dieser Küste Häfen neu gebaut und erweitert worden.
 
 In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet. Der Kompass kann dort abweichen; Kurse sollten mit GPS und Peilungen gegengeprüft werden.
 
-Welche amtlichen Papier- und elektronischen Seekarten für Marokko und Algerien derzeit erhältlich sind und welche Gebiete seit 2011 neu vermessen wurden, ist nicht ermittelt.
+Welche amtlichen Papier- und elektronischen Seekarten für Marokko und Algerien derzeit erhältlich sind und ob Gebiete neu vermessen wurden, ist nicht ermittelt.

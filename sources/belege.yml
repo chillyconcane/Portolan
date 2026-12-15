@@ -1,0 +1,55 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Seekarten und Vermessung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.1, S. 95 bestätigt
+  certainty: likely
+  sections:
+  - sec-04-02-seekarten-und-vermessung
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Marokko: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.3, S. 96 und 5.10, S. 98 bestätigt
+  certainty: likely
+  sections:
+  - sec-05-03-marokko
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Algerien: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.1, S. 105 bestätigt
+  certainty: likely
+  sections:
+  - sec-05-05-algerien
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Verkehrstrennungsgebiet in der Straße von Gibraltar: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.1, S. 2 bestätigt
+  certainty: likely
+  sections:
+  - sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+- id: bel-0005
+  src: src-nga-pub140-2025
+  claim: 'Verkehrstrennungsgebiet in der Straße von Gibraltar: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Sperrgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.1, S. 125 bestätigt
+  certainty: likely
+  sections:
+  - sec-06-03-sperrgebiete
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Sperrgebiete: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-03-sperrgebiete
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Weitere Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 6.2, S. 105 bestätigt
+  certainty: likely
+  sections:
+  - sec-06-04-weitere-gefahren
