@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Hafentarif 2021 der Hafenbehörde (Anweisung Nr. 4/2021) und Seite der Projektgesellschaft Durrës Yachts & Marina gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-002, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Lotsenübernahme Durrës nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 9.8, PDF-S. 156).
+
 ## Manuskript
 
 ### Ansteuerung
@@ -43,7 +45,7 @@ Die Durrës-Bank und die Talbot-Untiefe mit weniger als 4 m reichen bis etwa 2 s
 
 ### Hafen
 
-Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar und steigen bei 41°22,6'N, 19°23,4'E über. Lotsenpflichtig sind Schiffe unter fremder Flagge über 500 BRZ und kleinere beim ersten Anlaufen des Lotsengebiets; Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
+Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar; drei Lotsengesellschaften teilen sich die Kanäle. Sie steigen bei 41°16,2'N, 19°26,7'E über (Seehandbuch 2026). Lotsenpflichtig sind Schiffe unter fremder Flagge über 500 BRZ und kleinere beim ersten Anlaufen des Lotsengebiets; Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
 
 ### Yachten
 

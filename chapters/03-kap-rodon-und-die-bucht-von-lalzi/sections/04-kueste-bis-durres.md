@@ -29,12 +29,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026, berichtigt bis 29.10.2026 (src-nga-pub132-2026), Abschn. 9.9, PDF-S. 157 (Porto Romano, neu in dieser Ausgabe). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-6.md`.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): überholter Satz zu Porto Romano entfernt nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 9.9, PDF-S. 157).
+
 ## Manuskript
 
 Zwischen dem Gji i Durrësit und Kep i Rodonit ist die Küste hoch und zerklüftet, im deutlichen Gegensatz zum Flachland weiter südlich.
 
 ### Porto Romano
 
-Nördlich von Durrës entsteht mit Porto Romano ein neuer Güterhafen; der Umschlag soll dorthin aus dem Stadthafen von Durrës verlegt werden (siehe 4.2). Porto Romano gehört zum Bereich des Hafenkapitanats Durrës. Lage, Zufahrt und Seezeichen sind in den ausgewerteten Quellen nicht beschrieben; ein Anlaufen ist für Yachten nicht vorgesehen.
+Nördlich von Durrës entsteht mit Porto Romano ein neuer Güterhafen; der Umschlag soll dorthin aus dem Stadthafen von Durrës verlegt werden (siehe 4.2). Porto Romano gehört zum Bereich des Hafenkapitanats Durrës. Ein Anlaufen ist für Yachten nicht vorgesehen.
 
 Erst die Ausgabe 2026 des Seehandbuchs beschreibt den Hafen. Porto Romano (41°23'N, 19°25'E) liegt unmittelbar nördlich von Durrës und wird weiter ausgebaut. Am Ende einer Mole im Norden liegt ein Tankerterminal, an einer Mole in der Mitte des Hafens ein Terminal für flüssige Güter, am Südrand liegen mehrere Kais für Schüttgut. Angelaufen wird der Hafen von Schiffen bis etwa 184 m Länge und 11,7 m Tiefgang. Lotsenpflicht besteht nach dem Seehandbuch für ausländische Schiffe und für Schiffe über 500 BRZ (zur Befreiung von Vergnügungsfahrzeugen siehe 1.1). Die Lotsen steigen bei 41°22,6'N, 19°23,4'E oder bei 41°21,8'N, 19°23,6'E über und sind über UKW-Kanal 13 erreichbar; das Hafenkapitanat Durrës hört Kanal 15 und 16.
