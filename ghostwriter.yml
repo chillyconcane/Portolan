@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Die Nordwestküste und die Balagne: Kapitel 1 – Der Golfe de Porto, Girolata und Scandola; Kapitel 2 – Calvi; Kapitel 3 – L’Île-Rousse; Kapitel 4 – Saint-Florent und die Agriates. Der Band begleitet.'
-  description: 'Die Nordwestküste und die Balagne: Kapitel 1 – Der Golfe de Porto, Girolata und Scandola; Kapitel 2 – Calvi; Kapitel 3 – L’Île-Rousse; Kapitel 4 – Saint-Florent und die Agriates. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Nordwestküste Korsikas und die Balagne: Porto, Girolata, Scandola, Galeria, Calvi, L''Île-Rousse, die Agriates und Saint-Florent, mit Feuern, Ankerplätzen, Hafenregeln und Schutzgebieten.'
+  description: 'Die hohe, rote Westküste zwischen Cap Rosso und der Revellata bietet nur wenige Ankerplätze, die bei Westdünung unhaltbar werden, und umschließt das Reservat Scandola. Der Band beschreibt den Golfe de Porto mit Girolata, Galeria und Crovani, die Häfen Calvi und L''Île-Rousse mit Feuern, Lotsen, Funk, Reeden und den Regeln für kleine Fahrzeuge, die Untiefen vor Algajola und L''Île-Rousse, die Küste der Agriates und den Golfe de Saint-Florent mit Yachthafen und Verbotszonen. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-der-golfe-de-porto-girolata-und-scandola
     public: true

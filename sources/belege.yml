@@ -1,1 +1,130 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Porto und Girolata: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.31, S. 275–276; 11.32, S. 276
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Scandola und die Reservatsgrenzen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.31, S. 275–276; 11.33, S. 276–277
+  certainty: likely
+  sections:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Scandola und die Reservatsgrenzen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8040
+  certainty: confirmed
+  sections:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+- id: bel-0004
+  src: src-pnrc-scandola
+  claim: 'Scandola und die Reservatsgrenzen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Galeria und die westliche Ansteuerung von Calvi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.33, S. 276–277; 11.34, S. 277
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Galeria und die westliche Ansteuerung von Calvi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8044, 8048
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Calvi, Golfreede und Hafen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.35, S. 277; 11.36, S. 277–278
+  certainty: likely
+  sections:
+  - sec-02-02-calvi-golfreede-und-hafen
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Calvi, Golfreede und Hafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8052, 8056, 8060
+  certainty: confirmed
+  sections:
+  - sec-02-02-calvi-golfreede-und-hafen
+- id: bel-0009
+  src: src-nga-pub140-2025
+  claim: 'Calvi, Golfreede und Hafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-calvi-golfreede-und-hafen
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Inselgruppe, Hafen und Außenreede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.38, S. 278–279; 11.39, S. 278–279
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Inselgruppe, Hafen und Außenreede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8068, 8072
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub140-2025
+  claim: 'Inselgruppe, Hafen und Außenreede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Vorgelagerte Untiefen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.37, S. 278; 11.39, S. 278–279
+  certainty: likely
+  sections:
+  - sec-03-02-vorgelagerte-untiefen
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Vorgelagerte Untiefen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8064
+  certainty: confirmed
+  sections:
+  - sec-03-02-vorgelagerte-untiefen
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Agriates und der äußere Golf: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.40, S. 279
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Agriates und der äußere Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8076
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Saint-Florent und innere Liegeflächen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.41, S. 279
+  certainty: likely
+  sections:
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Saint-Florent und innere Liegeflächen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8080, 8084, 8088, 8092, 8096
+  certainty: confirmed
+  sections:
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+- id: bel-0019
+  src: src-pnm-cap-corse-navigation
+  claim: 'Saint-Florent und innere Liegeflächen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-saint-florent-und-innere-liegeflaechen

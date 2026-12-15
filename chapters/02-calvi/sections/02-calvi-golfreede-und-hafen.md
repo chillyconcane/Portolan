@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Calvi, Golfreede und Hafen.
+Golf und Hafen Calvi mit Landmarken, Hafenanlagen, Feuern, Lotsen, Funk, Ankerplätzen, Verboten und den Regeln für Segler und kleine Fahrzeuge beschreiben.
 
 ## Kurzbeschreibung
 
-Calvi, Golfreede und Hafen.
+Golf zwischen Punta San Francesco und Pointe Caldano mit Mont Grosso und Montemaggiore als Marken; Hafen südlich der Zitadelle mit Yachthafen und Fährkai Quai Nord; Marina auf UKW 9; Ankerplätze bei West- und Südwestwind, zwei Ankerkreise; Kabelverbot vor der Punta San Francesco; Löschflugzeuge im Sommer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 259–263; PDF-Seiten 266–270.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln in der Hafenzufahrt Calvi). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.35, S. 277; 11.36, S. 277–278. Feuer Pub. 113 (Nov. 2025) Nr. 8052, 8056, 8060. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
 ## Manuskript
 
-Calvi liegt südöstlich seiner markanten Zitadelle. Der Hafen besitzt eine geschützte Yachtanlage und einen gesonderten Fährliegeplatz. Für Quai Nord nennt die NGA 140 m Länge und die Aufnahme von Fahrzeugen bis 7,5 m Tiefgang. Der Golf bietet bei West- und Südwestwind gute Ankerbedingungen; Nord- und Nordostwind erzeugen raue See. Östlich des Hafens bestehen geregelte Ankerflächen. Vor Punta San Francesco landen Seekabel an; im zugehörigen Bereich sind Ankern, Schleppnetzfischerei und Baggern verboten. Im Sommer können Löschflugzeuge den Golf nutzen.
+### Calvi
 
-Für die Zufahrt und die Ankerflächen von Calvi gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
+Der Golfe de Calvi (42°34′N 8°47′E) öffnet sich zwischen der Pointe Saint-François (Punta San Francesco), 0,7 sm östlich der Pointe de Revellata, und der Pointe Caldano mit einem Turm, 2 sm ostnordöstlich. Von See erkennt man ihn am 1.941 m hohen Mont Grosso, 8,5 sm südöstlich der Punta San Francesco, und am Ostende der Bergkette dahinter. Weitere Marken sind die Kapelle Madonna della Serra auf 216 m, 1,5 sm südwestlich der Punta San Francesco, der rote Bahnhof Calenzana-Lumio am Golfende, der flache Gipfel der 803 m hohen Bestia und an ihrem Westhang das Dorf Montemaggiore mit schlankem Kirchturm.
+
+Calvi (42°34′N 8°46′E) liegt dicht südöstlich der Punta San Francesco. Die Oberstadt umschließen die Mauern der auffälligen Zitadelle mit einem Glockenturm, die Unterstadt südwestlich davon überragen zwei Forts und ein hoher, schlanker Kirchturm. Der Hafen liegt südlich der Zitadelle und östlich der Unterstadt und ist durch das Land gegen Nordost geschützt. Eine kleine Mole vor der Südostspitze der Zitadelle gibt bei Nord- und Nordostwind teilweise Schutz. Ein Wellenbrecher schützt den großen Yachthafen. Calvi ist ein wichtiger Fährhafen: Der Quai Nord, 140 m lang, mit RoRo-Anlage, nimmt Schiffe bis 120 m Länge und 7,5 m Tiefgang auf; südlich davon liegt eine Festmachetonne. Am Fuß der Zitadelle zeigt ein Mast Oc(2) G 6s, 30 m, 8 sm, der Molenkopf Q G, 10 m, 8 sm, der Kopf des Wellenbrechers Fl R 4s, 6 m, 7 sm (Stand 2025).
+
+Für Schiffe ab 60 m Länge besteht Lotsenpflicht; die Lotsen kommen von der Station Haute-Corse in Bastia. Wer Calvi nicht regelmäßig anläuft, bestellt den Lotsen 24 Stunden vorher und bestätigt eine Stunde vor Ankunft. Der Handelshafen hört bei Schiffsbewegungen auf UKW 12, Fischerei- und Yachthafen auf UKW 9, die Signalstation L'Île-Rousse auf UKW 16.
+
+Bei West- und Südwestwind ankert man im Golf ausgezeichnet, Nord- und Nordostwind dagegen bringen raue See. Östlich des Hafens liegen Gebiete mit Ankerbeschränkung, dazu zwei ausgewiesene Ankerkreise: 100 m Radius um 42°33,9′N 8°46,4′E und 150 m Radius um 42°34,3′N 8°46,0′E. Bei der Punta San Francesco landen mehrere Seekabel an; im Umkreis von 0,6 sm nordnordöstlich der Spitze sind Ankern, Schleppnetzfischerei und Baggern verboten. Nordöstlich von Calvi liegt ein geregeltes Gebiet nach Seekarte. Im Sommer können Löschflugzeuge im Golf Wasser aufnehmen.
+
+Für Zufahrt und Ankerflächen von Calvi gelten besondere Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese nicht, und Sportboote fahren dort nur, um ein- und auszulaufen oder einen Ankerplatz zu erreichen. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; ihre Grenzen zeigt die Seekarte.

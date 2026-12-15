@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-korsika-nordwest-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-calvi-golfreede-und-hafen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Yachthafen Calvi: Liegeplätze, Tiefen und Anmeldung fehlen; nur UKW 9 aus der Quelle.'
+  richtung: Hafenseite Calvi prüfen und Marina-Angaben mit Stand ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-02-saint-florent-und-innere-liegeflaechen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen Saint-Florent und L'Île-Rousse (3.1) ohne Liegeplatzzahl, Tiefen, Funk und Anmeldung; Sant'Ambrogio ebenso.
+  richtung: Hafenseiten auswerten und Angaben mit Stand ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Reservat Scandola: Zonen, Ankerverbote, Zeitregeln und Erlassnummern nicht konkret benannt.'
+  richtung: Aktuelle Präfekturerlasse und Zonenplan (PNRC, Préfecture maritime) auswerten und mit Stand eintragen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Elbo, Capo al Cavallo, Algajola ohne Position; Porto und Girolata nur mit OSM-Position.
+  richtung: Positionen aus Seekarte oder Quelle ergänzen bzw. prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: Golfe de Peru, Chioni und Arone (zwischen Cargèse und Cap Rosso) stehen in diesem Band im Überblick, nicht im Band
+    Südwestküste, und haben keinen eigenen Ort.
+  richtung: Zuordnung zwischen Band 5 und 6 bestätigen; ggf. eigenen Ort Arone anlegen.
+  status: offen

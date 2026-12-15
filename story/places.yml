@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-golfe-de-porto
-  name: "Golfe de Porto"
-  kind: "Golf"
+  name: Golfe de Porto
+  kind: Golf
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-girolata
-  name: "Girolata"
-  kind: "Ort"
+  name: Girolata
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-scandola
-  name: "Scandola"
-  kind: "Ort"
+  name: Scandola
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-scandola-und-die-reservatsgrenzen
@@ -36,10 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-calvi
-  name: "Calvi"
-  kind: "Ort"
+  name: Calvi
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-calvi-golfreede-und-hafen
@@ -49,10 +48,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-galeria
-  name: "Galeria"
-  kind: "Ort"
+  name: Galeria
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -61,55 +60,36 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-golfreede
-  name: "Golfreede"
-  kind: "Ort"
-  sections:
-  - sec-02-02-calvi-golfreede-und-hafen
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-l-ile-rousse
-  name: "L’Île-Rousse"
-  kind: "Ort"
+  name: L’Île-Rousse
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  - sec-03-02-vorgelagerte-untiefen
   position:
     lat: 42.6345
     lon: 8.9381
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-inselgruppe
-  name: "Inselgruppe"
-  kind: "Insel"
-  sections:
-  - sec-03-01-ueberblick
-- id: pl-aussenreede
-  name: "Außenreede"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
-- id: pl-vorgelagerte-untiefen
-  name: "Vorgelagerte Untiefen"
-  kind: "Ort"
-  sections:
-  - sec-03-02-vorgelagerte-untiefen
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-saint-florent
-  name: "Saint-Florent"
-  kind: "Ort"
+  name: Saint-Florent
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-saint-florent-und-innere-liegeflaechen
   position:
-    lat: 47.6909
-    lon: 2.4746
-    accuracy: 500
+    lat: 42.68
+    lon: 9.29833
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Pub. 113 Nr. 8092 (Hafenfeuer, 42°40,8′N 9°17,9′E); Pub. 131 Abschn. 11.41 (Golf 42°42′N 9°18′E)"
 - id: pl-agriates
-  name: "Agriates"
-  kind: "Ort"
+  name: Agriates
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -118,4 +98,132 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-cap-rosso
+  name: Cap Rosso
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.23333
+    lon: 8.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.32, S. 259, PDF-S. 266: 42°14''N., 8°32''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-gargalu
+  name: Gargalu
+  kind: Insel
+  sections:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  position:
+    lat: 42.36667
+    lon: 8.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 131 Abschn. 11.33 (42°22′N 8°33′E)"
+- id: pl-elbo
+  name: Elbo
+  kind: Bucht
+  sections:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+- id: pl-crovani
+  name: Crovani
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.46667
+    lon: 8.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.34, S. 260, PDF-S. 267: 42°28''N., 8°29''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-al-cavallo
+  name: Capo al Cavallo
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-revellata
+  name: Revellata
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.58333
+    lon: 8.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.34, S. 260, PDF-S. 267: 42°35''N., 8°43''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-sant-ambrogio
+  name: Sant'Ambrogio
+  kind: Ort
+  sections:
+  - sec-03-02-vorgelagerte-untiefen
+  position:
+    lat: 42.60167
+    lon: 8.83
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 8064 (Hafenfeuer, 42°36,1′N 8°49,8′E)"
+- id: pl-algajola
+  name: Algajola
+  kind: Ort
+  sections:
+  - sec-03-02-vorgelagerte-untiefen
+- id: pl-lozari
+  name: Lozari
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.65
+    lon: 9.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.40, S. 262, PDF-S. 269: 42°39''N., 9°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-mortella
+  name: Punta Mortella
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.71667
+    lon: 9.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.40, S. 262, PDF-S. 269: 42°43''N., 9°16''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-fornali
+  name: Cap Fornali
+  kind: Kap
+  sections:
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  position:
+    lat: 42.68833
+    lon: 9.28167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 8084 (42°41,3′N 9°16,9′E)"
+- id: pl-pointe-vecchiaia
+  name: Pointe Vecchiaia
+  kind: Kap
+  sections:
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  position:
+    lat: 42.715
+    lon: 9.325
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 8080 (Feuer 0,5 sm östlich der Spitze, 42°42,9′N 9°19,5′E)"
