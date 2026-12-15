@@ -1,0 +1,218 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 13
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 4
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: Viareggio
+  nr: '7856'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 43°51,7′N 10°14,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 31.7
+    tragweite_sm: 22
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: SECCHE DELLA MELORIA / Shoal, N., on NW. extremity
+  nr: '7872'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 43°35,5′N 10°12,6′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl G 3s
+  - Fl(3) WG 10s
+  - Fl(3) R 10s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 20, 250, 330, 52, 8,9 m; Liste: Feuerhöhe 18 m, Bauwerk 20.1 m'
+- id: fa-03
+  ort: SECCHE DELLA MELORIA / Shoal, NE. extremity
+  nr: '7874'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 43°35,3′N 10°15,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl G 3s
+  - Fl(3) WG 10s
+  - Fl(3) R 10s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 20, 250, 330, 52, 8,9 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-04
+  ort: SECCHE DELLA MELORIA / Bank, S. edge
+  nr: '7876'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 43°32,8′N 10°13,2′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl G 3s
+  - Fl(3) WG 10s
+  - Fl(3) R 10s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 20, 250, 330, 52, 8,9 m; Liste: Feuerhöhe 18 m, Bauwerk 17.1 m'
+- id: fa-05
+  ort: LIVORNO (LEGHORN) / Diga Meloria, head
+  nr: '7880'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.G. 10s
+    position: 43°33,4′N 10°17,2′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) WG 10s
+  - Fl(3) R 10s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 15, 18, 20, 250, 330, 52, 8,9 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-06
+  ort: LIVORNO (LEGHORN) / Diga Meloria, head
+  nr: '7880'
+  abschnitt: sec-02-02-reede-und-verkehrskontrolle
+  liste:
+    kennung: Fl.(3)W.G. 10s
+    position: 43°33,4′N 10°17,2′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 50, 9 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-07
+  ort: LIVORNO (LEGHORN) / Livorno
+  nr: '7892'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 43°32,5′N 10°17,7′E
+    feuerhoehe_m: 52
+    bauwerkshoehe_m: 52.1
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: LIVORNO (LEGHORN) / Livorno
+  nr: '7892'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 43°32,5′N 10°17,7′E
+    feuerhoehe_m: 52
+    bauwerkshoehe_m: 52.1
+    tragweite_sm: 24
+  text_kennung:
+  - Fl(4) W 20s
+  - Fl(3) WG 10s
+  - Fl(3) R 10s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 18, 20, 313, 52, 8,9 m; Liste: Feuerhöhe 52 m, Bauwerk 52.1 m'
+- id: fa-09
+  ort: Secche di Vada, off Capo Cavallo
+  nr: '8980'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 43°19,2′N 10°21,9′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18 m; Liste: Feuerhöhe 18 m, Bauwerk 18.0 m'
+- id: fa-10
+  ort: Secche di Vada, off Capo Cavallo / Head of pier 0.8 km. WNW. of village
+  nr: '8984'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.G., F.R. (vert.)
+    position: 43°21,1′N 10°26,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - F G
+  - F R
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 13, 16, 18, 2, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-11
+  ort: Porto Baratti
+  nr: '8988'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 42°59,6′N 10°29,8′E
+    feuerhoehe_m: 75
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 9
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 286, 75 m; Liste: Feuerhöhe 75 m, Bauwerk 4.0 m'
+- id: fa-12
+  ort: Isola Palmaiola
+  nr: '8992'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 42°51,9′N 10°28,6′E
+    feuerhoehe_m: 105
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 105, 71 m; Liste: Feuerhöhe 105 m, Bauwerk 14.0 m'
+- id: fa-13
+  ort: PORTOVECCHIO DI PIOMBINO / Beacon No. 3
+  nr: '9014'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.Y. 3s
+    position: 42°54,0′N 10°32,3′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null

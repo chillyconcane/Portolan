@@ -12,8 +12,8 @@ Das Kapitel beschreibt Livorno und die Secche della Meloria so, dass der Skipper
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Meloria und Livornos Zufahrten | `revision` |
-| 2.2 | Reede und Verkehrskontrolle | `revision` |
+| 2.1 | Secche della Meloria und Livorno | `revision` |
+| 2.2 | Reede und Verkehrsregeln von Livorno | `revision` |
 
 ## Kapitelstatus
 
