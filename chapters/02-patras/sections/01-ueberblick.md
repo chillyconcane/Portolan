@@ -26,7 +26,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Übungsgebiet Minenkriegführung westlich Patras, Ankündigung 48 h: Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, PDF-S. 331. Befund `quellen-abgleich/q6-mar-ion.md`, V3.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten. Belege: Pub. 132 (2020) Abschn. 7.14, S. 124; 7.16, S. 124–125; 7.18, S. 125; Feuer Pub. 113 (Nov. 2025) Nr. 14744, 14750, 14752, 14761, 14763, 14763.5, 14764, 14768, 14776, 14780. Hafenräume nach dem Webauftritt der Hafengesellschaft (`src-olpa-patras-haefen-2026`). Hafenamt-Kontakt (UKW 12 und 18, patra@hcg.gr) Stand 2020/2024; amtlich prüfen, Nachlauf. Marina-Liegeplätze ohne Beleg. Übungsgebiet nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), PDF-S. 331, wie im Altstand. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten. Belege: Pub. 132 (2020) Abschn. 7.14, S. 124; 7.16, S. 124–125; 7.18, S. 125; Feuer Pub. 113 (Nov. 2025) Nr. 14744, 14750, 14752, 14763, 14763.5, 14764, 14768, 14776, 14780. Hafenräume nach dem Webauftritt der Hafengesellschaft (`src-olpa-patras-haefen-2026`). Hafenamt-Kontakt (UKW 12 und 18, patra@hcg.gr) Stand 2020/2024; amtlich prüfen, Nachlauf. Marina-Liegeplätze ohne Beleg. Übungsgebiet nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), PDF-S. 331, wie im Altstand. Keine Freigabe.
 
 ## Manuskript
 
@@ -50,7 +50,7 @@ Feuer (Stand 2025): Lakkopetra Fl Y 3s, Feuerhöhe 6 m, Tragweite 3 sm; Kato Ach
 
 Die Stadt liegt am Südufer und ist von See aus gut auszumachen. Vor ihr liegen zwei große Hafenanlagen mit mehreren Becken, geschützt durch einen langen, frei liegenden Wellenbrecher. Man läuft direkt aus dem Golf an und fährt nördlich oder südlich um den jeweiligen Wellenbrecher ein. Die Hafengesellschaft unterscheidet Nordhafen und Südhafen und nennt eine Marina im Stadtzentrum. Die Handelskais für Stückgut, Ro-Ro-, Fähr- und Containerschiffe haben 6,5 bis 12 m Wassertiefe; sie sind kein Liegeplatzplan für Yachten. Eine ausgedehnte Marina mit eigenem Wellenbrecher liegt dicht nördlich des Haupthafens.
 
-Feuer (alle Stand 2025): Marina, Nordkopf des Wellenbrechers F G, Feuerhöhe 6 m, Tragweite 1 sm; Wellenbrecherkopf Fl G 5s, Feuerhöhe 12 m, Tragweite 8 sm; Astingos-Pier Fl R 5s, Feuerhöhe 7 m, Tragweite 8 sm; Kalavryta-Mole Fl G 1,5s, Feuerhöhe 7 m, Tragweite 3 sm; Agios-Andreas-Mole Fl G 6s, Feuerhöhe 8 m, Tragweite 10 sm; Knick des frei liegenden Wellenbrechers Fl G 1,5s, Feuerhöhe 3 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Wellenbrecherkopf Fl G 5s, Feuerhöhe 9 m, Tragweite 8 sm; Astingos-Pier Fl R 5s, Feuerhöhe 10 m, Tragweite 8 sm; Kalavryta-Mole Fl G 1,5s, Feuerhöhe 8 m, Tragweite 3 sm; Agios-Andreas-Mole Fl G 6s, Feuerhöhe 8 m, Tragweite 10 sm; Knick des frei liegenden Wellenbrechers Fl G 1,5s, Feuerhöhe 4 m, Tragweite 3 sm.
 
 #### Landmarken
 
