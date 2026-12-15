@@ -24,8 +24,10 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026), Abschn. 1.24, PDF-S. 27–29 (geschlossene Liegeplätze). Nur fehlende Stelle ergänzt, vorhandener Text unverändert; Abweichung zur Meldung von 1993 nur in der Befunddatei. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
+**Textvorschläge Q6 15.12.2026 (Issue #2308):** Meldung von 1993 nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026), Abschn. 1.24, gestrichen; Text angepasst (V2, Projektordner `quellen-abgleich/q6-west-b.md`).
+
 ## Manuskript
 
-Bengasi, in der NGA Banghazi, liegt auf einem niedrigen Vorsprung am östlichen Eingang der Syrte. Der Hafen wird durch Wellenbrecher geschützt und in äußere, mittlere und innere Teile gegliedert. Die im Text genannten Zufahrts- und Beckentiefen beruhen teilweise auf Meldungen von 1988 und 1993; sie werden nicht als aktuelle Peilungen behandelt. Wind kann den Hafenwasserstand um 0,6 m verändern. West und Nordwest verstärken den süd- bis südwestsetzenden Außenstrom und können schweren Schwell in den Hafen tragen.
+Bengasi, in der NGA Banghazi, liegt auf einem niedrigen Vorsprung am östlichen Eingang der Syrte. Der Hafen wird durch Wellenbrecher geschützt und in äußere, mittlere und innere Teile gegliedert. Die im Text genannten Zufahrts- und Beckentiefen beruhen teilweise auf einer Meldung von 1988; die Meldung von 1993 über neue Kais mit 10 bis 12 m steht in der Ausgabe 2026 des Seehandbuchs nicht mehr. Die Tiefen werden nicht als aktuelle Peilungen behandelt. Wind kann den Hafenwasserstand um 0,6 m verändern. West und Nordwest verstärken den süd- bis südwestsetzenden Außenstrom und können schweren Schwell in den Hafen tragen.
 
 In der Ausgabe 2026 der NGA-Unterlagen sind fünf Liegeplätze des Hafens als geschlossen gemeldet; welche, steht in der Liegeplatztabelle des Originals.
