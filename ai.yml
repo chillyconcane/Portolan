@@ -1,2 +1,3 @@
 ai:
   default_provider: openhands
+  default_model: deepseek-v4.1-flash
