@@ -237,3 +237,29 @@ references:
       - 3
   gw:
     kind: web
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für Abschnitt 5.4 (Zypern, Ein- und Ausreisehäfen, PDF-S. 206),
+    6.1 (Schieß- und Übungsgebiete Türkei, PDF-S. 750, 752–753, 763; U-Boote Zypern, PDF-S. 206)
+    und 6.3 (Meeresreservate Zypern, PDF-S. 206). Planungsleitfaden für die Berufsschifffahrt,
+    kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

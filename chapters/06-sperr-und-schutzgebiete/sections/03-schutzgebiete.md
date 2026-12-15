@@ -23,6 +23,8 @@ Göcek mit Bojenpflicht ab 2026, Lara-Toxeftra und Akamas auf Zypern, offene Sch
 
 Fachabgleich gegen Hürriyet Daily News (22.2.2026), Yachting Magazine (16.2.2026), Cyprus Mail (16.5.2025), Europarat/Berner Konvention (Akamas). Offen (Nachlauf): Grenzen und Regeln der Schutzgebiete Kaş-Kekova, Patara und Köyceğiz-Dalyan.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Zypern PDF-S. 206 (Meeresreservate). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+
 ## Manuskript
 
 An der lykischen Küste und auf Zypern gibt es Meeres- und Küstenschutzgebiete mit Regeln zum Ankern und Fischen, dazu Brutstrände von Meeresschildkröten.
@@ -34,3 +36,7 @@ Seit der Saison 2026 dürfen Yachten in den ausgewiesenen Buchten des Schutzgebi
 ### Lara-Toxeftra und Akamas (Zypern)
 
 Im Schutzgebiet Lara-Toxeftra an der Westküste nisten Meeresschildkröten. Vom 1. Mai bis 31. Oktober ist das Befahren und Ankern im Schutzgebiet bis zur 20-m-Linie verboten; ausgenommen ist die kleine Küstenfischerei. Vom 1. Juni bis 30. September gelten am Strand zusätzliche Verbote, ganzjährig sind Feuer und Fahrzeuge untersagt. Zuständig ist die Fischereibehörde. Die Akamas-Halbinsel ist wegen ihrer Brutstrände Gegenstand eines Verfahrens nach der Berner Konvention, in dem auch ankernde Boote als Gefahr genannt werden.
+
+### Meeresreservate vor der Südküste Zyperns
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt drei Meeresreservate: südöstlich von Paphos bei etwa 34°42,9′N 32°27,0′E, in der Akrotiri-Bucht östlich und südöstlich von Limassol bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E sowie westlich und nordwestlich von Kap Greco. Welche Regeln dort für Ankern und Fischen gelten, sagt das Handbuch nicht; das ist vor dem Ankern bei der Fischereibehörde oder der Hafenbehörde zu erfragen, die Grenzen zeigt die Seekarte.

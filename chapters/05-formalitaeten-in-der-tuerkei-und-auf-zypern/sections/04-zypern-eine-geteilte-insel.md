@@ -23,8 +23,12 @@ Republik Zypern in der EU, Nordzypern, geschlossene Häfen im Norden, Einreiseh�
 
 Fachabgleich gegen noonsite (Zypern, Formalitäten Stand 2019, Nordzypern 7/2023; Zoll 10/2023) und DIPAE (Zypern). Offen (Nachlauf): direkte Einreise aus der Türkei in die Republik Zypern; genaue Rechtsgrundlage der Strafen.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Zypern PDF-S. 206 (Ein- und Ausreisehäfen, Fahrten zwischen Nord und Süd). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+
 ## Manuskript
 
 Zypern ist seit 1974 geteilt. Die Republik Zypern ist Mitglied der EU; der Norden wird von der Türkischen Republik Nordzypern verwaltet, die nur die Türkei anerkennt. Die Republik Zypern betrachtet die Häfen im Norden als geschlossen. Nach Auffassung der Republik ist die Einreise über einen Hafen oder Flughafen im Norden illegal. Skippern, die vorher im Norden waren, drohen nach Revierportalen hohe Geldstrafen und unter Umständen Haft; eine genaue Rechtsgrundlage nennen sie nicht. Sie raten, zwischen Nord und Süd immer über die Türkei oder eine griechische Insel zu fahren.
 
 Einreisehäfen der Republik Zypern sind übereinstimmend Larnaka, Limassol, Paphos und Latsi sowie die Marinas von Limassol und Larnaka; je nach Quelle kommen die Marina Agia Napa und die Saint-Raphael-Marina bei Limassol hinzu. Im Norden klarieren die Marinas gegen Gebühr ein und aus, wenn sie einige Tage vorher mit den Passdaten der Crew benachrichtigt werden; Pässe werden dort nicht gestempelt. Yachten unter russischer Flagge dürfen seit 2022 keinen zyprischen Hafen anlaufen.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt nur Limassol, Larnaca und Paphos als zugelassene Ein- und Ausreisehäfen der Republik Zypern. Nach dem Handbuch dürfen Schiffe aus der Türkei jeden Ankunftshafen der Republik anlaufen und vom Norden aus in die Türkei fahren, aber nicht vom Norden in einen Hafen im Süden; von einer Fahrt aus dem Süden in den Norden rät es ab. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie diese Regeln auf eine Sportyacht angewendet werden. Einreisehafen und Abfertigung sind deshalb vor der Überfahrt mit der Hafenbehörde oder einem dort zugelassenen Agenten zu klären.
