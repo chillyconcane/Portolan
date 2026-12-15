@@ -76,4 +76,4 @@ Nördlich des Wellenbrechers liegt eine offene Reede auf 18 bis 22 m über Feins
 
 #### Feuer
 
-Feuer (alle Stand 2025): Hauptfeuer Fl(3) W 15s, Feuerhöhe 93 m, Tragweite 26 sm, runder Turm, sichtbar 058°–248°, von Osten kommend über 237° durch das Plateau de Touent verdeckt; Les Deux Frères Fl(2) G 6s, Feuerhöhe 26 m, Tragweite 5 sm, von See nicht als Turm erkennbar; Jetée Nord, Kopf Oc R 4s, Feuerhöhe 17 m, Tragweite 8 sm; Sporn 0,4 km ostsüdöstlich des Nordwellenbrecherkopfs F R, Feuerhöhe 8 m, Tragweite 6 sm; Mole E F G, Feuerhöhe 8 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Hauptfeuer Fl(3) W 15s, Feuerhöhe 93 m, Tragweite 23 sm, runder Turm, sichtbar 058°–248°, von Osten kommend über 237° durch das Plateau de Touent verdeckt; Les Deux Frères Fl(2) G 6s, Feuerhöhe 28 m, Tragweite 14 sm, von See nicht als Turm erkennbar; Jetée Nord, Kopf Oc R 4s, Feuerhöhe 12 m, Tragweite 13 sm; Sporn 0,4 km ostsüdöstlich des Nordwellenbrecherkopfs Fl R 3,5s, Feuerhöhe 8 m, Tragweite 9 sm; Mole E F G, Feuerhöhe 8 m, Tragweite 5 sm.

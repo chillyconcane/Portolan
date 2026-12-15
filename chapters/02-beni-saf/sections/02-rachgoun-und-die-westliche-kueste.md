@@ -60,4 +60,4 @@ Im Kanal südlich der Insel liegt ein Ankerplatz mit Schutz gegen Nord- und Nord
 
 #### Feuer
 
-Feuer (Stand 2025): Île Rachgoun Fl(2) R 10s, Feuerhöhe 81 m, Tragweite 16 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel.
+Feuer (Stand 2025): Île Rachgoun Fl(2) R 6s, Feuerhöhe 81 m, Tragweite 23 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel.

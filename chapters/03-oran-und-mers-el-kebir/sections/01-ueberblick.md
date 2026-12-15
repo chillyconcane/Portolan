@@ -62,4 +62,4 @@ Nordwind kann mehrere Liegeplätze an den Kais unhaltbar machen. Wind aus Wests�
 
 #### Feuer
 
-Feuer (alle Stand 2025): Richtlinie, Unterfeuer Oc(2+1) R 12s, Feuerhöhe 53 m, Tragweite 9 sm, sichtbar 244°–274°; Oberfeuer 330 m in 259° Oc(2+1) R 12s, Feuerhöhe 67 m, Tragweite 16 sm; Nordmole, Kopf VQ(4) W 2s, Feuerhöhe 13 m, Tragweite 9 sm; Sporn, Kopf Fl G 4s, Feuerhöhe 5 m, Tragweite 3 sm; Ostmole, Kopf Fl R 4s, Feuerhöhe 14 m, Tragweite 12 sm; Ostecke Mole Triangulaire Q W, Feuerhöhe 14 m, Tragweite 13 sm.
+Feuer (alle Stand 2025): Richtlinie, Unterfeuer Oc(2+1) R 12s, Feuerhöhe 53 m, Tragweite 9 sm, sichtbar 244°–274°; Oberfeuer 330 m in 259° Oc(2+1) R 12s, Feuerhöhe 67 m, Tragweite 16 sm; Nordmole, Kopf Fl(3) W 6s, Feuerhöhe 13 m, Tragweite 9 sm; Sporn, Kopf Fl G 4s, Feuerhöhe 5 m, Tragweite 5 sm; Ostmole, Kopf Fl R 4s, Feuerhöhe 14 m, Tragweite 9 sm; Ostecke Mole Triangulaire Q W, Feuerhöhe 14 m, Tragweite 13 sm.

@@ -38,7 +38,7 @@ Die Inselgruppe liegt 9,2 sm nordnordöstlich von Cap Figalo und besteht aus zwe
 
 Im Kanal zwischen der Gruppe und dem Festland ist mindestens 1 sm Abstand zu den Inseln zu halten. Die Ströme um die Inseln sind stark und unregelmäßig.
 
-Feuer (Stand 2025): Îles Habibas Fl W 5s, Feuerhöhe 112 m, Tragweite 26 sm, quadratischer Turm auf einem Gebäude.
+Feuer (Stand 2025): Îles Habibas Fl W 5s, Feuerhöhe 112 m, Tragweite 23 sm, quadratischer Turm auf einem Gebäude.
 
 ### Cap Sigale und Les Moules
 
@@ -52,7 +52,7 @@ Cap Lindles, 5 sm nordöstlich von Cap Sigale, ist von steilen Kliffs gesäumt. 
 
 Vesta Rock liegt etwa 0,6 sm nordnordwestlich der Île Plane mit 3,7 m Wassertiefe und bricht bei mäßiger See nicht. Der Kanal zwischen Île Plane und Cap Lindles ist frei von Gefahren.
 
-Feuer (Stand 2025): Île Plane Fl(2) W 6s, Feuerhöhe 24 m, Tragweite 9 sm, Einzelgefahrenzeichen (schwarz-rot-schwarz).
+Feuer (Stand 2025): Île Plane Fl(2) W 4s, Feuerhöhe 24 m, Tragweite 9 sm, Einzelgefahrenzeichen (schwarz-rot-schwarz).
 
 ### Baie des Andalouses
 
@@ -62,7 +62,7 @@ Die Bucht öffnet sich zwischen Cap Lindles und Pointe Corales, 6 sm nordöstlic
 
 Pointe Corales ist das Nordwestende eines 67 m hohen Vorgebirges mit mehreren Felsen über Wasser davor; 2 sm südsüdöstlich liegt ein Flughafen. Cap Falcon bildet das felsige Nordostende desselben Vorgebirges und sieht von weitem wie eine Insel aus. Dicht nordöstlich liegen zwei große Felsen über Wasser, 0,2 sm nördlich ein von Felsen gesäumtes Inselchen.
 
-Feuer (Stand 2025): Cap Falcon Fl(4) W 25s, Feuerhöhe 104 m, Tragweite 31 sm, weißer achteckiger Turm.
+Feuer (Stand 2025): Cap Falcon Fl(4) W 25s, Feuerhöhe 104 m, Tragweite 22 sm, weißer achteckiger Turm.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

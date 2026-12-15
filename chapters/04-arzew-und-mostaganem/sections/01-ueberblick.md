@@ -42,7 +42,7 @@ Die Ufer sind meist niedrig, die Hügel dahinter liegen weit landeinwärts. Nach
 
 Die Île d'Arzew ist das südöstlichste Inselchen einer Gruppe 0,2 sm vor der Küste, 3 sm südöstlich von Cap Carbon. Die ganze Gruppe ist von Felsen und Untiefen gesäumt. Etwa 1 sm südsüdöstlich der Insel liegt die Banc de Madrague mit mindestens 9,3 m Wassertiefe, bezeichnet durch eine Leuchttonne. Die Banc des Trois Doigts mit mindestens 4,3 m reicht 0,6 sm südlich der Insel bis etwa 0,2 sm vor die Küste. Von Juli bis Dezember können in einem in der Karte begrenzten Gebiet 0,3 sm südöstlich der Insel Thunfischnetze stehen.
 
-Feuer (Stand 2025): Îlot d'Arzew Fl R 5s, Feuerhöhe 19 m, Tragweite 16 sm, weißer Turm, durch Cap Carbon verdeckt.
+Feuer (Stand 2025): Îlot d'Arzew Fl R 5s, Feuerhöhe 19 m, Tragweite 13 sm, weißer Turm, durch Cap Carbon verdeckt.
 
 ### Arzew
 
@@ -66,7 +66,7 @@ Die Reede ist gegen Wind aus Nord bis Nordnordost geschützt, doch steht zuweile
 
 #### Feuer
 
-Feuer (alle Stand 2025): Jetée du Large, Kopf Q(4) W 6s, Feuerhöhe 15 m, Tragweite 12 sm, weißer Turm mit schwarzer Spitze; Jetée Abri, Kopf Oc G 4s, Feuerhöhe 9 m, Tragweite 9 sm; Jetée Sud, Kopf Iso R 2s, Feuerhöhe 4 m, Tragweite 2 sm; Jetée Secondaire, Dalben 30 m östlich des Kopfs Fl R 4s, Feuerhöhe 6 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Jetée du Large, Kopf Fl(2+1) W 10s, Feuerhöhe 16 m, Tragweite 12 sm, weißer Turm mit schwarzer Spitze; Jetée Abri, Kopf Fl(2) G 4s, Feuerhöhe 10 m, Tragweite 9 sm; Jetée Sud, Kopf Iso R 2s, Feuerhöhe 4 m, Tragweite 2 sm; Jetée Secondaire, Dalben 30 m östlich des Kopfs Fl R 4s, Feuerhöhe 6 m, Tragweite 2 sm.
 
 ### Bethioua
 
@@ -82,4 +82,4 @@ Ankern nordöstlich des Sperrgebiets um Bethioua ist nur im Notfall oder für be
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westwellenbrecher, Kopf Fl G 2s; Ostwellenbrecher, Kopf Fl R 2s; Port de Servitude, Ostwellenbrecher Fl(2) R 6s; Westwellenbrecher Fl(2) G 6s; Feuerhöhe und Tragweite nicht angegeben.
+Feuer (alle Stand 2025): Westwellenbrecher, Kopf Fl G 2s; Ostwellenbrecher, Kopf Fl R 2s; Port de Servitude, Ostwellenbrecher Iso R 3s, Feuerhöhe 6 m, Tragweite 4 sm; Westwellenbrecher Fl(2) G 6s; Feuerhöhe und Tragweite nicht angegeben.

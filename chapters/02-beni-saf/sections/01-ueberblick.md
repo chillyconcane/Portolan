@@ -48,7 +48,7 @@ Vom Wellenbrecherkopf zieht eine Sandbank etwa 320 m nach Nordosten. Bei schwere
 
 #### Feuer
 
-Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Iso G 4s, Feuerhöhe 11 m, Tragweite 7 sm, sichtbar 072°–342°; Ostwellenbrecher, Kopf Oc(2) R 6s, Feuerhöhe 9 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Iso G 4s, Feuerhöhe 11 m, Tragweite 9 sm, sichtbar 072°–342°; Ostwellenbrecher, Kopf Oc(2) R 6s, Feuerhöhe 9 m, Tragweite 9 sm.
 
 ### Küste bis Cap Oulassa
 
