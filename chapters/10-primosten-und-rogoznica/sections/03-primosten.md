@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+Korrektur aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang nach Uredba o graničnim prijelazima, NN 79/2013 in der Fassung NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
+
 ## Manuskript
 
 Rt Kremik (43°35'N, 15°56'E), 4,3 sm NNW von Rt Movar, steigt steil aus dem Meer und ist leicht zu erkennen. Er trägt ein Feuer auf einem auffälligen 8 m hohen Turm (Fl W 3s, sichtbar 339° bis 205°, Stand 2025).
@@ -49,7 +51,7 @@ Das Seehandbuch nennt im Nordostteil der Bucht einen 73 m langen Kai mit 5,5 m T
 
 #### Yachtverkehr
 
-Primošten ist nach der kroatischen Grenzübergangsverordnung (2013) saisonaler Seegrenzübergang, nach Revierquellen von April bis Oktober; gebraucht wird er nur von Yachten, die von außerhalb des Schengenraums kommen. Bei starkem Südwest den Hafen meiden und in die Marina Kremik, 2 sm SSO, gehen.
+Primošten ist seit 2023 kein Seegrenzübergang mehr; Yachten, die von außerhalb des Schengenraums kommen, klarieren in Šibenik oder Split ein. Bei starkem Südwest den Hafen meiden und in die Marina Kremik, 2 sm SSO, gehen.
 
 ### Otočić Lukomjak
 

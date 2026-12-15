@@ -230,7 +230,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications
-  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für die Abschnitte 4.1, 6.1, 7.1 und 10.1: Kroatien, Schießgebiete P-4 und P-5 (PDF-S. 184–185), Sperrbuchten Dugi otok (PDF-S. 188). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für die Abschnitte 4.1, 6.1, 7.1 und 10.1: Kroatien, Schießgebiete P-4 und P-5 (PDF-S. 184–185), Sperrbuchten Dugi otok (PDF-S. 188). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren. Im Quellenabgleich Q6 (#2308) am 15.12.2026 zusätzlich genutzt: Schießgebiet P-3 (PDF-S. 185) für 3.1, Škrda (PDF-S. 186) für 1.5, Žirje (PDF-S. 188) für 8.1.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -655,3 +655,48 @@ references:
     am 08.12.2026 über Suchergebnisse abgeglichen. Verzeichnisangaben mit Schwankungen; nicht amtlich.
   gw:
     kind: web
+- id: src-hr-uredba-granicni-prijelazi-nn1-2023
+  type: legislation
+  title: Uredba o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske
+  author:
+  - literal: Vlada Republike Hrvatske
+  issued:
+    date-parts:
+    - - 2023
+  container-title: Narodne novine 1/2023
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  note: 'Änderung der Verordnung NN 79/2013 (Art. 4–5): saisonale Seegrenzübergänge gestrichen; ständige
+    Übergänge nur für Personen Umag, Pula, Mali Lošinj, Vis, Ubli, Cavtat. Am 09.12.2026 direkt im Amtsblatt
+    gelesen (Projektunterlage port-of-entry-uebersicht-2026-12-09.md); im Quellenabgleich Q6 (#2308) am 15.12.2026 genutzt.'
+  gw:
+    kind: norm
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 1/2023
+    version_date: '2023-01-02'
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 im
+    Quellenabgleich Q6 (#2308) genutzt: Lotsen Šibenik (Abschn. 11.6, PDF-S. 187–188) für 9.1.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
