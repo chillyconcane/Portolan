@@ -1,0 +1,90 @@
+datum: '2026-12-15'
+quellcommit: b971cbf0a0ecec9bfb813d244f6b7ab241ded5b2
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-toskanischer-archipel
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gorgona-und-capraia/sections/01-ueberblick.md
+  ueberschrift: Toskanischer Archipel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gorgona
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gorgona-und-capraia/sections/01-ueberblick.md
+  ueberschrift: Gorgona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capraia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gorgona-und-capraia/sections/01-ueberblick.md
+  ueberschrift: Capraia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pianosa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
+  ueberschrift: Pianosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-marchese
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
+  ueberschrift: Punta del Marchese
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-san-giovanni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
+  ueberschrift: Cala San Giovanni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-brigantina-und-cala-ruta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
+  ueberschrift: Punta Brigantina und Cala Ruta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-montecristo
+  abschnitt: sec-02-02-montecristo-und-scoglio-daffrica
+  pfad: chapters/02-pianosa-und-montecristo/sections/02-montecristo-und-scoglio-daffrica.md
+  ueberschrift: Montecristo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglio-d-affrica
+  abschnitt: sec-02-02-montecristo-und-scoglio-daffrica
+  pfad: chapters/02-pianosa-und-montecristo/sections/02-montecristo-und-scoglio-daffrica.md
+  ueberschrift: Scoglio d'Affrica
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-giglio
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-giglio-und-giannutri/sections/01-ueberblick.md
+  ueberschrift: Isola del Giglio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-giglio-marina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-giglio-und-giannutri/sections/01-ueberblick.md
+  ueberschrift: Giglio Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-giannutri
+  abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  pfad: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
+  ueberschrift: Giannutri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-maestra
+  abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  pfad: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
+  ueberschrift: Cala Maestra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-degli-spalmatoi
+  abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  pfad: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
+  ueberschrift: Golfo degli Spalmatoi
+  ebene: 3
+  bezug: ausgearbeitet

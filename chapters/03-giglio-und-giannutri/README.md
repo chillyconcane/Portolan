@@ -12,8 +12,8 @@ Das Kapitel beschreibt Giglio und Giannutri so, dass der Skipper die Bedingungen
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Giglio und sein Osthafen | `revision` |
-| 3.2 | Giannutri: tiefe Buchten und Zugangskorridore | `revision` |
+| 3.1 | Isola del Giglio | `revision` |
+| 3.2 | Giannutri | `revision` |
 
 ## Kapitelstatus
 
