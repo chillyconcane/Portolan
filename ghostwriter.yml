@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Ostküste Euböas und Skyros: Kapitel 1 – Kap Kafireas und die Ostküste; Kapitel 2 – Kymi; Kapitel 3 – Skyros: Linaria und Kalamitsa. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Ostküste Euböas und Skyros: Kapitel 1 – Kap Kafireas und die Ostküste; Kapitel 2 – Kymi; Kapitel 3 – Skyros: Linaria und Kalamitsa. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Ostküste Euböas und Skyros: Kafireas, Petries, Kymi, Prasouda, Mandoudi und Kymassi, Levkonisia, Artemision, Kalamitsa, Linaria, Tris Boukes und die Nordspitze von Skyros, mit Feuern, Strom und Ankerplätzen.'
+  description: 'Die Ostküste Euböas ist steil, buchtenarm und dem Nordost voll offen; der Strom versetzt dort gegen das Land. Der Band beschreibt die wenigen Schutzplätze in Petries und Kymi, die Feuer auf Prasouda und Pondikonisi, den Erzterminal Kymassi und die Durchfahrten bei Levkonisia. Auf Skyros führt er durch die Buchten Kalamitsa, Aragma und Linaria, die drei Zugänge nach Tris Boukes und die Untiefen und das Sperrgebiet an der Nordspitze. Feuer und Angaben tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-kap-kafireas-und-die-ostkueste
     public: true

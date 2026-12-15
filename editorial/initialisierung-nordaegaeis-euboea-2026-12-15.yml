@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-nordaegaeis-euboea-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kymi, Petries und Linaria ohne Liegeplatzangaben für Yachten (Tiefen, Längsseits/Heck, Versorgung).
+  richtung: Im Nachlauf Yachtliegeplätze in Paralia Kymi, Petries und Linaria ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina Achili bei Skyros nur über Molenfeuer belegt; Liegeplätze, Tiefen und Betrieb fehlen.
+  richtung: Im Nachlauf Marina Achili beschreiben und Position Skyros (Ort) gegen Karte prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Natura-2000-Gebiet GR2420009 ohne Angaben zu Regeln für Sportboote.
+  richtung: Bei der zuständigen Stelle (NECCA) Regeln für Ankern und Fahrt prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  art: fakt
+  schweregrad: gering
+  befund: '6 Orte ohne Position: Gamila, Akra Kymi, Bucht von Mandoudi, Mirmingonisia, Bucht Aragma, Plati (Skyros).'
+  richtung: Positionen aus Seekarte nachtragen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Fährverbindungen und Betreiberangaben Kymi (Stand 2025) aus Web-Quellen; Saison 2027 offen.
+  richtung: Vor Veröffentlichung Fahrplan und Betreiber prüfen.
+  status: offen

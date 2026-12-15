@@ -12,22 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kymi: Hafen und Außenreede.
+Die Bucht von Kymi mit dem Hafen Paralia Kymi, Feuern, Außenreede und Fährverkehr beschreiben.
 
 ## Kurzbeschreibung
 
-Kymi: Hafen und Außenreede.
+Bucht zwischen Akra Ochthonia und Akra Kymi; kleiner Hafen hinter Wellenbrechern mit bis 4,5 m; offene Außenreede auf 18 bis 22 m; ganzjährige Fähre nach Skyros.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1–16.8; gedruckte S.247–249, PDF-S.236–238.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 16.3, gedr. S. 247 (PDF-S. 236), vollständig gelesen und eingepflegt. Ausgabe 2011, Abschn. 16.3, S. 193: gleichlautend. Feuerliste (Ausgabe 2025) Nr. 16436–16438; Nr. 16435 (Platana) dort nicht mehr geführt. Amtlich: OLNE (Hafengesellschaft Euböa), Zweigstelle Kymi; Parlamentsdokument 13190860 (Hafen von übergeordnetem Interesse, Betreiber OLNE, Planungsträger TAIPED nach FEK Β' 1776/2023). Ergänzend: Ferryhopper (Fährlinien), GTP (Hafenstation der Küstenwache in Kymi). Offen: Liegeplätze und Gebühren für Yachten im Hafen; Telefonnummern bewusst nicht übernommen. Webquellen am 05.12.2026 nur über Suchauszüge geprüft; die Seiten selbst waren aus der Arbeitsumgebung nicht abrufbar (Netzsperre, u. a. hcg.gr, olne.gr), daher nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16436–16438, S. 254. Änderungen: Nr. 16436 Tragweite 2011: 2 sm → 2025: 3 sm; Nr. 16435 Platana (2011: Fl.Y. 2s) 2025 nicht mehr geführt, im Text vermerkt. Nr. 16437 und 16438 unverändert. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen; Feuer nach Pub. 113 berichtigt (Südwellenbrecher 2 sm, Platana-Feuer weiter geführt). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.3, S. 252. Feuer Pub. 113 (Nov. 2025) Nr. 16435, 16436, 16437, 16438, 16441. Keine Freigabe.
 
 ## Manuskript
 
-Die Bucht von Kymi (Ormos Kimis, 38°37'N, 24°09'E) öffnet sich zwischen Akra Ochthonia und Akra Kymi, 8 sm nordnordwestlich. An ihrer Nordwestseite liegt Paralia Kymi mit einem kleinen Hafen, dessen Kais durch Wellenbrecher geschützt sind. Der Ort Kymi steht 1 sm nordwestlich des Hafens. Die Kais haben bis 4,5 m Wasser und dienen kleinen Fahrzeugen und Fähren. Große Fahrzeuge ankern vorübergehend rund 0,4 sm östlich der Hafeneinfahrt auf 18–22 m; diese Außenreede ist offen.
+### Bucht von Kymi
 
-Die Feuerliste in der Ausgabe 2025 führt am Südwellenbrecher ein rotes Feuer (Fl.R. 1,5s, 8 m, 3 sm) und an den Molenköpfen zwei grüne (Fl.G. 1,5s und Fl.G. 3s). Das gelbe Feuer auf dem Wellenbrecher von Platana südwestlich des Hafens (Fl.Y. 2s) ist in der Ausgabe 2025 nicht mehr geführt.
+Die Bucht von Kymi (Ormos Kimis, 38°37′N 24°09′E) öffnet sich zwischen Akra Ochthonia und Akra Kymi, 8 sm nordnordwestlich. Große Fahrzeuge ankern vorübergehend rund 0,4 sm östlich der Hafeneinfahrt auf 18 bis 22 m; diese Außenreede ist offen. Südwestlich des Hafens trägt der Wellenbrecher von Platana Fl Y 2s, 7 m, 3 sm (Stand 2025).
 
-Den Hafen betreibt die Hafengesellschaft Euböa (OLNE), die in Kymi eine Zweigstelle unterhält; er gilt als Hafen von übergeordnetem Interesse. Fähren verbinden Kymi ganzjährig täglich mit Skyros, im Sommer auch mit Skopelos und Alonnisos. Die Küstenwache hat im Ort eine Hafenstation.
+### Paralia Kymi
+
+An der Nordwestseite der Bucht liegt Paralia Kymi mit einem kleinen Hafen, dessen Kais durch Wellenbrecher geschützt sind; der Ort Kymi steht 1 sm nordwestlich. Die Kais haben bis 4,5 m Wasser und dienen kleinen Fahrzeugen und Fähren. Der Südwellenbrecher zeigt Fl R 1,5s, 8 m, 2 sm, der Südkopf Fl G 3s, 8 m, 6 sm und der Ostmolenkopf Fl G 1,5s, 5 m, 2 sm (Stand 2025).
+
+Den Hafen betreibt die Hafengesellschaft Euböa (OLNE) mit einer Zweigstelle in Kymi. Fähren verbinden Kymi ganzjährig täglich mit Skyros, im Sommer auch mit Skopelos und Alonnisos (Stand 2025). Die Küstenwache hat im Ort eine Hafenstation. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+### Akra Kymi
+
+Akra Kymi begrenzt die Bucht im Norden. Platia und Koili, zwei Inselchen, liegen je etwa 0,2 sm vor der Küste, 0,5 sm nordnordwestlich und 1,5 sm nordwestlich des Kaps. Weiter nördlich bei Agios Grigorios liegt ein kleiner Hafen mit Fl W 2s, 9 m, 5 sm (Stand 2025).

@@ -1,0 +1,150 @@
+datum: '2026-12-15'
+quellcommit: 93a1574c877f6a582a023d54d7690560ff7012df
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-akra-kafireas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kap-kafireas-und-die-ostkueste/sections/01-ueberblick.md
+  ueberschrift: Akra Kafireas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ochthonia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kap-kafireas-und-die-ostkueste/sections/01-ueberblick.md
+  ueberschrift: Akra Ochthonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-petrion
+  abschnitt: sec-01-02-petries-und-das-noerdliche-vorfeld
+  pfad: chapters/01-kap-kafireas-und-die-ostkueste/sections/02-petries-und-das-noerdliche-vorfeld.md
+  ueberschrift: Bucht Petries
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-kimis
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kymi/sections/01-ueberblick.md
+  ueberschrift: Bucht von Kymi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paralia-kymi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kymi/sections/01-ueberblick.md
+  ueberschrift: Paralia Kymi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-kymi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kymi/sections/01-ueberblick.md
+  ueberschrift: Akra Kymi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-prasoudha
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Prasouda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-lithari-euboea
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Lithari (Euböa)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-mandoudhi
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Bucht von Mandoudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kymassi
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Kymassi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ayios-vasilios
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Akra Agios Vasilios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-levkonisia
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Levkonisia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mirmingonisia
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Mirmingonisia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-artemision
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  pfad: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
+  ueberschrift: Akra Artemision
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skiropoula
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+  ueberschrift: Skyropoula
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-kalamitsas
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+  ueberschrift: Bucht Kalamitsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-latomion
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+  ueberschrift: Akra Valaxa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-aragma
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+  ueberschrift: Bucht Aragma
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-linaria
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+  ueberschrift: Linaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-tris-boukes
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
+  ueberschrift: Bucht Tris Boukes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-lithari-skyros
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
+  ueberschrift: Akra Lithari (Skyros)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-pouria
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
+  ueberschrift: Akra Pouria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skyros-chora
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
+  ueberschrift: Skyros (Ort)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-kartsino
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  pfad: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
+  ueberschrift: Akra Kartsino
+  ebene: 3
+  bezug: ausgearbeitet
