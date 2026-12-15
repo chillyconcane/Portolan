@@ -635,3 +635,25 @@ references:
       - 10
   gw:
     kind: web
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 im
+    Quellenabgleich Q6 (#2308) genutzt: Lotsenkanal Rijeka (Abschn. 2.3, PDF-S. 200), Lotsen Senj (9.5, PDF-S. 197), Redaktionsstand (1.1).'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
