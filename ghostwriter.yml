@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Cap Corse und Bastia: Kapitel 1 – Centuri und die Westseite des Cap Corse; Kapitel 2 – Die Giraglia und Macinaggio; Kapitel 3 – Bastia. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Cap Corse und Bastia: Kapitel 1 – Centuri und die Westseite des Cap Corse; Kapitel 2 – Die Giraglia und Macinaggio; Kapitel 3 – Bastia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Das Cap Corse und Bastia: Nonza, Centuri, Giraglia, die Rade de Sainte-Marie, Macinaggio, die Schutzinseln am Kap und die drei Häfen von Bastia, mit Feuern, Ankerplätzen, Untiefen und den Regeln in der Hafenzufahrt.'
+  description: 'Der Band führt um die Nordspitze Korsikas. An der steilen Westseite liegen Nonza und Centuri mit kleinem Hafen und einem Ankerplatz, der bei Westwind nicht hält, vor der Küste der brechende Hautfond de Centuri. Im Norden bezeichnet das große Feuer auf Giraglia die Kapspitze, östlich davon bieten die Rade de Sainte-Marie und der Yachthafen Macinaggio Schutz, und die Inseln am Kap stehen unter Naturschutz. An der Ostseite folgt Bastia mit Handelshafen, Vieux-Port und Yachthafen Toga, Pflichtfahrwasser, Geschwindigkeitsgrenze und einem Ankerplatz bei Westwind. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-centuri-und-die-westseite-des-cap-corse
     public: true

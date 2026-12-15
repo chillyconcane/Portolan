@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ankergrund und vorgelagerte Bänke.
+Den Ankerplatz in der Baie de Centuri und die Gefahren davor beschreiben.
 
 ## Kurzbeschreibung
 
-Ankergrund und vorgelagerte Bänke.
+Ankern auf 15 bis 18 m mit mäßigem Halt außer bei Westwind; Felsschelf und flache Stellen vor dem Ufer; der Hautfond de Centuri bricht bei schlechtem Wetter.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247–249, 263; PDF-Seiten 254–256, 270.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.43, S. 279–280. Keine Freigabe.
 
 ## Manuskript
 
-Die NGA nennt in der Bucht 15–18 m Ankertiefe, ausgenommen bei Westwind; der Halt ist nicht besonders gut. Ein Felsenschelf mit weniger als 5 m erstreckt sich örtlich 250 m vor das Ufer, eine Stelle von nur 0,3 m liegt nordnordwestlich der Insel. Rund 3 sm nordwestlich der Insel liegt Hautfond de Centuri mit 13,8 m geringster Tiefe. Bei schlechtem Wetter bricht dort schwere See. Alle Tiefen gehören zum Stand Juli 2025.
+### Centuri
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+In der Baie de Centuri ankert man auf 15 bis 18 m; der Grund hält nicht besonders gut, und bei Westwind ist der Platz nicht zu halten. Vor dem Ufer liegt ein Felsschelf mit weniger als 5 m, das stellenweise 250 m hinausreicht. Wer den Hafen ansteuert, bleibt von der 0,3-m-Stelle nordnordwestlich der Insel und den Felsen um sie herum frei.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Hautfond de Centuri
+
+Etwa 3 sm nordwestlich von Isola Centuri liegt die Felsbank Hautfond de Centuri mit 13,8 m geringster Tiefe. Bei schlechtem Wetter bricht die See schwer darauf, und man hält dann weiten Abstand. 1,8 sm nördlich der Insel liegt Capo Bianco, die Nordwestspitze der Halbinsel.

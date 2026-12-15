@@ -1,1 +1,76 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Centuri und die westliche Steilküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.42, S. 279; 11.43, S. 279–280
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Centuri und die westliche Steilküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8098
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Ankergrund und vorgelagerte Bänke: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.43, S. 279–280
+  certainty: likely
+  sections:
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Giraglia, Sainte-Marie und Macinaggio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.2, S. 263; 11.3, S. 263; 11.4, S. 263–264
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Giraglia, Sainte-Marie und Macinaggio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8100, 8104
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Schutzinseln am Kap: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.4, S. 263
+  certainty: likely
+  sections:
+  - sec-02-02-schutzinseln-am-kap
+- id: bel-0007
+  src: src-dreal-cap-corse
+  claim: 'Schutzinseln am Kap: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-schutzinseln-am-kap
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Drei getrennte Hafenbereiche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.4, S. 263–264; 11.5, S. 264
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Drei getrennte Hafenbereiche: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8108, 8110, 8110.5, 8112, 8116, 8120, 8124
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Reede und Verkehrsräume: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.5, S. 264
+  certainty: likely
+  sections:
+  - sec-03-02-reede-und-verkehrsraeume
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Reede und Verkehrsräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-reede-und-verkehrsraeume
