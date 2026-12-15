@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11376, 11380, 11384, 11388, 11392, 11396. Marinara nach der Betreiberseite, am 08.12.2026 gelesen. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Abgleichsfassung mit Berichtigungsstand 27.08.2026 (src-nga-pub131-2025), Abschn. 18.28, PDF-S. 470 (Lotsenpflicht über 500 BRZ, Befreiung bis 4,25 m Tiefgang), und NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien, Traffic Separation Schemes, PDF-S. 403. Nur fehlende Stellen ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-7.md`.
+
 ## Manuskript
 
 ![](bild:img-11-09-porto-corsini-hafenplan)
@@ -50,6 +52,8 @@ Kuppeln und Türme der Kirchen sind aus 8 sm zwischen den Bäumen zu sehen. Das 
 ### Funk und Drehbrücke
 
 Wer die schwimmende Drehbrücke passieren muss, ruft auf UKW-Kanal 12. Der Verkehrsdienst arbeitet auf UKW-Kanal 9. Für Fahrzeuge über 400 BRZ nach Porto Corsini ist ein Lotse Pflicht.
+
+Im Hafen Ravenna gilt die Lotsenpflicht nach dem Seehandbuch (Berichtigungsstand 2026) allgemein für Fahrzeuge über 500 BRZ, beim Ein- und Auslaufen ab 1 sm vor den Köpfen der Außenwellenbrecher und bei Bewegungen im Hafen. Als befreit nennt es Fahrzeuge unter 500 BRZ mit höchstens 4,25 m Tiefgang. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt außerdem nationale Verkehrstrennungsgebiete in den Zufahrten nach Ravenna und Porto Corsini; ihre Lage zeigt die Seekarte.
 
 ### Marinara
 
