@@ -24,7 +24,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Abgleichsfassung Stand 27.08.2026 (src-nga-pub131-2025), Abschn. 10.24, PDF-S. 243 (Umbau Calata Paita). Liegeplatzwerte nicht übernommen (nur am Original prüfbar). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.23, S. 223; 10.24, S. 223–228; Feuer Pub. 113 (Nov. 2025) Nr. 7724, 7789, 7790, 7812, 7820, 7824, 7828. Calata Paita wie im Altstand nach Pub. 131 (Stand August 2026). Yachthäfen (Porto Lotti, Lerici u. a.) in Pub. 131 nicht beschrieben; Nachlauf. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.23, S. 223; 10.24, S. 223–228; Feuer Pub. 113 (Nov. 2025) Nr. 7724, 7789, 7790, 7812, 7820, 7824. Calata Paita wie im Altstand nach Pub. 131 (Stand August 2026). Yachthäfen (Porto Lotti, Lerici u. a.) in Pub. 131 nicht beschrieben; Nachlauf. Keine Freigabe.
 
 ## Manuskript
 
@@ -61,8 +61,6 @@ Feuer Lerici: 2 F G übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
 ### Capo Corvo
 
 Das Ostkap der Golfeinfahrt ist das Südende eines felsigen Sporns; vorgelagerte Felsen sind mit einer Bake markiert. Das Dorf Tellaro liegt auf einer Felsspitze 2 sm nordwestlich, der 412 m hohe Monte Rocchetta 2,5 sm nordwestlich des Kaps. Beim Anlaufen helfen der Glockenturm von Montemarcello 0,5 sm nördlich und der 360 m hohe Monte Murlo mit einem hellen Gebäude 1,2 sm nordnordwestlich des Kaps.
-
-Feuer Capo Corvo: Fl Y 2s, Feuerhöhe 5 m, Tragweite 6 sm (Stand 2025).
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

@@ -36,7 +36,7 @@ Feuer Marina di Massa: 2 F GR übereinander, Feuerhöhe 10 m, Tragweite 3 sm (St
 
 An der Mündung des Fiume Cinquale zwischen Marina di Massa und Forte dei Marmi steht ein Feuer. Vor den Flussmündungen dieser Küste ändern sich Tiefen und Bänke; man hält mindestens 1 sm Abstand.
 
-Feuer Fiume Cinquale: F R, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
+Feuer Fiume Cinquale: Fl Y 3s, Feuerhöhe 8 m, Tragweite 5 sm (Stand 2025).
 
 ### Forte dei Marmi
 
