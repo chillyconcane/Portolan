@@ -1,0 +1,79 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Samothraki und Kamariotissa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16846, 16848, 16852
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Samothraki und Kamariotissa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Zourafa und Entfernungstäuschung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16860
+  certainty: confirmed
+  sections:
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Zourafa und Entfernungstäuschung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Myrina und die Westküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16904, 16907, 16908, 16912, 16916
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Myrina und die Westküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Moudros: großer innerer Ankerraum: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16888, 16892, 16900
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Moudros: großer innerer Ankerraum: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Ankergrund, Sperrraum und Ostgefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16920, 16920.1, 16921, 16921.1
+  certainty: confirmed
+  sections:
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Ankergrund, Sperrraum und Ostgefahren: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Agios Efstratios und sein Vorfeld: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16924, 16925, 16928
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Agios Efstratios und sein Vorfeld: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick

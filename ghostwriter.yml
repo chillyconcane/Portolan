@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Samothraki, Limnos und Agios Efstratios: Kapitel 1 – Samothraki; Kapitel 2 – Limnos: Myrina; Kapitel 3 – Limnos: Moudros; Kapitel 4 – Agios Efstratios. Der Band begleitet die Planung und Durchführung.'
-  description: 'Samothraki, Limnos und Agios Efstratios: Kapitel 1 – Samothraki; Kapitel 2 – Limnos: Myrina; Kapitel 3 – Limnos: Moudros; Kapitel 4 – Agios Efstratios. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Samothraki, Limnos und Agios Efstratios: Kamariotissa, Zourafa, Myrina, die Bucht von Moudros, Kap Plaka, Ifaloi Keros und der Hafen von Agios Efstratios, mit Feuern, Ankerplätzen und Regeln.'
+  description: 'Drei Inseln liegen weit draußen in der Nordägäis. Der Band beschreibt das hohe Samothraki mit seinem einzigen Fährhafen und der Klippe Zourafa, Limnos mit dem Burgberg von Myrina, der großen Bucht von Moudros mit Sperrgebiet und den Untiefen vor der Ostküste sowie das kleine Agios Efstratios mit Wrack und Schutzgebieten. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-samothraki
     public: true

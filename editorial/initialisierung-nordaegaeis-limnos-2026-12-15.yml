@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-nordaegaeis-limnos-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Sperrgebiet im Nordteil der Bucht von Moudros: Grenzen nach Hafenordnung 20/2015 nicht ermittelt'
+  richtung: Grenzen beim Hafenamt Myrina oder aus der Seekarte übernehmen
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Häfen Agios Efstratios, Moudros und Kap Plaka: Tiefen und Liegeplätze für Yachten fehlen'
+  richtung: Hafenangaben aus Revierführer oder beim Hafenamt ergänzen
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Therma auf Samothraki steht nur in Pub. 113; Tiefen und Liegeplätze fehlen
+  richtung: Hafen im Nachlauf mit Revierführer oder Hafenamt beschreiben
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer Koumbi: Bauwerkshöhe 7 m in Pub. 132, 13 Fuß (rund 4 m) in Pub. 113'
+  richtung: Höhe klären, im Text bis dahin ohne Bauwerkshöhe
+  status: offen
+- id: b-005
+  abschnitt: sec-01-02-zourafa-und-entfernungstaeuschung
+  art: buchweit
+  schweregrad: gering
+  befund: Abschnittstitel nennt die Entfernungstäuschung, die jetzt bei Kap Akrotiri in 1.1 steht
+  richtung: Titel beim Lektorat auf Zourafa kürzen oder Hinweis zurückverlegen
+  status: offen

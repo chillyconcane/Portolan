@@ -25,9 +25,17 @@ places:
   short: 1.611 m hoher Gipfel nahe der Inselmitte.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.448
+    lon: 25.61
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Gipfel, genähert"
 - id: pl-akra-akrotiri-samothraki
   name: Akra Akrotiri
-  aliases: []
+  aliases:
+  - Kap Akrotiri
   kind: Kap
   short: Niedriges Westende von Samothraki mit Feuer.
   sections:
@@ -57,12 +65,20 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 16852, S. 295, Wellenbrecherkopf
 - id: pl-akra-pirgos-samothraki
   name: Akra Pirgos
-  aliases: []
+  aliases:
+  - Kap Pirgos
   kind: Kap
   short: Kap mit verfallenem mittelalterlichem Turm, 4,5 sm ostnordöstlich von Akra
     Akrotiri.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.504
+    lon: 25.538
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "4,5 sm ONO von Kap Akrotiri nach NGA Pub. 132 (2026) Abschn. 20.26, genähert"
 - id: pl-akra-pirgo-fonia
   name: Akra Pirgo Fonia
   aliases: []
@@ -70,6 +86,13 @@ places:
   short: Kap mit Kapelle, 6 sm östlich von Akra Pirgos.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.504
+    lon: 25.669
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "6 sm O von Kap Pirgos nach NGA Pub. 132 (2026) Abschn. 20.26, genähert"
 - id: pl-therma-samothraki
   name: Therma
   aliases:
@@ -119,7 +142,8 @@ places:
     note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-tigani
   name: Akra Tigani
-  aliases: []
+  aliases:
+  - Kap Tigani
   kind: Kap
   short: Südwestende von Limnos, von Inselchen, Felsen und Untiefe gesäumt.
   sections:
@@ -133,11 +157,19 @@ places:
     note: NGA Pub. 132 (2020), Abschn. 20.21, Minutenangabe
 - id: pl-nisidhes-dhiavates
   name: Nisidhes Dhiavates
-  aliases: []
+  aliases:
+  - Diavates
   kind: Inselgruppe
   short: Zwei Inselchen auf einem Riff 1,4 sm nördlich von Akra Tigani.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 39.857
+    lon: 25.045
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "1,4 sm N von Kap Tigani nach NGA Pub. 132 (2026) Abschn. 20.19, genähert"
 - id: pl-historisches-wrack-limnos
   name: Historisches Wrack vor Akra Tigani
   aliases: []
@@ -169,7 +201,8 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 16904, S. 297, Burgfeuer
 - id: pl-akra-mourtzeflos
   name: Akra Mourtzeflos
-  aliases: []
+  aliases:
+  - Kap Mourtzeflos
   kind: Kap
   short: Nordwestende von Limnos, kegelförmige Halbinsel mit Feuer.
   sections:
@@ -183,14 +216,23 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 16916, S. 297
 - id: pl-nisis-sideritis
   name: Nisis Sideritis
-  aliases: []
+  aliases:
+  - Sideritis
   kind: Insel
   short: 142 m hohes Inselchen 5 sm ostnordöstlich von Akra Mourtzeflos.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 40.017
+    lon: 25.134
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "5 sm ONO des Feuers Kap Mourtzeflos nach NGA Pub. 132 (2026) Abschn. 20.19, genähert"
 - id: pl-ormos-pournias
   name: Ormos Pournias
   aliases:
+  - Bucht Pournia
   - Ormos Pournais
   kind: Bucht
   short: Bucht an der Nordküste mit Ankerplatz am Buchtende.
@@ -207,6 +249,7 @@ places:
 - id: pl-ormos-moudhrou
   name: Ormos Moudhrou
   aliases:
+  - Limenas Moudrou
   - Bucht von Moudros
   - Limenas Moudhrou
   kind: Bucht
@@ -215,6 +258,13 @@ places:
   - sec-02-01-ueberblick
   - sec-03-01-ueberblick
   - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 39.8333
+    lon: 25.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 20.19"
 - id: pl-akra-velanidhia
   name: Akra Velanidhia
   aliases:
@@ -223,6 +273,13 @@ places:
   short: Osteingang der Bucht von Moudros, von einem Riff gesäumt.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.8
+    lon: 25.3
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "3,2 sm O von Kap Koumbi nach NGA Pub. 132 (2026) Abschn. 20.19, genähert"
 - id: pl-akra-koumbi
   name: Akra Koumbi
   aliases:
@@ -231,6 +288,13 @@ places:
   short: Runder, 78 m hoher Kopf am Westeingang der Bucht von Moudros.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 39.8
+    lon: 25.225
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "dicht WNW des Feuers Koumbi (Pub. 113 Nr. 16888), genähert"
 - id: pl-feuer-nisis-koumbi
   name: Feuer Nisis Koumbi
   aliases:
@@ -293,7 +357,8 @@ places:
     note: List of Lights Pub. 113 (2011), Nr. 16900, S. 296
 - id: pl-akra-plaka-limnos
   name: Akra Plaka
-  aliases: []
+  aliases:
+  - Kap Plaka
   kind: Kap
   short: Steiles Nordostkap von Limnos mit Feuer.
   sections:
@@ -323,11 +388,19 @@ places:
     note: NGA Pub. 132 (2020), Abschn. 20.19, Minutenangabe
 - id: pl-akra-ayia-irini
   name: Akra Ayia Irini
-  aliases: []
+  aliases:
+  - Kap Agia Irini
   kind: Kap
   short: Niedriges Südostende von Limnos.
   sections:
   - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 39.795
+    lon: 25.33
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "15,7 sm SSW von Kap Plaka nach NGA Pub. 132 (2026) Abschn. 20.18, genähert"
 - id: pl-agios-efstratios
   name: Agios Efstratios
   aliases:
@@ -345,7 +418,8 @@ places:
     note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-akra-tripiti-agios-efstratios
   name: Akra Tripiti
-  aliases: []
+  aliases:
+  - Kap Tripiti
   kind: Kap
   short: Südende von Agios Efstratios mit Feuer.
   sections:
@@ -381,6 +455,13 @@ places:
   short: Inselchen mit Feuer vor Akra Kalamaki, durch ein Riff verbunden.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.565
+    lon: 25.003
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16924"
 - id: pl-akra-kalamaki
   name: Akra Kalamaki
   aliases: []
@@ -388,10 +469,25 @@ places:
   short: Nordende von Agios Efstratios.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.563
+    lon: 25.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "dicht S von Agioi Apostoli, genähert"
 - id: pl-akra-thaskoloi
   name: Akra Thaskoloi
-  aliases: []
+  aliases:
+  - Kap Thaskoloi
   kind: Kap
   short: Ostende von Agios Efstratios, mit unreinem Grund und Wrack in der Nähe.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.528
+    lon: 25.046
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "3 sm SO von Kap Kalamaki nach NGA Pub. 132 (2026) Abschn. 20.17, genähert"
