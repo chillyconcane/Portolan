@@ -1,1 +1,84 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Golfe de Valinco und seine Teilbuchten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.21, S. 271; 11.22, S. 271–272; 11.24, S. 272; 11.25, S. 272–273
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Golfe de Valinco und seine Teilbuchten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8004
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Propriano: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.23, S. 272; 11.24, S. 272
+  certainty: likely
+  sections:
+  - sec-01-02-propriano
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Propriano: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7992, 7996, 8000, 8001
+  certainty: confirmed
+  sections:
+  - sec-01-02-propriano
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Golfküsten und Hafenräume von Ajaccio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.26, S. 273; 11.27, S. 273; 11.28, S. 273–274
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Golfküsten und Hafenräume von Ajaccio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8008, 8012, 8016, 8020, 8021, 8024, 8028, 8032
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Ankern, Schwell und beschränkte Wasserflächen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.28, S. 273–274
+  certainty: likely
+  sections:
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+- id: bel-0008
+  src: src-ajaccio-ornano-officiel
+  claim: 'Ergänzende amtliche Einordnung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-ergaenzende-amtliche-einordnung
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Sanguinaires und La Parata: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.28, S. 273–274; 11.29, S. 274–275
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Sanguinaires und La Parata: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8034, 8036
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Lava und Sagone: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.30, S. 275; 11.31, S. 275–276
+  certainty: likely
+  sections:
+  - sec-03-02-lava-und-sagone
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Lava und Sagone: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8038, 8038.5
+  certainty: confirmed
+  sections:
+  - sec-03-02-lava-und-sagone

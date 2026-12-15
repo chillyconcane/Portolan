@@ -12,16 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ergänzende amtliche Einordnung.
+Den Yachthafen Port Charles Ornano nach der amtlichen Hafenseite einordnen und auf den aktuellen Hafenplan verweisen.
 
 ## Kurzbeschreibung
 
-Ergänzende amtliche Einordnung.
+Erneuerung der schwimmenden Anlagen mit Stegen und Verankerungen; Liegeplatzvergabe nach aktuellem Hafenplan; die Großschiffsangaben bilden die inneren Änderungen nicht ab.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 255–259; PDF-Seiten 262–266.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich neu gefasst und dem Ort zugeordnet. Beleg: amtliche Seite des Port Charles Ornano (`src-ajaccio-ornano-officiel`, abgerufen 04.12.2026). Keine Freigabe.
 
 ## Manuskript
 
-Die amtliche Seite des Hafens Charles Ornano beschreibt die Erneuerung der schwimmenden Hafeninfrastruktur einschließlich Pontons und Verankerungslinien. Für die Zuweisung eines konkreten Yachtliegeplatzes ist daher der aktuelle Hafenplan maßgeblich; die Großschiffs- und Reedeangaben der NGA bilden diese inneren Veränderungen nicht vollständig ab. Recherchestand: 04.12.2026.
+### Port Charles Ornano
+
+Der Port Charles Ornano erneuert seine schwimmenden Anlagen einschließlich der Stege und Verankerungsleinen (Stand Dezember 2026). Welcher Yachtliegeplatz zugewiesen wird, richtet sich daher nach dem aktuellen Hafenplan der Hafenverwaltung. Die Angaben für Großschiffe und Reede im vorigen Abschnitt erfassen diese Änderungen im Inneren des Hafens nicht.

@@ -1,0 +1,41 @@
+bericht: editorial/initialisierung-korsika-suedwest-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-propriano
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Propriano: Liegeplätze, Tiefen, Funkkanal und Anmeldung fehlen; die Kontakttabelle der Quelle nennt Anschriften
+    des Hafens Calvi und wurde nicht übernommen.'
+  richtung: Hafenseite Propriano prüfen und Marina-Angaben mit Stand ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-03-ergaenzende-amtliche-einordnung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Port Charles Ornano und Port Tino Rossi ohne Liegeplatzzahl, Tiefen, UKW-Kanal und Lage in der Bucht; Abschnitt
+    sehr kurz (11 % des Bandmedians).
+  richtung: Amtliche Hafenseiten auswerten, beide Yachthäfen mit Lage, Kanal und Liegeplätzen beschreiben; Titel des Abschnitts
+    ggf. auf die Yachthäfen ändern (Peter entscheidet).
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Campomoro, Porto Pollo, Cupabia, Isolella, Porticcio, Golfe de Sagone und Port Charles Ornano ohne Position.
+  richtung: Positionen aus Seekarte oder Quelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  art: fakt
+  schweregrad: gering
+  befund: 'Pflichtzufahrt Ajaccio: Quelle verweist auf Abschn. 11.1; Grenzen, Meldekanal und Gültigkeit für Yachten nicht
+    geprüft.'
+  richtung: Mit Abschn. 11.1 und aktueller Préfecture-maritime-Regel abgleichen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-lava-und-sagone
+  art: fakt
+  schweregrad: gering
+  befund: Hafen Cargèse nur über Feuer beschrieben (Liegeplätze, Tiefen fehlen).
+  richtung: Hafenangaben Cargèse ergänzen.
+  status: offen

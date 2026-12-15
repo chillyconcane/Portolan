@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Die Südwestküste: Kapitel 1 – Propriano und der Golfe de Valinco; Kapitel 2 – Ajaccio und sein Golf; Kapitel 3 – Die Îles Sanguinaires und der Golfe de Sagone. Der Band begleitet die Planung und.'
-  description: 'Die Südwestküste: Kapitel 1 – Propriano und der Golfe de Valinco; Kapitel 2 – Ajaccio und sein Golf; Kapitel 3 – Die Îles Sanguinaires und der Golfe de Sagone. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Südwestküste Korsikas vom Golfe de Valinco bis Cargèse: Campomoro, Porto Pollo, Propriano, der Golf und Hafen von Ajaccio, die Îles Sanguinaires und die Golfe de Lava und de Sagone, mit Feuern, Ankerplätzen und Hafenregeln.'
+  description: 'Die großen Golfe der Westküste schützen gegen Ost und Süd und sind gegen Wind aus West bis Nord offen. Der Band beschreibt die Ankerbuchten im Golfe de Valinco und den Hafen Propriano, den Golf von Ajaccio mit Buchten, Fliegerhorst und Hafen samt Ankerplätzen, Pflichtzufahrt und Beschränkungsgebieten, die Inselkette der Sanguinaires mit ihrer schmalen Passe und die Küste über Lava und Sagone bis Cargèse. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-propriano-und-der-golfe-de-valinco
     public: true
