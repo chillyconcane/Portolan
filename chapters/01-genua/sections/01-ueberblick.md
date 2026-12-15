@@ -48,7 +48,7 @@ Die Region Ligurien meldet 2026 den Beginn der Arbeiten im Wasser für Phase B d
 
 Die Lanterna steht 2 sm westnordwestlich der Osteinfahrt, mit Funkfeuer und einer Signalstation dicht südlich; von Süden ist sie schlecht auszumachen.
 
-Feuer (alle Stand 2025): Lanterna Fl(2) W 20s, Feuerhöhe 117 m, Tragweite 25 sm; Molo Duca di Galliera, neuer Kopf Fl R 4s, Feuerhöhe 18 m, Tragweite 15 sm; neue Mole, Südkopf Fl G 4s, Feuerhöhe 14 m, Tragweite 7 sm; Punta Vagno LFl(3) W 15s, Feuerhöhe 26 m, Tragweite 16 sm.
+Feuer (alle Stand 2025): Lanterna Fl(2) W 20s, Feuerhöhe 117 m, Tragweite 25 sm; Molo Duca di Galliera, neuer Kopf Fl R 3s, Feuerhöhe 18 m, Tragweite 15 sm; neue Mole, Südkopf F G, Feuerhöhe 8 m, Tragweite 2 sm; Punta Vagno LFl(3) W 15s, Feuerhöhe 26 m, Tragweite 16 sm.
 
 ### Nervi
 
