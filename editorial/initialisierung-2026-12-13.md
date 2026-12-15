@@ -60,3 +60,12 @@ Die neun Feststellungen sind offen. Sie sind maschinenlesbar in `editorial/initi
 ## Ergebnis
 
 **Initialisierung in Arbeit.** Die Gliederung und die Belegziele sind angelegt, der erste Fachabgleich ist dokumentiert. Die wesentlichen Punkte 1 und 2 sind vor einer Autorenprüfung zu klären. Ein grüner technischer Lauf bestätigt keine fachliche Richtigkeit. Abschnitts-, Kapitel- und Bildfreigaben wurden nicht erteilt.
+
+## Nacharbeit 15.12.2026 (Stufe gering)
+
+Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlossen.
+
+- Vorwort `matter/vorwort.md` mit Redaktionsstand und Pflichtsatz zu Positionsangaben angelegt, in `structure.front_matter` eingetragen.
+- Beschreibung: Arbeitsstand „noch nicht initialisiert“ ersetzt.
+- Feuer-Prüfliste: Nr. 16996 Çanakkale Kalesi (Çimenlik) wird in 1.3 nur als Name genannt; keine Änderung nötig.
+- Offen: nichts aus dieser Nacharbeit.
