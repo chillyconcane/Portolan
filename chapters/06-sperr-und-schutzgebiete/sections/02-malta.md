@@ -25,10 +25,12 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Malta PDF-S. 434–435, 437 (Wrack- und Archäologieschutzgebiete, Schießgebiete, Durchfahrtsverbot für Fahrzeuge über 50 m). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Textvorschläge Q6 15.12.2026 (Issue #2308):** Schießsignal Pembroke nach Pub. 140 (Stand 2026), Malta PDF-S. 435, berichtigt (V3, Projektordner `quellen-abgleich/q6-west-a.md`). Die dort gedruckte Turmbreite 36°56,2′ N ist ein Quellfehler (richtig 35°56,2′ N); Lage nicht ins Manuskript übernommen.
+
 ## Manuskript
 
 - Vor den Klippen zwischen Il-Ponta ta' l-Aħrax und Dahlet ix-Xilep im Norden Maltas liegt ein Brutgebiet für Seevögel. Die Pufferzone reicht etwa 1,1 sm auf See; dort gelten Regeln für Licht und Lärm.
-- Zwischen St. Paul's Bay und Valletta liegt der Schießstand von Pembroke. Bei Schießbetrieb weht am Turm auf Saint George's Point eine rote Flagge.
+- Zwischen St. Paul's Bay und Valletta liegt der Schießstand von Pembroke. Bei Schießbetrieb wehen an den Landgrenzen des Gebiets zwischen dem Turm von Madliena und Ras il-Irqieqa rote Flaggen.
 
 Heute gelten in Malta unter anderem diese Regeln:
 
