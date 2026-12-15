@@ -1,6 +1,8 @@
 # Ortsregister (#124) für Band 4, angelegt mit der Ortsgliederung am 15.12.2026.
 # Namen aus research/bandplanung.md, der Navily-Kandidatenliste (#1626) und der List of Lights; Lage nicht geprüft.
 # Keine Position eingetragen: Feuerpositionen sind keine Hafen- oder Ankerpositionen; Lücken in research/positionsluecken.yml.
+# Vorlauf 15.12.2026: Positionen als Schätzung (source: estimate) aus NGA Pub. 113 (Feuerlage) bzw. OSM Nominatim (ODbL), alle ungeprüft;
+# Kandidaten und Entscheidungen im Projektordner (bandauszuege/marmarameer/<band>/positionen.yml). Lücken: research/positionsluecken.yml.
 places:
 - id: pl-kuecuekcekmece
   name: Küçükçekmece
@@ -15,6 +17,13 @@ places:
   - Atakoy Marina
   sections:
   - sec-01-02-yesilkoey-und-atakoey
+  position:
+    lat: 40.97167
+    lon: 28.88
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17105 Atakoy Marina, jetty (Fl.R. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-atakoey-megayacht
   name: Ataköy Megayacht
   kind: Marina
@@ -22,6 +31,13 @@ places:
   - Ataköy MegaYatch
   sections:
   - sec-01-02-yesilkoey-und-atakoey
+  position:
+    lat: 40.97167
+    lon: 28.88
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17105 Atakoy Marina, jetty (Fl.R. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-baruthane
   name: Baruthane
   kind: Ankerplatz
@@ -29,6 +45,13 @@ places:
   - Baruthane (Ataköy)
   sections:
   - sec-01-02-yesilkoey-und-atakoey
+  position:
+    lat: 40.976079
+    lon: 28.859669
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (amenity/arts_centre): Baruthane Sahne, Rauf Orbay Caddesi, Ataköy, Ataköy 2-5-6. K, ungeprüft'
 - id: pl-yesilkoey
   name: Yeşilköy
   kind: Hafen
@@ -36,12 +59,26 @@ places:
   - Yesilkoy
   sections:
   - sec-01-02-yesilkoey-und-atakoey
+  position:
+    lat: 40.97833
+    lon: 28.82167
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17100 Yesilkoy, AVIATION LIGHT (Al.Fl.W.G. period 8s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-zeyport
   name: Zeyport
   kind: Hafen
   aliases: []
   sections:
   - sec-01-03-zeyport-yenikapi-und-kumkapi
+  position:
+    lat: 40.98
+    lon: 28.89333
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17105.2 Zeyport (Fl.R. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-yenikapi
   name: Yenikapı
   kind: Hafen
@@ -49,6 +86,13 @@ places:
   - Yenikapi
   sections:
   - sec-01-03-zeyport-yenikapi-und-kumkapi
+  position:
+    lat: 40.99833
+    lon: 28.96
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17106 Yenikapi, breakwater, head (Fl.(2)R. period 5s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-kumkapi
   name: Kumkapı
   kind: Fischerhafen
@@ -56,6 +100,13 @@ places:
   - Kumkapı Barınağı
   sections:
   - sec-01-03-zeyport-yenikapi-und-kumkapi
+  position:
+    lat: 41.003365
+    lon: 28.9629
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): Kumkapı, Sarayburnu  - Yedikule Bisiklet/Yaya Yolu, Muhsine , ungeprüft'
 - id: pl-ahirkapi
   name: Ahırkapı
   kind: Kap
@@ -63,6 +114,13 @@ places:
   - Ahirkapi Burnu
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 41.00667
+    lon: 28.985
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17340 Ahirkapi Burnu (Istanbul) (Fl.W. period 6s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-kiz-kulesi
   name: Kız Kulesi
   kind: Feuer
@@ -71,6 +129,13 @@ places:
   - Leander Tower
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 41.02167
+    lon: 29.005
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17372 Leander Tower (Kizkulezi), strait, E. side (Fl.W.R. period 3s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-karakoey
   name: Karaköy
   kind: Hafen
@@ -79,6 +144,13 @@ places:
   - Galata
   sections:
   - sec-02-02-karakoey-und-goldenes-horn
+  position:
+    lat: 41.022864
+    lon: 28.974039
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): Karaköy, Tersane Caddesi, Azapkapı, Arap Cami, Arap Cami Mah, ungeprüft'
 - id: pl-goldenes-horn
   name: Goldenes Horn
   kind: Gewässer
@@ -88,6 +160,13 @@ places:
   - Camiikebir
   sections:
   - sec-02-02-karakoey-und-goldenes-horn
+  position:
+    lat: 41.041155
+    lon: 28.945785
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (natural/bay): Haliç, İstanbul, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-haydarpasa
   name: Haydarpaşa
   kind: Hafen
@@ -95,6 +174,14 @@ places:
   - Haydarpasa
   sections:
   - sec-02-03-haydarpasa-kadikoey-und-harem
+  position:
+    lat: 40.99833
+    lon: 29.01333
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17344 Haydarpasa, inner detached breakwater, NW. extremity (Fl.(2)G. period 6s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte,
+      ungeprüft
 - id: pl-kadikoey
   name: Kadıköy
   kind: Fähranleger
@@ -102,6 +189,13 @@ places:
   - Kadikoy
   sections:
   - sec-02-03-haydarpasa-kadikoey-und-harem
+  position:
+    lat: 40.991295
+    lon: 29.024563
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Kadıköy, İstanbul, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-harem
   name: Harem
   kind: Fähranleger
@@ -109,6 +203,13 @@ places:
   - Harem Vapur İskelesi
   sections:
   - sec-02-03-haydarpasa-kadikoey-und-harem
+  position:
+    lat: 41.007823
+    lon: 29.012598
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/bus_stop): Harem, Harem İskele Caddesi, Selimiye Mahallesi, Üsküdar, İs, ungeprüft'
 - id: pl-bebek
   name: Bebek
   kind: Bucht
@@ -130,12 +231,26 @@ places:
   - İstinye İşpark
   sections:
   - sec-03-02-europaeisches-ufer-bis-tarabya
+  position:
+    lat: 41.115051
+    lon: 29.055486
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): İstinye Mahallesi, Sarıyer, İstanbul, Marmara Bölgesi, Türki, ungeprüft'
 - id: pl-yenikoey
   name: Yeniköy
   kind: Ort
   aliases: []
   sections:
   - sec-03-02-europaeisches-ufer-bis-tarabya
+  position:
+    lat: 41.123155
+    lon: 29.070613
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Yeniköy Mahallesi, Sarıyer, İstanbul, Marmara Bölgesi, 34464, ungeprüft'
 - id: pl-tarabya
   name: Tarabya
   kind: Bucht
@@ -143,6 +258,13 @@ places:
   - Istmarin Tarabya
   sections:
   - sec-03-02-europaeisches-ufer-bis-tarabya
+  position:
+    lat: 41.138574
+    lon: 29.053042
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Tarabya Mahallesi, Sarıyer, İstanbul, Marmara Bölgesi, Türki, ungeprüft'
 - id: pl-kandilli
   name: Kandilli
   kind: Kap
@@ -152,6 +274,13 @@ places:
   - Çengelköy
   sections:
   - sec-03-03-asiatisches-ufer-bis-beykoz
+  position:
+    lat: 41.04333
+    lon: 29.04167
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17392 Beylerbeyi (Fl.(2)R. period 10s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-kanlica
   name: Kanlıca
   kind: Ort
@@ -161,6 +290,13 @@ places:
   - Mia
   sections:
   - sec-03-03-asiatisches-ufer-bis-beykoz
+  position:
+    lat: 41.09972
+    lon: 29.066078
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Kanlıca Mahallesi, Beykoz, İstanbul, Marmara Bölgesi, Türkiy, ungeprüft'
 - id: pl-pasabahce
   name: Paşabahçe
   kind: Ort
@@ -168,6 +304,13 @@ places:
   - İncirköy
   sections:
   - sec-03-03-asiatisches-ufer-bis-beykoz
+  position:
+    lat: 41.115874
+    lon: 29.095423
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Paşabahçe Mahallesi, Beykoz, İstanbul, Marmara Bölgesi, Türk, ungeprüft'
 - id: pl-beykoz
   name: Beykoz
   kind: Hafen
@@ -181,6 +324,13 @@ places:
   - Umur Bankları
   sections:
   - sec-03-03-asiatisches-ufer-bis-beykoz
+  position:
+    lat: 41.145
+    lon: 29.06833
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17457 Umur Banklari, S end (Q.(6)+L.Fl.W. period 15s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-fener-burnu
   name: Fener Burnu
   kind: Kap
@@ -188,6 +338,13 @@ places:
   - Öreke Taşı
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 40.96833
+    lon: 29.03167
+    accuracy: 500
+    accuracy_unit: m
+    source: estimate
+    note: Feuer 17328 Fener Burnu (Fl.(2)W. period 12s), NGA Pub. 113 (Nov. 2025); Feuerlage, nicht Hafenmitte, ungeprüft
 - id: pl-moda
   name: Moda
   kind: Ankerplatz
@@ -196,6 +353,13 @@ places:
   - Kızıltoprak
   sections:
   - sec-04-02-moda-kalamis-und-fenerbahce
+  position:
+    lat: 40.984022
+    lon: 29.039012
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (shop/convenience): Moda Mey Tekel, Sabri Kiraz Sokağı, Kızıltoprak, Zühtüpaşa M, ungeprüft'
 - id: pl-setur-kalamis
   name: Setur Kalamış Marina
   kind: Marina
@@ -203,6 +367,13 @@ places:
   - Kalamış
   sections:
   - sec-04-02-moda-kalamis-und-fenerbahce
+  position:
+    lat: 40.976369
+    lon: 29.037255
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (leisure/marina): Setur Kalamış Marina, Münir Nürettin Selçuk Caddesi, Kalamış, ungeprüft'
 - id: pl-fenerbahce
   name: Fenerbahçe
   kind: Hafen
@@ -210,6 +381,13 @@ places:
   - Fenerbahçe Marina
   sections:
   - sec-04-02-moda-kalamis-und-fenerbahce
+  position:
+    lat: 40.969606
+    lon: 29.037574
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/bus_stop): Fenerbahçe, Atlıhan Sokağı, Fenerbahçe Mahallesi, Kadıköy, İ, ungeprüft'
 - id: pl-oezeller-marina
   name: Özeller Marina
   kind: Marina
@@ -229,12 +407,26 @@ places:
   aliases: []
   sections:
   - sec-04-03-caddebostan-bis-kartal
+  position:
+    lat: 40.967019
+    lon: 29.062925
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Caddebostan Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 3, ungeprüft'
 - id: pl-bostanci
   name: Bostancı
   kind: Fähranleger
   aliases: []
   sections:
   - sec-04-03-caddebostan-bis-kartal
+  position:
+    lat: 40.953932
+    lon: 29.094902
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): Bostancı, Bağdat Caddesi, Şenesenevler, Bostancı Mahallesi, , ungeprüft'
 - id: pl-kuecuekyali
   name: Küçükyalı
   kind: Hafen
@@ -242,6 +434,13 @@ places:
   - Küçükyalı B.B
   sections:
   - sec-04-03-caddebostan-bis-kartal
+  position:
+    lat: 40.946258
+    lon: 29.107167
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): Küçükyalı, Cumhuriyet Caddesi, Küçükyalı, Küçükyalı Merkez M, ungeprüft'
 - id: pl-idealtepe
   name: İdealtepe
   kind: Hafen
@@ -249,12 +448,26 @@ places:
   - Idealtepe
   sections:
   - sec-04-03-caddebostan-bis-kartal
+  position:
+    lat: 40.937835
+    lon: 29.11423
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (railway/station): İdealtepe, Hatboyu Yolu Caddesi, İdealtepe Mahallesi, Maltep, ungeprüft'
 - id: pl-kartal
   name: Kartal
   kind: Ort
   aliases: []
   sections:
   - sec-04-03-caddebostan-bis-kartal
+  position:
+    lat: 40.888504
+    lon: 29.18589
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Kartal, İstanbul, Marmara Bölgesi, Türkiye, ungeprüft'
 - id: pl-sivriada
   name: Sivriada
   kind: Insel
@@ -262,6 +475,13 @@ places:
   - Sivri Ada
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 40.875544
+    lon: 28.971453
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/islet): Sivriada, Burgazada Mahallesi, Adalar, İstanbul, Marmara Böl, ungeprüft'
 - id: pl-kinaliada
   name: Kınalıada
   kind: Insel
@@ -269,6 +489,13 @@ places:
   - Kinaliada
   sections:
   - sec-05-02-kinaliada-und-burgazada
+  position:
+    lat: 40.908891
+    lon: 29.054798
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Kınalıada Mahallesi, Adalar, İstanbul, Marmara Bölgesi, 3497, ungeprüft'
 - id: pl-burgazada
   name: Burgazada
   kind: Insel
@@ -277,6 +504,13 @@ places:
   - Kalpazankaya
   sections:
   - sec-05-02-kinaliada-und-burgazada
+  position:
+    lat: 40.880277
+    lon: 29.069485
+    accuracy: 2000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (boundary/administrative): Burgazada Mahallesi, Adalar, İstanbul, Marmara Bölgesi, 3497, ungeprüft'
 - id: pl-kasik-adasi
   name: Kaşık Adası
   kind: Insel
@@ -284,6 +518,13 @@ places:
   - Kasik Adasi
   sections:
   - sec-05-02-kinaliada-und-burgazada
+  position:
+    lat: 40.883462
+    lon: 29.077144
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/islet): Kaşık Adası, Burgazada Mahallesi, Adalar, İstanbul, Marmara , ungeprüft'
 - id: pl-heybeliada
   name: Heybeliada
   kind: Insel
@@ -292,6 +533,13 @@ places:
   - Ada Beach Club
   sections:
   - sec-05-03-heybeliada
+  position:
+    lat: 40.87626
+    lon: 29.091033
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (place/island): Heybeliada, Adalar, İstanbul, Marmara Bölgesi, 34973, Türkiy, ungeprüft'
 - id: pl-bueyuekada
   name: Büyükada
   kind: Insel
@@ -308,6 +556,13 @@ places:
   - Dilburnu
   sections:
   - sec-05-04-bueyuekada-und-sedef-adasi
+  position:
+    lat: 40.861285
+    lon: 29.113936
+    accuracy: 1000
+    accuracy_unit: m
+    source: estimate
+    note: 'OSM (highway/bus_stop): Dilburnu, Nizam Caddesi, Nizam Mahallesi, Adalar, İstanbul, , ungeprüft'
 - id: pl-sedef-adasi
   name: Sedef Adası
   kind: Insel
@@ -315,3 +570,53 @@ places:
   - Sedef
   sections:
   - sec-05-04-bueyuekada-und-sedef-adasi
+- id: pl-karakoey-und-salpazar
+  name: Karaköy und Salıpazarı
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-02-karakoey-und-goldenes-horn
+- id: pl-ortakoey-bis-arnavutkoey
+  name: Ortaköy bis Arnavutköy
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-rumelihisar-und-balta-liman
+  name: Rumelihisarı und Balta Limanı
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+- id: pl-beylerbeyi-bis-kandilli
+  name: Beylerbeyi bis Kandilli
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-anadoluhisar-und-kanlca
+  name: Anadoluhisarı und Kanlıca
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-pasabahce-und-incirkoey
+  name: Paşabahçe und İncirköy
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-selviburnu-und-umur-baenke
+  name: Selviburnu und Umur-Bänke
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+- id: pl-setur-kalams-und-fenerbahce
+  name: Setur Kalamış und Fenerbahçe
+  kind: Küstenabschnitt
+  sections:
+  - sec-04-02-moda-kalamis-und-fenerbahce
+- id: pl-goeztepe-und-caddebostan
+  name: Göztepe und Caddebostan
+  kind: Küstenabschnitt
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
+- id: pl-kuecuekyal-und-idealtepe
+  name: Küçükyalı und İdealtepe
+  kind: Küstenabschnitt
+  sections:
+  - sec-04-03-caddebostan-bis-kartal
