@@ -5,7 +5,7 @@ title: Grenze zu Griechenland
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

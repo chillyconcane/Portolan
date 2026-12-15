@@ -5,7 +5,7 @@ title: Militärische Sperr- und Warngebiete
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

@@ -5,7 +5,7 @@ title: Der Sommerwind aus Norden
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
