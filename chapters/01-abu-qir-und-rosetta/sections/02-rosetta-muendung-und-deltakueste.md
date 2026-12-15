@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Rosetta-Mündung und Deltaküste.
+Die Rosetta-Mündung des Nils und die Deltaküste bis vor Damietta mit Feuern, Landmarken und Gefahren darstellen.
 
 ## Kurzbeschreibung
 
-Rosetta-Mündung und Deltaküste.
+Versandete, wandernde Rosetta-Mündung, Feuer Rosetta und Burullus, Kap Burullus mit dem Ausgang des Burullus-Sees, Erosion und Offshoreanlagen vor dem Delta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.16, S. 38; 2.17, S. 38; 2.18, S. 38–39. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 2.16 bis 2.18: keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21324, 21320. Keine Freigabe.
 
 ## Manuskript
 
-Der westliche Nilarm mündet bei Masabb Rashid durch ausgedehnte, veränderliche Sandbänke. Der in den NGA-Unterlagen nur etwa 2 m tiefe Durchlass verändert Lage und Tiefe ständig; örtliche Fahrzeuge werden durch einen Lotsen geführt, der unmittelbar vorher lotet. Die NGA berichtet sogar eine gegenüber älteren Karten um bis zu 2 sm südöstlich abweichende Mündungslage. Innen nimmt die Tiefe rasch auf 3–6 m zu. Zwischen beiden Nilarmen besteht der küstennahe Grund aus dunklem, schwerem Sand. Die niedrige sandige Deltaküste ist erosionsgefährdet; vor ihr liegen zahlreiche Offshoreanlagen und Leitungen.
+Wenige Meilen nördlich von Kairo teilt sich der Nil in zwei Hauptarme, die bei Rosetta und bei Damietta ins Meer münden; dazwischen liegt das Delta. Seit der Assuan-Staudamm das jährliche Hochwasser zurückhält, führt der Fluss übers Jahr fast gleichmäßig Wasser, und die Deltaküste wird abgetragen. Die Küste ist niedrig und sandig, dicht vor ihr besteht der Grund aus dunklem, schwerem Sand, ganz anders als der helle Korallen- und Muschelsand westlich der Bucht von Abu Qir. Nördlich der Mündungen liegen zahlreiche Plattformen, Bohrköpfe, Rohrleitungen und Sperrgebiete. Die drei großen Feuer der Deltaküste stehen auf gleicher Höhe und unterscheiden sich nur in der Kennung.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Masabb Rashid (Rosetta-Mündung)
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der westliche Nilarm mündet am Nordostende der Bucht von Abu Qir. Die Mündung ist 0,2 bis 0,5 sm breit und durch Sandbänke, die bis etwa 1,3 sm seewärts reichen, fast geschlossen. Form und Lage der Bänke wechseln mit Wasserstand und Wetter. Eine sehr schmale Rinne mit 2 m Wasser führt hindurch und verlegt sich ständig; einheimische Boote holt ein Lotse herein, der die Rinne kurz vorher auslotet. Innen nimmt die Tiefe rasch auf 3 bis 6 m zu. Die Mündung soll bis zu 2 sm südöstlich der Kartenlage liegen. Für eine Yacht ist sie keine Einfahrt.
+
+Das Feuer Rosetta steht am Ostufer, 4,5 sm südöstlich der Mündung: Fl(4) W 20s, Feuerhöhe 47 m, Tragweite 20 sm (Stand 2025), mit Racon. Zwei verfallene Forts stehen 1 sm flussaufwärts beiderseits der Rinne, ein 19 m hohes Minarett 2,2 sm westlich des Feuers am Ostufer. In der Stadt Rashid, 2,5 sm südlich des Feuers, stehen zwei Minarette von 36 und 46 m Höhe. Gefährliche Wracks liegen rund 4,5 und 7 sm nordwestlich der Mündung. Im Sommer fischt vor der Mündung oft eine große Sardinenflotte.
+
+### Kap Burullus
+
+Das Kap liegt etwa in der Mitte zwischen den beiden Nilmündungen und begrenzt im Osten einen kleinen Auslass des großen Burullus-Sees; nur flachgehende Fischerboote mit Ortskenntnis kommen hindurch. Ein auffälliger Wasserturm steht auf dem Kap, in der Nähe des Feuers ein großes Hotel und weitere Gebäude. Das Feuer Burullus zeigt Fl(3) W 20s, Feuerhöhe 47 m, Tragweite 20 sm (Stand 2025). Westlich des Kaps ist die Küste niedrig und sandig, östlich davon liegen niedrige Sandhügel mit Resten alter Forts, die wie Sandhaufen aussehen. Vor dem Kap ist die Öl- und Gasförderung besonders dicht.

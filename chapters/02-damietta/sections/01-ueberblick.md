@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Seehafen und Nilarm sind getrennte Zufahrten.
+Den Tiefwasserhafen Damietta mit Zufahrt, Verkehrstrennung, Lotsenpflicht und Gefahren beschreiben und von der Nilmündung abgrenzen.
 
 ## Kurzbeschreibung
 
-Seehafen und Nilarm sind getrennte Zufahrten.
+Handelshafen 5 sm westlich der Damietta-Mündung mit Verkehrstrennungsgebiet, gebaggerter Zufahrt, VTS und Lotsenpflicht; die Damietta Banks westlich davon.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 2.19, S. 39–40. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 2.19: Tidenhub-Tabelle (HAT 0,8 m) und Kontakte neu, sonst keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21317, 21317.1, 21318, 21318.5. Liegeplätze für Yachten nicht beschrieben. Keine Freigabe.
 
 ## Manuskript
 
-Der Tiefwasserhafen Damietta liegt rund 5 sm westlich der Nilarmmündung und ist über einen Binnenschifffahrtskanal mit dem Fluss verbunden. Zwei Wellenbrecher schützen das Hafenbecken. Das befeuerte und betonnte Einlaufwasser beginnt weit vor der Küste; ein Verkehrstrennungsgebiet besitzt westliche und östliche Äste. Die Nutzerfassung nennt für die Hafenzufahrt 250–300 m Breite und 15 m Baggertiefe. Westlich liegen die Damietta Banks mit 2,8–9,8 m und einer Ausdehnung bis 8,5 sm vor die Küste. Diese Tiefen sind Stand April 2024.
+Der Seehafen Damietta (Dumyat) und die Nilmündung gleichen Namens sind zwei verschiedene Ziele. Der Hafen liegt 5 sm westlich der Mündung an der offenen Küste und ist ein künstliches Becken hinter zwei Wellenbrechern; ein auf 5 m gebaggerter Kanal für Schuten verbindet ihn mit dem Fluss. Ein auffälliges Silo steht an der Ostseite des Beckens.
+
+### Hafen Damietta
+
+Ein Verkehrstrennungsgebiet mit einem westlichen und einem östlichen Ast führt auf das Zufahrtsfahrwasser zu; der östliche Ast kreuzt das Verkehrstrennungsgebiet nach Port Said. Das Fahrwasser beginnt 6 sm nordnordöstlich der Wellenbrecher, ist 250 bis 300 m breit und auf 15 m gebaggert. Leuchttonnen und eine Richtfeuerlinie bezeichnen es; die Richtfeuer zeigen F W in 33 und 41 m Höhe, die Wellenbrecherköpfe Fl G 5s und Fl(2) R 10s, beide in 10 m Höhe mit 6 sm Tragweite (Stand 2025). Der Hafen hat 14 große Handelsliegeplätze für Schiffe bis 250 m Länge und 12,5 m Tiefgang. Der Tidenhub ist gering; das höchste astronomische Hochwasser liegt 0,8 m über Kartennull.
+
+Es besteht Lotsenpflicht. Schiffe melden sich 6 bis 7 sm vor den Wellenbrechern bei der Lotsenstation auf UKW-Kanal 14 oder 16; die Lotsen kommen im Wartegebiet rund 6,5 sm nördlich der Einfahrt an Bord. Die Hafenverwaltung erwartet die Ankunftsmeldung 7 Tage und 24 Stunden vorher, und ein Verkehrsdienst überwacht das Hafengebiet mit Radar. Das Anker- und Wartegebiet hat 15 bis 16 m Wasser und ist mit einer Leuchttonne bezeichnet. Für Yachten nennt das Seehandbuch weder Liegeplätze noch ein eigenes Verfahren; ohne Anmeldung über einen Agenten läuft man nicht ein.
+
+### Damietta Banks
+
+Westlich des Zufahrtsfahrwassers liegen die Damietta Banks mit 2,8 bis 9,8 m Wasser; sie reichen bis 8,5 sm vor die Küste. Ein Fischereiverbotsgebiet um den Hafen reicht bis 10 sm hinaus.

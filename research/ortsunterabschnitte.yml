@@ -1,0 +1,78 @@
+datum: '2026-12-15'
+quellcommit: 49c870d4883337ed4f366d3cd16b5fc92505c094
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-abu-qir-bucht
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-abu-qir-und-rosetta/sections/01-ueberblick.md
+  ueberschrift: Khalij Abu Qir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-abu-qir
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-abu-qir-und-rosetta/sections/01-ueberblick.md
+  ueberschrift: Abu Qir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nelson-island
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-abu-qir-und-rosetta/sections/01-ueberblick.md
+  ueberschrift: Nelson Island
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-masabb-rashid
+  abschnitt: sec-01-02-rosetta-muendung-und-deltakueste
+  pfad: chapters/01-abu-qir-und-rosetta/sections/02-rosetta-muendung-und-deltakueste.md
+  ueberschrift: Masabb Rashid (Rosetta-Mündung)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-burullus
+  abschnitt: sec-01-02-rosetta-muendung-und-deltakueste
+  pfad: chapters/01-abu-qir-und-rosetta/sections/02-rosetta-muendung-und-deltakueste.md
+  ueberschrift: Kap Burullus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-damietta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-damietta/sections/01-ueberblick.md
+  ueberschrift: Hafen Damietta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-damietta-banks
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-damietta/sections/01-ueberblick.md
+  ueberschrift: Damietta Banks
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-masabb-dumyat
+  abschnitt: sec-02-02-die-veraenderliche-flussmuendung
+  pfad: chapters/02-damietta/sections/02-die-veraenderliche-flussmuendung.md
+  ueberschrift: Masabb Dumyat (Damietta-Mündung)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-damietta-stadt
+  abschnitt: sec-02-02-die-veraenderliche-flussmuendung
+  pfad: chapters/02-damietta/sections/02-die-veraenderliche-flussmuendung.md
+  ueberschrift: Damietta (Stadt)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-said
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/01-ueberblick.md
+  ueberschrift: Port Said
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-diba-bucht
+  abschnitt: sec-03-02-diba-bucht-und-yachttransit
+  pfad: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/02-diba-bucht-und-yachttransit.md
+  ueberschrift: Diba-Bucht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-said
+  abschnitt: sec-03-02-diba-bucht-und-yachttransit
+  pfad: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/02-diba-bucht-und-yachttransit.md
+  ueberschrift: Port Said
+  ebene: 3
+  bezug: ausgearbeitet

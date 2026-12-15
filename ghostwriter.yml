@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nildelta und Port Said: Kapitel 1 – Abu Qir und Rosetta; Kapitel 2 – Damietta; Kapitel 3 – Port Said und die Zufahrt zum Suezkanal. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Nildelta und Port Said: Kapitel 1 – Abu Qir und Rosetta; Kapitel 2 – Damietta; Kapitel 3 – Port Said und die Zufahrt zum Suezkanal. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die ägyptische Deltaküste von der Bucht von Abu Qir bis Port Said: Nelson Island und das Gasfeld Abu Qir, die versandeten Nilmündungen von Rosetta und Damietta, der Seehafen Damietta, die Diba-Bucht und Port Said mit Zufahrten, Reeden und den Regeln am Nordeingang des Suezkanals.'
+  description: 'Der Band beschreibt die ägyptische Küste zwischen Alexandria und dem Suezkanal. Die Deltaküste ist niedrig, wandert durch Erosion und ist von Gasfeldern, Plattformen, Rohrleitungen und Sperrflächen gesäumt; die beiden Nilmündungen sind durch wandernde Barren fast geschlossen. Der Band nennt die Feuer mit Stand, Landmarken, Untiefen und Wracks, die Abstandsregeln für die Küstenfahrt, den Seehafen Damietta mit Verkehrstrennung und Lotsenpflicht und Port Said mit Westzufahrt und Bypass, Strömungswarnungen, Meldepflichten, Reeden und den Bedingungen für Yachten vor dem Kanaltransit. Er ergänzt die Reviergrundlagen der Serie, die Einreise, Wetter und Funk behandeln. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-abu-qir-und-rosetta
     public: true
