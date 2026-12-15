@@ -2,11 +2,11 @@
 id: sec-10-04-rt-marlera
 number: '10.4'
 title: Rt Marlera
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.4 Rt Marlera
@@ -27,11 +27,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/kapitel-10-strukturlektorat-2026-12-09.md`): Marina Pomer, Zufahrt, Porto Volme, Archipel und Hafenbehörde nach 10.3, Schutzlandschaft Kamenjak nach 10.2 (b-004 bis b-006); Verweis auf den Band Kvarner (b-010); Feuer nach Pub. 113 (Nov. 2025) Nr. 12060 (b-008). Der Hinweis oben auf die Ausgabe 2011 und die Zählung „0 von 5“ (Marina-Angaben) gelten für die frühere Fassung.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Schießgebiet P-1 nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025, PDF-S. 184–185); nur Lage in Worten, keine Eckkoordinaten.
+
 ## Manuskript
 
 ### Rt Marlera
 
 Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner; die Fortsetzung steht im Band Kvarner der Serie Adria.
+
+Vor der Südspitze Istriens liegt das kroatische Schießgebiet P-1. Es beginnt an Rt Marlera und reicht von dort weit nach Süden und Südwesten in die offene See vor Rt Kamenjak. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt; vor der Überfahrt nach Lošinj oder Unije sind sie abzuhören (Planungshandbuch Pub. 140, Stand 2026).
 
 ### Rt Marlera – Feuer
 

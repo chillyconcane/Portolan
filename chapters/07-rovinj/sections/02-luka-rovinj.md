@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Umbau nach dem Strukturlektorat (09.12.2026):** Stadthafen, ACI Marina, Lotse, Ankerverbot und Küstenansicht aus 7.3 übernommen; Funk an einer Stelle; Ansteuerung und Feuer ergänzt. Belege: Pub. 131 (2025) Abschn. 20.14, S. 471 (Bucht, Inseln, Landmarken, Tiefen, Lotsen mit 72 Stunden Voranmeldung, Übernahme dicht W von Sveta Katarina, Kanäle 10 und 16, Reeden); Pub. 113 (Nov. 2025) Nr. 11944, 11948, 11952, 11956 (Feuer). Offen für den Faktenabgleich (INITIAL #1305, b-006): räumlicher Geltungsbereich des Ankerverbots gegenüber den Reeden, aktuelle Platzzahl und Lage der ACI Marina, Lotsenkanal 12 (nur aus der früheren Fassung von 7.3).
 
+Korrektur aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang nach Uredba o graničnim prijelazima, NN 79/2013 in der Fassung NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
+
 ## Manuskript
 
 ### Rovinj
@@ -53,7 +55,7 @@ Lotsenpflichtig sind Schiffe ab 500 BRZ und Yachten ab 1000 BRZ (Verordnung übe
 
 ### Rovinj – Stadthafen
 
-Der Stadthafen ist durch Wellenbrecher geschützt und hat Kais mit 2 bis 7 m Tiefe. Die Hafenbehörde Rovinj hört die UKW-Kanäle 10 und 16 ab (Stand 2025); Rovinj ist Einklarierungshafen.
+Der Stadthafen ist durch Wellenbrecher geschützt und hat Kais mit 2 bis 7 m Tiefe. Die Hafenbehörde Rovinj hört die UKW-Kanäle 10 und 16 ab (Stand 2025). Rovinj ist seit 2023 kein Seegrenzübergang mehr; die nächsten ständigen Übergänge sind Umag und Pula (kroatische Grenzübergangsverordnung in der Fassung von 2023).
 
 ### ACI Marina Rovinj
 
