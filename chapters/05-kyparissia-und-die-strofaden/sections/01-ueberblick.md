@@ -34,6 +34,6 @@ Die Strofaden liegen 28 sm nordwestlich von Proti, weit vor der Küste. Zwei nie
 
 ### Proti und Kap Marathos
 
-Kap Marathos ist eine niedrige Landspitze mit einem Dorf, dahinter eine bebaute Ebene. Die bewaldete Insel Proti liegt 0,5 sm westlich und steigt im Norden auf 184 m. Das Feuer an ihrer Südspitze zeigt Fl W 1,5s, Feuerhöhe 10 m, Tragweite 6 sm (Stand 2025). Die Durchfahrt zwischen Proti und dem Festland ist flach und nur für kleine Fahrzeuge geeignet.
+Kap Marathos ist eine niedrige Landspitze mit einem Dorf, dahinter eine bebaute Ebene. Die bewaldete Insel Proti liegt 0,5 sm westlich und steigt im Norden auf 184 m. Das Feuer an ihrer Südspitze zeigt Fl W 1,5s, Feuerhöhe 13 m, Tragweite 6 sm (Stand 2025). Die Durchfahrt zwischen Proti und dem Festland ist flach und nur für kleine Fahrzeuge geeignet.
 
 Etwa 0,4 sm südwestlich von Kap Marathos ankert man auf 13 m Sand und Fels. Nach einer Meldung von 1981 finden auch größere Schiffe je nach Wetter guten Ankergrund etwa 0,5 sm westlich oder nördlich von Proti.

@@ -42,4 +42,4 @@ Von See aus gut zu erkennen sind eine Kirche in der Stadt, ein roter Schornstein
 
 ### Kap Skinari und Kap Keri
 
-Kap Skinari, die Nordwestspitze, ist 61 m hoch und oben flach; das Feuer zeigt Fl W 5s, Feuerhöhe 66 m, Tragweite 20 sm (Stand 2025). Der höchste Punkt der Insel, 676 m, liegt 7 sm südlich. An der Nordostküste steht bei Agios Nikolaos Fl W 2s, Feuerhöhe 10 m, Tragweite 7 sm. Kap Keri, die Südspitze, trägt Fl W 10s, Feuerhöhe 194 m, Tragweite 17 sm (beide Stand 2025).
+Kap Skinari, die Nordwestspitze, ist 61 m hoch und oben flach; das Feuer zeigt Fl W 5s, Feuerhöhe 66 m, Tragweite 20 sm (Stand 2025). Der höchste Punkt der Insel, 676 m, liegt 7 sm südlich. An der Nordostküste steht bei Agios Nikolaos Fl W 2s, Feuerhöhe 15 m, Tragweite 7 sm. Kap Keri, die Südspitze, trägt Fl W 10s, Feuerhöhe 194 m, Tragweite 17 sm (beide Stand 2025).
