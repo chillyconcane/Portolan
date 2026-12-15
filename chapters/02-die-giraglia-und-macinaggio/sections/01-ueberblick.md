@@ -28,7 +28,7 @@ Capo Bianco, die Nordwestspitze des Cap Corse, wirkt weißlich, die Küste nörd
 
 ### Giraglia
 
-Die kleine, steile Insel Giraglia liegt am Nordende der Küstenbank, 1 sm nordnordwestlich der Punta d'Angelo. Sie trägt einen alten viereckigen Turm und im Norden einen 26 m hohen Leuchtturm mit dem Feuer Fl W 5s, 85 m, 28 sm (Stand 2025). Etwa 0,2 sm westlich ihrer Nordspitze liegt ein überspülter Fels, 0,2 sm südlich der Südspitze eine Stelle mit 5,3 m.
+Die kleine, steile Insel Giraglia liegt am Nordende der Küstenbank, 1 sm nordnordwestlich der Punta d'Angelo. Sie trägt einen alten viereckigen Turm und im Norden einen 26 m hohen Leuchtturm mit dem Feuer Fl W 5s, 80 m, 15 sm (Stand 2025). Etwa 0,2 sm westlich ihrer Nordspitze liegt ein überspülter Fels, 0,2 sm südlich der Südspitze eine Stelle mit 5,3 m.
 
 ### Sainte-Marie
 

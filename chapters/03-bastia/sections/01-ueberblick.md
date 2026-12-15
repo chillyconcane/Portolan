@@ -24,12 +24,12 @@ Capo Sagro mit Feuer, Erbalunga und Miomo; Bastia mit Handelshafen Saint-Nicolas
 
 ## Manuskript
 
-Capo Sagro liegt 11 sm südlich der Finocchiarola-Inseln und trägt das Feuer Fl(3) W 12s, 10 sm (Stand 2025); dicht nördlich steht eine Signalstation, und 1,5 sm westlich steigt der Mont Merizatodio steil auf 778 m. Das Dorf Erbalunga liegt 1,5 sm südsüdwestlich auf der Südseite einer felsigen Spitze mit einer Turmruine. 2 sm weiter südlich steht die Tour de Miomo über einem kleinen Strand. Die Pointe Toga, 2 sm südlich davon, ist an einem großen Stahlwerk zu erkennen.
+Capo Sagro liegt 11 sm südlich der Finocchiarola-Inseln und trägt das Feuer Fl(3) W 12s, 12 sm (Stand 2025); dicht nördlich steht eine Signalstation, und 1,5 sm westlich steigt der Mont Merizatodio steil auf 778 m. Das Dorf Erbalunga liegt 1,5 sm südsüdwestlich auf der Südseite einer felsigen Spitze mit einer Turmruine. 2 sm weiter südlich steht die Tour de Miomo über einem kleinen Strand. Die Pointe Toga, 2 sm südlich davon, ist an einem großen Stahlwerk zu erkennen.
 
 ### Bastia
 
 Bastia ist der wichtigste Handelshafen Korsikas und hat drei getrennte Hafenbereiche: in der Mitte Port Saint-Nicolas für Handels- und Fährschiffe, im Süden den Vieux-Port für Fischer und Sportboote und im Norden den Yachthafen Toga. Unmittelbar hinter dem schmalen Küstenstreifen der Stadt steigen die Berge des Cap Corse an; Le Pigno, 2,5 sm landeinwärts, trägt einen auffälligen Mast, und die Turmspitze der Kirche Sainte-Marie in der Zitadelle am Südende der Stadt ist von See gut zu sehen.
 
-Der Molenkopf von Toga zeigt Q R und Q G (Stand 2025). Am Handelshafen trägt die Jetée Saint-Nicolas Fl G 4s, 11 sm, die Jetée du Dragon an ihrem Nordkopf Fl WR 4s; der Vieux-Port ist mit Fl(2) R 6s und Fl(2) G 6s an den Molenköpfen bezeichnet (Stand 2025).
+Der Molenkopf von Toga zeigt Q R und Q G (Stand 2025). Am Handelshafen trägt die Jetée Saint-Nicolas Q G 1,2s, 11 sm, die Jetée du Dragon an ihrem Nordkopf Q R 1,2s; der Vieux-Port ist mit Fl(2) R 6s und Fl(3) G 6s an den Molenköpfen bezeichnet (Stand 2025).
 
 Der Libeccio aus West bis Südwest ist hier das ganze Jahr vorherrschend, am häufigsten im Sommer, und kann besonders heftig wehen. Gezeiten und Strom sind unbedeutend; den Wasserstand verändert vor allem anhaltender Starkwind.
