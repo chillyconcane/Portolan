@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Ostalgerien: Kapitel 1 – Dellys und Azeffoun; Kapitel 2 – Béjaïa; Kapitel 3 – Jijel und Djen Djen; Kapitel 4 – Collo und Skikda; Kapitel 5 – Annaba; Kapitel 6 – El Kala. Der Band begleitet die.'
-  description: 'Ostalgerien: Kapitel 1 – Dellys und Azeffoun; Kapitel 2 – Béjaïa; Kapitel 3 – Jijel und Djen Djen; Kapitel 4 – Collo und Skikda; Kapitel 5 – Annaba; Kapitel 6 – El Kala. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Algeriens Küste von Cap Matifou bis zur tunesischen Grenze: Häfen, Kaps, Inseln, Ankerplätze und Feuer.'
+  description: 'Der Band führt entlang der ostalgerischen Küste von Cap Matifou durch die gesperrte Küstenzone nach Dellys, über Tigzirt, Azeffoun und Cap Corbelin nach Cap Sigli und in den Golf von Béjaïa, weiter über Jijel, Djen Djen und Cap Bougaroun nach Collo und in den Golfe de Stora mit Skikda und Port Méthanier, über Cap de Fer, Cap Takouch und Chetaïbi in den Golf von Annaba und über Cap Rosa und El Kala bis zur tunesischen Grenze. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Dellys und der geregelte Küstenzugang
+      title: Von Cap Matifou bis Dellys
       path: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
     - id: sec-01-02-azeffoun-und-die-felsige-kueste
       public: false
-      title: Azeffoun und die felsige Küste
+      title: Tigzirt, Azeffoun und Cap Corbelin
       path: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
   - id: ch-02-bejaia
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Cap Carbon und der Golf
+      title: Von Cap Sigli bis zum Golfe de Béjaïa
       path: chapters/02-bejaia/sections/01-ueberblick.md
     - id: sec-02-02-bejaia-reede-hafen-und-schwell
       public: false
-      title: 'Béjaïa: Reede, Hafen und Schwell'
+      title: 'Béjaïa: Hafen, Reede und Schwell'
       path: chapters/02-bejaia/sections/02-bejaia-reede-hafen-und-schwell.md
   - id: ch-03-jijel-und-djen-djen
     public: true
@@ -120,7 +120,7 @@ structure:
       path: chapters/03-jijel-und-djen-djen/sections/01-ueberblick.md
     - id: sec-03-02-djen-djen
       public: false
-      title: Djen Djen
+      title: Djen Djen und die Küste bis Casabianca
       path: chapters/03-jijel-und-djen-djen/sections/02-djen-djen.md
   - id: ch-04-collo-und-skikda
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Bougaroun und Collo
+      title: Cap Bougaroun und Collo
       path: chapters/04-collo-und-skikda/sections/01-ueberblick.md
     - id: sec-04-02-skikda-und-port-methanier
       public: false
-      title: Skikda und Port Méthanier
+      title: Golfe de Stora, Skikda und Port Méthanier
       path: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
   - id: ch-05-annaba
     public: true
@@ -144,11 +144,11 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Golf von Annaba
+      title: Von Ras Filfila bis Cap du Pain de Sucre
       path: chapters/05-annaba/sections/01-ueberblick.md
     - id: sec-05-02-hafen-und-datierte-tiefen
       public: false
-      title: Hafen und datierte Tiefen
+      title: Golfe d’Annaba und Hafen Annaba
       path: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
   - id: ch-06-el-kala
     public: true
@@ -158,11 +158,11 @@ structure:
     sections:
     - id: sec-06-01-ueberblick
       public: false
-      title: El Kala und die westliche Reede
+      title: Cap Rosa und El Kala
       path: chapters/06-el-kala/sections/01-ueberblick.md
     - id: sec-06-02-bis-zur-grenze
       public: false
-      title: Bis zur Grenze
+      title: Bis zur tunesischen Grenze
       path: chapters/06-el-kala/sections/02-bis-zur-grenze.md
 public:
   show: true

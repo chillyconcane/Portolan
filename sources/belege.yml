@@ -1,0 +1,168 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Von Cap Matifou bis Dellys: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.1, S. 125; 7.3, S. 126; 7.4, 7.5, S. 126
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Von Cap Matifou bis Dellys: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22348, 22352, 22356, 22360, 22362, 22362.2, 22364, 22368
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Von Cap Matifou bis Dellys: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Tigzirt, Azeffoun und Cap Corbelin: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.6, S. 126–127
+  certainty: likely
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Tigzirt, Azeffoun und Cap Corbelin: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22340, 22344
+  certainty: confirmed
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Von Cap Sigli bis zum Golfe de Béjaïa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.1, S. 125; 7.7, 7.8, S. 127
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Von Cap Sigli bis zum Golfe de Béjaïa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22308, 22312, 22328, 22332, 22336
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Béjaïa: Hafen, Reede und Schwell: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.9, S. 127–129
+  certainty: likely
+  sections:
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Béjaïa: Hafen, Reede und Schwell: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22320, 22324
+  certainty: confirmed
+  sections:
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Jijel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.10, S. 129
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Jijel: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22292, 22296, 22300
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Djen Djen und die Küste bis Casabianca: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.11, S. 129–130; 7.12, S. 130
+  certainty: likely
+  sections:
+  - sec-03-02-djen-djen
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Cap Bougaroun und Collo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.1, S. 125; 7.13, 7.14, 7.15, S. 130
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Bougaroun und Collo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22276, 22280, 22284, 22288
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Golfe de Stora, Skikda und Port Méthanier: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.16, S. 131; 7.17, S. 131–133
+  certainty: likely
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Golfe de Stora, Skikda und Port Méthanier: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22240
+  certainty: confirmed
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Von Ras Filfila bis Cap du Pain de Sucre: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.1, S. 125; 7.18, S. 133; 7.19, S. 133–134; 7.20, S. 134
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras Filfila bis Cap du Pain de Sucre: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22212, 22216, 22220, 22224, 22228, 22232
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'Golfe d’Annaba und Hafen Annaba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.21, S. 134–135; 7.22, S. 135–136
+  certainty: likely
+  sections:
+  - sec-05-02-hafen-und-datierte-tiefen
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Golfe d’Annaba und Hafen Annaba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22176, 22180, 22184, 22188, 22192, 22204, 22208
+  certainty: confirmed
+  sections:
+  - sec-05-02-hafen-und-datierte-tiefen
+- id: bel-0021
+  src: src-nga-pub131-2025
+  claim: 'Cap Rosa und El Kala: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.23, S. 136; 7.24, S. 137
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0022
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Rosa und El Kala: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22164, 22166, 22168
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0023
+  src: src-nga-pub131-2025
+  claim: 'Bis zur tunesischen Grenze: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.25, S. 137
+  certainty: likely
+  sections:
+  - sec-06-02-bis-zur-grenze
+- id: bel-0024
+  src: src-nga-pub113-2025-11
+  claim: 'Bis zur tunesischen Grenze: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22148
+  certainty: confirmed
+  sections:
+  - sec-06-02-bis-zur-grenze

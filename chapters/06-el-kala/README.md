@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | El Kala und die westliche Reede | `revision` |
-| 6.2 | Bis zur Grenze | `revision` |
+| 6.1 | Cap Rosa und El Kala | `revision` |
+| 6.2 | Bis zur tunesischen Grenze | `revision` |
 
 ## Kapitelstatus
 

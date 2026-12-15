@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Bougaroun und Collo | `revision` |
-| 4.2 | Skikda und Port Méthanier | `revision` |
+| 4.1 | Cap Bougaroun und Collo | `revision` |
+| 4.2 | Golfe de Stora, Skikda und Port Méthanier | `revision` |
 
 ## Kapitelstatus
 
