@@ -41,6 +41,6 @@ Der Hafen (Navily-Position 40°32,1′ N 27°30,6′ E) ist groß angelegt, aber
 
 Navily führt vor dem Hafen zwei Ankerplätze (um 40°32,0′ N 27°30,6′ E) mit Sandgrund und Schutz bei Nord- bis Südostwind, zusammen zehnmal bewertet, zuletzt im August 2026. Seglerberichte nennen 5 bis 7 m, 30 bis 40 m Kette, guten Halt auch bei 25 kn aus Nordost und einen ruhigen Platz für die Nacht zwischen Istanbul und den Dardanellen. Bei Nordwestwind liegt die Bucht offen. An Land gibt es einen kleinen Supermarkt und ein Lokal auf dem Hügel; der Hauptort Avşa ist mit dem Beiboot erreichbar.
 
-### Westseite
+#### Westseite
 
 Eine geschützte Bucht an der Westseite von Avşa ist in den ausgewerteten Quellen nicht belegt; Navily führt dort keinen Platz.

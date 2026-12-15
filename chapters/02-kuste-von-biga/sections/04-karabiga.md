@@ -32,9 +32,9 @@ Karabiga ist eine Kleinstadt des Kreises Biga am Westrand des Golfs von Erdek. D
 #### Ansteuerung
 
 - İnce Burun: Fl(3)W 10s, Feuerhöhe 50 m, Nenntragweite 10 sm, 40°28,5′ N 27°17,1′ E.
-- Kale Burnu: Fl.W 5s, Feuerhöhe 23 m, Nenntragweite 10 sm, 40°24,7′ N 27°20,0′ E.
+- Kale Burnu: Fl.W 5s, Feuerhöhe 23 m, Nenntragweite 8 sm, 40°24,6′ N 27°20,0′ E.
 - Kule Burnu, Pierkopf: Fl.Y 3s, 40°25,4′ N 27°19,9′ E.
-- Hafen Karabiga: Nordwellenbrecher Fl.G 5s (40°24,2′ N 27°18,5′ E), Südwellenbrecher Fl.R 5s (40°24,0′ N 27°18,3′ E), Innenhafen Fl.Y 3s (40°24,1′ N 27°18,4′ E).
+- Hafen Karabiga: Nordwellenbrecher Fl.G 5s (40°24,1′ N 27°18,6′ E), Südwellenbrecher Fl.R 5s (40°24,0′ N 27°18,3′ E), Innenhafen Fl.Y 3s (40°24,1′ N 27°18,4′ E).
 
 Die Bucht vor dem Hafen öffnet sich nach Osten zum Golf von Erdek.
 

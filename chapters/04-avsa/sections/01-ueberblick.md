@@ -25,20 +25,20 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 ## Manuskript
 
-### Lage und Charakter
+#### Lage und Charakter
 
 Avşa, früher Türkeli, gehört zum Kreis Marmara. Die Insel liegt rund 4 sm südlich von Port Marmara und rund 14 sm westnordwestlich von Erdek. Nach Seglerberichten ist der Hauptort im Sommer ein lebhafter Badeort mit vielen Lokalen; im Oktober war dagegen fast alles geschlossen. Für Yachten gibt es zwei Anlaufpunkte: die Bucht und den unfertigen Hafen von Mavikoy an der Nordspitze (4.2) und den Hafen Yiğitler an der Ostseite (4.3). Nordwestlich vor Avşa liegt die kleine Insel Ekinlik (5.3).
 
-### Feuer
+#### Feuer
 
 - İnce Burun im Süden der Insel: Fl(2)W 10s, Feuerhöhe 40 m, Nenntragweite 10 sm, 40°28,2′ N 27°29,3′ E.
 - Vor der Westseite (im Verzeichnis unter Ekinlik geführt): Fl.W 5s, Feuerhöhe 18 m, 8 sm, 40°30,8′ N 27°28,7′ E.
 - Yiğitler, Wellenbrecher: Fl.G 5s und Fl.R 5s (siehe 4.3).
 
-### Verkehr und Wind
+#### Verkehr und Wind
 
 Seebusse fahren von Istanbul in etwa zweieinhalb Stunden nach Avşa, Schiffe von Erdek in knapp zwei Stunden; dazu kommen Fähren aus Tekirdağ. Nach dem CruisersWiki laufen bei mäßigem bis starkem Nordostwind Böen durch die Durchfahrt zwischen Avşa und Ekinlik.
 
-### Übungsgebiet
+#### Übungsgebiet
 
 Südlich der Insel liegt das U-Boot-Übungsgebiet M-32 („South of Türkeli Adası“), das von der Länge Karabigas bis vor Erdek reicht. Ein Befahrungsverbot besteht nicht.

@@ -43,7 +43,7 @@ Fener Adası ist die Feuerinsel der Mola Adaları vor der Nordostspitze der Kap�
 
 #### Feuer
 
-Fl.W 5s, Feuerhöhe 43 m, Nenntragweite 10 sm, weißer Metallmast mit Gebäude, 40°27,7′ N 28°04,0′ E. Das Feuer ist nur in Sektoren sichtbar: 028° bis 256°, 259° bis 296° und 303° bis 312°. Dazwischen ist es verdeckt.
+Fl.W 5s, Feuerhöhe 43 m, Nenntragweite 10 sm, weißer Metallmast mit Gebäude, 40°27,7′ N 28°04,2′ E. Das Feuer ist nur in Sektoren sichtbar: 028° bis 256°, 259° bis 296° und 303° bis 312°. Dazwischen ist es verdeckt.
 
 #### Ankern
 

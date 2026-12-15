@@ -44,3 +44,13 @@ Quellauszüge und die Community-Auswertung bleiben im Projektordner (`navily-mar
 - Sachliches Präsens, keine wörtlichen Übernahmen; Seglerberichte als solche gekennzeichnet; KI-Musterliste geprüft.
 - `python3 scripts/validate_project.py .`: siehe Pull Request.
 - Kein Abschnitt abgeschlossen; Abschließen bleibt Peter vorbehalten.
+
+## Nacharbeit 15.12.2026 (Stufe gering)
+
+Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlossen.
+
+- Vorwort `matter/vorwort.md` mit Redaktionsstand und Pflichtsatz zu Positionsangaben angelegt, in `structure.front_matter` eingetragen.
+- Themenüberschriften der Überblicksabschnitte und Unterthemen am Ort (Asmalı, Mavikoy/Westseite, Erdek) auf `####`; „Mavikoy Marina“ in `research/ortsunterabschnitte.yml` zugeordnet.
+- Feuer nach Pub. 113 (November 2025) berichtigt: Çardak Burnu (Nr. 17044, Lage, 7 sm), Çardak Bankı (17046, Lage), Gelibolu (17048, Länge), Kale Burnu (17132, Breite, 8 sm), Karabiga Nordwellenbrecher (17134, Lage), Fener Adası bei Asmalı (17152, Länge, 12 sm), Tuzla Burnu Paşalimanı (17168, 12 sm), Fener Adası Mola Adaları (17188, Länge).
+- Ohne Änderung: Lapseki (17038), Çardak Limanı (17043), Erdek (17120), Ekinlik/Avşa (17160) stimmen oder werden nur als Name genannt.
+- Offen: 7.4 „Die Küste bis Mudanya“ bleibt `###` ohne Ortseintrag (Küstenstrecke); entscheiden, ob ein Ort angelegt wird.

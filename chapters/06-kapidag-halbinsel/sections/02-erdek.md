@@ -50,7 +50,7 @@ Nach Hafenbeschreibungen von etwa 2016 bis 2018 hat der Stadthafen eine etwa 270
 
 Nach dem CruisersWiki ist der Hafen bei den vorherrschenden Nordostwinden gut geschützt, bei starkem Südwind unbequem.
 
-### Ankerplätze vor Erdek
+#### Ankerplätze vor Erdek
 
 Navily führt südlich der Stadt einen Ankerplatz (40°23,4′ N 27°47,7′ E) mit Sand und Seegras, fünfmal bewertet, zuletzt 2026. Seglerberichte nennen 11 m auf Schlick, guten Halt bei drehendem Wind bis 25 kn und kaum Schwell, auch nicht von den Fähren; offen ist der Platz bei Südwest (Lodos). Er liegt dicht westlich des Marinesperrgebiets. Das CruisersWiki nennt als Ausweichplatz das Ankern vor dem Oststrand in 5 bis 10 m; ob dieser Platz außerhalb des Sperrgebiets liegt, an der Seekarte prüfen.
 

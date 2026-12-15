@@ -25,21 +25,21 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 ## Manuskript
 
-### Lage und Charakter
+#### Lage und Charakter
 
 Paşalimanı liegt südlich von Marmara Adası zwischen Avşa im Westen und der Kapıdağ-Halbinsel im Osten. Die Insel gehört zum Kreis Erdek und hat fünf Dörfer: Paşalimanı, Poyrazlı, Harmanlı, Balıklı und Tuzla. An ihrer Westseite liegt die kleine Insel Koyun Adası; zwischen beiden liegt der Hauptankerplatz der Inselgruppe (5.2). Ekinlik gehört zum Kreis Marmara und liegt nordwestlich von Avşa (5.3).
 
-### Feuer und Durchfahrt
+#### Feuer und Durchfahrt
 
-- Tuzla Burnu, Ostspitze von Paşalimanı: Fl.W 3s, Feuerhöhe 22 m, Nenntragweite 10 sm, 40°27,7′ N 27°40,1′ E.
+- Tuzla Burnu, Ostspitze von Paşalimanı: Fl.W 3s, Feuerhöhe 22 m, Nenntragweite 12 sm, 40°27,7′ N 27°40,1′ E.
 - Balyos Burnu, Westspitze der Kapıdağ-Halbinsel: Fl(2)W 10s, Feuerhöhe 38 m, 10 sm, 40°29,7′ N 27°41,0′ E.
 
 Zwischen den beiden Feuern, rund 2 sm voneinander entfernt, führt die Durchfahrt vom offenen Marmarameer in den Golf von Erdek.
 
-### Gefahren
+#### Gefahren
 
 Nach dem CruisersWiki liegen nördlich der Ankerbucht Untiefen und Riffe; die Annäherung von Norden verlangt Vorsicht. Nordöstlich von İncirli Burnu liegen Riffe, an der Südspitze von Koyun Adası steht ein Gefahrenzeichen. Die Lage der Untiefen an der aktuellen Seekarte festlegen.
 
-### Verkehr
+#### Verkehr
 
 Fähren von Erdek laufen die Insel an; ihr Schwell erreicht auch die Ankerplätze. Von der Paşalimanı-Bucht bis Erdek sind es nach älteren Beschreibungen etwa 15 sm, bis Tekirdağ etwa 40 sm.
