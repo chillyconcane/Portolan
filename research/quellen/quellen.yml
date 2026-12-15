@@ -6,6 +6,7 @@
 # und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026);
 # Pub. 132, Ausgabe 2020, und Pub. 131, Ausgabe 2025, ergänzt am 3.12.2026.
 # Pub. 140 (2017, Stand 1.9.2018) und List of Lights (November 2025) ergänzt am 7.12.2026.
+# Pub. 132 (17. Aufl. 2026) und Pub. 140 (18. Aufl. 2025) ergänzt am 15.12.2026; Pub. 131 mit neuerem Berichtigungsstand.
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -36,8 +37,8 @@ sources:
     location: "Google Drive, Privat/Segeln: Sailing Directions - Western Mediterranean PUB131 2025.pdf"
     url: https://web.archive.org/web/20251127093424/https://msi.nga.mil/api/publications/download?type=view&key=16694491/SFH00000/Pub131bk.pdf
     coverage: Straße von Gibraltar, Spanien, Frankreich, Italien mit Inseln, Malta, Slowenien, Nordafrika bis Tunesien
-    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 5.7.2025, geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei (18,1 MB)"
-    note: "Nachfolger von nga-pub-131 (2011); für neue Recherche diese Ausgabe vorziehen."
+    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 5.7.2025, geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei (18,1 MB). Neuere Abgleichsfassung derselben Auflage: Berichtigungsstand 27.8.2026 laut Preface (PDF-Seite 2, Markdown-Zerlegung vom 14.12.2026, 536 Seiten, Projektordner, nicht im Repository)"
+    note: "Nachfolger von nga-pub-131 (2011); für neue Recherche diese Ausgabe vorziehen. Für Berichtigungen nach dem 5.7.2025 die Abgleichsfassung von 2026 heranziehen; Prüfsumme und NGA-Quelladresse dieser Fassung sind offen."
     used_in: {}
   - id: nga-pub-132
     name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011"
@@ -57,8 +58,19 @@ sources:
     location: "Google Drive, Privat/Segeln: Sailing Directions - Eastern Mediterranean PUB132 2020.pdf"
     url: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
     coverage: Adria bis Ägypten und Libyen in 20 Sektoren, u. a. Griechenland, Türkei, Zypern, Levante
-    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 6.4.2024 (NtM 14/2024), geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei. Neuere 17. Aufl. 2026 nur gedruckt oder bei NGA"
+    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 6.4.2024 (NtM 14/2024), geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei. Neuere Ausgabe: 17. Aufl. 2026, siehe nga-pub-132-2026"
     note: "Nachfolger von nga-pub-132 (2011); für neue Recherche diese Ausgabe vorziehen."
+    used_in: {}
+  - id: nga-pub-132-2026
+    name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 17. Aufl. 2026"
+    kind: print
+    category: seehandbuch
+    authority: primary
+    location: "Projektordner (nicht im Repository): Markdown-Zerlegung in Stücken zu je 5 PDF-Seiten, Abgleichsfassung vom 14.12.2026 (Pub132bk_aug_2026)"
+    url: https://msi.nga.mil/Publications/SDEnroute
+    coverage: Adria bis Ägypten und Libyen in 20 Sektoren, u. a. Griechenland, Türkei, Zypern, Levante; Dardanellen
+    terms: "US-Regierungswerk, gemeinfrei; laut Preface (PDF-Seite 2) berichtigt bis 26.3.2026, durch spätere Berichtigungen fortgeführt bis 29.10.2026; 338 PDF-Seiten, Textebene vollständig vorhanden. Der Dateiname nennt August, maßgeblich ist das Vorwort."
+    note: "Nachfolger von nga-pub-132-2020; für neue Recherche diese Ausgabe vorziehen. Prüfsumme der Originaldatei und NGA-Quelladresse offen. Gegenüber 2020 laut grober Messung deutlich überarbeitet; Differenz je Sektor noch nicht ausgewertet. Eine frühere Nutzung (Preveza, PR 2261) bezog sich auf diese Ausgabe. Evidenz: A."
     used_in: {}
   - id: list-of-lights
     name: "NGA Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Leuchtfeuerverzeichnis)"
@@ -90,7 +102,18 @@ sources:
     url: https://web.archive.org/web/20181016024428id_/https://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SD/Pub140/Pub140bk.pdf
     coverage: Nordatlantik und angrenzende Meere einschließlich Mittelmeer; allgemeine und länderbezogene Planungsinformationen als Ergänzung zu den Enroute-Bänden
     terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 1.9.2018 (NtM 35/2018), geprüft am PDF am 7.12.2026 (746 Seiten)."
-    note: "Keine aktuelle Rechts- oder Verfahrensauskunft: veränderliche Angaben mit heutigen zuständigen Stellen abgleichen. Neuere frei verfügbare Ausgabe nicht bestätigt. Ablage in Google Drive vom Benutzer am 7.12.2026 bestätigt, nicht über Drive-Zugriff geprüft."
+    note: "Keine aktuelle Rechts- oder Verfahrensauskunft: veränderliche Angaben mit heutigen zuständigen Stellen abgleichen. Neuere Ausgabe: 18. Aufl. 2025, siehe nga-pub-140-2025. Ablage in Google Drive vom Benutzer am 7.12.2026 bestätigt, nicht über Drive-Zugriff geprüft."
+    used_in: {}
+  - id: nga-pub-140-2025
+    name: "NGA Pub. 140, Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, 18. Aufl. 2025"
+    kind: print
+    category: seehandbuch
+    authority: primary
+    location: "Projektordner (nicht im Repository): Markdown-Zerlegung in Stücken zu je 5 PDF-Seiten, Abgleichsfassung vom 14.12.2026 (Pub140bk_sept_2026)"
+    url: https://msi.nga.mil/Publications/SDEnroute
+    coverage: Nordatlantik und angrenzende Meere einschließlich Mittelmeer; allgemeine und länderbezogene Planungsinformationen als Ergänzung zu den Enroute-Bänden
+    terms: "US-Regierungswerk, gemeinfrei; Berichtigungsstand 24.9.2026 laut Preface (PDF-Seite 2); 860 PDF-Seiten, Textebene vollständig vorhanden."
+    note: "Nachfolger von nga-pub-140-2017; für neue Recherche diese Ausgabe vorziehen. Keine aktuelle Rechts- oder Verfahrensauskunft: veränderliche Angaben mit heutigen zuständigen Stellen abgleichen. Prüfsumme der Originaldatei und NGA-Quelladresse offen. Evidenz: A."
     used_in: {}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"

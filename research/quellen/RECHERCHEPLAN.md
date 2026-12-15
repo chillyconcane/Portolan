@@ -27,7 +27,7 @@ Ist das Portal in Wartung (HTTP 503), die Ersatzliste auf derselben Seite und be
 
 ### Bekannte Lücken (Mittelmeer)
 
-- **Pub. 132, 17. Aufl. 2026:** beschreibt die nordthrakische Marmaraküste nicht. Für Band 3 (Thrakische Küste) bleiben Pub. 113 und amtliche türkische Quellen maßgeblich; die Inhaltsabdeckung ist ein eigener Prüfschritt.
+- **Pub. 132, 17. Aufl. 2026:** nennt die Dardanellen (Abschnitt 20.23) und erwähnt das Marmarameer in mehreren Sektoren; ob und wie weit die nordthrakische Marmaraküste beschrieben ist, ist noch nicht geprüft. Für Band 3 (Thrakische Küste) daneben Pub. 113 und amtliche türkische Quellen heranziehen; die Inhaltsabdeckung ist ein eigener Prüfschritt.
 - **Pub. 140, 18. Aufl. 2025:** Planungsleitfaden, kein Enroute-Band. Enthält Special Security Areas, ersetzt aber keine Revierbeschreibung.
 - **Pub. 113, List of Lights 2025:** eigene Reihe; Abschnitt 12 deckt das Marmarameer ab. Leuchtfeuer und Seezeichen immer separat prüfen.
 
