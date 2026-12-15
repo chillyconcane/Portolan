@@ -23,6 +23,8 @@ Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395 (Schutzgebiet für Meeressäuger Pelagos). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+
 ## Manuskript
 
 Die NGA-Unterlagen nennt 2011 nur wenige Schutzgebiete und verweist für die Grenzen auf die Seekarte:
@@ -47,3 +49,5 @@ Heute ist ein großer Teil der Küste geschützt. In fast allen Meeresschutzgebi
 **Asinara.** An Land gehen darf man nur an den Anlegern von Fornelli, Cala Reale und Cala d'Oliva. Für private Yachten liegen gelbe Bojen an mehreren Buchten, die vorab gebucht werden müssen; in den Zufahrtskorridoren gilt höchstens 5 kn. 2024 kostete eine Boje für Segelyachten 3 Euro je Meter und Tag (Disciplinare 2024). Neuere Bestimmungen waren nicht zugänglich.
 
 **Straße von Bonifacio.** Die Meerenge ist seit 2013 ein besonders empfindliches Meeresgebiet nach den Regeln der IMO. Den grenzübergreifenden Meeresnationalpark betreiben Italien und Frankreich gemeinsam (Ricci, 2020); eigene Regeln dieses Parks für Sportboote waren nicht zu finden.
+
+**Pelagos-Schutzgebiet für Meeressäuger.** Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt das gemeinsame Schutzgebiet Italiens, Frankreichs und Monacos für Wale und Delfine im Ligurischen Meer, in der Korsikasee und im nördlichen Tyrrhenischen Meer. Seine Südgrenze bildet die sardische Nordküste zwischen Capo Falcone und Capo Ferro; die Westgrenze läuft von Capo Falcone zur Halbinsel Giens in Frankreich, die Ostgrenze von Capo Ferro zur Küste an der Grenze von Toskana und Latium. Asinara, die Straße von Bonifacio und der Archipel von La Maddalena liegen damit darin. Eigene Fahrregeln für Sportboote nennt das Handbuch nicht.
