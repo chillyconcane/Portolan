@@ -2,6 +2,8 @@
 
 Stand: 14. Dezember 2026. Arbeitsdatei für den Ortslauf. Grundlage ist die Auswertung „Marmarameer – Navily-Daten und Community-Aussagen“ vom 14.12.2026 (liegt außerhalb des Repos). Diese Notiz enthält nur strukturierte Angaben und eigene Prüffragen: keine Zitate, keine Nutzernamen, keine Buchtexte.
 
+Ergänzt am 15.12.2026: Peter lieferte eine Navily-Liste Marmarameer, eine Revierzusammenstellung mit Zuverlässigkeitsstufen und die vollständige Community-Auswertung (Projektordner `navily-marmarameer/`, außerhalb des Repos). Daraus sind nur eigene Formulierungen in die Abschnitte eingegangen.
+
 Navily ist nutzergeneriert und ergänzend, kein amtlicher Beleg. Noten und Felder sind Hinweise, keine geprüften Tatsachen. Tiefen, Preise und Verbote sind bei Navily oft nicht gepflegt. Vor der Übernahme gegen amtliche Quellen oder die Hauptquellen prüfen.
 
 ## Überblick

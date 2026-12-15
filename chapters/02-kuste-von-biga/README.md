@@ -12,15 +12,15 @@ Der Leser kann die Biga-Küste einordnen, die Häfen und Ankerplätze unterschei
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `planned` |
-| 2.2 | Kemer und Uzundere | `planned` |
-| 2.3 | Değirmencik | `planned` |
-| 2.4 | Karabiga und Klarya Koyu | `planned` |
+| 2.1 | Überblick | `writing` |
+| 2.2 | Kemer und Uzundere | `writing` |
+| 2.3 | Değirmencik | `writing` |
+| 2.4 | Karabiga und Klarya Koyu | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Liegeplatzangaben stützen sich weitgehend auf ältere Hafenbeschreibungen und Seglerberichte; der Abgleich mit Hafenmeistern, Betreibern und der aktuellen Seekarte steht aus.

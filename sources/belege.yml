@@ -123,3 +123,306 @@ belege:
   certainty: confirmed
   sections:
   - sec-01-01-ueberblick
+- id: bel-018
+  src: src-nga-lol-2025
+  locator: 'No. 17038, 17044, 17046, 17048, 17052, 17054'
+  claim: 'Feuer an der Einfahrt: Lapseki Fl(3)Y 6s; Çardak Burnu Fl.G 3s 12 m 5 sm; Çardak Bankı VQ(9) 10s; Gelibolu Fl.W 5s 34 m 15 sm mit Racon G; Zincirbozan Bankı Fl.W 10s 7 sm; Doğanaslan Bankı Südkardinal, Kennung Q(7)+LFl 15s.'
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-cardak
+  use: paraphrase
+- id: bel-019
+  src: src-nga-pub140-2025
+  locator: 'Naval Prohibited Areas, Çankaya Point (PDF-Seite 775); Pilotage (PDF-Seite 757)'
+  claim: 'Marinesperrgebiet Çankaya Point bei Gelibolu; Lotsenpflicht für fremde Handelsschiffe, die nach der Meerengendurchfahrt einen Marmara-Hafen anlaufen.'
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  use: paraphrase
+- id: bel-020
+  src: src-navily-2026-12-14
+  locator: 'Ankerplatz Çardak Kum Adası (ID 62470)'
+  claim: 'Ankerplatz an der Südseite der Nehrung, Sand, Schutz N bis SO, zehn Bewertungen, zuletzt Oktober 2026; Stichworte Schwell, Fischerboote, Küstenwache.'
+  certainty: uncertain
+  sections:
+  - sec-01-02-cardak
+  use: paraphrase
+- id: bel-021
+  src: src-nga-pub140-2025
+  locator: 'Pilotage, İçdaş (PDF-Seite 758 f.)'
+  claim: 'İçdaş 1 (40°27′ N 27°08′ E) und İçdaş 2 (40°24′25,8″ N 27°03′01,8″ E): Lotsenpflicht, Anmeldung 1 bis 2 Stunden vorher auf UKW 9, Übernahme 0,5 bis 1 sm vor der Anlage.'
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-kemer
+  - sec-02-03-degirmencik
+  use: paraphrase
+- id: bel-022
+  src: src-nga-pub140-2025
+  locator: 'Submarine Exercise Areas M-26, M-32 (PDF-Seite 764); Air to Air Firing Range LT-D5 (PDF-Seite 753); Firing Areas (PDF-Seite 750)'
+  claim: 'Lage der Übungsgebiete M-26, M-32 und LT-D5; Schießübungen werden mindestens drei Tage vorher angekündigt.'
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-07-01-ueberblick
+  - sec-07-04-kueste-bis-mudanya
+  use: paraphrase
+- id: bel-023
+  src: src-navily-2026-12-14
+  locator: 'Kemer (ID 50684, 56172), Kemer Fishing Port (ID 21132), Uzundere Piknik Alanı (ID 70360)'
+  claim: 'Ankerplätze vor Kemer mit Sand und Seegras, Schutz NW bis NO, 4 bis 6 m; Fischerhafen voll, längsseits an Fischerbooten; Uzundere unter 3 m, Kabel in der Bucht nordöstlich.'
+  certainty: uncertain
+  sections:
+  - sec-02-02-kemer
+  use: paraphrase
+- id: bel-024
+  src: src-navily-2026-12-14
+  locator: 'Değirmencik Barınak (ID 26185), Sahmelek Plajı (ID 75515)'
+  claim: 'Değirmencik: 1 m Höchsttiefgang, Wasser am Kai, keine Bewertung; Sahmelek: Sand, Schutz O bis SW.'
+  certainty: uncertain
+  sections:
+  - sec-02-03-degirmencik
+  use: paraphrase
+- id: bel-025
+  src: src-nga-lol-2025
+  locator: 'No. 17112, 17130 bis 17135.5'
+  claim: 'Karabiga: İnce Burun Fl(3)W 10s 50 m 10 sm; Kale Burnu Fl.W 5s 23 m 10 sm; Kule Burnu Fl.Y 3s; Nordwellenbrecher Fl.G 5s, Innenhafen Fl.Y 3s, Südwellenbrecher Fl.R 5s.'
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-04-karabiga
+  use: paraphrase
+- id: bel-026
+  src: src-cruiserswiki-marmara-2026-12-14
+  locator: 'Karabiga Harbour'
+  claim: 'Yachten längsseits außen am Fischerkai; mäßiger Schutz, Schwell bei mäßigem O/NO; Kommentar 2011 zu schlechtem Halt.'
+  certainty: likely
+  sections:
+  - sec-02-04-karabiga
+  use: paraphrase
+- id: bel-027
+  src: src-nga-lol-2025
+  locator: 'No. 17136 bis 17156'
+  claim: 'Feuer Marmara Adası: Hayırsız Ada Fl.W 3s 112 m; Domuz Burnu Fl.W 10s; Saraylar Fl.G 3s; Fener Adası (Asmalı) Fl(3)W 15s 40 m; Adataş Fl(2)W 10s; Marmara Fähranleger Fl(3)Y 12s, Wellenbrecher Fl.R 3s 8 sm, Mole Fl.G 3s; Balıkçı Limanı F.G; Ada Burnu Fl.W 3s.'
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-port-marmara
+  - sec-03-03-saraylar
+  - sec-03-04-cinarli-und-topagac
+  - sec-03-05-asmali
+  use: paraphrase
+- id: bel-028
+  src: src-cruiserswiki-marmara-2026-12-14
+  locator: 'Marmara Islands: Port Marmara, Saraylar, Asmalı'
+  claim: 'Port Marmara Einfahrt 6 bis 7 m, Mitte 4 bis 5 m, Kai 1,5 bis 2,5 m; Saraylar 2,5 bis 3,5 m am Ostwellenbrecher, 1,5 m Westkai; Asmalı Heck zur Kaimitte 3,5 bis 4 m, zum Wellenbrecher flach.'
+  certainty: likely
+  sections:
+  - sec-03-02-port-marmara
+  - sec-03-03-saraylar
+  - sec-03-05-asmali
+  use: paraphrase
+- id: bel-029
+  src: src-navily-2026-12-14
+  locator: 'Port Marmara (ID 3383)'
+  claim: '10 Plätze, 24 m, 2,5 m Tiefgang, Wasser und Strom; Buganker und Heckleinen; Platz und Ankerposition mit dem Hafenmeister klären wegen der Ketten der Fischerboote; Fährschwell.'
+  certainty: uncertain
+  sections:
+  - sec-03-02-port-marmara
+  use: paraphrase
+- id: bel-030
+  src: src-hafenbeschreibungen-marmara-2026-12-14
+  locator: 'Balıkesir, Marmara-Inseln (Einträge ◐)'
+  claim: 'Port Marmara etwa 125 Yachten bis 18 m, geschützt bei N/NO, Ankern außer bei NW; Saraylar etwa 50 Yachten; Topağaç etwa 110 Boote, Außenmole 210 m; Asmalı Einfahrt nach SO; Çınarlı etwa 90 Boote; Yiğitler etwa 220 Boote, Außenmole 620 m; Ekinlik etwa 165 Boote.'
+  certainty: likely
+  sections:
+  - sec-03-02-port-marmara
+  - sec-03-03-saraylar
+  - sec-03-04-cinarli-und-topagac
+  - sec-03-05-asmali
+  - sec-04-03-yigitler
+  - sec-05-03-ekinlik
+  use: paraphrase
+- id: bel-031
+  src: src-surveyyat-2026-12-14
+  locator: 'Saraylar, Asmalı, Yiğitler'
+  claim: 'Saraylar 4 bis 8 m; Asmalı 3 bis 4 m und Fallböen bei starkem Nordwind; Yiğitler 5 bis 6 m, 35 Boote.'
+  certainty: uncertain
+  sections:
+  - sec-03-03-saraylar
+  - sec-03-05-asmali
+  - sec-04-03-yigitler
+  use: paraphrase
+- id: bel-032
+  src: src-navily-2026-12-14
+  locator: 'Keyif Beach, Avize Bay, Baba Bay, Abrouz Beach, Çınarlı, Çınarlı Harbour, Topağaç, Asmalı, Akin Villa'
+  claim: 'Ankerplätze auf Marmara Adası mit Grund, Windschutz und Seglerberichten (Kabel bei Keyif Beach, flache Einfahrt Avize, Tiefen größer als in der Karte, Seegang in Asmalı über 15 kn, Netze ohne Licht).'
+  certainty: uncertain
+  sections:
+  - sec-03-02-port-marmara
+  - sec-03-03-saraylar
+  - sec-03-04-cinarli-und-topagac
+  - sec-03-05-asmali
+  use: paraphrase
+- id: bel-033
+  src: src-nga-lol-2025
+  locator: 'No. 17159 bis 17161'
+  claim: 'Avşa: Yiğitler Fl.G 5s und Fl.R 5s; vor der Westseite Fl.W 5s 18 m 8 sm (unter Ekinlik geführt); İnce Burun Fl(2)W 10s 40 m 10 sm.'
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-mavikoy
+  - sec-04-03-yigitler
+  - sec-05-03-ekinlik
+  use: paraphrase
+- id: bel-034
+  src: src-navily-2026-12-14
+  locator: 'Mavikoy (ID 44165), Mavikoy Marina (ID 4082), Ankerplatz vor dem Hafen (ID 41980), Yigitlar (ID 1606)'
+  claim: 'Mavikoy: unfertiger, verlassener Hafen, Ankerbucht mit Sand 5 bis 7 m, Schutz N bis SO; Yiğitler: 2,3 m Höchsttiefgang, Wasser und Strom, keine weiteren Einrichtungen.'
+  certainty: uncertain
+  sections:
+  - sec-04-02-mavikoy
+  - sec-04-03-yigitler
+  use: paraphrase
+- id: bel-035
+  src: src-cruiserswiki-marmara-2026-12-14
+  locator: 'Marmara Islands: Mavikoy, Yiğitler'
+  claim: 'Mavikoy 2013 im Wesentlichen zwei Wellenbrecher und Kaianlagen; Böen zwischen Avşa und Ekinlik bei NO; Yiğitler Einfahrt 6 m, vor dem Kai 4 bis 5 m, längsseits etwa 2 m, Heck zum Kai mit Anker in Sand.'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-mavikoy
+  - sec-04-03-yigitler
+  - sec-05-03-ekinlik
+  use: paraphrase
+- id: bel-036
+  src: src-nga-lol-2025
+  locator: 'No. 17164, 17168'
+  claim: 'Balyos Burnu Fl(2)W 10s 38 m 10 sm; Tuzla Burnu Fl.W 3s 22 m 10 sm.'
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  use: paraphrase
+- id: bel-037
+  src: src-cruiserswiki-marmara-2026-12-14
+  locator: 'Marmara Islands: Paşalimanı; Erdek Harbour: Narlı'
+  claim: 'Hauptankerplatz an der Westseite zwischen Paşalimanı und Koyun Adası, 5 bis 10 m, Sand und Seegras; Annäherung von Norden wegen Untiefen und Riffen vorsichtig; Narlı gegenüber, 5 bis 7 m.'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-pasalimani
+  use: paraphrase
+- id: bel-038
+  src: src-hafenbeschreibungen-marmara-2026-12-14
+  locator: 'Paşalimanı (Eintrag ✔)'
+  claim: 'Riffe nordöstlich von İncirli Burnu, Gefahrenzeichen an der Südspitze von Koyun Adası; Lokal und Bäckerei; Erdek etwa 15 sm, Tekirdağ etwa 40 sm.'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-pasalimani
+  use: paraphrase
+- id: bel-039
+  src: src-navily-2026-12-14
+  locator: 'Paşalimanı Bay, Harmanlı, Paşalimanı Harmanlı Koyu, Balıklı, Alonya Park, Paşalimanı Adası, Ekinlik Adası'
+  claim: 'Ankerplätze Paşalimanı 3,5 bis 10 m, Halt bei NO-Böen bis 30 kn, Schwell zwischen den Inseln; Anleger Harmanlı 1,5 bis 3,5 m; Balıklı 100 m Abstand zur Fährrampe; Ekinlik Sand, Schutz N und NO.'
+  certainty: uncertain
+  sections:
+  - sec-05-02-pasalimani
+  - sec-05-03-ekinlik
+  use: paraphrase
+- id: bel-040
+  src: src-nga-lol-2025
+  locator: 'No. 17116 bis 17129, 17172, 17188'
+  claim: 'Erdek: Tavşan Adası Fl.W 10s 55 m; Wellenbrecher Fl.R 5s; Nordpier F.R; Südwestpier F.R; Nordwestpier Iso.Y 2s. Kapsül Burnu Fl(2)R 10s 20 m 12 sm; Fener Adası (Mola Adaları) Fl.W 5s 43 m 10 sm, Sektoren 028°–256°, 259°–296°, 303°–312°.'
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-erdek
+  - sec-06-04-cakil
+  - sec-07-03-cayagzi-und-fener-adasi
+  use: paraphrase
+- id: bel-041
+  src: src-nga-pub140-2025
+  locator: 'Erdek Naval Prohibited Area (PDF-Seite 774); Pilotage Erdek (PDF-Seite 757)'
+  claim: 'Sperrgebiet Erdek zwischen Ufer, 40°23′58″ N 27°49′00″ E, 40°23′04″ N 27°49′00″ E und 40°23′04″ N 27°48′04″ E; Lotsenübernahme 40°21′27″ N 27°46′48″ E.'
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-erdek
+  use: paraphrase
+- id: bel-042
+  src: src-cruiserswiki-marmara-2026-12-14
+  locator: 'Erdek Harbour'
+  claim: 'Guter Schutz bei vorherrschendem NO, unbequem bei starkem S; Kaikanten von örtlichen Booten belegt; Ausweichplatz vor dem Oststrand 5 bis 10 m.'
+  certainty: likely
+  sections:
+  - sec-06-02-erdek
+  use: paraphrase
+- id: bel-043
+  src: src-hafenbeschreibungen-marmara-2026-12-14
+  locator: 'Erdek und Kapıdağ (Einträge ✔ und ◐)'
+  claim: 'Erdek: Außenmole etwa 270 m, Yachten bis etwa 9 m und 4 m, 60 bis 180 Plätze, UKW 16, Strom, Fähren; Aşağıyapıcı und Tatlısu Fischerhäfen; Karşıyaka etwa 190 Boote; Minibus Bandırma–Erdek etwa 20 Minuten.'
+  certainty: likely
+  sections:
+  - sec-06-02-erdek
+  - sec-06-03-ormanli-tatlisu-kum-limani
+  - sec-06-04-cakil
+  - sec-07-02-bandirma
+  use: paraphrase
+- id: bel-044
+  src: src-navily-2026-12-14
+  locator: 'Erdek, Erdek Balıkesir, Motto Beach, Turan, Ormanlı, Tatlısu, Kum Limanı, Çakılköy'
+  claim: 'Ankerplätze an der Kapıdağ-Halbinsel mit Grund, Windschutz und Seglerberichten.'
+  certainty: uncertain
+  sections:
+  - sec-06-02-erdek
+  - sec-06-03-ormanli-tatlisu-kum-limani
+  - sec-06-04-cakil
+  use: paraphrase
+- id: bel-045
+  src: src-nga-lol-2025
+  locator: 'No. 17176 bis 17184.2'
+  claim: 'Bandırma: Westmole Fl.G 5s 6 sm; Ostwellenbrecher Fl.R 5s 10 sm; Südmole 2 F.G senkrecht; Einfahrt Fl.G 4s und Fl.R 4s.'
+  certainty: confirmed
+  sections:
+  - sec-07-02-bandirma
+  use: paraphrase
+- id: bel-046
+  src: src-nga-pub140-2025
+  locator: 'Pilotage Bandırma und Mudanya (PDF-Seiten 757 bis 759)'
+  claim: 'Bandırma: Lotsenpflicht für fremde Schiffe über 500 BRZ, Übernahme 40°22,0′ N 27°57,2′ E und 40°23,35′ N 27°56,0′ E (Bagfaz-İşkur-Terminal); Mudanya: über 500 BRZ, Lotse aus Gemlik.'
+  certainty: confirmed
+  sections:
+  - sec-07-01-ueberblick
+  - sec-07-02-bandirma
+  - sec-07-04-kueste-bis-mudanya
+  use: paraphrase
+- id: bel-047
+  src: src-navily-2026-12-14
+  locator: 'Bandırma (ID 1609, 34849), Bandırma Central (ID 64290), Çayağzı (ID 26261), Fener Adası (ID 47811)'
+  claim: 'Bandırma ohne Bewertung; Küstenwache verlegte 2024 eine ankernde Yacht (Kabel, Stützpunkt); Çayağzı 9 Plätze bis 20 m und 3 m, Neuordnung 2025; Fener Adası Sand und Fels, Schutz SO bis NW.'
+  certainty: uncertain
+  sections:
+  - sec-07-02-bandirma
+  - sec-07-03-cayagzi-und-fener-adasi
+  use: paraphrase
+- id: bel-048
+  src: src-nga-lol-2025
+  locator: 'No. 17192, 17196, 17200, 17212'
+  claim: 'İmralı Martı Burnu Fl.R 10s 110 m 10 sm; Değirmen Burnu Fl.R 3s; Karacabey (Sazlı Kahve Burnu) Fl(3)W 15s 13 m 10 sm; Mudanya Mole Fl(3)Y 9s.'
+  certainty: confirmed
+  sections:
+  - sec-07-04-kueste-bis-mudanya
+  use: paraphrase
+- id: bel-049
+  src: src-nga-pub140-2025
+  locator: 'Local Magnetic Anomalies (PDF-Seite 750); İmralı Naval Prohibited Area (PDF-Seite 774)'
+  claim: 'Kompassablenkungen bei İmralı und in den Durchfahrten südlich; Sperrgebiet İmralı bis 40°28′–40°37′ N, 28°27′–28°37′ E.'
+  certainty: confirmed
+  sections:
+  - sec-07-04-kueste-bis-mudanya
+  use: paraphrase

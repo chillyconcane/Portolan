@@ -21,6 +21,4 @@ offene_positionen:
 - ort: pl-kum-limani
   name: Kum Limanı
   grund: kein OSM-Objekt und keine Quelle; Name nur aus der Navily-Liste
-- ort: pl-fener-adasi
-  name: Fener Adası
-  grund: OSM führt eine Insel Fener Adası bei Avşa/Paşalimanı, nicht in der Bucht von Bandırma; Identität offen
+# 15.12.2026: Fener Adası über NGA Pub. 113 Nr. 17188 (Mola Adaları) identifiziert, Position in story/places.yml.

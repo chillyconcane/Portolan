@@ -34,7 +34,7 @@ Herleitung: Projektordner `serienplanung/navily-kandidaten-2026-12-08.md` und Is
 
 ## Ortsgliederung (angelegt 14.12.2026)
 
-Sieben Kapitel mit 25 Abschnitten, alle `planned`, Manuskript noch nicht begonnen:
+Sieben Kapitel mit 25 Abschnitten; seit 15.12.2026 alle als Arbeitsfassung geschrieben (`writing`, nichts abgeschlossen), Bericht `editorial/initialisierung-suedkueste-2026-12-15.md`:
 
 | Kapitel | Abschnitte |
 |---|--:|
@@ -48,6 +48,6 @@ Sieben Kapitel mit 25 Abschnitten, alle `planned`, Manuskript noch nicht begonne
 
 28 Orte im Ortsregister (`story/places.yml`). 21 davon tragen seit dem Korrekturlauf vom 14.12.2026 eine geschätzte Position aus OSM (Genauigkeit und Herkunft am Ort vermerkt); die sieben übrigen stehen mit Begründung in `research/positionsluecken.yml`. Güneyli ist entfallen, weil der Ort am europäischen Ufer liegt. Die Zuordnung der Orte zu Abschnitten und Überschriften führt `research/orter-zuordnung.yml`.
 
-Aus der Navily-Liste nicht übernommen, weil Name oder Art unklar bleibt: Villapark, Akin Villa, Alonya Park, Abrouz Beach, Motto Beach, Avize Bay, Baba Bay, Sahmelek Plajı, Saraylar Fisher's Harbour (als Saraylar geführt). Vor einer Aufnahme Identität und Ortstyp klären.
+Nicht ins Ortsregister übernommen, weil Name oder Art unklar bleibt: Villapark, Akin Villa, Alonya Park, Abrouz Beach, Motto Beach, Avize Bay, Baba Bay, Sahmelek Plajı, Turan, Keyif Beach, Saraylar Fisher's Harbour (als Saraylar geführt). Seit der Arbeitsfassung vom 15.12.2026 stehen sie in den Abschnitten als Navily-Einträge mit Position und Seglerberichten, ohne eigenen Registereintrag. Abschnitt 4.2 heißt jetzt „Mavikoy“, weil eine Westbucht von Avşa nicht belegt ist.
 
 Community-Hinweise: `research/community-hinweise-2026-12-14.md` (Navily-Noten, Ankergrund, Windschutz und Prüfflags; keine Zitate, keine Nutzernamen).

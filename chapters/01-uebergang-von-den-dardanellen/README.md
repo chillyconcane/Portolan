@@ -12,13 +12,13 @@ Der Leser kennt die Reviergrenze zum Dardanellen-Band, die ersten Anlaufpunkte n
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `planned` |
-| 1.2 | Çardak | `planned` |
+| 1.1 | Überblick | `writing` |
+| 1.2 | Çardak | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Liegeplatzangaben stützen sich weitgehend auf ältere Hafenbeschreibungen und Seglerberichte; der Abgleich mit Hafenmeistern, Betreibern und der aktuellen Seekarte steht aus.

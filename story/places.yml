@@ -371,6 +371,13 @@ places:
   kind: Insel
   aliases:
   - Fener Adasi
-  short: Insel in der Bucht von Bandırma; Identität nicht belegt, der gleichnamige Artikel meint eine Insel bei Foça.
+  short: Feuerinsel der Mola Adaları vor der Nordostspitze der Kapıdağ-Halbinsel (List of Lights Nr. 17188); nicht zu verwechseln mit Fener Adası bei Asmalı und der gleichnamigen Insel bei Foça.
   sections:
   - sec-07-03-cayagzi-und-fener-adasi
+  position:
+    lat: 40.461667
+    lon: 28.066667
+    accuracy: 200
+    accuracy_unit: m
+    source: estimate
+    note: Feuerposition 40°27,7′ N 28°04,0′ E nach NGA Pub. 113 (Nr. 17188); als Ortslage übernommen, vor Ort nicht geprüft
