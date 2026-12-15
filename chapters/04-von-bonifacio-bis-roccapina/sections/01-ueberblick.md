@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Figari und die Olmeto-Gefahren.
+Die Küste vom Cap de Feno über Ventilegne und Figari bis zu den Olmeto-Gefahren mit Feuern und Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Figari und die Olmeto-Gefahren.
+Cap de Feno mit Richtfeuer, Tonnara-Inselchen, Ventilegne mit Felsbank, Baie de Figari mit Ankerplatz an der Tour de Figari und Leitfeuer, Tour d'Olmeto mit drei Gefahrengruppen bis 2 sm hinaus.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.20, S. 271. Feuer Pub. 113 (Nov. 2025) Nr. 7980, 7986. Keine Freigabe.
 
 ## Manuskript
 
-Westlich Bonifacios folgt Cap de Feno mit einer dreigipfligen Höhenrippe. Ventilegne besitzt felsige Bänke am Nord- und Ostufer. Figari bietet nach der NGA guten Schutz außer bei Südwestwind und setzt Ortskenntnis voraus. Als günstigen Platz nennt sie 16 m nahe Tour de Figari; der Grund besteht aus Sand, Schlamm und Seegras mit mäßig gutem Halt. Vor Tour d’Olmeto erstrecken sich drei getrennte Gefahrengruppen bis etwa 2 sm südwestlich: Petit Ecueil 3,9 m, Grand Ecueil 0,2 m und Ecueil du Pretre 0,8 m.
+### Cap de Feno
+
+Das Cap de Feno, der nordwestliche Eingangspunkt der Straße von Bonifacio, liegt unter einem Grat, der 1,5 sm nach Ostnordost läuft und drei auffällige Gipfel trägt; auf dem östlichen, 219 m hoch, steht die Croix de la Trinité. Ein 12 m hoher, weißer, viereckiger Turm mit schwarzem Kopf trägt das Richtfeuer Dir Fl(4) W 15s, 21 m, 21 sm (Stand 2025). 2 sm nördlich liegen dicht vor der Küste die Îles de la Tonnara, die größte mit einer Steinpyramide. Der kleine Golfo de Ventilegne öffnet sich zwischen den Tonnara-Inseln und der Punta de Ventilegne; vor seinem Nord- und Ostufer liegt eine Felsbank.
+
+### Figari
+
+Die Baie de Figari öffnet sich zwischen der Punta de Ventilegne und der Pointe de Figari, 2 sm westnordwestlich. Die Tour de Figari steht auf einem Felshaufen am Westufer, 1 sm nordöstlich der Pointe de Figari, und ist vor dem Hintergrund schwer auszumachen. Die Bucht bietet mit Ortskenntnis guten Ankergrund außer bei Südwestwind, Sand und Schlick mit mäßig gutem Halt. Der beste Platz liegt geschützt vor Nordwest etwa 0,1 sm ostsüdöstlich der Tour de Figari auf 16 m Kraut. Ein Leitfeuer am Steg von Caldarello zeigt Dir Q WRG (Stand 2025) und führt in die Bucht. Dicht vor der Bucht liegt ein Übungsgebiet für Wasserflugzeuge.
+
+### Olmeto
+
+Die weiße, auffällige Tour d'Olmeto steht 2,8 sm nordwestlich der Pointe de Figari unter dem 412 m hohen Sommet La Petrosa. Von ihr reichen drei Gefahrengruppen bis 2 sm nach Südwest: außen der Petit Écueil d'Olmeto mit 3,9 m, in der Mitte der Grand Écueil d'Olmeto mit 0,2 m und am nächsten zur Küste der Écueil du Prêtre mit 0,8 m. Dessen Bake wurde 1986 als zerstört gemeldet; man verlässt sich nicht auf sie.

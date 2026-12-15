@@ -1,0 +1,96 @@
+datum: '2026-12-15'
+quellcommit: b499b0a1de235d0d1389f1137fe0ff9e16990e0e
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-strasse-von-bonifacio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
+  ueberschrift: Straße von Bonifacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strasse-von-bonifacio
+  abschnitt: sec-01-02-windstrom-und-verkehrsfuehrung
+  pfad: chapters/01-die-strasse-von-bonifacio/sections/02-windstrom-und-verkehrsfuehrung.md
+  ueberschrift: Straße von Bonifacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-pertusato
+  abschnitt: sec-01-02-windstrom-und-verkehrsfuehrung
+  pfad: chapters/01-die-strasse-von-bonifacio/sections/02-windstrom-und-verkehrsfuehrung.md
+  ueberschrift: Capo Pertusato
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bonifacio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bonifacio/sections/01-ueberblick.md
+  ueberschrift: Bonifacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bonifacio
+  abschnitt: sec-02-02-hafenraeume-und-ankerflaechen
+  pfad: chapters/02-bonifacio/sections/02-hafenraeume-und-ankerflaechen.md
+  ueberschrift: Bonifacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-passage-de-la-piantarella
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-lavezzi-inseln-und-cavallo/sections/01-ueberblick.md
+  ueberschrift: Passage de la Piantarella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cavallo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-lavezzi-inseln-und-cavallo/sections/01-ueberblick.md
+  ueberschrift: Cavallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lavezzi-inseln
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-lavezzi-inseln-und-cavallo/sections/01-ueberblick.md
+  ueberschrift: Lavezzi-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ratino
+  abschnitt: sec-03-02-reservat-und-ruhebereiche
+  pfad: chapters/03-die-lavezzi-inseln-und-cavallo/sections/02-reservat-und-ruhebereiche.md
+  ueberschrift: Ratino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-feno
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/01-ueberblick.md
+  ueberschrift: Cap de Feno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-figari
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/01-ueberblick.md
+  ueberschrift: Figari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tour-d-olmeto
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/01-ueberblick.md
+  ueberschrift: Olmeto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-moines
+  abschnitt: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/02-les-moines-und-die-kueste-nach-nordwesten.md
+  ueberschrift: Les Moines
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capu-di-zivia
+  abschnitt: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/02-les-moines-und-die-kueste-nach-nordwesten.md
+  ueberschrift: Capu di Zivia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-senetosa
+  abschnitt: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  pfad: chapters/04-von-bonifacio-bis-roccapina/sections/02-les-moines-und-die-kueste-nach-nordwesten.md
+  ueberschrift: Senetosa
+  ebene: 3
+  bezug: ausgearbeitet
