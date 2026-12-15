@@ -24,9 +24,11 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.28, PDF-S. 109 (nummerierte Ankerplätze). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
 
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Ankerplatz Nr. 1 mit Position und 14–18 m: Pub. 132, 17. Aufl. 2026, Abschn. 5.28, PDF-S. 109. Befund `quellen-abgleich/q6-lyk.md`, A2.
+
 ## Manuskript
 
-Fethiye liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, bietet aber vollständigen Schutz; mehrere Inseln liegen in der Anfahrt. Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf, ein zweiter Kai von 127 m mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse kommt bei 36°39′N 29°05′E an Bord, bestellt wird über Izmir. Der Ankerplatz liegt bei 12 bis 18 m über Schlick und Sand in der Bucht; eine flache Bank vor dem Ostufer ist mit Leuchtbojen bezeichnet. Die Ausgabe 2026 der Pub. 132 weist für Sportboote den Ankerplatz Nr. 4 bei 36°37,8′N 29°06,6′E aus.
+Fethiye liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, bietet aber vollständigen Schutz; mehrere Inseln liegen in der Anfahrt. Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf, ein zweiter Kai von 127 m mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse kommt bei 36°39′N 29°05′E an Bord, bestellt wird über Izmir. Der Ankerplatz Nr. 1 liegt bei 36°38,9′N 29°06,5′E in 14 bis 18 m über Schlick und Sand; eine flache Bank vor dem Ostufer ist mit Leuchtbojen bezeichnet. Die Ausgabe 2026 der Pub. 132 weist für Sportboote den Ankerplatz Nr. 4 bei 36°37,8′N 29°06,6′E aus.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
