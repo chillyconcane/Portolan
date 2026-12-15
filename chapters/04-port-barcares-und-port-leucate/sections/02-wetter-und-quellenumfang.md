@@ -1,27 +1,41 @@
 ---
 id: sec-04-02-wetter-und-quellenumfang
 number: '4.2'
-title: Wetter und Quellenumfang
+title: Wind, Nebel und Strom im Roussillon
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.2 Wetter und Quellenumfang
+# 4.2 Wind, Nebel und Strom im Roussillon
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Wetter und Quellenumfang.
+Der Abschnitt beschreibt die vorherrschenden Winde, den Mistral und die raschen Wetterwechsel im Golfe du Lion, den Ostwindnebel zwischen Port-Vendres und Cap Leucate, die Küstenströme sowie Schutzgebiete und Marineübungen vor der Küste.
 
 ## Kurzbeschreibung
 
-Wetter und Quellenumfang.
+Vorherrschend Nord und Nordwest, Stürme im Winter, im Sommer selten; Mistral bis zu einer Woche, im Winter bis zu einem Monat; Nebel bei Ostwind; schwacher West- und Südweststrom, vom Wind überlagert; Meeresschutzgebiete und Fischereiriffe; Übungen der französischen Marine.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Quellenreferat entfernt. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.5, S. 155. Keine Freigabe.
+
 ## Manuskript
 
-Der Golfe du Lion ist für plötzliche Wetterwechsel und lang anhaltenden Mistral bekannt. Die NGA beschreibt für die niedrige Küste häufigen Ostwindnebel und empfiehlt bei schlechtem Wetter große Tiefen statt enger Küstenfahrt. Die aufgeführten Häfen sind jeweils eigenständig anzusteuern; eine zusammenhängende Küstenlinie ist keine Fahrwasserbeschreibung. Aktuelle Einfahrtspeilungen und Gastbelegung bleiben außerhalb des von dieser NGA-Fundstelle belegten Umfangs.
+#### Wind und Wetter im Roussillon
+
+Vorherrschend weht der Wind aus Nord und Nordwest, besonders in der stürmischen Jahreszeit im Winter. Im Sommer sind Stürme selten. Der Golfe du Lion ist für schlechtes Wetter und plötzliche Wetterwechsel bekannt. Der starke Nordwest, der Mistral, hält oft eine Woche an, im Winter bisweilen einen Monat.
+
+Zwischen Port-Vendres und Cap Leucate ist Nebel häufig, vor allem bei Ostwind.
+
+#### Strom
+
+Die Küstenströme setzen nach West und Südwest. Sie sind meist schwach und werden von den Triftströmen des Windes überlagert. Vor Port-Vendres setzt der Strom nach langem starkem Nordwind nach Südost und erreicht bis 5 kn.
+
+#### Schutzgebiete und Übungen
+
+Meeresschutzgebiete reichen von der Küste seewärts, im Roussillon vor Banyuls-sur-Mer. Im Küstenstreifen des Golfe du Lion liegen zahlreiche künstliche Fischereiriffe. Die französische Marine hält vor diesen Küsten Übungen mit Flugzeugen und Schiffen ab.

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Côte Vermeille und Roussillon: Kapitel 1 – Cerbère und Banyuls-sur-Mer; Kapitel 2 – Port-Vendres und Collioure; Kapitel 3 – Argelès, Saint-Cyprien und Canet-en-Roussillon; Kapitel 4 – Port-Barcarès.'
-  description: 'Côte Vermeille und Roussillon: Kapitel 1 – Cerbère und Banyuls-sur-Mer; Kapitel 2 – Port-Vendres und Collioure; Kapitel 3 – Argelès, Saint-Cyprien und Canet-en-Roussillon; Kapitel 4 – Port-Barcarès und Port Leucate. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Felsküste der Côte Vermeille von Cerbère bis Collioure und die flache Sandküste des Roussillon bis Cap Leucate.'
+  description: 'Der Band beschreibt die französische Mittelmeerküste von Cap Cerbère an der spanischen Grenze bis Cap Leucate. Im Süden die Felsküste der Côte Vermeille mit Banyuls-sur-Mer und dem Meeresschutzgebiet Cerbère-Banyuls, Paulilles, Cap Béar, dem Naturhafen Port-Vendres und Collioure; nördlich davon die niedrige Sandküste mit den Häfen Argelès-sur-Mer, Saint-Cyprien, Canet-en-Roussillon, Port-Barcarès und Port Leucate. Dazu Ankerplätze, Landmarken, Feuer mit Stand 2025, Strom vor Port-Vendres, Ostwindnebel, Mistral sowie Sperr- und Wrackgebiete vor Canet.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Cerbère und die Felsküste
+      title: Cap Cerbère und die Felsküste
       path: chapters/01-cerbere-und-banyuls-sur-mer/sections/01-ueberblick.md
     - id: sec-01-02-banyuls-und-das-meeresschutzgebiet
       public: false
-      title: Banyuls und das Meeresschutzgebiet
+      title: Banyuls-sur-Mer und das Meeresschutzgebiet
       path: chapters/01-cerbere-und-banyuls-sur-mer/sections/02-banyuls-und-das-meeresschutzgebiet.md
   - id: ch-02-port-vendres-und-collioure
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Béar und Port-Vendres
+      title: Paulilles, Cap Béar und Port-Vendres
       path: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
     - id: sec-02-02-collioure-und-paulilles
       public: false
-      title: Collioure und Paulilles
+      title: Cap Gros und Collioure
       path: chapters/02-port-vendres-und-collioure/sections/02-collioure-und-paulilles.md
   - id: ch-03-argeles-saint-cyprien-und-canet-en-roussillon
     public: true
@@ -116,7 +116,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Übergang zur niedrigen Sandküste
+      title: Argelès, Saint-Cyprien und Canet
       path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
     - id: sec-03-02-canet-hindernis-und-wrackflaechen
       public: false
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Barcarès und Leucate
+      title: Barcarès, Leucate und Cap Leucate
       path: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
     - id: sec-04-02-wetter-und-quellenumfang
       public: false
-      title: Wetter und Quellenumfang
+      title: Wind, Nebel und Strom im Roussillon
       path: chapters/04-port-barcares-und-port-leucate/sections/02-wetter-und-quellenumfang.md
 public:
   show: true

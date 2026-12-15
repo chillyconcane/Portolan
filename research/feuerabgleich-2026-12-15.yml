@@ -1,0 +1,260 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 17
+  uebereinstimmend: 4
+  ohne_periode: 1
+  abweichend: 0
+  ohne_kennung: 5
+  anderes_feuer: 4
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: Cap Cerbere
+  nr: '6008'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 42°26,4′N 3°10,5′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 2, 55 m; Liste: Feuerhöhe 55 m, Bauwerk 10.1 m'
+- id: fa-02
+  ort: Banyuls, Ile Petite, NE. jetty
+  nr: '6012'
+  abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  liste:
+    kennung: Q.R. 1.2s
+    position: 42°29,0′N 3°07,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Q R
+  status: ohne_periode
+  hinweis: 'Höhen im Satz: 10, 3, 300, 7 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-03
+  ort: Collioure, jetty, head
+  nr: '6056'
+  abschnitt: sec-02-02-collioure-und-paulilles
+  liste:
+    kennung: Fl.(3)G. 12s
+    position: 42°31,7′N 3°05,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(3) G 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 13 m, Bauwerk 7.0 m'
+- id: fa-04
+  ort: Collioure, jetty, head / Argeles-sur-Mer, jetty, NE. head
+  nr: '6060'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 42°32,6′N 3°03,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-05
+  ort: Collioure, jetty, head / Jetty, SW. head
+  nr: '6064'
+  abschnitt: sec-02-02-collioure-und-paulilles
+  liste:
+    kennung: Fl.R. 4s
+    position: 42°32,7′N 3°03,0′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(3) G 12s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 5 m, Bauwerk 2.1 m'
+- id: fa-06
+  ort: Saint Cyprien, S. jetty, head
+  nr: '6068'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)R. 15s
+    position: 42°37,3′N 3°02,4′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 24, 25 m; Liste: Feuerhöhe 12 m, Bauwerk 7.0 m'
+- id: fa-07
+  ort: Saint Cyprien, S. jetty, head
+  nr: '6068'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(4)R. 15s
+    position: 42°37,3′N 3°02,4′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: Canet-Plage
+  nr: '6072'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 42°42,4′N 3°02,2′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 24.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(4) W 15s
+  - Fl(3) R 12s
+  - Fl(3) G 12s
+  - Mo(X) W 8.5s
+  - Fl(4) W 15s
+  - Fl(3) R 12s
+  - Fl(3) G 12s
+  - Mo(X) W 8.5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 24, 27, 5, 58, 9 m; Liste: Feuerhöhe 27 m, Bauwerk 24.1 m'
+- id: fa-09
+  ort: Canet-Plage
+  nr: '6072'
+  abschnitt: sec-03-02-canet-hindernis-und-wrackflaechen
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 42°42,4′N 3°02,2′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 24.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-10
+  ort: Canet-Plage / S. jetty, head
+  nr: '6076'
+  abschnitt: sec-03-02-canet-hindernis-und-wrackflaechen
+  liste:
+    kennung: Fl.(3)R. 12s
+    position: 42°42,2′N 3°02,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-11
+  ort: Canet-Plage / N. jetty, head
+  nr: '6077'
+  abschnitt: sec-03-02-canet-hindernis-und-wrackflaechen
+  liste:
+    kennung: Fl.(3)G. 12s
+    position: 42°42,2′N 3°02,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-12
+  ort: Cap Leucate
+  nr: '6088'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°54,6′N 3°03,3′E
+    feuerhoehe_m: 66
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 20
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 25 m; Liste: Feuerhöhe 66 m, Bauwerk 18.9 m'
+- id: fa-13
+  ort: Cap Leucate
+  nr: '6088'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°54,6′N 3°03,3′E
+    feuerhoehe_m: 66
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 20
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 52, 66 m; Liste: Feuerhöhe 66 m, Bauwerk 18.9 m'
+- id: fa-14
+  ort: Leucate, E. jetty
+  nr: '6092'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 42°52,4′N 3°03,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 25 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-15
+  ort: Leucate, E. jetty
+  nr: '6092'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 42°52,4′N 3°03,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 52, 66 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-16
+  ort: Leucate, E. jetty / W. jetty, head
+  nr: '6096'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 42°52,5′N 3°03,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 52, 66 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-17
+  ort: Leucate, E. jetty / N. coast
+  nr: '6098'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 2.5s
+    position: 42°52,3′N 3°03,3′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 2
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 52, 66 m; Liste: Feuerhöhe 3 m, Bauwerk 2.1 m'
