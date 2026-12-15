@@ -26,7 +26,7 @@ Steiles Inselchen Prasouda mit großem Feuer; unbefeuertes Lithari östlich pass
 
 ### Prasouda
 
-Prasouda (Nisis Prasoudha, 38°40′N 24°15′E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an. Auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk mit Fl W 5s, 42 m, 16 sm (Stand 2025). Nordwestlich davon lief im September bei starkem Nord ein Oststrom von 1 kn, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn.
+Prasouda (Nisis Prasoudha, 38°40′N 24°15′E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an. Auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk mit Fl W 5s, 42 m, 13 sm (Stand 2025). Nordwestlich davon lief im September bei starkem Nord ein Oststrom von 1 kn, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn.
 
 ### Lithari (Euböa)
 

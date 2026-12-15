@@ -28,13 +28,13 @@ Gut geschützte Bucht an der Südseite mit drei Zugängen, Böen bei Sturm; Akra
 
 Die Bucht Tris Boukes (Ormos Tris Boukes, 38°46′N 24°35′E) schneidet die Südseite von Skyros ein. Sie öffnet sich zwischen dem befeuerten Akra Marmara und einer Spitze 2,4 sm östlich. Vor der Einfahrt liegen Plati, 40 m hoch, und Sarakino (Nisis Sarakina), 131 m hoch, und teilen sie in drei Zugänge. Der westliche, Diavlos Marmara zwischen Akra Marmara und der Westseite von Plati, ist der beste. Der mittlere, Diavlos Plati, führt zwischen Plati und Sarakino hindurch; hier hält man sich an die Ostseite, weil von der Ost- und Südostseite Platis Untiefen ausgehen. Der östliche, Diavlos Sarakina, führt nördlich an Sarakino vorbei, das an seinem Nordostende ein Feuer trägt.
 
-Akra Marmara zeigt Fl(2) W 10s, 8 m, 7 sm, Sarakino Fl W 4s, 62 m, 7 sm, und in der Bucht steht Fl G 3s, 8 m, 6 sm (Stand 2025).
+Akra Marmara zeigt Fl(2) W 10s, 9 m, 7 sm, Sarakino Fl W 4s, 63 m, 7 sm, und in der Bucht steht Fl G 3s, 8 m, 6 sm (Stand 2025).
 
 Die Bucht bietet ausgezeichneten Schutz, doch bei Sturm fallen schwere Böen von den Bergen ein. Bei Nordsturm liegt man am besten auf 29 m, etwa 1 sm nordnordöstlich des Südostendes von Plati. Im April 1915 lag in der Bucht ein französisches Lazarettschiff vor Anker, auf dem der englische Dichter Rupert Brooke starb; sein Grab liegt oberhalb der Bucht.
 
 ### Akra Lithari (Skyros)
 
-Akra Lithari (38°46′N 24°41′E), die Südostspitze von Skyros, ist von Felsen gesäumt und trägt ein Feuer auf einem auffälligen, 12 m hohen Bauwerk mit Fl(3) W 30s, 96 m, 16 sm (Stand 2025).
+Akra Lithari (38°46′N 24°41′E), die Südostspitze von Skyros, ist von Felsen gesäumt und trägt ein Feuer auf einem auffälligen, 12 m hohen Bauwerk mit Fl(3) W 30s, 95 m, 16 sm (Stand 2025).
 
 ### Akra Pouria
 
@@ -42,7 +42,7 @@ Akra Pouria (38°55′N 24°35′E) ist eine niedrige, bebaute Spitze mit zwei W
 
 ### Skyros (Ort)
 
-Der Ort Skyros steht an der Nordostseite der Insel, 1,4 sm südsüdwestlich von Akra Pouria. Südöstlich davon ankert man auf 22 m. Südlich des Ortes liegt die Marina Achili; ihre Molenköpfe zeigen Fl G 3s und Fl R 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben. Der Flughafen der Insel wird zugleich von der Luftwaffe genutzt.
+Der Ort Skyros steht an der Nordostseite der Insel, 1,4 sm südsüdwestlich von Akra Pouria. Südöstlich davon ankert man auf 22 m. Südlich des Ortes liegt die Marina Achili; der Kopf ihrer Südmole zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben. Der Flughafen der Insel wird zugleich von der Luftwaffe genutzt.
 
 ### Akra Kartsino
 
