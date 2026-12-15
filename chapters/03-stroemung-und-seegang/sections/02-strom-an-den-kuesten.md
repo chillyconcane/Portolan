@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strom an den Küsten.
+Sagen, dass es um Korsika keinen regelmäßigen Küstenstrom gibt.
 
 ## Kurzbeschreibung
 
-Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an der Westküste, Schwell in offenen Buchten.
+Der Strom an der Küste folgt dem Wind und ist meist schwach; Ausnahme ist die Straße von Bonifacio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.1. Keine Freigabe.
 
 ## Manuskript
 
-Einen regelmäßigen Küstenstrom gibt es nach den NGA-Unterlagen rund um die Insel nicht. Der Strom an der Küste folgt dem Wind und ist meist schwach.
+Rund um Korsika gibt es keinen regelmäßigen Küstenstrom. Der Strom an der Küste folgt dem Wind und ist meist schwach. Die Ausnahme ist die Straße von Bonifacio (nächster Abschnitt).

@@ -13,21 +13,19 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Die Wetter- und Warndienste für Korsika mit Kanälen, Sendern, Seegebieten und Navtex beschreiben.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+Küstenbulletin auf UKW 79 über sechs Sender, Seegebiete Corse und Maddalena, Sturmwarnungen BMS, Navtex La Garde (W) und italienische Stationen Cagliari (T) und Rom (R).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Kanäle, Sender, Gebiete und Navtex nach dem Guide marine von Météo-France (`src-norm-meteofrance-guide-marine-2022`), Stand Oktober 2022; Sturmwarnung stündlich nach Figaro Nautisme (`src-web-figaronautisme-semaphores-2026`); italienische Dienste nach einer privaten Seglerseite (`src-web-mailasail-franks-weather`), ohne Datum. Keine Freigabe.
 
 ## Manuskript
 
-Die NGA-Unterlagen enthält keine Angaben zu Wetterberichten.
-
-Das Küstenbulletin für Korsika läuft über UKW-Kanal 79. Das CROSS kündigt es auf Kanal 16 an. Die Sendungen sind auf Ersa (Cap Corse), Serra di Pigno (Bastia), Conca (Porto-Vecchio), Serragia (Pointe de Roccapina), Punta (Ajaccio) und Piana (Golfe de Porto) verteilt. Sie folgen morgens, mittags und abends zeitlich versetzt; genaue Uhrzeiten ließen sich im Guide marine nicht eindeutig lesen. Eine vorliegende Küstensturmwarnung wiederholt die Außenstelle Korsika stündlich zur Minute 10 auf Kanal 79.
+Das Küstenbulletin für Korsika läuft über UKW-Kanal 79; das CROSS kündigt es auf Kanal 16 an. Die Sendungen sind auf die Sender Ersa (Cap Corse), Serra di Pigno (Bastia), Conca (Porto-Vecchio), Serragia (Pointe de Roccapina), Punta (Ajaccio) und Piana (Golfe de Porto) verteilt und folgen morgens, mittags und abends zeitlich versetzt. Die genauen Uhrzeiten sind nicht ermittelt. Liegt eine Küstensturmwarnung vor, wiederholt die Außenstelle Korsika sie stündlich zur Minute 10 auf Kanal 79.
 
 Die Küstenbulletins von Météo-France gliedern sich so:
 
@@ -35,13 +33,9 @@ Die Küstenbulletins von Météo-France gliedern sich so:
 |---|---|
 | Languedoc-Roussillon | spanische Grenze bis Port-Camargue |
 | Provence | Port-Camargue bis Saint-Raphaël |
-| Côte d’Azur | Saint-Raphaël bis Menton |
+| Côte d'Azur | Saint-Raphaël bis Menton |
 | Korsika | Korsika |
 
-Für die offene See heißen die Gebiete Lion, Provence, Ligure, Corse, Maddalena, Elbe und Sardaigne. Ein bulletin météo spécial (BMS) warnt an der Küste ab Windstärke 7, auf offener See ab Stärke 8.
+Für die offene See heißen die Gebiete Lion, Provence, Ligure, Corse, Maddalena, Elbe und Sardaigne. Ein Sonderbulletin (bulletin météo spécial, BMS) warnt an der Küste ab Windstärke 7, auf offener See ab Stärke 8. La Garde sendet über Navtex englische Meldungen auf 518 kHz mit der Kennung W; der nationale Dienst auf 490 kHz war zeitweise ausgesetzt. Bulletins und Warnungen stehen unter „Météo marine“ auf meteofrance.com. Kanäle und Zeiten haben den Stand Oktober 2022.
 
-Auch um Korsika versorgt La Garde die genannten Seegebiete über Navtex: englische Meldungen auf 518 kHz, Kennung W. Für den nationalen Dienst auf 490 kHz nennt der Guide marine eine zeitweise Aussetzung. Online veröffentlicht Météo-France Bulletins und Warnungen unter „Météo marine“ auf meteofrance.com.
-
-Die Kanäle und Zeiten stammen aus dem Guide marine von Météo-France, Stand Oktober 2022. Ob sie sich seither geändert haben, ist nicht ermittelt.
-
-Für die Straße von Bonifacio lassen sich auch italienische Dienste nutzen: Die Navtex-Stationen Cagliari (Kennung T) und Rom (Kennung R) senden auf 518 kHz, Cagliari unter anderem für das Seegebiet um Korsika und Sardinien. Nach einer privaten Seglerseite (ohne Datum) bringt UKW-Kanal 68 in Italien laufend eine computergesprochene Vorhersage auf Italienisch und Englisch.
+Für die Straße von Bonifacio sind auch die italienischen Navtex-Stationen Cagliari (Kennung T) und Rom (Kennung R) auf 518 kHz zu empfangen, Cagliari unter anderem für das Seegebiet um Korsika und Sardinien. In italienischen Gewässern sendet UKW-Kanal 68 laufend eine computergesprochene Vorhersage auf Italienisch und Englisch.

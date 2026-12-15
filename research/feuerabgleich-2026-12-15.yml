@@ -1,0 +1,804 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 57
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 3
+  ohne_kennung: 3
+  anderes_feuer: 0
+  nur_name: 47
+befunde:
+- id: fa-01
+  ort: STRAIT OF BONIFACIO / Cap Pertusato
+  nr: '7944'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 41°22,0′N 9°11,2′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 25
+  text_kennung:
+  - Fl(2) W 10s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  - Fl WR 2,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 100 m, Bauwerk 21.0 m'
+- id: fa-02
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  - Fl WR 2,5s
+  - Fl(3) W 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 27 m, Bauwerk 11.9 m'
+- id: fa-03
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 27 m, Bauwerk 11.9 m'
+- id: fa-04
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: STRAIT OF BONIFACIO / Ile Cavallo
+  nr: '7950'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Iso.W.R.G. 4s
+    position: 41°21,7′N 9°15,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-06
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung:
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  - Fl WR 2,5s
+  - Fl(3) W 12s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  - Fl WR 2,5s
+  - Fl(3) W 12s
+  - Fl WR 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-07
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-08
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: STRAIT OF BONIFACIO / Perduto Rock
+  nr: '7960'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 41°22,0′N 9°19,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 28.0
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: STRAIT OF BONIFACIO / Pointe de la Madonetta
+  nr: '7964'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Iso.R. 4s
+    position: 41°23,1′N 9°08,8′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(3+1) W 15s
+  - Fl(2) W 10s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 28 m, Bauwerk 11.9 m'
+- id: fa-11
+  ort: STRAIT OF BONIFACIO / Pointe de la Madonetta
+  nr: '7964'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: Iso.R. 4s
+    position: 41°23,1′N 9°08,8′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: STRAIT OF BONIFACIO / Pointe de la Madonetta
+  nr: '7964'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Iso.R. 4s
+    position: 41°23,1′N 9°08,8′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Bonifacio / Pointe de l'Arenella
+  nr: '7968'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Oc.(2)R. 6s
+    position: 41°23,3′N 9°09,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3+1) W 15s
+  - Fl(2) W 10s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 9 m, Bauwerk 9.1 m'
+- id: fa-14
+  ort: Bonifacio / Pointe de l'Arenella
+  nr: '7968'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: Oc.(2)R. 6s
+    position: 41°23,3′N 9°09,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: Bonifacio / Pointe de l'Arenella
+  nr: '7968'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Oc.(2)R. 6s
+    position: 41°23,3′N 9°09,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: STRAIT OF BONIFACIO / Cap de Feno
+  nr: '7980'
+  abschnitt: sec-03-03-strom-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Dir.Fl.(4)W. 15s
+    position: 41°23,5′N 9°05,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 21
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: STRAIT OF BONIFACIO / Cap de Feno
+  nr: '7980'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Dir.Fl.(4)W. 15s
+    position: 41°23,5′N 9°05,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 21
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: AJACCIO / Aspretto, outer jetty, head
+  nr: '8024'
+  abschnitt: sec-04-05-funk
+  liste:
+    kennung: Q.R.G.
+    position: 41°55,3′N 8°45,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: AJACCIO / Aspretto, outer jetty, head
+  nr: '8024'
+  abschnitt: sec-05-02-was-die-vorlage-regelt
+  liste:
+    kennung: Q.R.G.
+    position: 41°55,3′N 8°45,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-20
+  ort: AJACCIO / Inner jetty, head
+  nr: '8028'
+  abschnitt: sec-02-04-wind-bei-ajaccio
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°55,3′N 8°45,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: Cargese, S. jetty, head
+  nr: '8038'
+  abschnitt: sec-04-04-seekarten
+  liste:
+    kennung: Oc.(3)W.R. 12s
+    position: 42°07,9′N 8°35,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Pointe Revellata
+  nr: '8044'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°34,9′N 8°43,6′E
+    feuerhoehe_m: 97
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 21
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: Pointe Revellata
+  nr: '8044'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°34,9′N 8°43,6′E
+    feuerhoehe_m: 97
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 21
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: Calvi, foot of citadel
+  nr: '8052'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 42°34,1′N 8°45,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: Calvi, foot of citadel
+  nr: '8052'
+  abschnitt: sec-04-04-seekarten
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 42°34,1′N 8°45,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: Calvi, foot of citadel
+  nr: '8052'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 42°34,1′N 8°45,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 20, 50 m; Liste: Feuerhöhe 30 m, Bauwerk 6.1 m'
+- id: fa-27
+  ort: Calvi, foot of citadel
+  nr: '8052'
+  abschnitt: sec-06-08-kabel-leitungen-und-wracks
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 42°34,1′N 8°45,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: Calvi, foot of citadel
+  nr: '8052'
+  abschnitt: sec-06-09-loeschflugzeuge
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 42°34,1′N 8°45,8′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-29
+  ort: Calvi, foot of citadel / Pier, head
+  nr: '8056'
+  abschnitt: sec-06-09-loeschflugzeuge
+  liste:
+    kennung: Q.G.
+    position: 42°33,9′N 8°45,8′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: Calvi, foot of citadel / Breakwater, head
+  nr: '8060'
+  abschnitt: sec-06-09-loeschflugzeuge
+  liste:
+    kennung: Fl.R. 4s
+    position: 42°33,9′N 8°45,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-31
+  ort: Ile-Rousse-La Pietra
+  nr: '8068'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.G. 12s
+    position: 42°38,6′N 8°56,0′E
+    feuerhoehe_m: 64
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: Ile-Rousse-La Pietra
+  nr: '8068'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.G. 12s
+    position: 42°38,6′N 8°56,0′E
+    feuerhoehe_m: 64
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 20, 50 m; Liste: Feuerhöhe 64 m, Bauwerk 13.1 m'
+- id: fa-33
+  ort: Ile-Rousse-La Pietra
+  nr: '8068'
+  abschnitt: sec-06-09-loeschflugzeuge
+  liste:
+    kennung: Fl.(3)W.G. 12s
+    position: 42°38,6′N 8°56,0′E
+    feuerhoehe_m: 64
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: GOLFE DE SAINT-FLORENT / Pointe Vecchiaia
+  nr: '8080'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: Fl.(3)W.R. 12s
+    position: 42°42,9′N 9°19,5′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: GOLFE DE SAINT-FLORENT / Saint Florent
+  nr: '8092'
+  abschnitt: sec-04-04-seekarten
+  liste:
+    kennung: Fl.(2)W.R. 6s
+    position: 42°40,8′N 9°17,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: GOLFE DE SAINT-FLORENT / Saint Florent
+  nr: '8092'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: Fl.(2)W.R. 6s
+    position: 42°40,8′N 9°17,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: GOLFE DE SAINT-FLORENT / Saint Florent
+  nr: '8092'
+  abschnitt: sec-06-09-loeschflugzeuge
+  liste:
+    kennung: Fl.(2)W.R. 6s
+    position: 42°40,8′N 9°17,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: GOLFE DE PORTO VECCHIO / Pointe Sud de Pozzoli
+  nr: '8160'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Oc.(2)W.R.G. 6s
+    position: 41°36,6′N 9°17,5′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3+1) W 15s
+  - Fl(2) W 10s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(4) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-39
+  ort: GOLFE DE PORTO VECCHIO / Porto Vecchio
+  nr: '8168'
+  abschnitt: sec-01-03-schreibweisen
+  liste:
+    kennung: Iso.W.R.G. 4s
+    position: 41°35,2′N 9°17,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-40
+  ort: STRAIT OF BONIFACIO / Isola Santa Maria
+  nr: '8188'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°17,4′N 9°23,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-41
+  ort: STRAIT OF BONIFACIO / Isola Razzoli
+  nr: '8196'
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  liste:
+    kennung: Fl.W.R. 2.5s
+    position: 41°18,4′N 9°20,4′E
+    feuerhoehe_m: 77
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 2,5s
+  - Fl(3) W 12s
+  - Fl WR 5s
+  - Oc W 4s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 18, 21, 27, 54, 57, 65, 67, 77, 85, 93, 97, 98 m; Liste: Feuerhöhe 77 m, Bauwerk 11.9 m'
+- id: fa-42
+  ort: STRAIT OF BONIFACIO / Longonsardo (Santa Teresa de Gallura)
+  nr: '8200'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 41°14,6′N 9°12,0′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: STRAIT OF BONIFACIO / Entrance Range, front
+  nr: '8204'
+  abschnitt: sec-03-03-strom-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Oc.R. 4s
+    position: 41°14,2′N 9°11,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-44
+  ort: STRAIT OF BONIFACIO / Entrance Range, front
+  nr: '8204'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Oc.R. 4s
+    position: 41°14,2′N 9°11,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-45
+  ort: STRAIT OF BONIFACIO / Rear, 1280 meters 196° 30′ from front
+  nr: '8204.1'
+  abschnitt: sec-03-03-strom-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°13,7′N 9°11,5′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-46
+  ort: STRAIT OF BONIFACIO / Rear, 1280 meters 196° 30′ from front
+  nr: '8204.1'
+  abschnitt: sec-06-03-strasse-von-bonifacio-und-lavezzi
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°13,7′N 9°11,5′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-47
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-48
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-49
+  ort: LA MADDALENA / Rear, 680 meters 066° from front
+  nr: '8761'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: F.G.
+    position: 41°12,9′N 9°25,3′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-50
+  ort: LA MADDALENA / Beacon, 174 meters SW. of mole at S. extremity of
+  nr: '8764'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: F.G.
+    position: 41°12,5′N 9°25,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-51
+  ort: LA MADDALENA / Rear, about 869 meters 014° from front
+  nr: '8772'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Oc.G. 4s
+    position: 41°13,3′N 9°24,0′E
+    feuerhoehe_m: 150
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-52
+  ort: LA MADDALENA / Mole, new head
+  nr: '8784'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°12,6′N 9°24,3′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-53
+  ort: LA MADDALENA / W. side of bay, breakwater, head
+  nr: '8792'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°12,8′N 9°24,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-54
+  ort: LA MADDALENA / Rear, about 87 meters 139° from front
+  nr: '8820'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: F.G.
+    position: 41°11,9′N 9°27,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-55
+  ort: Secca di Mezzo Passo, Isola Maddalena, off SE. head
+  nr: '8824'
+  abschnitt: sec-04-06-wetterberichte
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,2′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-56
+  ort: Secca di Mezzo Passo, Isola Maddalena, off SE. head
+  nr: '8824'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,2′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-57
+  ort: Secca Corsara Beacon
+  nr: '8848'
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 41°13,4′N 9°20,2′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null

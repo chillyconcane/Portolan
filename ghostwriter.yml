@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des.'
-  description: 'Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des Buchs. Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und in der Straße von Bonifacio, Fallböen unter hohen Küsten, Gewitter. Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an der Westküste, Schwell in offenen Buchten. IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle. Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang nach Sardinien. Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, militärische Übungsgebiete.'
+  description_short: 'Die Reviergrundlagen für Korsika: Wind, Strom und Seegang, Leuchtfeuer, Seekarten, Funk und Wetterberichte, Einreise mit der Yacht und die Regeln der Schutzgebiete von Bonifacio, Scandola und La Maddalena.'
+  description: 'Der Band erklärt, wie das Gebirge Korsikas den Wind um die Insel lenkt, was Libeccio und Mistral an den einzelnen Küsten bewirken und warum Wind und Strom in der Straße von Bonifacio besondere Vorsicht verlangen. Er nennt die großen Leuchtfeuer mit Stand 2025, die Seekarten des SHOM, die Seenotleitung, das Meldesystem BONIFREP, die Küstenbulletins von Météo-France und die Navtex-Stationen. Dazu kommen die Einreise aus Schengen- und Drittstaaten, die Sonderregeln in den Hafenzufahrten und die Anker- und Fahrverbote in Naturreservaten, über Seegraswiesen, Kabeln und in den Wasseraufnahmezonen der Löschflugzeuge.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true

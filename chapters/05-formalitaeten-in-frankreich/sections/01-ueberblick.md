@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Sagen, dass für Korsika die französischen Einreise- und Hafenregeln gelten.
 
 ## Kurzbeschreibung
 
-Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang nach Sardinien.
+Korsika gehört zu Frankreich und zum Schengen-Raum; es gelten dieselben Regeln wie an der Festlandküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich überarbeitet. Keine Freigabe.
 
 ## Manuskript
 
-Korsika gehört zu Frankreich. Für die Einreise mit der Yacht gelten dieselben Regeln wie an der französischen Festlandküste.
+Korsika gehört zu Frankreich und damit zur EU und zum Schengen-Raum. Für die Einreise mit der Yacht gelten dieselben Regeln wie an der französischen Festlandküste. Dazu kommen Regeln für die Berufsschifffahrt, die auch Yachten betreffen, wenn sie Hafenzufahrten kreuzen.
