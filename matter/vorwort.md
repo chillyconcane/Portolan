@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band fasst zusammen, was für die ganze Küste Korsikas gilt: Wind und Wetter mit Libeccio, Mistral und dem Düseneffekt in der Straße von Bonifacio, Strom und Seegang, Betonnung, die großen Leuchtfeuer, Seekarten, Funk und Wetterberichte, die Einreise mit der Yacht sowie die Schutz- und Sperrgebiete von den Bouches de Bonifacio über Scandola bis zum Nationalpark La Maddalena. Häfen, Ankerplätze und Ansteuerungen beschreiben die Bände 2 bis 6 der Serie. Vorschriften, Schutzzonen und Funkkanäle ändern sich; sie tragen ein Datum und sind vor der Fahrt zu prüfen.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, und mit dessen Neuausgabe vom Oktober 2026; die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
