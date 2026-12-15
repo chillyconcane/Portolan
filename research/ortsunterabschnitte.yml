@@ -1,0 +1,144 @@
+datum: '2026-12-15'
+quellcommit: cdd7bacaf72d1a09aac6befddd119ddd210ae63c
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-marseille
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marseille/sections/01-ueberblick.md
+  ueberschrift: Marseille
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-haefen-von-l-estaque
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marseille/sections/01-ueberblick.md
+  ueberschrift: Häfen von L'Estaque
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-endoume
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  pfad: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
+  ueberschrift: Pointe d'Endoume
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rade-de-marseille
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  pfad: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
+  ueberschrift: Rade de Marseille
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-du-prado
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  pfad: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
+  ueberschrift: Port du Prado
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-rouge
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  pfad: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
+  ueberschrift: Pointe Rouge
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-d-if
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
+  ueberschrift: Île d'If
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pomegues
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
+  ueberschrift: Île Pomègues
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ratonneau
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
+  ueberschrift: Île Ratonneau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-frioul-inseln
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
+  ueberschrift: Port du Frioul
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-du-grand-soufre
+  abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  pfad: chapters/02-die-frioul-inseln/sections/02-kabel-kuenstliche-riffe-und-aussenliegen.md
+  ueberschrift: Baie du Grand-Soufre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-de-marseille
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: Golfe de Marseille
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-croisette
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: Cap Croisette
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-madrague-und-les-goudes
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: La Madrague und Les Goudes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-de-planier
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: Île de Planier
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jarre-und-calseraigne
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: Jarre und Calseraigne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-riou
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+  ueberschrift: Île de Riou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plateau-des-chevres-und-four-a-chaux
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/02-calanques-nutzungszonen.md
+  ueberschrift: Plateau des Chèvres und Four-à-Chaux
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sormiou-und-morgiou
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/02-calanques-nutzungszonen.md
+  ueberschrift: Sormiou und Morgiou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-calanques
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  pfad: chapters/03-die-calanques-und-die-ile-de-riou/sections/02-calanques-nutzungszonen.md
+  ueberschrift: Nationalpark der Calanques
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cassis
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-cassis/sections/01-ueberblick.md
+  ueberschrift: Cassis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banc-de-la-cassidaigne
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-cassis/sections/01-ueberblick.md
+  ueberschrift: Banc de la Cassidaigne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-miou
+  abschnitt: sec-04-02-port-miou-und-heutige-liegenutzung
+  pfad: chapters/04-cassis/sections/02-port-miou-und-heutige-liegenutzung.md
+  ueberschrift: Port-Miou
+  ebene: 3
+  bezug: ausgearbeitet

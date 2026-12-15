@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Marseille und die Calanques: Kapitel 1 – Marseille; Kapitel 2 – Die Frioul-Inseln; Kapitel 3 – Die Calanques und die Île de Riou; Kapitel 4 – Cassis. Der Band begleitet die Planung und Durchführung.'
-  description: 'Marseille und die Calanques: Kapitel 1 – Marseille; Kapitel 2 – Die Frioul-Inseln; Kapitel 3 – Die Calanques und die Île de Riou; Kapitel 4 – Cassis. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Marseille mit Frioul-Inseln, Planier und Riou, die Calanques und Cassis mit Port-Miou.'
+  description: 'Der Band beschreibt die Küste von L''Estaque bis Cassis. Er führt durch den Hafen Marseille mit Ansteuerungen, Verkehrsüberwachung, Vieux Port und den Reeden, zu den Yachthäfen Port du Prado und Pointe Rouge, zu den Inseln If, Pomègues und Ratonneau mit Port du Frioul, um Cap Croisette mit Planier, Jarre, Calseraigne und Riou, entlang der Calanques mit Plateau des Chèvres, Sormiou und Morgiou bis Cassis und Port-Miou. Dazu Mistral und Sicht, Feuer mit Stand 2025, Kabel- und Riffflächen mit Ankerverbot, die Regeln des Nationalparks der Calanques und die Sonderregeln für Sportboote.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Marseille: getrennte Hafenräume'
+      title: Marseille
       path: chapters/01-marseille/sections/01-ueberblick.md
     - id: sec-01-02-endoume-und-aeussere-reeden
       public: false
-      title: Endoume und äußere Reeden
+      title: Endoume, Reeden und Südhäfen
       path: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
   - id: ch-02-die-frioul-inseln
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Pomègues, Ratonneau und Frioul
+      title: If, Pomègues, Ratonneau und Port du Frioul
       path: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
     - id: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
       public: false
-      title: Kabel, künstliche Riffe und Außenliegen
+      title: Kabel, künstliche Riffe und Ankerplätze bei den Inseln
       path: chapters/02-die-frioul-inseln/sections/02-kabel-kuenstliche-riffe-und-aussenliegen.md
   - id: ch-03-die-calanques-und-die-ile-de-riou
     public: true
@@ -116,11 +116,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Riou und die Inselkette
+      title: Cap Croisette, Planier und Riou
       path: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
     - id: sec-03-02-calanques-nutzungszonen
       public: false
-      title: 'Calanques: Nutzungszonen'
+      title: Die Calanques
       path: chapters/03-die-calanques-und-die-ile-de-riou/sections/02-calanques-nutzungszonen.md
   - id: ch-04-cassis
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Cassis und die offene Reede
+      title: Cassis
       path: chapters/04-cassis/sections/01-ueberblick.md
     - id: sec-04-02-port-miou-und-heutige-liegenutzung
       public: false
-      title: Port-Miou und heutige Liegenutzung
+      title: Port-Miou
       path: chapters/04-cassis/sections/02-port-miou-und-heutige-liegenutzung.md
 public:
   show: true

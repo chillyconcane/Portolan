@@ -1,0 +1,32 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-marseille-und-die-calanques-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen (Vieux Port, Prado, Pointe Rouge, Frioul, Madrague, Goudes, Cassis) ohne Gastplätze, Tiefen und Kontakt;
+    die Quelle nennt nur Lage und Schutz.
+  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  art: fakt
+  schweregrad: mittel
+  befund: Ankerzonen und Grenzen des Nationalparks (Riou, Sormiou, Morgiou) ohne Koordinaten; Anordnung 2021-099 für Fahrzeuge
+    ab 24 m nicht ausgewertet.
+  richtung: Im Nachlauf Nationalparkseite und Anordnung lesen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  art: fakt
+  schweregrad: mittel
+  befund: Lage der Liegezonen Cambara und Sanlafond im Text nicht erklärt.
+  richtung: Im Nachlauf Nationalparkseite prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer Tiboulen de Maire: Grünsektoren nicht ausgeführt.'
+  richtung: Im Nachlauf Sektoren aus Pub. 113 ergänzen.
+  status: offen

@@ -1,1 +1,110 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Marseille: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.24, S. 169; 9.27, S. 170–178
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Marseille: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6572, 6624, 6628, 6636, 6644
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Marseille: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Endoume, Reeden und Südhäfen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.25, S. 170; 9.27, S. 177
+  certainty: likely
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Endoume, Reeden und Südhäfen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6656, 6674, 6676
+  certainty: confirmed
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'If, Pomègues, Ratonneau und Port du Frioul: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.25, 9.26, S. 170
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'If, Pomègues, Ratonneau und Port du Frioul: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6660, 6662, 6664, 6668, 6672
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Kabel, künstliche Riffe und Ankerplätze bei den Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.25, 9.26, S. 170; 9.27, S. 177
+  certainty: likely
+  sections:
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Cap Croisette, Planier und Riou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.23, 9.25, S. 169–170; 9.27, S. 171; 9.28, S. 178
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Croisette, Planier und Riou: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6678, 6680, 6684, 6688, 6692
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Die Calanques: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.29, S. 178
+  certainty: likely
+  sections:
+  - sec-03-02-calanques-nutzungszonen
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Cassis: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.29, S. 178
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Cassis: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6696, 6700, 6704
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Port-Miou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.29, S. 178
+  certainty: likely
+  sections:
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+- id: bel-0015
+  src: src-portmiou-west
+  claim: 'Port-Miou: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+- id: bel-0016
+  src: src-calanques-west
+  claim: 'Port-Miou: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-port-miou-und-heutige-liegenutzung

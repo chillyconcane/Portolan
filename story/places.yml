@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-marseille
-  name: "Marseille"
-  kind: "Ort"
+  name: Marseille
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-endoume
-  name: "Endoume"
-  kind: "Ort"
+  name: Endoume
+  kind: Ort
   sections:
   - sec-01-02-endoume-und-aeussere-reeden
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-frioul-inseln
-  name: "Frioul-Inseln"
-  kind: "Insel"
+  name: Frioul-Inseln
+  kind: Insel
   sections:
   - sec-02-01-ueberblick
   position:
@@ -35,10 +34,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-pomegues
-  name: "Pomègues"
-  kind: "Ort"
+  name: Pomègues
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ratonneau
-  name: "Ratonneau"
-  kind: "Ort"
+  name: Ratonneau
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -59,10 +58,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-calanques
-  name: "Calanques"
-  kind: "Bucht"
+  name: Calanques
+  kind: Bucht
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-calanques-nutzungszonen
@@ -72,10 +71,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-riou
-  name: "Riou"
-  kind: "Ort"
+  name: Riou
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -84,22 +83,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cassis
-  name: "Cassis"
-  kind: "Ort"
+  name: Cassis
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 43.2140
+    lat: 43.214
     lon: 5.5396
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-miou
-  name: "Port-Miou"
-  kind: "Ort"
+  name: Port-Miou
+  kind: Ort
   sections:
   - sec-04-02-port-miou-und-heutige-liegenutzung
   position:
@@ -108,4 +107,162 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-haefen-von-l-estaque
+  name: Häfen von L'Estaque
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.35833
+    lon: 5.30333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6560, S. 107, PDF-S. -: 43° 21.5'' N, 5° 18.2'' E. Punktzweck: Feuer (Port de
+      la Lave); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-rade-de-marseille
+  name: Rade de Marseille
+  kind: Reede
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+- id: pl-port-du-prado
+  name: Port du Prado
+  kind: Hafen
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+  position:
+    lat: 43.26667
+    lon: 5.36833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6674, S. 109, PDF-S. -: 43° 16.0'' N, 5° 22.1'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-rouge
+  name: Pointe Rouge
+  kind: Hafen
+  sections:
+  - sec-01-02-endoume-und-aeussere-reeden
+  position:
+    lat: 43.24667
+    lon: 5.36333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6676, S. 109, PDF-S. -: 43° 14.8'' N, 5° 21.8'' E. Punktzweck: Feuer (Wellenbrecher);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ile-d-if
+  name: Île d'If
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.28
+    lon: 5.32833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6660, S. 109, PDF-S. -: 43° 16.8'' N, 5° 19.7'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-baie-du-grand-soufre
+  name: Baie du Grand-Soufre
+  kind: Bucht
+  sections:
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+- id: pl-golfe-de-marseille
+  name: Golfe de Marseille
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.26667
+    lon: 5.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.23, S. 169, PDF-S. 178: 43°16''N., 5°20''E. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-croisette
+  name: Cap Croisette
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.21333
+    lon: 5.32667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6680, S. 109, PDF-S. -: 43° 12.8'' N, 5° 19.6'' E. Punktzweck: Feuer (Tiboulen
+      de Maire); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-la-madrague-und-les-goudes
+  name: La Madrague und Les Goudes
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.21667
+    lon: 5.345
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6684, S. 109, PDF-S. -: 43° 13.0'' N, 5° 20.7'' E. Punktzweck: Feuer (Les Goudes);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ile-de-planier
+  name: Île de Planier
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.19833
+    lon: 5.23
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6688, S. 109, PDF-S. -: 43° 11.9'' N, 5° 13.8'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-jarre-und-calseraigne
+  name: Jarre und Calseraigne
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.2
+    lon: 5.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.28, S. 178, PDF-S. 187: 43°12''N., 5°22''E. Punktzweck: Übersichtspunkt (Île Jarre);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-plateau-des-chevres-und-four-a-chaux
+  name: Plateau des Chèvres und Four-à-Chaux
+  kind: Bucht
+  sections:
+  - sec-03-02-calanques-nutzungszonen
+  position:
+    lat: 43.2
+    lon: 5.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.29, S. 178, PDF-S. 187: 43°12''N., 5°22''E. Punktzweck: Übersichtspunkt (Plateau
+      des Chèvres); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-sormiou-und-morgiou
+  name: Sormiou und Morgiou
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-02-calanques-nutzungszonen
+- id: pl-banc-de-la-cassidaigne
+  name: Banc de la Cassidaigne
+  kind: Riff
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.145
+    lon: 5.54667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6704, S. 110, PDF-S. -: 43° 08.7'' N, 5° 32.8'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
