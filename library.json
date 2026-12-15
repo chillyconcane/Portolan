@@ -10212,10 +10212,10 @@
       },
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 0,
+        "claude": 1,
         "other": 1
       },
       "updated_at": "2026-12-15T04:34:50Z",
@@ -10382,6 +10382,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T04:35:06Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
