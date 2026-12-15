@@ -1,182 +1,360 @@
 places:
 - id: pl-side
-  name: "Side"
-  kind: "Ort"
-  short: "Ort an der Ostküste des Golfs von Antalya."
+  name: Side
+  kind: Ort
+  short: Ort an der Ostküste des Golfs von Antalya.
   position:
     lat: 36.7664
     lon: 31.3892
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-side-und-manavgat]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-side-und-manavgat
 - id: pl-manavgat
-  name: "Manavgat"
-  kind: "Ort"
-  short: "Ort an der Ostküste des Golfs von Antalya."
+  name: Manavgat
+  kind: Ort
+  short: Ort an der Ostküste des Golfs von Antalya.
   position:
-    lat: 36.7870
+    lat: 36.787
     lon: 31.4407
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-side-und-manavgat]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-side-und-manavgat
 - id: pl-alanya
-  name: "Alanya"
-  kind: "Stadt und Hafen"
-  short: "Hafenstadt auf einem 230 m hohen Vorsprung."
+  name: Alanya
+  kind: Stadt und Hafen
+  short: Hafenstadt auf einem 230 m hohen Vorsprung.
   position:
     lat: 36.5437
     lon: 32.0019
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-alanya]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-alanya
 - id: pl-gazipasa
-  name: "Gazipaşa"
-  kind: "Ort und Marina"
-  short: "Ort an der Küste östlich von Alanya."
+  name: Gazipaşa
+  kind: Ort und Marina
+  short: Ort an der Küste östlich von Alanya.
   position:
     lat: 36.2683
     lon: 32.3175
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-gazipasa]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-gazipasa
 - id: pl-anamur
-  name: "Anamur"
-  kind: "Ort und Kap"
-  short: "Ort beim Anamur Burnu, dem Osteingang des Golfs von Antalya."
+  name: Anamur
+  kind: Ort und Kap
+  short: Ort beim Anamur Burnu, dem Osteingang des Golfs von Antalya.
   position:
     lat: 36.0803
     lon: 32.8312
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-anamur-und-bozyazi]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-anamur-und-bozyazi
 - id: pl-bozyazi
-  name: "Bozyazı"
-  kind: "Ort"
-  short: "Ort an der kilikischen Küste."
+  name: Bozyazı
+  kind: Ort
+  short: Ort an der kilikischen Küste.
   position:
     lat: 36.1048
     lon: 32.9743
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-anamur-und-bozyazi]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-anamur-und-bozyazi
 - id: pl-aydincik
-  name: "Aydıncık"
-  kind: "Ort"
-  short: "Ort mit Soğuksu Limanı an der kilikischen Küste."
+  name: Aydıncık
+  kind: Ort
+  short: Ort mit Soğuksu Limanı an der kilikischen Küste.
   position:
     lat: 36.1452
     lon: 33.3224
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-aydincik-und-soguksu]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-aydincik-und-soguksu
 - id: pl-tasucu
-  name: "Taşucu"
-  kind: "Hafen"
-  short: "Hafen von Silifke im Golf von Taşucu."
+  name: Taşucu
+  kind: Hafen
+  short: Hafen von Silifke im Golf von Taşucu.
   position:
     lat: 36.3196
     lon: 33.8813
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-tasucu-und-silifke]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-tasucu-und-silifke
 - id: pl-kizkalesi
-  name: "Kızkalesi"
-  kind: "Ort"
-  short: "Ort an der kilikischen Küste."
+  name: Kızkalesi
+  kind: Ort
+  short: Ort an der kilikischen Küste.
   position:
     lat: 36.4568
     lon: 34.1485
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-kizkalesi-und-erdemli]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-kizkalesi-und-erdemli
 - id: pl-erdemli
-  name: "Erdemli"
-  kind: "Ort"
-  short: "Ort an der kilikischen Küste."
+  name: Erdemli
+  kind: Ort
+  short: Ort an der kilikischen Küste.
   position:
     lat: 36.6057
     lon: 34.3103
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-kizkalesi-und-erdemli]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-kizkalesi-und-erdemli
 - id: pl-mersin
-  name: "Mersin"
-  kind: "Stadt und Hafen"
-  short: "Großer Hafen am Kopf des Golfs von Mersin."
+  name: Mersin
+  kind: Stadt und Hafen
+  short: Großer Hafen am Kopf des Golfs von Mersin.
   position:
     lat: 36.7978
     lon: 34.6298
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-06-mersin]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-06-mersin
 - id: pl-karatas
-  name: "Karataş"
-  kind: "Ort und Hafen"
-  short: "Ort am Nordwesteingang des Golfs von İskenderun."
+  name: Karataş
+  kind: Ort und Hafen
+  short: Ort am Nordwesteingang des Golfs von İskenderun.
   position:
     lat: 36.5646
     lon: 35.3841
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-karatas]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-karatas
 - id: pl-yumurtalik
-  name: "Yumurtalık"
-  kind: "Ort und Ölterminal"
-  short: "Ort mit Ölterminal am Nordende des Golfs von İskenderun."
+  name: Yumurtalık
+  kind: Ort und Ölterminal
+  short: Ort mit Ölterminal am Nordende des Golfs von İskenderun.
   position:
     lat: 36.7676
     lon: 35.7916
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-03-yumurtalik]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-03-yumurtalik
 - id: pl-iskenderun
-  name: "İskenderun"
-  kind: "Stadt und Hafen"
-  short: "Hafenstadt am Südostende des Golfs."
+  name: İskenderun
+  kind: Stadt und Hafen
+  short: Hafenstadt am Südostende des Golfs.
   position:
     lat: 36.5902
-    lon: 36.1710
+    lon: 36.171
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-04-iskenderun]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-04-iskenderun
 - id: pl-arsuz
-  name: "Arsuz"
-  aliases: ["Ulucinar"]
-  kind: "Ort"
-  short: "Dorf an der Ostseite des Golfs von İskenderun."
+  name: Arsuz
+  aliases:
+  - Ulucinar
+  kind: Ort
+  short: Dorf an der Ostseite des Golfs von İskenderun.
   position:
-    lat: 36.4196
-    lon: 35.9905
-    accuracy: 500
+    lat: 36.4136
+    lon: 35.8836
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-05-arsuz]
+    note: "Ortsmitte Arsuz, 7,5 sm nordöstlich des Akıncı Burnu (NGA Pub. 132, 2026); frühere Position lag rund 6 sm zu weit östlich; nicht gegen Seekarte geprüft"
+  sections:
+  - sec-03-05-arsuz
+- id: pl-kara-burnu
+  name: Kara Burnu
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.65
+    lon: 31.66667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-selinti-burnu
+  name: Selinti Burnu
+  kind: Kap
+  sections:
+  - sec-01-04-gazipasa
+  position:
+    lat: 36.23333
+    lon: 32.31667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-anamur-burnu
+  name: Anamur Burnu
+  kind: Kap
+  sections:
+  - sec-02-02-anamur-und-bozyazi
+  position:
+    lat: 36.01667
+    lon: 32.8
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kizil-burnu
+  name: Kızıl Burnu
+  kind: Kap
+  sections:
+  - sec-02-02-anamur-und-bozyazi
+  position:
+    lat: 36.06667
+    lon: 33.08333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-soguksu-limani
+  name: Soğuksu Limanı
+  kind: Hafen
+  sections:
+  - sec-02-03-aydincik-und-soguksu
+  position:
+    lat: 36.13333
+    lon: 33.31667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-ovacik
+  name: Ovacık
+  kind: Ankerplatz
+  sections:
+  - sec-02-03-aydincik-und-soguksu
+- id: pl-ovacik-burnu
+  name: Ovacık Burnu
+  kind: Kap
+  sections:
+  - sec-02-03-aydincik-und-soguksu
+  position:
+    lat: 36.13333
+    lon: 33.68333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-dana-adasi
+  name: Dana Adası
+  kind: Insel
+  sections:
+  - sec-02-04-tasucu-und-silifke
+  position:
+    lat: 36.18333
+    lon: 33.78333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-incekum-burnu
+  name: İncekum Burnu
+  kind: Kap
+  sections:
+  - sec-02-04-tasucu-und-silifke
+  position:
+    lat: 36.23333
+    lon: 33.95
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-goeksu-muendung
+  name: Göksu-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-02-05-kizkalesi-und-erdemli
+- id: pl-susanoglu
+  name: Susanoğlu
+  kind: Ort
+  sections:
+  - sec-02-05-kizkalesi-und-erdemli
+- id: pl-ayaskahvesi
+  name: Ayaskahvesi
+  kind: Ort
+  sections:
+  - sec-02-05-kizkalesi-und-erdemli
+  position:
+    lat: 36.5
+    lon: 34.16667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-karaduvar
+  name: Karaduvar
+  kind: Fischerhafen
+  sections:
+  - sec-02-06-mersin
+- id: pl-deli-burnu
+  name: Deli Burnu
+  kind: Kap
+  sections:
+  - sec-02-06-mersin
+- id: pl-karatas-burnu
+  name: Karataş Burnu
+  kind: Kap
+  sections:
+  - sec-03-02-karatas
+  position:
+    lat: 36.53333
+    lon: 35.33333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-oelterminal-yumurtalik
+  name: Ölterminal Yumurtalık
+  kind: Ölterminal
+  sections:
+  - sec-03-03-yumurtalik
+- id: pl-akinci-burnu
+  name: Akıncı Burnu
+  kind: Kap
+  sections:
+  - sec-03-05-arsuz
+  position:
+    lat: 36.31667
+    lon: 35.78333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"

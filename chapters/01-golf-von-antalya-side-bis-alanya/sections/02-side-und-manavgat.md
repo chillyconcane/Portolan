@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Side und Manavgat ein und benennt die offenen Punkte.
+Side mit dem Feuer und die Mündung des Manavgat als Landmarke beschreiben.
 
 ## Kurzbeschreibung
 
-Side und Manavgat an der Ostküste des Golfs von Antalya.
+Antike Stadt auf einer Halbinsel mit Feuer; trübes Flusswasser südöstlich, weit sichtbar; Häfen und Liegeplätze noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.20, S. 106. Feuer Pub. 113 (Nov. 2025) Nr. 20652. Keine Freigabe.
 
 ## Manuskript
 
-Side und Manavgat liegen an der Ostküste des Golfs von Antalya. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser, Schutz bieten nur die Buchten und die Mündungsbereiche. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Side
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Side (Selimiye, 36°46′N 31°23′E) ist eine antike Stadt auf einer Halbinsel. Auf ihr steht ein Feuer mit Fl W 3s, 14 m, 9 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Manavgat
+
+Etwa 5,5 sm südöstlich von Side mündet ein Fluss, der Manavgat. Sein schlammiges Wasser färbt das Meer über mehrere Meilen und ist von weitem zu sehen; auch der Einschnitt des Flusstals im Gebirge ist auszumachen. Der Fischerhafen und die Mündung als Liegeplatz sind hier noch nicht beschrieben.

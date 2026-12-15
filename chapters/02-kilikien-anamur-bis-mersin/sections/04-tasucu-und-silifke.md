@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Taşucu als Hafen von Silifke mit den beiden Häfen und den Ankerplätzen.
+Den Hafen Taşucu mit Becken, Lotsenpflicht und Ankerplätzen sowie Dana Adası und İncekum Burnu beschreiben.
 
 ## Kurzbeschreibung
 
-Taşucu, Hafen von Silifke im Golf von Taşucu.
+Hafen für Silifke mit Fähr- und Frachtbecken; Lotsenpflicht, UKW 16; Ankerplätze im Nordteil der Bucht; Dana Adası mit Feuer; flacher İncekum Burnu mit Untiefen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.14, 5.15 und 5.16, S. 104. Feuer Pub. 113 (Nov. 2025) Nr. 20672, 20680, 20696. Keine Freigabe.
 
 ## Manuskript
 
-Taşucu, 36°19′N 33°53′E, liegt am Kopf des Golfs von Taşucu und dient als Hafen für Silifke, 4 sm nördlich. Eine auffällige Moschee und ein Schornstein stehen im Ort; vor der Küste liegen zwei kleine, durch Molen geschützte Häfen. Geankert wird im Nordteil des Golfs beiderseits des Fahrwassers. Zwei Ankerplätze liegen südlich der Häfen, der östliche ist ein Sprengstoff-Ankerplatz. Die Insel Dana Adası, 36°11′N 33°47′E, liegt 5 sm nordöstlich des Ovacık Burnu in der Südwestecke des Golfs; sie ist 274 m hoch, trägt Ruinen an der Nordwestseite und ein Feuer an der Nordostspitze.
+### Taşucu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Taşucu (36°19′N 33°53′E) liegt am Kopf der Bucht und ist der Hafen von Silifke, das 4 sm nördlich liegt. Eine Moschee und ein Schornstein sind gute Landmarken. Der Westhafen hat 1 bis 6 m Wassertiefe und dient den Fähren; an seinem 140 m langen Anleger stehen am Kopf 8 m. Im Osthafen hat die Kaimauer 163 m Länge und 5 bis 7 m Tiefe, für Schiffe bis 8.000 tdw. Der Wellenbrecher zeigt Fl(2) R 10s, 12 m, 6 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Ein Lotse ist vorgeschrieben (Stand 2026); Hafenamt und Lotsen hören auf UKW 16. Geankert wird im Nordteil der Bucht beiderseits des Fahrwassers. Südlich des Hafens liegen zwei weitere Ankerplätze, der östliche für Sprengstoff.
+
+### Dana Adası
+
+Dana Adası (36°11′N 33°47′E) ist eine 274 m hohe Insel mit Ruinen im Südwestteil des Golfs von Taşucu. An ihrer Nordostspitze steht ein 4 m hohes Feuerbauwerk mit Fl(2) W 10s, 70 m, 10 sm (Stand 2025). 0,5 sm westsüdwestlich der Insel liegt ein Fels, der bei Niedrigwasser trockenfällt. 3,3 sm nordöstlich liegen Fischfarmen.
+
+### İncekum Burnu
+
+Der İncekum Burnu (36°14′N 33°57′E) ist die Spitze einer langen, flachen Sandzunge mit unreinem Grund. Untiefen mit 7 m reichen bis 2,3 sm südsüdwestlich. An der Ostseite der Spitze steht ein Feuer mit Fl W 10s, 13 m, 10 sm (Stand 2025). Auf 5 sm nordnordwestlich treten Stromkabbelungen und wandernde Untiefen auf.

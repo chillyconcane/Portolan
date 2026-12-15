@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Aydıncık und Soğuksu Limanı ein und benennt die offenen Punkte.
+Soğuksu Limanı bei Aydıncık und die Küste bis Ovacık Burnu mit Feuern und Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Aydıncık und Soğuksu Limanı an der kilikischen Küste.
+Kleiner geschützter Einschnitt mit 2 bis 7 m; Feuer an der Ostseite der Einfahrt; Ankerplatz vor Ovacık auf 20 m; Ovacık Burnu mit Feuer; Zementterminal Yeşilovacık.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.16, S. 104; Abschn. 5.17, S. 105. Feuer Pub. 113 (Nov. 2025) Nr. 20668, 20669, 20670. Keine Freigabe.
 
 ## Manuskript
 
-Aydıncık und Soğuksu Limanı liegen an der kilikischen Küste zwischen Anamur und Taşucu. Der Ort und die Bucht sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser, Schutz bieten nur die Buchten. Wer den Platz anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Soğuksu Limanı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Soğuksu Limanı (36°08′N 33°19′E), der Hafen von Aydıncık, liegt 19 sm westlich des Ovacık Burnu. Der kleine Einschnitt hat 2 bis 7 m Wassertiefe und ist gut geschützt; an seiner Nordwestseite liegt ein Dorf mit Anleger. Kleine Fahrzeuge mit Ortskenntnis finden hier Schutz. An der Ostseite der Einfahrt steht ein Feuer mit Fl W 3s, 23 m, 8 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Ovacık
+
+Vor Ovacık ankert man 0,7 sm vor der Küste auf 20 m, offen von Südsüdost bis Westsüdwest. Der Platz liegt zwischen dem Ada Burnu und dem Sancak Burnu. Der Wellenbrecher zeigt am Westkopf Fl G 5s, 12 m, 5 sm (Stand 2025).
+
+### Ovacık Burnu
+
+Der Ovacık Burnu (36°08′N 33°41′E) ist die Spitze einer 151 m hohen Halbinsel. Er zeigt Fl(2) W 5s, 43 m, 18 sm (Stand 2025). Bei Yeşilovacık (36°11′N 33°39′E) liegt ein Zementterminal.

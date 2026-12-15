@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Kızkalesi und Erdemli ein und benennt die offenen Punkte.
+Die Küste zwischen Göksu-Mündung und Erdemli mit Kızkalesi und Ayaskahvesi beschreiben.
 
 ## Kurzbeschreibung
 
-Kızkalesi und Erdemli an der kilikischen Küste.
+Göksu-Mündung mit starker Strömung; Susanoğlu mit Anleger; Kızkalesi mit zwei Burgen, eine davon auf einer Insel; Ruinen von Ayaskahvesi mit Aquädukt; Erdemli noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.13, S. 104. Keine Freigabe.
 
 ## Manuskript
 
-Kızkalesi und Erdemli liegen an der kilikischen Küste zwischen Taşucu und Mersin. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Die Küste fällt steil ins tiefe Wasser, Schutz bieten nur die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Göksu-Mündung
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Mündung des Göksu liegt 7 sm südsüdwestlich von Susanoğlu. Vor ihr läuft eine starke Strömung.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Susanoğlu
+
+Susanoğlu (Persenti) liegt 4 sm südwestlich von Kızkalesi und hat einen Anleger.
+
+### Kızkalesi
+
+Kızkalesi (Korghos) liegt 3,8 sm südwestlich von Ayaskahvesi. Zwei Burgen kennzeichnen den Ort: die nördliche steht auf dem Festland mit einem kleinen Anleger, die andere auf einer Insel 0,5 sm südsüdwestlich. Ankerplatz und Tiefen sind hier noch nicht beschrieben.
+
+### Ayaskahvesi
+
+Ayaskahvesi (36°30′N 34°10′E) ist der Platz einer antiken Stadt, heute nur noch eine Ansammlung von Hütten. Ein 6 Meilen langer Aquädukt führt dorthin. Erdemli mit Hafen und Liegeplätzen ist hier noch nicht beschrieben.
