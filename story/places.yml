@@ -10,7 +10,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
   - sec-04-01-ueberblick
@@ -26,7 +26,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-rada-di-portoferraio
@@ -40,7 +40,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-punta-falcone
@@ -50,6 +50,14 @@ places:
   short: Westlicher Punkt am Eingang der Bucht von Portoferraio.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 42.81667
+    lon: 10.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.38, S. 240, PDF-S. 249: 42°49''N., 10°20''E. Punktzweck: Übersichtspunkt (Punta
+      Falcone); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-punta-falconaia
   name: Punta Falconaia
   aliases: []
@@ -61,7 +69,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-darsena-di-portoferraio
@@ -75,7 +83,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-forte-falcone
@@ -89,7 +97,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-forte-stella
@@ -103,7 +111,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-01-01-ueberblick
 - id: pl-cavo
@@ -117,7 +125,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
 - id: pl-capo-castello
@@ -131,7 +139,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
 - id: pl-capo-vita
@@ -140,12 +148,12 @@ places:
   kind: Kap
   short: Kap im nördlichen Bereich Elbas.
   position:
-    lat: 42.8730
+    lat: 42.873
     lon: 10.4129
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
 - id: pl-rio-marina
@@ -159,7 +167,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
 - id: pl-isolotto-dortano
@@ -173,7 +181,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-02-01-ueberblick
 - id: pl-golfo-di-porto-azzurro
@@ -183,6 +191,14 @@ places:
   short: Golf zwischen Punta dello Stendardo und Capo Focardo.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 42.76667
+    lon: 10.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.35, S. 239, PDF-S. 248: 42°46''N., 10°24''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-porto-azzurro
   name: Porto Azzurro
   aliases: []
@@ -194,7 +210,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-03-01-ueberblick
 - id: pl-punta-dello-stendardo
@@ -208,7 +224,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-03-01-ueberblick
 - id: pl-capo-focardo
@@ -222,7 +238,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-03-01-ueberblick
 - id: pl-golfo-stella
@@ -231,12 +247,12 @@ places:
   kind: Golf
   short: Golf an Elbas Südküste.
   position:
-    lat: 42.7580
-    lon: 10.3260
+    lat: 42.758
+    lon: 10.326
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-04-01-ueberblick
 - id: pl-golfo-della-lacona
@@ -250,7 +266,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-04-01-ueberblick
 - id: pl-marina-di-campo
@@ -264,7 +280,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-04-01-ueberblick
 - id: pl-golfo-di-campo
@@ -278,7 +294,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-04-01-ueberblick
 - id: pl-isolotti-gemini
@@ -295,11 +311,11 @@ places:
   short: Punkt am Südwestende Elbas.
   position:
     lat: 42.7257
-    lon: 10.1590
+    lon: 10.159
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-04-01-ueberblick
 - id: pl-marciana-marina
@@ -313,14 +329,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections:
-  - sec-05-01-ueberblick
-- id: pl-torre-medicea
-  name: Torre Medicea
-  aliases: []
-  kind: Turm
-  short: Turm am Westende von Marciana Marina.
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-05-01-ueberblick
 - id: pl-golfo-di-procchio
@@ -334,7 +343,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-05-01-ueberblick
 - id: pl-golfo-di-viticcio
@@ -348,7 +357,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-05-01-ueberblick
 - id: pl-capo-denfola
@@ -358,25 +367,11 @@ places:
   short: Kap an der Nordküste Elbas.
   position:
     lat: 42.8298
-    lon: 10.2630
+    lon: 10.263
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections:
-  - sec-05-01-ueberblick
-- id: pl-secca-di-santa-lucia
-  name: Secca di Santa Lucia
-  aliases: []
-  kind: Untiefe
-  short: Untiefe östlich von Capo d’Enfola.
-  sections:
-  - sec-05-01-ueberblick
-- id: pl-secca-di-capo-bianco
-  name: Secca di Capo Bianco
-  aliases: []
-  kind: Untiefe
-  short: Felsige Untiefe bei Capo Bianco.
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-05-01-ueberblick
 - id: pl-scoglietto
@@ -390,9 +385,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
   sections:
   - sec-05-01-ueberblick
+  - sec-01-01-ueberblick
 - id: pl-capo-bianco
   name: Capo Bianco
   aliases: []
@@ -404,6 +400,74 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-05-01-ueberblick
+  - sec-01-01-ueberblick
+- id: pl-capo-pero-und-vigneria
+  name: Capo Pero und Vigneria
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.82
+    lon: 10.435
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8934, S. 156, PDF-S. -: 42° 49.2'' N, 10° 26.1'' E. Punktzweck: Feuer (Pontile
+      Vigneria); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ortano-und-punta-delle-canelle
+  name: Ortano und Punta delle Canelle
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-dei-ripalti-und-capo-della-calamita
+  name: Punta dei Ripalti und Capo della Calamita
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.7
+    lon: 10.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.35, S. 239, PDF-S. 248: 42°42''N., 10°26''E. Punktzweck: Übersichtspunkt (Punta
+      dei Ripalti); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cala-dell-innamorata
+  name: Cala dell'Innamorata
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.71667
+    lon: 10.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.36, S. 240, PDF-S. 249: 42°43''N., 10°22''E. Punktzweck: Übersichtspunkt (Bucht);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-nera
+  name: Punta Nera
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-punta-polveraia
+  name: Punta Polveraia
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.79333
+    lon: 10.11167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8884, S. 155, PDF-S. -: 42° 47.6'' N, 10° 06.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-acquaviva
+  name: Punta Acquaviva
+  kind: Kap
   sections:
   - sec-05-01-ueberblick

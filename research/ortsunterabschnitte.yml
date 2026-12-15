@@ -1,0 +1,150 @@
+datum: '2026-12-15'
+quellcommit: 280d3b29b595941195344fc36423008dd9f25bb8
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-bianco
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portoferraio/sections/01-ueberblick.md
+  ueberschrift: Capo Bianco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglietto
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portoferraio/sections/01-ueberblick.md
+  ueberschrift: Scoglietto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-falcone
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portoferraio/sections/01-ueberblick.md
+  ueberschrift: Punta Falcone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portoferraio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-portoferraio/sections/01-ueberblick.md
+  ueberschrift: Portoferraio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-vita
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
+  ueberschrift: Capo Vita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cavo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
+  ueberschrift: Cavo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-pero-und-vigneria
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
+  ueberschrift: Capo Pero und Vigneria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rio-marina
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
+  ueberschrift: Rio Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ortano-und-punta-delle-canelle
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
+  ueberschrift: Ortano und Punta delle Canelle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-porto-azzurro
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-porto-azzurro/sections/01-ueberblick.md
+  ueberschrift: Golf von Porto Azzurro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-azzurro
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-porto-azzurro/sections/01-ueberblick.md
+  ueberschrift: Porto Azzurro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-dei-ripalti-und-capo-della-calamita
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Punta dei Ripalti und Capo della Calamita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolotti-gemini
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Isolotti Gemini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-dell-innamorata
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Cala dell'Innamorata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-stella
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Golfo Stella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-della-lacona
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Golfo della Lacona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-campo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Marina di Campo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-fetovaia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
+  ueberschrift: Punta di Fetovaia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-nera
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Punta Nera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-polveraia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Punta Polveraia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marciana-marina
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Marciana Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-procchio
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Golfo di Procchio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-viticcio
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Golfo di Viticcio und Capo d'Enfola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-acquaviva
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
+  ueberschrift: Punta Acquaviva
+  ebene: 3
+  bezug: ausgearbeitet

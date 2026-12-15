@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich.'
-  description: 'Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend. Cavo liegt in einer kleinen Bucht südöstlich von Capo Castello. Der Fähr- und Kleinfahrzeugpier besitzt in der NGA 2–7 m. Der Golf von Porto Azzurro liegt zwischen Punta dello Stendardo und Capo Focardo unter einer großen Zitadelle. Die Südküste ist durch vorspringende Halbinseln und breite Golfe gegliedert. Marciana Marina liegt hinter einem Wellenbrecher und besitzt laut NGA 3–6 m.'
+  description_short: 'Elba rund um die Insel: Portoferraio, Ostküste mit Cavo und Rio Marina, Porto Azzurro, Südküste mit Lacona und Marina di Campo, West- und Nordküste mit Marciana Marina.'
+  description: 'Der Band beschreibt die Gewässer rund um Elba. Er beginnt mit der Ansteuerung von Portoferraio über Capo Bianco, Scoglietto und Punta Falcone und beschreibt Reede, Darsena, Neuen Hafen, Lotsenpflicht und Ankergrund. Es folgen die Ostküste von Capo Vita über Cavo, Vigneria und Rio Marina bis Ortano, der Golf von Porto Azzurro mit Minenhinweis, die Südküste mit Calamita, Isolotti Gemini, Innamorata, Golfo Stella, Lacona und Marina di Campo sowie die steile West- und Nordküste mit Punta Polveraia, Marciana Marina, Procchio, Viticcio und Capo d''Enfola. Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Portoferraio: Hafen und weite Bucht'
+      title: Portoferraio und seine Reede
       path: chapters/01-portoferraio/sections/01-ueberblick.md
   - id: ch-02-ostkueste-cavo-und-rio-marina
     public: true
@@ -118,7 +118,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Südküste, Lacona und Campo
+      title: Südküste mit Lacona und Marina di Campo
       path: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
   - id: ch-05-westkueste-und-marciana-marina
     public: true
@@ -128,7 +128,7 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Marciana Marina, Procchio und Enfola
+      title: West- und Nordküste mit Marciana Marina
       path: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
 public:
   show: true

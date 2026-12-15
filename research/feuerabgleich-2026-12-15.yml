@@ -1,0 +1,169 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 11
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 8
+befunde:
+- id: fa-01
+  ort: ISOLA D'ELBA / Marciana Marina, mole, head
+  nr: '8888'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 42°48,5′N 10°11,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 5.5
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 11 m, Bauwerk 5.5 m'
+- id: fa-02
+  ort: ISOLA D'ELBA / Scoglietto, Portoferraio approach
+  nr: '8892'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 42°49,7′N 10°19,9′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 24, 394, 40 m; Liste: Feuerhöhe 24 m, Bauwerk 7.9 m'
+- id: fa-03
+  ort: Portoferraio / Forte Stella
+  nr: '8896'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 14s
+    position: 42°48,9′N 10°20,1′E
+    feuerhoehe_m: 63
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(3) W 14s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 394, 63 m; Liste: Feuerhöhe 63 m, Bauwerk 25.0 m'
+- id: fa-04
+  ort: Portoferraio / Forte Stella
+  nr: '8896'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 14s
+    position: 42°48,9′N 10°20,1′E
+    feuerhoehe_m: 63
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 150, 16 m; Liste: Feuerhöhe 63 m, Bauwerk 25.0 m'
+- id: fa-05
+  ort: Portoferraio / Mole, head
+  nr: '8900'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 42°48,7′N 10°19,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 394, 40 m; Liste: Feuerhöhe 7 m, Bauwerk 7.0 m'
+- id: fa-06
+  ort: Portoferraio / Tower Point, NW. angle
+  nr: '8916'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: 2 F.G. (vert.)
+    position: 42°48,7′N 10°19,9′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 394, 40 m; Liste: Feuerhöhe 13 m, Bauwerk 0.9 m'
+- id: fa-07
+  ort: Portoferraio / N. mole, head
+  nr: '8920'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 42°48,5′N 10°19,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 394, 40 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-08
+  ort: Portoferraio / S. mole, head
+  nr: '8924'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 42°48,4′N 10°19,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 394, 40 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-09
+  ort: Portoferraio / Inner mole, head
+  nr: '8935'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 42°49,0′N 10°25,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 394, 40 m; Liste: Feuerhöhe 8 m, Bauwerk 7.0 m'
+- id: fa-10
+  ort: Porto Azzurro (Longone) / Capo Focardo
+  nr: '8948'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 42°45,2′N 10°24,6′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 290, 32, 390, 6 m; Liste: Feuerhöhe 32 m, Bauwerk 5.8 m'
+- id: fa-11
+  ort: ISOLA D'ELBA / Marina di Campo, pier, root
+  nr: '8956'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 42°44,4′N 10°14,3′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 3.4
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 157, 4 m; Liste: Feuerhöhe 34 m, Bauwerk 3.4 m'
