@@ -1,0 +1,56 @@
+# Offene Positionen zur Ortsgliederung (#707): je Ort Begründung, warum keine Position eingetragen ist.
+# Abgleich mit OSM/OpenSeaMap erst im Korrekturlauf, nicht während der Initialisierung.
+format: 1
+stand: '2026-12-14'
+offene_positionen:
+- ort: pl-sarkoy
+  name: Şarköy
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-murefte
+  name: Mürefte
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-hoskoy
+  name: Hoşköy
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kumbag
+  name: Kumbağ
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-tekirdag
+  name: Tekirdağ
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-pier-and-old-marina
+  name: Pier und alter Hafen
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kanli-liman
+  name: Kanlı Liman
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-marmara-ereglisi
+  name: Marmara Ereğlisi
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-silivri
+  name: Silivri
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-guzelce
+  name: Güzelce
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-mimarsinan
+  name: Mimarsinan
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-buyukcekmece
+  name: Büyükçekmece
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-baba-burnu
+  name: Baba Burnu
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-kiyi-istanbul-marina
+  name: Kıyı İstanbul Marina
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-dereagzi
+  name: Dereağzı
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-gurpinar
+  name: Gürpınar
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition
+- ort: pl-west-istanbul-marina
+  name: West Istanbul Marina
+  grund: kein belegter Ausgangswert bei der Initialisierung; Navily-Koordinate ungeprüft und keine Buchposition

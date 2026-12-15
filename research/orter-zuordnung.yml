@@ -1,0 +1,74 @@
+# Begleitdatei zur Ortsgliederung (#124): Orts-IDs zu Abschnitt, Dateipfad und Überschrift.
+# Kein natives Unterabschnittsmodell; die ###-Überschriften je Ort folgen mit der Ausarbeitung.
+format: 1
+stand: '2026-12-14'
+zuordnungen:
+- section: sec-01-02-sarkoy
+  pfad: chapters/01-sarkoy-und-murefte/sections/02-sarkoy.md
+  ueberschrift: "1.2 Şarköy"
+  orte:
+  - pl-sarkoy
+- section: sec-01-03-murefte-und-hoskoy
+  pfad: chapters/01-sarkoy-und-murefte/sections/03-murefte-und-hoskoy.md
+  ueberschrift: "1.3 Mürefte und Hoşköy"
+  orte:
+  - pl-murefte
+  - pl-hoskoy
+- section: sec-02-02-kumbag
+  pfad: chapters/02-kumbag-und-tekirdag/sections/02-kumbag.md
+  ueberschrift: "2.2 Kumbağ"
+  orte:
+  - pl-kumbag
+- section: sec-02-03-tekirdag
+  pfad: chapters/02-kumbag-und-tekirdag/sections/03-tekirdag.md
+  ueberschrift: "2.3 Tekirdağ"
+  orte:
+  - pl-tekirdag
+  - pl-pier-and-old-marina
+- section: sec-03-02-kanli-liman
+  pfad: chapters/03-kanli-liman-und-marmara-ereglisi/sections/02-kanli-liman.md
+  ueberschrift: "3.2 Kanlı Liman"
+  orte:
+  - pl-kanli-liman
+- section: sec-03-03-marmara-ereglisi
+  pfad: chapters/03-kanli-liman-und-marmara-ereglisi/sections/03-marmara-ereglisi.md
+  ueberschrift: "3.3 Marmara Ereğlisi"
+  orte:
+  - pl-marmara-ereglisi
+- section: sec-04-02-silivri
+  pfad: chapters/04-silivri/sections/02-silivri.md
+  ueberschrift: "4.2 Silivri"
+  orte:
+  - pl-silivri
+- section: sec-05-02-guzelce
+  pfad: chapters/05-guzelce-und-mimarsinan/sections/02-guzelce.md
+  ueberschrift: "5.2 Güzelce"
+  orte:
+  - pl-guzelce
+- section: sec-05-03-mimarsinan
+  pfad: chapters/05-guzelce-und-mimarsinan/sections/03-mimarsinan.md
+  ueberschrift: "5.3 Mimarsinan"
+  orte:
+  - pl-mimarsinan
+- section: sec-06-02-buyukcekmece
+  pfad: chapters/06-buyukcekmece/sections/02-buyukcekmece.md
+  ueberschrift: "6.2 Büyükçekmece und Baba Burnu"
+  orte:
+  - pl-buyukcekmece
+  - pl-baba-burnu
+- section: sec-06-03-kiyi-istanbul-marina
+  pfad: chapters/06-buyukcekmece/sections/03-kiyi-istanbul-marina.md
+  ueberschrift: "6.3 Kıyı İstanbul Marina"
+  orte:
+  - pl-kiyi-istanbul-marina
+- section: sec-07-02-dereagzi-und-gurpinar
+  pfad: chapters/07-beylikduzu-und-west-istanbul-marina/sections/02-dereagzi-und-gurpinar.md
+  ueberschrift: "7.2 Dereağzı und Gürpınar"
+  orte:
+  - pl-dereagzi
+  - pl-gurpinar
+- section: sec-07-03-west-istanbul-marina
+  pfad: chapters/07-beylikduzu-und-west-istanbul-marina/sections/03-west-istanbul-marina.md
+  ueberschrift: "7.3 West Istanbul Marina"
+  orte:
+  - pl-west-istanbul-marina

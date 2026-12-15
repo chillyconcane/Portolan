@@ -1,0 +1,154 @@
+belege:
+- id: bel-b3-001
+  src: src-nga-lol-2025
+  locator: No. 17060 (Hoşköy)
+  claim: Das Feuer Hoşköy steht bei 40°42,2′ N 27°18,3′ E und zeigt Fl(2)W 10s; der weiße Metallturm ist 72 m hoch, die Feuerhöhe 50 m, die Nenntragweite 19 sm. AIS-Kennung 992711086.
+  certainty: confirmed
+  sections:
+  - sec-01-03-murefte-und-hoskoy
+- id: bel-b3-002
+  src: src-nga-lol-2025
+  locator: No. 17061 (Kumbağ)
+  claim: Das Feuer am Kopf der Mole des Fischerhafens Kumbağ steht bei 40°51,9′ N 27°27,7′ E und zeigt F.R.; der Betonturm ist 7 m hoch, die Feuerhöhe 7 m, die Nenntragweite 8 sm.
+  certainty: confirmed
+  sections:
+  - sec-02-02-kumbag
+- id: bel-b3-003
+  src: src-nga-lol-2025
+  locator: No. 17064 bis 17067 (Tekirdağ)
+  claim: In Tekirdağ sind unter anderem das Pierfeuer bei 40°58,4′ N 27°31,0′ E (Fl(4)Y 10s), das Ostmolenfeuer bei 40°58,4′ N 27°31,4′ E (Fl.G 4s) und das Westmolenfeuer bei 40°58,5′ N 27°31,4′ E (Fl.R 4s) verzeichnet.
+  certainty: confirmed
+  sections:
+  - sec-02-03-tekirdag
+- id: bel-b3-004
+  src: src-nga-lol-2025
+  locator: No. 17072 und 17076 (Marmara Ereğlisi)
+  claim: Das Feuer Marmara Ereğlisi steht bei 40°58,0′ N 27°57,7′ E und zeigt Fl.W 10s; der weiße Metallturm ist 85 m hoch, die Feuerhöhe 52 m, die Nenntragweite 16 sm. Rund 0,65 km in 034° liegt auf einer Untiefe ein Ostkardinalzeichen (Q(3)W 10s).
+  certainty: confirmed
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: bel-b3-005
+  src: src-nga-lol-2025
+  locator: No. 17080 und 17081 (Silivri)
+  claim: Das Feuer am mittleren Wellenbrecher in Silivri steht bei 41°04,4′ N 28°14,3′ E und zeigt Fl.G 5s; das Feuer am Hilfswellenbrecher steht bei 41°04,4′ N 28°14,4′ E und zeigt Fl.R 5s. Beide tragen AIS-Kennungen.
+  certainty: confirmed
+  sections:
+  - sec-04-02-silivri
+- id: bel-b3-006
+  src: src-nga-lol-2025
+  locator: No. 17081.5 bis 17083 (Mimarsinan)
+  claim: In Mimarsinan sind das Pierfeuer bei 41°00,9′ N 28°33,9′ E (Fl(3)R 10s), das Nordmolenfeuer (Fl.G 5s) und das Südmolenfeuer (Fl.R 5s) verzeichnet.
+  certainty: confirmed
+  sections:
+  - sec-05-03-mimarsinan
+- id: bel-b3-007
+  src: src-nga-lol-2025
+  locator: No. 17092 bis 17092.2 (Büyükçekmece)
+  claim: Das Feuer Değirmen Burnu in der Bucht von Büyükçekmece steht bei 40°57,6′ N 28°37,3′ E und zeigt Fl.W 5s; der weiße Betonturm ist 26 m hoch, die Feuerhöhe 20 m, die Nenntragweite 10 sm. Westlich davon sind ein grünes und ein rotes Molenfeuer verzeichnet.
+  certainty: confirmed
+  sections:
+  - sec-06-02-buyukcekmece
+- id: bel-b3-008
+  src: src-west-istanbul-marina
+  locator: Startseite, Marina, Arrival Procedure, Contact (Abruf 14.12.2026)
+  claim: West Istanbul Marina liegt bei N 40°57′46″ E 28°39′49″ und hört VHF 72. Der Betreiber nennt 600 Wasserliegeplätze, Yachten bis 90 m, 11 Hallen, 200 Landplätze, einen 75-t- und einen 700-t-Travel-Lift, 24/7 Palamar- und Sicherheitsdienst sowie eine Zollabfertigung. Im Hafen ist Ankern verboten; die Einfahrt ist durch rote und grüne Feuer bezeichnet.
+  certainty: confirmed
+  sections:
+  - sec-07-03-west-istanbul-marina
+- id: bel-b3-009
+  src: src-kiyi-istanbul-marina
+  locator: Marina Hizmetleri und Bize Ulaşın (Abruf 14.12.2026)
+  claim: Kıyı Marina İstanbul hört VHF 73 und gibt die Position N 41°00′56″ E 28°34.56″ an. Der Betreiber nennt unter anderem 24/7 Sicherheit, Strom 220/380 V (bis 400 V), Wasser, Internet, Abfall- und Abwasserentsorgung, Tankstelle, Palamar- und Tauchhilfe, einen 160-t-Lift, 100 Landplätze sowie Werkstätten für Holz, Farbe, Motor, Elektrik und Polster.
+  certainty: confirmed
+  sections:
+  - sec-06-03-kiyi-istanbul-marina
+- id: bel-b3-010
+  src: src-guzelce-marina
+  locator: Hakkımızda, Hizmetler, İletişim (Abruf 14.12.2026)
+  claim: Güzelce Marina nennt 250 Yachten bis 60 m Länge, Betrieb seit 2008, 24/7 Palamar- und Schlepperdienst, technische Dienste, Strom 220–380 V, Wasser, Sanitär und Landparkplätze. Ankünfte sind drei Tage vorher anzumelden.
+  certainty: confirmed
+  sections:
+  - sec-05-02-guzelce
+- id: bel-b3-011
+  src: src-navily-2026-12-14
+  locator: research/community-hinweise-2026-12-14.md, Ortsbezogene Hinweise
+  claim: Die strukturierten Community-Hinweise nennen für Kanlı Liman Sand und Algen als Ankergrund, Schutz bei N, NO, O, SO und NW sowie eine letzte Bewertung vom 29.10.2026; für Büyükçekmece Sand und Algen, Schutz bei N, NO, O, SO, W und NW; für Şarköy-West Algen und Schutz bei N, NO, O und NW.
+  certainty: uncertain
+  sections:
+  - sec-01-02-sarkoy
+  - sec-03-02-kanli-liman
+  - sec-06-02-buyukcekmece
+- id: bel-b3-012
+  src: src-nga-pub132-2020
+  locator: Inhaltsverzeichnis und Sector 20
+  claim: NGA Pub. 132 (16. Auflage 2020) beschreibt in Sector 20 die Annäherung an die Dardanellen und die angrenzende Küste. Die Nordküste des Marmarameers von Şarköy bis Avcılar wird in dieser Ausgabe nicht beschrieben; für die Ortsdarstellung ist sie daher nicht verwendbar.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-06-01-ueberblick
+- id: bel-b3-013
+  src: src-wikipedia-2026-12-14
+  locator: Ortsartikel (Abruf 14.12.2026)
+  claim: Şarköy ist ein Distrikt der Provinz Tekirdağ an der Nordküste des Marmarameers; Mürefte und Hoşköy gehören zu Şarköy, Kumbağ zu Süleymanpaşa, Marmara Ereğlisi ist ein Distrikt von Tekirdağ, Silivri ein Distrikt von Istanbul, Güzelce und Mimarsinan gehören zu Büyükçekmece, Beylikdüzü ist ein Distrikt von Istanbul.
+  certainty: uncertain
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-07-01-ueberblick
+- id: bel-b3-014
+  src: src-osm-nominatim-2026-12-14
+  locator: Nominatim- und Overpass-Abfragen vom 14.12.2026
+  claim: Die Abfragen bestätigen die Ortslagen und die Betreiberadressen von Güzelce Marina, Kıyı İstanbul Marina und West Istanbul Marina. Die Koordinaten sind nur zur Orientierung verwendet und nicht als Buchposition übernommen.
+  certainty: uncertain
+  sections:
+  - sec-05-02-guzelce
+  - sec-06-03-kiyi-istanbul-marina
+  - sec-07-03-west-istanbul-marina
+- id: bel-b3-015
+  src: src-nga-pub132-2026
+  locator: Inhaltsverzeichnis und Sector 20 (PDF-Seiten 1–5, 291–338)
+  claim: NGA Pub. 132 (17. Auflage 2026, berichtigt bis 29.10.2026) beschreibt in Sector 20 die Annäherung an die Dardanellen und die angrenzende Küste. Die Nordküste des Marmarameers von Şarköy bis Avcılar wird auch in dieser Ausgabe nicht beschrieben.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-06-01-ueberblick
+- id: bel-b3-016
+  src: src-nga-pub140-2025
+  locator: Appendix III, Marmara Ereglisi Special Security Area (PDF-Seite 774)
+  claim: Die Marmara Ereğlisi Special Security Area ist ein durch die Küste und sechs Eckpositionen begrenztes Gebiet. Die Eckpositionen reichen von 40°59'13.8"N 27°58'49.2"E an der Küste über 40°59'31.2"N 27°59'30.0"E und 40°59'52.2"N 27°59'25.2"E bis 41°00'15.0"N 27°59'00.0"E an der Küste.
+  certainty: confirmed
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: bel-b3-017
+  src: src-nga-pub140-2025
+  locator: Appendix III, Silivri Maritime Special Security Area (PDF-Seite 775)
+  claim: Die Silivri Maritime Special Security Area ist ein durch die Küste und vier Eckpositionen begrenztes Gebiet. Die Eckpositionen liegen bei 41°04'30"N 28°11'06"E, 41°02'54"N 28°10'48"E, 41°03'00"N 28°11'18"E und 41°02'24"N 28°11'45"E.
+  certainty: confirmed
+  sections:
+  - sec-04-02-silivri
+- id: bel-b3-018
+  src: src-nga-pub140-2025
+  locator: Appendix III, Orencik Kayasi Naval Security Area (PDF-Seite 774)
+  claim: Die Orencik Kayasi Naval Security Area liegt westlich von Marmara Ereğlisi und ist durch die Küste und fünf Eckpositionen begrenzt; die Positionen reichen von 40°58'05.4"N 27°52'54.6"E bis 40°58'12.0"N 27°54'07.2"E.
+  certainty: confirmed
+  sections:
+  - sec-03-03-marmara-ereglisi
+- id: bel-b3-019
+  src: src-nga-pub140-2025
+  locator: Sea of Marmara, Area No. M-31 (Silivri) (PDF-Seite 764)
+  claim: Das U-Boot-Übungsgebiet M-31 (Silivri) ist durch den Breitenkreis 40°55'N, die Längen 28°05'E und 28°30'E sowie die Küste begrenzt.
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-02-silivri
+- id: bel-b3-020
+  src: src-nga-pub140-2025
+  locator: Traffic Separation Schemes, Turkey, Nr. 3 (PDF-Seite 765)
+  claim: In der Türkei ist die Verkehrstrennungsanlage „Strait of Istanbul—South Approach and the Sea of Marmara“ IMO-adopted; sie liegt östlich des Abschnitts und gehört zu Band 4.
+  certainty: confirmed
+  sections:
+  - sec-07-01-ueberblick
