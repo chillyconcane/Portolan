@@ -10,6 +10,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Übersicht` | Projektübersicht des aktuellen Buchs |
 | `Buchansicht <Buch>` | Projektübersicht dieses Buchs, ohne Umweg über das Bücherregal; `<Buch>` ist Nummer, Kurztitel (`buch/<kurztitel>`) oder Titel. Das Buch aus `library.json` bzw. der Branch-Liste bestimmen (Kurztitel zuerst, dann Titel, nie eine Suche über Repositories, Dateien oder Pull Requests); bei Unklarheit die Treffer zur Auswahl zeigen. Ohne Angabe wie `Übersicht` (Einzelbuch) bzw. Bücherregal (Bibliothek) |
 | `Kapitel 3`, `Abschnitt 3.2` | Kapitel- bzw. Abschnittsansicht, dazu die Lesefassung als Datei (Abschnitt „Lesefassung“) |
+| `Varianten 3.2`, `Varianten Kapitel 3` | Varianten eines Abschnitts oder Kapitels: Fassungen, Status, Unterschiede und die Aktionen „Übernehmen“, „Weiter ausarbeiten“, „Verwerfen“ (`render_view.py . variants <ziel>`, Abschnitt „Varianten“) |
 | `Lesefassung aus`, `Lesefassung an` | Lesefassung neben Kapitel- und Abschnittsansicht für den laufenden Chat ab- bzw. wieder einschalten (Standard: an) |
 | `Widmung`, `Vorwort`, `Prolog`, `Epilog`, `Nachwort`, `Glossar`, `Danksagung` | der Teil des Vor- oder Nachspanns; fehlt er, die Liste „Vor- und Nachspann“ mit dem Angebot, ihn anzulegen (Abschnitt 0, „Vor- und Nachspann“) |
 | `Vor- und Nachspann` | Liste aller Teile, vorhandene und anlegbare |
@@ -30,7 +31,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Material einbringen` (Kürzel `ME`) | Foto, Foto vom Foto, Dokument oder Rückgabe einbringen; startet auch bei einem Upload ohne Befehl; Skill `ghostwriter-material`, Abschnitt „Material einbringen (#574)“ |
 | `Anekdote erfassen` (Kürzel `AN`), `Anekdoten` | eigenes Erlebnis festhalten bzw. die Sammlung zeigen und passende Anekdoten in einen Abschnitt einbauen (Abschnitt „Anekdoten (#643)“) |
 | `Zeitleiste` | Chronologie aus Unterlagen und Recherche mit Hinweisen, wo die Daten nicht zusammenpassen (Abschnitt „Chronologie“, #354) |
-| `Karte` | Karte der Schauplätze mit Zeitachse: Orte mit `position`, Route je Figur aus der Chronologie (`scripts/places_map.py . text`, #648) |
+| `Karte` | Karte der Schauplätze mit Zeitachse: Orte mit `position`, Route je Figur aus der Chronologie (`render_view.py . map` als Widget, `scripts/places_map.py . text` als Text, #648) |
 | `Einstellungen`, `KI-Dienste` | das jeweilige Formular |
 | `Alle Einstellungen` | Übersicht aller Einstellungen mit Wert, Herkunft und Formular (`render_view.py . settings-overview [gruppe | bibliothek | serie <id> | sammelband <id>]`, nur lesend, Widget bzw. `--text`, #299) |
 | `Fähigkeiten`, `Clients` | Fähigkeits-Matrix der Chat-Clients als Text (`render_view.py . capabilities [--language de\|en]`): verfügbar, nicht verfügbar, ungeprüft; Voraussetzungen und Planung getrennt (#555, Stufe 1) |
