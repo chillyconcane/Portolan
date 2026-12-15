@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-nordaegaeis-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: buchweit
+  schweregrad: wesentlich
+  befund: Belege im Band verweisen noch auf Pub. 132 (2020); Abgleich mit der 17. Aufl. 2026 (Sektoren 16 bis 20) nur bei
+    einzelnen Stellen.
+  richtung: Im Nachlauf die Angaben der Kapitel 2 bis 7 gegen Pub. 132 (2026) prüfen und Belege umstellen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-05-funk-und-verkehrsdienste
+  art: fakt
+  schweregrad: wesentlich
+  befund: UKW-Kanäle der Hafenpolizei und Sprechkanäle der Küstenfunkstellen nicht amtlich bestätigt.
+  richtung: Kanäle mit amtlicher Liste der griechischen Küstenwache oder Olympia Radio abgleichen.
+  status: offen
+- id: b-003
+  abschnitt: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  art: fakt
+  schweregrad: wesentlich
+  befund: Ablauf beim Ausklarieren in die Türkei, ICC als Befähigungsnachweis (6.5) und TEPAI bei kurzen Abstechern nur aus
+    Segelportalen.
+  richtung: Mit Hafenpolizei oder amtlicher Stelle (AADE, Küstenwache) bestätigen.
+  status: offen
+- id: b-004
+  abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gebühr je Fahrzeug und Tag im Nationalpark nicht amtlich bestätigt; Zonenregeln seit 2021 nicht amtlich nachgeprüft.
+  richtung: Mit der Schutzgebietsverwaltung und dem Ticketportal abgleichen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-02-leuchtfeuer
+  art: fakt
+  schweregrad: gering
+  befund: Bauwerkshöhen Psathoura (25 m) und Kap Gourouni (14 m) nach Pub. 132 (2020) weichen von Pub. 113 (29 m, 18 m) ab.
+  richtung: Mit Pub. 132 (2026) Sektor 16 klären und eine Angabe wählen.
+  status: offen

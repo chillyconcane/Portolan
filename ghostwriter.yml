@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des.'
-  description: 'Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs. Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten. Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen. Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind. Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste. Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos. Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.'
+  description_short: 'Grundlagen für die Nordägäis: Meltemi und Fallböen, Winterlagen, Strömung, Feuer, Karten, Funk und Wetter, Formalitäten in Griechenland, Seegrenze zur Türkei, Sporaden-Nationalpark, Athos und Sperrgebiete.'
+  description: 'Zwischen den Sporaden und Samos weht der Meltemi weniger regelmäßig als in den Kykladen, fällt aber an hohen Inseln und Halbinseln heftig herab. Der Band erklärt Wind, Gewitter und Winterlagen, den Ausstrom der Dardanellen, die wichtigen Landfallfeuer, Seekarten, Funk und Wetterberichte, die griechischen Formalitäten von TEPAI bis Transit Log, das Pendeln zwischen den ostägäischen Inseln und der türkischen Küste sowie die Regeln im Meeresnationalpark der Nördlichen Sporaden und vor dem Athos. Regeln und Gebühren tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true

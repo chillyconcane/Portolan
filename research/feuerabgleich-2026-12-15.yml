@@ -1,0 +1,592 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 43
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 11
+  anderes_feuer: 0
+  nur_name: 30
+befunde:
+- id: fa-01
+  ort: NISOI VORIAI SPORADHES / Alonnisos, N. end
+  nr: '16468.1'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°16,3′N 23°56,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: NISOI VORIAI SPORADHES / Alonnisos, N. end
+  nr: '16468.1'
+  abschnitt: sec-04-02-ostkueste-euboeas-und-sporaden
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°16,3′N 23°56,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: NISOI VORIAI SPORADHES / Alonnisos, N. end
+  nr: '16468.1'
+  abschnitt: sec-06-08-gebuehren
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°16,3′N 23°56,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: NISOI VORIAI SPORADHES / Alonnisos, N. end
+  nr: '16468.1'
+  abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°16,3′N 23°56,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-05
+  ort: NISOI VORIAI SPORADHES / Akra Telion, Alonnisos, SW. point
+  nr: '16472'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 39°08,5′N 23°49,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: NISOI VORIAI SPORADHES / Akra Telion, Alonnisos, SW. point
+  nr: '16472'
+  abschnitt: sec-04-02-ostkueste-euboeas-und-sporaden
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 39°08,5′N 23°49,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: NISOI VORIAI SPORADHES / Akra Telion, Alonnisos, SW. point
+  nr: '16472'
+  abschnitt: sec-06-08-gebuehren
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 39°08,5′N 23°49,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: NISOI VORIAI SPORADHES / Akra Telion, Alonnisos, SW. point
+  nr: '16472'
+  abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 39°08,5′N 23°49,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 21 m, Bauwerk 4.0 m'
+- id: fa-09
+  ort: NISOI VORIAI SPORADHES / Nisos Skiathos, Prasoniso
+  nr: '16500'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 6s
+    position: 39°08,3′N 23°28,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: NISOI VORIAI SPORADHES / Nisos Skiathos, Prasoniso
+  nr: '16500'
+  abschnitt: sec-04-02-ostkueste-euboeas-und-sporaden
+  liste:
+    kennung: Fl.W. 6s
+    position: 39°08,3′N 23°28,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: THERMAIKOS KOLPOS / Akra Megalo Emvolon
+  nr: '16576'
+  abschnitt: sec-05-02-leuchtfeuer
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°30,1′N 22°49,1′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 10 s
+  - Fl(3) W 15 s
+  - Fl(3) W 30 s
+  - Fl(2) W 14 s
+  - Fl(2) W 15 s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-12
+  ort: THERMAIKOS KOLPOS / Nisis Axios (Kavoura)
+  nr: '16584'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 40°30,6′N 22°44,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: THERMAIKOS KOLPOS / Nisis Axios (Kavoura)
+  nr: '16584'
+  abschnitt: sec-03-02-vardaris-im-thermaischen-golf
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 40°30,6′N 22°44,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: THERMAIKOS KOLPOS / Akra Mikro Emvolon
+  nr: '16596'
+  abschnitt: sec-05-01-betonnung
+  liste:
+    kennung: Fl.(3)G. 15s
+    position: 40°35,0′N 22°56,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 64 m; Liste: Feuerhöhe 16 m, Bauwerk 6.1 m'
+- id: fa-15
+  ort: THERMAIKOS KOLPOS / Akra Mikro Lighted Buoy
+  nr: '16597'
+  abschnitt: sec-05-01-betonnung
+  liste:
+    kennung: Q.G.
+    position: 40°35,0′N 22°55,4′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 64 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-16
+  ort: THERMAIKOS KOLPOS / Off Yacht Club
+  nr: '16612'
+  abschnitt: sec-06-03-kreuzfahrtsteuer-tepai
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°36,5′N 22°57,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-17
+  ort: THERMAIKOS KOLPOS / Off Yacht Club
+  nr: '16612'
+  abschnitt: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°36,5′N 22°57,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: THERMAIKOS KOLPOS / Akra Kassandra
+  nr: '16640'
+  abschnitt: sec-04-03-thermaischer-golf-chalkidiki-und-thasos
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 39°58,0′N 23°23,0′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 14.3
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: THERMAIKOS KOLPOS / Akra Kassandra
+  nr: '16640'
+  abschnitt: sec-05-02-leuchtfeuer
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 39°58,0′N 23°23,0′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 14.3
+    tragweite_sm: 24
+  text_kennung:
+  - Fl(2) W 15 s
+  - Fl W 10 s
+  - Fl(3) W 15 s
+  - Fl(3) W 30 s
+  - Fl(2) W 14 s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-20
+  ort: SINGITIKOS KOLPOS / Panagia, mole, head
+  nr: '16677'
+  abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°14,1′N 23°44,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-21
+  ort: SINGITIKOS KOLPOS / Akra Pinnes
+  nr: '16692'
+  abschnitt: sec-07-03-athos
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 40°07,0′N 24°18,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: null
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Athos Peninsula, Esfigmenos Monastery, mole, head
+  nr: '16698'
+  abschnitt: sec-07-03-athos
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°21,3′N 24°08,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 500 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-23
+  ort: Athos Peninsula, Esfigmenos Monastery, mole, head / Jetty, head
+  nr: '16698.1'
+  abschnitt: sec-07-03-athos
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°21,3′N 24°08,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 500 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-24
+  ort: NISOS THASOS / Prinos, A, B, D, F
+  nr: '16775'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°47,8′N 24°29,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-25
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°47,0′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-03-05-gewitter
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°47,0′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°47,0′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-28
+  ort: NISOS THASOS / E. breakwater, head
+  nr: '16780'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.R. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-29
+  ort: NISOS THASOS / Panagia Marina, N. breakwater, head
+  nr: '16781'
+  abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°46,9′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-30
+  ort: NISOS THASOS / S. breakwater, head
+  nr: '16781.1'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,8′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-31
+  ort: NISOS THASOS / Pier, head
+  nr: '16782.5'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°47,0′N 24°36,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-32
+  ort: NISOS THASOS / Akra Prinos
+  nr: '16784'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°45,8′N 24°33,9′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-33
+  ort: NISOS THASOS / N. mole, head
+  nr: '16785.5'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°43,8′N 24°32,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-34
+  ort: NISOS THASOS / N. mole, head
+  nr: '16786.5'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°42,7′N 24°31,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-35
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-05-03-seekarten
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-05-05-funk-und-verkehrsdienste
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: NISOS THASOS / Mole, head
+  nr: '16789'
+  abschnitt: sec-07-04-militaerische-sperrgebiete
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°38,7′N 24°30,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-40
+  ort: ORMOS VISTONIAS / Lagos Entrance Range, front
+  nr: '16808'
+  abschnitt: sec-07-07-weitere-schutzgebiete
+  liste:
+    kennung: F.Y.
+    position: 41°00,4′N 25°07,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-41
+  ort: NISOS LIMNOS (GR.) / N. breakwater, head
+  nr: '16907'
+  abschnitt: sec-04-04-dardanellen-samothraki-und-limnos
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°52,4′N 25°03,0′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-42
+  ort: NISOS LIMNOS (GR.) / E. breakwater, head
+  nr: '16908'
+  abschnitt: sec-04-04-dardanellen-samothraki-und-limnos
+  liste:
+    kennung: Q.R.
+    position: 39°52,4′N 25°03,5′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: NISOS LIMNOS (GR.) / S. breakwater, head
+  nr: '16912'
+  abschnitt: sec-04-04-dardanellen-samothraki-und-limnos
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°52,3′N 25°03,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
