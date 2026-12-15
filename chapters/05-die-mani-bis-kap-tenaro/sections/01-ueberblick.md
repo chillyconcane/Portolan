@@ -38,7 +38,7 @@ Das steil abfallende Kap ist die Westspitze eines auffälligen, kräftigen Vorge
 
 ### Kardamyli
 
-Das Dorf liegt 4 sm nordnordwestlich von Kap Selenitsa vor einem kleinen Anleger, den Küstenschiffe nutzen, und einem befeuerten Wellenbrecher: Fl W 3s, Feuerhöhe 10 m, Tragweite 5 sm (Stand 2025). 0,3 sm südlich liegt dicht vor der Küste die Insel Meropi mit einer auffälligen Kirche. Vor dem Dorf ankert man auf 12 m.
+Das Dorf liegt 4 sm nordnordwestlich von Kap Selenitsa vor einem kleinen Anleger, den Küstenschiffe nutzen, und einem befeuerten Wellenbrecher: Fl W 3s, Feuerhöhe 9 m, Tragweite 5 sm (Stand 2025). 0,3 sm südlich liegt dicht vor der Küste die Insel Meropi mit einer auffälligen Kirche. Vor dem Dorf ankert man auf 12 m.
 
 ### Kap Selenitsa und Kap Trachilas
 
@@ -46,4 +46,4 @@ Kap Selenitsa (Tsaknova) trägt Fl W 3s, Feuerhöhe 10 m, Tragweite 5 sm (Stand 
 
 ### Limeni
 
-Die Bucht Limeni, 6 sm südsüdöstlich von Kap Trachilas, ist der beste Naturhafen des Golfs. Nahe der südlichen Einfahrtsspitze steht Fl W 1,5s, Feuerhöhe 14 m, Tragweite 6 sm (Stand 2025). Das Dorf Limeni liegt am Südufer; davor ankern kleine Fahrzeuge auf 5 bis 18 m.
+Die Bucht Limeni, 6 sm südsüdöstlich von Kap Trachilas, ist der beste Naturhafen des Golfs. Nahe der südlichen Einfahrtsspitze steht Fl W 1,5s, Feuerhöhe 17 m, Tragweite 6 sm (Stand 2025). Das Dorf Limeni liegt am Südufer; davor ankern kleine Fahrzeuge auf 5 bis 18 m.

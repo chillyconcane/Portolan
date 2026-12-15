@@ -38,7 +38,7 @@ Kalamata, der einzige bedeutende Hafen des Golfs, liegt 6,5 sm nördlich von Kap
 
 Die Stadt liegt in einer Ebene mit Hügeln im Norden und Nordosten. Auf einem bewaldeten Hügel dicht nördlich des Hafens steht eine auffällige Zitadelle; an der Westseite des Hafens fällt eine Mühle auf, 0,2 sm nordwestlich davon ein hoher Schornstein.
 
-Feuer (alle Stand 2025): Südmole Fl R 1,5s, Feuerhöhe 10 m; Innenmole Q G, Feuerhöhe 6 m; neue Ostmole Fl G 1,5s, Feuerhöhe 9 m; Marina, Südwellenbrecher Fl G 3s, Nordwellenbrecher Fl R 3s, beide Feuerhöhe 10 m, Tragweite 3 sm. Für die Marina selbst sind Liegeplätze und Tiefen noch nicht belegt.
+Feuer (alle Stand 2025): Südmole Fl R 1,5s, Feuerhöhe 10 m; Innenmole Q G, Feuerhöhe 6 m; neue Ostmole Fl G 3s, Feuerhöhe 10 m; Marina, Südwellenbrecher Fl G 3s, Nordwellenbrecher Fl R 3s, beide Feuerhöhe 10 m, Tragweite 3 sm. Für die Marina selbst sind Liegeplätze und Tiefen noch nicht belegt.
 
 Für ausländische Schiffe und griechische Schiffe über 500 t besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 oder 18 erreichbar.
 

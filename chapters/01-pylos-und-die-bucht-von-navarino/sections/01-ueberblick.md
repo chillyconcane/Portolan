@@ -36,7 +36,7 @@ Die felsige, kahle Insel steigt nahe ihrem Nordende auf 150 m. Steile weiße Kli
 
 ### Pylos-Felsen und Kap Varela
 
-Man läuft zwischen dem Felsinselchen Pylos und Kap Varela, 1 sm südsüdöstlich, in die Bucht ein. Das Inselchen Pylos, 37 m hoch, liegt dicht südlich der Südspitze von Sfaktiria; nahe seinem Nordende ist es durchbrochen, das Loch sieht aus wie ein Torbogen. An seiner Südostseite steht das Feuer Fl(2) W 10s, Feuerhöhe 36 m, Tragweite 7 sm, dicht nördlich davon ein auffälliges Denkmal (Stand 2025). In der südlichen Anfahrt, etwa 1 sm westsüdwestlich von Kap Varela, liegen Untiefen mit 11 m.
+Man läuft zwischen dem Felsinselchen Pylos und Kap Varela, 1 sm südsüdöstlich, in die Bucht ein. Das Inselchen Pylos, 37 m hoch, liegt dicht südlich der Südspitze von Sfaktiria; nahe seinem Nordende ist es durchbrochen, das Loch sieht aus wie ein Torbogen. An seiner Südostseite steht das Feuer Fl(2) W 10s, Feuerhöhe 32 m, Tragweite 9 sm, dicht nördlich davon ein auffälliges Denkmal (Stand 2025). In der südlichen Anfahrt, etwa 1 sm westsüdwestlich von Kap Varela, liegen Untiefen mit 11 m.
 
 Der Likodimos, 959 m hoch und 8 sm östlich von Pylos, ist von See aus gut zu erkennen. Dicht westlich von Pylos steht die Burg Neokastro; ihre Westseite trägt Fl G 3s, Feuerhöhe 15 m, Tragweite 6 sm (Stand 2025).
 
