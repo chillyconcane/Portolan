@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Küstencharakter und Laganas | `revision` |
-| 2.2 | Nationalpark: zuständige Stelle | `revision` |
+| 2.2 | Meeresnationalpark Zakynthos | `revision` |
 
 ## Kapitelstatus
 
