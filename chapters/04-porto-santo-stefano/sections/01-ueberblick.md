@@ -60,4 +60,4 @@ Zwei Reeden mit je 0,5 sm Radius sind festgelegt: Reede A für Frachtschiffe um 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Molo della Sanità 2 F G vert., Feuerhöhe 7 m, Tragweite 3 sm; Porto del Valle, Ostmole Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm; Molo Giuseppe Garibaldi Fl G 3s, Feuerhöhe 7 m, Tragweite 2 sm, während der Bauarbeiten zeitweise gelöscht.
+Feuer (alle Stand 2025): Molo della Sanità F G vert., Feuerhöhe 7 m, Tragweite 3 sm; Porto del Valle, Ostmole Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm; Molo Giuseppe Garibaldi Fl G 3s, Feuerhöhe 7 m, Tragweite 3 sm, während der Bauarbeiten zeitweise gelöscht.
