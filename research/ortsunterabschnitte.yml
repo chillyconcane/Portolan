@@ -1,0 +1,108 @@
+datum: '2026-12-15'
+quellcommit: 5b071d402d34cfdc0a3891d36029d78cc98920c8
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-arco
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/01-ueberblick.md
+  ueberschrift: Arco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-campoloro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/01-ueberblick.md
+  ueberschrift: Campoloro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alistro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/01-ueberblick.md
+  ueberschrift: Alistro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-etang-de-biguglia
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/02-terminal-und-kabelbereiche.md
+  ueberschrift: Étang de Biguglia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lucciana
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/02-terminal-und-kabelbereiche.md
+  ueberschrift: Lucciana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-etang-de-diane
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/02-terminal-und-kabelbereiche.md
+  ueberschrift: Étang de Diane
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-solenzara
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-solenzara/sections/01-ueberblick.md
+  ueberschrift: Solenzara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-favone
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-solenzara/sections/01-ueberblick.md
+  ueberschrift: Favone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pinarellu
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  pfad: chapters/02-solenzara/sections/02-pinarellu-und-san-ciprianu.md
+  ueberschrift: Pinarellu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-ciprianu
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  pfad: chapters/02-solenzara/sections/02-pinarellu-und-san-ciprianu.md
+  ueberschrift: San Ciprianu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-de-porto-vecchio
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-porto-vecchio-und-sein-golf/sections/01-ueberblick.md
+  ueberschrift: Golfe de Porto-Vecchio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-vecchio
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  pfad: chapters/03-porto-vecchio-und-sein-golf/sections/02-innerer-hafen-und-liegeplatzunterschiede.md
+  ueberschrift: Porto-Vecchio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-l-arena
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  pfad: chapters/03-porto-vecchio-und-sein-golf/sections/02-innerer-hafen-und-liegeplatzunterschiede.md
+  ueberschrift: Punta di l'Arena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cerbicale-inseln
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/01-ueberblick.md
+  ueberschrift: Cerbicale-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-toro
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/01-ueberblick.md
+  ueberschrift: Toro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rondinara
+  abschnitt: sec-04-02-rondinara-und-santa-manza
+  pfad: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/02-rondinara-und-santa-manza.md
+  ueberschrift: Rondinara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-manza
+  abschnitt: sec-04-02-rondinara-und-santa-manza
+  pfad: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/02-rondinara-und-santa-manza.md
+  ueberschrift: Santa Manza
+  ebene: 3
+  bezug: ausgearbeitet

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Die Ostküste: Kapitel 1 – Von Bastia bis Campoloro; Kapitel 2 – Solenzara; Kapitel 3 – Porto-Vecchio und sein Golf; Kapitel 4 – Die Cerbicale-Inseln, Rondinara und Santa Manza. Der Band begleitet die.'
-  description: 'Die Ostküste: Kapitel 1 – Von Bastia bis Campoloro; Kapitel 2 – Solenzara; Kapitel 3 – Porto-Vecchio und sein Golf; Kapitel 4 – Die Cerbicale-Inseln, Rondinara und Santa Manza. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Ostküste Korsikas von Bastia bis Santa Manza: Campoloro, Solenzara, Pinarellu, San Ciprianu, Porto-Vecchio, die Cerbicale-Inseln und Rondinara, mit Feuern, Ankerplätzen, Untiefen, Terminals und Schutzregeln.'
+  description: 'Südlich von Bastia ist die Küste lang, flach und ohne natürlichen Schutz; Terminals mit Pflichtfahrwassern, der Yachthafen Campoloro und das große Feuer von Alistro gliedern sie. Ab Solenzara wird sie felsig, und die Buchten von Favone, Pinarellu und San Ciprianu bieten Ankerplätze mit wechselndem Halt. Der Golf von Porto-Vecchio ist der beste Ankergolf der Ostküste, mit zwei Durchfahrten an den Roches de Pecorella und dem Hafen der Stadt. Südlich folgen die geschützten Cerbicale-Inseln, die Felsen von Toro und die Halbinsel Rondinara. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-von-bastia-bis-campoloro
     public: true

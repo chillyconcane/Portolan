@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Innerer Hafen und Liegeplatzunterschiede.
+Den Hafen Porto-Vecchio mit Yachthafen, Handelskai, Leitfeuer, Lotsen, Pflichtfahrwasser und Regeln sowie die Ankerplätze bei der Punta di l'Arena beschreiben.
 
 ## Kurzbeschreibung
 
-Innerer Hafen und Liegeplatzunterschiede.
+Yachthafen vor der Stadt und Handelskai bei den Salinen, Leitsektorfeuer, Pflichtfahrwasser für Tanker, Sonderregeln für Sportboote, Löschflugzeuge; Ankern hinter der Punta di l'Arena und beim Îlot Ziglione.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln in der Hafenzufahrt Porto-Vecchio). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.11, S. 267; 11.12, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 8160, 8164, 8168, 8172, 8176. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
 ## Manuskript
 
-Porto-Vecchio liegt am südwestlichen Golfende. Der Yachthafen vor der Stadt und der Handelskai bei den Salinen sind getrennte Anlagen. Für den Handelskai nennt die NGA insgesamt 250 m Liegelänge und 5,5 m Tiefe, entsprechend einem in den NGA-Unterlagen genannten Höchsttiefgang von 5,2 m. Das ist keine Tiefenangabe für jeden Yachtliegeplatz. Bei Ilot Ziglione nennt sie eine innere Reede auf etwa 6 m über Schlamm und Seegras. Löschflugzeuge können im Golf Wasser aufnehmen. Quellenstand: Juli 2025.
+### Porto-Vecchio
 
-Für die Zufahrt und die Ankerflächen von Porto-Vecchio gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
+Porto-Vecchio liegt am Südwestende des Golfs. Die ummauerte Stadt steht auf einem Hügel und hat einen auffälligen Kirchturm; 0,5 sm nördlich liegt zwischen Bäumen die Ruine des Château de Georgesville mit grau-grünem Flachdach. Der Hafen besteht aus dem Yachthafen vor der Stadt und dem Handelskai (Quai de Commerce) vor den Salinen, 0,3 sm südöstlich, mit weißen Lagerhäusern; der Handelskai hat 250 m Länge und 5,5 m Wassertiefe.
+
+Ein Leitsektorfeuer am Westufer des Golfs zeigt das Fahrwasser, Iso WRG 4s (Stand 2025). Die Pointe Sud de Pozzoli trägt Oc(2) WRG 6s, die Tour La Ciocca Fl R 2s, die Südmole Fl(2) R 6s, 6 sm, und die Nordmole Fl G 4s, 5 sm (Stand 2025). Ein Pflichtfahrwasser für Tanker führt von 0,6 sm nordnordwestlich der Punta de la Chiappa nach West und Südwest durch den Golf zum Hafen. Lotsenpflicht besteht für Schiffe über 60 m; die Lotsen kommen 1 sm nordöstlich der Chiappa an Bord.
+
+In der Zufahrt und auf den Ankerflächen von Porto-Vecchio halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht. Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz; Schwimmen, Tauchen und Windsurfen sind verboten. Im Golf nehmen Löschflugzeuge Wasser auf; ihre Fläche zeigt die Seekarte.
+
+### Punta di l'Arena
+
+Die Punta di l'Arena an der Südseite des Golfs, 2,3 sm westlich der Chiappa, hat eine nach Nordnordwest reichende Sandzunge, von der man gut frei bleibt. Kleine Fahrzeuge ankern südwestlich der Spitze oder nördlich bis nordwestlich des 13 m hohen, bewaldeten Îlot Ziglione auf 6 m Schlick und Seegras; die Insel liegt 0,9 sm südwestlich der Spitze rund 200 m vor dem Ufer.
