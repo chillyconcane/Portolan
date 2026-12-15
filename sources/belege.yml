@@ -119,3 +119,38 @@ belege:
   certainty: likely
   sections:
   - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Tartus und Arwad: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21039, 21040, 21044, 21045, 21045.5
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub113-2025-11
+  claim: 'Baniyas: Industrie- und Terminalküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21020, 21024, 21032
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0022
+  src: src-nga-pub113-2025-11
+  claim: 'Jableh und Ras Ziyarah: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21006, 21012, 21016
+  certainty: confirmed
+  sections:
+  - sec-02-02-jableh-und-ras-ziyarah
+- id: bel-0023
+  src: src-nga-pub113-2025-11
+  claim: 'Latakia und die Hafenansteuerung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21004, 21005, 21005.1, 21007, 21007.1
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0024
+  src: src-nga-pub113-2025-11
+  claim: 'Ras Ibn Hani bis Ras al Bassit: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20988, 20992, 20996
+  certainty: confirmed
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
