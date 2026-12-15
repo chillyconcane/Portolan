@@ -31,17 +31,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt (b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Hafenbeschreibung und Lotsenpflicht Vlorë nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Abschn. 9.5, PDF-S. 154).
+
 ## Manuskript
 
 ### Hafen
 
-Die Stadt Vlorë (40°28'N, 19°30'E) liegt an der Nordostseite der Bucht, mit einem kleinen, von zwei Molen geschützten Hafen. Der Ostkai ist 100 m lang, hat 6 bis 7,5 m und dient Ro-Ro-Schiffen; der Westkai ist ebenfalls 100 m lang, hat 5 bis 8 m und dient dem Bitumenumschlag. Am Molenkopf steht ein Feuer Fl.G 3s, 8 m, 5 sm, an der Westmole Fl.R 3s, 10 m, 5 sm.
+Die Stadt Vlorë (40°28'N, 19°30'E) liegt an der Nordostseite der Bucht, mit einem kleinen, von zwei Molen geschützten Hafen. Im Westen liegt eine Mole mit 5 bis 7 m, an der die Fähren festmachen, dicht nördlich davon ein neuer Kai. Im Osten reicht ein 300 m langer Steg ins Wasser, mit etwa 80 m Liegelänge und 6 bis 9 m; dort werden Schüttgut und Salz umgeschlagen. Der Hafen nimmt Schiffe bis etwa 93 m Länge und 7,4 m Tiefgang auf. Am Molenkopf steht ein Feuer Fl.G 3s, 8 m, 5 sm, an der Westmole Fl.R 3s, 10 m, 5 sm.
 
 Auffällig sind die Burgruine auf einem 379 m hohen Gipfel 1,8 sm OSO des Hafens und eine Ölraffinerie dicht nördlich von Kep i Kalasë, 2,2 sm südlich des Hafens. Dort liegt auch das Ölterminal Krionero mit einer auf 10 m gebaggerten Zufahrt. Kep i Kalasë trägt ein Feuer L.Fl.W 10s, 44 m, 10 sm. Etwa 4 sm NW des Hafens liegt auf 12 m eine Tankerladestelle aus einem Bauwerk auf Pfählen und mehreren Festmachetonnen; freihalten.
 
 ### Behörden, Lotsen und Einklarieren
 
-Der Hafenkapitän hört UKW-Kanal 12 und 16. Lotsenpflicht besteht für die Tankerladestelle; sonst darf die Bucht nach Anmeldung bei der Hafenkontrolle ohne Lotse befahren werden. Vergnügungsfahrzeuge bis 30 m sind von der Lotsenpflicht befreit (siehe 1.1). Lotsen sind über Kanal 10 erreichbar und steigen nahe der Reede 0,7 sm SW des Hafens über. Vlorë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Vlorë (kapiteneria.vlore@dpdetare.gov.al).
+Der Hafenkapitän hört UKW-Kanal 12 und 16. Nach dem Seehandbuch (Ausgabe 2026) ist der Lotse für alle ausländischen Schiffe Pflicht; vor dem Einlaufen ruft man die Hafenbehörde. Vergnügungsfahrzeuge bis 30 m sind von der Lotsenpflicht befreit (siehe 1.1). Lotsen sind über Kanal 10 erreichbar und steigen nahe der Reede 0,7 sm SW des Hafens über. Vlorë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Vlorë (kapiteneria.vlore@dpdetare.gov.al).
 
 ### Marina Vlorë
 

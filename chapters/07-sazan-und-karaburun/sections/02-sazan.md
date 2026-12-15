@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Kapitelverweis auf den Grundlagenband an dessen Gliederung angepasst (Gefahren dort Kapitel 4).
+
 ## Manuskript
 
 ### Die Insel
@@ -45,7 +47,7 @@ Porto San Nicolo (Shën Nikollë, auch Sazan Port) ist ein kleiner, verfallener 
 
 ### Sperrgebiet
 
-Ein Sperrgebiet umgibt Sazan; seine Grenzen zeigt die Seekarte. Die Gewässer gehören zum Meeresnationalpark Karaburun-Sazan (siehe 7.1). Vor dem Befahren und vor dem Anlaufen von Porto San Nicolo die Erlaubnis der örtlichen Behörden einholen. Um Sazan liegen Munitionsreste, die nicht vollständig geräumt sind (siehe Grundlagenband, Kapitel 8); hier keinesfalls ankern.
+Ein Sperrgebiet umgibt Sazan; seine Grenzen zeigt die Seekarte. Die Gewässer gehören zum Meeresnationalpark Karaburun-Sazan (siehe 7.1). Vor dem Befahren und vor dem Anlaufen von Porto San Nicolo die Erlaubnis der örtlichen Behörden einholen. Um Sazan liegen Munitionsreste, die nicht vollständig geräumt sind (siehe Grundlagenband, Kapitel 4); hier keinesfalls ankern.
 
 Nach dem Verwaltungsplan für die Insel, den die Nationale Küstenagentur veröffentlicht (Januar 2015), ist Sazan Militärgebiet des Verteidigungsministeriums. Betreten darf man die Insel nur mit Genehmigung des Ministeriums und der Grenzpolizei; in Stollen liegt nicht explodierte Munition. Die Angaben der Segler weichen voneinander ab. Die Revierinformation des Segler-Verbands (März 2026) nennt die Insel teilweise militärisches Sperrgebiet, in dem Ankern und Landgang verboten sind und die Durchfahrt eingeschränkt sein kann. Das Yachtportal Blauwasser (Oktober 2025) nennt nur den Westteil des Hafens als Sperrgebiet und berichtet, dass man seit einigen Jahren bei Tag anlegen und an Land gehen darf. Bis eine Behörde das bestätigt, gilt die Erlaubnispflicht.
 

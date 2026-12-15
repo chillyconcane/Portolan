@@ -33,13 +33,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Albanien PDF-S. 14–15 (Einlaufgenehmigung, geöffnete Häfen, Anmeldefristen, Lotsen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-6.md`.
 
+Änderung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Kapitelverweise auf den Grundlagenband an dessen Gliederung angepasst (Formalitäten dort Kapitel 5); Redaktionsstand um Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026) ergänzt.
+
 ## Manuskript
 
 ### Gebrauch und Redaktionsstand
 
-Dieser Band behandelt die albanische Küste von der Mündung der Bojana an der Grenze zu Montenegro bis Ksamil und Butrint an der Grenze zu Griechenland, mit der Insel Sazan und der Halbinsel Karaburun. Er beschreibt ausgewählte Kaps, Buchten, Häfen und Ankerplätze; ein vollständiges Liegeplatzverzeichnis ist er nicht. Wetter, Strom, Funk, Seekarten und die allgemeinen Formalitäten stehen im Grundlagenband der Serie, „Adria Ost – Das Revier im Überblick“, für Albanien in Kapitel 8.
+Dieser Band behandelt die albanische Küste von der Mündung der Bojana an der Grenze zu Montenegro bis Ksamil und Butrint an der Grenze zu Griechenland, mit der Insel Sazan und der Halbinsel Karaburun. Er beschreibt ausgewählte Kaps, Buchten, Häfen und Ankerplätze; ein vollständiges Liegeplatzverzeichnis ist er nicht. Wetter, Strom, Funk, Seekarten und die allgemeinen Formalitäten stehen im Grundlagenband der Serie, „Adria Ost – Das Revier im Überblick“, für Albanien in Kapitel 5.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, die Feuer mit dem Feuerverzeichnis von November 2025. Zuständigkeiten der Hafenkapitanate, Hafengebühren in Sarandë und die Angaben zu den Marinas stammen von Behörden- und Betreiberseiten, abgerufen im Dezember 2026. Abweichende oder ungeklärte Angaben sind beim jeweiligen Ort genannt.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, die Feuer mit dem Feuerverzeichnis von November 2025. Einzelne Angaben zu Porto Romano, Durrës und Vlorë sind mit der Ausgabe 2026 des Seehandbuchs nachgeführt. Zuständigkeiten der Hafenkapitanate, Hafengebühren in Sarandë und die Angaben zu den Marinas stammen von Behörden- und Betreiberseiten, abgerufen im Dezember 2026. Abweichende oder ungeklärte Angaben sind beim jeweiligen Ort genannt.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
 
@@ -53,7 +55,7 @@ Zwischen der Grenze zu Montenegro und Vlorë dulden die Behörden nach Seglerber
 
 Fahrzeuge, die unter das albanische Gesetz über touristische und Freizeitfahrzeuge fallen und nicht in Albanien registriert sind, melden bei der Ankunft im Hafen in einem elektronischen System unter anderem die geplante Aufenthaltsdauer in albanischen Gewässern. Wer länger als 18 Monate bleibt, muss das Fahrzeug in Albanien registrieren (Gesetz Nr. 127/2020, Art. 11). Das Gesetz gilt für Fahrzeuge, die eine Klassifikationsgesellschaft als touristisch oder Freizeitfahrzeug einstuft, mit höchstens 12 Passagieren ohne Besatzung, mehr als 30 kW Motorleistung und unter 500 BRZ (Bruttoraumzahl). Eine Anleitung zu diesem Meldesystem für ausländische Yachten veröffentlicht die Seeverwaltung nicht; den Agenten danach fragen.
 
-Albanien gehört weder zur Europäischen Union noch zum Schengen-Raum. Wer aus Griechenland, Italien oder Kroatien kommt oder dorthin weiterfährt, überquert eine Schengen-Außengrenze und die Zollgrenze der EU und klariert auf beiden Seiten aus und ein (siehe Grundlagenband, Kapitel 8). Alle Angaben zu Formalitäten ohne Gewähr; maßgeblich ist die Auskunft der zuständigen Stellen.
+Albanien gehört weder zur Europäischen Union noch zum Schengen-Raum. Wer aus Griechenland, Italien oder Kroatien kommt oder dorthin weiterfährt, überquert eine Schengen-Außengrenze und die Zollgrenze der EU und klariert auf beiden Seiten aus und ein (siehe Grundlagenband, Kapitel 5). Alle Angaben zu Formalitäten ohne Gewähr; maßgeblich ist die Auskunft der zuständigen Stellen.
 
 Zuständig sind vier Hafenkapitanate der albanischen Seeverwaltung (Drejtoria e Përgjithshme Detare):
 
