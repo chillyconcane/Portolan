@@ -1,4 +1,50 @@
 references:
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026).
+    Am 15.12.2026 genutzt für: Abschnitt 6.3, Meldepflicht um Mari-B und Karish (Abschn. 3.4, 3.11, PDF-S. 60, 66).'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für: Abschnitte 6.2 bis 6.5, Ägypten (PDF-S. 234, 236), Israel (PDF-S. 372–375), Libanon (PDF-S. 417, 419), Syrien (PDF-S. 739, 741). Planungsleitfaden für die Berufsschifffahrt, kein
+    Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
