@@ -21,13 +21,15 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat entfernt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln in Hafenzufahrten, 5-kn-Streifen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
 ## Manuskript
 
-Die großen Häfen Marseille und Fos haben eigene Verkehrsdienste. Die Teilnahme ist nach den NGA-Unterlagen für Handelsschiffe Pflicht; Rufnamen sind „Marseille Port Control“ und „Fos Port Control“. Vor dem Golfe de Fos ist eine Annäherungszone eingerichtet, in der die Hafenbehörde von Port-de-Bouc den Verkehr regelt. Lotsen sind über UKW-Kanal 12, 14 oder 16 zu erreichen.
+Die großen Häfen Marseille und Fos haben eigene Verkehrsdienste. Für Handelsschiffe ist die Teilnahme Pflicht; Rufnamen sind „Marseille Port Control“ und „Fos Port Control“. Vor dem Golfe de Fos ist eine Annäherungszone eingerichtet, in der die Hafenbehörde von Port-de-Bouc den Verkehr regelt. Lotsen sind über UKW-Kanal 12, 14 oder 16 zu erreichen.
 
 Eine Yacht hält sich von den Fahrwassern und Wartezonen der Großschifffahrt fern. Im Fahrwasser von Port-de-Bouc ist Überholen und Begegnen verboten, auslaufende Schiffe haben Vorrang.
 

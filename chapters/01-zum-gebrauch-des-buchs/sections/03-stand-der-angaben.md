@@ -21,8 +21,10 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Vermerk „Stand 2011“ durch Stand der Ausgaben 2025 ersetzt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Seit 2011 können Häfen ausgebaut, Fahrwasser verlegt und Schutzgebiete neu ausgewiesen worden sein. Alles, was nur den Vorlagen entnommen ist, trägt den Hinweis „Stand 2011“. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
+Häfen werden ausgebaut, Fahrwasser verlegt und Schutzgebiete neu ausgewiesen. Veränderliche Angaben wie Gebühren, Verfahren und Schutzgebietsgrenzen tragen im Text ihren Stand oder ihr Abrufdatum und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
