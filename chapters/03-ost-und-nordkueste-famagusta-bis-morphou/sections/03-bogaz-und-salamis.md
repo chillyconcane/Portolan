@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Handelsstation Boğaz mit ihrem Pier und die Bucht von Salamis.
+Salamis, Boğaz und die Industrieanlagen in der Gastria-Bucht beschreiben.
 
 ## Kurzbeschreibung
 
-Boğaz und Salamis im Nordwesten der Bucht von Famagusta.
+Antiker Hafenplatz Salamis mit weißer Kirche; flache, dicht bebaute Küste nördlich; Handelsstation Boğaz mit flachem Pier und Ankergebiet; Öl- und Zementanlagen in der Gastria-Bucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.13, S. 90. Keine Freigabe.
 
 ## Manuskript
 
-Boğaz, 35°18′N 33°58′E, ist eine kleine Handelsstation im Nordwesten der Bucht von Famagusta. Vor der Station liegt ein flacher Pier, der mit Leichtern genutzt wird; in der Nähe stehen ein großes Getreidelager, eine Zollstation und ein Hotel, außerdem ein auffälliger Schornstein. Drei sm nordnordwestlich von Famagusta liegt Salamis, eine kleine Bucht und der Platz eines antiken Hafens; eine große weiße Kirche mit zwei Kuppen steht 1 sm westlich auf einer Anhöhe.
+### Salamis
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Salamis (35°09′N 33°55′E) ist eine kleine Bucht 3 sm nordnordwestlich von Famagusta und der Platz eines antiken Hafens. 1 sm westlich steht auf einer Anhöhe eine große weiße Kirche mit zwei Kuppeln. Die Küste nördlich ist auf 4 sm niedrig, dicht bewaldet und bebaut; 2,5 sm nördlich steht ein Hotel mit einem Licht, das eine gute Marke ist.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Boğaz
+
+Boğaz (35°18′N 33°58′E) ist eine kleine Handelsstation im Nordwesten der Bucht. Vor ihr liegt ein flacher Pier für Leichter; ein großes Getreidelager, eine Zollstation, ein Hotel und ein Fabrikschornstein stehen in der Nähe. Südöstlich von Boğaz liegt ein Ankergebiet. Hafen und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+### Gastria-Bucht
+
+In einer kleinen Bucht 2 sm östlich von Boğaz liegt bei Kalecik ein Industrieterminal: drei Festmachertonnen am Ende einer Ölleitung, mit einer Leuchttonne bezeichnet, dazu auffällige Tanks. 0,7 sm östlich ragt ein 42 m langer Zementsteg mit 6 m Tiefe vor, daneben zwei 35 m hohe Silos. Yachten halten Abstand.

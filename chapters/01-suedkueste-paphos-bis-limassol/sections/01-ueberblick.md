@@ -12,24 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Insel Zypern mit Küstenlänge, Gebirgen, Ebene und den Haupthäfen.
+Zypern als Revier mit Küste, Wind, Wetter, Strom, Einreiseregeln, Schutzgebieten und Gefahren einordnen.
 
 ## Kurzbeschreibung
 
-Zypern, drittgrößte Insel des Mittelmeers.
+Große Insel mit etwa 400 sm Küste; vorherrschend Westwind, Stürme meist im Winter an der Ostküste; Strom gegen den Uhrzeigersinn; Einreise nur über Limassol, Larnaca und Paphos; Meeresschutzgebiete, U-Boot-Übungen, Wasserleitung zur Türkei.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Zypern PDF-S. 206 (Ein- und Ausreisehäfen, Fahrten zwischen Nord und Süd). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Quellennennungen aus dem Text in die Recherche verlegt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.1, S. 82. NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) Zypern, S. 206 (Einreisehäfen, Seenotrettung). Keine Freigabe.
 
 ## Manuskript
 
-Zypern, 35°00′N 33°00′E, ist eine der größten Inseln des Mittelmeers und hat etwa 400 sm Küste. Das Gelände besteht aus zwei Gebirgsmassiven, die durch eine Ebene getrennt sind; die Ebene zieht in West-Ost-Richtung durch den Nordteil der Insel. Die wichtigsten Häfen sind Famagusta, Limassol, Larnaca und Kyrenia. Zwischen dem Anamur Burnu an der türkischen Küste und der Bucht von Ayios Yeoryios östlich des Kaps Kormakiti liegt eine unterseeische Wasserleitung; sie ist in Tiefen über 280 m alle 500 m am Grund verankert und bleibt mindestens 250 m unter der Wasseroberfläche.
+Zypern (35°00′N 33°00′E) ist eine der größten Inseln des Mittelmeers und hat etwa 400 sm Küste. Zwei Gebirge, getrennt durch eine Ebene, die im Nordteil der Insel von der Bucht von Famagusta zur Morphou-Bucht reicht, prägen das Land; der größte Teil der Küste ist von Bergen gesäumt. Im Westen erhebt sich der Olympos als höchster Gipfel. Die großen Häfen sind Famagusta, Limassol, Larnaca und Kyrenia.
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt nur Limassol, Larnaca und Paphos als zugelassene Ein- und Ausreisehäfen der Republik Zypern. Schiffe aus der Türkei dürfen danach jeden dieser Häfen anlaufen, Schiffe aus dem Norden der Insel aber keinen Hafen im Süden; von einer Fahrt aus dem Süden in den Norden rät das Handbuch ab. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie diese Regeln auf eine Sportyacht angewendet werden. Einreisehafen und Abfertigung sind vor der Überfahrt mit der Hafenbehörde oder einem dort zugelassenen Agenten zu klären.
+Die Winter von November bis Februar sind kühl und regnerisch, die Sommer von Juni bis August heiß und trocken. An allen Küsten herrscht im Sommer Westwind vor, und auch im Winter ist er häufig. An der Südküste wehen im Dezember und Januar Ost- und Westwinde gleich oft. Stürme kommen meist im Winter und am häufigsten an der Ostküste; etwa 80 Prozent aller Winde erreichen höchstens 10 kn. Seenebel tritt ab April auf und ist im Juni am häufigsten; bei Larnaca liegt im Juni und Juli an zwei bis drei Tagen im Monat etwa zwei Stunden lang dichter Küstennebel nach Sonnenaufgang. Die Nordküste ist weitgehend frei von schlechter Sicht.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Strom läuft um die Insel gegen den Uhrzeigersinn und erreicht selten mehr als 1 kn, dann nur bei starkem Westwind. Vor der Nordküste setzt er im Sommer mit 0,5 bis 1 kn nach Osten, bei starkem Westwind bis 2 kn.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Republik Zypern lässt als Ein- und Ausreisehäfen nur Limassol, Larnaca und Paphos zu, alle im Süden der Insel (Stand 2025). Von der Türkei darf man jeden dieser Häfen anlaufen, aus dem Norden der Insel aber keinen Hafen im Süden; die Fahrt aus dem Süden in einen Hafen im Norden wird nicht empfohlen. Wie das für eine Yacht im Einzelfall gehandhabt wird, ist vor der Überfahrt mit der Hafenbehörde oder einem Agenten zu klären. Für die Seenotrettung ist das JRCC Larnaca (Rufname Cyprus Rescue) zuständig.
+
+Rund um die Insel liegen Meeresschutzgebiete mit unterschiedlichen Regeln; vor dem Ankern erkundigt man sich bei den örtlichen Behörden. U-Boote üben häufig in zyprischen Gewässern. Zwischen dem Anamur Burnu an der türkischen Küste und der Bucht von Ayios Yeoryios östlich des Kap Kormakiti liegt eine schwebende Wasserleitung; in Tiefen über 280 m ist sie alle 500 m am Grund verankert und bleibt mindestens 250 m unter der Oberfläche. Im Abstand von 500 m darf man weder ankern noch baggern noch schleppen. Fischfarmen liegen stellenweise dicht vor der Küste, meist mit Leuchttonnen bezeichnet.

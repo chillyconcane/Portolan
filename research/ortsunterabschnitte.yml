@@ -1,0 +1,216 @@
+datum: '2026-12-15'
+quellcommit: 2c520a5207d7fb616540b7e9c621c71c4268d97f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kap-arnauti
+  abschnitt: sec-01-02-latsi-polis-und-agios-georgios
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/02-latsi-polis-und-agios-georgios.md
+  ueberschrift: Kap Arnauti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-latsi
+  abschnitt: sec-01-02-latsi-polis-und-agios-georgios
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/02-latsi-polis-und-agios-georgios.md
+  ueberschrift: Latsi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mavroli
+  abschnitt: sec-01-02-latsi-polis-und-agios-georgios
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/02-latsi-polis-und-agios-georgios.md
+  ueberschrift: Mavroli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pomos-point
+  abschnitt: sec-01-02-latsi-polis-und-agios-georgios
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/02-latsi-polis-und-agios-georgios.md
+  ueberschrift: Pomos Point
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paphos
+  abschnitt: sec-01-03-paphos
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/03-paphos.md
+  ueberschrift: Paphos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-moulia-rocks
+  abschnitt: sec-01-03-paphos
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/03-paphos.md
+  ueberschrift: Moulia Rocks
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-aspro
+  abschnitt: sec-01-03-paphos
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/03-paphos.md
+  ueberschrift: Kap Aspro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-limassol
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/04-limassol-und-st-raphael.md
+  ueberschrift: Limassol
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-st-raphael
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  pfad: chapters/01-suedkueste-paphos-bis-limassol/sections/04-limassol-und-st-raphael.md
+  ueberschrift: St Raphael Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-gata
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/01-ueberblick.md
+  ueberschrift: Kap Gata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akrotiri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/01-ueberblick.md
+  ueberschrift: Akrotiri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vasilikos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/01-ueberblick.md
+  ueberschrift: Vasilikos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-kiti
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/01-ueberblick.md
+  ueberschrift: Kap Kiti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zygi
+  abschnitt: sec-02-02-zygi
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/02-zygi.md
+  ueberschrift: Zygi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-larnaca
+  abschnitt: sec-02-03-larnaca
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/03-larnaca.md
+  ueberschrift: Larnaca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dhekelia
+  abschnitt: sec-02-03-larnaca
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/03-larnaca.md
+  ueberschrift: Dhekelia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-pyla
+  abschnitt: sec-02-04-agia-napa-paralimni-und-protaras
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/04-agia-napa-paralimni-und-protaras.md
+  ueberschrift: Kap Pyla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agia-napa
+  abschnitt: sec-02-04-agia-napa-paralimni-und-protaras
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/04-agia-napa-paralimni-und-protaras.md
+  ueberschrift: Agia Napa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-greco
+  abschnitt: sec-02-05-kap-greco-und-blue-lagoon
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/05-kap-greco-und-blue-lagoon.md
+  ueberschrift: Kap Greco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-blue-lagoon
+  abschnitt: sec-02-05-kap-greco-und-blue-lagoon
+  pfad: chapters/02-suedostkueste-vasilikos-bis-kap-greco/sections/05-kap-greco-und-blue-lagoon.md
+  ueberschrift: Blue Lagoon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-elea
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/01-ueberblick.md
+  ueberschrift: Kap Elea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koma-tou-yialou
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/01-ueberblick.md
+  ueberschrift: Koma tou Yialou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-famagusta
+  abschnitt: sec-03-02-famagusta
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/02-famagusta.md
+  ueberschrift: Famagusta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salamis
+  abschnitt: sec-03-03-bogaz-und-salamis
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/03-bogaz-und-salamis.md
+  ueberschrift: Salamis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bogaz
+  abschnitt: sec-03-03-bogaz-und-salamis
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/03-bogaz-und-salamis.md
+  ueberschrift: Boğaz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gastria-bucht
+  abschnitt: sec-03-03-bogaz-und-salamis
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/03-bogaz-und-salamis.md
+  ueberschrift: Gastria-Bucht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-galounopetra-point
+  abschnitt: sec-03-04-karpaz-gate-und-esentepe
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/04-karpaz-gate-und-esentepe.md
+  ueberschrift: Galounopetra Point
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-andreas
+  abschnitt: sec-03-04-karpaz-gate-und-esentepe
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/04-karpaz-gate-und-esentepe.md
+  ueberschrift: Kap Andreas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-plakoti
+  abschnitt: sec-03-04-karpaz-gate-und-esentepe
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/04-karpaz-gate-und-esentepe.md
+  ueberschrift: Kap Plakoti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-esentepe
+  abschnitt: sec-03-04-karpaz-gate-und-esentepe
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/04-karpaz-gate-und-esentepe.md
+  ueberschrift: Esentepe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kyrenia
+  abschnitt: sec-03-05-kyrenia
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/05-kyrenia.md
+  ueberschrift: Kyrenia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-kormakiti
+  abschnitt: sec-03-06-morphou-bucht
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
+  ueberschrift: Kap Kormakiti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-morphou-bucht
+  abschnitt: sec-03-06-morphou-bucht
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
+  ueberschrift: Morphou-Bucht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-xeros
+  abschnitt: sec-03-06-morphou-bucht
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
+  ueberschrift: Xeros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karavostasi
+  abschnitt: sec-03-06-morphou-bucht
+  pfad: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
+  ueberschrift: Karavostasi
+  ebene: 3
+  bezug: ausgearbeitet

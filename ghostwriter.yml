@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Zypern": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er.'
-  description: "Ganz Zypern rund um die Insel: Republik Zypern, die britischen Hoheitsgebiete Akrotiri und Dhekelia und der türkisch verwaltete Norden. Grenzen: die Insel Zypern. Einreise und Wechsel zwischen den Landesteilen nach Kapitel 5 der Reviergrundlagen. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Paphos und Limassol über Larnaca und Kap Greco bis Famagusta, Boğaz, Kyrenia und die Morphou-Bucht."
+  description_short: 'Die Küsten Zyperns: Latsi, Paphos, Limassol, Akrotiri, Vasilikos, Larnaca, Kap Greco, Famagusta, Karpaz, Kyrenia und die Morphou-Bucht, mit Feuern, Ankerplätzen, Schutzgebieten und Einreiseregeln.'
+  description: 'Zypern hat etwa 400 sm Küste und zwei Hälften mit eigenen Häfen. Der Band beschreibt die felsige Nordwestecke um Kap Arnauti, den kleinen Hafen Paphos mit den Moulia Rocks, das Schießgebiet in der Bucht von Episkopi, Limassol mit Verkehrsregelung und zwei Marinas, die britischen Gebiete Akrotiri und Dhekelia, Larnaca mit Yachthafen, Kap Greco, Famagusta hinter seinen Festungsmauern, die einsame Karpaz-Halbinsel bis Klidhes, Kyrenia mit seinem alten Hafen und die geschützte Morphou-Bucht. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-suedkueste-paphos-bis-limassol
     public: true

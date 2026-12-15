@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Orte im Südosten ein und benennt die offenen Punkte.
+Die Küste von Kap Pyla bis Agia Napa mit Landmarken, Marina und Ankerplatz beschreiben und die Lücken bei Paralimni und Protaras benennen.
 
 ## Kurzbeschreibung
 
-Agia Napa, Paralimni und Protaras bei Kap Greco.
+Kap Pyla mit Turmruine als Nordosteingang der Bucht von Larnaca; Marina mit gebogenem Wellenbrecher bei Agia Napa; Ankerplatz zwischen Kap Pyla und Kap Greco; Paralimni und Protaras noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.11, S. 89. Die Quelle führt die Marina bei 34°58′N 33°56′E als im Bau; Betriebsstand im Nachlauf prüfen. Keine Freigabe.
 
 ## Manuskript
 
-Agia Napa, Paralimni und Protaras liegen im Südosten Zyperns bei Kap Greco. Die Orte und ihre Marinas sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Die Küste ist überwiegend offen und felsig, Schutz bieten nur die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Kap Pyla
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Kap Pyla (34°56′N 33°51′E) ist der Nordosteingang der Bucht von Larnaca, 6 sm ostsüdöstlich von Dhekelia. Es ist 95 m hoch und trägt eine auffällige Turmruine. Etwa auf halbem Weg zwischen dem Kap Pyla und dem Kap Greco liegt ein Ankerplatz; seine Lage zeigt die Seekarte.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Agia Napa
+
+Nahe 34°58′N 33°56′E liegt eine Marina mit kleinem Becken hinter einem gebogenen Wellenbrecher. Ihr Betriebsstand, Liegeplätze, Tiefen und Funk sind hier noch nicht beschrieben. Paralimni und Protaras an der Ostküste nördlich des Kap Greco sind hier ebenfalls noch nicht beschrieben.
