@@ -23,8 +23,12 @@ IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salva
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Spanien PDF-S. 708 (Verkehrstrennungsgebiete). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+
 ## Manuskript
 
 Für Notfälle auf See ist Salvamento Marítimo zuständig. Die AEMET nennt an dieser Küste Leitstellen in Cartagena, Valencia, Tarragona und Barcelona; die NGA-Unterlagen führt außerdem Castellón auf, das sich in den aktuellen Quellen nicht bestätigen ließ. Die Leitstellen hören auf UKW-Kanal 16 und DSC-Kanal 70. Als Notrufnummer von Salvamento Marítimo gilt 900 202 202 (so auch die balearische Hafenbehörde, Stand 2022), außerdem die europäische Notrufnummer 112.
 
 Häfen und Marinas rufen auf UKW Kanal 9 oder auf einem eigenen Kanal; die Angaben stehen in den Hafenkapiteln.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt an dieser Küste die von der IMO angenommenen Verkehrstrennungsgebiete vor Cabo de Palos und vor Cabo de la Nao sowie ein staatliches in der Ansteuerung von Castellón; weiter südlich liegen die vor Cabo de Gata und in der Straße von Gibraltar. Yachten queren die Fahrspuren auf kürzestem Weg und hören auf Kanal 16 mit.
