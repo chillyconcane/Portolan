@@ -1,0 +1,132 @@
+datum: '2026-12-15'
+quellcommit: 82469db6553f972f420a1975c28170c60bdb268c
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-trikeri-kanal
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Trikeri-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-levkari
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Untiefe Levkari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-kavoulia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Kap Kavoulia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pagasitischer-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Pagasitischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palaio-trikeri
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Palaio Trikeri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-platanias
+  abschnitt: sec-01-02-platanias-chondri-ammos-und-pteleos
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/02-platanias-chondri-ammos-und-pteleos.md
+  ueberschrift: Bucht von Platanias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chondri-ammos
+  abschnitt: sec-01-02-platanias-chondri-ammos-und-pteleos
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/02-platanias-chondri-ammos-und-pteleos.md
+  ueberschrift: Chondri Ammos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-pteleou
+  abschnitt: sec-01-02-platanias-chondri-ammos-und-pteleos
+  pfad: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/02-platanias-chondri-ammos-und-pteleos.md
+  ueberschrift: Bucht von Pteleos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-amaliapoleos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-amaliapoli-und-die-westseite/sections/01-ueberblick.md
+  ueberschrift: Bucht von Amaliapoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-nies
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-amaliapoli-und-die-westseite/sections/01-ueberblick.md
+  ueberschrift: Bucht von Nies
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-almirou
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  pfad: chapters/02-amaliapoli-und-die-westseite/sections/02-sourpi-und-das-niedrige-westufer.md
+  ueberschrift: Bucht von Almyros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-angistri
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  pfad: chapters/02-amaliapoli-und-die-westseite/sections/02-sourpi-und-das-niedrige-westufer.md
+  ueberschrift: Kap Angistri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-sourpis
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  pfad: chapters/02-amaliapoli-und-die-westseite/sections/02-sourpi-und-das-niedrige-westufer.md
+  ueberschrift: Bucht von Sourpi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-vathoudhi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milina-und-die-ostseite/sections/01-ueberblick.md
+  ueberschrift: Vathoudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-milina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milina-und-die-ostseite/sections/01-ueberblick.md
+  ueberschrift: Milina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-trikkeri
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milina-und-die-ostseite/sections/01-ueberblick.md
+  ueberschrift: Bucht von Trikeri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-volou
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-volos-und-agria/sections/01-ueberblick.md
+  ueberschrift: Bucht von Volos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agria
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-volos-und-agria/sections/01-ueberblick.md
+  ueberschrift: Agria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-volos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-volos-und-agria/sections/01-ueberblick.md
+  ueberschrift: Volos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-sesklo
+  abschnitt: sec-04-02-einfahrt-wetter-und-aeussere-reede
+  pfad: chapters/04-volos-und-agria/sections/02-einfahrt-wetter-und-aeussere-reede.md
+  ueberschrift: Kap Sesklo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-volos
+  abschnitt: sec-04-02-einfahrt-wetter-und-aeussere-reede
+  pfad: chapters/04-volos-und-agria/sections/02-einfahrt-wetter-und-aeussere-reede.md
+  ueberschrift: Reede von Volos
+  ebene: 3
+  bezug: ausgearbeitet

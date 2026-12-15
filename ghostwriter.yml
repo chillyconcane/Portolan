@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Pagasitischer Golf: Kapitel 1 – Trikeri-Kanal und Trikeri-Halbinsel; Kapitel 2 – Amaliapoli und die Westseite; Kapitel 3 – Milina und die Ostseite; Kapitel 4 – Volos und Agria. Der Band begleitet die.'
-  description: 'Pagasitischer Golf: Kapitel 1 – Trikeri-Kanal und Trikeri-Halbinsel; Kapitel 2 – Amaliapoli und die Westseite; Kapitel 3 – Milina und die Ostseite; Kapitel 4 – Volos und Agria. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der Pagasitische Golf: Trikeri-Kanal, Kap Kavoulia, Platanias, Pteleos, Amaliapoli, Sourpi, Vathoudi, Milina, Trikeri, Agria und Volos, mit Feuern, Ankerplätzen, Sperrgebiet und Hafenregeln.'
+  description: 'Hinter dem Trikeri-Kanal liegt ein fast geschlossener Golf unter dem Pilion. Der Band beschreibt die Einfahrt mit Kap Kavoulia und der Untiefe Levkari, die Ankerbuchten an der Trikeri-Halbinsel und an der Almyros-Halbinsel, das Sperrgebiet der Marine im Westen, Vathoudi hinter der Insel Alatas und die Bucht von Volos mit Industrieanlagen, Wasserflugflächen und dem Hafen, dessen Tiefen sich nach den Unwettern von 2023 geändert haben. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-trikeri-kanal-und-trikeri-halbinsel
     public: true

@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-nordaegaeis-pagasitis-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Volos ohne Yachtliegeplätze, Einklarierungsablauf und Funk für Sportboote.
+  richtung: Im Nachlauf Yachtkai Volos, Einklarieren (Hafenamt, Zoll, Grenzpolizei) und UKW ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  art: fakt
+  schweregrad: wesentlich
+  befund: Tiefen im Hafen Volos nach den Unwettern 2023 nur aus Meldungen; neue amtliche Tiefenkarte noch nicht ausgewertet.
+  richtung: Neue Karte oder Bekanntmachung des Hydrographischen Dienstes auswerten und Kai- und Einfahrtstiefen anpassen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kleine Häfen im Golf (Milina, Kato Gatzea, Agria, Amaliapoli, Trikeri) ohne Liegeplatzangaben.
+  richtung: Im Nachlauf die Häfen und Anleger im Golf für Yachten beschreiben.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Bauwerkshöhe Kap Kavoulia: Pub. 132 nennt 9 m, Pub. 113 14 m; im Text weggelassen.'
+  richtung: Mit Karte oder griechischem Leuchtfeuerverzeichnis klären.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  art: fakt
+  schweregrad: gering
+  befund: 14 Orte ohne Position (u. a. Kap Arapis, Bucht von Platanias, Kap Angistri, Bucht von Sourpi).
+  richtung: Positionen aus Seekarte nachtragen.
+  status: offen
