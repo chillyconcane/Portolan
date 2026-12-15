@@ -1,0 +1,144 @@
+datum: '2026-12-15'
+quellcommit: 06fc8c929baa23c90f7a7737edd19fb3ea18f11a
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-molos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ithaka/sections/01-ueberblick.md
+  ueberschrift: Golf von Molos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atokos-insel
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ithaka/sections/01-ueberblick.md
+  ueberschrift: Atokos und Arkoudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vathi-ithaka
+  abschnitt: sec-01-02-vathi-und-frikes
+  pfad: chapters/01-ithaka/sections/02-vathi-und-frikes.md
+  ueberschrift: Vathi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-frikes-bucht
+  abschnitt: sec-01-02-vathi-und-frikes
+  pfad: chapters/01-ithaka/sections/02-vathi-und-frikes.md
+  ueberschrift: Frikes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kioni
+  abschnitt: sec-01-02-vathi-und-frikes
+  pfad: chapters/01-ithaka/sections/02-vathi-und-frikes.md
+  ueberschrift: Kioni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-afales
+  abschnitt: sec-01-02-vathi-und-frikes
+  pfad: chapters/01-ithaka/sections/02-vathi-und-frikes.md
+  ueberschrift: Golf von Afales
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fiskardo-kap
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/01-ueberblick.md
+  ueberschrift: Fiskardo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dafnoudi-kap
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/01-ueberblick.md
+  ueberschrift: Kap Dafnoudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-assos
+  abschnitt: sec-02-02-assos-und-die-offene-westseite
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/02-assos-und-die-offene-westseite.md
+  ueberschrift: Assos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-myrtos-bucht
+  abschnitt: sec-02-02-assos-und-die-offene-westseite
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/02-assos-und-die-offene-westseite.md
+  ueberschrift: Myrtos-Bucht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atheras-kap
+  abschnitt: sec-02-02-assos-und-die-offene-westseite
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/02-assos-und-die-offene-westseite.md
+  ueberschrift: Kap Atheras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gerogombos-kap
+  abschnitt: sec-02-02-assos-und-die-offene-westseite
+  pfad: chapters/02-fiskardo-und-nordkefalonia/sections/02-assos-und-die-offene-westseite.md
+  ueberschrift: Kap Gerogombos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dikhalia-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sami-und-poros/sections/01-ueberblick.md
+  ueberschrift: Kap Dikhalia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sami-bucht
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sami-und-poros/sections/01-ueberblick.md
+  ueberschrift: Sami
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agia-efimia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sami-und-poros/sections/01-ueberblick.md
+  ueberschrift: Agia Efimia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-poros-kefalonia
+  abschnitt: sec-03-02-poros-und-die-suedostkueste
+  pfad: chapters/03-sami-und-poros/sections/02-poros-und-die-suedostkueste.md
+  ueberschrift: Poros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kapri-kap
+  abschnitt: sec-03-02-poros-und-die-suedostkueste
+  pfad: chapters/03-sami-und-poros/sections/02-poros-und-die-suedostkueste.md
+  ueberschrift: Kap Kapri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mounda-kap
+  abschnitt: sec-03-02-poros-und-die-suedostkueste
+  pfad: chapters/03-sami-und-poros/sections/02-poros-und-die-suedostkueste.md
+  ueberschrift: Kap Mounda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-argostoli
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md
+  ueberschrift: Golf von Argostoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lixouri
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md
+  ueberschrift: Lixouri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-liakas-kap
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md
+  ueberschrift: Kap Liakas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-argostoli
+  abschnitt: sec-04-02-argostoli-innere-bucht-und-hindernisse
+  pfad: chapters/04-argostoli-und-lixouri/sections/02-argostoli-innere-bucht-und-hindernisse.md
+  ueberschrift: Argostoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vardiani-insel
+  abschnitt: sec-04-03-vardiani-und-suedliche-anfahrt
+  pfad: chapters/04-argostoli-und-lixouri/sections/03-vardiani-und-suedliche-anfahrt.md
+  ueberschrift: Vardiani
+  ebene: 3
+  bezug: ausgearbeitet

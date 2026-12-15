@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Vardiani und südliche Anfahrt.
+Der Abschnitt beschreibt die Insel Vardiani vor dem Golf von Argostoli und die Anfahrt von Süden.
 
 ## Kurzbeschreibung
 
-Vardiani und südliche Anfahrt.
+Vardiani mit Riff und Feuer, Durchfahrt zum Festland, Anfahrt von Kap Mounda.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.2, S. 133: 4 von 4 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 4 (Abschn. 8.2). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.2, S. 133; Feuer Pub. 113 (Nov. 2025) Nr. 14704. Keine Freigabe.
+
 ## Manuskript
 
-Die niedrige Insel Vardiani vor dem Golf ist von einem Riff unter 9 m Tiefe eingefasst, das nach Westen bis 0,5 sm vorsteht. Die Verbindung zum nördlichen Festland ist überwiegend unrein und nach der NGA nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Am Südostkap Mounda reicht ein Riff mit 2,4 m geringster Tiefe etwa 1,7 sm nach Südosten. Eine großzügig erscheinende Außenansteuerung ersetzt daher weder den Abstand zu den Riffen noch den Abgleich mit der aktuellen Karte.
+### Vardiani
+
+Die niedrige, schmale Insel liegt etwa 1,5 sm vor der Küste, 2,8 sm südwestlich von Kap Agios Nikolaos und vor der Einfahrt in den Golf von Argostoli. Ein Riff mit weniger als 9 m umgibt sie und reicht 0,3 sm nach Süden und 0,5 sm nach Westen. Auf der Südostseite steht ein runder Steinturm von 8 m mit dem Feuer Fl WR 7,5s, Feuerhöhe 11 m, Tragweite weiß 6 sm (Stand 2025); die Sektoren stehen in der Seekarte. Die Passage zwischen Vardiani und der Küste im Norden ist größtenteils unrein und bleibt kleinen Fahrzeugen mit Ortskenntnis vorbehalten.
+
+#### Anfahrt von Süden
+
+Wer von Osten kommt, rundet zuerst Kap Mounda mit seinem 1,7 sm weit reichenden Riff (Abschnitt 3.2) und folgt dann der Südküste über Kap Liakas und Kap Agios Nikolaos (Abschnitt 4.1). Vardiani passiert man südlich oder westlich mit Abstand zum Riff und läuft dann zwischen Kap Agios Georgios und Kap Lardhigos in den Golf ein.

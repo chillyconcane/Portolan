@@ -1,0 +1,68 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 3
+  uebereinstimmend: 1
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: NISOS ITHAKI / Limin Vathi
+  nr: '14656'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 38°23,1′N 20°42,2′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: NISOS ITHAKI / Limin Vathi
+  nr: '14656'
+  abschnitt: sec-01-02-vathi-und-frikes
+  liste:
+    kennung: Fl.W. 3s
+    position: 38°23,1′N 20°42,2′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 3s
+  - Fl G 4s
+  - Q G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 25, 50, 7, 8, 9 m; Liste: Feuerhöhe 25 m, Bauwerk 4.0 m'
+- id: fa-03
+  ort: NISOS KEFALLINIA / Akra Kapri
+  nr: '14696'
+  abschnitt: sec-03-02-poros-und-die-suedostkueste
+  liste:
+    kennung: Fl.(3)W.R. 9s
+    position: 38°06,5′N 20°48,9′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: null
+  text_kennung:
+  - Q G
+  - Fl R 4s
+  - Fl W 4s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16, 7, 8 m; Liste: Feuerhöhe 20 m, Bauwerk 4.0 m'

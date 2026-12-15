@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-kefalonia-und-ithaka-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-vathi-und-frikes
+  art: fakt
+  schweregrad: gering
+  befund: 'Kioni nur über Feuer belegt; Vathi: Liegeplätze für Yachten ohne aktuellen Beleg.'
+  richtung: 'Nachlauf: Hafenamt Ithaka bzw. Gemeinde.'
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Fiskardo: Liegeplätze, Versorgung, örtliche Regeln ohne Beleg.'
+  richtung: 'Nachlauf: Hafen- bzw. Gemeindequellen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Fährverbindungen Sami–Patras/Pisaetos aus dem Altstand entfernt; aktueller Stand fehlt.
+  richtung: 'Nachlauf: Fährbetreiber, nur falls für Yachten relevant.'
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-poros-und-die-suedostkueste
+  art: fakt
+  schweregrad: gering
+  befund: 'Poros: Tiefen und Liegeplätze im Hafen ohne Beleg.'
+  richtung: 'Nachlauf: Hafenquelle.'
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-argostoli-innere-bucht-und-hindernisse
+  art: fakt
+  schweregrad: gering
+  befund: 'Argostoli: Hafenamt-Kontakt Stand 2024 (UKW 12, kefalonia@hcg.gr); Yachtliegeplätze/Marina ohne Beleg.'
+  richtung: 'Nachlauf: hcg.gr, Marina-Betreiber.'
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen.
+  richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  status: offen
+- id: b-007
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Höhenbeschränkung 10 m beim Flughafen Kefalonia nur nach Pub. 132; Gebiet und Wortlaut fehlen.
+  richtung: 'Nachlauf: amtliche Bekanntmachung (HCG, HNHS), Gebiet in Karte.'
+  status: offen
