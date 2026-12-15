@@ -55,6 +55,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Rückgabe vom Gegenlesen einchecken (#573)](ruckgabe-vom-gegenlesen-einchecken.md)
 - [Material einbringen (#574)](material-einbringen.md)
 - [Anekdoten (#643)](anekdoten.md)
+- [Rechte-Prüfung (verbindlich, #650)](rechte-prufung.md)
 - [Hinweisliste je Abschnitt (verbindlich, #1031)](hinweisliste-je-abschnitt.md)
 - [Varianten (verbindlich, #646)](varianten.md)
 - [Erinnerungs-Queue (verbindlich, #1032)](erinnerungs-queue.md)
