@@ -31,7 +31,7 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 #### Ansteuerung
 
-Die Nehrung trägt das Feuer Fl.G 3s (40°23,1′ N 26°42,5′ E, Feuerhöhe 12 m, Nenntragweite 5 sm). Knapp 0,5 sm nördlich davon bezeichnet das Westkardinalzeichen Çardak Bankı (VQ(9) 10s) die Bank, die von der Nehrung ausläuft; das Zeichen an seiner Westseite passieren. Zu Strom und Versetzung in der Einfahrt siehe Band Reviergrundlagen.
+Die Nehrung trägt das Feuer Fl.G 3s (40°23,1′ N 26°42,6′ E, Feuerhöhe 12 m, Nenntragweite 7 sm). Knapp 0,5 sm nördlich davon bezeichnet das Westkardinalzeichen Çardak Bankı (VQ(9) 10s) die Bank, die von der Nehrung ausläuft; das Zeichen an seiner Westseite passieren. Zu Strom und Versetzung in der Einfahrt siehe Band Reviergrundlagen.
 
 #### Liegemöglichkeiten
 

@@ -208,3 +208,9 @@ zuordnungen:
   ueberschrift: Fener Adası (Mola Adaları)
   ebene: 3
   bezug: ausgearbeitet
+- orts_id: pl-mavikoy-marina
+  abschnitt: sec-04-02-mavikoy
+  pfad: chapters/04-avsa/sections/02-mavikoy.md
+  ueberschrift: Mavikoy Marina
+  ebene: 3
+  bezug: ausgearbeitet

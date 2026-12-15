@@ -25,22 +25,22 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 ## Manuskript
 
-### Lage und Abgrenzung
+#### Lage und Abgrenzung
 
 Der Band beginnt dort, wo die Dardanellen bei Lapseki und Gelibolu in das Marmarameer münden. Die Durchfahrt der Meerenge selbst, Lapseki und Gelibolu stehen im Band 7 der Türkischen Ägäis; Verkehrstrennung, Meldeverfahren und Strom der Meerengen stehen im Band Reviergrundlagen dieser Serie. Erster Ort auf der asiatischen Seite in diesem Band ist Çardak, gut 3 sm nordnordöstlich von Lapseki. Güneyli liegt am europäischen Ufer im Kreis Gelibolu und gehört nicht hierher.
 
 Von Çardak läuft die Südküste nach Osten an Kemer und Değirmencik vorbei bis Karabiga, rund 27 sm. Auf diesem Stück gibt es keinen Yachthafen, nur kleine Fischerhäfen und offene Ankerplätze.
 
-### Feuer und Seezeichen an der Einfahrt
+#### Feuer und Seezeichen an der Einfahrt
 
-- Çardak Burnu, auf der flachen Sandnehrung: Fl.G 3s, Feuerhöhe 12 m, Nenntragweite 5 sm, 40°23,1′ N 26°42,5′ E.
-- Çardak Bankı: Westkardinalzeichen VQ(9) 10s, 40°23,5′ N 26°42,5′ E, nördlich vor der Nehrung.
-- Gelibolu am gegenüberliegenden Ufer: Fl.W 5s, Feuerhöhe 34 m, Nenntragweite 15 sm, 40°24,6′ N 26°40,9′ E, mit Racon G und Nebelsignal.
+- Çardak Burnu, auf der flachen Sandnehrung: Fl.G 3s, Feuerhöhe 12 m, Nenntragweite 7 sm, 40°23,1′ N 26°42,6′ E.
+- Çardak Bankı: Westkardinalzeichen VQ(9) 10s, 40°23,6′ N 26°42,4′ E, nördlich vor der Nehrung.
+- Gelibolu am gegenüberliegenden Ufer: Fl.W 5s, Feuerhöhe 34 m, Nenntragweite 15 sm, 40°24,6′ N 26°41,0′ E, mit Racon G und Nebelsignal.
 - Zincirbozan Bankı, „Westeinfahrt Marmarameer“: Fl.W 10s, Nenntragweite 7 sm, 40°25,2′ N 26°45,2′ E, mit Radarreflektor.
 - Doğanaslan Bankı: Südkardinalzeichen, 40°29,8′ N 26°51,4′ E. Das Verzeichnis gibt die Kennung als Q(7)+LFl 15s an; an der Seekarte prüfen.
 
 Zincirbozan und Doğanaslan bezeichnen Bänke im Fahrwasser nordöstlich von Çardak. Wer von Çardak entlang der Südküste nach Osten fährt, bleibt südlich beider Zeichen.
 
-### Verkehr und Sperrgebiete
+#### Verkehr und Sperrgebiete
 
 Die Fähren zwischen Lapseki und Gelibolu kreuzen die Einfahrt rund um die Uhr. Am europäischen Ufer bei Gelibolu liegt das Marinesperrgebiet Çankaya Burnu, gut 2 sm nordnordwestlich von Çardak. Rund 2,75 sm ostnordöstlich des Feuers Gelibolu, also nördlich vor Çardak, steigen die Lotsen der Berufsschifffahrt über; dort ist mit langsam fahrenden und stoppenden Schiffen zu rechnen. Für fremde Handelsschiffe, die nach der Durchfahrt einen Marmara-Hafen anlaufen, gilt Lotsenpflicht; für Sportboote ist sie nicht vorgesehen.

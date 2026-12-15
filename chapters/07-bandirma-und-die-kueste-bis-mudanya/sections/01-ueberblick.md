@@ -25,17 +25,17 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 ## Manuskript
 
-### Lage und Abgrenzung
+#### Lage und Abgrenzung
 
 Die Bucht von Bandırma öffnet sich nach Norden; vor ihrer Westseite liegen Kapsül Burnu und die Mola Adaları. Ihr Westufer bildet die Kapıdağ-Halbinsel (Kapitel 6), am Kopf im Süden liegt Bandırma (7.2). Çayağzı an der Nordküste der Halbinsel und Fener Adası stehen in 7.3.
 
 Östlich der Bucht läuft die flache Südküste rund 42 sm bis Mudanya. Diesen Streifen beschreiben dieser Band und Band 5 (Östliches Marmarameer). Mudanya, Güzelyalı und Kumyaka stehen mit Häfen und Liegeplätzen in Band 5; hier steht, was für die Durchfahrt wichtig ist (7.4).
 
-### Verkehr
+#### Verkehr
 
 Bandırma ist einer der größten Häfen der Türkei. Fähren und Schnellfähren verbinden die Stadt täglich mit Istanbul; dazu kommen Frachter und Tanker zum Hafen und zum Bagfaş-Terminal nordwestlich der Stadt. Für Handelsschiffe über 500 BRZ gilt Lotsenpflicht.
 
-### Übungsgebiete
+#### Übungsgebiete
 
 - U-Boot-Übungsgebiet M-26 vor der Küste von der Bucht von Bandırma bis vor Mudanya, zwischen 40°22,7′ und 40°29,2′ N sowie 28°01,8′ und 28°47,1′ E.
 - Luftschießgebiet LT-D5 nördlich davon und teils darüber bis İmralı (siehe 6.1).
