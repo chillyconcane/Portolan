@@ -23,6 +23,8 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-cote-d-azur-grundlagen.yml.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395 (Schutzgebiet für Meeressäuger). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
+
 ## Manuskript
 
 Von West nach Ost nennt die NGA-Unterlagen außerdem:
@@ -41,3 +43,5 @@ Von West nach Ost nennt die NGA-Unterlagen außerdem:
 - Südöstlich von Beaulieu ist ein betonntes Gebiet für Ankern und Fischen gesperrt.
 - Vor Monaco ist zwischen den Häfen Cap-d’Ail und Fontvieille ein Streifen wegen des Hubschrauberlandeplatzes gesperrt. 28 sm südöstlich von Monaco liegen Messbojen auf der Verlängerung der französisch-italienischen Grenze.
 - Bei der Pointe de la Vieille vor Menton ist ein betonntes Gebiet für Ankern und Baggern gesperrt.
+
+Das Meer vor diesem Revier gehört zum Pelagos-Schutzgebiet für Meeressäuger, das Frankreich, Italien und Monaco gemeinsam eingerichtet haben. Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) reicht es von der Pointe Escampobariou auf der Presqu’île de Giens bis Fosso Chiarone in der Toskana und südlich bis zur Nordküste Sardiniens. Verhaltensregeln für Yachten nennt das Handbuch nicht.
