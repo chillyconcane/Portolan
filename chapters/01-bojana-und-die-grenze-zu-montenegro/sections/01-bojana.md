@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachtrag 09.12.2026:** Schriftliche Auskunft der Yachtagentur Saranda Summer Tours & Yachting, Sarandë (E-Mail vom 08.12.2026, src-interview-saranda-summer-tours-2026), als Betreiberangabe eingearbeitet (Himarë und Agenturgebühr, b-004, b-007). Nicht amtlich; Antwort des Hafenkapitanats Vlorë steht aus.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Albanien PDF-S. 14–15 (Einlaufgenehmigung, geöffnete Häfen, Anmeldefristen, Lotsen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-6.md`.
+
 ## Manuskript
 
 ### Gebrauch und Redaktionsstand
@@ -61,6 +63,8 @@ Zuständig sind vier Hafenkapitanate der albanischen Seeverwaltung (Drejtoria e 
 - **Sarandë:** vom Feuer von Porto Palermo bis Kep i Stilo, mit dem Kanal zum Butrint-See.
 
 Lotsenpflicht besteht in allen für den Verkehr geöffneten Häfen innerhalb der festgelegten Lotsengebiete. Vergnügungsfahrzeuge bis 30 m Länge sind davon befreit; ihre Bewegungen sind aber der Seeverkehrsüberwachung zu melden (Lotsenverordnung, Anordnung Nr. 82 vom 22.04.2024, Art. 3 bis 5).
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt weitere Bedingungen. Ausländische Fahrzeuge brauchen danach eine Genehmigung, um in die albanischen Hoheitsgewässer einzulaufen, und dürfen die für sie geöffneten Häfen nur auf zugelassenen Wegen ansteuern; als geöffnet führt es dieselben vier Häfen wie oben. Die Ankunft ist bei Abfahrt aus Italien, Slowenien, Kroatien, Montenegro oder Griechenland 48 Stunden vorher anzumelden, aus anderen Ländern fünf Tage vorher. Einen Lotsen schreibt das Handbuch für alle ausländischen Fahrzeuge ohne Größengrenze vor, abweichend von der Befreiung in der albanischen Lotsenverordnung. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie diese Regeln auf eine Sportyacht angewendet werden. Anlaufhafen, Anmeldefrist und Abfertigung deshalb vor der Überfahrt mit dem Hafenkapitanat oder dem Agenten klären.
 
 Nach Seglerberichten gibt es an der Küste keine Tankstellen für Yachten; Diesel kommt per Tankwagen und ist vorzubestellen, kleine Mengen nur mit Kanistern von der nächsten Autotankstelle. Die Marina Orikum nennt Unterstützung beim Tanken (siehe 6.3).
 
