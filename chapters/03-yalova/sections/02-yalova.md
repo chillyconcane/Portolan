@@ -29,7 +29,7 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 #### Ansteuerung
 
-Der Hafen Yalova (Samanlı) ist durch zwei Molenfeuer bezeichnet: Westmole Fl.G 3s bei 40°39,7′ N 29°14,7′ E, Ostmole Fl.R 3s bei 40°39,6′ N 29°14,8′ E, beide mit 9 m Feuerhöhe und 5 sm Nenntragweite. Weiter östlich tragen zwei Kaiköpfe gelbe Feuer Fl(4)Y 10s bei 40°39,6′ N 29°16,2′ E und 40°39,7′ N 29°16,8′ E.
+Der Hafen Yalova (Samanlı) ist durch zwei Molenfeuer bezeichnet: Westmole Fl.G 3s bei 40°39,7′ N 29°14,7′ E, Ostmole Fl.R 3s bei 40°39,6′ N 29°14,8′ E, beide mit 9 m Feuerhöhe und 8 sm Nenntragweite. Weiter östlich tragen zwei Kaiköpfe gelbe Feuer Fl(4)Y 10s bei 40°39,6′ N 29°16,2′ E und 40°39,7′ N 29°16,8′ E.
 
 #### Warnungen
 
