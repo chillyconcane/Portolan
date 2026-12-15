@@ -12,14 +12,14 @@ Der Leser kann Pendik und Tuzla einordnen und die Häfen und Marinas unterscheid
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `planned` |
-| 1.2 | Pendik | `planned` |
-| 1.3 | Tuzla | `planned` |
+| 1.1 | Überblick | `writing` |
+| 1.2 | Pendik | `writing` |
+| 1.3 | Tuzla | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

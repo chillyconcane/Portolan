@@ -183,3 +183,16 @@ places:
   - Kumyaka Balikci Barinagi
   sections:
   - sec-07-02-guzelyali-und-kumyaka
+- id: pl-eskihisar
+  name: Eskihisar
+  kind: Hafen
+  aliases:
+  - Eskihisar Balıkçı Barınağı
+  sections:
+  - sec-02-02-darica-und-hereke
+- id: pl-burgaz-mudanya
+  name: Burgaz (Mudanya)
+  kind: Anleger
+  aliases: []
+  sections:
+  - sec-06-02-mudanya

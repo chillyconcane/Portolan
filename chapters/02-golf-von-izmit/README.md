@@ -12,14 +12,14 @@ Der Leser kann den Golf von İzmit mit seinen Industrie-, Werft- und Fischereipl
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `planned` |
-| 2.2 | Darıca und Hereke | `planned` |
-| 2.3 | Gölcük und Karamürsel | `planned` |
+| 2.1 | Überblick | `writing` |
+| 2.2 | Darıca und Hereke | `writing` |
+| 2.3 | Gölcük und Karamürsel | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

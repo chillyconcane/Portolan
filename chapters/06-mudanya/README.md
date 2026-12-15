@@ -12,14 +12,14 @@ Der Leser kann Mudanya und die umliegenden Häfen und Marinas einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `planned` |
-| 6.2 | Mudanya | `planned` |
-| 6.3 | Trilye und Zeytinbağı | `planned` |
+| 6.1 | Überblick | `writing` |
+| 6.2 | Mudanya | `writing` |
+| 6.3 | Trilye und Zeytinbağı | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

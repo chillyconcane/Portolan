@@ -6,20 +6,20 @@ Yalova und die Küste bis Çınarcık und Esenköy.
 
 ## Ziel des Kapitels
 
-Der Leser kann Yalova und die südliche Küste des Golf von İzmit einordnen.
+Der Leser kann Yalova und die südliche Küste des Golfs von İzmit einordnen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `planned` |
-| 3.2 | Yalova | `planned` |
-| 3.3 | Çınarcık und Esenköy | `planned` |
+| 3.1 | Überblick | `writing` |
+| 3.2 | Yalova | `writing` |
+| 3.3 | Çınarcık und Esenköy | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

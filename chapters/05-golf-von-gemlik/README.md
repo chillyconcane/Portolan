@@ -12,14 +12,14 @@ Der Leser kann die Häfen und Marinas im Golf von Gemlik einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `planned` |
-| 5.2 | Gemlik und Kurşunlu | `planned` |
-| 5.3 | Çeşmealtı und Kumla | `planned` |
+| 5.1 | Überblick | `writing` |
+| 5.2 | Gemlik und Kurşunlu | `writing` |
+| 5.3 | Çeşmealtı und Kumla | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

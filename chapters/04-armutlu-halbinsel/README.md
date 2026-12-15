@@ -12,14 +12,14 @@ Der Leser kann die Ankerplätze und Häfen der Armutlu-Halbinsel unterscheiden.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `planned` |
-| 4.2 | Armutlu und Fıstıklı | `planned` |
-| 4.3 | Kapaklı | `planned` |
+| 4.1 | Überblick | `writing` |
+| 4.2 | Armutlu und Fıstıklı | `writing` |
+| 4.3 | Kapaklı | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

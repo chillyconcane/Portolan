@@ -12,13 +12,13 @@ Der Leser kann den Überlappungsstreifen einordnen und weiß, wo die Ortsbeschre
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `planned` |
-| 7.2 | Güzelyalı und Kumyaka | `planned` |
+| 7.1 | Überblick | `writing` |
+| 7.2 | Güzelyalı und Kumyaka | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Noch nicht begonnen.
+Arbeitsfassung vom 15.12.2026; die Abschnitte sind geschrieben, aber nicht abgeschlossen. Der Fachabgleich der Ortsangaben mit Betreibern und Hafenbehörden steht aus.

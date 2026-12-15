@@ -1,7 +1,7 @@
 # Begleitdatei zur Ortsgliederung (#124): Orts-IDs zu Abschnitt, Dateipfad und Überschrift.
 # Kein natives Unterabschnittsmodell; die ###-Überschriften je Ort folgen mit der Ausarbeitung.
 format: 1
-stand: '2026-12-14'
+stand: '2026-12-15'
 zuordnungen:
 - section: sec-01-02-pendik
   pfad: chapters/01-pendik-und-tuzla/sections/02-pendik.md
@@ -21,6 +21,7 @@ zuordnungen:
   orte:
   - pl-darica
   - pl-hereke
+  - pl-eskihisar
 - section: sec-02-03-golcuk-und-karamursel
   pfad: chapters/02-golf-von-izmit/sections/03-golcuk-und-karamursel.md
   ueberschrift: "2.3 Gölcük und Karamürsel"
@@ -69,6 +70,7 @@ zuordnungen:
   orte:
   - pl-mudanya
   - pl-midye-ciftligi
+  - pl-burgaz-mudanya
 - section: sec-06-03-trilye-und-zeytinbagi
   pfad: chapters/06-mudanya/sections/03-trilye-und-zeytinbagi.md
   ueberschrift: "6.3 Trilye und Zeytinbağı"

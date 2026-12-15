@@ -1,0 +1,173 @@
+references:
+- id: src-nga-lol-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: 'Ausgabe November 2025, Informationsstand 15.11.2025. Für Band 5 ausgewertet: Nr. 17192 bis 17300
+    (İmralı, Golf von Gemlik, Mudanya, Armutlu, Yalova, Golf von İzmit, Tuzla, Pendik). Die Länge bei
+    Nr. 17296 (Pendik) und 17288 passt nicht zur Lage; vor Verwendung am Original prüfen.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1SFddli_35GunwLhF1mVhpxHlm4mRJXzT/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: '17. Auflage 2026, berichtigt bis 29.10.2026. Für Band 5 geprüft (Q3d, 15.12.2026): Sector 20
+    endet mit der Annäherung an die Dardanellen; das östliche Marmarameer wird nicht beschrieben. Nur
+    als Nachweis der Lücke geführt.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://drive.google.com/file/d/1PUS4CftLvkwXqm2pl46SRkHxJ1gkQ0-c/view?usp=drivesdk
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: '18. Auflage 2025, berichtigt bis 24.09.2026. Für Band 5 ausgewertet: Turkey, Bridges (Osman-Gazi-Brücke),
+    Local Magnetic Anomalies (İmralı), Firing and Training Areas (Tuzla Bay), Submarine Exercise Areas
+    (M-21 bis M-31), Pilotage (İzmit Körfezi, Gemlik, Tuzla) und Appendix IV (Naval Prohibited/Security
+    Areas Pendik, Tuzla, İzmit Bay, Körfez, Dil Point, Yalova, İmralı). Planungs- und Sicherheitsangaben,
+    keine Enroute-Beschreibung.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-navily-2026-12-14
+  type: webpage
+  title: Navily – strukturierte Community-Hinweise Marmarameer
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 14
+  language: en
+  note: Nutzergenerierte Angaben, keine amtliche Quelle und kein Buchbeleg (Evidenz C). Nur strukturierte
+    Felder aus research/community-hinweise-2026-12-14.md verwendet; im Manuskript als Seglerhinweise gekennzeichnet;
+    keine Zitate, keine Nutzernamen.
+  gw:
+    kind: web
+    license: Nutzungsbedingungen am 14.12.2026 nicht abschließend geklärt
+- id: src-dockwalk-2026-12-15
+  type: webpage
+  title: 'Dockwalk Superports: Marina-Einträge Türkei'
+  author:
+  - literal: Dockwalk
+  URL: https://www.dockwalk.com/superports/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Branchenverzeichnis, Suchvorschau am 15.12.2026 ausgewertet (Ataköy Marina, Setur Yalova Marina,
+    Viaport Marina). Evidenz B; Angaben nicht vom Betreiber bestätigt.
+  gw:
+    kind: web
+- id: src-coastguidetr-2026-12-15
+  type: webpage
+  title: 'Coast Guide TR: Viaport Marina; Marintürk Pendik Marina (City Port)'
+  author:
+  - literal: Coast Guide TR
+  URL: https://coastguidetr.com/en/marina/500090101/marinturk-pendik-marina-city-port
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Marinaverzeichnis, Suchvorschau am 15.12.2026 ausgewertet (Viaport Marina 500060102, Marintürk
+    Pendik 500090101). Evidenz B.
+  gw:
+    kind: web
+- id: src-portbooker-2026-12-15
+  type: webpage
+  title: 'Portbooker: Marinturk Istanbul City Port'
+  author:
+  - literal: Portbooker
+  URL: https://portbooker.com/en/marinas/marinturk-istanbul-city-port/istanbul/istanbul-province/turkey
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Marinaverzeichnis, Suchvorschau am 15.12.2026; weicht bei der Platzzahl ab (820). Evidenz B.
+  gw:
+    kind: web
+- id: src-noonsite-2026-12-15
+  type: webpage
+  title: 'Noonsite: Marinturk Istanbul City Port; Mudanya – Docking'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/turkey/marmara-sea/mudanya/view/docking
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: 'Revierportal. Direktabruf am 15.12.2026 mit HTTP 403 abgewiesen; nur die Suchvorschau gelesen
+    (Mudanya: drei Liegemöglichkeiten Zentrum, Burgaz, Trilye; Marintürk UKW 73). Evidenz B, nicht im
+    Volltext geprüft.'
+  gw:
+    kind: web
+- id: src-predictwind-2026-12-15
+  type: webpage
+  title: 'PredictWind Marinas: Türkiye'
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com/marinas/trkiye/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  language: en
+  note: Marinaverzeichnis, Suchvorschau am 15.12.2026 (Ataköy, Setur Kalamış-Fenerbahçe, Setur Yalova).
+    Evidenz B.
+  gw:
+    kind: web
