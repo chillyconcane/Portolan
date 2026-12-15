@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band beschreibt die Ostküste Korsikas von Bastia bis zum Golfe de Santa Manza: die flache Küste mit Lagunen, Terminals und dem Yachthafen Campoloro, Solenzara, die felsigen Buchten von Favone, Pinarellu und San Ciprianu, den Golf und Hafen von Porto-Vecchio, die Cerbicale-Inseln und Rondinara. Er nennt Landmarken, Gefahren, Feuer, Ankerplätze und die Regeln in Hafenzufahrten und Schutzgebieten; Wind, Funk, Einreise und die Regeln der ganzen Insel behandelt der Grundlagenband der Serie.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, und mit dessen Neuausgabe vom Oktober 2026; die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
