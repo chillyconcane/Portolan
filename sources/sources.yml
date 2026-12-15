@@ -161,3 +161,54 @@ references:
     kind: decree
     license: Amtliches Werk, im Internet veröffentlicht
     attribution: Republik Türkei, Ministerium für Verkehr und Infrastruktur
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  language: en
+  note: '17. Auflage 2026, Stand 29.10.2026. Am 15.12.2026 für Abschnitt 1.3 gegengelesen: Abschn. 20.23
+    (PDF-S. 303) beschreibt wie die 16. Auflage nur die Dardanellen-Einfahrt bis zur Çanakkale-Brücke;
+    Marmarameer und Bosporus sind nicht beschrieben.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  language: en
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für Abschnitte 1.3 und 7.2: Türkei, Kompassablenkung İmralı (PDF-S. 750),
+    Schieß- und Übungsgebiete mit Ankündigungsfrist (PDF-S. 750, 753), U-Boot-Übungsgebiete (PDF-S. 764),
+    Marinesperr- und Sicherheitsgebiete (PDF-S. 773–775). Planungsleitfaden für die Berufsschifffahrt,
+    kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
