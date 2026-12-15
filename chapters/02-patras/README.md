@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Patras: Hafenräume | `revision` |
-| 2.2 | Wetter, Strom und Reede | `revision` |
+| 2.1 | Araxos, Südufer und Patras | `revision` |
+| 2.2 | Golf von Patras: Wind, Strom und Reede | `revision` |
 
 ## Kapitelstatus
 

@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-golf-von-patras-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Mesolongi: Fahrwassertiefe 5,5 m nur mit Stand 1993; häufige Versandung, keine aktuelle Tiefe; Yachtliegeplätze
+    ohne Beleg.'
+  richtung: 'Nachlauf: Hafenamt Mesolongi, aktuelle Tiefen und Liegeplätze.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
+  art: fakt
+  schweregrad: gering
+  befund: 'Krioneri: Pier 3,7 m und Rinne 4 m ohne Jahresangabe.'
+  richtung: 'Nachlauf: aktueller Stand Hafen Krioneri.'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marina Patras: Liegeplätze, Tiefen, Versorgung ohne Beleg; Hafenamt-Kontakt Stand 2024.'
+  richtung: 'Nachlauf: Marina-Betreiber, Hafenamt Patras.'
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-wetter-strom-und-reede
+  art: fakt
+  schweregrad: gering
+  befund: Bauarbeiten im Hafen Patras nur mit Stand 2013 gemeldet; heutiger Zustand offen.
+  richtung: 'Nachlauf: Hafengesellschaft Patras.'
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Brücke Rio–Antirrio: Feuer mit Racon nicht in Pub. 113 gefunden; Durchfahrtshöhen je Brückenfeld und Regeln für
+    Sportboote ohne amtliche Zweitquelle.'
+  richtung: 'Nachlauf: Küstenwache/Brückenbetreiber, Durchfahrtsregeln.'
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) Abschn. 7.14–7.20 gelesen, inhaltlich gleich.
+  richtung: 'Nachlauf: amtliche Zweitquellen (Hafenämter, HNHS).'
+  status: offen

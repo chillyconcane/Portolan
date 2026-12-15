@@ -1,22 +1,22 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: 'Patras: Hafenräume'
+title: Araxos, Südufer und Patras
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.1 Patras: Hafenräume
+# 2.1 Araxos, Südufer und Patras
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Patras: Hafenräume.
+Der Abschnitt beschreibt das Südufer des Golfs von Kap Araxos bis Kap Agia und die Häfen von Patras mit Marina, Feuern und Landmarken.
 
 ## Kurzbeschreibung
 
-Patras: Hafenräume.
+Kap Araxos mit Bänken, Wracks und Sperrgebiet, Militärhafen Papas, Südufer bis Patras, Nord- und Südhafen, Marina, Hafenfeuer, Landmarken, Hafenamt, Übungsgebiet, Kap Agia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,46 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Übungsgebiet Minenkriegführung westlich Patras, Ankündigung 48 h: Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, PDF-S. 331. Befund `quellen-abgleich/q6-mar-ion.md`, V3.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten. Belege: Pub. 132 (2020) Abschn. 7.14, S. 124; 7.16, S. 124–125; 7.18, S. 125; Feuer Pub. 113 (Nov. 2025) Nr. 14744, 14750, 14752, 14761, 14763, 14763.5, 14764, 14768, 14776, 14780. Hafenräume nach dem Webauftritt der Hafengesellschaft (`src-olpa-patras-haefen-2026`). Hafenamt-Kontakt (UKW 12 und 18, patra@hcg.gr) Stand 2020/2024; amtlich prüfen, Nachlauf. Marina-Liegeplätze ohne Beleg. Übungsgebiet nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), PDF-S. 331, wie im Altstand. Keine Freigabe.
+
 ## Manuskript
 
-Patras liegt an der Südseite des Golfs und besitzt zwei große, durch abgesetzte Wellenbrecher geschützte Hafenkomplexe. Die NGA beschreibt Handels-, Fähr- und Ro-Ro-Verkehr sowie eine größere Marina nördlich des Haupthafens. Die Hafenbehörde unterscheidet im aktuellen Webauftritt Nord- und Südhafen und nennt eine Marina im Stadtzentrum. Die damaligen Handelsliegeplätze reichen von 6,5 bis 12 m. Panachaiko im östlichen Hinterland, die mehrkuppelige Pantokrator-Kirche und die Burg bilden größere Orientierungspunkte. Die Aufzählung der Handelskais ist kein heutiger Marina-Liegeplatzplan. Vor der Südküste westlich von Patras liegt ein Übungsgebiet der Marine für Minenkriegführung; Übungen werden 48 Stunden vorher bekanntgemacht.
+### Kap Araxos
+
+Kap Araxos, auch Kap Pappas, bildet den südlichen Eckpunkt der Golfeinfahrt. Bänke mit weniger als 11 m Wassertiefe reichen bis 1 sm seewärts. Ein gefährliches Wrack liegt etwa 1,2 sm, ein weiteres mit 16 m Wassertiefe etwa 3 sm westsüdwestlich des Kaps. Vor der Küste um das Kap liegt ein Sperrgebiet, das bis 1,5 sm vom Ufer reicht.
+
+Feuer Kap Araxos: LFl(2) W 20s, Feuerhöhe 7 m, Tragweite 10 sm (Stand 2025).
+
+### Papas
+
+Dicht östlich liegt Kap Vardia mit der auffälligen Ruine eines Turms. In der Lagune zwischen beiden Kaps liegt Papas, ein kleiner, durch einen Wellenbrecher geschützter Hafen, den das Militär nutzt.
+
+### Südufer bis Patras
+
+Von Kap Vardia verläuft das Südufer 15 sm nach Osten bis Patras, niedrig und sandig, mit mehreren Dörfern am Strand.
+
+Feuer (Stand 2025): Lakkopetra Fl Y 3s, Feuerhöhe 6 m, Tragweite 3 sm; Kato Achaia, Pierkopf bei Alyki, Fl WR 3s, Feuerhöhe 8 m, Tragweite weiß 5 sm, rot 3 sm.
+
+### Patras
+
+Die Stadt liegt am Südufer und ist von See aus gut auszumachen. Vor ihr liegen zwei große Hafenanlagen mit mehreren Becken, geschützt durch einen langen, frei liegenden Wellenbrecher. Man läuft direkt aus dem Golf an und fährt nördlich oder südlich um den jeweiligen Wellenbrecher ein. Die Hafengesellschaft unterscheidet Nordhafen und Südhafen und nennt eine Marina im Stadtzentrum. Die Handelskais für Stückgut, Ro-Ro-, Fähr- und Containerschiffe haben 6,5 bis 12 m Wassertiefe; sie sind kein Liegeplatzplan für Yachten. Eine ausgedehnte Marina mit eigenem Wellenbrecher liegt dicht nördlich des Haupthafens.
+
+Feuer (alle Stand 2025): Marina, Nordkopf des Wellenbrechers F G, Feuerhöhe 6 m, Tragweite 1 sm; Wellenbrecherkopf Fl G 5s, Feuerhöhe 12 m, Tragweite 8 sm; Astingos-Pier Fl R 5s, Feuerhöhe 7 m, Tragweite 8 sm; Kalavryta-Mole Fl G 1,5s, Feuerhöhe 7 m, Tragweite 3 sm; Agios-Andreas-Mole Fl G 6s, Feuerhöhe 8 m, Tragweite 10 sm; Knick des frei liegenden Wellenbrechers Fl G 1,5s, Feuerhöhe 3 m, Tragweite 3 sm.
+
+#### Landmarken
+
+Der 1929 m hohe Panachaiko steht 9 sm ostsüdöstlich des Hafens. In der Stadt fallen die Kirche Agios Pantokratoras mit drei Kuppeln, etwa 0,8 sm südsüdöstlich des Wellenbrecherknicks, die Burg auf einem Hügel und ein hoher Schornstein im Norden der Stadt auf.
+
+#### Hafenamt
+
+Das Hafenamt ist auf UKW-Kanal 12 und 18 erreichbar, E-Mail patra@hcg.gr (Stand 2024).
+
+#### Übungsgebiet
+
+Vor der Südküste westlich von Patras liegt ein Übungsgebiet der Marine für Minenkriegführung. Übungen werden 48 Stunden vorher bekanntgemacht.
+
+### Kap Agia
+
+Das niedrige Kap liegt 1,7 sm nordnordöstlich von Patras, dicht nördlich des Feuers steht ein Turm. Westlich des Kaps ist ein Bereich für Wasserflugzeuge eingerichtet.
+
+Feuer Kap Agia: Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
