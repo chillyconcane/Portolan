@@ -212,6 +212,28 @@ references:
     genaue Links und Prüfgrenzen in research/kartenabgleich-2026-12-08.yml. Keine nautische Bestätigung.
   author:
   - literal: Google
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für die Abschnitte 4.1, 6.1, 7.1 und 10.1: Kroatien, Schießgebiete P-4 und P-5 (PDF-S. 184–185), Sperrbuchten Dugi otok (PDF-S. 188). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub113-2025-11
   type: book
   title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean

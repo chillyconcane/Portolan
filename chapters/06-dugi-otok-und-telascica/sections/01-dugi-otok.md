@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Sperrgebiete Kroatien PDF-S. 188. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-4.md`.
+
 ## Manuskript
 
 
@@ -52,3 +54,7 @@ Božava an der Nordostküste hat drei Liegemöglichkeiten. In der Einfahrt stehe
 ### Brbinj und Uvala Lučina
 
 Am Stadtkai von Brbinj liegen Muringe für etwa 20 Yachten auf 2 bis 4 m. Die Fähre nach Zadar legt gegenüber in der Uvala Lučina an. Feuer stehen auf Rt Koromašnjak bei Brbinj (Fl W 3s) und in Lučina (Fl R 3s, Stand 2025).
+
+### Gesperrte Buchten an der Nordostküste
+
+Das Planungshandbuch Pub. 140 (Stand 2026) nennt an der Nordostküste von Dugi otok drei Buchten, in denen die Fahrt verboten ist: Zagračina, Dumboka und Bukašin. Nach den angegebenen Positionen liegt die erste dicht bei Božava, die letzte zwischen Božava und Brbinj; die Position der Dumboka ist in der Quelle fehlerhaft. Das Handbuch richtet sich an die Berufsschifffahrt. Ob die Verbote heute gelten und wo sie genau beginnen, ist vor dem Ankern mit berichtigter Karte und Hafenbehörde zu klären.
