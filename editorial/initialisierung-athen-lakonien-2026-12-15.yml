@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-athen-lakonien-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Neapoli: Pier nur als beschädigt gemeldet; heutiger Hafen, Tiefen und Liegeplätze fehlen.'
+  richtung: Hafenhandbuch, Luftbild oder Hafenbehörde.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kythira: Liegeplätze und Tiefen für Yachten in Kapsali, Diakofti und Agia Pelagia fehlen; nur Seehandbuch und Feuer.'
+  richtung: Hafenhandbuch oder Hafenbehörde Kythira.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-03-antikythira-und-die-aeusseren-passagen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Antikythira, Potamos: Tiefen und Liegeplätze des Hafens fehlen.'
+  richtung: Hafenhandbuch oder Luftbild.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Monemvasia: Liegeplätze für Yachten im kleinen Hafen und in Gefyra fehlen.'
+  richtung: Hafenhandbuch, Hafenbehörde.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-02-reede-fallboeen-und-schwemmland
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnittstitel „Reede, Fallböen und Schwemmland“ nennt Sachthemen; der Abschnitt beschreibt die Mani-Buchten und
+    die Ostseite des Golfs.
+  richtung: Titel bei der Durchsicht ändern, etwa „Mani-Buchten und Ostseite des Golfs“.
+  status: offen

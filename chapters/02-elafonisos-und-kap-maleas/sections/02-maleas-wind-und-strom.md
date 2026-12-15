@@ -12,16 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Maleas: Wind und Strom.
+Die Elafonisos-Straße mit Verkehr, Wind und Kabeln sowie Kap Zovollo und Kap Maleas mit Fallböen und Strom beschreiben.
 
 ## Kurzbeschreibung
 
-Maleas: Wind und Strom.
+Direkter Weg von Westen in die Ägäis, starker Verkehr; kräftiger Wind und plötzliche Wetterwechsel, westlich von Maleas Nordwest, östlich Nord bis Nordost; Seekabel; Kap Maleas 553 m mit schweren Fallböen; Strom meist westwärts um 1 kn.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.2–12.15; gedruckte S.195–199, PDF-S.191–195.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.9, 12.10 (Kabel) und 12.15, S. 196 bis 198. Feuer Pub. 113 (Nov. 2025) Nr. 15040, 15044; Bauwerk Kap Maleas: Pub. 132 15 m, Pub. 113 49 Fuß. Keine Freigabe.
 
 ## Manuskript
 
-Die Elafonisos-Straße wird in beiden Richtungen stark befahren. Häufig treten kräftiger Wind und plötzliche Wetterwechsel auf; westlich Maleas kann Nordwest stehen, während östlich Nord bis Nordost weht. Maleas selbst ist ein hohes markantes Vorgebirge, an dem schwere Fallböen von den Bergen auftreten. Der Strom setzt meist westwärts um 1 kn, Richtung und Stärke wechseln aber mit dem Wind. Diese Unterschiede auf kurzer Strecke prägen die Passageplanung.
+### Elafonisos-Straße
+
+Die Elafonisos-Straße (36°25′N 23°00′E) führt zwischen Elafonisos und dem Südostende der Peloponnes im Norden und Kythira im Süden hindurch. Sie ist der kürzeste Weg von Westen in die Ägäis, aber die engste der drei Passagen zwischen dem griechischen Festland und Kreta. In beiden Richtungen herrscht starker Verkehr.
+
+Kräftiger Wind und plötzliche Wetterwechsel sind hier häufig. Westlich von Kap Maleas kann Nordwest wehen, während östlich davon Nord oder Nordost steht. Mehrere Seekabel queren die Straße; ihre Lage zeigt die Seekarte.
+
+### Kap Zovollo
+
+Kap Zovollo, die Südspitze der Halbinsel östlich der Bucht von Neapoli, zeigt Fl W 7s, 13 m, 12 sm (Stand 2025).
+
+### Kap Maleas
+
+Kap Maleas (36°26′N 23°12′E), die Südostspitze der Peloponnes, ist ein steiles, 553 m hohes Vorgebirge. 1 sm nördlich der Spitze steht ein auffälliger viereckiger Turm mit Wohnhaus, rund 15 m hoch, mit Fl W 10s, 40 m, 17 sm (Stand 2025). Von den hohen Bergen darüber fallen häufig heftige Böen. Nach Norden bis zum Kopf des Argolischen Golfs ist die Küste gebirgig, sehr zerklüftet und unwirtlich.
+
+Vor Kap Maleas setzt der Strom meist mit 1 kn nach Westen; Stärke und Richtung ändern sich aber mit dem Wind.

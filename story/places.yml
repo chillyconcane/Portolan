@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-gythio
-  name: "Gythio"
-  kind: "Ort"
+  name: Gythio
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,32 +10,24 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-fallboeen
-  name: "Fallböen"
-  kind: "Ort"
-  sections:
-  - sec-01-02-reede-fallboeen-und-schwemmland
-- id: pl-schwemmland
-  name: "Schwemmland"
-  kind: "Ort"
-  sections:
-  - sec-01-02-reede-fallboeen-und-schwemmland
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-elafonisos
-  name: "Elafonisos"
-  kind: "Ort"
+  name: Elafonisos
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 36.4836
-    lon: 22.9590
+    lon: 22.959
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-maleas
-  name: "Kap Maleas"
-  kind: "Kap"
+  name: Kap Maleas
+  aliases:
+  - Maleas
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-maleas-wind-und-strom
@@ -46,10 +37,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-neapoli
-  name: "Neapoli"
-  kind: "Ort"
+  name: Neapoli
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -58,52 +49,59 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kythira
-  name: "Kythira"
-  kind: "Ort"
+  name: Kythira
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 36.2580
+    lat: 36.258
     lon: 23.0024
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-antikythira
-  name: "Antikythira"
-  kind: "Ort"
+  name: Antikythira
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 35.8667
+    lon: 23.3
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.13, Minutenangabe"
 - id: pl-diakofti
-  name: "Diakofti"
-  kind: "Ort"
+  name: Diakofti
+  kind: Ort
   sections:
   - sec-03-02-ostkueste-diakofti-und-agia-pelagia
   position:
-    lat: 36.2630
+    lat: 36.263
     lon: 23.0759
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-agia-pelagia
-  name: "Agia Pelagia"
-  kind: "Ort"
+  name: Agia Pelagia
+  kind: Ort
   sections:
   - sec-03-02-ostkueste-diakofti-und-agia-pelagia
   position:
     lat: 36.3254
-    lon: 22.9820
+    lon: 22.982
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-monemvasia
-  name: "Monemvasia"
-  kind: "Ort"
+  name: Monemvasia
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -112,9 +110,446 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-noerdliche-reeden
-  name: "Nördliche Reeden"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-lakonischer-golf
+  name: Lakonischer Golf
+  kind: Golf
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.6
+    lon: 22.65
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Golfmitte, genähert"
+- id: pl-kranai
+  name: Kranai
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.7517
+    lon: 22.575
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15008"
+- id: pl-kolokithia
+  name: Kolokithia
+  kind: Bucht
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.6
+    lon: 22.5
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.5, Minutenangabe"
+- id: pl-skoutari
+  name: Skoutari
+  kind: Bucht
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.65
+    lon: 22.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.5, S. 196, PDF-S. 192: 36°39''N., 22°31''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-evrotas
+  name: Evrotas
+  kind: Fluss
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.8
+    lon: 22.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.7, S. 196, PDF-S. 192: 36°48''N., 22°40''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-elaia
+  name: Elaia
+  kind: Hafen
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.75
+    lon: 22.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.7, S. 196, PDF-S. 192: 36°45''N., 22°48''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-xili
+  name: Kap Xili
+  kind: Kap
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.655
+    lon: 22.82
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15020"
+- id: pl-plitra
+  name: Plitra
+  kind: Hafen
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.6833
+    lon: 22.8333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15024"
+- id: pl-kap-archangelos
+  name: Kap Archangelos
+  kind: Kap
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.62
+    lon: 22.86
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "2,7 sm SO von Kap Xili nach NGA Pub. 132 (2026) Abschn. 12.7, genähert"
+- id: pl-kap-kakavlaki
+  name: Kap Kakavlaki
+  kind: Kap
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  position:
+    lat: 36.6
+    lon: 22.88
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "1,5 sm SO von Kap Archangelos nach NGA Pub. 132 (2026) Abschn. 12.7, genähert"
+- id: pl-kap-koulendi
+  name: Kap Koulendi
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.56667
+    lon: 22.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.8, S. 196, PDF-S. 192: 36°34''N., 22°56''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-agia-maria
+  name: Kap Agia Maria
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.46667
+    lon: 22.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.8, S. 197, PDF-S. 193: 36°28''N., 22°56''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-elafonisos-strasse
+  name: Elafonisos-Straße
+  kind: Meerenge
+  sections:
+  - sec-02-02-maleas-wind-und-strom
+  position:
+    lat: 36.4167
+    lon: 23.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.9, Minutenangabe"
+- id: pl-kap-zovollo
+  name: Kap Zovollo
+  kind: Kap
+  sections:
+  - sec-02-02-maleas-wind-und-strom
+  position:
+    lat: 36.43
+    lon: 23.1283
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15040"
+- id: pl-kap-spathi
+  name: Kap Spathi
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.38
+    lon: 22.9467
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15048"
+- id: pl-kap-armenopetra
+  name: Kap Armenopetra
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.33
+    lon: 22.89
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "5 sm SW von Kap Spathi nach NGA Pub. 132 (2026) Abschn. 12.10, genähert"
+- id: pl-fana-kopia
+  name: Fana Kopia
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.27
+    lon: 22.91
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "zwischen Kap Koufogialos und Kap Limniona nach NGA Pub. 132 (2026) Abschn. 12.10, genähert"
+- id: pl-lindo-und-strongila
+  name: Lindo und Strongila
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.2
+    lon: 22.9
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.10, Minutenangabe Lindo"
+- id: pl-kapsali
+  name: Kapsali
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.1417
+    lon: 23.0017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15052"
+- id: pl-kap-kapello
+  name: Kap Kapello
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.13333
+    lon: 23.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.10, S. 197, PDF-S. 193: 36°08''N., 23°03''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-agios-nikolaos
+  name: Agios Nikolaos
+  kind: Bucht
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  position:
+    lat: 36.2233
+    lon: 23.0817
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15060"
+- id: pl-dragonera-inseln
+  name: Dragonera-Inseln
+  kind: Insel
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  position:
+    lat: 36.2167
+    lon: 23.1
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.11, Minutenangabe"
+- id: pl-makronisi
+  name: Makronisi
+  kind: Insel
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  position:
+    lat: 36.26667
+    lon: 23.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.11, S. 198, PDF-S. 194: 36°16''N., 23°05''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kythira-passage
+  name: Kythira-Passage
+  kind: Meerenge
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 36.0833
+    lon: 23.0833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.12, Minutenangabe"
+- id: pl-avgo
+  name: Avgo
+  kind: Insel
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 36.1
+    lon: 23.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.12, S. 198, PDF-S. 194: 36°06''N., 23°00''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kofinidia
+  name: Kofinidia
+  kind: Insel
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 36.1
+    lon: 23.15
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.12, Minutenangabe"
+- id: pl-pori
+  name: Pori
+  kind: Insel
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 35.96667
+    lon: 23.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.12, S. 198, PDF-S. 194: 35°58''N., 23°15''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-poreti-und-navtilos
+  name: Poreti und Navtilos
+  kind: Insel
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 35.94
+    lon: 23.22
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "2 sm SW von Pori nach NGA Pub. 132 (2026) Abschn. 12.12, genähert"
+- id: pl-potamos
+  name: Potamos
+  kind: Hafen
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 35.89
+    lon: 23.2967
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15080, Kap Kastro"
+- id: pl-antikythira-strasse
+  name: Antikythira-Straße
+  kind: Meerenge
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  position:
+    lat: 35.75
+    lon: 23.4167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 12.14, Minutenangabe"
+- id: pl-kap-kamili
+  name: Kap Kamili
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.52
+    lon: 23.13
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "6,5 sm NW von Kap Maleas nach NGA Pub. 132 (2026) Abschn. 12.15, genähert"
+- id: pl-gefyra
+  name: Gefyra
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.687
+    lon: 23.045
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "westlich von Monemvasia, genähert"
+- id: pl-bucht-von-monemvasia
+  name: Bucht von Monemvasia
+  kind: Bucht
   sections:
   - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  position:
+    lat: 36.71
+    lon: 23.07
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "zwischen Monemvasia und Kap Kremmidi nach NGA Pub. 132 (2026) Abschn. 12.15, genähert"
+- id: pl-palaia-monemvasia
+  name: Palaia Monemvasia
+  kind: Kap
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  position:
+    lat: 36.7317
+    lon: 23.0417
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15100"
+- id: pl-kremmidi
+  name: Kremmidi
+  kind: Bucht
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  position:
+    lat: 36.73
+    lon: 23.08
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NO-Teil der Bucht nach NGA Pub. 132 (2026) Abschn. 12.15, genähert"
+- id: pl-ierakos
+  name: Ierakos
+  kind: Bucht
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  position:
+    lat: 36.78333
+    lon: 23.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 12.15, S. 199, PDF-S. 195: 36°47''N., 23°06''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
