@@ -46,4 +46,4 @@ Capo Sant’Ampelio liegt 3 sm ostsüdöstlich der Roja-Mündung, flach und zu e
 
 Eine Leitung reicht 1 sm westlich des Kaps 0,6 sm seewärts. Eine zweite verläuft küstenparallel von 0,9 sm nordöstlich des Kaps bis 0,6 sm westnordwestlich von Capo Nero; in ihrer Nähe ist Ankern verboten.
 
-Feuer Bordighera, Molenkopf: 2 F R übereinander, Feuerhöhe 11 m, Tragweite 3 sm (Stand 2025).
+Feuer Bordighera, Molenkopf: 2 F R übereinander, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).

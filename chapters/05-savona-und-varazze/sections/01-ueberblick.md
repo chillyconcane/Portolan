@@ -46,7 +46,7 @@ Zwischen Spotorno und Vado liegt die Isola di Bergeggi, ein 64 m hohes Inselchen
 
 Das Kap liegt 1,2 sm nordnordöstlich der Punta del Maiolo. Steinbrüche an seiner Ostseite lassen es weißlich erscheinen; auf dem 161 m hohen Gipfel stehen die Ruinen des Forte di Stefano. Südwestlich des Kaps reicht eine Leitung mit Anker- und Fischereiverbot etwa 0,8 sm nach Südost.
 
-Feuer Capo di Vado: Fl(4) W 15s, Feuerhöhe 43 m, Tragweite 16 sm, Turm mit Wohnhaus (Stand 2025).
+Feuer Capo di Vado: Fl(4) W 15s, Feuerhöhe 43 m, Tragweite 14 sm, Turm mit Wohnhaus (Stand 2025).
 
 ### Rada di Vado
 

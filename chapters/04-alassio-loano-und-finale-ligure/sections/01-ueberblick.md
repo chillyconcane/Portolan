@@ -40,13 +40,13 @@ Das Dorf mit einigen roten Gebäuden liegt dicht westlich des Kaps. Etwa 0,4 sm 
 
 Zwischen Capo Mele und Capo Santa Croce, 3,7 sm nordnordöstlich, liegt eine weite Bucht, zuerst felsig, dann flach und sandig. Laigueglia liegt 1,5 sm nordnordwestlich von Capo Mele, mit einer Kirche mit zwei Glockentürmen und weißer Fassade.
 
-Feuer Laigueglia, Pier: F R, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
+Feuer Laigueglia, Pier: Fl Y 3s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
 
 ### Alassio
 
 Der Badeort zieht sich 1 sm südlich von Capo Santa Croce am Strand entlang. 1,5 sm nordwestlich steht auf einem Grat die große Wallfahrtskirche Madonna della Guardia. Vor der östlichen Kirche ragt ein 160 m langer T-Pier mit 3 m Wassertiefe vom Strand, bei gutem Wetter für Kleinfahrzeuge. Etwa 0,4 sm südöstlich des Piers ankert man auf 27 m.
 
-Feuer Alassio, T-Pier: 2 F R, Feuerhöhe 8 m, Tragweite 2 sm (Stand 2025).
+Feuer Alassio, T-Pier: F R, Feuerhöhe 8 m, Tragweite 2 sm (Stand 2025).
 
 ### Porto Luca Ferrari
 
@@ -76,13 +76,13 @@ Ceriale liegt 3 sm nördlich von Capo Lena, mit hellgelben Neubauten und einem h
 
 Die Stadt liegt 5 sm nordnordöstlich von Capo Lena, erkennbar an der dunklen Kuppel mit Statue. Vor dem Ort liegt ein Hafen hinter zwei Wellenbrechern. Etwa 0,5 sm südöstlich der Stadt kann man auf 18 m ankern. Vor Loano liegt ein Fischschutzgebiet, in dem Ankern und Fischen verboten sind. Auf 44°05,99'N, 8°15,18'E liegt ein Wrack mit 18,4 m Wassertiefe.
 
-Feuer Loano: Fl R 3s, Tragweite 3 sm (Stand 2025).
+Feuer Loano: Fl R 3s (Stand 2025).
 
 ### Pietra Ligure
 
 Das Städtchen dicht nördlich von Loano erkennt man an den Gebäuden und hohen Kränen einer Werft.
 
-Feuer Pietra Ligure: F RG übereinander, Feuerhöhe 10 m (Stand 2025).
+Feuer Pietra Ligure: F RG übereinander, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025).
 
 ### Finale Ligure
 

@@ -38,7 +38,7 @@ Im Hafen gilt 6 kn Höchstgeschwindigkeit. Die Verkehrszentrale Savona, Rufname 
 
 Das Hydrographische Institut der italienischen Marine führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie trennt die beiden Hafenbereiche räumlich und zeigt Zufahrten und Verbotsflächen; eine zusätzlich bestätigte aktuelle Baggertiefe nennt die Katalogseite nicht (Abruf 04.12.2026).
 
-Feuer (Stand 2025): Verlängerung des Wellenbrechers Fl R 2s, Feuerhöhe 9 m, Tragweite 7 sm; Mole Sottoflutto Fl G 2s, Feuerhöhe 9 m, Tragweite 7 sm.
+Feuer (Stand 2025): Verlängerung des Wellenbrechers Fl R 2s, Feuerhöhe 12 m, Tragweite 8 sm; Mole Sottoflutto Fl G 2s, Feuerhöhe 9 m, Tragweite 7 sm.
 
 ### Albisola Marina
 

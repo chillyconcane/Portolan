@@ -36,7 +36,7 @@ Landmarken sind das Kloster Santa Chiara mit einer langen Bogenreihe dicht nörd
 
 Vor Imperia liegen drei kreisförmige Reedegebiete mit 500 m Radius auf 11 bis 13 m über Sand mit gutem Halt; Zone A ist Schiffen über 10 000 BRZ vorbehalten. Von der Impero-Mündung reicht eine Leitung 1,2 sm seewärts, um sie herum ist Ankern verboten. In den Zufahrten liegen mehrere Schleppnetzverbotsgebiete. Von Mitte April bis Ende Oktober ist tagsüber die Fläche nördlich der Linie zwischen den Köpfen der inneren Wellenbrecher beider Häfen dem Wasserski vorbehalten, meist mit Tonnen markiert; Fahren, Ankern und Fischen sind dort verboten.
 
-Feuer (alle Stand 2025): Imperia Ponente Iso W 4s, Feuerhöhe 11 m, Tragweite 16 sm; Südmole Fl R 3s, Feuerhöhe 9 m, Tragweite 8 sm; Nordmole Fl G 3s, Feuerhöhe 8 m, Tragweite 8 sm; Imperia Levante, Ostmole Fl(2) G 7s, Feuerhöhe 10 m, Tragweite 8 sm; Westmole Fl(2) R 7s, Feuerhöhe 8 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Imperia Ponente Iso W 4s, Feuerhöhe 11 m, Tragweite 16 sm; Südmole Fl R 3s, Feuerhöhe 9 m, Tragweite 8 sm; Nordmole F G, Feuerhöhe 7 m, Tragweite 2 sm; Imperia Levante, Ostmole Fl(2) G 6s, Feuerhöhe 14 m, Tragweite 8 sm; Westmole F R, Feuerhöhe 8 m, Tragweite 3 sm.
 
 ### Capo Berta
 
