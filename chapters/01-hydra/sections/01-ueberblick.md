@@ -12,24 +12,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Hydra: enger Hafen und tiefe Außenbucht.
+Den Hafen von Hydra, die Insel mit Kamini und Vliko sowie die Straße von Hydra mit Kap Zourvas und dem Kabelgebiet vor der Nordküste beschreiben.
 
 ## Kurzbeschreibung
 
-Hydra: enger Hafen und tiefe Außenbucht.
+Hydra mit 60 m breiter Einfahrt, 8 m im Zugang, an den Kais bis 4,5 m und Ankern vor dem Hafen auf 30 bis 60 m; Insel kahl und gebirgig bis 564 m; Kamini und Vliko mit Kapellen; Straße von Hydra zwischen Kap Zourvas und Kap Skillaion; Anker- und Fischverbot wegen Seekabeln vor der Nordküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.27–12.29,13.1–13.15,13.17–13.29; gedruckte S.201–216, PDF-S.197–211.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 12.27–12.28, S. 201 (PDF-S. 197) stimmt; Zahlen 60 m, 8 m, 3 m, 4,5 m und 30–60 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Gipfel, Kamini und Vliko (Abschn. 12.27–12.28, S. 201), Stenon Idhras mit Nachthinweis (Abschn. 12.31, S. 202, PDF-S. 198), Kabel-Ankerverbot Akra Metokhion–Hydra (Abschn. 12.30, S. 202). Ermioni (Abschn. 12.30) bleibt beim Band Argolischer Golf. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 15200–15216, S. 263 (PDF-S. 296). Zweitquellen: amtliche Seiten der Küstenwache (hcg.gr) aus der Arbeitsumgebung nicht abrufbar (HTTP 403); OpenSeaMap über Overpass nicht erreichbar (Serverfehler). Hafenbehörde Hydra (Kontakt, UKW): nur ein Branchenverzeichnis gefunden, nicht übernommen. Abschnitt nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.28, 12.30 und 12.31, S. 201–202. Feuer Pub. 113 (Nov. 2025) Nr. 15200–15208, 15216, 15220. Hafenamt Hydra: Kontakt und UKW nicht amtlich bestätigt, nicht aufgenommen. Keine Freigabe.
 
 ## Manuskript
 
-Hydras Hafen (Idhra, 37°21'N, 23°28'E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den umgebenden Hügeln an. Die NGA nennt 60 m Einfahrtsbreite und 8 m im Zugang; im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen den engen Raum. Bei gutem Wetter ist vorübergehendes Ankern in der Bucht und dicht vor dem Hafen möglich, auf 30–60 m. Ankergeschirr und Schwojraum auf diese Tiefe auslegen.
+### Hydra
 
-Die Insel ist fast durchgehend kahl und gebirgig; der Gipfel Oros Eros (Klimakion) in der Inselmitte erreicht 564 m. Das Inselchen Kamini mit kleiner Kapelle liegt 0,7 sm westlich der Hafenbucht, etwa 0,2 sm vor der Küste, 0,4 sm westsüdwestlich davon der ebenfalls mit einer Kapelle besetzte Fels Vliko, 0,3 sm vor der Küste.
+Der Hafen von Hydra (37°21′N 23°28′E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den Hügeln ringsum an. Die Einfahrt ist 60 m breit und hat 8 m. Im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen sich den engen Raum. Bei gutem Wetter kann man in der Bucht und dicht vor dem Hafen vorübergehend auf 30 bis 60 m ankern; Ankergeschirr und Schwojraum müssen dafür ausgelegt sein.
 
-Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Akra Zourvas, der steilen Ostspitze Hydras, und Akra Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Auf Akra Zourvas steht ein Leuchtfeuer auf einem markanten Bauwerk. Nachts das Nordufer der Passage weit meiden. **Zwischen Akra Metokhion auf dem Festland und der Nordküste Hydras sind wegen Seekabeln Ankern und Fischen in einem Gebiet verboten, das in der Seekarte eingetragen ist.**
+An der Ostmole zeigt die Einfahrt Fl R 1,5s, 10 m, 3 sm, am Kopf der Westmole F G, 5 m, 2 sm und am Kopf des östlichen Wellenbrechers F R, 6 m, 2 sm (Stand 2025).
 
-Die Feuerliste von 2011 führt an der Hafeneinfahrt Fl.R 1,5 s, 10 m, 3 sm (Ostmole), F.G, 5 m, 2 sm (Kopf der Westmole) und F.R, 6 m, 2 sm (Kopf des östlichen Wellenbrechers), auf Akra Zourvas Fl(3)W 20 s, 36 m, 17 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
+Die Insel ist fast durchgehend kahl und gebirgig. Der Gipfel Oros Eros (Klimakion) in der Inselmitte erreicht 564 m.
+
+### Kamini
+
+Das Inselchen Kamini mit einer kleinen Kapelle liegt 0,7 sm westlich der Hafenbucht, etwa 0,2 sm vor der Küste.
+
+### Vliko
+
+Der Fels Vliko, ebenfalls mit einer Kapelle, liegt 0,4 sm westsüdwestlich von Kamini und 0,3 sm vor der Küste.
+
+### Straße von Hydra
+
+Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Kap Zourvas, der steilen Ostspitze Hydras, und Kap Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Nachts hält man sich vom Nordufer der Passage gut frei. Auf den Tselevinia-Inseln vor Kap Skillaion zeigt Nisis Skilli Fl W 3s, 31 m, 8 sm (Stand 2025).
+
+**Zwischen Kap Metokhion auf dem Festland und der Nordküste Hydras sind wegen Seekabeln Ankern und Fischen in einem Gebiet verboten, das in der Seekarte eingetragen ist.**
+
+### Kap Zourvas
+
+Kap Zourvas trägt ein Leuchtfeuer auf einem markanten Bauwerk: Fl(3) W 20s, 36 m, 17 sm (Stand 2025).
