@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Argolischer Golf: Kapitel 1 – Leonidio und Kyparissi; Kapitel 2 – Nafplio; Kapitel 3 – Tolo und Porto Cheli; Kapitel 4 – Spetses; Kapitel 5 – Ermioni. Der Band begleitet die Planung und Durchführung.'
-  description: 'Argolischer Golf: Kapitel 1 – Leonidio und Kyparissi; Kapitel 2 – Nafplio; Kapitel 3 – Tolo und Porto Cheli; Kapitel 4 – Spetses; Kapitel 5 – Ermioni. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der Argolische Golf: Kyparissi, Plaka, Paralion Astros, Nafplio, Tolo, Koilada, Porto Cheli, Spetses und Ermioni, mit Feuern, Ankerplätzen, Kabeln und Übungsgebieten.'
+  description: 'Der Argolische Golf ist von Bergen gesäumt und vom Tageswechsel zwischen See- und Landwind geprägt. Der Band führt an der Westseite von Kyparissi über Leonidio und Astros nach Nafplio mit Bourtzi und Palamidi, dann an der Ostseite über Tolo und Drepano zu den geschützten Naturhäfen Koilada und Porto Cheli, um Spetses mit Dapia und Baltiza und weiter nach Ermioni. Feuer, Bauwarnungen und Ankerverbote tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-leonidio-und-kyparissi
     public: true
