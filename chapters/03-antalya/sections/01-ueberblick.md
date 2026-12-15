@@ -32,4 +32,4 @@ Die 74 m hohe, auffällige Insel Sıçan Adası (36°48′N 30°36′E) liegt et
 
 ### Baba Burnu
 
-Östlich von Antalya zeigt am Baba Burnu ein weißer Steinturm mit Wohnhaus Fl W 5s, 35 m, 14 sm (Stand 2025).
+Östlich von Antalya zeigt am Baba Burnu ein weißer Steinturm mit Wohnhaus Fl W 5s, 35 m, 10 sm (Stand 2025).
