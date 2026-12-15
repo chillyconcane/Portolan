@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Westalgerien: Kapitel 1 – Ghazaouet und die Îles Habibas; Kapitel 2 – Beni Saf; Kapitel 3 – Oran und Mers el-Kébir; Kapitel 4 – Arzew und Mostaganem. Der Band begleitet die Planung und Durchführung.'
-  description: 'Westalgerien: Kapitel 1 – Ghazaouet und die Îles Habibas; Kapitel 2 – Beni Saf; Kapitel 3 – Oran und Mers el-Kébir; Kapitel 4 – Arzew und Mostaganem. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Westalgeriens Küste von der marokkanischen Grenze bis Mostaganem: Häfen, Kaps, Inseln, Ankerplätze und Feuer.'
+  description: 'Der Band führt entlang der westalgerischen Küste von der Mündung des Oued Kiss an der marokkanischen Grenze über Ghazaouet, Honaïne, die Insel Rachgoun und Beni Saf, die Inselgruppen Habibas und Île Plane, den Golf von Oran mit dem Militärhafen Mers el-Kébir und dem Handelshafen Oran bis in den Golf von Arzew mit Arzew, dem Gashafen Bethioua und Mostaganem. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Ghazaouet: Hafen und Reede'
+      title: Oued Kiss, Kelah und Ghazaouet
       path: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
     - id: sec-01-02-habibas-und-die-inselgefahren
       public: false
-      title: Habibas und die Inselgefahren
+      title: Habibas, Île Plane und Cap Falcon
       path: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
   - id: ch-02-beni-saf
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Beni Saf: Einfahrt und Versandung'
+      title: Beni Saf und Küste bis Cap Oulassa
       path: chapters/02-beni-saf/sections/01-ueberblick.md
     - id: sec-02-02-rachgoun-und-die-westliche-kueste
       public: false
-      title: Rachgoun und die westliche Küste
+      title: Von Cap Tarsa bis Rachgoun
       path: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
   - id: ch-03-oran-und-mers-el-kebir
     public: true
@@ -120,7 +120,7 @@ structure:
       path: chapters/03-oran-und-mers-el-kebir/sections/01-ueberblick.md
     - id: sec-03-02-oran-handelsbecken-strom-und-reede
       public: false
-      title: 'Oran: Handelsbecken, Strom und Reede'
+      title: Oran und Küste bis Cap Carbon
       path: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
   - id: ch-04-arzew-und-mostaganem
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Arzew und Bethioua
+      title: Golfe d’Arzew, Arzew und Bethioua
       path: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
     - id: sec-04-02-mostaganem
       public: false
-      title: Mostaganem
+      title: Mostaganem und Oued Cheliff
       path: chapters/04-arzew-und-mostaganem/sections/02-mostaganem.md
 public:
   show: true

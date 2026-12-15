@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-ghazaouet
-  name: "Ghazaouet"
-  kind: "Ort"
+  name: Ghazaouet
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-habibas
-  name: "Habibas"
-  kind: "Ort"
+  name: Habibas
+  kind: Ort
   sections:
   - sec-01-02-habibas-und-die-inselgefahren
   position:
@@ -23,22 +22,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-beni-saf
-  name: "Beni Saf"
-  kind: "Ort"
+  name: Beni Saf
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 35.3025
-    lon: -1.3820
+    lon: -1.382
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-rachgoun
-  name: "Rachgoun"
-  kind: "Ort"
+  name: Rachgoun
+  kind: Ort
   sections:
   - sec-02-02-rachgoun-und-die-westliche-kueste
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-oran
-  name: "Oran"
-  kind: "Ort"
+  name: Oran
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-oran-handelsbecken-strom-und-reede
@@ -60,10 +59,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mers-el-kebir
-  name: "Mers el-Kébir"
-  kind: "Ort"
+  name: Mers el-Kébir
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -72,10 +71,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arzew
-  name: "Arzew"
-  kind: "Ort"
+  name: Arzew
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -84,16 +83,24 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mostaganem
-  name: "Mostaganem"
-  kind: "Ort"
+  name: Mostaganem
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-mostaganem
+  position:
+    lat: 35.935
+    lon: 0.07
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22524, S. 387, PDF-S. -: 35° 56.1'' N, 0° 04.2'' E. Punktzweck: Feuer (Nordmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-bethioua
-  name: "Bethioua"
-  kind: "Ort"
+  name: Bethioua
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -102,4 +109,224 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-westalgerische-kueste
+  name: Westalgerische Küste
+  kind: Küstenabschnitt
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-le-kiss
+  name: Le Kiss
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.08333
+    lon: -2.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.3, S. 105, PDF-S. 114: 35°05''N., 2°11''W. Punktzweck: Übersichtspunkt (Dorf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-milonia-und-kelah
+  name: Cap Milonia und Kelah
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.1
+    lon: -2.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.3, S. 105, PDF-S. 114: 35°06''N., 2°09''W. Punktzweck: Übersichtspunkt (Cap Milonia);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-figalo
+  name: Cap Figalo
+  kind: Kap
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+  position:
+    lat: 35.56667
+    lon: -1.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.8, S. 108, PDF-S. 117: 35°34''N., 1°12''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-sigale-und-les-moules
+  name: Cap Sigale und Les Moules
+  kind: Kap
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+  position:
+    lat: 35.7
+    lon: -1.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.2, S. 105, PDF-S. 114: 35°42''N., 1°01''W. Punktzweck: Übersichtspunkt (Les Moules);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-lindles-und-ile-plane
+  name: Cap Lindles und Île Plane
+  kind: Insel
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+  position:
+    lat: 35.77667
+    lon: -0.90167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22676, S. 390, PDF-S. -: 35° 46.6'' N, 0° 54.1'' W. Punktzweck: Feuer (Île Plane);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-baie-des-andalouses
+  name: Baie des Andalouses
+  kind: Bucht
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+- id: pl-pointe-corales-und-cap-falcon
+  name: Pointe Corales und Cap Falcon
+  kind: Kap
+  sections:
+  - sec-01-02-habibas-und-die-inselgefahren
+  position:
+    lat: 35.77167
+    lon: -0.79833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22672, S. 390, PDF-S. -: 35° 46.3'' N, 0° 47.9'' W. Punktzweck: Feuer (Cap Falcon);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kueste-bis-cap-oulassa
+  name: Küste bis Cap Oulassa
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-cap-tarsa
+  name: Cap Tarsa
+  kind: Kap
+  sections:
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  position:
+    lat: 35.13333
+    lon: -1.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.5, S. 107, PDF-S. 116: 35°08''N., 1°48''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-honaine
+  name: Honaïne
+  kind: Bucht
+  sections:
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+- id: pl-ile-de-mokrane-bis-anse-sidi-medani
+  name: Île de Mokrane bis Anse Sidi Medani
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  position:
+    lat: 35.21667
+    lon: -1.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.5, S. 107, PDF-S. 116: 35°13''N., 1°38''W. Punktzweck: Übersichtspunkt (Île de Mokrane);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-dzira-es-srhira-und-cap-d-acra
+  name: Dzira es Srhira und Cap d'Acra
+  kind: Kap
+  sections:
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  position:
+    lat: 35.31667
+    lon: -1.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.5, S. 108, PDF-S. 117: 35°19''N., 1°28''W. Punktzweck: Übersichtspunkt (Cap d’Acra);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-d-oran
+  name: Golfe d'Oran
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.76667
+    lon: -0.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.9, S. 108, PDF-S. 117: 35°46''N., 0°43''W. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-canastel
+  name: Pointe Canastel
+  kind: Kap
+  sections:
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  position:
+    lat: 35.78333
+    lon: -0.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.12, S. 111, PDF-S. 120: 35°47''N., 0°33''W. Punktzweck: Übersichtspunkt (Spitze);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-de-l-aiguille
+  name: Cap de l'Aiguille
+  kind: Kap
+  sections:
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  position:
+    lat: 35.87667
+    lon: -0.49
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22580, S. 388, PDF-S. -: 35° 52.6'' N, 0° 29.4'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-ferrat-und-cap-carbon
+  name: Cap Ferrat und Cap Carbon
+  kind: Kap
+  sections:
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  position:
+    lat: 35.91667
+    lon: -0.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.12, S. 111, PDF-S. 120: 35°55''N., 0°23''W. Punktzweck: Übersichtspunkt (Cap Ferrat);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-d-arzew
+  name: Golfe d'Arzew
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.86667
+    lon: -0.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 6.13, S. 111, PDF-S. 120: 35°52''N., 0°08''W. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ile-d-arzew
+  name: Île d'Arzew
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.87333
+    lon: -0.29
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22540, S. 388, PDF-S. -: 35° 52.4'' N, 0° 17.4'' W. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-oued-cheliff
+  name: Oued Cheliff
+  kind: Flussmündung
+  sections:
+  - sec-04-02-mostaganem

@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Beni Saf: Einfahrt und Versandung | `revision` |
-| 2.2 | Rachgoun und die westliche Küste | `revision` |
+| 2.1 | Beni Saf und Küste bis Cap Oulassa | `revision` |
+| 2.2 | Von Cap Tarsa bis Rachgoun | `revision` |
 
 ## Kapitelstatus
 

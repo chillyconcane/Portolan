@@ -1,0 +1,382 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 27
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 22
+befunde:
+- id: fa-01
+  ort: Mostaganem / N. jetty, head
+  nr: '22524'
+  abschnitt: sec-04-02-mostaganem
+  liste:
+    kennung: Fl.(4)W.R. 12s
+    position: 35°56,1′N 0°04,2′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: Mostaganem / Ilot d'Arzew
+  nr: '22540'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 35°52,4′N 0°17,4′W
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: 16
+  text_kennung:
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 0,3, 14, 19, 216, 250, 4,3, 9,3 m; Liste: Feuerhöhe 19 m, Bauwerk 12.2 m'
+- id: fa-03
+  ort: Cap de l'Aiguille
+  nr: '22580'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 35°52,6′N 0°29,4′W
+    feuerhoehe_m: 62
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 26
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: ORAN / NW. corner
+  nr: '22608'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 35°42,9′N 0°37,9′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: ORAN / NW. corner
+  nr: '22608'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: F.R.
+    position: 35°42,9′N 0°37,9′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: ORAN / NW. corner
+  nr: '22612'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.R. 2s
+    position: 35°42,7′N 0°38,2′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 8 m, Bauwerk 5.8 m'
+- id: fa-07
+  ort: ORAN / NW. corner
+  nr: '22612'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: Iso.R. 2s
+    position: 35°42,7′N 0°38,2′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: ORAN / NE. corner
+  nr: '22624'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.(4)R. 12s
+    position: 35°42,7′N 0°38,7′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-09
+  ort: ORAN / NE. corner
+  nr: '22624'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: Oc.(4)R. 12s
+    position: 35°42,7′N 0°38,7′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: ORAN / NW. corner
+  nr: '22632'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.R. 4s
+    position: 35°42,6′N 0°39,1′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-11
+  ort: ORAN / NW. corner
+  nr: '22632'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: Oc.R. 4s
+    position: 35°42,6′N 0°39,1′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: ORAN / SE. corner
+  nr: '22640'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.G. 4s
+    position: 35°42,7′N 0°39,0′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-13
+  ort: ORAN / SE. corner
+  nr: '22640'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: Iso.G. 4s
+    position: 35°42,7′N 0°39,0′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: ORAN / Vieux Port, E. mole, head
+  nr: '22644'
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  liste:
+    kennung: F.R.
+    position: 35°42,6′N 0°39,3′W
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: MERS EL-KEBIR / Entrance Range, front
+  nr: '22648'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.(2+1)R. 12s
+    position: 35°43,3′N 0°42,2′W
+    feuerhoehe_m: 53
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 53 m, Bauwerk 18.0 m'
+- id: fa-16
+  ort: MERS EL-KEBIR / Rear, 330 meters 259° from front
+  nr: '22652'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.(2+1)R. 12s
+    position: 35°43,2′N 0°42,5′W
+    feuerhoehe_m: 67
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 67 m, Bauwerk 7.0 m'
+- id: fa-17
+  ort: MERS EL-KEBIR / N. jetty, head
+  nr: '22656'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: V.Q.(4)W. 2s
+    position: 35°43,6′N 0°40,8′W
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 13 m, Bauwerk 11.0 m'
+- id: fa-18
+  ort: MERS EL-KEBIR / Spur, head
+  nr: '22660'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 35°43,6′N 0°40,8′W
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-19
+  ort: MERS EL-KEBIR / E. jetty, head
+  nr: '22664'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 35°43,5′N 0°40,6′W
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 352, 509 m; Liste: Feuerhöhe 14 m, Bauwerk 11.9 m'
+- id: fa-20
+  ort: Cap Falcon
+  nr: '22672'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 25s
+    position: 35°46,3′N 0°47,9′W
+    feuerhoehe_m: 104
+    bauwerkshoehe_m: 27.1
+    tragweite_sm: 31
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 15, 70 m; Liste: Feuerhöhe 104 m, Bauwerk 27.1 m'
+- id: fa-21
+  ort: Ile Plane
+  nr: '22676'
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 35°46,6′N 0°54,1′W
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 9
+  text_kennung:
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 24, 3,7 m; Liste: Feuerhöhe 24 m, Bauwerk 6.1 m'
+- id: fa-22
+  ort: Iles Habibas
+  nr: '22684'
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  liste:
+    kennung: Fl.W. 5s
+    position: 35°43,3′N 1°07,9′W
+    feuerhoehe_m: 112
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 26
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 112 m; Liste: Feuerhöhe 112 m, Bauwerk 11.9 m'
+- id: fa-23
+  ort: Beni Saf, outer breakwater, head / E. breakwater, head
+  nr: '22692'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.(2)R. 6s
+    position: 35°18,4′N 1°23,3′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 273, 307, 353 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-24
+  ort: Ile Rachgoun
+  nr: '22696'
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 35°19,5′N 1°28,7′W
+    feuerhoehe_m: 81
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) R 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 70, 81 m; Liste: Feuerhöhe 81 m, Bauwerk 14.9 m'
+- id: fa-25
+  ort: GHAZAOUET (NEMOURS) / Rocher Les Duex Freres
+  nr: '22704'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 35°06,2′N 1°52,2′W
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) G 6s
+  - Oc R 4s
+  - F R
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 17, 24, 26, 8, 93 m; Liste: Feuerhöhe 26 m, Bauwerk 4.0 m'
+- id: fa-26
+  ort: GHAZAOUET (NEMOURS) / Head of spur, 0.4 km. ESE. of N. breakwater head
+  nr: '22712'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 35°06,3′N 1°51,8′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: GHAZAOUET (NEMOURS) / Mole E
+  nr: '22716'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 35°06,2′N 1°51,8′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null

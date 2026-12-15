@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Golfe d’Oran und Mers el-Kébir | `revision` |
-| 3.2 | Oran: Handelsbecken, Strom und Reede | `revision` |
+| 3.2 | Oran und Küste bis Cap Carbon | `revision` |
 
 ## Kapitelstatus
 
