@@ -24,6 +24,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.25, S. 139–140: 4 von 4 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 1 (Abschn. 8.25). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+Ergänzung aus der 17. Aufl. 2026 am 15.12.2026 (Quellenabgleich Q6-ION-1, Issue #2308): Pub. 132, 17. Aufl. 2026, Abschn. 8.23, PDF-S. 146 (src-nga-pub132-2026), neue Warnung zu Wasserflugzeug-Flächen bei Othonoi; nur fehlende Stelle ergänzt, vorhandener Text unverändert.
+
 ## Manuskript
 
 Mathraki ist stellenweise bis 1,5 sm vor der Küste von unreinem Grund umgeben. Eine abgesetzte Stelle mit 3,2 m liegt etwa 1,7 sm nordwestlich seines Nordendes. Die NGA rät ohne Ortskenntnis von der Durchfahrt zwischen Mathraki und Korfu ab. Othonoi hat im Westen steile Kliffs, Erikousa hohe Nord- und Westufer; beide Inseln besitzen vorgelagerte Gefahren bis etwa 1 sm Abstand. Unterseekabel verbinden die Inseln mit Korfu.
+
+Vor der Nord- und der Südostküste von Othonoi sind nach der Ausgabe 2026 der Pub. 132 Flächen für Wasserflugzeuge eingerichtet. Dort nicht ankern und bei Flugbetrieb Abstand halten.
