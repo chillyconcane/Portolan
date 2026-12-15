@@ -51,7 +51,7 @@ Hoşköy liegt östlich von Mürefte an der Nordküste. Der Ort gehört zum Dist
 
 #### Ansteuerung
 
-Das Feuer Hoşköy steht bei 40°42,2′ N 27°18,3′ E und zeigt Fl(2)W 10s. Der weiße Metallturm ist 72 m hoch, die Feuerhöhe beträgt 50 m, die Nenntragweite 19 sm. Das Feuer trägt die AIS-Kennung 992711086. Es ist ein Landfallzeichen für die Küste zwischen Mürefte und Hoşköy. Die Einfahrt in den Hafen ist nicht durch ein eigenes Feuer bezeichnet; sie erfolgt nach Sicht und Seekarte.
+Das Feuer Hoşköy steht bei 40°42,2′ N 27°18,4′ E und zeigt Fl(2)W 10s. Der weiße Metallturm ist 22 m hoch, die Feuerhöhe beträgt 50 m, die Nenntragweite 19 sm. Das Feuer trägt die AIS-Kennung 992711086. Es ist ein Landfallzeichen für die Küste zwischen Mürefte und Hoşköy. Die Einfahrt in den Hafen ist nicht durch ein eigenes Feuer bezeichnet; sie erfolgt nach Sicht und Seekarte.
 
 #### Liegemöglichkeiten
 

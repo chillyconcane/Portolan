@@ -31,7 +31,7 @@ Silivri ist ein Distrikt der Provinz Istanbul an der Nordküste des Marmarameers
 
 #### Ansteuerung
 
-Das Feuer am mittleren Wellenbrecher steht bei 41°04,4′ N 28°14,3′ E und zeigt Fl.G 5s. Der weiße Betonturm ist 16 m hoch, die Feuerhöhe 6 m, die Nenntragweite 5 sm; das Feuer trägt die AIS-Kennung 992711045. Das Feuer am Hilfswellenbrecher steht bei 41°04,4′ N 28°14,4′ E und zeigt Fl.R 5s (AIS 992711046). Die beiden Feuer markieren die Einfahrt; die Stadt ist bei Nacht gut zu erkennen.
+Das Feuer am mittleren Wellenbrecher steht bei 41°04,3′ N 28°14,3′ E und zeigt Fl.G 5s. Der weiße Betonturm ist 5 m hoch, die Feuerhöhe 6 m, die Nenntragweite 5 sm; das Feuer trägt die AIS-Kennung 992711045. Das Feuer am Hilfswellenbrecher steht bei 41°04,4′ N 28°14,4′ E und zeigt Fl.R 5s (AIS 992711046). Die beiden Feuer markieren die Einfahrt; die Stadt ist bei Nacht gut zu erkennen.
 
 #### Liegemöglichkeiten
 
