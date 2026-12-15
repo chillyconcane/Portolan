@@ -20,11 +20,11 @@ Golf von Sollum an der libyschen Grenze, die seit 1974 gesperrte Bucht von As Sa
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.2, S. 27; 2.3, S. 27. Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.2 und 2.3: keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21428, 21424. Sperrung der Bucht von As Sallum (1974) nur nach Pub. 132; aktueller Stand bei ägyptischen Behörden offen (Nachlauf). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.2, S. 27; 2.3, S. 27; 2.1, S. 27 (Abstandsregel). Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.2 und 2.3: keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21428, 21424. Sperrung der Bucht von As Sallum (1974) nur nach Pub. 132; aktueller Stand bei ägyptischen Behörden offen (Nachlauf). Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Sollum ist die westlichste Bucht der ägyptischen Mittelmeerküste. Er öffnet sich zwischen Ras al Muraysah an der libyschen Grenze und Ras Hulaymah, 48 sm ostsüdöstlich. Das Westufer ist hoch, steil und klippig; hier endet das libysche Hochplateau. Das Südufer ist niedrig und sandig, nur gelegentlich unterbrochen von felsigen Spitzen. Häfen, die einer Yacht auf dem Weg nach Osten offenstehen, gibt es in diesem Golf nicht.
+Der Golf von Sollum ist die westlichste Bucht der ägyptischen Mittelmeerküste. Er öffnet sich zwischen Ras al Muraysah an der libyschen Grenze und Ras Hulaymah, 48 sm ostsüdöstlich. Das Westufer ist hoch, steil und klippig; hier endet das libysche Hochplateau. Das Südufer ist niedrig und sandig, nur gelegentlich unterbrochen von felsigen Spitzen. Häfen, die einer Yacht auf dem Weg nach Osten offenstehen, gibt es in diesem Golf nicht. Ägypten verlangt von allen Fahrzeugen, die ägyptische Häfen anlaufen oder verlassen, am Tag 12 sm und nachts 24 sm Abstand von der Küste; wer zwischen ägyptischen Häfen fahren darf, hält sich an die bekanntgegebenen Küstenwege. Gesperrte Flächen können bis 25 sm vor die Küste reichen. Die Anmeldung beschreibt der Grundlagenband der Serie.
 
 ### As Sallum
 
