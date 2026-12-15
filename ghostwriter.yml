@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Libanon: Kapitel 1 – Tyros und Sidon; Kapitel 2 – Beirut; Kapitel 3 – Jounieh und Byblos; Kapitel 4 – Tripoli. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und.'
-  description: 'Libanon: Kapitel 1 – Tyros und Sidon; Kapitel 2 – Beirut; Kapitel 3 – Jounieh und Byblos; Kapitel 4 – Tripoli. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Küste Libanons von Tyros bis Tripoli: Sidon, Beirut, Jounieh, Byblos, Selaata und Chekka, mit Feuern, Reeden, Ankerplätzen, Sperrgebieten und den Meldepflichten vor der Einfahrt in libanesische Gewässer.'
+  description: 'Der Band beschreibt die Küste Libanons von der israelischen Grenze bis Tripoli. Vor der Einfahrt in die Hoheitsgewässer braucht jedes Fahrzeug eine Erlaubnis über einen Agenten, die UN-Marine überwacht den Verkehr, und die Häfen werden auf festgelegten Seewegen angesteuert. Der Band nennt die Feuer mit Stand, Landmarken, Riffe und Inselketten, die Häfen Sidon, Beirut, Jounieh und Tripoli mit Lotsen, Reeden und Sperrflächen sowie Ankerplätze und die Häfen, in denen Yachten nach Seglerberichten einklarieren. Die Folgen der Explosion im Hafen Beirut von 2020 sind vermerkt. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben und die Sicherheitslage sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-tyros-und-sidon
     public: true

@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-tyros
-  name: "Tyros"
-  kind: "Ort"
+  name: Tyros
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sidon
-  name: "Sidon"
-  kind: "Ort"
+  name: Sidon
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-sidon-und-zahrani
@@ -24,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-zahrani
-  name: "Zahrani"
-  kind: "Ort"
+  name: Zahrani
+  kind: Ort
   sections:
   - sec-01-02-sidon-und-zahrani
   position:
@@ -36,22 +35,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-beirut
-  name: "Beirut"
-  kind: "Ort"
+  name: Beirut
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
+  - sec-02-02-grenzen-aelterer-hafenangaben
   position:
     lat: 33.8892
     lon: 35.5026
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-bayrut
-  name: "Ras Bayrut"
-  kind: "Golf"
+  name: Ras Bayrut
+  kind: Golf
   sections:
   - sec-02-01-ueberblick
   position:
@@ -60,20 +60,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-hafenbecken
-  name: "Hafenbecken"
-  kind: "Hafen"
-  sections:
-  - sec-02-01-ueberblick
-- id: pl-grenzen-aelterer-hafenangaben
-  name: "Grenzen älterer Hafenangaben"
-  kind: "Hafen"
-  sections:
-  - sec-02-02-grenzen-aelterer-hafenangaben
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-jounieh
-  name: "Jounieh"
-  kind: "Ort"
+  name: Jounieh
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -82,10 +72,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-byblos
-  name: "Byblos"
-  kind: "Ort"
+  name: Byblos
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
@@ -95,15 +85,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-bucht-von-jounieh
-  name: "Bucht von Jounieh"
-  kind: "Bucht"
-  sections:
-  - sec-03-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-amchit
-  name: "Amchit"
-  kind: "Ort"
+  name: Amchit
+  kind: Ort
   sections:
   - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
   position:
@@ -112,28 +97,96 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tripoli
-  name: "Tripoli"
-  kind: "Ort"
+  name: Tripoli
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
+  - sec-04-02-hafen-und-aeussere-reede
   position:
     lat: 34.4374
     lon: 35.8349
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-al-mina
-  name: "Al Mina"
-  kind: "Ort"
+  name: Al Mina
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 33.6857
-    lon: 35.4179
-    accuracy: 500
+    lat: 34.45
+    lon: 35.8
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Pub. 132 (2020) Abschn. 3.19, S. 61: 34°27'N 35°48'E; ersetzt falschen OSM-Treffer (33°41'N), nicht gegen Seekarte geprüft"
+- id: pl-litani-und-ras-sarafand
+  name: Litani und Ras Sarafand
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-jun-el-khudr
+  name: Jun el Khudr
+  kind: Bucht
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+  position:
+    lat: 33.91667
+    lon: 35.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 3.16, S. None, PDF-S. 72: 33°55''N., 35°34''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-zouk
+  name: Zouk
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-selaata
+  name: Selaata
+  kind: Ort
+  sections:
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  position:
+    lat: 34.28333
+    lon: 35.655
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 3.19, S. None, PDF-S. 72: 34°17.0''N., 35°39.3''E. Punktzweck: Übersichtspunkt; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-chekka
+  name: Chekka
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 34.31667
+    lon: 35.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.19, S. 61, PDF-S. 71: 34°19''N., 35°41''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-jazirat-ramkin
+  name: Jazirat Ramkin
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 34.5
+    lon: 35.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.19, S. 61, PDF-S. 71: 34°30''N., 35°45''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-reede-von-tripoli
+  name: Reede von Tripoli
+  kind: Ort
+  sections:
+  - sec-04-02-hafen-und-aeussere-reede

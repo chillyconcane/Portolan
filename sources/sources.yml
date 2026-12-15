@@ -85,3 +85,18 @@ references:
       - 12
       - 4
   note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-web-noonsite-lebanon
+  type: webpage
+  title: Noonsite – Lebanon (Ports of Entry, Cruiser Reports)
+  author:
+  - literal: World Cruising Club (Noonsite)
+  URL: https://www.noonsite.com/place/lebanon/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  note: Seglerinformationsseite; einziger Seglerbericht von 2023 über einen Aufenthalt 2022/23. Ergänzende, nicht amtliche
+    Quelle.
+  gw:
+    kind: web

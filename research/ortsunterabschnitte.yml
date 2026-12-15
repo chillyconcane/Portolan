@@ -1,0 +1,114 @@
+datum: '2026-12-15'
+quellcommit: b9a98d60e322c3f76f4548fa53f254ea1c98bf00
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-tyros
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tyros-und-sidon/sections/01-ueberblick.md
+  ueberschrift: Tyros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-litani-und-ras-sarafand
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tyros-und-sidon/sections/01-ueberblick.md
+  ueberschrift: Litani und Ras Sarafand
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidon
+  abschnitt: sec-01-02-sidon-und-zahrani
+  pfad: chapters/01-tyros-und-sidon/sections/02-sidon-und-zahrani.md
+  ueberschrift: Sidon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zahrani
+  abschnitt: sec-01-02-sidon-und-zahrani
+  pfad: chapters/01-tyros-und-sidon/sections/02-sidon-und-zahrani.md
+  ueberschrift: Zahrani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-bayrut
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-beirut/sections/01-ueberblick.md
+  ueberschrift: Ras Bayrut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beirut
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-beirut/sections/01-ueberblick.md
+  ueberschrift: Beirut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beirut
+  abschnitt: sec-02-02-grenzen-aelterer-hafenangaben
+  pfad: chapters/02-beirut/sections/02-grenzen-aelterer-hafenangaben.md
+  ueberschrift: Beirut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jun-el-khudr
+  abschnitt: sec-02-02-grenzen-aelterer-hafenangaben
+  pfad: chapters/02-beirut/sections/02-grenzen-aelterer-hafenangaben.md
+  ueberschrift: Jun el Khudr
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jounieh
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-jounieh-und-byblos/sections/01-ueberblick.md
+  ueberschrift: Jounieh
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zouk
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-jounieh-und-byblos/sections/01-ueberblick.md
+  ueberschrift: Zouk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-byblos
+  abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  pfad: chapters/03-jounieh-und-byblos/sections/02-byblos-amchit-und-die-kueste-nach-norden.md
+  ueberschrift: Byblos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-amchit
+  abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  pfad: chapters/03-jounieh-und-byblos/sections/02-byblos-amchit-und-die-kueste-nach-norden.md
+  ueberschrift: Amchit
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-selaata
+  abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  pfad: chapters/03-jounieh-und-byblos/sections/02-byblos-amchit-und-die-kueste-nach-norden.md
+  ueberschrift: Selaata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chekka
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-tripoli/sections/01-ueberblick.md
+  ueberschrift: Chekka
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-mina
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-tripoli/sections/01-ueberblick.md
+  ueberschrift: Al Mina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jazirat-ramkin
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-tripoli/sections/01-ueberblick.md
+  ueberschrift: Jazirat Ramkin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tripoli
+  abschnitt: sec-04-02-hafen-und-aeussere-reede
+  pfad: chapters/04-tripoli/sections/02-hafen-und-aeussere-reede.md
+  ueberschrift: Tripoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-tripoli
+  abschnitt: sec-04-02-hafen-und-aeussere-reede
+  pfad: chapters/04-tripoli/sections/02-hafen-und-aeussere-reede.md
+  ueberschrift: Reede von Tripoli
+  ebene: 3
+  bezug: ausgearbeitet

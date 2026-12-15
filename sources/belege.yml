@@ -1,0 +1,177 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Tyros und die südliche Küste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.12, S. 54–55
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Tyros und die südliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Tyros und die südliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-web-noonsite-lebanon
+  claim: 'Tyros und die südliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0005
+  src: src-fcdo-lebanon-regional-2026
+  claim: 'Tyros und die südliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Sidon und Zahrani: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.13, S. 55–56; 3.14, S. 56
+  certainty: likely
+  sections:
+  - sec-01-02-sidon-und-zahrani
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Sidon und Zahrani: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-sidon-und-zahrani
+- id: bel-0008
+  src: src-nga-pub140-2025
+  claim: 'Sidon und Zahrani: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-sidon-und-zahrani
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ras Bayrut und Hafenbecken: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.1, S. 47; 3.14, S. 56; 3.15, S. 56–59
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Ras Bayrut und Hafenbecken: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Ras Bayrut und Hafenbecken: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Grenzen älterer Hafenangaben: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.1, S. 47; 3.15, S. 56–59
+  certainty: likely
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Grenzen älterer Hafenangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: bel-0014
+  src: src-fcdo-lebanon-regional-2026
+  claim: 'Grenzen älterer Hafenangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: bel-0015
+  src: src-nga-pub140-2025
+  claim: 'Grenzen älterer Hafenangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: bel-0016
+  src: src-web-noonsite-lebanon
+  claim: 'Grenzen älterer Hafenangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-grenzen-aelterer-hafenangaben
+- id: bel-0017
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Bucht von Jounieh: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.17, S. 59–60
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Bucht von Jounieh: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub140-2025
+  claim: 'Bucht von Jounieh: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0020
+  src: src-web-noonsite-lebanon
+  claim: 'Bucht von Jounieh: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Byblos, Amchit und die Küste nach Norden: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.15, S. 57; 3.17, S. 60
+  certainty: likely
+  sections:
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+- id: bel-0022
+  src: src-nga-pub132-2026
+  claim: 'Byblos, Amchit und die Küste nach Norden: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+- id: bel-0023
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Al Mina und die vorgelagerten Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.19, S. 61; 3.20, S. 61–63
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0024
+  src: src-nga-pub132-2026
+  claim: 'Al Mina und die vorgelagerten Inseln: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0025
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Hafen und äußere Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.20, S. 61–63
+  certainty: likely
+  sections:
+  - sec-04-02-hafen-und-aeussere-reede
+- id: bel-0026
+  src: src-nga-pub132-2026
+  claim: 'Hafen und äußere Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-hafen-und-aeussere-reede
+- id: bel-0027
+  src: src-nga-pub140-2025
+  claim: 'Hafen und äußere Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-hafen-und-aeussere-reede
+- id: bel-0028
+  src: src-web-noonsite-lebanon
+  claim: 'Hafen und äußere Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-hafen-und-aeussere-reede

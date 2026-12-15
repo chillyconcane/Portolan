@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-levante-libanon-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sperrzone Südküste, UNIFIL-Seewege und Sicherheitslage nur nach Pub. 140 und FCDO; aktuelle Nachrichten für Seefahrer
+    und Lage für Tyros und Sidon nicht geprüft.
+  richtung: NAVAREA-III-Warnungen und aktuelle Reiseinformation abrufen, Sperrgrenzen und Seewege bestätigen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-grenzen-aelterer-hafenangaben
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Beirut nach Explosion 2020 und Ausbau: geschlossene Becken, Seezeichen, Tiefen und Liegeplätze für Yachten
+    (Yachtbecken Ras Bayrut, Zaitunay Bay) ungeklärt.'
+  richtung: Hafenbehörde Beirut (portdebeyrouth.com) und Marina-Seiten im Browser prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-grenzen-aelterer-hafenangaben
+  art: fakt
+  schweregrad: wesentlich
+  befund: Einklarieren von Yachten nur nach einem Seglerbericht 2022/23; keine amtliche Quelle für Formalitäten, Gebühren
+    und Agentenpflicht.
+  richtung: Amtliche Stelle (Maritime Chamber, Hafenbehörde, Zoll) oder aktuelle Noonsite-Formalitäten im Browser prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marina Jounieh (ATCL): Tiefen, Liegeplätze, Funkkanal, Lotsenpflicht für Yachten nicht belegt.'
+  richtung: Marina-Seite ATCL im Browser prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  art: fakt
+  schweregrad: gering
+  befund: 'Alter Hafen Byblos: Tiefen und Liegeplätze nicht belegt; Positionen Litani/Ras Sarafand, Zouk, Reede Tripoli fehlen.'
+  richtung: Hafenseite oder Seglerberichte prüfen; Positionen nachtragen.
+  status: offen

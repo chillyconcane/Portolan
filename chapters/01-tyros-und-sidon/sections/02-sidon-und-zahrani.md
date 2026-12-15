@@ -12,26 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sidon und Zahrani.
+Sidon mit Hafen, Ansteuerungsweg, Ankerplätzen und Feuern sowie die Tankerliegeplätze von Zahrani beschreiben.
 
 ## Kurzbeschreibung
 
-Sidon und Zahrani.
+Kleiner Handelshafen hinter einem küstenparallelen Wellenbrecher mit versandetem Innenbecken, festem Ansteuerungsweg und Lotsenpflicht; südlich die Offshore-Tankerplätze von Zahrani mit Ankerverbotsfläche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47, 54–63; PDF-Seiten 57, 64–73.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-Ergänzung aus den neuen NGA-Ausgaben am 15.12.2026 (Quellenabgleich Q6, Issue #2308): zusätzlicher Ankerplatz in rund 30 m (Abschn. 3.13, PDF-S. 67), Pub. 132, 17. Aufl. 2026, berichtigt bis 29.10.2026 (src-nga-pub132-2026); Abstand zur Linie Sidon–Khaldé (PDF-S. 419), Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025); nur fehlende Stellen ergänzt, vorhandener Text unverändert.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.13, S. 55–56; 3.14, S. 56. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.13: zusätzlicher Ankerplatz bei 33°31,5′N 35°18,6′E auf rund 30 m, Liegeplatztabelle Zahrani aktualisiert. Abstandsregel Sidon–Khaldé nach NGA Pub. 140, 18. Aufl. 2025, Lebanon, PDF-S. 419 (`src-nga-pub140-2025`). Feuer Pub. 113 (Nov. 2025) Nr. 21140, 21152, 21156 bis 21184 (Positionen der hinteren Richtfeuer im Verzeichnis offensichtlich verschrieben, daher nicht übernommen). Keine Freigabe.
 
 ## Manuskript
 
-Sidon besitzt einen küstenparallelen äußeren Wellenbrecher und eine von der Stadt nach Nordnordwest reichende Mole. Das innere Hafenbecken beschreibt die Quelle als nahezu vollständig versandet; Güterliegeplätze liegen an der Außenseite. Die Öl-Liegeplätze von Zahrani sind eigene Offshoreanlagen mit Leitungen und Ankerverbotsflächen. Vor Sidon kann gelegentlich kräftiger südsetzender Strom auftreten. Historische Reedeplätze dürfen nicht auf Terminal- und Sicherheitszonen ausgedehnt werden.
+### Sidon
 
-Die am 04.12.2026 geprüfte FCDO-Information warnt vor Reisen in südliche Teile Libanons und beschreibt fortbestehende Spannungen sowie eine UN-Präsenz südlich des Litani. Für Tyros und Sidon ist daher aus den älteren nautischen Beschreibungen keine aktuelle zivile Zugänglichkeit abzuleiten.
+Sidon (Saida) liegt am Nordwesthang eines felsigen Vorsprungs. Den Hafen bilden ein äußerer Wellenbrecher, der parallel zur Küste nach Nordost läuft, und eine kurze Mole von der Westseite der Stadt nach Nordnordwest. Das Becken dazwischen ist fast ganz versandet; die Güterliegeplätze liegen an der Außenseite des Wellenbrechers, mit 5,5 m Tiefgang für Schiffe bis 10 000 tdw. Ein kleiner, flacher Hafen liegt an der Nordseite der Stadt. Im Süden des Hafengebiets stehen mehrere Funktürme und ein hoher schwarzer Schornstein.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die 6 m hohe Insel Az Zirah liegt 0,4 sm nordnordwestlich der Stadt und trägt an ihrem Südende das Feuer Fl R 3s, 10 m, 6 sm (Stand 2025). Rund 1,3 sm südwestlich davon liegt ein gefährliches Wrack. Der vorgeschriebene Ansteuerungsweg läuft genau östlich auf den Hafen zu, ist 12,8 sm lang und 2 sm breit. Lotsenpflicht besteht; der Lotse ist auf UKW-Kanal 16 erreichbar und kommt bei 33°32,0′N 35°19,0′E an Bord. Schiffe, die auf einen Liegeplatz warten, ankern 0,6 sm westlich des Wellenbrechers auf 11 m; ein weiterer Ankerplatz liegt bei 33°31,5′N 35°18,6′E auf rund 30 m. Vor Sidon steht meist kein Strom, gelegentlich setzt er aber kräftig nach Süd.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Nach Norden mündet 3 sm nordnordöstlich der Stadt der Nahr al Awwali; 0,5 sm westnordwestlich der Mündung findet man auf 16 m Grund. Zwischen Sidon und Khaldé, kurz südlich von Beirut, halten Fahrzeuge mindestens 6,5 sm Abstand seewärts der Verbindungslinie.
 
-Pub. 132 (2026) nennt südwestlich des Hafens einen weiteren Ankerplatz in rund 30 m Tiefe. Zwischen Sidon und Khaldé südlich von Beirut sollen Fahrzeuge nach Pub. 140 (Stand 2026) mindestens 6,5 sm seewärts der Verbindungslinie bleiben.
+### Zahrani
+
+Südlich von Sidon liegen vor der Raffinerie Az Zahrani die Tankerliegeplätze, Offshore-Anlagen in 15 bis 21 m Tiefe für Schiffe bis 230 m Länge, die über Unterwasserleitungen mit dem Land verbunden sind. Zwei Einpunktbojen liegen bei 33°31,1′N 35°19,6′E und 33°30,1′N 35°19,0′E. Rund um die Liegeplätze gilt ein Ankerverbot, dessen Grenzen die Seekarte zeigt. Das Terminal trägt das Feuer Fl R 2s auf 56 m Höhe; vier Richtfeuerlinien mit festen grünen und roten Feuern führen zu den Liegeplätzen (Stand 2025). Für Yachten ist Zahrani kein Anlaufziel; die Fläche wird umfahren.
