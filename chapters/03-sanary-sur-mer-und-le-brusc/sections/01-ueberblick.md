@@ -12,16 +12,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sanary und La Coudoulière.
+Der Abschnitt beschreibt Sanary-sur-Mer mit Bucht, Schutz, Ankerplatz und Abwasserleitung, den Hafen La Coudoulière mit Hindernis und das Minenverbotsgebiet vor der Pointe de la Cride.
 
 ## Kurzbeschreibung
 
-Sanary und La Coudoulière.
+Port Sanary-sur-Mer zwischen zwei Molen, Schutz bei Nordwest über Nordost bis Südost, schwere See bei West und Südwest, betonnte Abwasserleitung, Ankerplatz auf 10 bis 12 m, Port de la Coudoulière mit 64 m breiter Einfahrt und Hindernis, Anker-, Tauch- und Fischereiverbot wegen Minen, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.30–9.35, gedruckte S. 178–180, PDF-S. 187–189. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.33, S. 179; Feuer Pub. 113 (Nov. 2025) Nr. 6764, 6768. Keine Freigabe.
+
 ## Manuskript
 
-Sanarys Bucht schützt nach NGA gegen Nordwest über Nordost bis Südost. Starker West- oder Südwestwind schickt dagegen schwere See hinein. Süd-südwestlich der Einfahrt nennt die Quelle 10 bis 12 m über gut haltendem Sand und Seegras, westlich des Hafens eine Abwasserleitung. La Coudoulière ist ein eigener Kleinfahrzeughafen; vor seiner west-nordwestlichen Zufahrt liegt ein gemeldetes Hindernis. Süd-südwestlich Cride besteht ein wegen Minen ausgewiesenes Anker-, Fischerei- und Tauchverbot.
+### Sanary-sur-Mer
+
+Der kleine Hafen an der Nordseite der Baie de Sanary, 1,5 sm östlich der Pointe de la Cride, liegt zwischen zwei Molen und dient vor allem Kleinfahrzeugen und Yachten. Die Bucht schützt gut gegen Wind aus Nordwest über Nordost bis Südost; starker West- oder Südwestwind schickt schwere See hinein. Von einem Punkt dicht westlich des Hafens führt eine Abwasserleitung 0,7 sm nach Südwest; eine Tonne bezeichnet ihr seewärtiges Ende.
+
+#### Ankern
+
+Südsüdwestlich der Hafeneinfahrt ankert man auf 10 bis 12 m über Sand und Seegras mit gutem Halt.
+
+#### Feuer
+
+Westmole, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 8 sm, weißer Kegelstumpfturm mit rotem Kopf (Stand 2025).
+
+### La Coudoulière
+
+Der kleine Hafen 1,2 sm südsüdöstlich von Sanary liegt zwischen zwei Molen und dient Kleinfahrzeugen und Yachten. Die Einfahrt ist 64 m breit; etwa 0,2 sm westnordwestlich davon wurde ein Hindernis gemeldet.
+
+#### Feuer
+
+Westmole, Kopf Fl(2) R 6s, Feuerhöhe 8 m, Tragweite 6 sm (Stand 2025).
+
+#### Minengebiet
+
+Wegen Minen liegt mit Mitte 1 sm südsüdwestlich der Pointe de la Cride ein Gebiet, in dem Ankern, Tauchen und Fischen verboten sind. Die Grenzen zeigt die Seekarte.

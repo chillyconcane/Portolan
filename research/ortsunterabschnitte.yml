@@ -1,0 +1,120 @@
+datum: '2026-12-15'
+quellcommit: fffb48c4e148eaa765b33319f567dde6dcd90e72
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-bec-de-l-aigle
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-ciotat/sections/01-ueberblick.md
+  ueberschrift: Bec de l'Aigle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-verte
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-ciotat/sections/01-ueberblick.md
+  ueberschrift: Île Verte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-ciotat
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-la-ciotat/sections/01-ueberblick.md
+  ueberschrift: La Ciotat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-haltegrund
+  abschnitt: sec-01-02-reede-und-haltegrund
+  pfad: chapters/01-la-ciotat/sections/02-reede-und-haltegrund.md
+  ueberschrift: Rade de Ceyreste
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-lecques
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
+  ueberschrift: Les Lecques
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-beaumelles
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
+  ueberschrift: Les Beaumelles
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-du-deffend
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
+  ueberschrift: Pointe du Deffend
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-de-la-moutte
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
+  ueberschrift: Baie de la Moutte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-de-bandol
+  abschnitt: sec-02-02-bandol-und-bendor
+  pfad: chapters/02-les-lecques-und-bandol/sections/02-bandol-und-bendor.md
+  ueberschrift: Baie de Bandol
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bendor
+  abschnitt: sec-02-02-bandol-und-bendor
+  pfad: chapters/02-les-lecques-und-bandol/sections/02-bandol-und-bendor.md
+  ueberschrift: Île de Bandol
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-de-la-cride
+  abschnitt: sec-02-02-bandol-und-bendor
+  pfad: chapters/02-les-lecques-und-bandol/sections/02-bandol-und-bendor.md
+  ueberschrift: Pointe de la Cride
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bandol
+  abschnitt: sec-02-02-bandol-und-bendor
+  pfad: chapters/02-les-lecques-und-bandol/sections/02-bandol-und-bendor.md
+  ueberschrift: Bandol
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sanary-sur-mer
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/01-ueberblick.md
+  ueberschrift: Sanary-sur-Mer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-coudouliere
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/01-ueberblick.md
+  ueberschrift: La Coudoulière
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-le-brusc
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
+  ueberschrift: Le Brusc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rouveau
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
+  ueberschrift: Grand Rouveau und die Magnons
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-embiez
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
+  ueberschrift: Île des Embiez
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rade-du-brusc
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
+  ueberschrift: Rade du Brusc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-sicie
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  pfad: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
+  ueberschrift: Cap Sicié
+  ebene: 3
+  bezug: ausgearbeitet

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Von La Ciotat bis Cap Sicié: Kapitel 1 – La Ciotat; Kapitel 2 – Les Lecques und Bandol; Kapitel 3 – Sanary-sur-Mer und Le Brusc. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Von La Ciotat bis Cap Sicié: Kapitel 1 – La Ciotat; Kapitel 2 – Les Lecques und Bandol; Kapitel 3 – Sanary-sur-Mer und Le Brusc. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Von La Ciotat über Les Lecques, Bandol und Sanary bis Le Brusc, Embiez und Cap Sicié.'
+  description: 'Der Band beschreibt die Küste vom Bec de l''Aigle bis Cap Sicié. Er führt durch die Baie de la Ciotat mit dem Werfthafen La Ciotat, der Rade de Ceyreste und Les Lecques, an der Pointe du Deffend und der Baie de la Moutte vorbei in die Baie de Bandol mit Bandol und der Île de Bandol, nach Sanary-sur-Mer und La Coudoulière und weiter zu Le Brusc, der Île des Embiez mit Port Saint-Pierre, Grand Rouveau und der Rade du Brusc bis Cap Sicié. Dazu Ankerplätze und Haltegrund, Landmarken, Feuer mit Stand 2025, Untiefen, Minen-, Kabel- und Schießgebiete und die Pflichtzonen für große Fahrzeuge.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: La Ciotat und Île Verte
+      title: 'Bec de l''Aigle und La Ciotat'
       path: chapters/01-la-ciotat/sections/01-ueberblick.md
     - id: sec-01-02-reede-und-haltegrund
       public: false
-      title: Reede und Haltegrund
+      title: Reede von La Ciotat
       path: chapters/01-la-ciotat/sections/02-reede-und-haltegrund.md
   - id: ch-02-les-lecques-und-bandol
     public: true
@@ -102,7 +102,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Les Lecques
+      title: Les Lecques und Baie de la Moutte
       path: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
     - id: sec-02-02-bandol-und-bendor
       public: false
@@ -120,7 +120,7 @@ structure:
       path: chapters/03-sanary-sur-mer-und-le-brusc/sections/01-ueberblick.md
     - id: sec-03-02-le-brusc-embiez-und-rouveau
       public: false
-      title: Le Brusc, Embiez und Rouveau
+      title: Le Brusc, Embiez, Rouveau und Cap Sicié
       path: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
 public:
   show: true

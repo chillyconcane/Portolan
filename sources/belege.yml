@@ -1,1 +1,78 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Bec de l''Aigle und La Ciotat: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.30, 9.31, S. 178–179
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Bec de l''Aigle und La Ciotat: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6708, 6712, 6716, 6720
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Reede von La Ciotat: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.31, S. 179
+  certainty: likely
+  sections:
+  - sec-01-02-reede-und-haltegrund
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Les Lecques und Baie de la Moutte: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.30, S. 178
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Les Lecques und Baie de la Moutte: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6732, 6736, 6740, 6742
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Bandol und Bendor: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.32, 9.33, S. 179
+  certainty: likely
+  sections:
+  - sec-02-02-bandol-und-bendor
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Bandol und Bendor: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6744, 6748, 6752, 6756
+  certainty: confirmed
+  sections:
+  - sec-02-02-bandol-und-bendor
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Sanary und La Coudoulière: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.33, S. 179
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Sanary und La Coudoulière: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6764, 6768
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Le Brusc, Embiez, Rouveau und Cap Sicié: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.34, 9.35, S. 179–180
+  certainty: likely
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Le Brusc, Embiez, Rouveau und Cap Sicié: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6760, 6772, 6776, 6780, 6784, 6788
+  certainty: confirmed
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau

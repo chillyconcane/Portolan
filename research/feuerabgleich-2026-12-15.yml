@@ -1,0 +1,197 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 12
+  uebereinstimmend: 4
+  ohne_periode: 1
+  abweichend: 1
+  ohne_kennung: 1
+  anderes_feuer: 0
+  nur_name: 5
+befunde:
+- id: fa-01
+  ort: Ciotat, Mole Berouard, entrance, W. side
+  nr: '6708'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Iso.G. 4s
+    position: 43°10,3′N 5°36,7′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 9
+  text_kennung:
+  - Iso G 4s
+  - Fl R 4s
+  - Fl(2) R
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 18, 21, 8 m; Liste: Feuerhöhe 15 m, Bauwerk 14.9 m'
+- id: fa-02
+  ort: Ciotat, Mole Berouard, entrance, W. side
+  nr: '6708'
+  abschnitt: sec-01-02-reede-und-haltegrund
+  liste:
+    kennung: Iso.G. 4s
+    position: 43°10,3′N 5°36,7′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: Ciotat, Mole Berouard, entrance, W. side / Pier, head
+  nr: '6712'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°10,2′N 5°36,9′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 4
+  text_kennung:
+  - Iso G 4s
+  - Fl R 4s
+  - Fl(2) R
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 18, 21, 8 m; Liste: Feuerhöhe 21 m, Bauwerk 18.0 m'
+- id: fa-04
+  ort: Ciotat, Mole Berouard, entrance, W. side / La Ciotat, jetty, head
+  nr: '6716'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 4s
+    position: 43°10,3′N 5°36,9′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Ciotat, Mole Berouard, entrance, W. side / La Ciotat, jetty, head
+  nr: '6716'
+  abschnitt: sec-01-02-reede-und-haltegrund
+  liste:
+    kennung: Fl.(2)R. 4s
+    position: 43°10,3′N 5°36,9′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Port Bandol
+  nr: '6744'
+  abschnitt: sec-02-02-bandol-und-bendor
+  liste:
+    kennung: Q.R. 1.2s
+    position: 43°08,0′N 5°45,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 11
+  text_kennung:
+  - Q R
+  - Q G
+  status: ohne_periode
+  hinweis: 'Höhen im Satz: 2, 25, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-07
+  ort: Ile de Bandol, Port Abri, E. jetty, head
+  nr: '6752'
+  abschnitt: sec-02-02-bandol-und-bendor
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°07,8′N 5°45,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 1.5
+    tragweite_sm: 4
+  text_kennung:
+  - Q R
+  - Q G
+  status: abweichend
+  hinweis: 'Höhen im Satz: 2, 25, 9 m; Liste: Feuerhöhe 5 m, Bauwerk 1.5 m'
+- id: fa-08
+  ort: Ile de Bandol, Port Abri, E. jetty, head / W. jetty, head
+  nr: '6756'
+  abschnitt: sec-02-02-bandol-und-bendor
+  liste:
+    kennung: Fl.G. 4s
+    position: 43°07,8′N 5°45,2′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 4s
+  - Fl G 4s
+  - Q R
+  - Q G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 2, 25, 3, 5, 9 m; Liste: Feuerhöhe 3 m, Bauwerk 2.1 m'
+- id: fa-09
+  ort: Ile de Grand Rouveau
+  nr: '6760'
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  liste:
+    kennung: Oc.(2)W. 6s
+    position: 43°04,8′N 5°46,1′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 15
+  text_kennung:
+  - Oc(2) W 6s
+  - Oc(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 14, 2,1, 40, 45, 61 m; Liste: Feuerhöhe 45 m, Bauwerk 17.1 m'
+- id: fa-10
+  ort: Sanary-sur-Mer, W. jetty, head
+  nr: '6764'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°06,9′N 5°48,0′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 64 m; Liste: Feuerhöhe 9 m, Bauwerk 9.1 m'
+- id: fa-11
+  ort: Sanary-sur-Mer, W. jetty, head / Jetty, head
+  nr: '6766'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 43°06,9′N 5°48,1′E
+    feuerhoehe_m: 2
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 64 m; Liste: Feuerhöhe 2 m, Bauwerk 2.1 m'
+- id: fa-12
+  ort: Ile des Embiez, port, N. side of entrance, jetty,
+  nr: '6784'
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  liste:
+    kennung: Fl.G. 4s
+    position: 43°04,8′N 5°47,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 2.7
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 13, 15, 4,5, 9 m; Liste: Feuerhöhe 5 m, Bauwerk 2.7 m'
