@@ -1,27 +1,65 @@
 ---
 id: sec-03-02-port-de-bouc-und-caronte
 number: '3.2'
-title: Port-de-Bouc und Caronte
+title: Port-de-Bouc, Caronte und Étang de Berre
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.2 Port-de-Bouc und Caronte
+# 3.2 Port-de-Bouc, Caronte und Étang de Berre
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Port-de-Bouc und Caronte.
+Der Abschnitt beschreibt Port-de-Bouc mit Strom, Einfahrt, Regeln, Ankerplatz und Gefahren, den Canal de Caronte mit Martigues und seinen Brücken samt Signalen sowie den Étang de Berre mit Wind, Wasserstand und Gefahren.
 
 ## Kurzbeschreibung
 
-Port-de-Bouc und Caronte.
+Port-de-Bouc mit Fischereihafen und Marina, Strom im Kanal bis 4 kn, Begegnungsverbot im Einfahrtskanal, Ankerplatz, Rohrleitung, Südwestsee, Feuer und Richtfeuer; Canal de Caronte mit Hafen Martigues, Eisenbahnviadukt mit Drehbrücke, Straßenbrücke, Freileitung, Klappbrücke, Signale; Étang de Berre mit Kraut, Wind, Wasserstand, Rohrleitungen und Flughafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 164; 9.20, S. 167–168; 9.21, 9.22, S. 168–169; Feuer Pub. 113 (Nov. 2025) Nr. 6465, 6468, 6472, 6480, 6486, 6488, 6492, 6518.1, 6518.2. Keine Freigabe.
+
 ## Manuskript
 
-Port-de-Bouc liegt am Zugang zum Étang de Berre. Nordseitig bestehen Fischerei- und Yachtanlagen, südseitig die Tankerterminals Lavéra. Im Kanal setzt nach NGA gewöhnlich 2 bis 3 kn; nach Regen und Nordostwind kann Ausstrom 4 kn erreichen. Kraftwerksabgaben können Stärke und Richtung zusätzlich ändern. Begegnung und Kreuzen im Einfahrtskanal sind im beschriebenen Verfahren verboten, Ausläufer haben Vorrang. Südwestwind kann Einlaufen erschweren. Brücken und Strom machen Caronte zu einer gesondert vorzubereitenden Passage.
+### Port-de-Bouc
+
+Der Hafen an der Ostseite des Golfe de Fos, 5,5 sm nordwestlich von Cap Couronne, ist über den Canal de Caronte mit dem Étang de Berre verbunden. An seiner Nordseite liegen ein Fischereihafen und eine Marina. Das Zufahrtsfahrwasser ist auf 14,6 m gebaggert. Am Südeingang steht der große Turm des Fort de Bouc.
+
+#### Strom
+
+Im Kanal ist der Strom meist gezeitenbedingt und setzt mit 2 bis 3 kn nach Ost oder West; nach starkem Wind ist er sehr unbeständig. Abgaben des Wasserkraftwerks Saint-Chamas können Stärke und Richtung ändern und den Strom zum Étang de Berre umkehren. Bei Nordostwind und nach starkem Regen kann der Ausstrom aus dem Étang im Kanal und in der Hafeneinfahrt 4 kn erreichen.
+
+#### Regeln, Ankern und Gefahren
+
+Im Einfahrtskanal ist Überholen und Begegnen verboten; das auslaufende Fahrzeug hat Vorrang. Vor der Hafeneinfahrt kann geankert werden, gut etwa 0,7 sm westlich der nördlichen Einfahrtsspitze auf 14 m. Etwa 0,6 sm südöstlich der Einfahrt reicht eine Rohrleitung 0,5 sm nach Südwest; um sie liegt ein Anker- und Fischereiverbotsgebiet. Ein weiteres Ankerverbotsgebiet reicht etwa 1,3 sm von der Einfahrt nach Südwest. Südwestwind bringt meist schwere See in der Einfahrt und kann das Einlaufen erschweren.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Turm des Fort de Bouc Oc(2) WRG 6s, Feuerhöhe 30 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm; Saint-Antoine VQ(2) G 1s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole, Kopf Fl(2) R 6s, Feuerhöhe 14 m, Tragweite 6 sm, beide synchron; Marina, Ostmole, Kopf Iso G 4s, Feuerhöhe 5 m, Tragweite 5 sm; Richtfeuer Q R, Feuerhöhe 11 und 16 m, Richtlinie 036,7°; Lavéra VQ(9) W 10s, West-Kardinalbake.
+
+### Canal de Caronte und Martigues
+
+Der Kanal führt vom Golfe de Fos zum Étang de Berre. An seiner Nordseite nahe der Osteinfahrt liegt in Martigues ein kleiner Hafen für Yachten und Fischereifahrzeuge. Fahrzeuge über 6000 BRZ fahren nur bei Tag durch.
+
+#### Brücken
+
+1,2 sm östlich der Westeinfahrt quert ein Eisenbahnviadukt den Kanal. Sein Nordteil ist eine Drehbrücke, die auf Anforderung geöffnet wird. Der feste Teil hat 23 m Durchfahrtshöhe; Fahrzeuge mit mehr als 21 m Masthöhe fahren nicht darunter durch. 0,7 sm westlich der Osteinfahrt quert eine feste Straßenbrücke mit 44,6 m Durchfahrtshöhe, 1 sm westlich der Osteinfahrt eine Freileitung. An der Osteinfahrt liegt eine Klappbrücke, die geschlossen in der Mitte nur 5,5 m Durchfahrtshöhe hat und auf Anforderung öffnet.
+
+Die Brückenwärter sind über UKW erreichbar. Wer die Öffnung braucht, setzt bei Tag einen schwarzen Ball oder zeigt nachts ein grünes Licht und gibt einen langen und einen kurzen Ton. An der Klappbrücke bedeutet grünes Blinklicht freie Durchfahrt, rotes Licht Durchfahrt verboten und festes gelbes Licht, dass die Brücke sich bewegt. Starker Wind kann das Öffnen verhindern. Im Kanal ankert man nur nach Anweisung des Lotsen, weil dort zahlreiche Verbotsflächen liegen.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Martigues, Nordseite Q R, Feuerhöhe 6 m, Tragweite 3 sm; Südseite Q G, Feuerhöhe 7 m, Tragweite 3 sm.
+
+### Étang de Berre
+
+Die Lagune zwischen Fos und Marseille ist ein Zentrum der Erdölverarbeitung mit Raffinerien in Berre und La Mède. Von Martigues führt ein 2 sm langes, auf 9 m gebaggertes Fahrwasser hinein. Die Lagune hat 5,5 bis 9 m Wassertiefe; unter 8 m droht Kraut in den Propeller zu geraten.
+
+Im Sommer weht meist Süd oder Südwest, Südwest mit Regen. Im Winter dreht Nordweststurm der benachbarten Küsten über der Lagune auf Nord oder Nordost und baut eine kurze, steile See auf; im Frühjahr herrschen West und Nordwest mit Böen. Von Oktober bis Dezember steht das Wasser 0,2 bis 0,4 m über dem Mittel, im Februar etwa ebenso viel darunter.
+
+Der Grund aus Schlamm und dichtem Kraut hält gut. Mehrere Öl- und Gasleitungen queren die Lagune, ihre Landungspunkte sind durch Baken bezeichnet; dazu kommen zahlreiche Verbots- und Ankerverbotsflächen. Im Südostteil ragt die Startbahn des Flughafens Marseille-Marignane 0,3 sm nach Nordwest ins Wasser.

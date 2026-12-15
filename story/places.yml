@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-saintes-maries-de-la-mer
-  name: "Saintes-Maries-de-la-Mer"
-  kind: "Ort"
+  name: Saintes-Maries-de-la-Mer
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-petit-rhone
-  name: "Petit Rhône"
-  kind: "Ort"
+  name: Petit Rhône
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-beauduc
-  name: "Beauduc"
-  kind: "Ort"
+  name: Beauduc
+  kind: Ort
   sections:
   - sec-01-02-beauduc-faraman-und-grand-rhone
   position:
@@ -35,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-faraman
-  name: "Faraman"
-  kind: "Ort"
+  name: Faraman
+  kind: Ort
   sections:
   - sec-01-02-beauduc-faraman-und-grand-rhone
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-grand-rhone
-  name: "Grand Rhône"
-  kind: "Ort"
+  name: Grand Rhône
+  kind: Ort
   sections:
   - sec-01-02-beauduc-faraman-und-grand-rhone
   position:
@@ -59,10 +58,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-saint-louis-du-rhone
-  name: "Port-Saint-Louis-du-Rhône"
-  kind: "Ort"
+  name: Port-Saint-Louis-du-Rhône
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -71,25 +70,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-canal-saint-louis-statt-flussbarre
-  name: "Canal Saint-Louis statt Flussbarre"
-  kind: "Ort"
-  sections:
-  - sec-02-01-ueberblick
-- id: pl-schleuse
-  name: "Schleuse"
-  kind: "Ort"
-  sections:
-  - sec-02-02-schleuse-und-aussenbereich
-- id: pl-aussenbereich
-  name: "Außenbereich"
-  kind: "Ort"
-  sections:
-  - sec-02-02-schleuse-und-aussenbereich
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golfe-de-fos
-  name: "Golfe de Fos"
-  kind: "Golf"
+  name: Golfe de Fos
+  kind: Golf
   sections:
   - sec-03-01-ueberblick
   position:
@@ -98,10 +82,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-de-bouc
-  name: "Port-de-Bouc"
-  kind: "Ort"
+  name: Port-de-Bouc
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-port-de-bouc-und-caronte
@@ -111,10 +95,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-caronte
-  name: "Caronte"
-  kind: "Ort"
+  name: Caronte
+  kind: Ort
   sections:
   - sec-03-02-port-de-bouc-und-caronte
   position:
@@ -123,26 +107,206 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cote-bleue
-  name: "Côte Bleue"
-  kind: "Ort"
+  name: Côte Bleue
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
   position:
     lat: 48.1946
     lon: 4.2642
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-ankerverbote
-  name: "Ankerverbote"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-port-gardian
+  name: Port Gardian
+  kind: Hafen
   sections:
-  - sec-04-02-ankerverbote-und-schutzflaechen
-- id: pl-schutzflaechen
-  name: "Schutzflächen"
-  kind: "Ort"
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.44667
+    lon: 4.42167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6330, S. 104, PDF-S. -: 43° 26.8'' N, 4° 25.3'' E. Punktzweck: Feuer (Westdeich);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-des-saintes-maries
+  name: Golfe des Saintes-Maries
+  kind: Bucht
   sections:
-  - sec-04-02-ankerverbote-und-schutzflaechen
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  position:
+    lat: 43.4
+    lon: 4.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.15, S. 163, PDF-S. 172: 43°24''N., 4°34''E. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-port-de-carteau
+  name: Port de Carteau
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-schleuse-saint-louis
+  name: Schleuse Saint-Louis
+  kind: Schleuse
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+- id: pl-they-de-la-gracieuse
+  name: Théy de la Gracieuse
+  kind: Sandbank
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+  position:
+    lat: 43.36333
+    lon: 4.925
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6395, S. 105, PDF-S. -: 43° 21.8'' N, 4° 55.5'' E. Punktzweck: Bake (Annibal
+      Est); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-fos
+  name: Fos
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.40667
+    lon: 4.86833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6396, S. 105, PDF-S. -: 43° 24.4'' N, 4° 52.1'' E. Punktzweck: Richtfeuer (Unterfeuer);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-saint-gervais
+  name: Saint-Gervais
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.42667
+    lon: 4.94
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6460, S. 105, PDF-S. -: 43° 25.6'' N, 4° 56.4'' E. Punktzweck: Feuer (Südwellenbrecher);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-etang-de-berre
+  name: Étang de Berre
+  kind: Lagune
+  sections:
+  - sec-03-02-port-de-bouc-und-caronte
+- id: pl-cap-couronne
+  name: Cap Couronne
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.325
+    lon: 5.05333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6544, S. 107, PDF-S. -: 43° 19.5'' N, 5° 03.2'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-anse-de-laurons
+  name: Anse de Laurons
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-carro
+  name: Carro
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.33
+    lon: 5.04333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6540, S. 107, PDF-S. -: 43° 19.8'' N, 5° 02.6'' E. Punktzweck: Feuer (Mole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ilot-d-aragnon
+  name: Îlot d'Aragnon
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.31667
+    lon: 5.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.24, S. 169, PDF-S. 178: 43°19''N., 5°05''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-sausset-les-pins
+  name: Sausset-les-Pins
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.32833
+    lon: 5.10833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6548, S. 107, PDF-S. -: 43° 19.7'' N, 5° 06.5'' E. Punktzweck: Feuer (Südwestmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-carry-le-rouet
+  name: Carry-le-Rouet
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.32833
+    lon: 5.15333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6549, S. 107, PDF-S. -: 43° 19.7'' N, 5° 09.2'' E. Punktzweck: Feuer (Ostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-mejean
+  name: Cap Méjean
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.33333
+    lon: 5.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.24, S. 169, PDF-S. 178: 43°20''N., 5°14''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ile-de-l-erevine
+  name: Île de l'Erevine
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.33
+    lon: 5.235
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6552, S. 107, PDF-S. -: 43° 19.8'' N, 5° 14.1'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-esquilladou
+  name: Pointe Esquilladou
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.35
+    lon: 5.27833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6556, S. 107, PDF-S. -: 43° 21.0'' N, 5° 16.7'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
