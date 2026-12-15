@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 188–189. Keine Freigabe.
 
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiete Kroatien PDF-S. 184–185, Sperrgebiete PDF-S. 187. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-3.md`.
+
 ## Manuskript
 
 Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht.
@@ -46,6 +48,10 @@ Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstando
 Kroatien gehört zum Schengen-Raum. Bei Ankunft von außerhalb dieses Raums sind zulässiger Grenzübertritt und Personenkontrolle gesondert zu klären. Staatsangehörigkeit und Aufenthaltsrecht gelten je Crewmitglied; Flagge, Registrierung, Nutzung und Zollstatus des Schiffs sind getrennt zu prüfen. Eine Liegeplatzzusage ersetzt keine erforderliche Schiffs-, Grenz- oder Zollabfertigung. Angaben ohne Gewähr.
 
 Die erste Ankunftsmeldung eines ausländischen Boots wird persönlich bei einer Hafenmeisterei oder Außenstelle abgegeben, damit die Schiffsdaten im System erfasst werden. Änderungen der erfassten Schiffsdaten sind mit der zuständigen Stelle abzustimmen. Die Ankunftsmeldung wird einmal für das laufende Jahr abgegeben; nach der ersten persönlichen Erfassung können die Meldungen für Folgejahre elektronisch erfolgen. e-Nautika ist für Nutzer aus EU und EWR zugänglich. Diese Gebühren-/Ankunftsmeldung ersetzt keine erforderliche Grenz- oder Zollabfertigung. Im Kvarner sind Rijeka und Raša-Bršica als ständige Seegrenzübergänge für Personen und Güter ausgewiesen, Mali Lošinj für Personen. Die rechtliche Benennung ersetzt keine Bestätigung der konkreten Abfertigungsstelle, ihrer Verfügbarkeit oder der für Schiff und Crew erforderlichen Verfahren (Abgleich 10. Dezember 2026).
+
+### Schieß- und Sperrgebiete
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt vor der Westseite des Kvarner zwei militärische Schießgebiete. P-1 beginnt bei Rt Marlera und reicht nach Südwesten und Süden in die offene See westlich von Unije und Susak; P-2 liegt südwestlich und südlich von Lošinj. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt, die Lage zeigt die aktuelle Seekarte. Dazu nennt das Handbuch dauerhafte Sperrgebiete in einem Teil der Luka Budava und in einem 500 m breiten Gürtel um Goli (Abschnitte 1.2 und 9.3). Es richtet sich an die Berufsschifffahrt. Ob und in welcher Abgrenzung die Gebiete heute gelten, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.
 
 ### Kvarner
 
