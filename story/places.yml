@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
-# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe und Meerengen.
 places:
 - id: pl-skiathos-insel
   name: Skiathos
@@ -16,7 +14,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skiathos-hafen
   name: Skiathos (Stadt und Hafen)
   aliases:
@@ -53,7 +51,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tsougria
   name: Tsougria
   aliases:
@@ -68,7 +66,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skiathos-strasse
   name: Skiathos-Straße
   aliases:
@@ -77,6 +75,13 @@ places:
   short: Durchfahrt zwischen Magnisia und Skiathos, mindestens 18 m im Fahrwasser.
   sections:
   - sec-01-02-skiathos-strasse-und-lefteris
+  position:
+    lat: 39.16667
+    lon: 23.36667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
 - id: pl-akra-sipias
   name: Akra Sipias
   kind: Kap
@@ -136,7 +141,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skopelos-hafen
   name: Skopelos (Stadt und Hafen)
   aliases:
@@ -196,11 +201,11 @@ places:
   - sec-02-02-westkueste-und-inselpassagen
   position:
     lat: 39.1138
-    lon: 23.6260
+    lon: 23.626
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kasidha
   name: Kasidha
   aliases:
@@ -223,7 +228,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skopelos-strasse
   name: Skopelos-Straße
   aliases:
@@ -232,6 +237,14 @@ places:
   short: Empfohlene Durchfahrt zwischen Skiathos und Skopelos.
   sections:
   - sec-02-02-westkueste-und-inselpassagen
+  position:
+    lat: 39.15
+    lon: 23.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 16.10, S. 249, PDF-S. 238: 39°09''N., 23°40''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-akra-gourouni
   name: Akra Gourouni
   kind: Kap
@@ -273,7 +286,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-klima
   name: Klima
   kind: Dorf
@@ -286,7 +299,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-neo-klima
   name: Neo Klima
   kind: Hafen
@@ -309,6 +322,13 @@ places:
   short: Durchfahrt zwischen Skopelos und Alonnisos mit drei Fahrwassern.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.13333
+    lon: 23.81667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
 - id: pl-agios-georgios
   name: Agios Georgios
   aliases:
@@ -331,7 +351,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-alonnisos
   name: Alonnisos
   aliases:
@@ -349,7 +369,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-telion
   name: Akra Telion
   kind: Kap
@@ -402,12 +422,12 @@ places:
   - sec-05-01-ueberblick
   - sec-04-02-patitiri-und-nationalpark
   position:
-    lat: 39.2020
-    lon: 23.9804
+    lat: 39.18333
+    lon: 23.96667
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft; frühere Position lag rund 1,5 sm zu weit nördlich"
 - id: pl-likorema
   name: Likorema
   kind: Insel
@@ -436,7 +456,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kyra-panagia
   name: Kyra Panagia
   aliases:
@@ -454,7 +474,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-pelerissa
   name: Pelerissa
   aliases:
@@ -469,7 +489,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bucht-kyra-panagia
   name: Bucht Kyra Panagia
   aliases:
@@ -496,6 +516,13 @@ places:
   short: Durchfahrt zwischen Alonnisos und Kyra Panagia.
   sections:
   - sec-05-02-kyra-panagia-gioura-und-psathoura
+  position:
+    lat: 39.3
+    lon: 24.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
 - id: pl-gioura
   name: Gioura
   aliases:
@@ -532,6 +559,14 @@ places:
   - sec-05-02-kyra-panagia-gioura-und-psathoura
   - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
   - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.35
+    lon: 24.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 16.16, S. 250, PDF-S. 239: 39°21''N., 24°19''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-psathoura
   name: Psathoura
   aliases:
@@ -542,6 +577,13 @@ places:
   - sec-05-02-kyra-panagia-gioura-und-psathoura
   - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
   - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.505
+    lon: 24.185
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer nach Pub. 113 (Nov. 2025) Nr. 16464; nicht gegen Seekarte geprüft"
 - id: pl-miga
   name: Miga
   aliases:
@@ -568,11 +610,11 @@ places:
   - sec-04-02-patitiri-und-nationalpark
   position:
     lat: 39.0798
-    lon: 24.1110
+    lon: 24.111
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-korakas
   name: Korakas
   aliases:
@@ -581,11 +623,10 @@ places:
   short: 23 m hohes äußeres Inselchen der Skantzoura-Gruppe mit Untiefe davor.
   sections:
   - sec-06-01-ueberblick
-
   position:
     lat: 39.0347
     lon: 24.0615
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft

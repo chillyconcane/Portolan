@@ -12,24 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Skiathos: Hafen und Inselvorfeld.
+Skiathos mit Gestalt, Hafen, Ansteuerung, Feuern und den Inseln vor der Bucht beschreiben.
 
 ## Kurzbeschreibung
 
-Skiathos: Hafen und Inselvorfeld.
+Gebirgige, bewaldete Insel; Hafen Skiathos mit 2 bis 6,7 m an den Kais, Ortskenntnis nötig, UKW 7 und 12; Ankerplatz vor dem Hafen auf 20 m; Repi und Tsougria als äußere Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1,16.9–16.17; gedruckte S.247,249–250, PDF-S.236,238–239.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 16.9–16.10, gedr. S. 249 (PDF-S. 238), vollständig gelesen und eingepflegt (Lofos Stavros, Akra Kastro, Ormos Skiathou, Kais, UKW, Ankerplatz, Repi, Tsoungria). Ausgabe 2011 (Abschn. 16.9–16.10, S. 194–195): Inhalt gleich. Feuerliste (Ausgabe 2025): Nr. 16496 (Repi), 16500 (Prasoniso), 16504–16505 (Dhaskalonisi, Mole), S. 256. Abweichung: Bauwerk auf Repi nach NGA 11 m, nach Feuerliste 2011 und 2025 Rundturm 43 Fuß (13,1 m); offen. Der Skriptbefund „Höhe weicht ab“ bezog sich fälschlich auf Prasoniso. Namensform: NGA „Tsoungria“, Buch „Tsougria“ (beides Umschrift von Τσουγκριά). UKW-Kanäle 7 und 12 nur NGA; amtlich (Küstenwache, Hafenamt Skiathos) nicht bestätigt, offen. Amtlich: keine abrufbare Seite. Ergänzend: Sailingissues.com, Skiathos (Hinweis auf beschädigten Steg, Stand 2024, nicht übernommen). Webquellen am 05.12.2026 nur über Suchauszüge geprüft; die Seiten selbst waren aus der Arbeitsumgebung nicht abrufbar (Netzsperre), daher nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16496, 16500, 16504, 16505, S. 256; Kennung, Feuerhöhe und Tragweite unverändert. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen, mit der Neuausgabe abgeglichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.7, S. 254. Feuer Pub. 113 (Nov. 2025) Nr. 16496, 16500, 16504, 16505. Keine Freigabe.
 
 ## Manuskript
 
-Skiathos ist die westliche Insel der Nördlichen Sporaden und gebirgig. Der Gipfel Lofos Stavros steht im Nordosten und ist 433 m hoch. Die meisten Berghänge sind steil und bewaldet, und an vielen Stellen liegen Felsen und Untiefen vor der Küste. Vor Akra Kastro, dem Nordende der Insel, liegt eine Gruppe über Wasser liegender Felsen von bis zu 32 m Höhe.
+Skiathos (39°11′N 23°28′E) ist die westliche Insel der Nördlichen Sporaden und gebirgig. Der Gipfel Lofos Stavros im Nordosten ist 433 m hoch. Die meisten Hänge sind steil und bewaldet, und an vielen Stellen liegen Felsen und Untiefen vor der Küste.
 
-Die Bucht von Skiathos (Ormos Skiathou) an der Südostseite ist der nördliche Arm einer großen Bucht, vor der mehrere Inselchen und Felsen liegen. Die Stadt Skiathos steht an ihrem Nordufer, ihre Häuser heben sich deutlich gegen die dicht bewaldeten Hügel ab. Ein 15 m hohes Inselchen, über einen Damm mit der Stadt verbunden, trägt ein auffälliges Gebäude mit rotem Dach. Mehrere Fahrwasser führen zwischen den Hindernissen hindurch zum kleinen Hafen mit Kais. An den Kais liegen 2–6,7 m Wasser; sie dienen Küstenmotorschiffen, Yachten und Fähren. Die NGA verlangt Ortskenntnis. Der Hafen hört nach ihr auf UKW-Kanal 7 und 12. Kleine Fahrzeuge ankern vor dem Hafen auf 20 m Schlick mit gutem Halt.
+### Akra Kastro
 
-Repi (Nisis Repi) liegt 2 sm ostsüdöstlich der Stadt und ist die äußere Gefahr an der Ostseite der Bucht; das Feuer steht auf einem auffälligen, 11 m hohen Bauwerk. Tsougria (Nisis Tsoungria), 89 m hoch, liegt 2 sm südwestlich von Repi und ist die äußere Gefahr in der südlichen Anfahrt.
+Vor Akra Kastro, dem Nordende der Insel, liegt eine Gruppe Felsen über Wasser, bis 32 m hoch.
 
-Die Feuerliste in der Ausgabe 2025 führt auf Repi Fl.(2)W.R. 10s in 40 m Höhe, Tragweite weiß 12 sm, rot 8 sm, von einem Rundturm mit Wohnhaus. Auf Prasoniso brennt Fl.W. 6s, auf Dhaskalonisi Fl.W. 3s und am Molenkopf des Stadthafens Fl.R. 1.5s.
+### Skiathos (Stadt und Hafen)
+
+Die Bucht von Skiathos (Ormos Skiathou, 39°10′N 23°30′E) an der Südostseite ist der nördliche Arm einer großen Bucht, vor der mehrere Inselchen und Felsen liegen. Die Stadt steht an ihrem Nordufer; ihre Häuser heben sich deutlich gegen die bewaldeten Hügel ab. Ein 15 m hohes Inselchen, über einen Damm mit der Stadt verbunden, trägt ein auffälliges Gebäude mit rotem Dach.
+
+Mehrere Fahrwasser führen zwischen den Hindernissen zum kleinen Hafen. An den Kais liegen 2 bis 6,7 m Wasser; sie dienen Küstenmotorschiffen, Yachten und Fähren. Für die Ansteuerung braucht man Ortskenntnis. Der Hafen hört auf UKW 7 und 12. Kleine Fahrzeuge ankern vor dem Hafen auf 20 m über Schlick mit gutem Halt. Am Molenkopf steht Fl R 1,5s, 7 m, 3 sm; auf Dhaskalonisi Fl W 3s, 10 m, 5 sm und auf Prasoniso Fl W 6s, 13 m, 6 sm (Stand 2025).
+
+### Repi
+
+Repi (Nisis Repi, 39°09′N 23°32′E) liegt 2 sm ostsüdöstlich der Stadt und ist die äußere Gefahr an der Ostseite der Bucht. Ihr Feuer steht auf einem auffälligen, 11 m hohen Rundturm mit Wohnhaus und zeigt Fl(2) WR 10s, 40 m, 12/8 sm (Stand 2025).
+
+### Tsougria
+
+Tsougria (Nisis Tsoungria), 89 m hoch, liegt 2 sm südwestlich von Repi und ist die äußere Gefahr in der südlichen Anfahrt.

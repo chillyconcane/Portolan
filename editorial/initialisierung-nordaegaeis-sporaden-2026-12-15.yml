@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-nordaegaeis-sporaden-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-patitiri-und-nationalpark
+  art: fakt
+  schweregrad: wesentlich
+  befund: Patitiri ohne Tiefen, Kaimaße und Yachtliegeplätze.
+  richtung: Im Nachlauf Hafen Patitiri für Yachten beschreiben (Tiefen, Heckanker, Wasser, Strom).
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachtliegeplätze in Skiathos, Skopelos, Loutraki, Agnontas und Neo Klima nicht beschrieben.
+  richtung: Im Nachlauf Liegeplätze und Versorgung der Häfen auf Skiathos und Skopelos ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonenregeln (Piperi, Zyklopenhöhle, Planitis, Kyra Panagia) nur bis 2026 belegt; Übernachtungsregeln Planitis/Agios
+    Petros nur im Grundlagenband.
+  richtung: Mit NECCA abgleichen und Regeln für Planitis und Bucht Kyra Panagia hier einheitlich nennen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Skantzoura ohne Ankerbuchten.
+  richtung: Ankerplätze Skantzoura mit Parkregeln ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-02-kyra-panagia-gioura-und-psathoura
+  art: fakt
+  schweregrad: gering
+  befund: 19 Orte ohne Position (u. a. Gioura, Piperi, Planitis, Akra Kastro, Dhasia).
+  richtung: Positionen aus Seekarte nachtragen.
+  status: offen

@@ -1,0 +1,130 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Skiathos: Hafen und Inselvorfeld: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16496, 16500, 16504, 16505
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Skiathos: Hafen und Inselvorfeld: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Skiathos-Straße und Lefteris: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16520, 16524
+  certainty: confirmed
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Skiathos-Straße und Lefteris: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Skopelos: offene Nordostbucht: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16492
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Skopelos: offene Nordostbucht: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Westküste und Inselpassagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16477, 16478
+  certainty: confirmed
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Westküste und Inselpassagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Glossa und Loutraki: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16480, 16484, 16484.5, 16486, 16486.5
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Glossa und Loutraki: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Alonnisos und die westliche Anfahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16472, 16476
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Alonnisos und die westliche Anfahrt: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Patitiri und Nationalpark: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16470, 16471
+  certainty: confirmed
+  sections:
+  - sec-04-02-patitiri-und-nationalpark
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Patitiri und Nationalpark: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-patitiri-und-nationalpark
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Peristera und die südlichen Gefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16469
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Peristera und die südlichen Gefahren: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Kyra Panagia, Gioura und Psathoura: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16464, 16468
+  certainty: confirmed
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Kyra Panagia, Gioura und Psathoura: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Schutzgebiet und damaliges Meidegebiet: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Skantzoura und Korakas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
