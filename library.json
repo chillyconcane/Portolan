@@ -4115,15 +4115,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T16:27:50+01:00",
-      "last_commit": "Merge pull request #2298 from chillyconcane/ghostwriter/buch/revier-marmarameer-grundlagen",
+      "updated_at": "2026-12-15T16:44:31+01:00",
+      "last_commit": "Merge pull request #2413 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-1",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4174,15 +4167,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T14:39:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.12 (1142f60)",
+      "updated_at": "2026-12-15T16:44:40+01:00",
+      "last_commit": "Merge pull request #2416 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-4",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4243,15 +4229,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T14:40:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.12 (1142f60)",
+      "updated_at": "2026-12-15T16:44:43+01:00",
+      "last_commit": "Merge pull request #2417 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-5",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4312,15 +4291,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T14:40:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.12 (1142f60)",
+      "updated_at": "2026-12-15T16:44:35+01:00",
+      "last_commit": "Merge pull request #2414 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-2",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4371,15 +4343,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T15:28:06Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-15T16:44:37+01:00",
+      "last_commit": "Merge pull request #2415 from chillyconcane/claude/project-thread-6ykh7e-vorlauf-marmara-3",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
