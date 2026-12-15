@@ -1,0 +1,222 @@
+datum: '2026-12-15'
+quellcommit: a1189a3b8cf9acfca68bb0dc99b1d6b0e98fd887
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-atakoey-marina
+  abschnitt: sec-01-02-yesilkoey-und-atakoey
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+  ueberschrift: Ataköy Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atakoey-megayacht
+  abschnitt: sec-01-02-yesilkoey-und-atakoey
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+  ueberschrift: Ataköy Megayacht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baruthane
+  abschnitt: sec-01-02-yesilkoey-und-atakoey
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+  ueberschrift: Baruthane
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yesilkoey
+  abschnitt: sec-01-02-yesilkoey-und-atakoey
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/02-yesilkoey-und-atakoey.md
+  ueberschrift: Yeşilköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zeyport
+  abschnitt: sec-01-03-zeyport-yenikapi-und-kumkapi
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/03-zeyport-yenikapi-und-kumkapi.md
+  ueberschrift: Zeyport
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yenikapi
+  abschnitt: sec-01-03-zeyport-yenikapi-und-kumkapi
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/03-zeyport-yenikapi-und-kumkapi.md
+  ueberschrift: Yenikapı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kumkapi
+  abschnitt: sec-01-03-zeyport-yenikapi-und-kumkapi
+  pfad: chapters/01-kuecuekcekmece-bis-yenikapi/sections/03-zeyport-yenikapi-und-kumkapi.md
+  ueberschrift: Kumkapı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karakoey-und-salpazar
+  abschnitt: sec-02-02-karakoey-und-goldenes-horn
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/02-karakoey-und-goldenes-horn.md
+  ueberschrift: Karaköy und Salıpazarı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goldenes-horn
+  abschnitt: sec-02-02-karakoey-und-goldenes-horn
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/02-karakoey-und-goldenes-horn.md
+  ueberschrift: Goldenes Horn
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-haydarpasa
+  abschnitt: sec-02-03-haydarpasa-kadikoey-und-harem
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/03-haydarpasa-kadikoey-und-harem.md
+  ueberschrift: Haydarpaşa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kadikoey
+  abschnitt: sec-02-03-haydarpasa-kadikoey-und-harem
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/03-haydarpasa-kadikoey-und-harem.md
+  ueberschrift: Kadıköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-harem
+  abschnitt: sec-02-03-haydarpasa-kadikoey-und-harem
+  pfad: chapters/02-bosporus-einfahrt-und-goldenes-horn/sections/03-haydarpasa-kadikoey-und-harem.md
+  ueberschrift: Harem
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ortakoey-bis-arnavutkoey
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: Ortaköy bis Arnavutköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bebek
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: Bebek
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rumelihisar-und-balta-liman
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: Rumelihisarı und Balta Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-istinye
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: İstinye
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yenikoey
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: Yeniköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tarabya
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  pfad: chapters/03-bosporus/sections/02-europaeisches-ufer-bis-tarabya.md
+  ueberschrift: Tarabya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beylerbeyi-bis-kandilli
+  abschnitt: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: Beylerbeyi bis Kandilli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-anadoluhisar-und-kanlca
+  abschnitt: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: Anadoluhisarı und Kanlıca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pasabahce-und-incirkoey
+  abschnitt: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: Paşabahçe und İncirköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beykoz
+  abschnitt: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: Beykoz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-selviburnu-und-umur-baenke
+  abschnitt: sec-03-03-asiatisches-ufer-bis-beykoz
+  pfad: chapters/03-bosporus/sections/03-asiatisches-ufer-bis-beykoz.md
+  ueberschrift: Selviburnu und Umur-Bänke
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-moda
+  abschnitt: sec-04-02-moda-kalamis-und-fenerbahce
+  pfad: chapters/04-moda-bis-kartal/sections/02-moda-kalamis-und-fenerbahce.md
+  ueberschrift: Moda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-setur-kalams-und-fenerbahce
+  abschnitt: sec-04-02-moda-kalamis-und-fenerbahce
+  pfad: chapters/04-moda-bis-kartal/sections/02-moda-kalamis-und-fenerbahce.md
+  ueberschrift: Setur Kalamış und Fenerbahçe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oezeller-marina
+  abschnitt: sec-04-02-moda-kalamis-und-fenerbahce
+  pfad: chapters/04-moda-bis-kartal/sections/02-moda-kalamis-und-fenerbahce.md
+  ueberschrift: Özeller Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goeztepe-und-caddebostan
+  abschnitt: sec-04-03-caddebostan-bis-kartal
+  pfad: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  ueberschrift: Göztepe und Caddebostan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bostanci
+  abschnitt: sec-04-03-caddebostan-bis-kartal
+  pfad: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  ueberschrift: Bostancı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuecuekyal-und-idealtepe
+  abschnitt: sec-04-03-caddebostan-bis-kartal
+  pfad: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  ueberschrift: Küçükyalı und İdealtepe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kartal
+  abschnitt: sec-04-03-caddebostan-bis-kartal
+  pfad: chapters/04-moda-bis-kartal/sections/03-caddebostan-bis-kartal.md
+  ueberschrift: Kartal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kinaliada
+  abschnitt: sec-05-02-kinaliada-und-burgazada
+  pfad: chapters/05-prinzeninseln/sections/02-kinaliada-und-burgazada.md
+  ueberschrift: Kınalıada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-burgazada
+  abschnitt: sec-05-02-kinaliada-und-burgazada
+  pfad: chapters/05-prinzeninseln/sections/02-kinaliada-und-burgazada.md
+  ueberschrift: Burgazada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kasik-adasi
+  abschnitt: sec-05-02-kinaliada-und-burgazada
+  pfad: chapters/05-prinzeninseln/sections/02-kinaliada-und-burgazada.md
+  ueberschrift: Kaşık Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-heybeliada
+  abschnitt: sec-05-03-heybeliada
+  pfad: chapters/05-prinzeninseln/sections/03-heybeliada.md
+  ueberschrift: Heybeliada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bueyuekada
+  abschnitt: sec-05-04-bueyuekada-und-sedef-adasi
+  pfad: chapters/05-prinzeninseln/sections/04-bueyuekada-und-sedef-adasi.md
+  ueberschrift: Büyükada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sedef-adasi
+  abschnitt: sec-05-04-bueyuekada-und-sedef-adasi
+  pfad: chapters/05-prinzeninseln/sections/04-bueyuekada-und-sedef-adasi.md
+  ueberschrift: Sedef Adası
+  ebene: 3
+  bezug: ausgearbeitet

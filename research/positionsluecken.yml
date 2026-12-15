@@ -1,225 +1,60 @@
 # Offene Positionen zur Ortsgliederung (#707): je Ort Begründung, warum keine Position eingetragen ist.
 # Abgleich mit OSM/OpenSeaMap erst im Korrekturlauf, nicht während der Initialisierung.
+# Vorlauf 15.12.2026: Stand nach Positionskandidaten aus Pub. 113 und OSM (ungeprüft); verbleibende Lücken:
 format: 1
 stand: '2026-12-15'
 offene_positionen:
 - ort: pl-kuecuekcekmece
   name: Küçükçekmece
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-atakoey-marina
-  name: Ataköy Marina
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-atakoey-megayacht
-  name: Ataköy Megayacht
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-baruthane
-  name: Baruthane
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-yesilkoey
-  name: Yeşilköy
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-zeyport
-  name: Zeyport
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-yenikapi
-  name: Yenikapı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kumkapi
-  name: Kumkapı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-ahirkapi
-  name: Ahırkapı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kiz-kulesi
-  name: Kız Kulesi
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-karakoey
-  name: Karaköy
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-goldenes-horn
-  name: Goldenes Horn
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-haydarpasa
-  name: Haydarpaşa
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kadikoey
-  name: Kadıköy
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-harem
-  name: Harem
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-bebek
   name: Bebek
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-rumelihisari
   name: Rumelihisarı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-istinye
-  name: İstinye
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-yenikoey
-  name: Yeniköy
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-tarabya
-  name: Tarabya
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kandilli
-  name: Kandilli
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kanlica
-  name: Kanlıca
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-pasabahce
-  name: Paşabahçe
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-beykoz
   name: Beykoz
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-selviburnu
-  name: Selviburnu
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-fener-burnu
-  name: Fener Burnu
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-moda
-  name: Moda
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-setur-kalamis
-  name: Setur Kalamış Marina
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-fenerbahce
-  name: Fenerbahçe
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-oezeller-marina
   name: Özeller Marina
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-goeztepe
   name: Göztepe
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-caddebostan
-  name: Caddebostan
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-bostanci
-  name: Bostancı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kuecuekyali
-  name: Küçükyalı
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-idealtepe
-  name: İdealtepe
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kartal
-  name: Kartal
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-sivriada
-  name: Sivriada
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kinaliada
-  name: Kınalıada
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-burgazada
-  name: Burgazada
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-kasik-adasi
-  name: Kaşık Adası
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-heybeliada
-  name: Heybeliada
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-bueyuekada
   name: Büyükada
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
-- ort: pl-dil-burnu-adalar
-  name: Dil Burnu (Prinzeninseln)
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
 - ort: pl-sedef-adasi
   name: Sedef Adası
-  grund: kein belegter Ausgangswert für den Ortsmittelpunkt; vorhandene Feuerpositionen
-    (List of Lights) bezeichnen Molenköpfe oder Kaps und sind im Text als Ansteuerungsbezug
-    geführt; Navily-Koordinate ungeprüft und keine Buchposition
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-karakoey-und-salpazar
+  name: Karaköy und Salıpazarı
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-ortakoey-bis-arnavutkoey
+  name: Ortaköy bis Arnavutköy
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-rumelihisar-und-balta-liman
+  name: Rumelihisarı und Balta Limanı
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-beylerbeyi-bis-kandilli
+  name: Beylerbeyi bis Kandilli
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-anadoluhisar-und-kanlca
+  name: Anadoluhisarı und Kanlıca
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-pasabahce-und-incirkoey
+  name: Paşabahçe und İncirköy
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-selviburnu-und-umur-baenke
+  name: Selviburnu und Umur-Bänke
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-setur-kalams-und-fenerbahce
+  name: Setur Kalamış und Fenerbahçe
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-goeztepe-und-caddebostan
+  name: Göztepe und Caddebostan
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
+- ort: pl-kuecuekyal-und-idealtepe
+  name: Küçükyalı und İdealtepe
+  grund: keine Position aus Pub. 113 oder OSM gefunden; Lage vor Ort bzw. aus Seekarte zu bestimmen
