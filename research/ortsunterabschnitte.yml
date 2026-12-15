@@ -1,0 +1,168 @@
+datum: '2026-12-15'
+quellcommit: 2df4c228fc4eed82cf53c9cdc9fbc8bc2a879569
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-lefkas-kanal-nordeinfahrt
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
+  ueberschrift: Nordeinfahrt und Zitadelle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lefkas-stadt
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
+  ueberschrift: Lefkas-Stadt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lefkas-kanal-suedeinfahrt
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
+  ueberschrift: Südeinfahrt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meerenge-von-preveza
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
+  ueberschrift: Meerenge von Preveza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-schwimmbruecke-lefkas
+  abschnitt: sec-01-02-wind-strom-und-bruecke
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/02-wind-strom-und-bruecke.md
+  ueberschrift: Schwimmbrücke
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-lefkas-nord
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/03-warten-vor-den-einfahrten.md
+  ueberschrift: Reede vor der Nordeinfahrt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-drepanou-bucht
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/03-warten-vor-den-einfahrten.md
+  ueberschrift: Bucht von Drepanou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kefali-kap
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  pfad: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/03-warten-vor-den-einfahrten.md
+  ueberschrift: Kap Kefali und Riff Miaouli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skorpios-insel
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nidri-vlycho-und-syvota/sections/01-ueberblick.md
+  ueberschrift: Skorpios und die Nachbarinseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vlycho-bucht
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nidri-vlycho-und-syvota/sections/01-ueberblick.md
+  ueberschrift: Vlycho
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nidri
+  abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  pfad: chapters/02-nidri-vlycho-und-syvota/sections/02-nidri-und-syvota-grenzen-der-quelle.md
+  ueberschrift: Nidri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-syvota-lefkas
+  abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  pfad: chapters/02-nidri-vlycho-und-syvota/sections/02-nidri-und-syvota-grenzen-der-quelle.md
+  ueberschrift: Syvota
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vasiliki
+  abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  pfad: chapters/02-nidri-vlycho-und-syvota/sections/02-nidri-und-syvota-grenzen-der-quelle.md
+  ueberschrift: Vasiliki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kefali-kap-meganisi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-meganisi/sections/01-ueberblick.md
+  ueberschrift: Kap Kefali und die Südwestbucht
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-spilia-und-vathi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-meganisi/sections/01-ueberblick.md
+  ueberschrift: Spilia und Vathi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-eliar-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-meganisi/sections/01-ueberblick.md
+  ueberschrift: Kap Eliar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thilia-inselchen
+  abschnitt: sec-03-02-thilia-und-quellenwiderspruch
+  pfad: chapters/03-meganisi/sections/02-thilia-und-quellenwiderspruch.md
+  ueberschrift: Thilia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalamos-insel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-kalamos-und-kastos/sections/01-ueberblick.md
+  ueberschrift: Kalamos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kastos-insel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-kalamos-und-kastos/sections/01-ueberblick.md
+  ueberschrift: Kastos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-formikoula-inselchen
+  abschnitt: sec-04-02-formikoula-und-kabel
+  pfad: chapters/04-kalamos-und-kastos/sections/02-formikoula-und-kabel.md
+  ueberschrift: Formikoula
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-acheloos-muendung
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/01-ueberblick.md
+  ueberschrift: Acheloos-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-echinaden-inseln
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/01-ueberblick.md
+  ueberschrift: Südliche Echinaden
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dragonera-gruppe
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/01-ueberblick.md
+  ueberschrift: Dragonera-Gruppe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-platygiali
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/02-astakos-mytikas-und-palairos.md
+  ueberschrift: Platygiali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-astakos-bucht
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/02-astakos-mytikas-und-palairos.md
+  ueberschrift: Astakos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vourkos-bucht
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/02-astakos-mytikas-und-palairos.md
+  ueberschrift: Vourkos und Mytikas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palairos-bucht
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  pfad: chapters/05-festlandkueste-und-echinaden/sections/02-astakos-mytikas-und-palairos.md
+  ueberschrift: Palairos
+  ebene: 3
+  bezug: ausgearbeitet

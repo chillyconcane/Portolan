@@ -1,0 +1,134 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Kanalverlauf und Lefkas-Stadt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.15, S. 137; 8.14, S. 137; 8.17, S. 138
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Kanalverlauf und Lefkas-Stadt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14560, 14564, 14584, 14518, 14520, 14504, 14508
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Wind, Strom und Brücke: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.15, S. 137
+  certainty: likely
+  sections:
+  - sec-01-02-wind-strom-und-bruecke
+- id: bel-0004
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Warten vor den Einfahrten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.14, S. 137; 8.15, S. 137
+  certainty: likely
+  sections:
+  - sec-01-03-warten-vor-den-einfahrten
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Warten vor den Einfahrten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14588, 14584
+  certainty: confirmed
+  sections:
+  - sec-01-03-warten-vor-den-einfahrten
+- id: bel-0006
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Vlycho und die Inselpassagen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.10, S. 135–136
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Nidri, Syvota und Vasiliki: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.9, S. 135
+  certainty: likely
+  sections:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Nidri, Syvota und Vasiliki: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14576, 14572, 14568
+  certainty: confirmed
+  sections:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Inselform und Buchten von Meganisi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.9, S. 135; 8.10, S. 135
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Inselform und Buchten von Meganisi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14581, 14580
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Thilia und die Meganisi-Durchfahrt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.10, S. 135–136
+  certainty: likely
+  sections:
+  - sec-03-02-thilia-und-quellenwiderspruch
+- id: bel-0012
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Kalamos und Kastos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.13, S. 136
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Kalamos und Kastos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14604, 14608, 14609, 14610, 14611
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Formikoula und Kabel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.13, S. 136
+  certainty: likely
+  sections:
+  - sec-04-02-formikoula-und-kabel
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Formikoula und Kabel: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14612
+  certainty: confirmed
+  sections:
+  - sec-04-02-formikoula-und-kabel
+- id: bel-0016
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Acheloos-Mündung und Echinaden: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.11, S. 136; 8.12, S. 136
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Acheloos-Mündung und Echinaden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14634, 14636, 14640, 14616, 14627, 14628, 14630
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Astakos, Mytikas und Palairos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.12, S. 136; 8.13, S. 136; 8.14, S. 137
+  certainty: likely
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Astakos, Mytikas und Palairos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14620, 14624, 14625, 14626, 14596, 14600, 14592
+  certainty: confirmed
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos

@@ -1,0 +1,54 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-lefkas-und-das-binnenmeer-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-wind-strom-und-bruecke
+  art: fakt
+  schweregrad: wesentlich
+  befund: Öffnungsplan der Schwimmbrücke ohne amtliche Quelle; Sekundärhinweise (Forum, noonsite) auf Änderungen und Betriebsunterbrechung
+    seit 2024, aus der Cloud nicht abrufbar.
+  richtung: 'Nachlauf: Hafenamt Lefkada bzw. hcg.gr, aktueller Öffnungsplan und UKW-Kanal; dann im Text ergänzen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marina Lefkas (Liegeplätze, Tiefen, Versorgung, Preise) ohne Beleg nicht beschrieben.
+  richtung: 'Nachlauf: Betreiberseite der Marina abrufen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  art: fakt
+  schweregrad: wesentlich
+  befund: Nidri und Syvota ohne Hafenbeschreibung; Pub. 132 beschreibt beide nicht.
+  richtung: 'Nachlauf: amtliche bzw. Betreiber- und Hafenquellen für Kai, Tiefen, Liegeplätze.'
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Spilia und Vathi (Meganisi): Liegeplätze und Versorgung ohne Beleg; Lage von Kap Eliar nur über Feuerposition.'
+  richtung: 'Nachlauf: Hafenquellen Meganisi.'
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Häfen Kalamos, Episkopi und Kastos: Liegeplätze und Versorgung ohne Beleg.'
+  richtung: 'Nachlauf: Hafen- bzw. Gemeindequellen.'
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  art: fakt
+  schweregrad: gering
+  befund: Ortsregister Palairos 38°47,3′N 20°56,1′E weicht von Pub. 132 (38°46′N 20°51′E) und Molenfeuer Nr. 14592 (20°52,8′E)
+    ab.
+  richtung: Position im Nachlauf prüfen; confirmed setzt nur Peter.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Je Abschnitt fehlt neben Pub. 132/113 eine amtliche Zweitquelle (HNHS, Hafenamt); Pub. 132 Ausgabe 2026 nur für
+    8.15 verglichen.
+  richtung: Nachlauf und Abgleich mit Pub. 132 (17. Aufl. 2026).
+  status: offen

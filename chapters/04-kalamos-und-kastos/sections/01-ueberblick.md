@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kalamos und Kastos.
+Der Abschnitt beschreibt die Inseln Kalamos und Kastos mit Häfen, Ankerplatz und Feuern.
 
 ## Kurzbeschreibung
 
-Kalamos und Kastos.
+Kalamos mit Hafen und Ankerplatz, Kastos mit kleinen Häfen an beiden Seiten, gemeldeter Felsen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.13, S. 136: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 4 (Abschn. 8.13). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.13, S. 136; Feuer Pub. 113 (Nov. 2025) Nr. 14604, 14608, 14609, 14610, 14611. Liegeplätze und Versorgung in den Häfen ohne Beleg; Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Kalamos ist eine bergige Insel mit auffälligem, oben flachem Gipfel. Der Ort liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher. Nordöstlich davon beschreibt die NGA in etwa 0,2 sm Küstenabstand einen Ankerplatz auf 14–16 m. Kastos liegt südlich jenseits einer tiefen Durchfahrt; die schmale Insel besitzt kleine Häfen an Ost- und Westseite. Im Quellenstand ist südwestlich bei 38°32,3′N, 20°53,5′E ein überspülter Felsen gemeldet.
+Kalamos und Kastos liegen vor der akarnanischen Festlandküste südöstlich von Meganisi, getrennt durch eine tiefe Durchfahrt.
+
+### Kalamos
+
+Kalamos ist bergig; ein auffälliger Gipfel mit flacher Kuppe steht in der Inselmitte. Die Ostspitze, Kap Astroyiali, trägt ein Feuer: Fl W 10s, Feuerhöhe 14 m, Tragweite 5 sm (Stand 2025). Der Ort Kalamos liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher, der einen kleinen Hafen schützt; sein Feuer zeigt Fl R 3s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Etwa 0,2 sm nordöstlich des Wellenbrechers kann man auf 14 bis 16 m ankern. An der Nordseite liegt Episkopi mit einem Molenfeuer Fl R 3s, Feuerhöhe 7 m (Stand 2025). Liegeplätze und Versorgung in beiden Häfen sind noch nicht belegt.
+
+### Kastos
+
+Kastos ist schmal und gebirgig; sein Nordende liegt 4 sm südlich von Kap Kamilafka. Die Insel fällt steil ab, der höchste Punkt mit 148 m liegt nahe dem Nordende. An der Ost- und an der Westseite liegt je ein kleiner Hafen. Das Feuer an der Westseite zeigt Fl G 4s, Feuerhöhe 7 m, Tragweite 3 sm, das an der Ostseite Fl R 4s, Feuerhöhe 6 m, Tragweite 5 sm (Stand 2025). Auf 38°32,3′N 20°53,5′E, südwestlich der Insel, ist ein überspülter Felsen gemeldet.

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Lefkas und das Binnenmeer: Kapitel 1 – Der Lefkas-Kanal und Lefkas-Stadt; Kapitel 2 – Nidri, Vlycho und Syvota; Kapitel 3 – Meganisi; Kapitel 4 – Kalamos und Kastos; Kapitel 5 – Festlandküste und.'
-  description: 'Lefkas und das Binnenmeer: Kapitel 1 – Der Lefkas-Kanal und Lefkas-Stadt; Kapitel 2 – Nidri, Vlycho und Syvota; Kapitel 3 – Meganisi; Kapitel 4 – Kalamos und Kastos; Kapitel 5 – Festlandküste und Echinaden. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Lefkas-Kanal, Inselwelt um Meganisi, Kalamos und Kastos, die akarnanische Küste und die Echinaden.'
+  description: 'Der Band beschreibt das geschützte Binnenmeer zwischen Lefkas und dem akarnanischen Festland. Er führt durch den Lefkas-Kanal mit Schwimmbrücke, Wasserstand und Strom, nennt die Ankerplätze vor beiden Einfahrten und beschreibt Lefkas-Stadt. Es folgen die Inseln und Passagen um Skorpios, die Bucht von Vlycho, Nidri, Syvota und Vasiliki, die Insel Meganisi mit ihren Buchten, Kalamos und Kastos mit Formikoula, die Acheloos-Mündung und die Echinaden sowie die Festlandküste von Astakos über Mytikas bis Palairos. Feuer sind mit Kennung und Stand angegeben; veränderliche Angaben wie Brückenöffnungen und Liegeplätze sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Kanalverlauf und Quellenstand
+      title: Kanalverlauf und Lefkas-Stadt
       path: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
     - id: sec-01-02-wind-strom-und-bruecke
       public: false
@@ -110,7 +110,7 @@ structure:
       path: chapters/02-nidri-vlycho-und-syvota/sections/01-ueberblick.md
     - id: sec-02-02-nidri-und-syvota-grenzen-der-quelle
       public: false
-      title: 'Nidri und Syvota: Grenzen der Quelle'
+      title: 'Nidri, Syvota und Vasiliki'
       path: chapters/02-nidri-vlycho-und-syvota/sections/02-nidri-und-syvota-grenzen-der-quelle.md
   - id: ch-03-meganisi
     public: true
@@ -120,11 +120,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Inselform und Buchten
+      title: Inselform und Buchten von Meganisi
       path: chapters/03-meganisi/sections/01-ueberblick.md
     - id: sec-03-02-thilia-und-quellenwiderspruch
       public: false
-      title: Thilia und Quellenwiderspruch
+      title: Thilia und die Meganisi-Durchfahrt
       path: chapters/03-meganisi/sections/02-thilia-und-quellenwiderspruch.md
   - id: ch-04-kalamos-und-kastos
     public: true

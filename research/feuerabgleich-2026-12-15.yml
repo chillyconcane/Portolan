@@ -1,0 +1,267 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 16
+  uebereinstimmend: 9
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 4
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: STENON PREVEZIS / Limin Preveza, W. mole, head
+  nr: '14518'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 38°57,5′N 20°45,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Q Y
+  - LFl Y 6s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 4, 5, 740, 9 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-02
+  ort: Vathy, N. mole, head / Nisis Volios, Ormos Dhrepanov, NE. side
+  nr: '14584'
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  liste:
+    kennung: Fl.W.R. 1.5s
+    position: 38°47,7′N 20°43,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-03
+  ort: Vathy, N. mole, head / Akra Kefali
+  nr: '14588'
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  liste:
+    kennung: Fl.W. 4s
+    position: 38°45,4′N 20°45,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 150, 2,7, 60, 8 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-04
+  ort: Vathy, N. mole, head / Akra Kefali
+  nr: '14588'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 38°45,4′N 20°45,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Palairos (Zaverdha), mole, head
+  nr: '14592'
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  liste:
+    kennung: Fl.G. 1.5s
+    position: 38°46,9′N 20°52,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 1,5s
+  - Fl G 1,5s
+  - Fl G 1,5s
+  - Fl G 1,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 5.8 m'
+- id: fa-06
+  ort: Akra Kamilafka
+  nr: '14596'
+  abschnitt: sec-05-02-astakos-mytikas-und-palairos
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 38°40,2′N 20°55,5′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) W 10s
+  - Fl G 1,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 23, 7 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-07
+  ort: Nisos Kalamos, Akra Astroyiali
+  nr: '14604'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 38°39,1′N 20°57,5′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 10s
+  - Fl R 3s
+  - Fl W 10s
+  - Fl R 3s
+  - Fl R 3s
+  - Fl R 3s
+  - Fl W 10s
+  - Fl R 3s
+  - Fl R 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 16, 6, 7 m; Liste: Feuerhöhe 14 m, Bauwerk 6.1 m'
+- id: fa-08
+  ort: Nisos Kalamos, Akra Astroyiali
+  nr: '14604'
+  abschnitt: sec-04-02-formikoula-und-kabel
+  liste:
+    kennung: Fl.W. 10s
+    position: 38°39,1′N 20°57,5′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 17 m; Liste: Feuerhöhe 14 m, Bauwerk 6.1 m'
+- id: fa-09
+  ort: Nisos Kalamos, Akra Astroyiali / Limeniskos Kalamos
+  nr: '14608'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 38°37,4′N 20°56,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 10s
+  - Fl R 3s
+  - Fl R 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 16, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk 6.1 m'
+- id: fa-10
+  ort: Nisos Kalamos, Akra Astroyiali / Limeniskos Kalamos
+  nr: '14608'
+  abschnitt: sec-04-02-formikoula-und-kabel
+  liste:
+    kennung: Fl.R. 3s
+    position: 38°37,4′N 20°56,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl WR 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 17 m; Liste: Feuerhöhe 6 m, Bauwerk 6.1 m'
+- id: fa-11
+  ort: Nisis Kastos, W. side
+  nr: '14610'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°33,9′N 20°54,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 148, 6, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-12
+  ort: Nisis Kastos, W. side
+  nr: '14610'
+  abschnitt: sec-04-02-formikoula-und-kabel
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°33,9′N 20°54,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Nisis Kastos, W. side / E. side
+  nr: '14611'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 38°34,1′N 20°54,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 148, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-14
+  ort: Nisis Formikoula
+  nr: '14612'
+  abschnitt: sec-04-02-formikoula-und-kabel
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 38°34,0′N 20°51,3′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.6
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 3s
+  - Fl WR 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 17 m; Liste: Feuerhöhe 17 m, Bauwerk 4.6 m'
+- id: fa-15
+  ort: Vrakhonisidha Makri
+  nr: '14634'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 38°22,4′N 21°01,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 4s
+  - Fl W 8s
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 12,8, 124, 25, 28, 42, 9 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-16
+  ort: NISOS ITHAKI / Limin Vathi
+  nr: '14656'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 38°23,1′N 20°42,2′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 25 m, Bauwerk 4.0 m'

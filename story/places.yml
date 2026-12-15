@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
-# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
-# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-kefali-kap
   name: Kefali
@@ -16,7 +13,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.14, S. 137, PDF-S. 138: Akra Kefali 38°45''N, 20°45''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.14, S. 137, PDF-S. 138: Akra Kefali 38°45''N, 20°45''E; Quellenabgleich
+      05.12.2026'
 - id: pl-drepanou-bucht
   name: Drepanou
   kind: Bucht
@@ -24,6 +22,14 @@ places:
   - Ormos Dhrepanou
   sections:
   - sec-01-03-warten-vor-den-einfahrten
+  position:
+    lat: 38.76667
+    lon: 20.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.14, S. 137, PDF-S. 138: 38°46''N., 20°44''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-skorpios-insel
   name: Skorpios
   kind: Insel
@@ -37,7 +43,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-vlycho-bucht
   name: Vlycho
   kind: Bucht
@@ -52,7 +58,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-meganisi-insel
   name: Meganisi
   kind: Insel
@@ -66,7 +72,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-meganisis-durchfahrt
   name: Meganisis
   kind: Durchfahrt
@@ -74,6 +80,14 @@ places:
   - Stenon Meganisiou
   sections:
   - sec-03-02-thilia-und-quellenwiderspruch
+  position:
+    lat: 38.63333
+    lon: 20.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.10, S. 135, PDF-S. 136: 38°38''N., 20°44''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-kastos-insel
   name: Kastos
   kind: Insel
@@ -88,7 +102,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kalamos-insel
   name: Kalamos
   kind: Insel
@@ -99,11 +113,11 @@ places:
   - sec-04-02-formikoula-und-kabel
   position:
     lat: 38.6158
-    lon: 20.9010
+    lon: 20.901
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-formikoula-inselchen
   name: Formikoula
   kind: Inselchen
@@ -117,7 +131,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Nisis Formikoula 38°34''N, 20°52''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Nisis Formikoula 38°34''N, 20°52''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-echinaden-inseln
   name: Echinaden
   kind: Inseln
@@ -125,6 +140,14 @@ places:
   - Nisoi Ekhinadhes
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 38.36667
+    lon: 21.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.11, S. 136, PDF-S. 137: 38°22''N., 21°02''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-astakos-bucht
   name: Astakos
   kind: Bucht
@@ -138,7 +161,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-vourkos-bucht
   name: Vourkos
   kind: Bucht
@@ -146,6 +169,14 @@ places:
   - Ormos Vourkos
   sections:
   - sec-05-02-astakos-mytikas-und-palairos
+  position:
+    lat: 38.66667
+    lon: 20.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.13, S. 136, PDF-S. 137: 38°40''N., 20°58''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-kamilafka-kap
   name: Kamilafka
   kind: Kap
@@ -159,7 +190,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Akra Kamilafka 38°40''N, 20°55''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Akra Kamilafka 38°40''N, 20°55''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-palairos-bucht
   name: Palairos
   kind: Bucht
@@ -167,11 +199,154 @@ places:
   - Ormos Palairou
   sections:
   - sec-05-02-astakos-mytikas-und-palairos
-
   position:
     lat: 38.7889
     lon: 20.9347
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-lefkas-kanal-nordeinfahrt
+  name: Lefkas-Kanal, Nordeinfahrt
+  kind: Einfahrt
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.84833
+    lon: 20.72167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14564, S. 251, PDF-S. -: 38°50.9''N., 20°43.3''E. Punktzweck: Feuer (Molenkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-lefkas-stadt
+  name: Lefkas-Stadt
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.81667
+    lon: 20.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.15, S. 137, PDF-S. 138: 38°49''N., 20°44''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-lefkas-kanal-suedeinfahrt
+  name: Lefkas-Kanal, Südeinfahrt
+  kind: Einfahrt
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.795
+    lon: 20.72833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14584, S. 252, PDF-S. -: 38°47.7''N., 20°43.7''E. Punktzweck: Feuer (Volios);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-meerenge-von-preveza
+  name: Meerenge von Preveza
+  kind: Meerenge
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-schwimmbruecke-lefkas
+  name: Schwimmbrücke Lefkas
+  kind: Brücke
+  sections:
+  - sec-01-02-wind-strom-und-bruecke
+- id: pl-reede-lefkas-nord
+  name: Reede vor der Nordeinfahrt
+  kind: Ankerplatz
+  sections:
+  - sec-01-03-warten-vor-den-einfahrten
+- id: pl-nidri
+  name: Nidri
+  kind: Hafen
+  sections:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+- id: pl-syvota-lefkas
+  name: Syvota (Lefkas)
+  kind: Bucht
+  sections:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+- id: pl-vasiliki
+  name: Vasiliki
+  kind: Bucht
+  sections:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  position:
+    lat: 38.6
+    lon: 20.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.9, S. 135, PDF-S. 136: 38°36''N., 20°36''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kefali-kap-meganisi
+  name: Kefali (Meganisi)
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-spilia-und-vathi
+  name: Spilia und Vathi
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.665
+    lon: 20.78167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14581, S. 251, PDF-S. -: 38°39.9''N., 20°46.9''E. Punktzweck: Feuer (Molenkopf
+      Vathi); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-eliar-kap
+  name: Eliar
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.66667
+    lon: 20.80833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14580, S. 251, PDF-S. -: 38°40.0''N., 20°48.5''E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-thilia-inselchen
+  name: Thilia
+  kind: Inselchen
+  sections:
+  - sec-03-02-thilia-und-quellenwiderspruch
+- id: pl-acheloos-muendung
+  name: Acheloos-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-dragonera-gruppe
+  name: Dragonera-Gruppe
+  kind: Inseln
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.46667
+    lon: 21.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.12, S. 136, PDF-S. 137: 38°28''N., 21°02''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-platygiali
+  name: Platygiali
+  kind: Hafen
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos
+  position:
+    lat: 38.46667
+    lon: 21.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 8.12, S. 136, PDF-S. 137: 38°28''N., 21°06''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
