@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Hafen und Ankerraum.
+Der Abschnitt beschreibt den Hafen von Pylos und die Ankerplätze in der Bucht von Navarino.
 
 ## Kurzbeschreibung
 
-Hafen und Ankerraum.
+Pylos: Pier, Liegeplätze, Funk und Lotsen; Ankerplätze nach Jahreszeit; Wasserflugzeugfläche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,9 +24,19 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.8, S. 122–123: 2 von 5 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Pier (nicht im zitierten Abschnitt); 215 m (Zahl im Abschnitt, Ortsbezug offen); 9,8 m (Zahl im Abschnitt, Ortsbezug offen); 600 m (Zahl im Abschnitt, Ortsbezug offen). Nicht übernommene Hinweise der Quelle: 1 (Abschn. 7.8). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.8, S. 122–123; Feuer Pub. 113 (Nov. 2025) Nr. 14916, 14917. Keine Freigabe.
+
 ## Manuskript
 
-Die NGA beschreibt einen 215 m langen Pier mit 9,8 m und weitere rund 600 m für kleinere Fahrzeuge. Im Sommer liegen große Fahrzeuge typischerweise nördlich von Pylos auf 18 m. Im Winter nennt die Quelle 18–24 m östlich von Chelonisi, um einen Teil der schweren Dünung zu vermeiden. Der unreine Nordteil ist ausgenommen. Eine Wasserflugzeugfläche ist nordnordwestlich des Hafenzugangs verzeichnet. Diese Aufteilung beschreibt die historische Nutzung; eine heutige Liegeerlaubnis wird damit nicht zugesagt.
+### Pylos
+
+Pylos ist ein offener Hafen. Vor dem Ort liegt ein 215 m langer Pier mit 9,8 m Wassertiefe; dazu kommen rund 600 m Liegeplatz für kleine Fahrzeuge. Pierkopf und Molenkopf zeigen jeweils F G, Feuerhöhe 7 bzw. 6 m, Tragweite 3 sm (Stand 2025). Lotsen und Hafenamt sind auf UKW-Kanal 12, 16, 18 oder 68 erreichbar; für die Berufsschifffahrt besteht Lotsenpflicht.
+
+Etwa 0,5 sm nordnordwestlich der Hafeneinfahrt liegt eine Betriebsfläche für Wasserflugzeuge.
+
+#### Ankerplätze in der Bucht
+
+Man kann in der Bucht nach Tiefgang ankern, außer im unreinen Nordteil. Im Sommer liegen große Schiffe meist etwa 0,3 sm nördlich von Pylos auf 18 m. Im Winter weicht man der schweren Dünung aus und ankert östlich von Chelonisi auf 18 bis 24 m.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

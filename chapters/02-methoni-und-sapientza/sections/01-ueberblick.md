@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Methoni und der Inselkanal.
+Der Abschnitt beschreibt Methoni mit Hafen und Ankerplatz und die Durchfahrt zwischen Methoni und Sapientza.
 
 ## Kurzbeschreibung
 
-Methoni und der Inselkanal.
+Kap Sakouli, Methoni, Meerenge von Methoni.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.7, S. 122: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.7, S. 122; Feuer Pub. 113 (Nov. 2025) Nr. 14924, 14928. Keine Freigabe.
+
 ## Manuskript
 
-Methonis befestigter Küstenvorsprung ist mit einem kleinen Inselchen verbunden, auf dem ein markanter Turm steht. Östlich liegt ein durch Mole geschützter Kleinfahrzeughafen. Rund 0,3 sm ostsüdöstlich der Spitze Sakouli nennt die NGA eine Ankerstelle auf 9 m. Im Kanal zwischen Methoni und Sapientza liegen zwei unmarkierte Untiefen mit 7,2–9,2 m; die NGA-Unterlagen schließt diese Passage für große Fahrzeuge aus.
+### Methoni
+
+Kap Sakouli, 10 sm nordwestlich von Kap Akritas, ist die Südspitze eines Inselchens, das über einen Damm mit einem niedrigen Vorsprung des Festlands verbunden ist. Auf dem Inselchen steht ein auffälliger Turm, auf dem Vorsprung eine auffällige Festung. An der Ostseite des Vorsprungs liegt hinter einer Mole ein kleiner Hafen; der Ort Methoni liegt 0,7 sm nördlich davon. Der Pierkopf zeigt Fl R 3s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Kleine Fahrzeuge ankern etwa 0,3 sm ostsüdöstlich von Kap Sakouli auf 9 m.
+
+### Meerenge von Methoni
+
+Die Durchfahrt zwischen Kap Sakouli und Sapientza ist rund 1 sm breit. In ihrer Mitte liegen zwei unbezeichnete Untiefen mit 7,2 bis 9,2 m; große Schiffe nehmen den Weg außen herum. Kap Karsi, die Nordspitze von Sapientza, trägt Fl W 3s, Feuerhöhe 22 m, Tragweite 5 sm (Stand 2025).

@@ -1,22 +1,22 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: 'Navarino: Zugang und Orientierung'
+title: 'Bucht von Navarino: Zugang und Orientierung'
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.1 Navarino: Zugang und Orientierung
+# 1.1 Bucht von Navarino: Zugang und Orientierung
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Navarino: Zugang und Orientierung.
+Der Abschnitt beschreibt die Bucht von Navarino mit Einfahrt, Landmarken und Feuern.
 
 ## Kurzbeschreibung
 
-Navarino: Zugang und Orientierung.
+Bucht von Navarino, Sfaktiria, Einfahrt zwischen Pylos-Felsen und Kap Varela, Landmarken, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,22 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.8, S. 122: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 1 (Abschn. 7.8). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel ohne Doppelpunkt-Kürzel. Belege: Pub. 132 (2020) Abschn. 7.8, S. 122–123; Feuer Pub. 113 (Nov. 2025) Nr. 14908, 14912, 14920. Keine Freigabe.
+
 ## Manuskript
 
-Die annähernd runde Bucht von Navarino ist nach Westen durch Sfaktiria abgeschirmt. Pylos liegt an der Südostseite. Die Haupteinfahrt öffnet sich zwischen dem durchbrochenen Felsinselchen Pylos und Kap Varela. Rund 1 sm westsüdwestlich von Varela liegen Untiefen mit 11 m geringster Tiefe. Weiße Kliffs am Südende Sfaktirias, die Burg Neokastro bei Pylos und die alte Festung nördlich der Insel prägen das Bild. Im Nordwesten der Bucht liegt die flache Stelle Sfaktirias Xera.
+Die fast kreisrunde Bucht von Navarino ist der größte Naturhafen der Peloponnes. Nach Westen schirmt sie die Insel Sfaktiria ab; der Ort Pylos liegt an ihrem Südostufer.
+
+### Sfaktiria
+
+Die felsige, kahle Insel steigt nahe ihrem Nordende auf 150 m. Steile weiße Kliffs am Südende sind von See aus weithin zu sehen. 0,5 sm nördlich des Nordendes steht auf einem Hügel mit Kliffs an Nord- und Südseite die Ruine der alten Festung Palaiokastro.
+
+### Pylos-Felsen und Kap Varela
+
+Man läuft zwischen dem Felsinselchen Pylos und Kap Varela, 1 sm südsüdöstlich, in die Bucht ein. Das Inselchen Pylos, 37 m hoch, liegt dicht südlich der Südspitze von Sfaktiria; nahe seinem Nordende ist es durchbrochen, das Loch sieht aus wie ein Torbogen. An seiner Südostseite steht das Feuer Fl(2) W 10s, Feuerhöhe 36 m, Tragweite 7 sm, dicht nördlich davon ein auffälliges Denkmal (Stand 2025). In der südlichen Anfahrt, etwa 1 sm westsüdwestlich von Kap Varela, liegen Untiefen mit 11 m.
+
+Der Likodimos, 959 m hoch und 8 sm östlich von Pylos, ist von See aus gut zu erkennen. Dicht westlich von Pylos steht die Burg Neokastro; ihre Westseite trägt Fl G 3s, Feuerhöhe 15 m, Tragweite 6 sm (Stand 2025).
+
+### Chelonisi und Sfaktirias Xera
+
+Das 7 m hohe Inselchen Chelonisi liegt im Nordteil der Bucht, 1,6 sm nördlich von Pylos, mit dem Feuer Fl WR 3s, Feuerhöhe 11 m (Stand 2025). 0,7 sm westnordwestlich davon liegt im Nordwestteil der Bucht die flache Untiefe Sfaktirias Xera. Der Nordteil der Bucht ist unrein.

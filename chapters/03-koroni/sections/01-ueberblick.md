@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Koroni und Kap Livadies.
+Der Abschnitt beschreibt Kap Livadies und den Hafen von Koroni.
 
 ## Kurzbeschreibung
 
-Koroni und Kap Livadies.
+Kap Livadies, Koroni mit Hafen und Reede, Strom am Kap.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.4, S. 121: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 1 (Abschn. 7.4). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.4, S. 121; Feuer Pub. 113 (Nov. 2025) Nr. 14944, 14948. Keine Freigabe.
+
 ## Manuskript
 
-Koroni liegt nördlich des markanten Kaps Livadies, an dessen Westseite die Festungsruine steht. Ein Wellenbrecher schützt den kleinen Hafen. Die NGA nennt am Bauwerk 1,8–5,5 m, nordöstlich des Wellenbrecherkopfs auf der Reede 14–18 m Schlick. Um das Kap setzt nach den NGA-Unterlagen zeitweise kräftiger Strom. Die niedrigen Hafentiefen und die tiefere Reede bezeichnen unterschiedliche Liegeräume.
+### Kap Livadies
+
+Das markante Kap liegt 6,5 sm nordöstlich von Kap Akritas an der Westseite des Messenischen Golfs. Dicht westlich stehen die auffälligen Ruinen einer Burg. Sein Feuer zeigt Fl W 1,5s, Feuerhöhe 19 m, Tragweite 5 sm (Stand 2025). Um das Kap setzt der Strom zeitweise kräftig.
+
+### Koroni
+
+Der Ort liegt an der Nordseite des Kaps vor einem kleinen Hafen, den ein Wellenbrecher schützt. Am Wellenbrecher sind 1,8 bis 5,5 m. Der Molenkopf zeigt Fl R 1,5s, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025). Etwa 0,5 sm nordöstlich des Wellenbrecherkopfs ankert man auf 14 bis 18 m Schlick.

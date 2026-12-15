@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
-# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
-# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-navarino-bucht
   name: Navarino
@@ -15,7 +12,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sakouli-kap
   name: Sakouli
   kind: Kap
@@ -29,7 +26,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.7, S. 122, PDF-S. 125: Akra Sakouli 36°49''N, 21°42''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.7, S. 122, PDF-S. 125: Akra Sakouli 36°49''N, 21°42''E; Quellenabgleich
+      05.12.2026'
 - id: pl-kalamata
   name: Kalamata
   kind: Ort
@@ -43,7 +41,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.5, S. 122, PDF-S. 125: Kalamai 37°01''N, 22°07''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.5, S. 122, PDF-S. 125: Kalamai 37°01''N, 22°07''E; Quellenabgleich
+      05.12.2026'
 - id: pl-kitries-kap
   name: Kitries
   kind: Kap
@@ -57,4 +56,224 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.3, S. 121, PDF-S. 124: Akra Kitries 36°55''N, 22°08''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.3, S. 121, PDF-S. 124: Akra Kitries 36°55''N, 22°08''E; Quellenabgleich
+      05.12.2026'
+- id: pl-sfaktiria-insel
+  name: Sfaktiria
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-navarino-einfahrt
+  name: Navarino, Einfahrt (Pylos-Felsen und Kap Varela)
+  kind: Einfahrt
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.90667
+    lon: 21.67333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14908, S. 258, PDF-S. -: 36° 54.4'' N, 21° 40.4'' E. Punktzweck: Feuer (Pylos-Felsen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-chelonisi-inselchen
+  name: Chelonisi
+  kind: Inselchen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.95
+    lon: 21.68333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14920, S. 258, PDF-S. -: 36° 57.0'' N, 21° 41.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pylos
+  name: Pylos
+  kind: Hafen
+  sections:
+  - sec-01-02-hafen-und-ankerraum
+  position:
+    lat: 36.91667
+    lon: 21.695
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14916, S. 258, PDF-S. -: 36° 55.0'' N, 21° 41.7'' E. Punktzweck: Feuer (Pierkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-methoni
+  name: Methoni
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.81667
+    lon: 21.7
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14924, S. 258, PDF-S. -: 36° 49.0'' N, 21° 42.0'' E. Punktzweck: Feuer (Pierkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-meerenge-von-methoni
+  name: Meerenge von Methoni
+  kind: Meerenge
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-sapientza-insel
+  name: Sapientza
+  kind: Insel
+  sections:
+  - sec-02-02-sapientza-und-schiza
+  position:
+    lat: 36.74167
+    lon: 21.69667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14932, S. 258, PDF-S. -: 36° 44.5'' N, 21° 41.8'' E. Punktzweck: Feuer (Südgipfel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-schiza-insel
+  name: Schiza
+  kind: Insel
+  sections:
+  - sec-02-02-sapientza-und-schiza
+- id: pl-livadies-kap
+  name: Livadies
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 21.96667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14948, S. 259, PDF-S. -: 36° 48.0'' N, 21° 58.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-koroni
+  name: Koroni
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 21.96667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14944, S. 259, PDF-S. -: 36° 48.0'' N, 21° 58.0'' E. Punktzweck: Feuer (Molenkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-akritas-kap
+  name: Akritas
+  kind: Kap
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  position:
+    lat: 36.71667
+    lon: 21.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 7.4, S. 121, PDF-S. 124: 36°43''N., 21°52''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-nemi-bucht
+  name: Nemi
+  kind: Bucht
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+- id: pl-petalidi
+  name: Petalidi
+  kind: Bucht
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  position:
+    lat: 36.96667
+    lon: 21.93333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14952, S. 259, PDF-S. -: 36° 58.0'' N, 21° 56.0'' E. Punktzweck: Feuer (Kap
+      Petalidi); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pamisos-muendung
+  name: Pamisos-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+- id: pl-oelterminal-kalamata
+  name: Ölterminal Kalamata
+  kind: Anlage
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-reede-kalamata
+  name: Reede von Kalamata
+  kind: Ankerplatz
+  sections:
+  - sec-04-02-ankern-und-versandung
+- id: pl-almyros-bucht
+  name: Almyros
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-kardamyli
+  name: Kardamyli
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.88333
+    lon: 22.23333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14972, S. 259, PDF-S. -: 36° 53.0'' N, 22° 14.0'' E. Punktzweck: Feuer (Anleger);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-selenitsa-kap
+  name: Selenitsa
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.81667
+    lon: 22.3
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14976, S. 259, PDF-S. -: 36° 49.0'' N, 22° 18.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-limeni
+  name: Limeni
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.67833
+    lon: 22.37
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14980, S. 259, PDF-S. -: 36° 40.7'' N, 22° 22.2'' E. Punktzweck: Feuer (Einfahrt
+      Süd); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-tigani-kap
+  name: Tigani
+  kind: Kap
+  sections:
+  - sec-05-02-suedliche-mani-bis-tenaro
+- id: pl-girosso-kap
+  name: Girosso
+  kind: Kap
+  sections:
+  - sec-05-02-suedliche-mani-bis-tenaro
+- id: pl-tenaro-kap
+  name: Tenaro
+  kind: Kap
+  sections:
+  - sec-05-02-suedliche-mani-bis-tenaro
+  position:
+    lat: 36.38333
+    lon: 22.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 7.3, S. 121, PDF-S. 124: 36°23''N., 22°29''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

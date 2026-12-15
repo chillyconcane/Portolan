@@ -1,0 +1,77 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 4
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: Methoni, pier, head
+  nr: '14924'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°49,0′N 21°42,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 6, 9 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-02
+  ort: NISIS SAPIENTZA / S. summit
+  nr: '14932'
+  abschnitt: sec-02-02-sapientza-und-schiza
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 36°44,5′N 21°41,8′E
+    feuerhoehe_m: 116
+    bauwerkshoehe_m: 9.4
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 202, 30 m; Liste: Feuerhöhe 116 m, Bauwerk 9.4 m'
+- id: fa-03
+  ort: Nisis Venetiko, N. point
+  nr: '14940'
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  liste:
+    kennung: Fl.W. 9s
+    position: 36°42,0′N 21°53,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.5
+    tragweite_sm: 7
+  text_kennung:
+  - Fl W 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 174, 8, 9 m; Liste: Feuerhöhe 8 m, Bauwerk 5.5 m'
+- id: fa-04
+  ort: MESSINIAKOS KOLPOS / Akra Kitries
+  nr: '14968'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 12s
+    position: 36°55,0′N 22°07,0′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12 m; Liste: Feuerhöhe 32 m, Bauwerk 11.0 m'
