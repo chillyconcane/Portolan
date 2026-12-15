@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ierissos und Plati.
+Den Golf von Ierissos mit Eingang, Kap Elefthera, Nea Rodha, Ierissos mit Reede und die Bucht Plati beschreiben.
 
 ## Kurzbeschreibung
 
-Ierissos und Plati.
+Tiefer Golf zwischen Stiliaria und Kap Elefthera; Kap Elefthera 182 m mit Inselchen Eleftheraki; Nea Rodha mit Bootshafen; Ierissos mit Molenhafen und Reede auf 27 m; Plati als Schutz mit schlechtem Ankerhalt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.13, S. 261 (PDF-S. 248) stimmt; 0,4 sm, 27 m, 5–16 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Elefthera 182 m, Eleftheraki 56 m mit Fels, Nea Rodha. Zweitquellen: amtlich Verzeichnis der Hafenbehörden der Küstenwache (Hafenamt Ierissos; über Suchauszug); ergänzend offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.10, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 16700, 16706, 16707, 16707.5. Keine Freigabe.
 
 ## Manuskript
 
-Der tiefe Golf von Ierissos öffnet sich zwischen den Stiliaria-Inseln und Kap Elefthera, 6 sm nordwestlich. Kap Elefthera ist ein steiler, zerklüfteter Vorsprung von 182 m; 0,4 sm südöstlich liegt das 56 m hohe Inselchen Eleftheraki, dicht südwestlich davon ein Fels über Wasser. Nea Rodha im Südteil des Golfs hat einen Bootshafen. Ierissos liegt im Südwestteil und besitzt einen Kleinfahrzeughafen. Rund 0,4 sm vor dem Ort nennt die NGA 27 m Sand als gute Reede. Plati unmittelbar im südöstlichen Zugang bietet Schutz auf 5–16 m, doch der gemischte Grund aus Schlick, Sand, Muscheln und Steinen hält nach den NGA-Unterlagen schlecht. Schutz vor See und Ankerhalt fallen dort nicht zusammen.
+### Golf von Ierissos
 
-Zuständig ist das Hafenamt der Küstenwache in Ierissos.
+Der tiefe Golf von Ierissos (40°28′N 23°56′E) öffnet sich zwischen den Stiliaria-Inseln und Kap Elefthera, 6 sm nordwestlich.
+
+### Elefthera
+
+Kap Elefthera (40°32′N 23°55′E) ist ein steiler, zerklüfteter Vorsprung von 182 m. 0,4 sm südöstlich liegt das 56 m hohe Inselchen Eleftheraki, dicht südwestlich davon ein Fels über Wasser.
+
+### Plati
+
+Die kleine Bucht Plati öffnet sich dicht innerhalb des südöstlichen Golfeingangs. Sie hat 5 bis 16 m und gilt als sichere Zuflucht, doch der Grund aus Schlick, Sand, Muscheln und Steinen hält schlecht. Ein Feuer an ihrem Nordwestpunkt zeigt Q W, 22 m, 4 sm (Stand 2025).
+
+### Nea Rodha
+
+Nea Rodha im Südteil des Golfs hat einen Bootshafen; sein Feuer zeigt Fl R 2s, 9 m, 3 sm (Stand 2025).
+
+### Ierissos
+
+Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind hier noch nicht beschrieben.

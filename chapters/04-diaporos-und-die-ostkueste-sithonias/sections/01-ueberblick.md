@@ -12,20 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Diaporos und die nördlichen Buchten.
+Diaporos mit den Buchten Mesopanagia und Dimitri, die Häfen Panagia und Pyrgadikia sowie Kap Arkouda am Kopf des Singitischen Golfs beschreiben.
 
 ## Kurzbeschreibung
 
-Diaporos und die nördlichen Buchten.
+Bewaldete Insel Diaporos mit Inselchen und Felsen; Mesopanagia mit 7 bis 16 m für ortskundige Fahrzeuge; Dimitri zwischen zwei Inselchen mit Feuer; Molenfeuer Panagia und Pyrgadikia; Kap Arkouda 180 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.11, S. 260 (PDF-S. 247) stimmt; 7–16 m bestätigt. Namensformen NGA: Nisis Dhiaporos, Ormos Mesopanayia, Ormos Dhimitri. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Arkouda 180 m. Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.9, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16676, 16677, 16680. Keine Freigabe.
 
 ## Manuskript
 
-Diaporos liegt als größere bewaldete Insel dicht vor Sithonias Ostküste, umgeben von weiteren Inselchen und Felsen. Mesopanagia südöstlich davon bietet nach der NGA ortskundigen kleinen Fahrzeugen Ankerraum auf 7–16 m. Dimitri nordwestlich der Insel wird zwischen zwei kleinen Inselchen erreicht und dient ebenfalls als Schutzraum mit Ortskenntnis. Die Quelle beschreibt einzelne geschützte Einschnitte, keine durchgehend freie Durchfahrt zwischen allen Inseln.
+### Diaporos
 
-Am Kopf des Golfs steigt Kap Arkouda steil auf 180 m an und ist von weitem gut auszumachen.
+Diaporos (40°13′N 23°47′E) ist eine große, bewaldete Insel dicht vor der Westküste des Singitischen Golfs; mehrere kleine Inselchen und Felsen liegen davor.
+
+### Mesopanagia
+
+Die kleine Bucht Mesopanagia öffnet sich dicht südöstlich der Spitze von Diaporos. Kleine Fahrzeuge mit Ortskenntnis ankern dort auf 7 bis 16 m.
+
+### Dimitri
+
+Die kleine Bucht Dimitri nordwestlich von Diaporos wird zwischen zwei Inselchen angelaufen und gibt kleinen Fahrzeugen mit Ortskenntnis Schutz. Ein Feuer dort zeigt Fl G 1,5s, 10 m, 3 sm (Stand 2025).
+
+### Panagia
+
+Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein Molenfeuer mit Fl G 3s, 6 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Pyrgadikia
+
+In der Bucht von Pyrgadikia weiter nördlich steht ein Feuer mit Q R, 6 m, 3 sm (Stand 2025).
+
+### Arkouda
+
+Kap Arkouda (40°20′N 23°47′E) am Kopf des Golfs ist auffällig und steigt steil auf 180 m an.
