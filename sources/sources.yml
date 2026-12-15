@@ -135,6 +135,31 @@ references:
       - 12
       - 7
   note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für die Abschnitte 1.1, 1.2, 7.1 und 9.3: Kroatien, Schießgebiete
+    P-1 und P-2 (PDF-S. 184–185), Sperrgebiete Luka Budava und Goli (PDF-S. 187). Planungsleitfaden
+    für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub113-2025
   type: book
   title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
