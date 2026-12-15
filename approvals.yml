@@ -644,3 +644,17 @@ entries:
   at: '2026-12-11T03:15:09.000Z'
   by: chillyconcane
   commit: 4d61f10541e0c38202221b73c6a5510f6df16b9d
+- kind: section
+  action: revoked
+  id: sec-05-01-gefahren-und-aktuelle-warnungen
+  at: '2026-12-15T13:33:22+00:00'
+  by: chat
+  commit: 481f066773e45fcb870bf59b8418ddfda2705e16
+  note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  at: '2026-12-15T13:33:22+00:00'
+  by: chat
+  commit: 481f066773e45fcb870bf59b8418ddfda2705e16
+  note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'

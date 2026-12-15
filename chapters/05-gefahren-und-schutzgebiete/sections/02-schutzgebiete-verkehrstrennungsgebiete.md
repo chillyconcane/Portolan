@@ -2,11 +2,11 @@
 id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
 number: '4.2'
 title: 'Schutzgebiete und Verkehrstrennungsgebiete'
-status: approved
+status: revision
 fact_check: optional
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Schutzgebiete und Verkehrstrennungsgebiete
@@ -22,6 +22,8 @@ Schutzgebietsnutzungen, Verkehrstrennung, Querungswinkel und zusätzliche VTS-An
 ## Recherche- und Brainstorming-Ergebnisse
 
 Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-4-aussagenabgleich-2026-12-07.md. Aktueller Bericht: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md.
+
+Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Übersicht der Verkehrstrennungsgebiete nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025); vorhandener Text unverändert.
 
 ## Manuskript
 
@@ -48,5 +50,7 @@ Fahrzeuge unter 20 Metern Länge und Segelfahrzeuge dürfen die sichere Durchfah
 ### Route und Meldungen
 
 Für die Planung müssen Lage und Verlauf des konkreten Verkehrstrennungsgebiets aus den aktuellen Unterlagen bekannt sein. Das gilt auch für angrenzende Bereiche und die Enden der Verkehrswege. Dort ist besondere Vorsicht erforderlich. Ankern innerhalb des Verkehrstrennungsgebiets und nahe seinen Enden ist soweit praktisch möglich zu vermeiden. Eine scheinbar freie Fläche ist daher nicht ohne Weiteres ein geeigneter Warte- oder Ankerplatz.
+
+In der Adria bestehen Verkehrstrennungsgebiete in der nördlichen Adria und vor Koper nach IMO-Regelung, in Kroatien zusätzlich nach nationaler Regelung bei Palagruža und in der Vela Vrata zwischen Istrien und Cres; an der italienischen Ostküste liegen solche Gebiete unter anderem vor Bari, Brindisi und Tarent. Ihre genaue Lage ist der aktuellen Karte zu entnehmen.
 
 In einem VTS-Gebiet kommen gegebenenfalls Teilnahme- und Meldeverfahren hinzu. Koper VTS unterscheidet dafür definierte Schiffsgruppen und Größen. Abschnitt 3.2 erläutert die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und Anweisung. Die Teilnahme am Verkehrsdienst ersetzt weder die geltenden Ausweichregeln noch die Verantwortung des Schiffsführers. Vor dem Einlaufen sind die für das eigene Fahrzeug einschlägigen Verfahren zu prüfen.
