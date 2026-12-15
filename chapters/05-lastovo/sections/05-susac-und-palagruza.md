@@ -29,13 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026, berichtigt bis 29.10.2026 (src-nga-pub132-2026), Abschn. 10.7, PDF-S. 171. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-5.md`.
 
+**Berichtigung 15.12.2026 (Issue #2308, T14):** Sušac-Streifen nach Gesetz NN 111/2006 (narodne-novine.nn.hr, Abruf 15.12.2026) als Parkgrenze beschrieben; Fahrverbot nur noch als Angabe des Seehandbuchs ohne kroatischen Beleg. Befunde: Projektordner `quellen-abgleich/t14-kroatien-sperrgebiete.md`.
+
 ## Manuskript
 
 ### Sušac
 
 Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m und im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein auffälliger Leuchtturm mit Wohngebäude; das Feuer hat 94 m Feuerhöhe.
 
-Die Ausgabe 2026 des Seehandbuchs verzeichnet innerhalb von 500 m vor der Küste von Sušac ein Fahrverbot; eine geltende kroatische Rechtsgrundlage ist hier nicht belegt.
+Sušac gehört mit einem 500 m breiten Meeresstreifen um die Insel zum Naturpark Lastovsko otočje (Gesetz NN 111/2006). Wer diesen Streifen befährt, ist im Park: Anlegen und Ankern sind nur an gekennzeichneten Stellen erlaubt, die Einfahrt setzt eine Eintrittskarte voraus (HHI-Küstenhandbuch Peljar I, Berichtigung 3/2025). Die Ausgabe 2026 des amerikanischen Seehandbuchs verzeichnet für denselben Streifen ein Fahrverbot. Eine kroatische Vorschrift, die dort die Durchfahrt verbietet, ist nicht belegt; die 500 m sind amtlich nur als Parkgrenze nachgewiesen (Abgleich 15.12.2026).
 
 ### Palagruža
 
