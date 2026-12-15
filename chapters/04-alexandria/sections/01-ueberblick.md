@@ -28,7 +28,7 @@ Alexandria, ägyptisch Al Iskandariyah, ist einer der großen Häfen des Mittelm
 
 Das Hauptfeuer steht auf einem markanten Turm auf Ras el Tin am Nordostende des Hafens: Fl(2+1) W 30s, Feuerhöhe 52 m, Tragweite 21 sm (Stand 2025), mit Racon. Ein 100 m hoher Funkmast steht etwa 0,3 sm nordöstlich davon. Am Südwestende trägt Tabiyet el Abbasiya einen Turm; 0,5 sm nordöstlich davon zeigt El Agamy Fl(2) W 15s, Feuerhöhe 17 m, Tragweite 15 sm (Stand 2025), ebenfalls mit Racon.
 
-Das Feuer Great Pass auf einem 21 m hohen Bauwerk an der Südwestseite der Hauptzufahrt zeigt Fl W 4s, Feuerhöhe 21 m, Tragweite 16 sm (Stand 2025). Die Fahrwasser durch die Riffe sind mit Leuchttonnen, Leuchtbaken und Richtfeuern bezeichnet; die Tonnen können ohne Vorankündigung verlegt werden. Eine Ansteuerungstonne liegt rund 12 sm nordwestlich des Great-Pass-Feuers.
+Das Feuer Great Pass auf einem 21 m hohen Bauwerk an der Südwestseite der Hauptzufahrt zeigt Fl(1+3) W 4s, Feuerhöhe 21 m, Tragweite 16 sm (Stand 2025). Die Fahrwasser durch die Riffe sind mit Leuchttonnen, Leuchtbaken und Richtfeuern bezeichnet; die Tonnen können ohne Vorankündigung verlegt werden. Eine Ansteuerungstonne liegt rund 12 sm nordwestlich des Great-Pass-Feuers.
 
 ### Ad Dukhaylah
 
