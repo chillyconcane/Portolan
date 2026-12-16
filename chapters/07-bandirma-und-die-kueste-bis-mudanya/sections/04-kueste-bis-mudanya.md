@@ -25,7 +25,7 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 ## Manuskript
 
-### Die Küste bis Mudanya
+#### Die Küste bis Mudanya
 
 Von der Bucht von Bandırma bis Mudanya läuft die Südküste rund 42 sm nach Osten. Sie ist flach und nach Norden offen. In den ausgewerteten Quellen ist auf diesem Stück westlich von Kumyaka kein Hafen und kein Ankerplatz für Yachten belegt. Güzelyalı, Kumyaka und Mudanya beschreibt Band 5 (Östliches Marmarameer, Kapitel 6 und 7).
 

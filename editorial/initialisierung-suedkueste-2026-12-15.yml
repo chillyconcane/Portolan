@@ -1,0 +1,72 @@
+bericht: editorial/initialisierung-suedkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-03-cayagzi-und-fener-adasi
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-01: Fener Adası der Gliederung ist die Feuerinsel der Mola Adaları (LoL 17188) vor der Nordostspitze der Kapıdağ-Halbinsel;
+    Çayağzı liegt an der Nordküste der Halbinsel. Ein zweites Fener Adası trägt das Feuer östlich von Asmalı (LoL 17152).'
+  richtung: Im Text berichtigt (6.4, 7.3).
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-02: Doğanaslan Bankı: LoL nennt für ein Südkardinalzeichen Q(7)+LFl 15s; erwartet wäre Q(6)+LFl 15s.'
+  richtung: An der Seekarte prüfen (Nachlauf).
+  status: offen
+- id: b-003
+  abschnitt: sec-06-02-erdek
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'B2-03: Als Ausweichankerplatz wird der Oststrand von Erdek genannt; unmittelbar östlich des Hafens liegt das Marinesperrgebiet
+    Erdek (Pub. 140).'
+  richtung: Lage an der Seekarte klären (Nachlauf).
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-port-marmara
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-04: Kapazität und Tiefen der Inselhäfen (3.2, 3.3, 3.5, 4.3) widersprechen sich zwischen Verzeichnissen und
+    älteren Hafenbeschreibungen (z. B. Port Marmara 10 gegen 125 Plätze; Saraylar 1,5 bis 8 m); Hafenmeisterangaben fehlen.'
+  richtung: Hafenmeister bzw. Betreiber fragen (Nachlauf).
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-kemer
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-05: İçdaş 1 und 2 liegen unmittelbar bei Değirmencik und Kemer (2.2, 2.3); Einfluss auf Ankerplätze und Fischerhäfen
+    (Sperrzonen um die Piers) nicht belegt.'
+  richtung: Hafenbehörde bzw. Seekarte (Nachlauf).
+  status: offen
+- id: b-006
+  abschnitt: sec-07-02-bandirma
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-06: Für Bandırma ist kein Yachtliegeplatz belegt; ältere Beschreibungen erwähnen eine Marina ohne Lage. Pub.
+    140 schreibt „Bagfaz Iskur Terminal“, im Text als Bagfaş-Terminal geführt.'
+  richtung: Hafenbehörde Bandırma (Nachlauf).
+  status: offen
+- id: b-007
+  abschnitt: sec-06-04-cakil
+  art: fakt
+  schweregrad: gering
+  befund: 'B2-07: Der Fischerhafen Karşıyaka (40°26,4′ N 28°00,1′ E) ist in der Revierzusammenstellung mit Çayağzı verbunden;
+    die Positionen liegen 3 sm auseinander.'
+  richtung: Zuordnung an Seekarte oder OSM klären (Nachlauf).
+  status: offen
+- id: b-008
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'B2-08: Avşa (4.1 bis 4.3): Lage des Hauptorts und eine Westbucht nicht belegt; Fährzeiten nur aus Wikipedia.'
+  richtung: Betreiber und Fährgesellschaft (Nachlauf).
+  status: offen
+- id: b-009
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 'B2-09: Positionen der Häfen und Ankerplätze sind geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate);
+    11 von 37 Orten ohne Position.'
+  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
+  status: offen
