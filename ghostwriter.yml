@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nördliche Sporaden: Kapitel 1 – Skiathos; Kapitel 2 – Skopelos; Kapitel 3 – Glossa und Loutraki; Kapitel 4 – Alonnisos; Kapitel 5 – Peristera, Kyra Panagia, Gioura und Psathoura; Kapitel 6 –.'
-  description: 'Nördliche Sporaden: Kapitel 1 – Skiathos; Kapitel 2 – Skopelos; Kapitel 3 – Glossa und Loutraki; Kapitel 4 – Alonnisos; Kapitel 5 – Peristera, Kyra Panagia, Gioura und Psathoura; Kapitel 6 – Skantzoura. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Nördlichen Sporaden: Skiathos, Skopelos mit Glossa und Agnontas, Alonnisos mit Patitiri, Peristera, Kyra Panagia, Gioura, Piperi, Psathoura und Skantzoura, mit Straßen, Feuern, Ankerplätzen und Parkregeln.'
+  description: 'Zwischen Magnisia und Skyros liegen grüne, bergige Inseln mit engen Durchfahrten und wechselndem Strom. Der Band führt durch die Skiathos-, Skopelos- und Alonnisos-Straße, beschreibt die Häfen Skiathos, Skopelos, Loutraki und Patitiri, die gefährlichen Passagen bei Dhasia und die Schutzbuchten auf Kyra Panagia. Für den Meeresnationalpark nennt er Zonen, Eintrittskarte und Ankerregeln, für Psathoura den Strom, der auf die Insel setzt. Feuer, Gebühren und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-skiathos
     public: true
