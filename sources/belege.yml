@@ -1,0 +1,103 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Ventimiglia, Mortola und Bordighera: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.2, S. 201–202; 10.3, S. 202
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Ventimiglia, Mortola und Bordighera: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7280
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Ospedaletti, Sanremo und Arma di Taggia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.2, S. 202; 10.3, S. 202; 10.4, S. 202; 10.5, S. 202–203
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Ospedaletti, Sanremo und Arma di Taggia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7292, 7296, 7304, 7308, 7316
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Imperia, Diano Marina und Cervo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.6, S. 203–204; 10.7, S. 204
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Imperia, Diano Marina und Cervo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7320, 7328, 7332, 7340, 7344, 7348
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Von Capo Mele bis Finale Ligure: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.7, S. 204–205; 10.8, S. 205; 10.9, S. 205; 10.10, S. 205
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Von Capo Mele bis Finale Ligure: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7356, 7360, 7364, 7380, 7388, 7392
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Noli, Bergeggi und Vado: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.9, S. 205; 10.10, S. 205–206; 10.11, S. 206–207
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Noli, Bergeggi und Vado: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7396
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Noli, Bergeggi und Vado: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-mase-amp-bergeggi-2007
+  claim: 'Noli, Bergeggi und Vado: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Savona und Varazze: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.12, S. 207–211; 10.13, S. 211
+  certainty: likely
+  sections:
+  - sec-05-02-ergaenzende-amtliche-einordnung
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Savona und Varazze: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7490, 7500, 7504
+  certainty: confirmed
+  sections:
+  - sec-05-02-ergaenzende-amtliche-einordnung
+- id: bel-0015
+  src: src-ihm-savona-vado
+  claim: 'Savona und Varazze: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-ergaenzende-amtliche-einordnung
