@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Bucht von Famagusta zwischen Kap Greco und Kap Elea mit den Untiefen vor der Küste.
+Die Bucht von Famagusta und den Norden der Insel mit Einreiselage, Kaps, Feuern und Ankergebieten einordnen.
 
 ## Kurzbeschreibung
 
-Bucht von Famagusta zwischen Kap Greco und Kap Elea.
+Weite Bucht zwischen Kap Greco und Kap Elea; Hafen Famagusta im Süden; Kap Elea mit Feuer; Ankergebiet Nr. 4; nordöstlich Ankerplätze vor Koma tou Yialou und Khelones; im Norden keine Einreise in die Republik Zypern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.12, S. 89; Abschn. 4.14, S. 91. NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) Zypern, S. 206 (Einreisehäfen). Feuer Pub. 113 (Nov. 2025) Nr. 20965. Keine Freigabe.
 
 ## Manuskript
 
-Famagusta, der größte Hafen Zyperns, liegt in der Bucht von Famagusta, 12,5 sm nordwestlich von Kap Greco. Das Feuer steht auf einem auffälligen Bauwerk, 11 m hoch, 0,9 sm westnordwestlich des Molenkopfes; eine Bake 0,2 sm nordöstlich bildet eine Ansteuerungslinie. Zwischen Kap Greco und Famagusta reichen Untiefen und Felsen stellenweise bis 0,4 sm vor die Küste; dieser Abschnitt wird weiträumig passiert. Das Kap Elea, 35°20′N 34°05′E, ist der Nordosteingang der Bucht; ein Feuer steht auf einem 11 m hohen Turm, 0,7 sm westlich des Kaps.
+Die Bucht von Famagusta öffnet sich zwischen dem Kap Greco und dem Kap Elea nach Osten. Ihr Süden ist mit Untiefen bis 0,4 sm vor der Küste gesäumt, an ihrem Westufer liegen Famagusta, Salamis und Boğaz. Starke Nordostwinde setzen Schiffe auf der Reede quer zur See; im Winter bauen Nordwinde kurzen, steilen Seegang auf.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Häfen im Norden der Insel sind keine zugelassenen Einreisehäfen der Republik Zypern (Stand 2025). Wer aus dem Norden kommt, darf danach keinen Hafen im Süden anlaufen; die Weiterfahrt in die Türkei ist erlaubt.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kap Elea
+
+Das Kap Elea (35°20′N 34°05′E) ist der Nordosteingang der Bucht. 0,7 sm westlich des Kaps steht ein 11 m hoher Turm mit Fl W 10s, 31 m, 5 sm (Stand 2025). Ostnordöstlich liegt das Ankergebiet Nr. 4; in seiner Südhälfte liegen ein Seekabel und ein stillgelegtes Kabel. 2,5 sm nordnordöstlich des Kaps liegt ein gestrandetes Wrack.
+
+### Koma tou Yialou
+
+Das Dorf Koma tou Yialou liegt 6 sm nordöstlich des Kap Elea; zwei Kirchen mit Glockentürmen und ein Gebäude mit rotem Dach fallen auf. 1 sm südlich liegt eine aufgegebene Handelsstation mit Steg; etwa 0,6 sm südöstlich davon ankert man auf 18 m über Sand und Seegras. Weiter nordöstlich, 7,5 sm westsüdwestlich des Galounopetra Point, liegt das kleine Vorgebirge Khelones mit einem Lagerhaus mit rotem Dach und einem kleinen Anleger; südöstlich davon ankert man auf 37 m.

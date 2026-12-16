@@ -12,20 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Marina am Karpaz und Esentepe ein und benennt die offenen Punkte.
+Die Karpaz-Halbinsel mit Kap Andreas, Klidhes und dem Hafen bei Yeni Erenköy sowie die Nordküste bis Esentepe beschreiben.
 
 ## Kurzbeschreibung
 
-Karpaz Gate Marina und Esentepe an der Nordküste.
+Ankerplätze an der Südküste der Halbinsel nur bei ablandigem Wind; Kap Andreas mit Sperrgebiet und Klidhes-Feuer, Strom bis 1,5 kn; Fischerhafen mit Feuer bei Kap Plakoti; Kantara und Akanthou als Landmarken; Marina und Esentepe noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.15 und 4.16, S. 91. Feuer Pub. 113 (Nov. 2025) Nr. 20968, 20970. Zuordnung der Karpaz Gate Marina zum Fischerhafen Yeni Erenköy nach Lage; im Nachlauf prüfen. Keine Freigabe.
 
 ## Manuskript
 
-Die Karpaz Gate Marina liegt auf der Karpaz-Halbinsel im Nordosten Zyperns, Esentepe an der Nordküste östlich von Kyrenia. Beide Plätze sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung, Abfertigung und Betrieb sind nicht belegt und bleiben offen. Die Nordküste ist überwiegend offen, Schutz bieten nur die Häfen. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Galounopetra Point
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Galounopetra Point (35°40′N 34°35′E) liegt 31 sm nordöstlich des Kap Elea und hat vorgelagerte Felsen; 1,2 sm nördlich steht ein Kloster mit weißem Glockenturm. Zwischen Khelones und Kap Andreas ankert man etwa 0,5 sm vor der Küste auf 35 bis 37 m, nur nicht vor dem Galounopetra Point. Das empfiehlt sich nur bei ablandigem Wind oder ruhigem Wetter.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kap Andreas
+
+Das Kap Andreas (35°41′N 34°35′E) ist die Nordostspitze Zyperns, mit Ruinen und Gräbern. 1 sm nordöstlich liegt die 29 m hohe Insel Klidhes, von Felsen und Untiefen umgeben; auf ihrem Nordostende steht ein 8 m hohes Feuerbauwerk mit Racon, Fl(4) W 20s, 20 m, 14 sm (Stand 2025). Der Strom bei Klidhes erreicht zeitweise 1,5 kn und kann auf beiden Seiten der Insel verschieden setzen; nach starkem Wind steht dort eine wirre See. Man rundet die Insel mit mindestens 1 sm Abstand.
+
+Um das Kap liegt ein Sperrgebiet: Vom Melissakros Point (35°33,5′N 34°24,5′E) um das Kap herum bis zur Ronnas Bay (35°36,5′N 34°20,0′E) ist Ankern etwa 3 sm vor der Küste verboten.
+
+### Kap Plakoti
+
+Das Kap Plakoti (35°34′N 34°10′E) ist ein breites Vorgebirge 22 sm südwestlich des Kap Andreas. 1,3 sm östlich liegt bei Yeni Erenköy ein kleiner Fischerhafen mit Feuer Fl(2) W 15s, 22 m, 15 sm (Stand 2025); 1,5 sm südlich stehen im Dorf Yialoussa zwei Kirchen mit Glockentürmen. Nordöstlich des Kaps liegt das Ankergebiet Nr. 3. Die Karpaz Gate Marina in diesem Küstenabschnitt ist mit Liegeplätzen, Tiefen, Funk und Abfertigung hier noch nicht beschrieben.
+
+### Esentepe
+
+Weiter westlich folgen das Dorf Dhavlos, 15,5 sm südwestlich des Kap Plakoti, mit Hotel und Kirche, darüber die Gipfel Ayios Photios (502 m) und die Burg Kantara (630 m). Akanthou, 8 sm westsüdwestlich von Dhavlos, hat eine Kirche mit einer großen und drei kleinen Kuppeln. 10,8 sm östlich von Kyrenia liegt die 3 m hohe Insel Khoti 0,3 sm vor der Küste. Esentepe an diesem Küstenstück mit Hafen und Liegeplätzen ist hier noch nicht beschrieben.

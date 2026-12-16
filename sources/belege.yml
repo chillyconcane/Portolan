@@ -1,0 +1,192 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Zypern: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Überblick: Zypern: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Latsi, Polis und Agios Georgios Pegeias: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20986
+  certainty: confirmed
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Latsi, Polis und Agios Georgios Pegeias: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Paphos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20836, 20850, 20985
+  certainty: confirmed
+  sections:
+  - sec-01-03-paphos
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Paphos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-paphos
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Paphos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-paphos
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Limassol und St Raphael: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20876, 20880, 20882, 20884, 20888, 20892, 20896
+  certainty: confirmed
+  sections:
+  - sec-01-04-limassol-und-st-raphael
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Limassol und St Raphael: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-limassol-und-st-raphael
+- id: bel-0010
+  src: src-nga-pub140-2025
+  claim: 'Limassol und St Raphael: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-limassol-und-st-raphael
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Akrotiri, Vasilikos und Kap Kiti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20856, 20860, 20864, 20901, 20901.5, 20904
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Akrotiri, Vasilikos und Kap Kiti: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Larnaca: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20908, 20912, 20916, 20920, 20924
+  certainty: confirmed
+  sections:
+  - sec-02-03-larnaca
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Larnaca: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-larnaca
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Agia Napa, Paralimni und Protaras: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-agia-napa-paralimni-und-protaras
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Kap Greco und Blue Lagoon: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20940
+  certainty: confirmed
+  sections:
+  - sec-02-05-kap-greco-und-blue-lagoon
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Kap Greco und Blue Lagoon: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-kap-greco-und-blue-lagoon
+- id: bel-0018
+  src: src-nga-pub140-2025
+  claim: 'Kap Greco und Blue Lagoon: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-kap-greco-und-blue-lagoon
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Bucht von Famagusta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20965
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Bucht von Famagusta: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub140-2025
+  claim: 'Überblick: Bucht von Famagusta: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0022
+  src: src-nga-pub113-2025-11
+  claim: 'Famagusta (Gazimağusa): Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20944, 20948, 20952, 20956, 20960
+  certainty: confirmed
+  sections:
+  - sec-03-02-famagusta
+- id: bel-0023
+  src: src-nga-pub132-2026
+  claim: 'Famagusta (Gazimağusa): Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-famagusta
+- id: bel-0024
+  src: src-nga-pub132-2026
+  claim: 'Boğaz und Salamis: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-bogaz-und-salamis
+- id: bel-0025
+  src: src-nga-pub113-2025-11
+  claim: 'Karpaz Gate und Esentepe: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20968, 20970
+  certainty: confirmed
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
+- id: bel-0026
+  src: src-nga-pub132-2026
+  claim: 'Karpaz Gate und Esentepe: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
+- id: bel-0027
+  src: src-nga-pub113-2025-11
+  claim: 'Kyrenia (Girne): Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20971, 20972, 20973, 20973.5
+  certainty: confirmed
+  sections:
+  - sec-03-05-kyrenia
+- id: bel-0028
+  src: src-nga-pub132-2026
+  claim: 'Kyrenia (Girne): Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-05-kyrenia
+- id: bel-0029
+  src: src-nga-pub113-2025-11
+  claim: 'Morphou-Bucht: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20976, 20980, 20984
+  certainty: confirmed
+  sections:
+  - sec-03-06-morphou-bucht
+- id: bel-0030
+  src: src-nga-pub132-2026
+  claim: 'Morphou-Bucht: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-06-morphou-bucht

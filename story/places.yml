@@ -1,220 +1,484 @@
 places:
 - id: pl-latsi
-  name: "Latsi"
-  aliases: ["Latchi"]
-  kind: "Ort und Hafen"
-  short: "Ort an der Nordwestküste Zyperns."
+  name: Latsi
+  aliases:
+  - Latchi
+  kind: Ort und Hafen
+  short: Ort an der Nordwestküste Zyperns.
   position:
     lat: 35.0408
     lon: 32.3939
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
 - id: pl-polis
-  name: "Polis"
-  kind: "Ort"
-  short: "Ort an der Nordwestküste Zyperns."
+  name: Polis
+  kind: Ort
+  short: Ort an der Nordwestküste Zyperns.
   position:
     lat: 35.0345
     lon: 32.4265
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
 - id: pl-agios-georgios-pegeias
-  name: "Agios Georgios Pegeias"
-  kind: "Ort"
-  short: "Ort an der Westküste Zyperns."
+  name: Agios Georgios Pegeias
+  kind: Ort
+  short: Ort an der Westküste Zyperns.
   position:
     lat: 34.9022
     lon: 32.3259
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-latsi-polis-und-agios-georgios]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
 - id: pl-paphos
-  name: "Paphos"
-  kind: "Ort und Hafen"
-  short: "Kleiner Hafen hinter zwei Molen an der Südseite von Paphos Point."
+  name: Paphos
+  kind: Ort und Hafen
+  short: Kleiner Hafen hinter zwei Molen an der Südseite von Paphos Point.
   position:
     lat: 34.7744
     lon: 32.4232
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-paphos]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-paphos
 - id: pl-limassol
-  name: "Limassol"
-  kind: "Stadt und Hafen"
-  short: "Einer der Haupthäfen Zyperns am Kopf der Akrotiri-Bucht."
+  name: Limassol
+  kind: Stadt und Hafen
+  short: Einer der Haupthäfen Zyperns am Kopf der Akrotiri-Bucht.
   position:
     lat: 34.6853
     lon: 33.0333
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-limassol-und-st-raphael]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-limassol-und-st-raphael
 - id: pl-st-raphael
-  name: "St Raphael Marina"
-  kind: "Marina"
-  short: "Marina östlich von Limassol."
+  name: St Raphael Marina
+  kind: Marina
+  short: Marina östlich von Limassol.
   position:
     lat: 34.7098
     lon: 33.1664
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-limassol-und-st-raphael]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-limassol-und-st-raphael
 - id: pl-zygi
-  name: "Zygi"
-  kind: "Ort und Hafen"
-  short: "Ort an der Südküste zwischen Limassol und Larnaca."
+  name: Zygi
+  kind: Ort und Hafen
+  short: Ort an der Südküste zwischen Limassol und Larnaca.
   position:
-    lat: 34.7290
-    lon: 33.3380
+    lat: 34.729
+    lon: 33.338
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-zygi]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-zygi
 - id: pl-larnaca
-  name: "Larnaca"
-  kind: "Stadt und Hafen"
-  short: "Hafenstadt mit Haupthafen, Yachthafen und Offshore-Terminal."
+  name: Larnaca
+  kind: Stadt und Hafen
+  short: Hafenstadt mit Haupthafen, Yachthafen und Offshore-Terminal.
   position:
     lat: 34.9236
     lon: 33.6236
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-larnaca]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-larnaca
 - id: pl-agia-napa
-  name: "Agia Napa"
-  kind: "Ort und Marina"
-  short: "Ort im Südosten bei Kap Greco."
+  name: Agia Napa
+  kind: Ort und Marina
+  short: Ort im Südosten bei Kap Greco.
   position:
     lat: 34.9893
     lon: 33.9962
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-agia-napa-paralimni-und-protaras
 - id: pl-paralimni
-  name: "Paralimni"
-  kind: "Ort"
-  short: "Ort im Südosten bei Kap Greco."
+  name: Paralimni
+  kind: Ort
+  short: Ort im Südosten bei Kap Greco.
   position:
     lat: 35.0392
     lon: 33.9828
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-agia-napa-paralimni-und-protaras
 - id: pl-protaras
-  name: "Protaras"
-  kind: "Ort"
-  short: "Ort im Südosten bei Kap Greco."
+  name: Protaras
+  kind: Ort
+  short: Ort im Südosten bei Kap Greco.
   position:
     lat: 35.0149
     lon: 34.0531
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-agia-napa-paralimni-und-protaras]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-agia-napa-paralimni-und-protaras
 - id: pl-kap-greco
-  name: "Kap Greco"
-  kind: "Kap"
-  short: "Südostspitze Zyperns mit kleiner Bucht."
+  name: Kap Greco
+  kind: Kap
+  short: Südostspitze Zyperns mit kleiner Bucht.
   position:
     lat: 34.9597
     lon: 34.0838
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-kap-greco-und-blue-lagoon]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-kap-greco-und-blue-lagoon
 - id: pl-famagusta
-  name: "Famagusta"
-  aliases: ["Gazimağusa"]
-  kind: "Stadt und Hafen"
-  short: "Größter Hafen Zyperns."
+  name: Famagusta
+  aliases:
+  - Gazimağusa
+  kind: Stadt und Hafen
+  short: Größter Hafen Zyperns.
   position:
     lat: 35.1205
     lon: 33.9388
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-famagusta]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-famagusta
 - id: pl-bogaz
-  name: "Boğaz"
-  kind: "Handelsstation"
-  short: "Kleine Handelsstation im Nordwesten der Bucht von Famagusta."
+  name: Boğaz
+  kind: Handelsstation
+  short: Kleine Handelsstation im Nordwesten der Bucht von Famagusta.
   position:
-    lat: 35.3150
+    lat: 35.315
     lon: 33.9506
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-03-bogaz-und-salamis]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-03-bogaz-und-salamis
 - id: pl-karpaz-gate
-  name: "Karpaz Gate Marina"
-  kind: "Marina"
-  short: "Marina auf der Karpaz-Halbinsel."
+  name: Karpaz Gate Marina
+  kind: Marina
+  short: Marina auf der Karpaz-Halbinsel.
   position:
     lat: 35.5567
     lon: 34.2311
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-04-karpaz-gate-und-esentepe]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
 - id: pl-esentepe
-  name: "Esentepe"
-  kind: "Ort"
-  short: "Ort an der Nordküste östlich von Kyrenia."
+  name: Esentepe
+  kind: Ort
+  short: Ort an der Nordküste östlich von Kyrenia.
   position:
     lat: 35.3394
     lon: 33.5832
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-04-karpaz-gate-und-esentepe]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
 - id: pl-kyrenia
-  name: "Kyrenia"
-  aliases: ["Girne"]
-  kind: "Stadt und Hafen"
-  short: "Stadt mit altem Yachthafen und neuem Fährhafen."
+  name: Kyrenia
+  aliases:
+  - Girne
+  kind: Stadt und Hafen
+  short: Stadt mit altem Yachthafen und neuem Fährhafen.
   position:
     lat: 35.3396
     lon: 33.3205
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-05-kyrenia]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-05-kyrenia
 - id: pl-morphou-bucht
-  name: "Morphou-Bucht"
-  kind: "Bucht"
-  short: "Tiefe Bucht an der Nordwestküste mit Xeros und Karavostasi."
+  name: Morphou-Bucht
+  kind: Bucht
+  short: Tiefe Bucht an der Nordwestküste mit Xeros und Karavostasi.
   position:
-    lat: 35.2500
+    lat: 35.25
     lon: 32.8333
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-06-morphou-bucht]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-06-morphou-bucht
+- id: pl-kap-arnauti
+  name: Kap Arnauti
+  kind: Kap
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
+  position:
+    lat: 35.1
+    lon: 32.28333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-mavroli
+  name: Mavroli
+  kind: Ort
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
+- id: pl-pomos-point
+  name: Pomos Point
+  kind: Kap
+  sections:
+  - sec-01-02-latsi-polis-und-agios-georgios
+  position:
+    lat: 35.16667
+    lon: 32.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-moulia-rocks
+  name: Moulia Rocks
+  kind: Untiefe
+  sections:
+  - sec-01-03-paphos
+  position:
+    lat: 34.72333
+    lon: 32.435
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-aspro
+  name: Kap Aspro
+  kind: Kap
+  sections:
+  - sec-01-03-paphos
+  position:
+    lat: 34.63333
+    lon: 32.7
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-gata
+  name: Kap Gata
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 34.56667
+    lon: 33.03333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-akrotiri
+  name: Akrotiri
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 34.57167
+    lon: 33.03333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-vasilikos
+  name: Vasilikos
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 34.71667
+    lon: 33.31667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-kiti
+  name: Kap Kiti
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 34.81667
+    lon: 33.6
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-dhekelia
+  name: Dhekelia
+  kind: Hafen
+  sections:
+  - sec-02-03-larnaca
+  position:
+    lat: 34.96667
+    lon: 33.71667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-pyla
+  name: Kap Pyla
+  kind: Kap
+  sections:
+  - sec-02-04-agia-napa-paralimni-und-protaras
+  position:
+    lat: 34.93333
+    lon: 33.85
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-blue-lagoon
+  name: Blue Lagoon
+  kind: Bucht
+  sections:
+  - sec-02-05-kap-greco-und-blue-lagoon
+- id: pl-kap-elea
+  name: Kap Elea
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.33333
+    lon: 34.08333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-koma-tou-yialou
+  name: Koma tou Yialou
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-salamis
+  name: Salamis
+  kind: Bucht
+  sections:
+  - sec-03-03-bogaz-und-salamis
+  position:
+    lat: 35.15
+    lon: 33.91667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-gastria-bucht
+  name: Gastria-Bucht
+  kind: Ölterminal
+  sections:
+  - sec-03-03-bogaz-und-salamis
+  position:
+    lat: 35.31667
+    lon: 33.98333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-galounopetra-point
+  name: Galounopetra Point
+  kind: Kap
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
+  position:
+    lat: 35.66667
+    lon: 34.58333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-andreas
+  name: Kap Andreas
+  kind: Kap
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
+  position:
+    lat: 35.68333
+    lon: 34.58333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-plakoti
+  name: Kap Plakoti
+  kind: Kap
+  sections:
+  - sec-03-04-karpaz-gate-und-esentepe
+  position:
+    lat: 35.56667
+    lon: 34.16667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-kap-kormakiti
+  name: Kap Kormakiti
+  kind: Kap
+  sections:
+  - sec-03-06-morphou-bucht
+  position:
+    lat: 35.4
+    lon: 32.91667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-xeros
+  name: Xeros
+  kind: Hafen
+  sections:
+  - sec-03-06-morphou-bucht
+  position:
+    lat: 35.13333
+    lon: 32.83333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"
+- id: pl-karavostasi
+  name: Karavostasi
+  kind: Hafen
+  sections:
+  - sec-03-06-morphou-bucht
+  position:
+    lat: 35.13333
+    lon: 32.81667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026), Minutenangabe; nicht gegen Seekarte geprüft"

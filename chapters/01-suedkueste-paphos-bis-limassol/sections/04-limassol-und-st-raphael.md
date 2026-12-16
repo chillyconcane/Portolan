@@ -12,22 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Limassol mit Reede, neuem Hafen, Offshore-Liegeplätzen und Verkehrslenkung; St Raphael bleibt offen.
+Limassol mit Hafen, Landmarken, Verkehrsregelung, Lotsen, Ankerplätzen, Gefahren und Marinas sowie St Raphael beschreiben.
 
 ## Kurzbeschreibung
 
-Limassol, einer der Haupthäfen Zyperns.
+Haupthafen am Kopf der Akrotiri-Bucht; Richtfeuerlinie in den neuen Hafen; VTS auf UKW 9 ab 12 sm; Lotsenpflicht auf UKW 10; Ankerreede 10 bis 70 m; nachmittags Starkwind im Sommer; zwei Marinas nordöstlich; Meeresschutzgebiete in der Bucht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 4.6, PDF-S. 83–86 (Reede und Ankerplätze), und NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Zypern PDF-S. 206 (Meeresreservate). Positionen der Ankerplätze a–d nicht übernommen (Position c im Original zu prüfen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Quellennennungen aus dem Text in die Recherche verlegt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.6, S. 83. NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) Zypern, S. 206 (Meeresschutzgebiete). Feuer Pub. 113 (Nov. 2025) Nr. 20876, 20880, 20882, 20884, 20888, 20892, 20896. Zuordnung der zweiten Marina (7,5 sm nordöstlich) zu St Raphael nach der Position des Feuers 20882 bei Pyrgos; im Nachlauf prüfen. Keine Freigabe.
 
 ## Manuskript
 
-Limassol, einer der Haupthäfen Zyperns, liegt am Kopf der Akrotiri-Bucht. Der Hafen besteht aus einer offenen Reede mit Leichterbecken vor dem Nordende der Stadt und einem neuen, durch Molen geschützten Hafen am Südwestende. Er hat Einrichtungen für Ro-Ro-, Container-, Stückgut- und Massengutschiffe sowie Reparaturmöglichkeiten. Zwei Offshore-Tankerliegeplätze liegen vor Moni, 7,5 sm nordöstlich von Limassol; ein Ship-to-Ship-Terminal liegt etwa 15 sm südöstlich der Hafeneinfahrt. Das Verkehrslenkungssystem Limassol VTS wird 12 sm vor der Einfahrt über UKW 9 gerufen. Die Ausgabe 2026 der amerikanischen Segelanweisung Pub. 132 nennt für die Reede 0,4 bis 0,8 sm vor dem Hafen Ankertiefen von 10 bis 70 m, dazu vier ausgewiesene Ankerplätze (a bis d) und einen Ankerplatz für Leichter 0,4 sm ostnordöstlich des Leichterbeckens; ihre Lage zeigt die Seekarte. Östlich und südöstlich von Limassol liegen in der Bucht nach dem Planungshandbuch Pub. 140 (Stand 2026) Meeresreservate, bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E. Die Marina St Raphael liegt östlich von Limassol; ihre Angaben sind nicht belegt und bleiben offen.
+### Limassol
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Limassol (34°40′N 33°03′E) liegt am Kopf der Akrotiri-Bucht. Der Hafen besteht aus einer offenen Reede mit einem Leichterbecken vor dem Nordende der Stadt und dem neuen Hafen hinter Wellenbrechern am Südwestende. Fahrwasser und Wendebecken sind auf 17 m gebaggert. Hinter der Stadt steigen bewaldete Hügel an; Landmarken sind die blaue Kuppel der Kathedrale, ein hoher Wasserturm, die Doppeltürme einer Kirche, zwei Verladebrücken und Silos am neuen Hafen. Limassol ist Einreisehafen der Republik Zypern (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Eine Richtfeuerlinie mit Q G und Oc G 5s führt in den neuen Hafen. Der Nordwellenbrecher zeigt Oc G 4s, 13 m, 4 sm, der Südwellenbrecher Oc R 4s, 16 m, 5 sm (Stand 2025). Der Gezeitenhub beträgt nur wenige Dezimeter.
+
+Limassol VTS wird 12 sm vor der Einfahrt auf UKW 9 gerufen. Ein Lotse ist vorgeschrieben (Stand 2026); er wird 6 sm vor der Einfahrt auf UKW 10 gerufen und steigt etwa 1 sm östlich des neuen Außenwellenbrechers auf 34°39,2′N 33°03,2′E über. Die Ankunft wird 24 Stunden vorher über den Agenten gemeldet. Angelegt wird von 6 Uhr bis Sonnenuntergang.
+
+Vor dem Hafen ankert man 0,4 bis 0,8 sm vor der Küste auf 10 bis 70 m mit gutem Halt; vier Ankerplätze sind ausgewiesen. Im Sommer erreicht der vorherrschende Wind nachmittags manchmal Sturmstärke. Etwa 0,8 sm ostnordöstlich der Einfahrt zum neuen Hafen liegt ein gefährliches Wrack. Östlich und südöstlich der Stadt liegen in der Bucht Meeresschutzgebiete bei 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E (Stand 2025). 7,5 sm nordöstlich liegen vor Moni zwei Tankerliegeplätze an Bojen.
+
+Etwa 1,3 sm nordöstlich des Hafens liegt hinter Wellenbrechern die größere der beiden Marinas. Liegeplätze, Tiefen und Funk der Limassol Marina sind hier noch nicht beschrieben.
+
+### St Raphael Marina
+
+Die zweite Marina liegt hinter Wellenbrechern etwa 7,5 sm nordöstlich des Hafens bei Pyrgos. Ihr Feuer zeigt Fl(2) W 10s, 9 m, 10 sm (Stand 2025). Liegeplätze, Tiefen und Funk sind hier noch nicht beschrieben.

@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Zygi ein und benennt die offenen Punkte.
+Zygi als Hafen zwischen Limassol und Larnaca einordnen und die Lücke benennen.
 
 ## Kurzbeschreibung
 
-Zygi an der Südküste zwischen Limassol und Larnaca.
+Kleiner Hafen dicht östlich von Vasilikos; Tiefen, Liegeplätze und Versorgung noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich gefasst. Die ausgewerteten Quellen beschreiben Zygi nicht; Lage aus dem Ortsregister. Keine Freigabe.
 
 ## Manuskript
 
-Zygi liegt an der Südküste zwischen Limassol und Larnaca. Der Ort und sein Hafen sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Die Küste ist überwiegend offen, Schutz bieten nur die Häfen. Wer Zygi anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Zygi
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Zygi liegt an der Südküste zwischen Limassol und Larnaca, dicht östlich des Industriehafens Vasilikos. Hafen, Tiefen, Liegeplätze und Versorgung sind hier noch nicht beschrieben. Für die Ansteuerung gelten die Angaben zu Vasilikos, besonders das Schießgebiet südlich davon.

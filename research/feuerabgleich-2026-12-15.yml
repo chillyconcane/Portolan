@@ -1,0 +1,553 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 38
+  uebereinstimmend: 10
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 4
+  nur_name: 20
+befunde:
+- id: fa-01
+  ort: Anamur Burnu
+  nr: '20664'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°01,2′N 32°48,1′E
+    feuerhoehe_m: 68
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 250, 280, 500 m; Liste: Feuerhöhe 68 m, Bauwerk 10.1 m'
+- id: fa-02
+  ort: Paphos Point
+  nr: '20836'
+  abschnitt: sec-01-03-paphos
+  liste:
+    kennung: Fl.W. 15s
+    position: 34°45,6′N 32°24,4′E
+    feuerhoehe_m: 36
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 17
+  text_kennung:
+  - Fl W 15s
+  - Q R
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 18, 2, 20, 36, 5, 6 m; Liste: Feuerhöhe 36 m, Bauwerk 20.1 m'
+- id: fa-03
+  ort: Port entrance / Akrotiri AVIATION LIGHT
+  nr: '20852'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Mo.(AK)R.
+    position: 34°35,4′N 32°59,5′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 37 m, Bauwerk ? m'
+- id: fa-04
+  ort: Port entrance / Akrotiri AVIATION LIGHT
+  nr: '20852'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Mo.(AK)R.
+    position: 34°35,4′N 32°59,5′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  - Fl R 10s
+  - Fl G 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,5, 11, 25, 52, 58 m; Liste: Feuerhöhe 37 m, Bauwerk ? m'
+- id: fa-05
+  ort: Akrotiri, breakwater, head
+  nr: '20860'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Fl.R. 10s
+    position: 34°34,3′N 33°02,0′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-06
+  ort: Akrotiri, breakwater, head
+  nr: '20860'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 10s
+    position: 34°34,3′N 33°02,0′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 5s
+  - Fl R 10s
+  - Fl G 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,5, 11, 25, 52, 58 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-07
+  ort: Akrotiri, breakwater, head / Harbor entrance, W. side
+  nr: '20864'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 10s
+    position: 34°34,3′N 33°01,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 5s
+  - Fl R 10s
+  - Fl G 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,5, 11, 25, 52, 58 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-08
+  ort: Akrotiri, breakwater, head / Ro Ro Berth, NE. dolphin
+  nr: '20868'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 34°34,1′N 33°02,0′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 5s
+  - Fl R 10s
+  - Fl G 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,5, 11, 25, 52, 58 m; Liste: Feuerhöhe 9 m, Bauwerk 10.1 m'
+- id: fa-09
+  ort: Akrotiri, breakwater, head / SW. dolphin
+  nr: '20872'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 10s
+    position: 34°34,3′N 33°02,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 5s
+  - Fl R 10s
+  - Fl G 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,5, 11, 25, 52, 58 m; Liste: Feuerhöhe 7 m, Bauwerk 7.9 m'
+- id: fa-10
+  ort: Limassol, NW. corner of S. quay
+  nr: '20876'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Fl.G. 3s
+    position: 34°40,1′N 33°02,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 12 m, Bauwerk 11.9 m'
+- id: fa-11
+  ort: Limassol, NW. corner of S. quay
+  nr: '20876'
+  abschnitt: sec-02-02-zygi
+  liste:
+    kennung: Fl.G. 3s
+    position: 34°40,1′N 33°02,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: Limassol, NW. corner of S. quay / W. breakwater, head
+  nr: '20880'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Fl.R. 3s
+    position: 34°39,9′N 33°02,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 12 m, Bauwerk 11.9 m'
+- id: fa-13
+  ort: LIMASSOL / New port, N. breakwater, head
+  nr: '20884'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Oc.G. 7s
+    position: 34°38,8′N 33°01,4′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-14
+  ort: LIMASSOL / S. breakwater, head
+  nr: '20888'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Q.(6)R. 10s
+    position: 34°39,0′N 33°02,0′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-15
+  ort: LIMASSOL / Range, front
+  nr: '20892'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: F.G.
+    position: 34°38,5′N 33°00,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-16
+  ort: LIMASSOL / Rear, about 410 meters 248° from front
+  nr: '20896'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Oc.G. 5s
+    position: 34°38,5′N 33°00,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe 12 m, Bauwerk ? m'
+- id: fa-17
+  ort: LIMASSOL / S. breakwater, head
+  nr: '20901'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Fl.R. 5s
+    position: 34°42,9′N 33°19,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-18
+  ort: LIMASSOL / N. breakwater, head
+  nr: '20901.5'
+  abschnitt: sec-01-04-limassol-und-st-raphael
+  liste:
+    kennung: Oc.G. 5s
+    position: 34°43,0′N 33°19,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-19
+  ort: Cape Kiti, near extremity / W. breakwater
+  nr: '20912'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 34°54,0′N 33°38,4′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 20, 8 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-20
+  ort: LARNACA / Main harbor, S. breakwater, head
+  nr: '20916'
+  abschnitt: sec-02-03-larnaca
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 34°55,3′N 33°38,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: LARNACA / N. breakwater, head
+  nr: '20920'
+  abschnitt: sec-02-03-larnaca
+  liste:
+    kennung: F.G.
+    position: 34°55,4′N 33°38,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: LARNACA / N. pier
+  nr: '20928'
+  abschnitt: sec-02-03-larnaca
+  liste:
+    kennung: F.G.
+    position: 34°55,0′N 33°38,0′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: Cape Greco
+  nr: '20940'
+  abschnitt: sec-02-04-agia-napa-paralimni-und-protaras
+  liste:
+    kennung: Fl.W. 15s
+    position: 34°57,2′N 34°05,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 15.2
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: Cape Greco
+  nr: '20940'
+  abschnitt: sec-02-05-kap-greco-und-blue-lagoon
+  liste:
+    kennung: Fl.W. 15s
+    position: 34°57,2′N 34°05,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 15.2
+    tragweite_sm: 12
+  text_kennung:
+  - Fl W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 16 m; Liste: Feuerhöhe 16 m, Bauwerk 15.2 m'
+- id: fa-25
+  ort: Cape Greco
+  nr: '20940'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 15s
+    position: 34°57,2′N 34°05,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 15.2
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: Cape Greco
+  nr: '20940'
+  abschnitt: sec-03-02-famagusta
+  liste:
+    kennung: Fl.W. 15s
+    position: 34°57,2′N 34°05,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 15.2
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10,2, 9 m; Liste: Feuerhöhe 16 m, Bauwerk 15.2 m'
+- id: fa-27
+  ort: FAMAGUSTA / NW. of town
+  nr: '20948'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 7s
+    position: 35°08,3′N 33°55,5′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.7
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: FAMAGUSTA / NW. of town
+  nr: '20948'
+  abschnitt: sec-03-02-famagusta
+  liste:
+    kennung: Fl.W.R. 7s
+    position: 35°08,3′N 33°55,5′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.7
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 7s
+  - Fl(2) W 15s
+  - Fl(4) R 5s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 10,2, 11, 18, 23, 9 m; Liste: Feuerhöhe 18 m, Bauwerk 10.7 m'
+- id: fa-29
+  ort: FAMAGUSTA / Outer breakwater, head
+  nr: '20952'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)R. 5s
+    position: 35°08,1′N 33°56,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: FAMAGUSTA / Outer breakwater, head
+  nr: '20952'
+  abschnitt: sec-03-02-famagusta
+  liste:
+    kennung: Fl.(4)R. 5s
+    position: 35°08,1′N 33°56,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl WR 7s
+  - Fl(2) W 15s
+  - Fl(4) R 5s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 10,2, 11, 18, 23, 9 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-31
+  ort: FAMAGUSTA / E. mole, head
+  nr: '20960'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.R.
+    position: 35°07,5′N 33°56,7′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.6
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: FAMAGUSTA / E. mole, head
+  nr: '20960'
+  abschnitt: sec-03-02-famagusta
+  liste:
+    kennung: Q.R.
+    position: 35°07,5′N 33°56,7′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.6
+    tragweite_sm: 2
+  text_kennung:
+  - Fl WR 7s
+  - Fl(2) W 15s
+  - Fl(4) R 5s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 10,2, 11, 18, 23, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.6 m'
+- id: fa-33
+  ort: Kyrenia
+  nr: '20971'
+  abschnitt: sec-03-05-kyrenia
+  liste:
+    kennung: Fl.(3)R. 20s
+    position: 35°20,4′N 33°19,8′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 20
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 945, 955 m; Liste: Feuerhöhe 18 m, Bauwerk 7.0 m'
+- id: fa-34
+  ort: Kyrenia / Marina breakwater
+  nr: '20972'
+  abschnitt: sec-03-05-kyrenia
+  liste:
+    kennung: Fl.G. 5s
+    position: 35°20,6′N 33°19,5′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 945, 955 m; Liste: Feuerhöhe 10 m, Bauwerk 7.9 m'
+- id: fa-35
+  ort: Kyrenia / S. breakwater, head
+  nr: '20973.5'
+  abschnitt: sec-03-05-kyrenia
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°20,5′N 33°20,1′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 945, 955 m; Liste: Feuerhöhe 12 m, Bauwerk 7.9 m'
+- id: fa-36
+  ort: Cape Kormakiti
+  nr: '20976'
+  abschnitt: sec-03-06-morphou-bucht
+  liste:
+    kennung: Fl.(2)W. 20s
+    position: 35°24,0′N 32°55,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 22.3
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 19,8, 22, 30, 6 m; Liste: Feuerhöhe 30 m, Bauwerk 22.3 m'
+- id: fa-37
+  ort: KARAVOSTASI / Xeros Pier, root
+  nr: '20980'
+  abschnitt: sec-03-06-morphou-bucht
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°08,3′N 32°50,2′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl R 3s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14,9, 18, 19, 22, 254, 427 m; Liste: Feuerhöhe 19 m, Bauwerk 7.0 m'
+- id: fa-38
+  ort: Moulia Rocks
+  nr: '20985'
+  abschnitt: sec-01-03-paphos
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 34°43,4′N 32°26,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 5, 6 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'

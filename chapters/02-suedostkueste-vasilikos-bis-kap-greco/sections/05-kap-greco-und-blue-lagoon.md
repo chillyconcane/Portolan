@@ -12,22 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kap Greco mit Halbinsel und kleiner Bucht sowie den Ankerplatz zwischen Kap Pyla und Kap Greco.
+Kap Greco mit Feuer, Landmarken, Strom, Schutzgebieten und der Bucht am Isthmus beschreiben.
 
 ## Kurzbeschreibung
 
-Kap Greco, Südostspitze Zyperns.
+Südostspitze Zyperns auf einer Halbinsel mit schmalem Isthmus; Feuer und drei Funkmasten; Strom nach West; kleine Bucht mit Sand und Seegras; Meeresschutzgebiete westlich und nordwestlich; Untiefen bis Famagusta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Zypern-Kapitel, gedruckte S. 69–79, PDF-S. 81–91. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Zypern PDF-S. 206 (Meeresreservate bei Kap Greco). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Quellennennungen aus dem Text in die Recherche verlegt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.11, S. 89; Abschn. 4.12, S. 89. NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) Zypern, S. 206 (Meeresschutzgebiete). Feuer Pub. 113 (Nov. 2025) Nr. 20940. Keine Freigabe.
 
 ## Manuskript
 
-Kap Greco, 34°57′N 34°05′E, ist die Südostspitze Zyperns und das Ende einer kleinen Halbinsel, die über einen schmalen Isthmus mit dem Festland verbunden ist. An der Südseite der Halbinsel liegt eine kleine Bucht mit felsigen Ufern und einem Grund aus Sand mit Seegrasflecken. Etwa auf halbem Weg zwischen dem Kap Pyla und dem Kap Greco liegt ein Ankerplatz, dessen Lage sich aus der Seekarte ergibt. Die Blue Lagoon ist nicht beschrieben; Tiefen und Ankergrund bleiben offen. Westlich und nordwestlich des Kaps liegen nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) Meeresreservate; ihre Grenzen zeigt die Seekarte, die Regeln für Ankern und Fischen sind vorher bei der Hafenbehörde zu erfragen.
+### Kap Greco
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Kap Greco (34°57′N 34°05′E) ist die Südostspitze Zyperns, das Ende einer kleinen Halbinsel, die über einen schmalen Isthmus am Land hängt. Auf dem Kap steht ein auffälliges, 15 m hohes Feuerbauwerk mit Fl W 15s, 16 m, 12 sm (Stand 2025); dicht nordwestlich stehen drei Funkmasten. 1 sm westlich sieht eine Klippe wie eine alte Festung aus. Vor dem Kap setzt der Strom mit 0,5 bis 0,7 kn nach Westen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Westlich und nordwestlich des Kaps liegen Meeresschutzgebiete (Stand 2025); ihre Grenzen zeigt die Seekarte, die Regeln für Ankern und Fischen erfragt man vorher bei der Hafenbehörde. Zwischen Kap Greco und Famagusta reichen Untiefen und Felsen stellenweise bis 0,4 sm vor die Küste; man hält guten Abstand.
+
+### Blue Lagoon
+
+An der Südseite des Isthmus liegt eine kleine Bucht mit felsigen Ufern und Sandgrund mit Seegrasflecken. Ob das die als Blue Lagoon bekannte Bucht ist, sowie Tiefen und Ankerhalt sind hier noch nicht beschrieben.
