@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-la-ciotat
-  name: "La Ciotat"
-  kind: "Ort"
+  name: La Ciotat
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,20 +10,28 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ile-verte
-  name: "Île Verte"
-  kind: "Insel"
+  name: Île Verte
+  kind: Insel
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 43.16667
+    lon: 5.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.30, S. 178, PDF-S. 187: 0,5 sm östlich Bec de l''Aigle. Punktzweck: Übersichtspunkt
+      (Insel, abgeleitet); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-haltegrund
-  name: "Haltegrund"
-  kind: "Ort"
+  name: Rade de Ceyreste
+  kind: Reede
   sections:
   - sec-01-02-reede-und-haltegrund
 - id: pl-les-lecques
-  name: "Les Lecques"
-  kind: "Ort"
+  name: Les Lecques
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -33,10 +40,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bandol
-  name: "Bandol"
-  kind: "Ort"
+  name: Bandol
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-bandol-und-bendor
@@ -46,10 +53,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bendor
-  name: "Bendor"
-  kind: "Ort"
+  name: Bendor
+  kind: Ort
   sections:
   - sec-02-02-bandol-und-bendor
   position:
@@ -58,10 +65,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sanary-sur-mer
-  name: "Sanary-sur-Mer"
-  kind: "Ort"
+  name: Sanary-sur-Mer
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -70,10 +77,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-le-brusc
-  name: "Le Brusc"
-  kind: "Ort"
+  name: Le Brusc
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-le-brusc-embiez-und-rouveau
@@ -83,22 +90,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-coudouliere
-  name: "La Coudoulière"
-  kind: "Ort"
+  name: La Coudoulière
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 43.0980
+    lat: 43.098
     lon: 5.8203
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-embiez
-  name: "Embiez"
-  kind: "Ort"
+  name: Embiez
+  kind: Ort
   sections:
   - sec-03-02-le-brusc-embiez-und-rouveau
   position:
@@ -107,10 +114,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-rouveau
-  name: "Rouveau"
-  kind: "Ort"
+  name: Rouveau
+  kind: Ort
   sections:
   - sec-03-02-le-brusc-embiez-und-rouveau
   position:
@@ -119,4 +126,84 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-bec-de-l-aigle
+  name: Bec de l'Aigle
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.16667
+    lon: 5.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.30, S. 178, PDF-S. 187: 43°10''N., 5°36''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-les-beaumelles
+  name: Les Beaumelles
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.16667
+    lon: 5.69333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6742, S. 110, PDF-S. -: 43° 10.0'' N, 5° 41.6'' E. Punktzweck: Feuer (Ostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-du-deffend
+  name: Pointe du Deffend
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.15
+    lon: 5.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.30, S. 178, PDF-S. 187: 43°09''N., 5°42''E. Punktzweck: Übersichtspunkt (Spitze);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-baie-de-la-moutte
+  name: Baie de la Moutte
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-baie-de-bandol
+  name: Baie de Bandol
+  kind: Bucht
+  sections:
+  - sec-02-02-bandol-und-bendor
+  position:
+    lat: 43.13333
+    lon: 5.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.32, S. 179, PDF-S. 188: 43°08''N., 5°46''E. Punktzweck: Übersichtspunkt (Bucht);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-de-la-cride
+  name: Pointe de la Cride
+  kind: Kap
+  sections:
+  - sec-02-02-bandol-und-bendor
+- id: pl-rade-du-brusc
+  name: Rade du Brusc
+  kind: Reede
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau
+- id: pl-cap-sicie
+  name: Cap Sicié
+  kind: Kap
+  sections:
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  position:
+    lat: 43.04667
+    lon: 5.85833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6788, S. 111, PDF-S. -: 43° 02.8'' N, 5° 51.5'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

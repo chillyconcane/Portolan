@@ -1,0 +1,26 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen (La Ciotat, Les Lecques, Bandol, Bendor, Sanary, Coudoulière, Le Brusc, Port Saint-Pierre) ohne Gastplätze,
+    Tiefen und Kontakt.
+  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
+  art: fakt
+  schweregrad: gering
+  befund: 'Kapelle auf dem Westgipfel von Cap Sicié: Pub. 131 nennt Notre-Dame-de-la-Garde, vor Ort heißt sie Notre-Dame-du-Mai;
+    Name im Text weggelassen.'
+  richtung: Im Nachlauf Namen an amtlicher Quelle (SHOM, IGN) bestätigen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-reede-und-haltegrund
+  art: fakt
+  schweregrad: mittel
+  befund: Ankerbeschränkungen in der Baie de la Ciotat und Pflichtzonen für große Fahrzeuge ohne Grenzen; Registerort pl-haltegrund
+    trägt noch den alten Namen.
+  richtung: Im Nachlauf Anordnung der Préfecture maritime lesen.
+  status: offen

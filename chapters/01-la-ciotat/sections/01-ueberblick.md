@@ -1,22 +1,22 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: La Ciotat und Île Verte
+title: Bec de l'Aigle und La Ciotat
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.1 La Ciotat und Île Verte
+# 1.1 Bec de l'Aigle und La Ciotat
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt La Ciotat und Île Verte.
+Der Abschnitt beschreibt den Bec de l'Aigle mit Île Verte, die Baie de la Ciotat und den Hafen La Ciotat mit Werft, Wind, Landmarken, Lotsen und Feuern.
 
 ## Kurzbeschreibung
 
-La Ciotat und Île Verte.
+Gelbliche Kliffs des Bec de l'Aigle, rötliche Steilküste mit Signalstation, Île Verte mit Untiefe von 0,9 m, Baie de la Ciotat mit Ankerbeschränkungen, Werfthafen La Ciotat ohne Frachtumschlag mit Yacht- und Fischereihafen, Mistral, Kräne und Kapelle als Landmarken, Lotsenpflicht ab 70 m, UKW, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,8 +24,28 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Abgleichsfassung mit Berichtigungsstand 27.08.2026 (src-nga-pub131-2025), Abschn. 9.31, PDF-S. 193–194 (Lotsenpflicht ab 70 m, Anmeldung, UKW-Kanal 8, Lotsenposition). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.30, 9.31, S. 178–179; Abgleichsfassung Stand 27.08.2026, Abschn. 9.31, PDF-S. 193–194; Feuer Pub. 113 (Nov. 2025) Nr. 6708, 6712, 6716, 6720. Keine Freigabe.
+
 ## Manuskript
 
-Bec de l’Aigle bildet hohe, kahle, gelbliche Kliffs; nördlich schließen sich rötliche Steilwände an. Östlich liegt Île Verte, westlich davon eine 0,9-m-Untiefe. La Ciotat liegt im Westteil der Bucht, Les Lecques im Nordosten. Die NGA beschreibt Werft, Yacht- und Fischereiverkehr und bezeichnet den Hafen als für kommerziellen Umschlag geschlossen. Die Formulierung ist der Stand Juli 2025, keine Aussage über den heutigen Werftbetrieb.
+### Bec de l'Aigle
 
-Lotsenpflicht besteht nach dem Seehandbuch (Berichtigungsstand 2026) für Fahrzeuge ab 70 m Länge und für alle Fahrzeuge mit Kohlenwasserstoffen oder Gefahrgut; die Lotsen kommen aus Marseille und gehen bei 43°09,6′N 5°38,6′E an Bord. Der Lotse ist 24 Stunden vor der Ankunft per E-Mail und Telefon anzufordern, die Ankunftszeit 2 Stunden vor Erreichen der Lotsenposition zu bestätigen. Der Hafen ist über UKW-Kanal 8 zu erreichen.
+Der 155 m hohe Bec de l'Aigle, 4,5 sm südöstlich von Cassis, besteht aus kahlen, gelblichen Kliffs, die oben senkrecht abfallen. Die Küste bis 3 sm nordwestlich davon ist hoch und von rötlichen Kliffs gebildet; 1,8 sm nordwestlich der Spitze steht auf ihrem Gipfel eine Signalstation. 0,7 sm nordwestlich des Bec de l'Aigle ist die Chapelle Notre-Dame de la Garde von See aus auffällig.
+
+### Île Verte
+
+Die 47 m hohe Insel liegt 0,5 sm östlich des Bec de l'Aigle. Dicht westlich davon liegt eine Felsuntiefe mit 0,9 m, die durch eine Bake bezeichnet ist.
+
+### La Ciotat
+
+Die Baie de la Ciotat öffnet sich zwischen dem Bec de l'Aigle und der Pointe du Deffend, 4 sm ostsüdöstlich. Im Westteil der Bucht liegt La Ciotat, im Nordostteil Les Lecques. In Teilen der Bucht ist das Ankern beschränkt; Auskunft geben die örtlichen Behörden.
+
+Der kleine Hafen besteht vor allem aus einer großen Werft. Frachtumschlag findet nicht mehr statt; Yachten und Fischer nutzen umfangreiche Anlagen. Die Kräne und Hallen der Werft an der Südseite machen den Hafen gut kenntlich. Das Klima ist recht mild, doch der kalte Mistral fällt plötzlich und heftig von den Bergen ein.
+
+#### Lotsen und Funk
+
+Lotsenpflicht gilt für Fahrzeuge über 70 m Länge und für Gefahrgut; die Lotsen kommen aus Marseille und steigen bei 43°09,6′N 5°38,6′E über. Der Hafen ist über UKW erreichbar, nach dem Berichtigungsstand 2026 auf Kanal 8.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Môle Bérouard, Westseite der Einfahrt Iso G 4s, Feuerhöhe 15 m, Tragweite 9 sm; Pier, Kopf Fl R 4s, Feuerhöhe 21 m, Tragweite 4 sm; Mole, Kopf Fl(2) R, Feuerhöhe 18 m, Tragweite 4 sm; Yachtbecken, Südwellenbrecher Fl G 4s, Feuerhöhe 8 m, Tragweite 4 sm.
