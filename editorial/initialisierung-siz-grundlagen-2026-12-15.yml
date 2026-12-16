@@ -1,0 +1,71 @@
+bericht: editorial/initialisierung-siz-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  art: fakt
+  schweregrad: gering
+  befund: Häufigkeit von Scirocco und Mistral-Ausläufern in der Straße von Sizilien nicht belegt.
+  richtung: Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-04-strasse-von-messina
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kenterzeiten und Stromstärken der Straße von Messina fehlen; Stromtafeln des IIM nicht eingesehen.
+  richtung: Tavole di marea e correnti des IIM einsehen und Kenterzeiten bezogen auf einen Bezugsort ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-03-seekarten
+  art: fakt
+  schweregrad: wesentlich
+  befund: IIM-Kartennummern maschinell aus dem Katalog gelesen; Admiralty-Karten für Malta fehlen bis auf BA 211.
+  richtung: Nummern im Catalogo generale prüfen, Admiralty-Karten für Malta ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: wesentlich
+  befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Sendezeiten der Küstenfunkstellen und Internetseite des maltesischen
+    Wetterdienstes fehlen.
+  richtung: Radioservizi per la navigazione des IIM und Malta Met Office einsehen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-03-papiere-an-bord
+  art: fakt
+  schweregrad: wesentlich
+  befund: Mindestdeckung der Haftpflicht widersprüchlich (5 Mio. Euro gegen 6,45 und 1,3 Mio. Euro); Papiere für Malta fehlen.
+  richtung: Geltenden Betrag bei der italienischen Behörde oder einem Versicherer klären; maltesische Anforderungen bei Transport
+    Malta nachschlagen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  art: fakt
+  schweregrad: gering
+  befund: Hafengebühren in Malta, vorübergehende Verwendung für Yachten aus Drittstaaten und Regeln für Crew ohne Visum fehlen.
+  richtung: Bei Transport Malta und dem maltesischen Zoll nachschlagen.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-01-meeresschutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ägadische Inseln: Pub. 131 (2025) warnt im ganzen Gebiet um die Inseln vor dem Ankern (Munitionsreste), die Schutzgebietsverordnung
+    erlaubt Ankern außerhalb der Zone A. Dazu fehlen Gebühren, Regeln für Plemmirio, Capo Milazzo und die übrigen Zonen von
+    Ustica.'
+  richtung: Seekarte und aktuelle Verordnung des Schutzgebiets abgleichen und die Ankerregel eindeutig fassen; fehlende Regelwerke
+    nachschlagen.
+  status: offen
+- id: b-008
+  abschnitt: sec-06-02-malta
+  art: fakt
+  schweregrad: gering
+  befund: Liste der Sperrgebiete für die Badesaison 2026 in Malta fehlt.
+  richtung: Bekanntmachungen von Transport Malta für 2026 durchsehen.
+  status: offen
+- id: b-009
+  abschnitt: sec-03-03-strom-an-den-kuesten
+  art: fakt
+  schweregrad: gering
+  befund: Strom vor dem Ostende Maltas bis zur Hurd Bank und Sperrgebiet vor Lampedusa (6.3) stammen aus der Fassung vor 2025
+    und sind in der Ausgabe 2025 nicht nachgeschlagen.
+  richtung: In Pub. 131 (2025) Abschn. 14.4 bis 14.14 nachschlagen.
+  status: offen

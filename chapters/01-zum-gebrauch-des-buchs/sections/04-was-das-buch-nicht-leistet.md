@@ -13,15 +13,17 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Was das Buch nicht leistet“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Sagen, was das Buch nicht ersetzt und welche Unterlagen an Bord gehören.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Nur die für die Ansteuerung wichtigen Feuer ohne Sektoren; maßgeblich bleiben amtliche Seekarten, Leuchtfeuerverzeichnis, Nachrichten für Seefahrer und die Verordnungen der Hafenbehörden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Keine Freigabe.
 
 ## Manuskript
 

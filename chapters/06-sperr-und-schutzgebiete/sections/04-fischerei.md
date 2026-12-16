@@ -13,16 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Fischerei“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Auf Thunfisch- und Stellnetze an der Nordküste und in der Straße von Messina hinweisen.
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Isole Egadi, Ustica, Isole Pelagie, Isole Ciclopi, Plemmirio), Sperrgebiete vor Militärhäfen und Ölterminals, Schutzgebiete um Malta.
+Von März bis November Netze dicht unter Land an der Nordküste und in der Straße von Messina; 2026 keine genehmigte Tonnara in Sizilien, mit Stellnetzen ist weiter zu rechnen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388 (Thunfischnetze März bis November), 15.32, S. 407 (Netzfischerei in der Straße von Messina); ICCAT, Liste der Thunfischfallen (2026 keine sizilianische Tonnara, Favignana zuletzt 2023); QdS, 4.6.2024 (Entzug der Quoten). Andere Anlagen an der Nordküste offen. Keine Freigabe.
+
 ## Manuskript
 
-Von März bis November liegen an vielen Stellen der Nordküste Thunfischnetze dicht unter Land, ebenso zu beiden Seiten der Straße von Messina Stellnetze. Nachts sind die Netze oft schlecht zu erkennen; Abstand zur Küste halten und auf Fischerboote achten. Für 2026 ist keine sizilianische Tonnara in der Liste der genehmigten Thunfischfallen der ICCAT eingetragen. Favignana war zuletzt für 2023 eingetragen; 2024 wurden ihr die Fangquoten entzogen (ICCAT, Liste der Thunfischfallen; QdS, 4.6.2024). Ob einzelne Anlagen anderer Art an der Nordküste noch ausgelegt werden, war nicht zu ermitteln; mit Stellnetzen ist weiter zu rechnen.
+Von März bis November liegen an vielen Stellen der Nordküste Thunfischnetze dicht unter Land, ebenso zu beiden Seiten der Straße von Messina Stellnetze. Nachts sind die Netze oft schlecht zu erkennen; Abstand zur Küste halten und auf Fischerboote achten. Für 2026 ist keine sizilianische Tonnara als genehmigte Thunfischfalle eingetragen; Favignana war es zuletzt 2023, 2024 wurden ihr die Fangquoten entzogen. Ob an der Nordküste noch Anlagen anderer Art ausgelegt werden, ist hier noch nicht beschrieben; mit Stellnetzen ist weiter zu rechnen.

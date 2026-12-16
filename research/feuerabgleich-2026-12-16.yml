@@ -1,0 +1,544 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 40
+  uebereinstimmend: 1
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 0
+  nur_name: 35
+befunde:
+- id: fa-01
+  ort: Isola Favignana, Punta Marsala
+  nr: '10016'
+  abschnitt: sec-03-02-marrobbio
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 37°54,2′N 12°21,9′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,9 m; Liste: Feuerhöhe 20 m, Bauwerk 14.0 m'
+- id: fa-02
+  ort: Isola Favignana, Punta Marsala
+  nr: '10016'
+  abschnitt: sec-05-07-anlaufen-von-haefen
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 37°54,2′N 12°21,9′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: Isola Favignana, Punta Marsala
+  nr: '10016'
+  abschnitt: sec-06-04-fischerei
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 37°54,2′N 12°21,9′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Favignana, outer mole, head
+  nr: '10024'
+  abschnitt: sec-06-04-fischerei
+  liste:
+    kennung: Fl.R. 4s
+    position: 37°55,9′N 12°20,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Scogli Porcelli, in approach to Trapani
+  nr: '10036'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°02,4′N 12°26,3′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Scogli Porcelli, in approach to Trapani
+  nr: '10036'
+  abschnitt: sec-03-02-marrobbio
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°02,4′N 12°26,3′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,9 m; Liste: Feuerhöhe 23 m, Bauwerk 25.0 m'
+- id: fa-07
+  ort: Isolotto Asinelli, in approach to Trapani
+  nr: '10040'
+  abschnitt: sec-03-02-marrobbio
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 38°03,9′N 12°31,9′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,9 m; Liste: Feuerhöhe 13 m, Bauwerk 11.0 m'
+- id: fa-08
+  ort: Mazara del Vallo, W. mole, head
+  nr: '10080'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Fl.R. 4s
+    position: 37°38,5′N 12°35,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3,7 m; Liste: Feuerhöhe 13 m, Bauwerk 4.9 m'
+- id: fa-09
+  ort: Mazara del Vallo, W. mole, head
+  nr: '10080'
+  abschnitt: sec-03-01-gezeiten
+  liste:
+    kennung: Fl.R. 4s
+    position: 37°38,5′N 12°35,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,5 m; Liste: Feuerhöhe 13 m, Bauwerk 4.9 m'
+- id: fa-10
+  ort: Scogli Porri, on largest rock
+  nr: '10208'
+  abschnitt: sec-06-03-militaerische-und-sonstige-sperrgebiete
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 36°41,1′N 14°55,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 200 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-11
+  ort: AUGUSTA / Augusta
+  nr: '10337'
+  abschnitt: sec-03-03-strom-an-den-kuesten
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 37°13,2′N 15°12,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: ISOLE PELAGIE / Lampedusa, on Punta Maccaferri, entrance, E
+  nr: '10448'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 35°29,6′N 12°36,3′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: ISOLE PELAGIE / Lampedusa, on Punta Maccaferri, entrance, E
+  nr: '10448'
+  abschnitt: sec-06-03-militaerische-und-sonstige-sperrgebiete
+  liste:
+    kennung: Fl.G. 3s
+    position: 35°29,6′N 12°36,3′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: ISOLE PELAGIE / Isolotto Lampione
+  nr: '10476'
+  abschnitt: sec-06-03-militaerische-und-sonstige-sperrgebiete
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 35°33,0′N 12°19,2′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 200 m; Liste: Feuerhöhe 40 m, Bauwerk 6.1 m'
+- id: fa-15
+  ort: GHAWDEX (GOZO) / Ramla Tal-Mgarr Harbor, main breakwater
+  nr: '10508'
+  abschnitt: sec-04-05-funk
+  liste:
+    kennung: Fl.R. 4s
+    position: 36°01,5′N 14°18,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: GHAWDEX (GOZO) / Ramla Tal-Mgarr Harbor, main breakwater
+  nr: '10508'
+  abschnitt: sec-06-02-malta
+  liste:
+    kennung: Fl.R. 4s
+    position: 36°01,5′N 14°18,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 20, 5 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-17
+  ort: MALTA / SE. pier, head
+  nr: '10524.1'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 35°59,4′N 14°19,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: MALTA / SE. pier, head
+  nr: '10524.1'
+  abschnitt: sec-04-05-funk
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 35°59,4′N 14°19,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: MALTA / SE. pier, head
+  nr: '10524.1'
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 35°59,4′N 14°19,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: MALTA / SE. pier, head
+  nr: '10524.1'
+  abschnitt: sec-06-02-malta
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 35°59,4′N 14°19,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: MALTA / St. Paul's Bay, jetty, root
+  nr: '10528'
+  abschnitt: sec-06-02-malta
+  liste:
+    kennung: Fl.R. 2s
+    position: 35°56,8′N 14°23,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 2
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 50 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-22
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-03-01-gezeiten
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,5 m; Liste: Feuerhöhe 34 m, Bauwerk ? m'
+- id: fa-24
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-03-02-marrobbio
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,9 m; Liste: Feuerhöhe 34 m, Bauwerk ? m'
+- id: fa-25
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-04-05-funk
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: MALTA / Valleta
+  nr: '10544'
+  abschnitt: sec-06-02-malta
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 35°54,2′N 14°31,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 19
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 20, 5, 50 m; Liste: Feuerhöhe 34 m, Bauwerk ? m'
+- id: fa-28
+  ort: MALTA / St. Elmo, W. side of entrance to Grand
+  nr: '10548'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Q.G.
+    position: 35°54,2′N 14°31,5′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-29
+  ort: MALTA / St. Elmo, W. side of entrance to Grand
+  nr: '10548'
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  liste:
+    kennung: Q.G.
+    position: 35°54,2′N 14°31,5′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: MALTA / Ricasoli Breakwater, Grand Harbor, E. side
+  nr: '10552'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Q.R.
+    position: 35°54,0′N 14°31,4′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-31
+  ort: MALTA / Ricasoli Breakwater, Grand Harbor, E. side
+  nr: '10552'
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  liste:
+    kennung: Q.R.
+    position: 35°54,0′N 14°31,4′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: MALTA / Delimara Point
+  nr: '10564'
+  abschnitt: sec-04-02-leuchtfeuer
+  liste:
+    kennung: Fl.(2)W. 12s
+    position: 35°49,3′N 14°33,5′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: null
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 35, 37, 39 m; Liste: Feuerhöhe 35 m, Bauwerk ? m'
+- id: fa-33
+  ort: MALTA / Breakwater, head
+  nr: '10565'
+  abschnitt: sec-02-05-strasse-von-sizilien-und-malta
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°49,1′N 14°33,0′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: MALTA / Breakwater, head
+  nr: '10565'
+  abschnitt: sec-04-05-funk
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°49,1′N 14°33,0′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: MALTA / Breakwater, head
+  nr: '10565'
+  abschnitt: sec-05-06-zwischen-italien-und-malta
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°49,1′N 14°33,0′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: MALTA / Breakwater, head
+  nr: '10565'
+  abschnitt: sec-06-02-malta
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°49,1′N 14°33,0′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: Gioia Tauro, N. breakwater / Punta Pezzo
+  nr: '9720'
+  abschnitt: sec-03-04-strasse-von-messina
+  liste:
+    kennung: Fl.(3)R. 15s
+    position: 38°13,9′N 15°38,2′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 22.9
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3 m; Liste: Feuerhöhe 26 m, Bauwerk 22.9 m'
+- id: fa-38
+  ort: PORTO DE MESSINA / Punta San Raineri
+  nr: '9768'
+  abschnitt: sec-03-04-strasse-von-messina
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°11,6′N 15°34,5′E
+    feuerhoehe_m: 41
+    bauwerkshoehe_m: 42.1
+    tragweite_sm: 22
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: PORTO DE MESSINA / Punta Secca, peninsula, NE. corner
+  nr: '9772'
+  abschnitt: sec-03-04-strasse-von-messina
+  liste:
+    kennung: Oc.Y. 3s
+    position: 38°11,8′N 15°34,4′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-40
+  ort: PORTO DE MESSINA / Inner mole, head
+  nr: '9782'
+  abschnitt: sec-03-04-strasse-von-messina
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°08,0′N 15°31,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
