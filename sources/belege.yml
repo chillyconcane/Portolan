@@ -1,0 +1,106 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Cabo de las Huertas bis Benidorm: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.9, S. 52, PDF-S. 62
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Cabo de las Huertas bis Benidorm: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4704, 4708, 4713, 4720
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Islote de Benidorm, Serra Gelada und Punta de l’Albir: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.9, 3.10, S. 52, PDF-S. 62
+  certainty: likely
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Islote de Benidorm, Serra Gelada und Punta de l’Albir: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4716, 4724
+  certainty: confirmed
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Altea, Illa de l’Olla und Mascarat: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.10, S. 52–53, PDF-S. 62–63
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Altea, Illa de l’Olla und Mascarat: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4728, 4732, 4733, 4733.5, 4734
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Ensenada de Calp und Penyal d’Ifac: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.10, 3.11, S. 53, PDF-S. 63
+  certainty: likely
+  sections:
+  - sec-02-02-calp-und-ifac
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Ensenada de Calp und Penyal d’Ifac: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4736, 4740, 4741
+  certainty: confirmed
+  sections:
+  - sec-02-02-calp-und-ifac
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Moraira und Cap de la Nau: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.11, S. 53, PDF-S. 63
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Moraira und Cap de la Nau: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5300
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Xàbia und Cap de Sant Antoni: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.11, S. 53, PDF-S. 63
+  certainty: likely
+  sections:
+  - sec-03-02-xabia-und-sant-antoni
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Xàbia und Cap de Sant Antoni: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5304, 5308, 5312
+  certainty: confirmed
+  sections:
+  - sec-03-02-xabia-und-sant-antoni
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Dénia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.12, S. 53–54, PDF-S. 63–64
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Dénia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5316, 5324, 5328, 5329, 5332, 5333, 5334
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Reede von Dénia und Algar de l’Almadrava: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.12, S. 54, PDF-S. 64
+  certainty: likely
+  sections:
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava

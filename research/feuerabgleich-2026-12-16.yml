@@ -1,0 +1,165 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 10
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 2
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Islote de Benidorm
+  nr: '4716'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°30,1′N 0°07,8′W
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl G 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 60 m, Bauwerk 4.0 m'
+- id: fa-02
+  ort: Islote de Benidorm
+  nr: '4716'
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°30,1′N 0°07,8′W
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4, 60 m; Liste: Feuerhöhe 60 m, Bauwerk 4.0 m'
+- id: fa-03
+  ort: Puerto de Benidorm, Dique de Abrigo, head
+  nr: '4720'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°32,0′N 0°08,1′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 9s
+  - Fl(3) R 9s
+  - Fl G 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 3.0 m'
+- id: fa-04
+  ort: Puerto de Benidorm, Dique de Abrigo, head
+  nr: '4720'
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°32,0′N 0°08,1′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 4, 60 m; Liste: Feuerhöhe 8 m, Bauwerk 3.0 m'
+- id: fa-05
+  ort: Altea, E. breakwater
+  nr: '4728'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°35,2′N 0°03,2′W
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 9 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: Altea, E. breakwater / W. breakwater
+  nr: '4732'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 38°35,3′N 0°03,3′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-07
+  ort: DENIA / Range, pier, head, front
+  nr: '5316'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Dir.Fl.W.R.G. 2.5s
+    position: 38°50,4′N 0°06,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 208, 5, 5,5 m; Liste: Feuerhöhe 10 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: DENIA / Elbow
+  nr: '5328'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 11s
+    position: 38°50,6′N 0°07,6′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 208, 5, 5,5 m; Liste: Feuerhöhe 4 m, Bauwerk 4.0 m'
+- id: fa-09
+  ort: DENIA / Inner jetty, head
+  nr: '5329'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 38°50,5′N 0°07,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 1
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 208, 5, 5,5 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-10
+  ort: DENIA / Jetty, head
+  nr: '5334'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 38°50,6′N 0°07,2′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 1
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 208, 5, 5,5 m; Liste: Feuerhöhe 4 m, Bauwerk 3.0 m'

@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-revier-spaniens-ostkueste-costa-blanca-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Für den Yachthafen Moraira enthält Pub. 113 (Nov. 2025) kein Molenfeuer.
+  richtung: Feuer gegen das spanische Leuchtfeuerverzeichnis (Libro de Faros) und die Seekarte ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  art: fakt
+  schweregrad: wesentlich
+  befund: Auflagen im Meeresschutzgebiet Serra Gelada und im Schutzgebiet Cap de Sant Antoni nicht im Einzelnen beschrieben.
+  richtung: Aktuelle Regeln der Generalitat Valenciana (Parque Natural Serra Gelada, Reserva marina Cabo de San Antonio) einarbeiten.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Pub. 113 Nr. 4732.75 (Gegenwellenbrecher bei 38°36,8′ N 0°01,9′ W) keinem Hafen sicher zuzuordnen; nicht übernommen.
+  richtung: Mit Seekarte klären, ob es zum Club Náutico Altea oder zu einem anderen Hafen gehört.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen La Vila Joiosa, Benidorm, Altea, Calp, Moraira, Xàbia und Dénia ohne Angaben zu Plätzen, Tiefen und Funk.
+  richtung: Nach Betreiberseiten ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Lotsenposition Dénia in Pub. 131 mit 8°53′ E offensichtlich verdruckt.
+  richtung: Richtige Position bei Puertos del Estado oder in der Seekarte nachsehen.
+  status: offen

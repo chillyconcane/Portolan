@@ -1,0 +1,156 @@
+datum: '2026-12-16'
+quellcommit: 9e4397c70143361a73b9bae1d640ec7b23e2cb3f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-cabo-de-las-huertas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
+  ueberschrift: Cabo de las Huertas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-vila-joiosa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
+  ueberschrift: La Vila Joiosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabezo-del-tosal
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
+  ueberschrift: Cabezo del Tosal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-benidorm
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
+  ueberschrift: Benidorm
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-islote-de-benidorm
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/02-insel-untiefe-und-serra-gelada.md
+  ueberschrift: Islote de Benidorm
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-serra-gelada
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/02-insel-untiefe-und-serra-gelada.md
+  ueberschrift: Serra Gelada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-l-albir
+  abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
+  pfad: chapters/01-villajoyosa-und-benidorm/sections/02-insel-untiefe-und-serra-gelada.md
+  ueberschrift: Punta de l’Albir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-altea
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-altea-und-calp/sections/01-ueberblick.md
+  ueberschrift: Altea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-illa-de-l-olla
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-altea-und-calp/sections/01-ueberblick.md
+  ueberschrift: Illa de l’Olla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mascarat
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-altea-und-calp/sections/01-ueberblick.md
+  ueberschrift: Mascarat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-de-calp
+  abschnitt: sec-02-02-calp-und-ifac
+  pfad: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
+  ueberschrift: Ensenada de Calp
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifac
+  abschnitt: sec-02-02-calp-und-ifac
+  pfad: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
+  ueberschrift: Penyal d’Ifac
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-calp
+  abschnitt: sec-02-02-calp-und-ifac
+  pfad: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
+  ueberschrift: Calp
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-les-bassetes
+  abschnitt: sec-02-02-calp-und-ifac
+  pfad: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
+  ueberschrift: Punta de les Bassetes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-blanc
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+  ueberschrift: Cap Blanc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-moraira
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+  ueberschrift: Moraira
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-la-nau
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+  ueberschrift: Cap de la Nau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-negre
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+  ueberschrift: Cap Negre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-sant-marti
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+  ueberschrift: Cap de Sant Martí
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-xabia
+  abschnitt: sec-03-02-xabia-und-sant-antoni
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/02-xabia-und-sant-antoni.md
+  ueberschrift: Xàbia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sant-antoni
+  abschnitt: sec-03-02-xabia-und-sant-antoni
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/02-xabia-und-sant-antoni.md
+  ueberschrift: Cap de Sant Antoni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-montgo
+  abschnitt: sec-03-02-xabia-und-sant-antoni
+  pfad: chapters/03-cabo-de-la-nao-und-javea/sections/02-xabia-und-sant-antoni.md
+  ueberschrift: Montgó
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-denia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-denia/sections/01-ueberblick.md
+  ueberschrift: Dénia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-denia
+  abschnitt: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  pfad: chapters/04-denia/sections/02-aeussere-reede-und-algar-de-lalmadrava.md
+  ueberschrift: Reede von Dénia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-algar-de-l-almadrava
+  abschnitt: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  pfad: chapters/04-denia/sections/02-aeussere-reede-und-algar-de-lalmadrava.md
+  ueberschrift: Algar de l’Almadrava
+  ebene: 3
+  bezug: ausgearbeitet

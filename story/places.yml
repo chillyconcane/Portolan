@@ -1,20 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
-- id: pl-villajoyosa
-  name: "Villajoyosa"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-  position:
-    lat: 38.5101
-    lon: -0.2296
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-benidorm
-  name: "Benidorm"
-  kind: "Ort"
+  name: Benidorm
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-vila-joiosa
-  name: "La Vila Joiosa"
-  kind: "Ort"
+  name: La Vila Joiosa
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -35,15 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-untiefe
-  name: "Untiefe"
-  kind: "Ort"
-  sections:
-  - sec-01-02-insel-untiefe-und-serra-gelada
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-serra-gelada
-  name: "Serra Gelada"
-  kind: "Ort"
+  name: Serra Gelada
+  kind: Ort
   sections:
   - sec-01-02-insel-untiefe-und-serra-gelada
   position:
@@ -52,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-altea
-  name: "Altea"
-  kind: "Ort"
+  name: Altea
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -64,59 +46,35 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-calp
-  name: "Calp"
-  kind: "Ort"
+  name: Calp
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-calp-und-ifac
   position:
     lat: 38.6443
-    lon: 0.0460
+    lon: 0.046
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ifac
-  name: "Ifac"
-  kind: "Ort"
+  name: Ifac
+  kind: Ort
   sections:
   - sec-02-02-calp-und-ifac
   position:
-    lat: 38.6360
+    lat: 38.636
     lon: 0.0741
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-cabo-de-la-nao
-  name: "Cabo de la Nao"
-  kind: "Kap"
-  sections:
-  - sec-03-01-ueberblick
-  position:
-    lat: 38.7319
-    lon: 0.2311
-    accuracy: 1000
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-javea
-  name: "Jávea"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
-  position:
-    lat: 38.7894
-    lon: 0.1634
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-moraira
-  name: "Moraira"
-  kind: "Ort"
+  name: Moraira
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -125,10 +83,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-de-la-nau
-  name: "Cap de la Nau"
-  kind: "Kap"
+  name: Cap de la Nau
+  kind: Kap
   sections:
   - sec-03-01-ueberblick
   position:
@@ -137,10 +95,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-xabia
-  name: "Xàbia"
-  kind: "Ort"
+  name: Xàbia
+  kind: Ort
   sections:
   - sec-03-02-xabia-und-sant-antoni
   position:
@@ -149,15 +107,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sant-antoni
-  name: "Sant Antoni"
-  kind: "Ort"
+  name: Sant Antoni
+  kind: Ort
   sections:
   - sec-03-02-xabia-und-sant-antoni
+  position:
+    lat: 38.80333
+    lon: 0.19667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5312, S. 85, PDF-S. -: 38° 48.2'' N, 0° 11.8'' E. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-denia
-  name: "Dénia"
-  kind: "Ort"
+  name: Dénia
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -166,14 +132,146 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-aeussere-reede
-  name: "Äußere Reede"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-algar-de-l-almadrava
+  name: Algar de l’Almadrava
+  kind: Ort
   sections:
   - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
-- id: pl-algar-de-l-almadrava
-  name: "Algar de l’Almadrava"
-  kind: "Ort"
+  position:
+    lat: 38.91667
+    lon: 0.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.12, S. 54, PDF-S. 64: 38°55''N., 0°02''E. Punktzweck: Mitte des Gebiets; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cabo-de-las-huertas
+  name: Cabo de las Huertas
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.35333
+    lon: -0.405
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4704, S. 72, PDF-S. -: 38° 21.2'' N, 0° 24.3'' W. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cabezo-del-tosal
+  name: Cabezo del Tosal
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.51667
+    lon: -0.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.9, S. 52, PDF-S. 62: 38°31''N., 0°10''W. Punktzweck: Übersichtspunkt (Vorsprung);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-islote-de-benidorm
+  name: Islote de Benidorm
+  kind: Insel
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  position:
+    lat: 38.50167
+    lon: -0.13
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4716, S. 73, PDF-S. -: 38° 30.1'' N, 0° 07.8'' W. Punktzweck: Feuer auf der
+      Insel; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-de-l-albir
+  name: Punta de l’Albir
+  kind: Kap
+  sections:
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  position:
+    lat: 38.56333
+    lon: -0.05
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4724, S. 73, PDF-S. -: 38° 33.8'' N, 0° 03.0'' W. Punktzweck: Feuer Punta Bombarda
+      (Albir); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-illa-de-l-olla
+  name: Illa de l’Olla
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-mascarat
+  name: Mascarat
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.62833
+    lon: -0.005
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4733, S. 73, PDF-S. -: 38° 37.7'' N, 0° 00.3'' W. Punktzweck: Molenfeuer Yachthafen;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ensenada-de-calp
+  name: Ensenada de Calp
+  kind: Bucht
+  sections:
+  - sec-02-02-calp-und-ifac
+- id: pl-punta-de-les-bassetes
+  name: Punta de les Bassetes
+  kind: Kap
+  sections:
+  - sec-02-02-calp-und-ifac
+  position:
+    lat: 38.66
+    lon: 0.085
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4741, S. 73, PDF-S. -: 38° 39.6'' N, 0° 05.1'' E. Punktzweck: Molenfeuer Cala
+      Canaret; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-blanc
+  name: Cap Blanc
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.66667
+    lon: 0.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.11, S. 53, PDF-S. 63: 38°40''N., 0°07''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-negre
+  name: Cap Negre
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-cap-de-sant-marti
+  name: Cap de Sant Martí
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-montgo
+  name: Montgó
+  kind: Berg
+  sections:
+  - sec-03-02-xabia-und-sant-antoni
+  position:
+    lat: 38.8
+    lon: 0.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.11, S. 53, PDF-S. 63: 38°48''N., 0°08''E. Punktzweck: Übersichtspunkt (Berg); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-denia
+  name: Reede von Dénia
+  kind: Ort
   sections:
   - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
