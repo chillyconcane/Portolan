@@ -12,18 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Saint-Florent und innere Liegeflächen.
+Den Golfe de Saint-Florent mit Landmarken, Feuern, dem Hafen Saint-Florent, Ankerplätzen und Verbotszonen beschreiben.
 
 ## Kurzbeschreibung
 
-Saint-Florent und innere Liegeflächen.
+Golf mit mäßigem Ankergrund und starker Dünung; Cap Fornali und Pointe Vecchiaia mit Feuern; Écueil de Tegnosa mit Leuchtbake; großer Yachthafen vor Saint-Florent; Reede südöstlich Cap Fornali; Kabel- und Tauchverbote; Löschflugzeuge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 259–263; PDF-Seiten 266–270.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.41, S. 279. Feuer Pub. 113 (Nov. 2025) Nr. 8080, 8084, 8088, 8092, 8096. Hinweis auf die Regeln des Meeresnaturparks nach `src-pnm-cap-corse-navigation`. Keine Freigabe.
 
 ## Manuskript
 
-Saint-Florent liegt am östlichen inneren Golfrand unter seiner Zitadelle und besitzt einen großen, durch Wellenbrecher geschützten Yacht- und Kleinfahrzeughafen. Vor der Stadt liegt der teilweise fast überspülte Felsengürtel Tegnosa; nordöstlich der Bake befindet sich eine 1,7-m-Stelle. Südöstlich von Cap Fornali nennt die NGA 11–12 m mit Schutz außer gegen Nordwind; ortskundige kleinere Fahrzeuge finden südlich der Tegnosa-Bake 6 m über Sand und Seegras. Kabelgebiete und die Wasseraufnahme durch Löschflugzeuge schränken die freie Nutzung ein.
+Der Golfe de Saint-Florent (42°42′N 9°18′E) öffnet sich zwischen der Punta Mortella und der Pointe Vecchiaia, 3 sm östlich. Sein Ankergrund ist mäßig: Starke Dünung läuft ein, und der Grund hält schlecht. Die Punta del Cepo, 1,2 sm südsüdöstlich der Punta Mortella, trägt eine alte Batterie. Wegen Seekabeln reicht von der Golfeinfahrt ein Anker- und Fischereiverbotsgebiet nach Nordwesten, dessen Grenzen die Seekarte zeigt. Löschflugzeuge nehmen im Golf Wasser auf.
 
-Der Meeresnaturpark Cap Corse et Agriate veröffentlicht zusätzliche Hinweise zu Seegrasschutz, Navigation und örtlichen Schutzflächen. Der jeweilige amtliche Zonenplan bleibt maßgeblich; die nautische Reedecharakteristik ersetzt ihn nicht.
+### Cap Fornali
+
+Das Cap Fornali mit einem alten Turm liegt an der Westseite des Golfs, 1 sm vor dem Golfende. Ein 9 m hoher, viereckiger weißer Turm zeigt Fl G 4s, 14 m, 6 sm (Stand 2025). Auf der Reede 0,3 sm südöstlich des Kaps ankert man auf 11 bis 12 m, geschützt außer bei Nordwind.
+
+### Saint-Florent
+
+Zitadelle und Dorf Saint-Florent stehen an der Ostseite des Golfendes, 3 sm südöstlich der Punta Mortella. Vor dem Dorf liegt ein großer Hafen für Yachten und kleine Fahrzeuge hinter Wellenbrechern; das Hafenfeuer zeigt Fl(2) WR 6s, 6 m, 9/6 sm, der Kopf der Südmole Fl(2) G 6s, 4 m, 3 sm (Stand 2025). Etwa 0,3 sm westlich der Zitadelle liegt der Écueil de Tegnosa, eine Felsbank mit fast überspülten Teilen, bezeichnet durch eine 8 m hohe rote Bake mit Fl R 4s, 6 m, 3 sm (Stand 2025); etwa 0,2 sm nordöstlich der Bake liegt eine Felsstelle mit 1,7 m. Kleinere Fahrzeuge mit Ortskenntnis ankern dicht südlich der Bake auf 6 m über Sand und Seegras.
+
+Der Golf gehört zum Meeresnaturpark Cap Corse et de l'Agriate, der zu Seegras, Navigation und örtlichen Schutzflächen eigene Regeln herausgibt; maßgeblich ist der jeweils gültige amtliche Zonenplan (Stand Dezember 2026).
+
+### Pointe Vecchiaia
+
+Die Pointe Vecchiaia, die östliche Eingangsspitze, trägt nahe ihrem Ende eine Pyramide. 0,5 sm östlich davon zeigt ein 5 m hoher weißer Turm mit rotem Kopf Fl(3) WR 12s, 35 m, 10/7 sm (Stand 2025). 1,3 sm nordnordöstlich steht der Tour de Farinole; in seinem Bereich reicht ein Fischerei- und Tauchverbotsgebiet bis 2,3 sm vor die Küste.
