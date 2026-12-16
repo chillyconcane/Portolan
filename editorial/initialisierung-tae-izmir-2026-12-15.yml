@@ -1,0 +1,165 @@
+bericht: editorial/initialisierung-tae-izmir-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Kanäle der fünf VTS-Sektoren aus einer verschränkten Kontakttabelle zugeordnet (Babakale 10, Dikili 11, Aliağa 69,
+    İzmir 13, Çeşme 14).
+  richtung: Zuordnung gegen eine amtliche Liste des İzmir VTS prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ort Karaburun: Hafen, Ankerplätze und Liegeplätze nicht beschrieben.'
+  richtung: Hafen und Liegeplätze aus Revierquellen ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Mordoğan: Tiefen und Liegeplätze des Hafens nicht beschrieben, nur Feuer belegt.'
+  richtung: Hafenangaben aus Revierquellen ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Büyükada steht im Feuerverzeichnis unter „Eski Saip, on Buyukada“.
+  richtung: Namen und Zuordnung prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Urla İskele: Hafen und Liegeplätze nicht beschrieben.'
+  richtung: Hafenangaben aus Revierquellen ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Güzelbahçe: Fischerhafen nur aus dem Feuerverzeichnis, Liegeplätze nicht beschrieben.'
+  richtung: Hafenangaben ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Güzelbahçe mit 18 sm Tragweite bei 14 m Höhe auffällig; Feuer nördlich Yassıca Ada im Verzeichnis als „Kortas
+    Island“.
+  richtung: Tragweite und Namenszuordnung prüfen.
+  status: offen
+- id: b-008
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  art: fakt
+  schweregrad: gering
+  befund: Hekim Adası ohne Position (nur Lage zu Kireç Burnu bekannt).
+  richtung: Position aus der Seekarte setzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-01-04-izmir
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina Göztepe nur aus dem Feuerverzeichnis; Liegeplätze und Betrieb nicht beschrieben.
+  richtung: Marina aus Revierquellen ergänzen.
+  status: offen
+- id: b-010
+  abschnitt: sec-01-04-izmir
+  art: fakt
+  schweregrad: gering
+  befund: Baggertiefe der Zufahrt Alsancak mit Stand 1980 angegeben.
+  richtung: Aktuelle Tiefe prüfen.
+  status: offen
+- id: b-011
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yeni Foça nicht beschrieben.
+  richtung: Hafen, Ankerplätze und Liegeplätze ergänzen.
+  status: offen
+- id: b-012
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Eski Foça: Liegeplätze für Yachten nicht beschrieben.'
+  richtung: Hafen und Liegeplätze ergänzen.
+  status: offen
+- id: b-013
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Fener Adası im Verzeichnis als „Foca, Oglak Adasi“, Feuer Venedik Kayaları als „Azaplar Kayalari“.
+  richtung: Namen und Zuordnung prüfen.
+  status: offen
+- id: b-014
+  abschnitt: sec-02-03-aliaga
+  art: fakt
+  schweregrad: gering
+  befund: 'Aliağa und Nemrut: kein Liegeplatz für Yachten belegt.'
+  richtung: Prüfen, ob Yachten hier anlegen können, sonst so belassen.
+  status: offen
+- id: b-015
+  abschnitt: sec-02-04-candarli
+  art: fakt
+  schweregrad: gering
+  befund: Feuerhöhen Tavşan Adası 61 m und Pırasa Adası 44 m höher als die Inselhöhen 41 und 37 m.
+  richtung: Feuerhöhen oder Inselhöhen prüfen.
+  status: offen
+- id: b-016
+  abschnitt: sec-02-04-candarli
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Çandarlı: Hafen und Liegeplätze nicht beschrieben.'
+  richtung: Hafenangaben ergänzen.
+  status: offen
+- id: b-017
+  abschnitt: sec-02-05-dikili
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Pisa Burnu im Verzeichnis als „Adatepe Burnu“.
+  richtung: Namen und Zuordnung prüfen.
+  status: offen
+- id: b-018
+  abschnitt: sec-02-05-dikili
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Dikili: Liegeplätze und Versorgung für Yachten nicht beschrieben.'
+  richtung: Ergänzen.
+  status: offen
+- id: b-019
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Dalyan Boğazı: Mindesttiefe 2,7 m mit Stand 1990.'
+  richtung: Aktuelle Tiefe des Fahrwassers prüfen.
+  status: offen
+- id: b-020
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ayvalık und Cunda: Liegeplätze und Versorgung für Yachten nicht beschrieben.'
+  richtung: Yachthafen und Hafen Alibey ergänzen.
+  status: offen
+- id: b-021
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  art: fakt
+  schweregrad: gering
+  befund: Feuerhöhe Güneş Adası 66 m höher als die Inselhöhe 45 m.
+  richtung: Feuerhöhe oder Inselhöhe prüfen.
+  status: offen
+- id: b-022
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  art: fakt
+  schweregrad: gering
+  befund: Tatlısu Körfezi ohne Position.
+  richtung: Position aus der Seekarte setzen.
+  status: offen
+- id: b-023
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 26 Ortspositionen genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen die Seekarte geprüft.
+  richtung: Positionen gegen Seekarte prüfen.
+  status: offen

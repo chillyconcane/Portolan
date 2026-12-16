@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von İzmir mit Einfahrt, Ufern und dem Wasserstand bei Sommerbriesen.
+Den Golf von İzmir mit Einfahrt, Ufern, Wind, Verkehrsdienst und Sperrgebieten beschreiben.
 
 ## Kurzbeschreibung
 
-Golf von İzmir zwischen Karaburun-Halbinsel und Festland.
+Golf zwischen Karaburun-Halbinsel und Festland, Einfahrt Kanlıkaya Burnu bis Aslan Burnu; Westseite hoch, Ostseite flach; Verkehrstrennungsgebiet und Verklappungsgebiet in der Anfahrt; Seebrise im Sommer, Weststrom bis 1,5 kn; İzmir VTS mit fünf Sektoren; Marinesperrgebiete und Schießgebiete.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,14 +24,18 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026, Stand 29.10.2026, Abschn. 19.27, PDF-S. 292–293 (İzmir VTS, neu gegenüber 2020), und NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Türkei, Firing Areas, PDF-S. 751 (Gebiete 72–74, SAT 1, SAT 2), und Appendix IV, PDF-S. 775–776 (Uzunada, Mentes, Yenikale, Naldoken). Kanäle der VTS-Sektoren nicht übernommen (Tabelle im Extrakt verschränkt). Keine Koordinaten übernommen. Befunde: Projektordner `quellen-abgleich/q6-tae-2.md`. Nur fehlende Stellen ergänzt, vorhandener Text unverändert.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Kontaktdaten ausgelassen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.21, S. 279–280 (Golf, Ufer, Verkehrstrennungsgebiet, Verklappungsgebiet, Wind, Strom); 19.27, S. 281–283 (İzmir VTS, Teilnahme). Sperr- und Schießgebiete wie im Quellenabgleich Q6 (Issue #2308) nach NGA Pub. 140 (`src-nga-pub140-2025`). Sektorkanäle wie im Quellenabgleich Q6 erst nach Prüfung am Original, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Der Golf von İzmir (İzmir Körfezi), 38°33′N 26°45′E, liegt zwischen der Karaburun-Halbinsel und dem Festland. Als Einfahrt gilt die Linie zwischen dem Kanlıkaya Burnu und dem Aslan Burnu, 13 sm ostnordöstlich. Die Breite wechselt, verengt sich aber zum inneren Teil hin; die Ufer unterscheiden sich stark in ihrer Form. Im Sommer treiben die starken Seebrisen das Wasser zum Kopf des Golfs; wenn der Wind nachlässt, kann ein Weststrom aus dem Golf bis 1,5 kn erreichen.
+### Golf von İzmir
 
-Im Golf von İzmir und an der Küste nach Norden arbeitet der Verkehrsdienst İzmir VTS mit fünf Sektoren: Babakale, Dikili, Aliağa, İzmir und Çeşme. Nach dem Seehandbuch (Stand 2026) ist die Teilnahme in türkischen Hoheitsgewässern Pflicht für Fahrzeuge ab 20 m Länge und für alle Fahrzeuge mit Gefahrgut; kleinere Fahrzeuge gelten als passive Teilnehmer. Wer einen Hafen oder Ankerplatz im VTS-Gebiet anläuft, soll schon auf dem Weg durch internationale Gewässer teilnehmen. Die Arbeitskanäle der Sektoren stehen in den amtlichen Unterlagen und sind vor der Einfahrt zu klären.
+Der Golf von İzmir (İzmir Körfezi, 38°33′N 26°45′E) liegt zwischen der Karaburun-Halbinsel und dem Festland. Als Einfahrt gilt die Linie vom Kanlıkaya Burnu zum Aslan Burnu, 13 sm ENE. Der Golf wird nach innen schmaler, und seine Ufer sind sehr verschieden: Die Westseite ist hoch und steil, die Ostseite meist flach mit einer Ebene dahinter, hinter dem Südufer stehen hohe Hügel, davor liegen mehrere Inseln. In der Gebirgskette auf der Halbinsel stehen mehrere auffällige Gipfel, die weit zu sehen sind. An den Ufern liegen mehrere kleine Häfen für Sportboote und Fischer.
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) verzeichnet im Golf Marinesperrgebiete um die Insel Uzan Ada (Uzunada), bei Menteş an der Südseite des Golfs, bei Yenikale an der Enge zum inneren Golf und bei Naldöken am Nordufer vor İzmir; dazu Schieß- und Übungsgebiete der türkischen Marine vor Karaburun, vor Foça und um die Uzan Ada. In die Sperrgebiete dürfen Fahrzeuge nicht einlaufen. Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet befährt, haftet nach dem Handbuch selbst für Schäden. Die Grenzen zeigt die Seekarte.
+In der Anfahrt zum Golf ist ein Verkehrstrennungsgebiet eingerichtet; ein rechteckiges Verklappungsgebiet mit SSW–ENE-Achse liegt um 38°39,7′N 26°38,2′E. Beide zeigt die Seekarte.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Im Sommer sind Land- und Seewind gut ausgeprägt. Von Mai bis September weht die Seebrise aus SW bis NW regelmäßig von etwa 10 Uhr bis Sonnenuntergang, im Mittel mit 14 kn, bei westlicher Wetterlage auch über 22 kn, und erzeugt eine kurze, unangenehme See. Sie drückt das Wasser zum Kopf des Golfs; lässt der Wind nach, kann ein Weststrom aus dem Golf bis 1,5 kn erreichen. Im Winter kommen die stärksten Winde aus NW; alle zwei bis drei Jahre erreichen sie kurz Sturmstärke.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Im Golf und an der Küste nach Norden bis Babakale arbeitet der Verkehrsdienst İzmir VTS mit fünf Sektoren: Babakale, Dikili, Aliağa, İzmir und Çeşme. Die Arbeitskanäle der Sektoren sind hier noch nicht beschrieben. In türkischen Hoheitsgewässern ist die Teilnahme Pflicht für Fahrzeuge ab 20 m Länge und für alle Fahrzeuge mit Gefahrgut; kleinere Fahrzeuge gelten als passive Teilnehmer. Wer einen Hafen oder Ankerplatz im VTS-Gebiet anläuft, soll schon auf dem Weg durch internationale Gewässer teilnehmen.
+
+**Vorsicht:** Im Golf liegen Marinesperrgebiete um die Insel Uzan Ada (Uzunada), bei Menteş an der Südseite, bei Yenikale an der Enge zum inneren Golf und bei Naldöken am Nordufer vor İzmir; dazu Schieß- und Übungsgebiete der türkischen Marine vor Karaburun, vor Foça und um die Uzan Ada (Stand 2026). In die Sperrgebiete dürfen Fahrzeuge nicht einlaufen. Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet befährt, haftet selbst für Schäden. Die Grenzen zeigt die Seekarte.
