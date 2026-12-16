@@ -4,104 +4,119 @@ befunde:
   abschnitt: sec-01-02-sarkoy
   art: fakt
   schweregrad: mittel
-  befund: "Für den Hafen Şarköy liegen keine bestätigten Tiefen, Liegeplätze, Gebühren oder Funkkanäle vor; die Community-Hinweise sind ungeprüft."
-  richtung: "Hafenmeister oder Hafenbehörde und aktuelle Seekarte im Nachlauf prüfen."
+  befund: Für den Hafen Şarköy liegen keine bestätigten Tiefen, Liegeplätze, Gebühren oder Funkkanäle vor; die Community-Hinweise
+    sind ungeprüft.
+  richtung: Hafenmeister oder Hafenbehörde und aktuelle Seekarte im Nachlauf prüfen.
   status: offen
 - id: b-002
   abschnitt: sec-01-03-murefte-und-hoskoy
   art: fakt
   schweregrad: mittel
-  befund: "Für Mürefte und Hoşköy sind nur das Feuer Hoşköy und die Community-Hinweise belegt; Hafenangaben fehlen."
-  richtung: "Hafenmeister und Seekarte im Nachlauf prüfen."
+  befund: Für Mürefte und Hoşköy sind nur das Feuer Hoşköy und die Community-Hinweise belegt; Hafenangaben fehlen.
+  richtung: Hafenmeister und Seekarte im Nachlauf prüfen.
   status: offen
 - id: b-003
   abschnitt: sec-02-03-tekirdag
   art: fakt
   schweregrad: mittel
-  befund: "Die Feuer in Tekirdağ sind belegt, eine Betreiberangabe für den Yachthafen fehlt."
-  richtung: "Betreiber oder Hafenbehörde im Nachlauf fragen."
+  befund: Die Feuer in Tekirdağ sind belegt, eine Betreiberangabe für den Yachthafen fehlt.
+  richtung: Betreiber oder Hafenbehörde im Nachlauf fragen.
   status: offen
 - id: b-004
   abschnitt: sec-03-02-kanli-liman
   art: fakt
   schweregrad: mittel
-  befund: "Kanlı Liman ist nur über Community-Hinweise belegt; die Bucht ist unbeleuchtet."
-  richtung: "Seekarte und örtliche Verifikation im Nachlauf."
+  befund: Kanlı Liman ist nur über Community-Hinweise belegt; die Bucht ist unbeleuchtet.
+  richtung: Seekarte und örtliche Verifikation im Nachlauf.
   status: offen
 - id: b-005
   abschnitt: sec-03-03-marmara-ereglisi
   art: fakt
   schweregrad: wesentlich
-  befund: "Die Marmara Ereğlisi Special Security Area und die Orencik Kayasi Naval Security Area sind aus Pub. 140 (2025) mit Eckpositionen belegt."
-  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  befund: Die Marmara Ereğlisi Special Security Area und die Orencik Kayasi Naval Security Area sind aus Pub. 140 (2025) mit
+    Eckpositionen belegt.
+  richtung: Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen.
   status: erledigt
 - id: b-006
   abschnitt: sec-04-02-silivri
   art: fakt
   schweregrad: mittel
-  befund: "Die Feuer in Silivri sind belegt; Yachtliegeplätze, Tiefen und Gebühren nicht."
-  richtung: "Hafenmeister und Seekarte im Nachlauf prüfen."
+  befund: Die Feuer in Silivri sind belegt; Yachtliegeplätze, Tiefen und Gebühren nicht.
+  richtung: Hafenmeister und Seekarte im Nachlauf prüfen.
   status: offen
 - id: b-007
   abschnitt: sec-05-02-guzelce
   art: fakt
   schweregrad: mittel
-  befund: "Die Güzelce Marina nennt keinen VHF-Kanal; die Einfahrt ist im Leuchtfeuerverzeichnis nicht geführt."
-  richtung: "Betreiber im Nachlauf fragen."
+  befund: Die Güzelce Marina nennt keinen VHF-Kanal; die Einfahrt ist im Leuchtfeuerverzeichnis nicht geführt.
+  richtung: Betreiber im Nachlauf fragen.
   status: offen
 - id: b-008
   abschnitt: sec-06-03-kiyi-istanbul-marina
   art: fakt
   schweregrad: gering
-  befund: "Die Kıyı İstanbul Marina nennt auf der Betreiberseite keine Liegeplatzanzahl."
-  richtung: "Betreiber im Nachlauf fragen."
+  befund: Die Kıyı İstanbul Marina nennt auf der Betreiberseite keine Liegeplatzanzahl.
+  richtung: Betreiber im Nachlauf fragen.
   status: offen
 - id: b-009
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: "NGA Pub. 132 (17. Auflage 2026) beschreibt die Nordküste des Marmarameers weiterhin nicht; Pub. 140 (2025) liefert Planungs- und Sicherheitsbereichsdaten, aber keine Enroute-Beschreibung. Für die Ortsdarstellung fehlt eine amtliche Seehandbuchquelle."
-  richtung: "Aktuelle türkische oder britische Seehandbücher und Seekarten im Nachlauf auswerten."
+  befund: NGA Pub. 132 (17. Auflage 2026) beschreibt die Nordküste des Marmarameers weiterhin nicht; Pub. 140 (2025) liefert
+    Planungs- und Sicherheitsbereichsdaten, aber keine Enroute-Beschreibung. Für die Ortsdarstellung fehlt eine amtliche Seehandbuchquelle.
+  richtung: Aktuelle türkische oder britische Seehandbücher und Seekarten im Nachlauf auswerten.
   status: offen
 - id: b-010
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: "Die Positionen aus dem Leuchtfeuerverzeichnis sind Feuerpositionen, keine Hafenpositionen; OSM-Koordinaten wurden nicht als Buchposition übernommen."
-  richtung: "Hafenpositionen nur mit belegter Quelle ergänzen."
+  befund: Die Positionen aus dem Leuchtfeuerverzeichnis sind Feuerpositionen, keine Hafenpositionen; OSM-Koordinaten wurden
+    nicht als Buchposition übernommen.
+  richtung: Hafenpositionen nur mit belegter Quelle ergänzen.
   status: offen
 - id: b-011
   abschnitt: book
   art: fakt
   schweregrad: mittel
-  befund: "Die U-Boot-Übungsgebiete im Marmarameer sind aus Pub. 140 (2025) belegt; das Manuskript nennt sie allgemein in 1.1 und M-31 konkret in 4.2."
-  richtung: "Grenzen bei der Seekartenprüfung abgleichen; Bekanntmachungen beachten."
+  befund: Die U-Boot-Übungsgebiete im Marmarameer sind aus Pub. 140 (2025) belegt; das Manuskript nennt sie allgemein in 1.1
+    und M-31 konkret in 4.2.
+  richtung: Grenzen bei der Seekartenprüfung abgleichen; Bekanntmachungen beachten.
   status: erledigt
 - id: b-012
   abschnitt: sec-04-02-silivri
   art: fakt
   schweregrad: mittel
-  befund: "Die Silivri Maritime Special Security Area ist aus Pub. 140 (2025) mit vier Eckpositionen belegt und in 4.2 beschrieben."
-  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  befund: Die Silivri Maritime Special Security Area ist aus Pub. 140 (2025) mit vier Eckpositionen belegt und in 4.2 beschrieben.
+  richtung: Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen.
   status: erledigt
 - id: b-013
   abschnitt: sec-03-03-marmara-ereglisi
   art: fakt
   schweregrad: mittel
-  befund: "Die Orencik Kayasi Naval Security Area ist aus Pub. 140 (2025) mit fünf Eckpositionen belegt und in 3.3 beschrieben."
-  richtung: "Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen."
+  befund: Die Orencik Kayasi Naval Security Area ist aus Pub. 140 (2025) mit fünf Eckpositionen belegt und in 3.3 beschrieben.
+  richtung: Eckpositionen in sources/belege.yml geprüft; Seekarte im Nachlauf abgleichen.
   status: erledigt
 - id: b-014
   abschnitt: sec-07-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: "Die Verkehrstrennungsanlage für die Südausfahrt des Istanbul-Bosporus ist in Pub. 140 (2025) als IMO-adopted genannt und in 7.1 als Grenzhinweis erwähnt; die Regelungen gehören zu Band 4."
-  richtung: "In Band 4 vollständig behandeln."
+  befund: Die Verkehrstrennungsanlage für die Südausfahrt des Istanbul-Bosporus ist in Pub. 140 (2025) als IMO-adopted genannt
+    und in 7.1 als Grenzhinweis erwähnt; die Regelungen gehören zu Band 4.
+  richtung: In Band 4 vollständig behandeln.
   status: erledigt
 - id: b-015
   abschnitt: sec-03-03-marmara-ereglisi
   art: fakt
   schweregrad: mittel
-  befund: "Die operativen Anlauf- und Liegeregeln der Terminals von Opet und Botaş sind nicht beim Betreiber oder der Hafenbehörde erfragt."
-  richtung: "Betreiber und Hafenbehörde im Nachlauf fragen."
+  befund: Die operativen Anlauf- und Liegeregeln der Terminals von Opet und Botaş sind nicht beim Betreiber oder der Hafenbehörde
+    erfragt.
+  richtung: Betreiber und Hafenbehörde im Nachlauf fragen.
+  status: offen
+- id: b-016
+  abschnitt: sec-06-02-buyukcekmece
+  art: fakt
+  schweregrad: gering
+  befund: 'Büyükçekmece: grünes und rotes Feuer bei 40°57,7′ N 28°39,5′/28°39,6′ E stehen nicht in Pub. 113 (November 2025);
+    nächste Einträge Soyak 17093/17093.1.'
+  richtung: Zuordnung an der Seekarte prüfen (Nachlauf).
   status: offen
