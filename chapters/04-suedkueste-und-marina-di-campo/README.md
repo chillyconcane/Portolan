@@ -12,7 +12,7 @@ Das Kapitel beschreibt Südküste, Lacona und Campo so, dass der Skipper die Bed
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Südküste, Lacona und Campo | `revision` |
+| 4.1 | Südküste mit Lacona und Marina di Campo | `revision` |
 
 ## Kapitelstatus
 

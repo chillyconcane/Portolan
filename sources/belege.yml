@@ -1,21 +1,73 @@
 belege:
 - id: bel-grafik-20261211-capo-focardo-light-aufnahme-aus-der-quel
   src: src-nga-pub131-2025
-  claim: 'Historische Originalansicht: Capo Focardo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum
-    unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
-  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 249 / Druck-S. 240; Original research/graphics/elba/FOTO-elba-capo-focardo-sec-03-01-ueberblick-pdf249.jpg;
-    SHA256 79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e
+  claim: 'Historische Originalansicht: Capo Focardo Light. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 249 / Druck-S. 240; Original research/graphics/elba/FOTO-elba-capo-focardo-sec-03-01-ueberblick-pdf249.jpg; SHA256 79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e
   certainty: confirmed
   sections:
   - sec-03-01-ueberblick
   use: image
 - id: bel-grafik-20261211-portoferraio-aufnahme-aus-der-quellenpub
   src: src-nga-pub131-2025
-  claim: 'Historische Originalansicht: Portoferraio. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt.
-    Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
-  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 250 / Druck-S. 241; Original research/graphics/elba/FOTO-elba-portoferraio-sec-01-01-ueberblick-pdf250.jpg;
-    SHA256 d10c01791fa7981a50e460bd3f3cfec9f23c9e291c056dce9e7b4e93c4dcd67e
+  claim: 'Historische Originalansicht: Portoferraio. Kein Nachweis des heutigen Ausbauzustands; Aufnahmedatum unbekannt. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.'
+  locator: NGA Pub. 131, 19. Auflage 2025, Stand 05.07.2025, PDF-S. 250 / Druck-S. 241; Original research/graphics/elba/FOTO-elba-portoferraio-sec-01-01-ueberblick-pdf250.jpg; SHA256 d10c01791fa7981a50e460bd3f3cfec9f23c9e291c056dce9e7b4e93c4dcd67e
   certainty: confirmed
   sections:
   - sec-01-01-ueberblick
   use: image
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Portoferraio und seine Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8890, 8892, 8896, 8900, 8904, 8916, 8920, 8924
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Cavo und Rio Marina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.35, S. 239
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Cavo und Rio Marina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8928, 8932, 8934, 8935, 8936
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Azzurro und sein Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8940, 8944, 8948
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Südküste mit Lacona und Marina di Campo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.36, S. 239–240
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Südküste mit Lacona und Marina di Campo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8952, 8956, 8960, 8964
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'West- und Nordküste mit Marciana Marina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.36, S. 240; 10.37, S. 240; 10.38, S. 240
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'West- und Nordküste mit Marciana Marina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8884, 8888
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick

@@ -12,7 +12,7 @@ Das Kapitel beschreibt Portoferraio: Hafen und weite Bucht so, dass der Skipper 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Portoferraio: Hafen und weite Bucht | `revision` |
+| 1.1 | Portoferraio und seine Reede | `revision` |
 
 ## Kapitelstatus
 
