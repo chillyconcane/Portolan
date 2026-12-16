@@ -1,0 +1,298 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 18
+  uebereinstimmend: 11
+  ohne_periode: 0
+  abweichend: 1
+  ohne_kennung: 0
+  anderes_feuer: 3
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: Scario
+  nr: '9660'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 12s
+    position: 40°02,8′N 15°29,5′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(4) W 12s
+  - Fl(4) W 12s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 24, 600, 7, 87 m; Liste: Feuerhöhe 24 m, Bauwerk 11.9 m'
+- id: fa-02
+  ort: Scario / Outer mole, head
+  nr: '9661'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°03,0′N 15°30,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(4) W 12s
+  - Fl(4) W 12s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 24, 600, 7, 87 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Scario / Inner mole, head
+  nr: '9662'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 40°02,9′N 15°29,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(4) W 12s
+  - Fl(4) W 12s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 24, 600, 7, 87 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-04
+  ort: Sapri (Pisacane), on Punta del Fortino
+  nr: '9664'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 40°04,1′N 15°37,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 7s
+  - Fl(2) W 7s
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 13 m, Bauwerk 4.0 m'
+- id: fa-05
+  ort: Maratea, outer mole, head
+  nr: '9668'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°59,2′N 15°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,3, 12, 1225, 1511, 623, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 3.0 m'
+- id: fa-06
+  ort: Maratea, outer mole, head / Lee mole, head
+  nr: '9672'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 39°59,2′N 15°42,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,3, 12, 1225, 1511, 623, 8 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-07
+  ort: Maratea, outer mole, head / S. breakwater, head
+  nr: '9674'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°59,2′N 15°42,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,3, 12, 1225, 1511, 623, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-08
+  ort: Capo Bonifati
+  nr: '9676'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°32,6′N 15°53,0′E
+    feuerhoehe_m: 63
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 254, 620, 63, 76 m; Liste: Feuerhöhe 63 m, Bauwerk 7.0 m'
+- id: fa-09
+  ort: EUFEMIA / Capo Suvero
+  nr: '9684'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°57,1′N 16°09,5′E
+    feuerhoehe_m: 58
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - F RG
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 4,5, 58 m; Liste: Feuerhöhe 58 m, Bauwerk 25.0 m'
+- id: fa-10
+  ort: EUFEMIA / Vibo Valentia Marina, N. mole, head
+  nr: '9692'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W.G. 5s
+    position: 38°43,4′N 16°07,7′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: EUFEMIA / S. mole, head
+  nr: '9696'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 38°43,2′N 16°07,7′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung:
+  - F RG
+  - F RG
+  status: abweichend
+  hinweis: 'Höhen im Satz: 11 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-12
+  ort: EUFEMIA / Tropea, mole, head
+  nr: '9700'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°40,8′N 15°54,2′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 3, 60, 87 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-13
+  ort: STRETTO DI MESSINA / Capo Vaticano
+  nr: '9704'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 38°37,1′N 15°49,7′E
+    feuerhoehe_m: 108
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: STRETTO DI MESSINA / Capo Vaticano
+  nr: '9704'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 38°37,1′N 15°49,7′E
+    feuerhoehe_m: 108
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 24
+  text_kennung:
+  - Fl(4) W 20s
+  - Fl(4) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 108, 320 m; Liste: Feuerhöhe 108 m, Bauwerk 7.9 m'
+- id: fa-15
+  ort: STRETTO DI MESSINA / Capo Vaticano
+  nr: '9704'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 38°37,1′N 15°49,7′E
+    feuerhoehe_m: 108
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 467 m; Liste: Feuerhöhe 108 m, Bauwerk 7.9 m'
+- id: fa-16
+  ort: Gioia Tauro, N. breakwater
+  nr: '9704.5'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 38°26,7′N 15°53,5′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 4s
+  - Fl G 4s
+  - Fl R 4s
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 189, 250 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'
+- id: fa-17
+  ort: Gioia Tauro, N. breakwater / Port entry
+  nr: '9704.6'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Dir.F.W.R.G.
+    position: 38°26,5′N 15°54,3′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 4s
+  - Fl G 4s
+  - Fl R 4s
+  - Fl G 4s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 189, 250 m; Liste: Feuerhöhe 22 m, Bauwerk ? m'
+- id: fa-18
+  ort: Gioia Tauro, N. breakwater / S. breakwater
+  nr: '9704.7'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°26,6′N 15°53,4′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 4s
+  - Fl G 4s
+  - Fl R 4s
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 189, 250 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'

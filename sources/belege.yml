@@ -1,0 +1,71 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Policastro, Scario, Sapri und Maratea: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.57–13.60, S. 329, 330, PDF-S. 336, 337
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Policastro, Scario, Sapri und Maratea: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9660, 9661, 9664, 9668, 9674
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Scalea, Cirella und die Küste bis Amantea: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.61–13.66, S. 330–332, PDF-S. 337–339
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Scalea, Cirella und die Küste bis Amantea: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9676, 9680
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Sant’Eufemia und Vibo Valentia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.66–13.69, S. 332, 333, PDF-S. 339, 340
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Sant’Eufemia und Vibo Valentia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9684, 9688, 9692, 9696
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Tropea und Capo Vaticano: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.70, 13.71, S. 333, 334, PDF-S. 340, 341
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Tropea und Capo Vaticano: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9700, 9704
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Gioia und der Containerhafen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.72–13.74, S. 334, 335, PDF-S. 341, 342
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Gioia und der Containerhafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9704.5, 9704.6, 9704.7
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
