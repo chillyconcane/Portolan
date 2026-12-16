@@ -1,0 +1,144 @@
+datum: '2026-12-16'
+quellcommit: 7beeed846dc4cd7fedc84f85eff14a4c9f2e233c
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-suedlicher-euboeischer-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
+  ueberschrift: Südlicher Euböischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kavaliani
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
+  ueberschrift: Kavaliani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oropos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
+  ueberschrift: Oropos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-eretria
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
+  ueberschrift: Eretria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lefkandi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
+  ueberschrift: Lefkandi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-aliveri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
+  ueberschrift: Bucht von Aliveri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karavos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
+  ueberschrift: Karavos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aliveri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
+  ueberschrift: Aliveri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-milaki
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
+  ueberschrift: Milaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kraftwerk-aliveri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
+  ueberschrift: Kraftwerk Aliveri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-euripos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Euripos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-suedliche-euripos-zugaenge
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Avlida-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-avlis
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Kap Avlis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-bourtzi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Kap Bourtzi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifalos-passandassi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Ifalos Passandassi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-megalo-vathi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Megalo Vathi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-perama
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Kap Perama
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-steno-kanal
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
+  ueberschrift: Steno-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-wartebecken
+  abschnitt: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  pfad: chapters/03-der-euripos-und-chalkis/sections/02-chalkis-stromsystem-und-engste-stelle.md
+  ueberschrift: Notios Limin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-festung-evripou
+  abschnitt: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  pfad: chapters/03-der-euripos-und-chalkis/sections/02-chalkis-stromsystem-und-engste-stelle.md
+  ueberschrift: Festung Evripou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vourkari
+  abschnitt: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  pfad: chapters/03-der-euripos-und-chalkis/sections/02-chalkis-stromsystem-und-engste-stelle.md
+  ueberschrift: Vourkari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chalkis
+  abschnitt: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  pfad: chapters/03-der-euripos-und-chalkis/sections/02-chalkis-stromsystem-und-engste-stelle.md
+  ueberschrift: Chalkis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bruecke
+  abschnitt: sec-03-03-bruecke-wartebecken-und-quellenstand
+  pfad: chapters/03-der-euripos-und-chalkis/sections/03-bruecke-wartebecken-und-quellenstand.md
+  ueberschrift: Brücke von Chalkis
+  ebene: 3
+  bezug: ausgearbeitet

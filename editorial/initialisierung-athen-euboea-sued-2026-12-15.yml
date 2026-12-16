@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-athen-euboea-sued-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-03-bruecke-wartebecken-und-quellenstand
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Brücke von Chalkis: Öffnungszeiten und Wartungstage nur aus NGA; aktueller Plan des Betreibers OLNE nicht gefunden,
+    HNHS 966/2025 zum Euripos nicht ausgewertet.'
+  richtung: Öffnungsplan und gültige Nachrichten für Seefahrer prüfen und Stand setzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze für Yachten in Chalkis (Kais oberhalb der Brücke, Notios Limin) nicht beschrieben.
+  richtung: Liegemöglichkeiten und Tiefen aus amtlicher Quelle ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Amarynthos und Agioi Apostoloi (Feuer Nr. 16295, 16294) sowie Almyropotamos und Boufalo (Nr. 16286, 16287) haben
+    im Band keinen Ort.
+  richtung: Im Nachlauf Orte ergänzen oder dem Band Petalischer Golf zuordnen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-03-bruecke-wartebecken-und-quellenstand
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnittstitel 3.3 (Brücke, Wartebecken und Quellenstand) passt nicht mehr zum Inhalt.
+  richtung: Titel bei der Nacharbeit anpassen, z. B. Brücke von Chalkis.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: '4 Orte ohne Position: Kavaliani, Kap Bourtzi, Festung Evripou, Vourkari.'
+  richtung: Positionen aus Seekarte ergänzen.
+  status: offen

@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Aliveri und Karavos.
+Die Bucht von Aliveri mit dem Hafen Karavos, dem Zementwerk Milaki und dem Kraftwerk beschreiben.
 
 ## Kurzbeschreibung
 
-Aliveri und Karavos.
+Aliveri-Bucht an der Nordseite des Golfs; Karavos mit kleinem Hafen hinter Wellenbrecher, Hauptkai für Fahrzeuge bis 4 m Tiefgang; Ankerplatz dicht unter Land auf 27 bis 29 m mit gutem Halt; Zementwerk Milaki mit 350 m langer Pier; Kraftwerk mit zwei Schornsteinen, Tonnenliegeplatz und Unterwasserleitung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.10–15.18; gedruckte S.238–240, PDF-S.229–231.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen und Wiederholungstexte (Redaktionsstand, Positionshinweis) aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.9, S. 235. Feuer Pub. 113 (Nov. 2025) Nr. 16288, 16289, 16292. Keine Freigabe.
 
 ## Manuskript
 
-Die große Aliveri-Bucht liegt am Nordufer. Karavos mit kleinem befestigtem Hafen steht an ihrem Kopf, Aliveri höher im Norden. Die NGA nennt am Hauptkai eine damalige Tiefgangsgrenze von 4 m und küstennah gute Ankerstellen auf 27–29 m. Östlich und südöstlich liegen Kraftwerk und Zementwerk mit tiefen Industriepiers, Tonnenliegeplätzen und Unterwasserleitungen. Die Industrieanlagen sind von dem kleinen Ortshafen zu unterscheiden.
+### Bucht von Aliveri
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die große Bucht von Aliveri (Ormos Aliveriou, 38°23′N 24°02′E) schneidet in die Nordseite des Golfs ein. Man fährt nördlich von Kap Aliveri ein, das durch eine Bake bezeichnet ist. Dicht unter Land liegt Ankergrund auf 27 oder 29 m mit gutem Halt.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Karavos
+
+Das Dorf Karavos steht an der Nordseite des Buchtkopfs; vor ihm liegt ein kleiner Hafen mit Kais, geschützt durch einen Wellenbrecher. Kleine Fahrzeuge bis 4 m Tiefgang können am Hauptkai festmachen. Der Kopf des Wellenbrechers zeigt Fl R 1,5s, 7 m, 3 sm (Stand 2025).
+
+### Aliveri
+
+Die Stadt Aliveri liegt 1 sm nördlich von Karavos.
+
+### Milaki
+
+Das Zementwerk Milaki steht in der Südostecke der Bucht. Seine 350 m lange Pier ragt nach Westen hinaus; der Liegeplatz an der Nordseite hat 14,9 bis 18 m, der an der Südseite 13 bis 23 m. Der Pierkopf zeigt 2 F R senkrecht, 9 m, 5 sm (Stand 2025).
+
+### Kraftwerk Aliveri
+
+Das Kraftwerk Aliveri mit zwei auffälligen Schornsteinen steht an der Ostseite des Buchtkopfs. Davor liegt ein Liegeplatz aus zwei Festmachertonnen, im Süden durch einen Wellenbrecher geschützt, mit 9 m an dessen Nordseite; eine Unterwasserleitung verbindet ihn mit dem Ufer. Der Molenkopf zeigt Fl G 4s, 10 m, 7 sm (Stand 2025). Für Berufsschiffe besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 oder 14 erreichbar.

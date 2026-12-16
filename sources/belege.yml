@@ -1,0 +1,59 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Oropos und Eretria: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16296, 16300, 16304
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Oropos und Eretria: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Aliveri und Karavos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16288, 16289, 16292
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Aliveri und Karavos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Südliche Euripos-Zugänge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16308, 16312, 16316, 16317
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Südliche Euripos-Zugänge: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Chalkis: Stromsystem und engste Stelle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16324, 16328
+  certainty: confirmed
+  sections:
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Chalkis: Stromsystem und engste Stelle: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Brücke, Wartebecken und Quellenstand: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
