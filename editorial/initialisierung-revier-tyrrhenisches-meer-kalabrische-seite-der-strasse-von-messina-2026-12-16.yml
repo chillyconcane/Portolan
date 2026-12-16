@@ -1,0 +1,32 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Straße von Messina: Strömungstabellen bzw. Stromkenterzeiten und Hinweise zur Querung für Sportboote fehlen; Verkehrstrennung
+    nur erwähnt.'
+  richtung: Strömungsangaben (Istituto Idrografico) und Querungsregeln für Sportboote ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Häfen Bagnara Calabra und Scilla: Tiefen und Liegeplätze für Sportboote fehlen; Verbotsgebiet zwischen den Baken
+    Condoleo und Farazzina ohne Zweck.'
+  richtung: Hafenangaben und Zweck des Verbotsgebiets ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-reggio-calabria-und-pentimele
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Reggio Calabria: Yachtbecken genannt, aber ohne Tiefen, Liegeplätze und Anmeldung.'
+  richtung: Angaben zum Yachtbecken bei der Hafenbehörde (src-adsp-stretto) erheben.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Porto Saline: Feuer im Leuchtfeuerverzeichnis zeitweise gelöscht; Zustand von Hafen und Marina unklar.'
+  richtung: Aktuellen Zustand über Hafenbehörde und Avvisi ai Naviganti prüfen.
+  status: offen

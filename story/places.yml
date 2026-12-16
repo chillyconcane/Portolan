@@ -1,54 +1,54 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-scilla
   name: Scilla
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Scilla liegt am Nordeingang der Straße von Messina.
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 38.255
+    lat: 38.25667
     lon: 15.715
-    accuracy: 0.2
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9708, S. 152, PDF-S. -: 38° 15.4'' N, 15° 42.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-villa-san-giovanni
   name: Villa San Giovanni
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Villa San Giovanni ist der Fährhafen gegenüber von Messina.
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-reggio-calabria-und-pentimele
   position:
-    lat: 38.22
-    lon: 15.635
-    accuracy: 0.2
+    lat: 38.21833
+    lon: 15.63
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9724, S. 152, PDF-S. -: 38° 13.1'' N, 15° 37.8'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-reggio-calabria
   name: Reggio Calabria
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Reggio Calabria liegt an der kalabrischen Seite der Meerenge.
   sections:
   - sec-02-02-reggio-calabria-und-pentimele
   position:
-    lat: 38.11
+    lat: 38.12833
     lon: 15.65
-    accuracy: 0.3
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9736, S. 152, PDF-S. -: 38° 07.7'' N, 15° 39.0'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-pentimele
-  name: Pentimele
+  name: Rada di Pentimele
   aliases: []
-  kind: Hügel und Stadtteil
+  kind: Reede
   short: Pentimele ist der Hügel nördlich von Reggio Calabria.
   sections:
   - sec-02-02-reggio-calabria-und-pentimele
@@ -60,7 +60,7 @@ places:
     source: estimate
     note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
 - id: pl-capo-dell-armi
-  name: Capo dell’Armi
+  name: Capo dell'Armi
   aliases:
   - Capo dell'Armi
   kind: Kap
@@ -68,26 +68,28 @@ places:
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 37.955
+    lat: 37.95667
     lon: 15.68
-    accuracy: 0.5
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9744, S. 153, PDF-S. -: 37° 57.4'' N, 15° 40.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-bova-marina
   name: Bova Marina
   aliases: []
-  kind: Stadt und Hafen
+  kind: Ort
   short: Bova Marina liegt an der Küste südlich von Capo dell’Armi.
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 37.935
-    lon: 15.92
-    accuracy: 0.3
+    lat: 37.91667
+    lon: 15.91667
+    accuracy: 1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.84, S. 342, PDF-S. 349: 37°55''N., 15°55''E. Punktzweck: Ort; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-capo-spartivento
   name: Capo Spartivento
   aliases: []
@@ -96,16 +98,17 @@ places:
   sections:
   - sec-03-02-spartivento-und-die-suedliche-kuestenreede
   position:
-    lat: 37.925
+    lat: 37.92667
     lon: 16.06
-    accuracy: 0.5
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 10580, S. 165, PDF-S. -: 37° 55.6'' N, 16° 03.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-melito-di-porto-salvo
   name: Melito di Porto Salvo
   aliases: []
-  kind: Stadt und Hafen
+  kind: Ort
   short: Melito di Porto Salvo liegt an der Küste südlich von Reggio Calabria.
   sections:
   - sec-03-01-ueberblick
@@ -116,3 +119,127 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-palmi
+  name: Palmi
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.36666666666667
+    lon: 15.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.75, S. 335, PDF-S. 342: 38°22''N., 15°51''E. Punktzweck: Capo Triari; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bagnara-calabra
+  name: Bagnara Calabra
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.3
+    lon: 15.816666666666666
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.75, S. 335, PDF-S. 342: 38°18''N., 15°49''E. Punktzweck: Torre Rosci; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-paci
+  name: Capo Paci
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.25
+    lon: 15.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.76, S. 336, PDF-S. 343: 38°15''N., 15°42''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-strasse-von-messina
+  name: Straße von Messina
+  kind: Meerenge
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-torre-cavallo-und-porticello
+  name: Torre Cavallo und Porticello
+  kind: Reede
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.245
+    lon: 15.685
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9716, S. 152, PDF-S. -: 38° 14.7'' N, 15° 41.1'' E. Punktzweck: Flugfeuer Gittermast;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-pezzo
+  name: Punta Pezzo
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.23167
+    lon: 15.63667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9720, S. 152, PDF-S. -: 38° 13.9'' N, 15° 38.2'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-catona-und-gallico
+  name: Catona und Gallico
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-di-pellaro
+  name: Punta di Pellaro
+  kind: Kap
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+  position:
+    lat: 38.01667
+    lon: 15.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.82, S. 341, PDF-S. 348: 38°01''N., 15°38''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-saline-ioniche
+  name: Saline Ioniche
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.93333333333333
+    lon: 15.716666666666667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.83, S. 341, PDF-S. 348: 37°56''N., 15°43''E. Punktzweck: Hafen; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-san-giovanni
+  name: Punta San Giovanni
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-torre-mozza
+  name: Torre Mozza
+  kind: Ort
+  sections:
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  position:
+    lat: 37.91667
+    lon: 16.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.85, S. 342, PDF-S. 349: 37°55''N., 16°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-di-spropoli
+  name: Punta di Spropoli
+  kind: Reede
+  sections:
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
