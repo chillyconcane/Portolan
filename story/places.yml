@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-mazara-del-vallo
   name: Mazara del Vallo
@@ -151,3 +148,104 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Ortsmitte; Schätzung.
+- id: pl-capo-granitola
+  name: Capo Granitola
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.565
+    lon: 12.662
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Capo Granitola, Pub. 113 (Nov. 2025); genähert."
+- id: pl-marinella
+  name: Marinella
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.58
+    lon: 12.84
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Hafen Marinella di Selinunte, genähert; im Nachlauf prüfen."
+- id: pl-capo-san-marco
+  name: Capo San Marco
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.5
+    lon: 13.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.30, S. 364, PDF-S. 370: 37°30''N., 13°01''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-rossello
+  name: Capo Rossello
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.3
+    lon: 13.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.30, S. 364, PDF-S. 370: 37°18''N., 13°27''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-scaramia
+  name: Capo Scaramia
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.78333
+    lon: 14.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.34, S. 367, PDF-S. 373: 36°47''N., 14°30''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isolotto-porri
+  name: Isolotto Porri
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.68333
+    lon: 14.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.35, S. 368, PDF-S. 374: 36°41''N., 14°56''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isola-delle-correnti
+  name: Isola delle Correnti
+  kind: Insel
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 36.65
+    lon: 15.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.35, S. 368, PDF-S. 374: 36°39''N., 15°05''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marzamemi
+  name: Marzamemi
+  kind: Ort
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 36.733
+    lon: 15.122
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Hafeneinfahrt Marzamemi nach Feuer Pub. 113 (Nov. 2025); genähert."

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Südküste – Mazara del Vallo bis Capo Passero: Kapitel 1 – Mazara del Vallo; Kapitel 2 – Sciacca; Kapitel 3 – Porto Empedocle; Kapitel 4 – Licata; Kapitel 5 – Gela und Scoglitti; Kapitel 6 – Marina di.'
-  description: 'Südküste – Mazara del Vallo bis Capo Passero: Kapitel 1 – Mazara del Vallo; Kapitel 2 – Sciacca; Kapitel 3 – Porto Empedocle; Kapitel 4 – Licata; Kapitel 5 – Gela und Scoglitti; Kapitel 6 – Marina di Ragusa und Pozzallo; Kapitel 7 – Capo Passero und Portopalo. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Südküste Siziliens von Mazara del Vallo über Sciacca, Porto Empedocle, Licata und Gela bis Pozzallo, Capo Passero und Marzamemi.'
+  description: 'Der Band beschreibt die Fischerei- und Handelshäfen der Südküste mit ihren Feuern und Ansteuerungen, die flache Küste vor Gela mit Ölanlagen und Sperrflächen, den Yachthafen Marina di Ragusa, den Fährhafen Pozzallo sowie die Südostspitze Siziliens mit Isola delle Correnti, Portopalo, Capo Passero und Marzamemi.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-mazara-del-vallo
     public: true

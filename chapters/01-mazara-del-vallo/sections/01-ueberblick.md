@@ -12,16 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Mazara del Vallo.
+Capo Granitola und den Hafen Mazara del Vallo mit Ansteuerung, Regeln und Reeden beschreiben.
 
 ## Kurzbeschreibung
 
-Mazara del Vallo.
+Capo Granitola als Wendemarke der Südküste; Mazara del Vallo als Flusshafen der Fischerei mit Yachthafen östlich, Meldung an das Hafenamt, Reeden nur bis 24 Stunden, Kabelgebiet mit Ankerverbot.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 362–368, 370, 401; PDF-Seiten 368–374, 376, 407.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.23, S. 379–380 (Mazara del Vallo, Tiden, Tiefen, Yachthafen, Landmarken, Regeln, Reeden, Kabelgebiet), 14.29, S. 382 (Capo Granitola, Südküste, Ölsuche, Munitionsreste). Feuer Pub. 113 (Nov. 2025) Nr. 10080 und 10084 Mazara Molenköpfe, 10092 Capo Granitola. Liegeplätze im Yachthafen nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Mazara liegt östlich des sehr niedrigen Capo Feto an einer Flussmündung. Zwei Molen und ein freiliegender Wellenbrecher schützen den vorwiegend fischereilich genutzten Hafen. Die NGA nennt bis 5,6 m an Handelskais und 5,5 m Grenztiefgang. Eine eigene Yachtanlage liegt östlich davon. Westlich und südlich bestehen Unterwassergasleitungen und zugehörige Anker- und Fischereiverbote. Die zugewiesenen Reeden liegen teils südwestlich des Hafens, teils weiter südöstlich bei Granitola. Ihre Nutzung ist zeitlich und nach Ladung geregelt; das offene Küstenwasser ist kein freier Ersatzliegeplatz. Quellenstand Juli 2025.
+### Capo Granitola
+
+Capo Granitola (37°34′N 12°40′E) ist breit, niedrig und von Felsen gesäumt; das Feuer steht auf einem hohen Turm. Von hier läuft die Küste 18 sm nach ESE bis Capo San Marco und insgesamt 167 sm bis Capo Passero, der Südostspitze Siziliens. Hinter dem flachen Küstensaum stehen niedrige Kliffs, Hügel und Berge; Gefahren weiter draußen sind selten. Zwischen Südküste und Malta wird nach Öl gesucht, mit Tonnen und Bauwerken auf See, und an vielen Stellen dicht unter der Südküste liegen Munitionsreste am Grund. Zwischen Marsala und Capo Granitola halten Schiffe mit gefährlicher Ladung 3 sm Abstand von der Küste.
+
+Feuer: LFl W 10s, 37 m, 18 sm (Stand 2025).
+
+### Mazara del Vallo
+
+Mazara del Vallo (37°39′N 12°35′E), 3 sm östlich von Capo Feto, ist der einzige Flusshafen Siziliens. Zwei Molen und ein freiliegender Wellenbrecher schützen die Einfahrt. Die Stadt ist an ihren vielen Kuppeln und Glockentürmen zu erkennen, vor allem an der 46 m hohen Domkuppel mit dem graurötlichen Turm daneben; an der Westseite der Flussmündung steht eine weiße Statue. Der Hafen dient vor allem den Fischern; an den Handelskais sind bis 5,6 m Wasser. 0,7 sm östlich liegt ein Yachthafen hinter Wellenbrechern. Der Tidenhub beträgt 0,3 bis 0,5 m.
+
+Im Hafen besteht ein Verkehrstrennungsgebiet. Anmeldungen und Anträge zum Einlaufen oder Liegen gehen per E-Mail an das Hafenamt; das Hafenamt ist auf UKW-Kanal 13 und 16 zu erreichen (Stand 2025). Sechs Reedeplätze sind ausgewiesen, drei 1 sm südwestlich des Wellenbrechers, drei etwa 6 sm ostsüdöstlich von Capo Granitola; geankert wird dort höchstens 24 Stunden. Wegen Seekabeln sind Ankern und Fischen in einem Gebiet verboten, das von einem Punkt 1 sm südöstlich des Hafens 6 sm nach SW reicht. Liegeplätze und Tiefen im Yachthafen sind hier noch nicht beschrieben.
+
+Westmole Feuer: Fl R 4s, 13 m, 5 sm. Ostmole Feuer: Fl G 4s, 13 m, 8 sm (Stand 2025).
