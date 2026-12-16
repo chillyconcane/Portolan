@@ -1,25 +1,20 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-cap-bon
-  name: "Cap Bon"
-  kind: "Kap"
+  name: Cap Bon
+  kind: Kap
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 36.7406
-    lon: 10.7337
-    accuracy: 1000
-    accuracy_unit: m
+    lat: 37.08167
+    lon: 11.045
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-el-haouaria
-  name: "El Haouaria"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21984, S. 348, PDF-S. -: 37° 04.9'' N, 11° 02.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-kelibia
-  name: "Kélibia"
-  kind: "Ort"
+  name: Kélibia
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-ras-ed-drek-und-kelibia
@@ -29,15 +24,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-ed-drek
-  name: "Ras ed Drek"
-  kind: "Ort"
+  name: Ras ed Drek
+  kind: Ort
   sections:
   - sec-01-02-ras-ed-drek-und-kelibia
+  position:
+    lat: 37.05
+    lon: 11.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.14, S. 144, PDF-S. 153: 37°03''N., 11°04''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-hammamet
-  name: "Hammamet"
-  kind: "Ort"
+  name: Hammamet
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -46,10 +49,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-yasmine-hammamet
-  name: "Yasmine Hammamet"
-  kind: "Ort"
+  name: Port Yasmine
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-port-yasmine-eigener-betreiberstand
@@ -59,10 +62,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sousse
-  name: "Sousse"
-  kind: "Ort"
+  name: Sousse
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-sousse-hafen-boeen-und-reede
@@ -72,10 +75,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-el-kantaoui
-  name: "Port El-Kantaoui"
-  kind: "Hafen"
+  name: Port El Kantaoui
+  kind: Hafen
   sections:
   - sec-03-01-ueberblick
   position:
@@ -84,10 +87,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-hergla
-  name: "Hergla"
-  kind: "Ort"
+  name: Hergla
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -96,10 +99,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-monastir
-  name: "Monastir"
-  kind: "Ort"
+  name: Monastir
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -108,15 +111,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bucht-von-monastir
-  name: "Bucht von Monastir"
-  kind: "Bucht"
+  name: Bucht von Monastir
+  kind: Bucht
   sections:
   - sec-04-02-bucht-von-monastir
+  position:
+    lat: 35.71667
+    lon: 10.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.22, S. 146, PDF-S. 155: 35°43''N., 10°54''E. Punktzweck: Übersichtspunkt (Bucht);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-mahdia
-  name: "Mahdia"
-  kind: "Ort"
+  name: Mahdia
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -125,10 +136,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-afrique
-  name: "Cap Afrique"
-  kind: "Kap"
+  name: Cap Afrique
+  kind: Kap
   sections:
   - sec-05-01-ueberblick
   position:
@@ -137,9 +148,222 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-suedlicher-uebergang-nach-salakta
-  name: "Südlicher Übergang nach Salakta"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-pointe-er-reis
+  name: Pointe Er Reis
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 10.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.12, S. 144, PDF-S. 153: 36°48''N., 10°33''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-dourdass
+  name: Ras Dourdass
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-sidi-daoud
+  name: Sidi Daoud
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.02
+    lon: 10.915
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21990, S. 348, PDF-S. -: 37° 01.2'' N, 10° 54.9'' E. Punktzweck: Hafenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rass-el-ahmar
+  name: Rass el Ahmar
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.05
+    lon: 10.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.13, S. 144, PDF-S. 153: 37°03''N., 10°54''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ile-zembra
+  name: Île Zembra
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.13333
+    lon: 10.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.13, S. 144, PDF-S. 153: 37°08''N., 10°48''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ile-zembretta
+  name: Île Zembretta
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.105
+    lon: 10.87667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21988, S. 348, PDF-S. -: 37° 06.3'' N, 10° 52.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-el-melah
+  name: Ras el Melah
+  kind: Kap
+  sections:
+  - sec-01-02-ras-ed-drek-und-kelibia
+  position:
+    lat: 36.87167
+    lon: 11.135
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21982, S. 348, PDF-S. -: 36° 52.3'' N, 11° 08.1'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-maamoura
+  name: Ras Maamoura
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.45
+    lon: 10.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.16, S. 145, PDF-S. 154: 36°27''N., 10°48''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-hammamet
+  name: Golf von Hammamet
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.16667
+    lon: 10.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.16, S. 145, PDF-S. 154: 36°10''N., 10°40''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kraftwerk-monastir
+  name: Kraftwerk Monastir
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.79167
+    lon: 10.68333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21940, S. 347, PDF-S. -: 35° 47.5'' N, 10° 41.0'' E. Punktzweck: Hafenfeuer
+      Hauptmole; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-iles-kuriat
+  name: Îles Kuriat
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.8
+    lon: 11.03333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21920, S. 346, PDF-S. -: 35° 48.0'' N, 11° 02.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sayada
+  name: Sayada
+  kind: Ort
+  sections:
+  - sec-04-02-bucht-von-monastir
+  position:
+    lat: 35.68
+    lon: 10.895
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21924, S. 347, PDF-S. -: 35° 40.8'' N, 10° 53.7'' E. Punktzweck: Hafenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-teboulba
+  name: Teboulba
+  kind: Ort
+  sections:
+  - sec-04-02-bucht-von-monastir
+  position:
+    lat: 35.66333
+    lon: 10.95833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21921, S. 347, PDF-S. -: 35° 39.8'' N, 10° 57.5'' E. Punktzweck: Hafenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bekalta
+  name: Bekalta
+  kind: Ort
+  sections:
+  - sec-04-02-bucht-von-monastir
+  position:
+    lat: 35.625
+    lon: 11.05
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21919, S. 346, PDF-S. -: 35° 37.5'' N, 11° 03.0'' E. Punktzweck: Hafenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-dimasse
+  name: Ras Dimasse
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 35.63333
+    lon: 11.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.23, S. 147, PDF-S. 156: 35°38''N., 11°03''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-salakta
+  name: Salakta
+  kind: Ort
   sections:
   - sec-05-02-suedlicher-uebergang-nach-salakta
+- id: pl-ras-kaboudia
+  name: Ras Kaboudia
+  kind: Kap
+  sections:
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+  position:
+    lat: 35.23167
+    lon: 11.15667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21900, S. 346, PDF-S. -: 35° 13.9'' N, 11° 09.4'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-chebba
+  name: Chebba
+  kind: Ort
+  sections:
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+  position:
+    lat: 35.21833
+    lon: 11.16667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21898, S. 346, PDF-S. -: 35° 13.1'' N, 11° 10.0'' E. Punktzweck: Hafenfeuer
+      Nordmole; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'

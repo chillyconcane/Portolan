@@ -1,0 +1,186 @@
+datum: '2026-12-16'
+quellcommit: 2e0dfb792798b09da0bc9d9f6ac36a2b0dbd2176
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-pointe-er-reis
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Pointe Er Reis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-dourdass
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Ras Dourdass
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-daoud
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Sidi Daoud
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-el-ahmar
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Rass el Ahmar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-zembra
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Île Zembra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-zembretta
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Île Zembretta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-bon
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+  ueberschrift: Cap Bon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-ed-drek
+  abschnitt: sec-01-02-ras-ed-drek-und-kelibia
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/02-ras-ed-drek-und-kelibia.md
+  ueberschrift: Ras ed Drek
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-el-melah
+  abschnitt: sec-01-02-ras-ed-drek-und-kelibia
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/02-ras-ed-drek-und-kelibia.md
+  ueberschrift: Ras el Melah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kelibia
+  abschnitt: sec-01-02-ras-ed-drek-und-kelibia
+  pfad: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/02-ras-ed-drek-und-kelibia.md
+  ueberschrift: Kélibia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-maamoura
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-hammamet-und-yasmine-hammamet/sections/01-ueberblick.md
+  ueberschrift: Ras Maamoura
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-hammamet
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-hammamet-und-yasmine-hammamet/sections/01-ueberblick.md
+  ueberschrift: Golf von Hammamet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hammamet
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-hammamet-und-yasmine-hammamet/sections/01-ueberblick.md
+  ueberschrift: Hammamet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yasmine-hammamet
+  abschnitt: sec-02-02-port-yasmine-eigener-betreiberstand
+  pfad: chapters/02-hammamet-und-yasmine-hammamet/sections/02-port-yasmine-eigener-betreiberstand.md
+  ueberschrift: Port Yasmine
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hergla
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sousse-und-port-el-kantaoui/sections/01-ueberblick.md
+  ueberschrift: Hergla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-el-kantaoui
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-sousse-und-port-el-kantaoui/sections/01-ueberblick.md
+  ueberschrift: Port El Kantaoui
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sousse
+  abschnitt: sec-03-02-sousse-hafen-boeen-und-reede
+  pfad: chapters/03-sousse-und-port-el-kantaoui/sections/02-sousse-hafen-boeen-und-reede.md
+  ueberschrift: Sousse
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-monastir
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-monastir/sections/01-ueberblick.md
+  ueberschrift: Monastir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kraftwerk-monastir
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-monastir/sections/01-ueberblick.md
+  ueberschrift: Kraftwerk Monastir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iles-kuriat
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-monastir/sections/01-ueberblick.md
+  ueberschrift: Îles Kuriat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-monastir
+  abschnitt: sec-04-02-bucht-von-monastir
+  pfad: chapters/04-monastir/sections/02-bucht-von-monastir.md
+  ueberschrift: Bucht von Monastir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sayada
+  abschnitt: sec-04-02-bucht-von-monastir
+  pfad: chapters/04-monastir/sections/02-bucht-von-monastir.md
+  ueberschrift: Sayada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-teboulba
+  abschnitt: sec-04-02-bucht-von-monastir
+  pfad: chapters/04-monastir/sections/02-bucht-von-monastir.md
+  ueberschrift: Teboulba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bekalta
+  abschnitt: sec-04-02-bucht-von-monastir
+  pfad: chapters/04-monastir/sections/02-bucht-von-monastir.md
+  ueberschrift: Bekalta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-dimasse
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-mahdia/sections/01-ueberblick.md
+  ueberschrift: Ras Dimasse
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-afrique
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-mahdia/sections/01-ueberblick.md
+  ueberschrift: Cap Afrique
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mahdia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-mahdia/sections/01-ueberblick.md
+  ueberschrift: Mahdia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salakta
+  abschnitt: sec-05-02-suedlicher-uebergang-nach-salakta
+  pfad: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
+  ueberschrift: Salakta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-kaboudia
+  abschnitt: sec-05-02-suedlicher-uebergang-nach-salakta
+  pfad: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
+  ueberschrift: Ras Kaboudia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chebba
+  abschnitt: sec-05-02-suedlicher-uebergang-nach-salakta
+  pfad: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
+  ueberschrift: Chebba
+  ebene: 3
+  bezug: ausgearbeitet
