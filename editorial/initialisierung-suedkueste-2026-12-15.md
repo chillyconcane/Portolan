@@ -54,3 +54,12 @@ Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlosse
 - Feuer nach Pub. 113 (November 2025) berichtigt: Çardak Burnu (Nr. 17044, Lage, 7 sm), Çardak Bankı (17046, Lage), Gelibolu (17048, Länge), Kale Burnu (17132, Breite, 8 sm), Karabiga Nordwellenbrecher (17134, Lage), Fener Adası bei Asmalı (17152, Länge, 12 sm), Tuzla Burnu Paşalimanı (17168, 12 sm), Fener Adası Mola Adaları (17188, Länge).
 - Ohne Änderung: Lapseki (17038), Çardak Limanı (17043), Erdek (17120), Ekinlik/Avşa (17160) stimmen oder werden nur als Name genannt.
 - Offen: 7.4 „Die Küste bis Mudanya“ bleibt `###` ohne Ortseintrag (Küstenstrecke); entscheiden, ob ein Ort angelegt wird.
+
+## Abschluss des 1. Laufs 16.12.2026
+
+Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
+
+- Befundtabelle B2-01 bis B2-09 als `editorial/initialisierung-suedkueste-2026-12-15.yml` (b-001 bis b-009) übernommen; b-001 erledigt, B2-10 war bestätigt und entfällt.
+- 7.4: „Die Küste bis Mudanya“ ist eine Küstenstrecke ohne belegten Hafen oder Ankerplatz (B2-10); Überschrift auf `####` statt eines Scheinorts.
+- Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
+- Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
