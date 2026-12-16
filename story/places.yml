@@ -1,11 +1,9 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte aus dem Manuskript; Positionen nur aus dem Quelltext
-# (source: text): NGA Pub. 132 (2020) Minutenangaben ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm.
-# Keine Positionen für Inseln, Buchten und Hafenbecken. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-rhodos-hafen
   name: Rhodos (Hafen)
   kind: Hafen
   aliases:
+  - Hafen Rhodos
   - Rodhos
   - Limin Rodhou
   sections:
@@ -17,7 +15,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.9, S. 105, PDF-S. 110: Rodhos 36°27''N, 28°14''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.9, S. 105, PDF-S. 110: Rodhos 36°27''N, 28°14''E; Quellenabgleich
+      05.12.2026'
 - id: pl-mandraki-hafenbecken
   name: Mandraki
   kind: Hafenbecken
@@ -25,6 +24,13 @@ places:
   - Limenas Mandhraki
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.451
+    lon: 28.226
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-emborikos-hafenbecken
   name: Emborikos
   kind: Hafenbecken
@@ -32,6 +38,13 @@ places:
   - Limenas Emborikos
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.447
+    lon: 28.231
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akandia-hafenbecken
   name: Akandia
   kind: Hafenbecken
@@ -41,16 +54,17 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 36.4420
+    lat: 36.442
     lon: 28.2322
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-milon-kap
   name: Akra Milon
   kind: Kap
   aliases:
+  - Kap Milon
   - Akra Zonari
   sections:
   - sec-01-02-aussenreede-und-nordkap
@@ -61,7 +75,8 @@ places:
     accuracy: 0.2
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20408, S. 351, PDF-S. 383: Akra Milon 36°27,3''N, 28°13,3''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20408, S. 351, PDF-S. 383: Akra Milon 36°27,3''N, 28°13,3''E; Quellenabgleich
+      05.12.2026'
 - id: pl-lindos-hafen
   name: Lindos
   kind: Hafen
@@ -75,12 +90,20 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.4, S. 104, PDF-S. 109: Limin Lindhos 36°06''N, 28°05''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.4, S. 104, PDF-S. 109: Limin Lindhos 36°06''N, 28°05''E; Quellenabgleich
+      05.12.2026'
 - id: pl-pendanisos-felsen
   name: Pendanisos
   kind: Felsen
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.085
+    lon: 28.09
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-paximada-feuer
   name: Paximada
   kind: Feuer
@@ -95,16 +118,27 @@ places:
     accuracy: 0.2
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20440, S. 351, PDF-S. 383: Vakros Paximadha 36°0,8''N, 28°5,6''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20440, S. 351, PDF-S. 383: Vakros Paximadha 36°0,8''N, 28°5,6''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-viglika-bucht
   name: Ormos Viglika
+  aliases:
+  - Viglika
   kind: Bucht
   sections:
   - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  position:
+    lat: 36.15
+    lon: 28.12
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-vagia-kap
   name: Akra Vagia
   kind: Kap
   aliases:
+  - Kap Vagia
   - Akra Vayia
   sections:
   - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
@@ -114,11 +148,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Vayia 36°15''N, 28°10''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Vayia 36°15''N, 28°10''E; Quellenabgleich
+      05.12.2026'
 - id: pl-akra-voudi-kap
   name: Akra Voudi
   kind: Kap
   aliases:
+  - Kap Voudi
   - Akra Voudhi
   sections:
   - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
@@ -128,9 +164,12 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Voudhi 36°23''N, 28°15''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Voudhi 36°23''N, 28°15''E; Quellenabgleich
+      05.12.2026'
 - id: pl-akra-karavolas-kap
   name: Akra Karavolas
+  aliases:
+  - Kap Karavolas
   kind: Kap
   sections:
   - sec-03-01-ueberblick
@@ -140,7 +179,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Karavolas 35°56''N, 27°43''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Karavolas 35°56''N, 27°43''E; Quellenabgleich
+      05.12.2026'
 - id: pl-ktenies-insel
   name: Ktenies
   kind: Insel
@@ -148,8 +188,17 @@ places:
   - Nisos Khtenies
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.98
+    lon: 27.69
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-armenistis-kap
   name: Akra Armenistis
+  aliases:
+  - Kap Armenistis
   kind: Kap
   sections:
   - sec-03-01-ueberblick
@@ -159,9 +208,12 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Armenistis 36°09''N, 27°41''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Armenistis 36°09''N, 27°41''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-akra-kopria-kap
   name: Akra Kopria
+  aliases:
+  - Kap Kopria
   kind: Kap
   sections:
   - sec-03-01-ueberblick
@@ -171,12 +223,20 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.8, S. 105, PDF-S. 110: Akra Kopria 36°16''N, 27°48''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.8, S. 105, PDF-S. 110: Akra Kopria 36°16''N, 27°48''E; Quellenabgleich
+      05.12.2026'
 - id: pl-langonia-bucht
   name: Langonia
   kind: Bucht
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.272
+    lon: 27.825
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-trianda-bucht
   name: Trianda
   kind: Bucht
@@ -184,8 +244,17 @@ places:
   - Ormos Trianda
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.43
+    lon: 28.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-prasonisi-kap
   name: Akra Prasonisi
+  aliases:
+  - Kap Prasonisi
   kind: Kap
   sections:
   - sec-03-02-prasonisi-und-die-suedliche-bank
@@ -195,7 +264,8 @@ places:
     accuracy: 0.2
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20388, S. 350, PDF-S. 382: Akra Prasonisi 35°52,3''N, 27°45,0''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20388, S. 350, PDF-S. 382: Akra Prasonisi 35°52,3''N, 27°45,0''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-china-inseln
   name: China-Inselchen
   kind: Inselgruppe
@@ -203,6 +273,13 @@ places:
   - Nisos Khina
   sections:
   - sec-03-02-prasonisi-und-die-suedliche-bank
+  position:
+    lat: 35.88
+    lon: 27.905
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-plimmiri-ort
   name: Plimmiri
   kind: Ort
@@ -210,11 +287,82 @@ places:
   - Plimiri
   sections:
   - sec-03-02-prasonisi-und-die-suedliche-bank
-
   position:
     lat: 35.9292
     lon: 27.8588
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-reede-von-rhodos
+  name: Reede von Rhodos
+  kind: Reede
+  sections:
+  - sec-01-02-aussenreede-und-nordkap
+  position:
+    lat: 36.44
+    lon: 28.235
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-lardos
+  name: Lardos
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.067
+    lon: 28.003
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-afandou
+  name: Afandou
+  kind: Bucht
+  sections:
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  position:
+    lat: 36.29
+    lon: 28.19
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kalithea
+  name: Kalithea
+  kind: Bucht
+  sections:
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  position:
+    lat: 36.337
+    lon: 28.208
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-agios-minas
+  name: Kap Agios Minas
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.35
+    lon: 27.88
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-katavia
+  name: Kap Katavia
+  kind: Kap
+  sections:
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+  position:
+    lat: 35.885
+    lon: 27.795
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

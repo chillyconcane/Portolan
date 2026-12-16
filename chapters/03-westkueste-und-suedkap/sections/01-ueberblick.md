@@ -12,24 +12,50 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Westküste und Langonia.
+Die Westküste von Rhodos von Kap Karavolas bis Trianda mit Langonia und den Gefahren vor der Küste beschreiben.
 
 ## Kurzbeschreibung
 
-Westküste und Langonia.
+Westküste im Sommer bei Westwind, im Winter bei Nordwest bis Südost unzugänglich; Kap Karavolas, Ktenies mit unreinem Grund, Bucht Apolakkia, Strongyli, Kap Armenistis; Kap Kopria mit Burgruine; Langonia mit Feuer und Mole; Kap Agios Minas mit Wrack; Kraftwerk Tholos; Sandstrand bis Kap Milon; Trianda als Winterankerplatz mit Brandung bei Nordwest.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 6.6, S. 104; Abschn. 6.8, S. 105 (PDF-S. 109–110): Zitate stimmig. Die gemeldete Windabweichung (W statt NW bei Trianda) ist kein Fehler: Westwind betrifft die ganze Westküste (Abschn. 6.2, S. 103, jetzt zitiert), Nordwest die Bucht von Trianda. Namensform Ktenies/Khtenies aufgenommen. Handprüfung: gefährliches Wrack bei Akra Agios Minas (fehlte im Band), Karavolas, Apolakkia, Armenistis, Kopria, Profitis Ilias ergänzt. Nicht zitierter Abschn. 6.7 (Chalki, Alimia, Tragousa) gehört zum Band Südlicher Dodekanes. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden): Skala Kamiros Fl.W 3 s, 36°16,3'N, 27°49,2'E (Nr. 20396, S. 350) liegt nahe der NGA-Lage von Langonia; Gleichsetzung nicht belegt, nicht übernommen. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.2/6.3, S. 103–104 (Wetter Westküste), 6.6, S. 104 (Karavolas, Ktenies, Apolakkia, Fourni, Strongyli, Armenistis, Turm), 6.8, S. 105 (Kopria, Kastello, Langonia, Profitis Ilias, Agios Minas, Wrack, Kalavarda, Fanes, Tholos, Trianda, Filerimos). Langonia im Feuerverzeichnis als Skala Kamiros; Hafen Fanes nur aus dem Feuerverzeichnis. Feuer Pub. 113 (Nov. 2025) Nr. 20396, 20398, 20398.1. Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht gefunden. Liegeplätze Langonia und Fanes nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Die Westküste ist im Sommer bei Westwind und im Winter bei Wind zwischen Nordwest und Südost kaum zugänglich.
+### Westküste
 
-Akra Karavolas (35°56'N, 27°43'E), 4 sm nordnordwestlich von Akra Prasonisi, ist ein markantes Vorgebirge; die Küste dazwischen ist steil und felsig. Das Felsinselchen Karavolas liegt 0,8 sm westsüdwestlich des Kaps. **Ktenies (Nisos Khtenies), ein niedriges, gezacktes Felsinselchen mit unreinem Grund ringsum, liegt etwa 1,8 sm vor der Küste, 3 sm nördlich von Akra Karavolas.** Zwischen Akra Karavolas und Akra Monolithos, 10,5 sm nördlich, liegt die Bucht von Apolakkia; das Felsinselchen Strongyli (75 m) liegt dicht westlich von Akra Monolithos. Bis Akra Armenistis (36°09'N, 27°41'E), dem ein Fels über Wasser vorgelagert ist, ist die Küste hoch, felsig und von kleinen, felsgesäumten Buchten eingeschnitten.
+Die Westseite von Rhodos ist im Sommer bei Westwind und im Winter bei Wind zwischen NW und SE unzugänglich.
 
-Akra Kopria (36°16'N, 27°48'E) liegt 9 sm nordöstlich von Akra Armenistis, dicht östlich davon eine auffällige Burgruine. Die kleine Bucht Langonia, 1 sm nordöstlich des Kaps, ist vor Westen geschützt; ein Feuer steht an der westlichen Einfahrtsspitze, eine Mole an der Westseite dient kleinen Fahrzeugen und Fähren. Kleine Fahrzeuge mit Ortskenntnis können hier ankern. Der bewaldete Profitis Ilias (799 m) mit Funkmast steht 6 sm östlich von Akra Kopria.
+### Kap Karavolas
 
-**Akra Agios Minas, 7 sm nordöstlich von Akra Kopria, trägt einen verfallenen Turm; etwa 0,2 sm vor der Küste, 0,5 sm westlich des Kaps, liegt ein gefährliches Wrack.** Beim Kraftwerk von Tholos, 5,5 sm nordöstlich von Akra Agios Minas, ragt ein L-förmiger Wellenbrecher mit Feuer 80 m nach Nordnordost; in seiner Nähe liegen zwei Unterwasserleitungen und mehrere Festmachetonnen. Von Akra Kopria bis Akra Milon ist die Küste auf 23 sm Sandstrand. Die Bucht von Trianda bietet ortskundigen Fahrzeugen im Winter einen Ankerplatz, doch Nordwestwind erzeugt dort schwere Brandung.
+Kap Karavolas (35°56′N 27°43′E), ein auffälliges Vorgebirge, liegt 4 sm NNW von Kap Prasonisi; die Küste dazwischen ist ein steiles Vorgebirge und meist kliffig. Das Felsinselchen Karavolas liegt 0,8 sm WSW des Kaps.
+
+### Ktenies
+
+Das niedrige Felsinselchen Ktenies liegt etwa 1,8 sm vor der Küste, 3 sm nördlich von Kap Karavolas. Es hat einen scharf gezackten Umriss und ist von unreinem Grund umgeben.
+
+### Kap Armenistis
+
+Die Bucht Apolakkia liegt zwischen Kap Karavolas und Kap Monolithos, 10,5 sm N. Das hohe, steile Kap Fourni springt 2 sm ESE von Kap Monolithos von der Nordseite der Bucht vor. Das Felsinselchen Strongyli, 75 m hoch, liegt dicht westlich von Kap Monolithos. Kap Armenistis (36°09′N 27°41′E) liegt 2,4 sm NNW von Kap Monolithos, ein Fels über Wasser davor; die Küste dazwischen ist hoch und felsig, mit kleinen, felsgesäumten Buchten. Ein auffälliger brauner Turm steht 2,7 sm NE des Kaps.
+
+### Kap Kopria
+
+Kap Kopria (36°16′N 27°48′E) liegt 9 sm NE von Kap Armenistis; die Küste dazwischen ist meist hoch und felsig. Dicht östlich des Kaps steht eine auffällige Burgruine. Das Dorf Kastello, 1,3 sm SE der Burg, ist von See kaum zu sehen, in seiner Nähe stehen aber mehrere auffällige Windmühlen. Der bewaldete Profitis Ilias, 799 m, mit einem auffälligen Funkmast steht 6 sm östlich von Kap Kopria.
+
+### Langonia
+
+Die kleine Bucht Langonia, 1 sm NE von Kap Kopria, ist gegen W geschützt. An der westlichen Einfahrtsspitze steht ein Feuer, von der Westseite der Bucht ragt eine Mole, die Kleinfahrzeuge und Fähren nutzen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht. Liegeplätze an der Mole sind hier noch nicht beschrieben.
+
+Langonia (Skala Kamiros) Feuer: Fl W 3s, 20 m, 8 sm (Stand 2025).
+
+### Kap Agios Minas
+
+Kap Agios Minas, 7 sm NE von Kap Kopria, trägt eine Turmruine; etwa 0,2 sm vor der Küste, 0,5 sm westlich des Kaps, liegt ein gefährliches Wrack. Das Dorf Kalavarda liegt 1,5 sm östlich des Kaps, an seinem Ostende eine auffällige weiße Kirche; beim Dorf Fanes, 3 sm ENE des Kaps, steht eine einzelne Windmühle, davor ein kleiner Hafen zwischen zwei Molen mit Feuern. Beim Dorf Tholos, 5,5 sm NE von Kap Agios Minas, steht ein auffälliges Kraftwerk; ein L-förmiger Wellenbrecher mit Feuer ragt dort 80 m nach NNE, in seiner Nähe liegen zwei Unterwasserleitungen und mehrere Festmachetonnen.
+
+Fanes, Westmolenkopf Feuer: Fl G 3s, 6 m, 3 sm. Ostmolenkopf Feuer: Fl R 3s, 6 m, 3 sm (Stand 2025).
+
+### Trianda
+
+Von Kap Kopria bis Kap Milon, 23 sm ENE, ist die Küste Sandstrand. Die Bucht Trianda liegt 3,2 sm ENE des Dorfes Kremasti, das Dorf Trianda 0,5 sm südlich ihrer westlichen Einfahrtsspitze. Der bewaldete Hügel Filerimos mit einer Festungsruine und Türmen steht 1 sm südlich von Trianda und ist auffällig. Die Bucht gibt ortskundigen Fahrzeugen im Winter einen Ankerplatz; Nordwestwind soll darin aber schwere Brandung erzeugen.

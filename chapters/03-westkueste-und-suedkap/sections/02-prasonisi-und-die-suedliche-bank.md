@@ -12,26 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Prasonisi und die südliche Bank.
+Kap Prasonisi, die Bank südlich von Rhodos, die China-Inselchen und die Südküste bis Plimmiri und Lachania beschreiben.
 
 ## Kurzbeschreibung
 
-Prasonisi und die südliche Bank.
+Kap Prasonisi oft für eine Insel gehalten, Feuer; Bank unter 200 m bis 8 sm SSW mit Strom nach NW und Kreuzsee; China-Inselchen 7,5 sm östlich, nachts gefährlich; Kap Katavia mit 4,6-m-Stelle; Kap Vigli mit schwarzem Turm; Kap Istros mit Wrack; Plimmiri mit Pier und Ankerplätzen 10 bis 12 m; Gennadi-Küste bis Kap Merminga.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 6.2–6.3, S. 103–104 (PDF-S. 108–109): Zitat stimmig, 5 von 5 Zahlenangaben bestätigt. Handprüfung: Akra Vigli mit unreinem Grund (fehlte), Nachtgefahr der China-Inselchen, Feuer Prasonisi und Ankerplatz zwischen Istros und Lachania ergänzt. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 20388, S. 350 (PDF-S. 382): Fl(4)W 30 s, 61 m, 17 sm; Bauwerk 46 ft = 14 m wie NGA; Position 35°52,3'N, 27°45,0'E, 0,3 sm von der NGA-Angabe. Zweitquelle (ergänzend): allovergreece.com, Leuchtturm Prasonisi, abgerufen 05.12.2026: vier weiße Blitze alle 30 s, 17 sm, Turm 11 m, Feuerhöhe 65 m (weicht von 14 m/61 m ab). Natura-2000-Status von Prasonisi nur aus Wikipedia, amtlich (EEA) nicht bestätigt, nicht übernommen. Quellfoto „Akra Prasonisi Light“ (PDF-S. 108) byte-gleich unter research/graphics. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.3, S. 103–104 (Prasonisi, Feuerbauwerk, Bank, Strom, China, Katavia, Vigli, Istros, Wrack, Plimmiri, Ankerplätze, Lachania, Gennadi-Küste). Feuer Pub. 113 (Nov. 2025) Nr. 20388. Keine Freigabe.
 
 ## Manuskript
 
+### Kap Prasonisi
 
 ![](bild:img-akra-prasonisi-light-aufnahme-aus-der-qu)
-Akra Prasonisi (35°52'N, 27°45'E), die Südwestspitze von Rhodos, ist ein felsiger Vorsprung, der über einen niedrigen Sandhals mit der Insel verbunden ist und oft für eine Insel gehalten wird. Das Feuer steht auf einem 14 m hohen, markanten Bauwerk; die Feuerliste von 2011 nennt Fl(4)W 30 s, 61 m, 17 sm, sichtbar 273°–179°. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
 
-**Eine Bank unter 200 m reicht bis 8 sm südsüdwestlich von Akra Prasonisi. Der dort nach Nordwest setzende Strom von 0,7 bis 1,5 kn erzeugt bei Nordwestwind eine Kreuzsee, die tief beladenen kleinen Fahrzeugen gefährlich wird.**
+Kap Prasonisi (35°52′N 27°45′E), die Südwestspitze von Rhodos, ist das seewärtige Ende einer felsigen Halbinsel, die über einen niedrigen, sandigen Isthmus mit der Insel verbunden ist; es wird oft für eine Insel gehalten. Das Feuer steht auf einem auffälligen, 14 m hohen Bauwerk. Eine Bank mit weniger als 200 m reicht bis 8 sm SSW des Kaps. Über ihr setzt ein Strom mit 0,7 bis 1,5 kn nach NW, der bei Nordwestwind eine Kreuzsee aufwirft.
 
-**Die China-Inselchen (Nisos Khina), 7,5 sm östlich von Akra Prasonisi, sind zwei kleine, steile Felsen von 2 bis 4 m Höhe; bei schlechter Sicht sind sie am Tag schwer zu sehen, nachts gefährlich.** Akra Katavia (Akra Katabia) liegt 2,3 sm ostnordöstlich von Akra Prasonisi, 0,6 sm östlich davon eine Stelle mit 4,6 m. Akra Vigli, 2,8 sm weiter ostnordöstlich, ist eine niedrige Spitze mit unreinem Grund davor und einem markanten schwarzen Turm.
+Kap Prasonisi Feuer: Fl(4) W 30s, 61 m, 17 sm (Stand 2025).
 
-Akra Istros, 1 sm nordöstlich von Akra Vigli, ist weißlich, mit einem 50 m hohen Hügel daneben. **Etwa 0,2 sm südwestlich des Kaps liegt ein gefährliches Wrack.** Plimmiri (Plimiri) dicht westlich des Kaps ist an kleinen Gebäuden in einer weißen Mauer zu erkennen; die kleine Pier dient kleinen Fahrzeugen. Geankert wird auf 10 m Sand etwa 400 m südsüdwestlich der Pier oder auf 10–12 m vor der Bucht zwischen Akra Istros und Akra Lachania, 2,5 sm nordöstlich.
+### China-Inselchen
+
+Die China-Inselchen liegen 7,5 sm östlich von Kap Prasonisi: zwei kleine, steile Felsen von 2 bis 4 m Höhe. Bei schlechter Sicht sind sie am Tag schwer auszumachen, nachts sind sie gefährlich.
+
+### Kap Katavia
+
+Kap Katavia liegt 2,3 sm ENE von Kap Prasonisi; etwa 0,6 sm östlich des Kaps liegt eine Untiefe mit 4,6 m. Kap Vigli, 2,8 sm ENE von Kap Katavia, ist eine niedrige Spitze mit unreinem Grund davor und einem auffälligen schwarzen Turm. Kap Istros, 1 sm NE von Kap Vigli, ist weißlich, daneben steht ein 50 m hoher Hügel; etwa 0,2 sm SW des Kaps liegt ein gefährliches Wrack.
+
+### Plimmiri
+
+Das Dorf Plimmiri steht dicht westlich von Kap Istros und ist an einigen kleinen Gebäuden innerhalb einer weißen Mauer zu erkennen. Davor liegt eine kleine Pier für Kleinfahrzeuge. Geankert wird auf 10 m über Sand etwa 400 m SSW der Pier oder auf 10 bis 12 m vor der Bucht zwischen Kap Istros und Kap Lachania, 2,5 sm NE. Das Dorf Lachania, 1,5 sm westlich des Kaps, ist an mehreren Windmühlen zu erkennen. Von Kap Lachania läuft die gerade Küste von Gennadi 6,5 sm NNE bis Kap Merminga.

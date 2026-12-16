@@ -12,24 +12,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ostküste zwischen Sommerlee und Wintersee.
+Die Ostküste von Rhodos zwischen Lindos und Kap Voudi mit ihren Buchten, Landmarken und Untiefen beschreiben.
 
 ## Kurzbeschreibung
 
-Ostküste zwischen Sommerlee und Wintersee.
+Ostküste im Sommer geschützt, im Winter bei Südost unzugänglich; Viglika als Winterankerplatz 12 bis 35 m, Malonas schlecht; Kap Vagia mit Tsambika; Afandou mit 6,7-m-Stelle; Kalithea mit Felsflecken und Hafen; Kap Voudi, Koskinou, Kraftwerk mit Tonnen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 6.2, S. 103; Abschn. 6.4–6.5, S. 104 (PDF-S. 108–109): Zitate stimmig, 3 von 3 Angaben bestätigt. Handprüfung: Flachstellen Afandou (6,7 m) und Kalithea (12 m) mit Lage ergänzt (als „ohne Ortsbezug“ gemeldet), dazu Viglika als Winterankerplatz, Landmarken Tsambika, Ladiko, Koskinou. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 20435.6–20435.7, S. 351: Molenfeuer „Ormos Kalithion“ 36°20,2'N, 28°12,5'E; in der NGA kein Hafen dort beschrieben, nicht übernommen, für die Redaktion vorgemerkt. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.2/6.3, S. 103–104 (Wetter Ostküste, Afandou, Ladiko, Kalithea, Kap Voudi, Koskinou, Kraftwerk), 6.4, S. 104 (Agios Aimilianos, Archangelos, Viglika, Malonas), 6.5, S. 104 (Kap Vagia, Tsambika, Funkmasten 1990). Hafen in der Bucht Kalithea nur aus dem Feuerverzeichnis. Feuer Pub. 113 (Nov. 2025) Nr. 20435.6, 20435.7. Häfen der Ostküste (Kalithea, Kolymbia) nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Im Sommer schützt die Ostküste vor dem fast beständigen West- bis Nordwestwind; dieser kann jedoch so kräftig wehen, dass keine Verbindung zum Land möglich ist. Im Winter macht Südostwind die Küste zeitweise unzugänglich.
+### Ostküste
 
-Zwischen Akra Agios Aimilianos, 3 sm nördlich von Akra Lindhos, und Akra Archangelos (Akra Arkhangelos) schneidet eine Bucht aus zwei Teilbuchten in die Küste ein. Ormos Viglika im Süden ist nach Nordost und Ost offen, gilt aber im Winter als sicherer Ankerplatz; am besten liegt man im Südwestteil auf 12–35 m Schlick. Ormos Malonas im Norden ist ein schlechter Ankerplatz; an seiner Südwestseite steht eine auffällige Burgruine.
+Im Sommer weht der Westwind fast ständig, die Ostküste gibt dann Schutz; zuweilen weht er aber so heftig, dass keine Verbindung zum Land möglich ist. Im Winter macht Südostwind die Ostküste unzugänglich.
 
-Weiter nördlich ist der 305 m hohe Tsambika (Oros Tsambikas), 1,5 sm südwestlich von Akra Vagia (36°15'N, 28°10'E), eine gute Landmarke. **In der Bucht von Afandou liegt 0,6 sm vor dem Sandstrand, 1,2 sm nordnordöstlich von Akra Vagia, eine Stelle mit 6,7 m.** Akra Ladiko (164 m) trägt ein weißes Haus, das von Norden nicht zu sehen sein soll. **Der Südteil der Bucht von Kalithea (Kolpos Kalithion) ist mit flachen Felsstellen durchsetzt; eine abgesetzte Stelle mit 12 m liegt etwa 2 sm nordnordöstlich von Akra Ladiko.**
+### Viglika
 
-Akra Voudi (36°23'N, 28°15'E) ist eine niedrige, felsige Spitze; Koskinou 1,5 sm westlich ist an Glockenturm und Windmühlen zu erkennen. 2,5 sm nördlich von Akra Voudi steht ein auffälliges Kraftwerk mit zwei Auslaufleitungen und mehreren Festmachetonnen davor. Die einzelnen Buchten lassen sich daher nicht zu einem pauschalen Ostküstenankerplatz zusammenfassen.
+Die Küste zwischen Kap Agios Aimilianos, 3 sm nördlich von Kap Lindos, und Kap Archangelos, 5,2 sm NNE, bildet eine Bucht aus zwei Teilen. Die Bucht Viglika im südlichen Teil ist nach NE und E offen, gilt aber im Winter als sicherer Ankerplatz; am besten liegt man im Südwestteil auf 12 bis 35 m über Schlick. Die Bucht Malonas im nördlichen Teil ist kein guter Ankerplatz; an ihrer Südwestseite steht eine auffällige Burgruine.
+
+### Kap Vagia
+
+Kap Vagia (36°15′N 28°10′E) liegt 4,5 sm NNE von Kap Archangelos. Der Tsambika, 305 m, steht 1,5 sm SW des Kaps und ist auffällig; 1 sm NW des Kaps sollen mehrere Funkmasten stehen.
+
+### Afandou
+
+Die Bucht Afandou öffnet sich zwischen Kap Vagia und Kap Ladiko, 4,5 sm NNE, und hat sandige Ufer. Etwa 0,6 sm vor der Küste, 1,2 sm NNE von Kap Vagia, liegt eine Untiefe mit 6,7 m. Kap Ladiko, 164 m hoch, trägt ein weißes Haus, das von N nicht zu sehen sein soll.
+
+### Kalithea
+
+Die Bucht Kalithea öffnet sich nördlich von Kap Ladiko. Ihr Südteil ist mit flachen Felsflecken durchsetzt, eine einzelne Untiefe mit 12 m liegt etwa 2 sm NNE von Kap Ladiko. In der Bucht liegt ein kleiner Hafen zwischen zwei Molen mit Feuern. Zufahrt, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+Kalithea, Innenmolenkopf Feuer: Fl G 3s, 8 m, 3 sm. Außenmolenkopf Feuer: Fl R 3s, 8 m, 3 sm (Stand 2025).
+
+### Kap Voudi
+
+Kap Voudi (36°23′N 28°15′E), 3,8 sm NNE von Kap Ladiko, ist eine niedrige, felsige Spitze. Das Dorf Koskinou, 1,5 sm westlich, ist an einem auffälligen Glockenturm und mehreren Windmühlen zu erkennen; 0,5 sm westlich des Dorfes steht ein Funkmast auf einer Anhöhe. An der Küste 2,5 sm nördlich von Kap Voudi steht ein auffälliges Kraftwerk, davor zwei Auslaufleitungen und mehrere Festmachetonnen.

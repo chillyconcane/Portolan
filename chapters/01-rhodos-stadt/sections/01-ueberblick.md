@@ -12,24 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Rhodos-Stadt: drei Hafenbecken.
+Den Hafen Rhodos mit seinen drei Becken Mandraki, Emborikos und Akandia und den Landmarken der Altstadt beschreiben.
 
 ## Kurzbeschreibung
 
-Rhodos-Stadt: drei Hafenbecken.
+Drei Becken hinter Wellenbrechern; Mandraki mit 720 m Kai und 3 bis 6 m für Kleinfahrzeuge und Yachten; Emborikos als Handelshafen bis 9,7 m Tiefgang; Akandia außen 7 bis 18 m, innen versandend; Landmarken Markt, Glockenturm, Fort Agios Nikolaos mit Feuer, Turm Agios Angelos, Windmühlen; UKW 12, Lotsenpflicht für ausländische Schiffe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 6.9, S. 105–106 (PDF-S. 110–111): Zitat stimmig, 3 von 3 Zahlenangaben mit Ort und Seite bestätigt. Handprüfung: Manuskript aus Abschn. 6.9 ergänzt (Kailänge Mandraki, Tiefgang Emborikos, Landmarken S. 106). Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 20412–20434, S. 351 (PDF-S. 383): Agios Nikolaos Fl(2)W 12 s, Mandraki-Molen F.G/F.R; dort zusätzlich Feuer für Emborikos und Akandia, nicht übernommen. Punkt 9: Hafenamt amtlich geprüft bei der Hellenischen Küstenwache (hcg.gr, Liste der Hafenbehörden, abgerufen 05.12.2026): Telefon und E-Mail wie oben; NGA-Kontakttabelle S. 106 mit falscher Landesvorwahl „90-2241-028666“. UKW 12 nur aus NGA und einer nicht amtlichen Kanalliste (allovergreece). Hinweise ohne amtliche Bestätigung, nicht übernommen: Liegegebühren der Marina Mandraki laut Lokalpresse (Dimokratiki, 16. und 30.10.2025) mit Beschluss 116/2025 des Gemeindlichen Hafenfonds Südlicher Dodekanes stark erhöht, Diavgeia-Text nicht eingesehen; Rhodes Marina südlich der Stadt (UKW 71 laut Plattformen) fehlt in der NGA. Lotsenpflicht der NGA („all foreign vessels“) für Yachten ungeprüft. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen und Kontaktdaten aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.9, S. 105–107 (drei Becken, Mandraki, Akandia, Emborikos, Altstadt, Landmarken, Lotsen, UKW). Position des Hafens aus Abschn. 6.8, S. 105. Feuer Pub. 113 (Nov. 2025) Nr. 20416, 20428, 20432, 20434. Liegeplätze und Gebühren für Yachten in Mandraki und Lotsenpflicht für Yachten nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der Hafen von Rhodos (Limin Rodhou, 36°27'N, 28°14'E) besteht aus drei durch Wellenbrecher geschützten Becken. Mandraki (Limenas Mandhraki) ist das westliche, innere Becken mit 720 m Kai und 3–6 m Wassertiefe längsseits; es dient vorwiegend kleinen Fahrzeugen und Yachten. Emborikos bildet den zentralen Handelshafen für Fahrzeuge bis 9,7 m Tiefgang. Akandia ist das östliche, äußere Becken: außen 7–18 m, ufernäher weniger als 9 m; der Innenbereich ist versandungsanfällig.
+### Hafen Rhodos
 
-Die ummauerte Altstadt steigt wie ein Amphitheater vom Ufer an, die Neustadt umschließt sie. Bei der Ansteuerung fallen das Marktgebäude mit grünem Dach und Mittelkuppel an der Südwestseite von Mandraki auf, ein Glockenturm 250 m nördlich davon, das Fort Agios Nikolaos auf dem südöstlichen Wellenbrecher von Mandraki, der 27 m hohe Turm Agios Angelos 0,4 sm südöstlich des Forts und drei Windmühlen auf dem Wellenbrecher 200 m südlich des Forts. Das Hafenfeuer steht auf einem Turm des Forts.
+Der Hafen Rhodos (36°27′N 28°14′E) besteht aus drei Becken, die Wellenbrecher schützen. Die ummauerte Altstadt steigt wie ein Amphitheater sanft vom Ufer an, um sie herum ist die Neustadt mit Kathedrale und Gouverneurspalast gebaut. Auffällige Landmarken sind das Marktgebäude mit grünem Dach und Mittelkuppel an der Südwestseite von Mandraki, ein Glockenturm 250 m nördlich davon, das Fort Agios Nikolaos auf dem südöstlichen Wellenbrecher von Mandraki, 250 m östlich des Glockenturms, der 27 m hohe Turm Agios Angelos auf der Pier 0,4 sm SE des Forts und drei Windmühlen auf dem Wellenbrecher 200 m südlich des Forts. Auf einem Turm des Forts steht das Hafenfeuer.
 
-Die Feuerliste von 2011 führt für Agios Nikolaos Fl(2)W 12 s, 24 m, 11 sm, für die Molenköpfe von Mandraki F.G (West) und F.R (Ost), je 6 m, 2 sm. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
+Für alle ausländischen Schiffe gilt Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 erreichbar und kommen meist etwa 1 sm vor der Hafeneinfahrt an Bord. Auch das Hafenamt hört UKW-Kanal 12 (Stand 2026).
 
-Zuständig ist das Zentrale Hafenamt Rhodos (Kentriko Limenarchio Rodou) der Hellenischen Küstenwache, nach der NGA auf UKW-Kanal 12. Die Küstenwache nennt Telefon +30 22410 28666 und rodos@hcg.gr (Stand 05.12.2026); die Rufnummer in der NGA trägt die Landesvorwahl 90 statt 30.
+Agios Nikolaos Feuer: Fl(2) W 12s, 24 m, 11 sm (Stand 2025).
+
+### Mandraki
+
+Mandraki ist das westliche, innere Becken. Es hat insgesamt 720 m Kai mit 3 bis 6 m Wasser und wird meist von Kleinfahrzeugen und Yachten genutzt. Liegeplätze, Vergabe und Gebühren für Yachten sind hier noch nicht beschrieben.
+
+### Emborikos
+
+Emborikos, der Handelshafen, ist das mittlere Becken und nimmt Schiffe bis 9,7 m Tiefgang auf.
+
+Emborikos, Ostmole Feuer: Fl R 2s, 8 m, 4 sm. Wellenbrecherkopf Feuer: Fl G 2s, 12 m, 4 sm (Stand 2025).
+
+### Akandia
+
+Akandia ist das östliche, äußere Becken mit 7 bis 18 m im äußeren Teil und weniger als 9 m zum Ufer hin; der innere Teil versandet leicht. Es nimmt Schiffe bis 9,8 m Tiefgang auf und dient Zementfrachtern, Kreuzfahrtschiffen, Schnellfähren und Marineschiffen.
+
+Akandia, Ostmolenkopf Feuer: Fl R 5s, 6 m, 6 sm (Stand 2025).

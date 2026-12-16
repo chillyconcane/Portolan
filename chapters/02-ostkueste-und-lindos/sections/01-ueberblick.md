@@ -12,22 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Lindos und seine Riffanfahrt.
+Lindos mit seinem Naturhafen, die Pendanisos-Felsen, Paximada und die Bucht Lardos beschreiben.
 
 ## Kurzbeschreibung
 
-Lindos und seine Riffanfahrt.
+Naturhafen Lindos nördlich von Kap Soumani mit 5 bis 7,3 m nur für ortskundige Kleinfahrzeuge, Burg auf dem Felsberg; Bucht Agios Nikolaos mit den zwei Felsgruppen Pendanisos und Untiefen 6,1 bis 14,3 m; Kap Lindos mit Turmruine; Paximada mit Feuer; Bucht Lardos nach S offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 6.4, S. 104 (PDF-S. 109): Zitat stimmig, 2 von 2 Zahlenangaben bestätigt. Handprüfung: Lage der Pendanisos-Felsen (Abschn. 6.4, als „Thema im Band, ohne Ortsbezug“ gemeldet) mit Peilung und Abstand ergänzt, dazu Einfahrt, Untiefen 11,6 m und 14,3 m, Akra Lindhos und Ormos Lardhos aus Abschn. 6.3. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 20440, S. 351 (PDF-S. 383): Paximadha Fl.WR 4 s, 24 m, 9/6 sm; Ormos Lardhos Fl.G (Nr. 20436) nicht übernommen. Kein Feuer für Limin Lindhos in der Feuerliste 2011. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.4, S. 104 (Paximada, Bucht Agios Nikolaos, Pendanisos, Untiefen, Lindos, Burg), 6.3, S. 103–104 (Kap Lindos, Lardos, Kap Gennadi, Kap Merminga). Feuer Pub. 113 (Nov. 2025) Nr. 20436, 20440. Liegeplätze in Lindos und Hafen Lardos nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Limin Lindhos (36°06'N, 28°05'E) ist eine Bucht, die einen Naturhafen bildet; die Einfahrt liegt 0,9 sm nördlich von Akra Soumani. Zwei Inselchen liegen dicht vor der Nordseite der Zufahrt, am Kopf der Bucht zweigen zwei kleine Buchten nach Nordwesten und Südwesten ab. Im Hafen stehen 5–7,3 m; die NGA hält ihn nur für kleine Fahrzeuge mit Ortskenntnis für zugänglich. Lindos liegt an der Nord- und Westseite eines felsigen Bergs südlich des Hafens, auf dessen Gipfel die weithin sichtbare Burg steht.
+### Lindos
 
-**Südlich der Einfahrt liegen zwischen Akra Lindhos und Akra Soumani die Pendanisos-Felsen, zwei Gruppen über Wasser:** die nördliche, ein großer und ein kleiner Fels, auf einer Untiefe 0,5 sm südsüdöstlich von Akra Soumani, die südliche aus drei Felsen 0,3 sm nördlich von Akra Lindhos. Eine abgesetzte Stelle mit 6,1 m liegt etwa 1,5 sm südöstlich von Akra Soumani, weitere Stellen mit 11,6 m und 14,3 m 0,3 sm nordnordwestlich und 0,4 sm südsüdöstlich davon. Burg und hohe Ufer allein legen keinen freien Einfahrtsweg fest.
+Der Naturhafen Lindos (36°06′N 28°05′E) ist ein Einschnitt, dessen Einfahrt 0,9 sm nördlich von Kap Soumani liegt. Zwei Inselchen liegen dicht unter Land an der Nordseite der Zufahrt; im Scheitel zweigen zwei kleine Buchten nach NW und SW ab. Im Hafen sind 5 bis 7,3 m Wasser, er ist aber nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Das Dorf Lindos steht an der Nord- und Westseite eines Felsbergs südlich des Hafens, auf seinem Gipfel eine auffällige Burg. Liegeplätze und Ankergrund im Hafen sind hier noch nicht beschrieben.
 
-Akra Lindhos ist das Südostende eines hohen, flachen Vorgebirges mit einem verfallenen Turm. Der hohe, steile Fels Paximada (Vrakhos Paximadha, 36°01'N, 28°05'E) liegt 2 sm südlich davon und trägt ein Feuer, nach der Feuerliste von 2011 Fl.WR 4 s, 24 m, 9/6 sm. Westlich von Akra Lindhos öffnet sich die Bucht von Lardos (Ormos Lardhos) nach Süden. Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
+### Pendanisos
+
+Die Bucht Agios Nikolaos liegt zwischen Kap Lindos und Kap Soumani, 1,5 sm N. In ihrer Zufahrt liegen die Pendanisos-Felsen, zwei Gruppen von Felsen über Wasser. Die nördliche, ein großer und ein kleiner Fels, liegt auf einer Untiefe 0,5 sm SSE von Kap Soumani, die südliche aus zwei großen und einem kleinen Fels 0,3 sm nördlich von Kap Lindos. Eine einzelne Untiefe mit mindestens 6,1 m liegt etwa 1,5 sm SE von Kap Soumani, zwei weitere mit 11,6 m und 14,3 m 0,3 sm NNW und 0,4 sm SSE davon. Kap Lindos ist das Südostende eines hohen, flachen Vorgebirges mit einer Turmruine.
+
+### Paximada
+
+Der hohe, steil aus dem Wasser ragende Fels Paximada (36°01′N 28°05′E) liegt 2 sm südlich von Kap Lindos und trägt ein Feuer.
+
+Paximada Feuer: Fl WR 4s, 24 m (Stand 2025).
+
+### Lardos
+
+Die Bucht Lardos ist nach S offen und öffnet sich zwischen Kap Merminga und Kap Lindos, 6 sm E. Das auffällige Kap Gennadi mit einigen Häusern liegt 1,7 sm WNW von Kap Lindos. Liegeplätze am Hafen Lardos sind hier noch nicht beschrieben.
+
+Lardos Feuer: Fl G 3s, 9 m, 3 sm (Stand 2025).
