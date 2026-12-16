@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Reede und Verkehrsräume.
+Ansteuerung, Pflichtfahrwasser, Höchstgeschwindigkeit, Reede, Verbotsflächen und die Sonderregeln für Sportboote in Bastia beschreiben.
 
 ## Kurzbeschreibung
 
-Reede und Verkehrsräume.
+Pflichtfahrwasser für Gefahrgutschiffe, Zufahrt für andere südlich davon, 20 kn im Umkreis von 1 sm, Ankerplatz in der Anse de Porto Vecchio bei Westwind, Verbotsflächen und Kompassabweichung an den Stromkabeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247–249, 263; PDF-Seiten 254–256, 270.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln in der Hafenzufahrt Bastia). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.5, S. 264. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
 ## Manuskript
 
-Die NGA beschreibt in Anse de Porto Vecchio südlich des Vieux-Port einen Reedeplatz auf 15–30 m für Westwind. Vor dem Ankern verlangt sie eine Sichtprüfung des Grundes zum Schutz der Lebensgemeinschaften. In den Hafenzufahrten liegen Anker-, Fischerei- und Tauchverbotsflächen. Vor dem Handelshafen sind Sonderzufahrten für Gefahrgutschiffe und andere Fahrzeuge getrennt; die für große Handelsschiffe angeführten Tiefen gelten nicht für die Marinas. Südlich der Stadt können im Bereich der anlandenden Stromkabel magnetische Abweichungen bis 2°30′ auftreten.
+### Bastia
 
-Für die Zufahrt und die Ankerflächen von Bastia gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
+Ein Pflichtfahrwasser für Schiffe über 1600 BRZ mit Kohlenwasserstoffen oder Gefahrgut beginnt 7 sm östlich des Hafens; seine Grenzen zeigt die Seekarte. Andere Fahrzeuge laufen auf einem Zufahrtsweg südlich davon an. Innerhalb von 1 sm um den Hafen gilt eine Höchstgeschwindigkeit von 20 kn. Lotsenpflicht besteht für Schiffe ab 45 m Länge; Hafenmeisterei und Lotsen sind über UKW-Kanal 12 und 16 erreichbar.
+
+In der Zufahrt und auf den Ankerflächen von Bastia halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht. Sportboote fahren dort nur, um ein- oder auszulaufen oder einen Ankerplatz einzunehmen; Schwimmen, Tauchen und Windsurfen sind verboten. In den Zufahrten liegen außerdem Anker-, Fischerei- und Tauchverbotsflächen, die in der Seekarte eingetragen sind.
+
+Bei Westwind ankert man in der Anse de Porto Vecchio, einer Bucht etwa 0,4 sm südlich des Vieux-Port, auf 15 bis 30 m. Vor dem Ankern prüft man den Grund mit dem Auge, um die Lebensgemeinschaften am Boden zu schonen. Dicht östlich liegt ein Wartegebiet für die Berufsschifffahrt. Innerhalb von 1 sm um die Stromkabel, die 2 sm südlich der Stadt an Land gehen, kann der Kompass bis 2,5° abgelenkt werden.

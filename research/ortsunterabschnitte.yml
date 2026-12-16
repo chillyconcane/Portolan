@@ -1,0 +1,66 @@
+datum: '2026-12-15'
+quellcommit: b3048c705cd0b1ea6f4a6cd874977b8aeb6326b7
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-nonza
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/01-ueberblick.md
+  ueberschrift: Nonza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-centuri
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/01-ueberblick.md
+  ueberschrift: Centuri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-centuri
+  abschnitt: sec-01-02-ankergrund-und-vorgelagerte-baenke
+  pfad: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/02-ankergrund-und-vorgelagerte-baenke.md
+  ueberschrift: Centuri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hautfond-de-centuri
+  abschnitt: sec-01-02-ankergrund-und-vorgelagerte-baenke
+  pfad: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/02-ankergrund-und-vorgelagerte-baenke.md
+  ueberschrift: Hautfond de Centuri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-giraglia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-giraglia-und-macinaggio/sections/01-ueberblick.md
+  ueberschrift: Giraglia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sainte-marie
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-giraglia-und-macinaggio/sections/01-ueberblick.md
+  ueberschrift: Sainte-Marie
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-macinaggio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-giraglia-und-macinaggio/sections/01-ueberblick.md
+  ueberschrift: Macinaggio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iles-finocchiarola
+  abschnitt: sec-02-02-schutzinseln-am-kap
+  pfad: chapters/02-die-giraglia-und-macinaggio/sections/02-schutzinseln-am-kap.md
+  ueberschrift: Îles Finocchiarola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bastia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-bastia/sections/01-ueberblick.md
+  ueberschrift: Bastia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bastia
+  abschnitt: sec-03-02-reede-und-verkehrsraeume
+  pfad: chapters/03-bastia/sections/02-reede-und-verkehrsraeume.md
+  ueberschrift: Bastia
+  ebene: 3
+  bezug: ausgearbeitet

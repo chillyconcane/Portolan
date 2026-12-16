@@ -1,37 +1,32 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-centuri
-  name: "Centuri"
-  kind: "Ort"
+  name: Centuri
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
   position:
     lat: 42.9606
     lon: 9.3682
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-ankergrund
-  name: "Ankergrund"
-  kind: "Ort"
-  sections:
-  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-giraglia
-  name: "Giraglia"
-  kind: "Ort"
+  name: Giraglia
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 43.0250
+    lat: 43.025
     lon: 9.4067
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-macinaggio
-  name: "Macinaggio"
-  kind: "Ort"
+  name: Macinaggio
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -40,36 +35,53 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sainte-marie
-  name: "Sainte-Marie"
-  kind: "Ort"
+  name: Sainte-Marie
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
-- id: pl-schutzinseln-am-kap
-  name: "Schutzinseln am Kap"
-  kind: "Ort"
-  sections:
-  - sec-02-02-schutzinseln-am-kap
 - id: pl-bastia
-  name: "Bastia"
-  kind: "Ort"
+  name: Bastia
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  - sec-03-02-reede-und-verkehrsraeume
   position:
     lat: 42.6975
     lon: 9.4498
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-drei-getrennte-hafenbereiche
-  name: "Drei getrennte Hafenbereiche"
-  kind: "Hafen"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-nonza
+  name: Nonza
+  kind: Ort
   sections:
-  - sec-03-01-ueberblick
-- id: pl-verkehrsraeume
-  name: "Verkehrsräume"
-  kind: "Ort"
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.78333
+    lon: 9.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.42, S. 263, PDF-S. 270: 42°47''N., 9°21''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-hautfond-de-centuri
+  name: Hautfond de Centuri
+  kind: Untiefengebiet
   sections:
-  - sec-03-02-reede-und-verkehrsraeume
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+- id: pl-iles-finocchiarola
+  name: Îles Finocchiarola
+  kind: Insel
+  sections:
+  - sec-02-02-schutzinseln-am-kap
+  position:
+    lat: 42.98333
+    lon: 9.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.4, S. None, PDF-S. 263: 42°59''N., 9°28''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

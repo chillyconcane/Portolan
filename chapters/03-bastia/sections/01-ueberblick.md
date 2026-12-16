@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Drei getrennte Hafenbereiche.
+Die Ostseite des Cap Corse südlich von Capo Sagro und Bastia mit seinen drei Hafenbereichen, Landmarken, Feuern und Wind beschreiben.
 
 ## Kurzbeschreibung
 
-Drei getrennte Hafenbereiche.
+Capo Sagro mit Feuer, Erbalunga und Miomo; Bastia mit Handelshafen Saint-Nicolas, Vieux-Port und Yachthafen Toga, Landmarken Le Pigno und Sainte-Marie, heftiger Libeccio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247–249, 263; PDF-Seiten 254–256, 270.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.4, S. 263–264; 11.5, S. 264. Feuer Pub. 113 (Nov. 2025) Nr. 8108, 8110, 8110.5, 8112, 8116, 8120, 8124. Keine Freigabe.
 
 ## Manuskript
 
-Bastia besitzt drei räumlich und funktional getrennte Häfen: Port Saint-Nicolas dient dem Handels- und Fährverkehr, Vieux-Port im Süden Fischerei und Freizeitbooten, Toga im Norden Yachten und Kleinfahrzeugen. Die Berge des Cap Corse steigen unmittelbar hinter dem schmalen Stadtstreifen an. Le Pigno mit seinem markanten Mast und die Kirche Sainte-Marie in der Zitadelle bilden größere Landmarken. Der Libeccio aus West bis Südwest kann hier besonders heftig wehen. Gezeiten und regelmäßiger Strom sind gering; der Wasserstand wird wesentlich durch Wind beeinflusst.
+Capo Sagro liegt 11 sm südlich der Finocchiarola-Inseln und trägt das Feuer Fl(3) W 12s, 12 sm (Stand 2025); dicht nördlich steht eine Signalstation, und 1,5 sm westlich steigt der Mont Merizatodio steil auf 778 m. Das Dorf Erbalunga liegt 1,5 sm südsüdwestlich auf der Südseite einer felsigen Spitze mit einer Turmruine. 2 sm weiter südlich steht die Tour de Miomo über einem kleinen Strand. Die Pointe Toga, 2 sm südlich davon, ist an einem großen Stahlwerk zu erkennen.
+
+### Bastia
+
+Bastia ist der wichtigste Handelshafen Korsikas und hat drei getrennte Hafenbereiche: in der Mitte Port Saint-Nicolas für Handels- und Fährschiffe, im Süden den Vieux-Port für Fischer und Sportboote und im Norden den Yachthafen Toga. Unmittelbar hinter dem schmalen Küstenstreifen der Stadt steigen die Berge des Cap Corse an; Le Pigno, 2,5 sm landeinwärts, trägt einen auffälligen Mast, und die Turmspitze der Kirche Sainte-Marie in der Zitadelle am Südende der Stadt ist von See gut zu sehen.
+
+Der Molenkopf von Toga zeigt Q R und Q G (Stand 2025). Am Handelshafen trägt die Jetée Saint-Nicolas Q G 1,2s, 11 sm, die Jetée du Dragon an ihrem Nordkopf Q R 1,2s; der Vieux-Port ist mit Fl(2) R 6s und Fl(3) G 6s an den Molenköpfen bezeichnet (Stand 2025).
+
+Der Libeccio aus West bis Südwest ist hier das ganze Jahr vorherrschend, am häufigsten im Sommer, und kann besonders heftig wehen. Gezeiten und Strom sind unbedeutend; den Wasserstand verändert vor allem anhaltender Starkwind.

@@ -1,0 +1,107 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 6
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 1
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: GOLFE DE SAINT-FLORENT / Saint Florent
+  nr: '8092'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W.R. 6s
+    position: 42°40,8′N 9°17,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl G 4s
+  - Fl WR 4s
+  - Fl(2) R 6s
+  - Fl(2) G 6s
+  status: anderes_feuer
+  hinweis: null
+- id: fa-02
+  ort: Centuri
+  nr: '8098'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 42°58,0′N 9°21,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 0,3, 250, 544, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-03
+  ort: Centuri
+  nr: '8098'
+  abschnitt: sec-01-02-ankergrund-und-vorgelagerte-baenke
+  liste:
+    kennung: Fl.G. 4s
+    position: 42°58,0′N 9°21,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 13,8, 18, 250, 5 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-04
+  ort: Cap Corse
+  nr: '8100'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 43°01,6′N 9°24,4′E
+    feuerhoehe_m: 85
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: 28
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 932 m; Liste: Feuerhöhe 85 m, Bauwerk 25.9 m'
+- id: fa-05
+  ort: Cap Corse
+  nr: '8100'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 43°01,6′N 9°24,4′E
+    feuerhoehe_m: 85
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: 28
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 127 m; Liste: Feuerhöhe 85 m, Bauwerk 25.9 m'
+- id: fa-06
+  ort: Macinaggio
+  nr: '8104'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W.R. 6s
+    position: 42°57,6′N 9°27,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) WR 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 112 m; Liste: Feuerhöhe 8 m, Bauwerk 7.9 m'
