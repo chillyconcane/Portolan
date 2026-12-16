@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab der Straße von Bonifacio, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aufbau des Bandes, amtliche Grundlagen mit Ausgabestand, Maße und Namen und die Grenzen des Buchs.
 
 ## Ziel des Kapitels
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Maße und Namen.
+Der Abschnitt legt Einheiten, Richtungsangaben und die Schreibweise der Ortsnamen fest.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab der Straße von Bonifacio, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Kurse, Wind- und Stromrichtung, Entfernungen, Tiefen, Positionen und italienische Ortsnamen mit sardischen Formen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

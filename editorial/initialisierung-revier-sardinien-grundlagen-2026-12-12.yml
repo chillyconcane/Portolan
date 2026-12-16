@@ -4,17 +4,16 @@ befunde:
   abschnitt: sec-02-01-maestrale
   art: fakt
   schweregrad: mittel
-  befund: Wie viele Tage im Sommer Mistral weht, war für Sardinien nicht zu ermitteln;
-    die oft genannte Zahl von rund 110 Tagen im Jahr gilt für Marseille, nicht für
-    die Insel (ilmeteo.
+  befund: Wie viele Tage im Sommer Mistral weht, war für Sardinien nicht zu ermitteln; die oft genannte Zahl von rund 110
+    Tagen im Jahr gilt für Marseille, nicht für die Insel (ilmeteo.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
 - id: b-002
   abschnitt: sec-05-04-von-korsika-nach-sardinien
   art: fakt
   schweregrad: mittel
-  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
-    besondere Regel für Yachtcrews war nicht zu ermitteln.
+  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews war nicht
+    zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
 - id: b-003
@@ -37,4 +36,42 @@ befunde:
   schweregrad: mittel
   befund: Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-03-sued-und-ostkueste
+  art: fakt
+  schweregrad: wesentlich
+  befund: Für die Ostküste zwischen Olbia und Arbatax fehlen Angaben zu Windverhältnissen, Fallwinden im Golf von Orosei und
+    Gewitterneigung im Spätsommer.
+  richtung: Mit Revierführer, Wetterdienst (ARPAS) oder Ortskenntnis ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-02-leuchtfeuer
+  art: fakt
+  schweregrad: gering
+  befund: Capo Sandalo nach Pub. 113 (Nov. 2025) auf Fl W 6s berichtigt; Tabelle nur vier Landfallfeuer.
+  richtung: Gegen das italienische Elenco fari (IIM) und die Seekarte prüfen, Tabelle ggf. um Capo Ferro, Capo Spartivento
+    und Capo Bellavista erweitern.
+  status: offen
+- id: b-008
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  art: fakt
+  schweregrad: gering
+  befund: VTS Olbia ergänzt; Pub. 140 nennt nur Cagliari.
+  richtung: Bestand und Funkkanäle der VTS Olbia und Cagliari bei der Guardia Costiera prüfen.
+  status: offen
+- id: b-009
+  abschnitt: sec-06-01-schutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: Regeln der Meeresschutzgebiete ändern sich jährlich (Disciplinare); Sinis 2026 und Asinara nach 2024 nicht zugänglich,
+    Sperrzonen um Budelli, Razzoli, Santa Maria ungeklärt.
+  richtung: Vor Abschluss aktuelle Disciplinare der AMP und den Plan zur Verordnung 33/2026 einsehen.
+  status: offen
+- id: b-010
+  abschnitt: sec-04-01-betonnung
+  art: fakt
+  schweregrad: mittel
+  befund: Abschnitte 4.1, 5.1 und 6.3 sind sehr knapp (26 bis 44 Wörter).
+  richtung: Im Lektorat ausbauen (Betonnungssystem A, Seekabel aus Seekarte und Pub. 131).
   status: offen

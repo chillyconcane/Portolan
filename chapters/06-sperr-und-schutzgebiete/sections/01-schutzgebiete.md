@@ -21,13 +21,15 @@ Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 16.12.2026:** Quellenreferate (Ausgabe 2011, Pub. 140) entfernt; Pelagos-Angaben als Sachaussage (src-nga-pub140-2025). Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395 (Schutzgebiet für Meeressäuger Pelagos). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
 ## Manuskript
 
-Die NGA-Unterlagen nennt 2011 nur wenige Schutzgebiete und verweist für die Grenzen auf die Seekarte:
+Die Grenzen der Schutz- und Sperrgebiete stehen in der Seekarte. Zwei davon sind seit Langem eingerichtet:
 
 - **Caprera:** Um die Insel liegen Gebiete mit Anker- und Fischverbot und, im Süden der Insel, Sperrgebiete.
 - **Tavolara:** Bei der Insel ist ein Naturschutzgebiet eingerichtet. Um Isola Molarotto liegt ein Sperrgebiet, durch befeuerte Baken bezeichnet.
@@ -50,4 +52,4 @@ Heute ist ein großer Teil der Küste geschützt. In fast allen Meeresschutzgebi
 
 **Straße von Bonifacio.** Die Meerenge ist seit 2013 ein besonders empfindliches Meeresgebiet nach den Regeln der IMO. Den grenzübergreifenden Meeresnationalpark betreiben Italien und Frankreich gemeinsam (Ricci, 2020); eigene Regeln dieses Parks für Sportboote waren nicht zu finden.
 
-**Pelagos-Schutzgebiet für Meeressäuger.** Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt das gemeinsame Schutzgebiet Italiens, Frankreichs und Monacos für Wale und Delfine im Ligurischen Meer, in der Korsikasee und im nördlichen Tyrrhenischen Meer. Seine Südgrenze bildet die sardische Nordküste zwischen Capo Falcone und Capo Ferro; die Westgrenze läuft von Capo Falcone zur Halbinsel Giens in Frankreich, die Ostgrenze von Capo Ferro zur Küste an der Grenze von Toskana und Latium. Asinara, die Straße von Bonifacio und der Archipel von La Maddalena liegen damit darin. Eigene Fahrregeln für Sportboote nennt das Handbuch nicht.
+**Pelagos-Schutzgebiet für Meeressäuger.** Das gemeinsame Schutzgebiet Italiens, Frankreichs und Monacos für Wale und Delfine umfasst das Ligurische Meer, die Korsikasee und das nördliche Tyrrhenische Meer. Seine Südgrenze bildet die sardische Nordküste zwischen Capo Falcone und Capo Ferro; die Westgrenze läuft von Capo Falcone zur Halbinsel Giens in Frankreich, die Ostgrenze von Capo Ferro zur Küste an der Grenze von Toskana und Latium. Asinara, die Straße von Bonifacio und der Archipel von La Maddalena liegen damit darin. Eigene Fahrregeln für Sportboote sind dafür nicht erlassen.

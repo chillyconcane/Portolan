@@ -21,6 +21,8 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln fü
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 16.12.2026:** Quellenreferat entfernt (src-nga-pub140-2025). Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395–396 (Gesundheitszulassung). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
@@ -33,6 +35,6 @@ Frankreich und Italien gehören zur EU und zum Schengen-Raum. Wer zwischen Bonif
 
 **Crew ohne EU-Pass.** Wer von außerhalb des Schengen-Raums kommt, setzt die gelbe Flagge Q und läuft den nächsten Einreisehafen an (ÖAMTC). Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews war nicht zu ermitteln.
 
-**Ankunft von außerhalb der EU.** Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Tunesien oder Algerien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt für die Anfrage einen Zeitraum von zwölf bis vier Stunden vor der erwarteten Ankunft. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie das Verfahren für ein Sportboot abläuft. Das ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
+**Ankunft von außerhalb der EU.** Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Tunesien oder Algerien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Für die Berufsschifffahrt wird sie zwölf bis vier Stunden vor der erwarteten Ankunft beantragt; wie das Verfahren für ein Sportboot abläuft, ist damit nicht geregelt. Das ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
 
 **Abgaben.** Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu finden; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC).

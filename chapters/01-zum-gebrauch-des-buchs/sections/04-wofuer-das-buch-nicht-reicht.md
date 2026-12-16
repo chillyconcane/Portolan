@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wofür das Buch nicht reicht.
+Der Abschnitt grenzt ab, was Seekarte, Leuchtfeuerverzeichnis und behördliche Verordnungen leisten und das Buch nicht.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab der Straße von Bonifacio, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Grenzen des Buchs gegenüber amtlichen Seekarten, Nachrichten für Seefahrer und Verordnungen; Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
