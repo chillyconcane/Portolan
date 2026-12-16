@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Ostküste – Siracusa bis Taormina: Kapitel 1 – Marzamemi und Vendicari; Kapitel 2 – Siracusa; Kapitel 3 – Augusta; Kapitel 4 – Catania; Kapitel 5 – Riposto und Giardini Naxos. Der Band begleitet die.'
-  description: 'Ostküste – Siracusa bis Taormina: Kapitel 1 – Marzamemi und Vendicari; Kapitel 2 – Siracusa; Kapitel 3 – Augusta; Kapitel 4 – Catania; Kapitel 5 – Riposto und Giardini Naxos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Ostküste Siziliens von Marzamemi über Siracusa, Augusta und Catania bis Giardini Naxos und Taormina.'
+  description: 'Der Band beschreibt die Küste bei Vendicari und Avola, Siracusa mit Porto Grande und Ortigia, das Meeresschutzgebiet Plemmirio, die Industriegewässer von Augusta mit ihren Verboten, den Hafen Catania mit Verkehrstrennung, die Lavaküste mit den Isole Ciclopi sowie Riposto, Giardini Naxos und die Reede von Taormina.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-marzamemi-und-vendicari
     public: true
