@@ -1,0 +1,47 @@
+bericht: editorial/initialisierung-siz-malta-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Comino: örtliche Bekanntmachungen 2026 (Sperrungen, Steinschlag) nicht einzeln ausgewertet; Liegeplätze Mgarr nicht
+    belegt.'
+  richtung: Bekanntmachungen von Transport Malta zu Comino und Gozo lesen und Sperrflächen mit Datum eintragen; Gastplätze
+    Mgarr ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplätze im Grand Harbour (Marinas, Betreiber, Tiefen) nicht belegt.
+  richtung: Marinas im Grand Harbour mit Liegeplätzen, Tiefen und Funk ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marsamxett und Msida: Betreiber, Liegeplätze, Tiefen und aktuelle Pontonlage nicht belegt.'
+  richtung: Angaben der Marina Msida und Ta' Xbiex sowie die laufenden Bekanntmachungen zu Pontons mit Datum einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Nordküste: Ankerverbote, Badezonen und Bojenfelder in Mellieha, St Paul''s und St George''s nicht belegt.'
+  richtung: Örtliche Regeln der Buchten bei Transport Malta prüfen und ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marsaxlokk und Birzebbuga: Liegeplätze für Yachten nicht belegt.'
+  richtung: Prüfen, ob und wo Yachten in Marsaxlokk liegen können, und eintragen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha, vorhandene Orte); St George's
+    Point im Seehandbuch mit falscher Breite.
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

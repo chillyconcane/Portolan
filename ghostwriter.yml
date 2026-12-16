@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Malta: Kapitel 1 – Gozo und Comino; Kapitel 2 – Valletta und Grand Harbour; Kapitel 3 – Marsamxett und Msida; Kapitel 4 – Nordküste Maltas; Kapitel 5 – Marsaxlokk und die Südküste. Der Band begleitet.'
-  description: 'Malta: Kapitel 1 – Gozo und Comino; Kapitel 2 – Valletta und Grand Harbour; Kapitel 3 – Marsamxett und Msida; Kapitel 4 – Nordküste Maltas; Kapitel 5 – Marsaxlokk und die Südküste. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Malta, Gozo und Comino mit Valletta, Marsamxett, den Buchten der Nordküste und Marsaxlokk.'
+  description: 'Der Band beschreibt Gozo und den Fährhafen Mgarr, die Kanäle beiderseits von Comino, die Ansteuerung von Valletta mit Verkehrsdienst und Hafensignalen, den Yachthafen in Marsamxett und Msida, die Buchten von Mellieħa, St Paul''s und St George''s mit Schießstand und Vogelschutzgebiet sowie Marsaxlokk, die Hurd Bank und das Sperrgebiet um Filfla.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-gozo-und-comino
     public: true
