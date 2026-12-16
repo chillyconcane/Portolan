@@ -1,0 +1,174 @@
+datum: '2026-12-16'
+quellcommit: 70534fe0ce3ee6c80c80c20d108282407e94de75
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-salerno
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Golf von Salerno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-oestlich-von-punta-campanella
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Küste östlich von Punta Campanella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-li-galli
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Li Galli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-positano
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Positano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-sottile-und-capo-di-conca
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Capo Sottile und Capo di Conca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-amalfi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Amalfi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atrani
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Atrani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-minori-und-maiori
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
+  ueberschrift: Minori und Maiori
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-orso
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-salerno/sections/01-ueberblick.md
+  ueberschrift: Capo d'Orso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cetara
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-salerno/sections/01-ueberblick.md
+  ueberschrift: Cetara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vietri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-salerno/sections/01-ueberblick.md
+  ueberschrift: Vietri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salerno
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-salerno/sections/01-ueberblick.md
+  ueberschrift: Salerno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-zum-fiume-sele
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-salerno/sections/01-ueberblick.md
+  ueberschrift: Küste bis zum Fiume Sele
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paestum
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agropoli/sections/01-ueberblick.md
+  ueberschrift: Paestum
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agropoli
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agropoli/sections/01-ueberblick.md
+  ueberschrift: Agropoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castellabate
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agropoli/sections/01-ueberblick.md
+  ueberschrift: Castellabate
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-licosa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agropoli/sections/01-ueberblick.md
+  ueberschrift: Punta Licosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agnone
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
+  ueberschrift: Agnone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-acciaroli
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
+  ueberschrift: Acciaroli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-casal-velino
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
+  ueberschrift: Marina di Casal Velino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ascea
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
+  ueberschrift: Ascea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-pisciotta
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
+  ueberschrift: Marina di Pisciotta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palinuro
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
+  ueberschrift: Capo Palinuro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-palinuro
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
+  ueberschrift: Porto Palinuro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ancoraggio-della-molpa
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
+  ueberschrift: Ancoraggio della Molpa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-camerota
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
+  ueberschrift: Marina di Camerota
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-costa-degli-infreschi
+  abschnitt: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/02-meeresschutzgebiet-infreschi-und-masseta.md
+  ueberschrift: Costa degli Infreschi e della Masseta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-iscoletti
+  abschnitt: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  pfad: chapters/05-palinuro-und-marina-di-camerota/sections/02-meeresschutzgebiet-infreschi-und-masseta.md
+  ueberschrift: Punta Iscoletti
+  ebene: 3
+  bezug: ausgearbeitet

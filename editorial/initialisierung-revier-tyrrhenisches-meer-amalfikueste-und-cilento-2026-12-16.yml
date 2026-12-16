@@ -1,0 +1,54 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Li Galli: Pub. 131 nennt 40°38'' N, das Leuchtfeuerverzeichnis 40°35,0'' N; Breite im Text weggelassen, Position
+    aus Pub. 113.'
+  richtung: Lage an Seekarte prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Amalfi, Positano, Maiori: Liegeplätze, Tiefen und Gastplätze für Sportboote fehlen.'
+  richtung: Hafen- und Bojenfeldangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Salerno: Sportboothäfen (Masuccio Salernitano, Marina d''Arechi) nur mit Feuern oder gar nicht; Tiefen, Liegeplätze,
+    Kanal fehlen.'
+  richtung: Marinas Salernos aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Agropoli und San Marco di Castellabate: Hafenangaben für Sportboote (Tiefen, Liegeplätze) fehlen.'
+  richtung: Hafenangaben ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Häfen Acciaroli und Marina di Casal Velino nur mit Feuern; Tiefen und Liegeplätze fehlen. Meldung der Schleppnetzsperrflächen
+    stammt von 2007.
+  richtung: Hafenangaben und aktuellen Stand der Sperrflächen ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Porto Palinuro und Marina di Camerota: Hafenangaben (Tiefen, Liegeplätze) fehlen; Pub. 131 beschreibt nur Ankerplätze.'
+  richtung: Hafenangaben ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen und Ankerregeln des Schutzgebiets Infreschi/Masseta nicht im Text; nur Hinweis auf Zonenplan.
+  richtung: Zonenplan 2026 auswerten und je Zone kurz darstellen.
+  status: offen
