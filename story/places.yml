@@ -1,13 +1,21 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-golf-von-orosei
-  name: "Golf von Orosei"
-  kind: "Golf"
+  name: Golf von Orosei
+  kind: Golf
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.23333
+    lon: 9.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.21, S. 275, PDF-S. 282: 40°14''N., 9°43''E.
+      Punktzweck: Übersichtspunkt (Golf); kein Einfahrts-/Ankerwegpunkt. Übernommen
+      mit ortsgliederung.py am 2026-12-16.'
 - id: pl-arbatax
-  name: "Arbatax"
-  kind: "Ort"
+  name: Arbatax
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -16,10 +24,11 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte
+      geprüft
 - id: pl-tortoli
-  name: "Tortolì"
-  kind: "Ort"
+  name: Tortolì
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -28,22 +37,24 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte
+      geprüft
 - id: pl-capo-bellavista
-  name: "Capo Bellavista"
-  kind: "Kap"
+  name: Capo Bellavista
+  kind: Kap
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 43.0446
-    lon: 9.8483
-    accuracy: 1000
-    accuracy_unit: m
+    lat: 39.9317
+    lon: 9.7167
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8564: 39° 55.9'' N, 9° 43.0'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit
+      ortsgliederung.py am 2026-12-16.'
 - id: pl-capo-ferrato
-  name: "Capo Ferrato"
-  kind: "Kap"
+  name: Capo Ferrato
+  kind: Kap
   sections:
   - sec-03-01-ueberblick
   position:
@@ -52,22 +63,11 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-villasimius
-  name: "Villasimius"
-  kind: "Ort"
-  sections:
-  - sec-04-01-ueberblick
-  position:
-    lat: 39.1431
-    lon: 9.5209
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte
+      geprüft
 - id: pl-capo-carbonara
-  name: "Capo Carbonara"
-  kind: "Kap"
+  name: Capo Carbonara
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
   position:
@@ -76,4 +76,100 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte
+      geprüft
+- id: pl-capo-comino
+  name: Capo Comino
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.52667
+    lon: 9.82667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8588, S. 136, PDF-S. -: 40° 31.6'' N,
+      9° 49.6'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit
+      ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-di-monte-santu
+  name: Capo di Monte Santu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.08333
+    lon: 9.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.22, S. 275, PDF-S. 282: 40°05''N., 9°44''E.
+      Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen
+      mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isola-dell-ogliastra
+  name: Isola dell'Ogliastra
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-capo-sferracavallo
+  name: Capo Sferracavallo
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-isola-di-quirra
+  name: Isola di Quirra
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-capo-san-lorenzo
+  name: Capo San Lorenzo
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.48333
+    lon: 9.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.24, S. 277, PDF-S. 284: 39°29''N., 9°39''E.
+      Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen
+      mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-molentis
+  name: Punta Molentis
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-isola-serpentara
+  name: Isola Serpentara
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.13333
+    lon: 9.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.26, S. 277, PDF-S. 284: 39°08''N., 9°36''E.
+      Punktzweck: Übersichtspunkt (Insel); kein Einfahrts-/Ankerwegpunkt. Übernommen
+      mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porto-giunco
+  name: Porto Giunco
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-isola-dei-cavoli
+  name: Isola dei Cavoli
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.09
+    lon: 9.535
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8552, S. 135, PDF-S. -: 39° 05.4'' N,
+      9° 32.1'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit
+      ortsgliederung.py am 2026-12-16.'

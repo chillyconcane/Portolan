@@ -1,0 +1,179 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 10
+  uebereinstimmend: 9
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: Baia dei Carbonara
+  nr: '8544'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°07,9′N 9°29,9′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 7,5s
+  - Fl(2) WR 10s
+  - Fl(2) W 6s
+  - Q(9) W 15s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10,5, 112, 120, 14, 17, 2,4, 40, 5, 64, 74, 9 m; Liste: Feuerhöhe 14 m, Bauwerk 4.9 m'
+- id: fa-02
+  ort: Capo Carbonara
+  nr: '8548'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 7.5s
+    position: 39°06,3′N 9°30,8′E
+    feuerhoehe_m: 120
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 23
+  text_kennung:
+  - Fl W 7,5s
+  - Fl(2) WR 10s
+  - Fl(2) W 6s
+  - Q(9) W 15s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10,5, 112, 120, 14, 17, 2,4, 40, 5, 64, 74, 9 m; Liste: Feuerhöhe 120 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Isola dei Cavoli
+  nr: '8552'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W.R. 10s
+    position: 39°05,4′N 9°32,1′E
+    feuerhoehe_m: 74
+    bauwerkshoehe_m: 36.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) WR 10s
+  - Fl(2) W 6s
+  - Q(9) W 15s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10,5, 120, 14, 40, 5, 74, 9 m; Liste: Feuerhöhe 74 m, Bauwerk 36.9 m'
+- id: fa-04
+  ort: Secca dei Berni, near Porto Giunco
+  nr: '8556'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 39°06,8′N 9°33,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 6s
+  - Q(9) W 15s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 120, 14, 17, 2,4, 5, 64, 74, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-05
+  ort: Capo Ferrato
+  nr: '8560'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 39°18,0′N 9°37,9′E
+    feuerhoehe_m: 51
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 11
+  text_kennung:
+  - Fl(3) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1023, 12,5, 299, 51 m; Liste: Feuerhöhe 51 m, Bauwerk 11.0 m'
+- id: fa-06
+  ort: Capo Bellavista
+  nr: '8564'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°55,9′N 9°43,0′E
+    feuerhoehe_m: 165
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 26
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 100, 12, 200, 450, 5,6, 7,6, 8,4, 8,7, 80 m; Liste: Feuerhöhe 165 m, Bauwerk 18.9 m'
+- id: fa-07
+  ort: Capo Bellavista
+  nr: '8564'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°55,9′N 9°43,0′E
+    feuerhoehe_m: 165
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 26
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 165, 20, 598, 875 m; Liste: Feuerhöhe 165 m, Bauwerk 18.9 m'
+- id: fa-08
+  ort: Arbatax, Mole di Levante, head
+  nr: '8568'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°56,0′N 9°42,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - F R
+  - Fl R 3s
+  - Fl RG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 13, 14, 9 m; Liste: Feuerhöhe 14 m, Bauwerk 6.1 m'
+- id: fa-09
+  ort: Arbatax, Mole di Levante, head / Mole, head
+  nr: '8569'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°56,6′N 9°42,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - F R
+  - Fl R 3s
+  - Fl RG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 13, 14, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-10
+  ort: Cala Gonone, outer mole
+  nr: '8580'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 40°17,0′N 9°38,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 26, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
