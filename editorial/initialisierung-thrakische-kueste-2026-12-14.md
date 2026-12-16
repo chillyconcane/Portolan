@@ -53,3 +53,11 @@ Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlosse
 - Feuer nach Pub. 113 (November 2025): Bauwerkshöhen standen als Fußwerte in Metern; berichtigt bei Hoşköy (17060, 22 m), Kumbağ (17061, 2 m), Marmara Ereğlisi (17072, 26 m), Silivri (17080, 5 m), Değirmen Burnu (17092, 8 m), dazu kleine Lagekorrekturen (Hoşköy, Silivri, Değirmen Burnu, Botaş 17078).
 - Ohne Änderung: Kumbağ F.R und Tekirdağ (17064) werden ohne Widerspruch genannt.
 - Offen: Büyükçekmece, grünes und rotes Feuer bei 40°57,7′ N 28°39,5′/28°39,6′ E stehen nicht in Pub. 113 (nächste Einträge Soyak 17093/17093.1 bei 28°40,3′/28°41,1′ E). Richtung im Text von „westlich“ auf „östlich“ berichtigt; Zuordnung an Seekarte oder Nachlauf prüfen.
+
+## Abschluss des 1. Laufs 16.12.2026
+
+Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
+
+- Neu b-016: Feuer bei Büyükçekmece (6.2) stehen nicht in Pub. 113 (offen aus #2420).
+- Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
+- Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
