@@ -63,3 +63,4 @@ Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
 - 7.4: „Die Küste bis Mudanya“ ist eine Küstenstrecke ohne belegten Hafen oder Ankerplatz (B2-10); Überschrift auf `####` statt eines Scheinorts.
 - Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
 - Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
+- Band- und Kurzbeschreibung ausformuliert: Arbeitsstand und interne Entscheidungsdaten entfernt (`beschreibung.py` ohne Befund).
