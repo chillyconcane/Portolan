@@ -1,0 +1,74 @@
+bericht: editorial/initialisierung-tae-bozburun-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Das Feuer Nr. 20492 heißt im Verzeichnis Karaburun und liegt 2′ westlich der Position von Alobi Burnu; Turmhöhe
+    6 m statt 10 m.
+  richtung: Zuordnung und Lage gegen aktuelle Seekarte prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-bozukkale
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze für Yachten (Restaurantstege, Bojen) in Bozukkale und Tiefen in Serçe Limanı sind nicht belegt.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-04-soeguet
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Söğüt: Hafen, Tiefen und Liegeplätze sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-bozburun
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Bozburun: Hafen, Tiefen, Ankergrund und Liegeplätze für Yachten sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-03-selimiye
+  art: fakt
+  schweregrad: wesentlich
+  befund: Selimiye wird von der Grundlage nicht beschrieben; Tiefen, Ankergrund und Liegeplätze fehlen.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-04-orhaniye-und-keci-buekue
+  art: fakt
+  schweregrad: wesentlich
+  befund: Keçi Bükü und die Marina dort sind nicht belegt; Liegeplätze in Hisarönü ebenfalls nicht.
+  richtung: Marina und Liegeplätze aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-02-datca
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Datça: Hafen, Liegeplätze, Abfertigung (Grenzhafen) und Versorgung sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle und Hafenbehörde ergänzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-03-03-koermen
+  art: fakt
+  schweregrad: gering
+  befund: Körmen und Palamutbükü werden von der Grundlage nicht beschrieben.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-03-05-knidos
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Knidos: Hafen, Ankerplatz, Zufahrt und Regeln an der Ausgrabung sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-010
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Sieben neue Ortspositionen (Kaps, Golfe, Keçi Bükü) sind genähert und nicht gegen die Seekarte geprüft; Keçi Bükü
+    lag vorher bei Söğüt.
+  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  status: offen

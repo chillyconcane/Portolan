@@ -1,153 +1,247 @@
 places:
 - id: pl-bozukkale
-  name: "Bozukkale"
-  aliases: ["Bozuk Buku", "Bozuk Bükü"]
-  kind: "Bucht"
-  short: "Schmale, tief einschneidende Bucht nordöstlich von Alobi Burnu."
+  name: Bozukkale
+  aliases:
+  - Bozuk Buku
+  - Bozuk Bükü
+  kind: Bucht
+  short: Schmale, tief einschneidende Bucht nordöstlich von Alobi Burnu.
   position:
     lat: 36.5682
     lon: 28.0192
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-bozukkale]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-bozukkale
 - id: pl-serce-limani
-  name: "Serçe Limanı"
-  kind: "Bucht"
-  short: "Landumschlossene Bucht nordöstlich von Alobi Burnu."
+  name: Serçe Limanı
+  kind: Bucht
+  short: Landumschlossene Bucht nordöstlich von Alobi Burnu.
   position:
     lat: 36.5791
     lon: 28.0473
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-serce-limani]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-serce-limani
 - id: pl-soeguet
-  name: "Söğüt"
-  aliases: ["Sogut Limanı"]
-  kind: "Bucht"
-  short: "Bucht am Südostende des Sombeki Körfezi."
+  name: Söğüt
+  aliases:
+  - Sogut Limanı
+  kind: Bucht
+  short: Bucht am Südostende des Sombeki Körfezi.
   position:
     lat: 36.6615
     lon: 28.1034
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-soeguet]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-soeguet
 - id: pl-bozburun
-  name: "Bozburun"
-  aliases: ["Bozburnu Limanı"]
-  kind: "Ort und Bucht"
-  short: "Bucht mit kleinen Häfen am Nordostende des Sombeki Körfezi."
+  name: Bozburun
+  aliases:
+  - Bozburnu Limanı
+  kind: Ort und Bucht
+  short: Bucht mit kleinen Häfen am Nordostende des Sombeki Körfezi.
   position:
     lat: 36.6928
     lon: 28.0443
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-bozburun]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-bozburun
 - id: pl-selimiye
-  name: "Selimiye"
-  kind: "Bucht"
-  short: "Bucht an der Nordseite der Bozburun-Halbinsel."
+  name: Selimiye
+  kind: Bucht
+  short: Bucht an der Nordseite der Bozburun-Halbinsel.
   position:
     lat: 36.7059
-    lon: 28.0940
+    lon: 28.094
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-selimiye]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-selimiye
 - id: pl-orhaniye
-  name: "Orhaniye"
-  kind: "Ort"
-  short: "Ort am Südostufer von Hisaronu Limanı."
+  name: Orhaniye
+  kind: Ort
+  short: Ort am Südostufer von Hisaronu Limanı.
   position:
     lat: 36.7535
     lon: 28.1508
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-orhaniye-und-keci-buekue]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-orhaniye-und-keci-buekue
 - id: pl-keci-buekue
-  name: "Keçi Bükü"
-  aliases: ["Keci Buku"]
-  kind: "Bucht"
-  short: "Bucht bei Orhaniye."
+  name: Keçi Bükü
+  aliases:
+  - Keci Buku
+  kind: Bucht
+  short: Bucht bei Orhaniye.
   position:
-    lat: 36.6609
-    lon: 28.0831
+    lat: 36.76
+    lon: 28.13
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-orhaniye-und-keci-buekue]
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+  sections:
+  - sec-02-04-orhaniye-und-keci-buekue
 - id: pl-hisaroenue
-  name: "Hisarönü"
-  aliases: ["Hisaronu"]
-  kind: "Ort und Bucht"
-  short: "Ort an der Nordseite von Hisaronu Limanı."
+  name: Hisarönü
+  aliases:
+  - Hisaronu
+  kind: Ort und Bucht
+  short: Ort an der Nordseite von Hisaronu Limanı.
   position:
     lat: 36.8001
     lon: 28.1452
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-hisaroenue]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-hisaroenue
 - id: pl-datca
-  name: "Datça"
-  aliases: ["Datca"]
-  kind: "Ort und Hafen"
-  short: "Ort an der Nordküste der Datça-Halbinsel."
+  name: Datça
+  aliases:
+  - Datca
+  kind: Ort und Hafen
+  short: Ort an der Nordküste der Datça-Halbinsel.
   position:
     lat: 36.7263
     lon: 27.6874
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-datca]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-datca
 - id: pl-koermen
-  name: "Körmen"
-  aliases: ["Körmen Limanı", "Kormen"]
-  kind: "Bucht"
-  short: "Bucht an der Nordküste der Datça-Halbinsel."
+  name: Körmen
+  aliases:
+  - Körmen Limanı
+  - Kormen
+  kind: Bucht
+  short: Bucht an der Nordküste der Datça-Halbinsel.
   position:
     lat: 36.7725
     lon: 27.6215
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-03-koermen]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-03-koermen
 - id: pl-palamutbuekue
-  name: "Palamutbükü"
-  aliases: ["Palamutbuku"]
-  kind: "Bucht"
-  short: "Bucht an der Südküste der Datça-Halbinsel."
+  name: Palamutbükü
+  aliases:
+  - Palamutbuku
+  kind: Bucht
+  short: Bucht an der Südküste der Datça-Halbinsel.
   position:
     lat: 36.6745
     lon: 27.5036
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-04-palamutbuekue]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-04-palamutbuekue
 - id: pl-knidos
-  name: "Knidos"
-  kind: "Ankerplatz und Ruine"
-  short: "Westspitze der Datça-Halbinsel bei Deveboynu Burnu."
+  name: Knidos
+  kind: Ankerplatz und Ruine
+  short: Westspitze der Datça-Halbinsel bei Deveboynu Burnu.
   position:
     lat: 36.6872
     lon: 27.3733
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-05-knidos]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-05-knidos
+- id: pl-alobi-burnu
+  name: Alobi Burnu
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.555
+    lon: 27.98
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-sombeki-golf
+  name: Sombeki-Golf
+  kind: Bucht
+  sections:
+  - sec-01-04-soeguet
+  position:
+    lat: 36.64
+    lon: 28.00
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-golf-von-hisaroenue
+  name: Golf von Hisarönü
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.70
+    lon: 27.85
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ince-burnu
+  name: Ince Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.658
+    lon: 27.68
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-datca-halbinsel
+  name: Datça-Halbinsel
+  kind: Halbinsel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.74
+    lon: 27.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-deveboynu-burnu
+  name: Deveboynu Burnu
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.687
+    lon: 27.363
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

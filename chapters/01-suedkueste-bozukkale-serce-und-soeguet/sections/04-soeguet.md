@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Sombeki Körfezi und die Bucht Söğüt an seinem Südostende.
+Den Sombeki-Golf mit der Bucht Söğüt beschreiben.
 
 ## Kurzbeschreibung
 
-Söğüt (Sogut Limanı) am Südostende des Sombeki Körfezi.
+Golf zwischen Kızıl Burnu und Boz Burnu, 5,4 sm N; Bucht Söğüt im SE, Bozburun im NE; Inselchen mit engen Durchfahrten davor; kleine Häfen nur für kleine Fahrzeuge mit Ortskenntnis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 94, PDF-S. 106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.11, S. 266 (Sombeki-Golf, Bozburun, Söğüt). Hafen und Liegeplätze in Söğüt nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Söğüt (Sogut Limanı) liegt am Südostende des Sombeki Körfezi (Yeşilova Körfezi). Der Golf wird zwischen Kızıl Burnu und Boz Burnu, 5,4 sm nördlich, befahren. Am Nordostende liegt Bozburun Limanı, am Südostende Söğüt. Beide Buchten sind von mehreren Inseln vorgelagert, zwischen denen enge Durchfahrten führen; ohne Ortskenntnis sind die Fahrwasser nicht zu empfehlen. Mehrere kleine Häfen liegen in den Buchten und werden nur von kleinen Fahrzeugen mit Ortskenntnis genutzt. Tiefen, Liegeplätze und Betriebszeiten sind nicht belegt und im Nachlauf zu erheben.
+### Sombeki-Golf
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Sombeki-Golf (Yeşilova Körfezi, 36°38′N 28°00′E) schneidet am Westende der Halbinsel in die Küste ein, die von Kadırga Burnu nach SW reicht. Man fährt zwischen Kızıl Burnu und Boz Burnu, 5,4 sm nördlich, ein. An seinem Nordostende liegt die Bucht von Bozburun, an seinem Südostende die Bucht Söğüt. Vor beiden liegen mehrere Inselchen mit engen Durchfahrten dazwischen. In den Buchten liegen mehrere kleine Häfen, die nur kleine Fahrzeuge mit Ortskenntnis nutzen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Söğüt
+
+Die Bucht Söğüt (Söğüt Limanı) liegt am Südostende des Sombeki-Golfs. Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.

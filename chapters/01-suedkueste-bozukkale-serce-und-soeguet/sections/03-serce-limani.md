@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die beiden Buchten Pirnarbuku und Serçe Limanı nordöstlich von Alobi Burnu.
+Die Buchten Pirnarbükü und Serçe Limanı beschreiben.
 
 ## Kurzbeschreibung
 
-Pirnarbuku und Serçe Limanı, zwei Buchten nordöstlich von Alobi Burnu.
+Zwei Buchten 4,5 sm NE von Alobi Burnu; Pirnarbükü ohne Ankerplatz, steile Felsufer, auffälliger Gipfel 542 m; Serçe Limanı landumschlossen, nur für kleine Fahrzeuge mit Ortskenntnis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 94, PDF-S. 106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.34, S. 100–101 (Pirnarbükü, Serçe Limanı). Tiefen und Ankergrund in Serçe Limanı nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Zwischen Alobi Burnu und dem Golf liegen zwei Buchten, 4,5 sm nordöstlich des Kaps: Pirnarbuku und Serçe Limanı. Pirnarbuku bietet keinen Ankerplatz; seine Ufer sind steil und felsig, nördlich des Kopfes erhebt sich ein 542 m hoher, von See gut sichtbarer Gipfel. Serçe Limanı ist eine landumschlossene Bucht mit engem Eingang; sie ist nur für kleine Fahrzeuge mit Ortskenntnis geeignet. Tiefen, Ankergrund und die genaue Lage des Eingangs sind nicht angegeben und bleiben zu prüfen.
+### Serçe Limanı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die beiden Buchten Pirnarbükü und Serçe Limanı liegen 4,5 sm NE von Alobi Burnu. Pirnarbükü bietet keinen Ankerplatz; seine Ufer sind steil und felsig, dicht nördlich des Scheitels steht ein auffälliger, 542 m hoher Gipfel. Serçe Limanı ist eine landumschlossene Bucht, die nur kleinen Fahrzeugen mit Ortskenntnis offensteht. Tiefen, Ankergrund und Einfahrt sind hier noch nicht beschrieben.
