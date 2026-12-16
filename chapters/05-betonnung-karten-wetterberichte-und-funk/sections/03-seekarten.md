@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Die amtlichen Seekarten für das Revier nennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+Karten des griechischen Hydrographischen Dienstes maßgeblich, auch für Kabel, Sperrflächen und Ankerverbote; Übersegler 41 bis 44, Kykladen 415, 423, 4235, Dodekanes 424, 451, 453; Bezugssystem ED50; neue Ausgaben und private Kartenwerke hier noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,14 +25,10 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Grundlage: NGA Pub. 132, 16. Aufl. 2020, Stand 6. April 2024 (PDF-Textebene); Zitate von der Ausgabe 2011 auf die Ausgabe 2020 mit Abschnitt und gedruckter Seite umgestellt. Seekabel zwischen den Kykladen bestätigt (Abschn. 14.1, S. 221). Die Ortsnamen der Kartenliste sind Blattnamen des HNHS-Katalogs, keine Befunde. Aktueller Katalog des Hydrographischen Dienstes in dieser Sitzung nicht abrufbar; offen.
 
+**Initialisierung 16.12.2026:** Quellennennung aus dem Text genommen. Aktualität des Kartenkatalogs (Stand 2017) nicht geprüft, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. Zwischen den Kykladen liegen zahlreiche Seekabel, deren Trassen der Karte zu entnehmen sind.
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Kabeltrassen, Sperrflächen und Ankerverbote sind dort genauer eingetragen, als ein Text sie beschreiben kann; zwischen den Kykladen liegen zahlreiche Seekabel.
 
-Der Katalog des griechischen Hydrographischen Dienstes verzeichnet für das Revier unter anderem:
-
-- **Übersegler (1: 250.000):** 41 Kap Maleas bis Kap Kymi, 42 Andros bis Chalki, 43 Kreta West von Kap Tenaro bis Milos, 44 Kreta Ost von Thira bis Kasos.
-- **Kykladen (1: 150.000):** 415 Hydra bis Sikinos, 423 Serifos bis Anafi; dazu 4235 Thira (1: 50.000).
-- **Dodekanes:** 424 Anafi bis Kos mit der gegenüberliegenden kleinasiatischen Küste und 451 Leros bis Rhodos (je 1: 150.000), 453 Rhodos (1: 100.000).
-
-Die Blätter beruhen auf ED50. Ob es seither neue Ausgaben gibt und welche privaten Kartenwerke für Kykladen, Dodekanes und Kreta derzeit erhältlich sind, wurde nicht ermittelt.
+Der Kartenkatalog des Dienstes verzeichnet für das Revier unter anderem die Übersegler 41 Kap Maleas bis Kap Kymi, 42 Andros bis Chalki, 43 Kreta West von Kap Tenaro bis Milos und 44 Kreta Ost von Thira bis Kasos (je 1 : 250.000), für die Kykladen 415 Hydra bis Sikinos und 423 Serifos bis Anafi (je 1 : 150.000) sowie 4235 Thira (1 : 50.000), für den Dodekanes 424 Anafi bis Kos mit der gegenüberliegenden kleinasiatischen Küste und 451 Leros bis Rhodos (je 1 : 150.000) sowie 453 Rhodos (1 : 100.000) (Stand 2017). Die Blätter beruhen auf ED50. Neue Ausgaben und private Kartenwerke für Kykladen, Dodekanes und Kreta sind hier noch nicht beschrieben.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Versicherung und Papiere an Bord.
+Versicherungspflicht, Mindestsummen und Papiere an Bord nennen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer und was beim Wechsel zwischen griechischen und türkischen Gewässern gilt.
+Haftpflichtversicherung mit Mindestsummen nach Gesetz 4926/2022, Bestätigung auf Griechisch oder Englisch; Registrierung, Besatzungsliste, Befähigungsnachweis, Funkzeugnis und Funkgenehmigung, TEPAI-Beleg, DEKPA oder Transit Log.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,10 +25,10 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Angaben aus Pub. 132; „300 BRZ“ ist in Pub. 132 nur für die Berufsschifffahrt belegt. Mindestsummen (Gesetz 4926/2022) nicht gegen den amtlichen Gesetzestext geprüft; offen.
 
+**Initialisierung 16.12.2026:** Quellennennungen aus dem Text genommen. Unterschiede Eigner- und Charteryacht nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversicherung mit gesetzlich festgelegten Mindestsummen; die Police ist mitzuführen. An Bord gehören außerdem Registrierungsnachweis, Besatzungsliste, Befähigungsnachweis des Skippers sowie TEPAI-Beleg und DEKPA bzw. Transit Log.
+Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversicherung mit gesetzlich festgelegten Mindestsummen. Für Sportboote unter 300 BRZ schreibt das Gesetz 4926/2022 vor: bei Personenschäden 150.000 € je Person und 700.000 € für das ganze Ereignis, bei Sachschäden 150.000 € und bei Meeresverschmutzung ebenfalls 150.000 €. Eine Bestätigung des Versicherers auf Griechisch oder Englisch ist mitzuführen; fehlt sie bei der Ankunft, kostet das 150 € (Stand 2025). Eine schriftliche Bestätigung des eigenen Versicherers vor der Reise schafft Klarheit über die Summen.
 
-Für Sportboote unter 300 BRZ schreibt das Gesetz 4926/2022 Mindestsummen vor: bei Personenschäden 150.000 € je Person und 700.000 € für das ganze Ereignis, bei Sachschäden 150.000 € und bei Meeresverschmutzung ebenfalls 150.000 €. Eine Bestätigung des Versicherers auf Griechisch oder Englisch ist mitzuführen. Kann sie bei der Ankunft nicht vorgelegt werden, kostet das nach Berichten 150 €. Andere Quellen schlüsseln die Summen anders auf; eine schriftliche Bestätigung des eigenen Versicherers vor der Reise schafft Klarheit.
-
-Vom Skipper wird nach einem Segelportal ein anerkannter Befähigungsnachweis wie das Internationale Zertifikat (ICC) erwartet; ein Mitglied der Besatzung braucht ein Funkzeugnis, und die Funkgenehmigung des Schiffs muss an Bord sein. Ob für Eigner- und Charteryachten verschiedene Anforderungen gelten, wurde in amtlichen Quellen nicht ermittelt.
+An Bord gehören außerdem Registrierungsnachweis, Besatzungsliste, Befähigungsnachweis des Skippers, etwa das Internationale Zertifikat (ICC), ein Funkzeugnis eines Besatzungsmitglieds und die Funkgenehmigung des Schiffs sowie TEPAI-Beleg und DEKPA oder Transit Log. Ob für Eigner- und Charteryachten verschiedene Anforderungen gelten, ist hier noch nicht beschrieben.

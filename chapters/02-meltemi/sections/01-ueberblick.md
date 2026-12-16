@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Die Bedeutung des Meltemi für die Planung in der Südägäis zeigen.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi, Düseneffekte zwischen den Inseln, Planung von Schlägen gegen und mit dem Wind.
+Sommerlicher Nordwind bestimmt die möglichen Schläge, kurze steile See gegenan, Hafentage.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Einleitender Abschnitt ohne Einzelangaben. Keine Änderung.
 
+**Initialisierung 16.12.2026:** Text sprachlich geglättet. Keine Freigabe.
+
 ## Manuskript
 
-Der Meltemi bestimmt im Sommer wesentlich, welche Schläge in der Südägäis möglich sind. Gegen ihn zu kreuzen bedeutet oft kurze, steile See; je nach Lage kann er eine Yacht tagelang im Hafen festhalten. Seine Richtung und Stärke gehören deshalb von Anfang an in die Törnplanung.
+Der Meltemi bestimmt im Sommer, welche Schläge in der Südägäis möglich sind. Gegen ihn zu kreuzen heißt oft kurze, steile See; je nach Lage hält er eine Yacht tagelang im Hafen fest. Richtung und Stärke gehören deshalb von Anfang an in die Törnplanung.

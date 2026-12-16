@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Planung mit dem Meltemi.
+Aus dem Verhalten des Meltemi Regeln für die Törnplanung ableiten.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi, Düseneffekte zwischen den Inseln, Planung von Schlägen gegen und mit dem Wind.
+Nach Norden und Osten früh oder in Schwachwindphasen, nach Süden mit dem Wind; Runde gegen den Uhrzeigersinn beginnen; geschützte Häfen füllen sich; Reservetag je Woche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Planungshinweise ohne Quellenangabe, aus den Abschnitten 2.2 bis 2.4 abgeleitet. Keine Änderung.
 
+**Initialisierung 16.12.2026:** Text sprachlich geglättet. Keine Freigabe.
+
 ## Manuskript
 
-Für die Törnplanung folgt daraus: Schläge nach Norden und Osten früh am Morgen oder in einer Schwachwindphase, Schläge nach Süden mit dem Wind. Viele Crews planen eine Kykladen-Runde so, dass sie zuerst nach Norden und Osten fahren und den Meltemi auf dem Rückweg im Rücken haben. Häfen und Ankerbuchten mit Schutz nach Norden sind an Starkwindtagen schnell voll; ein Reservetag pro Woche gehört in jeden Plan.
+Schläge nach Norden und Osten legt man früh am Morgen oder in eine Schwachwindphase, Schläge nach Süden fährt man mit dem Wind. Viele Crews planen eine Kykladen-Runde so, dass sie zuerst nach Norden und Osten fahren und den Meltemi auf dem Rückweg im Rücken haben. Häfen und Ankerbuchten mit Schutz nach Norden sind an Starkwindtagen schnell voll; ein Reservetag je Woche gehört in jeden Plan.

@@ -1,0 +1,7 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2026
+  claim: 'Grundlage und Stand: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-grundlage-und-stand

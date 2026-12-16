@@ -1,0 +1,67 @@
+bericht: editorial/initialisierung-sag-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-zeit-und-richtung
+  art: fakt
+  schweregrad: gering
+  befund: Windangaben (Stärke, Tagesgang, Monate) nur gegen die Seehandbuchausgabe 2020 und Revierportale abgeglichen, nicht
+    gegen die Ausgabe 2026.
+  richtung: Abschnitte 2 bis 4 gegen Pub. 132 (2026) prüfen und Stellen belegen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-04-gewitter
+  art: fakt
+  schweregrad: gering
+  befund: Häufigkeit und Monate von Gewittern nicht belegt.
+  richtung: Klimadaten des griechischen Wetterdienstes für Kykladen, Dodekanes und Kreta auswerten.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-03-seekarten
+  art: fakt
+  schweregrad: gering
+  befund: Kartenkatalog Stand 2017; neue Ausgaben und private Kartenwerke nicht belegt.
+  richtung: Aktuellen Katalog des griechischen Hydrographischen Dienstes und gängige Yachtkarten ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-05-04-wetterberichte
+  art: fakt
+  schweregrad: gering
+  befund: Sprechkanäle der UKW-Relaisstationen von Olympia Radio nicht amtlich bestätigt.
+  richtung: Kanäle in einer amtlichen Liste prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-05-funk
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Liste der UKW-Kanäle der Hafenbehörden fehlt.
+  richtung: Kanäle der Hafenbehörden im Revier aus amtlicher Quelle zusammenstellen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-04-bootsdokumente-dekpa-und-transit-log
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kosten und Ausstellung des DEKPA nicht belegt; Bußgeldangaben zum Transit Log nur aus Berichten.
+  richtung: Amtliche Angaben der Zollverwaltung zu DEKPA und Transit Log mit Datum einarbeiten.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-07-wechsel-zwischen-griechenland-und-der-tuerkei
+  art: fakt
+  schweregrad: wesentlich
+  befund: Amtliche Liste der Einreisehäfen mit Grenzkontrolle im Dodekanes fehlt; Folgen eines kurzen Türkei-Abstechers für
+    TEPAI, DEKPA und Transit Log ungeklärt.
+  richtung: Bei Hafenpolizei oder amtlicher Stelle klären und mit Datum eintragen.
+  status: offen
+- id: b-008
+  abschnitt: sec-07-03-archaeologische-schutzzone-delos
+  art: fakt
+  schweregrad: gering
+  befund: Amtlicher Wortlaut der Hafenvorschrift Mykonos zur 500-m-Zone um Delos nicht belegt.
+  richtung: Hafenvorschrift des Hafenamts Mykonos lesen und eintragen.
+  status: offen
+- id: b-009
+  abschnitt: sec-07-06-meeresschutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: Auflagen für Yachten im Meeresschutzgebiet Gyaros und Stand des Meeresnationalparks Südägäis nicht belegt.
+  richtung: Dekret Gyaros und Stand des Nationalparks prüfen, Zonen und Ankerregeln eintragen.
+  status: offen

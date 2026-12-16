@@ -13,17 +13,19 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wasserstand.
+Den Einfluss des Windes auf den Wasserstand in Rhodos nennen.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen den Inseln, kurzer steiler Seegang bei Meltemi, Kaps und Meerengen.
+Südwind hebt, Nordwind senkt den Wasserstand im Hafen von Rhodos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-suedaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Grundlage: NGA Pub. 132, 16. Aufl. 2020, Stand 6. April 2024 (PDF-Textebene); Zitate von der Ausgabe 2011 auf die Ausgabe 2020 mit Abschnitt und gedruckter Seite umgestellt. Bestätigt (Abschn. 6.9, S. 105).
+
+**Initialisierung 16.12.2026:** Unverändert übernommen. Keine Freigabe.
 
 ## Manuskript
 
