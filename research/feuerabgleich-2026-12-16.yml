@@ -1,0 +1,442 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 26
+  uebereinstimmend: 13
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 10
+  anderes_feuer: 2
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Iso.W.R. 4s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: null
+  text_kennung:
+  - Iso WR 4s
+  - Fl(2) W 6s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 17, 18, 22, 27, 53, 77, 8, 9 m; Liste: Feuerhöhe 27 m, Bauwerk 12.2 m'
+- id: fa-02
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,2′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung:
+  - Iso WR 4s
+  - Fl(2) W 6s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(2) W 10s
+  - Fl(2) W 6s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 17, 18, 22, 27, 53, 77, 8, 9 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-03
+  ort: STRAIT OF BONIFACIO / Isola Santa Maria
+  nr: '8188'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°17,9′N 9°23,0′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 16, 200, 5 m; Liste: Feuerhöhe 17 m, Bauwerk 11.9 m'
+- id: fa-04
+  ort: STRAIT OF BONIFACIO / Isola Razzoli
+  nr: '8196'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 2.5s
+    position: 41°18,4′N 9°20,4′E
+    feuerhoehe_m: 77
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 2,5s
+  - Iso WR 4s
+  - Fl(2) W 6s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 100, 17, 18, 22, 27, 53, 77, 8 m; Liste: Feuerhöhe 77 m, Bauwerk 12.2 m'
+- id: fa-05
+  ort: STRAIT OF BONIFACIO / Isola Razzoli
+  nr: '8196'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 2.5s
+    position: 41°18,4′N 9°20,4′E
+    feuerhoehe_m: 77
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 2,5s
+  - Fl(4) W 20s
+  - Fl(2) W 10s
+  - LFl W 15s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 17, 20, 22, 33, 49, 50, 6, 65, 77, 8, 9 m; Liste: Feuerhöhe 77 m, Bauwerk 12.2 m'
+- id: fa-06
+  ort: STRAIT OF BONIFACIO / Longonsardo (Santa Teresa de Gallura)
+  nr: '8200'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 41°14,7′N 9°11,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 3s
+  - Oc R 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 1280, 16, 200, 45, 5, 67 m; Liste: Feuerhöhe 11 m, Bauwerk 7.0 m'
+- id: fa-07
+  ort: STRAIT OF BONIFACIO / Capo Testa
+  nr: '8208'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 41°14,6′N 9°08,7′E
+    feuerhoehe_m: 67
+    bauwerkshoehe_m: 22.9
+    tragweite_sm: 22
+  text_kennung:
+  - Fl(3) W 12s
+  - Fl WR 3s
+  - Oc R 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 127, 1280, 45, 5, 67 m; Liste: Feuerhöhe 67 m, Bauwerk 22.9 m'
+- id: fa-08
+  ort: Porto Cervo, S. entrance point
+  nr: '8692'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°08,2′N 9°32,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 139, 198, 212 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-09
+  ort: Secche del Cervo
+  nr: '8720'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 41°08,7′N 9°32,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 139, 198, 212, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 2.1 m'
+- id: fa-10
+  ort: Secca di Tre Monti Beacon
+  nr: '8740'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 8s
+    position: 41°09,4′N 9°27,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) W 8s
+  - Fl(2) W 8s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 20, 23, 5, 64 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-11
+  ort: Isola Caprera, on Punta Rossa
+  nr: '8744'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°10,1′N 9°28,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,5, 139, 17, 198, 21, 212, 22, 25, 4,6, 6, 77, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 4.0 m'
+- id: fa-12
+  ort: LA MADDALENA / Punta Villamarina, Isola S. Stefano
+  nr: '8752'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 41°11,2′N 9°24,6′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 4s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl G 4s
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 101, 13, 14, 150, 154, 280, 4, 50, 6, 6,4, 7, 8, 869 m; Liste: Feuerhöhe 14 m, Bauwerk 6.1 m'
+- id: fa-13
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 17 m, Bauwerk 4.0 m'
+- id: fa-14
+  ort: LA MADDALENA / Rear, 680 meters 066° from front
+  nr: '8761'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°12,9′N 9°25,3′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 37 m, Bauwerk 7.0 m'
+- id: fa-15
+  ort: LA MADDALENA / Beacon, 174 meters SW. of mole at S. extremity
+  nr: '8764'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°12,5′N 9°24,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-16
+  ort: LA MADDALENA / Rear, about 869 meters 014° from front
+  nr: '8772'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Oc.G. 4s
+    position: 41°13,3′N 9°24,0′E
+    feuerhoehe_m: 150
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 150 m, Bauwerk 0.9 m'
+- id: fa-17
+  ort: LA MADDALENA / Mole, new head
+  nr: '8784'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°12,6′N 9°24,3′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-18
+  ort: LA MADDALENA / W. side of bay, breakwater, head
+  nr: '8792'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°12,8′N 9°24,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 5 m, Bauwerk 2.1 m'
+- id: fa-19
+  ort: LA MADDALENA / E. side of entrance, mole, head
+  nr: '8805'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 41°12,8′N 9°25,7′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-20
+  ort: LA MADDALENA / Rear, about 87 meters 139° from front
+  nr: '8820'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°11,9′N 9°27,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1000, 143, 152, 154, 2,5, 20, 280, 500, 6,4, 84 m; Liste: Feuerhöhe 14 m, Bauwerk 4.9 m'
+- id: fa-21
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) W 6s
+  - LFl W 10s
+  - Fl Y 5s
+  - Fl R 4s
+  - Fl G 4s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl(2) W 6s
+  - LFl W 10s
+  - Fl Y 5s
+  - Fl R 4s
+  - Fl G 4s
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1000, 14, 143, 150, 152, 154, 2,5, 20, 280, 4, 50, 500, 6, 6,4, 7, 8, 84, 869 m; Liste: Feuerhöhe
+    7 m, Bauwerk 7.0 m'
+- id: fa-22
+  ort: Secca del Palau
+  nr: '8828'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: V.Q.(6)+L.Fl.W. 10s
+    position: 41°11,8′N 9°23,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 8.8
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) G 10s
+  - Fl Y 3s
+  - VQ(9) W 10s
+  - F G
+  - F R
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,4, 15, 4, 6, 7 m; Liste: Feuerhöhe 8 m, Bauwerk 8.8 m'
+- id: fa-23
+  ort: Secca del Palau / Shoal, E. limit
+  nr: '8829'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.Y. 5s
+    position: 41°11,9′N 9°23,4′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) G 10s
+  - Fl Y 3s
+  - VQ(9) W 10s
+  - F G
+  - F R
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,4, 15, 4, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-24
+  ort: Punta Palau
+  nr: '8832'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 41°11,3′N 9°22,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) G 10s
+  - Fl Y 3s
+  - VQ(9) W 10s
+  - F G
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15, 4, 6, 7 m; Liste: Feuerhöhe 15 m, Bauwerk 10.1 m'
+- id: fa-25
+  ort: Punta Palau / Palau, pier, head
+  nr: '8833'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.Y. 3s
+    position: 41°10,9′N 9°23,2′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) G 10s
+  - Fl Y 3s
+  - VQ(9) W 10s
+  - F G
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15, 4, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-26
+  ort: Punta Palau / Beacon
+  nr: '8834'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 41°10,9′N 9°23,3′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) G 10s
+  - Fl Y 3s
+  - VQ(9) W 10s
+  - F G
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15, 4, 6, 7 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'

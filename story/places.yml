@@ -1,18 +1,20 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-strasse-von-bonifacio
-  name: "Straße von Bonifacio"
-  kind: "Ort"
+  name: Straße von Bonifacio
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
-- id: pl-passage
-  name: "Passage"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
+  position:
+    lat: 41.31667
+    lon: 9.25333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7952, S. 125, PDF-S. -: 41° 19.0'' N, 9° 15.2'' E. Punktzweck: Feuer Écueil
+      de Lavezzi, Nordseite der Hauptpassage; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-santa-teresa-gallura
-  name: "Santa Teresa Gallura"
-  kind: "Ort"
+  name: Santa Teresa Gallura
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -21,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-testa
-  name: "Capo Testa"
-  kind: "Kap"
+  name: Capo Testa
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
   position:
@@ -33,22 +35,22 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-palau
-  name: "Palau"
-  kind: "Ort"
+  name: Palau
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
     lat: 41.1811
-    lon: 9.3820
+    lon: 9.382
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-porto-pozzo
-  name: "Porto Pozzo"
-  kind: "Hafen"
+  name: Porto Pozzo
+  kind: Hafen
   sections:
   - sec-03-01-ueberblick
   position:
@@ -57,22 +59,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-porto-liscia
-  name: "Porto Liscia"
-  kind: "Hafen"
+  name: Porto Liscia
+  kind: Hafen
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 41.1970
+    lat: 41.197
     lon: 9.3073
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-maddalena
-  name: "La Maddalena"
-  kind: "Ort"
+  name: La Maddalena
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -81,10 +83,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-caprera
-  name: "Caprera"
-  kind: "Ort"
+  name: Caprera
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -93,10 +95,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-spargi
-  name: "Spargi"
-  kind: "Ort"
+  name: Spargi
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -105,10 +107,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-budelli
-  name: "Budelli"
-  kind: "Ort"
+  name: Budelli
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -117,14 +119,131 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golf-von-arzachena
-  name: "Golf von Arzachena"
-  kind: "Golf"
+  name: Golf von Arzachena
+  kind: Golf
   sections:
   - sec-06-01-ueberblick
+  position:
+    lat: 41.13333
+    lon: 9.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.4, S. 266, PDF-S. 273: 41°08''N., 9°27''E. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-tre-monti
-  name: "Tre Monti"
-  kind: "Ort"
+  name: Tre Monti
+  kind: Ort
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 41.15667
+    lon: 9.46167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8740, S. 138, PDF-S. -: 41° 09.4'' N, 9° 27.7'' E. Punktzweck: Leuchtbake Secca
+      di Tre Monti, 0,7 sm NNW des Kaps; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-falcone
+  name: Punta Falcone
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.26667
+    lon: 9.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.2, S. 265, PDF-S. 272: 41°16''N., 9°14''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porto-puddu
+  name: Porto Puddu
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-punta-sardegna
+  name: Punta Sardegna
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.2
+    lon: 9.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.3, S. 265, PDF-S. 272: 41°12''N., 9°22''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-d-orso
+  name: Capo d'Orso
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.17833
+    lon: 9.42333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8748, S. 138, PDF-S. -: 41° 10.7'' N, 9° 25.4'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-santo-stefano
+  name: Santo Stefano
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.2
+    lon: 9.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.9, S. 268, PDF-S. 275: 41°12''N., 9°25''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-arcipelago-della-maddalena
+  name: Arcipelago della Maddalena
+  kind: Inselgruppe
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.25
+    lon: 9.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.5, S. 266, PDF-S. 273: 41°15''N., 9°24''E. Punktzweck: Übersichtspunkt (Archipel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-razzoli
+  name: Razzoli
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.30667
+    lon: 9.34
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8196, S. 129, PDF-S. -: 41° 18.4'' N, 9° 20.4'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-santa-maria
+  name: Santa Maria
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.29833
+    lon: 9.38333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8188, S. 129, PDF-S. -: 41° 17.9'' N, 9° 23.0'' E. Punktzweck: Feuer (Punta
+      Filetto); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-liscia-di-vacca
+  name: Liscia di Vacca
+  kind: Bucht
   sections:
   - sec-06-01-ueberblick

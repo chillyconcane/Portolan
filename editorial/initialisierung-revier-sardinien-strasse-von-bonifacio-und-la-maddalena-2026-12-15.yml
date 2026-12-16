@@ -1,0 +1,41 @@
+bericht: editorial/initialisierung-revier-sardinien-strasse-von-bonifacio-und-la-maddalena-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Geschwindigkeitsgrenzen 7/10 kn: Pub. 131 (2025) nennt Mai bis Oktober für den ganzen Seebezirk, die Verordnung
+    33/2026 Juni bis September im Park und angrenzend.'
+  richtung: Geltende Verordnung der Capitaneria La Maddalena prüfen und Zeitraum im Text vereinheitlichen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer auf Punta Sardegna nicht eindeutig in Pub. 113 zugeordnet (Nr. 8836 als Punta Coda Sardegna geführt); Kennung
+    daher nicht genannt.
+  richtung: Mit italienischer Feuerliste (Elenco dei Fari) abgleichen und Kennung ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen und Liegeplätze in La Maddalena (u. a. Cala Gavetta) und die Marina Palau sind ohne Daten zu Plätzen,
+    Tiefen und Kontakt.
+  richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Nationalparkzonen, Bojenfelder und Genehmigungen nur allgemein beschrieben; Karten 2013 laut Quelle ungenau.
+  richtung: Aktuelle Zonenkarte und Regeln des Parco Nazionale Arcipelago di La Maddalena einarbeiten.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Abschnitt knapp; Hafen Cannigione im Golf und Liegeplätze nicht beschrieben, Porto Puddu und Liscia di Vacca ohne
+    Position.
+  richtung: Hafen und Positionen aus weiterer Quelle ergänzen.
+  status: offen
