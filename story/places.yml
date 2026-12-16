@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-cabo-de-palos
-  name: "Cabo de Palos"
-  kind: "Kap"
+  name: Cabo de Palos
+  kind: Kap
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-islas-hormigas
-  name: "Islas Hormigas"
-  kind: "Insel"
+  name: Islas Hormigas
+  kind: Insel
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,27 +22,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-cap-de-palos
-  name: "Cap de Palos"
-  kind: "Kap"
-  sections:
-  - sec-01-01-ueberblick
-  position:
-    lat: 37.6350
-    lon: -0.6900
-    accuracy: 1000
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-getrennte-schutzgebietsregelungen
-  name: "Getrennte Schutzgebietsregelungen"
-  kind: "Ort"
-  sections:
-  - sec-01-02-getrennte-schutzgebietsregelungen
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mar-menor
-  name: "Mar Menor"
-  kind: "Ort"
+  name: Mar Menor
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -52,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-pedro-del-pinatar
-  name: "San Pedro del Pinatar"
-  kind: "Ort"
+  name: San Pedro del Pinatar
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-san-pedro-del-pinatar
@@ -65,20 +47,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-la-manga
-  name: "La Manga"
-  kind: "Ort"
-  sections:
-  - sec-02-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-estacio
-  name: "Estacio"
-  kind: "Ort"
+  name: Punta del Estacio
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.745
+    lon: -0.72667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4624, S. 71, PDF-S. -: 37° 44.7'' N, 0° 43.6'' W. Punktzweck: Feuer El Estacio;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-torrevieja
-  name: "Torrevieja"
-  kind: "Ort"
+  name: Torrevieja
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -87,20 +72,28 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cervera
-  name: "Cervera"
-  kind: "Ort"
+  name: Cabo Cervera
+  kind: Ort
   sections:
   - sec-03-02-cervera-und-guardamar
+  position:
+    lat: 38.0
+    lon: -0.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.5, S. 50, PDF-S. 60: 38°00''N., 0°39''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-guardamar
-  name: "Guardamar"
-  kind: "Ort"
+  name: Guardamar del Segura
+  kind: Ort
   sections:
   - sec-03-02-cervera-und-guardamar
 - id: pl-santa-pola
-  name: "Santa Pola"
-  kind: "Ort"
+  name: Santa Pola
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -109,10 +102,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tabarca
-  name: "Tabarca"
-  kind: "Ort"
+  name: Tabarca
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-tabarca-und-der-freu
@@ -122,10 +115,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-alicante
-  name: "Alicante"
-  kind: "Ort"
+  name: Alicante
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -134,4 +127,120 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-meeresschutzgebiet-cabo-de-palos-islas-hormigas
+  name: Meeresschutzgebiet Cabo de Palos – Islas Hormigas
+  kind: Ort
+  sections:
+  - sec-01-02-getrennte-schutzgebietsregelungen
+- id: pl-punta-de-calnegre
+  name: Punta de Calnegre
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.66667
+    lon: -0.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.4, S. 49, PDF-S. 59: 37°40''N., 0°43''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isla-grosa
+  name: Isla Grosa
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.72667
+    lon: -0.70667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4628, S. 71, PDF-S. -: 37° 43.6'' N, 0° 42.4'' W. Punktzweck: Feuer auf dem
+      Gipfel; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-torre-de-la-horadada
+  name: Torre de la Horadada
+  kind: Ort
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+- id: pl-dehesa-de-campoamor
+  name: Dehesa de Campoamor
+  kind: Ort
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+  position:
+    lat: 37.89833
+    lon: -0.74667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4639, S. 71, PDF-S. -: 37° 53.9'' N, 0° 44.8'' W. Punktzweck: Molenfeuer Yachthafen;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cabo-roig
+  name: Cabo Roig
+  kind: Kap
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+  position:
+    lat: 37.9
+    lon: -0.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.4, S. 49, PDF-S. 59: 37°54''N., 0°43''W. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-prima
+  name: Punta Prima
+  kind: Kap
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+- id: pl-bahia-de-santa-pola
+  name: Bahía de Santa Pola
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.11667
+    lon: -0.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.6, S. 50, PDF-S. 60: 38°07''N., 0°37''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cabo-de-santa-pola
+  name: Cabo de Santa Pola
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.21
+    lon: -0.51333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 4664, S. 72, PDF-S. -: 38° 12.6'' N, 0° 30.8'' W. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bahia-de-alicante
+  name: Bahía de Alicante
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.33333
+    lon: -0.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.7, S. 50, PDF-S. 60: 38°20''N., 0°28''W. Punktzweck: Übersichtspunkt (Bucht); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-albufereta
+  name: Albufereta
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-reede-von-alicante
+  name: Reede von Alicante
+  kind: Ort
+  sections:
+  - sec-05-02-reede-und-winterlicher-wind

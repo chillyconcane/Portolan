@@ -1,0 +1,257 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 17
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 3
+  nur_name: 10
+befunde:
+- id: fa-01
+  ort: Cabo de Palos
+  nr: '4600'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 37°38,1′N 0°41,4′W
+    feuerhoehe_m: 81
+    bauwerkshoehe_m: 42.1
+    tragweite_sm: 23
+  text_kennung:
+  - Fl(2) G 7s
+  - Fl(2) R 7s
+  - Fl(3) W 14s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 24, 3,8, 5, 6, 9 m; Liste: Feuerhöhe 81 m, Bauwerk 42.1 m'
+- id: fa-02
+  ort: Mar Menor, pier, end
+  nr: '4611'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°38,7′N 0°45,7′W
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - VQ(3) W 5s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 5, 7 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-03
+  ort: El Estacio
+  nr: '4624'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 37°44,7′N 0°43,6′W
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 29.0
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(4) W 20s
+  - Fl(4) W 20s
+  - VQ(3) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 29, 32, 7 m; Liste: Feuerhöhe 32 m, Bauwerk 29.0 m'
+- id: fa-04
+  ort: El Estacio
+  nr: '4624'
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 37°44,7′N 0°43,6′W
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 29.0
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(4) G 12s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 32 m, Bauwerk 29.0 m'
+- id: fa-05
+  ort: Isla Grosa, peak
+  nr: '4628'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 37°43,6′N 0°42,4′W
+    feuerhoehe_m: 97
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 3s
+  - Fl W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 312, 8,2, 95, 97 m; Liste: Feuerhöhe 97 m, Bauwerk 2.1 m'
+- id: fa-06
+  ort: San Pedro del Pinatar, N. dique, head
+  nr: '4636'
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  liste:
+    kennung: Fl.(4)G. 12s
+    position: 37°49,3′N 0°45,0′W
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-07
+  ort: Torrevieja, E. breakwater, head
+  nr: '4640'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 10s
+    position: 37°57,9′N 0°41,2′W
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 250, 266, 350, 8, 9, 9,5 m; Liste: Feuerhöhe 15 m, Bauwerk 10.1 m'
+- id: fa-08
+  ort: Torrevieja, E. breakwater, head / W. breakwater, about 229 meters NW. of
+  nr: '4644'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)R. 20s
+    position: 37°58,0′N 0°41,3′W
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 250, 266, 350, 8, 9, 9,5 m; Liste: Feuerhöhe 11 m, Bauwerk 6.1 m'
+- id: fa-09
+  ort: Guardamar
+  nr: '4648'
+  abschnitt: sec-03-02-cervera-und-guardamar
+  liste:
+    kennung: Oc.R. 1.5s
+    position: 38°04,3′N 0°39,9′W
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 570 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'
+- id: fa-10
+  ort: Cabo Santa Pola
+  nr: '4664'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)W. 20s
+    position: 38°12,6′N 0°30,8′W
+    feuerhoehe_m: 152
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 152 m, Bauwerk 14.9 m'
+- id: fa-11
+  ort: Cabo Santa Pola
+  nr: '4664'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)W. 20s
+    position: 38°12,6′N 0°30,8′W
+    feuerhoehe_m: 152
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1230, 179, 181, 446 m; Liste: Feuerhöhe 152 m, Bauwerk 14.9 m'
+- id: fa-12
+  ort: Cabo Santa Pola / Muelle de Santa Pola
+  nr: '4668'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 7s
+    position: 38°11,1′N 0°33,8′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-13
+  ort: Cabo Santa Pola / Muelle de Santa Pola
+  nr: '4668'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 7s
+    position: 38°11,1′N 0°33,8′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2+1) R 14.5s
+  - Fl(4) R 11s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1230, 179, 181, 446, 8, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-14
+  ort: Cabo Santa Pola / Outer breakwater, head
+  nr: '4680'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 38°19,7′N 0°29,4′W
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 14 m, Bauwerk 9.1 m'
+- id: fa-15
+  ort: Cabo Santa Pola / NE. corner
+  nr: '4682.5'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 38°19,8′N 0°29,5′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-16
+  ort: Cabo Santa Pola / E. mole, head
+  nr: '4684'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 38°20,3′N 0°28,9′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-17
+  ort: Cabo Santa Pola / SE. corner of W. mole
+  nr: '4688'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 38°20,3′N 0°29,0′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
