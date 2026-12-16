@@ -4225,6 +4225,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:55:19Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
@@ -4277,6 +4284,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:55:26Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
@@ -4339,6 +4353,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:55:33Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
@@ -4401,6 +4422,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:55:40Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
@@ -4463,6 +4491,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:55:47Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
