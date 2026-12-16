@@ -1,0 +1,140 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Von Sidi Daoud bis Cap Bon: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.12, 8.13, 8.14, S. 144, PDF-S. 153
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Von Sidi Daoud bis Cap Bon: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21984, 21988, 21989, 21990, 21991
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Ras ed Drek und Kélibia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.14, 8.15, S. 144, 145, PDF-S. 153, 154
+  certainty: likely
+  sections:
+  - sec-01-02-ras-ed-drek-und-kelibia
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Ras ed Drek und Kélibia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21977, 21978, 21979, 21980, 21982, 21985, 21985.1
+  certainty: confirmed
+  sections:
+  - sec-01-02-ras-ed-drek-und-kelibia
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Ras Maamoura und Hammamet: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.16, 8.17, S. 145, PDF-S. 154
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Ras Maamoura und Hammamet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21976.5, 21976.6, 21976.7
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Port Yasmine: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21976.5
+  certainty: confirmed
+  sections:
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+- id: bel-0008
+  src: src-yasmine-west
+  claim: 'Port Yasmine: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Hergla und El-Kantaoui: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.18, 8.19, S. 145, PDF-S. 154
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Hergla und El-Kantaoui: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21972, 21976, 21976.3, 21976.4
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Sousse: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.20, 8.21, S. 145, 146, PDF-S. 154, 155
+  certainty: likely
+  sections:
+  - sec-03-02-sousse-hafen-boeen-und-reede
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Sousse: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21952, 21956, 21960, 21964
+  certainty: confirmed
+  sections:
+  - sec-03-02-sousse-hafen-boeen-und-reede
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Monastir und die Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.21, 8.22, S. 146, PDF-S. 155
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Monastir und die Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21920, 21932, 21933, 21935, 21936, 21940, 21944
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Bucht von Monastir: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.22, S. 146, PDF-S. 155
+  certainty: likely
+  sections:
+  - sec-04-02-bucht-von-monastir
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht von Monastir: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21919, 21921, 21922, 21924, 21925, 21926
+  certainty: confirmed
+  sections:
+  - sec-04-02-bucht-von-monastir
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Mahdia und Cap Afrique: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.23, 8.24, S. 147, PDF-S. 156
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Mahdia und Cap Afrique: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21904, 21908, 21912, 21913, 21916, 21917
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'Salakta und Ras Kaboudia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.24, 8.25, S. 147, PDF-S. 156
+  certainty: likely
+  sections:
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Salakta und Ras Kaboudia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21898, 21899, 21900
+  certainty: confirmed
+  sections:
+  - sec-05-02-suedlicher-uebergang-nach-salakta

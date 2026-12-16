@@ -1,0 +1,52 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthafen an der Südseite der Île Zembra trotz Militärgebiet und Landeverbot genannt; Nutzbarkeit für Gastyachten
+    offen.
+  richtung: Aktuellen Status bei tunesischen Behörden bzw. OMMP klären.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-ras-ed-drek-und-kelibia
+  art: fakt
+  schweregrad: gering
+  befund: 'Kélibia: Gastliegeplätze und Einklarierungsmöglichkeit für Yachten fehlen.'
+  richtung: Hafenbehörde Kélibia und aktuelle Revierquellen prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Port El Kantaoui: Liegeplätze, Tiefen, UKW-Kanal und Einklarierung fehlen; nur Pub. 131 und Pub. 113 ausgewertet.'
+  richtung: Betreiberangaben der Marina prüfen und ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-sousse-hafen-boeen-und-reede
+  art: fakt
+  schweregrad: mittel
+  befund: 'Yachtbecken Sousse: aktueller Stand und Gastplätze offen.'
+  richtung: OMMP Sousse prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Monastir: Liegeplätze, Tiefen, UKW-Kanal und Einklarierung fehlen.'
+  richtung: Betreiberangaben der Marina Monastir prüfen und ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-bucht-von-monastir
+  art: fakt
+  schweregrad: mittel
+  befund: Häfen Sayada, Teboulba und Bekalta nur aus Pub. 113 bekannt; Tiefen und Nutzung fehlen.
+  richtung: Seekarte und Hafenangaben prüfen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Mahdia: Nutzung durch Yachten und Gastplätze offen.'
+  richtung: Hafenbehörde Mahdia prüfen.
+  status: offen

@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Cap Bon und der äußere Wasserraum
+      title: Von Sidi Daoud bis Cap Bon
       path: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
     - id: sec-01-02-ras-ed-drek-und-kelibia
       public: false
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Hammamet und die offene Reede
+      title: Ras Maamoura und Hammamet
       path: chapters/02-hammamet-und-yasmine-hammamet/sections/01-ueberblick.md
     - id: sec-02-02-port-yasmine-eigener-betreiberstand
       public: false
-      title: 'Port Yasmine: eigener Betreiberstand'
+      title: Port Yasmine
       path: chapters/02-hammamet-und-yasmine-hammamet/sections/02-port-yasmine-eigener-betreiberstand.md
   - id: ch-03-sousse-und-port-el-kantaoui
     public: true
@@ -120,7 +120,7 @@ structure:
       path: chapters/03-sousse-und-port-el-kantaoui/sections/01-ueberblick.md
     - id: sec-03-02-sousse-hafen-boeen-und-reede
       public: false
-      title: 'Sousse: Hafen, Böen und Reede'
+      title: Sousse
       path: chapters/03-sousse-und-port-el-kantaoui/sections/02-sousse-hafen-boeen-und-reede.md
   - id: ch-04-monastir
     public: true
@@ -148,7 +148,7 @@ structure:
       path: chapters/05-mahdia/sections/01-ueberblick.md
     - id: sec-05-02-suedlicher-uebergang-nach-salakta
       public: false
-      title: Südlicher Übergang nach Salakta
+      title: Salakta und Ras Kaboudia
       path: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
 public:
   show: true
