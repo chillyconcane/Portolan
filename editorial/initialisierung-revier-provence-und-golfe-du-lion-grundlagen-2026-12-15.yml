@@ -1,0 +1,31 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  art: fakt
+  schweregrad: wesentlich
+  befund: Leuchtfeuertabelle auf Pub. 113 (Nov. 2025) umgestellt; Kennungen, Tragweiten und Positionen gegen aktuelle französische
+    Feuerliste (SHOM) prüfen.
+  richtung: Im Nachlauf mit SHOM-Feuerliste bzw. aktueller Seekarte abgleichen.
+  status: offen
+- id: b-002
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Überblick über Schutzgebiete und Verbote sehr knapp (27 Wörter) bei umfangreichen Quellstellen.
+  richtung: Überblick in der Nacharbeit ausbauen, Gebiete nach Revierabschnitten ordnen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-01-was-die-vorlage-regelt
+  art: fakt
+  schweregrad: wesentlich
+  befund: Vignette/Gebühren (Stand 2024) und Ankerregeln der Préfecture maritime ändern sich jährlich.
+  richtung: Aktuelle Arrêtés der Préfecture maritime Méditerranée und Gebühren im Nachlauf prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-04-verkehrsdienste-und-funk
+  art: fakt
+  schweregrad: gering
+  befund: Wetterberichtszeiten und UKW-Kanäle der CROSS nicht gegen aktuelle Veröffentlichung geprüft.
+  richtung: Mit aktuellem Guide Météo-France/CROSS Med abgleichen.
+  status: offen

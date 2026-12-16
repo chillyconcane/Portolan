@@ -391,3 +391,77 @@ belege:
   - sec-06-07-militaerische-gebiete
   - sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks
   - sec-06-09-wasserflugzeuge
+- id: bel-0034
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, S. 154 und 9.10, S. 158 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0035
+  src: src-nga-pub131-2025
+  claim: 'Mistral: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, S. 154 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-02-mistral
+- id: bel-0036
+  src: src-nga-pub131-2025
+  claim: 'Tramontane: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.5, S. 155 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-03-tramontane
+- id: bel-0037
+  src: src-nga-pub131-2025
+  claim: 'Nebel und Sicht: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.6, S. 156 und 9.27, S. 170 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-05-nebel-und-sicht
+- id: bel-0038
+  src: src-nga-pub131-2025
+  claim: 'Betonnung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.13, S. 163 bestätigt
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+- id: bel-0039
+  src: src-nga-pub113-2025-11
+  claim: 'Große Leuchtfeuer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6008, 6020, 6088, 6136, 6164, 6320, 6356, 6544, 6688, 6760, 6788
+  certainty: confirmed
+  sections:
+  - sec-04-02-grosse-leuchtfeuer
+- id: bel-0040
+  src: src-nga-pub140-2025
+  claim: 'Verkehrsdienste und Funk: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-04-verkehrsdienste-und-funk
+- id: bel-0041
+  src: src-nga-pub131-2025
+  claim: 'Was die Vorlage regelt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, 9.10, 9.17, 9.27 bestätigt
+  certainty: likely
+  sections:
+  - sec-05-01-was-die-vorlage-regelt
+- id: bel-0042
+  src: src-nga-pub140-2025
+  claim: 'Ankern über Seegraswiesen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-05-ankern-ueber-seegraswiesen
+- id: bel-0043
+  src: src-nga-pub131-2025
+  claim: 'Verbotszonen über Kabeln und an Wracks: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.4, 9.6, 9.9, 9.15, 9.17, 9.26, 9.29 bestätigt
+  certainty: likely
+  sections:
+  - sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks
+- id: bel-0044
+  src: src-nga-pub140-2025
+  claim: 'Wasserflugzeuge: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-09-wasserflugzeuge

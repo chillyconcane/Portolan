@@ -21,19 +21,19 @@ Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebüh
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferate entfernt; Angaben gegen Pub. 131 (2025) Abschn. 9.1, 9.10, 9.17, 9.27 bestätigt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Die Vorschriften in den NGA-Unterlagen gelten Handelsschiffen:
+Für Handelsschiffe gilt:
 
 - Tanker mit Kohlenwasserstoffen und Schiffe mit Gefahrgut über 1600 BRZ benutzen vor mehreren Häfen vorgeschriebene Zufahrten und Wartezonen, so vor Sète, im Golfe de Fos, vor Marseille und Toulon. In den französischen Hoheitsgewässern halten sie ständig UKW-Hörwache.
 - Vor Sète dürfen andere Schiffe das Tankerfahrwasser ohne Erlaubnis der Behörden weder befahren noch darin ankern.
 - Im Golfe de Fos und vor Marseille ist für Handelsschiffe die Teilnahme am Verkehrsdienst Pflicht.
 - Für Schiffe, die einen Hafen im Bereich des Paris Memorandum of Understanding anlaufen, gilt eine Voranmeldung.
 - Vor der Küste üben Marineflugzeuge und Kriegsschiffe.
-
-Einreiseregeln für Yachten enthält die NGA-Unterlagen nicht.
 
 Wer aus einem anderen Schengen-Staat kommt, etwa aus Spanien oder Italien, wird nach Auskunft des französischen Zolls nicht an der Grenze kontrolliert. Yachten unter der Flagge eines EU-Staats mit EU-Bürgern an Bord melden sich nach den Angaben der Revierportale (Mai 2025) bei keiner Behörde an. Crews aus Drittstaaten sollen Grenzpolizei (Police aux frontières, PAF) und Zoll aufsuchen; Papiere verlangt man dort nach derselben Quelle aber meist nicht.
 

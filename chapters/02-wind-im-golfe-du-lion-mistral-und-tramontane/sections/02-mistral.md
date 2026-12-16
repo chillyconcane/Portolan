@@ -21,11 +21,13 @@ Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat entfernt; Angabe gegen Pub. 131 (2025) Abschn. 9.1, S. 154 bestätigt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Der Mistral fällt als Nordwestwind aus dem Rhônetal auf die Küste. Nach den NGA-Unterlagen weht er häufig eine Woche lang und im Winter manchmal einen ganzen Monat.
+Der Mistral fällt als Nordwestwind aus dem Rhônetal auf die Küste. Er weht häufig eine Woche lang und im Winter manchmal einen ganzen Monat.
 
 Bei Marseille ist er der häufigste Wind und am stärksten zwischen Oktober und April. Er bringt wolkenlosen Himmel, sehr gute Sicht und einen deutlichen Temperatursturz. Bei La Ciotat ist das Klima eher mild, doch auch hier setzt der kalte Mistral plötzlich und heftig ein, wenn er von den Bergen herunterkommt. Bei Sète ist Nordwest ebenfalls die häufigste Windrichtung.
 

@@ -21,11 +21,13 @@ Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von F
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat entfernt; Angaben gegen Pub. 131 (2025) Abschn. 9.4, 9.6, 9.9, 9.15, 9.17, 9.26, 9.29 bestätigt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Die NGA-Unterlagen nennt unter anderem:
+Verbotszonen und Gefahren sind unter anderem:
 
 - ein Anker- und Schleppnetzverbot über Kabeln beim Cap Béar, 1,5 sm breit, bis 5,5 sm ostsüdöstlich und 11 sm nördlich des Kaps; innerhalb von 6 sm um das Kap liegen viele Wracks;
 - ein Ankerverbot im Umkreis von 500 m vor der Nordostspitze des Cap Oullestrell;

@@ -21,8 +21,10 @@ Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von F
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat entfernt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
 ## Manuskript
 
-Zwischen Cerbère und dem Cap Sicié verzeichnet die NGA-Unterlagen Meeresschutzgebiete, militärische Übungsgebiete und zahlreiche Verbotszonen über Kabeln, Leitungen, Wracks und künstlichen Riffen. Die genauen Grenzen stehen in den Seekarten. Neuere Schutzgebiete fehlen in den NGA-Unterlagen.
+Zwischen Cerbère und dem Cap Sicié liegen Meeresschutzgebiete, militärische Übungsgebiete und zahlreiche Verbotszonen über Kabeln, Leitungen, Wracks und künstlichen Riffen. Die genauen Grenzen stehen in den Seekarten.
