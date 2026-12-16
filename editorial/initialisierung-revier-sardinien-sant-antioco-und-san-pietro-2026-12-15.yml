@@ -1,0 +1,33 @@
+bericht: editorial/initialisierung-revier-sardinien-sant-antioco-und-san-pietro-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen in Sant'Antioco und Calasetta ohne Liegeplatz- und Tiefenangaben; Angabe zum Wellenbrecherbau Calasetta
+    (2008) nicht übernommen.
+  richtung: Hafenangaben Sant'Antioco und Calasetta aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marinas in Carloforte und Gastplätze fehlen; Zuordnung der beiden Richtfeuerlinien zu Nord- und Südkanal nicht aus
+    der Quelle belegt.
+  richtung: Hafen- und Kanalangaben gegen Seekarte und Hafenhandbuch prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Übungsgebiet Capo Teulada und Sperrgebiete im Golf von Palmas sowie Ordinanza 25/2020 Sant'Antioco (Geschwindigkeit)
+    hier nicht beschrieben.
+  richtung: Aktuelle Ordinanze der Capitaneria Sant'Antioco für den Golf einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Ankergebiete Portovesme (P1 bis P8) in der Quelle als zerstörte Tabelle; nur zusammengefasst.
+  richtung: Tabelle aus aktueller Ausgabe oder Ordinanza übernehmen.
+  status: offen
