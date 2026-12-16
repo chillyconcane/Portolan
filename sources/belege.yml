@@ -1,12 +1,93 @@
 belege:
 - id: bel-grafik-20261211-volos-harbor-aufnahme-aus-der-quellenpub
   src: src-nga-pub132-2020-stand2024
-  claim: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und
-    angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild. Quellenherkunft belegt; individuelle Bildrechte
-    und heutiger Zustand dadurch nicht bestätigt.
-  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 241 / Druck-S. 252; Original research/graphics/pagasitischer-golf/FOTO-volos-harbor-sec-04-01-ueberblick-pub132-pdf241.jpeg;
-    SHA256 57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf93
+  claim: Breite schräge Luftübersicht des Hafenbeckens mit Wellenbrecher und Frachtkais. Volos laut Caption und angrenzendem Abschnitt. Kein erkennbarer Fremdcredit im Rohbild. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 241 / Druck-S. 252; Original research/graphics/pagasitischer-golf/FOTO-volos-harbor-sec-04-01-ueberblick-pub132-pdf241.jpeg; SHA256 57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf93
   certainty: confirmed
   sections:
   - sec-04-01-ueberblick
   use: image
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Trikeri-Kanal und Einfahrt in den Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16524, 16528
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Trikeri-Kanal und Einfahrt in den Golf: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Platanias, Chondri Ammos und Pteleos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16526
+  certainty: confirmed
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Platanias, Chondri Ammos und Pteleos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: bel-0005
+  src: src-nga-pub132-2026
+  claim: 'Amaliapoli und Nies: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Sourpi und das niedrige Westufer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16529, 16530, 16532
+  certainty: confirmed
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Sourpi und das niedrige Westufer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Milina, Alatas und Vathoudi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16553
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Milina, Alatas und Vathoudi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Volos und Agria: Hafenlandschaft: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16548, 16552, 16554
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Volos und Agria: Hafenlandschaft: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Einfahrt, Wetter und äußere Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16544, 16556, 16557
+  certainty: confirmed
+  sections:
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Einfahrt, Wetter und äußere Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
