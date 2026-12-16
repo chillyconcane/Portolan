@@ -1,0 +1,83 @@
+bericht: editorial/initialisierung-sag-ksw-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Gebühren und Versorgung für Yachten im Hafen Kavonisi (Kissamos) sind nicht belegt.
+  richtung: Hafenangaben aus aktueller Quelle (Hafenbehörde, Revierführer) ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Für das Feuer Agria Gramvousa nennt das Feuerverzeichnis keine Tragweite; Sektoren des WR-Feuers fehlen.
+  richtung: Tragweite und Sektoren gegen aktuelle Seekarte oder Leuchtfeuerverzeichnis prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-offene-westkueste
+  art: fakt
+  schweregrad: wesentlich
+  befund: Häfen und Ankerbuchten für Yachten an der Westküste zwischen Elafonisi und Gramvousa sind nicht belegt.
+  richtung: Yachtrelevante Buchten aus aktueller Quelle ergänzen oder ausdrücklich als fehlend belassen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Wassertiefen und Liegeplätze für Yachten im Hafen Paleochora sind nicht belegt.
+  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-loutro-und-sfakia
+  art: fakt
+  schweregrad: wesentlich
+  befund: Am Ort Chora Sfakion stehen laut Feuerverzeichnis zwei Molenfeuer (dort Mavros Limnionas); ein Hafen ist in der
+    Grundlage nicht beschrieben.
+  richtung: Hafen, Tiefen und Liegeplätze aus aktueller Quelle ergänzen, Zuordnung der Feuer prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze und Versorgung für Yachten in Agia Galini sowie der Hafen Kokkinos Pyrgos sind nicht belegt.
+  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-02-kaloi-limenes-und-die-bunkerstation
+  art: fakt
+  schweregrad: gering
+  befund: Anlegemöglichkeiten für Yachten in Kaloi Limenes sind nicht belegt; Betrieb der Bunkerstation nicht gegen aktuelle
+    Quelle geprüft.
+  richtung: Aktuellen Stand prüfen und Yachtangaben ergänzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze für Yachten in den Häfen Ierapetra und Makry Gialos sind nicht belegt.
+  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-04-02-chrissi-und-koufonisi
+  art: fakt
+  schweregrad: wesentlich
+  befund: Schutzgebiets- und Ankerregeln für Chrissi und Koufonisi sind nicht belegt; ein unbelegter Satz zum Naturschutz
+    wurde entfernt.
+  richtung: Aktuelle Schutzgebietsregeln (Natura 2000, Ankerverbote) prüfen und ergänzen.
+  status: offen
+- id: b-010
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Hafen und Anlegemöglichkeiten auf Gavdos sind nicht belegt.
+  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-011
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Alle 22 Ortspositionen des Bandes sind aus Grundlage und Feuerverzeichnis genähert und nicht gegen die Seekarte
+    geprüft.
+  richtung: Positionen stichprobenweise gegen aktuelle Seekarte prüfen.
+  status: offen

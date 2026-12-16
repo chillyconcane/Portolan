@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Offene Westküste.
+Die Westküste Kretas von Elafonisi bis zur Halbinsel Gramvousa mit ihren wenigen Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Offene Westküste.
+Westküste im Winter schwerer See aus dem Ionischen Becken ausgesetzt; Elafonisi mit Feuer, Wracks und Dünung, Ankerplatz Vroulia bei Nordsturm; Kap Lendos mit Kloster; Kap Touzoula mit Feuer; Bucht Koutri 20 bis 29 m auf Fels.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.16–6.29; gedruckte S.108–111, PDF-S.113–116.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.16, S. 108 (Westküste, Ionisches Becken, Dünung bei Elafonisi); 6.17, S. 108 (Elafonisi, Wracks, Radarkuppeln, Vroulia); 6.27, S. 111 (Kap Lendos, Westküste, Kap Touzoula, Prasonisi, Kap Koutri, Agia Paraskevi, Bucht Koutri). Feuer Pub. 113 (Nov. 2025) Nr. 16224, 16226. Redaktionsstand- und Positionsangaben-Absatz entfernt. Häfen und Ankerbuchten für Yachten an der Westküste nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Kretas Westküste ist winterlicher Dünung aus dem Ionischen Becken ausgesetzt. Kleine Buchten sind meist von küstennahen Felsen begleitet. Bei Koutri nennt die NGA 20–29 m, überwiegend Fels mit Sandflecken. Elafonisi im Südwesten ist niedrig und von zahlreichen Felsstellen umgeben; der enge Weg zum Festland ist weitgehend versperrt. Bei schlechtem Südwestwetter tritt hier sehr große Dünung auf. Vroulia südöstlich bietet bei Nordsturm einen beschriebenen vorübergehenden Ankerraum auf 14–22 m Sand.
+### Elafonisi
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die schmale, niedrige Insel Elafonisi (35°16′N 23°32′E) bildet die Südwestspitze Kretas. Ihr Westteil steigt auf 30 m an und trägt ein Feuer. Zahlreiche Felsstellen umgeben die Insel; der schmale Bootsweg zwischen ihrer Nordostseite und der Küste ist größtenteils von Felsen versperrt. 5 sm ENE stehen zwei auffällige weiße Radarkuppeln. Bei Nordsturm kann man vorübergehend in der Bucht Vroulia ankern, deren Einfahrt 1,5 sm SE von Elafonisi liegt: auf 14 bis 22 m Sand, etwa 0,2 sm vor dem Scheitel.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Innerhalb von 1,2 sm SE des Feuers liegen zwei gefährliche Wracks mit mindestens 10,5 m. Bei schlechtem Wetter aus SW läuft hier große Dünung ein; dann treten bei Elafonisi einige der höchsten Wellen des Mittelmeers auf.
+
+Elafonisi Feuer: Fl(3) W 20s, 43 m, 12 sm (Stand 2025).
+
+### Kap Lendos und Koutri
+
+Kap Lendos (35°18′N 23°31′E), 43 m hoch, liegt 1,7 sm nördlich von Elafonisi und ist von Felsen umgeben; 0,8 sm nördlich steht auf einem niedrigen Felshügel im Scheitel einer kleinen Bucht ein auffälliges Kloster mit Glockenturm und Kapelle. Die Westküste nördlich davon ist von kleinen Buchten eingeschnitten und meist von küstennahen Felsen gesäumt. Kap Touzoula (35°28′N 23°33′E) liegt 11 sm NNE von Kap Lendos; dicht nördlich liegen Prasonisi und zwei weitere auffällige Inselchen, alle von Unterwasserfelsen umgeben. Das Feuer steht 0,8 sm NE des Kaps.
+
+Kap Koutri, ein steiles, auffälliges Vorgebirge, liegt 2,5 sm nördlich von Kap Touzoula, mit mehreren Inselchen und Felsen dicht SW davon; 0,8 sm SE steht die auffällige Kirche Agia Paraskevi. In der Bucht Koutri südlich des Kaps können Fahrzeuge mit Ortskenntnis auf 20 bis 29 m ankern; der Grund ist meist Fels mit Sandflecken. Von Kap Koutri bis Kap Vouxa, 7 sm nördlich, verläuft die Westseite der Halbinsel Gramvousa. Häfen und Ankerbuchten für Yachten an dieser Küste sind hier noch nicht beschrieben.
+
+**Vorsicht:** Die Westküste ist schlechtem Wetter aus dem Ionischen Becken ausgesetzt. Im Winter steht bei Sturm schwere See; man hält dann Abstand von der Küste.
+
+Kap Touzoula Feuer: Fl G 3s, 7 m, 3 sm (Stand 2025).
