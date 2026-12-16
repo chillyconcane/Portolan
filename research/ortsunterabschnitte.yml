@@ -1,0 +1,126 @@
+datum: '2026-12-15'
+quellcommit: 0d76efed85bbb8b906588de0bf882d32aa6989c7
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-follonica
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
+  ueberschrift: Golf von Follonica
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-follonica
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
+  ueberschrift: Follonica
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-portiglione
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
+  ueberschrift: Punta Portiglione
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-ala
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
+  ueberschrift: Punta Ala
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-forte-rocchetta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+  ueberschrift: Forte Rocchetta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castiglione-della-pescaia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+  ueberschrift: Castiglione della Pescaia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-grosseto
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+  ueberschrift: Marina di Grosseto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ombrone-muendung
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+  ueberschrift: Ombrone-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-formiche-di-grosseto
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+  ueberschrift: Formiche di Grosseto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-collelungo
+  abschnitt: sec-02-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/02-castiglione-della-pescaia/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Torre Collelungo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-di-forno
+  abschnitt: sec-02-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/02-castiglione-della-pescaia/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Cala di Forno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-uomo
+  abschnitt: sec-02-02-ergaenzende-amtliche-einordnung
+  pfad: chapters/02-castiglione-della-pescaia/sections/02-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Capo d'Uomo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-talamone
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-talamone/sections/01-ueberblick.md
+  ueberschrift: Talamone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-argentario
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-porto-santo-stefano/sections/01-ueberblick.md
+  ueberschrift: Argentario
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-lividonia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-porto-santo-stefano/sections/01-ueberblick.md
+  ueberschrift: Punta Lividonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-santo-stefano
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-porto-santo-stefano/sections/01-ueberblick.md
+  ueberschrift: Porto Santo Stefano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-westkueste-argentarios
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
+  ueberschrift: Westküste Argentarios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-torre-ciana-und-punta-avoltore
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
+  ueberschrift: Punta di Torre Ciana und Punta Avoltore
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-ercole
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
+  ueberschrift: Porto Ercole
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ansedonia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
+  ueberschrift: Punta Ansedonia
+  ebene: 3
+  bezug: ausgearbeitet

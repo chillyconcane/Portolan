@@ -1,0 +1,84 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Golf von Follonica und Punta Ala: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.4, S. 297; 13.5, S. 297
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Follonica und Punta Ala: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9016, 9020, 9024, 9028, 9032, 9036, 9040
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Castiglione und die Ombrone-Küste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.6, S. 297–298
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Castiglione und die Ombrone-Küste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9044, 9048, 9052, 9056
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Uccellina-Küste und Cala di Forno: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.6, S. 298
+  certainty: likely
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+- id: bel-0006
+  src: src-parco-maremma-spiagge
+  claim: 'Uccellina-Küste und Cala di Forno: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Bucht von Talamone: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.7, S. 298
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht von Talamone: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9060, 9068
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Porto Santo Stefano und Argentario: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.8, S. 298; 13.9, S. 298–299; 13.10, S. 299
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Santo Stefano und Argentario: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9076, 9080, 9084, 9088
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Porto Ercole und Ansedonia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.10, S. 299; 13.11, S. 299
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Ercole und Ansedonia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9112, 9116, 9120, 9124, 9128
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
