@@ -1,0 +1,223 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 14
+  uebereinstimmend: 6
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 2
+  nur_name: 6
+befunde:
+- id: fa-01
+  ort: DENIA / Club Nautico de Oliva, shelter dique
+  nr: '5338'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 7s
+    position: 38°56,0′N 0°05,5′W
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) G 7s
+  - Fl(2) R 7s
+  - Fl(2) G 7s
+  - Fl(2) R 7s
+  - Fl(2) G 7s
+  - Fl(2) R 7s
+  - Fl(2) G 7s
+  - Fl(2) R 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 3, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-02
+  ort: GANDIA / N. mole, head
+  nr: '5340'
+  abschnitt: sec-01-02-gandia
+  liste:
+    kennung: Fl.G. 5s
+    position: 38°59,7′N 0°08,7′W
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl G 5s
+  - Fl(2) R 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 107, 15, 5, 5,5, 9 m; Liste: Feuerhöhe 15 m, Bauwerk 11.9 m'
+- id: fa-03
+  ort: GANDIA / S. mole, head
+  nr: '5348'
+  abschnitt: sec-01-02-gandia
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 38°59,8′N 0°09,1′W
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 5s
+  - Fl(2) R 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 107, 15, 5, 5,5, 9 m; Liste: Feuerhöhe 5 m, Bauwerk 4.0 m'
+- id: fa-04
+  ort: Cullera, N. jetty, head
+  nr: '5352'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 11s
+    position: 39°09,1′N 0°14,0′W
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3) W 20s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 222, 28 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: Cullera, N. jetty, head / S. jetty, head
+  nr: '5356'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)R. 11s
+    position: 39°09,0′N 0°14,1′W
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 20s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 222, 28 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-06
+  ort: Cabo Cullera
+  nr: '5360'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 39°11,2′N 0°13,0′W
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: 19
+  text_kennung:
+  - Fl(3) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 222, 28 m; Liste: Feuerhöhe 28 m, Bauwerk 15.8 m'
+- id: fa-07
+  ort: El Perello, E. jetty, head
+  nr: '5362'
+  abschnitt: sec-02-02-bis-zur-albufera
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 39°16,7′N 0°16,4′W
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(3) G 9s
+  - Fl(3) R 11s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 3.0 m'
+- id: fa-08
+  ort: VALENCIA / N. Entrance, breakwater, head
+  nr: '5365'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.R. 1.2s
+    position: 39°27,8′N 0°18,5′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: VALENCIA / Outer breakwater, head
+  nr: '5366.2'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: V.Q.(3)W. 5s
+    position: 39°26,7′N 0°17,5′W
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: VALENCIA / S. head
+  nr: '5384'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 7s
+    position: 39°26,5′N 0°18,8′W
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: VALENCIA / SE. corner
+  nr: '5408'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 11s
+    position: 39°26,9′N 0°19,3′W
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: VALENCIA / E. head
+  nr: '5421.6'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 39°25,8′N 0°18,6′W
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: VALENCIA / NE. head
+  nr: '5424.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 39°30,6′N 0°19,1′W
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: Cabo Canet
+  nr: '5452'
+  abschnitt: sec-04-02-cap-canet-und-la-llosa
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°40,5′N 0°12,5′W
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 29.9
+    tragweite_sm: 20
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 33, 5,5 m; Liste: Feuerhöhe 33 m, Bauwerk 29.9 m'

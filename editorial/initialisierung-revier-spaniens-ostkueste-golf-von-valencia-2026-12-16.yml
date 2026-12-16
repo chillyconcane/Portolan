@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-revier-spaniens-ostkueste-golf-von-valencia-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Oliva nur knapp beschrieben; Club Náutico Oliva ohne Plätze, Tiefen und Funk.
+  richtung: Nach Betreiberseite und Seekarte ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen València (Marina Real Juan Carlos I, Real Club Náutico, Hafen für kleine Fahrzeuge im Norden) nicht mit
+    Zufahrt, Plätzen und Funk beschrieben; Zuordnung der Feuer an der Nordeinfahrt unsicher.
+  richtung: Mit Valenciaport und Betreiberseiten klären und ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Lotsenposition Sagunt in Pub. 131 mit 0°11,0′ E offensichtlich verdruckt.
+  richtung: Richtige Position bei Valenciaport oder in der Seekarte nachsehen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-02-schwere-see-und-schutzstatus
+  art: fakt
+  schweregrad: wesentlich
+  befund: Besuchs-, Bojen- und Genehmigungsregeln der Reserva Natural Illes Columbretes nicht beschrieben.
+  richtung: Aktuelle Regeln der Generalitat Valenciana und des Ministeriums einarbeiten.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Pub. 113 Nr. 5352/5356 (Cullera, Molen bei 39°09′ N) der Júcar-Mündung zugeordnet; Lage des Yachthafens Cullera
+    0,5 sm SW des Kaps nicht abgeglichen.
+  richtung: Mit Seekarte prüfen, ob Hafen Cullera und Júcar-Mündung dieselbe Anlage sind.
+  status: offen
