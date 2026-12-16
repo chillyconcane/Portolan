@@ -1,0 +1,134 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Bucht von Navarino: Zugang und Orientierung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.8, S. 122–123
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht von Navarino: Zugang und Orientierung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14908, 14912, 14920
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Hafen und Ankerraum: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.8, S. 122–123
+  certainty: likely
+  sections:
+  - sec-01-02-hafen-und-ankerraum
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Hafen und Ankerraum: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14916, 14917
+  certainty: confirmed
+  sections:
+  - sec-01-02-hafen-und-ankerraum
+- id: bel-0005
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Methoni und der Inselkanal: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.7, S. 122
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Methoni und der Inselkanal: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14924, 14928
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Sapientza und Schiza: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.7, S. 122
+  certainty: likely
+  sections:
+  - sec-02-02-sapientza-und-schiza
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Sapientza und Schiza: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14932
+  certainty: confirmed
+  sections:
+  - sec-02-02-sapientza-und-schiza
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Koroni und Kap Livadies: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.4, S. 121
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Koroni und Kap Livadies: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14944, 14948
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Westküste des Golfs von Akritas bis Pamisos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.2, S. 121; 7.4, S. 121
+  certainty: likely
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Westküste des Golfs von Akritas bis Pamisos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14940, 14952
+  certainty: confirmed
+  sections:
+  - sec-03-02-nemi-und-suedliches-vorfeld
+- id: bel-0013
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Kalamata: Hafen und Vorfeld: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.2, S. 121; 7.5, S. 122
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Kalamata: Hafen und Vorfeld: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14954, 14955, 14956, 14960, 14964
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ankern und Versandung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.5, S. 122; 7.6, S. 122
+  certainty: likely
+  sections:
+  - sec-04-02-ankern-und-versandung
+- id: bel-0016
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Limeni, Kardamyli und Kitries: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.3, S. 121
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Limeni, Kardamyli und Kitries: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14968, 14972, 14976, 14980
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Südliche Mani bis Tenaro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.3, S. 121; 7.6, S. 122
+  certainty: likely
+  sections:
+  - sec-05-02-suedliche-mani-bis-tenaro
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Südliche Mani bis Tenaro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14984, 14988, 14992
+  certainty: confirmed
+  sections:
+  - sec-05-02-suedliche-mani-bis-tenaro

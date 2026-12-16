@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Südliche Mani bis Tenaro.
+Der Abschnitt beschreibt die südliche Mani von Limeni bis Kap Tenaro mit Wind und Strom.
 
 ## Kurzbeschreibung
 
-Südliche Mani bis Tenaro.
+Kap Tigani, Kap Girosso, Mezapos, Gerolimenas, Karavi-Felsen, Kap Tenaro; Böen und Strom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,24 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.3, S. 121–122; Abschn. 7.6, S. 121–122: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.3, S. 121; 7.6, S. 122; Feuer Pub. 113 (Nov. 2025) Nr. 14984, 14988, 14992. Kap Tenaro im Band „Lakonien, Kythira und Monemvasia“ ausführlich (Pub. 132 Abschn. 12.3). Keine Freigabe.
+
 ## Manuskript
 
-Zwischen Limeni und Tenaro wechseln kleine Einschnitte mit ausgeprägten Vorsprüngen. Tigani ist weiß, steil und von einer Turmruine gekrönt; Girosso bildet südlich davon das Ende eines hohen Vorgebirges mit rötlichen Kliffs. Etwa 4 sm westnordwestlich von Tenaro liegen die Karavi-Felsen. Die NGA betont für die kleineren Buchten Ortskenntnis. Ihre Wetterbeschreibung nennt im Winter kräftige Böen aus den Bergen und plötzliche Richtungswechsel zwischen Nordost und Südost am Ausgang des Messenischen Golfs.
+Zwischen Limeni und Kap Tenaro wechseln kleine Einschnitte mit kräftigen Vorsprüngen. Mehrere kleine Buchten geben Küstenfahrzeugen mit Ortskenntnis Schutz; eine ausgearbeitete Hafenbeschreibung gibt es für sie nicht.
+
+### Kap Tigani
+
+Das 65 m hohe, weiße, steile Kap liegt 8,5 sm südlich der Einfahrt nach Limeni und trägt eine Turmruine. Der Miniatika, ein oben flacher Gipfel 3 sm nordöstlich, ist gut zu erkennen. Bei Mezapos steht Fl W 3s, Feuerhöhe 16 m, Tragweite 5 sm (Stand 2025).
+
+### Kap Girosso
+
+Das 310 m hohe Kap, 4,2 sm südlich von Kap Tigani, ist die Südwestspitze eines auffälligen Vorgebirges; rötliche Kliffs säumen die Küste 2,7 sm nach Nordnordwest. Bei Gerolimenas steht Fl W 3s, Feuerhöhe 18 m, Tragweite 6 sm (Stand 2025).
+
+### Karavi-Felsen und Kap Tenaro
+
+Die Felsgruppe Karavi liegt 4 sm westnordwestlich von Kap Tenaro, der Südspitze der Peloponnes. Das Feuer auf Kap Tenaro zeigt Fl(2) W 20s, Feuerhöhe 41 m, Tragweite 22 sm (Stand 2025).
+
+#### Wind und Strom am Golfausgang
+
+Der Strom läuft entlang der Küste allgemein nach Nordwest und erreicht vor Kap Tenaro bis 1 kn, in den Durchfahrten zwischen Inseln mehr. Im Winter fällt der Nordost böig von den Bergen; am Ausgang des Messenischen Golfs springt er plötzlich zwischen Nordost und Südost.

@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-messenien-und-die-mani-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-hafen-und-ankerraum
+  art: fakt
+  schweregrad: gering
+  befund: 'Pylos: Yachtliegeplätze, Versorgung und Hafenamt ohne aktuellen Beleg (Pub. 132 nennt 600 m für kleine Fahrzeuge).'
+  richtung: 'Nachlauf: Hafenamt Pylos.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marina Kalamata nur über Feuer belegt; Liegeplätze, Tiefen, Versorgung fehlen.
+  richtung: 'Nachlauf: Betreiber Marina Kalamata.'
+  status: offen
+- id: b-003
+  abschnitt: sec-04-02-ankern-und-versandung
+  art: fakt
+  schweregrad: gering
+  befund: 'Versandung Kalamata: aktuelle Tiefen nur beim Hafenamt.'
+  richtung: 'Nachlauf: Hafenamt Kalamata, Stand der Tiefen.'
+  status: offen
+- id: b-004
+  abschnitt: sec-05-02-suedliche-mani-bis-tenaro
+  art: fakt
+  schweregrad: gering
+  befund: Kleine Buchten der südlichen Mani (Mezapos, Gerolimenas u. a.) nur über Feuer; keine Hafenbeschreibung.
+  richtung: 'Nachlauf: amtliche bzw. Hafenquellen, falls ausreichend.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen.
+  richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  status: offen

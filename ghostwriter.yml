@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Messenien und die Mani: Kapitel 1 – Pylos und die Bucht von Navarino; Kapitel 2 – Methoni und Sapientza; Kapitel 3 – Koroni; Kapitel 4 – Kalamata; Kapitel 5 – Die Mani bis Kap Tenaro. Der Band.'
-  description: 'Messenien und die Mani: Kapitel 1 – Pylos und die Bucht von Navarino; Kapitel 2 – Methoni und Sapientza; Kapitel 3 – Koroni; Kapitel 4 – Kalamata; Kapitel 5 – Die Mani bis Kap Tenaro. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Bucht von Navarino mit Pylos, Methoni und Sapientza, Koroni, Kalamata und die Westküste der Mani bis Kap Tenaro.'
+  description: 'Der Band beschreibt die Südwestspitze der Peloponnes und den Messenischen Golf. Er beginnt in der Bucht von Navarino mit Sfaktiria, Pylos und den Ankerplätzen nach Jahreszeit, führt über Methoni und die Inseln Sapientza und Schiza um Kap Akritas nach Koroni und entlang der Westküste des Golfs nach Kalamata mit Handelshafen und Marina. Die Ostseite folgt der Mani von Almyros über Kardamyli und Limeni bis zu den Kaps Tigani, Girosso und Tenaro. Winde, Fallböen und Strom am Golfausgang sind beschrieben, Feuer mit Kennung und Stand.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Navarino: Zugang und Orientierung'
+      title: 'Bucht von Navarino: Zugang und Orientierung'
       path: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
     - id: sec-01-02-hafen-und-ankerraum
       public: false
@@ -120,7 +120,7 @@ structure:
       path: chapters/03-koroni/sections/01-ueberblick.md
     - id: sec-03-02-nemi-und-suedliches-vorfeld
       public: false
-      title: Nemi und südliches Vorfeld
+      title: Westküste des Golfs von Akritas bis Pamisos
       path: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
   - id: ch-04-kalamata
     public: true

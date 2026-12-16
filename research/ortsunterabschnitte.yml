@@ -1,0 +1,156 @@
+datum: '2026-12-15'
+quellcommit: 932c7567e204e215cad75921dbd43aadfde07af6
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-sfaktiria-insel
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
+  ueberschrift: Sfaktiria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-navarino-einfahrt
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
+  ueberschrift: Pylos-Felsen und Kap Varela
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chelonisi-inselchen
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
+  ueberschrift: Chelonisi und Sfaktirias Xera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pylos
+  abschnitt: sec-01-02-hafen-und-ankerraum
+  pfad: chapters/01-pylos-und-die-bucht-von-navarino/sections/02-hafen-und-ankerraum.md
+  ueberschrift: Pylos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-methoni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-methoni-und-sapientza/sections/01-ueberblick.md
+  ueberschrift: Methoni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meerenge-von-methoni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-methoni-und-sapientza/sections/01-ueberblick.md
+  ueberschrift: Meerenge von Methoni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sapientza-insel
+  abschnitt: sec-02-02-sapientza-und-schiza
+  pfad: chapters/02-methoni-und-sapientza/sections/02-sapientza-und-schiza.md
+  ueberschrift: Sapientza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-schiza-insel
+  abschnitt: sec-02-02-sapientza-und-schiza
+  pfad: chapters/02-methoni-und-sapientza/sections/02-sapientza-und-schiza.md
+  ueberschrift: Schiza und Agia Mariani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-livadies-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-koroni/sections/01-ueberblick.md
+  ueberschrift: Kap Livadies
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koroni
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-koroni/sections/01-ueberblick.md
+  ueberschrift: Koroni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akritas-kap
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  pfad: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
+  ueberschrift: Kap Akritas und Venetiko
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nemi-bucht
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  pfad: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
+  ueberschrift: Bucht Nemi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-petalidi
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  pfad: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
+  ueberschrift: Petalidi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pamisos-muendung
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  pfad: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
+  ueberschrift: Pamisos-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalamata
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-kalamata/sections/01-ueberblick.md
+  ueberschrift: Kalamata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelterminal-kalamata
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-kalamata/sections/01-ueberblick.md
+  ueberschrift: Ölterminal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-kalamata
+  abschnitt: sec-04-02-ankern-und-versandung
+  pfad: chapters/04-kalamata/sections/02-ankern-und-versandung.md
+  ueberschrift: Reede von Kalamata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-almyros-bucht
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+  ueberschrift: Almyros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kitries-kap
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+  ueberschrift: Kap Kitries
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kardamyli
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+  ueberschrift: Kardamyli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-selenitsa-kap
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+  ueberschrift: Kap Selenitsa und Kap Trachilas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-limeni
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+  ueberschrift: Limeni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tigani-kap
+  abschnitt: sec-05-02-suedliche-mani-bis-tenaro
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/02-suedliche-mani-bis-tenaro.md
+  ueberschrift: Kap Tigani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-girosso-kap
+  abschnitt: sec-05-02-suedliche-mani-bis-tenaro
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/02-suedliche-mani-bis-tenaro.md
+  ueberschrift: Kap Girosso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tenaro-kap
+  abschnitt: sec-05-02-suedliche-mani-bis-tenaro
+  pfad: chapters/05-die-mani-bis-kap-tenaro/sections/02-suedliche-mani-bis-tenaro.md
+  ueberschrift: Karavi-Felsen und Kap Tenaro
+  ebene: 3
+  bezug: ausgearbeitet
