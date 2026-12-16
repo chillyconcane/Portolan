@@ -48,3 +48,13 @@ Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlosse
 - Feuer nach Pub. 113 (November 2025) berichtigt: Öreke Taşı (Nr. 17336) Fl(2)W 5s statt Q(2)W 5s, mit 5 m und 3 sm; Ahırkapı Burnu (17340) 16 sm; Dilek Kayalığı (17304) Länge 29°05,4′ E.
 - Ohne Änderung: Haydarpaşa (17344), Harem (17364), Beylerbeyi (17392), Umur-Bänke (17457) stimmen; Treffer Maltepe (17308) und Brückenfeuer in 3.1 sind Fehlzuordnungen des Abgleichs.
 - Offen: nichts aus dieser Nacharbeit.
+
+## Abschluss des 1. Laufs 16.12.2026
+
+Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
+
+- Befundtabelle B4-01 bis B4-08 als `editorial/initialisierung-istanbul-bosporus-2026-12-15.yml` (b-001 bis b-008) übernommen; b-008 (Vorwort) erledigt mit #2421.
+- Ausführlichkeit (Vorprüfung): 1.2 und 5.4 kurz; Prüfung im Strukturlektorat.
+- Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
+- Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
+- Band- und Kurzbeschreibung ausformuliert: Arbeitsstand und interne Entscheidungsdaten entfernt (`beschreibung.py` ohne Befund).
