@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-larymna
-  name: "Larymna"
-  kind: "Ort"
+  name: Larymna
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,22 +10,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-limni
-  name: "Limni"
-  kind: "Ort"
+  name: Limni
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 35.3739
-    lon: 23.6333
-    accuracy: 500
+    lat: 38.7667
+    lon: 23.3167
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Ormos Limnis nach NGA Pub. 132 (2026) Abschn. 15.19, S. 238, Minutenangabe; bisherige Position lag auf Kreta"
 - id: pl-loutra-edipsou
-  name: "Loutra Edipsou"
-  kind: "Ort"
+  name: Loutra Edipsou
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -35,35 +34,37 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-atalanti
-  name: "Atalanti"
-  kind: "Ort"
+  name: Atalanti
+  aliases:
+  - Golf von Atalanti
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 37.9352
-    lon: 23.5725
-    accuracy: 500
+    lat: 38.6667
+    lon: 23.1333
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Kolpos Atalandis nach NGA Pub. 132 (2026) Abschn. 15.19, S. 238, Minutenangabe; bisherige Position lag bei Piräus"
 - id: pl-stylida
-  name: "Stylida"
-  kind: "Ort"
+  name: Stylida
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-stylida-altes-fahrwasser-und-quelle
   position:
     lat: 38.9139
-    lon: 22.6150
+    lon: 22.615
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-malischer-golf
-  name: "Malischer Golf"
-  kind: "Ort"
+  name: Malischer Golf
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -72,26 +73,49 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-lichaden
-  name: "Lichaden"
-  kind: "Ort"
+  name: Lichaden
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 38.8167
+    lon: 22.8167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "SW von Kap Lithada nach NGA Pub. 132 (2026) Abschn. 15.20, genähert"
 - id: pl-amtliche-baumeldung-von-2026
-  name: "Amtliche Baumeldung von 2026"
-  kind: "Ort"
+  name: Amtliche Baumeldung von 2026
+  aliases:
+  - Kanal von Stylida
+  kind: Ort
   sections:
   - sec-04-03-amtliche-baumeldung-von-2026
+  position:
+    lat: 38.905
+    lon: 22.623
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Kanal von Stylida, zwischen Leitfeuer und Rinnenfeuern, List of Lights Pub. 113 (Nov. 2025) Nr. 16392–16400, genähert"
 - id: pl-oreoi-kanal
-  name: "Oreoi-Kanal"
-  kind: "Ort"
+  name: Oreoi-Kanal
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-oreoi-glyfa-und-gardiki
+  position:
+    lat: 38.9333
+    lon: 23.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.23, S. 239, Minutenangabe"
 - id: pl-glyfa
-  name: "Glyfa"
-  kind: "Ort"
+  name: Glyfa
+  kind: Ort
   sections:
   - sec-05-02-oreoi-glyfa-und-gardiki
   position:
@@ -100,16 +124,361 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-gardiki
-  name: "Gardiki"
-  kind: "Ort"
+  name: Gardiki
+  kind: Ort
   sections:
   - sec-05-02-oreoi-glyfa-und-gardiki
   position:
-    lat: 37.9373
-    lon: 23.7531
-    accuracy: 500
+    lat: 38.905
+    lon: 22.87
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "2,7 sm NNO von Kap Vasilina nach NGA Pub. 132 (2026) Abschn. 15.23, genähert; bisherige Position lag in Attika"
+- id: pl-noerdlicher-euboeischer-golf
+  name: Nördlicher Euböischer Golf
+  kind: Golf
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.75
+    lon: 23.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.17, S. 238, Minutenangabe"
+- id: pl-kap-kakokefali
+  name: Kap Kakokefali
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.4767
+    lon: 23.6033
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16328"
+- id: pl-nea-artaki
+  name: Nea Artaki
+  kind: Feuer
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5133
+    lon: 23.6283
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16332"
+- id: pl-kap-mnima
+  name: Kap Mnima
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5767
+    lon: 23.5317
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16336, Feuer 0,2 sm OSO des Kaps"
+- id: pl-kap-gaidharos
+  name: Kap Gaidharos
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-skroponeri
+  name: Skroponeri
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5
+    lon: 23.35
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.18, S. 238, Minutenangabe"
+- id: pl-kap-stalamata
+  name: Kap Stalamata
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.6417
+    lon: 23.31
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16344"
+- id: pl-psachna
+  name: Psachna
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.5667
+    lon: 23.6
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.18, S. 238, Minutenangabe"
+- id: pl-insel-atalanti
+  name: Insel Atalanti
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.6833
+    lon: 23.0917
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16352"
+- id: pl-gaidharos
+  name: Gaidharos
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-skala-livanates
+  name: Skala Livanates
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.7067
+    lon: 23.0633
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16356"
+- id: pl-kap-arkitsa
+  name: Kap Arkitsa
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.755
+    lon: 23.0333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16360"
+- id: pl-golf-von-edipsos
+  name: Golf von Edipsos
+  kind: Golf
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.8667
+    lon: 23.0167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.19, S. 239, Minutenangabe"
+- id: pl-knimis-strasse
+  name: Knimis-Straße
+  kind: Meerenge
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8
+    lon: 22.8167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.20, S. 239, Minutenangabe"
+- id: pl-kap-lithada
+  name: Kap Lithada
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8167
+    lon: 22.8333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.20, S. 239, Minutenangabe"
+- id: pl-strongyli
+  name: Strongyli
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8083
+    lon: 22.8217
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16380"
+- id: pl-research-rock
+  name: Research Rock
+  kind: Untiefe
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-kap-knimis
+  name: Kap Knimis
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.7883
+    lon: 22.825
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16376"
+- id: pl-kammena-vourla
+  name: Kammena Vourla
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.7817
+    lon: 22.785
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16375, Marina"
+- id: pl-kap-drepano
+  name: Kap Drepano
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8683
+    lon: 22.7583
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16384"
+- id: pl-kap-chiliomili
+  name: Kap Chiliomili
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.8517
+    lon: 22.6967
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16388"
+- id: pl-bucht-achinos
+  name: Bucht Achinos
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-erzterminal-stylida
+  name: Erzterminal Stylida
+  kind: Hafen
+  sections:
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+- id: pl-kap-vasilina
+  name: Kap Vasilina
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.86667
+    lon: 22.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.26, S. 242, PDF-S. 233: 38°52''N., 22°51''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-achladi
+  name: Achladi
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.8883
+    lon: 22.8167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Agronivest-Kai, List of Lights Pub. 113 (Nov. 2025) Nr. 16406"
+- id: pl-kap-agios-sostis
+  name: Kap Agios Sostis
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.98333
+    lon: 22.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.26, S. 242, PDF-S. 233: 38°59''N., 22°57''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ifalos-oreon
+  name: Ifalos Oreon
+  kind: Untiefe
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.95
+    lon: 23.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.26, S. 242, PDF-S. 233: 38°57''N., 23°03''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-argyronisos
+  name: Argyronisos
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.0083
+    lon: 23.0767
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16420"
+- id: pl-kap-stavros
+  name: Kap Stavros
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.0333
+    lon: 23.0667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.24, S. 240, Minutenangabe"
+- id: pl-agios-nikolaos
+  name: Agios Nikolaos
+  kind: Insel
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+- id: pl-oreoi
+  name: Oreoi
+  kind: Hafen
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  position:
+    lat: 38.9483
+    lon: 23.0883
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16416, Skala Oreon"
+- id: pl-neos-pyrgos
+  name: Neos Pyrgos
+  kind: Hafen
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  position:
+    lat: 38.94
+    lon: 23.0683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16417"

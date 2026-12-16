@@ -12,16 +12,44 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Loutra Edipsou und Atalanti.
+Den Golf von Atalanti mit der Insel Atalanti, Kap Arkitsa sowie den Golf von Edipsos mit Loutra Edipsou beschreiben.
 
 ## Kurzbeschreibung
 
-Loutra Edipsou und Atalanti.
+Golf von Atalanti zwischen Kap Kerata und Kap Livanates; Insel Atalanti 125 m mit Feuer; Ankerplatz zwischen Insel und Westufer auf 11 bis 18 m festem Sand, nach Norden offen, aber vor den Fallböen Euböas geschützt; Kap Arkitsa befeuert; Loutra Edipsou mit Kleinfahrzeughafen, Ankerplatz im Nordwesten des Buchtkopfs auf 35 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.19, S. 238–239. Feuer Pub. 113 (Nov. 2025) Nr. 16352–16374. Keine Freigabe.
 
 ## Manuskript
 
-Loutra Edipsou liegt nahe der östlichen Einfahrtsspitze seiner Bucht und besitzt einen kleinen Fährhafen. Die NGA nennt im nordwestlichen Buchtenkopf einen geschützten Ankerplatz auf 35 m für ortskundige Fahrzeuge. Gegenüber im Atalanti-Raum liegen günstigere flache Ankergründe auf 11–18 m festem Sand zwischen Insel und Westufer. Diese Reede ist nach Norden offen, wird aber vor den heftigsten Fallböen von Euböas Bergen abgeschirmt.
+### Golf von Atalanti
+
+Der große Golf von Atalanti (Kolpos Atalandis, 38°40′N 23°08′E) liegt an der Westseite des nördlichen Euböischen Golfs und öffnet sich zwischen Kap Kerata und Kap Livanates 5 sm westnordwestlich. Ehemalige Erzverladepiers ragen von der Südostseite des Inselchens Gaidharos und von der Südostseite der Bucht hinaus.
+
+Guter Ankergrund liegt auf 11 bis 18 m festem Sand zwischen der Insel Atalanti und der Küste westlich davon. Die Reede ist nach Norden offen, aber vor den heftigen Böen geschützt, die vom hohen Land Euböas herabfallen.
+
+### Insel Atalanti
+
+Die große, 125 m hohe Insel Atalanti liegt dicht vor dem Westufer der Bucht. Auf einem Fels dicht vor ihrer Nordwestseite steht ein Feuer, Fl W 1,5s, 10 m, 5 sm; ein Molenkopf in der Nähe zeigt Fl G 2s, 7 m, 3 sm (Stand 2025).
+
+### Gaidharos
+
+Das Inselchen Gaidharos (Nisis Gaidharos) liegt im Südwestteil der Bucht und ist über einen Damm mit dem Ufer verbunden.
+
+### Skala Livanates
+
+Skala Livanates nahe Kap Livanates zeigt Fl G 3s, 7 m, 3 sm (Stand 2025).
+
+### Kap Arkitsa
+
+Kap Arkitsa, eine niedrige, sandige Spitze, liegt 3 sm nordnordwestlich von Kap Livanates. Das Feuer auf einem auffälligen, 15 m hohen Bauwerk zeigt Fl(2) W 7s, 15 m, 19 sm (Stand 2025).
+
+### Golf von Edipsos
+
+Der Golf von Edipsos (Kolpos Aidhipsou, 38°52′N 23°01′E) liegt an der Nordseite des Golfs. Fahrzeuge mit Ortskenntnis finden geschützten Ankergrund auf 35 m im Nordwestteil des Buchtkopfs. Die Bucht Yialtrou zeigt Fl W 3s, 7 m, 5 sm (Stand 2025).
+
+### Loutra Edipsou
+
+Das Dorf Loutra Edipsou liegt dicht innerhalb der östlichen Einfahrtsspitze der Bucht. Vor ihm liegt ein Kleinfahrzeughafen, den Fähren nutzen. Auf der Mitte der Rampe stehen drei Feuer F Or als Dreieck mit der Spitze nach unten, 6 m, 3 sm (Stand 2025).

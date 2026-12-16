@@ -12,16 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Amtliche Baumeldung von 2026.
+Die laufenden Vertiefungsarbeiten im Kanal von Stylida mit dem Verbot von Durchfahrt und Ankern beschreiben.
 
 ## Kurzbeschreibung
 
-Amtliche Baumeldung von 2026.
+Im Kanal von Stylida laufen Vertiefungsarbeiten; Durchfahrt, Ankern und weitere Tätigkeiten sind für Schiffe und Sportboote verboten (Stand Dezember 2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Beleg: HNHS NAVWARN 1146/2026 vom 23.09.2026, in der Übersicht ohne Aufhebung (Stand 04.12.2026). Keine Freigabe.
 
 ## Manuskript
 
-Die HNHS-NAVWARN-Übersicht führt für den 23.09.2026 die Warnung1146/2026 zu Vertiefungsarbeiten im Stylida-Kanal und einem Verbot von Durchfahrt, Ankern und weiteren Tätigkeiten für Schiffe und Sportboote. Die hier gelesene Übersicht weist keine Aufhebung nach; der jeweils gültige Volltext und eine etwaige spätere Aufhebung müssen vor einer Anfahrt geprüft werden. Der alte NGA-Fahrwasserwert darf diese Baumeldung nicht verdrängen.
+### Kanal von Stylida
+
+**Im Kanal von Stylida wird vertieft. Durchfahrt, Ankern und weitere Tätigkeiten sind für Schiffe und Sportboote verboten (Stand Dezember 2026).** Die gebaggerte Tiefe der Zufahrt kann sich mit den Arbeiten ändern; vor einer Anfahrt fragt man beim Hafenamt nach dem aktuellen Stand.

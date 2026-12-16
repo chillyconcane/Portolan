@@ -1,0 +1,83 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 4
+  uebereinstimmend: 1
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: KOLPOS / Loutra Aidhipsou, on center of ramp
+  nr: '16374'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 3F.Or.
+    position: 38°51,3′N 23°02,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 35, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-02
+  ort: DHIAVLOS KNIMIDHOS / Akra Knimis
+  nr: '16376'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 2s
+    position: 38°47,3′N 22°49,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 5.2
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 2s
+  - Fl R 4s
+  - Fl G 4s
+  - Fl G 3s
+  - Q G
+  - Fl W 6s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 27, 6, 7, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 5.2 m'
+- id: fa-03
+  ort: Agronivest Quay, SE. head / Ifalos Oreon
+  nr: '16412'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 12s
+    position: 38°57,1′N 23°02,9′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Agronivest Quay, SE. head / Skala Oreon, N. pier, head
+  nr: '16416'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 1.5s
+    position: 38°56,9′N 23°05,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 5.2
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null

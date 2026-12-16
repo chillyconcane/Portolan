@@ -1,0 +1,92 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Larymna und die südwestlichen Buchten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16328
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Larymna und die südwestlichen Buchten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Limni und die Ostküste des Golfs: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16348
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Limni und die Ostküste des Golfs: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Loutra Edipsou und Atalanti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16352
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Loutra Edipsou und Atalanti: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Malischer Golf und Lichaden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16375
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Malischer Golf und Lichaden: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Stylida: altes Fahrwasser und Quelle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16392
+  certainty: confirmed
+  sections:
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Stylida: altes Fahrwasser und Quelle: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Oreoi-Kanal: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16406
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Oreoi-Kanal: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Oreoi, Glyfa und Gardiki: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16416, 16417
+  certainty: confirmed
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Oreoi, Glyfa und Gardiki: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-oreoi-glyfa-und-gardiki
