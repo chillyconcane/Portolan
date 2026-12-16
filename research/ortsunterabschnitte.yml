@@ -1,0 +1,192 @@
+datum: '2026-12-15'
+quellcommit: 1f4b411eef257232db8b2a397a6c96770146390d
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-lesbos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mytilini/sections/01-ueberblick.md
+  ueberschrift: Lesbos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mytilini
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mytilini/sections/01-ueberblick.md
+  ueberschrift: Mytilini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mytilini
+  abschnitt: sec-01-02-landmarken-und-kuestenfortsetzung
+  pfad: chapters/01-mytilini/sections/02-landmarken-und-kuestenfortsetzung.md
+  ueberschrift: Hafen Mytilini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-skamnia
+  abschnitt: sec-01-02-landmarken-und-kuestenfortsetzung
+  pfad: chapters/01-mytilini/sections/02-landmarken-und-kuestenfortsetzung.md
+  ueberschrift: Kap Skamnia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meerenge-mytilini
+  abschnitt: sec-01-02-landmarken-und-kuestenfortsetzung
+  pfad: chapters/01-mytilini/sections/02-landmarken-und-kuestenfortsetzung.md
+  ueberschrift: Meerenge von Mytilini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yumurta-adasi
+  abschnitt: sec-01-02-landmarken-und-kuestenfortsetzung
+  pfad: chapters/01-mytilini/sections/02-landmarken-und-kuestenfortsetzung.md
+  ueberschrift: Yumurta Adasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-gera
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-golf-von-gera/sections/01-ueberblick.md
+  ueberschrift: Golf von Gera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-perama-gera
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-golf-von-gera/sections/01-ueberblick.md
+  ueberschrift: Perama
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-gera
+  abschnitt: sec-02-02-inneres-becken-und-suedliches-vorfeld
+  pfad: chapters/02-golf-von-gera/sections/02-inneres-becken-und-suedliches-vorfeld.md
+  ueberschrift: Inneres Becken von Gera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-profilaki
+  abschnitt: sec-02-02-inneres-becken-und-suedliches-vorfeld
+  pfad: chapters/02-golf-von-gera/sections/02-inneres-becken-und-suedliches-vorfeld.md
+  ueberschrift: Profilaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-malea-lesbos
+  abschnitt: sec-02-02-inneres-becken-und-suedliches-vorfeld
+  pfad: chapters/02-golf-von-gera/sections/02-inneres-becken-und-suedliches-vorfeld.md
+  ueberschrift: Kap Malea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-kalloni
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-kalloni/sections/01-ueberblick.md
+  ueberschrift: Golf von Kalloni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-kalloni
+  abschnitt: sec-03-02-strom-und-ankerraum
+  pfad: chapters/03-golf-von-kalloni/sections/02-strom-und-ankerraum.md
+  ueberschrift: Inneres Becken von Kalloni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skala-polichnitou
+  abschnitt: sec-03-02-strom-und-ankerraum
+  pfad: chapters/03-golf-von-kalloni/sections/02-strom-und-ankerraum.md
+  ueberschrift: Skala Polichnitou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-saratsina
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-sigri-und-skala-eresou/sections/01-ueberblick.md
+  ueberschrift: Kap Saratsina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-megalonisi
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-sigri-und-skala-eresou/sections/01-ueberblick.md
+  ueberschrift: Megalonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-sedousa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-sigri-und-skala-eresou/sections/01-ueberblick.md
+  ueberschrift: Sedousa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sigri
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-sigri-und-skala-eresou/sections/01-ueberblick.md
+  ueberschrift: Sigri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skala-eresou
+  abschnitt: sec-04-02-skala-eresou-und-offene-suedkueste
+  pfad: chapters/04-sigri-und-skala-eresou/sections/02-skala-eresou-und-offene-suedkueste.md
+  ueberschrift: Skala Eresou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-kopanos
+  abschnitt: sec-04-02-skala-eresou-und-offene-suedkueste
+  pfad: chapters/04-sigri-und-skala-eresou/sections/02-skala-eresou-und-offene-suedkueste.md
+  ueberschrift: Kap Kopanos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-molivos
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/01-ueberblick.md
+  ueberschrift: Kap Molyvos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mithymna
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/01-ueberblick.md
+  ueberschrift: Mithymna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-petra
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Petra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-gavadhas
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Gavathas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-fournia
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Kap Fournia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-makris-yialos
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Makris Gialos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisoi-tokmakia
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Tokmakia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-muselim-kanal
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Muselim-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-muselim-rock
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  pfad: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
+  ueberschrift: Muselim Rock
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ayios-fokas-lesbos
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-plomari/sections/01-ueberblick.md
+  ueberschrift: Kap Agios Fokas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plomari
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-plomari/sections/01-ueberblick.md
+  ueberschrift: Plomari
+  ebene: 3
+  bezug: ausgearbeitet

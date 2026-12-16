@@ -1,12 +1,145 @@
 belege:
 - id: bel-grafik-20261211-mitilini-mitylene-aufnahme-aus-der-quell
   src: src-nga-pub132-2020-stand2024
-  claim: Breites Panorama des Haupthafens Mytilini mit Fähren, Stadt und Burgberg. Motiv ist nicht Gera Bay. Keine
-    Verwechslung mit irreführend benannter historischer Commons-Karte. Quellenherkunft belegt; individuelle Bildrechte
-    und heutiger Zustand dadurch nicht bestätigt.
-  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 274 / Druck-S. 292; Original research/graphics/lesbos/FOTO-mitilini-sec-01-01-ueberblick-pub132-pdf274.jpeg;
-    SHA256 dc94f87d741e9beb8278147bcb114ac5d39e815b3013c55b3e7f901304588be3
+  claim: Breites Panorama des Haupthafens Mytilini mit Fähren, Stadt und Burgberg. Motiv ist nicht Gera Bay. Keine Verwechslung mit irreführend benannter historischer Commons-Karte. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 274 / Druck-S. 292; Original research/graphics/lesbos/FOTO-mitilini-sec-01-01-ueberblick-pub132-pdf274.jpeg; SHA256 dc94f87d741e9beb8278147bcb114ac5d39e815b3013c55b3e7f901304588be3
   certainty: confirmed
   sections:
   - sec-01-01-ueberblick
   use: image
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Mytilini: zwei Häfen am Burgvorsprung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19756
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Mytilini: zwei Häfen am Burgvorsprung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Landmarken und Küstenfortsetzung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19752, 19760, 19761, 19762, 19764, 19770
+  certainty: confirmed
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Landmarken und Küstenfortsetzung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Gera: gewundener Zugang: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19776
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Gera: gewundener Zugang: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Inneres Becken und südliches Vorfeld: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19772, 19810
+  certainty: confirmed
+  sections:
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Inneres Becken und südliches Vorfeld: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Kalloni: enger Eingang: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19720
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Kalloni: enger Eingang: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Strom und Ankerraum: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19724, 19725
+  certainty: confirmed
+  sections:
+  - sec-03-02-strom-und-ankerraum
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Strom und Ankerraum: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-strom-und-ankerraum
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Sigri hinter den Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19732, 19736
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Sigri hinter den Inseln: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Skala Eresou und offene Südküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Molyvos und Mithymna: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19740, 19744
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Molyvos und Mithymna: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Petra und Nordwestküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19748, 19754
+  certainty: confirmed
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Petra und Nordwestküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Plomari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19712, 19716
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0021
+  src: src-nga-pub132-2026
+  claim: 'Plomari: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick

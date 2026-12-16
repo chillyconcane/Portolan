@@ -12,26 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Gera: gewundener Zugang.
+Den Golf von Gera mit äußerer Ansteuerung, gewundenem Einfahrtskanal, Fahrwassertiefen, Regeln und dem Ort Perama beschreiben.
 
 ## Kurzbeschreibung
 
-Gera: gewundener Zugang.
+Landumschlossenes Becken im Südosten; Ansteuerung zwischen Kap Valvi und Kap Malea; Kanal zwischen Kavourolimni und Exo, bis Perama über 10 m, nördlich davon 90 m breit mit 8,8 m; Überwasserfelsen; keine Lotsen, nur bei Tag und guter Sicht; Perama mit Anlegerfeuer und Hafenstation.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.6, gedr. S. 292 (PDF-S. 274), vollständig gelesen und eingepflegt (äußere Ansteuerung, Akra Valvi, Akra Kavourolimni, Akra Exo, Perama, Fahrwassertiefen, Lotsen, Nachtfahrt). Skriptbefund „Ort Bis“: Fehlmeldung (deutsches Wort „bis“). Ausgabe 2011, Abschn. 20.6, S. 232: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 19776, S. 307; Angaben im Text unverändert. Amtlich: Verzeichnis der Hafenbehörden (hcg.gr), am 05.12.2026 direkt gelesen: Hafenstation Perama Kolpou Geras; Kontaktdaten nicht übernommen. Ergänzend als Hinweis, nicht übernommen: Noonsite „Lesvos – Docking“ (Stand 10/2016), direkt gelesen: leichtere Einfahrt als Kalloni, weniger Meltemi; Fischerhafen Pirgos an der Westseite des Einfahrtskanals und Perama mit möglichen Kaiplätzen. Tiefen und Plätze amtlich nicht bestätigt; in #556. Nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.6, S. 296. Feuer Pub. 113 (Nov. 2025) Nr. 19776. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Gera (NGA: Kolpos Yeras) greift als großes, landumschlossenes Becken in den Südosten von Lesbos. Olivenbewachsene Hügel umgeben ihn, dahinter stehen Berge. Die äußere Ansteuerung liegt nordöstlich von Nisis Profilaki zwischen Akra Valvi und dem 3 sm nordöstlich gelegenen Akra Malea (Agrilia).
+### Golf von Gera
 
-Ein etwas gewundener Kanal führt nach Nordwesten ins Becken. Seine Einfahrt liegt zwischen Akra Kavourolimni, 0,8 sm nördlich von Akra Valvi, und dem 0,7 sm nordöstlich gelegenen Akra Exo. Der kleine Ort Perama steht 3 sm nordwestlich von Akra Kavourolimni am Westufer des Kanals. Im Südteil hat das Fahrwasser bis zum Ort mehr als 10 m. Nördlich davon ist der Kanal mindestens 250 m breit und über 5 m tief, das Fahrwasser mit mindestens 8,8 m an der engsten Stelle aber nur etwa 90 m breit. Im Einfahrtskanal liegen mehrere Überwasserfelsen.
+Der Golf von Gera (39°01′N 26°33′E) greift als großes, landumschlossenes Becken in den Südosten von Lesbos. Olivenbewachsene Hügel umgeben ihn, dahinter stehen Berge. Die äußere Ansteuerung liegt nordöstlich der Insel Profilaki zwischen Kap Valvi und dem 3 sm nordöstlich gelegenen Kap Malea (Agrilia).
 
-Lotsen gibt es nicht. Bei gutem Wetter und Tageslicht sind die Fahrwasserzeichen leicht auszumachen, und bis Perama kommt man nach der NGA ohne große Schwierigkeiten. Nördlich des Orts braucht man Ortskenntnis. Nachts oder bei unsichtigem Wetter soll man weder ein- noch auslaufen.
+Ein etwas gewundener Kanal führt nach Nordwesten ins Becken. Seine Einfahrt liegt zwischen Kap Kavourolimni, 0,8 sm nördlich von Kap Valvi, und dem 0,7 sm nordöstlich gelegenen Kap Exo. Im Südteil hat das Fahrwasser bis Perama mehr als 10 m. Nördlich davon ist der Kanal mindestens 250 m breit und über 5 m tief, das Fahrwasser mit mindestens 8,8 m an der engsten Stelle aber nur etwa 90 m breit. Im Einfahrtskanal liegen mehrere Überwasserfelsen.
 
-Am Kopf des Anlegers von Perama führt die Feuerliste (Ausgabe 2025) zwei feste rote Feuer übereinander.
+Lotsen gibt es nicht. Bei gutem Wetter und Tageslicht sind die Fahrwasserzeichen leicht auszumachen, und bis Perama kommt man ohne große Schwierigkeiten. Nördlich des Orts braucht man Ortskenntnis. Nachts oder bei unsichtigem Wetter läuft man weder ein noch aus.
 
-Zuständig ist die Hafenstation (Limenikos Stathmos) Perama Kolpou Geras.
+### Perama
+
+Der kleine Ort Perama steht 3 sm nordwestlich von Kap Kavourolimni am Westufer des Kanals. Am Kopf seines Anlegers stehen zwei feste rote Feuer übereinander, 5 m, 2 sm (Stand 2025). Zuständig ist die Hafenstation Perama Kolpou Geras.
