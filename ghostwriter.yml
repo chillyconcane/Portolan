@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nördliche Kykladen: Kapitel 1 – Andros; Kapitel 2 – Tinos; Kapitel 3 – Syros; Kapitel 4 – Mykonos und Delos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und.'
-  description: 'Nördliche Kykladen: Kapitel 1 – Andros; Kapitel 2 – Tinos; Kapitel 3 – Syros; Kapitel 4 – Mykonos und Delos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die nördlichen Kykladen: Andros, Tinos, Syros, Mykonos, Delos und Rinia.'
+  description: 'Der Band beschreibt die Bucht Gavrio als Schutzort vor der Kafireas-Straße, Batsi und Andros-Stadt, den Hafen Tinos mit den böigen Reeden daneben, die Disvato-Straße, den Naturhafen Ermoupolis mit seinen Reeden und Ankerverboten, Finikas, Mykonos-Stadt und den neuen Hafen Tourlos, die Ankerbuchten Ornos und Agia Anna sowie den Delos-Kanal und die Schutzregeln um Delos.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-andros
     public: true

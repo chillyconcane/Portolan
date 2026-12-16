@@ -1,0 +1,170 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 11
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 7
+  anderes_feuer: 0
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: NISOS ANDROS / Mole, head
+  nr: '15659'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.G.
+    position: 37°53,0′N 24°44,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.4
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1134, 17, 20, 230, 250 m; Liste: Feuerhöhe 8 m, Bauwerk 6.4 m'
+- id: fa-02
+  ort: NISOS ANDROS / Akra Gria
+  nr: '15676'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 37°53,8′N 24°57,3′E
+    feuerhoehe_m: 86
+    bauwerkshoehe_m: 11.6
+    tragweite_sm: 25
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1134, 17, 20, 230, 250 m; Liste: Feuerhöhe 86 m, Bauwerk 11.6 m'
+- id: fa-03
+  ort: NISOS ANDROS / Ormos Kastrou, Nisis Tourlitis, entrance to
+  nr: '15680'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 37°50,4′N 24°56,5′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 19, 20, 230, 250, 8 m; Liste: Feuerhöhe 19 m, Bauwerk 7.0 m'
+- id: fa-04
+  ort: NISOS ANDROS / Mole, head
+  nr: '15684'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 37°50,0′N 24°56,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1134, 17, 20, 230, 250 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-05
+  ort: NISOS SIROS / Finikas Bay, S. mole, head
+  nr: '15721'
+  abschnitt: sec-03-02-reeden-und-finikas
+  liste:
+    kennung: F.G.
+    position: 37°23,3′N 24°52,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 350, 41 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-06
+  ort: NISOS SIROS / Limin Ermoupolis, N. breakwater, head
+  nr: '15728'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 37°26,2′N 24°56,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.4
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1280, 9,1 m; Liste: Feuerhöhe 8 m, Bauwerk 6.4 m'
+- id: fa-07
+  ort: NISOS TINOS / Nisis Planitis
+  nr: '15738'
+  abschnitt: sec-02-02-panormos-und-disvato
+  liste:
+    kennung: Fl.(2)W. 14s
+    position: 37°39,7′N 25°04,1′E
+    feuerhoehe_m: 80
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 14s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8, 80, 87 m; Liste: Feuerhöhe 80 m, Bauwerk 6.1 m'
+- id: fa-08
+  ort: NISOS TINOS / N. jetty, head
+  nr: '15752'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 37°32,2′N 25°09,6′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 11, 15, 180, 300, 35, 36, 637, 713 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-09
+  ort: NISOS TINOS / N. mole, head
+  nr: '15756'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°32,2′N 25°09,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 8.2
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 11, 15, 180, 300, 35, 36, 637, 713 m; Liste: Feuerhöhe 10 m, Bauwerk 8.2 m'
+- id: fa-10
+  ort: NISOS MIKONOS / Tourlos, NW. quay, head
+  nr: '15805'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 37°28,0′N 25°19,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 150, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 5.8 m'
+- id: fa-11
+  ort: NISOS NAXOS / Akra Stavros
+  nr: '15876'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 16s
+    position: 37°12,2′N 25°32,2′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 13
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 36 m; Liste: Feuerhöhe 50 m, Bauwerk 3.0 m'

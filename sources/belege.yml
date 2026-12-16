@@ -1,0 +1,111 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Andros: Ostbuchten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15676, 15680, 15684, 15688, 15692
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Andros: Ostbuchten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Gavrio und Batsi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15656, 15659, 15660, 15664, 15672
+  certainty: confirmed
+  sections:
+  - sec-01-02-gavrio-und-batsi
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Gavrio und Batsi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-gavrio-und-batsi
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Tinos und südliche Reeden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15744, 15752, 15756, 15758
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Tinos und südliche Reeden: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Panormos und Disvato: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15736, 15738, 15758
+  certainty: confirmed
+  sections:
+  - sec-02-02-panormos-und-disvato
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Panormos und Disvato: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-panormos-und-disvato
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Syros und Ermoupolis: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15704, 15708, 15724, 15728, 15732, 15733
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Syros und Ermoupolis: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Reeden und Finikas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15712, 15714, 15716, 15720, 15721, 15722, 15796
+  certainty: confirmed
+  sections:
+  - sec-03-02-reeden-und-finikas
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Reeden und Finikas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-reeden-und-finikas
+- id: bel-0013
+  src: src-hnhs-ntm-20261204
+  claim: 'Reeden und Finikas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-reeden-und-finikas
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Mykonos: westliche Hafenräume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15804, 15805, 15805.2, 15806, 15808
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Mykonos: westliche Hafenräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Ornos, Südküste und Delos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15800, 15812
+  certainty: confirmed
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Ornos, Südküste und Delos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos

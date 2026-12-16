@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Panormos und Disvato.
+Die Nordwestseite von Tinos mit Planitis, Panormos und der Disvato-Straße beschreiben.
 
 ## Kurzbeschreibung
 
-Panormos und Disvato.
+Planitis mit Feuer, über schmale Landenge verbunden; Panormos als Naturhafen für kleine Fahrzeuge mit Ortskenntnis; Disvato-Inselchen mit Feuer; Disvato-Straße in der Mitte frei, Südweststrom bei Nordwind, schwächer als in der Kafireas-Straße.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.27–14.37; gedruckte S.228–231, PDF-S.221–224.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.25, S. 229 (Planitis, Panormos, Disvato, Disvato-Straße), 14.1, S. 219 (Empfehlung der Disvato-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15736, 15738, 15758. Liegeplätze Panormos nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Panormos an der Nordseite bietet ortskundigen kleinen Fahrzeugen Schutz am Westufer. Planitis am Zugang ist durch einen schmalen Hals mit Tinos verbunden. Die Disvato-Straße zwischen Tinos und Andros ist in der Mitte tief und frei; bei Nordwind setzt der Strom südwestlich. Die NGA nennt sie für schwach motorisierte nordwestwärts fahrende Fahrzeuge als günstigere Alternative zur stärker durchströmten Kafireas-Straße. Ufernah stehen jedoch Inselchen und Felsen vor.
+### Panormos
+
+Das 87 m hohe Inselchen Planitis liegt 9,4 sm WNW von Kap Livada dicht vor der Nordküste von Tinos und hängt über eine schmale Landenge am Land; es trägt ein Feuer. Die Bucht Panormos öffnet sich zwischen Planitis und einer Spitze 0,7 sm SSE; sie ist ein Naturhafen und gibt kleinen Fahrzeugen mit Ortskenntnis an ihrer Westseite Schutz. Liegeplätze im kleinen Hafen sind hier noch nicht beschrieben.
+
+Planitis Feuer: Fl(2) W 14s, 80 m, 10 sm. Agios Romanos, Fischerhafen Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
+
+### Disvato
+
+Disvato (37°40′N 24°58′E) ist das nordwestliche und äußere von drei Inselchen dicht vor dem Nordwestende von Tinos und trägt ein Feuer auf einem auffälligen Bau. Die Disvato-Straße (37°41′N 24°58′E) zwischen Tinos und Andros ist in der Mitte frei von Gefahren, die Ufer hält man aber auf Abstand. Bei Nordwind setzt der Strom nach SW durch die Straße, jedoch schwächer als in der Kafireas-Straße; schwach motorisierte Fahrzeuge, die bei Nordwind nach NW wollen, nehmen deshalb diesen Weg.
+
+Disvato Feuer: Fl W 10s, 33 m, 16 sm (Stand 2025).
