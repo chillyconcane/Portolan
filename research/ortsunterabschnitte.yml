@@ -1,0 +1,108 @@
+datum: '2026-12-15'
+quellcommit: bf537b0a53415c5a096b47447f3cecac377ac41a
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-nisida-oxia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mesolongi/sections/01-ueberblick.md
+  ueberschrift: Nisida Oxia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lagune-mesolongi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mesolongi/sections/01-ueberblick.md
+  ueberschrift: Lagune von Mesolongi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hafen-mesolongi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mesolongi/sections/01-ueberblick.md
+  ueberschrift: Mesolongi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tourlis
+  abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
+  pfad: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
+  ueberschrift: Tourlis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-sostis
+  abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
+  pfad: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
+  ueberschrift: Agios Sostis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-evinos
+  abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
+  pfad: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
+  ueberschrift: Kap Evinos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-krioneri
+  abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
+  pfad: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
+  ueberschrift: Krioneri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-araxos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-patras/sections/01-ueberblick.md
+  ueberschrift: Kap Araxos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-papas-hafen
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-patras/sections/01-ueberblick.md
+  ueberschrift: Papas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-suedufer-golf-patras
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-patras/sections/01-ueberblick.md
+  ueberschrift: Südufer bis Patras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-patras
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-patras/sections/01-ueberblick.md
+  ueberschrift: Patras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-agia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-patras/sections/01-ueberblick.md
+  ueberschrift: Kap Agia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-patras
+  abschnitt: sec-02-02-wetter-strom-und-reede
+  pfad: chapters/02-patras/sections/02-wetter-strom-und-reede.md
+  ueberschrift: Golf von Patras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-patras
+  abschnitt: sec-02-02-wetter-strom-und-reede
+  pfad: chapters/02-patras/sections/02-wetter-strom-und-reede.md
+  ueberschrift: Reede von Patras
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-rio
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-meerenge-von-rio-antirrio/sections/01-ueberblick.md
+  ueberschrift: Kap Rio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-antirrio
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-meerenge-von-rio-antirrio/sections/01-ueberblick.md
+  ueberschrift: Kap Antirrio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meerenge-rio-antirrio
+  abschnitt: sec-03-02-verkehrsregelung-und-faehren
+  pfad: chapters/03-die-meerenge-von-rio-antirrio/sections/02-verkehrsregelung-und-faehren.md
+  ueberschrift: Meerenge von Rio–Antirrio
+  ebene: 3
+  bezug: ausgearbeitet

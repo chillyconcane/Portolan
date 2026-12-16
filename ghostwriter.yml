@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Golf von Patras: Kapitel 1 – Mesolongi; Kapitel 2 – Patras; Kapitel 3 – Die Meerenge von Rio-Antirrio. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und.'
-  description: 'Golf von Patras: Kapitel 1 – Mesolongi; Kapitel 2 – Patras; Kapitel 3 – Die Meerenge von Rio-Antirrio. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der Golf von Patras von der Einfahrt zwischen Araxos und Oxia über Mesolongi und Patras bis zur Brücke von Rio–Antirrio.'
+  description: 'Der Band beschreibt den Golf von Patras als Durchgangsrevier zwischen Ionischem Meer und Golf von Korinth. Er führt von der Einfahrt zwischen Kap Araxos und Nisida Oxia über die Lagune und den Hafen von Mesolongi, Tourlis, Krioneri und das Südufer nach Patras mit Nord- und Südhafen und Marina. Wind, Strom und Reede im Golf folgen, danach die Meerenge von Rio–Antirrio mit Brücke, Strom und Meldepflicht. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -92,7 +92,7 @@ structure:
       path: chapters/01-mesolongi/sections/01-ueberblick.md
     - id: sec-01-02-tourlis-und-aeussere-warteflaechen
       public: false
-      title: Tourlis und äußere Warteflächen
+      title: Tourlis, Evinos und Krioneri
       path: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
   - id: ch-02-patras
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Patras: Hafenräume'
+      title: Araxos, Südufer und Patras
       path: chapters/02-patras/sections/01-ueberblick.md
     - id: sec-02-02-wetter-strom-und-reede
       public: false
-      title: Wetter, Strom und Reede
+      title: 'Golf von Patras: Wind, Strom und Reede'
       path: chapters/02-patras/sections/02-wetter-strom-und-reede.md
   - id: ch-03-die-meerenge-von-rio-antirrio
     public: true
