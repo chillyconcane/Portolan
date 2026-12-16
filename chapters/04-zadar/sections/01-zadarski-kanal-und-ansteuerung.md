@@ -33,16 +33,16 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 
 ![](bild:img-04-04-zadar-abschnittsuebersicht)
-Der Zadarski kanal setzt den Pašmanski kanal nach NW fort und bildet die Zufahrt nach Zadar; an seinem Nordende öffnet er sich zum Virsko more. Rt Skala (44°12'N, 15°09'E), flach und felsig, ist das Nordosteinfahrtskap, 6 sm NW von Zadar. Rt Radman, 1 sm SO davon, ist bewaldet und auffällig; sein Feuer zeigt Fl WR 3s mit einem Rotsektor zwischen 141° und 262° (Stand 2025).
+Der Zadarski kanal setzt den Pašmanski kanal nach NW fort und bildet die Zufahrt nach Zadar; an seinem Nordende öffnet er sich zum Virsko more. Rt Skala (44°12'N, 15°09'E), flach und felsig, ist das Nordosteinfahrtskap, 6 sm NW von Zadar. Rt Radman, 1 sm SO davon, ist bewaldet und auffällig; sein Feuer zeigt Fl.WR 3 s mit einem Rotsektor zwischen 141° und 262° (Stand 2025).
 
 ### Zadarski kanal – Landmarken
 
 Bei der Ansteuerung von Zadar helfen folgende Landmarken:
 
-- **Otočić Ošljak** an der Westseite des Kanals, 1,8 sm SW der Stadt, ist an seiner kegelförmigen, bewaldeten Gestalt von weitem zu erkennen. Das Feuer an seiner Nordostspitze zeigt Fl(4)W 15s (Stand 2025).
+- **Otočić Ošljak** an der Westseite des Kanals, 1,8 sm SW der Stadt, ist an seiner kegelförmigen, bewaldeten Gestalt von weitem zu erkennen. Das Feuer an seiner Nordostspitze zeigt Fl(4)W 15 s (Stand 2025).
 - **Bokanjac**, ein bewachsener Hügel 1,5 sm NO von Zadar, ist von fast allen Seiten zu sehen.
 - Aus der Nähe sind der Glockenturm der Kathedrale in der Stadtmitte und der Schornstein einer Brennerei 0,3 sm nördlich davon sehr auffällig.
-- **Ostri Rat**, die Nordwestspitze der Halbinsel von Zadar, trägt ein Feuer auf einem Turm mit Wendeltreppe (Fl(3)W 10s, 15 sm, Stand 2025).
+- **Ostri Rat**, die Nordwestspitze der Halbinsel von Zadar, trägt ein Feuer auf einem Turm mit Wendeltreppe (Fl(3)W 10 s, 15 sm, Stand 2025).
 
 ### Schießgebiet im Virsko more
 

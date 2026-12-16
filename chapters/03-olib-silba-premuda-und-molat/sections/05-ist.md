@@ -2,11 +2,11 @@
 id: sec-03-05-ist
 number: '3.5'
 title: Ist
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.5 Ist
@@ -33,6 +33,6 @@ Ist (44°16'N, 14°45'E) ist mit Buschwerk bedeckt und stark gegliedert; Buchten
 
 ### Ist – Hafen und Prolaz Zapuntel
 
-Der Hafen von Ist liegt am Ende der Široka-Bucht an der Südostküste; der Molenkopf trägt ein Feuer (Fl G 3s, Stand 2025). Er ist für Yachten ausgebaut, mit etwa 30 Plätzen an zwei Molen mit Muringen und rund 40 Bojen. Nach dem Seehandbuch hört der Hafen UKW-Kanal 10 und 16 ab (Stand 2024).
+Der Hafen von Ist liegt am Ende der Široka-Bucht an der Südostküste; der Molenkopf trägt ein Feuer (Fl.G 3 s, Stand 2025). Er ist für Yachten ausgebaut, mit etwa 30 Plätzen an zwei Molen mit Muringen und rund 40 Bojen. Nach dem Seehandbuch hört der Hafen UKW-Kanal 10 und 16 ab (Stand 2024).
 
 Der enge Prolaz Zapuntel trennt Ist von Molat und hat mindestens 6 m. Auch dort liegen Bojen.

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Paški zaljev
 
-Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große, gut geschützte Bucht. Ihre Einfahrt liegt 11,5 sm NW der Ostausfahrt der Ljubačka vrata, dicht südlich von Rt Kristofor. Das steile Kap trägt ein Leuchtfeuer (Fl W 5s, Stand 2025); flache Felsen reichen 0,4 sm nach Süden. Im Fahrwasser der Einfahrt stehen 20 bis 57 m, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe mit 10,4 m.
+Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große, gut geschützte Bucht. Ihre Einfahrt liegt 11,5 sm NW der Ostausfahrt der Ljubačka vrata, dicht südlich von Rt Kristofor. Das steile Kap trägt ein Leuchtfeuer (Fl.W 5 s, Stand 2025); flache Felsen reichen 0,4 sm nach Süden. Im Fahrwasser der Einfahrt stehen 20 bis 57 m, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe mit 10,4 m.
 
 Größere Schiffe ankern etwa 0,7 sm NW der Kirchturmspitze von Pag auf 18 bis 25 m, weicher Schlick, oder im Nordostteil der Bucht auf 25 bis 35 m, Sand und Schlick. Yachten finden weitere Ankerbuchten bei Caska im Nordwestteil der Bucht und bei Zubovići.
 
@@ -39,6 +39,6 @@ Größere Schiffe ankern etwa 0,7 sm NW der Kirchturmspitze von Pag auf 18 bis 2
 
 ![](bild:img-04-01-pag-stadt-abschnittsuebersicht)
 
-Die kleine Stadt Pag liegt im Südteil der Bucht, 2,3 sm SSW von Rt Kristofor. Ihr Hafen hat 4 m Wassertiefe und wird von kleinen Frachtschiffen und Fähren genutzt; das Hafenfeuer bei Rt Golija zeigt Fl(2)R 5s. Die Westseite der Stadt ist mit einem Kai eingefasst, zu dem eine bezeichnete Rinne von 50 m Breite und 4,3 m Tiefe führt. In dieser Rinne läuft beträchtlicher Gezeitenstrom, zeitweise bis 4 kn. Südöstlich der Stadt füllt eine 3 sm lange Saline das Tal; eine Brücke führt darüber.
+Die kleine Stadt Pag liegt im Südteil der Bucht, 2,3 sm SSW von Rt Kristofor. Ihr Hafen hat 4 m Wassertiefe und wird von kleinen Frachtschiffen und Fähren genutzt; das Hafenfeuer bei Rt Golija zeigt Fl(2)R 5 s. Die Westseite der Stadt ist mit einem Kai eingefasst, zu dem eine bezeichnete Rinne von 50 m Breite und 4,3 m Tiefe führt. In dieser Rinne läuft beträchtlicher Gezeitenstrom, zeitweise bis 4 kn. Südöstlich der Stadt füllt eine 3 sm lange Saline das Tal; eine Brücke führt darüber.
 
 Der Stadthafen liegt recht offen. Er hört nach dem Seehandbuch UKW-Kanal 10 und 16 ab (Stand 2024). Ausländische Fahrzeuge über 500 BRZ nehmen vor Rt Kristofor nach Voranmeldung einen Lotsen.

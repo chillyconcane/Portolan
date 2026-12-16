@@ -2,11 +2,11 @@
 id: sec-06-03-prolaz-maknare
 number: '6.3'
 title: Prolaz Maknare
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.3 Prolaz Maknare
@@ -33,9 +33,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Prolaz Maknare (44°12'N, 14°56'E) führt nach Osten durch die Inselchen vor dem Nordende von Dugi otok in das Virsko more am Nordende des Zadarski kanal; das Seehandbuch nennt es Visko More. Die Durchfahrt ist bei Tag und Nacht befahrbar. Die übliche Mindesttiefe im Fahrwasser ist 10 m; wer den Felsgrund mit 11 m 0,3 sm SSW von Rt Bonaster meidet, hat mindestens 15 m. Plić Bonaster mit 6,5 m liegt etwa 0,3 sm östlich von Rt Bonaster.
 
-- Otočić Golac mit Feuer (Fl W 3s), 0,7 sm SSO von Rt Bonaster, teilt die Einfahrt. Die Durchfahrt südlich davon ist durch eine flache Untiefe versperrt und gefährlich.
-- Das Velo Zaplo, die Enge 2,5 sm östlich von Golac, führt zwischen der Nordwestspitze von Tun Veli mit Sektorenfeuer (Fl WG 5s) und dem Inselchen Tun Mali mit Feuer (Fl R 3s), 0,2 sm NW, hindurch.
-- Am Ostende führt das Fahrwasser zwischen der Südseite von Otočić Vrtlac mit Feuer (Fl W 3s) und Rt Križ, der Nordwestspitze von Sestrunj, 0,6 sm SO.
+- Otočić Golac mit Feuer (Fl.W 3 s), 0,7 sm SSO von Rt Bonaster, teilt die Einfahrt. Die Durchfahrt südlich davon ist durch eine flache Untiefe versperrt und gefährlich.
+- Das Velo Zaplo, die Enge 2,5 sm östlich von Golac, führt zwischen der Nordwestspitze von Tun Veli mit Sektorenfeuer (Fl.WG 5 s) und dem Inselchen Tun Mali mit Feuer (Fl.R 3 s), 0,2 sm NW, hindurch.
+- Am Ostende führt das Fahrwasser zwischen der Südseite von Otočić Vrtlac mit Feuer (Fl.W 3 s) und Rt Križ, der Nordwestspitze von Sestrunj, 0,6 sm SO.
 
 Die Kennungen geben den Stand des Feuerverzeichnisses von November 2025 wieder.
 

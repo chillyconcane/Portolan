@@ -2,11 +2,11 @@
 id: sec-03-04-premuda-und-skarda
 number: '3.4'
 title: Premuda und Škarda
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.4 Premuda und Škarda
@@ -35,7 +35,7 @@ Premuda (44°20'N, 14°37'E) ist schmal, abgerundet, 88 m hoch und meist mit Bus
 
 #### Luka Krijal
 
-Der kleine, flache Hafen Luka Krijal hat meist einige freie Plätze; der Kopf der Nordmole trägt ein Feuer (Fl W 3s, Stand 2025). Vor dem Hafen liegen Bojen für ruhiges Wetter.
+Der kleine, flache Hafen Luka Krijal hat meist einige freie Plätze; der Kopf der Nordmole trägt ein Feuer (Fl.W 3 s, Stand 2025). Vor dem Hafen liegen Bojen für ruhiges Wetter.
 
 ### Škarda
 

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Zadar – Stadthafen
 
-Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen in der Bucht zwischen Halbinsel und Festland ist durch einen Wellenbrecher geschützt; dessen Kopf trägt ein rotes Feuer (Fl R 3s, Stand 2025). Die Einfahrt ist 70 m breit und 7 m tief, an den Kais stehen 5 bis 7 m. Der Hafen nimmt Fahrzeuge bis etwa 97 m Länge und 6,4 m Tiefgang auf und dient vor allem Fahrgastschiffen und Küstenschiffen. Der Tidenhub ist gering; das mittlere Springhochwasser liegt 0,4 m über Kartennull.
+Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen in der Bucht zwischen Halbinsel und Festland ist durch einen Wellenbrecher geschützt; dessen Kopf trägt ein rotes Feuer (Fl.R 3 s, Stand 2025). Die Einfahrt ist 70 m breit und 7 m tief, an den Kais stehen 5 bis 7 m. Der Hafen nimmt Fahrzeuge bis etwa 97 m Länge und 6,4 m Tiefgang auf und dient vor allem Fahrgastschiffen und Küstenschiffen. Der Tidenhub ist gering; das mittlere Springhochwasser liegt 0,4 m über Kartennull.
 
 ![](bild:img-04-04-zadar-hafenplan)
 
@@ -68,7 +68,7 @@ Die Marina Borik, 1 sm NW, hat 185 Plätze für Yachten bis 40 m, UKW-Kanal 17, 
 
 ### Marina Dalmacija
 
-Die Marina Dalmacija in Sukošan, etwa 6 sm SO der Stadt, ist mit rund 1.200 Plätzen eine der größten Marinas der Adria. Tiefen bis 7 m, UKW-Kanal 17, Tel. +385 23 200 300; an der Einfahrt liegt eine Tankstelle. Rt Podvara bei Sukošan trägt ein Feuer mit Rotsektor (Fl WR 5s, rot 207° bis 318°, Stand 2025).
+Die Marina Dalmacija in Sukošan, etwa 6 sm SO der Stadt, ist mit rund 1.200 Plätzen eine der größten Marinas der Adria. Tiefen bis 7 m, UKW-Kanal 17, Tel. +385 23 200 300; an der Einfahrt liegt eine Tankstelle. Rt Podvara bei Sukošan trägt ein Feuer mit Rotsektor (Fl.WR 5 s, rot 207° bis 318°, Stand 2025).
 
 ### Zadar – Gaženica und Personenverkehr
 

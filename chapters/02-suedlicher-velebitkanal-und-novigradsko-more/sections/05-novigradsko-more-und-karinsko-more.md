@@ -39,7 +39,7 @@ An den Ufern des Novigradsko more und des Karinsko more liegen Muschel- und Aust
 
 ### Luka Novigrad
 
-Am Südende des Beckens liegt die schmale Luka Novigrad. Der kleine Ort Novigrad zieht sich an den Hängen der Ostseite hinauf und hat einen kleinen Hafen. Die Einfahrt bezeichnet ein Feuer auf Rt Sveti Nikola (Fl R 3s, Stand 2025).
+Am Südende des Beckens liegt die schmale Luka Novigrad. Der kleine Ort Novigrad zieht sich an den Hängen der Ostseite hinauf und hat einen kleinen Hafen. Die Einfahrt bezeichnet ein Feuer auf Rt Sveti Nikola (Fl.R 3 s, Stand 2025).
 
 ![](bild:img-04-02-novigrad-dalmatien-abschnittsuebersicht)
 

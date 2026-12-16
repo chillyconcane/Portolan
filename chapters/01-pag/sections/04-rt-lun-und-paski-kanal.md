@@ -2,11 +2,11 @@
 id: sec-01-04-rt-lun-und-paski-kanal
 number: '1.4'
 title: Rt Lun und Paški kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.4 Rt Lun und Paški kanal
@@ -35,7 +35,7 @@ Rt Lun (44°42'N, 14°44'E), die Nordwestspitze von Pag, ist eine schmale Landzu
 
 ### Dolfin
 
-Otočić Dolfin (44°41'N, 14°41'E), teils mit Gras bewachsen, liegt 2 sm WSW von Rt Lun. Er ist das südlichste und größte Glied einer Kette von Inselchen und Felsen, die bis etwa 4 sm nach NW reicht. Sein Feuer zeigt Fl(2)WR 10s mit einem schmalen Rotsektor zwischen 138° und 153° (Stand 2025).
+Otočić Dolfin (44°41'N, 14°41'E), teils mit Gras bewachsen, liegt 2 sm WSW von Rt Lun. Er ist das südlichste und größte Glied einer Kette von Inselchen und Felsen, die bis etwa 4 sm nach NW reicht. Sein Feuer zeigt Fl(2)WR 10 s mit einem schmalen Rotsektor zwischen 138° und 153° (Stand 2025).
 
 ### Paški kanal
 

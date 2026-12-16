@@ -37,8 +37,8 @@ An Žirje sind nach dem Planungshandbuch Pub. 140 (Stand 2026) die Uvala Stupica
 
 ### Otočić Hrbošnjak
 
-Otočić Hrbošnjak (43°39'N, 15°44'E) liegt mitten in der Südosteinfahrt und kann nördlich oder südlich dicht passiert werden. Auf einem kleinen roten Turm steht ein Feuer (Fl R 5s, Stand 2025).
+Otočić Hrbošnjak (43°39'N, 15°44'E) liegt mitten in der Südosteinfahrt und kann nördlich oder südlich dicht passiert werden. Auf einem kleinen roten Turm steht ein Feuer (Fl.R 5 s, Stand 2025).
 
 ### Plićina Čavlin
 
-Plićina Čavlin (43°44'N, 15°33'E) mit 1,8 m liegt am Nordwestende des Kanals, 4 sm NW der Nordwestspitze von Kakan, am Ende einer Gruppe von Gefahren. Sie ist als Einzelgefahr befeuert (Fl(2)W 5s, Stand 2025).
+Plićina Čavlin (43°44'N, 15°33'E) mit 1,8 m liegt am Nordwestende des Kanals, 4 sm NW der Nordwestspitze von Kakan, am Ende einer Gruppe von Gefahren. Sie ist als Einzelgefahr befeuert (Fl(2)W 5 s, Stand 2025).

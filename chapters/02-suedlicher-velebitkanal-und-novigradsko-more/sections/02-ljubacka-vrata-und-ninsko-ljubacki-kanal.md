@@ -2,11 +2,11 @@
 id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
 number: '2.2'
 title: Ljubačka vrata und Ninsko-Ljubački kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.2 Ljubačka vrata und Ninsko-Ljubački kanal
@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Ljubačka vrata
 
-Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal. Die Paška-Brücke überspannt sie mit 35 m lichter Höhe. Die Einfahrt ist auf der Südseite durch ein grünes Feuer auf Rt Oštrljak (Fl G 3s) und auf der Westseite durch ein rotes auf Rt Fortica (Fl R 2s) bezeichnet (Stand 2025).
+Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal. Die Paška-Brücke überspannt sie mit 35 m lichter Höhe. Die Einfahrt ist auf der Südseite durch ein grünes Feuer auf Rt Oštrljak (Fl.G 3 s) und auf der Westseite durch ein rotes auf Rt Fortica (Fl.R 2 s) bezeichnet (Stand 2025).
 
 Meist setzt ein Strom von etwa 1 kn nach Süden; zeitweise wurden 3 kn gemessen.
 
@@ -45,4 +45,4 @@ Die kroatische Verordnung über die Sicherheit der Seeschifffahrt (2025, geände
 
 ### Ninsko-Ljubački kanal
 
-Der gewundene Ninsko-Ljubački kanal (44°18'N, 15°15'E) verbindet das Südostende des Kanal Nove Povljane mit den Ljubačka vrata. Er führt durch die tiefen Buchten der Südostküste von Pag und des Festlands und öffnet sich zwischen Rt Prutna, der Südspitze von Pag mit Feuer (Fl R), und dem Nordwestende der Halbinsel Jesenovo. In jeder dieser Buchten lässt sich je nach Tiefgang ankern.
+Der gewundene Ninsko-Ljubački kanal (44°18'N, 15°15'E) verbindet das Südostende des Kanal Nove Povljane mit den Ljubačka vrata. Er führt durch die tiefen Buchten der Südostküste von Pag und des Festlands und öffnet sich zwischen Rt Prutna, der Südspitze von Pag mit Feuer (Fl.R), und dem Nordwestende der Halbinsel Jesenovo. In jeder dieser Buchten lässt sich je nach Tiefgang ankern.

@@ -2,11 +2,11 @@
 id: sec-10-04-blitvenica
 number: '10.4'
 title: Blitvenica
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.4 Blitvenica
@@ -29,4 +29,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der Inseln, Felsen und Riffe vor dem Festland in der Zufahrt nach Šibenik. Das Inselchen trägt ein Feuer auf einem auffälligen 21 m hohen Turm mit Wohnhaus (Fl(2)W 30s, 24 sm, Ersatzfeuer 12 sm, Stand 2025).
+Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der Inseln, Felsen und Riffe vor dem Festland in der Zufahrt nach Šibenik. Das Inselchen trägt ein Feuer auf einem auffälligen 21 m hohen Turm mit Wohnhaus (Fl(2)W 30 s, 24 sm, Ersatzfeuer 12 sm, Stand 2025).

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Biograd
 
-Biograd liegt an der Nordostseite des Pašmanski kanal, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Der Kopf der Nordwestmole trägt ein Feuer (Fl(2)G 4s, Stand 2025). Der Hafen hört nach dem Seehandbuch UKW-Kanal 9, 10 und 16 ab (Stand 2024).
+Biograd liegt an der Nordostseite des Pašmanski kanal, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Der Kopf der Nordwestmole trägt ein Feuer (Fl(2)G 4 s, Stand 2025). Der Hafen hört nach dem Seehandbuch UKW-Kanal 9, 10 und 16 ab (Stand 2024).
 
 ![](bild:img-04-05-biograd-abschnittsuebersicht)
 
@@ -41,4 +41,4 @@ Die Marina Kornati im Westteil von Biograd hat rund 700 Plätze für Yachten bis
 
 ### Tkon
 
-Tkon auf Pašman liegt Biograd gegenüber; die Fähre verbindet beide Orte. Rund 100 m nordwestlich des Fähranlegers liegt ein kleiner Hafen mit mehreren Becken. Man läuft von NO ein und findet 3 bis 3,5 m; am Kai gibt es Wasser und Strom. Geschützt ist der Hafen außer bei starkem NO und O. Das Hafenfeuer zeigt Fl(2)R 5s (Stand 2025).
+Tkon auf Pašman liegt Biograd gegenüber; die Fähre verbindet beide Orte. Rund 100 m nordwestlich des Fähranlegers liegt ein kleiner Hafen mit mehreren Becken. Man läuft von NO ein und findet 3 bis 3,5 m; am Kai gibt es Wasser und Strom. Geschützt ist der Hafen außer bei starkem NO und O. Das Hafenfeuer zeigt Fl(2)R 5 s (Stand 2025).

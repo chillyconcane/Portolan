@@ -41,21 +41,21 @@ Grenzabfertigung: Božava und Sali sind seit 2023 keine Seegrenzübergänge mehr
 
 ### Rt Veli Rat
 
-Rt Veli Rat (44°09'N, 14°49'E), die Nordwestspitze, trägt auf einem auffälligen braunen Turm mit Wohnhaus ein Feuer in 41 m Höhe (LFl(2)W 20s, 22 sm, Stand 2025). Ein weiterer Turm steht 0,4 sm NNO. Eine Bank mit kleinen Inselchen und Felsen reicht bis 1,6 sm nach NW; etwa 0,8 sm NNW liegt ein gestrandetes Wrack.
+Rt Veli Rat (44°09'N, 14°49'E), die Nordwestspitze, trägt auf einem auffälligen braunen Turm mit Wohnhaus ein Feuer in 41 m Höhe (LFl(2)W 20 s, 22 sm, Stand 2025). Ein weiterer Turm steht 0,4 sm NNO. Eine Bank mit kleinen Inselchen und Felsen reicht bis 1,6 sm nach NW; etwa 0,8 sm NNW liegt ein gestrandetes Wrack.
 
 ### Marina Veli Rat
 
-Die Marina Veli Rat im Zaliv Pantera an der Nordwestküste liegt sehr geschützt. Die Einfahrt in den Zaliv Pantera bezeichnet ein Feuer auf Rt Tanki (Fl R 3s, Stand 2025).
+Die Marina Veli Rat im Zaliv Pantera an der Nordwestküste liegt sehr geschützt. Die Einfahrt in den Zaliv Pantera bezeichnet ein Feuer auf Rt Tanki (Fl.R 3 s, Stand 2025).
 
 Standort- und Kontaktpunkt der Marina: 44°08'36,2"N, 14°50'53,1"E. Die Position ist nicht als Einfahrtswegpunkt ausgewiesen.
 
 ### Božava
 
-Božava an der Nordostküste hat drei Liegemöglichkeiten. In der Einfahrt stehen 7 bis 8 m; geschützt ist man außer bei Süd. Das Feuer auf Rt Sveta Nedjelja zeigt Fl G 3s (Stand 2025).
+Božava an der Nordostküste hat drei Liegemöglichkeiten. In der Einfahrt stehen 7 bis 8 m; geschützt ist man außer bei Süd. Das Feuer auf Rt Sveta Nedjelja zeigt Fl.G 3 s (Stand 2025).
 
 ### Brbinj und Uvala Lučina
 
-Am Stadtkai von Brbinj liegen Muringe für etwa 20 Yachten auf 2 bis 4 m. Die Fähre nach Zadar legt gegenüber in der Uvala Lučina an. Feuer stehen auf Rt Koromašnjak bei Brbinj (Fl W 3s) und in Lučina (Fl R 3s, Stand 2025).
+Am Stadtkai von Brbinj liegen Muringe für etwa 20 Yachten auf 2 bis 4 m. Die Fähre nach Zadar legt gegenüber in der Uvala Lučina an. Feuer stehen auf Rt Koromašnjak bei Brbinj (Fl.W 3 s) und in Lučina (Fl.R 3 s, Stand 2025).
 
 ### Gesperrte Buchten an der Nordostküste
 

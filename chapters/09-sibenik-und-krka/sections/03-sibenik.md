@@ -2,11 +2,11 @@
 id: sec-09-03-sibenik
 number: '9.3'
 title: Šibenik
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.3 Šibenik
@@ -37,4 +37,4 @@ Die Luka Šibenik ist ein langes, schmales Becken zwischen hohem Land, im Innere
 
 ### D-Marin Mandalina und weitere Marinas
 
-In Šibenik liegt die D-Marin Mandalina, ausgelegt auch für Superyachten. Weitere Marinas sind Solaris bei Zablaće, deren Einfahrt ein Feuer bezeichnet (Fl(2)G 5s, Stand 2025), und Zaton. Verzeichnisse nennen für die D-Marin Mandalina rund 430 bis 450 Plätze, für Solaris rund 200 Plätze im Wasser und Yachten bis etwa 16 m, für Zaton rund 30 Plätze (Stand 2026).
+In Šibenik liegt die D-Marin Mandalina, ausgelegt auch für Superyachten. Weitere Marinas sind Solaris bei Zablaće, deren Einfahrt ein Feuer bezeichnet (Fl(2)G 5 s, Stand 2025), und Zaton. Verzeichnisse nennen für die D-Marin Mandalina rund 430 bis 450 Plätze, für Solaris rund 200 Plätze im Wasser und Yachten bis etwa 16 m, für Zaton rund 30 Plätze (Stand 2026).

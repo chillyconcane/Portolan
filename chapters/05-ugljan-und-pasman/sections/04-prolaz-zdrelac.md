@@ -2,11 +2,11 @@
 id: sec-05-04-prolaz-zdrelac
 number: '5.4'
 title: Prolaz Ždrelac
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Prolaz Ždrelac

@@ -2,11 +2,11 @@
 id: sec-02-04-novsko-zdrilo
 number: '2.4'
 title: Novsko ždrilo
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.4 Novsko ždrilo
@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Novsko ždrilo
 
-Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW. Beide Kaps sind von Untiefen gesäumt, die betonnt sind, und tragen Feuer: Rt Baljenica Fl(2)R 5s, Rt Korotanja Fl G 2s (Stand 2025). Die Einfahrt hat mindestens 7,9 m. Der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief; Schiffe bis 140 m Länge und 7,9 m Tiefgang können ihn befahren.
+Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW. Beide Kaps sind von Untiefen gesäumt, die betonnt sind, und tragen Feuer: Rt Baljenica Fl(2)R 5 s, Rt Korotanja Fl.G 2 s (Stand 2025). Die Einfahrt hat mindestens 7,9 m. Der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief; Schiffe bis 140 m Länge und 7,9 m Tiefgang können ihn befahren.
 
 Ausländische Fahrzeuge über 500 BRZ brauchen einen Lotsen aus Zadar. Er kommt nach Voranmeldung nur bei Tag und vor der Einfahrt an Bord.
 

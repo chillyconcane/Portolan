@@ -2,11 +2,11 @@
 id: sec-09-04-krka
 number: '9.4'
 title: Krka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.4 Krka

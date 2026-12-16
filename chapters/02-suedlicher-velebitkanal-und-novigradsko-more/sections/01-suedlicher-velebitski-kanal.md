@@ -2,11 +2,11 @@
 id: sec-02-01-suedlicher-velebitski-kanal
 number: '2.1'
 title: Südlicher Velebitski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Südlicher Velebitski kanal
@@ -35,4 +35,4 @@ Für die Bora gilt hier dasselbe wie im mittleren Kanal (1.1): Sie fällt mit gr
 
 ### Otočići Ražanci
 
-Die Otočići Ražanci, drei kleine, flache Inselchen auf einer Bank mitten im Kanal, liegen 3 sm OSO der Ostausfahrt der Ljubačka vrata. Bei schlechter Sicht sind sie schwer auszumachen. Auf dem Südostende von Ražanac Veli, dem größten, steht ein Feuer auf einem 6 m hohen Turm (Fl W 5s, Stand 2025); auf seinem Gipfel steht eine auffällige Statue. Die Durchfahrt nördlich der Inselchen ist vorzuziehen. Zwischen ihnen nicht hindurchfahren.
+Die Otočići Ražanci, drei kleine, flache Inselchen auf einer Bank mitten im Kanal, liegen 3 sm OSO der Ostausfahrt der Ljubačka vrata. Bei schlechter Sicht sind sie schwer auszumachen. Auf dem Südostende von Ražanac Veli, dem größten, steht ein Feuer auf einem 6 m hohen Turm (Fl.W 5 s, Stand 2025); auf seinem Gipfel steht eine auffällige Statue. Die Durchfahrt nördlich der Inselchen ist vorzuziehen. Zwischen ihnen nicht hindurchfahren.

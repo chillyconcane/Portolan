@@ -2,11 +2,11 @@
 id: sec-03-02-kvarnericka-vrata
 number: '3.2'
 title: Kvarnerićka vrata
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.2 Kvarnerićka vrata
@@ -29,10 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Kvarnerićka vrata (44°26'N, 14°34'E) sind 5 sm breit und der wichtigste Zugang von See in den Südteil des Mali Kvarnerić. Sie liegen zwischen Premuda und Silba im Süden und Ilovik im Norden. Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit einem Feuer auf einem 15 m hohen Turm mit Wohnhaus (Fl(3)W 15s, 10 sm, Ersatzfeuer F W, Stand 2025).
+Die Kvarnerićka vrata (44°26'N, 14°34'E) sind 5 sm breit und der wichtigste Zugang von See in den Südteil des Mali Kvarnerić. Sie liegen zwischen Premuda und Silba im Süden und Ilovik im Norden. Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit einem Feuer auf einem 15 m hohen Turm mit Wohnhaus (Fl(3)W 15 s, 10 sm, Ersatzfeuer F.W, Stand 2025).
 
 - Die Hauptdurchfahrt, 2,5 sm breit, führt südlich von Grujica und nördlich der Inselchen vor der Nordspitze von Premuda.
 - Nördlich von Grujica liegt fast mitten im Weg eine unbezeichnete Untiefe mit 7 m. Diese Durchfahrt nur mit Ortskenntnis nehmen.
 - Etwa 1,5 sm SO von Grujica liegt eine Untiefe mit 9,5 m. Wer etwa 0,6 sm SO des Inselchens passiert, bleibt von ihr frei.
 - Etwa 1,7 sm NW der Nordspitze von Premuda liegt eine Stelle mit 15 m, die tiefgehende Schiffe meiden.
-- Veli Brak, ein Felsgrund mit 2 m, liegt etwa 3,2 sm NO von Grujica und ist mit einer befeuerten Bake als Einzelgefahr bezeichnet (Fl(2)W 10s, Stand 2025).
+- Veli Brak, ein Felsgrund mit 2 m, liegt etwa 3,2 sm NO von Grujica und ist mit einer befeuerten Bake als Einzelgefahr bezeichnet (Fl(2)W 10 s, Stand 2025).

@@ -39,7 +39,7 @@ Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Südw
 
 ![](bild:img-04-07-kornat-abschnittsuebersicht)
 
-Der Prolaz Proversa trennt Dugi otok und Kornat. Inselchen und Untiefen versperren ihn teilweise; er eignet sich nur für kleine Fahrzeuge. Feuer stehen auf Rt Proversa (Fl R 3s), Hrid Školjić (Fl G 3s) und Rt Čuška (Fl R 5s, Stand 2025).
+Der Prolaz Proversa trennt Dugi otok und Kornat. Inselchen und Untiefen versperren ihn teilweise; er eignet sich nur für kleine Fahrzeuge. Feuer stehen auf Rt Proversa (Fl.R 3 s), Hrid Školjić (Fl.G 3 s) und Rt Čuška (Fl.R 5 s, Stand 2025).
 
 #### Mala Proversa
 

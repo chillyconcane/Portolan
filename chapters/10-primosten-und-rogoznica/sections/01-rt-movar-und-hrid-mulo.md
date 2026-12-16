@@ -37,7 +37,7 @@ Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW
 
 ### Hrid Mulo
 
-Hrid Mulo (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen. Es trägt ein Feuer auf einem 18 m hohen Turm mit Wohnhaus (Fl W 5s, 21 sm, Stand 2025).
+Hrid Mulo (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen. Es trägt ein Feuer auf einem 18 m hohen Turm mit Wohnhaus (Fl.W 5 s, 21 sm, Stand 2025).
 
 Hrid Mulo liegt nahe dem Ostrand des militärischen Schießgebiets P-5, das sich nach dem Planungshandbuch Pub. 140 (Stand 2026) von hier nach Westen bis vor Žirje und die Kornaten erstreckt (7.1). Schießzeiten stehen in den nautischen Warnnachrichten.
 

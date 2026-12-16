@@ -37,11 +37,11 @@ Drei Wege führen von See nach Šibenik. Alle münden in den Kanal Sveti Ante (9
 
 ### Šibenski kanal
 
-Von Süden ist der direkteste und am leichtesten zu befahrende Weg die Durchfahrt zwischen Rt Rat, der Südostspitze von Zlarin, und dem Nordwestende von Otočić Dvainka, 0,4 sm SO. Danach führt der Šibenski kanal (43°40'N, 15°52'E) nach NW zum Kanal Sveti Ante. Beide Einfahrtsseiten tragen Feuer: Rt Rat Fl(2)W 5s, Dvainka Fl W 5s (Stand 2025). Die Einfahrt erkennt man an der Lücke zwischen dem größeren Zlarin und den kleineren Inselchen östlich davon. Bei den Seekabeln zwischen Zlarin und Zablaće ist Ankern verboten.
+Von Süden ist der direkteste und am leichtesten zu befahrende Weg die Durchfahrt zwischen Rt Rat, der Südostspitze von Zlarin, und dem Nordwestende von Otočić Dvainka, 0,4 sm SO. Danach führt der Šibenski kanal (43°40'N, 15°52'E) nach NW zum Kanal Sveti Ante. Beide Einfahrtsseiten tragen Feuer: Rt Rat Fl(2)W 5 s, Dvainka Fl.W 5 s (Stand 2025). Die Einfahrt erkennt man an der Lücke zwischen dem größeren Zlarin und den kleineren Inselchen östlich davon. Bei den Seekabeln zwischen Zlarin und Zablaće ist Ankern verboten.
 
 ### Zlarinski kanal
 
-Der Zlarinski kanal (43°41'N, 15°49'E) führt an der Südwestseite von Zlarin entlang. Man läuft etwa in der Mitte zwischen Rt Rat und dem Inselchen Komorica, 1,5 sm SW, ein; Komorica trägt ein Feuer (Fl(2)R 8s, Stand 2025). Der Kanal ist tief und frei und dient als Ausweichweg für Fahrzeuge, die durch die Šibenska vrata laufen.
+Der Zlarinski kanal (43°41'N, 15°49'E) führt an der Südwestseite von Zlarin entlang. Man läuft etwa in der Mitte zwischen Rt Rat und dem Inselchen Komorica, 1,5 sm SW, ein; Komorica trägt ein Feuer (Fl(2)R 8 s, Stand 2025). Der Kanal ist tief und frei und dient als Ausweichweg für Fahrzeuge, die durch die Šibenska vrata laufen.
 
 ### Šibenska vrata
 

@@ -37,7 +37,7 @@ Der Vrgadski kanal (43°50'N, 15°33'E), 7 sm lang, führt zwischen Murter und V
 
 ### Otočić Prišnjak und Fahrwasser
 
-- Otočić Prišnjak (43°50'N, 15°34'E) an der Ostseite der Südeinfahrt trägt an seiner Westseite ein Feuer auf einem auffälligen 15 m hohen Turm mit Wohnhaus (Fl(3)W 10s, Stand 2025).
+- Otočić Prišnjak (43°50'N, 15°34'E) an der Ostseite der Südeinfahrt trägt an seiner Westseite ein Feuer auf einem auffälligen 15 m hohen Turm mit Wohnhaus (Fl(3)W 10 s, Stand 2025).
 - 2 sm NW von Prišnjak verengt sich der Kanal auf etwa 1 sm.
 - Eine weitere, etwa 1 sm breite Durchfahrt führt westlich von Vrgada und östlich von Otočić Obun; in ihrer Mitte liegt eine Untiefe mit 9,6 m.
 - Etwa 0,8 sm SO von Vrgada liegt eine Fischzucht.

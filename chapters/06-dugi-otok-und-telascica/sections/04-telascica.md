@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Telašćica und Naturpark
 
-Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach NW. Sie besteht aus mehreren natürlichen Becken zwischen kahlen Hügeln und gehört zu den besten Ankerplätzen der Adria. Die Einfahrt liegt zwischen Rt Vidilica, der Südostspitze von Dugi otok, und der Westseite von Otočić Aba Vela, 0,3 sm ONO. Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen einen 26 m hohen weißen Turm mit roten Schrägstreifen und Wohnhaus (Fl W 8s, 20 sm, Stand 2025).
+Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach NW. Sie besteht aus mehreren natürlichen Becken zwischen kahlen Hügeln und gehört zu den besten Ankerplätzen der Adria. Die Einfahrt liegt zwischen Rt Vidilica, der Südostspitze von Dugi otok, und der Westseite von Otočić Aba Vela, 0,3 sm ONO. Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen einen 26 m hohen weißen Turm mit roten Schrägstreifen und Wohnhaus (Fl.W 8 s, 20 sm, Stand 2025).
 
 ![](bild:img-04-06-telascica-hafenplan)
 
@@ -48,7 +48,7 @@ Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpa
 
 ### Sali
 
-Sali ist der Hauptort von Dugi otok. Gäste liegen an beiden Hafenseiten an Muringen mit Wasser und Strom. An der Kaimauer liegt dicht unter der Wasseroberfläche eine Stufe. Die Molenköpfe tragen Feuer (Fl G 3s und Fl R 3s, Stand 2025).
+Sali ist der Hauptort von Dugi otok. Gäste liegen an beiden Hafenseiten an Muringen mit Wasser und Strom. An der Kaimauer liegt dicht unter der Wasseroberfläche eine Stufe. Die Molenköpfe tragen Feuer (Fl.G 3 s und Fl.R 3 s, Stand 2025).
 
 ### Zaglav – Uvala Triluke
 

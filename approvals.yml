@@ -2607,3 +2607,157 @@ entries:
   by: chat
   commit: e0adae62ee16c910b0e2f1a15e7381c268e5394d
   note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-01-03-stara-novalja
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-01-04-rt-lun-und-paski-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-02-01-suedlicher-velebitski-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-02-03-kanal-nove-povljane
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-02-04-novsko-zdrilo
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-03-02-kvarnericka-vrata
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-03-04-premuda-und-skarda
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-03-05-ist
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-03-06-molat
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-04-03-kueste-noerdlich-von-zadar
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-05-02-pasmanski-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-05-04-prolaz-zdrelac
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-05-05-rivanjski-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-06-02-srednji-kanal
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-06-03-prolaz-maknare
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-08-03-pirovacki-zaljev
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-09-03-sibenik
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-09-04-krka
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
+- kind: section
+  action: revoked
+  id: sec-10-04-blitvenica
+  at: '2026-12-16T08:50:36+00:00'
+  by: ploeffler
+  commit: e43613d6e8949364c8272e51a61612150ab3440c
+  note: 'Lektorate Band 4 (NACHARBEIT #1631): Abschnitte auf Peters Auftrag vom 16.12.2026 geöffnet; Abschluss nur durch Peter.'
