@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Südlicher Dodekanes: Kapitel 1 – Kos; Kapitel 2 – Nisyros; Kapitel 3 – Tilos; Kapitel 4 – Symi; Kapitel 5 – Chalki. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen.'
-  description: 'Südlicher Dodekanes: Kapitel 1 – Kos; Kapitel 2 – Nisyros; Kapitel 3 – Tilos; Kapitel 4 – Symi; Kapitel 5 – Chalki. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der südliche Dodekanes: Kos, Nisyros, Giali, Tilos, Symi und Chalki mit Alimia.'
+  description: 'Der Band beschreibt die flachen Kaps im Nordosten von Kos, den Hafen und die Marina von Kos-Stadt, die Häfen der Südküste und die beiden Wege in den Golf von Kerme, die Vulkaninsel Nisyros und die Bimssteinverladung auf Giali, die Buchten von Tilos, die tiefe Hafenbucht von Symi mit Pedi und Panormitis sowie Chalki mit Emborio und den geschützten Naturhafen von Alimia.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-kos
     public: true

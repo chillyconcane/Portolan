@@ -12,20 +12,44 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Nisyros und Giali.
+Nisyros mit Mandraki und Paloi sowie Giali mit seiner Bimssteinverladung beschreiben.
 
 ## Kurzbeschreibung
 
-Nisyros und Giali.
+Nisyros vulkanisch und terrassiert mit Gipfel Ilias 698 m; Mandraki gut erkennbar; Fischerhafen Paloi; Pachia und Pergousa im SW; Giali aus zwei Teilen mit Verladeanlage, Lotsenpflicht für Frachter, Ankerplatz 5 bis 7 m; Strongyli 2,1 sm östlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.7,18.7–18.10,18.13–18.15; gedruckte S.104–105,268–270, PDF-S.109–110,254–256.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.8–18.9, S. 268: 0 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Mandraki (nicht im zitierten Abschnitt); Hals (nicht im zitierten Abschnitt); 5–7 m (Zahl im Abschnitt, Ortsbezug offen). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Pub. 132 (2020) Abschn. 18.8–18.9, S. 268 (PDF-S. 254) vollständig gelesen; Mandraki (NGA: Mandrakion) und der niedrige Hals von Giali stehen dort, die Skriptmeldung „nicht im zitierten Abschnitt“ ist ein Namensformfehler. Die 5–7 m gelten laut NGA für den Nordteil der Bucht von Giali, nicht für „innen“; korrigiert. Ergänzt: Gipfel, Lage, Feuer Akra Palos, Pachia und Pergousa, Förderanlage mit Liegeplatz, Lotsenpflicht (UKW 6), Feuer an der Einfahrt, Strongyli. Zweitquellen: Λιμενικός Σταθμός Νισύρου im Verzeichnis der Küstenwache (hcg.gr) über die Websuche; Natura-2000-Gebiet GR4210007 (Südliches Nisyros und Strongyli, mit Küstenmeer) laut EEA/EUNIS über die Websuche, Ausdehnung und Regeln für Yachten offen; Ausbau der Häfen Mandraki und Pali in einem Ministeriumsdokument von 2022 erwähnt (Hinweis). OpenSeaMap (Overpass-Abfrage 05.12.2026, © OpenStreetMap-Mitwirkende, nicht amtlich): Abfrage für Nisyros mehrfach abgebrochen (Serverfehler), offen. Amtliche Webseiten (hcg.gr, hnhs.gr, eea.europa.eu) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Ausgabe 2011 nicht gegengelesen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.8, S. 265 (Nisyros, Ilias, Mandraki, Kap Palos, Paloi, Pachia, Pergousa), 18.9, S. 265 (Giali, Bucht, Bank, Feuer, Förderanlage, Liegeplatz, Lotse, Ankerplatz, Strongyli). Feuerinselchen vor Giali im Verzeichnis als Agios Antonios. Feuer Pub. 113 (Nov. 2025) Nr. 20272, 20276, 20280. Hafen Mandraki und Paloi ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Nisyros ist eine steile, terrassierte Vulkaninsel mit heißen Quellen und Fruchthainen. Mit zwei vorgelagerten Inselchen liegt sie vor der türkischen Küste in der Zufahrt zu den Golfen von Hisarönü und Kerme. Der Gipfel (NGA: Korifi Ilias, 698 m) erhebt sich nahe der Inselmitte. Mandraki am Nordwestende ist gut erkennbar; Paloi, 1,7 sm östlich davon, besitzt einen kleinen, von Wellenbrechern geschützten Fischereihafen. Akra Palos, die Nordostspitze, ist befeuert. Hafentiefen nennt die NGA für Nisyros nicht. Pachia (137 m) und Pergousa (81 m) liegen 3,5 sm südwestlich bzw. 4,5 sm westsüdwestlich der Nordwestspitze.
+### Nisyros
 
-Giali nordwestlich (179 m) besteht aus zwei durch einen niedrigen Hals verbundenen Teilen. In seiner südöstlichen Bucht liegen Bimsverladung, Förderanlage, Festmachetonnen und eine küstennahe Bank. Die auffällige Förderanlage auf Masten reicht vom Buchtkopf 0,2 sm hinaus; an ihrem seeseitigen Ende besteht der Liegeplatz aus einem Mast und mehreren Festmachetonnen für Schiffe bis 230 m Länge und 11 m Tiefgang. Für sie gilt Lotsenpflicht; der Lotse ist im Quellenstand über UKW-Kanal 6 erreichbar. Auf einem Inselchen dicht vor der östlichen Einfahrtsspitze steht ein Feuer. Im Nordteil der Bucht sind 5–7 m als Ankerraum beschrieben. Der industrielle Liegeplatz ist von kleinen Buchtenliegeflächen zu trennen. Strongyli (NGA: Stronili), ein 120 m hohes Felsinselchen, liegt 2,1 sm östlich der Nordspitze von Giali.
+Nisyros (36°35′N 27°10′E) liegt mit zwei vorgelagerten Inselchen vor der türkischen Küste in der Zufahrt zu den Golfen von Hisarönü und Kerme. Die Insel ist gebirgig, ihre Hänge sind steil und terrassiert; sie hat viele Obsthaine und heiße Quellen. Der Gipfel Ilias, 698 m, steht nahe der Mitte.
+
+### Mandraki
+
+Das Dorf Mandraki steht an der Nordwestspitze von Nisyros und ist gut zu erkennen. Liegeplätze und Tiefen am Hafen sind hier noch nicht beschrieben.
+
+Mandraki, kleiner Molenkopf Feuer: Q G, 6 m, 3 sm (Stand 2025).
+
+### Paloi
+
+Paloi, ein kleiner Fischerhafen hinter Wellenbrechern, liegt 1,7 sm östlich von Mandraki. Kap Palos, die Nordostspitze von Nisyros, trägt ein Feuer.
+
+Kap Palos Feuer: Fl(2) W 9s, 28 m, 12 sm (Stand 2025).
+
+### Pachia und Pergousa
+
+Die Inselchen Pachia, 137 m, und Pergousa, 81 m, liegen 3,5 sm SW und 4,5 sm WSW der Nordwestspitze von Nisyros.
+
+### Giali
+
+Giali (36°40′N 27°07′E), 179 m hoch, besteht aus zwei Teilen, die ein niedriger Isthmus verbindet. Die kleine Bucht Giali an der Südostseite dient Schiffen, die Bimsstein laden. Vor ihrem Ufer liegt eine flache Bank, auf einem Inselchen dicht vor der östlichen Einfahrtsspitze steht ein Feuer. Im Buchtscheitel steht eine auffällige Förderanlage auf Masten, die 0,2 sm hinausreicht; an ihrem seeseitigen Ende liegt ein Liegeplatz aus einem Mast und mehreren Festmachetonnen für Schiffe bis 230 m Länge und 11 m Tiefgang. Für diese Schiffe gilt Lotsenpflicht, der Lotse ist über UKW-Kanal 6 erreichbar (Stand 2026). Im Nordteil der Bucht wird auf 5 bis 7 m geankert.
+
+Giali, Agios Antonios Feuer: Fl W 2s, 12 m, 5 sm (Stand 2025).
+
+### Strongyli
+
+Das Felsinselchen Strongyli, 120 m hoch, liegt 2,1 sm östlich der Nordspitze von Giali.
