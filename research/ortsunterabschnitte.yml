@@ -1,0 +1,144 @@
+datum: '2026-12-16'
+quellcommit: b7711c03124940a1c974f5c6abf0e738a4ab9ab2
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-cabo-de-palos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cabo-de-palos-und-islas-hormigas/sections/01-ueberblick.md
+  ueberschrift: Cabo de Palos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-islas-hormigas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cabo-de-palos-und-islas-hormigas/sections/01-ueberblick.md
+  ueberschrift: Islas Hormigas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meeresschutzgebiet-cabo-de-palos-islas-hormigas
+  abschnitt: sec-01-02-getrennte-schutzgebietsregelungen
+  pfad: chapters/01-cabo-de-palos-und-islas-hormigas/sections/02-getrennte-schutzgebietsregelungen.md
+  ueberschrift: Meeresschutzgebiet Cabo de Palos – Islas Hormigas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-calnegre
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+  ueberschrift: Punta de Calnegre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isla-grosa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+  ueberschrift: Isla Grosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-estacio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+  ueberschrift: Punta del Estacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mar-menor
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+  ueberschrift: Mar Menor
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-pedro-del-pinatar
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  ueberschrift: San Pedro del Pinatar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-de-la-horadada
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  ueberschrift: Torre de la Horadada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dehesa-de-campoamor
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  ueberschrift: Dehesa de Campoamor
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabo-roig
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  ueberschrift: Cabo Roig
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-prima
+  abschnitt: sec-02-02-san-pedro-del-pinatar
+  pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  ueberschrift: Punta Prima
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torrevieja
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-torrevieja/sections/01-ueberblick.md
+  ueberschrift: Torrevieja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cervera
+  abschnitt: sec-03-02-cervera-und-guardamar
+  pfad: chapters/03-torrevieja/sections/02-cervera-und-guardamar.md
+  ueberschrift: Cabo Cervera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guardamar
+  abschnitt: sec-03-02-cervera-und-guardamar
+  pfad: chapters/03-torrevieja/sections/02-cervera-und-guardamar.md
+  ueberschrift: Guardamar del Segura
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bahia-de-santa-pola
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
+  ueberschrift: Bahía de Santa Pola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-pola
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
+  ueberschrift: Santa Pola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabo-de-santa-pola
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
+  ueberschrift: Cabo de Santa Pola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tabarca
+  abschnitt: sec-04-02-tabarca-und-der-freu
+  pfad: chapters/04-santa-pola-und-tabarca/sections/02-tabarca-und-der-freu.md
+  ueberschrift: Isla de Tabarca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bahia-de-alicante
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-alicante/sections/01-ueberblick.md
+  ueberschrift: Bahía de Alicante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-albufereta
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-alicante/sections/01-ueberblick.md
+  ueberschrift: Albufereta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alicante
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-alicante/sections/01-ueberblick.md
+  ueberschrift: Alicante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-alicante
+  abschnitt: sec-05-02-reede-und-winterlicher-wind
+  pfad: chapters/05-alicante/sections/02-reede-und-winterlicher-wind.md
+  ueberschrift: Reede von Alicante
+  ebene: 3
+  bezug: ausgearbeitet

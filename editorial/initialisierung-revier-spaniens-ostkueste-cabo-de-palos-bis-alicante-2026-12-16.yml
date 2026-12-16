@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-revier-spaniens-ostkueste-cabo-de-palos-bis-alicante-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zufahrt in den Mar Menor (Canal del Estacio, Brücke, Tiefen) und die Yachthäfen in der Lagune sind nicht beschrieben.
+  richtung: Mit Hafenbetreiber, Seekarte und Revierführer ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Wellenmessboje am Ende des Kabels vor Cabo de Palos wurde 1993 als fehlend gemeldet; heutiger Zustand offen.
+  richtung: Gegen aktuelle Seekarte und Avisos a los navegantes prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-getrennte-schutzgebietsregelungen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen, Ankerverbote und Genehmigungsweg im Schutzgebiet Cabo de Palos – Islas Hormigas nur grob beschrieben.
+  richtung: Aktuelle Regeln der Region Murcia und des Ministeriums (Reservas marinas) einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen Torrevieja (Marina Internacional, Real Club Náutico, Marina Salinas) ohne Angaben zu Plätzen, Tiefen
+    und Funk.
+  richtung: Nach Betreiberseiten ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marina Alicante und Albufereta ohne Angaben zu Plätzen, Tiefen und Funk; Orte Albufereta, Punta Prima, Torre de
+    la Horadada ohne Position.
+  richtung: Nach Betreiberseiten und Seekarte ergänzen, Positionen im Nachlauf setzen.
+  status: offen

@@ -1,30 +1,46 @@
 ---
 id: sec-01-02-getrennte-schutzgebietsregelungen
 number: '1.2'
-title: Getrennte Schutzgebietsregelungen
+title: Meeresschutzgebiet und Strom vor dem Kap
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Getrennte Schutzgebietsregelungen
+# 1.2 Meeresschutzgebiet und Strom vor dem Kap
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Getrennte Schutzgebietsregelungen.
+Der Abschnitt beschreibt das Meeresschutzgebiet Cabo de Palos – Islas Hormigas mit seinen Ankerregeln sowie Strom und Hinweise für die Küste zwischen Cabo de Palos und Alicante.
 
 ## Kurzbeschreibung
 
-Getrennte Schutzgebietsregelungen.
+Schutzgebiet nördlich des Kaps und um die Hormigas mit Anker- und Fischverbot, Genehmigungen der Region Murcia für Liegepunkte in den inneren Gewässern, eigene staatliche Regelung für die äußeren; Strom vor dem Kap nach NE; Ölbohranlagen, U-Boot-Übungen und Seeberg 31 sm östlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.3–3.8, gedruckte S. 48–52, PDF-S. 58–62. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.1, 3.2, 3.3, S. 48–49, PDF-S. 58–59; Genehmigungsverfahren nach src-carm-palos-west (Abruf 04.12.2026). Keine Freigabe.
+
 ## Manuskript
 
-Die Verwaltung Murcias führt im Abrufstand 04.12.2026 ein Genehmigungsverfahren für Freizeitfahrzeuge in den inneren Gewässern der regulierten beziehungsweise beschränkten Nutzungszonen von Cabo de Palos–Islas Hormigas. Es betrifft reservierbare Liegepunkte und Zeitintervalle. Die äußeren Schutzgewässer unterliegen einer eigenen staatlichen Regelung. Eine pauschale NGA-Aussage zu Reservaten ist deshalb nicht als für sämtliche Zonen gleichlautende heutige Erlaubnis oder Sperre zu lesen.
+### Meeresschutzgebiet Cabo de Palos – Islas Hormigas
+
+Ein Meeresschutzgebiet beginnt 1,2 sm nördlich von Cabo de Palos und umschließt die Islas Hormigas. In seinem Bereich sind Ankern und Fischen verboten; die Grenzen der Zonen stehen in der Seekarte.
+
+#### Ankern und Liegepunkte
+
+Für die inneren Gewässer der Zonen mit geregelter und beschränkter Nutzung vergibt die Region Murcia Genehmigungen für Freizeitfahrzeuge. Sie gelten für reservierbare Liegepunkte und feste Zeitfenster. Für die äußeren Gewässer des Schutzgebiets gilt eine eigene staatliche Regelung. Wer in einer der Zonen festmachen will, klärt vorher, welche Stelle zuständig ist (Region Murcia, Abruf 04.12.2026).
+
+#### Strom
+
+Vor Cabo de Palos setzt der östliche Strom nach NE. Zwischen dem Kap und dem Cabo de San Antonio teilt er sich: Ein Zweig setzt nach OSO und läuft südlich an den Balearen vorbei, der andere setzt weiter nach NE in den Golf von Valencia.
+
+#### Hinweise für die Küste
+
+Weite Teile dieser Küste sind bebaut; viele Orte sind Ferienorte mit großen, auffälligen Gebäuden. Vor der Küste liegen Bohrlochköpfe und Hindernisse, die in der Seekarte stehen; auch nicht kartierte Bohranlagen können vorkommen. U-Boote üben häufig vor diesem Küstenabschnitt. 31 sm östlich von Cabo de Palos liegt ein Seeberg mit 99 m geringster Tiefe.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

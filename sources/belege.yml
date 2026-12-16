@@ -1,0 +1,127 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Cabo de Palos und Islas Hormigas: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.3, S. 48–49, PDF-S. 58–59
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Cabo de Palos und Islas Hormigas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4600, 4604, 4608, 4616
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Meeresschutzgebiet und Strom vor dem Kap: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.1, 3.2, 3.3, S. 48–49, PDF-S. 58–59
+  certainty: likely
+  sections:
+  - sec-01-02-getrennte-schutzgebietsregelungen
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Isla Grosa, Punta del Estacio und Mar Menor: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.4, S. 49, PDF-S. 59
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Isla Grosa, Punta del Estacio und Mar Menor: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4611, 4624, 4624.5, 4628, 4632
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'San Pedro del Pinatar bis Punta Prima: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.4, S. 49, PDF-S. 59
+  certainty: likely
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'San Pedro del Pinatar bis Punta Prima: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4636, 4639, 4639.1
+  certainty: confirmed
+  sections:
+  - sec-02-02-san-pedro-del-pinatar
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Torrevieja: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.5, S. 49–50, PDF-S. 59–60
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Torrevieja: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4640, 4644, 4645, 4646
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Cabo Cervera und Guardamar: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.5, 3.6, S. 50, PDF-S. 60
+  certainty: likely
+  sections:
+  - sec-03-02-cervera-und-guardamar
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Cabo Cervera und Guardamar: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4648, 4650
+  certainty: confirmed
+  sections:
+  - sec-03-02-cervera-und-guardamar
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Bahía de Santa Pola und Santa Pola: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.6, 3.7, S. 50, PDF-S. 60
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Bahía de Santa Pola und Santa Pola: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4664, 4668, 4672
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Isla de Tabarca und der Freu: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.6, S. 50, PDF-S. 60
+  certainty: likely
+  sections:
+  - sec-04-02-tabarca-und-der-freu
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Isla de Tabarca und der Freu: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4652, 4656
+  certainty: confirmed
+  sections:
+  - sec-04-02-tabarca-und-der-freu
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Bahía de Alicante und Hafen Alicante: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.7, 3.8, S. 50–52, PDF-S. 60–62
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Bahía de Alicante und Hafen Alicante: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 4676, 4680, 4682.5, 4684, 4688, 4692, 4696, 4700
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub131-2025
+  claim: 'Reede, Lotsen und Funk in Alicante: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.8, S. 52, PDF-S. 62
+  certainty: likely
+  sections:
+  - sec-05-02-reede-und-winterlicher-wind
