@@ -1,7 +1,9 @@
 places:
 - id: pl-abu-qir-bucht
   name: Abu-Qir-Bucht
-  aliases: [Bucht von Abu Qir, Khalij Abu Qir]
+  aliases:
+  - Bucht von Abu Qir
+  - Khalij Abu Qir
   kind: Bucht
   short: Niedrige sandige Ufer; im Südwesten liegen Riffe und unreiner Grund.
   position:
@@ -10,22 +12,37 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-01-ueberblick
 - id: pl-burg-fort
   name: Burg Fort
   kind: Küstenpunkt
   short: Westlicher Begrenzungspunkt der Abu-Qir-Bucht im Abschnitt.
-  sections: [sec-01-01-ueberblick]
+  sections:
+  - sec-01-01-ueberblick
 - id: pl-masabb-rashid
   name: Masabb Rashid
-  aliases: [Rosetta-Mündung]
+  aliases:
+  - Rosetta-Mündung
   kind: Flussmündung
   short: Mündung des westlichen Nilarms mit veränderlichen Sandbänken.
-  sections: [sec-01-01-ueberblick, sec-01-02-rosetta-muendung-und-deltakueste]
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-rosetta-muendung-und-deltakueste
+  position:
+    lat: 31.5
+    lon: 30.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.17, S. 38, PDF-S. 48: 31°30''N., 30°20''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-nelson-island
   name: Nelson Island
-  aliases: [Gaziret Dusuqi, Jaziret Disuqi]
+  aliases:
+  - Gaziret Dusuqi
+  - Jaziret Disuqi
   kind: Insel
   short: Im Südwesten der Abu-Qir-Bucht von Riffen und unreinem Grund umgeben.
   position:
@@ -34,17 +51,21 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-01-ueberblick
 - id: pl-nildelta
   name: Nildelta
-  aliases: [Deltaküste]
+  aliases:
+  - Deltaküste
   kind: Küstengebiet
   short: Niedrige sandige Küste zwischen den beiden Nilarmen.
-  sections: [sec-01-02-rosetta-muendung-und-deltakueste]
+  sections:
+  - sec-01-02-rosetta-muendung-und-deltakueste
 - id: pl-damietta
   name: Damietta
-  aliases: [Dumyat]
+  aliases:
+  - Dumyat
   kind: Hafenstadt
   short: Tiefwasserhafen westlich der Nilarmmündung.
   position:
@@ -53,19 +74,33 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-02-diba-bucht-und-yachttransit
 - id: pl-damietta-banks
   name: Damietta Banks
   kind: Untiefengebiet
   short: Westlich der Hafenzufahrt gelegene Bänke.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-masabb-dumyat
   name: Masabb Dumyat
-  aliases: [Damietta-Mündung]
+  aliases:
+  - Damietta-Mündung
   kind: Flussmündung
   short: Mündung des östlichen Nilarms mit wandernder Barre.
-  sections: [sec-02-01-ueberblick, sec-02-02-die-veraenderliche-flussmuendung]
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-die-veraenderliche-flussmuendung
+  position:
+    lat: 31.53333
+    lon: 31.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.20, S. 40, PDF-S. 50: 31°32''N., 31°51''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-ras-al-barr
   name: Ras al Barr
   kind: Küstenort
@@ -76,13 +111,15 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-die-veraenderliche-flussmuendung]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung
 - id: pl-kawa-burun
   name: Kawa Burun
   kind: Küstenpunkt
   short: Einer der beiden im Abschnitt genannten Begrenzungspunkte der Damietta-Mündung.
-  sections: [sec-02-02-die-veraenderliche-flussmuendung]
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung
 - id: pl-port-said
   name: Port Said
   kind: Hafenstadt
@@ -93,8 +130,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-diba-bucht-und-yachttransit
 - id: pl-port-fouad
   name: Port Fouad
   kind: Hafenstadt
@@ -105,18 +144,30 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-01-ueberblick
 - id: pl-suezkanal
   name: Suezkanal
   kind: Kanal
   short: Hauptwasserweg mit nördlichem Eingang bei Port Said.
-  sections: [sec-03-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-diba-bucht-und-yachttransit
 - id: pl-diba-bucht
   name: Diba-Bucht
   kind: Bucht
   short: Vor der Bucht liegen Anker- und Fischereiverbotsflächen.
-  sections: [sec-03-02-diba-bucht-und-yachttransit]
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit
+  position:
+    lat: 31.41667
+    lon: 32.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.22, S. 41, PDF-S. 51: 31°25''N., 32°05''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-manzala-see
   name: Manzala-See
   kind: See
@@ -127,10 +178,35 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-diba-bucht-und-yachttransit]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit
 - id: pl-marina-port-said
   name: Marina Port Said
   kind: Marina
   short: Marina am nördlichen Ende des Suezkanals für geregelten Yachtverkehr.
-  sections: [sec-03-02-diba-bucht-und-yachttransit]
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit
+- id: pl-abu-qir
+  name: Abu Qir
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-burullus
+  name: Kap Burullus
+  kind: Ort
+  sections:
+  - sec-01-02-rosetta-muendung-und-deltakueste
+  position:
+    lat: 31.58333
+    lon: 30.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 2.18, S. 38, PDF-S. 48: 31°35''N., 30°59''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-damietta-stadt
+  name: Damietta (Stadt)
+  kind: Ort
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung

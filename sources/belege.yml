@@ -1,0 +1,120 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Abu Qir und seine vorgelagerten Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.13, S. 37; 2.1, S. 27
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Abu Qir und seine vorgelagerten Gefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21328, 21330, 21326
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2026
+  claim: 'Abu Qir und seine vorgelagerten Gefahren: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Rosetta-Mündung und Deltaküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.16, S. 38; 2.17, S. 38; 2.18, S. 38–39
+  certainty: likely
+  sections:
+  - sec-01-02-rosetta-muendung-und-deltakueste
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Rosetta-Mündung und Deltaküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21324, 21320
+  certainty: confirmed
+  sections:
+  - sec-01-02-rosetta-muendung-und-deltakueste
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Rosetta-Mündung und Deltaküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-rosetta-muendung-und-deltakueste
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Seehafen und Nilarm sind getrennte Zufahrten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.19, S. 39–40
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Seehafen und Nilarm sind getrennte Zufahrten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21317, 21317.1, 21318, 21318.5
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Seehafen und Nilarm sind getrennte Zufahrten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Die veränderliche Flussmündung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.20, S. 40; 2.21, S. 40
+  certainty: likely
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Die veränderliche Flussmündung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21308, 21312, 21316
+  certainty: confirmed
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Die veränderliche Flussmündung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-die-veraenderliche-flussmuendung
+- id: bel-0013
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Port Said und die beiden Kanalzugänge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.23, S. 41–45
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Port Said und die beiden Kanalzugänge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21276, 21284, 21288, 21292, 21292.5, 21300, 21304
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Port Said und die beiden Kanalzugänge: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Diba-Bucht und Yachttransit: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 2.22, S. 41; 2.23, S. 41–43; 2.1, S. 27
+  certainty: likely
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Diba-Bucht und Yachttransit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit
+- id: bel-0018
+  src: src-sca-yachts-2024
+  claim: 'Diba-Bucht und Yachttransit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit

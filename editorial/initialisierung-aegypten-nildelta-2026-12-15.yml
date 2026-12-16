@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-aegypten-nildelta-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-diba-bucht-und-yachttransit
+  art: fakt
+  schweregrad: wesentlich
+  befund: Rundschreiben der Kanalbehörde Nr. 4/2024 für Touristenyachten am 15.12.2026 aus der Cloud gesperrt (HTTP 403);
+    Bedingungen und Gebühren nicht nachgeprüft, aktuelles Rundschreiben unbekannt.
+  richtung: 'Nachlauf: suezcanal.gov.eg über den Browser, aktuelle Rundschreiben für Yachten; Ergebnis in 3.2.'
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-diba-bucht-und-yachttransit
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Lage des Yachtliegeplatzes in Port Said (Liegeplatztabelle: Segelyachten und Barkassen, 200 m) und Yachtclub Port
+    Fouad nicht beschrieben.'
+  richtung: 'Nachlauf: Kanalbehörde, Hafen oder Seglerquellen; Position ergänzen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Damietta: kein Verfahren und keine Liegeplätze für Yachten belegt.'
+  richtung: 'Nachlauf: Damietta Port Authority.'
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Amtliche Zweitquelle je Abschnitt fehlt (ägyptische Behörden, Abstandsregel 12/24 sm, Sperrgebiete).
+  richtung: Nachlauf über den Browser; aktuelle NtM zu Küstenwegen.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 8 Orte ohne Position (u. a. Abu Qir, Kawa Burun, Damietta Stadt, Yachtliegeplatz Port Said).
+  richtung: Positionen im Korrekturlauf ergänzen.
+  status: offen
