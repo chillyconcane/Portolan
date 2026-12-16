@@ -1,0 +1,61 @@
+bericht: editorial/initialisierung-istanbul-bosporus-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'B4-01: Pub. 140 gibt die Yeşilköy Maritime Special Security Area mit 41°58′ N an (Schwarzes Meer); Breite offensichtlich
+    falsch. Kandidat für eine NGA-Berichtigungsmeldung.'
+  richtung: Lage an der türkischen Seekarte klären (Nachlauf).
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-yesilkoey-und-atakoey
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-02: Platzzahlen, Längen und Tiefgänge von Ataköy (1.2) und Kalamış-Fenerbahçe (4.2) widersprechen sich zwischen
+    Verzeichnissen; Betreiberangaben fehlen.'
+  richtung: Betreiberseiten im Browser (Nachlauf, Direktabruf aus der Cloud HTTP 403).
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-karakoey-und-goldenes-horn
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-03: Goldenes Horn: keine Feuer, Brückenhöhen oder Regeln für Yachten in den ausgewerteten Quellen.'
+  richtung: Hafenbehörde Istanbul und Seekarte (Nachlauf).
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-04: Marinas am Bosporus (İstinye, Tarabya, Kanlıca) nur als Verzeichniskandidaten ohne Angaben (3.2, 3.3).'
+  richtung: Betreiber (Nachlauf).
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-05: Ankerplätze der Prinzeninseln (5.1 bis 5.4) nur Evidenz C; Inselzuordnung aus Verzeichniskoordinaten abgeleitet,
+    Dil Burnu offen; Ankerverbote (Kabel, Fähranleger) nicht amtlich belegt.'
+  richtung: Seekarte und Hafenbehörde (Nachlauf).
+  status: offen
+- id: b-006
+  abschnitt: sec-04-03-caddebostan-bis-kartal
+  art: fakt
+  schweregrad: gering
+  befund: 'B4-06: Kartal ohne Feuer und Liegeplatzangaben.'
+  richtung: Seekarte, Betreiber (Nachlauf).
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-07: Positionen geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate); 18 von 54 Orten ohne Position.'
+  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 'B4-08: Bandvorwort mit Positionshinweis und Redaktionsstand fehlte.'
+  richtung: Erledigt 15.12.2026 (#2421).
+  status: erledigt
