@@ -1,12 +1,9 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-policastro-bussentino
-  name: Policastro Bussentino
+  name: Policastro del Golfo
   aliases:
   - Policastro
-  kind: Stadt und Hafen
+  kind: Ort
   short: Policastro Bussentino liegt am Nordrand des Golfs von Policastro.
   sections:
   - sec-01-01-ueberblick
@@ -20,131 +17,140 @@ places:
 - id: pl-scario
   name: Scario
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Scario liegt an der Ostseite des Golfs von Policastro.
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 40.055
-    lon: 15.7
-    accuracy: 0.2
+    lat: 40.04667
+    lon: 15.49167
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9660, S. 151, PDF-S. -: 40° 02.8'' N, 15° 29.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-sapri
   name: Sapri
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Sapri liegt an der Küste südlich von Policastro.
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 40.075
-    lon: 15.63
-    accuracy: 0.2
+    lat: 40.06833
+    lon: 15.62167
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9664, S. 151, PDF-S. -: 40° 04.1'' N, 15° 37.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-maratea
   name: Maratea
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Maratea liegt an der felsigen Küste südlich von Sapri.
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 39.995
-    lon: 15.715
-    accuracy: 0.2
+    lat: 39.98667
+    lon: 15.71167
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9668, S. 151, PDF-S. -: 39° 59.2'' N, 15° 42.7'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-scalea
   name: Scalea
   aliases: []
-  kind: Stadt und Hafen
+  kind: Ort
   short: Scalea liegt an der Küste nördlich von Cirella.
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 39.815
-    lon: 15.79
-    accuracy: 0.2
+    lat: 39.83333
+    lon: 15.76667
+    accuracy: 1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.62, S. 331, PDF-S. 338: 39°50''N., 15°46''E. Punktzweck: Capo Scalea; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-cirella
-  name: Cirella
+  name: Isola di Cirella
   aliases: []
-  kind: Stadt und Hafen
+  kind: Insel
   short: Cirella liegt bei der Ruine auf dem Felsen südlich von Scalea.
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 39.8
-    lon: 15.79
-    accuracy: 0.3
+    lat: 39.7
+    lon: 15.8
+    accuracy: 1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.63, S. 331, PDF-S. 338: 39°42''N., 15°48''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-amantea
   name: Amantea
   aliases: []
-  kind: Stadt und Hafen
+  kind: Ort
   short: Amantea liegt an der tyrrhenischen Küste Kalabriens.
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 39.135
-    lon: 16.075
-    accuracy: 0.3
+    lat: 39.13333
+    lon: 16.08333
+    accuracy: 1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.66, S. 332, PDF-S. 339: 39°08''N., 16°05''E. Punktzweck: Ort; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-sant-eufemia
-  name: Sant’Eufemia
+  name: Golf von Sant'Eufemia
   aliases:
   - Sant'Eufemia
   - Lamezia Terme
-  kind: Golf und Hafen
+  kind: Bucht
   short: Der Golf von Sant’Eufemia liegt bei Lamezia Terme.
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 38.95
-    lon: 16.25
+    lat: 38.83333
+    lon: 16.0
     accuracy: 1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.67, S. 332, PDF-S. 339: 38°50''N., 16°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-vibo-valentia
-  name: Vibo Valentia
+  name: Vibo Valentia Marina
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Vibo Valentia liegt über dem Golf von Sant’Eufemia.
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 38.675
-    lon: 16.1
-    accuracy: 0.3
+    lat: 38.72
+    lon: 16.12833
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9696, S. 151, PDF-S. -: 38° 43.2'' N, 16° 07.7'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-tropea
   name: Tropea
   aliases: []
-  kind: Stadt und Hafen
+  kind: Ort
   short: Tropea liegt auf einem Felsen über der Küste.
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 38.675
-    lon: 15.9
-    accuracy: 0.2
+    lat: 38.68
+    lon: 15.90333
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9700, S. 152, PDF-S. -: 38° 40.8'' N, 15° 54.2'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-capo-vaticano
   name: Capo Vaticano
   aliases: []
@@ -155,23 +161,224 @@ places:
   - sec-04-01-ueberblick
   - sec-05-01-ueberblick
   position:
-    lat: 38.62
-    lon: 15.83
-    accuracy: 0.5
+    lat: 38.61833
+    lon: 15.82833
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9704, S. 152, PDF-S. -: 38° 37.1'' N, 15° 49.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-gioia-tauro
   name: Gioia Tauro
   aliases: []
-  kind: Stadt und Hafen
+  kind: Hafen
   short: Gioia Tauro ist der große Containerhafen an der Küste Kalabriens.
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 38.425
-    lon: 15.9
-    accuracy: 0.3
+    lat: 38.445
+    lon: 15.89167
+    accuracy: 0.1
     accuracy_unit: sm
-    source: estimate
-    note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9704.5, S. 152, PDF-S. -: 38° 26.7'' N, 15° 53.5'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
+- id: pl-golf-von-policastro
+  name: Golf von Policastro
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.05
+    lon: 15.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.57, S. 329, PDF-S. 336: 40°03''N., 15°35''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kueste-bis-maratea
+  name: Küste bis Maratea
+  kind: Seegebiet
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-isola-sant-ianni
+  name: Isola Sant'Ianni
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-praia-a-mare
+  name: Praia a Mare
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.95
+    lon: 15.733333333333333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.61, S. 330, PDF-S. 337: 39°57''N., 15°44''E. Punktzweck: Torre di Caino; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isola-di-dino
+  name: Isola di Dino
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.86666666666667
+    lon: 15.766666666666667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.61, S. 330, PDF-S. 337: 39°52''N., 15°46''E. Punktzweck: Insel; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-diamante
+  name: Diamante
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-capo-tirone
+  name: Capo Tirone
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.63333
+    lon: 15.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.63, S. 331, PDF-S. 338: 39°38''N., 15°51''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-bonifati
+  name: Capo Bonifati
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.54333
+    lon: 15.88333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9676, S. 151, PDF-S. -: 39° 32.6'' N, 15° 53.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cetraro
+  name: Cetraro
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-paola
+  name: Paola
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.36
+    lon: 16.03333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9680, S. 151, PDF-S. -: 39° 21.6'' N, 16° 02.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-scoglio-isca
+  name: Scoglio Isca
+  kind: Felsen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.15
+    lon: 16.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.66, S. 332, PDF-S. 339: 39°09''N., 16°04''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-suvero
+  name: Capo Suvero
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.95167
+    lon: 16.15833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9684, S. 151, PDF-S. -: 38° 57.1'' N, 16° 09.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sant-eufemia-marina
+  name: Sant'Eufemia Marina
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-pizzo
+  name: Pizzo
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.733333333333334
+    lon: 16.166666666666668
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.68, S. 332, PDF-S. 339: 38°44''N., 16°10''E. Punktzweck: Ort; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-briatico
+  name: Briatico
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.71666666666667
+    lon: 16.016666666666666
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.70, S. 333, PDF-S. 340: 38°43''N., 16°01''E. Punktzweck: Ort; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-gioia
+  name: Golf von Gioia
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.5
+    lon: 15.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.72, S. 334, PDF-S. 341: 38°30''N., 15°50''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-nicotera
+  name: Nicotera
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.55
+    lon: 15.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.72, S. 334, PDF-S. 341: 38°33''N., 15°56''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-san-ferdinando
+  name: San Ferdinando
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-torre-di-pietri-nere
+  name: Torre di Pietri Nere
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.38333333333333
+    lon: 15.866666666666667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.74, S. 335, PDF-S. 342: 38°23''N., 15°52''E. Punktzweck: Turm; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
