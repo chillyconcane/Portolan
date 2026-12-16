@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Den Kornatenarchipel mit Prolaz Proversa, Nationalpark, Sperrbereich für große Schiffe und den beiden ACI-Marinas beschreiben und Nutzungsgrenzen unterscheiden.
+Den Kornatenarchipel einordnen und die Regeln beschreiben, die für das ganze Teilrevier gelten: Sperrbereich für große Schiffe, Schießgebiet und Nationalpark.
 
 ## Kurzbeschreibung
 
-Kornat und die Durchfahrten Vela und Mala Proversa mit Fahrregeln; Sperrbereich ab 500 BRZ bzw. 1.000 BRZ für Yachten; Nationalpark mit Karten und Gebühren 2026; ACI Marina Piškera im Park, ACI Marina Žut außerhalb.
+Lage des Archipels und Küstenstrom; Sperrbereich ab 500 BRZ bzw. 1.000 BRZ für Yachten; Schießgebiet P-5; Nationalpark mit Karten, Ankerbuchten und Gebühren 2026. Orte in 7.2 bis 7.4.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,22 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-### Kornat und Prolaz Proversa
-
-Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Südwestlich davon liegen zahlreiche Inseln und Inselchen; die Durchfahrten zwischen ihnen erfordern Ortskenntnis und eine aktuelle Seekarte großen Maßstabs. Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW.
-
-![](bild:img-04-07-kornat-abschnittsuebersicht)
-
-Der Prolaz Proversa trennt Dugi otok und Kornat. Inselchen und Untiefen versperren ihn teilweise; er eignet sich nur für kleine Fahrzeuge. Feuer stehen auf Rt Proversa (Fl.R 3 s), Hrid Školjić (Fl.G 3 s) und Rt Čuška (Fl.R 5 s, Stand 2025).
-
-#### Mala Proversa
-
-Für die Durchfahrt Mala Proversa gilt nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026):
-
-- Gesperrt für Schiffe ab 500 BRZ.
-- Fahrzeuge, die von NO kommen, haben Vorrang. Fahrzeuge bis 15 m behindern größere nicht.
-- Höchstgeschwindigkeit 5 kn.
-- In der Durchfahrt und unmittelbar davor sind Segeln, Ankern, Aufstoppen und Fischen verboten.
+Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Südwestlich davon liegen zahlreiche Inseln und Inselchen; die Durchfahrten zwischen ihnen erfordern Ortskenntnis und eine aktuelle Seekarte großen Maßstabs. Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW. Das Kapitel folgt den Teilrevieren: Kornat und Prolaz Proversa im Nordwesten (7.2), Žut außerhalb des Nationalparks (7.3) und Piškera im Südteil des Parks (7.4).
 
 ### Sperrbereich für große Schiffe
 
@@ -67,13 +52,3 @@ Die örtlichen Anker- und Festmachbeschränkungen gelten unabhängig vom Kartenk
 #### Gebühren
 
 Die amtliche Preisliste für 2026 nennt für ein Boot von 7,00 bis 10,99 m im Voraus 30 € in der Nebensaison und 65 € von Juni bis September, im Park 65 bzw. 130 €; für 11,00 bis 17,99 m 50 bzw. 95 €, im Park 95 bzw. 190 €. Karten gibt es für einen, drei und fünf Tage; eine gemeinsame Dreitageskarte gilt für Kornati und Telašćica. Eine Preisliste für 2027 lag bei Redaktionsschluss noch nicht vor.
-
-### ACI Marina Piškera
-
-Die ACI Marina Piškera liegt innerhalb des Nationalparks. Ansteuerungsbezüge sind das Südkap von Panitula Vela auf 43°45,4'N, 15°21,2'E und das Südkap von Veseljuh auf 43°45,8'N, 15°22,4'E. Beide Positionen bezeichnen Landmarken, keine frei passierbaren Wegpunkte.
-
-### ACI Marina Žut
-
-Die ACI Marina Žut liegt im Kornatenarchipel außerhalb des Nationalparks. Am 7. Dezember 2026 meldete der Betreiber Stege und Restaurant bis auf Weiteres als vorübergehend geschlossen; das Ankerfeld und andere Einrichtungen seien weiter in Betrieb. Vor dem Anlaufen beim Betreiber nach dem aktuellen Stand fragen.
-
-Ansteuerungsbezug: Das Nordkap von Maslinjak vor der Žut-Bucht liegt auf 43°53,2'N, 15°18,8'E. Die Position bezeichnet das Kap, nicht den Mittelpunkt der Marina.

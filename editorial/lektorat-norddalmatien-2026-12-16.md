@@ -3,7 +3,7 @@
 - **Buch:** Norddalmatien, Buchbranch `buch/test-norddalmatien`
 - **Datum:** 16.12.2026
 - **Prüfarten:** Strukturlektorat (mit Ausführlichkeit), Sprachlektorat, Schlusskorrektur; dazu Schlusslektorat der Bandbeschreibung
-- **Umfang:** alle 40 Abschnitte der Kapitel 1 bis 10, jeweils das vollständige Manuskript; Kapitelzusammenhang je Kapitel
+- **Umfang:** alle 40 Abschnitte (nach der Teilung von Kapitel 7: 43) der Kapitel 1 bis 10, jeweils das vollständige Manuskript; Kapitelzusammenhang je Kapitel
 - **Gelesene Referenzen:** `docs/LEKTORAT.md`, Kurzregel für Initialisierungs-Threads, Revierübersichten Abschnitt 8 („Ausführlichkeit je Abschnitt“), `templates/qa/ki-muster.yml`, `templates/qa/feuerkennungen.yml`, Stimme aus `assistant.yml`; Vorprüfung `ausfuehrlichkeit.py`; Abgleich der Ausführlichkeit mit NGA Pub. 132 (17. Aufl. 2026), Sektor 11, an den Stellen der kurzen Abschnitte
 - **Nicht geprüft:** Faktenabgleich (gehört in den INITIAL-Issue), Drucklayout, Seitenumbrüche
 
@@ -11,7 +11,7 @@
 
 Der Band ist sachlich, knapp und durchgehend nach Orten gegliedert. Die Stimme passt zur Kurzregel (sachliches Präsens, nautische Fachsprache). Wiederkehrende Schwächen waren Quellenreferate im Lesetext („nach dem Seehandbuch“, „nach dem Planungshandbuch Pub. 140“, „das Handbuch richtet sich an die Berufsschifffahrt“), uneinheitliche Feuerkennungen und einige unklare Bezüge. Diese sind behoben. Stehen geblieben sind Quellennennungen nur dort, wo sie einen Widerspruch zwischen Quellen sichtbar machen (Brückenhöhen, Signalregel Ljubačka vrata, Geschwindigkeit Kanal Sveti Ante, Telašćica nicht Teil des Nationalparks, Fähranleger Primošten).
 
-Sechs Abschnitte sind für Yachten zu knapp, obwohl Betreiber- und Hafenquellen mehr hergeben („strecken“). Ihr Strukturlektorat ist nicht bestanden; das Ergänzen ist ein eigener Schreibauftrag mit Recherche.
+Acht Abschnitte (nach der Teilung von Kapitel 7) sind für Yachten zu knapp, obwohl Betreiber- und Hafenquellen mehr hergeben („strecken“). Ihr Strukturlektorat ist nicht bestanden; das Ergänzen ist ein eigener Schreibauftrag mit Recherche.
 
 ## Ausgeführte Korrekturen (Commits 6ea8ddd und Vorgänger)
 
@@ -70,7 +70,10 @@ S = Strukturlektorat mit Ausführlichkeit, L = Sprachlektorat, K = Schlusskorrek
 | 6.2 Srednji kanal | bestanden | ausreichend | bestanden | bestanden |
 | 6.3 Prolaz Maknare | bestanden | ausreichend | bestanden | bestanden |
 | 6.4 Telašćica | bestanden | ausreichend | bestanden | bestanden |
-| 7.1 Überblick (Kornaten) | **nicht bestanden** | **strecken** (L-04) | bestanden | bestanden |
+| 7.1 Überblick (Kornaten) | bestanden (nach Teilung) | ausreichend für Überblick und Regeln | bestanden | bestanden |
+| 7.2 Kornat und Prolaz Proversa (neu) | **nicht bestanden** | **strecken** (L-04) | bestanden | bestanden |
+| 7.3 Žut (neu) | **nicht bestanden** | **strecken** (L-04) | bestanden | bestanden |
+| 7.4 Piškera (neu) | **nicht bestanden** | **strecken** (L-04) | bestanden | bestanden |
 | 8.1 Žirjanski kanal | bestanden | ausreichend | bestanden | bestanden |
 | 8.2 Vrgadski kanal | bestanden | ausreichend (Fahrwasserliste ist zulässige Liste) | bestanden | bestanden |
 | 8.3 Murter und Vodice | **nicht bestanden** | **strecken** (L-05) | bestanden | bestanden |
@@ -93,7 +96,7 @@ Sprache und Schlusskorrektur der sechs „strecken“-Abschnitte gelten für die
 | L-01 | 4.2 Zadar | wesentlich | Marina Vitrenjak und Marina Borik bestehen nur aus Platzzahl (Vorprüfung: Orte unter 25 Wörtern). | Ansteuerung, Tiefen, Schutz, Versorgung, Tankstelle; Betreiberseiten, Hafenbehörde Zadar. |
 | L-02 | 5.1 Überblick Ugljan und Pašman | wesentlich | Die Häfen der Ostseite von Ugljan (Preko, Olive Island Marina bei Sutomišćica, Kukljica) sind nur genannt; Häfen auf Pašman außer Tkon fehlen. Kein eigener Ortsabsatz. | Eigene Ortsabsätze (`###`) mit Ansteuerung, Liegeplätzen, Schutz; Pub. 132 Sektor 11, Betreiber, List of Lights. |
 | L-03 | 6.1 Dugi otok | wesentlich | Marina Veli Rat ohne Plätze, Tiefen und Versorgung; Božava („drei Liegemöglichkeiten“) unbestimmt. | Betreiber Marina Veli Rat, Hafenbehörde Zadar, Gemeinde Sali. |
-| L-04 | 7.1 Kornaten | wesentlich | Ein einziger Abschnitt trägt das ganze Kapitel. Die Ankerbuchten des Nationalparks sind nur aufgezählt; ACI Marina Piškera und ACI Marina Žut haben nur Ansteuerungsbezüge, keine Liegeplatzangaben. | Kapitel in Abschnitte teilen (Überblick und Regeln; Kornat mit Buchten; Žut; Piškera und Südteil), Buchten mit Schutz und Grund; Parkverwaltung, ACI, Pub. 132. Teilen ist eine Strukturentscheidung für Peter. |
+| L-04 | 7.2 bis 7.4 Kornaten | wesentlich | Ein einziger Abschnitt trug das ganze Kapitel; **erledigt:** nach Entscheidung des Koordinators (16.12.2026) in 7.1 Überblick und Regeln, 7.2 Kornat und Prolaz Proversa, 7.3 Žut, 7.4 Piškera geteilt, Text unverändert verschoben. Offen: Ankerbuchten auf Kornat (7.2) nur in der Liste von 7.1 genannt; ACI Marina Žut (7.3) und ACI Marina Piškera (7.4) ohne Liegeplatzangaben. | Buchten mit Schutz und Grund, Marinas mit Plätzen, Tiefen, Versorgung; Parkverwaltung, ACI, Pub. 132. |
 | L-05 | 8.3 Murter und Vodice | wesentlich | Marinas Hramina, Betina, Pirovac, Tribunj und ACI Marina Vodice nur in einem Sammelabsatz. | Eigene Ortsabsätze; Betreiber, ACI, List of Lights. |
 | L-06 | 9.3 Šibenik | wesentlich | D-Marin Mandalina, Solaris und Zaton nur mit Platzzahlen; Liegemöglichkeiten für Yachten im Stadthafen fehlen. | Betreiber, Hafenbehörde Šibenik. |
 

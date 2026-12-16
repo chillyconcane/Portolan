@@ -245,6 +245,15 @@ structure:
       public: false
       title: Überblick
       path: chapters/07-kornaten/sections/01-ueberblick.md
+    - id: sec-07-02-kornat-und-prolaz-proversa
+      title: Kornat und Prolaz Proversa
+      path: chapters/07-kornaten/sections/02-kornat-und-prolaz-proversa.md
+    - id: sec-07-03-zut
+      title: Žut
+      path: chapters/07-kornaten/sections/03-zut.md
+    - id: sec-07-04-piskera
+      title: Piškera
+      path: chapters/07-kornaten/sections/04-piskera.md
   - id: ch-08-murter-und-vodice
     public: true
     title: Murter und Vodice

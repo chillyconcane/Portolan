@@ -516,3 +516,61 @@ checks:
     mat-vorwort: sha256:368e8bf74ff24634
   report: editorial/lektorat-norddalmatien-2026-12-16.md
   notes: 6
+- id: pr-011
+  kind: structure
+  scope:
+  - sec-07-01-ueberblick
+  date: '2026-12-16'
+  result: passed
+  time: 08:58
+  commit: 97a305258e6514b79493673ddcba38c2fccee7df
+  digests:
+    sec-07-01-ueberblick: sha256:826b518fdbf1df3c
+  report: editorial/lektorat-norddalmatien-2026-12-16.md
+  notes: 8
+- id: pr-012
+  kind: structure
+  scope:
+  - sec-07-02-kornat-und-prolaz-proversa
+  - sec-07-03-zut
+  - sec-07-04-piskera
+  date: '2026-12-16'
+  result: failed
+  time: 08:58
+  commit: 97a305258e6514b79493673ddcba38c2fccee7df
+  digests:
+    sec-07-02-kornat-und-prolaz-proversa: sha256:6773b7a08a1a6f84
+    sec-07-03-zut: sha256:b0ab91502cd01b4c
+    sec-07-04-piskera: sha256:a3cca3538b48da83
+  report: editorial/lektorat-norddalmatien-2026-12-16.md
+  notes: 8
+- id: pr-013
+  kind: language
+  scope:
+  - ch-07-kornaten
+  date: '2026-12-16'
+  result: passed
+  time: 08:58
+  commit: 97a305258e6514b79493673ddcba38c2fccee7df
+  digests:
+    sec-07-01-ueberblick: sha256:826b518fdbf1df3c
+    sec-07-02-kornat-und-prolaz-proversa: sha256:6773b7a08a1a6f84
+    sec-07-03-zut: sha256:b0ab91502cd01b4c
+    sec-07-04-piskera: sha256:a3cca3538b48da83
+  report: editorial/lektorat-norddalmatien-2026-12-16.md
+  notes: 8
+- id: pr-014
+  kind: proofreading
+  scope:
+  - ch-07-kornaten
+  date: '2026-12-16'
+  result: passed
+  time: 08:58
+  commit: 97a305258e6514b79493673ddcba38c2fccee7df
+  digests:
+    sec-07-01-ueberblick: sha256:826b518fdbf1df3c
+    sec-07-02-kornat-und-prolaz-proversa: sha256:6773b7a08a1a6f84
+    sec-07-03-zut: sha256:b0ab91502cd01b4c
+    sec-07-04-piskera: sha256:a3cca3538b48da83
+  report: editorial/lektorat-norddalmatien-2026-12-16.md
+  notes: 8
