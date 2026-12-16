@@ -10,6 +10,7 @@ Lektorat: `docs/LEKTORAT.md` laden.
 - Repository: `chillyconcane/Portolan`; dieser Branch: `buch/revier-ligurien-und-toskana-toskanischer-archipel`; Standard-Branch: `main`.
 - Typ: `book` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
 - Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: assistant.yml.
+- Arbeitsmodus: umsetzend (beratend = nur lesen und beraten, keine Schreib- oder Weckrechte; #1353).
 - Start-Werkzeug: `nicht konfiguriert / not configured`; Datei-Lesewerkzeug: `nicht konfiguriert / not configured`. Fehlende Zuordnungen sind keine Werkzeugnamen: nur tatsächlich verfügbare Werkzeuge, nichts erfinden.
 
 Standard: erweitert, Antworten einfach, Chatwahl geht vor; Claude Widgets, sonst Markdown.
