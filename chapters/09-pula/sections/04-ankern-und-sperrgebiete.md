@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 09.12.2026 (b-008):** Pravilnik o redu u luci i uvjetima korištenja luke Pula na lučkom području Lučke uprave Pula (März 2018, 24 Seiten, gescannt; Datei von lup.hr, Art. 9, 10, 16, 17, 24, 33 gelesen). Eine neuere Fassung wurde nicht gesucht. Die Zuständigkeit für Ankern außerhalb des Hafens (Lučka kapitanija, Vinkuranska vala) bleibt offen; „Pravilnik o redu na sidrištu Vinkuranska vala“ liegt bei lup.hr, nicht gelesen.
 
+**Lektorat 16.12.2026 (Strukturlektorat mit Ausführlichkeit):** Betreiberseite marina-veruda.hr (deutsche Fassung) direkt gelesen: 19 Stege, Boote bis 40 m und 4 m Tiefgang, 250 Landplätze und 50 im Trockendock, Kräne 10 und 30 t, UKW 17, Position 44°50,35'N, 13°50,58'E (passt zum Ortsregister). Zahl der Wasserliegeplätze nicht genannt. Bericht `editorial/lektorat-restabschnitte-band-2-2026-12-16.md`.
+
 ## Manuskript
 
 ### Luka Pula – Ankern
@@ -46,8 +48,8 @@ Die Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand M
 
 ### Marina Veruda
 
-- Marina Veruda in der Bucht Veruda etwa 2 sm südlich der Stadt, auf See knapp 4 sm SO der Hafeneinfahrt: rund 630 Plätze bis 40 m, 1 bis 5 m, UKW 17 (Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt). Die Einfahrt liegt westlich der Insel Veruda; Feuer auf Rt Verudica siehe 9.2.
+Die Marina Veruda liegt in der Bucht Veruda etwa 2 sm südlich der Stadt, auf See knapp 4 sm SO der Hafeneinfahrt. Die Einfahrt liegt westlich der Insel Veruda; das Feuer auf Rt Verudica steht in 9.2. Der Betreiber nennt 19 Stege mit Strom und Wasser für Boote bis 40 m Länge und 4 m Tiefgang, dazu 250 Plätze an Land und 50 im Trockendock sowie Kräne für 10 und 30 t. Matrosen nehmen einlaufende Boote in Empfang; die Marina hört UKW-Kanal 17 (Marina Veruda, abgerufen 16. Dezember 2026). Die Zahl von rund 630 Wasserliegeplätzen und Tiefen von 1 bis 5 m stammen aus früherer Recherche und sind beim Betreiber nicht bestätigt.
 
 ### Uvala Kanalić
 
-Für die Uvala Kanalić östlich davon sind Ankerlagen und eine nördliche Zufahrt an Otok Veruda mit 5 bis 6 m überliefert. Weder verfügbare Tiefe noch örtliche Ankererlaubnis sind aktuell bestätigt.
+Für die Uvala Kanalić östlich der Marina Veruda sind Ankerlagen und eine nördliche Zufahrt an Otok Veruda mit 5 bis 6 m überliefert. Weder verfügbare Tiefe noch örtliche Ankererlaubnis sind aktuell bestätigt.
