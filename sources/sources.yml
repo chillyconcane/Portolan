@@ -144,6 +144,69 @@ references:
     den Suchindex gelesen.
   gw:
     kind: web
+- id: src-web-grado-lni-grado
+  type: webpage
+  title: Lega navale italiana di Grado
+  author:
+  - literal: Consorzio Grado Turismo
+  URL: https://grado.it/it/scoprire-grado/servizi-nautici-e-marine/le-marine/lega-navale-italiana-di-grado
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 16
+  note: Direkt gelesen am 16. Dezember 2026. Transite im Porto Mandracchio nicht reservierbar, Zuweisung und
+    Kassieren durch den Bootsmann, freie rot-weiße Bojen dürfen selbst belegt werden, drei zusammenhängende
+    Gratistage für Mitglieder; Kontakte der Sektion.
+  gw:
+    kind: web
+- id: src-web-grado-marine
+  type: webpage
+  title: Le marine
+  author:
+  - literal: Consorzio Grado Turismo
+  URL: https://grado.it/it/scoprire-grado/servizi-nautici-e-marine/le-marine
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 16
+  note: Direkt gelesen am 16. Dezember 2026. Verweist für die Gastplätze im Porto Mandracchio auf die Lega Navale;
+    Kontaktliste der Marinas mit Telefonnummern.
+  gw:
+    kind: web
+- id: src-web-lnigrado-transiti
+  type: webpage
+  title: Transiti
+  author:
+  - literal: Lega Navale Italiana, Sezione di Grado
+  URL: https://www.lnigrado.it/it/transiti
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 16
+  note: Betreiberseite, direkt gelesen am 16. Dezember 2026. Gastplätze an der Riva Camperio an Grundgeschirr mit
+    Boje, Wasser und Strom, drei Gratistage für Mitglieder, Kostenersatz nach Bootslänge; Kontakt des Bootsmanns.
+  gw:
+    kind: web
+- id: src-web-lnigrado-basi-nautiche
+  type: webpage
+  title: Basi nautiche
+  author:
+  - literal: Lega Navale Italiana, Sezione di Grado
+  URL: https://www.lnigrado.it/it/basi_nautiche
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 16
+  note: Betreiberseite, direkt gelesen am 16. Dezember 2026. Ansteuerung mit rund 30°, 2,5 bis 3 m Wassertiefe an
+    der ersten Briccola von See kommend, links halten; Küstenstrom 0,5 bis 1 kn nach W mit Versandung der Ostseite;
+    Westdarsena Fischerei, Ostdarsena Lega Navale und Transite; zwei der vier Yachtliegeplätze nördlich der Stadt
+    für Durchreisende zugänglich.
+  gw:
+    kind: web
 - id: src-web-turismofvg-lni-grado
   type: webpage
   title: Lega Navale Italiana Grado

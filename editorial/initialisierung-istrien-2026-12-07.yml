@@ -7,7 +7,11 @@ befunde:
   befund: 'Grado: aktuelle Zufahrtstiefe und Platzvergabe: Aktuelle Mindesttiefe nach Versandung und Baggerarbeiten sowie
     zulässige Platzvergabe im Porto Mandracchio amtlich beziehungsweise beim Betreiber bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  quelle: 'Am 16.12.2026 beim Betreiber bestätigt: Lega Navale Grado (Basi nautiche, Transiti) und grado.it nennen 2,5
+    bis 3 m Wassertiefe an der ersten Briccola von See kommend; Gastplätze im Porto Mandracchio sind nicht reservierbar,
+    der Bootsmann weist zu und kassiert, freie rot-weiße Bojen dürfen selbst belegt werden. Eine amtliche Mindesttiefe
+    des Fahrwassers ist nicht veröffentlicht und bleibt als Hinweis offen. Bericht: editorial/grado-zufahrt-2026-12-16.md.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-06-monfalcone
   art: fakt
