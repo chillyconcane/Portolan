@@ -1,0 +1,282 @@
+datum: '2026-12-15'
+quellcommit: 25b4e44474c3ad943b015e626b40a0389830233f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kyparissi-ort
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
+  ueberschrift: Kyparissi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-sambateki-kap
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
+  ueberschrift: Kap Sambateki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plaka-leonidio-hafen
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
+  ueberschrift: Plaka
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-poulithra-hafen
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
+  ueberschrift: Poulithra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-argolischer-golf
+  abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  pfad: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
+  ueberschrift: Argolischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-tirou-kap
+  abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  pfad: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
+  ueberschrift: Kap Tyros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-trikeri-arkadien-kap
+  abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  pfad: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
+  ueberschrift: Kap Trikeri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-zaritsi-bucht
+  abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  pfad: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
+  ueberschrift: Zaritsi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paralion-astros-hafen
+  abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  pfad: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
+  ueberschrift: Paralion Astros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nafplio-hafen
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nafplio/sections/01-ueberblick.md
+  ueberschrift: Nafplio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-panagitsa-kap
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nafplio/sections/01-ueberblick.md
+  ueberschrift: Kap Panagitsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bourtzi-insel
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nafplio/sections/01-ueberblick.md
+  ueberschrift: Bourtzi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palamidi-festung
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nafplio/sections/01-ueberblick.md
+  ueberschrift: Palamidi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-navplion-bucht
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Bucht von Nafplio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kiveri-ort
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Kiveri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-miloi-ort
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Miloi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-kios-hafen
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Nea Kios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-khondros-kap
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Kap Chondros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-karathona-bucht
+  abschnitt: sec-02-02-reede-und-golfkopf
+  pfad: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
+  ueberschrift: Karathona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisis-tolo-insel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Insel Tolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-daskalia-insel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Daskalia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tolo-hafen
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Tolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-drepano-bucht
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Drepano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-platia-insel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Platia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-iria-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Kap Iria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ipsili-insel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+  ueberschrift: Ipsili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koilada-ort
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Koilada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-korakas-kap
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Kap Korakas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-ververoudha-bucht
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Ververoudha
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-cheli-hafen
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Porto Cheli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chinitsa-insel
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Chinitsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-aimilianos-kap
+  abschnitt: sec-03-02-porto-cheli-und-koilada
+  pfad: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
+  ueberschrift: Kap Aimilianos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-spetses-insel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Spetses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-petrokaravo-insel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Petrokaravo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dapia-hafen
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Dapia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-fanari-kap
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Kap Fanari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baltiza-bucht
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Baltiza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-spetsopoula-insel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-spetses/sections/01-ueberblick.md
+  ueberschrift: Spetsopoula
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-steno-spetson-strasse
+  abschnitt: sec-04-02-spetses-strasse-und-quellenwiderspruch
+  pfad: chapters/04-spetses/sections/02-spetses-strasse-und-quellenwiderspruch.md
+  ueberschrift: Straße von Spetses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-mouzaki-kap
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ermioni/sections/01-ueberblick.md
+  ueberschrift: Kap Mouzaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-steno-kap
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ermioni/sections/01-ueberblick.md
+  ueberschrift: Kap Steno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-kapari-bucht
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ermioni/sections/01-ueberblick.md
+  ueberschrift: Bucht Kapari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ermioni-ort
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ermioni/sections/01-ueberblick.md
+  ueberschrift: Ermioni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ermioni-ort
+  abschnitt: sec-05-02-baumeldung-und-oestliche-kueste
+  pfad: chapters/05-ermioni/sections/02-baumeldung-und-oestliche-kueste.md
+  ueberschrift: Hafen Ermioni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dardiza-bucht
+  abschnitt: sec-05-02-baumeldung-und-oestliche-kueste
+  pfad: chapters/05-ermioni/sections/02-baumeldung-und-oestliche-kueste.md
+  ueberschrift: Dardiza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-metochi-kap
+  abschnitt: sec-05-02-baumeldung-und-oestliche-kueste
+  pfad: chapters/05-ermioni/sections/02-baumeldung-und-oestliche-kueste.md
+  ueberschrift: Kap Metochi
+  ebene: 3
+  bezug: ausgearbeitet

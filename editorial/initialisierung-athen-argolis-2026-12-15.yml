@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-athen-argolis-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-baumeldung-und-oestliche-kueste
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Ermioni: Bauarbeiten seit 2023; heutige Kais, Tiefen und Liegeplätze fehlen.'
+  richtung: Hafenamt Ermioni, Luftbild, Hafenhandbuch.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Tolo, Plaka, Porto Cheli, Dapia: Liegeplätze und Tiefen für Yachten fehlen weitgehend; Tolo ohne Tiefen.'
+  richtung: Hafenhandbuch oder Hafenbehörden.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-reede-und-golfkopf
+  art: fakt
+  schweregrad: gering
+  befund: 'Nea Kios: neu errichtete Feuer gemeldet, zugleich gilt die Meldung, das rote Molenfeuer sei außer Betrieb; Kennungen
+    der neuen Feuer offen.'
+  richtung: Navwarns bei der Durchsicht prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Akra Skala (Nr. 15144) und Limin Khaidhari (Nr. 15152) keinem Ort zugeordnet; vermutlich Südostende Tolo und
+    Drepano.
+  richtung: An Seekarte prüfen und Kennungen beim Ort ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-spetses-strasse-und-quellenwiderspruch
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnittstitel „Spetses-Straße und Quellenwiderspruch“ und „Baumeldung und östliche Küste“ (5.2) nennen Arbeitsthemen.
+  richtung: Titel bei der Durchsicht ändern, etwa „Straße von Spetses“ und „Ermioni bis Kap Metochi“.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Nafplio: UKW-Kanal der Lotsen und des Hafenamts nicht belegt.'
+  richtung: Hafenamt Nafplio.
+  status: offen

@@ -1,0 +1,117 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Leonidio und Kyparissi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15108, 15112, 15116, 15117, 15120
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Leonidio und Kyparissi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Küstenbuchten und sommerlicher Wind: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15124
+  certainty: confirmed
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Küstenbuchten und sommerlicher Wind: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Nafplio: geschützter Hafen am Golfkopf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15136, 15140
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Nafplio: geschützter Hafen am Golfkopf: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Reede und Golfkopf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15132, 15134, 15134.5, 15135
+  certainty: confirmed
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Reede und Golfkopf: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Tolo und Romvi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15143, 15144, 15148, 15154, 15156
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Tolo und Romvi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Cheli und Koilada: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15160, 15161, 15164, 15172, 15174, 15210
+  certainty: confirmed
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Porto Cheli und Koilada: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Spetses und sein Küstenraum: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15168, 15176, 15180, 15184, 15188
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Spetses und sein Küstenraum: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Spetses-Straße und Quellenwiderspruch: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Ermioni und Kapari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15192, 15212
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Ermioni und Kapari: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Baumeldung und östliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-baumeldung-und-oestliche-kueste

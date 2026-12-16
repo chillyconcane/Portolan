@@ -12,24 +12,42 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Tolo und Romvi.
+Die Insel Tolo mit Daskalia, Passage und Riff, den Badeort Tolo, die Bucht Drepano, die Insel Platia sowie Kap Iria mit Riff, Ipsili und dem Fischerhafen Iria beschreiben.
 
 ## Kurzbeschreibung
 
-Tolo und Romvi.
+Insel Tolo steil, Feuer an West- und Südostende; Passage an der Nordseite mit mindestens 12,8 m; Tolo-Riff mit 3,6 m; Hafenfeuer Tolo außer Betrieb; Drepano gegen alle Winde geschützt, Einfahrt schwer zu erkennen; Riff mit 5,4 m vor Kap Iria; Ipsili befeuert.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.16,12.18–12.25,12.30; gedruckte S.199–202, PDF-S.195–198.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 12.21, S. 200 (PDF-S. 196): Zitat stimmig, 2 von 2 Zahlenangaben bestätigt. „Drepano nicht im zitierten Abschnitt“ trifft nicht zu (Limin Dhrepanon steht in 12.21; Treffer in Sektor 7 sind gleichnamige Orte). Namensform Daskalia/Dhaskalia bekannt. Ergänzt: Höhen der Insel Tolo, Feuer, Lage von Riff, Ort und Koronisi, Drepano mit Einfahrtsbreite und Feuer, Platia, Akra Iria mit gefährlichem Riff 5,4 m (als „ohne Ortsbezug“ gemeldet), Ipsili. Feuerliste NGA Pub. 113, Ausgabe 2011 (neuere Ausgabe nicht vorhanden), Nr. 15143–15156, S. 263 (PDF-S. 295); Feuer Limin Khaidhari (Nr. 15152, 37°31,3'N, 22°56,1'E) liegt nahe der NGA-Lage der Drepano-Einfahrt, Gleichsetzung nicht belegt, nicht übernommen. Amtliche Zweitquelle: HNHS, Liste der gültigen Warnungen, abgerufen 05.12.2026: Warnung 1783/2023, rotes Feuer am Wellenbrecherkopf Tolo außer Betrieb. Ergänzende Zweitquelle: OpenSeaMap (Overpass, abgerufen 05.12.2026): Hafen Tolo, Fischerhafen Iria und Feuer wie Feuerliste 2011. Nicht vollständig geprüft (UKW-Kanäle, Gebühren, Schutzgebiete offen; Küstenwache ohne eigenen Eintrag für diesen Abschnitt). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.21, S. 200. Feuer Pub. 113 (Nov. 2025) Nr. 15143, 15144, 15148, 15154, 15156; Navwarn 1783/2023 (Hafenfeuer Tolo außer Betrieb, Stand 05.12.2026). Zuordnung Nr. 15144 (Akra Skala) und 15152 (Limin Khaidhari) zu den Orten offen (Befund). Keine Freigabe.
 
 ## Manuskript
 
-Die Insel Tolo (Nisis Tolo, auch Romvi, 37°30'N, 22°52'E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch; Feuer stehen an ihrem Westende und am Südostende. Die 52 m hohe Daskalia mit Festungsruine und Kirche liegt in der Einfahrt einer kleinen Bucht dicht vor der Südseite. Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. **Das Tolo-Riff mit 3,6 m liegt etwa 0,8 sm südöstlich des Südostendes der Insel.**
+### Insel Tolo
 
-Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Die Feuerliste von 2011 nennt für die Insel Tolo, Akra Megali, Fl.W 2 s, 25 m, 3 sm, und für den Pierkopf in der Bucht von Tolo zwei rote Festfeuer. Das rote Feuer am Kopf des Hafenwellenbrechers meldet der Hydrographische Dienst seit 2023 als außer Betrieb (Warnung 1783/2023; Stand 05.12.2026). Vorhanden ist nur die Feuerliste von 2011; aktuelle Kennungen vor dem Törn in der berichtigten Seekarte prüfen.
+Die Insel Tolo (Romvi, 37°30′N 22°52′E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch. Kap Megali am Westende zeigt Fl W 2s, 25 m, 3 sm (Stand 2025); auch am Südostende steht ein Feuer. Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. Etwa 0,8 sm südöstlich des Südostendes der Insel liegt das Tolo-Riff mit 3,6 m.
 
-Drepano (Limin Dhrepanon), 3,4 sm östlich von Tolo, ist eine kleine Bucht mit hohem Ufer, die gegen alle Winde schützt. Die 0,3 sm breite Einfahrt ist laut Quelle schwer zu erkennen; auf der westlichen Einfahrtsspitze steht eine Festungsruine, die östliche trägt ein Feuer und eine kleine Kapelle. Die unbewohnte, zerklüftete Insel Platia (37°30'N, 22°55'E), 82 m hoch, liegt 2 sm ostsüdöstlich des Südostendes der Insel Tolo und zeigt an ihrer Westseite eine auffällige weiße, dreieckige Klippe.
+### Daskalia
 
-Akra Iria (37°28'N, 23°00'E), 70 m hoch, schließt eine niedrige Küstenstrecke nach Süden ab. **Ein gefährliches Riff mit 5,4 m liegt 0,4 sm vor der Küste, etwa 1,2 sm nordwestlich des Kaps.** Die 243 m hohe Insel Ipsili, 1,8 sm südwestlich von Akra Iria, fällt mit steilen Klippen nach Süden ab; ihr Südwestende ist befeuert, nach der Feuerliste von 2011 Fl.W 5 s, 16 m, 9 sm. Am Fischerhafen Iria nennt die Feuerliste ein grünes Festfeuer am Kopf der Südmole.
+Die 52 m hohe Daskalia mit Festungsruine und Kirche liegt in der Einfahrt einer kleinen Bucht dicht vor der Südseite der Insel Tolo.
+
+### Tolo
+
+Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Der Pierkopf zeigt 2 F R übereinander, 6 m, 3 sm (Stand 2025); das rote Feuer am Kopf des Hafenwellenbrechers ist außer Betrieb (Stand Dezember 2026). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Drepano
+
+Drepano, 3,4 sm östlich von Tolo, ist eine kleine Bucht mit hohem Ufer, die gegen alle Winde schützt. Die 0,3 sm breite Einfahrt ist schwer zu erkennen; auf der westlichen Einfahrtsspitze steht eine Festungsruine, die östliche trägt ein Feuer und eine kleine Kapelle.
+
+### Platia
+
+Die unbewohnte, zerklüftete Insel Platia (37°30′N 22°55′E), 82 m hoch, liegt 2 sm ostsüdöstlich des Südostendes der Insel Tolo und zeigt an ihrer Westseite eine auffällige weiße, dreieckige Klippe.
+
+### Kap Iria
+
+Kap Iria (37°28′N 23°00′E), 70 m hoch, schließt eine niedrige Küstenstrecke nach Süden ab. Ein gefährliches Riff mit 5,4 m liegt 0,4 sm vor der Küste, etwa 1,2 sm nordwestlich des Kaps. Am Fischerhafen Iria zeigt der Kopf der Südmole F G, 6 m, 3 sm (Stand 2025).
+
+### Ipsili
+
+Die 243 m hohe Insel Ipsili, 1,8 sm südwestlich von Kap Iria, fällt mit steilen Klippen nach Süden ab; ihr Südwestende zeigt Fl W 5s, 16 m, 9 sm (Stand 2025).
