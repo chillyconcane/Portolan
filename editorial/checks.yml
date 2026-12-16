@@ -1937,3 +1937,16 @@ checks:
     sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
   report: editorial/bandweit-schreibweisen-2026-12-11.md
   notes: 1
+- id: pr-177
+  kind: analysis:fact_check
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-16'
+  result: passed_with_notes
+  commit: 27c66bb26f4a621ffba027fcaa7952f9d93623b1
+  digests:
+    sec-01-03-grado: sha256:af799534d6e505b8
+  report: editorial/grado-zufahrt-2026-12-16.md
+  note: Zufahrtstiefe und Platzvergabe Grado am 16.12.2026 direkt beim Betreiber gelesen (Lega Navale, grado.it); b-001 geschlossen, amtliche Mindesttiefe des Fahrwassers bleibt offener Hinweis.
+  notes: 1
+  time: 05:08
