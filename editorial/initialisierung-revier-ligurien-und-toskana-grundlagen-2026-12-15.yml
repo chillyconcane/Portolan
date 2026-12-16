@@ -1,0 +1,49 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-04-seekarten
+  art: fakt
+  schweregrad: mittel
+  befund: Seekartennummern und Maßstäbe (IIM-Katalog 2025) wurden ursprünglich maschinell ausgewertet und sind nicht von Hand
+    bestätigt.
+  richtung: 'Nachlauf: Nummern, Gebiete und Maßstäbe im IIM-Katalog prüfen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-06-02-schutzgebiete-an-der-kueste
+  art: fakt
+  schweregrad: mittel
+  befund: Fahr- und Ankerregeln der Zonen A bis C im Schutzgebiet Secche della Meloria (DM vom 18.4.2014) nicht aus dem Dekret
+    bestätigt; Text verweist nur auf das Dekret.
+  richtung: 'Nachlauf: Dekret und aktuelles Reglement lesen, Regeln für Sportboote ergänzen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-04-03-pflichtwege-im-golf-von-la-spezia
+  art: fakt
+  schweregrad: mittel
+  befund: Geltung der drei Pflichtwege und der Meldung bei Isola Palmaria für Sportboote ungeklärt.
+  richtung: 'Nachlauf: Ordinanza der Capitaneria La Spezia prüfen.'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-05-wetterberichte
+  art: fakt
+  schweregrad: gering
+  befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Navtex-Zeiten aus IIM Radioservizi (Nachtrag 13/2026) nicht gegen
+    Pub. 117 oder ALRS geprüft.
+  richtung: 'Nachlauf: amtliche Funkdienstliste prüfen.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Viele Abschnitte nennen Quellen nur als Kurzangabe im Text (ÖAMTC, IIM, ADM, Pelagos, Noonsite u. a.), ohne Eintrag
+    in sources/sources.yml; 15 Ausführlichkeitshinweise (kurze Abschnitte gemessen am Bandauszug). Recherchevermerke nennen
+    noch Pub. 113 (2011).
+  richtung: 'Nacharbeit: Quellen ins Verzeichnis übernehmen, kurze Abschnitte im Lektorat prüfen.'
+  status: offen
+- id: b-006
+  abschnitt: sec-05-04-von-frankreich-nach-italien
+  art: fakt
+  schweregrad: gering
+  befund: Zollregeln nach ADM-Rundschreiben 11/2026 und Libera pratica für Sportboote nicht gegen die Primärquelle geprüft.
+  richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen.'
+  status: offen

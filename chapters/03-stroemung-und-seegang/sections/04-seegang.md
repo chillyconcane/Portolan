@@ -21,10 +21,12 @@ Libeccio und Westwind bauen an der offenen Küste der Toskana und in den Hafenei
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Lage der Formiche präzisiert. Beleg: Pub. 131 (2025) Abschn. 13.6, S. 298. Keine Freigabe.
+
 Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
-Libeccio und Westwind bauen an der offenen Küste der Toskana und in den Hafeneinfahrten die schwerste See auf; nach einer Südwest- oder Westlage steht in der Einfahrt nach Marina di Pisa meist noch lange Dünung. In Genua bringt der seltene volle Libeccio hohe Dünung bis in den Hafen. Vor Piombino können schwere Südstürme Schiffe zwingen, ihre Liegeplätze zu verlassen. Um die Formiche di Grosseto, bei der Mündung des Ombrone, wurden bei Sturm Stromkabbelungen mehr als 0,5 sm südlich der Felsen beobachtet.
+Libeccio und Westwind bauen an der offenen Küste der Toskana und in den Hafeneinfahrten die schwerste See auf; nach einer Südwest- oder Westlage steht in der Einfahrt nach Marina di Pisa meist noch lange Dünung. In Genua bringt der seltene volle Libeccio hohe Dünung bis in den Hafen. Vor Piombino können schwere Südstürme Schiffe zwingen, ihre Liegeplätze zu verlassen. Bei den Formiche di Grosseto, 7 sm südwestlich der Ombrone-Mündung, wurde bei Sturm Kabbelung mehr als 0,5 sm südlich des südlichen Felsens beobachtet.
 
 Die Messungen des italienischen Wellenmessnetzes stützen das. Nach dem Wellenatlas der Umweltbehörde APAT, der die Daten der Jahre 1989 bis 2001 auswertet, kommen an der Messboje vor La Spezia, wie an den übrigen Bojen der Westküste, die hohen Wellen ganz überwiegend aus westlichen Richtungen. Seegang über 3 m hält dort im Mittel ein bis drei Tage an (APAT, 2004). Werte für die mittlere und die größte Wellenhöhe im Ligurischen Meer ließen sich aus den zugänglichen Fassungen des Atlas nicht ablesen.

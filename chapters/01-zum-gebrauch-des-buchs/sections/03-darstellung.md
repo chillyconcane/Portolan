@@ -21,6 +21,8 @@ Kurse und Peilungen in Grad rechtweisend, dreistellig geschrieben. - Windrichtun
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat entfernt. Keine Freigabe.
+
 Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
@@ -31,4 +33,4 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 - Positionen als Breite und Länge in Grad und Minuten.
 - Italienische Ortsnamen, beim ersten Auftreten mit gebräuchlichem deutschem Namen in Klammern, etwa Genova (Genua).
 
-Diese Konventionen gelten im ganzen Band. Kartenkurse und die im Buch genannten Peilungen beziehen sich auf rechtweisend Nord. Für die Umsetzung am Magnetkompass sind Missweisung und gegebenenfalls Deviation zu berücksichtigen. Wo die NGA-Unterlagen eine Peilung in Grad nennt, ist sie rechtweisend; wo sie eine Windrichtung nennt, ist die Herkunft gemeint.
+Diese Konventionen gelten im ganzen Band. Kartenkurse und die im Buch genannten Peilungen beziehen sich auf rechtweisend Nord. Für die Umsetzung am Magnetkompass sind Missweisung und gegebenenfalls Deviation zu berücksichtigen.

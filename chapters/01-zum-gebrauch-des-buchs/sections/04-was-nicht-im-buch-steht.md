@@ -21,10 +21,12 @@ Abgrenzung des Buchs gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten f
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Zusammenfassende Wiederholung gestrichen. Keine Freigabe.
+
 Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
 Kennungen von Leuchtfeuern erscheinen nur, wo die Ansteuerung sie verlangt; alles Weitere steht im Leuchtfeuerverzeichnis. Amtliche Seekarten, Nachrichten für Seefahrer und die Verordnungen der Hafenbehörden bleiben verbindlich, das Buch ersetzt sie nicht. Die Verantwortung für die Schiffsführung trägt der Skipper.
 
-Für die Törnplanung heißt das: Leuchtfeuerkennungen, Sperrgebiete und Hafenverordnungen vor dem Auslaufen in den aktuellen amtlichen Unterlagen prüfen. Das Buch nennt die Zusammenhänge und die Fundstellen, ersetzt aber weder die Seekarte noch die Nachrichten für Seefahrer.
+Leuchtfeuerkennungen, Sperrgebiete und Hafenverordnungen sind vor dem Auslaufen in den aktuellen amtlichen Unterlagen zu prüfen.

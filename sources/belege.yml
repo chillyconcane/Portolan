@@ -1,0 +1,87 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Riviera und Genua: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.2, S. 201; 10.15, S. 212
+  certainty: likely
+  sections:
+  - sec-02-02-riviera-und-genua
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Toskanische Küste und Elba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.9, S. 298
+  certainty: likely
+  sections:
+  - sec-02-04-toskanische-kueste-und-elba
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Strom: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.2, S. 295
+  certainty: likely
+  sections:
+  - sec-03-02-strom
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Seegang: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.6, S. 298
+  certainty: likely
+  sections:
+  - sec-03-04-seegang
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Leuchtfeuer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7568, 7696, 8892
+  certainty: confirmed
+  sections:
+  - sec-04-02-leuchtfeuer
+- id: bel-0006
+  src: src-nga-pub140-2025
+  claim: 'Funk: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-06-funk
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Von Frankreich nach Italien: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-04-von-frankreich-nach-italien
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Toskanischer Archipel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.33, S. 238; 10.42, S. 242; 10.43, S. 242
+  certainty: likely
+  sections:
+  - sec-06-01-toskanischer-archipel
+- id: bel-0009
+  src: src-pnat-faq
+  claim: 'Toskanischer Archipel: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-toskanischer-archipel
+- id: bel-0010
+  src: src-pnat-giannutri-regole
+  claim: 'Toskanischer Archipel: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-toskanischer-archipel
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Schutzgebiete an der Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-02-schutzgebiete-an-der-kueste
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Militärische Gebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.24, S. 227–228; 13.6, S. 298
+  certainty: likely
+  sections:
+  - sec-06-03-militaerische-gebiete
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Weitere Hindernisse: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.2, S. 201
+  certainty: likely
+  sections:
+  - sec-06-04-weitere-hindernisse
