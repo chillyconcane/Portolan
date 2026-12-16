@@ -1,0 +1,234 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 15
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 6
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: Puerto de Blanes, Dique de Abrigo, head
+  nr: '5891'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 41°40,4′N 2°47,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - Fl G 3s
+  - Fl G 3s
+  - Fl G 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 168, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-02
+  ort: Blanes, breakwater, head
+  nr: '5892'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)G. 15s
+    position: 41°40,3′N 2°47,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe None m, Bauwerk 3.0 m'
+- id: fa-03
+  ort: Blanes, breakwater, head / Breakwater, head
+  nr: '5894'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 41°40,5′N 2°48,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 2
+  text_kennung:
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-04
+  ort: Cabo Tossa
+  nr: '5896'
+  abschnitt: sec-01-02-lloret-und-tossa
+  liste:
+    kennung: Fl.(3+1)W. 20s
+    position: 41°43,1′N 2°56,0′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 21
+  text_kennung:
+  - Fl(3+1) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 15, 250, 60 m; Liste: Feuerhöhe 60 m, Bauwerk 11.0 m'
+- id: fa-05
+  ort: SAN FELIU DE GUIXOLS / Mole, head
+  nr: '5900'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 41°46,6′N 3°02,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: PALAMOS / Bajo Pereira (Llosa) on Palanos Reef
+  nr: '5920'
+  abschnitt: sec-02-02-palamos
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 41°50,2′N 3°07,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,9, 10, 15, 3,4 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-07
+  ort: PALAMOS / N. jetty, head
+  nr: '5927'
+  abschnitt: sec-02-02-palamos
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 41°50,6′N 3°07,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) W 7s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,9, 10, 15, 3,4 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-08
+  ort: PALAMOS / N. breakwater
+  nr: '5929'
+  abschnitt: sec-02-02-palamos
+  liste:
+    kennung: Fl.(4)R. 10s
+    position: 41°50,7′N 3°08,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) W 7s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,9, 10, 15, 3,4 m; Liste: Feuerhöhe 4 m, Bauwerk 2.1 m'
+- id: fa-09
+  ort: PALAMOS / Inner breakwater
+  nr: '5930'
+  abschnitt: sec-02-02-palamos
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°50,7′N 3°08,2′E
+    feuerhoehe_m: 2
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) W 7s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,9, 10, 15, 3,4 m; Liste: Feuerhöhe 2 m, Bauwerk 0.9 m'
+- id: fa-10
+  ort: Estartit, mole, head
+  nr: '5948'
+  abschnitt: sec-03-02-lestartit-und-die-medes
+  liste:
+    kennung: Fl.(2)G. 13s
+    position: 42°03,0′N 3°12,4′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 1.8
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: La Escala, la Clota, breakwater
+  nr: '5956'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 9s
+    position: 42°07,1′N 3°08,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) G 9s
+  - Fl(3) G 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-12
+  ort: Punta de Cala Nans, Cadaques, entrance, S
+  nr: '5984'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(4+1)W. 25s
+    position: 42°16,2′N 3°17,2′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 610 m; Liste: Feuerhöhe 33 m, Bauwerk 7.0 m'
+- id: fa-13
+  ort: Cabo de Creus
+  nr: '5988'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°19,1′N 3°18,9′E
+    feuerhoehe_m: 87
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 20
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 87 m; Liste: Feuerhöhe 87 m, Bauwerk 11.0 m'
+- id: fa-14
+  ort: Cabo de Creus
+  nr: '5988'
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°19,1′N 3°18,9′E
+    feuerhoehe_m: 87
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 20
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: Puerto de la Selva Punta Sernella
+  nr: '5992'
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  liste:
+    kennung: Fl.W. 5s
+    position: 42°21,1′N 3°11,2′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: null
+    tragweite_sm: 13
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 15, 2,7, 22 m; Liste: Feuerhöhe 22 m, Bauwerk ? m'

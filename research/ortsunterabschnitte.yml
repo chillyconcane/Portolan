@@ -1,0 +1,222 @@
+datum: '2026-12-16'
+quellcommit: e2488eda44f4cf2c1af8c204d5f3fcb2f83a5cb5
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-malgrat-de-mar
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
+  ueberschrift: Malgrat de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tordera-muendung
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
+  ueberschrift: Tordera-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-blanes
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
+  ueberschrift: Blanes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lloret
+  abschnitt: sec-01-02-lloret-und-tossa
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
+  ueberschrift: Lloret de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tossa-de-mar
+  abschnitt: sec-01-02-lloret-und-tossa
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
+  ueberschrift: Tossa de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-garbi
+  abschnitt: sec-01-02-lloret-und-tossa
+  pfad: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
+  ueberschrift: Punta de Garbí
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sant-feliu-de-guixols
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+  ueberschrift: Sant Feliu de Guíxols
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-de-sant-pol
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+  ueberschrift: Cala de Sant Pol
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-roja
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+  ueberschrift: Punta Roja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-platja-d-aro
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+  ueberschrift: Platja d’Aro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palamos
+  abschnitt: sec-02-02-palamos
+  pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/02-palamos.md
+  ueberschrift: Palamós
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-gros
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Cap Gros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-formigues
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Les Formigues
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-sant-sebastia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Cap de Sant Sebastià
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-llafranc
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Llafranc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-begur
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Cap de Begur
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-platja-de-pals
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+  ueberschrift: Platja de Pals
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-l-estartit
+  abschnitt: sec-03-02-lestartit-und-die-medes
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
+  ueberschrift: L’Estartit
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-illes-medes
+  abschnitt: sec-03-02-lestartit-und-die-medes
+  pfad: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
+  ueberschrift: Illes Medes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-de-roses
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+  ueberschrift: Golf de Roses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-de-montgo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+  ueberschrift: Cala de Montgó
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-muga-muendung
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+  ueberschrift: Muga-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-empuriabrava
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+  ueberschrift: Empuriabrava
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-roses
+  abschnitt: sec-04-02-roses-hafen-und-reede
+  pfad: chapters/04-der-golf-von-roses/sections/02-roses-hafen-und-reede.md
+  ueberschrift: Roses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-norfeu
+  abschnitt: sec-04-02-roses-hafen-und-reede
+  pfad: chapters/04-der-golf-von-roses/sections/02-roses-hafen-und-reede.md
+  ueberschrift: Cap Norfeu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-cala-nans
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+  ueberschrift: Punta de Cala Nans
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cadaques
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+  ueberschrift: Cadaqués
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-oliguera
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+  ueberschrift: Punta Oliguera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-guillola
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+  ueberschrift: Cala Guillola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-creus
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+  ueberschrift: Cap de Creus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-dels-farallons
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: Punta dels Farallons
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-port-de-la-selva
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: El Port de la Selva
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-llanca
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: Llançà
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-garvet
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: Cala Garvet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-colera
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: Colera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portbou
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  ueberschrift: Portbou
+  ebene: 3
+  bezug: ausgearbeitet

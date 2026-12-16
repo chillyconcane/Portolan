@@ -1,0 +1,141 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Malgrat, Tordera und Blanes: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.33, 3.34, S. 75, PDF-S. 85
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Malgrat, Tordera und Blanes: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5891
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Lloret de Mar und Tossa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.34, S. 75, PDF-S. 85
+  certainty: likely
+  sections:
+  - sec-01-02-lloret-und-tossa
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Lloret de Mar und Tossa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5895, 5896
+  certainty: confirmed
+  sections:
+  - sec-01-02-lloret-und-tossa
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Sant Feliu de Guíxols bis Platja d’Aro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.35, 3.36, S. 75–76, PDF-S. 85–86
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Sant Feliu de Guíxols bis Platja d’Aro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5900, 5912
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Palamós: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.37, S. 76–77, PDF-S. 86–87
+  certainty: likely
+  sections:
+  - sec-02-02-palamos
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Palamós: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5916, 5920, 5924, 5928
+  certainty: confirmed
+  sections:
+  - sec-02-02-palamos
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Les Formigues, Cap de Sant Sebastià und Cap de Begur: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.38, S. 77, PDF-S. 87
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Les Formigues, Cap de Sant Sebastià und Cap de Begur: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5932, 5936, 5940, 5942
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'L’Estartit und die Illes Medes: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.39, S. 77, PDF-S. 87
+  certainty: likely
+  sections:
+  - sec-03-02-lestartit-und-die-medes
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'L’Estartit und die Illes Medes: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5944
+  certainty: confirmed
+  sections:
+  - sec-03-02-lestartit-und-die-medes
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Golf de Roses und Empuriabrava: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.39, S. 77, PDF-S. 87
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Golf de Roses und Empuriabrava: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5956.5, 5960, 5960.5, 5964
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Roses: Hafen und Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.40, 3.41, S. 77–78, PDF-S. 87–88
+  certainty: likely
+  sections:
+  - sec-04-02-roses-hafen-und-reede
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Roses: Hafen und Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5972, 5976
+  certainty: confirmed
+  sections:
+  - sec-04-02-roses-hafen-und-reede
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Cadaqués und Cap de Creus: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.41, 3.42, S. 78, PDF-S. 88
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Cadaqués und Cap de Creus: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5984, 5988
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'El Port de la Selva, Llançà, Colera und Portbou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.42, 3.43, S. 78–79, PDF-S. 88–89
+  certainty: likely
+  sections:
+  - sec-05-02-selva-llanca-colera-und-portbou
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'El Port de la Selva, Llançà, Colera und Portbou: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5992, 5996, 6000
+  certainty: confirmed
+  sections:
+  - sec-05-02-selva-llanca-colera-und-portbou

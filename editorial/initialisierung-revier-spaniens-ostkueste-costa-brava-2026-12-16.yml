@@ -1,0 +1,32 @@
+bericht: editorial/initialisierung-revier-spaniens-ostkueste-costa-brava-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-selva-llanca-colera-und-portbou
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen und Ankerregeln des PRUG Cap de Creus (2025) nur allgemein beschrieben; Bojenfelder und gesperrte Buchten
+    fehlen.
+  richtung: PRUG und Parkseite auswerten und Zonen mit Ankerverboten einarbeiten.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-lestartit-und-die-medes
+  art: fakt
+  schweregrad: gering
+  befund: Regeln des Meeresschutzgebiets Illes Medes (Bojen, Gebühren, Tauchen, Zufahrt) nur knapp; Yachthafen L’Estartit
+    ohne Angaben.
+  richtung: Parkregeln und Hafenangaben ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen Empuriabrava, Santa Margarida, L’Escala und Roses ohne Zufahrt, Plätze und Funk.
+  richtung: Nach Betreiberseiten und Ports de la Generalitat ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Häfen der Costa Brava (Blanes, Sant Feliu, Palamós, Llafranc, El Port de la Selva, Llançà) ohne Angaben für Gastlieger.
+  richtung: Gastliegeplätze, Tiefen und Funk ergänzen.
+  status: offen
