@@ -12,24 +12,42 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Karpathos: Pigadia und Ostküste.
+Karpathos im Überblick, die Karpathos-Straße und die Ostküste mit Pigadia beschreiben.
 
 ## Kurzbeschreibung
 
-Karpathos: Pigadia und Ostküste.
+Karpathos mit durchgehendem Gebirgsrücken und Gipfel Kalolimni 1.215 m; Karpathos-Straße tief und frei, Strom meist nach S; Ostküste mit Untiefen bei Kap Liki, Ankerbuchten Makris Gialos und Amorfos; Pigadia mit Hafen hinter Wellenbrecher, Ankerplätze, Kabelsperrgebiet und Leitungen; Steilküste bis Diafani.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.5.26–5.27,6.11–6.15; gedruckte S.98,106–107, PDF-S.104,111–112.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung):** Manuskript gegen NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Textebene der PDF (SHA-256 aac71644e35d…), Abschn. 6.10, 6.11 und 6.13, gedruckte S. 106–107 (PDF-S. 111–112) geprüft und ergänzt: Karpathos-Straße mit Strom (6.10), Küstenform (6.11), Untiefen vor Akra Liki, Ankerplätze Makris Yialos und Amorfos, Moira, Akra Volakas, Hafen und Feuer in Ormos Pigadia, Küste bis Diafani (6.13). Präzisiert: Ankerplatz 200 m östlich des Feuerinselchens; Ankerverbotsgebiet reicht 1,5 sm nach Nordosten; Leitungen gehen von einem Kraftwerk im Nordwestteil aus. Die bisherigen Zahlenangaben (1.215 m, 20–28 m, 9–18 m, 300 m) sind bestätigt. Die Positionsangabe 35°31'N., 27°14'E. gilt der Bucht, nicht dem Ort; daher keine Position für Pigadia. Hafenbehörde laut Verzeichnis der Küstenwache (Suchauszug): Limenarchio Karpathou in Pigadia; Kontaktdaten und UKW-Kanal nicht amtlich bestätigt, nicht übernommen. Zweitquellen: Wikipedia (abgerufen 05.12.2026) und Suchmaschinenauszüge aus Hafen- und Revierportalen (noonsite, CruisersWiki, my-sea, sail-la-vie, PredictWind) nur als Hinweis gelesen, nichts davon übernommen. Die amtlichen Stellen (Hellenische Küstenwache hcg.gr, Hydrographischer Dienst hnhs.gr, Schutzgebietsbehörde necca.gov.gr) und OpenSeaMap/Overpass waren aus der Arbeitsumgebung nicht erreichbar; der Abschnitt ist deshalb noch nicht vollständig geprüft (Rechercheanweisung Punkt 8 und 9). Feuer nur nach Sailing Directions benannt, ohne Kennung; die List of Lights liegt nur in der Ausgabe 2011 vor. Keine Grafik zum Abschnitt in der Quelle. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.10, S. 107 (Karpathos-Straße, Strom), 6.11, S. 107 (Karpathos, Kalolimni), 6.13, S. 107 (Kap Liki, Untiefen, Makris Gialos, Moira, Kap Volakas, Amorfos, Pigadia, Ankerplätze, Hafen, Küste bis Diafani, Vorsicht), 6.14, S. 107 (Bank 29 m). Feuer Pub. 113 (Nov. 2025) Nr. 20381, 20382. Liegeplätze für Yachten im Hafen Pigadia nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Karpathos wird über die ganze Länge von einer hohen Gebirgskette durchzogen; die Küsten sind steil und stark gegliedert. Der Gipfel Kalolimni (Lastra) steht 12 sm nördlich der Südspitze und ist 1.215 m hoch. Zwischen Karpathos und Saria im Westen und Rhodos im Osten führt die Karpathos-Straße (Dhiavlos Karpathou) nach Norden; sie ist in ihrem mittleren Teil tief und frei von Gefahren. Der Strom setzt dort meist nach Süden. Wind aus Süd oder Südwest kann im Süden der Ägäis einen nach Osten setzenden Strom erzeugen, der den Strom durch die Straße verstärkt.
+### Karpathos
 
-Von Akra Kastellos, der Südspitze, bis Akra Liki (Lingi) 2,5 sm nordöstlich ist die Ostküste von Untiefen mit 3–5 m gesäumt, die bis etwa 0,4 sm hinausreichen. Ormos Makris Yialos dicht nördlich von Akra Liki und Ormos Amorfos dicht südwestlich von Akra Volakas bieten Ankerplätze in mäßiger Tiefe etwa 0,3 sm vor dem Ufer, geschützt gegen Nord- und Westwind. Dazwischen liegt Vrakhonis Moira, ein von Felsen gesäumtes Inselchen, etwa 0,4 sm vor der Küste und 1,7 sm nördlich von Akra Liki. Auch Akra Volakas, 4 sm nordöstlich von Akra Liki, ist von Felsen gesäumt.
+Karpathos (35°37′N 27°08′E), eine der größten Inseln des Dodekanes, wird auf ganzer Länge von einem hohen Gebirgsrücken durchzogen; die Küsten sind steil und stark gegliedert. Der Gipfel Kalolimni, auch Lastra, 1.215 m, steht 12 sm nördlich der Südspitze. Die Ostküste zwischen Pigadia und Diafani, 14,7 sm N, besteht meist aus hohen Kliffs mit zahlreichen Einbuchtungen und ist von Felsen und unreinem Grund gesäumt.
 
-Pigadia liegt an der Südseite von Ormos Pigadia, einer Bucht 3 sm nördlich von Akra Volakas. Vor dem Ort liegt ein durch einen Wellenbrecher geschützter Hafen für kleine Fahrzeuge. In der Südwestecke der Bucht liegen mehrere Felsinselchen; auf dem größten und äußersten steht ein Feuer. Die NGA nennt als gewöhnlichen Ankerplatz 20–28 m etwa 200 m östlich dieses Inselchens, bei Nordwestwind 9–18 m im Nordwestteil der Bucht. Gerade dort liegt jedoch wegen Seekabeln ein Ankerverbotsgebiet, das bis 1,5 sm vom Ufer nach Nordosten reicht; außerdem führen von einem Kraftwerk im Nordwestteil zwei betonnte Unterwasserleitungen bis 300 m hinaus. Wer dort ankern will, prüft vorher die Grenzen des Sperrgebiets in der Seekarte.
+### Karpathos-Straße
 
-Nördlich von Pigadia bis Diafani, 14,7 sm weiter nördlich, besteht die Ostküste meist aus hohen Klippen mit zahlreichen Einbuchtungen und ist von Felsen und unreinem Grund gesäumt.
+Die Karpathos-Straße führt zwischen Rhodos im E und Karpathos und Saria im W nach N in die Ägäis. In ihrem mittleren Teil ist sie tief und frei von Gefahren. Der Strom setzt meist nach S; zuweilen erzeugt Wind aus S oder SW im Süden der Ägäis einen nach E setzenden Strom, der den Strom durch die Straße verstärkt. Eine Bank mit mindestens 29 m liegt 10,5 sm ENE von Kap Paraspori.
+
+### Kap Liki
+
+Kap Liki, auch Lingi (35°26′N 27°10′E), liegt 2,5 sm NE von Kap Kastellos. Die Küste dazwischen ist von Untiefen mit 3 bis 5 m gesäumt, die bis etwa 0,4 sm hinausreichen. Das von Felsen gesäumte Inselchen Moira liegt etwa 0,4 sm vor der Küste, 1,7 sm nördlich von Kap Liki.
+
+### Makris Gialos
+
+Die Bucht Makris Gialos öffnet sich dicht nördlich von Kap Liki. Sie bietet einen Ankerplatz in mäßiger Tiefe etwa 0,3 sm vor dem Ufer, geschützt gegen Nord- und Westwind.
+
+### Amorfos
+
+Kap Volakas, 4 sm NE von Kap Liki, ist von Felsen gesäumt. Die Bucht Amorfos öffnet sich dicht SW des Kaps und bietet ebenfalls einen Ankerplatz in mäßiger Tiefe etwa 0,3 sm vor dem Ufer, geschützt gegen Nord- und Westwind.
+
+### Pigadia
+
+Die Bucht Pigadia (35°31′N 27°14′E) öffnet sich 3 sm nördlich von Kap Volakas und ist ein Ankerplatz; das Dorf Pigadia steht an ihrem Südufer. In der Südwestecke liegen mehrere Felsinselchen, auf dem größten und äußersten, Despotiko, steht ein Feuer. Gewöhnlich wird auf 20 bis 28 m etwa 200 m östlich dieses Inselchens geankert, bei Nordwestwind besser auf 9 bis 18 m im Nordwestteil der Bucht. Vor dem Dorf liegt ein Hafen für Kleinfahrzeuge hinter einem Wellenbrecher. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+**Vorsicht:** Wegen Seekabeln liegt im Nordwestteil der Bucht ein Ankerverbotsgebiet, das bis 1,5 sm vom Ufer nach NE reicht, am besten in der Karte zu sehen. Von einem Kraftwerk im Nordwestteil reichen zwei betonnte Unterwasserleitungen bis 300 m hinaus.
+
+Despotiko Feuer: Fl W 5s, 12 m, 6 sm. Pigadia, Molenkopf Feuer: Fl R 4s, 7 m, 6 sm (Stand 2025).

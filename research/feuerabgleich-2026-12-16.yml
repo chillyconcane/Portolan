@@ -1,0 +1,105 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 6
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: NISIS KASOS (GR.) / Nisis Plati, summit
+  nr: '20356'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 16s
+    position: 35°21,7′N 26°49,5′E
+    feuerhoehe_m: 36
+    bauwerkshoehe_m: null
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(2) W 16s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 36 m; Liste: Feuerhöhe 36 m, Bauwerk ? m'
+- id: fa-02
+  ort: NISIS KASOS (GR.) / Akra Kastellos
+  nr: '20366'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 35°23,9′N 27°08,1′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 5 m; Liste: Feuerhöhe 12 m, Bauwerk ? m'
+- id: fa-03
+  ort: NISIS KASOS (GR.) / Akra Kastellos
+  nr: '20366'
+  abschnitt: sec-01-02-finiki-tristomo-und-saria
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 35°23,9′N 27°08,1′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 18, 3,7, 36 m; Liste: Feuerhöhe 12 m, Bauwerk ? m'
+- id: fa-04
+  ort: NISIS KASOS (GR.) / Mole, head
+  nr: '20374'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°45,4′N 27°12,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) WR 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 106, 22, 23, 33, 4,6, 590, 6, 67, 81 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-05
+  ort: NISIS KASOS (GR.) / Nisis Saria, Akra Paraspori
+  nr: '20376'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 16s
+    position: 35°54,1′N 27°13,7′E
+    feuerhoehe_m: 49
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 29 m; Liste: Feuerhöhe 49 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: NISIS KASOS (GR.) / Nisis Saria, Akra Paraspori
+  nr: '20376'
+  abschnitt: sec-01-02-finiki-tristomo-und-saria
+  liste:
+    kennung: Fl.(2)W. 16s
+    position: 35°54,1′N 27°13,7′E
+    feuerhoehe_m: 49
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 16s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 49, 629 m; Liste: Feuerhöhe 49 m, Bauwerk 6.1 m'

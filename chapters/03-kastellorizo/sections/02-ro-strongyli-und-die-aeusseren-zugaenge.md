@@ -12,24 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ro, Strongyli und die äußeren Zugänge.
+Den Kastellorizo-Golf mit seinen Zufahrten, Strongyli, Port Vathi und die Insel Ro beschreiben.
 
 ## Kurzbeschreibung
 
-Ro, Strongyli und die äußeren Zugänge.
+Golf zwischen Ulu Burnu, der Vathi-Halbinsel und Kastellorizo, beste Zufahrt durch den Vathi-Kanal, zwei Ankerbuchten im Scheitel; Strongyli 197 m mit Feuer; Port Vathi auf türkischer Seite mit 9 bis 12 m und Fallwinden; Ro 3,5 sm westlich mit Schutzbucht 10 bis 15 m; Kormenli Adası.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.5.26–5.27,6.11–6.15; gedruckte S.98,106–107, PDF-S.104,111–112.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung):** Manuskript gegen NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Textebene der PDF (SHA-256 aac71644e35d…), Abschn. 5.26–5.27, gedruckte S. 98 (PDF-S. 104) geprüft und ergänzt: Begrenzung des Golfs, Buchten am Kopf des Golfs, Strongyli 197 m mit Feuer auf 10 m hohem Bauwerk, Port Vathi auf türkischer Seite (5.26), Ro mit Grenze 300 t, Kormenli Adasi mit Felsen (5.27). Gestrichen: die Aussage, die äußeren Meerengen seien insgesamt tief; die Quelle sagt das für den Kastellorizo-Golf nicht. Bericht: Der Feuervergleich „SD 10 m gegen LoL 20284 Vrakhonisis Gaidharos“ ist eine Fehlzuordnung des Skripts (Gaidharos liegt bei Tilos); die 10 m sind die Bauwerkshöhe des Feuers auf Strongyli, gegen die List of Lights 2011 noch von Hand zu prüfen. Zweitquellen: Wikipedia (abgerufen 05.12.2026) und Suchmaschinenauszüge aus Hafen- und Revierportalen (noonsite, CruisersWiki, my-sea, sail-la-vie, PredictWind) nur als Hinweis gelesen, nichts davon übernommen. Die amtlichen Stellen (Hellenische Küstenwache hcg.gr, Hydrographischer Dienst hnhs.gr, Schutzgebietsbehörde necca.gov.gr) und OpenSeaMap/Overpass waren aus der Arbeitsumgebung nicht erreichbar; der Abschnitt ist deshalb noch nicht vollständig geprüft (Rechercheanweisung Punkt 8 und 9). Feuer nur nach Sailing Directions benannt, ohne Kennung; die List of Lights liegt nur in der Ausgabe 2011 vor. Keine Grafik zum Abschnitt in der Quelle. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.25, S. 98 (Kastellorizo-Golf, Vathi-Kanal, Ankerbuchten, Strongyli, Port Vathi), 5.26, S. 98 (Ro, Kormenli Adası). Strongyli im Verzeichnis als Ipsili. Feuer Pub. 113 (Nov. 2025) Nr. 20584. Einklarierung und Grenzlage zur Türkei nicht beschrieben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der Kastellorizo-Golf (Kolpos Kastellorizon) ist ein kleiner Golf, begrenzt von Ulu Burnu und den Inselchen südwestlich davon, von der Vathi-Halbinsel im Norden und von Kastellorizo (Meyisti) im Westen. Mehrere Kanäle führen hinein; am günstigsten ist der Vathi-Kanal zwischen der Vathi-Halbinsel und Kastellorizo. Am Kopf des Golfs, östlich der Vathi-Halbinsel, liegen zwei Buchten mit Ankerplätzen: Die nördliche nutzen ortskundige kleine Küstenschiffe, die südliche ist geschützter, aber sehr tief.
+### Kastellorizo-Golf
 
-Strongyli (Vrakhonisis Strongili) bildet das äußere Glied einer Kette kleiner Inseln, Inselchen und Felsen, die von Ulu Burnu nach Südwesten zieht. Die Insel ist 197 m hoch und fällt steil ab. Nahe ihrem Südwestende steht ein Feuer auf einem auffälligen, 10 m hohen Bauwerk.
+Der kleine Kastellorizo-Golf (36°07′N 29°37′E) wird von Ulu Burnu und den Inselchen SW davon, von der Vathi-Halbinsel im N und von Kastellorizo im W begrenzt. Mehrere Kanäle führen hinein, am besten der Vathi-Kanal zwischen der Vathi-Halbinsel und Kastellorizo. Im Scheitel des Golfs, östlich der Vathi-Halbinsel, liegen zwei Buchten mit Ankerplätzen: die nördliche nutzen kleine Küstenschiffe mit Ortskenntnis, die südliche ist geschützter, aber sehr tief.
 
-Auf türkischer Seite liegt Port Vathi, ein Einschnitt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach Westsüdwesten bis Ada Burnu erstreckt. Er ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Ortskundige Fahrzeuge ankern am Kopf in 12 m. Der Platz ist geschützt, doch fallen zeitweise sehr starke Nordostwinde von den Bergen.
+### Strongyli
 
-Ro (Nisis Ro), 3,5 sm westlich von Kastellorizo, fällt überall steil ab außer an der Ostseite, vor der zwei kleine Inselchen liegen. Eine Einbuchtung an der Südseite hat 10–15 m und bietet ortskundigen kleinen Fahrzeugen bis 300 t Schutz. Kormenli Adasi, ein 30 m hohes Inselchen, liegt 2,4 sm nordöstlich von Ro; 1 sm südsüdöstlich davon liegen mehrere niedrige, steil abfallende Felsen.
+Strongyli (36°07′N 29°38′E) ist das äußere Glied einer Kette kleiner Inseln, Inselchen und Felsen, die von Ulu Burnu nach SW zieht. Die Insel ist 197 m hoch und fällt steil ab. Nahe ihrem Südwestende steht ein Feuer auf einem auffälligen, 10 m hohen Bauwerk.
+
+Strongyli Feuer: Fl W 5s, 107 m, 17 sm (Stand 2025).
+
+### Port Vathi
+
+Port Vathi (36°12′N 29°40′E), ein Einschnitt auf türkischer Seite, liegt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach WSW bis Ada Burnu erstreckt. Er bildet einen geschützten Hafen, ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Fahrzeuge mit Ortskenntnis ankern am Scheitel auf 12 m; der Platz ist geschützt, zeitweise fallen aber sehr starke Nordostwinde von den Bergen.
+
+### Ro
+
+Ro (36°09′N 29°30′E), 3,5 sm westlich von Kastellorizo, fällt überall steil ab außer an der Ostseite, vor der zwei kleine Inselchen liegen. Eine Einbuchtung an der Südseite hat 10 bis 15 m und bietet kleinen Fahrzeugen mit Ortskenntnis bis 300 t Schutz. Das Inselchen Kormenli Adası, 30 m hoch, liegt 2,4 sm NE von Ro; 1 sm SSE davon liegen mehrere niedrige, steil abfallende Felsen.

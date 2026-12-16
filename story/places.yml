@@ -15,7 +15,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kalolimni
   name: Kalolimni
   kind: Berg
@@ -25,6 +25,13 @@ places:
   aliases:
   - Korifi Kalolimni
   - Lastra
+  position:
+    lat: 35.585
+    lon: 27.13
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-pigadia
   name: Pigadia
   kind: Küstenort
@@ -39,7 +46,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ormos-pigadia
   name: Ormos Pigadia
   kind: Bucht
@@ -49,6 +56,13 @@ places:
   - sec-01-02-finiki-tristomo-und-saria
   aliases:
   - Ormos Pigadhia
+  position:
+    lat: 35.51
+    lon: 27.22
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-finiki
   name: Finiki
   kind: Hafenort
@@ -60,11 +74,11 @@ places:
   - Ormiskos Foiniki
   position:
     lat: 35.4926
-    lon: 27.1170
+    lon: 27.117
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arkasa
   name: Arkasa
   kind: Küstenort
@@ -79,7 +93,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tristomo
   name: Tristomo
   kind: Hafenbucht
@@ -95,7 +109,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-saria
   name: Saria
   kind: Insel
@@ -111,7 +125,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-diafani
   name: Diafani
   kind: Küstenort
@@ -127,7 +141,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kasos
   name: Kasos
   kind: Insel
@@ -142,7 +156,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-fri
   name: Fri
   kind: Hafenort
@@ -158,13 +172,21 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kasonisia
   name: Kasonisia
   kind: Inselgruppe
   short: Inselgruppe annähernd parallel vor der Nordwestküste von Kasos.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.45
+    lon: 26.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 6.15, S. 107, PDF-S. 112: 35°27''N., 26°53''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-armathia
   name: Armathia
   kind: Insel
@@ -179,7 +201,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-makronisi
   name: Makronisi
   kind: Insel
@@ -192,7 +214,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kaso-rock
   name: Kaso Rock
   kind: Untiefe
@@ -201,6 +223,13 @@ places:
   - sec-02-01-ueberblick
   aliases:
   - Ifalos Kasou
+  position:
+    lat: 35.42
+    lon: 26.86
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kastellorizo
   name: Kastellorizo
   aliases:
@@ -217,7 +246,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-hafen-kastellorizo
   name: Hafen Kastellorizo
   aliases:
@@ -243,6 +272,13 @@ places:
   - sec-03-01-ueberblick
   aliases:
   - Besmi Adasi
+  position:
+    lat: 36.16
+    lon: 29.625
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-strongyli
   name: Strongyli
   kind: Insel
@@ -258,7 +294,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ulu-burnu
   name: Ulu Burnu
   kind: Kap
@@ -266,6 +302,13 @@ places:
   sections:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
   - sec-03-01-ueberblick
+  position:
+    lat: 36.14
+    lon: 29.67
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kastellorizo-golf
   name: Kastellorizo-Golf
   aliases:
@@ -275,6 +318,13 @@ places:
   sections:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
   - sec-03-01-ueberblick
+  position:
+    lat: 36.117
+    lon: 29.617
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-vathi-kanal
   name: Vathi-Kanal
   aliases:
@@ -283,6 +333,13 @@ places:
   short: Als günstiger größerer Zugang zum Kastellorizo-Golf beschrieben.
   sections:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  position:
+    lat: 36.16
+    lon: 29.61
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-ro
   name: Ro
   kind: Insel
@@ -297,7 +354,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-karpathos-strasse
   name: Karpathos-Straße
   aliases:
@@ -308,9 +365,17 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.85
+    lon: 27.45
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-liki
   name: Akra Liki
   aliases:
+  - Kap Liki
   - Akra Lingi
   kind: Kap
   short: Kap an der Ostküste von Karpathos, südlich davon Untiefen.
@@ -325,30 +390,64 @@ places:
     note: 'NGA Pub. 132 (2020) Abschn. 6.13, S. 107: 35°26''N., 27°10''E.'
 - id: pl-ormos-makris-yialos
   name: Ormos Makris Yialos
+  aliases:
+  - Makris Gialos
   kind: Bucht
   short: Ankerbucht dicht nördlich von Akra Liki.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 35.44
+    lon: 27.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-moira
   name: Vrakhonis Moira
   kind: Insel
   short: Von Felsen gesäumtes Inselchen vor der Ostküste von Karpathos.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 35.455
+    lon: 27.175
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-volakas
   name: Akra Volakas
   kind: Kap
   short: Von Felsen gesäumtes Kap südlich von Ormos Pigadia.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 35.48
+    lon: 27.215
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-ormos-amorfos
   name: Ormos Amorfos
+  aliases:
+  - Amorfos
   kind: Bucht
   short: Ankerbucht dicht südwestlich von Akra Volakas.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 35.475
+    lon: 27.21
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-kastellos
   name: Akra Kastellos
+  aliases:
+  - Kap Kastellos
   kind: Kap
   short: Befeuerte Südspitze von Karpathos.
   sections:
@@ -364,47 +463,103 @@ places:
 - id: pl-ormos-elaaris
   name: Ormos Elaaris
   aliases:
+  - Elaaris
   - Kastellos
   kind: Bucht
   short: Bucht nordwestlich von Akra Kastellos, nach Südwesten offen.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.405
+    lon: 27.125
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-ayioi-theodhoroi
   name: Akra Ayioi Theodhoroi
+  aliases:
+  - Kap Agioi Theodoroi
   kind: Kap
   short: Von unreinem Grund gesäumtes Kap an der Südwestküste von Karpathos.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.445
+    lon: 27.08
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-ifalos-karpathos
   name: Ifalos Karpathos
   kind: Untiefe
   short: Flache felsige Untiefe westlich von Akra Ayioi Theodhoroi.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.445
+    lon: 27.05
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-palaiokastron
   name: Akra Palaiokastron
   kind: Kap
   short: Westspitze der Halbinsel bei Arkasa.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.47
+    lon: 27.105
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-sokastro
   name: Akra Sokastro
+  aliases:
+  - Kap Sokastro
   kind: Kap
   short: Westspitze von Karpathos.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.66
+    lon: 27.06
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-angali-ayia-irini
   name: Angali Ayia Irini
+  aliases:
+  - Agia Irini
   kind: Bucht
   short: Nothafen für ortskundige kleine Fahrzeuge an der Westküste.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.70
+    lon: 27.11
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-vourgounda
   name: Akra Vourgounda
   kind: Kap
   short: Nordwestspitze von Karpathos.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.79
+    lon: 27.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-ormiskos-palatia
   name: Ormiskos Palatia
   aliases:
@@ -413,12 +568,26 @@ places:
   short: Kleine Sandbucht an der Ostküste von Saria.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.88
+    lon: 27.235
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-paraspori
   name: Akra Paraspori
   kind: Kap
   short: Befeuerte Nordspitze von Saria.
   sections:
   - sec-01-02-finiki-tristomo-und-saria
+  position:
+    lat: 35.902
+    lon: 27.228
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kasos-strasse
   name: Kasos-Straße
   aliases:
@@ -428,6 +597,13 @@ places:
   short: Straße zwischen Kasos und Kreta.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.30
+    lon: 26.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-priona
   name: Priona
   aliases:
@@ -436,33 +612,89 @@ places:
   short: Gipfel von Kasos an der Südostseite.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.38
+    lon: 26.95
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-avlaki
   name: Akra Avlaki
+  aliases:
+  - Kap Avlaki
   kind: Kap
   short: Befeuerte Südwestspitze von Kasos.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.355
+    lon: 26.86
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-nisis-plati
   name: Nisis Plati
   kind: Insel
   short: Äußerstes befeuertes Inselchen vor dem Südwestende von Kasos.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.362
+    lon: 26.825
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kolofonos
   name: Vrakhonisis Kolofonos
   kind: Fels
   short: Überwasserfels mit Unterwasserfelsen vor der Küste von Kasos.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.445
+    lon: 26.98
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-port-vathi
   name: Port Vathi
   kind: Hafenbucht
   short: Geschützter Einschnitt auf türkischer Seite gegenüber Kastellorizo.
   sections:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  position:
+    lat: 36.2
+    lon: 29.64
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kormenli-adasi
   name: Kormenli Adasi
   kind: Insel
   short: Inselchen nordöstlich von Ro mit Felsen südsüdöstlich davon.
   sections:
   - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  position:
+    lat: 36.18
+    lon: 29.53
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-aktis
+  name: Kap Aktis
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.435
+    lon: 27.01
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

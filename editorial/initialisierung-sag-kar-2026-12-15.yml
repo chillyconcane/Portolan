@@ -1,0 +1,45 @@
+bericht: editorial/initialisierung-sag-kar-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pigadia: Liegeplätze für Yachten im Hafen nicht belegt.'
+  richtung: Yachtplätze Pigadia mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-finiki-tristomo-und-saria
+  art: fakt
+  schweregrad: gering
+  befund: 'Finiki und Diafani: Liegeplätze und Tiefen nicht belegt.'
+  richtung: Liegeplätze Finiki und Diafani ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Kasos: Liegeplätze in Fri und Emborios nicht belegt; Feuer Kap Avlaki im Verzeichnis 2025 nicht gefunden.'
+  richtung: Häfen Fri und Emborios ergänzen, Feuer Kap Avlaki prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kastellorizo: Liegeplätze für Yachten im Hafen nicht belegt.'
+  richtung: Yachtplätze am Kai mit Datum ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  art: fakt
+  schweregrad: gering
+  befund: 'Kastellorizo-Golf: Ein- und Ausklarierung und Grenzlage zur Türkei (Port Vathi auf türkischer Seite) nicht beschrieben.'
+  richtung: Hinweis auf Formalitäten beim Wechsel zwischen griechischen und türkischen Gewässern ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Viele Positionen genähert (Kaps und Buchten an Süd- und Westküste von Karpathos, Saria, Kasos-Gruppe, Kastellorizo-Golf,
+    Ulu Burnu, Kormenli).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen
