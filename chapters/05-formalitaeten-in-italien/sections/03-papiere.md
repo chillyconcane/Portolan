@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Versicherung, Bootspapiere und Nachweise für Sportboote in Italien.
+Der Abschnitt nennt die Papiere und Nachweise, die eine Yacht in Italien an Bord haben muss.
 
 ## Kurzbeschreibung
 
-Versicherung, Bootspapiere und Nachweise für Sportboote in Italien.
+Versicherung, Bootspapiere, Befähigungsnachweis, Funkzeugnis und Charterunterlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Allgemeine Ratschläge ohne Beleg gekürzt. Keine Freigabe.
 
 Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-Rechtsakte und Verbandsangaben.
 
@@ -31,6 +33,4 @@ Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-R
 - **Funk:** Ist eine UKW-Anlage eingebaut, muss an Bord jemand ein passendes Funkzeugnis haben (SRC oder LRC), dazu die Genehmigung der Anlage aus dem Heimatland (ÖAMTC).
 - **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (siehe Abschnitt 5.4).
 
-Die folgenden Nachweise gelten für Sportboote unter italienischer Flagge und für Gastyachten; im Einzelfall entscheidet die Hafenbehörde. Vollständigkeit ist wichtiger als die genaue Form, weil bei einer Kontrolle niemand Zeit für Rückfragen hat. Für die Praxis empfiehlt sich eine Mappe mit Kopien von Versicherung, Registrierung, Eigentumsnachweis, Mehrwertsteuerbeleg, Befähigungsnachweis und Funkzeugnis; die Originale bleiben an Bord.
-
-Die Mappe gehört an Bord, nicht ins Auto; bei einer Kontrolle zählt, was sich an Bord befindet. Kopien allein ersetzen die Originale nicht, wenn die Behörde sie ausdrücklich verlangt.
+Bei einer Kontrolle zählen die Originale an Bord.

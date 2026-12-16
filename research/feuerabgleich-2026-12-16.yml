@@ -1,0 +1,478 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 35
+  uebereinstimmend: 0
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 0
+  nur_name: 34
+befunde:
+- id: fa-01
+  ort: Capo Spartivento
+  nr: '10580'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 8s
+    position: 37°55,6′N 16°03,6′E
+    feuerhoehe_m: 63
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: Monte Cappuccini
+  nr: '9132'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°05,9′N 11°49,0′E
+    feuerhoehe_m: 125
+    bauwerkshoehe_m: 29.9
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: ANZIO / Cape d'Anzio
+  nr: '9192'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 41°26,8′N 12°37,3′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 22
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Rotonda della Madonna, Porto di Ponza,
+  nr: '9228'
+  abschnitt: sec-03-04-pontinische-inseln
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 40°53,7′N 12°58,2′E
+    feuerhoehe_m: 61
+    bauwerkshoehe_m: 18.3
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Rotonda della Madonna, Porto di Ponza,
+  nr: '9228'
+  abschnitt: sec-06-01-meeresschutzgebiete
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 40°53,7′N 12°58,2′E
+    feuerhoehe_m: 61
+    bauwerkshoehe_m: 18.3
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Rotonda della Madonna, Porto di Ponza, / Porto di Ponza, mole, head
+  nr: '9232'
+  abschnitt: sec-03-04-pontinische-inseln
+  liste:
+    kennung: Fl.Y. 3s
+    position: 40°53,7′N 12°57,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: Rotonda della Madonna, Porto di Ponza, / Porto di Ponza, mole, head
+  nr: '9232'
+  abschnitt: sec-06-01-meeresschutzgebiete
+  liste:
+    kennung: Fl.Y. 3s
+    position: 40°53,7′N 12°57,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: Capo Circeo
+  nr: '9244'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°13,3′N 13°04,1′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 23
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: GAETA / Monte Orlando
+  nr: '9264'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 41°12,4′N 13°34,7′E
+    feuerhoehe_m: 185
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 23
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: GAETA / Monte Orlando
+  nr: '9264'
+  abschnitt: sec-06-03-sperrgebiete-und-hindernisse
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 41°12,4′N 13°34,7′E
+    feuerhoehe_m: 185
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 23
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 200 m; Liste: Feuerhöhe 185 m, Bauwerk 14.0 m'
+- id: fa-11
+  ort: ISOLA D'ISCHIA / Castello d' Ischia
+  nr: '9356'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 40°43,9′N 13°57,9′E
+    feuerhoehe_m: 82
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: ISOLA DI PROCIDA / Procida, mole, head
+  nr: '9368'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,2′N 14°01,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Torre Annunziata, Molo di Levante, marks shoal
+  nr: '9532'
+  abschnitt: sec-04-03-verkehrstrennungsgebiete
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 40°44,9′N 14°26,9′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 700 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-14
+  ort: STABIA / Marina di Stabia
+  nr: '9539.5'
+  abschnitt: sec-03-06-seegang
+  liste:
+    kennung: Fl.(2)Y. 4s
+    position: 40°43,0′N 14°27,0′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: STABIA / Marina di Stabia
+  nr: '9539.5'
+  abschnitt: sec-04-03-verkehrstrennungsgebiete
+  liste:
+    kennung: Fl.(2)Y. 4s
+    position: 40°43,0′N 14°27,0′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 700 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'
+- id: fa-16
+  ort: Marine di Equa, 30 meters from breakwater, head
+  nr: '9552'
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  liste:
+    kennung: 2F.G.(vert.)
+    position: 40°39,7′N 14°25,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 300, 600 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-17
+  ort: ISOLA DI CAPRI / Il Capo, island, NE. point
+  nr: '9576'
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°33,6′N 14°15,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: ISOLA DI CAPRI / Marina Grande, breakwater, head
+  nr: '9580'
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°33,5′N 14°14,6′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10, 30 m; Liste: Feuerhöhe 11 m, Bauwerk 4.9 m'
+- id: fa-19
+  ort: SALERNO / Outer elbow
+  nr: '9604'
+  abschnitt: sec-02-03-golf-von-neapel-und-salerno
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°40,3′N 14°45,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: SALERNO / Molo di Ponente, head
+  nr: '9616'
+  abschnitt: sec-04-03-verkehrstrennungsgebiete
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°40,0′N 14°44,8′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 700 m; Liste: Feuerhöhe 15 m, Bauwerk 9.1 m'
+- id: fa-21
+  ort: SALERNO / Inner mole, head
+  nr: '9627'
+  abschnitt: sec-02-03-golf-von-neapel-und-salerno
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 40°40,4′N 14°46,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: EUFEMIA / Vibo Valentia Marina, N. mole, head
+  nr: '9692'
+  abschnitt: sec-02-04-kalabrien
+  liste:
+    kennung: Fl.W.G. 5s
+    position: 38°43,4′N 16°07,7′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: EUFEMIA / Vibo Valentia Marina, N. mole, head
+  nr: '9692'
+  abschnitt: sec-03-03-kuestenstrom
+  liste:
+    kennung: Fl.W.G. 5s
+    position: 38°43,4′N 16°07,7′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: Gioia Tauro, N. breakwater / Condoleo di Scilla Range, front
+  nr: '9705'
+  abschnitt: sec-02-05-wetterzeichen-an-der-meerenge
+  liste:
+    kennung: Fl.(2)Y. 4s
+    position: 38°15,0′N 15°45,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: Gioia Tauro, N. breakwater / Condoleo di Scilla Range, front
+  nr: '9705'
+  abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
+  liste:
+    kennung: Fl.(2)Y. 4s
+    position: 38°15,0′N 15°45,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: Gioia Tauro, N. breakwater / Scilla
+  nr: '9708'
+  abschnitt: sec-02-05-wetterzeichen-an-der-meerenge
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°15,4′N 15°42,9′E
+    feuerhoehe_m: 72
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 22
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: Gioia Tauro, N. breakwater / Scilla
+  nr: '9708'
+  abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°15,4′N 15°42,9′E
+    feuerhoehe_m: 72
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 22
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: Gioia Tauro, N. breakwater / Punta Pezzo
+  nr: '9720'
+  abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
+  liste:
+    kennung: Fl.(3)R. 15s
+    position: 38°13,9′N 15°38,2′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 22.9
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3 m; Liste: Feuerhöhe 26 m, Bauwerk 22.9 m'
+- id: fa-29
+  ort: Gioia Tauro, N. breakwater / Villa San Giovanni, mole, head
+  nr: '9724'
+  abschnitt: sec-02-04-kalabrien
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°13,1′N 15°37,8′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: Gioia Tauro, N. breakwater / Villa San Giovanni, mole, head
+  nr: '9724'
+  abschnitt: sec-02-05-wetterzeichen-an-der-meerenge
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°13,1′N 15°37,8′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-31
+  ort: Gioia Tauro, N. breakwater / Reggio di Calabria, breakwater, head
+  nr: '9736'
+  abschnitt: sec-03-01-gezeiten-und-wasserstand
+  liste:
+    kennung: Iso.G. 2s
+    position: 38°07,7′N 15°39,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3 m; Liste: Feuerhöhe 14 m, Bauwerk 10.1 m'
+- id: fa-32
+  ort: Gioia Tauro, N. breakwater / Reggio di Calabria, breakwater, head
+  nr: '9736'
+  abschnitt: sec-03-02-carrobio
+  liste:
+    kennung: Iso.G. 2s
+    position: 38°07,7′N 15°39,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1 m; Liste: Feuerhöhe 14 m, Bauwerk 10.1 m'
+- id: fa-33
+  ort: Gioia Tauro, N. breakwater / Reggio di Calabria, breakwater, head
+  nr: '9736'
+  abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
+  liste:
+    kennung: Iso.G. 2s
+    position: 38°07,7′N 15°39,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: PORTO DE MESSINA / Punta Secca, peninsula, NE. corner
+  nr: '9772'
+  abschnitt: sec-04-03-verkehrstrennungsgebiete
+  liste:
+    kennung: Oc.Y. 3s
+    position: 38°11,8′N 15°34,4′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 700 m; Liste: Feuerhöhe 13 m, Bauwerk 11.9 m'
+- id: fa-35
+  ort: PORTO DE MESSINA / Inner mole, head
+  nr: '9782'
+  abschnitt: sec-04-03-verkehrstrennungsgebiete
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°08,0′N 15°31,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 700 m; Liste: Feuerhöhe 5 m, Bauwerk 4.9 m'

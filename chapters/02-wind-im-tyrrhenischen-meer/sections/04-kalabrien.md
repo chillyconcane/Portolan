@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Winde vor Vibo Valentia Marina und an der kalabrischen Seite der Straße von Messina.
+Der Abschnitt beschreibt die Winde an der tyrrhenischen Küste Kalabriens und an der Meerenge.
 
 ## Kurzbeschreibung
 
-Winde vor Vibo Valentia Marina und an der kalabrischen Seite der Straße von Messina.
+Jahreszeitliche Winde vor Vibo Valentia Marina; Winde an der kalabrischen Seite der Meerenge; Stürme aus W bis NW bei Villa San Giovanni.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geprüft. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die im Abschnitt genannten Wetterquellen.
 

@@ -13,19 +13,21 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt UKW-Kanäle, Seenotruf, Verkehrsüberwachung der Straße von Messina und Hafenregeln.
+Der Abschnitt nennt Notruf, UKW-Kanäle und die Verkehrsüberwachung in der Straße von Messina.
 
 ## Kurzbeschreibung
 
-UKW-Kanäle, Seenotruf, Verkehrsüberwachung der Straße von Messina und Hafenregeln.
+Kanal 16 und Notnummer 1530; Messina Traffic mit Kanälen und Teilnahmepflicht; Geschwindigkeit in Neapel.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat und Seglerberichte zu Kontrollen entfernt (Befund); allgemeines Ankerverbot in der Meerenge durch Verbotsgebiete nach Pub. 131 (2025) Abschn. 13.77 ersetzt. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Abschnitt genannten italienischen und europäischen Quellen.
 
 ## Manuskript
 
 - Not- und Anrufkanal ist UKW-Kanal 16. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
-- Die Verkehrsüberwachung der Straße von Messina erreicht man unter dem Rufnamen Messina Traffic; die NGA-Unterlagen nennt die Kanäle 10, 13, 14 und 16, die Erstmeldung erfolgt auf Kanal 13. Nach der 19. Auflage 2025 ist die Teilnahme für Sportboote unter 45 m Länge freiwillig, für größere Sportboote Pflicht. Seglerberichte von 2013 bis 2022 nennen dennoch Kontrollen und Bußgelder gegen Yachten, die sich nicht gemeldet hatten; wer sich vor der Einfahrt kurz meldet und Kanal 16 abhört, ist auf der sicheren Seite. Ankern ist in der Meerenge verboten.
+- Die Verkehrsüberwachung der Straße von Messina erreicht man unter dem Rufnamen Messina Traffic auf UKW-Kanal 10, 13, 14 und 16; die Erstmeldung erfolgt auf Kanal 13. Für Sportboote unter 45 m Länge ist die Teilnahme freiwillig, für größere Pflicht. Alle Fahrzeuge halten in der Meerenge Hörwache auf Kanal 10 und 16. In der Meerenge liegen mehrere Anker- und Fischereiverbotsgebiete.
 - In Neapel dürfen Fahrzeuge beim Ein- und Auslaufen nicht schneller als 3 kn fahren.
-- Die Hafenkanäle der einzelnen Häfen stehen in den jeweiligen Kapiteln.
+- Die Hafenkanäle der einzelnen Häfen stehen in den Revierbänden.

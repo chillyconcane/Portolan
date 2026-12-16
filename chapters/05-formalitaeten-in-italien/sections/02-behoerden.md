@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Capitaneria di Porto und Guardia Costiera: Zuständigkeiten, Liegeplätze und örtliche Verordnungen.
+Der Abschnitt beschreibt Zuständigkeit und Regeln der Capitaneria di Porto.
 
 ## Kurzbeschreibung
 
-Capitaneria di Porto und Guardia Costiera: Zuständigkeiten, Liegeplätze und örtliche Verordnungen.
+Capitaneria di Porto und Guardia Costiera; Badeverordnungen mit Mindestabständen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Seglerbericht zu Reggio Calabria und Satz über fehlende Sammlung der Verordnungen entfernt (Befund). Keine Freigabe.
 
 Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-Rechtsakte und Verbandsangaben.
 
@@ -27,4 +29,4 @@ Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-R
 
 Ansprechpartner an der Küste ist die Capitaneria di Porto, zugleich Dienststelle der Guardia Costiera. Sie regelt Sicherheit und Verkehr im Hafen, vergibt Liegeplätze an staatlichen Kais und erlässt für ihren Bezirk Verordnungen, etwa über Mindestabstände vom Badestrand, Ankerverbote und Höchstgeschwindigkeiten.
 
-Die Regeln für die Badesaison stehen in der Verordnung über die Sicherheit an den Stränden (ordinanza di sicurezza balneare), die jede Capitaneria selbst erlässt. Allgemein gilt: nicht näher als 200 m vor Badestränden und 100 m vor der übrigen Küste ankern; Verstöße kosten mehrere hundert Euro. Die genauen Abstände und Zeiten können je nach Küstenabschnitt abweichen (Giornale della Vela, 2022). In Reggio Calabria etwa gilt nach Seglerberichten ein Abstand von 150 m vor Badestränden zwischen 8 und 20 Uhr, mit Bußgeldern bis 300 Euro. Die Bezirksgrenzen aller Capitanerie und die Fundstellen der aktuellen Verordnungen waren nicht gesammelt zu ermitteln.
+Die Regeln für die Badesaison stehen in der Verordnung über die Sicherheit an den Stränden (ordinanza di sicurezza balneare), die jede Capitaneria selbst erlässt. Allgemein gilt: nicht näher als 200 m vor Badestränden und 100 m vor der übrigen Küste ankern; Verstöße kosten mehrere hundert Euro. Die genauen Abstände und Zeiten können je nach Küstenabschnitt abweichen (Giornale della Vela, 2022).

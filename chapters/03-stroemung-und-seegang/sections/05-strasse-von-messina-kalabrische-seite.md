@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Starke Strömungen, Neeren, Strudel und Ankerbedingungen an der kalabrischen Seite der Meerenge.
+Der Abschnitt beschreibt Strom, Wirbel und Seegang in der Straße von Messina.
 
 ## Kurzbeschreibung
 
-Starke Strömungen, Neeren, Strudel und Ankerbedingungen an der kalabrischen Seite der Meerenge.
+Bis 5 kn vor Reggio, Wirbel und Taglio bei Punta Pezzo; Ursache im Wasserstandsunterschied, scendente und montante; steile See gegen Scirocco.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Satz über nicht zugängliche Stromtafeln entfernt (Befund). Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 
@@ -27,4 +29,4 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 
 Starke Ströme, Neeren und Strudel kennzeichnen die ganze Meerenge. Vor Reggio Calabria laufen sie, besonders um die Tagundnachtgleichen, mit bis zu 5 kn. Bei Punta Pezzo bilden sich häufig Strudel; wo gegenläufige Ströme aufeinandertreffen, kabbelt das Wasser sichtbar und hörbar, örtlich Taglio genannt. Der Ankerplatz vor Scilla liegt im vollen Strom der Meerenge und ist bei auflandigem Wind gefährlich.
 
-Ursache der Ströme ist ein Unterschied im Wasserstand zwischen Ionischem und Tyrrhenischem Meer von etwa 27 bis 28 cm, der sich im Mittel alle sechs Stunden umkehrt. Der nach Süden setzende Strom heißt örtlich „scendente“, der nach Norden setzende „montante“. Nach Messungen des Ozeanographen Mosetti (1988 und 1995) erreicht der Strom in Spitzen bis zu 20 km/h, also knapp 11 kn; am Nordeingang der Meerenge zwischen Ganzirri und Punta Pezzo ist der Strom besonders kräftig. Läuft der scendente gegen starken Scirocco oder Ostro, kann eine steile See von mehr als 3 m entstehen. Kenterzeiten und Stromstärken für die Planung stehen in den Gezeiten- und Stromtafeln des IIM; sie selbst waren für diese Recherche nicht zugänglich.
+Ursache der Ströme ist ein Unterschied im Wasserstand zwischen Ionischem und Tyrrhenischem Meer von etwa 27 bis 28 cm, der sich im Mittel alle sechs Stunden umkehrt. Der nach Süden setzende Strom heißt örtlich „scendente“, der nach Norden setzende „montante“. Nach Messungen des Ozeanographen Mosetti (1988 und 1995) erreicht der Strom in Spitzen bis zu 20 km/h, also knapp 11 kn; am Nordeingang der Meerenge zwischen Ganzirri und Punta Pezzo ist der Strom besonders kräftig. Läuft der scendente gegen starken Scirocco oder Ostro, kann eine steile See von mehr als 3 m entstehen. Kenterzeiten und Stromstärken für die Planung stehen in den Gezeiten- und Stromtafeln des IIM.

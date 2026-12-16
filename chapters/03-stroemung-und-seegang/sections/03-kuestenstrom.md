@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Küstenstrom vor Latium, an der Tibermündung und entlang der tyrrhenischen Küste.
+Der Abschnitt beschreibt den Küstenstrom von Latium bis Vibo Valentia.
 
 ## Kurzbeschreibung
 
-Küstenstrom vor Latium, an der Tibermündung und entlang der tyrrhenischen Küste.
+Schwacher Strom nach NW vor Latium; Flussstrom an der Tibermündung bis 6 bis 7 kn; Tag- und Nachtstrom bei Torre Annunziata; Strom vor Vibo Valentia Marina.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt. Belege: Pub. 131 (2025) Abschn. 13.15, 13.34, 13.69. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 
@@ -27,8 +29,6 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 
 Der Strom läuft an der Küste Latiums meist nach NW, parallel zum Ufer. Er ist schwach, nimmt aber bei Südost zu. Bei Civitavecchia folgt er dem Wind und setzt meist schwach nach NW.
 
-Vor der Tibermündung (Fiumara Grande) und vor dem Canale di Fiumicino drückt der vorherrschende Südwind den Flussstrom deutlich nach NNW. Er kann nach den NGA-Unterlagen 6 bis 7 kn erreichen. Bei frischem Südwind ist die Grenze zwischen gelblichem Flusswasser und blauem Meer gut zu sehen. Nachts und bei frischem NE ist die Küstenfahrt hier wegen Untiefen und unregelmäßiger Ströme mit Vorsicht zu planen.
+Vor der Tibermündung (Fiumara Grande) und vor dem Canale di Fiumicino drückt der vorherrschende Südwind den Flussstrom deutlich nach NNW; er kann 6 bis 7 kn erreichen. Bei frischem Südwind ist die Grenze zwischen gelblichem Flusswasser und blauem Meer gut zu sehen. Nachts und bei frischem NE verlangen Untiefen und unregelmäßige Ströme hier Vorsicht.
 
-Zwischen der Sarno-Mündung und Torre Annunziata setzt der Strom nachts nach NW mit 1 bis 1,5 kn; bei frischem Ost wird er stärker. Tagsüber kehrt der Seewind ihn nach E um. Vor Vibo Valentia Marina laufen die Ströme mit der Küste und stehen unter dem Einfluss der Straße von Messina; vor der Einfahrt erreichen sie zeitweise 1 kn.
-
-Die Angaben stehen in der 19. Auflage 2025 (dem entsprechenden Abschnitt, 13.15, 13.34 und 13.69).
+Zwischen der Sarno-Mündung und Torre Annunziata setzt der Strom nachts nach NW mit 1 bis 1,5 kn; bei frischem Ost wird er stärker. Tagsüber kehrt der Seewind ihn nach O um. Vor Vibo Valentia Marina laufen die Ströme mit der Küste und stehen unter dem Einfluss der Straße von Messina; vor der Einfahrt erreichen sie zeitweise 1 kn.

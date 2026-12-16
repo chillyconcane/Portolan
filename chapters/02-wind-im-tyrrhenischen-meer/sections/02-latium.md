@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Windregime bei Civitavecchia, im Golf von Gaeta und an der Küste Latiums.
+Der Abschnitt beschreibt die Winde an der Küste Latiums.
 
 ## Kurzbeschreibung
 
-Windregime bei Civitavecchia, im Golf von Gaeta und an der Küste Latiums.
+Südost bei Civitavecchia, Land- und Seewind im Sommer; jahreszeitlicher Wechsel im Golf von Gaeta, Garigliano aus NE, Brandung bei SE bis SSW.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geprüft. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die im Abschnitt genannten Wetterquellen.
 

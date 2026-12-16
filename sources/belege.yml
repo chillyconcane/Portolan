@@ -1,0 +1,90 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.3 bis 13.81
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Golf von Neapel und Salerno: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.31, 13.33–13.35, 13.46
+  certainty: likely
+  sections:
+  - sec-02-03-golf-von-neapel-und-salerno
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Wetterzeichen an der Meerenge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.79
+  certainty: likely
+  sections:
+  - sec-02-05-wetterzeichen-an-der-meerenge
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Carrobio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.81, S. 340, PDF-S. 347
+  certainty: likely
+  sections:
+  - sec-03-02-carrobio
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Küstenstrom: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.15, 13.34, 13.69
+  certainty: likely
+  sections:
+  - sec-03-03-kuestenstrom
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Pontinische Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.19, 13.20
+  certainty: likely
+  sections:
+  - sec-03-04-pontinische-inseln
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Leuchtfeuer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9380, 9652
+  certainty: confirmed
+  sections:
+  - sec-04-02-leuchtfeuer
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Verkehrstrennungsgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.12, 13.33, 13.77
+  certainty: likely
+  sections:
+  - sec-04-03-verkehrstrennungsgebiete
+- id: bel-0009
+  src: src-nga-pub140-2025
+  claim: 'Verkehrstrennungsgebiete: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-verkehrstrennungsgebiete
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Funk: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.77 ersetzt
+  certainty: likely
+  sections:
+  - sec-04-06-funk
+- id: bel-0011
+  src: src-nga-pub140-2025
+  claim: 'Einreise: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-04-einreise
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Meeresschutzgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.19, 13.20, 13.22, 13.32, 13.49, 13.50, 13.56, 13.66
+  certainty: likely
+  sections:
+  - sec-06-01-meeresschutzgebiete
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Sperrgebiete und Hindernisse: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.21, 13.22, 13.49, 13.50, 13.56, 13.77
+  certainty: likely
+  sections:
+  - sec-06-03-sperrgebiete-und-hindernisse

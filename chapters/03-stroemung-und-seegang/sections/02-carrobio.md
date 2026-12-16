@@ -13,18 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt den Carrobio bei Reggio Calabria: Wasserstandsschwankungen, Ursache und Vorzeichen.
+Der Abschnitt beschreibt den Carrobio bei Reggio Calabria.
 
 ## Kurzbeschreibung
 
-Der Carrobio bei Reggio Calabria: Wasserstandsschwankungen, Ursache und Vorzeichen.
+Plötzliche Wasserstandsschwankungen um 1 m, Ursache und Vorzeichen, Folgen für Festmacher.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt. Beleg: Pub. 131 (2025) Abschn. 13.81, S. 340, PDF-S. 347. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 
 ## Manuskript
 
-An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt in kurzen Abständen um etwa 1 m. Die NGA-Unterlagen führt ihn auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend dunkelblauer Himmel und tiefer Luftdruck.
+An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt plötzlich um etwa 1 m. Er geht auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend schwarzblauer Himmel und tiefer Luftdruck.
 
-Für die Praxis ist der Carrobio vor allem ein Warnzeichen: Der Wasserstand ändert sich ohne regelmäßige Gezeit, und in den kurzen Phasen starker Bewegung können Festmacher und Passerelle unter Spannung geraten. Die NGA-Unterlagen nennt keine verlässliche Vorhersage; wer die Anzeichen bemerkt, sollte den Liegeplatz kontrollieren und den Bootsverkehr im Hafen beobachten. Die Erscheinung tritt nicht jeden Tag auf und ist von der Wetterlage abhängig.
+Da sich der Wasserstand ohne regelmäßige Gezeit ändert, können Festmacher und Passerelle unter Spannung geraten. Wer die Anzeichen bemerkt, kontrolliert den Liegeplatz.

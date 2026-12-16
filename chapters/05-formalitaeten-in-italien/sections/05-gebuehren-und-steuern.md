@@ -13,16 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Luxussteuer, Liegegebühren und die Quellenlage zu weiteren Abgaben.
+Der Abschnitt nennt Abgaben und Gebühren für ausländische Sportboote.
 
 ## Kurzbeschreibung
 
-Luxussteuer, Liegegebühren und die Quellenlage zu weiteren Abgaben.
+Luxussteuer nur für Eigner mit Wohnsitz in Italien; Liegegebühren der Hafenbehörden.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Sätze über nicht gefundene Angaben entfernt (Befund). Keine Freigabe.
 
 Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-Rechtsakte und Verbandsangaben.
 
 ## Manuskript
 
-Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu finden; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC). Die Liegegebühren in staatlichen Häfen waren nicht gesammelt zu ermitteln; sie legt die jeweilige Hafenbehörde fest.
+Die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC). Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest, in Marinas der Betreiber.

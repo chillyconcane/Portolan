@@ -1,0 +1,72 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-grundlagen-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-05-wetterzeichen-an-der-meerenge
+  art: fakt
+  schweregrad: gering
+  befund: Allgemeine Windstatistik für das mittlere und südliche Tyrrhenische Meer und Häufigkeit sommerlicher Mistrallagen
+    fehlen.
+  richtung: Klimadaten (z. B. Aeronautica Militare, Mittelmeer-Handbuch) auswerten.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gezeiten- und Stromtafeln des IIM für die Straße von Messina nicht ausgewertet; Kenterzeiten und Stromstärken fehlen
+    im Text.
+  richtung: Stromtafeln des IIM beschaffen und Kernangaben übernehmen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-04-seekarten
+  art: fakt
+  schweregrad: gering
+  befund: Nummern der IIM-Übersichtskarten für Latium, Golf von Neapel und Kalabrien nicht sicher zugeordnet; keine Angabe
+    zu einer Sportbootserie.
+  richtung: Katalog des IIM direkt prüfen und Tabelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-05-wetterberichte
+  art: fakt
+  schweregrad: mittel
+  befund: Meteomar auf UKW-Kanal 68 nur aus Sekundärquellen belegt; Sendezeiten der Küstenfunkstellen und Guardia Costiera
+    fehlen.
+  richtung: Amtliche Angaben im IIM-Funkdienstverzeichnis (Radioservizi, Teil II) prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-06-funk
+  art: fakt
+  schweregrad: gering
+  befund: Hinweise auf Kontrollen und Bußgelder gegen Yachten ohne Meldung bei Messina Traffic stammten aus Seglerberichten
+    und sind entfernt.
+  richtung: Mit amtlicher Quelle (Capitaneria Messina, Ordinanza) klären, ob Meldung für Sportboote verlangt wird.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-behoerden
+  art: fakt
+  schweregrad: gering
+  befund: Abstandsregeln der Badeverordnungen nur allgemein; Fundstellen der Ordinanze der Capitanerie im Revier fehlen.
+  richtung: Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sammeln.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-04-einreise
+  art: fakt
+  schweregrad: mittel
+  befund: Verhältnis von Constituto (Angabe 2024) und ADM-Rundschreiben 11/2026 ungeklärt; besondere Regeln für Yachtcrews
+    ohne EU-Pass nicht belegt.
+  richtung: Bei ADM bzw. Capitaneria klären.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-05-gebuehren-und-steuern
+  art: fakt
+  schweregrad: gering
+  befund: Jährliche Abgaben für ausländische Sportboote und Liegegebühren staatlicher Häfen nicht gesammelt.
+  richtung: Aktuelle Gebührenordnungen ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-06-02-heutige-meeresschutzgebiete
+  art: fakt
+  schweregrad: gering
+  befund: 'Offen: Inkrafttreten der Durchführungsbestimmungen Castellabate, Disciplinare Infreschi 2026, Regeln für Sportboote
+    im Parco sommerso di Gaiola; Angaben Regno di Nettuno und Punta Campanella teils automatisch ausgewertet.'
+  richtung: Reglements der Verwaltungen direkt prüfen.
+  status: offen
