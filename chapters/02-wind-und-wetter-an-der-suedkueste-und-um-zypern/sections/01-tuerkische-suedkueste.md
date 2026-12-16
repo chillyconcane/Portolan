@@ -21,6 +21,8 @@ Jahreszeitliche Windrichtungen, örtliche Ablenkung, Golf von İskenderun, Mersi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Text geprüft, gegen die Neuausgabe (`src-nga-pub132-2026`) ohne Änderung. Belege: Pub. 132 (2020) Abschn. 5.1, S. 87; 5.4, S. 87; 5.5, S. 87; 5.13, S. 91; 5.22, S. 96; 5.31, S. 99. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.1, 5.4, 5.5, 5.13, 5.22, 5.31. Offen (Nachlauf): Fallböen am Kap Gelidonya und am Kap Anamur; genaue Reichweite des Meltem.
 
 ## Manuskript

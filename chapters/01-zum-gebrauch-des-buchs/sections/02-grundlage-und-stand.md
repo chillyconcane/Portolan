@@ -21,14 +21,12 @@ NGA-Unterlagen, Leuchtfeuerverzeichnis, ergänzende Quellen, Umgang mit älteren
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Redaktionsstand und Positionshinweis ins Vorwort verschoben; Ausgaben nach NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) und Pub. 113 (Nov. 2025) Nr. 20616 nachgetragen. Keine Freigabe.
+
 Abgleich der Grundlagenangaben gegen Pub. 132 (16. Aufl. 2020, berichtigt bis 2024); List of Lights in der vorliegenden Ausgabe nur als ältere Grundlage. Offene Punkte im Bericht editorial/initialisierung-lykien-und-zypern-grundlagen.yml.
 
 ## Manuskript
 
-Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Eastern Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 132, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Für Seezeichen dient die List of Lights, Pub. 113, in der vorliegenden Ausgabe. Beide Werke sind für die Berufsschifffahrt gedacht; Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und sind aus amtlichen Stellen, Betreiberseiten und Revierportalen ergänzt.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Eastern Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 132, 16. Auflage 2020, berichtigt bis April 2024, abgeglichen mit der 17. Auflage vom Oktober 2026. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025. Beide Werke sind für die Berufsschifffahrt gedacht; Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und sind aus amtlichen Stellen, Betreiberseiten und Revierportalen ergänzt.
 
-Die NGA-Unterlagen beschreiben den Zustand ihrer Ausgabe. Wo eine Angabe nur dort belegt ist und keine neuere Bestätigung vorliegt, ist sie mit diesem Stand zu lesen. Veränderliche Angaben – Gebühren, Verfahren, Öffnungszeiten, Schutzgebietsgrenzen – sind an der jeweils zuständigen Stelle zu prüfen. Neuere Angaben aus der Nachrecherche tragen ihre eigene Quelle und ihren Stand.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben. Abweichende Prüfstände einzelner Angaben sind am Inhalt kenntlich gemacht.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Veränderliche Angaben wie Gebühren, Verfahren, Öffnungszeiten und Schutzgebietsgrenzen tragen im Text ihren Stand und sind vor der Fahrt bei der zuständigen Stelle zu prüfen.

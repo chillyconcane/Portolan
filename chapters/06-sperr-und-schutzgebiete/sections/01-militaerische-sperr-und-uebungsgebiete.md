@@ -21,6 +21,8 @@ U-Boot-Übungen um Zypern und im Golf von Antalya, Episkopi, britische Hoheitsge
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferate aus dem Text genommen. Belege: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Turkey und Cyprus; Pub. 132 (2020) Abschn. 4.1, S. 73; 5.31, S. 99. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 4.10, 5.22, 5.31. Offen (Nachlauf): heutige Sperr- und Übungsgebiete, auch vor Nordzypern.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Türkei PDF-S. 750, 752–753, 763 (Schieß- und Übungsgebiete, Ankündigung, U-Boot-Licht) und Zypern PDF-S. 206 (U-Boot-Gebiet vor Kap Kormakiti). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
@@ -35,4 +37,4 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 4.10, 5.22,
 
 Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten werden über Nachrichten für Seefahrer und Navtex bekanntgegeben. Navigationswarnungen verbreiten die Navtex-Sender Antalya und Zypern.
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt vor der türkischen Südküste eine Reihe nummerierter Schieß- und Übungsgebiete, unter anderem vor Marmaris (A-093, A-80), vor dem Golf von Fethiye (A-091), im und südlich des Golfs von Antalya (A-64 bis A-68, A-79), nördlich von Zypern (A-69), vor Mersin (A-70 bis A-72) und im Golf von İskenderun (A-76). Übungen werden nach dem Handbuch mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute. Vor Zypern nennt das Handbuch als häufiges U-Boot-Übungsgebiet die See etwa 23 sm nordnordwestlich von Kap Kormakiti.
+Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (Stand 2026), unter anderem vor Marmaris (A-093, A-80), vor dem Golf von Fethiye (A-091), im und südlich des Golfs von Antalya (A-64 bis A-68, A-79), nördlich von Zypern (A-69), vor Mersin (A-70 bis A-72) und im Golf von İskenderun (A-76). Übungen werden mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute. Vor Zypern üben U-Boote häufig etwa 23 sm nordnordwestlich von Kap Kormakiti.

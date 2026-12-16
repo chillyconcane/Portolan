@@ -21,6 +21,8 @@ Göcek mit Bojenpflicht ab 2026, Lara-Toxeftra und Akamas auf Zypern, offene Sch
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferat aus dem Text genommen, Meeresschutzgebiete nach der Neuausgabe ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.1; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Cyprus. Keine Freigabe.
+
 Fachabgleich gegen Hürriyet Daily News (22.2.2026), Yachting Magazine (16.2.2026), Cyprus Mail (16.5.2025), Europarat/Berner Konvention (Akamas). Offen (Nachlauf): Grenzen und Regeln der Schutzgebiete Kaş-Kekova, Patara und Köyceğiz-Dalyan.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Zypern PDF-S. 206 (Meeresreservate). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
@@ -39,4 +41,4 @@ Im Schutzgebiet Lara-Toxeftra an der Westküste nisten Meeresschildkröten. Vom 
 
 ### Meeresreservate vor der Südküste Zyperns
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt drei Meeresreservate: südöstlich von Paphos bei etwa 34°42,9′N 32°27,0′E, in der Akrotiri-Bucht östlich und südöstlich von Limassol bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E sowie westlich und nordwestlich von Kap Greco. Welche Regeln dort für Ankern und Fischen gelten, sagt das Handbuch nicht; das ist vor dem Ankern bei der Fischereibehörde oder der Hafenbehörde zu erfragen, die Grenzen zeigt die Seekarte.
+Die Republik Zypern hat zahlreiche Meeresschutzgebiete eingerichtet, deren Regeln je Zone verschieden sind (Stand 2026). Vor der Südküste liegen unter anderem drei Meeresreservate: südöstlich von Paphos bei etwa 34°42,9′N 32°27,0′E, in der Akrotiri-Bucht östlich und südöstlich von Limassol bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E sowie westlich und nordwestlich von Kap Greco. Welche Regeln dort für Ankern und Fischen gelten, ist vor dem Ankern bei der Fischereibehörde oder der Hafenbehörde zu erfragen, die Grenzen zeigt die Seekarte.

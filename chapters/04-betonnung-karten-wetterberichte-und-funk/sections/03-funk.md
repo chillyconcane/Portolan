@@ -21,8 +21,10 @@ UKW-Erreichbarkeit, Lotsenpflicht in Marmaris und Famagusta, VTS Limassol.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Lotsenpflicht Marmaris nach der Neuausgabe berichtigt (vorher 150 BRZ), Aksaz und Limassol ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 4.6, 4.12, 5.31, 5.33; Pub. 132 (2020) Abschn. 4.12, S. 80. Keine Freigabe.
+
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.6, 4.12, 5.34.
 
 ## Manuskript
 
-Lotsen und Hafenbehörden der großen Häfen sind über UKW erreichbar, in Marmaris etwa auf Kanal 14 oder 16. Lotsenpflicht besteht in Marmaris für ausländische Schiffe über 150 BRZ (Bruttoraumzahl); die meisten Yachten liegen darunter. In Famagusta ist der Lotse für alle Schiffe über 300 BRZ vorgeschrieben; er ist auf Kanal 6 oder 16 zu erreichen. Limassol hat einen Verkehrsdienst (VTS).
+Lotsen und Hafenbehörden der großen Häfen sind über UKW erreichbar. In Marmaris ruft man den Lotsen eine Stunde vor Ankunft auf Kanal 14 oder 16; Lotsenpflicht besteht dort für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) und für türkische ab 1.000 BRZ (Stand 2026), Yachten liegen meist darunter. Im Marinestützpunkt Aksaz östlich von Marmaris hören die Lotsen auf UKW 6, 14, 16 und 67 und werden auf Kanal 6 als „Aksaz Control“ gerufen. In Famagusta (Gazimağusa) ist der Lotse für alle Schiffe über 300 BRZ vorgeschrieben und auf Kanal 6 oder 16 zu erreichen. Limassol hat einen Verkehrsdienst (VTS); die Hafenkontrolle hört auf UKW 10 und 16, die Lotsen auf Kanal 10.
