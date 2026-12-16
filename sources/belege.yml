@@ -1,0 +1,32 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2026
+  claim: 'Grundlage und Stand: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-grundlage-und-stand
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Kafireas-Straße und Kea-Straße: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-kafireas-strasse-und-kea-strasse
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Leuchtfeuer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14992
+  certainty: confirmed
+  sections:
+  - sec-04-02-leuchtfeuer
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Funk: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-05-funk
+- id: bel-0005
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
