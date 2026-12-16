@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Einfahrt in den Golf von Fethiye, die Inseln und die Gefahren in den inneren Teilen.
+Den Golf von Fethiye mit Einfahrt, Peksimet Adası, dem İblis Burnu und dem Inselgewirr der Westseite beschreiben.
 
 ## Kurzbeschreibung
 
-Golf von Fethiye zwischen Ilbız Burnu und Kurdoğlu Burnu.
+Weite Einfahrt zwischen İblis Burnu und Kurdoğlu Burnu, innen viele Inseln und Gefahren; Peksimet Adası mit Feuer; Westseite mit Inseln, Untiefen und tiefen Passagen; Karacaören-Felsen mit Kardinalzeichen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.26, S. 108; 5.27, S. 108–109. Feuer Pub. 113 (Nov. 2025) Nr. 20528, 20532, 20558. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Fethiye (Fethiye Körfezi) wird zwischen Ilbız Burnu und Kurdoğlu Burnu, 8,5 sm westnordwestlich, eingefahren. Die Tiefen im Eingang sind groß und klar; die inneren Teile sind von zahlreichen Inseln durchsetzt, und auf dem Weg dorthin liegen versenkte Gefahren. Die Ostküste zwischen Ilbız Burnu und Şahin Burnu, 5 sm nordnordöstlich, ist von zwei kleinen offenen Buchten eingeschnitten, hinter denen hohe, bold aufragende Klippen stehen. Kurdoğlu Burnu, der Westeingang, ist von Felsen gesäumt; er ist der Südausläufer einer rauen Halbinsel, die sich nördlich zum 472 m hohen Kapu Dağ erhebt.
+Der Golf von Fethiye (Fethiye Körfezi, 36°40′N 29°00′E) öffnet sich zwischen dem İblis Burnu und dem Kurdoğlu Burnu, 8,5 sm westnordwestlich. In der Einfahrt ist das Wasser tief und frei, der innere Teil ist dagegen voller Inseln, und an der Nord- und Westseite liegen Gefahren unter Wasser.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### İblis Burnu
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der hohe İblis Burnu (Ilbız Burnu, 36°33′N 29°01′E), das Westende einer unregelmäßig geformten Halbinsel, ist die östliche Eingangsspitze; sein Gittermast zeigt Fl(2) W 5s, 23 m, 10 sm (Stand 2025). Südlich davor liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s (Stand 2025). Zwischen dem İblis Burnu und dem Şahin Burnu, 5 sm nordnordöstlich, schneiden zwei kleine offene Buchten vor hohen Kliffs ein; der Vorsprung zwischen ihnen steigt zu einem auffälligen, 529 m hohen Gipfel an.
+
+### Kurdoğlu Burnu
+
+Der Kurdoğlu Burnu, die westliche Eingangsspitze, hat vorgelagerte Felsen; er ist das Südende einer rauen Halbinsel, die nördlich zum 472 m hohen Kapu Dağ ansteigt. Von dort bis zu einer Spitze 5,2 sm nordöstlich ist der Westseite des Golfs ein Gewirr aus Inseln und Untiefen mit tiefen Passagen vorgelagert.
+
+### Peksimet Adası
+
+Das 26 m hohe, steile Inselchen Peksimet Adası (36°34′N 28°50′E) liegt 1,7 sm südwestlich des Kurdoğlu Burnu; zwischen ihm und dem Festland sind die Tiefen unregelmäßig. Ein weißer Betonturm zeigt Fl W 10s, 35 m, 12 sm (Stand 2025).

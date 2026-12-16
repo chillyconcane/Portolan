@@ -1,131 +1,282 @@
 places:
 - id: pl-marmaris
-  name: "Marmaris"
-  kind: "Stadt und Hafen"
-  short: "Stadt am Kopf der Bucht von Marmaris mit Hafen und Marina."
+  name: Marmaris
+  kind: Stadt und Hafen
+  short: Stadt am Kopf der Bucht von Marmaris mit Hafen und Marina.
   position:
     lat: 36.8523
     lon: 28.2743
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-marmaris]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-marmaris
 - id: pl-turunc
-  name: "Turunç"
-  kind: "Bucht"
-  short: "Bucht südlich der Bucht von Marmaris."
+  name: Turunç
+  kind: Bucht
+  short: Bucht südlich der Bucht von Marmaris.
   position:
     lat: 36.7729
     lon: 28.2467
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
 - id: pl-kumlubuek
-  name: "Kumlubük"
-  kind: "Bucht"
-  short: "Bucht südlich der Bucht von Marmaris."
+  name: Kumlubük
+  kind: Bucht
+  short: Bucht südlich der Bucht von Marmaris.
   position:
     lat: 36.7469
     lon: 28.2697
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
 - id: pl-ciftlik
-  name: "Çiftlik"
-  kind: "Bucht"
-  short: "Bucht südlich der Bucht von Marmaris."
+  name: Çiftlik
+  kind: Bucht
+  short: Bucht südlich der Bucht von Marmaris.
   position:
     lat: 36.7169
-    lon: 28.2370
+    lon: 28.237
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "Ortsteil Çiftlik; Zuordnung nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+    note: Ortsteil Çiftlik; Zuordnung nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
 - id: pl-icmeler
-  name: "İçmeler"
-  kind: "Bucht"
-  short: "Bucht südlich der Bucht von Marmaris."
+  name: İçmeler
+  kind: Bucht
+  short: Bucht südlich der Bucht von Marmaris.
   position:
     lat: 36.8013
     lon: 28.2314
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-buchten-suedlich-von-marmaris]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-buchten-suedlich-von-marmaris
 - id: pl-ekincik
-  name: "Ekincik"
-  kind: "Bucht"
-  short: "Bucht mit Marina zwischen Marmaris und Fethiye."
+  name: Ekincik
+  kind: Bucht
+  short: Bucht mit Marina zwischen Marmaris und Fethiye.
   position:
     lat: 36.8326
     lon: 28.5506
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-ekincik-und-my-marina]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-ekincik-und-my-marina
 - id: pl-dalyan
-  name: "Dalyan"
-  kind: "Delta"
-  short: "Delta mit Kaunos im Hinterland des Köyceğiz Limanı."
+  name: Dalyan
+  kind: Delta
+  short: Delta mit Kaunos im Hinterland des Köyceğiz Limanı.
   position:
-    lat: 36.8350
+    lat: 36.835
     lon: 28.6424
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-dalyan-delta]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-dalyan-delta
 - id: pl-baba-adasi
-  name: "Baba Adası"
-  kind: "Insel"
-  short: "Insel mit Feuer westlich von Fethiye."
-  sections: [sec-02-04-baba-adasi-und-kursunlu]
+  name: Baba Adası
+  kind: Insel
+  short: Insel mit Feuer westlich von Fethiye.
+  sections:
+  - sec-02-04-baba-adasi-und-kursunlu
   position:
     lat: 36.6936
     lon: 28.6945
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kursunlu
-  name: "Kurşunlu"
-  kind: "Ort"
-  short: "Ort an der Küste bei Baba Adası."
-  sections: [sec-02-04-baba-adasi-und-kursunlu]
+  name: Kurşunlu
+  kind: Ort
+  short: Ort an der Küste bei Baba Adası.
+  sections:
+  - sec-02-04-baba-adasi-und-kursunlu
 - id: pl-goecek
-  name: "Göcek"
-  kind: "Ort und Marina"
-  short: "Ort am Nordostufer des Golfs von Fethiye."
+  name: Göcek
+  kind: Ort und Marina
+  short: Ort am Nordostufer des Golfs von Fethiye.
   position:
     lat: 36.7537
     lon: 28.9423
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-02-goecek]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-02-goecek
 - id: pl-skopea-limani
-  name: "Skopea Limanı"
-  kind: "Bucht"
-  short: "Bucht an der Westseite des Golfs von Fethiye."
-  sections: [sec-03-03-skopea-limani-und-zwoelf-inseln]
+  name: Skopea Limanı
+  kind: Bucht
+  short: Bucht an der Westseite des Golfs von Fethiye.
+  sections:
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
 - id: pl-fethiye
-  name: "Fethiye"
-  kind: "Stadt und Hafen"
-  short: "Hafenstadt an der Südostseite des Golfs."
+  name: Fethiye
+  kind: Stadt und Hafen
+  short: Hafenstadt an der Südostseite des Golfs.
   position:
     lat: 36.6221
     lon: 29.1153
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-03-04-fethiye]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-03-04-fethiye
+- id: pl-kadirga-burnu
+  name: Kadırga Burnu
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.73167
+    lon: 28.30167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20496 (36°43,9′N 28°18,1′E)"
+- id: pl-yildiz-adasi
+  name: Yıldız Adası
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.815
+    lon: 28.26333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20501 (Nordwestspitze, 36°48,9′N 28°15,8′E)"
+- id: pl-keci-adasi
+  name: Keçi Adası
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.79833
+    lon: 28.26
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20500 (Inselchen vor der Südspitze, 36°47,9′N 28°15,6′E)"
+- id: pl-karaagac-limani
+  name: Karaağaç Limanı
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.83333
+    lon: 28.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.31, S. 99, PDF-S. 105: 36°50''N., 28°27''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-yilancik-adasi
+  name: Yılancık Adası
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.775
+    lon: 28.44833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20504 (36°46,5′N 28°26,9′E)"
+- id: pl-koeycegiz-limani
+  name: Köyceğiz Limanı
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 28.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.30, S. 99, PDF-S. 105: 36°48''N., 28°35''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-disbilmez-burnu
+  name: Disbilmez Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.7
+    lon: 28.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.30, S. 99, PDF-S. 105: 36°42''N., 28°38''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kaunos
+  name: Kaunos
+  kind: Ort
+  sections:
+  - sec-02-03-dalyan-delta
+- id: pl-akca-burun
+  name: Akça Burun
+  kind: Kap
+  sections:
+  - sec-02-04-baba-adasi-und-kursunlu
+- id: pl-iblis-burnu
+  name: İblis Burnu
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.545
+    lon: 29.01
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20528 (36°32,7′N 29°00,6′E); Pub. 132 (2026) Abschn. 5.26"
+- id: pl-kurdoglu-burnu
+  name: Kurdoğlu Burnu
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-peksimet-adasi
+  name: Peksimet Adası
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.56667
+    lon: 28.825
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20532 (36°34,0′N 28°49,5′E); Pub. 132 (2026) Abschn. 5.27"
+- id: pl-kizil-adalar
+  name: Kızıl Adalar
+  kind: Insel
+  sections:
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+  position:
+    lat: 36.65
+    lon: 29.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.28, S. 99, PDF-S. 105: 36°39''N., 29°03''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

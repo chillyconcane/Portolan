@@ -1,0 +1,707 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 49
+  uebereinstimmend: 8
+  ohne_periode: 0
+  abweichend: 5
+  ohne_kennung: 0
+  anderes_feuer: 15
+  nur_name: 21
+befunde:
+- id: fa-01
+  ort: Orak Adasi / Koyun Burnu
+  nr: '20236'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°55,5′N 28°01,5′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 39 m; Liste: Feuerhöhe 13 m, Bauwerk 7.9 m'
+- id: fa-02
+  ort: Orak Adasi / Koyun Burnu
+  nr: '20236'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°55,5′N 28°01,5′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 39 m; Liste: Feuerhöhe 30 m, Bauwerk 4.9 m'
+- id: fa-04
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Kadirga Burnu, near extremity
+  nr: '20496'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 36°43,9′N 28°18,1′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 39 m; Liste: Feuerhöhe 39 m, Bauwerk 11.9 m'
+- id: fa-06
+  ort: Kadirga Burnu, near extremity
+  nr: '20496'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 36°43,9′N 28°18,1′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: Kadirga Burnu, near extremity
+  nr: '20496'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 36°43,9′N 28°18,1′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 5s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 1,8, 100, 102, 16, 29, 337, 35, 46, 6, 7 m; Liste: Feuerhöhe 39 m, Bauwerk 11.9 m'
+- id: fa-08
+  ort: Kadirga Burnu, near extremity
+  nr: '20496'
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 36°43,9′N 28°18,1′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32, 556, 58, 8 m; Liste: Feuerhöhe 39 m, Bauwerk 11.9 m'
+- id: fa-09
+  ort: Icmeler
+  nr: '20500.5'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.Y. 5s
+    position: 36°48,1′N 28°14,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl Y 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-10
+  ort: Marmaris, S. breakwater
+  nr: '20502'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G.
+    position: 36°51,2′N 28°16,6′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: Marmaris, S. breakwater
+  nr: '20502'
+  abschnitt: sec-01-02-marmaris
+  liste:
+    kennung: Fl.G.
+    position: 36°51,2′N 28°16,6′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 305, 66 m; Liste: Feuerhöhe None m, Bauwerk 3.0 m'
+- id: fa-12
+  ort: Marmaris, S. breakwater
+  nr: '20502'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.G.
+    position: 36°51,2′N 28°16,6′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl Y 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe None m, Bauwerk 3.0 m'
+- id: fa-13
+  ort: Marmaris, S. breakwater
+  nr: '20502'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G.
+    position: 36°51,2′N 28°16,6′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: Marmaris, S. breakwater / N. breakwater
+  nr: '20502.1'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 36°51,1′N 28°16,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: Marmaris, S. breakwater / N. breakwater
+  nr: '20502.1'
+  abschnitt: sec-01-02-marmaris
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 36°51,1′N 28°16,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 305, 66 m; Liste: Feuerhöhe 8 m, Bauwerk 3.0 m'
+- id: fa-16
+  ort: Marmaris, S. breakwater / N. breakwater
+  nr: '20502.1'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 36°51,1′N 28°16,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: Marmaris, S. breakwater / Outer pier, head
+  nr: '20503.1'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R.
+    position: 36°50,9′N 28°17,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: Marmaris, S. breakwater / Outer pier, head
+  nr: '20503.1'
+  abschnitt: sec-01-02-marmaris
+  liste:
+    kennung: Fl.R.
+    position: 36°50,9′N 28°17,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 305, 66 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-19
+  ort: Marmaris, S. breakwater / Outer pier, head
+  nr: '20503.1'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R.
+    position: 36°50,9′N 28°17,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: Delikkaya Burnu
+  nr: '20506'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°49,8′N 28°25,6′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 39 m; Liste: Feuerhöhe 100 m, Bauwerk 6.1 m'
+- id: fa-21
+  ort: Delikkaya Burnu
+  nr: '20506'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°49,8′N 28°25,6′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Delikkaya Burnu
+  nr: '20506'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°49,8′N 28°25,6′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 5s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 1,8, 100, 102, 16, 29, 337, 35, 46, 6, 7 m; Liste: Feuerhöhe 100 m, Bauwerk 6.1 m'
+- id: fa-23
+  ort: Delikkaya Burnu
+  nr: '20506'
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°49,8′N 28°25,6′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32, 556, 58, 8 m; Liste: Feuerhöhe 100 m, Bauwerk 6.1 m'
+- id: fa-24
+  ort: Kargili Burnu
+  nr: '20510'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.W.
+    position: 36°51,8′N 28°26,5′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 39 m; Liste: Feuerhöhe 60 m, Bauwerk 6.1 m'
+- id: fa-25
+  ort: Kargili Burnu
+  nr: '20510'
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  liste:
+    kennung: Q.W.
+    position: 36°51,8′N 28°26,5′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: Kargili Burnu
+  nr: '20510'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.W.
+    position: 36°51,8′N 28°26,5′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 5s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 1,8, 100, 102, 16, 29, 337, 35, 46, 6, 7 m; Liste: Feuerhöhe 60 m, Bauwerk 6.1 m'
+- id: fa-27
+  ort: Kargili Burnu
+  nr: '20510'
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  liste:
+    kennung: Q.W.
+    position: 36°51,8′N 28°26,5′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32, 556, 58, 8 m; Liste: Feuerhöhe 60 m, Bauwerk 6.1 m'
+- id: fa-28
+  ort: Dalyan, on the islet
+  nr: '20516'
+  abschnitt: sec-02-03-dalyan-delta
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°47,9′N 28°35,6′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 35 m; Liste: Feuerhöhe 35 m, Bauwerk 6.1 m'
+- id: fa-29
+  ort: Ilbiz Burnu
+  nr: '20528'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°32,7′N 29°00,6′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,8, 100, 102, 16, 29, 337, 35, 46, 6, 7 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-30
+  ort: Ilbiz Burnu
+  nr: '20528'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°32,7′N 29°00,6′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 5s
+  - LFl W 10s
+  - Fl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 23, 26, 35, 472, 529 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-31
+  ort: Ilbiz Burnu
+  nr: '20528'
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°32,7′N 29°00,6′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: FETHIYE KORFEZI / Kizil Adalar
+  nr: '20536'
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°39,3′N 29°02,5′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 32 m; Liste: Feuerhöhe 32 m, Bauwerk 13.1 m'
+- id: fa-33
+  ort: FETHIYE KORFEZI / Pacariz Burnu
+  nr: '20538'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°38,5′N 29°06,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 5s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 1,8, 100, 102, 16, 29, 337, 35, 46, 6, 7 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'
+- id: fa-34
+  ort: FETHIYE KORFEZI / Pacariz Burnu
+  nr: '20538'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°38,5′N 29°06,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 5s
+  - LFl W 10s
+  - Fl W 10s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 23, 26, 35, 472, 529 m; Liste: Feuerhöhe 14 m, Bauwerk 7.9 m'
+- id: fa-35
+  ort: FETHIYE KORFEZI / Pacariz Burnu
+  nr: '20538'
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°38,5′N 29°06,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: FETHIYE KORFEZI / Breakwater, head
+  nr: '20550'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 46 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-37
+  ort: FETHIYE KORFEZI / Breakwater, head
+  nr: '20550'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: FETHIYE KORFEZI / Breakwater, head
+  nr: '20550'
+  abschnitt: sec-03-04-fethiye
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1.060, 14, 17 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-39
+  ort: FETHIYE KORFEZI / S. breakwater, head
+  nr: '20551'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 46 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-40
+  ort: FETHIYE KORFEZI / S. breakwater, head
+  nr: '20551'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-41
+  ort: FETHIYE KORFEZI / S. breakwater, head
+  nr: '20551'
+  abschnitt: sec-03-04-fethiye
+  liste:
+    kennung: Fl.G. 5s
+    position: 36°37,5′N 29°06,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1.060, 14, 17 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-42
+  ort: FETHIYE KORFEZI / Fethiye Limani
+  nr: '20551.1'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.Y. 3s
+    position: 36°37,4′N 29°06,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: FETHIYE KORFEZI / Fethiye Limani
+  nr: '20551.1'
+  abschnitt: sec-03-02-goecek
+  liste:
+    kennung: Iso.Y. 3s
+    position: 36°37,4′N 29°06,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl WR 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 12, 125, 15 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-44
+  ort: FETHIYE KORFEZI / Fethiye Limani
+  nr: '20551.1'
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  liste:
+    kennung: Iso.Y. 3s
+    position: 36°37,4′N 29°06,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 32 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-45
+  ort: FETHIYE KORFEZI / Fethiye Limani
+  nr: '20551.1'
+  abschnitt: sec-03-04-fethiye
+  liste:
+    kennung: Iso.Y. 3s
+    position: 36°37,4′N 29°06,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1.060, 14, 17 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-46
+  ort: FETHIYE KORFEZI / Gocek Adasi (Kizlan Ada)
+  nr: '20552'
+  abschnitt: sec-03-02-goecek
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°42,7′N 28°57,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl WR 3s
+  - Fl(2) W 10s
+  - Fl WR 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 125, 15 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-47
+  ort: FETHIYE KORFEZI / Gocek Limani, 1,152 meters 255° 30′ from pier
+  nr: '20556'
+  abschnitt: sec-03-02-goecek
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°45,1′N 28°55,3′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl WR 3s
+  - Fl(2) W 10s
+  - Fl WR 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 125, 15 m; Liste: Feuerhöhe 15 m, Bauwerk 6.1 m'
+- id: fa-48
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32, 556, 58, 8 m; Liste: Feuerhöhe 227 m, Bauwerk 9.1 m'
+- id: fa-49
+  ort: Baba Burnu
+  nr: '20648'
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°50,7′N 30°45,5′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32, 556, 58, 8 m; Liste: Feuerhöhe 35 m, Bauwerk 6.1 m'

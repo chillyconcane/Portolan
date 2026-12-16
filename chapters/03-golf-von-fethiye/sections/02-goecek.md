@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Lage von Göcek und benennt die offenen Punkte der Marinas.
+Göcek mit Zufahrt, Feuern und der Erzverladung im Koçek Limanı einordnen.
 
 ## Kurzbeschreibung
 
-Göcek am Nordostufer des Golfs von Fethiye.
+Göcek im Nordteil des Golfs mit Leitfeuer und Feuer auf Göcek Adası; Erzverladung im Koçek Limanı; Bojenpflicht in den Buchten des Schutzgebiets; Marina-Angaben noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5 und 18.1, gedruckte S. 93–94, PDF-S. 105–106. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.27, S. 108–109. Feuer Pub. 113 (Nov. 2025) Nr. 20552, 20556. Keine Freigabe.
 
 ## Manuskript
 
-Göcek liegt am Nordostufer des Golfs von Fethiye. Der Ort und seine Marinas sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb bleiben offen. In der Nähe liegt der Skopea Limanı, dessen Tiefen für einen Ankerplatz zu groß sind, und der Koçek Limanı mit einer Erzverladung. Wer Göcek anläuft, prüft die Zufahrt durch den Golf und die Bedingungen vor Ort.
+### Göcek
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Göcek liegt im Norden des Golfs von Fethiye. Auf Göcek Adası (Kızlan Ada, 36°42,7′N 28°57,0′E) zeigt ein weißer Gittermast Fl(2) W 10s, 12 m, 10 sm (Stand 2025). Die Zufahrt zum Hafen weist ein Sektorenfeuer Fl WR 3s, 15 m, 7/4 sm, dessen weißer Sektor von 314° bis 326° reicht (Stand 2025). Im Koçek Limanı, einer kleinen, geschützten Bucht in der inneren Nordwestecke des Golfs, liegt eine Erzverladung: Die Schiffe machen mit dem Heck an einem etwa 125 m langen Kai mit 9 bis 11 m Wassertiefe fest. In den ausgewiesenen Buchten des Schutzgebiets Fethiye-Göcek gilt Bojenpflicht statt Ankern; die Regeln stehen im Grundlagenband. Liegeplätze, Tiefen und Funk der Marinas von Göcek sind hier noch nicht beschrieben.

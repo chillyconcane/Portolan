@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Marmaris bis Fethiye": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
-  description: "Ostküste der Bozburun-Halbinsel ab Alobi Burnu, Bucht von Marmaris, Ekincik, Dalyan, Golf von Fethiye mit Göcek, Skopea Limanı und den Zwölf Inseln sowie Fethiye. West: Alobi Burnu; die Westseite der Halbinsel steht im Band Bozburun-Halbinsel und Datça der Serie Türkische Ägäis. Ost: Fethiye; Gemiler Adası und Ölüdeniz im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von der Bucht von Marmaris über Ekincik und Dalyan bis in den Golf von Fethiye mit Göcek und Skopea Limanı."
+  description_short: 'Die lykische Küste von Marmaris bis Fethiye: Bucht und Hafen Marmaris, Sperrgebiet Karaağaç, Köyceğiz Limanı mit Ekincik und Dalyan, Baba Adası und der Golf von Fethiye mit Göcek und Fethiye, mit Feuern, Ankerplätzen und Hafenregeln.'
+  description: 'Zwischen Marmaris und Fethiye wechseln weite, tiefe Buchten mit Sperrgebieten der Marine und dem Inselgewirr des Golfs von Fethiye. Der Band beschreibt die Einfahrt nach Marmaris durch East Pass und West Pass, Stadt, Kai und Ankerplätze, das gesperrte Karaağaç mit Aksaz, die Ankerplätze vor Delikada und den Weg nach Kaunos, die Landmarken bis zum Kurdoğlu Burnu, die Feuer im Golf von Fethiye, Göcek mit der Bojenpflicht, die Kızıl Adalar und den Hafen Fethiye mit seinen Ankerplätzen. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-bucht-von-marmaris
     public: true

@@ -1,0 +1,132 @@
+datum: '2026-12-15'
+quellcommit: 715ef82e1df31aae389a455171ffdf67b0b588d2
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kadirga-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bucht-von-marmaris/sections/01-ueberblick.md
+  ueberschrift: Kadırga Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yildiz-adasi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bucht-von-marmaris/sections/01-ueberblick.md
+  ueberschrift: Yıldız Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-keci-adasi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bucht-von-marmaris/sections/01-ueberblick.md
+  ueberschrift: Keçi Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marmaris
+  abschnitt: sec-01-02-marmaris
+  pfad: chapters/01-bucht-von-marmaris/sections/02-marmaris.md
+  ueberschrift: Marmaris
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-icmeler
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  pfad: chapters/01-bucht-von-marmaris/sections/03-buchten-suedlich-von-marmaris.md
+  ueberschrift: İçmeler
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-turunc
+  abschnitt: sec-01-03-buchten-suedlich-von-marmaris
+  pfad: chapters/01-bucht-von-marmaris/sections/03-buchten-suedlich-von-marmaris.md
+  ueberschrift: Turunç
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karaagac-limani
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/01-ueberblick.md
+  ueberschrift: Karaağaç Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yilancik-adasi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/01-ueberblick.md
+  ueberschrift: Yılancık Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koeycegiz-limani
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/01-ueberblick.md
+  ueberschrift: Köyceğiz Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-disbilmez-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/01-ueberblick.md
+  ueberschrift: Disbilmez Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ekincik
+  abschnitt: sec-02-02-ekincik-und-my-marina
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/02-ekincik-und-my-marina.md
+  ueberschrift: Ekincik
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kaunos
+  abschnitt: sec-02-03-dalyan-delta
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/03-dalyan-delta.md
+  ueberschrift: Kaunos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baba-adasi
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/04-baba-adasi-und-kursunlu.md
+  ueberschrift: Baba Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akca-burun
+  abschnitt: sec-02-04-baba-adasi-und-kursunlu
+  pfad: chapters/02-von-ekincik-bis-dalyan/sections/04-baba-adasi-und-kursunlu.md
+  ueberschrift: Akça Burun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iblis-burnu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-fethiye/sections/01-ueberblick.md
+  ueberschrift: İblis Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kurdoglu-burnu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-fethiye/sections/01-ueberblick.md
+  ueberschrift: Kurdoğlu Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-peksimet-adasi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-fethiye/sections/01-ueberblick.md
+  ueberschrift: Peksimet Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goecek
+  abschnitt: sec-03-02-goecek
+  pfad: chapters/03-golf-von-fethiye/sections/02-goecek.md
+  ueberschrift: Göcek
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skopea-limani
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  pfad: chapters/03-golf-von-fethiye/sections/03-skopea-limani-und-zwoelf-inseln.md
+  ueberschrift: Skopea Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kizil-adalar
+  abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
+  pfad: chapters/03-golf-von-fethiye/sections/03-skopea-limani-und-zwoelf-inseln.md
+  ueberschrift: Kızıl Adalar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fethiye
+  abschnitt: sec-03-04-fethiye
+  pfad: chapters/03-golf-von-fethiye/sections/04-fethiye.md
+  ueberschrift: Fethiye
+  ebene: 3
+  bezug: ausgearbeitet
