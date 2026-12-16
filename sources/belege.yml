@@ -1,0 +1,105 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Civitavecchia: Hafen und Zufahrten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.12, S. 300, 301, 302, PDF-S. 307, 308, 309
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Civitavecchia: Hafen und Zufahrten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9132, 9136, 9140, 9140.1
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-adsp-civitavecchia-sud-2026
+  claim: 'Civitavecchia: Hafen und Zufahrten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Riva di Traiano: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.13, S. 302, 303, PDF-S. 309, 310
+  certainty: likely
+  sections:
+  - sec-01-02-riva-di-traiano
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Riva di Traiano: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9154, 9154.5
+  certainty: confirmed
+  sections:
+  - sec-01-02-riva-di-traiano
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Von Santa Marinella bis Maccarese: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.13, 13.14, S. 302, 303, PDF-S. 309, 310
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Von Santa Marinella bis Maccarese: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9160, 9164
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Fiumicino und Ostia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.15, S. 303, 304, PDF-S. 310, 311
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Fiumicino und Ostia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9168, 9172, 9180
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Terminalgewässer und Verkehrsbereiche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.15, S. 303, 304, 305, PDF-S. 310, 311, 312
+  certainty: likely
+  sections:
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Terminalgewässer und Verkehrsbereiche: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9184, 9188
+  certainty: confirmed
+  sections:
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Von Ostia bis Anzio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.16, 13.17, S. 305, 306, PDF-S. 312, 313
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ostia bis Anzio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9192, 9196, 9200
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Nettuno und die Gefahren vor Anzio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.17, S. 305, 306, PDF-S. 312, 313
+  certainty: likely
+  sections:
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Nettuno und die Gefahren vor Anzio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9204, 9208
+  certainty: confirmed
+  sections:
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse

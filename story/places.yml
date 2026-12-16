@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-civitavecchia
   name: Civitavecchia
@@ -117,3 +114,80 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-capo-linaro
+  name: Capo Linaro
+  kind: Kap
+  sections:
+  - sec-01-02-riva-di-traiano
+  position:
+    lat: 42.03333
+    lon: 11.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.13, S. 302, PDF-S. 309: 42°02''N., 11°50''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ladispoli-und-palo
+  name: Ladispoli und Palo
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-torre-del-maccarese
+  name: Torre del Maccarese
+  kind: Turm
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-oelterminal-fiumicino
+  name: Ölterminal Fiumicino
+  kind: Terminal
+  sections:
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  position:
+    lat: 41.75167
+    lon: 12.15333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9188, S. 144, PDF-S. -: 41° 45.1'' N, 12° 09.2'' E. Punktzweck: Feuer Plattform
+      R1; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-verkehrszonen-vor-fiumicino
+  name: Verkehrszonen vor Fiumicino
+  kind: Seegebiet
+  sections:
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+- id: pl-kueste-bis-capo-d-anzio
+  name: Küste bis Capo d'Anzio
+  kind: Seegebiet
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-secche-di-tor-paterno
+  name: Secche di Tor Paterno
+  kind: Schutzgebiet
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.59833
+    lon: 12.33333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.16, S. 305, PDF-S. 312: 41°35.9''N, 12°20.0''E. Punktzweck: Übersichtspunkt; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-d-anzio
+  name: Capo d'Anzio
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.44667
+    lon: 12.62167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9192, S. 144, PDF-S. -: 41° 26.8'' N, 12° 37.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-gewaesser-vor-anzio-und-nettuno
+  name: Gewässer vor Anzio und Nettuno
+  kind: Seegebiet
+  sections:
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse
