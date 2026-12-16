@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Lage von Palamutbükü an der Südküste und das Wasserflugzeug-Betriebsgebiet südlich der Insel.
+Die Bucht Palamutbükü an der Südküste nennen und das Wasserflugzeuggebiet davor beschreiben.
 
 ## Kurzbeschreibung
 
-Palamutbükü an der Südküste der Datça-Halbinsel.
+Bucht an der Südküste der Halbinsel; Wasserflugzeuggebiet mit 0,5 sm Radius südlich von Palamutbükü Adası; Bucht selbst noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.14, S. 266–267 (Wasserflugzeuge). Bucht selbst nicht beschrieben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Palamutbükü liegt an der Südküste der Datça-Halbinsel. Südlich der vorgelagerten Insel Palamutbuku Adası (36°38′N 27°30′E) liegt ein Wasserflugzeug-Betriebsgebiet mit einem Radius von 0,5 sm; es ist beim Anlaufen zu meiden. Die Bucht selbst nicht beschrieben; Tiefen, Ankergrund und Liegeplätze sind nicht belegt und bleiben offen. Die Südküste liegt offen zur See.
+### Palamutbükü
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Palamutbükü liegt an der Südküste der Datça-Halbinsel, nach S offen. Südlich der Insel Palamutbükü Adası liegt ein Betriebsgebiet für Wasserflugzeuge mit 0,5 sm Radius um 36°38′N 27°30′E, das man beim Anlaufen meidet. Tiefen, Ankergrund und Liegeplätze in der Bucht sind hier noch nicht beschrieben.

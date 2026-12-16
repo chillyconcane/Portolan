@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Hisarönü an der Nordseite von Hisaronu Limanı mit der Mündung des Ergus Çayı und den Ruinen am Eren Dağı.
+Den Ort Hisarönü im Scheitel der Bucht beschreiben.
 
 ## Kurzbeschreibung
 
-Hisarönü an der Nordseite von Hisaronu Limanı.
+Dorf 2 sm NNW des Eren Dağı im Norden der Bucht Hisarönü Limanı; Mündung des Ergüz Çayı; Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Doppelung mit 2.4 gekürzt, falsche Angabe zur Einfahrt (zwischen Boz Burnu und Ince Burnu gilt für den Golf, nicht die Bucht) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.12, S. 266. Keine Freigabe.
 
 ## Manuskript
 
-Hisarönü liegt 2 sm nordnordwestlich des Eren Dağı an der Nordseite von Hisaronu Limanı. Die Bucht hat in allen Teilen Tiefen, die zum Ankern geeignet sind; eingefahren wird sie am Nordostende des Golfs zwischen Boz Burnu und Ince Burnu. Im Nordteil mündet der Ergus Çayı. 0,7 sm nordwestlich des Gipfels stehen die auffälligen Ruinen eines antiken Tempels und eines Theaters. Tiefen, Ankergrund und Liegeplätze am Ort sind nicht belegt und bleiben offen.
+### Hisarönü
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Das Dorf Hisarönü liegt 2 sm NNW des Eren Dağı am Nordufer der Bucht Hisarönü Limanı; in den Nordteil der Bucht mündet der Fluss Ergüz Çayı. Ankertiefen gibt es überall in der Bucht. Liegeplätze und Versorgung am Ort sind hier noch nicht beschrieben.

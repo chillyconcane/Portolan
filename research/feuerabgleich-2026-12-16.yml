@@ -1,0 +1,172 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 11
+  uebereinstimmend: 0
+  ohne_periode: 0
+  abweichend: 2
+  ohne_kennung: 3
+  anderes_feuer: 4
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 36 m; Liste: Feuerhöhe 30 m, Bauwerk 4.9 m'
+- id: fa-02
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-01-04-soeguet
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 14 m; Liste: Feuerhöhe 30 m, Bauwerk 4.9 m'
+- id: fa-04
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 104 m; Liste: Feuerhöhe 30 m, Bauwerk 4.9 m'
+- id: fa-05
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-03-05-knidos
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-06
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 36 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-07
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-01-04-soeguet
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 14 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-09
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 104 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-10
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-03-05-knidos
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-11
+  ort: Deveboynu Burnu
+  nr: '20452'
+  abschnitt: sec-03-05-knidos
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°41,2′N 27°21,8′E
+    feuerhoehe_m: 104
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null

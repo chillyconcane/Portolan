@@ -1,0 +1,94 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Alobi Burnu bis Boz Burnu: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20492
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Alobi Burnu bis Boz Burnu: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2026
+  claim: 'Bozukkale: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-bozukkale
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Serçe Limanı: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-serce-limani
+- id: bel-0005
+  src: src-nga-pub132-2026
+  claim: 'Söğüt: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-soeguet
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Sombeki Körfezi und Golf von Hisarönü: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20456, 20460
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Sombeki Körfezi und Golf von Hisarönü: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Bozburun: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-bozburun
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Orhaniye und Keçi Bükü: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-orhaniye-und-keci-buekue
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Hisarönü: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-hisaroenue
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Datça-Halbinsel: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20452
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Datça-Halbinsel: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Körmen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-koermen
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Palamutbükü: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-04-palamutbuekue
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Knidos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-05-knidos

@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Bucht Bozburun am Nordostende des Sombeki Körfezi.
+Die Bucht von Bozburun beschreiben und sagen, was über den Hafen noch fehlt.
 
 ## Kurzbeschreibung
 
-Bozburun (Bozburnu Limanı) am Nordostende des Sombeki Körfezi.
+Bucht am Nordostende des Sombeki-Golfs mit vorgelagerten Inselchen und engen Durchfahrten; kleine Häfen für Ortskundige; Hafen und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Satz zur Bebauung ohne Beleg gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.11, S. 266. Hafen, Tiefen und Liegeplätze nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Bozburun (Bozburnu Limanı) liegt am Nordostende des Sombeki Körfezi. Die Bucht ist von mehreren Inseln vorgelagert, zwischen denen enge Durchfahrten führen. Mehrere kleine Häfen liegen darin; sie werden nur von kleinen Fahrzeugen mit Ortskenntnis genutzt. Der Ort Bozburun ist an der Bebauung am Ufer zu erkennen. Tiefen, Ankergrund, Liegeplätze und die Zufahrt nicht beschrieben und bleiben offen. Wer den Hafen anlaufen will, prüft die Einfahrt bei Tageslicht und mit aktuellem Kartenstand.
+### Bozburun
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Bucht von Bozburun (Bozburnu Limanı) liegt am Nordostende des Sombeki-Golfs. Vor ihr liegen mehrere Inselchen mit engen Durchfahrten dazwischen; ohne Ortskenntnis fährt man hier mit Vorsicht und bei Tageslicht. Die kleinen Häfen in der Bucht nutzen kleine Fahrzeuge mit Ortskenntnis. Hafen, Tiefen, Ankergrund und Liegeplätze für Yachten sind hier noch nicht beschrieben.

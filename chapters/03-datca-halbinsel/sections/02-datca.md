@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Lage von Datça an der Nordküste der Halbinsel und benennt die offenen Punkte des Stadthafens.
+Den Ort Datça nennen und sagen, was über seinen Hafen noch fehlt.
 
 ## Kurzbeschreibung
 
-Datça an der Nordküste der Datça-Halbinsel.
+Ort an der Südküste der Halbinsel nördlich von Ince Burnu; Hafen, Liegeplätze, Abfertigung und Versorgung noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Lage berichtigt (bisher „Nordküste“, der Ort liegt an der Südküste zum Golf von Hisarönü, Ortsposition 36°44′N 27°41′E). Die Grundlage beschreibt den Hafen nicht; Grenzhafen nach Band 1 (5.1). Hafenangaben nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Datça liegt an der Nordküste der gleichnamigen Halbinsel zum Golf von Hisarönü. Der Stadthafen nicht beschrieben; Tiefen, Liegeplätze, Abfertigung und Versorgung sind nicht belegt und bleiben offen. Die Nordküste fällt zum Golf ab und ist überwiegend steil. Wer den Hafen anläuft, prüft die Einfahrt bei Tageslicht und mit aktuellem Kartenstand; Angaben zu Preisen und Kontakten ergänzt der Nachlauf.
+### Datça
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Ort Datça liegt an der Südküste der Halbinsel, wenige Meilen nördlich von Ince Burnu. Er ist Grenzhafen für die Einreise in die Türkei. Hafen, Tiefen, Liegeplätze, Abfertigung und Versorgung sind hier noch nicht beschrieben.

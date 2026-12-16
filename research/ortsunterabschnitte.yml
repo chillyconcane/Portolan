@@ -1,0 +1,114 @@
+datum: '2026-12-16'
+quellcommit: 9ebdc2a04e8f2b85b9bf8e7a400c0e051f21ff89
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-alobi-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/01-ueberblick.md
+  ueberschrift: Alobi Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bozukkale
+  abschnitt: sec-01-02-bozukkale
+  pfad: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/02-bozukkale.md
+  ueberschrift: Bozukkale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-serce-limani
+  abschnitt: sec-01-03-serce-limani
+  pfad: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/03-serce-limani.md
+  ueberschrift: Serçe Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sombeki-golf
+  abschnitt: sec-01-04-soeguet
+  pfad: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/04-soeguet.md
+  ueberschrift: Sombeki-Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-soeguet
+  abschnitt: sec-01-04-soeguet
+  pfad: chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/04-soeguet.md
+  ueberschrift: Söğüt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-hisaroenue
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-golf-von-hisaroenue/sections/01-ueberblick.md
+  ueberschrift: Golf von Hisarönü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ince-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-golf-von-hisaroenue/sections/01-ueberblick.md
+  ueberschrift: Ince Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bozburun
+  abschnitt: sec-02-02-bozburun
+  pfad: chapters/02-golf-von-hisaroenue/sections/02-bozburun.md
+  ueberschrift: Bozburun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-selimiye
+  abschnitt: sec-02-03-selimiye
+  pfad: chapters/02-golf-von-hisaroenue/sections/03-selimiye.md
+  ueberschrift: Selimiye
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-orhaniye
+  abschnitt: sec-02-04-orhaniye-und-keci-buekue
+  pfad: chapters/02-golf-von-hisaroenue/sections/04-orhaniye-und-keci-buekue.md
+  ueberschrift: Orhaniye
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-keci-buekue
+  abschnitt: sec-02-04-orhaniye-und-keci-buekue
+  pfad: chapters/02-golf-von-hisaroenue/sections/04-orhaniye-und-keci-buekue.md
+  ueberschrift: Keçi Bükü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hisaroenue
+  abschnitt: sec-02-05-hisaroenue
+  pfad: chapters/02-golf-von-hisaroenue/sections/05-hisaroenue.md
+  ueberschrift: Hisarönü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-datca-halbinsel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-datca-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Datça-Halbinsel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-deveboynu-burnu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-datca-halbinsel/sections/01-ueberblick.md
+  ueberschrift: Deveboynu Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-datca
+  abschnitt: sec-03-02-datca
+  pfad: chapters/03-datca-halbinsel/sections/02-datca.md
+  ueberschrift: Datça
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koermen
+  abschnitt: sec-03-03-koermen
+  pfad: chapters/03-datca-halbinsel/sections/03-koermen.md
+  ueberschrift: Körmen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palamutbuekue
+  abschnitt: sec-03-04-palamutbuekue
+  pfad: chapters/03-datca-halbinsel/sections/04-palamutbuekue.md
+  ueberschrift: Palamutbükü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-knidos
+  abschnitt: sec-03-05-knidos
+  pfad: chapters/03-datca-halbinsel/sections/05-knidos.md
+  ueberschrift: Knidos
+  ebene: 3
+  bezug: ausgearbeitet

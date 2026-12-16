@@ -12,20 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Datça-Halbinsel mit ihrer Westspitze Deveboynu Burnu, dem Feuer und dem Wasserflugzeug-Betriebsgebiet.
+Die Datça-Halbinsel mit ihrer Westspitze, den beiden Küsten und dem Wasserflugzeuggebiet beschreiben.
 
 ## Kurzbeschreibung
 
-Datça-Halbinsel mit Deveboynu Burnu und Palamutbuku Adası.
+Große, rötliche, bergige Halbinsel zwischen dem Golf von Gökova im N und dem Golf von Hisarönü im S; Westspitze Deveboynu Burnu mit hohem Feuer; Wasserflugzeuggebiet südlich von Palamutbükü Adası.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Falsche Lage der Küsten berichtigt (Nordküste liegt am Golf von Gökova, Südküste am Golf von Hisarönü); Feuerhöhe von „340 ft“ in Meter umgerechnet. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.12, S. 266; 18.14, S. 266–267 (Deveboynu Burnu, Wasserflugzeuge); 18.16, S. 267 (Golf von Gökova). Feuer Pub. 113 (Nov. 2025) Nr. 20452. Keine Freigabe.
 
 ## Manuskript
 
-Die Datça-Halbinsel (Reşadiye Yarımadası) bildet die Nordseite des Golfs von Hisarönü. Sie ist groß, rötlich gefärbt und trägt einen hohen Bergrücken in der Mitte. Ihre Westspitze ist Deveboynu Burnu bei 36°41′N 27°22′E: ein boldes Kap mit steilen Klippen, über einen niedrigen, schmalen Isthmus mit dem Festland verbunden; aus der Ferne wirkt es wie eine Insel. Das Feuer auf dem Kap zeigt Fl(2)W 10 s bei 340 ft Feuerhöhe und 12 sm Tragweite und ist von 315° bis 183° sichtbar (Pub. 113, November 2025). Südlich der Insel Palamutbuku Adası (36°38′N 27°30′E) liegt ein Wasserflugzeug-Betriebsgebiet mit 0,5 sm Radius. Die Nordküste fällt zum Golf von Hisarönü, die Südküste zur offenen See.
+### Datça-Halbinsel
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Datça-Halbinsel (Reşadiye Yarımadası) ist groß und rötlich und trägt einen hohen Bergrücken in der Mitte. Ihre Nordküste liegt am Golf von Gökova, ihre Südküste am Golf von Hisarönü und weiter westlich an der offenen See zwischen Kos und Symi. Die Südküste des Golfs von Gökova besteht aus einer Reihe kleiner Buchten zwischen niedrigen, felsigen Spitzen, die bei ablandigem Wind Schutz bieten.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Deveboynu Burnu
+
+Deveboynu Burnu (36°41′N 27°22′E), die Westspitze der Halbinsel, ist ein kühnes Kap mit steilen Kliffs, das über einen niedrigen, schmalen Isthmus mit dem Festland verbunden ist; aus der Ferne wirkt es wie eine Insel. Das Feuer steht auf einem auffälligen weißen Turm und ist von 315° bis 183° sichtbar. Zwischen dem Kap und Kap Agios Fokas auf Kos, 10,4 sm nördlich, führt die südliche Zufahrt in den Golf von Gökova.
+
+Deveboynu Burnu Feuer: Fl(2) W 10s, 104 m, 12 sm (Stand 2025).

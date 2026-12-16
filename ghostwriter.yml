@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Türkische Ägäis: Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos."   # ein Satz
-  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu; die Ostseite der Bozburun-Halbinsel mit der Bucht von Marmaris steht im Band „Marmaris bis Fethiye“ der Serie Lykien und Zypern. Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt die Ansteuerung, Buchten und Ankerplätze von Bozukkale über Serçe Limanı und Söğüt bis Bozburun, Selimiye, Orhaniye und Hisarönü sowie die Datça-Halbinsel mit Datça, Körmen, Palamutbükü und Knidos."          # ausführliche Beschreibung
+  description_short: 'Bozburun und Datça: von Alobi Burnu und Bozukkale über den Sombeki-Golf und den Golf von Hisarönü bis Knidos an der Westspitze der Datça-Halbinsel.'
+  description: 'Der Band beschreibt die steile Südostküste der Bozburun-Halbinsel mit den Ankerbuchten Bozukkale und Serçe Limanı, die von Inselchen verstellten Buchten von Söğüt und Bozburun, den Golf von Hisarönü mit seinen vielen kleinen Buchten und der Ankerbucht unter dem Eren Dağı sowie die Datça-Halbinsel zwischen den Golfen von Hisarönü und Gökova mit dem Kap Deveboynu Burnu und Knidos. Viele Häfen und Buchten sind erst knapp beschrieben.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-suedkueste-bozukkale-serce-und-soeguet
     public: true

@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Westspitze mit Deveboynu Burnu, dem Feuer und der Zufahrt zu Knidos.
+Knidos an der Westspitze der Halbinsel mit der Ansteuerung über Deveboynu Burnu nennen und sagen, was noch fehlt.
 
 ## Kurzbeschreibung
 
-Knidos an der Westspitze der Datça-Halbinsel.
+Antike Stadt an der Westspitze bei Deveboynu Burnu; Kap mit Isthmus und hohem Feuer; Hafen, Ankergrund und Zufahrt noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.11–18.12, gedruckte S. 243–244, PDF-S. 255–256. Ergänzend Pub. 113, List of Lights, Ausgabe November 2025, Feuer Nr. 20452 (Deveboynu Burnu). Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Doppelung des Feuers mit 3.1 gekürzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.14, S. 266–267. Hafen und Ankerplatz von Knidos nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Knidos liegt an der Westspitze der Datça-Halbinsel. Die Zufahrt führt an Deveboynu Burnu vorbei, dem bolden Kap mit steilen Klippen, das über einen niedrigen, schmalen Isthmus mit dem Festland verbunden ist und aus der Ferne wie eine Insel wirkt. Das Feuer auf dem Kap zeigt Fl(2)W 10 s bei 340 ft Feuerhöhe und 12 sm Tragweite; es ist von 315° bis 183° sichtbar (Pub. 113, November 2025). Die antike Stadt und der Hafen nicht beschrieben; Tiefen, Ankergrund und die Zufahrt zum Hafenbecken bleiben offen.
+### Knidos
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die antike Stadt Knidos liegt an der Westspitze der Datça-Halbinsel am Isthmus von Deveboynu Burnu (3.1). Die Ansteuerung erfolgt am hohen Feuer des Kaps vorbei. Hafen, Tiefen, Ankergrund und Zufahrt sind hier noch nicht beschrieben.
