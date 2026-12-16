@@ -1,0 +1,131 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Patmos und Skala: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20088, 20092, 20096, 20100
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Patmos und Skala: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Außengefahren um Patmos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20104, 20108
+  certainty: confirmed
+  sections:
+  - sec-01-02-aussengefahren-und-quellenfehler
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Außengefahren um Patmos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-aussengefahren-und-quellenfehler
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Lipsi und Arki: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20112, 20117, 20120, 20124, 20128
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Lipsi und Arki: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Agathonisi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20084
+  certainty: confirmed
+  sections:
+  - sec-02-02-agathonisi
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Agathonisi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-agathonisi
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Leros: Lakki: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20136, 20140, 20144, 20146
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Leros: Lakki: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Partheni und Alinda: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20132, 20152
+  certainty: confirmed
+  sections:
+  - sec-03-02-partheni-und-alinda
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Partheni und Alinda: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-partheni-und-alinda
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Kalymnos: Haupthafen und Außenbucht: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20186, 20187
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Kalymnos: Haupthafen und Außenbucht: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Westküste und Pserimos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20148, 20180, 20192, 20200
+  certainty: confirmed
+  sections:
+  - sec-04-02-westkueste-und-pserimos
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Westküste und Pserimos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-westkueste-und-pserimos
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Astypalea: Skala und Livadi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20308, 20312, 20313, 20314
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Astypalea: Skala und Livadi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Maltezana und äußere Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20300, 20316, 20320
+  certainty: confirmed
+  sections:
+  - sec-05-02-maltezana-und-aeussere-inseln
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Maltezana und äußere Inseln: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-maltezana-und-aeussere-inseln

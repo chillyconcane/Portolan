@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Astypalea: Skala und Livadi.
+Astypalea im Überblick mit Chora, dem Hafen Skala und der Bucht Livadi beschreiben.
 
 ## Kurzbeschreibung
 
-Astypalea: Skala und Livadi.
+Zwei felsige Inselteile mit schmalem Isthmus; Kap Flouda mit Feuer; Chora mit Burg auf dem Vorgebirge zwischen Livadi und Skala; Skala mit Fährkai 100 m und 5 bis 5,9 m, Ankerplatz 10 m, Fallböen bei N und NW; Livadi nur für ortskundige Kleinfahrzeuge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.4–18.5, S. 267–268: 1 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Livadi (nicht im zitierten Abschnitt); 5–5,9 m (nur in anderem Quellabschnitt); Livadi (nicht im zitierten Abschnitt). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.4–18.5, S. 267–268 vollständig gelesen; Gipfel, Küstenform, Akra Flouda, Kai 100 m und Fallböen von den Hügeln eingepflegt. Skriptbefund „5–5,9 m nur in anderem Abschnitt“ ist ein Seitenumbruch (S. 267/268, gleicher Abschnitt 18.5). Ausgabe 2011 inhaltlich gleich. Zweitquellen: Hafenposten der Küstenwache Astypalea laut hcg.gr; neuer Yachtanleger in Skala (6–8 bzw. 12–16 Plätze) nur aus Revierportalen, Angaben widersprechen sich, nicht übernommen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.4, S. 264 (Astypalea, Gipfel, Kap Flouda), 18.5, S. 264–265 (Chora, Burg, Livadi, Skala, Ankerplatz, Fallböen, Hauptkai). Feuer Pub. 113 (Nov. 2025) Nr. 20308, 20312, 20313, 20314. Liegeplätze für Yachten in Skala nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Astypalea besitzt zwei felsige, durch einen schmalen Isthmus verbundene Hauptteile und wirkt aus der Ferne wie zwei Inseln. Die Küsten sind meist hoch und von zahlreichen kleinen Buchten eingeschnitten; im Südwestteil erreicht der Monte Vardia 482 m, im Nordostteil der Monte Castelano 366 m. Akra Flouda, die Nordspitze, trägt ein Feuer.
+### Astypalea
 
-Die Stadt mit zahlreichen Kirchen und ihrer auffälligen Burg liegt auf einem Vorgebirge und trennt Livadi von Skala. Skala besitzt im Quellenstand einen 100 m langen Fährkai mit 5–5,9 m. Innen nennt die NGA 10 m mit gutem Halt, warnt jedoch bei Nord und Nordwest vor gefährlichen Fallböen von den umliegenden Hügeln. Livadi ist als ortskundig nutzbarer Kleinfahrzeugraum beschrieben.
+Astypalea (36°36′N 26°25′E), die westliche Insel des Dodekanes, besteht aus zwei großen felsigen Massen, die ein schmaler Isthmus verbindet; von weitem wirkt sie wie zwei Inseln. Die Küsten sind meist hoch und von zahlreichen kleinen Buchten eingeschnitten. Der Vardia, 482 m, ist der Gipfel des Südwestteils, der Castelano, 366 m, der des Nordostteils. Kap Flouda, die Nordspitze, liegt 6,2 sm NW von Kap Poulari und trägt ein Feuer.
+
+Kap Flouda Feuer: Fl(2) W 14s, 103 m, 12 sm (Stand 2025).
+
+### Chora
+
+Die Stadt Astypalea (36°32′N 26°21′E), die Chora, steht auf einem Vorgebirge an der Südostseite der Insel, das die Bucht Livadi von der kleinen Bucht Skala trennt. Sie hat zahlreiche Kirchen und Kapellen, über ihr eine auffällige Burg.
+
+### Skala
+
+Im Scheitel der kleinen Bucht Skala liegt ein kleiner Hafen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht auf 10 m. Der Grund hält gut, der Platz ist aber bei Nord- und Nordwestwind unsicher, weil Fallböen von den umliegenden Hügeln herabkommen. Der Hauptkai ist 100 m lang mit 5 bis 5,9 m Wasser und dient den Fähren. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Skala, Nordseite der Einfahrt Feuer: Fl WR 3s, 16 m. Südostkai Feuer: 3 F R (senkrecht), 7 m, 3 sm. Nordwestkai Feuer: 3 F G (senkrecht), 7 m, 3 sm (Stand 2025).
+
+### Livadi
+
+In der Bucht Livadi südwestlich der Chora ankern Kleinfahrzeuge mit Ortskenntnis.

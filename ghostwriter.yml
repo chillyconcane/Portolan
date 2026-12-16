@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nördlicher Dodekanes: Kapitel 1 – Patmos; Kapitel 2 – Lipsi, Arki und Agathonisi; Kapitel 3 – Leros; Kapitel 4 – Kalymnos und Pserimos; Kapitel 5 – Astypalea. Der Band begleitet die Planung und.'
-  description: 'Nördlicher Dodekanes: Kapitel 1 – Patmos; Kapitel 2 – Lipsi, Arki und Agathonisi; Kapitel 3 – Leros; Kapitel 4 – Kalymnos und Pserimos; Kapitel 5 – Astypalea. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der nördliche Dodekanes: Patmos, Lipsi, Arki, Agathonisi, Leros, Kalymnos, Pserimos und Astypalea.'
+  description: 'Der Band beschreibt den Hafen Skala unter dem Kloster von Patmos, das Inselgewirr um Lipsi und Arki, die tief eingeschnittenen Buchten von Leros mit Lakki, Partheni und Alinda, den Hafen von Kalymnos mit seinen Fallböen, die Bucht Arginonta und die Inseln vor der Westküste, Pserimos an der Zufahrt zum Kos-Kanal und auf Astypalea die Häfen Skala und Maltezana hinter ihren Inselchen.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-patmos
     public: true
@@ -92,7 +97,7 @@ structure:
       path: chapters/01-patmos/sections/01-ueberblick.md
     - id: sec-01-02-aussengefahren-und-quellenfehler
       public: false
-      title: Außengefahren und Quellenfehler
+      title: Außengefahren um Patmos
       path: chapters/01-patmos/sections/02-aussengefahren-und-quellenfehler.md
   - id: ch-02-lipsi-arki-und-agathonisi
     public: true

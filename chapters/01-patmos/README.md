@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Patmos und Skala | `revision` |
-| 1.2 | Außengefahren und Quellenfehler | `revision` |
+| 1.2 | Außengefahren um Patmos | `revision` |
 
 ## Kapitelstatus
 

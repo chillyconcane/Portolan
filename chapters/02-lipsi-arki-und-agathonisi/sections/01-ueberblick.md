@@ -12,22 +12,44 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Lipsi und Arki.
+Lipsi mit Hafen und vorgelagerten Inselchen sowie die Arki-Gruppe beschreiben.
 
 ## Kurzbeschreibung
 
-Lipsi und Arki.
+Lipsi aus Kalkstein mit Hafen im Südwesten und Kabeln in der Zufahrt; Kalapodia und Saraki mit Feuern, Frangos und Chalavra mit Untiefen; Aspronisia im Osten mit Fels 4,9 m; Manoli im Norden; Arki als größte Insel einer weitläufigen, flach gesäumten Gruppe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.24, S. 272: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 1 (Abschn. 18.24). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.24, S. 272 vollständig gelesen; Lipsi (NGA Lipsoi), Kalapodia, Saraki, Frangos, Chalavra, Aspronisia mit 4,9-m-Felsen (Warnhinweis bisher fehlend) und Manoli mit Abständen eingepflegt. Ausgabe 2011 (Abschn. 18.22) inhaltlich gleich. Zweitquellen: Gemeinde Lipsi (lipsi.gov.gr, Hafen) amtlich zur Hafeneinteilung; Küstenwache führt einen Hafenposten (Λιμενικός Σταθμός Λειψών) laut hcg.gr. UKW 12 der Küstenwache nur bei CruisersWiki (Hinweis); Kapazität „mindestens 80 Sportboote“ nach Eröffnung des neuen Hafens nur aus Presse (ERT), nicht übernommen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.24, S. 269–270 (Lipsi, Hafen, Kirche, Kabel, Kalapodia, Saraki, Frangos, Chalavra, Aspronisia, Manoli, Arki). Hafeneinteilung in Bereiche aus dem Altbestand ohne Beleg gestrichen. Feuer Pub. 113 (Nov. 2025) Nr. 20112, 20117, 20120, 20124, 20128. Liegeplätze im Hafen Lipsi nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Lipsi ist 277 m hoch, aus Kalkstein aufgebaut und von zahlreichen Inselchen und Felsen umgeben. Der Ort mit kleinem Hafen liegt am Ostufer des Kopfs einer Bucht, die die Südwestseite einschneidet; an der Südostseite des Buchtkopfs steht eine auffällige Kirche. Kleine Fahrzeuge können innen ankern, doch Seekabel liegen in Einfahrt und Anfahrt. Die Gemeinde teilt den Hafen in einen Bereich für Fähren, einen für Fischer- und Sportboote und einen gewerblichen Bereich.
+### Lipsi
 
-Um die Insel liegen Inselchen mit zahlreichen Felsen und Flachstellen. Kalapodia, zwei Felsinseln auf einer Bank, liegt 1,8 sm südöstlich der Südostspitze; die östliche, 25 m hoch, trägt an ihrem Ostende ein Feuer. Saraki trägt ein Feuer; Untiefen reichen bis 0,8 sm nach Südsüdwest und 0,5 sm nach Ostsüdost, ein Überwasserfelsen liegt 0,4 sm südsüdwestlich des Feuers. Frangos, 75 m hoch, liegt 1,5 sm nordnordöstlich von Saraki; Untiefen und Felsen reichen bis rund 0,5 sm nach Nordwest und Südost. Chalavra, eine Gruppe aus Inselchen und Felsen bis 65 m Höhe, liegt 1 sm nordöstlich von Frangos und rund 0,5 sm vor der Südwestseite von Lipsi. Vor der Ostseite liegt die Gruppe Aspronisia; äußerste Gefahr ist ein Felsen mit mindestens 4,9 m, 1,9 sm nordöstlich der Nordostspitze. Manoli liegt 0,5 sm vor dem Nordende, das äußere Inselchen ist 30 m hoch.
+Lipsi (37°18′N 26°45′E), 277 m hoch, ist aus Kalkstein aufgebaut und von mehreren vorgelagerten Inselchen und Felsen umgeben. Kap Gatto trägt ein Feuer. Vor der Ostseite liegt die Gruppe Aspronisia aus Inselchen und Felsen; äußerste Gefahr ist ein Fels mit mindestens 4,9 m, 1,9 sm NE der Nordostspitze. Die Inselgruppe Manoli (37°20′N 26°43′E) liegt 0,5 sm vor dem Nordende, ihr nördliches und äußeres Inselchen ist 30 m hoch.
 
-Arki, 111 m hoch, ist die größte einer weiteren, bis 5 sm nördlich Lipsi gelegenen Inselgruppe. Die NGA verlangt Abstand zu deren flachen Rändern, ohne im gelesenen Abschnitt sämtliche inneren Yachtbuchten einzeln auszuarbeiten.
+Kap Gatto Feuer: Fl W 3s, 27 m, 6 sm (Stand 2025).
+
+### Hafen Lipsi
+
+Das Dorf Lipsi steht an der Ostseite des Scheitels einer Bucht, die in die Südwestseite der Insel einschneidet, davor ein kleiner Hafen für Kleinfahrzeuge. An der Südostseite des Buchtscheitels steht eine auffällige Kirche. Kleine Fahrzeuge ankern im inneren Teil der Bucht; in der Einfahrt und ihrer Zufahrt liegen Seekabel. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Lipsi, Pier Südwestkopf Feuer: F R, 6 m, 3 sm (Stand 2025).
+
+### Kalapodia
+
+Die zwei Felsinselchen Kalapodia (37°15′N 26°49′E) liegen auf einer Bank 1,8 sm SE der Südostspitze von Lipsi. Das östliche, 25 m hoch, trägt an seinem Ostende ein Feuer.
+
+Kalapodia Feuer: Fl W 4s, 32 m, 7 sm (Stand 2025).
+
+### Saraki
+
+Das kleine Saraki (37°14′N 26°42′E) trägt ein Feuer. Untiefen reichen bis 0,8 sm nach SSW und 0,5 sm nach ESE, ein Fels über Wasser liegt 0,4 sm SSW des Feuers. Frangos, 75 m hoch, liegt 1,5 sm NNE von Saraki, Untiefen und Felsen reichen bis etwa 0,5 sm nach NW und SE. Die Gruppe Chalavra aus Inselchen und Felsen, bis 65 m hoch, liegt auf einer Bank 1 sm NE von Frangos und etwa 0,5 sm vor der Südwestseite von Lipsi.
+
+Saraki Feuer: Fl(2) W 8s, 23 m, 8 sm (Stand 2025).
+
+### Arki
+
+Arki (37°23′N 26°44′E), 111 m hoch, ist die größte einer weitläufigen Gruppe größerer Inselchen, die innerhalb von 5 sm vor dem Nordende von Lipsi liegen. Die Gruppe ist von Untiefen gesäumt; man hält weiten Abstand. Auf Arki steht am Kap Cisterna ein Feuer. Ankerbuchten und Liegeplätze der Gruppe sind hier noch nicht beschrieben.
+
+Arki, Kap Cisterna Feuer: Fl W 3s, 14 m, 5 sm (Stand 2025).

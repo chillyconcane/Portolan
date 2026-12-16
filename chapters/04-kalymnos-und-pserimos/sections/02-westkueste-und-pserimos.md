@@ -12,22 +12,52 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Westküste und Pserimos.
+Die Bucht Arginonta, die Inseln vor der West- und Nordküste von Kalymnos und Pserimos beschreiben.
 
 ## Kurzbeschreibung
 
-Westküste und Pserimos.
+Arginonta mit Kalavros und 7-m-Stelle, Ankerplatz 18 bis 27 m nur bei gutem Wetter; Telendos, Agia Kyriaki, Nera und Safonidi; Glaronisia vor der Nordspitze; Kalolimnos und Pitta; Pserimos mit Kap Roussa, Wrack, Plati und Nekrothikes, Kapari-Durchfahrt nach dem Kos-Kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.15, S. 270–271; Abschn. 18.21, S. 270–271: 1 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: 18–27 m (nicht in der Quelle gefunden); Kalavros (nicht im zitierten Abschnitt); 7-m (nur in anderem Quellabschnitt). Nicht übernommene Hinweise der Quelle: 3 (Abschn. 18.15; Abschn. 18.15; Abschn. 18.21). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.15, S. 270 und 18.21, S. 271–272 vollständig gelesen. Skriptbefund „18–27 m nicht gefunden“ ist falsch: steht in 18.21, S. 271 (Ormos Argano), das Werkzeug ordnete den Absatz 18.20 zu; Zitat auf 18.21 und 18.15 aufgeteilt. Kalavros, 7-m-Stelle, Schlucht, Telendos mit Apano, Agia Kyriaki, Nera, Safonidi, Glaronisia, Kalolimnos mit Pitta sowie Pserimos mit Plati, Nikrothikes und Dhiavlos Kapari eingepflegt. Quellfehler: Nera einmal 58 m, einmal 180 m hoch (auch Ausgabe 2011, Abschn. 18.19). Das Quellfoto „Kos Harbor“ (PDF-S. 256) zeigt Kos und gehört nicht in diesen Band. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.21, S. 268–269 (Arginonta, Kalavros, Untiefe, Ankerplatz, Nera, Safonidi, Telendos, Apano, Agia Kyriaki, Kalolimnos, Pitta, Glaronisia), 18.15, S. 267 (Kapari-Durchfahrt, Pserimos, Kap Roussa, Wrack, Plati, Nekrothikes). Nera im Seehandbuch mit 58 m und 180 m angegeben, Höhe offen. Das Feuer Kap Roussa führt das Verzeichnis als Ostspitze der Insel. Feuer Pub. 113 (Nov. 2025) Nr. 20148, 20180, 20192, 20196, 20200. Telendos und Hafen Pserimos ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Arginonta (NGA: Ormos Argano) im Nordwesten öffnet sich zwischen Akra Kastelli und einem 141 m hohen Vorgebirge 1,7 sm nordwestlich davon. Kalavros, 94 m hoch und mit einer Bake bezeichnet, liegt 1 sm nordwestlich von Akra Kastelli in der Einfahrt; rund 0,3 sm ostsüdöstlich ihrer Ostseite liegt eine isolierte Stelle mit mindestens 7 m. Die Berge zu beiden Seiten steigen fast senkrecht an und bilden eine auffällige tiefe Schlucht nach Südost. Rund 0,3 sm vor dem Buchtkopf liegen 18–27 m Schlick mit gutem Halt; die Bucht eignet sich jedoch nur bei gutem Wetter.
+### Arginonta
 
-Telendos bildet mit 459 m einen hohen westlichen Inselkörper; 0,4 sm südlich seiner Westspitze liegt der Felsen Apano auf einer Bank. Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos. Nera liegt mit ihrem Nordende 0,5 sm südlich der Südwestseite von Kalymnos und kann beidseitig passiert werden; die NGA nennt im selben Absatz zwei Höhen, 58 m und 180 m. Safonidi, 51 m hoch, liegt 1,6 sm südsüdwestlich von Nera und trägt ein Feuer. Glaronisia besteht aus zwei Inselchen dicht vor der Nordspitze; das nördliche trägt an seiner Nordseite ein Feuer. Kalolimnos im Nordosten, 116 m hoch, ist von Untiefen gesäumt und trägt an seiner Ostspitze ein Feuer auf einem Gittermast; das Felsinselchen Pitta liegt 2,3 sm nordwestlich davon.
+Die Bucht Arginonta (37°01′N 26°57′E) liegt an der Nordwestseite von Kalymnos, zwischen Kap Kastelli und einem 141 m hohen Vorgebirge 1,7 sm NW. In der Einfahrt, 1 sm NW von Kap Kastelli, liegt das Inselchen Kalavros, 94 m hoch, mit einer Bake; etwa 0,3 sm ESE seiner Ostseite liegt eine einzelne Untiefe mit mindestens 7 m. Die Berge beiderseits der Bucht steigen fast senkrecht an und bilden eine auffällige tiefe Schlucht nach SE. Geankert wird auf 18 bis 27 m über Schlick mit gutem Halt, etwa 0,3 sm vor dem Buchtscheitel, aber nur bei gutem Wetter.
 
-Pserimos zwischen Kalymnos und Kos ist 268 m hoch und von Inselchen und Außengefahren begleitet. Akra Roussa, sein Südkap, trägt ein Feuer; rund 0,6 sm südlich davon liegt ein Wrack mit 11 m. Plati liegt 1 sm westlich und ist von Felsen gesäumt, einige davon über Wasser; dicht nördlich davon trägt das Felsinselchen Nikrothikes ein Feuer. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt der Dhiavlos Kapari zum Kos-Kanal. Die NGA enthält hier keinen vollständigen Tiefenplan des kleinen Pserimos-Hafens.
+### Telendos
+
+Telendos (37°00′N 26°54′E), 459 m hoch, liegt vor der Westseite von Kalymnos. Der Felsen Apano liegt auf einer Bank 0,4 sm südlich der Westspitze von Telendos. Das Inselchen Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos, 0,7 sm SSW der Südostspitze von Telendos. Liegeplätze an Telendos und in der Straße davor sind hier noch nicht beschrieben.
+
+### Nera und Safonidi
+
+Das Inselchen Nera (36°55′N 26°56′E) liegt mit seinem Nordende 0,5 sm südlich der Südwestseite von Kalymnos und kann beiderseits passiert werden. Safonidi (36°53′N 26°55′E), 51 m hoch, liegt 1,6 sm SSW von Nera und trägt ein Feuer.
+
+Safonidi Feuer: LFl W 10s, 64 m, 9 sm (Stand 2025).
+
+### Glaronisia
+
+Glaronisia (37°05′N 26°53′E) sind zwei Inselchen dicht vor der Nordspitze von Kalymnos. Das nördliche trägt an seiner Nordseite ein Feuer.
+
+Glaronisia Feuer: Fl W 2s, 14 m, 4 sm (Stand 2025).
+
+### Kalolimnos
+
+Kalolimnos (37°04′N 27°05′E), 116 m hoch, ist von Untiefen gesäumt. An seiner Ostspitze steht ein Feuer auf einem Gittermast. Buchten mit vorgelagerten Felsen schneiden in die Südseite ein, die Mitte der Nordseite ist Kliff. Das kleine Felsinselchen Pitta liegt 2,3 sm NW von Kalolimnos und ist von Untiefen gesäumt.
+
+Kalolimnos Feuer: Fl W 3s, 29 m, 7 sm (Stand 2025).
+
+### Pserimos
+
+Pserimos (36°56′N 27°08′E) ist eine kleine Insel von 268 m, stellenweise mit vorgelagerten Inselchen und Felsen. Kap Roussa, die Südspitze, trägt ein Feuer; etwa 0,6 sm südlich davon liegt ein Wrack mit 11 m. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt die Kapari-Durchfahrt zum Kos-Kanal. Hafen und Liegeplätze auf Pserimos sind hier noch nicht beschrieben.
+
+Kap Roussa Feuer: Fl(2) WR 10s, 43 m (Stand 2025).
+
+### Plati
+
+Plati, ein größeres Inselchen, liegt 1 sm westlich von Pserimos und ist von Felsen gesäumt, einige davon über Wasser. Das kleine Felsinselchen Nekrothikes liegt dicht nördlich des Nordendes von Plati und trägt ein Feuer.
+
+Nekrothikes Feuer: Fl WR 5s, 23 m (Stand 2025).
