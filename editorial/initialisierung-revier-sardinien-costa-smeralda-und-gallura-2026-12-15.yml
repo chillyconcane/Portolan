@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-revier-sardinien-costa-smeralda-und-gallura-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Porto Cervo: Liegeplätze, Gastplätze, Tiefen im Yachthafen und Kontakt der Marina fehlen; Kai-Angabe 3 bis 7,3
+    m betrifft nur den Kai im Südostteil.'
+  richtung: Hafendaten der Marina Porto Cervo ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Porto Rotondo und Portisco nur über Feuer beschrieben; Lage, Tiefen und Gastplätze fehlen.
+  richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Liegeplätze für Yachten in Olbia nicht beschrieben; Geschwindigkeitstabelle Olbia nur teilweise übernommen (Quelle
+    beschädigt).
+  richtung: Yachthäfen Olbia ergänzen, Geschwindigkeitsstaffel an aktueller Ordinanza prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen und Bojenfelder des Meeresschutzgebiets Tavolara nur allgemein; Ankerplätze im Text können in Zonen mit Ankerverbot
+    liegen.
+  richtung: Zonenkarte des AMP Tavolara Punta Coda Cavallo einarbeiten und Ankerplätze zuordnen.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
+  richtung: Verwendung klären oder Quelle entfernen.
+  status: offen
