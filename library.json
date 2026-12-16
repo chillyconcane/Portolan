@@ -11629,7 +11629,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 10681,
+        "words": 10714,
         "sections": {
           "total": 38,
           "open": 0,
@@ -11726,20 +11726,30 @@
               "written": 38,
               "approved": 15
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 10714,
+            "sections": {
+              "total": 38,
+              "open": 0,
+              "written": 38,
+              "approved": 15
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 0,
         "chat": 0,
         "claude": 0,
-        "other": 2
+        "other": 1
       },
-      "updated_at": "2026-12-15T23:07:02Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-16T06:12:08+01:00",
+      "last_commit": "Merge pull request #2538 from chillyconcane/ghostwriter/grado-b-001-zufahrt",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
