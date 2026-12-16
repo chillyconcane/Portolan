@@ -1,0 +1,48 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Bu''ayrat al Hasun und Sirte: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21624
+  certainty: confirmed
+  sections:
+  - sec-01-02-al-buwairat-und-sirte
+- id: bel-0002
+  src: src-fcdo-libya-west
+  claim: 'Sicherheitslage an der Syrte: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Es Sider: offene Ladereede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21615.5, 21621, 21621.5
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Ras Lanuf: Hafen und Außenliegeplätze: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21612, 21613, 21614
+  certainty: confirmed
+  sections:
+  - sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+- id: bel-0005
+  src: src-harouge-lanuf-west
+  claim: 'Ras Lanuf nach Betreiberangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-betreiberbeschreibung-ras-lanuf
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras al Ali bis Brega: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21562, 21564
+  certainty: confirmed
+  sections:
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Von Jabal Lamaresc bis Zueitina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21534, 21540, 21544, 21546
+  certainty: confirmed
+  sections:
+  - sec-02-05-zueitina-und-die-ostseite

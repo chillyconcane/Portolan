@@ -1,0 +1,126 @@
+datum: '2026-12-16'
+quellcommit: 9c1bb4da9a9dc9159bd1eb065f48215a9e12564f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-grosser-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-al-buwairat-und-sirte/sections/01-ueberblick.md
+  ueberschrift: Große Syrte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-buwairat
+  abschnitt: sec-01-02-al-buwairat-und-sirte
+  pfad: chapters/01-al-buwairat-und-sirte/sections/02-al-buwairat-und-sirte.md
+  ueberschrift: Bu'ayrat al Hasun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sirte
+  abschnitt: sec-01-02-al-buwairat-und-sirte
+  pfad: chapters/01-al-buwairat-und-sirte/sections/02-al-buwairat-und-sirte.md
+  ueberschrift: Sirte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kraftwerk-al-khalij
+  abschnitt: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  pfad: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
+  ueberschrift: Kraftwerk Al Khalij
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-as-sultan
+  abschnitt: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  pfad: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
+  ueberschrift: Ras as Sultan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jabal-al-mudawwar
+  abschnitt: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  pfad: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
+  ueberschrift: Jabal al Mudawwar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-uwayja
+  abschnitt: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  pfad: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
+  ueberschrift: Ras al'Uwayja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-der-grossen-syrte
+  abschnitt: sec-01-04-laenderhinweis-vom-04-12-2026
+  pfad: chapters/01-al-buwairat-und-sirte/sections/04-laenderhinweis-vom-04-12-2026.md
+  ueberschrift: Küste der Großen Syrte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-es-sider
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/01-ueberblick.md
+  ueberschrift: Es Sider
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-lanuf
+  abschnitt: sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/02-ras-lanuf-hafen-und-aussenliegeplaetze.md
+  ueberschrift: Ras Lanuf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-offshore-terminal-ras-lanuf
+  abschnitt: sec-02-03-betreiberbeschreibung-ras-lanuf
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/03-betreiberbeschreibung-ras-lanuf.md
+  ueberschrift: Offshore-Terminal Ras Lanuf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-ali
+  abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+  ueberschrift: Ras al Ali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-uqaylah
+  abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+  ueberschrift: Al Uqaylah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jazirat-bu-shu-ayfah
+  abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+  ueberschrift: Jazirat Bu Shu'ayfah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-khashm-aritu
+  abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+  ueberschrift: Khashm Aritu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-brega
+  abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+  ueberschrift: Brega
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jabal-lamaresc
+  abschnitt: sec-02-05-zueitina-und-die-ostseite
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
+  ueberschrift: Jabal Lamaresc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tre-scogli
+  abschnitt: sec-02-05-zueitina-und-die-ostseite
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
+  ueberschrift: Tre Scogli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zueitina
+  abschnitt: sec-02-05-zueitina-und-die-ostseite
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
+  ueberschrift: Terminal Zueitina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ez-zueitina
+  abschnitt: sec-02-05-zueitina-und-die-ostseite
+  pfad: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
+  ueberschrift: Ez Zueitina
+  ebene: 3
+  bezug: ausgearbeitet
