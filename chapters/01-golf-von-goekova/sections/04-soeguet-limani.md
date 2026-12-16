@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Söğüt Limanı im Golf von Gökova ein und benennt die offenen Punkte.
+Die Bucht Söğüt Limanı im Golf von Gökova nennen und sagen, was über sie noch fehlt.
 
 ## Kurzbeschreibung
 
-Söğüt Limanı im Golf von Gökova.
+Bucht an der Südseite des Golfs; Lage, Tiefen, Ankergrund und Liegeplätze noch nicht beschrieben; nicht zu verwechseln mit Söğüt im Sombeki-Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Die Grundlage beschreibt die Bucht nicht, Ortsposition fehlt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Söğüt Limanı liegt im Golf von Gökova. Die Bucht ist nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Für die Anfahrt gilt die Beschreibung des Golfs: Die Südbuchten sind durch niedrige felsige Vorsprünge getrennt und bieten bei ablandigem Wind Schutz. Wer den Platz anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Söğüt Limanı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Söğüt Limanı ist eine Bucht an der Südseite des Golfs von Gökova; sie ist nicht mit der Bucht Söğüt im Sombeki-Golf zu verwechseln. Lage, Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.

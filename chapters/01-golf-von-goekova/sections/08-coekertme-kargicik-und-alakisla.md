@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die drei Plätze an der Südküste ein und benennt die offenen Punkte.
+Die Buchten Çökertme, Kargıcık und Alakışla nennen und sagen, was über sie noch fehlt.
 
 ## Kurzbeschreibung
 
-Çökertme, Kargıcık und Alakışla an der Südküste.
+Çökertme an der Nordküste des Golfs; Kargıcık und Alakışla; Tiefen, Ankergrund und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Lage berichtigt: Çökertme liegt an der Nordküste (Ortsposition 37°01′N 27°49′E), nicht an der Südküste. Die Buchten werden in der Grundlage nicht beschrieben, Positionen von Kargıcık und Alakışla fehlen, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Çökertme, Kargıcık und Alakışla liegen an der Südküste des Golfs von Gökova. Die Plätze sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Südbuchten sind durch niedrige felsige Vorsprünge getrennt und bieten bei ablandigem Wind Schutz. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Çökertme
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Bucht Çökertme liegt an der Nordküste des Golfs westlich von Ören. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kargıcık
+
+Lage, Tiefen, Ankergrund und Liegeplätze der Bucht Kargıcık sind hier noch nicht beschrieben.
+
+### Alakışla
+
+Lage, Tiefen, Ankergrund und Liegeplätze der Bucht Alakışla sind hier noch nicht beschrieben.

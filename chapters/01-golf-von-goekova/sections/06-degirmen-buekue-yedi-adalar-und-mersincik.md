@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die drei Plätze an der Südküste ein und benennt die offenen Punkte.
+Die Buchten Değirmen Bükü, Yedi Adalar und Mersincik an der Südseite des Golfs nennen und das Feuer Mersincik Burnu angeben.
 
 ## Kurzbeschreibung
 
-Değirmen Bükü, Yedi Adalar und Mersincik an der Südküste.
+Buchten an der Südseite des Golfs, Schutz bei ablandigem Wind; Feuer auf Mersincik Burnu; Tiefen, Ankergrund und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Feuer Pub. 113 (Nov. 2025) Nr. 20238 (Mersincik Burnu), Tragweite fehlt. Die Buchten selbst in der Grundlage nicht beschrieben, Positionen von Değirmen Bükü fehlen, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Değirmen Bükü, Yedi Adalar und Mersincik liegen an der Südküste des Golfs von Gökova. Die Plätze sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Südküste besteht aus einer Reihe kleiner Buchten zwischen niedrigen felsigen Vorsprüngen, die bei ablandigem Wind Schutz bieten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Değirmen Bükü
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Değirmen Bükü ist eine Bucht an der Südseite des inneren Golfs. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Yedi Adalar
+
+Yedi Adalar, die „Sieben Inseln“, liegen an der Südseite des Golfs. Einfahrt, Tiefen und Ankerplätze zwischen den Inseln sind hier noch nicht beschrieben.
+
+### Mersincik
+
+Die Bucht Mersincik liegt an der Südseite des Golfs bei Mersincik Burnu (36°50′N 28°00′E), auf dem ein Feuer steht. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
+
+Mersincik Burnu Feuer: Fl WR 3s, 30 m (Stand 2025).
