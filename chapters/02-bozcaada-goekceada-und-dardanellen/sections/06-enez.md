@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Enez am Nordrand des Bandes ein und benennt die offenen Punkte.
+Den Hafen Enez und die Küste bis zur Mündung der Meriç mit der Küstenbank und der Grenze beschreiben.
 
 ## Kurzbeschreibung
 
-Enez an der griechischen Grenze.
+Enez mit befeuerten Wellenbrechern, Hafen nicht beschrieben; Meriç (Evros) mündet 8 sm NNW von Gremea Burnu, Grenze zu Griechenland; Küstenbank mit gefährlichen Wracks, viele Strandungen, 2,5 sm Abstand; Landeverbot.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 20.15–20.32, gedruckte S. 266–270, PDF-S. 278–282. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.30, S. 295 (Meriç, Grenze, Landeverbot, Küstenbank, Wracks, Strom). Feuer Pub. 113 (Nov. 2025) Nr. 16943, 16943.1, 16943.2. Hafen Enez (Tiefen, Liegeplätze, Abfertigung) nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Enez liegt am Nordrand des Bandes an der griechischen Grenze. Der Ort und sein Hafen sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze, Abfertigung und Betrieb sind nicht belegt und bleiben offen. Für die Anfahrt gilt die Beschreibung des Golfs von Saros: Das Land ist bergig, der Kopf des Golfs niedrig, die Saros Adaları sind die einzigen vorgelagerten Gefahren. Wer Enez anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Enez
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Enez liegt an der Nordseite des Golfs von Saros nahe der Mündung der Meriç. Der Hafen hat einen West-, einen Nord- und einen Innenwellenbrecher mit Feuern. Tiefen, Liegeplätze und Abfertigung sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Enez, Westwellenbrecherkopf Feuer: Fl G 5s, 4 m, 7 sm. Nordwellenbrecherkopf Feuer: Fl R 5s, 6 m, 7 sm. Innenwellenbrecherkopf Feuer: Fl(2) R 4s, 8 m, 3 sm (Stand 2025).
+
+### Meriç
+
+Der Fluss Meriç (Evros, 40°44′N 26°03′E) mündet 8 sm NNW von Gremea Burnu und 9,5 sm SE von Alexandroupolis. Kleine Fahrzeuge mit Ortskenntnis befahren ihn; in seiner Nähe verläuft die Grenze zwischen Griechenland und der Türkei.
+
+**Vorsicht:** Zwischen Gremea Burnu und der Anfahrt nach Alexandroupolis liegt vor der Küste eine Bank mit mehreren gefährlichen Wracks; zahlreiche Fahrzeuge sind hier gestrandet. Der Strom setzt manchmal nach E. Von der ganzen Küste ist mindestens 2,5 sm Abstand zu halten. An der türkischen Küste und auf den vorgelagerten Inseln ist das Landen ohne vorherige Erlaubnis verboten.

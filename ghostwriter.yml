@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Golf von Edremit bis zu den Dardanellen": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen,.'
-  description: "Golf von Edremit, Südküste der Troas mit Assos und Babakale, Bozcaada, Gökçeada, Eingang der Dardanellen und Golf von Saros. Grenzen: Süd: Golf von Edremit; Nord: Eingang der Dardanellen und Golf von Saros bis zur griechischen Grenze; die Dardanellen selbst nur mit ihren Verkehrsregeln. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Burhaniye und Akçay über Assos und Babakale bis Bozcaada, Gökçeada, den Dardanellen-Eingang und den Golf von Saros."
+  description_short: 'Golf von Edremit bis zu den Dardanellen: vom Golf von Edremit über Babakale, Bozcaada und Gökçeada bis zum Eingang der Dardanellen und zum Golf von Saros.'
+  description: 'Der Band beschreibt die Ankerplätze am Kopf des Golfs von Edremit, die Gefahren im Müsellim-Kanal, den Strom im Kanal von Bozcaada, den Sommerankerplatz Beşige Limanı, den Hafen Bozcaada und die Ankerbuchten von Gökçeada, den Eingang der Dardanellen mit Strom, Verkehrstrennungsgebiet und Sperrgebieten sowie den Golf von Saros mit LNG-Terminal, Ankerplätzen, Landeverboten und der Küstenbank vor der Meriç.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-golf-von-edremit
     public: true

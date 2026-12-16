@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Küçükkuyu und Assos an der Troas-Küste ein und benennt die offenen Punkte.
+Küçükkuyu, Assos und Kadırga Burnu an der Nordwestseite des Golfs beschreiben.
 
 ## Kurzbeschreibung
 
-Küçükkuyu und Assos (Behramkale) an der Südküste der Troas.
+Küçükkuyu mit Westwellenbrecherfeuer; Assos (Behramkale) nicht beschrieben; Kadırga Burnu als Nordwesteckpunkt des Golfs und Ostseite der Einfahrt in den Müsellim-Kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 20.15–20.32, gedruckte S. 266–270, PDF-S. 278–282. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.15, S. 290–291 (Kadırga Burnu); 20.16, S. 291 (Osteinfahrt Müsellim-Kanal). Feuer Pub. 113 (Nov. 2025) Nr. 19702. Häfen Küçükkuyu und Assos nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Küçükkuyu und Assos (Behramkale) liegen an der Südküste der Troas, westlich des Golfkopfs. Beide Orte und ihre Häfen sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Küste fällt steil ins Wasser, Schutz bieten die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Küçükkuyu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Ort Küçükkuyu liegt an der Nordwestseite des Golfs von Edremit. Der Hafen hat einen Westwellenbrecher mit Feuer; Tiefen und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Küçükkuyu, Westwellenbrecher Feuer: Fl R 4s, 9 m, 3 sm (Stand 2025).
+
+### Assos
+
+Assos (Behramkale) liegt an der Südküste der Troas westlich von Küçükkuyu. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+
+### Kadırga Burnu
+
+Kadırga Burnu ist der Nordwesteckpunkt der Einfahrt in den Golf von Edremit, 11 sm NW von Maden Adası. Zugleich bildet er mit Akra Skamnia auf Lesbos, 5,7 sm SSW, die Osteinfahrt des Müsellim-Kanals.

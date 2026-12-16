@@ -12,20 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Akçay und Altınoluk ein und benennt die offenen Punkte.
+Den Ankerplatz vor Akçay, Kara Burnu und Altınoluk an der Nordseite des Golfs beschreiben.
 
 ## Kurzbeschreibung
 
-Akçay und Altınoluk an der Nordseite des Golfs.
+Ankerplatz 13 bis 31 m Schlick etwa 0,8 sm SW von Akçay; Kara Burnu mit Feuer; Altınoluk mit Wellenbrecherfeuer; Häfen nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 20.15–20.32, gedruckte S. 266–270, PDF-S. 278–282. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.15, S. 290–291 (Akçay, Ankerplatz). Feuer Pub. 113 (Nov. 2025) Nr. 19704 (dort „Edremit Korfezi, Kara Burnu“), 19703. Häfen Akçay und Altınoluk nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Akçay und Altınoluk liegen an der Nordseite des Golfs von Edremit. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Nordküste ist von Bergland gesäumt, der Kaz Dağı steht 9 sm nördlich des Golfkopfs. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Akçay
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Dorf Akçay liegt am Nordostufer des Golfkopfs. Ein guter Ankerplatz auf 13 bis 31 m über Schlick liegt etwa 0,8 sm SW des Ortes. Hafen und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kara Burnu
+
+Die Spitze Kara Burnu liegt am Nordufer des Golfs zwischen Altınoluk und Akçay und trägt ein Feuer.
+
+Kara Burnu Feuer: Fl(3) W 10s, 14 m, 12 sm (Stand 2025).
+
+### Altınoluk
+
+Der Ort Altınoluk liegt am Nordufer des Golfs unter dem Kaz Dağı. Der Hafen hat einen Wellenbrecher mit Feuer; Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+Altınoluk, Wellenbrecher Feuer: F R, 10 m, 3 sm (Stand 2025).

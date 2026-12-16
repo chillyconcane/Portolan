@@ -12,20 +12,46 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Gökçeada mit Kaşkaval Burnu, dem Hafen Kuzu Limanı und Kaleköy.
+Die Insel Gökçeada mit Landschaft, Wind, Kefalo Burnu und Kefalo Limanı, Kaşkaval Burnu, Kuzu Limanı, Kaleköy und den Ankerplätzen an der Südküste beschreiben.
 
 ## Kurzbeschreibung
 
-Gökçeada (Imroz Adası) mit Kuzu Limanı.
+Insel in der Nordwestanfahrt der Dardanellen; felsige Kuppen, fruchtbare Becken, İlyas Dağı 672 m; Nordostwind häufig; Kefalo Burnu mit Feuer, Kefalo Limanı Ankerplatz 9 bis 18 m Sand; Untiefe 7,9 m; Küste bis Aliki Burnu weit meiden; Kaşkaval Burnu 106 m; Kuzu Limanı mit Fährkai 9 m und Lotsen; Kaleköy mit kleinem Hafen; Pirgoz Burnu mit Kapelle, Ankerplatz 9 bis 18 m; Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 20.15–20.32, gedruckte S. 266–270, PDF-S. 278–282. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.24, S. 293–294 (Gökçeada, Wind, Kefalo Burnu, Kefalo Limanı, Untiefe, Aliki Burnu); 20.25, S. 294 (Kaşkaval Burnu, Kuzu Limanı, Kaleköy, İnce Burnu, Pirgoz Burnu, Ankerplatz, Kabel). Feuer Pub. 113 (Nov. 2025) Nr. 16940 (dort „Aydinicik Burnu“, Lage passt zu Kefalo Burnu), 16932, 16936, 16936.5. Liegeplätze Kaleköy nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Gökçeada (Imroz Adası), 40°10′N 25°50′E, liegt in der nordwestlichen Anfahrt zu den Dardanellen. Der mittlere Teil der Insel besteht aus einer Kette felsiger Kuppen und Zacken, nördlich und südlich davon liegen fruchtbare Becken mit Rücken. In der Umgebung der Insel wehen am häufigsten Nordostwinde; im Sommer sind sie warm und trocken, im Winter sehr kalt, ihr Einsetzen folgt oft dem Durchzug einer Kaltfront. Der Kaşkaval Burnu, 40°15′N 25°57′E, die Nordostspitze, ist ein boldes, klippiges Kap von 106 m Höhe. Südöstlich liegt im Einschnitt der kleine Hafen Kuzu Limanı, durch Molen geschützt; ein 100 m langer Hauptkai hat 9 m Wassertiefe und dient Fähren, die Lotsen kommen etwa 1 sm östlich der Hauptmole an Bord. Das Dorf Kaleköy, 2,1 sm westlich des Kaps, hat einen kleinen, durch eine Mole geschützten Yachthafen.
+### Gökçeada
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Gökçeada (İmroz Adası, 40°10′N 25°50′E) liegt in der Nordwestanfahrt zu den Dardanellen. Den mittleren Teil der Insel bildet eine Kette felsiger Kuppen und Zacken; nördlich und südlich davon liegen fruchtbare Becken mit Rücken. Der höchste dieser Rücken beherrscht die Nordküste und erreicht 450 m; der Gipfel der Insel, İlyas Dağı, steht mit 672 m nahe der Mitte. Die kahlen Südhänge stehen in starkem Gegensatz zum Grün der Täler im Inneren. Um die Insel weht am häufigsten Wind aus NE, im Sommer warm und trocken, im Winter sehr kalt; im Winter setzt er oft mit dem Durchzug einer Kaltfront ein. İnce Burnu (40°07′N 25°40′E) ist die Südwestspitze.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Vom Südostende der Insel führen Unterwasserkabel seewärts; ihre Lage zeigt die Seekarte.
+
+### Kefalo Limanı
+
+Kefalo Burnu (40°10′N 26°01′E), die Ostspitze der Insel, ist das Ende einer flachen, 30 m hohen Landzunge, die vom Südostende nach NE ragt, und trägt ein Feuer. Auf einem Hügel 2,7 sm SW des Feuers steht eine auffällige Windmühle. Eine einzelne Untiefe mit mindestens 7,9 m liegt etwa 1,7 sm östlich des Feuers. Die Bucht Kefalo Limanı öffnet sich zwischen Kefalo Burnu und Çakıllı Burnu, 2 sm WNW. Ihr Kopf ist sandig mit niedrigen Dünen dahinter, das Südostufer bilden zum Teil auffällige gelbe Kliffe, und am Westufer steht eine auffällige Bake. Auf 9 bis 18 m über Sand liegt man gut, außer bei schlechtem Wetter aus N; bei Südsturm ist die Bucht völlig sicher, doch der Wind kann plötzlich auf NW drehen. Ein guter Platz liegt auf 13 m über Sand NE der Windmühle und WNW des Feuers.
+
+**Vorsicht:** Aliki Burnu (Tuzla) liegt 3,5 sm SW von Kefalo Burnu; die Küste dazwischen ist weit zu meiden, denn unreiner Grund und Tiefen unter 5 m reichen bis etwa 0,6 sm vor das Ufer. Dicht nördlich der Spitze liegt ein Brackwassersee.
+
+Kefalo Burnu Feuer: Fl(3) W 20s, 23 m, 10 sm (Stand 2025).
+
+### Kuzu Limanı
+
+Kaşkaval Burnu (40°15′N 25°57′E), die Nordostspitze der Insel, ist ein hohes, kliffiges Kap von 106 m. In der Bucht SE davon liegt der kleine, durch Wellenbrecher geschützte Hafen Kuzu Limanı. Der 100 m lange Hauptkai hat 9 m Wassertiefe und dient den Fähren; Lotsen steigen etwa 1 sm östlich des Hauptwellenbrechers über.
+
+Kuzu Limanı, Südwellenbrecherkopf Feuer: Fl R 3s, 10 m, 5 sm. Nordwellenbrecher Feuer: Fl G 3s, 10 m, 5 sm (Stand 2025).
+
+### Kaleköy
+
+Das Dorf Kaleköy liegt 2,1 sm westlich von Kaşkaval Burnu; vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen für Sportboote. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+Kaleköy Feuer: Fl W 3s, 49 m, 7 sm (Stand 2025).
+
+### Pirgoz Burnu
+
+Pirgoz Burnu, ein 17 m hoher, kliffiger Vorsprung an der Südseite der Insel 4,5 sm ESE von İnce Burnu, trägt eine auffällige Kapelle, daneben die Ruine einer zweiten. Nahe der Spitze steht ein Flaggenmast, 0,5 sm östlich eine Bake; auf dem Hals, der den Vorsprung mit der Küste verbindet, liegt ein Dorf. Bei gutem Wetter ankert man bequem auf 9 bis 18 m über Sand mit gutem Halt etwa 0,4 sm vor dem Kopf einer kleinen Bucht östlich von Pirgoz Burnu.

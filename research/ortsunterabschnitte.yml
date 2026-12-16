@@ -1,0 +1,228 @@
+datum: '2026-12-16'
+quellcommit: 48250b061ae93166a168ff18716f98cf02202702
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-edremit
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-edremit/sections/01-ueberblick.md
+  ueberschrift: Golf von Edremit
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kiz-adasi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-edremit/sections/01-ueberblick.md
+  ueberschrift: Kız Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-boz-burun
+  abschnitt: sec-01-02-burhaniye-und-oeren
+  pfad: chapters/01-golf-von-edremit/sections/02-burhaniye-und-oeren.md
+  ueberschrift: Boz Burun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oeren-edremit
+  abschnitt: sec-01-02-burhaniye-und-oeren
+  pfad: chapters/01-golf-von-edremit/sections/02-burhaniye-und-oeren.md
+  ueberschrift: Ören
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-burhaniye
+  abschnitt: sec-01-02-burhaniye-und-oeren
+  pfad: chapters/01-golf-von-edremit/sections/02-burhaniye-und-oeren.md
+  ueberschrift: Burhaniye
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akcay
+  abschnitt: sec-01-03-akcay-und-altinoluk
+  pfad: chapters/01-golf-von-edremit/sections/03-akcay-und-altinoluk.md
+  ueberschrift: Akçay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kara-burnu
+  abschnitt: sec-01-03-akcay-und-altinoluk
+  pfad: chapters/01-golf-von-edremit/sections/03-akcay-und-altinoluk.md
+  ueberschrift: Kara Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-altinoluk
+  abschnitt: sec-01-03-akcay-und-altinoluk
+  pfad: chapters/01-golf-von-edremit/sections/03-akcay-und-altinoluk.md
+  ueberschrift: Altınoluk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuecuekkuyu
+  abschnitt: sec-01-04-kuecuekkuyu-und-assos
+  pfad: chapters/01-golf-von-edremit/sections/04-kuecuekkuyu-und-assos.md
+  ueberschrift: Küçükkuyu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-assos
+  abschnitt: sec-01-04-kuecuekkuyu-und-assos
+  pfad: chapters/01-golf-von-edremit/sections/04-kuecuekkuyu-und-assos.md
+  ueberschrift: Assos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kadirga-burnu
+  abschnitt: sec-01-04-kuecuekkuyu-und-assos
+  pfad: chapters/01-golf-von-edremit/sections/04-kuecuekkuyu-und-assos.md
+  ueberschrift: Kadırga Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-muesellim-kanal
+  abschnitt: sec-01-05-babakale
+  pfad: chapters/01-golf-von-edremit/sections/05-babakale.md
+  ueberschrift: Müsellim-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sivrice-burnu
+  abschnitt: sec-01-05-babakale
+  pfad: chapters/01-golf-von-edremit/sections/05-babakale.md
+  ueberschrift: Sivrice Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-babakale
+  abschnitt: sec-01-05-babakale
+  pfad: chapters/01-golf-von-edremit/sections/05-babakale.md
+  ueberschrift: Babakale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-von-bozcaada
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/01-ueberblick.md
+  ueberschrift: Kanal von Bozcaada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tavsan-adalari
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/01-ueberblick.md
+  ueberschrift: Tavşan Adaları
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-besige-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/01-ueberblick.md
+  ueberschrift: Beşige Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bozcaada
+  abschnitt: sec-02-02-bozcaada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/02-bozcaada.md
+  ueberschrift: Bozcaada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-esek-adalari
+  abschnitt: sec-02-02-bozcaada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/02-bozcaada.md
+  ueberschrift: Eşek Adaları
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goekceada
+  abschnitt: sec-02-03-goekceada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+  ueberschrift: Gökçeada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kefalo-limani
+  abschnitt: sec-02-03-goekceada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+  ueberschrift: Kefalo Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuzu-limani
+  abschnitt: sec-02-03-goekceada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+  ueberschrift: Kuzu Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalekoey
+  abschnitt: sec-02-03-goekceada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+  ueberschrift: Kaleköy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pirgoz-burnu
+  abschnitt: sec-02-03-goekceada
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/03-goekceada.md
+  ueberschrift: Pirgoz Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kumkale-burnu
+  abschnitt: sec-02-04-eingang-der-dardanellen
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/04-eingang-der-dardanellen.md
+  ueberschrift: Kumkale Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilyasbaba-burnu
+  abschnitt: sec-02-04-eingang-der-dardanellen
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/04-eingang-der-dardanellen.md
+  ueberschrift: Ilyasbaba Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dardanellen
+  abschnitt: sec-02-04-eingang-der-dardanellen
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/04-eingang-der-dardanellen.md
+  ueberschrift: Dardanellen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuecuekkemikli-burnu
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Küçükkemikli Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bueyuekkemikli-burnu
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Büyükkemikli Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-saros
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Golf von Saros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-saros-adalari
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Saros Adaları
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ece-limani
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Ece Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yildiz-koyu
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Yıldız Koyu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ibrice-burnu
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: İbrice Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gremea-burnu
+  abschnitt: sec-02-05-golf-von-saros
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/05-golf-von-saros.md
+  ueberschrift: Gremea Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-enez
+  abschnitt: sec-02-06-enez
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/06-enez.md
+  ueberschrift: Enez
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meric
+  abschnitt: sec-02-06-enez
+  pfad: chapters/02-bozcaada-goekceada-und-dardanellen/sections/06-enez.md
+  ueberschrift: Meriç
+  ebene: 3
+  bezug: ausgearbeitet
