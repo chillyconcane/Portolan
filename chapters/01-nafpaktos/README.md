@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Nafpaktos und die nördliche Küste | `revision` |
+| 1.1 | Westlicher Golf: Nafpaktos bis Psaromita, Aigio | `revision` |
 
 ## Kapitelstatus
 

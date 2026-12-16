@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Kanal von Korinth und Golf von Korinth: Kapitel 1 – Nafpaktos; Kapitel 2 – Itea und Galaxidi; Kapitel 3 – Korinth und Loutraki; Kapitel 4 – Der Kanal von Korinth. Der Band begleitet die Planung und.'
-  description: 'Kanal von Korinth und Golf von Korinth: Kapitel 1 – Nafpaktos; Kapitel 2 – Itea und Galaxidi; Kapitel 3 – Korinth und Loutraki; Kapitel 4 – Der Kanal von Korinth. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der Golf von Korinth von der Brücke Rio–Antirrio über Nafpaktos, Itea, Galaxidi und Korinth bis zum Kanal von Korinth.'
+  description: 'Der Band beschreibt den Golf von Korinth zwischen der Brücke von Rio–Antirrio und dem Kanal von Korinth. Er führt am Nordufer über Nafpaktos, Trizonia und Kap Psaromita in den Golf von Itea mit Itea, Galaxidi und Antikyra, am Südufer über Aigio und Kiato nach Korinth und Loutraki. Den Abschluss bildet der Kanal mit Maßen, Strom, Einfahrten, Durchfahrtsregeln und der Sperrung seit November 2026. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Nafpaktos und die nördliche Küste
+      title: 'Westlicher Golf: Nafpaktos bis Psaromita, Aigio'
       path: chapters/01-nafpaktos/sections/01-ueberblick.md
   - id: ch-02-itea-und-galaxidi
     public: true
@@ -98,11 +98,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Itea: innerer Golf und Hafen'
+      title: Golf von Itea und Itea
       path: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
     - id: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
       public: false
-      title: Galaxidi und seine vorgelagerten Inseln
+      title: Galaxidi und Antikyra
       path: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
   - id: ch-03-korinth-und-loutraki
     public: true
@@ -112,11 +112,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Korinth und Loutraki
+      title: Südufer, Kiato und Korinth
       path: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
     - id: sec-03-02-loutraki-und-kabelgebiet
       public: false
-      title: Loutraki und Kabelgebiet
+      title: Loutraki, Kap Melagkavi und Alkyonischer Golf
       path: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
   - id: ch-04-der-kanal-von-korinth
     public: true
@@ -126,15 +126,15 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Kanalgeometrie und Strömung
+      title: 'Kanal von Korinth: Maße, Wind und Strom'
       path: chapters/04-der-kanal-von-korinth/sections/01-ueberblick.md
     - id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
       public: false
-      title: Enger Einschnitt und ältere Betriebsregeln
+      title: Einfahrten und Durchfahrtsregeln
       path: chapters/04-der-kanal-von-korinth/sections/02-enger-einschnitt-und-aeltere-betriebsregeln.md
     - id: sec-04-03-betriebsstand-vom-04-12-2026
       public: false
-      title: Betriebsstand vom 04.12.2026
+      title: Sperrung seit November 2026
       path: chapters/04-der-kanal-von-korinth/sections/03-betriebsstand-vom-04-12-2026.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers

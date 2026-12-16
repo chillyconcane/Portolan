@@ -1,22 +1,22 @@
 ---
 id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
 number: '4.2'
-title: Enger Einschnitt und ältere Betriebsregeln
+title: Einfahrten und Durchfahrtsregeln
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.2 Enger Einschnitt und ältere Betriebsregeln
+# 4.2 Einfahrten und Durchfahrtsregeln
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Enger Einschnitt und ältere Betriebsregeln.
+Der Abschnitt beschreibt die beiden Kanaleinfahrten und die Durchfahrtsregeln nach dem Quellenstand.
 
 ## Kurzbeschreibung
 
-Enger Einschnitt und ältere Betriebsregeln.
+Nordwesteinfahrt bei Posidonia mit Feuern, Südosteinfahrt bei Isthmia, Nordwind, Fallwinde, Geschwindigkeit, UKW 11, Anmeldung, Wartungssperre dienstags.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,22 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.28, S. 129: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 3 (Abschn. 7.28). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel ohne Wertung. Belege: Pub. 132 (2020) Abschn. 7.28, S. 129; Feuer Pub. 113 (Nov. 2025) Nr. 14852, 14856. Tiefgangsstaffel, Lotsen- und Schlepperpflicht für die Berufsschifffahrt nicht übernommen. Alle Regeln Quellenstand 2024; heutige Regeln beim Betreiber prüfen, Nachlauf; dafür vorgemerkt: Betreiberseiten `src-web-corinthcanal-yachting` und `src-web-corinthcanal-tarif-2026` (Abruf 03.12.2026, im 1. Lauf nicht ausgewertet). Keine Freigabe.
+
 ## Manuskript
 
-Die geräumiger wirkenden Einfahrten sind am Grund deutlich enger als an der Oberfläche. Die NGA empfiehlt besondere Aufmerksamkeit beim Einlaufen am Nordwestende mit Nordwind und beschreibt kräftige Fall- und Düseneffekte an den hohen Felswänden. Sie nennt 3 kn bei der Einfahrt und 6 kn im Kanal sowie UKW 11 für die Kanalverwaltung. Für größere Fahrzeuge enthält sie nach Breite gestaffelte Tiefgangsgrenzen, Lotsen- und Schlepperpflichten. Alle diese Werte sind ausschließlich historischer Quellenstand; sie ersetzen keine heutige Annahme durch den Betreiber.
+### Nordwesteinfahrt
+
+Die Nordwesteinfahrt liegt zwischen zwei gebogenen Wellenbrechern bei Posidonia, 1,5 sm nordöstlich von Korinth. Bei Nordwind ist hier besondere Vorsicht geboten.
+
+Feuer (Stand 2025): Nordseite Iso R 2s, Südseite Iso G 2s, beide Feuerhöhe 10 m, Tragweite 10 sm.
+
+### Südosteinfahrt
+
+Die Südosteinfahrt liegt bei Isthmia, zwischen einem gebogenen Nordwellenbrecher und dem Ufer dicht westlich.
+
+### Durchfahrt
+
+An beiden Enden ist der Kanal an der Oberfläche viel breiter als am Grund; man hält sich im tiefsten Teil. Durch den Kanal fahren starke Winde, die an den steilen Wänden wie in einem Windkanal gebündelt werden. Am günstigsten fährt man gegen den Strom.
+
+Nach dem Quellenstand 2024 gilt: höchstens 3 kn beim Einlaufen und 6 kn im Kanal. Die Kanalverwaltung hört UKW-Kanal 11 ab und erwartet eine Anmeldung mit Schiffsdaten. Dienstags von 06:00 bis 18:00 Uhr ist der Kanal zur Wartung gesperrt, sonst ist die Durchfahrt Tag und Nacht möglich. Ob diese Regeln heute gelten, sagt der Betreiber (Abschnitt 4.3).

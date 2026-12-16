@@ -1,0 +1,150 @@
+datum: '2026-12-15'
+quellcommit: 314703006dc65da3ae26d95883b31dc72008d986
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kap-mornos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Kap Mornos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nafpaktos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Nafpaktos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marathias-kap
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Marathias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trizonia-insel
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Trizonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-psaromita
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Kap Psaromita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-drepano
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Kap Drepano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aigio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-nafpaktos/sections/01-ueberblick.md
+  ueberschrift: Aigio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-eratini
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
+  ueberschrift: Eratini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-andromachi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
+  ueberschrift: Kap Andromachi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-itea
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
+  ueberschrift: Golf von Itea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-itea
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
+  ueberschrift: Itea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-galaxidi
+  abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  pfad: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
+  ueberschrift: Galaxidi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-antikyra
+  abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  pfad: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
+  ueberschrift: Golf von Antikyra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-antikyra
+  abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  pfad: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
+  ueberschrift: Antikyra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-likoporia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
+  ueberschrift: Kap Likoporia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-korinth-bucht
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
+  ueberschrift: Bucht von Korinth
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kiato
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
+  ueberschrift: Kiato
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-korinth
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
+  ueberschrift: Korinth
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-melagkavi-kap
+  abschnitt: sec-03-02-loutraki-und-kabelgebiet
+  pfad: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
+  ueberschrift: Kap Melagkavi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alkyonischer-golf
+  abschnitt: sec-03-02-loutraki-und-kabelgebiet
+  pfad: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
+  ueberschrift: Alkyonischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-loutraki
+  abschnitt: sec-03-02-loutraki-und-kabelgebiet
+  pfad: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
+  ueberschrift: Loutraki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-von-korinth
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-kanal-von-korinth/sections/01-ueberblick.md
+  ueberschrift: Kanal von Korinth
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-korinth-nordwesteinfahrt
+  abschnitt: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  pfad: chapters/04-der-kanal-von-korinth/sections/02-enger-einschnitt-und-aeltere-betriebsregeln.md
+  ueberschrift: Nordwesteinfahrt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-korinth-suedosteinfahrt
+  abschnitt: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  pfad: chapters/04-der-kanal-von-korinth/sections/02-enger-einschnitt-und-aeltere-betriebsregeln.md
+  ueberschrift: Südosteinfahrt
+  ebene: 3
+  bezug: ausgearbeitet

@@ -1,22 +1,22 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Nafpaktos und die nördliche Küste
+title: 'Westlicher Golf: Nafpaktos bis Psaromita, Aigio'
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.1 Nafpaktos und die nördliche Küste
+# 1.1 Westlicher Golf: Nafpaktos bis Psaromita, Aigio
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Nafpaktos und die nördliche Küste.
+Der Abschnitt beschreibt den westlichen Golf von Korinth östlich der Brücke: das Nordufer von Kap Mornos über Nafpaktos, Marathias und Trizonia bis Kap Psaromita und das Südufer mit Kap Drepano und Aigio.
 
 ## Kurzbeschreibung
 
-Nafpaktos und die nördliche Küste.
+Wind im Golf, Kap Mornos, Nafpaktos mit Ankerplatz, Riff von Marathias, Trizonia, Kap Psaromita, Kap Drepano mit Haken und Zementwerk, Aigio mit Pier, Kai und Ankerplatz, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,50 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.23, S. 127: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Deltas (nicht im zitierten Abschnitt). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst, nach Orten gegliedert und um das Südufer (Drepano, Aigio) ergänzt; Titel angepasst. Belege: Pub. 132 (2020) Abschn. 7.21, S. 126; 7.22, S. 127; 7.23, S. 127; Feuer Pub. 113 (Nov. 2025) Nr. 14792, 14796, 14798, 14798.5, 14800, 14804, 14872, 14876. Yachtliegeplätze Nafpaktos, Trizonia und Aigio ohne Beleg; Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Nafpaktos liegt am Kopf einer kleinen Bucht nordwestlich des flachen Kaps Mornos. Der Ort besitzt einen Kleinfahrzeughafen; außerhalb beschreibt die NGA in rund 0,4 sm Abstand 13–24 m als Ankerraum. Östlich des Mornos-Deltas liegt Marathias mit einem Riff von 3,8 m geringster Tiefe südöstlich des Kaps. Trizonia weiter östlich ist an den rötlichen Kliffs der Süd- und Westseite erkennbar. Diese Küstenabschnitte besitzen eigene Untiefen; die freie Mitte des Golfs sagt darüber wenig aus.
+Die Mitte des Golfs von Korinth ist frei von Gefahren. Im Westteil herrscht Nordost vor, der zur Einfahrt hin meist zunimmt. Der Nordwest des Sommers baut im Ostteil erheblichen Seegang auf; nachts ist es meist ruhig.
+
+### Kap Mornos
+
+Das niedrige, sandige Kap liegt 5,8 sm nordöstlich von Kap Antirrio und ist die Südspitze eines sumpfigen Deltas.
+
+Feuer Kap Mornos: Fl(3) W 15s, Feuerhöhe 7 m, Tragweite 7 sm (Stand 2025).
+
+### Nafpaktos
+
+Das Städtchen liegt am Kopf einer Bucht 2,5 sm nordwestlich von Kap Mornos, mit einem kleinen Hafen für Kleinfahrzeuge. Etwa 0,4 sm südlich davon kann man auf 13 bis 24 m ankern.
+
+Feuer Nafpaktos: Fl G 2s, Feuerhöhe 13 m, Tragweite 3 sm (Stand 2025).
+
+### Marathias
+
+Kap Marathias liegt 6 sm ostnordöstlich von Kap Mornos, niedrig und bewaldet. Etwa 0,7 sm südöstlich des Kaps liegt das Riff Marathias mit 3,8 m geringster Tiefe.
+
+Feuer (Stand 2025): Westmole Fl R 3s, Ostmole Fl G 3s, beide Feuerhöhe 6 m, Tragweite 3 sm.
+
+### Trizonia
+
+Die Insel liegt 0,3 sm vor der Küste, 3,5 sm südöstlich von Kap Marathias. Man erkennt sie an den auffälligen rötlichen Kliffs ihrer Süd- und Westseite. 0,5 sm östlich ihrer Südostspitze liegt ein Inselchen.
+
+Feuer Trizonia, Ostseite: Fl W 4s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025).
+
+### Kap Psaromita
+
+Das Kap fällt steil ab; das Land dahinter steigt in drei sanften Stufen an.
+
+Feuer Kap Psaromita: Fl(2) W 15s, Feuerhöhe 65 m, Tragweite 21 sm, gemauerter Rundturm mit Wohnhaus (Stand 2025).
+
+### Kap Drepano
+
+Das niedrige, sandige Kap am Südufer liegt 3,5 sm nordöstlich von Kap Rio. Ein flacher Haken reicht von ihm nach Nordwest; eine Leuchttonne markiert sein Ende. 0,3 sm südsüdwestlich des Kaps liegt ein Zementwerk mit einem 300 m langen Kai.
+
+Feuer Kap Drepano: Fl W 10s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025).
+
+### Aigio
+
+Die Stadt liegt am Kopf der kleinen Bucht von Aigio, gut sichtbar auf der Seeseite eines flachen Hügels. Vor ihr liegen ein 90 m langer Pier mit 5 m Wassertiefe am Kopf und ein 213 m langer Kai mit 5,2 bis 8,5 m. Etwa 0,2 sm nordwestlich des Pierkopfs ankert man auf 27 m über Schlick mit gutem Halt. An der Westseite der Bucht steht eine Papierfabrik mit auffälligem Schornstein. Der Hafen hört UKW-Kanal 12 und 21 ab.
+
+Feuer Aigio, Pierkopf: Fl R 1,5s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025).

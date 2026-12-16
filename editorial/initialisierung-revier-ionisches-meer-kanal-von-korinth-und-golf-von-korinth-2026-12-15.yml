@@ -1,0 +1,48 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-03-betriebsstand-vom-04-12-2026
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kanalsperrung seit 03.11.2026 nur mit Abruf 04.12.2026 belegt; Betreiberseite am 15.12.2026 nicht erreichbar (HTTP
+    503). Wiedereröffnung offen.
+  richtung: 'Nachlauf: Betreiberseite, aktueller Betriebsstand; Text 4.3 und Verweis in 4.2 nachziehen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  art: fakt
+  schweregrad: mittel
+  befund: Durchfahrtsregeln (Geschwindigkeit, UKW 11, Wartungssperre dienstags, Anmeldung) nur nach Pub. 132; Regeln und Gebühren
+    für Yachten beim Betreiber nicht ausgewertet.
+  richtung: 'Nachlauf: Betreiberseiten Yachting transits und Tarif 2026.'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer am Hafen Korinth in Pub. 113 nicht eindeutig zuzuordnen (Gruppe „Korinthos“ enthält Einträge von Lechena und
+    Kyllini).
+  richtung: 'Nachlauf: amtliche Feuerliste HNHS.'
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplätze Nafpaktos, Trizonia und Aigio ohne Beleg.
+  richtung: 'Nachlauf: Hafenämter bzw. Hafenquellen.'
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  art: fakt
+  schweregrad: gering
+  befund: 'Stadthafen Galaxidi und Hafen Antikyra: Liegeplätze und Tiefen ohne Beleg.'
+  richtung: 'Nachlauf: Hafenquellen.'
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) Abschn. 7.21–7.27 gelesen, inhaltlich gleich.
+    3 Orte ohne Position (Golf von Itea, Alkyonischer Golf, Südosteinfahrt).
+  richtung: 'Nachlauf: amtliche Zweitquellen.'
+  status: offen

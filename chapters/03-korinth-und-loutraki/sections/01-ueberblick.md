@@ -1,22 +1,22 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: Korinth und Loutraki
+title: Südufer, Kiato und Korinth
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.1 Korinth und Loutraki
+# 3.1 Südufer, Kiato und Korinth
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Korinth und Loutraki.
+Der Abschnitt beschreibt das Südufer des Golfs von Korinth von Kap Likoporia bis Korinth, die Bucht von Korinth, Kiato und den Hafen von Korinth.
 
 ## Kurzbeschreibung
 
-Korinth und Loutraki.
+Gleichmäßiges Südufer, Kap Likoporia, Bucht von Korinth zwischen Melagkavi und Kiato, Hafen Kiato, Hafen Korinth mit Winkelmole, Ankerplatz, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,28 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.26–7.27, S. 128: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst, nach Orten gegliedert und um Likoporia und Kiato ergänzt; Titel angepasst. Belege: Pub. 132 (2020) Abschn. 7.22, S. 127; 7.26, S. 128; 7.27, S. 128; Feuer Pub. 113 (Nov. 2025) Nr. 14864, 14864.1, 14868. Feuer am Hafen Korinth in Pub. 113 nicht eindeutig zugeordnet (Gruppierung „Korinthos“ mit Einträgen anderer Häfen); Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Der südöstliche Golf von Korinth ist tief. Die Südküste ist niedrig und kultiviert, steigt landeinwärts jedoch rasch an; die Nordseite ist höher. Korinth liegt an der südlichen Seite des Buchtenkopfs mit einem kleinen, durch eine Winkelmole gebildeten Hafen. Die NGA nennt 2–7,9 m innerhalb und eine äußere Ankerstelle rund 0,3 sm ostnordöstlich der Mole auf 26 m.
+Zwischen der Bucht von Aigio und der Einfahrt zum Kanal von Korinth, 45 sm ostsüdöstlich, verläuft das Südufer gleichmäßig, ohne nennenswerte Einbuchtungen.
+
+### Kap Likoporia
+
+Das niedrige Kap wird von einem auffälligen, 172 m hohen Hügel dicht am Ufer überragt.
+
+Feuer Kap Likoporia: Fl(2) W 16s, Feuerhöhe 17 m, Tragweite 10 sm (Stand 2025).
+
+### Bucht von Korinth
+
+Die tiefe Bucht am Südostende des Golfs öffnet sich zwischen Kap Melagkavi und Kiato, 4,5 sm westsüdwestlich. Ihr Südufer ist niedrig und bebaut, dicht dahinter steigen Berge an. Das Nordufer ist überwiegend hoch.
+
+### Kiato
+
+Vor dem Städtchen liegt ein von zwei Molen gebildeter Hafen mit 2 bis 8 m Wassertiefe, den Küstenmotorschiffe nutzen.
+
+Feuer (Stand 2025): Anlegerkopf Fl G 3s, Feuerhöhe 9 m, Tragweite 6 sm; Nordmole Fl R 3s, Feuerhöhe 8 m, Tragweite 3 sm.
+
+### Korinth
+
+Die Stadt liegt an der Südseite des Buchtenkopfs. Ein kleiner Hafen, gebildet von einer Winkelmole, hat 2 bis 7,9 m Wassertiefe und dient vor allem Kleinfahrzeugen und Küstenmotorschiffen. Etwa 0,3 sm ostnordöstlich der Mole ankert man auf 26 m. Lotsen sind nicht vorgeschrieben, ohne Ortskenntnis aber empfohlen.

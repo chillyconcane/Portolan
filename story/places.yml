@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
-# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
-# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-itea
   name: Itea
@@ -13,7 +10,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.24, S. 127, PDF-S. 130: Itea 38°26''N, 22°25''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.24, S. 127, PDF-S. 130: Itea 38°26''N, 22°25''E; Quellenabgleich
+      05.12.2026'
 - id: pl-korinth-bucht
   name: Korinth
   kind: Bucht
@@ -29,7 +27,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-korinth
   name: Korinth
   kind: Ort
@@ -45,7 +43,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.27, S. 128, PDF-S. 131: Korinthos 37°57''N, 22°56''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.27, S. 128, PDF-S. 131: Korinthos 37°57''N, 22°56''E; Quellenabgleich
+      05.12.2026'
 - id: pl-melagkavi-kap
   name: Melagkavi
   kind: Kap
@@ -59,4 +58,241 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.26, S. 128, PDF-S. 131: Akra Melagkavi 38°02''N, 22°51''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.26, S. 128, PDF-S. 131: Akra Melagkavi 38°02''N, 22°51''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-kap-mornos
+  name: Kap Mornos
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.36833
+    lon: 21.87333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14796, S. 255, PDF-S. -: 38° 22.1'' N, 21° 52.4'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-nafpaktos
+  name: Nafpaktos
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.39167
+    lon: 21.82833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14792, S. 255, PDF-S. -: 38° 23.5'' N, 21° 49.7'' E. Punktzweck: Feuer (Hafen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-marathias-kap
+  name: Marathias
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.39
+    lon: 22.0
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14798, S. 255, PDF-S. -: 38° 23.4'' N, 22° 00.0'' E. Punktzweck: Feuer (Westmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-trizonia-insel
+  name: Trizonia
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.36667
+    lon: 22.07833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14800, S. 255, PDF-S. -: 38° 22.0'' N, 22° 04.7'' E. Punktzweck: Feuer (Ostseite);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-psaromita
+  name: Kap Psaromita
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.32
+    lon: 22.18167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14804, S. 256, PDF-S. -: 38° 19.2'' N, 22° 10.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-drepano
+  name: Kap Drepano
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.33333
+    lon: 21.85
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14876, S. 257, PDF-S. -: 38° 20.0'' N, 21° 51.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-aigio
+  name: Aigio
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.25
+    lon: 22.08333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14872, S. 257, PDF-S. -: 38° 15.0'' N, 22° 05.0'' E. Punktzweck: Feuer (Pierkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-eratini
+  name: Eratini
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.36
+    lon: 22.22833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14808, S. 256, PDF-S. -: 38° 21.6'' N, 22° 13.7'' E. Punktzweck: Feuer (Westpier);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-andromachi
+  name: Kap Andromachi
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.33333
+    lon: 22.37833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14812, S. 256, PDF-S. -: 38° 20.0'' N, 22° 22.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golf-von-itea
+  name: Golf von Itea
+  kind: Golf
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-galaxidi
+  name: Galaxidi
+  kind: Bucht
+  sections:
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  position:
+    lat: 38.38
+    lon: 22.38667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14820, S. 256, PDF-S. -: 38° 22.8'' N, 22° 23.2'' E. Punktzweck: Feuer (Einfahrt);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golf-von-antikyra
+  name: Golf von Antikyra
+  kind: Golf
+  sections:
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  position:
+    lat: 38.36
+    lon: 22.64667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14832, S. 256, PDF-S. -: 38° 21.6'' N, 22° 38.8'' E. Punktzweck: Feuer (Einfahrt
+      West); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-antikyra
+  name: Antikyra
+  kind: Hafen
+  sections:
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  position:
+    lat: 38.375
+    lon: 22.63167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14833, S. 256, PDF-S. -: 38° 22.5'' N, 22° 37.9'' E. Punktzweck: Feuer (Molenkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kap-likoporia
+  name: Kap Likoporia
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.13333
+    lon: 22.48333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14868, S. 257, PDF-S. -: 38° 08.0'' N, 22° 29.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kiato
+  name: Kiato
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.01667
+    lon: 22.75
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14864, S. 257, PDF-S. -: 38° 01.0'' N, 22° 45.0'' E. Punktzweck: Feuer (Anlegerkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-alkyonischer-golf
+  name: Alkyonischer Golf
+  kind: Golf
+  sections:
+  - sec-03-02-loutraki-und-kabelgebiet
+- id: pl-loutraki
+  name: Loutraki
+  kind: Ort
+  sections:
+  - sec-03-02-loutraki-und-kabelgebiet
+  position:
+    lat: 37.97833
+    lon: 22.975
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14848, S. 257, PDF-S. -: 37° 58.7'' N, 22° 58.5'' E. Punktzweck: Feuer (Pierkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kanal-von-korinth
+  name: Kanal von Korinth
+  kind: Kanal
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.93333
+    lon: 22.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 7.28, S. 128, PDF-S. 131: 37°56''N., 22°59''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kanal-korinth-nordwesteinfahrt
+  name: Kanal von Korinth, Nordwesteinfahrt
+  kind: Einfahrt
+  sections:
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  position:
+    lat: 37.95
+    lon: 22.95
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14852, S. 257, PDF-S. -: 37° 57.0'' N, 22° 57.0'' E. Punktzweck: Feuer (Nordseite);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kanal-korinth-suedosteinfahrt
+  name: Kanal von Korinth, Südosteinfahrt (Isthmia)
+  kind: Einfahrt
+  sections:
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln

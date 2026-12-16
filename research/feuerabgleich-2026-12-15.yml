@@ -1,0 +1,78 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 4
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: KORINTHIAKOS KOLPOS / Akra Mornos
+  nr: '14796'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°22,1′N 21°52,4′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 24, 3,8, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-02
+  ort: KORINTHIAKOS KOLPOS / Akra Marathias, W. mole, head
+  nr: '14798'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 38°23,4′N 22°00,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3,8 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: KORINTHIAKOS KOLPOS / Nisis Trizonia, E. side
+  nr: '14800'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 38°22,0′N 22°04,7′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: Korinthos / Loutraki, pier, head
+  nr: '14848'
+  abschnitt: sec-03-02-loutraki-und-kabelgebiet
+  liste:
+    kennung: F.R.
+    position: 37°58,7′N 22°58,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 1
+  text_kennung:
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
