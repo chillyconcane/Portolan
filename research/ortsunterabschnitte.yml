@@ -1,0 +1,198 @@
+datum: '2026-12-15'
+quellcommit: a36ea8f978ae4c416d17edff33317bf5fd3d8c27
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-chios
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Chios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chios-strasse
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Chios-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-vamvakas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Kap Vamvakas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-marmaro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Ormos Marmaro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strovillo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Strovilo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hafen-chios
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Hafen Chios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-chios
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Marina Chios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ayia-eleni
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-chios-stadt/sections/01-ueberblick.md
+  ueberschrift: Kap Agia Eleni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oinousses
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Oinousses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pasas
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Pasas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hafen-oinousses
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Hafen Oinousses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prasso
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Prasso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-spalmatori
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Dhiavlos Spalmatori
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-egri-liman
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-oinousses/sections/01-ueberblick.md
+  ueberschrift: Egri-Liman-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-volissos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
+  ueberschrift: Volissos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-melanios
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
+  ueberschrift: Kap Melanios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-anapomera
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
+  ueberschrift: Kap Anapomera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gertis
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
+  ueberschrift: Gertis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-mesta
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-mesta-und-suedchios/sections/01-ueberblick.md
+  ueberschrift: Kap Mesta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-mesta
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-mesta-und-suedchios/sections/01-ueberblick.md
+  ueberschrift: Ormos Mesta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-mastikho
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Kap Masticho
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-venetiko
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Venetiko
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ormos-kalamotis
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Ormos Kalamotis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-nenita
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Kap Nenita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-megalos-limnionas
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Megalos Limnionas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fener-adasi
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Fener Adasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ak-burun
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  pfad: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
+  ueberschrift: Ak Burun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-psara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
+  ueberschrift: Psara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-ayios-yeoryios-psara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
+  ueberschrift: Kap Agios Georgios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-trifilli
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
+  ueberschrift: Kap Trifilli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hafen-psara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
+  ueberschrift: Hafen Psara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-antipsara
+  abschnitt: sec-05-02-antipsara-lageangabe-der-quelle
+  pfad: chapters/05-psara-und-antipsara/sections/02-antipsara-lageangabe-der-quelle.md
+  ueberschrift: Antipsara
+  ebene: 3
+  bezug: ausgearbeitet

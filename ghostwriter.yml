@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Chios, Oinousses und Psara: Kapitel 1 – Chios-Stadt; Kapitel 2 – Oinousses; Kapitel 3 – Volissos und die Westküste; Kapitel 4 – Mesta und Südchios; Kapitel 5 – Psara und Antipsara. Der Band begleitet.'
-  description: 'Chios, Oinousses und Psara: Kapitel 1 – Chios-Stadt; Kapitel 2 – Oinousses; Kapitel 3 – Volissos und die Westküste; Kapitel 4 – Mesta und Südchios; Kapitel 5 – Psara und Antipsara. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Chios, Oinousses und Psara: der Hafen Chios, die Chios-Straße, Spalmatori, Volissos, Mesta, Venetiko, Psara und Antipsara, mit Feuern, Ankerplätzen und Regeln.'
+  description: 'Chios liegt gebirgig und dicht vor der türkischen Küste. Der Band beschreibt den Hafen und die Straße mit ihrem Nordstrom, die kleine Inselgruppe Oinousses an der Nordeinfahrt, den flachen Hafen von Volissos, die geschützte Bucht von Mesta, die Südküste mit dem Vogelfelsen Venetiko und weiter draußen Psara mit seiner Reede und das unbewohnte Antipsara. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-chios-stadt
     public: true

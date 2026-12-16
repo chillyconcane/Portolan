@@ -1,0 +1,53 @@
+bericht: editorial/initialisierung-nordaegaeis-chios-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Chios: Lotsenkanal UKW 12 amtlich nicht bestätigt; offen, ob die Lotsenpflicht Sportboote trifft (#556).'
+  richtung: Hafenamt Chios oder Hafenordnung prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Chios: Liegeplätze und Betrieb fehlen; nur das Molenfeuer ist belegt.'
+  richtung: Betreiber oder Hafenhandbuch.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Oinousses: Tiefen und Liegeplätze fehlen.'
+  richtung: Hafenhandbuch oder Dienststelle Oinousses.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Häfen Vokaria, Kataraktis und Agia Ermioni: nur Molenfeuer, keine Tiefen und Liegeplätze.'
+  richtung: Hafenhandbuch oder Luftbild.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Ormos Mesta: Seehandbuch druckt auch 2026 die Länge 26°56′E (östlich der Insel); verwendet ist die Feuerposition
+    Kap Oura.'
+  richtung: An Seekarte bestätigen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-antipsara-lageangabe-der-quelle
+  art: fakt
+  schweregrad: gering
+  befund: 'Antipsara: Seehandbuch-Koordinaten passen nicht zur Lage; Ortsregister nutzt OpenStreetMap. Abschnittstitel nennt
+    noch die Quelle.'
+  richtung: Position an Seekarte prüfen; Titel bei der Durchsicht ändern, etwa „Antipsara und Schutzgebiet“.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Volissos: Tiefe und Grund des Ankerplatzes sowie zuständige Behörde fehlen.'
+  richtung: Hafenhandbuch, Verzeichnis der Küstenwache.
+  status: offen

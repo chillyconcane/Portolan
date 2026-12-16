@@ -1,0 +1,85 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Chios-Stadt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19934, 19938, 19938.1, 19942, 19944, 19946, 19948, 19950
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Chios-Stadt: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Oinousses und die beiden äußeren Passagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19952
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Oinousses und die beiden äußeren Passagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Volissos und Nordwestküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19908, 19911, 19911.5, 19912
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Volissos und Nordwestküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Mesta und die südliche Inselküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19916, 19918, 19918.1
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Mesta und die südliche Inselküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Südküste, Masticho und Kalamoti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19924
+  certainty: confirmed
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Südküste, Masticho und Kalamoti: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Psara und seine Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19900, 19904, 19905
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Psara und seine Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Antipsara: Lageangabe der Quelle: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-antipsara-lageangabe-der-quelle
