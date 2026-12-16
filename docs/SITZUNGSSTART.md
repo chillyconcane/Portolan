@@ -9,6 +9,18 @@ Diese Datei ist der Einstieg für jede Sitzung im Hauptrepository `ploeffler/Gho
 - Zugriff ausschließlich über das, was die Sitzung wirklich hat. Repository-Zugriff mit Schreibrecht, `gh api` (nur REST, kein GraphQL, keine `gh pr`/`gh issue`-Kommandos). Fehlt ein Werkzeug, nennt die Sitzung den Schritt, der nicht geht, und den fertigen Text bzw. Link für Peter.
 - **ChatGPT zusätzlich:** GitHub-Verbindung mit Schreibrecht auf das Repository (private Inhalte nur darüber lesen, nie per Websuche ersetzen); `AGENTS.md` gilt statt `CLAUDE.md`; die Skills unter `.claude/skills/` werden nicht automatisch geladen, bei Bedarf die `SKILL.md` lesen (`docs/CHAT-APPS.md`, „Skills auswählen“). Kann ChatGPT keinen Workflow starten, nennt es Peter die Seite „Actions“ des Ablaufs und die Eingaben zum Eintragen.
 
+## Erster Blick nach einem Neustart
+
+Nach „Neu initialisieren" ([#1413](https://github.com/ploeffler/GhostWriter/issues/1413)) ist die Sandbox leer, das Repository nicht. Das Repository ist das Register – es braucht keine zusätzliche Ablage:
+
+- Sicherungsbranches: `git branch -r | grep ghostwriter/chat/`
+- Inhalt einer Sicherung: `conversations/<session-id>/` ([Session sichern](SESSION-SICHERUNG.md))
+- Zuordnung zur Bibliothek: der Ankertitel `Anker: <owner/repo>` in der Web-App
+
+Gibt es keine Sicherung, ist es ein frischer Anfang ohne Rückfrage. Gibt es eine, nennt die Sitzung sie und **fragt**, ob sie eingelesen oder frisch begonnen werden soll – sie übernimmt nichts stillschweigend. Bei mehreren: neueste zuerst, dann fragen.
+
+In **Buchsitzungen** gilt das anders: Dort wird eine vorhandene Sicherung **ohne Rückfrage geladen** ([START.md](../START.md)) – der Autor hat beim Sichern entschieden, dass er weiterarbeiten will. Die Rückfrage bleibt der Programmseite vorbehalten, wo Rollen und Aufträge wechseln.
+
 ## Regeln in Kurzform
 
 Vollständig und maßgeblich: [Regeln für Code-Sitzungen](DOKUMENTATION-PFLEGE.md#regeln-für-code-sitzungen), `CLAUDE.md` bzw. `AGENTS.md`.
@@ -33,6 +45,17 @@ Aufträge und Übergaben folgen der [Kurzvorlage](DOKUMENTATION-PFLEGE.md#regeln
 | `vX.Y.Z vorbereiten` | Ablauf „Release vorbereiten“ (`release-prepare.yml`, Eingabe `version`) starten, Bericht lesen, Release-PR anlegen (die Sitzung legt ihn an, weil ein vom Ablauf angelegter PR `validate` nicht auslöst), Release Notes überarbeiten und die Entwurfsmarkierung entfernen. Veröffentlicht nichts. |
 | `Queue-Watch prüfen` | Trockenlauf des Queue-Watch ohne Zustellung: `gh workflow run queue-watch.yml --repo ploeffler/GhostWriter -f dry_run=true`, dann den Lauf im Reiter Actions lesen (Empfänger, übersprungene Empfänger, Block). Zustellungen selbst laufen über Ereignisse und `an:`-Labels, siehe [Queue-Watch](DOKUMENTATION-PFLEGE.md#queue-watch-1349). |
 | `vX.Y.Z veröffentlichen` | Ablauf unten. |
+| `stop, gesichert übergeben` | Sofort anhalten, den Stand ins Repository sichern (Branch gepusht, Entwurf-PR), Übergabe in der Kurzvorlage mit `Weiter:` ins Auftrags-Issue, drei Zeilen an den Autor. Kein Merge. Ablauf unten. |
+
+### `stop, gesichert übergeben`
+
+**Anlass:** Der Autor unterbricht eine Sitzung mitten im Auftrag (Entscheidung Peter, 16.12.2026, [#1410](https://github.com/ploeffler/GhostWriter/issues/1410)). Der Befehl gilt sofort und ohne Rückfrage; er ist keine Freigabe und kein Merge.
+
+1. **Anhalten.** Keine neuen Schritte, kein Merge, keine Zustellung, kein Label `merge-bereit`. Was gerade läuft, zu Ende laufen lassen; nichts Neues beginnen.
+2. **Sichern.** Alles, was nur in der Sandbox liegt, ins Repository: Branch gepusht, Zwischenstand als Entwurf-PR oder als Kommentar am bestehenden PR. Die Sandbox darf jederzeit verschwinden, ohne dass Arbeit verloren geht. Trägt das Gespräch Entscheidungen, die nicht im Issue stehen, zusätzlich die Gesprächssicherung mit `scripts/chat_backup.py save` ([Session sichern](SESSION-SICHERUNG.md)): eigener Branch `ghostwriter/chat/<session-id>`, eigener PR, Ablage unter `conversations/<session-id>/`. Zwei Ebenen: die Gesprächssicherung trägt den Inhalt, die Übergabe den nächsten Schritt.
+3. **Übergabe.** Kurzvorlage ([#1081](DOKUMENTATION-PFLEGE.md#regeln-für-code-sitzungen)) ins Auftrags-Issue, mit `Weiter:` – nächster Schritt in einem Satz. Ausführliches bleibt im Issue.
+4. **Antwort.** Drei Zeilen an den Autor: was gesichert ist (Branch, PR), wo die Übergabe steht, was der Nachfolger zuerst tut.
+5. **Ablauf.** Der Anker gilt als abgelaufen; das Rollenregister ([#1410](https://github.com/ploeffler/GhostWriter/issues/1410)) wird auf den Nachfolger gesetzt. Der Nachfolger liest die Übergabe und prüft den Stand selbst.
 
 ### `vX.Y.Z veröffentlichen`
 
