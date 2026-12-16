@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Kaş und die Bucht von Kaş ein und benennt die offenen Punkte.
+Kaş mit dem Naturhafen Port Vathi (Bucak), den Feuern, dem Ankerplatz und den Fallböen sowie Liman Ağzı beschreiben.
 
 ## Kurzbeschreibung
 
-Kaş mit Stadthafen und Marina sowie die Bucht von Kaş.
+Geschützte, 0,2 sm breite Bucht zwischen Festland und Çukurbağ-Halbinsel mit 9 bis 12 m; Ankerplatz am Kopf; Fallböen aus Nordost; Leitfeuer Bucak und Feuer Bayındır Limanı; Kastellorizo gegenüber.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.25, S. 108. Feuer Pub. 113 (Nov. 2025) Nr. 20568, 20580. Keine Freigabe.
 
 ## Manuskript
 
-Kaş liegt an der lykischen Küste östlich von Kalkan, mit Stadthafen und Marina. Der Ort, die Bucht von Kaş und der Liman Ağzı sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze, Abfertigung und Betrieb sind nicht belegt und bleiben offen. Für die Planung gilt die Küstenform des Bandes: steile Ufer, tiefes Wasser unmittelbar vor der Küste, Schutz nur in den Buchten. Wer Kaş anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Kaş
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Kaş liegt an Port Vathi (Bucak, 36°12′N 29°40′E), einer Bucht zwischen dem Festland und der Çukurbağ-Halbinsel, die 2,7 sm nach Westsüdwest bis zum Ada Burnu reicht. Die Bucht ist 0,2 sm breit und bildet einen geschützten Naturhafen mit mindestens 9 m im äußeren und 12 m im inneren Teil. Mit Ortskenntnis ankert man am Buchtende auf 12 m. Zeitweise fallen aus den Bergen sehr heftige Nordostwinde ein. Ein 10 m hoher Turm an der Reede von Bucak zeigt das Sektorenfeuer Fl(2) WRG 10s, 14 m, 5/4/4 sm (Stand 2025). Kaş ist Grenzhafen; das Klarieren nach Kastellorizo behandelt Abschnitt 2.5. Liegeplätze, Tiefen und Funk von Stadthafen und Marina sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Liman Ağzı
+
+Am Bayındır Limanı östlich von Kaş zeigt ein weißer Gittermast Fl W 3s, 11 m, 5 sm (Stand 2025). Ankergrund und Tiefen in Liman Ağzı und Bayındır Limanı sind hier noch nicht beschrieben.

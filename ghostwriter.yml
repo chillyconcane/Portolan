@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Ölüdeniz bis Kekova": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
-  description: "Lykische Küste von Gemiler Adası und Ölüdeniz über Kalkan und Kaş bis Kekova und Demre, mit dem Übergang nach Kastellorizo. West: Ölüdeniz; die Bucht von Fethiye steht im Band Marmaris bis Fethiye. Ost: Demre (Çayağzı); die Küste bis Antalya im Folgeband. Kastellorizo selbst steht im Band Südägäis. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von der lykischen Küste über Kalkan und Kaş bis Kekova, Gökkaya und Demre sowie den Übergang in den Golf von Kastellorizo."
+  description_short: 'Die lykische Küste von Ölüdeniz bis Kekova: Gemiler Adası, Yedi Burunlar, Kalkan, Kaş, Kekova mit Üçağız und Kaleköy, Gökkaya, Demre und der Golf von Kastellorizo, mit Feuern und Ankerplätzen.'
+  description: 'Zwischen dem Golf von Fethiye und Kekova fällt die Küste steil in tiefes Wasser, Schutz bieten nur wenige Buchten. Der Band beschreibt die Landmarken und Feuer der Yedi Burunlar, Kalkan mit seinem kleinen Hafen, den Naturhafen von Kaş mit den Fallböen aus Nordost, den Durchgang hinter Kekova Adası mit seinen Ankerplätzen, den Gökkaya Limanı und die Fahrwasser im Golf von Kastellorizo bis zum Hafen Meyisti. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-von-oeluedeniz-bis-kas
     public: true

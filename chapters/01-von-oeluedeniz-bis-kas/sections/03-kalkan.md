@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kalkan am Nordufer des Yalı Limanı mit dem kleinen Hafen und den Ankerbedingungen.
+Den Yalı Limanı mit Kalkan, seinem kleinen Hafen, den Feuern und dem Ankergrund beschreiben.
 
 ## Kurzbeschreibung
 
-Kalkan am Nordufer des Yalı Limanı.
+Nach Süden offene Bucht mit großen Tiefen und schlechtem Ankergrund; Kalkan am Nordostufer mit kleinem Hafen und Molenfeuern; Ince Burnu und Heybeli Ada als äußerste Gefahr im Osten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.26, S. 108. Feuer Pub. 113 (Nov. 2025) Nr. 20565, 20566. Keine Freigabe.
 
 ## Manuskript
 
-Kalkan steht am Nordostufer des Yalı Limanı; vor dem Ort liegt ein kleiner Hafen für die Fahrzeuge am Ort. Der Yalı Limanı ist nach Süden offen und hat in den inneren Teilen erhebliche Tiefen; der Ankergrund ist schlecht. Bei Südwind steht die Bucht offen, Schutz bietet sie dann nicht. Die Çatal Adalar mit Feuer liegen 1 sm südlich des Yalı Burnu, ein Fernsehmast 2,5 sm nördlich des Feuers. Angaben zu Liegeplätzen, Versorgung und Preisen im kleinen Hafen sind nicht belegt und bleiben offen.
+### Kalkan
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Yalı Limanı öffnet sich zwischen dem Yalı Burnu und dem Ince Burnu, 3 sm östlich, und ist nach Süden offen. Innen ist das Wasser tief, der Ankergrund hält schlecht. Die Stadt Kalkan steht am Nordostufer; vor ihr liegt ein kleiner Hafen. Der Kopf des Südwellenbrechers zeigt von einem 7 m hohen Betonturm Fl R 5s, 10 m, 5 sm, die Westseite der Einfahrt Fl G 5s, 10 m, 5 sm (Stand 2025). Heybeli Ada, 2 sm südöstlich des Ince Burnu, ist die äußerste Gefahr. Liegeplätze und Tiefen im Hafen sind hier noch nicht beschrieben.

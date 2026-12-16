@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-lykien-oeluedeniz-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-04-kas-und-liman-agzi
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kaş: Stadthafen und Kaş Marina ohne Liegeplätze, Tiefen, Funk; Liman Ağzı ohne Ankergrund.'
+  richtung: Betreiberseiten und Revierquellen auswerten, mit Stand ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-kalkan
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kalkan: Hafen ohne Liegeplätze und Tiefen; Ölüdeniz (1.2) ohne Ankerregeln und Tiefen.'
+  richtung: Revierquellen auswerten.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-uecagiz-und-kalekoey
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Üçağız und Kaleköy: Stege, Tiefen, Ankerplätze und die Regeln des Schutzgebiets Kaş-Kekova vor Ort fehlen.'
+  richtung: Schutzgebietsverwaltung und Revierquellen auswerten.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-04-demre
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Demre/Çayağzı: Fahrrinne, Hafen und Marina nicht beschrieben (40 Wörter); Lage bei Andriake aus allgemeiner Kenntnis.'
+  richtung: Hafen- und Marinaquellen auswerten, Lage belegen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-05-uebergang-kastellorizo
+  art: buchweit
+  schweregrad: gering
+  befund: Kastellorizo ist griechisch und steht auch im Band Südägäis; Inhalte abgleichen, Klarierungsregeln (Grundlagen 5.3)
+    nicht doppeln.
+  richtung: Mit dem Band Südägäis abstimmen.
+  status: offen

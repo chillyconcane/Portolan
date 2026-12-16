@@ -1,124 +1,192 @@
 places:
 - id: pl-gemiler-adasi
-  name: "Gemiler Adası"
-  kind: "Insel"
-  short: "Insel vor Ölüdeniz am Westrand des Bandes."
+  name: Gemiler Adası
+  kind: Insel
+  short: Insel vor Ölüdeniz am Westrand des Bandes.
   position:
     lat: 36.5533
     lon: 29.0699
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
 - id: pl-oeluedeniz
-  name: "Ölüdeniz"
-  kind: "Bucht"
-  short: "Bucht am Westrand des Bandes."
+  name: Ölüdeniz
+  kind: Bucht
+  short: Bucht am Westrand des Bandes.
   position:
     lat: 36.5709
     lon: 29.1403
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-gemiler-adasi-und-oeluedeniz]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
 - id: pl-kalkan
-  name: "Kalkan"
-  kind: "Ort und Hafen"
-  short: "Ort am Nordufer des Yalı Limanı."
+  name: Kalkan
+  kind: Ort und Hafen
+  short: Ort am Nordufer des Yalı Limanı.
   position:
     lat: 36.2653
     lon: 29.4153
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-kalkan]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-kalkan
 - id: pl-kas
-  name: "Kaş"
-  kind: "Ort und Hafen"
-  short: "Ort mit Stadthafen und Marina östlich von Kalkan."
+  name: Kaş
+  kind: Ort und Hafen
+  short: Ort mit Stadthafen und Marina östlich von Kalkan.
   position:
     lat: 36.1994
     lon: 29.6413
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-kas-und-liman-agzi]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-kas-und-liman-agzi
 - id: pl-uecagiz
-  name: "Üçağız"
-  kind: "Ort"
-  short: "Ort am Ostende der Kekova-Bucht."
+  name: Üçağız
+  kind: Ort
+  short: Ort am Ostende der Kekova-Bucht.
   position:
     lat: 36.1981
-    lon: 29.8480
+    lon: 29.848
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-uecagiz-und-kalekoey]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-uecagiz-und-kalekoey
 - id: pl-kalekoey
-  name: "Kaleköy"
-  aliases: ["Simena"]
-  kind: "Ort"
-  short: "Ort am Westrand der Kekova-Bucht."
+  name: Kaleköy
+  aliases:
+  - Simena
+  kind: Ort
+  short: Ort am Westrand der Kekova-Bucht.
   position:
     lat: 36.1904
     lon: 29.8616
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-uecagiz-und-kalekoey]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-uecagiz-und-kalekoey
 - id: pl-goekkaya-limani
-  name: "Gökkaya Limanı"
-  kind: "Bucht"
-  short: "Offene Bucht zwischen Kum Burnu und Kekova Adası."
+  name: Gökkaya Limanı
+  kind: Bucht
+  short: Offene Bucht zwischen Kum Burnu und Kekova Adası.
   position:
     lat: 36.2112
-    lon: 29.8910
+    lon: 29.891
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-goekkaya-limani]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-goekkaya-limani
 - id: pl-demre
-  name: "Demre"
-  aliases: ["Çayağzı"]
-  kind: "Ort und Marina"
-  short: "Ort am Ostende des Bandes."
+  name: Demre
+  aliases:
+  - Çayağzı
+  kind: Ort und Marina
+  short: Ort am Ostende des Bandes.
   position:
     lat: 36.2446
     lon: 29.9876
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-demre]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-demre
 - id: pl-kekova-adasi
-  name: "Kekova Adası"
-  kind: "Insel"
-  short: "Langgestreckte Insel mit schmalem Durchgang zum Festland."
+  name: Kekova Adası
+  kind: Insel
+  short: Langgestreckte Insel mit schmalem Durchgang zum Festland.
   position:
     lat: 36.1824
     lon: 29.8775
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-01-ueberblick]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-kastellorizo
-  name: "Kastellorizo"
-  aliases: ["Meyisti"]
-  kind: "Hafen"
-  short: "Hafen auf der Insel Meyisti im Golf von Kastellorizo."
+  name: Kastellorizo
+  aliases:
+  - Meyisti
+  kind: Hafen
+  short: Hafen auf der Insel Meyisti im Golf von Kastellorizo.
   position:
     lat: 36.1486
     lon: 29.5897
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-uebergang-kastellorizo]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-uebergang-kastellorizo
+- id: pl-yedi-burunlar
+  name: Yedi Burunlar
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.4
+    lon: 29.11667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 132 (2026) Abschn. 5.26 (Yedi Burnu Başı 36°24′N 29°07′E)"
+- id: pl-yali-burnu
+  name: Yalı Burnu
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.23333
+    lon: 29.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.27, S. 98, PDF-S. 104: 36°14''N., 29°21''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-liman-agzi
+  name: Liman Ağzı
+  kind: Bucht
+  sections:
+  - sec-01-04-kas-und-liman-agzi
+  position:
+    lat: 36.18167
+    lon: 29.64333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 113 Nr. 20580 (Feuer Bayındır Limanı, 36°10,9′N 29°38,6′E)"
+- id: pl-ic-ada
+  name: Ic Ada
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-strongili
+  name: Strongili
+  kind: Insel
+  sections:
+  - sec-02-05-uebergang-kastellorizo
+  position:
+    lat: 36.11667
+    lon: 29.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 5.26, S. 98, PDF-S. 104: 36°07''N., 29°38''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

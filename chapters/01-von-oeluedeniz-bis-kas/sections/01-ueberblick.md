@@ -12,20 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Küstenform zwischen Ölüdeniz und Kaş mit den Yedi Burunlar, Yalı Burnu und Yalı Limanı.
+Die steile lykische Küste vom İblis Burnu über die Yedi Burunlar bis zum Yalı Limanı mit Landmarken und Feuern beschreiben.
 
 ## Kurzbeschreibung
 
-Lykische Küste zwischen Ölüdeniz und Kaş.
+Hohes Gebirge Sandak Dağı 7 sm landeinwärts; Yedi Burunlar mit sieben Kaps und Feuer am Kötü Burnu; tiefes Wasser bis an die Küste; Yalı Limanı mit Çatal Adalar und Fernsehmast.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.26, S. 108. Feuer Pub. 113 (Nov. 2025) Nr. 20560, 20563, 20564. Keine Freigabe.
 
 ## Manuskript
 
-Die lykische Küste zwischen Ölüdeniz und Kaş ist steil und fällt unmittelbar ins tiefe Wasser. Hinter der Küste steht mit dem Sandak Dağı ein hohes, raues Gebirge, das parallel zur Küste etwa 7 sm landeinwärts verläuft. Nach Süden treten seine Ausläufer als Yedi Burunlar hervor, sieben Kaps, deren Nordkap Yedi Burnu Başı bei 36°24′N 29°07′E hoch und bold aufragt. Westlich davon liegt der Yalı Burnu bei 36°14′N 29°21′E, der Westeingang des Yalı Limanı; die Çatal Adalar, 1 sm südlich mit einem Feuer bezeichnet, sind die äußerste Inselgruppe. Ein auffälliger Fernsehmast steht 2,5 sm nördlich des Feuers. Der Yalı Limanı ist nach Süden offen und hat in den inneren Teilen erhebliche Tiefen. Der Ince Burnu, 3 sm östlich, bildet den Osteingang; die Insel Heybeli Ada, 2 sm südöstlich, ist die äußerste Gefahr.
+Vom İblis Burnu, der östlichen Eingangsspitze des Golfs von Fethiye, bis Kaş ist die Küste steil und fällt fast überall unmittelbar in tiefes Wasser. Zwischen dem İblis Burnu und dem Yedi Burnu Başı schneiden mehrere kleine Buchten ein.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Yedi Burunlar
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Yedi Burunlar sind sieben Kaps, die Enden der Ausläufer des Sandak Dağı, eines hohen, rauen Gebirges, das 7 sm landeinwärts parallel zur Küste verläuft. Das Nordkap Yedi Burnu Başı (36°24′N 29°07′E) ist hoch und steil. 1 sm südlich davon zeigt der Kötü Burnu von einem weißen Dreibein Fl(2) W 10s, 28 m, 10 sm (Stand 2025). Das Südkap Zeytin Burnu liegt 7 sm südöstlich.
+
+### Yalı Burnu
+
+Der Yalı Burnu (36°14′N 29°21′E) ist die westliche Eingangsspitze des Yalı Limanı. 1 sm südlich liegen die Çatal Adalar als äußerste der Inselchen; auf der Südwestspitze zeigt ein weißer Gittermast Fl W 5s, 76 m, 9 sm (Stand 2025). 2,5 sm nördlich steht ein auffälliger, 66 m hoher Fernsehmast mit rotem Flugwarnfeuer.

@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die offene Bucht Gökkaya Limanı mit Einfahrt und Ankerbedingungen.
+Den Gökkaya Limanı mit Einfahrt, Schutz und Ankergrund beschreiben.
 
 ## Kurzbeschreibung
 
-Gökkaya Limanı, offene Bucht zwischen Kum Burnu und Kekova Adası.
+Kleine offene Bucht zwischen Kum Burnu und Kekova Adası, von hohen Bergen umgeben; Schutz für flachgehende Fahrzeuge mit Ortskenntnis, schlechter Ankergrund.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 93, PDF-S. 104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich gefasst. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.24, S. 107. Keine Freigabe.
 
 ## Manuskript
 
-Der Gökkaya Limanı, 36°12′N 29°55′E, ist eine kleine offene Bucht, die von hohen, rauen Bergen umgeben ist. Eingefahren wird sie zwischen dem Kum Burnu und der Insel Kekova Adası im Westsüdwesten. Flachgehende Fahrzeuge mit Ortskenntnis können in der Bucht Schutz suchen; der Ankergrund ist jedoch schlecht. Bei auflandigem Wind und Schwell bietet die Bucht keinen sicheren Liegeplatz.
+### Gökkaya Limanı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Gökkaya Limanı (36°12′N 29°55′E) ist eine kleine, offene Bucht zwischen hohen, rauen Bergen. Man läuft zwischen dem Kum Burnu und der Ostspitze von Kekova Adası im Westsüdwesten ein; das Feuer dort zeigt Fl W 5s, 35 m, 9 sm (Stand 2025). Flachgehende Fahrzeuge mit Ortskenntnis finden in der Bucht Schutz, der Ankergrund hält aber schlecht.
