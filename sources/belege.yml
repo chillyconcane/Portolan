@@ -1,0 +1,56 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Wind über das Jahr: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.30 S. 68 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-01-wind-ueber-das-jahr
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Tramontana und Mistral: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.28 S. 64 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-03-tramontana-und-mistral
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Wetterumschwünge und Unwetter: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.30 S. 68 und 3.11 S. 53 bestätigt
+  certainty: likely
+  sections:
+  - sec-02-04-wetterumschwuenge-und-unwetter
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Strömung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.1 S. 48 bestätigt
+  certainty: likely
+  sections:
+  - sec-03-01-stroemung
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Gezeiten und Wasserstand: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.8, 3.15, 3.28 und 3.30 bestätigt
+  certainty: likely
+  sections:
+  - sec-03-02-gezeiten-und-wasserstand
+- id: bel-0006
+  src: src-nga-pub140-2025
+  claim: 'Funk und Seenotrettung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-05-funk-und-seenotrettung
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Meeresschutzgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.2, 3.3, 3.6, 3.11 und 3.39 bestätigt
+  certainty: likely
+  sections:
+  - sec-06-01-meeresschutzgebiete
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Sperrgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.26 S. 63 bestätigt und ergänzt
+  certainty: likely
+  sections:
+  - sec-06-03-sperrgebiete

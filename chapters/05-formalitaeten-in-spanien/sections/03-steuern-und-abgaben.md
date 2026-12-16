@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Steuern und Abgaben.
+Der Abschnitt erklärt Zulassungssteuer, Hafenabgaben und Abwasserregeln.
 
 ## Kurzbeschreibung
 

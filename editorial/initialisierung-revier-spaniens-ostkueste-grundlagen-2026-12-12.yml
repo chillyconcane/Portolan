@@ -6,4 +6,87 @@ befunde:
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
   richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-02-03-tramontana-und-mistral
+  art: fakt
+  schweregrad: mittel
+  befund: Häufigkeit und Stärke der Tramontana am Cap de Creus und des Mistrals vor Ebrodelta und Columbretes ohne amtliche
+    Zahlen.
+  richtung: AEMET-Klimadaten oder Puertos del Estado (Bojen) auswerten und Zahlen mit Quelle ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-04-wetterumschwuenge-und-unwetter
+  art: fakt
+  schweregrad: mittel
+  befund: Häufigkeit der DANA-Lagen und Warnstufen der AEMET für die See fehlen.
+  richtung: AEMET Meteoalerta (Seegebiete) prüfen und kurz ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-stroemung
+  art: fakt
+  schweregrad: mittel
+  befund: Strom nördlich des Ebrodeltas nur nach ozeanographischen Darstellungen beschrieben.
+  richtung: Amtliche Angabe (Puertos del Estado, IHM Derrotero) zu Richtung und Stärke suchen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-betonnung
+  art: fakt
+  schweregrad: gering
+  befund: Geschwindigkeitsbegrenzung in Badezonen nur für die Capitanía Málaga belegt; Bekanntmachungen Cartagena bis Palamós
+    offen.
+  richtung: Normas de balizamiento der Capitanías Cartagena, Alicante, Valencia, Castellón, Tarragona, Barcelona, Palamós
+    prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-05-funk-und-seenotrettung
+  art: fakt
+  schweregrad: mittel
+  befund: Seenotleitstelle Castellón in älteren Unterlagen genannt, in aktuellen Quellen nicht bestätigt; Satz entfernt.
+  richtung: Liste der Centros de Coordinación von Salvamento Marítimo prüfen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Liste der Häfen mit Zoll und Grenzpolizei an der Ostküste fehlt.
+  richtung: Liste der Schengen-Grenzübergangsstellen (See) für Spanien heranziehen und Ostküstenhäfen nennen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-02-versicherung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gesetzliche Mindestdeckung der Haftpflichtversicherung für Sportboote fehlt.
+  richtung: Real Decreto 607/1999 und Nachfolgeregelung prüfen und Deckungssummen ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-05-04-haefen-und-liegeplaetze
+  art: fakt
+  schweregrad: mittel
+  befund: Buchungswege der regionalen Hafenbetreiber (Ports de la Generalitat, Generalitat Valenciana, Murcia) fehlen.
+  richtung: Offizielle Buchungsportale ermitteln und ergänzen.
+  status: offen
+- id: b-010
+  abschnitt: sec-06-01-meeresschutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: Regeln für Ankern, Bojen und Tauchen im Naturpark Cap de Creus fehlen; Stand des Nutzungsplans von 2022 offen. Sierra
+    Gelada (Benidorm) fehlt in der Aufzählung.
+  richtung: Generalitat de Catalunya (Parc Natural de Cap de Creus) und Pub. 131 (2025) 3.9 prüfen; Regeln und Sierra Gelada
+    ergänzen.
+  status: offen
+- id: b-011
+  abschnitt: sec-06-02-seegras
+  art: fakt
+  schweregrad: gering
+  befund: Ankerregeln zu Posidonia für Katalonien und Murcia fehlen.
+  richtung: Regionale Regelungen (Katalonien Decret, Murcia) prüfen und ergänzen.
+  status: offen
+- id: b-012
+  abschnitt: sec-06-03-sperrgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Sperrkreis bei 40°23,7 N, 0°42,6 O (Radius 0,5 sm) stammt aus älterer Unterlage und steht in Pub. 131 (2025) nicht
+    mehr; Plattform Casablanca: Stilllegungsstand offen.'
+  richtung: Gegen aktuelle Seekarte und Avisos prüfen; Punkt streichen oder bestätigen; Stand Casablanca ergänzen.
   status: offen

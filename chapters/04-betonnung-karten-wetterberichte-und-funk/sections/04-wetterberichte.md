@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Der Abschnitt nennt Quellen, Kanäle und Sendezeiten der Seewetterberichte.
 
 ## Kurzbeschreibung
 

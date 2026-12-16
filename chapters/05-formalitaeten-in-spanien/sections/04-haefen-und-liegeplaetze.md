@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Häfen und Liegeplätze.
+Der Abschnitt beschreibt, wem die Sporthäfen gehören und wie es um Gastliegeplätze steht.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,10 @@ Papiere, Befähigungsnachweise, Steuern und Abgaben, Regeln für Ankern und Lieg
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 16.12.2026:** Metasatz entfernt; Buchungswege als Befund offen. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Die Sporthäfen gehören teils den Regionen (Generalitat de Catalunya, Generalitat Valenciana, Región de Murcia), teils den staatlichen Hafenbehörden, teils privaten Betreibern. Im Sommer sind Gastliegeplätze an der Costa Brava und um Barcelona knapp und teuer; eine Reservierung ist ratsam. Die Buchungswege der regionalen Hafenbetreiber wurden nicht ermittelt; die Hafenkapitel nennen die Kontakte der einzelnen Häfen.
+Die Sporthäfen gehören teils den Regionen (Generalitat de Catalunya, Generalitat Valenciana, Región de Murcia), teils den staatlichen Hafenbehörden, teils privaten Betreibern. Im Sommer sind Gastliegeplätze an der Costa Brava und um Barcelona knapp und teuer; eine Reservierung ist ratsam. Die Hafenkapitel nennen die Kontakte der einzelnen Häfen.
