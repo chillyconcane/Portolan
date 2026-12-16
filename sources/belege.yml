@@ -1,0 +1,124 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Chania und die offene Nordwestbucht: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16012, 16024, 16072
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Chania und die offene Nordwestbucht: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Souda: tiefer Naturhafen und Marinegebiet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16036, 16040, 16041, 16056, 16060
+  certainty: confirmed
+  sections:
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Souda: tiefer Naturhafen und Marinegebiet: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Rethymno: Hafen und sommerliche Reeden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16064, 16068
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Rethymno: Hafen und sommerliche Reeden: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Panormo und die Küstenfortsetzung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16074, 16075, 16076, 16080
+  certainty: confirmed
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Panormo und die Küstenfortsetzung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Heraklion: Hafen und Zufahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16100, 16104, 16121, 16122, 16123
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Heraklion: Hafen und Zufahrt: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Dia und die westlichen Anlagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16084, 16085, 16088, 16092, 16098, 16098.1
+  certainty: confirmed
+  sections:
+  - sec-03-02-dia-und-die-westlichen-anlagen
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Dia und die westlichen Anlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-dia-und-die-westlichen-anlagen
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Agios Nikolaos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16096, 16124, 16127, 16127.1, 16128, 16132, 16138
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Agios Nikolaos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Spinalonga und die inneren Buchten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Sitia und ihr Hafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16140, 16143, 16145, 16146
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Sitia und ihr Hafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Dionysaden und Kap Sidero: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16152, 16156, 16160, 16164, 16168, 16170, 16172
+  certainty: confirmed
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Dionysaden und Kap Sidero: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero

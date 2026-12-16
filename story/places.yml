@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-chania
-  name: "Chania"
-  kind: "Ort"
+  name: Chania
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-souda
-  name: "Souda"
-  kind: "Ort"
+  name: Souda
+  kind: Ort
   sections:
   - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-rethymno
-  name: "Rethymno"
-  kind: "Ort"
+  name: Rethymno
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -35,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-panormo
-  name: "Panormo"
-  kind: "Ort"
+  name: Panormo
+  kind: Ort
   sections:
   - sec-02-02-panormo-und-die-kuestenfortsetzung
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-heraklion
-  name: "Heraklion"
-  kind: "Ort"
+  name: Heraklion
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -59,10 +58,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-dia
-  name: "Dia"
-  kind: "Ort"
+  name: Dia
+  kind: Ort
   sections:
   - sec-03-02-dia-und-die-westlichen-anlagen
   position:
@@ -71,52 +70,59 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-agios-nikolaos
-  name: "Agios Nikolaos"
-  kind: "Ort"
+  name: Agios Nikolaos
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 35.3659
-    lon: 24.2639
-    accuracy: 500
+    lat: 35.193
+    lon: 25.72
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-spinalonga
-  name: "Spinalonga"
-  kind: "Ort"
+  name: Spinalonga
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-spinalonga-und-die-inneren-buchten
   position:
     lat: 35.2978
-    lon: 25.7380
+    lon: 25.738
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sitia
-  name: "Sitia"
-  kind: "Ort"
+  name: Sitia
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 35.1562
-    lon: 26.0815
-    accuracy: 500
+    lat: 35.21
+    lon: 26.105
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-dionysaden
-  name: "Dionysaden"
-  kind: "Ort"
+  name: Dionysaden
+  kind: Ort
   sections:
   - sec-05-02-dionysaden-und-kap-sidero
+  position:
+    lat: 35.35
+    lon: 26.18
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kap-sidero
-  name: "Kap Sidero"
-  kind: "Kap"
+  name: Kap Sidero
+  kind: Kap
   sections:
   - sec-05-02-dionysaden-und-kap-sidero
   position:
@@ -125,4 +131,162 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-akrotiri
+  name: Akrotiri
+  kind: Halbinsel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.55
+    lon: 24.13
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-drapano
+  name: Kap Drapano
+  kind: Kap
+  sections:
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  position:
+    lat: 35.473
+    lon: 24.24
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-almyros
+  name: Almyros
+  kind: Bucht
+  sections:
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  position:
+    lat: 35.37
+    lon: 24.29
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-chondros-kavos
+  name: Kap Chondros Kavos
+  kind: Kap
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  position:
+    lat: 35.427
+    lon: 24.702
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-stavros
+  name: Kap Stavros
+  kind: Kap
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  position:
+    lat: 35.43
+    lon: 24.972
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-dia
+  name: Kap Dia
+  kind: Kap
+  sections:
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  position:
+    lat: 35.42
+    lon: 25.03
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-chersonisos
+  name: Chersonisos
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.33
+    lon: 25.39
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-linoperamata
+  name: Linoperamata
+  kind: Hafen
+  sections:
+  - sec-03-02-dia-und-die-westlichen-anlagen
+  position:
+    lat: 35.35
+    lon: 25.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 6.36, S. 115, PDF-S. 120: 35°21''N., 25°03''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-mirabello-golf
+  name: Mirabello-Golf
+  kind: Golf
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.25
+    lon: 25.80
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-psira
+  name: Psira
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 35.19
+    lon: 25.86
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-poros
+  name: Poros
+  kind: Bucht
+  sections:
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+  position:
+    lat: 35.26
+    lon: 25.74
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-mavros
+  name: Kap Mavros
+  kind: Kap
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero
+  position:
+    lat: 35.28333
+    lon: 26.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 6.42, S. 117, PDF-S. 122: 35°17''N., 26°14''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-grandes-bucht
+  name: Grandes-Bucht
+  kind: Bucht
+  sections:
+  - sec-05-02-dionysaden-und-kap-sidero
+  position:
+    lat: 35.235
+    lon: 26.29
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

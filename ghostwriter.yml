@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Kreta: Nordküste: Kapitel 1 – Chania und die Souda-Bucht; Kapitel 2 – Rethymno; Kapitel 3 – Heraklion; Kapitel 4 – Agios Nikolaos und Spinalonga; Kapitel 5 – Sitia. Der Band begleitet die Planung und.'
-  description: 'Kreta: Nordküste: Kapitel 1 – Chania und die Souda-Bucht; Kapitel 2 – Rethymno; Kapitel 3 – Heraklion; Kapitel 4 – Agios Nikolaos und Spinalonga; Kapitel 5 – Sitia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Kreta, Nordküste: von Chania und der Souda-Bucht über Rethymno und Heraklion bis Agios Nikolaos, Sitia und Kap Sidero.'
+  description: 'Der Band beschreibt den alten Hafen von Chania in der nordwindoffenen Bucht, die Souda-Bucht mit ihren Marinesperrgebieten, die Häfen Rethymno und Heraklion mit ihren Reeden, die Winterankerplätze an der Insel Dia, den Mirabello-Golf mit Agios Nikolaos und den Ankerplätzen bei Spinalonga, den Hafen und die Marina von Sitia sowie die Gefahren um Kap Sidero und die Ankerbuchten der Grandes-Bucht.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-chania-und-die-souda-bucht
     public: true
