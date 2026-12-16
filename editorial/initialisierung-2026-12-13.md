@@ -78,3 +78,4 @@ Abgleich mit dem Stand der übrigen Serien (gezielter Abgleich wie bei den ander
 - Quellenreferate aus dem Lesetext genommen: 6.1 (Lotsenpflicht) und 7.2 (Sperr- und Übungsgebiete). Inhalt unverändert, Belege in den Recherche-Notizen.
 - Befunde: b-001 und b-008 erledigt, b-010 neu (Positionen nur in Worten, Sperrgebietsgrenzen nur nach Pub. 140). Offen bleiben b-002 bis b-007, b-009 und b-010; sie stehen als Nachlauf im INITIAL-Issue.
 - Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, Ausführlichkeit ohne Hinweis (Bandmedian 159 Wörter). Hinweis: `src-uab-deniz-turizmi-yonetmeligi` ohne Fassungsdatum (gehört zu b-004).
+- Band- und Kurzbeschreibung ausformuliert: Arbeitsstand und interne Entscheidungsdaten entfernt (`beschreibung.py` ohne Befund).
