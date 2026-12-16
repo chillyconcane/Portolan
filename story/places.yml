@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-andros
-  name: "Andros"
-  kind: "Ort"
+  name: Andros
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-gavrio
-  name: "Gavrio"
-  kind: "Ort"
+  name: Gavrio
+  kind: Ort
   sections:
   - sec-01-02-gavrio-und-batsi
   position:
@@ -23,44 +22,58 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-batsi
-  name: "Batsi"
-  kind: "Ort"
+  name: Batsi
+  kind: Ort
   sections:
   - sec-01-02-gavrio-und-batsi
   position:
     lat: 37.8562
-    lon: 24.7870
+    lon: 24.787
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tinos
-  name: "Tinos"
-  kind: "Ort"
+  name: Tinos
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 37.6017
-    lon: 25.1540
+    lon: 25.154
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-panormos
-  name: "Panormos"
-  kind: "Ort"
+  name: Panormos
+  kind: Ort
   sections:
   - sec-02-02-panormos-und-disvato
+  position:
+    lat: 37.660
+    lon: 25.060
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Panormos bei Feuer Planitis, genähert."
 - id: pl-disvato
-  name: "Disvato"
-  kind: "Ort"
+  name: Disvato
+  kind: Ort
   sections:
   - sec-02-02-panormos-und-disvato
+  position:
+    lat: 37.672
+    lon: 24.967
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Disvato, Pub. 113 (Nov. 2025)."
 - id: pl-syros
-  name: "Syros"
-  kind: "Ort"
+  name: Syros
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -69,10 +82,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ermoupolis
-  name: "Ermoupolis"
-  kind: "Ort"
+  name: Ermoupolis
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -81,10 +94,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-finikas
-  name: "Finikas"
-  kind: "Ort"
+  name: Finikas
+  kind: Ort
   sections:
   - sec-03-02-reeden-und-finikas
   position:
@@ -93,10 +106,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mykonos
-  name: "Mykonos"
-  kind: "Ort"
+  name: Mykonos
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -105,10 +118,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-delos
-  name: "Delos"
-  kind: "Ort"
+  name: Delos
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-ornos-suedkueste-und-delos
@@ -118,16 +131,234 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ornos
-  name: "Ornos"
-  kind: "Ort"
+  name: Ornos
+  kind: Ort
   sections:
   - sec-04-02-ornos-suedkueste-und-delos
   position:
     lat: 37.4236
-    lon: 25.3230
+    lon: 25.323
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-korthi
+  name: Korthi
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.772
+    lon: 24.960
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Korthi bei Feuer Agia Ekaterini, genähert."
+- id: pl-andros-stadt
+  name: Andros-Stadt
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.833
+    lon: 24.933
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Andros-Stadt, Pub. 113 (Nov. 2025)."
+- id: pl-kap-fassa
+  name: Kap Fassa
+  kind: Kap
+  sections:
+  - sec-01-02-gavrio-und-batsi
+  position:
+    lat: 37.96667
+    lon: 24.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.35, S. 231, PDF-S. 224: 37°58''N., 24°42''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bucht-gavrio
+  name: Bucht Gavrio
+  kind: Bucht
+  sections:
+  - sec-01-02-gavrio-und-batsi
+  position:
+    lat: 37.867
+    lon: 24.733
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Buchtmitte nach Seehandbuch (37°52′N 24°44′E)."
+- id: pl-fournos
+  name: Fournos
+  kind: Bucht
+  sections:
+  - sec-01-02-gavrio-und-batsi
+  position:
+    lat: 37.870
+    lon: 24.760
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Fournos östlich Kap Kourouni, genähert; im Nachlauf prüfen."
+- id: pl-tinos-stadt
+  name: Tinos-Stadt
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.537
+    lon: 25.158
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Tinos, Pub. 113 (Nov. 2025)."
+- id: pl-agios-nikolaos
+  name: Agios Nikolaos
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.525
+    lon: 25.180
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht 1 sm SE Tinos-Stadt, genähert."
+- id: pl-stavros
+  name: Stavros
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.545
+    lon: 25.140
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht 1,2 sm WNW Tinos-Stadt, genähert."
+- id: pl-reede-von-syros
+  name: Reede von Syros
+  kind: Reede
+  sections:
+  - sec-03-02-reeden-und-finikas
+  position:
+    lat: 37.420
+    lon: 24.965
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Reede südlich Didymi, genähert."
+- id: pl-didymi
+  name: Didymi
+  kind: Insel
+  sections:
+  - sec-03-02-reeden-und-finikas
+  position:
+    lat: 37.427
+    lon: 24.972
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Didymi, Pub. 113 (Nov. 2025)."
+- id: pl-aspro
+  name: Aspro
+  kind: Insel
+  sections:
+  - sec-03-02-reeden-und-finikas
+  position:
+    lat: 37.392
+    lon: 24.995
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Aspro, Pub. 113 (Nov. 2025)."
+- id: pl-tourlos
+  name: Tourlos
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.465
+    lon: 25.322
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Kaifeuer Tourlos, Pub. 113 (Nov. 2025)."
+- id: pl-mykonos-stadt
+  name: Mykonos-Stadt
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.450
+    lon: 25.326
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Mykonos, Pub. 113 (Nov. 2025)."
+- id: pl-korfos
+  name: Korfos
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.435
+    lon: 25.330
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Korfos südlich der Stadt, genähert."
+- id: pl-agia-anna
+  name: Agia Anna
+  kind: Bucht
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.417
+    lon: 25.417
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Buchtposition nach Seehandbuch (37°25′N 25°25′E)."
+- id: pl-dragonisi
+  name: Dragonisi
+  kind: Insel
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.450
+    lon: 25.483
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Inselposition nach Seehandbuch (37°27′N 25°29′E)."
+- id: pl-delos-kanal
+  name: Delos-Kanal
+  kind: Meerenge
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.395
+    lon: 25.260
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Kanal zwischen Rinia und Delos, genähert."
+- id: pl-rinia
+  name: Rinia
+  kind: Insel
+  sections:
+  - sec-04-02-ornos-suedkueste-und-delos
+  position:
+    lat: 37.41667
+    lon: 25.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.30, S. 229, PDF-S. 222: 37°25''N., 25°14''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'

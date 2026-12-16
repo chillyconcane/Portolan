@@ -12,16 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Mykonos: westliche Hafenräume.
+Mykonos mit Kap Armenistis, Tourlos, Mykonos-Stadt, Korfos und der Mykonos-Straße beschreiben.
 
 ## Kurzbeschreibung
 
-Mykonos: westliche Hafenräume.
+Bergige, kahle Insel; Kap Armenistis mit Hauptfeuer; Mykonos-Straße mit Fallböen; Mykonos-Stadt mit kleinem Hafen, Kai 150 m auf 4 bis 7 m, Lotsenpflicht; Tourlos mit neuem Hafen und Schutz vor NE; Korfos mit Ankerplatz 22 bis 24 m und Kraftwerksleitung; Stürme im Februar und März.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.27–14.37; gedruckte S.228–231, PDF-S.221–224.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.23, S. 228 (Mykonos, Kap Armenistis), 14.24, S. 228–229 (Mykonos-Stadt, Hafen, Lotsen, Tourlos, Korfos, Stürme, Mykonos-Straße). Hafen Tourlos im Seehandbuch noch als Baustelle (1996), im Feuerverzeichnis 2025 mit Kaifeuern. Feuer Pub. 113 (Nov. 2025) Nr. 15804, 15805, 15805.2, 15806, 15808. Liegeplätze für Yachten in Mykonos und Tourlos nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Die NGA beschreibt Mykonos-Stadt mit kleinem Hafen, 4–7 m am Kleinfahrzeugkai und tieferen Fährliegeplätzen. Tourlos nördlich ist West und Südwest ausgesetzt, bietet im Sommer aber Schutz vor Nordost. Die dortige Baumeldung von 1996 ist ausdrücklich historisch und kein heutiger Hafenplan. Korfos südlich der Stadt ist nach Norden offen und besitzt 22–24 m festen Sand; eine Kraftwerksleitung reicht in die Bucht.
+### Mykonos
+
+Mykonos (37°27′N 25°23′E) ist bergig und kahl, die Küsten sind steil und unregelmäßig mit vielen kleinen Buchten. Der Agios Ilias, 364 m, steht im Nordwesten, der Anomeritis, 351 m, im Osten. Kap Armenistis (37°29′N 25°18′E), die steile, zerklüftete Nordwestspitze, trägt das Hauptfeuer auf einem 19 m hohen Bau; davor liegen ein Inselchen und mehrere Felsen. Im Februar und März sind Stürme und schlechtes Wetter häufig.
+
+Die Mykonos-Straße (37°30′N 25°15′E) zwischen Mykonos und Tinos ist 4,5 sm breit und frei von Gefahren. Bei Nordwind fallen oft Böen vom Hochland auf ihre Nordseite.
+
+Kap Armenistis Feuer: Fl W 10s, 184 m, 22 sm (Stand 2025).
+
+### Tourlos
+
+Die kleine Bucht Tourlos nördlich von Mykonos-Stadt ist nach W und SW offen, schützt im Sommer aber gut vor Nordost. Im Nordteil der Bucht liegt der neue Hafen mit Kais, an deren Köpfen Feuer stehen. Kap Tourlos liegt 1,2 sm südlich von Kap Armenistis. Liegeplätze für Yachten in Tourlos sind hier noch nicht beschrieben.
+
+Nordwestkai, Kopf Feuer: Fl G 3s, 7 m, 3 sm. Südostkai, Kopf Feuer: Fl R 3s, 9 m, 3 sm (Stand 2025).
+
+### Mykonos-Stadt
+
+Mykonos-Stadt (37°27′N 25°20′E) liegt an der Westseite der Insel, mit einem kleinen Hafen hinter Wellenbrechern. Angelaufen wird zwischen Kap Tourlos und dem Inselchen Agios Georgios dicht vor der Nordspitze einer Halbinsel an der Südwestseite; bis 0,4 sm NW und W von Agios Georgios liegen ein Inselchen und mehrere flache Untiefen, die man weit meidet. Am Nordwellenbrecher liegen Fähren und Küstenschiffe auf bis 10 m, ein 150 m langer Kai mit 4 bis 7 m dient kleinen Fahrzeugen. Für Handelsschiffe gilt Lotsenpflicht; die Lotsen sind auf UKW-Kanal 6 zu erreichen (Stand 2026). Liegeplätze für Yachten im alten Hafen sind hier noch nicht beschrieben.
+
+Nordmole, Kopf Feuer: Fl R 3s, 9 m, 3 sm. Südwellenbrecher, Kopf Feuer: Fl G 3s, 9 m, 3 sm (Stand 2025).
+
+### Korfos
+
+Die nach N offene Bucht Korfos liegt südlich von Mykonos-Stadt. In der Einfahrt wird auf 22 bis 24 m über festem Sand geankert. An der Ostseite der Einfahrt steht ein Kraftwerk, davor läuft eine Rohrleitung 100 m vom Ufer, deren Außenende eine Tonne bezeichnet.
