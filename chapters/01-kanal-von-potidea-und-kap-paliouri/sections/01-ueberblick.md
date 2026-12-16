@@ -12,22 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Potidea-Kanal und Kassandra.
+Den Potidea-Kanal als Verbindung zwischen Thermaischem und Toronäischem Golf mit Maßen, Brücke und Zielfloß sowie Nea Moudania und Sani an der Westseite Kassandras beschreiben.
 
 ## Kurzbeschreibung
 
-Potidea-Kanal und Kassandra.
+Kanal durch die Landenge von Kassandra, 35 m breit, Solltiefe 2,7 m, Brücke 18 m, versandungsanfällig; befeuertes Zielfloß vor Potidea; Nea Moudania mit Molenhafen und Grenzübergang; Sani Marina mit Molenfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.3–17.4, S. 257 (PDF-S. 244) stimmt; Zahlen 35 m, 2,7 m, 18 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): antike Mauer, Potidea und Zielfloß (Abschn. 17.8, S. 260, PDF-S. 247), Nea Moudania mit UKW 12 und 19 (Abschn. 17.4, S. 257–258, PDF-S. 244–245). Zweitquellen: ergänzend allovergreece.com (Kanal 1.250 m lang, 40 m breit, Brücke 1970), ohne Angabe zu Durchfahrtshöhe und Tiefe; amtlich offen: keine aktuelle amtliche Angabe zu Brückenhöhe, Baggertiefe und Abhörkanälen gefunden, Seiten der Küstenwache (hcg.gr) aus der Arbeitsumgebung nicht erreichbar. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Nachrecherche 08.12.2026 (#556): Nea Moudania als Seegrenzübergang nach ABl. C/2025/2756 (Volltext im Browser gelesen) ergänzt; UKW 12/19 weiter unbestätigt. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.4, S. 261, und Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16639. Keine Freigabe.
 
 ## Manuskript
 
-Der Potidea-Kanal durchschneidet den Isthmus am Nordende Kassandras und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Toronäischen Golfs. Die NGA nennt 35 m geringste Breite in Höhe des Wasserspiegels, 2,7 m Baggertiefe und eine Brücke mit 18 m lichter Höhe am Ostende; Versandung ist ausdrücklich vermerkt. Die Passage wird von Fischereifahrzeugen genutzt. Kassandra endet südöstlich am niedrigen Kap Paliouri, dem ein gefährlicher Felsen vorliegt. Ankerplätze an der Halbinsel sind nicht mit der engen Kanaldurchfahrt gleichzusetzen.
+### Potidea-Kanal
 
-Dicht südlich der Brücke stehen die Reste einer antiken Mauer, die einst quer über den Isthmus lief. Der Ort Potidea liegt an der Nordseite der östlichen Kanaleinfahrt; rund 2 sm nordöstlich davon liegt nach der NGA ein befeuertes Zielfloß verankert, das man in der Dämmerung lieber vorher kennt als hinterher.
+Der Potidea-Kanal (40°12′N 23°19′E) durchschneidet die Landenge am Nordende Kassandras und verbindet die Ostseite des Thermaischen Golfs mit dem Kopf des Toronäischen Golfs. Genutzt wird er vor allem von Fischereifahrzeugen. Die geringste Breite an der Wasserlinie beträgt 35 m, die gebaggerte Solltiefe 2,7 m; der Kanal versandet leicht. Eine Brücke mit 18 m Durchfahrtshöhe überspannt das Ostende, dicht südlich davon stehen Reste einer antiken Mauer, die einst quer über die Landenge lief.
 
-Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen Kleinfahrzeughafen hinter einer Mole. Der Hafen hört nach dem Quellenstand UKW-Kanal 12 und 19 ab. Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt.
+### Potidea
+
+Der Ort Potidea liegt an der Nordseite der östlichen Kanaleinfahrt, 26 sm nordwestlich von Kap Paliouri. Rund 2 sm nordöstlich davon ist ein befeuertes Zielfloß verankert.
+
+### Nea Moudania
+
+Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen kleinen Hafen hinter einer Mole; er hört UKW-Kanal 12 und 19 ab. Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt.
+
+### Sani
+
+An der Westküste Kassandras liegt die Sani Marina (40°05,8′N 23°18,4′E); ihr Molenkopf zeigt Q G, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze der Marina sind hier noch nicht beschrieben.

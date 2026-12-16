@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Chalkidiki: Kapitel 1 – Kanal von Potidea und Kap Paliouri; Kapitel 2 – Neos Marmaras und Toroni; Kapitel 3 – Porto Koufo; Kapitel 4 – Diaporos und die Ostküste Sithonias; Kapitel 5 – Athos: Dafni.'
-  description: 'Chalkidiki: Kapitel 1 – Kanal von Potidea und Kap Paliouri; Kapitel 2 – Neos Marmaras und Toroni; Kapitel 3 – Porto Koufo; Kapitel 4 – Diaporos und die Ostküste Sithonias; Kapitel 5 – Athos: Dafni und Ammouliani; Kapitel 6 – Ierissos und Stratoni. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Chalkidiki: Potidea-Kanal, Kassandra, Toronäischer Golf mit Porto Carras und Porto Koufo, Singitischer Golf mit Ammouliani, die Athos-Halbinsel mit Dafni und der Golf von Ierissos, mit Feuern, Ankerplätzen und Regeln.'
+  description: 'Drei lange Halbinseln greifen von Chalkidiki in die Nordägäis. Der Band beschreibt den Kanal durch die Landenge von Kassandra, die Kaps und Ankerplätze im Toronäischen Golf, die Marina Porto Carras und die Naturbucht Porto Koufo, die Buchten um Diaporos und Ammouliani, die Küste des Athos mit Mindestabstand und Zugangsregeln sowie die Häfen am Golf von Ierissos. Feuer und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-kanal-von-potidea-und-kap-paliouri
     public: true

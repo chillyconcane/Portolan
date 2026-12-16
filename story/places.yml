@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
-# im zitierten Abschnitt eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
-# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-potidea-kanal
   name: Potidea-Kanal
@@ -9,10 +6,18 @@ places:
   - Dhiorix Portes (Dhiorix Neas Potidhaias)
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 40.2
+    lon: 23.31667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 17.4"
 - id: pl-paliouri-kap
   name: Paliouri
   kind: Kap
   aliases:
+  - Kap Paliouri
   - Akra Paliourion
   sections:
   - sec-01-01-ueberblick
@@ -23,11 +28,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Paliourion 39°55''N, 23°45''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Paliourion 39°55''N, 23°45''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-kassandra-kap
   name: Kassandra
   kind: Kap
   aliases:
+  - Kap Kassandra
   - Akra Kassandras
   sections:
   - sec-01-02-aeusserer-golf-und-kaps
@@ -37,11 +44,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Kassandras 39°57''N, 23°21''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Kassandras 39°57''N, 23°21''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-soulina-kap
   name: Soulina
   kind: Kap
   aliases:
+  - Kap Soulina
   - Akra Soulina
   sections:
   - sec-01-02-aeusserer-golf-und-kaps
@@ -51,7 +60,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.8, S. 260, PDF-S. 247: Akra Soulina 40°06''N, 23°26''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.8, S. 260, PDF-S. 247: Akra Soulina 40°06''N, 23°26''E; Quellenabgleich
+      05.12.2026'
 - id: pl-toronaeischer-golf
   name: Toronäischer Golf
   kind: Golf
@@ -61,11 +71,11 @@ places:
   - sec-01-02-aeusserer-golf-und-kaps
   position:
     lat: 40.0977
-    lon: 23.6070
+    lon: 23.607
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skala-gerakini
   name: Skala Gerakini
   kind: Hafen
@@ -79,7 +89,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.9, S. 260, PDF-S. 247: Skala Yerakini 40°16''N, 23°26''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.9, S. 260, PDF-S. 247: Skala Yerakini 40°16''N, 23°26''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-porto-koufo-bucht
   name: Porto Koufo
   kind: Bucht
@@ -93,7 +104,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-singitischer-golf
   name: Singitischer Golf
   kind: Golf
@@ -108,11 +119,12 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-psevdokavos-kap
   name: Psevdokavos
   kind: Kap
   aliases:
+  - Kap Psevdokavos
   - Akra Psevdhokavos
   sections:
   - sec-04-02-sykia-und-adolo
@@ -122,7 +134,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.10, S. 260, PDF-S. 247: Akra Psevdhokavos 39°57''N, 24°00''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.10, S. 260, PDF-S. 247: Akra Psevdhokavos 39°57''N, 24°00''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-diaporos-insel
   name: Diaporos
   kind: Insel
@@ -131,16 +144,17 @@ places:
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 40.2150
+    lat: 40.215
     lon: 23.7811
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arkouda-kap
   name: Arkouda
   kind: Kap
   aliases:
+  - Kap Arkouda
   - Akra Arkoudha
   sections:
   - sec-04-01-ueberblick
@@ -150,11 +164,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Arkoudha 40°20''N, 23°47''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Arkoudha 40°20''N, 23°47''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-pinnes-kap
   name: Pinnes
   kind: Kap
   aliases:
+  - Kap Pinnes
   - Akra Pinnes
   sections:
   - sec-05-01-ueberblick
@@ -164,11 +180,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Pinnes 40°07''N, 24°19''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Pinnes 40°07''N, 24°19''E; Quellenabgleich
+      05.12.2026'
 - id: pl-akrathos-kap
   name: Akrathos
   kind: Kap
   aliases:
+  - Kap Akrathos
   - Akra Akrathos
   sections:
   - sec-05-01-ueberblick
@@ -178,7 +196,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Akrathos 40°08''N, 24°24''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Akrathos 40°08''N, 24°24''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-ammouliani-insel
   name: Ammouliani
   kind: Insel
@@ -187,16 +206,17 @@ places:
   sections:
   - sec-05-02-ammouliani-und-provlakas
   position:
-    lat: 40.3250
+    lat: 40.325
     lon: 23.9096
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arapis-kap
   name: Arapis
   kind: Kap
   aliases:
+  - Kap Arapis
   - Akra Arapis
   sections:
   - sec-05-02-ammouliani-und-provlakas
@@ -206,7 +226,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Arapis 40°27''N, 24°00''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Arapis 40°27''N, 24°00''E; Quellenabgleich
+      05.12.2026'
 - id: pl-stiliaria-inseln
   name: Stiliaria
   kind: Inselgruppe
@@ -215,6 +236,13 @@ places:
   sections:
   - sec-05-02-ammouliani-und-provlakas
   - sec-06-01-ueberblick
+  position:
+    lat: 40.455
+    lon: 24.0083
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16704"
 - id: pl-golf-von-ierissos
   name: Golf von Ierissos
   kind: Golf
@@ -224,15 +252,16 @@ places:
   - sec-06-01-ueberblick
   position:
     lat: 40.4475
-    lon: 23.8960
+    lon: 23.896
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-elefthera-kap
   name: Elefthera
   kind: Kap
   aliases:
+  - Kap Elefthera
   - Akra Elevthera
   sections:
   - sec-06-01-ueberblick
@@ -242,7 +271,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.13, S. 261, PDF-S. 248: Akra Elevthera 40°32''N, 23°55''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.13, S. 261, PDF-S. 248: Akra Elevthera 40°32''N, 23°55''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-stratoni-hafen
   name: Stratoni
   kind: Hafen
@@ -256,4 +286,353 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.14, S. 261, PDF-S. 248: Stratonion 40°31''N, 23°50''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.14, S. 261, PDF-S. 248: Stratonion 40°31''N, 23°50''E; Quellenabgleich
+      05.12.2026'
+- id: pl-potidea
+  name: Potidea
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.197
+    lon: 23.33
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Nordseite der Osteinfahrt des Kanals nach NGA Pub. 132 (2026) Abschn. 17.8, genähert"
+- id: pl-nea-moudania
+  name: Nea Moudania
+  kind: Ort und Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.2383
+    lon: 23.28
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "wie im Band Thermaischer Golf"
+- id: pl-sani
+  name: Sani
+  kind: Ort und Marina
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.0967
+    lon: 23.3067
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Pub. 113 (Nov. 2025) Nr. 16639"
+- id: pl-nea-fokea
+  name: Nea Fokea
+  kind: Ort
+  sections:
+  - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 40.133
+    lon: 23.39
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "2,8 sm NW von Kap Soulina nach NGA Pub. 132 (2026) Abschn. 17.8, genähert"
+- id: pl-kap-pirgos
+  name: Kap Pirgos
+  kind: Kap
+  sections:
+  - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 40.096
+    lon: 23.287
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "9 sm NNW von Kap Kassandra nach NGA Pub. 132 (2026) Abschn. 17.3, genähert"
+- id: pl-neos-marmaras
+  name: Neos Marmaras
+  kind: Ort und Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.0917
+    lon: 23.7783
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Hafenfeuer Pub. 113 (Nov. 2025) Nr. 16664"
+- id: pl-porto-carras
+  name: Porto Carras
+  kind: Marina
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.077
+    lon: 23.787
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "1 sm S von Neos Marmaras nach NGA Pub. 132 (2026) Abschn. 17.8, genähert"
+- id: pl-nikiti
+  name: Nikiti
+  kind: Ort und Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.2183
+    lon: 23.6617
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Pub. 113 (Nov. 2025) Nr. 16666"
+- id: pl-kelifos
+  name: Kelifos
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.07
+    lon: 23.72
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "6,5 sm NW von Kap Papadia nach NGA Pub. 132 (2026) Abschn. 17.8, genähert"
+- id: pl-kap-papadia
+  name: Kap Papadia
+  kind: Kap
+  sections:
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  position:
+    lat: 40.005
+    lon: 23.8233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16660"
+- id: pl-toroni
+  name: Toroni
+  kind: Bucht
+  sections:
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  position:
+    lat: 40.012
+    lon: 23.835
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "dicht östlich von Kap Papadia, genähert"
+- id: pl-spalathronisia
+  name: Spalathronisia
+  kind: Inselgruppe
+  sections:
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  position:
+    lat: 40.017
+    lon: 23.805
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "1 sm NW des Feuers Kap Papadia, genähert"
+- id: pl-kap-kastro
+  name: Kap Kastro
+  kind: Kap
+  sections:
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  position:
+    lat: 40.205
+    lon: 23.715
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "13 sm NNW von Kap Papadia nach NGA Pub. 132 (2026) Abschn. 17.8, genähert"
+- id: pl-mesopanagia
+  name: Mesopanagia
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.205
+    lon: 23.8
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "dicht SO der Spitze von Diaporos, genähert"
+- id: pl-dimitri
+  name: Dimitri
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.2283
+    lon: 23.7683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16676"
+- id: pl-panagia
+  name: Panagia
+  kind: Ort und Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.235
+    lon: 23.7333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Pub. 113 (Nov. 2025) Nr. 16677"
+- id: pl-pyrgadikia
+  name: Pyrgadikia
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.335
+    lon: 23.72
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16680"
+- id: pl-kap-adolo
+  name: Kap Adolo
+  kind: Kap
+  sections:
+  - sec-04-02-sykia-und-adolo
+  position:
+    lat: 40.0383
+    lon: 24.0133
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16672"
+- id: pl-sykia
+  name: Sykia
+  kind: Bucht
+  sections:
+  - sec-04-02-sykia-und-adolo
+  position:
+    lat: 40.0367
+    lon: 23.9967
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pierfeuer Pub. 113 (Nov. 2025) Nr. 16670"
+- id: pl-athos
+  name: Athos
+  kind: Berg
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.157
+    lon: 24.326
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Gipfel, genähert"
+- id: pl-dafni
+  name: Dafni
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.2183
+    lon: 24.2217
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16688"
+- id: pl-nordostkueste-des-athos
+  name: Nordostküste des Athos
+  kind: Küste
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.3
+    lon: 24.2
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Küstenmitte, genähert"
+- id: pl-drenia
+  name: Drenia
+  kind: Inselgruppe
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.3183
+    lon: 23.9633
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16684"
+- id: pl-provlakas
+  name: Provlakas
+  kind: Bucht
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.345
+    lon: 23.93
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "zwischen Ammouliani und der Landenge, genähert"
+- id: pl-ouranoupoli
+  name: Ouranoupoli
+  kind: Ort und Hafen
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.3267
+    lon: 23.9783
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Pub. 113 (Nov. 2025) Nr. 16685"
+- id: pl-plati
+  name: Plati
+  kind: Bucht
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.4367
+    lon: 23.995
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer am NW-Punkt Pub. 113 (Nov. 2025) Nr. 16700"
+- id: pl-nea-rodha
+  name: Nea Rodha
+  kind: Ort und Hafen
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.3833
+    lon: 23.9333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16706"
+- id: pl-ierissos
+  name: Ierissos
+  kind: Ort und Hafen
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.395
+    lon: 23.8917
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Pub. 113 (Nov. 2025) Nr. 16707"
+- id: pl-olympiada
+  name: Olympiada
+  kind: Ort und Hafen
+  sections:
+  - sec-06-02-stratoni-und-erzverladung
+  position:
+    lat: 40.5933
+    lon: 23.7883
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Pub. 113 (Nov. 2025) Nr. 16710"

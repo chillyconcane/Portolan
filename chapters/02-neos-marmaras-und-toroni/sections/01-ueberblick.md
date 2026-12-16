@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Neos Marmaras und Porto Carras.
+Neos Marmaras, Porto Carras und die Inselchen Kelifos und Spalathronisia an der Westseite Sithonias beschreiben.
 
 ## Kurzbeschreibung
 
-Neos Marmaras und Porto Carras.
+Neos Marmaras mit kleinem Pier, Schulgebäude, Molenfeuer und Ankerreede; Porto Carras als Yachtbecken mit 315 Plätzen und 5,5 m; Nikiti mit Molenfeuern; Kelifos 110 m hoch mit Randsaum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.9, S. 260 (PDF-S. 247) stimmt. „Porto Carras“ heißt in der NGA „Porto Kara“. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Lage zu Kap Papadia, Schulgebäude, Kelifos 110 m. Zweitquellen: Betreiberseite portocarras.com (315 Plätze, Yachten bis 60 m, 5,5 m gebaggert; über Suchauszug, Seite aus der Arbeitsumgebung nicht geöffnet); ergänzend cruiserswiki.org und Hafenverzeichnisse (UKW-Kanal 9, amtlich nicht bestätigt, nicht übernommen). Amtliche Stelle (Hafenamt) offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16664, 16666, 16667. Marinaangaben nach Betreiber wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Neos Marmaras liegt an Sithonias Westseite, 5,2 sm nordnordwestlich von Kap Papadia; die NGA beschreibt einen kleinen Pier, ein auffälliges Schulgebäude am Südende des Orts und eine Ankerreede südwestlich davon. Porto Carras, 1 sm südlich, ist als Yachtbecken genannt, mit einem auffälligen Hotel an der Nordseite der Einfahrt. Eine aktuelle Marinatiefen- oder Ausstattungsangabe enthält der Abschnitt nicht. Südlich im Vorfeld liegen das unbewohnte, 110 m hohe Inselchen Kelifos mit flachem Randsaum, 6,5 sm nordwestlich von Kap Papadia, und die Gruppe Spalathronisia.
+### Neos Marmaras
 
-Der Betreiber der Marina gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind nach seiner Angabe auf 5,5 m gebaggert.
+Neos Marmaras liegt an der Westseite Sithonias, 5,2 sm nordnordwestlich von Kap Papadia. Vor dem Ort steht ein kleiner Pier, nahe seinem Südende ein auffälliges Schulgebäude; das Hafenfeuer zeigt Fl R 1,5s, 11 m, 3 sm (Stand 2025). Südwestlich des Orts liegt eine Ankerreede.
+
+### Porto Carras
+
+Porto Carras, 1 sm südlich von Neos Marmaras, ist ein Yachtbecken; an der Nordseite der Einfahrt steht ein auffälliges Hotel. Der Betreiber gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind auf 5,5 m gebaggert (Stand 2026). Funkkanal und Hafenfeuer sind hier noch nicht beschrieben.
+
+### Nikiti
+
+Am Kopf des Golfs liegt Nikiti mit einem kleinen Hafen; der Kopf der Außenmole zeigt Fl G 3s, der Kopf der Innenmole Fl R 3s, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Kelifos
+
+Die unbewohnte Insel Kelifos, 110 m hoch und von Untiefen gesäumt, liegt 6,5 sm nordwestlich von Kap Papadia.

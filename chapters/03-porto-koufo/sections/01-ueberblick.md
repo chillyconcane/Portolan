@@ -12,18 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Porto Koufo als Naturhafen.
+Porto Koufo als geschützte Naturbucht an der Südwestspitze Sithonias mit Einfahrt, Feuern und Ort beschreiben.
 
 ## Kurzbeschreibung
 
-Porto Koufo als Naturhafen.
+Kleine Bucht am Ostrand des Golfeingangs, Schutz gegen alle Winde; hohe Ufer an der Einfahrt mit Feuern an Kap Pagona und Spilia; Ort Koufos an der Nordostseite; vor allem Fischerei.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.9, S. 260 (PDF-S. 247) stimmt; Text nur sprachlich geglättet. Zweitquellen: ergänzend cruiserswiki.org (Porto Koufo als einer der größten Naturhäfen Griechenlands, rote Felsufer; Seite rund acht Jahre alt, nicht übernommen); amtlich offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16648, 16652. Keine Freigabe.
 
 ## Manuskript
 
-Porto Koufo liegt an der Ostseite des Eingangs zum Toronäischen Golf. Hohe, markante Ufer begrenzen die Einfahrt; der Ort Koufos liegt an der Nordostseite des inneren Beckens. Die NGA bezeichnet die kleine Bucht als gegen alle Windrichtungen geschützt und nennt vor allem Fischereiverkehr. Sie liefert in diesem Abschnitt jedoch weder einen vollständigen Tiefenplan noch präzise Ankerstellen. Die Aussage zum natürlichen Schutz ist deshalb von heutigen Liegeflächen und inneren Hindernissen zu trennen.
+### Porto Koufo
+
+Porto Koufo (39°58′N 23°55′E) liegt an der Ostseite des Eingangs zum Toronäischen Golf und wird vor allem von Fischereifahrzeugen angelaufen. Die kleine Bucht bietet Schutz gegen alle Winde; das Land zu beiden Seiten der Einfahrt ist hoch und steil. An der Einfahrt zeigen Kap Pagona Fl G 3s, 13 m, 5 sm und Spilia Fl R 3s, 16 m, 4 sm (Stand 2025). Der Ort Koufos liegt an der Nordostseite der Bucht. Ankertiefen und Liegeplätze sind hier noch nicht beschrieben.

@@ -12,22 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ammouliani und Provlakas.
+Ammouliani, die Bucht von Provlakas, Ouranoupoli und die Drenia-Inseln sowie Kap Arapis mit den Stiliaria-Inseln beschreiben.
 
 ## Kurzbeschreibung
 
-Ammouliani und Provlakas.
+Kahle Insel Ammouliani, 100 m, mit Molenfeuer; Inselchen und Felsen zum Festland mit Sektorenfeuer Drenia; Provlakas mit Ankertiefen über 40 m und Seekabeln; Ouranoupoli mit Molenfeuer und Hafenamt; Kap Arapis mit befeuerter Stiliaria-Insel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.11–17.12, S. 260–261 (PDF-S. 247–248) stimmt; 40 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Ammouliani kahl, 100 m; Kap Arapis 129 m, Feuer auf der nördlichen Stiliaria-Insel; Kabelhinweis als Warnung. Zweitquellen: amtlich Verzeichnis der Hafenbehörden der Küstenwache (Hafenamt Ouranoupoli; über Suchauszug, Stand der Seite rund fünf Jahre); ergänzend cruiserswiki.org (Tsaki-Bucht auf Ammouliani als Liegeplatz für Athos-Besuche, Angabe „keine Yachten erlaubt“ amtlich nicht bestätigt, nicht übernommen). Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16704 (Nisidhes Stilaria, Akra Arapis), S. 260, weiter geführt; im Text ohne Kennung genannt. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.9, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16682, 16684, 16685, 16704. Keine Freigabe.
 
 ## Manuskript
 
-Ammouliani liegt im nordöstlichen Singitischen Golf, eine kahle, 100 m hohe Insel. Zwischen ihrem Südostende und dem Festland stehen kleinere Inseln und Felsen. Provlakas erstreckt sich zwischen der Nordseite der Insel und dem Isthmus der Athos-Halbinsel; für größere Fahrzeuge nennt die NGA Ankertiefen über 40 m. Unterwasserkabel queren die Bucht von Ammoulianis Nordseite, dort gehört der Anker nicht hin.
+### Ammouliani
 
-Auf der äußeren Nordostküste des Athos liegt Kap Arapis, 129 m hoch, mit den beiden Stiliaria-Inseln davor; die nördliche, 0,3 sm nördlich des Kaps, ist befeuert. Der enge Weg zwischen den Inseln und dem Kap ist unrein.
+Ammouliani (40°20′N 23°54′E) im Nordostteil des Singitischen Golfs ist kahl und 100 m hoch. Zwischen ihrem Südostende und der Festlandküste liegen kleine Inselchen und Felsen. Der Molenkopf des Inselhafens zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
 
-Ouranoupoli hat ein eigenes Hafenamt der Küstenwache (Limeniko Tmima Ouranoupolis).
+### Drenia
+
+Auf den Drenia-Inseln zwischen Ammouliani und dem Festland steht ein Sektorenfeuer mit Fl WR 2,5s, 11 m, 4/3 sm (Stand 2025).
+
+### Provlakas
+
+Die Bucht von Provlakas liegt zwischen der Nordseite von Ammouliani und der Südseite der Landenge der Athos-Halbinsel. Große Fahrzeuge ankern dort auf über 40 m. Seekabel queren die Bucht von der Nordseite Ammoulianis; ihre Lage zeigt die Seekarte.
+
+### Ouranoupoli
+
+Ouranoupoli am Südende der Landenge hat einen Hafen, dessen Molenkopf Fl G 2s, 7 m, 3 sm zeigt (Stand 2025), und ein eigenes Hafenamt der Küstenwache. Von hier fahren die Boote nach Dafni und zu den Klöstern. Tiefen und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+### Arapis
+
+Kap Arapis (40°27′N 24°00′E) an der Nordostküste der Athos-Halbinsel ist 129 m hoch und liegt 26 sm nordwestlich von Kap Akrathos. Dicht vor dem Kap liegen die beiden Stiliaria-Inseln.
+
+### Stiliaria
+
+Die nördliche der beiden Stiliaria-Inseln, 0,3 sm nördlich von Kap Arapis, zeigt Fl W 2,5s, 30 m, 6 sm (Stand 2025). Die enge Durchfahrt zwischen den Inseln und dem Kap ist unrein.

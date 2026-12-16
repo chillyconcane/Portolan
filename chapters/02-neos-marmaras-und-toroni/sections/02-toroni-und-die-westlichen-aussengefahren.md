@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Toroni und die westlichen Außengefahren.
+Kap Papadia mit Feuer, Toroni, die Spalathronisia, Kap Kastro mit vorgelagerter Bank und die Erzverladung Skala Gerakini am Golfkopf beschreiben.
 
 ## Kurzbeschreibung
 
-Toroni und die westlichen Außengefahren.
+Befeuertes Inselchen vor Kap Papadia; Toroni als kleiner Einschnitt für ortskundige Fahrzeuge; Spalathronisia bis 0,5 sm vor der Küste; Kap Kastro mit Bank bis 1,2 sm; Skala Gerakini mit Leichterpier und Ankerplätzen auf 10 und 22 m, UKW 7 und 12.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.9, S. 260 (PDF-S. 247) stimmt; 1,2 sm bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Spalathronisia, Abstand Kap Kastro, Skala Gerakini mit Ankerplätzen und UKW 7 und 12 (Quellenstand, amtlich nicht bestätigt). Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16660 (Akra Papadhia, das befeuerte Inselchen vor dem Kap), S. 259, weiter geführt (Fl.W.R. 3s); Feuerhöhe 2011: 9 m → 2025: 7 m, im Text nicht genannt. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16656, 16660. Keine Freigabe.
 
 ## Manuskript
 
-Toronis kleiner Einschnitt liegt östlich des Kaps Papadia und bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum. Ein kleines befeuertes Inselchen steht unmittelbar vor dem Kap; die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers bis zu 0,5 sm vor der Küste. Weiter nördlich am Kap Kastro, 13 sm nordnordwestlich von Kap Papadia, reicht eine Bank rund 1,2 sm nach Südsüdwesten; an deren äußerem Ende liegt eine flache felsige Stelle, die weiten Abstand erfordert. Die großen Tiefen der Golfmitte dürfen daher nicht auf die Küstenpassagen übertragen werden.
+### Kap Papadia
 
-Am Kopf des Golfs liegt das Erzterminal Skala Gerakini mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier. Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern; 1,5 sm nordwestlich davon lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Der Hafen hört nach dem Quellenstand UKW-Kanal 7 und 12 ab.
+Kap Papadia, 6,7 sm nordwestlich von Kap Ambelos, ist die Südspitze einer kleinen Halbinsel. Dicht vor dem Kap liegt ein Inselchen mit einem Sektorenfeuer, Fl WR 3s, 7 m, 5/3 sm (Stand 2025).
+
+### Toroni
+
+Die kleine Bucht von Toroni öffnet sich dicht östlich von Kap Papadia und gibt kleinen Fahrzeugen mit Ortskenntnis Ankerplatz.
+
+### Spalathronisia
+
+Die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers von Kap Papadia, bis 0,5 sm vor der Küste.
+
+### Kap Kastro
+
+Kap Kastro, 13 sm nordnordwestlich von Kap Papadia, hat Felsen vor sich. Eine Bank reicht bis 1,2 sm nach Südsüdwest; an ihrem Südende liegt eine flache, felsige Untiefe, die man weiträumig rundet.
+
+### Skala Gerakini
+
+Am Kopf des Golfs liegt das Erzterminal Skala Gerakini (40°16′N 23°26′E) mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier; der Pierkopf zeigt zwei rote Festfeuer übereinander, 8 m, 3 sm (Stand 2025). Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern. 1,5 sm nordwestlich lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Lotsen sind nicht vorgeschrieben, kommen aber auf Anforderung aus Thessaloniki; der Hafen hört UKW-Kanal 7 und 12 ab.
