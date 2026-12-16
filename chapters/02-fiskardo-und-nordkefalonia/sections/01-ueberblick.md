@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Fiskardo und die nördlichen Kaps.
+Der Abschnitt beschreibt Fiskardo und die Nordspitze von Kefalonia.
 
 ## Kurzbeschreibung
 
-Fiskardo und die nördlichen Kaps.
+Kap und Bucht von Fiskardo, Nordkap Dafnoudi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.5, S. 134: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.5, S. 134; 8.4, S. 134; Feuer Pub. 113 (Nov. 2025) Nr. 14672. Liegeplätze im Hafen von Fiskardo ohne Beleg; Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Das Kap Fiskardo an Kefalonias Nordostseite ist durch einen Rundturm und zwei ruinöse viereckige Türme gekennzeichnet. Die kleine Bucht öffnet sich unmittelbar südlich davon; das Dorf liegt an ihrem Westufer und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Für Küstenfahrzeuge mit Ortskenntnis nennt die NGA am Buchtenkopf 14 m und guten Halt. Sie beschreibt damit eine historische Reede, keine heutige Belegungs- oder Liegeplatzgarantie.
+Kefalonia ist die größte der Ionischen Inseln. Sie ist gebirgig und unregelmäßig geformt; ihr höchster Gipfel, der Ainos, erreicht 1618 m und steht im Süden der Insel.
+
+### Fiskardo
+
+Kap Fiskardo an der Nordostseite von Kefalonia, 11,7 sm nordnordwestlich von Kap Dikhalia, trägt einen runden Turm und zwei verfallene viereckige Türme. Das Feuer steht auf einem viereckigen gemauerten Turm: Fl W 3s, Feuerhöhe 28 m, Tragweite 7 sm (Stand 2025). Dicht südlich des Kaps öffnet sich die kleine Bucht von Fiskardo. Das Dorf, ein Ferienort, liegt an ihrem Westufer hinter einem kleinen Hafen, den ein Wellenbrecher schützt. Am Buchtende ankert man auf 14 m bei gutem Halt. Liegeplätze und Versorgung im Hafen sind noch nicht belegt.
+
+### Kap Dafnoudi
+
+Die Nordspitze der Insel heißt Kap Vliotis oder Dafnoudi. Dicht südlich davon stehen hohe, rötliche Kliffs an der Küste.

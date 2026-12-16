@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Kefalonia und Ithaka: Kapitel 1 – Ithaka; Kapitel 2 – Fiskardo und Nordkefalonia; Kapitel 3 – Sami und Poros; Kapitel 4 – Argostoli und Lixouri. Der Band begleitet die Planung und Durchführung eines.'
-  description: 'Kefalonia und Ithaka: Kapitel 1 – Ithaka; Kapitel 2 – Fiskardo und Nordkefalonia; Kapitel 3 – Sami und Poros; Kapitel 4 – Argostoli und Lixouri. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Ithaka mit Vathi und Frikes, Kefalonia von Fiskardo über Sami und Poros bis zum Golf von Argostoli.'
+  description: 'Der Band beschreibt Kefalonia und Ithaka, die beiden großen Inseln im Süden des Ionischen Binnenreviers. Auf Ithaka führt er in den Golf von Molos mit Vathi, nach Frikes und Kioni und zu den Inseln Atokos und Arkoudi. Auf Kefalonia folgen Fiskardo an der Nordspitze, die steile Westküste mit Assos und Myrtos, die Bucht von Sami mit Agia Efimia, die Südostküste mit Poros und Kap Mounda sowie der Golf von Argostoli mit Argostoli, Lixouri und der Insel Vardiani. Feuer stehen mit Kennung und Stand; Liegeplätze und örtliche Regeln sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -134,7 +134,7 @@ structure:
       path: chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md
     - id: sec-04-02-argostoli-innere-bucht-und-hindernisse
       public: false
-      title: 'Argostoli: innere Bucht und Hindernisse'
+      title: Argostoli und die innere Bucht
       path: chapters/04-argostoli-und-lixouri/sections/02-argostoli-innere-bucht-und-hindernisse.md
     - id: sec-04-03-vardiani-und-suedliche-anfahrt
       public: false

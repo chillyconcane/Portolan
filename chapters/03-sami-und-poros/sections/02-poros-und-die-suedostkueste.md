@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Poros und die Südostküste.
+Der Abschnitt beschreibt die Südostküste von Kefalonia von Kap Dikhalia über Poros bis Kap Mounda.
 
 ## Kurzbeschreibung
 
-Poros und die Südostküste.
+Kap Sikia, Poros mit Feuern und Ankerverbot, Kap Kapri, Kap Mounda mit Riff, Kap Katelios.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,20 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.5, S. 134: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Dikhali (Schreibvariante: Quelle „Dhikhalia“); Dikhali (Schreibvariante: Quelle „Dhikhalia“). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.5, S. 134; 8.2, S. 133; Feuer Pub. 113 (Nov. 2025) Nr. 14688, 14690, 14692, 14696, 14700. Keine Freigabe.
+
 ## Manuskript
 
-Poros liegt nordwestlich des steilen Ostkaps Kapri. Die NGA führt am Kap Poros ein auffälliges Gebäude als Landmarke auf und bezeichnet die kleine Bucht nördlich des Kaps als Ankerverbotsbereich. Weiter nordwestlich folgt die steile Küste bis Dikhali; das Kap Sikia besitzt dort eine auffällige senkrechte Felswand von 30–40 m Höhe. Für eine kleine Bucht unmittelbar südlich Dikhali nennt die Quelle sommerliches, vorübergehendes Ankern auf 18–22 m.
+Südöstlich von Kap Dikhalia fällt die Küste bis Poros steil ab. Kap Sikia, 3 sm südöstlich von Dikhalia, ist eine auffällige senkrechte Felswand von 30 bis 40 m Höhe. Dicht südlich von Kap Dikhalia liegt eine kleine Bucht, in der man im Sommer vorübergehend auf 18 bis 22 m ankern kann.
+
+### Poros
+
+Der Ort Poros liegt 2,4 sm nordwestlich von Kap Kapri; das Kap von Poros trägt ein auffälliges Gebäude. In der kleinen Bucht nördlich des Kaps ist Ankern verboten. Feuer (alle Stand 2025): Pierkopf Q G, Feuerhöhe 7 m, Tragweite 3 sm; Kopf der Nordostmole Fl R 4s, Feuerhöhe 8 m, Tragweite 5 sm; Kap Sarakini Fl W 4s, Feuerhöhe 16 m, Tragweite 5 sm. Liegeplätze und Tiefen im Hafen sind noch nicht belegt.
+
+### Kap Kapri
+
+Die steil abfallende Ostspitze von Kefalonia liegt 3,3 sm nordnordöstlich von Kap Mounda; dicht westlich steigt ein hoher, spitzer, bewaldeter Hügel auf. Das Feuer zeigt Fl(3) WR 9s, Feuerhöhe 20 m, Tragweite weiß 6 sm, weißer Sektor 190° bis 354° (Stand 2025).
+
+### Kap Mounda
+
+Das Südostkap ist ein 30 m hohes Steilufer, das nach Norden in eine niedrige Ebene abfällt. Ein Riff mit 2,4 m geringster Tiefe reicht bis etwa 1,7 sm nach Südosten. Wer hier um die Ecke will, gibt dem Kap reichlich Raum. Kap Katelios, 1,9 sm westnordwestlich, trägt ein Feuer Fl(2) WR 15s, Feuerhöhe 107 m, Tragweite weiß 11 sm, roter Sektor 262° bis 302° (Stand 2025); westlich davon stehen weiße Kliffs von 61 bis 91 m. Dicht nordöstlich von Kap Katelios führt ein Unterwasserkabel nach Südsüdost; in seiner Nähe ist Ankern verboten.

@@ -1,0 +1,127 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Ithaka und der Golf von Molos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.6, S. 134; 8.7, S. 135
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Ithaka und der Golf von Molos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14668, 14644, 14648, 14614
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Vathi und Frikes: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.6, S. 134–135; 8.7, S. 135
+  certainty: likely
+  sections:
+  - sec-01-02-vathi-und-frikes
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Vathi und Frikes: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14656, 14660, 14664, 14652, 14654
+  certainty: confirmed
+  sections:
+  - sec-01-02-vathi-und-frikes
+- id: bel-0005
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Fiskardo und die nördlichen Kaps: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 134; 8.4, S. 134
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Fiskardo und die nördlichen Kaps: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14672
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Assos und die offene Westseite: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.4, S. 134
+  certainty: likely
+  sections:
+  - sec-02-02-assos-und-die-offene-westseite
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Assos und die offene Westseite: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14720
+  certainty: confirmed
+  sections:
+  - sec-02-02-assos-und-die-offene-westseite
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Sami und Agia Efimia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 134
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Sami und Agia Efimia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14680, 14676, 14684
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Poros und die Südostküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 134; 8.2, S. 133
+  certainty: likely
+  sections:
+  - sec-03-02-poros-und-die-suedostkueste
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Poros und die Südostküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14688, 14690, 14692, 14696, 14700
+  certainty: confirmed
+  sections:
+  - sec-03-02-poros-und-die-suedostkueste
+- id: bel-0013
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Golf von Argostoli und Lixouri: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.2, S. 133
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Argostoli und Lixouri: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14716, 14708
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Argostoli und die innere Bucht: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.3, S. 133–134
+  certainty: likely
+  sections:
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Argostoli und die innere Bucht: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14712
+  certainty: confirmed
+  sections:
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+- id: bel-0017
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Vardiani und südliche Anfahrt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.2, S. 133
+  certainty: likely
+  sections:
+  - sec-04-03-vardiani-und-suedliche-anfahrt
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Vardiani und südliche Anfahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14704
+  certainty: confirmed
+  sections:
+  - sec-04-03-vardiani-und-suedliche-anfahrt
