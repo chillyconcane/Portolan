@@ -1,0 +1,102 @@
+datum: '2026-12-16'
+quellcommit: 6d97f64fb00cb8d45d72334368b95646b1f2a0aa
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-strasse-von-messina
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-messina/sections/01-ueberblick.md
+  ueberschrift: Straße von Messina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-peloro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-messina/sections/01-ueberblick.md
+  ueberschrift: Capo Peloro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ganzirri-und-pace
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-messina/sections/01-ueberblick.md
+  ueberschrift: Ganzirri und Pace
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-scaletta
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-messina/sections/01-ueberblick.md
+  ueberschrift: Capo Scaletta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-messina
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-messina/sections/01-ueberblick.md
+  ueberschrift: Messina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-paradiso
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-messina/sections/01-ueberblick.md
+  ueberschrift: Reede Paradiso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-rasocolmo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milazzo/sections/01-ueberblick.md
+  ueberschrift: Capo Rasocolmo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-milazzo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milazzo/sections/01-ueberblick.md
+  ueberschrift: Capo Milazzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-milazzo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-milazzo/sections/01-ueberblick.md
+  ueberschrift: Milazzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-patti
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Golf von Patti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portorosa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Portorosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-tindari
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Capo Tindari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-patti
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Patti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-calava
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Capo Calavà
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-brolo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Brolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-orlando
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
+  ueberschrift: Capo d'Orlando
+  ebene: 3
+  bezug: ausgearbeitet

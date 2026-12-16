@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-siz-messina-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze für Yachten in Messina (Marinas, Tiefen, Kanäle) fehlen.
+  richtung: Hafenbehörde und Marinabetreiber nachschlagen und Liegeplätze ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachtliegeplätze in Milazzo und Regeln des Schutzgebiets Capo Milazzo für Yachten fehlen.
+  richtung: Verordnung des Schutzgebiets und Marinas in Milazzo nachschlagen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Portorosa, Patti und Capo d'Orlando ohne Liegeplätze, Tiefen und Kanäle.
+  richtung: Marinaangaben nachschlagen und je Ort ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Kenterzeiten der Straße von Messina fehlen (siehe Grundlagenband, Befund dort).
+  richtung: Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Position Portorosa genähert, Ganzirri und Pace als Ankerplatz vor Ganzirri gesetzt.
+  richtung: Positionen an der Seekarte prüfen.
+  status: offen

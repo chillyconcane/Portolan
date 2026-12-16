@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Straße von Messina und Nordostküste: Kapitel 1 – Die Straße von Messina; Kapitel 2 – Messina; Kapitel 3 – Milazzo; Kapitel 4 – Golf von Patti und Capo d''Orlando. Der Band begleitet die Planung und.'
-  description: 'Straße von Messina und Nordostküste: Kapitel 1 – Die Straße von Messina; Kapitel 2 – Messina; Kapitel 3 – Milazzo; Kapitel 4 – Golf von Patti und Capo d''Orlando. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Straße von Messina und die Nordostküste Siziliens von Capo Scaletta bis Capo d''Orlando: Meerenge, Messina, Milazzo und der Golf von Patti.'
+  description: 'Der Band beschreibt die Durchfahrt der Straße von Messina mit Winden, Strömen, Verkehrstrennung und dem Verkehrsdienst Messina Traffic, die Ankerplätze vor Ganzirri und Pace, den Hafen Messina mit seinen Regeln und die Reede Paradiso. Weiter westlich folgen Capo Rasocolmo, Capo Milazzo mit seinem Meeresschutzgebiet und der Hafen Milazzo, dann der Golf von Patti mit Portorosa, Capo Tindari und Patti und die Steilküste über Brolo bis Capo d''Orlando, jeweils mit Ansteuerungsmerkmalen, Feuern und Sperrflächen.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-die-strasse-von-messina
     public: true

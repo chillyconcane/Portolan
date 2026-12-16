@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-strasse-von-messina
   name: Straße von Messina
@@ -60,7 +57,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golf-von-patti
   name: Golf von Patti
   aliases:
@@ -69,6 +66,14 @@ places:
   short: Golf von Patti im Revier Sizilien und Malta.
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 38.16667
+    lon: 15.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.27, S. 386, PDF-S. 392: 38°10''N., 15°05''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-patti
   name: Patti
   aliases:
@@ -106,11 +111,109 @@ places:
   short: Capo Calavà im Revier Sizilien und Malta.
   sections:
   - sec-04-01-ueberblick
-
   position:
     lat: 38.1927
     lon: 14.9157
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-capo-peloro
+  name: Capo Peloro
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.2683
+    lon: 15.65
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Capo Peloro, Pub. 113 (Nov. 2025) Nr. 9784"
+- id: pl-ganzirri-und-pace
+  name: Ganzirri und Pace
+  kind: Ankerplatz
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.26
+    lon: 15.617
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Ankerplatz vor Ganzirri, nach Pub. 131 (2025) Abschn. 15.33 (1,5 sm WSW Torre Faro)"
+- id: pl-capo-scaletta
+  name: Capo Scaletta
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.05
+    lon: 15.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.36, S. 392, PDF-S. 398: 38°03''N., 15°29''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-paradiso
+  name: Reede Paradiso
+  kind: Ankerplatz
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.2167
+    lon: 15.5667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 131 (2025) Abschn. 15.34"
+- id: pl-capo-rasocolmo
+  name: Capo Rasocolmo
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.295
+    lon: 15.5183
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Capo Rasocolmo, Pub. 113 (Nov. 2025) Nr. 9792"
+- id: pl-portorosa
+  name: Portorosa
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.125
+    lon: 15.11
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Hafen Portorosa, nach Pub. 131 (2025) Abschn. 15.27 (1,7 sm E Falcone), Näherung"
+- id: pl-capo-tindari
+  name: Capo Tindari
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.15
+    lon: 15.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.27, S. 386, PDF-S. 392: 38°09''N., 15°03''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-brolo
+  name: Brolo
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.15
+    lon: 14.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.26, S. 386, PDF-S. 392: 38°09''N., 14°50''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
