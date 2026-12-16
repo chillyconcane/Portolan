@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Chania und die offene Nordwestbucht.
+Die Halbinsel Akrotiri und Chania mit seinem Hafen und der offenen Bucht beschreiben.
 
 ## Kurzbeschreibung
 
-Chania und die offene Nordwestbucht.
+Kap Tripiti und Kap Maleka an der Akrotiri-Halbinsel, Schwell bei Nordwind, U-Boot-Übungsgebiete; Chania mit kleinem Hafen hinter Wellenbrecher, Kai 3,7 m, Reede 37 m; Bucht fast ganz nordwindoffen, bei Nordsturmwarnung auslaufen; Schießgebiet LGD 91 westlich der Stadt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,8 +24,22 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Griechenland PDF-S. 331 (Schießgebiete LGD 90 und 91). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-sae-nae-ath.md`.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.30, S. 112 (Kap Tripiti, Kap Mavromouri, Chania, Hauptkai, UKW, Reede, Vorsicht Nordwind, Akrotiri, Sklopa, Kap Maleka, U-Boote, Missweisung). LGD 91 wie im Quellenabgleich Q6. Feuer Pub. 113 (Nov. 2025) Nr. 16012, 16024, 16072. Liegeplätze für Yachten im alten Hafen Chania nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Chanias kleiner alter Hafen liegt hinter einem Wellenbrecher an der Südostseite einer großen Bucht. Die NGA nennt am Hauptkai 3,7 m und eine offene Außenreede auf 37 m rund 0,7 sm nördlich des Wellenbrechers. Die größere Chania-Bucht ist nahezu vollständig Nordwind ausgesetzt. Bei drohendem Nordsturm oder raschem Drehen von Südwest nach Nord verlangt die Quelle, rechtzeitig freien Seeraum aufzusuchen. Felsen und starke Norddünung begleiten außerdem die Akrotiri-Nordseite.
+### Akrotiri
 
-Westlich der Stadt liegt vor Agioi Apostoloi ein Schießgebiet der Marine (LGD 91, etwa 35°30,6′–35°32,9′N, 23°58,7′–24°00′E); ein größeres (LGD 90) erstreckt sich östlich der Akrotiri-Halbinsel vor der Souda-Bucht. Beide werden mit vorheriger Warnung aktiviert, die als griechische Navigationswarnung über die Küstenfunkstellen läuft.
+Die große Halbinsel Akrotiri (35°33′N 24°08′E) ist über einen Isthmus mit Kreta verbunden, der die Bucht Chania von der Souda-Bucht trennt. Ihr Gipfel Sklopa, 532 m, kegelförmig mit einem Funkmast, steht 4 sm SSE von Kap Tripiti. Kap Tripiti (35°36′N 24°07′E), ein steiles Vorgebirge, ist die Nordspitze der Halbinsel und die östliche Begrenzung der Bucht Chania. Das niedrige Kap Mavromouri liegt 2,3 sm WSW davon; dieser Küstenteil ist von Gefahren gesäumt, man hält weiten Abstand, bei starkem Nordwind steht hier schwerer Schwell. Kap Maleka, ein steiles Vorgebirge 2,3 sm ESE von Kap Tripiti, ist die Nordostspitze der Halbinsel und trägt ein Feuer.
+
+**Vorsicht:** In Gebieten N, NE und E von Kap Maleka, am besten in der Karte zu sehen, üben häufig U-Boote. Vor der Halbinsel ist eine magnetische Störung gemeldet.
+
+Kap Maleka Feuer: Fl(2) W 12s, 48 m, 10 sm (Stand 2025).
+
+### Chania
+
+Der kleine Hafen Chania (35°31′N 24°01′E) liegt am Südostufer der Bucht Chania hinter einem Wellenbrecher. Am Hauptkai stehen 3,7 m; er nimmt kleine Küstenschiffe bis 60 m Länge und 3 m Tiefgang auf. Den Hafen, der über UKW-Kanal 12 erreichbar ist (Stand 2026), nutzen meist Kleinfahrzeuge und Yachten. Etwa 0,7 sm nördlich des Wellenbrechers kann man ungeschützt auf 37 m ankern. Liegeplätze und Gebühren für Yachten sind hier noch nicht beschrieben.
+
+**Vorsicht:** Die Bucht Chania ist fast ganz dem Nordwind ausgesetzt, der schwere See und schwierige Verhältnisse in ihrem Scheitel bringt. Wer in der Bucht ankert, läuft bei einer Nordsturmwarnung ohne Verzug aus, ebenso wenn während oder kurz nach Schlechtwetter aus SW ein plötzlicher Luftdruckanstieg ein rasches Drehen auf N ankündigt. Westlich der Stadt liegt vor Agioi Apostoloi das Schießgebiet LGD 91 der Marine, etwa zwischen 35°30,6′ und 35°32,9′N sowie 23°58,7′ und 24°00′E; es wird mit vorheriger Warnung aktiviert, die als griechische Navigationswarnung über die Küstenfunkstellen läuft.
+
+Chania, Ostseite der Einfahrt Feuer: Fl R 2,5s, 26 m, 7 sm. Hafenmolenkopf Feuer: F G, 7 m, 3 sm (Stand 2025).
