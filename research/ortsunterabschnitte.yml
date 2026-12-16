@@ -1,0 +1,132 @@
+datum: '2026-12-16'
+quellcommit: 3a27e425973a7352656118b0174097d635a4ebdd
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-gramvousa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kissamos-und-gramvousa/sections/01-ueberblick.md
+  ueberschrift: Gramvousa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kissamos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kissamos-und-gramvousa/sections/01-ueberblick.md
+  ueberschrift: Kissamos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-elafonisi
+  abschnitt: sec-01-02-offene-westkueste
+  pfad: chapters/01-kissamos-und-gramvousa/sections/02-offene-westkueste.md
+  ueberschrift: Elafonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-lendos-und-koutri
+  abschnitt: sec-01-02-offene-westkueste
+  pfad: chapters/01-kissamos-und-gramvousa/sections/02-offene-westkueste.md
+  ueberschrift: Kap Lendos und Koutri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-krios-und-kap-trachalo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-paleochora-und-sfakia/sections/01-ueberblick.md
+  ueberschrift: Kap Krios und Kap Trachalo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paleochora
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-paleochora-und-sfakia/sections/01-ueberblick.md
+  ueberschrift: Paleochora
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-loutro
+  abschnitt: sec-02-02-loutro-und-sfakia
+  pfad: chapters/02-paleochora-und-sfakia/sections/02-loutro-und-sfakia.md
+  ueberschrift: Loutro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sfakia
+  abschnitt: sec-02-02-loutro-und-sfakia
+  pfad: chapters/02-paleochora-und-sfakia/sections/02-loutro-und-sfakia.md
+  ueberschrift: Chora Sfakion
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-frangokastello
+  abschnitt: sec-02-02-loutro-und-sfakia
+  pfad: chapters/02-paleochora-und-sfakia/sections/02-loutro-und-sfakia.md
+  ueberschrift: Frangokastello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-messara
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agia-galini-und-kaloi-limenes/sections/01-ueberblick.md
+  ueberschrift: Golf von Messara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agia-galini
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-agia-galini-und-kaloi-limenes/sections/01-ueberblick.md
+  ueberschrift: Agia Galini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-megalonisi
+  abschnitt: sec-03-02-kaloi-limenes-und-die-bunkerstation
+  pfad: chapters/03-agia-galini-und-kaloi-limenes/sections/02-kaloi-limenes-und-die-bunkerstation.md
+  ueberschrift: Megalonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kaloi-limenes
+  abschnitt: sec-03-02-kaloi-limenes-und-die-bunkerstation
+  pfad: chapters/03-agia-galini-und-kaloi-limenes/sections/02-kaloi-limenes-und-die-bunkerstation.md
+  ueberschrift: Kaloi Limenes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tsoutsouros-und-keratokampos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ierapetra/sections/01-ueberblick.md
+  ueberschrift: Tsoutsouros und Keratokampos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ierapetra
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ierapetra/sections/01-ueberblick.md
+  ueberschrift: Ierapetra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-makry-gialos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ierapetra/sections/01-ueberblick.md
+  ueberschrift: Makry Gialos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-trachilas
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ierapetra/sections/01-ueberblick.md
+  ueberschrift: Kap Trachilas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chrissi
+  abschnitt: sec-04-02-chrissi-und-koufonisi
+  pfad: chapters/04-ierapetra/sections/02-chrissi-und-koufonisi.md
+  ueberschrift: Chrissi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-koufonisi
+  abschnitt: sec-04-02-chrissi-und-koufonisi
+  pfad: chapters/04-ierapetra/sections/02-chrissi-und-koufonisi.md
+  ueberschrift: Koufonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gavdos
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-gavdos/sections/01-ueberblick.md
+  ueberschrift: Gavdos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gavdopoula
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-gavdos/sections/01-ueberblick.md
+  ueberschrift: Gavdopoula
+  ebene: 3
+  bezug: ausgearbeitet

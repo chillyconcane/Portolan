@@ -1,0 +1,80 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 4
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Nisis Agria Gramvousa
+  nr: '16008'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 10s
+    position: 35°38,9′N 23°34,7′E
+    feuerhoehe_m: 108
+    bauwerkshoehe_m: 3.7
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 10s
+  - Fl WR 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 103, 108, 122, 124, 15, 164, 369, 762 m; Liste: Feuerhöhe 108 m, Bauwerk 3.7 m'
+- id: fa-02
+  ort: Ierapetra, breakwater, head
+  nr: '16184'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 35°00,3′N 25°44,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.6
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.6 m'
+- id: fa-03
+  ort: Nisos Gavdos, Akra Tripiti
+  nr: '16208'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 16s
+    position: 34°48,1′N 24°07,3′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 16s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 113, 25, 368, 37, 40 m; Liste: Feuerhöhe 37 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: Elafonisi, Kriti, off SW. coast
+  nr: '16224'
+  abschnitt: sec-01-02-offene-westkueste
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 35°16,0′N 23°31,4′E
+    feuerhoehe_m: 43
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(3) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 22, 30, 43 m; Liste: Feuerhöhe 43 m, Bauwerk 14.9 m'

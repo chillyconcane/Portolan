@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Kreta: West- und Südküste: Kapitel 1 – Kissamos und Gramvousa; Kapitel 2 – Paleochora und Sfakia; Kapitel 3 – Agia Galini und Kaloi Limenes; Kapitel 4 – Ierapetra; Kapitel 5 – Gavdos. Der Band.'
-  description: 'Kreta: West- und Südküste: Kapitel 1 – Kissamos und Gramvousa; Kapitel 2 – Paleochora und Sfakia; Kapitel 3 – Agia Galini und Kaloi Limenes; Kapitel 4 – Ierapetra; Kapitel 5 – Gavdos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Kreta, West- und Südküste: von Gramvousa und Kissamos über Elafonisi, Paleochora und Loutro bis Ierapetra, Koufonisi und Gavdos.'
+  description: 'Der Band beschreibt die Ankerbucht bei Gramvousa und den Hafen Kavonisi am Golf von Kissamos, die dünungsoffene Westküste um Elafonisi, die knappen Reeden der Südküste mit Loutro als einzigem gutem Winterschutz, Agia Galini im Golf von Messara, die Bucht Kaloi Limenes, die Ankerbuchten Tsoutsouros und Keratokampos, Ierapetra, die Ankerplätze an Chrissi, die Gefahren um Koufonisi sowie Gavdos und Gavdopoula mit ihrer Strömung.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-kissamos-und-gramvousa
     public: true

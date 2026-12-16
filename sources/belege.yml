@@ -1,0 +1,118 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Kissamos und Gramvousa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16008, 16010, 16010.5
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Kissamos und Gramvousa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Offene Westküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16224, 16226
+  certainty: confirmed
+  sections:
+  - sec-01-02-offene-westkueste
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Offene Westküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-offene-westkueste
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Paleochora: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16220
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Paleochora: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Loutro und Sfakia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16216
+  certainty: confirmed
+  sections:
+  - sec-02-02-loutro-und-sfakia
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Loutro und Sfakia: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-loutro-und-sfakia
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Agia Galini und Messara: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16200, 16202, 16204
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Agia Galini und Messara: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Kaloi Limenes und die Bunkerstation: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16196
+  certainty: confirmed
+  sections:
+  - sec-03-02-kaloi-limenes-und-die-bunkerstation
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Kaloi Limenes und die Bunkerstation: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-kaloi-limenes-und-die-bunkerstation
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Ierapetra und die südöstliche Küste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16180, 16182, 16184, 16188
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Ierapetra und die südöstliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Chrissi und Koufonisi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16176, 16192
+  certainty: confirmed
+  sections:
+  - sec-04-02-chrissi-und-koufonisi
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Chrissi und Koufonisi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-chrissi-und-koufonisi
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Gavdos und Gavdopoula: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16208, 16212
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Gavdos und Gavdopoula: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
