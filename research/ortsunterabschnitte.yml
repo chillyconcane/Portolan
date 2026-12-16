@@ -1,0 +1,162 @@
+datum: '2026-12-16'
+quellcommit: 6153f0ee8730fa5929135d2ab15af9a31d078535
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-rhodos-hafen
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-rhodos-stadt/sections/01-ueberblick.md
+  ueberschrift: Hafen Rhodos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mandraki-hafenbecken
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-rhodos-stadt/sections/01-ueberblick.md
+  ueberschrift: Mandraki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-emborikos-hafenbecken
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-rhodos-stadt/sections/01-ueberblick.md
+  ueberschrift: Emborikos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akandia-hafenbecken
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-rhodos-stadt/sections/01-ueberblick.md
+  ueberschrift: Akandia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-milon-kap
+  abschnitt: sec-01-02-aussenreede-und-nordkap
+  pfad: chapters/01-rhodos-stadt/sections/02-aussenreede-und-nordkap.md
+  ueberschrift: Kap Milon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-rhodos
+  abschnitt: sec-01-02-aussenreede-und-nordkap
+  pfad: chapters/01-rhodos-stadt/sections/02-aussenreede-und-nordkap.md
+  ueberschrift: Reede von Rhodos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lindos-hafen
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
+  ueberschrift: Lindos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pendanisos-felsen
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
+  ueberschrift: Pendanisos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paximada-feuer
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
+  ueberschrift: Paximada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lardos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
+  ueberschrift: Lardos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-viglika-bucht
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  pfad: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
+  ueberschrift: Viglika
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-vagia-kap
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  pfad: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
+  ueberschrift: Kap Vagia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-afandou
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  pfad: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
+  ueberschrift: Afandou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalithea
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  pfad: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
+  ueberschrift: Kalithea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-voudi-kap
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  pfad: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
+  ueberschrift: Kap Voudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-karavolas-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Kap Karavolas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ktenies-insel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Ktenies
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-armenistis-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Kap Armenistis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-kopria-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Kap Kopria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-langonia-bucht
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Langonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-agios-minas
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Kap Agios Minas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trianda-bucht
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+  ueberschrift: Trianda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akra-prasonisi-kap
+  abschnitt: sec-03-02-prasonisi-und-die-suedliche-bank
+  pfad: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
+  ueberschrift: Kap Prasonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-china-inseln
+  abschnitt: sec-03-02-prasonisi-und-die-suedliche-bank
+  pfad: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
+  ueberschrift: China-Inselchen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-katavia
+  abschnitt: sec-03-02-prasonisi-und-die-suedliche-bank
+  pfad: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
+  ueberschrift: Kap Katavia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plimmiri-ort
+  abschnitt: sec-03-02-prasonisi-und-die-suedliche-bank
+  pfad: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
+  ueberschrift: Plimmiri
+  ebene: 3
+  bezug: ausgearbeitet

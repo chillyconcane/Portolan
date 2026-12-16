@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-sag-rho-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Rhodos: Liegeplätze, Vergabe und Gebühren für Yachten in Mandraki nicht belegt; ob die Lotsenpflicht für ausländische
+    Schiffe Yachten einschließt, ist offen.'
+  richtung: Yachtplätze Mandraki mit Datum ergänzen, Lotsenpflicht für Yachten klären.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Lindos und Lardos: Liegeplätze und Ankergrund nicht belegt.'
+  richtung: Ankerplatz Lindos und Hafen Lardos ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  art: fakt
+  schweregrad: gering
+  befund: 'Ostküste: Hafen Kalithea nur aus dem Feuerverzeichnis, weitere Häfen der Ostküste (etwa Kolymbia) nicht beschrieben.'
+  richtung: Häfen der Ostküste mit Zufahrt und Liegeplätzen ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Westküste: Liegeplätze Langonia und Fanes nicht belegt; Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht
+    gefunden.'
+  richtung: Liegeplätze ergänzen, Feuer Tholos prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Mandraki, Emborikos, Pendanisos, Viglika, Ktenies, Langonia, Trianda, China-Inselchen,
+    Reede, Lardos, Afandou, Kalithea, Kap Agios Minas, Kap Katavia).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

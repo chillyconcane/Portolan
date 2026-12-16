@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Rhodos: Kapitel 1 – Rhodos-Stadt; Kapitel 2 – Ostküste und Lindos; Kapitel 3 – Westküste und Südkap. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und.'
-  description: 'Rhodos: Kapitel 1 – Rhodos-Stadt; Kapitel 2 – Ostküste und Lindos; Kapitel 3 – Westküste und Südkap. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Rhodos: der Hafen Rhodos, die Ostküste mit Lindos, die Westküste und Kap Prasonisi.'
+  description: 'Der Band beschreibt die drei Hafenbecken unter der Altstadt von Rhodos mit Mandraki für Yachten, Kap Milon mit seinem Strom und dem Ankerverbot, den Naturhafen Lindos zwischen Riffen und Felsgruppen, die Buchten der Ostküste, die im Sommer Schutz geben, die steile Westküste mit Langonia sowie Kap Prasonisi mit der Bank und der Kreuzsee im Süden und den Ankerplatz bei Plimmiri.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-rhodos-stadt
     public: true
