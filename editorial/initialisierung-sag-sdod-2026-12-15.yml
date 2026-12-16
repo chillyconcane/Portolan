@@ -1,0 +1,59 @@
+bericht: editorial/initialisierung-sag-sdod-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kos: Marina Kos (Plätze, Tiefen, Betreiber) und Yachtplätze im alten Hafen nicht belegt.'
+  richtung: Marina Kos und Stadthafen mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  art: fakt
+  schweregrad: gering
+  befund: 'Kefalos und Kardamena: Liegeplätze und Tiefen in den Häfen nicht belegt.'
+  richtung: Liegeplätze Kefalos (Kamari) und Kardamena ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Nisyros: Häfen Mandraki und Paloi ohne Liegeplatzangaben.'
+  richtung: Liegeplätze Mandraki und Paloi ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Tilos: Häfen Livadia und Agios Antonios ohne Liegeplatzangaben.'
+  richtung: Liegeplätze in Livadia und Agios Antonios ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Symi: Liegeplätze für Yachten im Hafen Symi nicht belegt.'
+  richtung: Yachtplätze im Hafen Symi mit Datum ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-panormitis-und-nimos
+  art: fakt
+  schweregrad: gering
+  befund: 'Panormitis: Liegeplätze und Tiefen nicht belegt.'
+  richtung: Liegeplätze in Panormitis ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Chalki: Liegeplätze im Hafen Emborio nicht belegt.'
+  richtung: Liegeplätze Emborio ergänzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Kaps Louros und Ammoglossa, Kos-Kanal, Reede, Giali, Pachia und Pergousa, Strongyli,
+    Tilos-Häfen, Symi, Nimos, Marmaras, Chalki-Gruppe, Altbestand mit falscher Lage bei Agios Antonios und Panormitis korrigiert).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

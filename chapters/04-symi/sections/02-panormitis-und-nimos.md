@@ -12,20 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Panormitis und Nimos.
+Panormitis, Nimos mit der Durchfahrt nach Symi und die Inselchen vor der West- und Südseite von Symi beschreiben.
 
 ## Kurzbeschreibung
 
-Panormitis und Nimos.
+Panormitis für ortskundige Kleinfahrzeuge mit Windmühle und Kloster; Nimos nördlich mit 150 m breiter Durchfahrt mit 4 m, Feuer am Nordostende; Chondros mit Feuer; Diavates-Kette bis Marmaras; Kouloundros 1,5 sm SSE mit Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.7,18.7–18.10,18.13–18.15; gedruckte S.104–105,268–270, PDF-S.109–110,254–256.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.10, S. 268–269: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Pub. 132 (2020) Abschn. 18.10, S. 268–269 (PDF-S. 254–255) vollständig gelesen; „weitere Felsen und Inselketten“ mit Vrachonisis Chondros, Nisidhes Dhiavates, Marmaras und Kouloundros belegt; Feuer auf Nimos ergänzt. Gestrichen ist nur der Schlusssatz ohne Quellbeleg („Eine tiefe äußere Ansteuerung …“). Zitat auf S. 269 (Panormitis) und S. 268 (Nimos und Inselketten) aufgeteilt. Zweitquellen: Λιμεναρχείο Σύμης im Verzeichnis der Küstenwache (hcg.gr) über die Websuche; OpenSeaMap (Overpass-Abfrage 05.12.2026, © OpenStreetMap-Mitwirkende, nicht amtlich): Feuer südlich und westlich Symis erfasst, Kloster Panormitis nicht als Hafen eingetragen. Amtliche Webseiten (hcg.gr, hnhs.gr, eea.europa.eu) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Ausgabe 2011 nicht gegengelesen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.10, S. 265–266 (Panormitis, Nimos, Durchfahrt, Chondros, Marmaras, Diavates, Kouloundros). Feuer Pub. 113 (Nov. 2025) Nr. 20464, 20466, 20480, 20484, 20488. Liegeplätze Panormitis nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Panormitis im südlichen Teil der Westseite bietet kleinen ortskundigen Fahrzeugen Schutz. Windmühle an der Ostseite des Zugangs und Kloster nahe dem Kopf der kleinen Bucht sind markant.
+### Panormitis
 
-Nimos (363 m) nördlich Symis ist durch einen nur 150 m breiten, im Quellenstand 4 m tiefen Weg getrennt; sein Nordostende ist befeuert. Vor der Westseite von Nimos liegen die beiden befeuerten Felsinselchen Vrachonisis Chondros. Von der Westseite Symis reicht die Kette der Diavates-Inselchen und -Felsen 1,8 sm nach Südwesten; Marmaras an ihrem äußeren Ende ist befeuert und liegt 6,5 sm westnordwestlich von Kouloundros. Dieses 87 m hohe, befeuerte Inselchen 1,5 sm südsüdöstlich der Südspitze ist das äußerste mehrerer Inselchen vor der Südseite Symis.
+Die Bucht Panormitis schneidet in den Südteil der Westseite von Symi ein und gibt Kleinfahrzeugen mit Ortskenntnis Schutz. An der Ostseite der Einfahrt steht eine auffällige Windmühle, nahe dem Scheitel der kleinen Bucht ein auffälliges Kloster. Liegeplätze und Tiefen sind hier noch nicht beschrieben.
+
+Panormitis Feuer: Fl R 2s, 14 m, 3 sm (Stand 2025).
+
+### Nimos
+
+Nimos, 363 m hoch, liegt dicht vor dem Nordende von Symi und trägt an seinem Nordostende, Kap Makria, ein Feuer. Eine schmale Durchfahrt, 150 m breit mit mindestens 4 m, trennt Nimos von Symi. Vor der Westseite von Nimos liegen die zwei Felsinselchen Chondros mit einem Feuer.
+
+Kap Makria Feuer: Fl W 4s, 16 m, 6 sm. Chondros Feuer: Fl W 3s, 25 m, 5 sm (Stand 2025).
+
+### Marmaras
+
+Die Kette der Diavates-Inselchen und -Felsen reicht von der Westseite von Symi 1,8 sm nach SW. An ihrem äußeren, südwestlichen Ende liegt Marmaras, 6,5 sm WNW von Kouloundros, mit einem Feuer.
+
+Marmaras Feuer: Fl W 3s, 38 m, 6 sm (Stand 2025).
+
+### Kouloundros
+
+Kouloundros, 87 m hoch, liegt 1,5 sm SSE des Südendes von Symi und ist das südliche und äußere mehrerer Inselchen vor der Südseite der Insel. Es trägt ein Feuer.
+
+Kouloundros Feuer: Fl(3) W 12s, 30 m, 15 sm (Stand 2025).

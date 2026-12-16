@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen; Positionen nur aus dem Quelltext
-# der NGA Pub. 132 (2020) (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Buchten, Durchfahrten und Regionen.
-# Mastichari ohne Position: gedruckte Länge der NGA falsch (Feuerliste 2011: 5,3 sm Abstand). aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-kos-insel
   name: Kos
@@ -16,7 +13,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kos-stadt
   name: Kos-Stadt
   kind: Hafen
@@ -31,11 +28,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.14, S. 269, PDF-S. 255: Kos 36°54''N, 27°17''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.14, S. 269, PDF-S. 255: Kos 36°54''N, 27°17''E; Quellenabgleich
+      05.12.2026'
 - id: pl-akra-agios-fokas-kap
   name: Akra Agios Fokas
   kind: Kap
   aliases:
+  - Kap Agios Fokas
   - Akra Ayios Fokas
   sections:
   - sec-01-01-ueberblick
@@ -46,23 +45,40 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Ayios Fokas 36°51''N, 27°21''E; Feuerliste 2011 Nr. 20264 0,64 sm entfernt; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Ayios Fokas 36°51''N, 27°21''E;
+      Feuerliste 2011 Nr. 20264 0,64 sm entfernt; Quellenabgleich 05.12.2026'
 - id: pl-akra-louros-kap
   name: Akra Louros
   kind: Kap
   aliases:
+  - Kap Louros
   - Akra Louros
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 36.89
+    lon: 27.338
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-akra-ammoglossa-kap
   name: Akra Ammoglossa
   kind: Kap
   aliases:
+  - Kap Ammoglossa
   - Akra Skandharion
   - Akra Ammoglossa
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.915
+    lon: 27.28
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-mastichari-hafen
   name: Mastichari
   kind: Hafen
@@ -76,11 +92,12 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akra-krikellos-kap
   name: Akra Krikellos
   kind: Kap
   aliases:
+  - Kap Krikellos
   - Akra Krikellos
   sections:
   - sec-01-02-reeden-kefalos-und-kardamena
@@ -90,7 +107,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Krikellos 36°40''N, 26°58''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Krikellos 36°40''N, 26°58''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-kefalos-bucht
   name: Kefalos
   kind: Bucht
@@ -99,12 +117,12 @@ places:
   sections:
   - sec-01-02-reeden-kefalos-und-kardamena
   position:
-    lat: 36.7450
+    lat: 36.745
     lon: 26.9595
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kardamena-hafen
   name: Kardamena
   kind: Hafen
@@ -119,7 +137,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kos-kanal
   name: Kos-Kanal
   kind: Durchfahrt
@@ -128,6 +146,13 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.94
+    lon: 27.27
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-fener-burnu-kap
   name: Fener Burnu
   kind: Kap
@@ -142,7 +167,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Fener Burnu 36°58''N, 27°16''E; Feuerliste 2011 Nr. 20208 0,13 sm entfernt; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Fener Burnu 36°58''N, 27°16''E; Feuerliste
+      2011 Nr. 20208 0,13 sm entfernt; Quellenabgleich 05.12.2026'
 - id: pl-deveboynu-burnu-kap
   name: Deveboynu Burnu
   kind: Kap
@@ -156,7 +182,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Deveboynu Burnu 36°41''N, 27°22''E; Feuerliste 2011 Nr. 20452 0,34 sm entfernt; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Deveboynu Burnu 36°41''N, 27°22''E;
+      Feuerliste 2011 Nr. 20452 0,34 sm entfernt; Quellenabgleich 05.12.2026'
 - id: pl-nisyros-insel
   name: Nisyros
   kind: Insel
@@ -165,12 +192,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 36.5890
+    lat: 36.589
     lon: 27.1692
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mandraki-nisyros-ort
   name: Mandraki
   kind: Ort
@@ -184,7 +211,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-paloi-hafen
   name: Paloi
   kind: Hafen
@@ -198,7 +225,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-giali-insel
   name: Giali
   kind: Insel
@@ -206,6 +233,13 @@ places:
   - Nisos Yiali
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.667
+    lon: 27.117
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-tilos-insel
   name: Tilos
   kind: Insel
@@ -219,7 +253,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-livadia-tilos-bucht
   name: Livadia
   kind: Bucht
@@ -227,6 +261,13 @@ places:
   - Ormos Livadhia
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.415
+    lon: 27.39
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-plagio-bucht
   name: Plagio
   kind: Bucht
@@ -234,6 +275,13 @@ places:
   - Ormos Playio
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.462
+    lon: 27.34
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-agios-antonios-tilos-hafen
   name: Agios Antonios
   kind: Hafen
@@ -242,12 +290,12 @@ places:
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 36.6632
-    lon: 27.1361
-    accuracy: 500
+    lat: 36.46
+    lon: 27.335
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-gaidaros-insel
   name: Gaidaros
   kind: Insel
@@ -261,7 +309,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-symi-insel
   name: Symi
   kind: Insel
@@ -270,20 +318,44 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-panormitis-und-nimos
+  position:
+    lat: 36.583
+    lon: 27.833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-symi-bucht
   name: Symi (Hafenbucht)
   kind: Bucht
   aliases:
+  - Hafen Symi
   - Ormos Simis
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 36.61667
+    lon: 27.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 18.10, S. 268, PDF-S. 254: 36°37''N., 27°50''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-akra-koutsoumba-kap
   name: Akra Koutsoumba
   kind: Kap
   aliases:
+  - Kap Koutsoumba
   - Akra Koutsoumba
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 36.63
+    lon: 27.87
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-pedi-bucht
   name: Pedi
   kind: Bucht
@@ -291,6 +363,13 @@ places:
   - Ormos Paidhi
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 36.617
+    lon: 27.865
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-panormitis-bucht
   name: Panormitis
   kind: Bucht
@@ -299,12 +378,12 @@ places:
   sections:
   - sec-04-02-panormitis-und-nimos
   position:
-    lat: 37.0414
-    lon: 26.9481
+    lat: 36.552
+    lon: 27.843
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-nimos-insel
   name: Nimos
   kind: Insel
@@ -313,6 +392,13 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-panormitis-und-nimos
+  position:
+    lat: 36.65
+    lon: 27.84
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kouloundros-insel
   name: Kouloundros
   kind: Insel
@@ -320,6 +406,13 @@ places:
   - Nisis Kouloundros
   sections:
   - sec-04-02-panormitis-und-nimos
+  position:
+    lat: 36.513
+    lon: 27.87
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-chalki-insel
   name: Chalki
   kind: Insel
@@ -327,6 +420,13 @@ places:
   - Nisos Khalki
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 36.217
+    lon: 27.567
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-emborio-chalki-bucht
   name: Emborio
   kind: Bucht
@@ -334,6 +434,13 @@ places:
   - Ormos Emborio
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 36.223
+    lon: 27.618
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-alimia-insel
   name: Alimia
   kind: Insel
@@ -341,6 +448,13 @@ places:
   - Nisis Alimnia
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 36.267
+    lon: 27.70
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-tragousa-insel
   name: Tragousa
   kind: Insel
@@ -348,3 +462,70 @@ places:
   - Vrachonisis Tragousa
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 36.222
+    lon: 27.705
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-reede-von-kos
+  name: Reede von Kos
+  kind: Reede
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.898
+    lon: 27.295
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-pachia-und-pergousa
+  name: Pachia und Pergousa
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.58
+    lon: 27.07
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-strongyli
+  name: Strongyli
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.66
+    lon: 27.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-marmaras
+  name: Marmaras
+  kind: Insel
+  sections:
+  - sec-04-02-panormitis-und-nimos
+  position:
+    lat: 36.56
+    lon: 27.747
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-makri
+  name: Makri
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.27
+    lon: 27.76
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

@@ -12,22 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Symi: Hafen und Pedi.
+Symi im Überblick, die Hafenbucht mit der Stadt Symi und die Bucht Pedi beschreiben.
 
 ## Kurzbeschreibung
 
-Symi: Hafen und Pedi.
+Symi gebirgig an der Nordseite des Rhodos-Kanals; große, tiefe Hafenbucht zwischen Nimos und Kap Koutsoumba, Stadt um den Einschnitt mit Kais bis 6 m und Fels 4,6 m in der Einfahrt; Pedi tief mit enger Einfahrt und Fels über Wasser, Pier 6,4 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.7,18.7–18.10,18.13–18.15; gedruckte S.104–105,268–270, PDF-S.109–110,254–256.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.10, S. 268: 4 von 4 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Pier (nicht im zitierten Abschnitt). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Pub. 132 (2020) Abschn. 18.10, S. 268 (PDF-S. 254) vollständig gelesen; Pedi steht dort als „Ormos Paidhi“, der Pier gehört zu Abschn. 18.10 (Skriptmeldung „Pier nicht im zitierten Abschnitt“ ist ein Wortfehler des Werkzeugs). Ortskenntnis nennt die NGA nur für den Hafen Symi, nicht für Pedi; der Satz „Ortskenntnis bleibt für beide Räume Teil der Beschreibung“ ist durch die Quellangabe ersetzt. Ergänzt: Inselhöhe, Buchteinfahrt mit Feuer Akra Koutsoumba, Fähren, Abstand und Landmarken Pedi. Zweitquellen: Λιμεναρχείο Σύμης im Verzeichnis der Küstenwache (hcg.gr) über die Websuche. OpenSeaMap (Overpass-Abfrage 05.12.2026, © OpenStreetMap-Mitwirkende, nicht amtlich): Hafen „Γυαλός“ 36°37,0'N, 27°50,2'E, stimmig mit der NGA-Position der Bucht. Amtliche Webseiten (hcg.gr, hnhs.gr, eea.europa.eu) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Ausgabe 2011 nicht gegengelesen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.10, S. 265–266 (Symi, Hafenbucht, Kap Koutsoumba, Stadt, Kais, Fels, Pedi, Windmühlen, Pier). Feuer Pub. 113 (Nov. 2025) Nr. 20468, 20472, 20476. Liegeplätze für Yachten im Hafen Symi nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Symi (617 m) ist gebirgig und liegt an der Nordseite des Rhodos-Kanals.
+### Symi
 
-Symis Hafen liegt im tiefen nordöstlichen Buchtenraum unter den Hängen der Stadt. Die große, tiefe Bucht öffnet sich zwischen der Südostspitze von Nimos und dem befeuerten Akra Koutsoumba, 1,2 sm südsüdöstlich davon. Die markante Stadt steht auf den Hügeln rund um den Kopf eines Einschnitts an der Südseite der Bucht. Die NGA nennt bis 6 m an den Kais, aber einen Felsen mit 4,6 m nahe der Einfahrt. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis.
+Symi (36°35′N 27°50′E), 617 m hoch, ist gebirgig und liegt an der Nordseite des Rhodos-Kanals. Vor ihrer Süd- und Westseite liegen mehrere Inselchen.
 
-Pedi, 0,9 sm südlich von Akra Koutsoumba, ist innen tief, hat jedoch einen engen Zugang mit einem Überwasserfelsen mitten im Fahrwasser. Die Tiefen liegen zwischen 9 und 37 m; der kleine Pier am Kopf besitzt 6,4 m. Mehrere Windmühlen und ein Rundbau stehen auf einem Hügel 1 sm westlich des Buchtkopfs.
+### Hafen Symi
+
+Die große, tiefe Bucht Symi (36°37′N 27°50′E) schneidet in das Nordostende der Insel ein, zwischen der Südostspitze von Nimos und Kap Koutsoumba, 1,2 sm SSE. Die auffällige Stadt Symi steht auf den Hügeln um den Scheitel eines Einschnitts an der Südseite der Bucht. Seine Ufer sind mit Kais ausgebaut, an denen bis 6 m Wasser stehen; nahe der Einfahrt liegt ein Fels mit 4,6 m. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Symi, Hafen Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
+
+### Kap Koutsoumba
+
+Kap Koutsoumba, die südliche Einfahrtsspitze der Bucht Symi, trägt ein Feuer.
+
+Kap Koutsoumba Feuer: Fl W 3s, 21 m, 5 sm (Stand 2025).
+
+### Pedi
+
+Die Bucht Pedi öffnet sich 0,9 sm südlich von Kap Koutsoumba. Sie ist tief, ihre Einfahrt aber eng, mitten im Fahrwasser liegt ein Fels über Wasser. In der Bucht sind 9 bis 37 m Wasser; vom Scheitel läuft eine kleine Pier mit 6,4 m. Mehrere Windmühlen und ein Rundbau stehen auf einem Hügel 1 sm westlich des Buchtscheitels.
+
+Kap Pedi (Filonika) Feuer: Fl W 6s, 20 m, 4 sm (Stand 2025).

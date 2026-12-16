@@ -12,28 +12,50 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kos-Stadt und die nördlichen Flachgründe.
+Kos im Überblick, die Nordostspitze mit ihren Kaps, Kos-Stadt mit Hafen und Marina sowie Mastichari beschreiben.
 
 ## Kurzbeschreibung
 
-Kos-Stadt und die nördlichen Flachgründe.
+Kos gebirgig und fruchtbar, teilt die Zufahrt zum Golf von Kerme in zwei Wege; Kap Agios Fokas, Kap Louros und Kap Ammoglossa mit Feuern, Bank unter 9 m vor Ammoglossa, Ankerplatz bei Südoststurm; Kos-Stadt mit enger Hafeneinfahrt, Kai 5,6 bis 9,1 m, Wrack, Tragflügelbootpier, Marina 0,7 sm SE; Flachbank bis Mastichari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.7,18.7–18.10,18.13–18.15; gedruckte S.104–105,268–270, PDF-S.109–110,254–256.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.13–18.14, S. 269: 4 von 4 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 1 (Abschn. 18.14). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Pub. 132 (2020) Abschn. 18.13–18.14, S. 269 (PDF-S. 255) vollständig gelesen; Inselbeschreibung, Kaps Agios Fokas, Louros und Ammoglossa, Kai 200 m, Tragflügelbootpier 5,2 m, Landmarken, UKW 12 (Kontakttabelle Kos), Südost-Sturmankerplatz und Flachbank bis Mastichari eingepflegt; Warnhinweise Bank und Wrack hervorgehoben. Quellfehler: Mastichari steht in der NGA bei 36°51'N, 26°58'E; die Feuerliste 2011 (Nr. 20270) nennt 36°51,2'N, 27°04,6'E (5,3 sm Abstand), daher keine Position übernommen. Feuer Akra Agios Fokas: LoL 2011 Nr. 20264, 0,64 sm von der SD-Position. Quellfoto „Kos Harbor“ (PDF-S. 256, Druck-S. 270) byte-gleich gesichert. Zweitquellen: Verzeichnis der Hafenbehörden der Küstenwache (hcg.gr) führt das Λιμεναρχείο Κω in Kos-Stadt; UKW 12 zusätzlich in einem Hafen-ISPS-Dokument (Hinweis). OpenSeaMap (Overpass-Abfrage 05.12.2026, © OpenStreetMap-Mitwirkende, nicht amtlich): Hafen Kos 36°53,8'N, 27°17,3'E und Kos Marina 36°53,5'N, 27°18,1'E, rund 0,7 sm südöstlich, stimmig mit der NGA; Feuer Cape Louros erfasst. UKW 77 für Kos Marina nur aus nicht amtlichen Quellen (noonsite, CruisersWiki), nicht übernommen. Amtliche Webseiten (hcg.gr, hnhs.gr, eea.europa.eu) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Ausgabe 2011 nicht gegengelesen. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.13, S. 266 (Kos, Dikeo, zwei Wege, Agios Fokas, Funkmast, Louros, Ammoglossa, Bank, Hotel, Ankerplatz), 18.14, S. 266–267 (Kos-Stadt, Einfahrt, Kai, Wrack, Tragflügelbootpier, UKW, Marina, Landmarken, Mastichari, Flachbank). Länge von Mastichari im Seehandbuch als 26°58′E gedruckt, richtig etwa 27°05′E (Feuer Pub. 113: 27°04,6′E). Feuer Pub. 113 (Nov. 2025) Nr. 20244, 20255, 20256, 20257, 20258, 20258.5, 20260, 20264, 20270. Liegeplätze und Betreiber der Marina Kos nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
+### Kos
+
+Kos (36°50′N 27°10′E) ist gebirgig und sehr fruchtbar. Der Gipfel Dikeo, 846 m, steht etwa in der Mitte eines Rückens, der vom Ostende 13 sm nach SW an der Südseite entlangläuft; von seiner Nordseite fallen mehrere Ausläufer allmählich zu einer Ebene mit Sandküste ab. Auch am Westende verläuft ein Bergrücken nach S. Die Insel liegt in der Zufahrt zum Golf von Kerme und teilt sie in zwei Wege: den Kos-Kanal im N zwischen der Nordseite der Insel und dem Festland und den Südweg zwischen der Südostseite der Insel und der Halbinsel Datça.
+
+### Kap Agios Fokas
+
+Kap Agios Fokas (36°51′N 27°21′E), die Ostspitze von Kos, trägt ein Feuer. Auf einem Hügel 1,7 sm westlich steht ein auffälliger Funkmast.
+
+Kap Agios Fokas Feuer: Fl W 4s, 23 m, 6 sm (Stand 2025).
+
+### Kap Louros
+
+Kap Louros, 2 sm NNW von Kap Agios Fokas, ist niedrig und sandig und trägt ein Feuer.
+
+Kap Louros Feuer: Fl(3) WR 15s, 10 m (Stand 2025).
+
+### Kap Ammoglossa
+
+Kap Ammoglossa, auch Kap Skandari, liegt 3,2 sm NW von Kap Louros, ist ebenfalls niedrig und trägt ein Feuer. Eine Bank mit weniger als 9 m reicht bis etwa 0,8 sm nördlich des Feuers; man rundet sie weiträumig. Dicht südlich des Feuers soll ein auffälliges Hotel stehen. Bei Südoststurm soll WSW des Feuers ein sehr guter Ankerplatz auf 15 bis 18 m über Schlick und Kraut liegen.
+
+Kap Ammoglossa Feuer: Fl R 4s, 8 m, 9 sm (Stand 2025).
+
+### Kos-Stadt
 
 ![](bild:img-kos-harbor-aufnahme-aus-der-quellenpubli)
-Kos ist gebirgig und sehr fruchtbar. Der Gipfel Oros Dikeo (846 m) steht etwa in der Mitte eines Rückens, der vom Ostende 13 sm nach Südwesten an der Südseite entlangläuft; von seiner Nordseite fallen Ausläufer allmählich zu einer Ebene mit Sandküste ab. Auch das Westende trägt einen nach Süden verlaufenden Bergrücken. Die Insel teilt die Zufahrt zum Golf von Kerme (Gökova Körfezi) in zwei Wege: den Kos-Kanal im Norden zwischen Kos und dem türkischen Festland und den Südweg zwischen der Südostseite der Insel und der Halbinsel Reşadiye (Datça).
 
-Akra Agios Fokas, die Ostspitze, ist befeuert; 1,7 sm westlich davon steht ein auffälliger Funkmast auf einem Hügel. 2 sm nordnordwestlich folgt das niedrige, sandige und befeuerte Akra Louros, weitere 3,2 sm nordwestlich das ebenfalls niedrige und befeuerte Akra Ammoglossa (NGA: Akra Skandharion). Dicht südlich dieses Feuers soll ein markantes Hotel stehen. Bei Südoststurm wird westsüdwestlich des Feuers ein sehr guter Ankerplatz auf 15–18 m Schlick und Seegras gemeldet.
+Die Stadt Kos (36°54′N 27°17′E) steht am Nordostende der Insel, 2,5 sm WNW von Kap Louros. Davor liegt ein kleines Hafenbecken mit einer 70 m breiten Einfahrt. Von der Außenseite der östlichen Einfahrtsspitze läuft ein 200 m langer Kai nach SE mit 5,6 bis 9,1 m Wasser; am Südostende seiner Nordostseite liegt ein gefährliches Wrack. Dicht SE der Hafeneinfahrt steht eine Pier für Tragflügelboote mit 5,2 m am Kopf, die etwas ungeschützt liegt. Den Hafen nutzen vor allem Kleinfahrzeuge, Fähren und Küstenmotorschiffe; er hört UKW-Kanal 12 (Stand 2026). An der Westseite des Hafens steht ein Schornstein, an der Ostseite eine auffällige Burg. Die Marina Kos, durch Molen geschützt, liegt 0,7 sm SE des Hafenbeckens. Liegeplätze und Tiefen in der Marina sind hier noch nicht beschrieben.
 
-Kos-Stadt liegt am Nordostende der Insel, 2,5 sm westnordwestlich von Akra Louros, hinter einer engen Hafeneinfahrt von rund 70 m. Vom äußeren Ende der östlichen Einfahrtsspitze läuft ein 200 m langer Kai nach Südosten; die NGA nennt dort 5,6–9,1 m am äußeren Kai. Dicht südöstlich der Einfahrt liegt ein gesonderter kleiner Tragflügelbootpier mit 5,2 m am Kopf, der etwas ungeschützt ist. Den Hafen nutzen vor allem Kleinfahrzeuge, Fähren und Küstenmotorschiffe. Als Landmarken dienen ein Schornstein an der Westseite und die markante Burg an der Ostseite. Die Hafenbehörde hört im Quellenstand UKW-Kanal 12. Die Marina liegt, durch Molen geschützt, 0,7 sm südöstlich des alten Hafenbeckens.
+Kos, Nordpierkopf Feuer: Fl G 3s, 9 m, 4 sm. Westmolenkopf Feuer: Q G, 9 m, 3 sm. Ostmolenkopf Feuer: Fl R 3s, 8 m, 3 sm. Marina, Westmolenkopf Feuer: Fl G 4s, 6 m, 3 sm. Ostmolenkopf Feuer: Fl R 4s, 6 m, 3 sm (Stand 2025).
 
-Die weitere Nordküste besitzt ebenfalls breite flache Säume: Zwischen Akra Ammoglossa und dem 10,7 sm südwestlich gelegenen Mastichari reicht eine Flachbank stellenweise bis rund 0,6 sm seewärts. Mastichari hat einen kleinen Hafen für Kleinfahrzeuge.
+### Mastichari
 
-**Vorsicht:** Vor Ammoglossa reicht eine Bank unter 9 m bis 0,8 sm nach Norden; die NGA rät, sie weiträumig zu runden. Ein gefährliches Wrack liegt am südöstlichen Ende der nordöstlichen Kaifront von Kos-Stadt.
+Die kleine Stadt Mastichari (36°51′N 27°05′E) liegt 10,7 sm SW von Kap Ammoglossa, davor ein kleiner Hafen für Kleinfahrzeuge. Die Küste dazwischen ist von einer flachen Bank gesäumt, die stellenweise bis etwa 0,6 sm seewärts reicht.
+
+Mastichari, Molenkopf Feuer: Fl G 3s, 10 m, 6 sm (Stand 2025).

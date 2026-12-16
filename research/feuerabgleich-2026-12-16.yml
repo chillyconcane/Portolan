@@ -1,0 +1,313 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 20
+  uebereinstimmend: 9
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 4
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: KOS CHANNEL (T.) / Fener Burnu
+  nr: '20208'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°57,9′N 27°15,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 15 m, Bauwerk 9.1 m'
+- id: fa-02
+  ort: GOKOVA KORFEZI (T.) / Kerme Korfezi, Oren Marina
+  nr: '20227'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 8s
+    position: 37°01,9′N 27°58,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: GOKOVA KORFEZI (T.) / Kerme Korfezi, Oren Marina
+  nr: '20227'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.(2)G. 8s
+    position: 37°01,9′N 27°58,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: Orak Adasi / Sanacak Burnu
+  nr: '20230'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.W. 3s
+    position: 37°01,3′N 27°58,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-05
+  ort: Orak Adasi / Koyun Burnu
+  nr: '20236'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°55,5′N 28°01,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 13 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: Orak Adasi / Mersincik Burnu
+  nr: '20238'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 36°50,1′N 28°00,2′E
+    feuerhoehe_m: 30
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 30 m, Bauwerk 4.9 m'
+- id: fa-07
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: NISOS KOS (GR.) / Akra Ammoglossa
+  nr: '20244'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 36°54,9′N 27°16,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 9
+  text_kennung:
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 8, 9 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-09
+  ort: NISOS KOS (GR.) / Akra Ammoglossa
+  nr: '20244'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.R. 4s
+    position: 36°54,9′N 27°16,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: NISOS KOS (GR.) / Akra Louros
+  nr: '20260'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W.R. 15s
+    position: 36°53,4′N 27°20,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) WR 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 18, 200, 5,2, 70, 9, 9,1 m; Liste: Feuerhöhe 10 m, Bauwerk 7.3 m'
+- id: fa-11
+  ort: NISOS KOS (GR.) / Akra Ayios Fokas
+  nr: '20264'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 36°51,5′N 27°21,3′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 23 m; Liste: Feuerhöhe 23 m, Bauwerk 7.0 m'
+- id: fa-12
+  ort: NISOS KOS (GR.) / Akra Ayios Fokas
+  nr: '20264'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.W. 4s
+    position: 36°51,5′N 27°21,3′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 23 m, Bauwerk 7.0 m'
+- id: fa-13
+  ort: NISOS KOS (GR.) / Porto Bello Hotel, S. breakwater, head
+  nr: '20265'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°45,8′N 27°07,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 18 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-14
+  ort: NISOS NISIROS (GR.) / Akra Palos
+  nr: '20280'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 9s
+    position: 36°37,2′N 27°11,3′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 28 m; Liste: Feuerhöhe 28 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: NISOS TILOS (GR.) / Agios Antonios, N. mole, head
+  nr: '20285'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°27,6′N 27°20,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 18, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-16
+  ort: NISOS TILOS (GR.) / S. mole, head
+  nr: '20285.1'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°27,6′N 27°20,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 156, 18, 26, 654 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-17
+  ort: Deveboynu Burnu
+  nr: '20452'
+  abschnitt: sec-01-02-reeden-kefalos-und-kardamena
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°41,2′N 27°21,8′E
+    feuerhoehe_m: 104
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,2, 104, 15, 33, 9 m; Liste: Feuerhöhe 104 m, Bauwerk 9.1 m'
+- id: fa-18
+  ort: NISOS SIMI (GR.) / Akra Makria, Nisos Nimos, N. point
+  nr: '20466'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 36°40,0′N 27°51,4′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4,6, 6 m; Liste: Feuerhöhe 16 m, Bauwerk 6.1 m'
+- id: fa-19
+  ort: NISOS SIMI (GR.) / Akra Makria, Nisos Nimos, N. point
+  nr: '20466'
+  abschnitt: sec-04-02-panormitis-und-nimos
+  liste:
+    kennung: Fl.W. 4s
+    position: 36°40,0′N 27°51,4′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 4s
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 150, 16, 25, 363, 4 m; Liste: Feuerhöhe 16 m, Bauwerk 6.1 m'
+- id: fa-20
+  ort: NISOS SIMI (GR.) / Akra Koutsoumba
+  nr: '20472'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°37,8′N 27°52,2′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 21, 37, 4,6, 6, 6,4 m; Liste: Feuerhöhe 21 m, Bauwerk 4.9 m'
