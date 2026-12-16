@@ -1,32 +1,50 @@
 ---
 id: sec-01-02-reeden-und-windabhaengigkeit
 number: '1.2'
-title: Reeden und Windabhängigkeit
+title: Reeden und Landmarken bei Tabarka
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Reeden und Windabhängigkeit
+# 1.2 Reeden und Landmarken bei Tabarka
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Reeden und Windabhängigkeit.
+Der Abschnitt beschreibt die beiden Reeden neben der Insel Tabarka und die Berge, an denen man die Küste erkennt.
 
 ## Kurzbeschreibung
 
-Reeden und Windabhängigkeit.
+West- und Ostreede mit schlechtem Haltegrund und wenig Schutz, die Ostreede als Sommerankerplatz; Djebel Adissa, Djebel Bir und Djebel Moruna als Landmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.27 und 8.1–8.11; gedruckte Seiten 137 und 139–144 / PDF-Seiten 146 und 148–153. Ergänzend OMMP und tunesisches Verkehrsministerium, Abruf 04.12.2026.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.26, S. 137. Keine Freigabe.
+
 ## Manuskript
 
-Beiderseits der Insel liegen offene Reeden. Die westliche Reede wird teilweise durch die Insel abgeschirmt, ist bei schlechtem Wetter aber gefährlich. Die östliche Reede wird in der NGA als Sommerankerplatz für ortskundige Fahrzeuge beschrieben. Für beide werden unzureichender Schutz und schlechter Haltegrund hervorgehoben. Aus ihrer Lage neben dem Hafen ergibt sich daher kein verlässlicher Ersatzliegeplatz bei auflandigem Wind.
+### Reeden von Tabarka
 
-Im südlichen Hinterland stehen die auffälligen Berge Djebel Adissa und Djebel Bir. Östlich Tabarkas folgt Djebel Moruna mit zwei Monumenten am Nordosthang. Diese Merkmale gehören zur überlieferten Küstenorientierung; sie ersetzen nicht die Identifikation der Hafeneinfahrt und ihrer aktuellen Bauwerke.
+Östlich und westlich der Insel kann man ankern. Keine der beiden Reeden bietet guten Schutz, und der Grund hält schlecht.
+
+#### Westreede
+
+Die Insel schirmt die Westreede etwas ab. Bei schlechtem Wetter ist sie gefährlich.
+
+#### Ostreede
+
+Die Ostreede heißt auch Sommerankerplatz. Wer sich auskennt, ankert dort nach Bedarf. Bei auflandigem Wind bietet sie keinen Ersatz für einen Platz im Hafen.
+
+### Djebel Moruna
+
+Der felsige Hügel steht 3 sm östlich von Tabarka. An seinem Nordosthang stehen zwei auffällige Denkmäler, 0,2 sm voneinander entfernt.
+
+#### Berge im Hinterland
+
+Djebel Adissa (889 m) und Djebel Bir (1.019 m) stehen 13 sm südlich und 11,5 sm südsüdöstlich von Cap Roux. Beide sind auffällig.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

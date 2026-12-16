@@ -1,0 +1,197 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Tabarka: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.25, 7.26, S. 137
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Tabarka: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22148, 22152, 22156
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Reeden und Landmarken bei Tabarka: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.26, S. 137
+  certainty: likely
+  sections:
+  - sec-01-02-reeden-und-windabhaengigkeit
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Küstenstrecke bis Cap Serrat: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.26, 7.27, S. 137
+  certainty: likely
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Küstenstrecke bis Cap Serrat: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22138, 22139
+  certainty: confirmed
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Cap Serrat und die Felsenküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.1, 8.2, S. 139
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Serrat und die Felsenküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22136
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Les Fratelli und Ras Ennghela: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.2, 8.4, S. 139
+  certainty: likely
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Les Fratelli und Ras Ennghela: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22132
+  certainty: confirmed
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Baie de Bizerte: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.1, 8.4, 8.5, S. 139 bis 142
+  certainty: likely
+  sections:
+  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Hafengliederung und Zufahrt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 139 bis 141
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Hafengliederung und Zufahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22068, 22076, 22078, 22078.5, 22080, 22084
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Kanal, See und Menzel Bourguiba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 139 bis 142
+  certainty: likely
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Kanal, See und Menzel Bourguiba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22096, 22100, 22104, 22106, 22120, 22124
+  certainty: confirmed
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Reede, Hafenbetrieb und Gefahren von Bizerte: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.5, S. 141, 142
+  certainty: likely
+  sections:
+  - sec-03-03-betrieb-ankerplaetze-und-gefahren
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Cap Zebib, Cani und Cap Farina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.6, 8.7, S. 142
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Zebib, Cani und Cap Farina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22056, 22064, 22065, 22066
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub131-2025
+  claim: 'Lagune von Ghar el Melh und Medjerda-Delta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.8, S. 142
+  certainty: likely
+  sections:
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Lagune von Ghar el Melh und Medjerda-Delta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22060, 22062
+  certainty: confirmed
+  sections:
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+- id: bel-0020
+  src: src-nga-pub131-2025
+  claim: 'Cap Gammarth: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.8, 8.10, S. 142, 143
+  certainty: likely
+  sections:
+  - sec-04-03-cap-gammarth-und-westlicher-golf
+- id: bel-0021
+  src: src-nga-pub131-2025
+  claim: 'Sidi Bou Saïd und Cap Carthage: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.9, S. 142
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0022
+  src: src-nga-pub113-2025-11
+  claim: 'Sidi Bou Saïd und Cap Carthage: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22040, 22044, 22048
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0023
+  src: src-nga-pub131-2025
+  claim: 'La Goulette, Radès und der Kanal nach Tunis: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.10, S. 142, 143
+  certainty: likely
+  sections:
+  - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+- id: bel-0024
+  src: src-nga-pub113-2025-11
+  claim: 'La Goulette, Radès und der Kanal nach Tunis: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21996, 22000, 22002, 22004
+  certainty: confirmed
+  sections:
+  - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+- id: bel-0025
+  src: src-nga-pub131-2025
+  claim: 'Reede und Hafenbetrieb von La Goulette: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.10, S. 143
+  certainty: likely
+  sections:
+  - sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+- id: bel-0026
+  src: src-nga-pub131-2025
+  claim: 'Canal de Tunis und die inneren Hafenbecken: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.10, 8.11, S. 143, 144
+  certainty: likely
+  sections:
+  - sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+- id: bel-0027
+  src: src-nga-pub113-2025-11
+  claim: 'Canal de Tunis und die inneren Hafenbecken: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22032
+  certainty: confirmed
+  sections:
+  - sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+- id: bel-0028
+  src: src-nga-pub131-2025
+  claim: 'Wetter und Lotsen im Raum Tunis: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.11, S. 144
+  certainty: likely
+  sections:
+  - sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb

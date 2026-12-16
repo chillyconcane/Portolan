@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Insel, Hafen und Ansteuerungsbild
+      title: Tabarka
       path: chapters/01-tabarka/sections/01-ueberblick.md
     - id: sec-01-02-reeden-und-windabhaengigkeit
       public: false
-      title: Reeden und Windabhängigkeit
+      title: Reeden und Landmarken bei Tabarka
       path: chapters/01-tabarka/sections/02-reeden-und-windabhaengigkeit.md
     - id: sec-01-03-kuestenstrecke-bis-cap-serrat
       public: false
@@ -114,7 +114,7 @@ structure:
       path: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
     - id: sec-02-03-wasserstaende-und-verkehr-vor-bizerte
       public: false
-      title: Wasserstände und Verkehr vor Bizerte
+      title: Baie de Bizerte
       path: chapters/02-cap-serrat-bis-bizerte/sections/03-wasserstaende-und-verkehr-vor-bizerte.md
   - id: ch-03-bizerte
     public: true
@@ -128,11 +128,11 @@ structure:
       path: chapters/03-bizerte/sections/01-ueberblick.md
     - id: sec-03-02-tiefen-und-verbindung-zum-see
       public: false
-      title: Tiefen und Verbindung zum See
+      title: Kanal, See und Menzel Bourguiba
       path: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
     - id: sec-03-03-betrieb-ankerplaetze-und-gefahren
       public: false
-      title: Betrieb, Ankerplätze und Gefahren
+      title: Reede, Hafenbetrieb und Gefahren von Bizerte
       path: chapters/03-bizerte/sections/03-betrieb-ankerplaetze-und-gefahren.md
   - id: ch-04-ghar-el-melh-und-der-golf-von-tunis
     public: true
@@ -150,7 +150,7 @@ structure:
       path: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/02-lagune-von-ghar-el-melh-und-medjerda-delta.md
     - id: sec-04-03-cap-gammarth-und-westlicher-golf
       public: false
-      title: Cap Gammarth und westlicher Golf
+      title: Cap Gammarth
       path: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/03-cap-gammarth-und-westlicher-golf.md
   - id: ch-05-tunis-la-goulette-und-sidi-bou-said
     public: true
@@ -168,7 +168,7 @@ structure:
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/02-la-goulette-rades-und-der-kanal-nach-tunis.md
     - id: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
       public: false
-      title: Verkehr, Reede und örtliche Beschränkungen
+      title: Reede und Hafenbetrieb von La Goulette
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/03-verkehr-reede-und-oertliche-beschraenkungen.md
     - id: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
       public: false
@@ -176,7 +176,7 @@ structure:
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/04-canal-de-tunis-und-die-inneren-hafenbecken.md
     - id: sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
       public: false
-      title: 'Tunis: Wetterentwicklung und Kanalbetrieb'
+      title: Wetter und Lotsen im Raum Tunis
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/05-tunis-wetterentwicklung-und-kanalbetrieb.md
 public:
   show: true
