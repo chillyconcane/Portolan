@@ -1,0 +1,108 @@
+datum: '2026-12-16'
+quellcommit: de88bdfbfd4c94008474a406867e278e59cb20ed
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-castellammare
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Golf von Castellammare
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-terrasini
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Terrasini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-balestrate
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Balestrate
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castellammare-del-golfo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Castellammare del Golfo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scopello
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Scopello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-vito-lo-capo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: San Vito Lo Capo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-san-vito
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
+  ueberschrift: Capo San Vito
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-pizzolungo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-trapani/sections/01-ueberblick.md
+  ueberschrift: Punta Pizzolungo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trapani
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-trapani/sections/01-ueberblick.md
+  ueberschrift: Trapani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aegadische-inseln
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
+  ueberschrift: Ägadische Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-favignana
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
+  ueberschrift: Favignana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-levanzo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
+  ueberschrift: Levanzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-formica-und-maraone
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
+  ueberschrift: Formica und Maraone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marettimo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-marettimo/sections/01-ueberblick.md
+  ueberschrift: Marettimo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-grande
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsala/sections/01-ueberblick.md
+  ueberschrift: Isola Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsala
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsala/sections/01-ueberblick.md
+  ueberschrift: Marsala
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-feto
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsala/sections/01-ueberblick.md
+  ueberschrift: Capo Feto
+  ebene: 3
+  bezug: ausgearbeitet

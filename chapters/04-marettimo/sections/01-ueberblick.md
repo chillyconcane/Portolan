@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Marettimo.
+Marettimo mit Hafen, Feuer, Gefahren, Schutzgebiet und Sperrgebieten beschreiben.
 
 ## Kurzbeschreibung
 
-Marettimo.
+Westlichste und höchste Ägadeninsel mit Monte Falcone; kleiner Hafen im Osten, Feuer auf Punta Libeccio mit Secca Cretazzo davor; Nebel vor Weststurm, Schutzgebiet und Sperrgebiete wegen Munitionsresten im Süden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 359–364, 370–371; PDF-Seiten 365–370, 376–377.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.24, S. 380 (Nebel um Monte Falcone vor Westwind), 14.25, S. 380–381 (Marettimo, Hafen, Schutzgebiet, Feuer, Secca Cretazzo, Sperrgebiete, Kabel). Feuer Pub. 113 (Nov. 2025) Nr. 10004 Punta Libeccio, 10012 Anlegepier. Sperrgebiet 37°46,5′N 11°58,5′E nur als Meldung von 1998. Liegeplätze und Bojenfelder Marettimo nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Marettimo ist die westlichste und gebirgigste Ägadische Insel. Monte Falcone erreicht 686 m; der einzige Ort liegt östlich mit einem kleinen Hafen hinter zwei Molen. Südlich des südwestlichen Feuers liegt Secca Cretazzo mit 5,7 m, gewöhnlich durch Brandung erkennbar. Starker Westwind kann selbst nahe der Insel schwere See erzeugen und wird in der NGA teilweise durch dichten Nebel am Berg angekündigt. Weite Schutzgebietsflächen und mehrere Kampfmittel-Sperrflächen liegen im südlichen Umfeld. Die räumlich offenen Wasserflächen bieten daher keine beliebig wählbaren Ankerplätze. Quellenstand Juli 2025.
+### Marettimo
+
+Marettimo (37°58′N 12°03′E) ist die westlichste und gebirgigste der Ägadischen Inseln und liegt 18 sm vor Sizilien. Der Monte Falcone (686 m) erhebt sich 1,2 sm südöstlich der Nordwestspitze. Starkem Westwind geht mitunter dichter Nebel um den Berg voraus, und selbst dicht unter der Insel kann der Wind grobe See aufwerfen.
+
+Der einzige Ort, Marettimo, liegt an der Ostseite vor einem kleinen Hafen hinter zwei Molen. Das Meer um die Insel ist Schutzgebiet mit zahlreichen Einschränkungen (siehe Band „Reviergrundlagen“). Liegeplätze und Bojenfelder sind hier noch nicht beschrieben.
+
+Das Hauptfeuer steht auf Punta Libeccio nahe der Südwestspitze. Etwa 0,3 sm südlich davon liegt die Secca Cretazzo mit 5,7 m, meist an der Brandung zu erkennen. 5 sm südsüdwestlich von Punta Bassano, der Südostspitze, liegt ein Sperrgebiet mit 1 sm Radius, ein weiteres wegen Munitionsresten um 37°46,5′N 11°58,5′E. Ein Seekabel führt 0,5 sm südlich der Mündung des Arena 2 sm hinaus.
+
+Punta Libeccio Feuer: Fl(2) W 15s, 71 m, 19 sm. Anlegepier, Kopf Feuer: Fl R 3s, 8 m, 5 sm (Stand 2025).

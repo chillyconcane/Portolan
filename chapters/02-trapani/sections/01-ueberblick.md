@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Trapani.
+Die Küste von Capo San Vito bis Trapani und den Hafen Trapani mit Ansteuerung, Regeln, Verkehrsdienst und Reede beschreiben.
 
 ## Kurzbeschreibung
 
-Trapani.
+Secca Bonagia und Isolotto Asinelli vor Punta Pizzolungo; Hafen Trapani nach W offen, Fahrwasser 90 m, Sicherheitszonen, Verkehrsdienst Trapani VTS, Ankern nur auf zugewiesenen Plätzen, Munitionsreste und Wracks in der Ansteuerung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 359–364, 370–371; PDF-Seiten 365–370, 376–377.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.18, S. 376 (Küste bis Trapani, Secca Bonangia, Isolotto Asinelli, Strom), 14.19, S. 376–378 (Trapani, Wind, Marrobbio, Tiefen, Regeln, Sicherheitszonen, Trapani VTS, Reede, Gefahren). Feuer Pub. 113 (Nov. 2025) Nr. 10040 Isolotto Asinelli, 10044 Scoglio Palumbo. Hafenbehörde: `src-adsp-sicilia-ovest-contatti`. Yachtliegeplätze in Trapani nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Trapani ist der wesentliche Hafen an Siziliens Westküste. Wellenbrecher schützen das innere Wasser, der Zugang bleibt westlich offen; kräftiger saisonaler Südostwind kann im Frühjahr die Einfahrt gefährlich machen. Das 90 m breite innere Fahrwasser ist versandungsanfällig und wird laut NGA auf 8,8 m gehalten. Der Hauptkai besitzt 7,9 m. Ankern ist nur in kartierten, zugewiesenen Flächen gestattet. Bei Süd- und Westwind ist Einlaufen ohne Ortskenntnis gefährlich. Wracks, Leitungen, historische Fundstellen und Kampfmittelbereiche liegen in den Ansteuerungen. Die Reede ist nur im Sommer vergleichsweise frei von starkem Wind.
+### Punta Pizzolungo
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Von Capo San Vito läuft die Küste 15 sm nach SW bis Trapani. Punta del Saraceno, 6 sm südwestlich des Kaps, ist die Nordwestspitze eines runden Vorgebirges, Punta Pizzolungo liegt 5,5 sm weiter südwestlich. Von einem Punkt 0,4 sm nördlich von Punta Pizzolungo reicht die Secca Bonagia mit 1,8 m Wasser bis etwa 1,3 sm nach NE. Isolotto Asinelli (38°04′N 12°32′E), ein niedriger schwarzer Fels 1,5 sm westlich von Punta Pizzolungo, trägt ein Feuer. Zwischen Sizilien und den Ägadischen Inseln setzen zeitweise starke Ströme nach NE oder SW, im Sommer überwiegend nach NE.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Isolotto Asinelli Feuer: Fl(2) W 6s, 13 m, 10 sm (Stand 2025).
+
+### Trapani
+
+Trapani (38°01′N 12°30′E) ist der wichtigste Hafen an der Westküste Siziliens. Wellenbrecher schützen ihn im S; er ist aber allen Winden ausgesetzt und nach W offen. Im Frühjahr können starke Südostwinde das Einlaufen gefährlich machen, bei Wind aus S und W ist es ohne Ortskenntnis gefährlich. Der Tidenhub ist gering, der Marrobbio kann den Wasserstand aber plötzlich um 0,6 bis 0,9 m ändern. Die Ansteuerung ist tief und flacht vor dem Westwellenbrecher auf 14 m ab. In der Ansteuerung liegen zwei kleine Inseln, die östliche davon, Scoglio Palumbo, ist befeuert; die Nordseite des Fahrwassers ist betonnt. Ein 90 m breites Fahrwasser führt in den Innenhafen, der versandet und durch Baggern auf 8,8 m gehalten wird. Ein bei Nacht angestrahltes Denkmal dicht östlich des Südwellenbrechers ist eine gute Landmarke.
+
+In der Zufahrt besteht ein Verkehrstrennungsgebiet. Auslaufende haben Vorrang. Innerhalb von 0,3 sm vor der Einfahrt darf niemand anhalten. Um den Kopf des Außenwellenbrechers Molo della Colombaia liegen zwei Sicherheitszonen von 0,5 und 0,2 sm Radius; in beiden ist Fischen verboten, in der äußeren gilt höchstens 12 kn. Der Verkehrsdienst Trapani VTS reicht von Capo San Vito bis Capo Lilibeo und ist auf UKW-Kanal 10, 14 und 16 zu erreichen; für Sportboote unter 45 m ist die Teilnahme freiwillig (Stand 2025).
+
+Die Reede ist nur im Sommer einigermaßen frei von starkem Wind. Geankert wird nur auf den Plätzen in der Karte zwischen Torre Nubia und Punta Tramontana; den Platz weist die Lotsenstation auf Kanal 16 zu, vor Anker hält man Hörwache auf Kanal 12 und 16. Fahrzeuge, die Trapani nicht anlaufen, halten 6 sm Abstand von der Küste. Nordöstlich von Trapani liegen Munitionsreste am Grund; Wracks liegen 0,4 sm südsüdwestlich und 1,2 sm westsüdwestlich der Scogli Porcelli, ein Tankerwrack etwa 1 sm westnordwestlich von Punta San Giuliano. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Scoglio Palumbo Feuer: Fl W 5s, 16 m, 11 sm (Stand 2025).
