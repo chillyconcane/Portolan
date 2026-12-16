@@ -1,0 +1,72 @@
+datum: '2026-12-15'
+quellcommit: 035a6a31276d9b18d947bab5492e73f7d53d5cc2
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-arwad
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tartus-und-arwad/sections/01-ueberblick.md
+  ueberschrift: Arwad
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tartus
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tartus-und-arwad/sections/01-ueberblick.md
+  ueberschrift: Tartus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tartus
+  abschnitt: sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+  pfad: chapters/01-tartus-und-arwad/sections/02-betreiberwechsel-und-heutige-nutzbarkeit.md
+  ueberschrift: Tartus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baniyas
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-baniyas-und-jableh/sections/01-ueberblick.md
+  ueberschrift: Baniyas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jableh
+  abschnitt: sec-02-02-jableh-und-ras-ziyarah
+  pfad: chapters/02-baniyas-und-jableh/sections/02-jableh-und-ras-ziyarah.md
+  ueberschrift: Jableh
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-ziyarah
+  abschnitt: sec-02-02-jableh-und-ras-ziyarah
+  pfad: chapters/02-baniyas-und-jableh/sections/02-jableh-und-ras-ziyarah.md
+  ueberschrift: Ras Ziyarah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-latakia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/01-ueberblick.md
+  ueberschrift: Latakia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-ibn-hani
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  pfad: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
+  ueberschrift: Ras Ibn Hani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-minet-el-beida
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  pfad: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
+  ueberschrift: Minet el Beida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-fasuri
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  pfad: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
+  ueberschrift: Ras al Fasuri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-bassit
+  abschnitt: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  pfad: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
+  ueberschrift: Ras al Bassit
+  ebene: 3
+  bezug: ausgearbeitet

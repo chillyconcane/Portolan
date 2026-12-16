@@ -1,20 +1,20 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-tartus
-  name: "Tartus"
-  kind: "Ort"
+  name: Tartus
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
+  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
   position:
     lat: 34.8936
     lon: 35.8852
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arwad
-  name: "Arwad"
-  kind: "Ort"
+  name: Arwad
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,15 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-betreiberwechsel
-  name: "Betreiberwechsel"
-  kind: "Ort"
-  sections:
-  - sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-baniyas
-  name: "Baniyas"
-  kind: "Ort"
+  name: Baniyas
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -40,10 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-jableh
-  name: "Jableh"
-  kind: "Ort"
+  name: Jableh
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-jableh-und-ras-ziyarah
@@ -53,27 +48,35 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-ziyarah
-  name: "Ras Ziyarah"
-  kind: "Ort"
+  name: Ras Ziyarah
+  kind: Ort
   sections:
   - sec-02-02-jableh-und-ras-ziyarah
+  position:
+    lat: 35.5
+    lon: 35.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.24, S. 67, PDF-S. 77: 35°30''N., 35°47''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-latakia
-  name: "Latakia"
-  kind: "Ort"
+  name: Latakia
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 35.5799
-    lon: 35.9773
-    accuracy: 500
+    lat: 35.53333
+    lon: 35.78333
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Pub. 132 (2020) Abschn. 3.25, S. 67: 35°32'N 35°47'E; ersetzt OSM-Treffer im Landesinneren, nicht gegen Seekarte geprüft"
 - id: pl-ras-ibn-hani
-  name: "Ras Ibn Hani"
-  kind: "Ort"
+  name: Ras Ibn Hani
+  kind: Ort
   sections:
   - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
   position:
@@ -82,4 +85,43 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-minet-el-beida
+  name: Minet el Beida
+  kind: Ort
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  position:
+    lat: 35.61667
+    lon: 35.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.26, S. 68, PDF-S. 78: 35°37''N., 35°46''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-al-fasuri
+  name: Ras al Fasuri
+  kind: Ort
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  position:
+    lat: 35.66667
+    lon: 35.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.26, S. 68, PDF-S. 78: 35°40''N., 35°46''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-al-bassit
+  name: Ras al Bassit
+  kind: Kap
+  sections:
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  position:
+    lat: 35.86667
+    lon: 35.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 3.26, S. 69, PDF-S. 79: 35°52''N., 35°48''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

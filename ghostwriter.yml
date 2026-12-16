@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Syrien: Kapitel 1 – Tartus und Arwad; Kapitel 2 – Baniyas und Jableh; Kapitel 3 – Latakia und die Küste bis Ras al-Bassit. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung,.'
-  description: 'Syrien: Kapitel 1 – Tartus und Arwad; Kapitel 2 – Baniyas und Jableh; Kapitel 3 – Latakia und die Küste bis Ras al-Bassit. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Küste Syriens von Arwad bis Ras al Bassit: Tartus, Baniyas, Jableh, Latakia und die Kaps im Norden, mit Feuern, Reeden, Ankerplätzen, Ansteuerungswegen und den Meldepflichten vor der Küste.'
+  description: 'Der Band beschreibt die syrische Küste von der Grenze zum Libanon bis zur Grenze zur Türkei. Wer einen syrischen Hafen anläuft, meldet sich 50 sm vor der Küste und erneut beim Einlaufen in die Hoheitsgewässer; Latakia und Baniyas werden auf vorgeschriebenen Wegen angesteuert. Der Band nennt die Feuer mit Stand, Landmarken, Untiefen und Wracks, die Häfen Tartus, Baniyas und Latakia mit Lotsen, Reeden und Sperrflächen sowie die Ankerplätze an Arwad und vor den Häfen. Für ganz Syrien besteht eine Reisewarnung. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben und die Sicherheitslage sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-tartus-und-arwad
     public: true
