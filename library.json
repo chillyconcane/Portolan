@@ -9963,6 +9963,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T23:04:08Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
@@ -10696,6 +10703,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-15T23:05:19Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
