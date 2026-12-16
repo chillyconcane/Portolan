@@ -1,0 +1,258 @@
+datum: '2026-12-16'
+quellcommit: dcc9f0ecbac9ee57e798fa1295a94760e00f8e21
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-ras-tabarqah
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tabarka/sections/01-ueberblick.md
+  ueberschrift: Ras Tabarqah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tabarka
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tabarka/sections/01-ueberblick.md
+  ueberschrift: Tabarka
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reeden-von-tabarka
+  abschnitt: sec-01-02-reeden-und-windabhaengigkeit
+  pfad: chapters/01-tabarka/sections/02-reeden-und-windabhaengigkeit.md
+  ueberschrift: Reeden von Tabarka
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-djebel-moruna
+  abschnitt: sec-01-02-reeden-und-windabhaengigkeit
+  pfad: chapters/01-tabarka/sections/02-reeden-und-windabhaengigkeit.md
+  ueberschrift: Djebel Moruna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-djebel-zouara
+  abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
+  pfad: chapters/01-tabarka/sections/03-kuestenstrecke-bis-cap-serrat.md
+  ueberschrift: Djebel Zouara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-negro
+  abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
+  pfad: chapters/01-tabarka/sections/03-kuestenstrecke-bis-cap-serrat.md
+  ueberschrift: Cap Negro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-kavansur
+  abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
+  pfad: chapters/01-tabarka/sections/03-kuestenstrecke-bis-cap-serrat.md
+  ueberschrift: Cap Kavansur
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-mechrig
+  abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
+  pfad: chapters/01-tabarka/sections/03-kuestenstrecke-bis-cap-serrat.md
+  ueberschrift: Sidi Mechrig
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-serrat
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/01-ueberblick.md
+  ueberschrift: Cap Serrat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ragoubet-el-goulea
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/01-ueberblick.md
+  ueberschrift: Ragoubet el Goulea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-el-dukara
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/01-ueberblick.md
+  ueberschrift: Ras el Dukara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-el-korane
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/01-ueberblick.md
+  ueberschrift: Ras el Korane
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-fratelli
+  abschnitt: sec-02-02-les-fratelli-und-ras-ennghela
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
+  ueberschrift: Les Fratelli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-ennghela
+  abschnitt: sec-02-02-les-fratelli-und-ras-ennghela
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
+  ueberschrift: Ras Ennghela
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-blanc
+  abschnitt: sec-02-02-les-fratelli-und-ras-ennghela
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
+  ueberschrift: Cap Blanc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-bizerte
+  abschnitt: sec-02-02-les-fratelli-und-ras-ennghela
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
+  ueberschrift: Cap Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-de-bizerte
+  abschnitt: sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/03-wasserstaende-und-verkehr-vor-bizerte.md
+  ueberschrift: Baie de Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banc-du-boberak
+  abschnitt: sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+  pfad: chapters/02-cap-serrat-bis-bizerte/sections/03-wasserstaende-und-verkehr-vor-bizerte.md
+  ueberschrift: Banc du Boberak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bizerte
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-bizerte/sections/01-ueberblick.md
+  ueberschrift: Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canal-de-bizerte
+  abschnitt: sec-03-02-tiefen-und-verbindung-zum-see
+  pfad: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
+  ueberschrift: Canal de Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goulet-du-lac
+  abschnitt: sec-03-02-tiefen-und-verbindung-zum-see
+  pfad: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
+  ueberschrift: Goulet du Lac
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lac-de-bizerte
+  abschnitt: sec-03-02-tiefen-und-verbindung-zum-see
+  pfad: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
+  ueberschrift: Lac de Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-menzel-bourguiba
+  abschnitt: sec-03-02-tiefen-und-verbindung-zum-see
+  pfad: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
+  ueberschrift: Menzel Bourguiba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-bizerte
+  abschnitt: sec-03-03-betrieb-ankerplaetze-und-gefahren
+  pfad: chapters/03-bizerte/sections/03-betrieb-ankerplaetze-und-gefahren.md
+  ueberschrift: Reede von Bizerte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-zebib
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+  ueberschrift: Cap Zebib
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cani
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+  ueberschrift: Îles Cani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-farina
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+  ueberschrift: Cap Farina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-pilau
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+  ueberschrift: Île Pilau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-plane
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+  ueberschrift: Île Plane
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-tunis
+  abschnitt: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/02-lagune-von-ghar-el-melh-und-medjerda-delta.md
+  ueberschrift: Golf von Tunis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ghar-el-melh
+  abschnitt: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/02-lagune-von-ghar-el-melh-und-medjerda-delta.md
+  ueberschrift: Ghar el Melh
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-medjerda-delta
+  abschnitt: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/02-lagune-von-ghar-el-melh-und-medjerda-delta.md
+  ueberschrift: Medjerda-Delta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-gammarth
+  abschnitt: sec-04-03-cap-gammarth-und-westlicher-golf
+  pfad: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/03-cap-gammarth-und-westlicher-golf.md
+  ueberschrift: Cap Gammarth
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-carthage
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/01-ueberblick.md
+  ueberschrift: Cap Carthage
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-bou-said
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/01-ueberblick.md
+  ueberschrift: Sidi Bou Saïd
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karthago
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/01-ueberblick.md
+  ueberschrift: Karthago
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-goulette
+  abschnitt: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/02-la-goulette-rades-und-der-kanal-nach-tunis.md
+  ueberschrift: La Goulette
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rades
+  abschnitt: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/02-la-goulette-rades-und-der-kanal-nach-tunis.md
+  ueberschrift: Radès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-la-goulette
+  abschnitt: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/03-verkehr-reede-und-oertliche-beschraenkungen.md
+  ueberschrift: Reede von La Goulette
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canal-de-tunis
+  abschnitt: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/04-canal-de-tunis-und-die-inneren-hafenbecken.md
+  ueberschrift: Canal de Tunis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tunis
+  abschnitt: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/04-canal-de-tunis-und-die-inneren-hafenbecken.md
+  ueberschrift: Tunis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lac-de-tunis
+  abschnitt: sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
+  pfad: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/05-tunis-wetterentwicklung-und-kanalbetrieb.md
+  ueberschrift: Lac de Tunis
+  ebene: 3
+  bezug: ausgearbeitet

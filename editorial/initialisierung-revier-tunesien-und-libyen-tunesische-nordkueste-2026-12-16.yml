@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-tunesische-nordkueste-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplätze im Hafen Tabarka (Gastplätze, Tiefen, Kontakt, Einklarierung) fehlen; Pub. 131 nennt nur Fischerei
+    und Yachten.
+  richtung: Port de plaisance Tabarka (OMMP bzw. Betreiber) prüfen und ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
+  art: fakt
+  schweregrad: mittel
+  befund: Hafen Sidi Mechrig nur aus den Feuern in Pub. 113 bekannt; Tiefen und Nutzung fehlen.
+  richtung: Fischereihafen Sidi Mechrig (Hafenbehörde, Seekarte) prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthafen von Bizerte (Marina) fehlt in Pub. 131; Lage, Tiefen, Kontakt und Einklarierung offen.
+  richtung: Betreiberangaben der Marina Bizerte und OMMP prüfen und als eigenen Ort ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+  art: fakt
+  schweregrad: gering
+  befund: 'Yachthafen Ghar el Melh: Einfahrts- und Liegeplatztiefen sowie Versandung fehlen.'
+  richtung: Hafenbehörde bzw. Betreiber und aktuelle Seekarte prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Hafen Sidi Bou Saïd: Tiefen, Gastplätze und Kontakt fehlen.'
+  richtung: Port de plaisance Sidi Bou Saïd prüfen und ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  art: fakt
+  schweregrad: mittel
+  befund: Hafenfunktionen La Goulette (Passagiere) und Radès (Container, Ro-Ro) stützen sich auf Abruf 04.12.2026; Quelle
+    noch nicht im Quellenverzeichnis.
+  richtung: OMMP-Seite als Quelle eintragen.
+  status: erledigt

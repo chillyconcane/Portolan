@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-tabarka
-  name: "Tabarka"
-  kind: "Ort"
+  name: Tabarka
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,25 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-ansteuerungsbild
-  name: "Ansteuerungsbild"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-- id: pl-windabhaengigkeit
-  name: "Windabhängigkeit"
-  kind: "Ort"
-  sections:
-  - sec-01-02-reeden-und-windabhaengigkeit
-- id: pl-kuestenstrecke
-  name: "Küstenstrecke"
-  kind: "Ort"
-  sections:
-  - sec-01-03-kuestenstrecke-bis-cap-serrat
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-serrat
-  name: "Cap Serrat"
-  kind: "Kap"
+  name: Cap Serrat
+  kind: Kap
   sections:
   - sec-01-03-kuestenstrecke-bis-cap-serrat
   - sec-02-01-ueberblick
@@ -39,10 +23,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bizerte
-  name: "Bizerte"
-  kind: "Ort"
+  name: Bizerte
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-03-01-ueberblick
@@ -52,62 +36,47 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-les-fratelli
-  name: "Les Fratelli"
-  kind: "Ort"
+  name: Les Fratelli
+  kind: Ort
   sections:
   - sec-02-02-les-fratelli-und-ras-ennghela
+  position:
+    lat: 37.3
+    lon: 9.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.2, S. 139, PDF-S. 148: 37°18''N., 9°25''E. Punktzweck: Übersichtspunkt (Felsgruppe); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-ras-ennghela
-  name: "Ras Ennghela"
-  kind: "Ort"
+  name: Ras Ennghela
+  kind: Ort
   sections:
   - sec-02-02-les-fratelli-und-ras-ennghela
-- id: pl-wasserstaende
-  name: "Wasserstände"
-  kind: "Ort"
-  sections:
-  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
-- id: pl-verkehr-vor-bizerte
-  name: "Verkehr vor Bizerte"
-  kind: "Ort"
-  sections:
-  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
-- id: pl-hafengliederung
-  name: "Hafengliederung"
-  kind: "Hafen"
-  sections:
-  - sec-03-01-ueberblick
-- id: pl-verbindung-zum-see
-  name: "Verbindung zum See"
-  kind: "Ort"
-  sections:
-  - sec-03-02-tiefen-und-verbindung-zum-see
-- id: pl-betrieb
-  name: "Betrieb"
-  kind: "Ort"
-  sections:
-  - sec-03-03-betrieb-ankerplaetze-und-gefahren
-- id: pl-ankerplaetze
-  name: "Ankerplätze"
-  kind: "Ort"
-  sections:
-  - sec-03-03-betrieb-ankerplaetze-und-gefahren
+  position:
+    lat: 37.345
+    lon: 9.73833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22132, S. 350, PDF-S. -: 37° 20.7'' N, 9° 44.3'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-ghar-el-melh
-  name: "Ghar el Melh"
-  kind: "Ort"
+  name: Ghar el Melh
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
   position:
-    lat: 37.1454
-    lon: 10.0939
-    accuracy: 500
-    accuracy_unit: m
+    lat: 37.14333
+    lon: 10.21
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22060, S. 349, PDF-S. -: 37° 08.6'' N, 10° 12.6'' E. Punktzweck: Hafenfeuer Nordmole; kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-cap-zebib
-  name: "Cap Zebib"
-  kind: "Kap"
+  name: Cap Zebib
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
   position:
@@ -116,10 +85,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cani
-  name: "Cani"
-  kind: "Ort"
+  name: Cani
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -128,10 +97,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-farina
-  name: "Cap Farina"
-  kind: "Kap"
+  name: Cap Farina
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
   position:
@@ -140,20 +109,15 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-lagune-von-ghar-el-melh
-  name: "Lagune von Ghar el Melh"
-  kind: "Ort"
-  sections:
-  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-medjerda-delta
-  name: "Medjerda-Delta"
-  kind: "Ort"
+  name: Medjerda-Delta
+  kind: Ort
   sections:
   - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
 - id: pl-cap-gammarth
-  name: "Cap Gammarth"
-  kind: "Kap"
+  name: Cap Gammarth
+  kind: Kap
   sections:
   - sec-04-03-cap-gammarth-und-westlicher-golf
   position:
@@ -162,23 +126,24 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tunis
-  name: "Tunis"
-  kind: "Ort"
+  name: Tunis
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
+  - sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
   position:
     lat: 36.8002
     lon: 10.1858
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-goulette
-  name: "La Goulette"
-  kind: "Ort"
+  name: La Goulette
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
@@ -188,10 +153,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sidi-bou-said
-  name: "Sidi Bou Saïd"
-  kind: "Ort"
+  name: Sidi Bou Saïd
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -200,22 +165,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-carthage
-  name: "Cap Carthage"
-  kind: "Kap"
+  name: Cap Carthage
+  kind: Kap
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 36.9228
-    lon: 10.2821
-    accuracy: 1000
-    accuracy_unit: m
+    lat: 36.87333
+    lon: 10.34833
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22040, S. 349, PDF-S. -: 36° 52.4'' N, 10° 20.9'' E. Punktzweck: Feuer Sidi Bou Saïd; kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-rades
-  name: "Radès"
-  kind: "Ort"
+  name: Radès
+  kind: Ort
   sections:
   - sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
   position:
@@ -224,16 +189,211 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-canal-de-tunis
-  name: "Canal de Tunis"
-  kind: "Ort"
+  name: Canal de Tunis
+  kind: Ort
   sections:
   - sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+- id: pl-ras-tabarqah
+  name: Ras Tabarqah
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
   position:
-    lat: 36.8810
-    lon: 10.3117
-    accuracy: 500
-    accuracy_unit: m
+    lat: 36.96667
+    lon: 8.75
+    accuracy: 1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub131-2025 Abschn. 7.25, S. 137, PDF-S. 146: 36°58''N., 8°45''E. Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reeden-von-tabarka
+  name: Reeden von Tabarka
+  kind: Reede
+  sections:
+  - sec-01-02-reeden-und-windabhaengigkeit
+- id: pl-djebel-moruna
+  name: Djebel Moruna
+  kind: Berg
+  sections:
+  - sec-01-02-reeden-und-windabhaengigkeit
+- id: pl-djebel-zouara
+  name: Djebel Zouara
+  kind: Berg
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+- id: pl-cap-negro
+  name: Cap Negro
+  kind: Kap
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+- id: pl-cap-kavansur
+  name: Cap Kavansur
+  kind: Kap
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+  position:
+    lat: 37.13333
+    lon: 9.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.27, S. 137, PDF-S. 146: 37°08''N., 9°02''E. Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sidi-mechrig
+  name: Sidi Mechrig
+  kind: Ort
+  sections:
+  - sec-01-03-kuestenstrecke-bis-cap-serrat
+  position:
+    lat: 37.16833
+    lon: 9.125
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22138, S. 350, PDF-S. -: 37° 10.1'' N, 9° 07.5'' E. Punktzweck: Hafenfeuer Westdamm; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ragoubet-el-goulea
+  name: Ragoubet el Goulea
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ras-el-dukara
+  name: Ras el Dukara
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ras-el-korane
+  name: Ras el Korane
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-cap-blanc
+  name: Cap Blanc
+  kind: Kap
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+  position:
+    lat: 37.33333
+    lon: 9.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.2, S. 139, PDF-S. 148: 37°20''N., 9°50''E. Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-bizerte
+  name: Cap Bizerte
+  kind: Kap
+  sections:
+  - sec-02-02-les-fratelli-und-ras-ennghela
+  position:
+    lat: 37.33333
+    lon: 9.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.4, S. 139, PDF-S. 148: 37°20''N., 9°52''E. Punktzweck: Übersichtspunkt (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-baie-de-bizerte
+  name: Baie de Bizerte
+  kind: Bucht
+  sections:
+  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+  position:
+    lat: 37.3
+    lon: 9.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.4, S. 139, PDF-S. 148: 37°18''N., 9°56''E. Punktzweck: Übersichtspunkt (Bucht); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-banc-du-boberak
+  name: Banc du Boberak
+  kind: Untiefe
+  sections:
+  - sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+- id: pl-canal-de-bizerte
+  name: Canal de Bizerte
+  kind: Kanal
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+  position:
+    lat: 37.265
+    lon: 9.86833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22096, S. 350, PDF-S. -: 37° 15.9'' N, 9° 52.1'' E. Punktzweck: Feuer Quai Nord; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-goulet-du-lac
+  name: Goulet du Lac
+  kind: Kanal
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+- id: pl-lac-de-bizerte
+  name: Lac de Bizerte
+  kind: See
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+- id: pl-menzel-bourguiba
+  name: Menzel Bourguiba
+  kind: Ort
+  sections:
+  - sec-03-02-tiefen-und-verbindung-zum-see
+  position:
+    lat: 37.16
+    lon: 9.815
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22124, S. 350, PDF-S. -: 37° 09.6'' N, 9° 48.9'' E. Punktzweck: Hafenfeuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-bizerte
+  name: Reede von Bizerte
+  kind: Reede
+  sections:
+  - sec-03-03-betrieb-ankerplaetze-und-gefahren
+  position:
+    lat: 37.28194
+    lon: 9.91417
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.5, S. 141, PDF-S. 150: 37°16''55"N., 9°54''51"E. Punktzweck: Lotsenposition; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ile-pilau
+  name: Île Pilau
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-ile-plane
+  name: Île Plane
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.18333
+    lon: 10.33167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22056, S. 349, PDF-S. -: 37° 11.0'' N, 10° 19.9'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-tunis
+  name: Golf von Tunis
+  kind: Bucht
+  sections:
+  - sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+- id: pl-karthago
+  name: Karthago
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-reede-von-la-goulette
+  name: Reede von La Goulette
+  kind: Reede
+  sections:
+  - sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+  position:
+    lat: 36.78778
+    lon: 10.38111
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.10, S. 143, PDF-S. 152: 36°47''16"N., 10°22''52"E. Punktzweck: Lotsenposition; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-lac-de-tunis
+  name: Lac de Tunis
+  kind: See
+  sections:
+  - sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
