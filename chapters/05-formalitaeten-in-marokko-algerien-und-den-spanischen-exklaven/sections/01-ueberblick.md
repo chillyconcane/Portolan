@@ -21,8 +21,10 @@ Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanis
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Grammatik korrigiert. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
 
-Die Einreise mit einer Yacht lässt sich aus den Vorschriften den NGA-Unterlagen nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieser Abschnitt trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.
+Die Einreise mit einer Yacht lässt sich aus den Seehandbüchern nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieser Abschnitt trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.

@@ -1,0 +1,31 @@
+bericht: editorial/initialisierung-revier-marokko-und-algerien-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Überblick Strömung mit 36 Wörtern sehr knapp; Pub. 131 (2025) beschreibt Oberflächenstrom, Gegenstrom vor Cap des
+    Trois Fourches und Ostströmung ausführlich (Abschn. 1.1, 5.1, 6.1, 7.1).
+  richtung: Überblick aus den Sektor-Einleitungen ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-04-algerische-kueste
+  art: fakt
+  schweregrad: mittel
+  befund: Monatliche Windstatistik für Algier und Oran sowie Seewetterverbreitung durch ONM und DGM nicht ermittelt.
+  richtung: Im Nachlauf amtliche Seiten von ONM und DGM prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-02-seekarten-und-vermessung
+  art: fakt
+  schweregrad: mittel
+  befund: Aktuell erhältliche amtliche Seekarten (SHOM, Marokko, Algerien) für das Revier nicht ermittelt.
+  richtung: Im Nachlauf Kartenkataloge SHOM und UKHO abfragen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-06-schutzgebiete
+  art: fakt
+  schweregrad: mittel
+  befund: Regeln für Yachten in den Nationalparks Al Hoceïma und El Kala sowie bei den Îles Habibas nicht ermittelt.
+  richtung: Im Nachlauf amtliche Schutzgebietsseiten prüfen.
+  status: offen
