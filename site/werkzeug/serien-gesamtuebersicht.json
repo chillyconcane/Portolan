@@ -62,7 +62,8 @@
       "id": "ser-revier-marmarameer",
       "titel": "Marmarameer",
       "gesamt": 1776,
-      "baende": [1771, 1772, 1773, 1774, 1775]
+      "baende": [1771, 1772, 1773, 1774, 1775],
+      "nacharbeit": [2546, 2547, 2548, 2549, 2550]
     },
     {
       "id": "ser-revier-marokko-und-algerien",
