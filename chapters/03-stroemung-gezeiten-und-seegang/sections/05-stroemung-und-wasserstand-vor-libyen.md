@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strömung und Wasserstand vor Libyen.
+Der Abschnitt beschreibt Strom und Wasserstand vor den libyschen Häfen.
 
 ## Kurzbeschreibung
 
-Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+Strom nach SO bei Ras Ajdir; Marrobbio und Windstau vor Tripolis; Strom bei Misrata, in der Großen Syrte, vor Bengasi und Derna.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Libysche Küste.
+Der Abschnitt beschreibt die Winde an der libyschen Küste von Tripolis bis Tobruk.
 
 ## Kurzbeschreibung
 
-Mistral-Ausläufer an der Nordküste, Scirocco und Ghibli aus der Sahara, Gewitter und Böen im Golf von Gabès und in der Großen Syrte, jahreszeitliche Verteilung.
+Nord- und Nordwest im Winter vor Tripolis, Nordost im Sommer; Schwell in der Großen Syrte; Nordwest und Südwest vor Bengasi; schwacher Wind bei Tobruk; nachts weiter draußen ankern.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt; Angaben in Pub. 132 (2020, Stand 2024) Abschn. 1.1, 1.8, 1.14, 1.24, 1.34 bestätigt. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
@@ -31,4 +33,4 @@ In der Großen Syrte kommen die vorherrschenden Winde aus Nordwest und Nordost. 
 
 Vor Bengasi herrschen im Winter Nordwest- und Südwestwinde vor, die nur selten Sturmstärke erreichen. Landwind und Gelände lenken den Wind örtlich deutlich ab. Weiter östlich, bei Tobruk, ist der Wind meist schwach und frischt nur im Winter auf; starke Winde sind dort selten.
 
-Die NGA-Unterlagen rät, im Winter auf den offenen Reeden vor der libyschen Küste für die Nacht weiter draußen zu ankern. In dieser Jahreszeit treten häufig starke Winde und vereinzelt Stürme aus Nordwest auf.
+Im Winter treten häufig starke Winde und vereinzelt Stürme aus Nordwest auf. Wer dann auf einer offenen Reede vor der libyschen Küste liegt, ankert nachts weiter draußen.

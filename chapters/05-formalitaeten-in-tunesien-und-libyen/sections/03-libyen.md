@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Libyen.
+Der Abschnitt beschreibt die Lage für Yachten in Libyen und die Regeln für Schiffe in libyschen Gewässern.
 
 ## Kurzbeschreibung
 
-Einklarieren, Port of Entry, Visa und Bootspapiere, Ausklarieren; Besonderheiten der Einreise nach Libyen.
+Reisewarnung, Visum, Einfuhrverbote; keine aktuellen Einreiseregeln für Yachten; Flaggenpflicht, Meldewege und Hörwache nach Pub. 140.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat Stand 2011 und Metasätze entfernt (Befund); Querverweis auf 6.2 berichtigt. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
@@ -27,12 +29,10 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für Libyen verweist die NGA-Unterlagen auf besondere Vorschriften im Planungsband Pub. 140 und auf Sonderwarnungen in der jährlichen Ausgabe Nr. 1 der US-Nachrichten für Seefahrer. Schon 2011 war das Anlaufen libyscher Häfen also an Bedingungen geknüpft, die über das übliche Einklarieren hinausgehen.
-
-Libysche Behörden haben um viele Seekabel Schutzzonen eingerichtet. Wer ein Kabel beschädigt, etwa durch Ankern, muss mit hohen Strafen rechnen. Vor der Küste liegen Sperrgebiete (siehe Abschnitt 1.6).
+Libysche Behörden haben um viele Seekabel Schutzzonen eingerichtet. Wer ein Kabel beschädigt, etwa durch Ankern, muss mit hohen Strafen rechnen. Vor der Küste liegen Sperrgebiete (siehe Abschnitt 6.2).
 
 Das Auswärtige Amt warnt vor Reisen nach Libyen (Reisewarnung, Stand 2.12.2026). Deutsche brauchen ein Visum der libyschen Vertretung; die deutsche Botschaft in Tripolis ist für den Besucherverkehr geschlossen, konsularische Fragen werden von Tunis aus betreut. Einfuhr von Alkohol, Drogen und Fleischwaren ist verboten, Häfen dürfen nicht fotografiert werden, und wer israelische Stempel im Pass hat, kann abgewiesen werden.
 
-Für Yachten gibt es keine aktuellen Einreiseregeln. noonsite rät seit 2014 davon ab, Libyen anzulaufen, und führt die Formalitäten als unbekannt. Früher mussten Besuche lange vorher über einen Agenten vereinbart werden; als Einklarierungshäfen galten 2010 Tripolis und Bengasi. Wer keine solchen Vereinbarungen hat, soll sich nach den Angaben der Revierportale deutlich außerhalb der libyschen Hoheitsgewässer halten. Ob und wie eine Yacht heute legal einreisen kann, ist nicht ermittelt. Die Hinweise Österreichs und der Schweiz wurden nicht geprüft.
+Für Yachten gibt es keine aktuellen Einreiseregeln. noonsite rät seit 2014 davon ab, Libyen anzulaufen, und führt die Formalitäten als unbekannt. Früher mussten Besuche lange vorher über einen Agenten vereinbart werden; als Einklarierungshäfen galten 2010 Tripolis und Bengasi. Wer keine solchen Vereinbarungen hat, soll sich nach den Angaben der Revierportale deutlich außerhalb der libyschen Hoheitsgewässer halten.
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt für Schiffe in libyschen Gewässern weitere Regeln: Die libysche Flagge ist tags und nachts im Vortopp zu führen, sonst droht eine hohe Geldstrafe. Flaggen, Vorräte, Waren und Schriften israelischer Herkunft dürfen nicht an Bord sein; sie werden eingezogen, und die Abfertigung kann verweigert werden. Wer einen libyschen Hafen anläuft, meldet Schiffs- und Besatzungsdaten nach dem Auslaufen aus dem letzten Hafen, bestätigt sie 24 Stunden vor einem der festgelegten Annäherungspunkte bei der nächsten Küstenfunkstelle und läuft über diesen Punkt an. In libyschen Hoheitsgewässern ist alle vier Stunden Kontakt mit einer Küsten- oder Hafenfunkstelle zu halten und ständig auf UKW-Kanal 16 hörbereit zu sein. Das Handbuch richtet sich an die Berufsschifffahrt; wie die Regeln auf eine Yacht angewendet werden, belegt es nicht.
+Die amerikanische Pub. 140 (Stand 2026) nennt für Schiffe in libyschen Gewässern weitere Regeln: Die libysche Flagge ist tags und nachts im Vortopp zu führen, sonst droht eine hohe Geldstrafe. Flaggen, Vorräte, Waren und Schriften israelischer Herkunft dürfen nicht an Bord sein; sie werden eingezogen, und die Abfertigung kann verweigert werden. Wer einen libyschen Hafen anläuft, meldet Schiffs- und Besatzungsdaten nach dem Auslaufen aus dem letzten Hafen, bestätigt sie 24 Stunden vor einem der festgelegten Annäherungspunkte bei der nächsten Küstenfunkstelle und läuft über diesen Punkt an. In libyschen Hoheitsgewässern ist alle vier Stunden Kontakt mit einer Küsten- oder Hafenfunkstelle zu halten und ständig auf UKW-Kanal 16 hörbereit zu sein. Die Regeln gelten der Berufsschifffahrt; wie sie auf eine Yacht angewendet werden, klärt man vorher mit den Behörden.

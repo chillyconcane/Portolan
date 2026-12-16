@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sperrgebiete vor Libyen.
+Der Abschnitt nennt die Sperr- und Schießgebiete vor Libyen.
 
 ## Kurzbeschreibung
 
-Lage in Libyen und an der Grenze, Ölfelder und Terminals vor der Küste, militärische Sperrgebiete, Fischfarmen und Schutzgebiete.
+Sperrgebiete A bis D mit gerundeten Eckpunkten; Sperrgebiet zwischen Marsa Dilah und Ras al Ahmar; zwei Schießgebiete westlich von Tripolis.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat und Metasatz entfernt; Zonen A bis D als Sperrgebiete nach Pub. 132 (2020, Stand 2024) Abschn. 1.1, S. 3, PDF-S. 14; Eckpunkte aus der Ausgabe 2011 als Befund offen. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
@@ -29,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die NGA-Unterlagen nennen zwei Sperrgebiete (C, D) und zwei Gebiete vor Tripolis, in denen Minen gemeldet sind (A, B). C liegt in der Großen Syrte, D westlich von Tripolis. Die Eckpunkte stehen hier gerundet auf ganze Minuten; maßgeblich sind die Seekarte und die Nachrichten für Seefahrer.
+Vor Libyen sind vier Sperrgebiete erklärt, die Zonen A bis D (Stand 2024). A und B liegen vor Tripolis und waren früher als Minengebiete gemeldet, C liegt in der Großen Syrte, D westlich von Tripolis. Die Eckpunkte stehen hier gerundet auf ganze Minuten; maßgeblich sind die Seekarte und die Nachrichten für Seefahrer.
 
 | Gebiet | Lage | Ausdehnung etwa |
 |---|---|---|
@@ -38,6 +40,4 @@ Die NGA-Unterlagen nennen zwei Sperrgebiete (C, D) und zwei Gebiete vor Tripolis
 | C | Große Syrte | 31°09′ bis 31°56′ N, 19°19′ bis 19°42′ E |
 | D | westlich von Tripolis | 32°52′ bis 32°58′ N, 12°44′ bis 13°06′ E |
 
-Ob diese Gebiete heute noch gelten und welche seit 2011 hinzugekommen sind, ist nicht ermittelt.
-
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt zusätzlich ein Sperrgebiet, das 10 sm vor der Küste zwischen Marsa Dilah (32°48′ N, 12°45′ E) und Ras al Ahmar etwa 20 sm ostnordöstlich davon reicht, und zwei Schießgebiete zwischen Ras Ajdir und Tripolis: eines etwa zwischen 33°04′ und 33°20′ N sowie 12°36′ und 13°00′ E, das andere zwischen der Küste und 33°00′ N von 12°25′ bis 13°10′ E.
+Die amerikanische Pub. 140 (Stand 2026) nennt zusätzlich ein Sperrgebiet, das 10 sm vor der Küste zwischen Marsa Dilah (32°48′ N, 12°45′ E) und Ras al Ahmar etwa 20 sm ostnordöstlich davon reicht, und zwei Schießgebiete zwischen Ras Ajdir und Tripolis: eines etwa zwischen 33°04′ und 33°20′ N sowie 12°36′ und 13°00′ E, das andere zwischen der Küste und 33°00′ N von 12°25′ bis 13°10′ E.

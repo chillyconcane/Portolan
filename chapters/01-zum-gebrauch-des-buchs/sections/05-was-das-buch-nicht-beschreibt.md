@@ -13,16 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was das Buch nicht beschreibt.
+Der Abschnitt grenzt ab, was das Buch nicht im Einzelnen behandelt.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Leuchtfeuer nur zur Ansteuerung, keine Funknavigationshilfen, Gefahren in Häfen nur bei Belang für Yachten.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt; Angabe der Feuer an die Form der Revierbände angepasst. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
-Leuchtfeuer werden nur genannt, wo sie für die Ansteuerung zählen; Kennungen, Sektoren und Tragweiten stehen im Leuchtfeuerverzeichnis. Funkfeuer und andere Funknavigationshilfen sind nicht aufgelistet. Wie in den NGA-Unterlagen sind Gefahren vor der Küste vollständig erfasst, Gefahren innerhalb gut vermessener Häfen und Buchten dagegen nur, wenn sie für Yachten von Belang sind.
+Leuchtfeuer werden mit Kennung, Feuerhöhe und Tragweite genannt, wo sie für die Ansteuerung zählen; Sektoren und weitere Einzelheiten stehen im Leuchtfeuerverzeichnis. Funkfeuer und andere Funknavigationshilfen sind nicht aufgelistet. Gefahren vor der Küste sind aufgeführt, Gefahren innerhalb gut vermessener Häfen und Buchten nur, wenn sie für Yachten von Belang sind.

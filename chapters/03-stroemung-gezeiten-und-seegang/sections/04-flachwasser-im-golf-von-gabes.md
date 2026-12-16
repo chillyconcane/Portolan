@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Flachwasser im Golf von Gabès.
+Der Abschnitt beschreibt die Flachwassergebiete im Golf von Gabès.
 
 ## Kurzbeschreibung
 
-Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+Kerkennah-Bänke bis 45 sm vor der Küste mit betonntem Kanal; Bank vor der Nordküste von Djerba mit steiler See.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

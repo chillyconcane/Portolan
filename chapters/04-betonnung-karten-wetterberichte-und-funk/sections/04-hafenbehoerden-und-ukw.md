@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafenbehörden und UKW.
+Der Abschnitt nennt Hafenbehörden, Geschwindigkeitsgrenzen und UKW-Kanäle.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Seekarten und ihre Genauigkeit, Wetterberichte und Küstenfunkstellen Tunesiens und Libyens, Navtex.
+Hafenbehörde OMMP in Tunesien; Höchstgeschwindigkeiten bei Bizerte und La Goulette; UKW-Kanäle für Tunis, Abu Kammash und den ersten Landfall.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat und Metasätze entfernt (Befund). Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
-Die tunesischen Handelshäfen unterstehen der Hafenbehörde OMMP (Office de la Marine Marchande et des Ports), die NGA-Unterlagen verweist für Bizerte, Sousse, Sfax und Gabès auf deren Internetseite. In den Kanälen von Bizerte und Tunis gelten Höchstgeschwindigkeiten (Goulet du Lac 8 kn, Hafen La Goulette 5 kn), im Kanal nach Tunis wird UKW-Kanal 10 gehört.
+Die tunesischen Handelshäfen Bizerte, Sousse, Sfax und Gabès unterstehen der Hafenbehörde OMMP (Office de la Marine Marchande et des Ports). In den Kanälen von Bizerte und Tunis gelten Höchstgeschwindigkeiten (Goulet du Lac 8 kn, Hafen La Goulette 5 kn), im Kanal nach Tunis wird UKW-Kanal 10 gehört.
 
 Das Industriegebiet Abu Kammash in Libyen hört UKW-Kanal 8, 12 und 16.
 
-Vor dem ersten Landfall in Tunesien werden die Behörden über UKW-Kanal 16 gerufen. Arbeitskanäle der einzelnen Marinas sind nicht ermittelt. Für Tripolis nannte noonsite 2010 eine Ankunftsmeldung mindestens 12 Stunden vorher und Kanal 16; ein Lotsenboot geleitete die Yacht zum Liegeplatz. Ob das heute gilt, ist offen.
+Vor dem ersten Landfall in Tunesien werden die Behörden über UKW-Kanal 16 gerufen. Für Tripolis nannte noonsite 2010 eine Ankunftsmeldung mindestens 12 Stunden vorher und Kanal 16; ein Lotsenboot geleitete die Yacht zum Liegeplatz.

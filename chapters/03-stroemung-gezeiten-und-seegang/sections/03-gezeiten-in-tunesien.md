@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten in Tunesien.
+Der Abschnitt nennt Tidenhub und Gezeitenströme an der tunesischen Küste.
 
 ## Kurzbeschreibung
 
-Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+Geringer Hub an der Nordküste; rund 2 m Springhub im Golf von Gabès mit Werten für Sfax, La Skhira und Gabès; Gezeitenströme auf der Reede von Sfax und vor Gabès.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Metasatz zu fehlenden Gezeitenwerten entfernt (Befund). Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
@@ -36,5 +38,3 @@ Ganz anders im Süden. Im Golf von Gabès steigt das Wasser bei Springzeit um ru
 | Gabès | etwa 2,1 m | etwa 1,3 m |
 
 Auf der Reede von Sfax setzt der Flutstrom nach NO, der Ebbstrom nach SW; bei Springzeit erreichen beide bis 1,7 kn. Vor Gabès laufen die Gezeitenströme quer zum Zufahrtskanal, besonders nahe den Molenköpfen. Wer im Golf ankert oder durch die flachen Fahrwasser um die Kerkennah-Inseln und Djerba fährt, muss die Gezeit einrechnen wie an einer Atlantikküste.
-
-Für Houmt Souk, Ajim und Zarzis und für den Strom im Kanal von Ajim sind keine Werte ermittelt.

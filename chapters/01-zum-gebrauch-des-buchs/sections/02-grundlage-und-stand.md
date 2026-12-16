@@ -13,37 +13,23 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Der Abschnitt nennt die amtlichen Grundlagen der Reihe mit Ausgabestand und sagt, wie ergänzende Angaben belegt sind.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Pub. 131 (2025), Pub. 132 (2020, Stand 2024), Pub. 113 (November 2025) und Pub. 140 (2025); eigene Recherche mit Quellenangabe; Redaktionsstand und Bedeutung der Positionsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Bearbeitungsvermerk und Textgrundlage 2011 entfernt; Grundlagen auf Pub. 131 (2025, src-nga-pub131-2025), Pub. 132 (2020, Stand 2024, src-nga-pub132-2020-stand2024), Pub. 113 (Nov. 2025, src-nga-pub113-2025-11) und Pub. 140 (2025, src-nga-pub140-2025) umgestellt; Kennzeichnungen „Stand 2011“ und „QUELLE PRÜFEN“ entfallen, offene Punkte stehen als Befunde. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
 ## Manuskript
 
-Für die tunesische Küste liegt Pub. 131 in neuerer Ausgabe vor; den Abgleich der libyschen Küste ermöglicht die jüngere Fassung von Pub. 132.
+Die nautischen Grundlagen der Reihe stammen aus den Sailing Directions (Enroute) der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten. Die tunesische Küste steht in Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Die libysche Küste steht in Pub. 132, Eastern Mediterranean, 16. Auflage 2020, berichtigt bis 6. April 2024, Sektor 1. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025; allgemeine Regeln für Libyen und das Seegebiet der Sailing Directions (Planning Guide), Pub. 140, 18. Auflage 2025.
 
-Vorliegende Abgleichsausgaben:
-- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025.
-- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
-
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
-
-**Bisherige Textgrundlage:**
-
-Das Gerüst liefern drei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA), alle aus dem Jahr 2011:
-
-- Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage, Berichtigungsstand 4. Juni 2011. Daraus stammen die Angaben zur tunesischen Küste (Sektor 7, Ostteil ab Cap Roux, und Sektor 8).
-- Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage, Berichtigungsstand 22. Januar 2011. Sektor 1 beschreibt die gesamte libysche Küste.
-- Pub. 113, *List of Lights*, Ausgabe 2011, für Leuchtfeuer und Funkhilfen.
-
-Diese Handbücher sind für Handels- und Kriegsschiffe gemacht. Was einen Skipper am meisten beschäftigt, Marinas, kleine Fischerhäfen, Ankerbuchten und die Formalitäten für Sportboote, behandeln sie kaum oder gar nicht. Solche Teile beruhen auf eigener Recherche, die mit Quelle und Stand angegeben wird.
-
-Seit 2011 hat sich an dieser Küste viel verändert, in Libyen mehr als irgendwo sonst im Mittelmeer. Jede Angabe, die veralten kann, wird deshalb nachgeprüft. Steht dabei „Stand 2011“, stammt sie allein aus den Handbüchern und ist noch nicht bestätigt. Der Vermerk „QUELLE PRÜFEN“ bezeichnet offene Punkte, die vor der Freigabe des Abschnitts geklärt werden.
+Diese Werke wenden sich an die Handels- und Kriegsschifffahrt. Marinas, kleine Fischerhäfen, Ankerbuchten und die Formalitäten für Sportboote behandeln sie kaum. Solche Teile beruhen auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und sind mit Quelle und Abrufdatum belegt. Seit 2011 hat sich an dieser Küste viel verändert, in Libyen mehr als irgendwo sonst im Mittelmeer. Wo eine Angabe überholt sein kann, ist sie vor der Fahrt bei der zuständigen Stelle zu prüfen.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

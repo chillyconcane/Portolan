@@ -1,0 +1,270 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 19
+  uebereinstimmend: 0
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 3
+  anderes_feuer: 0
+  nur_name: 16
+befunde:
+- id: fa-01
+  ort: ILE DE DJERBA / Djerba-Mellita, AVIATION LIGHT
+  nr: '21772'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Al.Fl.W.G. 10s
+    position: 33°52,4′N 10°47,1′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: ILE DE DJERBA / Djerba-Mellita, AVIATION LIGHT
+  nr: '21772'
+  abschnitt: sec-01-04-ortsnamen
+  liste:
+    kennung: Al.Fl.W.G. 10s
+    position: 33°52,4′N 10°47,1′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: ILE DE DJERBA / Djerba-Mellita, AVIATION LIGHT
+  nr: '21772'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Al.Fl.W.G. 10s
+    position: 33°52,4′N 10°47,1′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: ILE DE DJERBA / Djerba-Mellita, AVIATION LIGHT
+  nr: '21772'
+  abschnitt: sec-06-01-sicherheitslage
+  liste:
+    kennung: Al.Fl.W.G. 10s
+    position: 33°52,4′N 10°47,1′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: ILE DE DJERBA / Hawmat as Sug (Djerba), on wharf
+  nr: '21776'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Oc.(2)W. 7s
+    position: 33°53,2′N 10°51,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: ILE DE DJERBA / Hawmat as Sug (Djerba), on wharf
+  nr: '21776'
+  abschnitt: sec-01-04-ortsnamen
+  liste:
+    kennung: Oc.(2)W. 7s
+    position: 33°53,2′N 10°51,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: ILE DE DJERBA / Hawmat as Sug (Djerba), on wharf
+  nr: '21776'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Oc.(2)W. 7s
+    position: 33°53,2′N 10°51,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: ILE DE DJERBA / Hawmat as Sug (Djerba), on wharf
+  nr: '21776'
+  abschnitt: sec-06-01-sicherheitslage
+  liste:
+    kennung: Oc.(2)W. 7s
+    position: 33°53,2′N 10°51,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: QABIS (GABES) / N. jetty, head
+  nr: '21812'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Fl.G. 4s
+    position: 33°55,5′N 10°06,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1,1, 1,3, 1,4, 1,7, 2, 2,1 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-10
+  ort: QABIS (GABES) / S. jetty, head
+  nr: '21816'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Fl.R. 5s
+    position: 33°55,3′N 10°06,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1,1, 1,3, 1,4, 1,7, 2, 2,1 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-11
+  ort: QABIS (GABES) / Main light
+  nr: '21820'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Oc.(2+B)W. 12s
+    position: 33°53,6′N 10°06,8′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 20
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1,1, 1,3, 1,4, 1,7, 2, 2,1 m; Liste: Feuerhöhe 13 m, Bauwerk 11.0 m'
+- id: fa-12
+  ort: QABIS (GABES) / S. jetty, head
+  nr: '21822'
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  liste:
+    kennung: Fl.R. 5s
+    position: 33°53,7′N 10°07,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1,1, 1,3, 1,4, 1,7, 2, 2,1 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-13
+  ort: Hammamet / Port Yasmine Yacht Harbor, Hammamet
+  nr: '21976.51'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: L.Fl.(2)W. 15s
+    position: 36°22,3′N 10°32,8′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: null
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: Hammamet / Port Yasmine Yacht Harbor, Hammamet
+  nr: '21976.51'
+  abschnitt: sec-06-01-sicherheitslage
+  liste:
+    kennung: L.Fl.(2)W. 15s
+    position: 36°22,3′N 10°32,8′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: null
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: KELIBIA / S. jetty, head
+  nr: '21977'
+  abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
+  liste:
+    kennung: Fl.(2)W. 8s
+    position: 36°49,8′N 11°06,8′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-16
+  ort: KELIBIA / Spur
+  nr: '21978'
+  abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
+  liste:
+    kennung: Fl.G. 4s
+    position: 36°50,0′N 11°06,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-17
+  ort: KELIBIA / W. jetty, head
+  nr: '21979'
+  abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
+  liste:
+    kennung: Fl.R. 2s
+    position: 36°50,1′N 11°06,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-18
+  ort: Sidi Daoud, fishing harbor, N. jetty, head / Tunis
+  nr: '22032'
+  abschnitt: sec-04-04-hafenbehoerden-und-ukw
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 36°47,7′N 10°11,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: BANZART (BIZERTE) / Goulet, Quai Nord
+  nr: '22096'
+  abschnitt: sec-04-04-hafenbehoerden-und-ukw
+  liste:
+    kennung: Fl.G. 4s
+    position: 37°15,9′N 9°52,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
