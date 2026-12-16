@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-stintino
-  name: "Stintino"
-  kind: "Ort"
+  name: Stintino
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,22 +10,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-porto-torres
-  name: "Porto Torres"
-  kind: "Hafen"
+  name: Porto Torres
+  kind: Hafen
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 40.8370
+    lat: 40.837
     lon: 8.4013
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-castelsardo
-  name: "Castelsardo"
-  kind: "Ort"
+  name: Castelsardo
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -35,22 +34,15 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-isola-rossa
-  name: "Isola Rossa"
-  kind: "Insel"
+  name: Isola Rossa
+  kind: Insel
   sections:
   - sec-04-01-ueberblick
-  position:
-    lat: 42.3775
-    lon: 11.1302
-    accuracy: 1000
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-capo-testa
-  name: "Capo Testa"
-  kind: "Kap"
+  name: Capo Testa
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
   position:
@@ -59,4 +51,76 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-porto-ferro
+  name: Porto Ferro
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-dell-argentiera
+  name: Capo dell'Argentiera
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.73333
+    lon: 8.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.47, S. 291, PDF-S. 298: 40°44''N., 8°08''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-del-falcone
+  name: Capo del Falcone
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.96667
+    lon: 8.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.47, S. 291, PDF-S. 298: 40°58''N., 8°12''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-asinara
+  name: Asinara
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.11833
+    lon: 8.31833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8212, S. 6, PDF-S. -: 41° 07.1'' N, 8° 19.1'' E. Punktzweck: Feuer Punta della
+      Scorno, Nordspitze; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-tramontana
+  name: Punta Tramontana
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.88333
+    lon: 8.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.50, S. 293, PDF-S. 300: 40°53''N., 8°38''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-coghinas
+  name: Coghinas
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-punta-di-li-francesi
+  name: Punta di li Francesi
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-capo-di-monte-russu
+  name: Capo di Monte Russu
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick

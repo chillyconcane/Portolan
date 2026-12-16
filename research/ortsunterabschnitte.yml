@@ -1,0 +1,84 @@
+datum: '2026-12-16'
+quellcommit: 4874fdc413a3318ff7d80863f6b3f4b0be1c01fe
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-porto-ferro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
+  ueberschrift: Porto Ferro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-dell-argentiera
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
+  ueberschrift: Capo dell'Argentiera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-del-falcone
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
+  ueberschrift: Capo del Falcone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-asinara
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
+  ueberschrift: Asinara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stintino
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
+  ueberschrift: Stintino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-torres
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-torres/sections/01-ueberblick.md
+  ueberschrift: Porto Torres
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-tramontana
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-castelsardo/sections/01-ueberblick.md
+  ueberschrift: Punta Tramontana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castelsardo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-castelsardo/sections/01-ueberblick.md
+  ueberschrift: Castelsardo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-coghinas
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-castelsardo/sections/01-ueberblick.md
+  ueberschrift: Coghinas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-rossa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Isola Rossa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-li-francesi
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Punta di li Francesi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-monte-russu
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Capo di Monte Russu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-testa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Capo Testa
+  ebene: 3
+  bezug: ausgearbeitet
