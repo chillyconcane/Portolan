@@ -69,3 +69,12 @@ Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlosse
 - Beschreibung: Arbeitsstand „noch nicht initialisiert“ ersetzt.
 - Feuer-Prüfliste: Nr. 16996 Çanakkale Kalesi (Çimenlik) wird in 1.3 nur als Name genannt; keine Änderung nötig.
 - Offen: nichts aus dieser Nacharbeit.
+
+## Abschluss des 1. Laufs 16.12.2026
+
+Abgleich mit dem Stand der übrigen Serien (gezielter Abgleich wie bei den anderen Grundlagenbänden). Keine Abschnitte geschlossen.
+
+- Bewertung: kein neuer vollständiger 1. Lauf nötig. Alle 23 Abschnitte sind ausgearbeitet (#2289), gegen Pub. 132 (17. Aufl. 2026) und Pub. 140 (2025) abgeglichen (#2336, #2398), Vorwort und Feuer nach Pub. 113 (November 2025) nachgezogen (#2418).
+- Quellenreferate aus dem Lesetext genommen: 6.1 (Lotsenpflicht) und 7.2 (Sperr- und Übungsgebiete). Inhalt unverändert, Belege in den Recherche-Notizen.
+- Befunde: b-001 und b-008 erledigt, b-010 neu (Positionen nur in Worten, Sperrgebietsgrenzen nur nach Pub. 140). Offen bleiben b-002 bis b-007, b-009 und b-010; sie stehen als Nachlauf im INITIAL-Issue.
+- Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, Ausführlichkeit ohne Hinweis (Bandmedian 159 Wörter). Hinweis: `src-uab-deniz-turizmi-yonetmeligi` ohne Fassungsdatum (gehört zu b-004).
