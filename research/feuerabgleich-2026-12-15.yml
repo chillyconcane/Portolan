@@ -1,0 +1,181 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 11
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: ENTRANCE / Passe de l'Estaque, entrance to Marseille
+  nr: '6564'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.R.
+    position: 43°21,5′N 5°18,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung:
+  - Q R
+  - Fl(2) R 6s
+  - Q R
+  - Fl(2) R 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 50, 70 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-02
+  ort: ENTRANCE / Passe de l'Estaque, entrance to Marseille
+  nr: '6564'
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  liste:
+    kennung: Q.R.
+    position: 43°21,5′N 5°18,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: ENTRANCE / Fort St. Nicolas, Vieux Port, entrance, S. side
+  nr: '6644'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Iso.G. 4s
+    position: 43°17,6′N 5°21,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 1
+  text_kennung:
+  - Iso G 4s
+  - Fl G 5s
+  - Iso G 4s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 15, 20, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: Banc de Sourdaras, ENE. of Ile d'If
+  nr: '6656'
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 43°17,0′N 5°20,3′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Q(9) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-05
+  ort: Chateau d'If, S. approach to Marseille, E. point
+  nr: '6660'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 43°16,8′N 5°19,7′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 50, 70 m; Liste: Feuerhöhe 27 m, Bauwerk 17.1 m'
+- id: fa-06
+  ort: Chateau d'If, S. approach to Marseille, E. point
+  nr: '6660'
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 43°16,8′N 5°19,7′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: Ile Ratonneau
+  nr: '6668'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 12s
+    position: 43°16,8′N 5°17,2′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) G 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 2,5, 34 m; Liste: Feuerhöhe 34 m, Bauwerk 4.0 m'
+- id: fa-08
+  ort: Cap Caveaux, Ile Pomegues
+  nr: '6672'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Iso.W. 4s
+    position: 43°15,6′N 5°17,4′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 7
+  text_kennung:
+  - Iso W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 2,5, 28, 30 m; Liste: Feuerhöhe 28 m, Bauwerk 2.1 m'
+- id: fa-09
+  ort: Cassis, S. of Fort des Leques, entrance, W
+  nr: '6696'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°12,8′N 5°31,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 4s
+  - Oc(2) G 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 17 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-10
+  ort: Cassis, S. of Fort des Leques, entrance, W
+  nr: '6696'
+  abschnitt: sec-04-02-port-miou-und-heutige-liegenutzung
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°12,8′N 5°31,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-11
+  ort: Cassis, S. of Fort des Leques, entrance, W / Mole, head
+  nr: '6700'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Oc.(2)G. 6s
+    position: 43°12,8′N 5°32,0′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl R 4s
+  - Oc(2) G 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 17 m; Liste: Feuerhöhe 17 m, Bauwerk 17.1 m'

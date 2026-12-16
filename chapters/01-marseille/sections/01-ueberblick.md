@@ -1,22 +1,22 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: 'Marseille: getrennte Hafenräume'
+title: Marseille
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.1 Marseille: getrennte Hafenräume
+# 1.1 Marseille
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Marseille: getrennte Hafenräume.
+Der Abschnitt beschreibt den Hafen Marseille mit Wind, Sicht und Wasserstand, den Ansteuerungen, Nord- und Südeinfahrt, Vieux Port, den kleinen Häfen von L'Estaque, Lotsen, Verkehrsüberwachung, Gefahren, den Sonderregeln für Sportboote und den Feuern.
 
 ## Kurzbeschreibung
 
-Marseille: getrennte Hafenräume.
+Hafen hinter der Digue du Large, Mistral vor allem Oktober bis April, Morgennebel, kaum Gezeiten, tiefe Ansteuerung nördlich Ratonneau und Südweg zwischen If und Endoume, Nord- und Südeinfahrt, Vieux Port, Häfen von L'Estaque, Notre-Dame de la Garde, Lotsen, Pflichtzufahrtsweg, Verkehrsüberwachung auf UKW 12, Hindernisse, Wracks, Kabel, Löschflugzeuge, Sonderregeln der Préfecture maritime, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,8 +24,46 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln für Segler in der Hafenzufahrt). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.24, S. 169; 9.27, S. 170–178; Pub. 140 (2025, Stand 24.09.2026) Frankreich PDF-S. 280; Feuer Pub. 113 (Nov. 2025) Nr. 6572, 6624, 6628, 6636, 6644. Keine Freigabe.
+
 ## Manuskript
 
-Marseille liegt hinter einem langen System abgesetzter Wellenbrecher. Der Vieux Port ist vom ausgedehnten Handelshafen mit Fähr-, Container-, Kreuzfahrt- und Werftbecken zu unterscheiden. Südliche Ansteuerungen führen zwischen Château d’If und den Gefahren westlich Endoumes; die nördlich Ratonneaus beschriebene Außenroute ist tief. Notre-Dame de la Garde bildet die auffällige Stadtlandmarke. Mistral beeinträchtigt den Hafenbetrieb besonders zwischen Oktober und April; gute Sicht bei Nordwest ist kein Hinweis auf geringe Windlast.
+### Marseille
 
-Für die Zufahrten und die Ankerflächen von Marseille gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
+Der größte Hafen Frankreichs liegt hinter einem langen System abgesetzter Wellenbrecher, der Digue du Large. Er zieht sich 3,7 sm an der Küste entlang, besteht aus einer Reihe verbundener Becken und hat eine Nord- und eine Südeinfahrt; die Südeinfahrt hat 11 m, die Nordeinfahrt 20 m Wassertiefe. Die auffälligste Landmarke der Stadt ist die Kirche Notre-Dame de la Garde auf einem 143 m hohen Hügel.
+
+#### Wind, Sicht und Wasserstand
+
+Der häufigste Wind ist der Mistral, ein heftiger Nordwest, der von Oktober bis April am stärksten weht und zeitweise den Hafenbetrieb behindert. Er bringt klaren Himmel und einen deutlichen Temperatursturz. Bei Nordwest ist die Sicht sehr gut, bei Ostwind, oft mit Regen, nur mäßig. Im Sommer reicht bei Windstille zuweilen Morgennebel bis 2 sm seewärts; er löst sich meist bis zum späten Vormittag auf. Gezeiten spielen kaum eine Rolle; starker auflandiger Wind mit hoher See hebt den Wasserstand um bis zu 0,2 m.
+
+#### Ansteuerung
+
+Von Südwesten führt eine tiefe, freie Ansteuerung nördlich an der Île Ratonneau vorbei. Von Süden kann man auch zwischen der Île d'If und den Gefahren westlich der Pointe d'Endoume einlaufen. Ein Pflichtzufahrtsweg für die Handelsschifffahrt beginnt 3 sm westlich der Île de Planier und führt nach Nord und Nordost zum Nordende des Hafens; seine Grenzen zeigt die Seekarte.
+
+#### Verkehrsüberwachung und Lotsen
+
+In der Ansteuerung hört jedes Fahrzeug UKW-Kanal 12 der Verkehrsüberwachung Marseille Port Control mit. Wer den Zufahrtsweg queren will, ohne den Hafen anzulaufen, meldet sich bei der Zentrale. Lotsenpflicht gilt für Fahrzeuge über 70 m Länge und für Gefahrgut ab 50 m.
+
+#### Vieux Port
+
+Das alte Hafenbecken liegt dicht östlich der Südeinfahrt und dient vor allem Kleinfahrzeugen und Fischern.
+
+#### Gefahren
+
+Dicht nordwestlich des Nordendes der Digue du Large liegt ein Hindernis, das durch eine Leuchttonne bezeichnet ist. In der Ansteuerung liegen mehrere Wracks und wegen Seekabeln mehrere Ankerverbotsgebiete; einige kartierte Wracks wurden 2016 als geräumt gemeldet. Die Becken innerhalb der Digue du Large werden möglicherweise nicht mehr gebaggert und können flacher sein als kartiert; wer dort festmachen will, fragt vorher die Hafenbehörde. In der Rade de Marseille können Löschflugzeuge Wasser aufnehmen.
+
+#### Regeln für Sportboote
+
+In den Zufahrten und den Ankerflächen gelten Sonderregeln der Préfecture maritime. Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Digue Sainte-Marie, Südwestkopf VQ(2) R, Feuerhöhe 20 m, Tragweite 12 sm; Pointe de la Désirade (Le Pharo) Fl G 4s, Feuerhöhe 13 m, Tragweite 7 sm, sichtbar 003°–271°; Digue du Fort Saint-Jean, Kopf Oc(3) G 12s, Feuerhöhe 7 m, Tragweite 6 sm; Vieux Port, Fort Saint-Nicolas Iso G 4s, Feuerhöhe 8 m, Tragweite 1 sm; Digue extérieure, Nordkopf Fl G 5s, Feuerhöhe 15 m, Tragweite 17 sm.
+
+### Häfen von L'Estaque
+
+Im Nordteil des Golfs liegen Port de la Corbière, Port de la Lave, Port Abri und Port Saumaty. Sie dienen vor allem Schuten und Kleinfahrzeugen. Im Nordteil des Golfs kann auf 15 bis 20 m mit gutem Halt geankert werden; das Gebiet zeigt die Seekarte.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Port de la Lave, Außenmole, Kopf Fl R 4s, Feuerhöhe 11 m, Tragweite 4 sm; Passe de l'Estaque Q R, Feuerhöhe 11 m, Tragweite 3 sm; Digue de Saumaty, Kopf Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 8 sm.
