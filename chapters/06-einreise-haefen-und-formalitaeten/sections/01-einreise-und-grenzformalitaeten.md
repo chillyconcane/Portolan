@@ -25,6 +25,8 @@ Tourismusministerium, „Entry and Exit of Foreign Flagged Yachts“ (Abruf 13.1
 
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Lotsenpflicht nach Meerengendurchfahrt: Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, PDF-S. 757–760 (src-nga-pub140-2025). Befund `quellen-abgleich/q6-mar-ion.md`, V1.
 
+**Initialisierung 16.12.2026:** Quellenreferat aus dem Lesetext genommen (Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, `src-nga-pub140-2025`, bleibt Beleg). Inhalt unverändert. Keine Freigabe.
+
 ## Manuskript
 
 Ausländische Yachten müssen in die Türkei über einen Grenzhafen ein- und ausreisen. Die zuständige Stelle nennt als Grenzhäfen unter anderem Tekirdağ, İstanbul, Çanakkale, Bandırma, Gemlik, Mudanya und Derince. Ein Hafen, der als Grenzhafen geführt wird, ist deshalb noch keine Zusage, dass dort zu jeder Zeit abgefertigt wird.
@@ -33,6 +35,6 @@ Bei der Einreise wird die Yacht von den Zollbehörden im Pass des Eigentümers o
 
 Die Türkei ist nicht Mitglied der Europäischen Union. Schengen-, EU- und Zollregeln sind nicht ohne Weiteres übertragbar. Visum-, Zoll- und Gesundheitsbestimmungen richten sich nach Staatsangehörigkeit, Flagge und Reiseverlauf. Vor der Einreise sind die aktuellen Bestimmungen der zuständigen Stellen zu prüfen.
 
-Für Häfen im Marmarameer nennt das amerikanische Planungshandbuch Pub. 140 (Stand 2026) eine Lotsenpflicht für alle ausländischen Fahrzeuge, die nach der Durchfahrt durch eine der Meerengen einen Hafen anlaufen; in den einzelnen Häfen gilt sie meist ab 500 BRZ. Das Handbuch richtet sich an die Berufsschifffahrt. Ob und wie die Regel eine Yacht betrifft, ist vor dem Einlaufen mit der Hafenbehörde oder einem Agenten zu klären.
+In den Häfen des Marmarameers gilt für ausländische Fahrzeuge, die nach der Durchfahrt durch eine der Meerengen einen Hafen anlaufen, eine Lotsenpflicht; in den einzelnen Häfen meist ab 500 BRZ (Bruttoraumzahl, Stand 2026). Die Regel ist für die Berufsschifffahrt geschrieben. Ob und wie sie eine Yacht betrifft, ist vor dem Einlaufen mit der Hafenbehörde oder einem Agenten zu klären.
 
 Angaben ohne Gewähr.
