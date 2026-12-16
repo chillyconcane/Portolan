@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Blanes und Tordera
+      title: Malgrat, Tordera und Blanes
       path: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
     - id: sec-01-02-lloret-und-tossa
       public: false
-      title: Lloret und Tossa
+      title: Lloret de Mar und Tossa
       path: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
   - id: ch-02-sant-feliu-de-guixols-und-palamos
     public: true
@@ -102,7 +102,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Sant Feliu de Guíxols und Sant Pol
+      title: Sant Feliu de Guíxols bis Platja d’Aro
       path: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
     - id: sec-02-02-palamos
       public: false
@@ -116,11 +116,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Begur und die felsige Außenküste
+      title: Les Formigues, Cap de Sant Sebastià und Cap de Begur
       path: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
     - id: sec-03-02-lestartit-und-die-medes
       public: false
-      title: L’Estartit und die Medes
+      title: L’Estartit und die Illes Medes
       path: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
   - id: ch-04-der-golf-von-roses
     public: true
@@ -130,7 +130,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Golf von Roses und Montgrí-Küste
+      title: Golf de Roses und Empuriabrava
       path: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
     - id: sec-04-02-roses-hafen-und-reede
       public: false
@@ -148,7 +148,7 @@ structure:
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
     - id: sec-05-02-selva-llanca-colera-und-portbou
       public: false
-      title: Selva, Llançà, Colera und Portbou
+      title: El Port de la Selva, Llançà, Colera und Portbou
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
 public:
   show: true
