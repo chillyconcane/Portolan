@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Positano und Amalfi
+      title: Amalfiküste von Punta Campanella bis Maiori
       path: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
   - id: ch-02-salerno
     public: true
@@ -108,7 +108,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Agropoli und Castellabate
+      title: Paestum, Agropoli, Castellabate und Punta Licosa
       path: chapters/03-agropoli/sections/01-ueberblick.md
   - id: ch-04-acciaroli-und-casal-velino
     public: true
@@ -118,7 +118,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Acciaroli und Casal Velino
+      title: Agnone, Acciaroli, Casal Velino und Pisciotta
       path: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
   - id: ch-05-palinuro-und-marina-di-camerota
     public: true
@@ -128,7 +128,7 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Palinuro und die Südseite des Kaps
+      title: Capo Palinuro, Molpa und Marina di Camerota
       path: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
     - id: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
       public: false

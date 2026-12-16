@@ -1,0 +1,84 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Amalfiküste von Punta Campanella bis Maiori: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.41–13.44, S. 323, 324, PDF-S. 330, 331
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Amalfiküste von Punta Campanella bis Maiori: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9588, 9592, 9596
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Salerno und die nordöstliche Golfecke: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.45–13.47, S. 324–327, PDF-S. 331–334
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Salerno und die nordöstliche Golfecke: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9600, 9604, 9612, 9616, 9626, 9627
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Paestum, Agropoli, Castellabate und Punta Licosa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.48–13.50, S. 327, 328, PDF-S. 334, 335
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Paestum, Agropoli, Castellabate und Punta Licosa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9628, 9632, 9636
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Agnone, Acciaroli, Casal Velino und Pisciotta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.51–13.53, S. 328, PDF-S. 335
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Agnone, Acciaroli, Casal Velino und Pisciotta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9640, 9644, 9650, 9650.1
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Capo Palinuro, Molpa und Marina di Camerota: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.54–13.56, S. 328, 329, PDF-S. 335, 336
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Capo Palinuro, Molpa und Marina di Camerota: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9652, 9656
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Meeresschutzgebiet Infreschi und Masseta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.56, 13.57, S. 329, PDF-S. 336
+  certainty: likely
+  sections:
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+- id: bel-0012
+  src: src-nga-pub140-2025
+  claim: 'Meeresschutzgebiet Infreschi und Masseta: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
