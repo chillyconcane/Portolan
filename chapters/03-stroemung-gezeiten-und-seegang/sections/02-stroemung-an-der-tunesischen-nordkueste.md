@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strömung an der tunesischen Nordküste.
+Der Abschnitt beschreibt den Strom vor der tunesischen Nordküste.
 
 ## Kurzbeschreibung
 
-Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+Unbeständiger, windabhängiger Strom; westsetzender Strom bei La Galite und den Écueils des Sorelles; Strom im Kanal von Bizerte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sperr- und Gefahrengebiete vor Tunesien.
+Der Abschnitt nennt Sperr-, Gefahren- und Schutzgebiete vor Tunesien.
 
 ## Kurzbeschreibung
 
-Lage in Libyen und an der Grenze, Ölfelder und Terminals vor der Küste, militärische Sperrgebiete, Fischfarmen und Schutzgebiete.
+Les Fratelli, Bizerte, Karthago, Zembra, Gasleitungen bei Cap Bon, Kanal von Kerkennah, Ölplattformen; Schutzgebiete Zembra, La Galite, Kneiss, Kerkennah und Kuriat.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Metasätze entfernt; Regeln für Yachten in Schutzgebieten und weitere militärische Sperrgebiete als Befund offen. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
@@ -34,6 +36,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - **Kerkennah:** Quer über den Kanal von Kerkennah verläuft zwischen der Westspitze von Gharbi und dem Festland ein Gebiet, in dem Ankern und Fischen verboten sind.
 - **Ölplattformen:** Tazerka, Ashtart und Didon sind beleuchtete Förderanlagen mit Ladebojen vor der Ostküste.
 
-**Schutzgebiete.** Zembra und Zembretta sind seit 1973 Nationalpark und zugleich Biosphärenreservat, die Inselgruppe La Galite steht als Schutzgebiet von Bedeutung für das Mittelmeer (ASPIM) unter Schutz, die Îles Kneiss im Golf von Gabès sind Naturreservat, die Kerkennah-Inseln Ramsar-Gebiet. Um Zembra und Zembretta sowie um La Galite gilt nach einer Verordnung von 1995 ein Fischereiverbot im Umkreis von 1,5 sm; um die Große Kuriat-Insel ist Schleppnetzfischerei auf weniger als 50 m Tiefe verboten (RAC/SPA, 2019). Tunesien plant für Kneiss, La Galite, Kuriat sowie Zembra und Zembretta Meeres- und Küstenschutzgebiete; sobald dort ein Bewirtschaftungsplan gilt, kann das Betreten ganz untersagt werden (RAC/SPA, 2019; Webdo, 2017). Zembra war nach Presseberichten im Sommer 2025 für Besucher gesperrt; eine amtliche Bestätigung fehlt (allAfrica, 28.7.2025). Konkrete Fahr- und Ankerregeln für Yachten in diesen Gebieten sind nicht ermittelt.
-
-**Militärische Sperrgebiete** über die genannten hinaus sind nicht ermittelt.
+**Schutzgebiete.** Zembra und Zembretta sind seit 1973 Nationalpark und zugleich Biosphärenreservat, die Inselgruppe La Galite steht als Schutzgebiet von Bedeutung für das Mittelmeer (ASPIM) unter Schutz, die Îles Kneiss im Golf von Gabès sind Naturreservat, die Kerkennah-Inseln Ramsar-Gebiet. Um Zembra und Zembretta sowie um La Galite gilt nach einer Verordnung von 1995 ein Fischereiverbot im Umkreis von 1,5 sm; um die Große Kuriat-Insel ist Schleppnetzfischerei auf weniger als 50 m Tiefe verboten (RAC/SPA, 2019). Tunesien plant für Kneiss, La Galite, Kuriat sowie Zembra und Zembretta Meeres- und Küstenschutzgebiete; sobald dort ein Bewirtschaftungsplan gilt, kann das Betreten ganz untersagt werden (RAC/SPA, 2019; Webdo, 2017). Zembra war nach Presseberichten im Sommer 2025 für Besucher gesperrt (allAfrica, 28.7.2025).

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Der Abschnitt nennt die Besonderheiten von Strom, Gezeit und Wasserstand im Revier.
 
 ## Kurzbeschreibung
 
-Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+Ungewöhnlich hohe Gezeiten im Golf von Gabès; Wind und Schwall verändern Wasserstand und Strom vor libyschen Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

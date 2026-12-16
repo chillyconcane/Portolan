@@ -1,0 +1,25 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub140-2025
+  claim: 'Libyen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-03-libyen
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Sicherheitslage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-sicherheitslage
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Sperrgebiete vor Libyen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-02-sperrgebiete-vor-libyen
+- id: bel-0004
+  src: src-nga-pub140-2025
+  claim: 'Weitere Gefahren vor Libyen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-03-weitere-gefahren-vor-libyen

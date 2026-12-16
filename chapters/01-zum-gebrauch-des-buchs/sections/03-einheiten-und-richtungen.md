@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einheiten und Richtungen.
+Der Abschnitt legt Einheiten und Richtungsangaben fest.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Kurse und Peilungen, Wind- und Stromrichtung, Entfernungen, Tiefen, Höhen und Positionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

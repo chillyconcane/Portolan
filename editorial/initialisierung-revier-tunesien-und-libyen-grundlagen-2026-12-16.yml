@@ -1,0 +1,104 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-grundlagen-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: fakt
+  schweregrad: mittel
+  befund: Im Text genannte Quellen (Auswärtiges Amt, noonsite, IHO, ITU, REMPEC, IMRF, RAC/SPA, Webdo, allAfrica, Tunisie
+    Numérique, UN-Verzeichnis) stehen nicht im Quellenverzeichnis des Bandes.
+  richtung: Quellen mit Abrufdatum ins Quellenverzeichnis aufnehmen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-tunesische-nord-und-ostkueste
+  art: fakt
+  schweregrad: mittel
+  befund: Eine Windstatistik nach Monaten für die tunesische Küste fehlt.
+  richtung: Klimadaten des INM oder eine Pilot-Chart-Auswertung suchen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-04-ghibli-und-wuestenstaub
+  art: fakt
+  schweregrad: gering
+  befund: Häufigkeit des Ghibli nach Monaten und libysche Sand- und Sturmwarnungen für die Schifffahrt fehlen.
+  richtung: Quelle zu Häufigkeit und Warnwegen suchen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-03-gezeiten-in-tunesien
+  art: fakt
+  schweregrad: mittel
+  befund: Gezeitenwerte für Houmt Souk, Ajim und Zarzis und der Strom im Kanal von Ajim fehlen; Tabelle stammt aus älterer
+    Ausgabe.
+  richtung: Werte gegen Pub. 131 (2025) prüfen und ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-03-seekarten
+  art: fakt
+  schweregrad: mittel
+  befund: Aktuelle amtliche Papier- und elektronische Seekarten für Tunesien und Libyen (Maßstab, Ausgabe) fehlen.
+  richtung: Kartenkataloge (UKHO, SHOM, NGA) auswerten.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-04-hafenbehoerden-und-ukw
+  art: fakt
+  schweregrad: gering
+  befund: UKW-Arbeitskanäle der tunesischen Marinas fehlen; Meldeweg Tripolis stammt von 2010.
+  richtung: Marina-Seiten und OMMP auswerten.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
+  art: fakt
+  schweregrad: gering
+  befund: Küstenfunkstellen mit Wetterberichten auf UKW für Tunesien und Libyen fehlen.
+  richtung: ITU-Liste und Pub. 117 bzw. ALRS auswerten.
+  status: offen
+- id: b-008
+  abschnitt: sec-04-06-seenotrettung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zuständige Rettungsleitstelle für libysche Gewässer fehlt.
+  richtung: Libysches MRCC und SAR-Zone über IMO GISIS klären.
+  status: offen
+- id: b-009
+  abschnitt: sec-05-02-tunesien
+  art: fakt
+  schweregrad: wesentlich
+  befund: Amtliche Liste der Einklarierungshäfen Tunesiens, Regeln für Österreich und die Schweiz und Aufenthaltsdauer der
+    Yacht fehlen.
+  richtung: Zoll und Hafenbehörde Tunesiens sowie BMEIA und EDA auswerten.
+  status: offen
+- id: b-010
+  abschnitt: sec-05-03-libyen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Ob und wie eine Yacht heute legal nach Libyen einreisen kann, ist offen; Hinweise Österreichs und der Schweiz fehlen.
+  richtung: Behörden und aktuelle Seglerberichte prüfen.
+  status: offen
+- id: b-011
+  abschnitt: sec-05-04-ueberfuehrung-zwischen-tunesien-und-aegypten
+  art: fakt
+  schweregrad: mittel
+  befund: Breite der libyschen Hoheitsgewässer fehlt.
+  richtung: UN-DOALOS-Verzeichnis auswerten.
+  status: offen
+- id: b-012
+  abschnitt: sec-06-02-sperrgebiete-vor-libyen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Eckpunkte der Zonen A bis D stammen aus der Ausgabe 2011; Pub. 132 (2020, Stand 2024) nennt alle vier als Sperrgebiete.
+  richtung: Eckpunkte gegen Pub. 132 (2026) und Seekarte prüfen.
+  status: offen
+- id: b-013
+  abschnitt: sec-06-04-sperr-und-gefahrengebiete-vor-tunesien
+  art: fakt
+  schweregrad: mittel
+  befund: Regeln für Yachten in tunesischen Schutzgebieten und weitere militärische Sperrgebiete fehlen; Sperrung Zembra nur
+    nach Presseberichten.
+  richtung: Amtliche Quellen (APAL, Marine) suchen.
+  status: offen
+- id: b-014
+  abschnitt: sec-06-05-verkehrstrennungsgebiete
+  art: fakt
+  schweregrad: gering
+  befund: Lage der Verkehrstrennungsgebiete stammt aus der Ausgabe 2011.
+  richtung: Gegen Pub. 131 (2025) und IMO-Routeing prüfen.
+  status: offen
