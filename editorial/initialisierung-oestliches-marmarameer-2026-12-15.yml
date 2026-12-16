@@ -1,0 +1,61 @@
+bericht: editorial/initialisierung-oestliches-marmarameer-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-pendik
+  art: fakt
+  schweregrad: mittel
+  befund: 'B5-01: List of Lights Nr. 17296 „Pendik, breakwater, head“ mit 29°06,0′ E: Länge passt nicht zu Pendik; ebenso
+    Nr. 17288 (29°06,2′ E).'
+  richtung: Am Original-PDF und an der Seekarte prüfen (Nachlauf).
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'B5-02: Pub. 140 nennt Gebiet M-21 „Izmir Korfezi“, die Positionen liegen im Golf von İzmit.'
+  richtung: Im Text als irreführende Bezeichnung vermerkt.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-01-02-pendik
+  art: fakt
+  schweregrad: mittel
+  befund: 'B5-03: Platzzahlen und Längengrenzen der Marinas (1.2, 1.3, 3.2) weichen zwischen Verzeichnissen ab; Betreiberangaben
+    fehlen.'
+  richtung: Betreiberseiten (Nachlauf).
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-yalova
+  art: fakt
+  schweregrad: gering
+  befund: 'B5-04: Zuordnung der Molenfeuer Yalova (Samanlı) zur Setur Yalova Marina nicht geklärt.'
+  richtung: Seekarte (Nachlauf).
+  status: offen
+- id: b-005
+  abschnitt: sec-06-03-trilye-und-zeytinbagi
+  art: fakt
+  schweregrad: gering
+  befund: 'B5-05: Verhältnis Zeytinbağı – Trilye im Ortsregister nicht geklärt.'
+  richtung: OSM bzw. Seekarte (Nachlauf).
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-armutlu-und-fistikli
+  art: fakt
+  schweregrad: mittel
+  befund: 'B5-06: Hafen- und Ankerplatzangaben in 4.2, 4.3, 5.2, 5.3 und 7.2 beruhen nur auf Navily (Evidenz C); Tiefen, Betreiber,
+    Feuer fehlen. Dieselben Abschnitte meldet die Ausführlichkeits-Vorprüfung als kurz.'
+  richtung: Amtliche bzw. Betreiberquellen im Nachlauf; Strecken nur mit Belegen (Strukturlektorat).
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 'B5-07: Positionen geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate); 14 von 35 Orten ohne Position.'
+  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
+  status: offen
+- id: b-008
+  abschnitt: sec-05-02-gemlik-und-kursunlu
+  art: fakt
+  schweregrad: gering
+  befund: Anleger Roda, Fl(3)Y 10s bei 40°24,8′ N 29°04,5′ E, steht nicht in Pub. 113 (November 2025).
+  richtung: An der Seekarte bzw. bei der Kıyı Emniyeti prüfen (Nachlauf).
+  status: offen

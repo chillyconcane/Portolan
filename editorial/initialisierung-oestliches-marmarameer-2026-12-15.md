@@ -47,3 +47,13 @@ Quelle: NGA Pub. 113, List of Lights, November 2025. Keine Abschnitte geschlosse
 - Feuer nach Pub. 113 (November 2025) berichtigt: Hayırsızada (17286, 17 m, 10 sm), Aydınbey Südkopf (17295, Lage, 8 sm), Tuzla Körfezi Wellenbrecher (17287, Fl(2)W 6s, 12 m, 8 sm), Gemlik Kai (17220, F.R, 12 m), Tuzla Burnu im Golf von Gemlik (17216, Breite, 12 sm), Çınarcık (17238, F.G, 9 m, 3 sm), Yalova Molen (17240/17244, 8 sm).
 - Ohne Änderung: Tuzla Außenhafen (17289) stimmt; Treffer Tuzla Burnu (17216) in 1.1/1.3 ist eine Namensverwechslung mit Tuzla bei Istanbul.
 - Offen: Anleger Roda Fl(3)Y 10s (40°24,8′ N 29°04,5′ E, 5.2) steht nicht in Pub. 113. 1.3 „Ankerplätze in der Bucht“ bleibt `###` ohne Ortseintrag.
+
+## Abschluss des 1. Laufs 16.12.2026
+
+Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
+
+- Befundtabelle B5-01 bis B5-07 als `editorial/initialisierung-oestliches-marmarameer-2026-12-15.yml` (b-001 bis b-007) übernommen; b-002 im Text erledigt. Neu b-008: Anleger Roda (5.2) steht nicht in Pub. 113.
+- 1.3: „Ankerplätze in der Bucht“ ist ein Thema am Ort Tuzla; Überschrift auf `####`.
+- Ausführlichkeit (Vorprüfung): 4.2, 4.3, 5.2, 5.3, 6.2, 7.2 kurz (vgl. b-006); Prüfung im Strukturlektorat.
+- Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
+- Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
