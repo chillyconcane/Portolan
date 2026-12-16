@@ -1,0 +1,140 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Ensenada de Ceuta, Smir und Kabila: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.1, S. 95; 5.3, S. 96
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Ensenada de Ceuta, Smir und Kabila: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22838
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'M’diq und Cabo Negro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.4, S. 96; 5.5, S. 96
+  certainty: likely
+  sections:
+  - sec-01-02-mdiq-und-cabo-negro
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'M’diq und Cabo Negro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22832, 22836
+  certainty: confirmed
+  sections:
+  - sec-01-02-mdiq-und-cabo-negro
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Mazari, Oued Laou und Banco Cotelle: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.6, S. 96; 5.7, S. 97
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Mazari, Oued Laou und Banco Cotelle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22822
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Pescadores, Cala Iris und Cap Baba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.1, S. 95; 5.7, S. 97; 5.8, S. 97
+  certainty: likely
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Pescadores, Cala Iris und Cap Baba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22816, 22820
+  certainty: confirmed
+  sections:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Bucht und Hafen Al Hoceïma: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.9, S. 97–98; 5.10, S. 98
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht und Hafen Al Hoceïma: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22788, 22792, 22796, 22800, 22804, 22808, 22812
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Ankerplätze, Sportbootzone und Küste bis Punta Negri: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.10, S. 99; 5.11, S. 99
+  certainty: likely
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Ankerplätze, Sportbootzone und Küste bis Punta Negri: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22784
+  certainty: confirmed
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+- id: bel-0013
+  src: src-anp-hoceima-west
+  claim: 'Ankerplätze, Sportbootzone und Küste bis Punta Negri: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-reeden-und-sportbootbereich
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Cap des Trois Fourches und Cala Tramontana: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.12, S. 99–100
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Cap des Trois Fourches und Cala Tramontana: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22768, 22772, 22776
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Melilla und Nador: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.13, S. 100–101; 5.14, S. 101–102
+  certainty: likely
+  sections:
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Melilla und Nador: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22736, 22740, 22742, 22744, 22748, 22749, 22752, 22754, 22756, 22760
+  certainty: confirmed
+  sections:
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+- id: bel-0018
+  src: src-nga-pub131-2025
+  claim: 'Chafarinas und Ras el Ma: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.2, S. 95–96; 5.15, S. 102
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Chafarinas und Ras el Ma: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22720, 22721, 22722, 22724, 22728, 22732
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0020
+  src: src-nga-pub131-2025
+  claim: 'Moulouya und Saïdia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 5.15, S. 102–103
+  certainty: likely
+  sections:
+  - sec-05-02-moulouya-und-saidia

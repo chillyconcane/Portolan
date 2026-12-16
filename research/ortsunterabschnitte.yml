@@ -1,0 +1,198 @@
+datum: '2026-12-15'
+quellcommit: bac4a7911d3f0ddc00753dad8ea41d23cb606c47
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-marokkanische-mittelmeerkueste
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/01-ueberblick.md
+  ueberschrift: Marokkanische Mittelmeerküste
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-de-ceuta
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/01-ueberblick.md
+  ueberschrift: Ensenada de Ceuta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-smir
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/01-ueberblick.md
+  ueberschrift: Marina Smir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kabila
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/01-ueberblick.md
+  ueberschrift: Marina Kabila
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-m-diq
+  abschnitt: sec-01-02-mdiq-und-cabo-negro
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/02-mdiq-und-cabo-negro.md
+  ueberschrift: M’diq
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabo-negro
+  abschnitt: sec-01-02-mdiq-und-cabo-negro
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/02-mdiq-und-cabo-negro.md
+  ueberschrift: Cabo Negro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ensenada-de-tamerabel
+  abschnitt: sec-01-02-mdiq-und-cabo-negro
+  pfad: chapters/01-marina-smir-kabila-und-mdiq/sections/02-mdiq-und-cabo-negro.md
+  ueberschrift: Ensenada de Tamerabel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-mazari
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Cap Mazari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oued-laou
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Oued Laou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banco-cotelle
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Punta Targa und Banco Cotelle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-jagerschmidt
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Punta Jagerschmidt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pescadores
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
+  ueberschrift: Pointe des Pêcheurs
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-iris
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
+  ueberschrift: Isle Iris
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-penon-de-velez-de-la-gomera
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
+  ueberschrift: Peñón de Vélez de la Gomera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-baba
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
+  ueberschrift: Cap Baba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-khalou-und-pointe-boussikour
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  pfad: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
+  ueberschrift: Pointe Khalou und Pointe Boussikour
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-morro-nuevo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Morro Nuevo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-al-hoceima
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Bucht von Al Hoceïma
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-hoceima
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-hoceima/sections/01-ueberblick.md
+  ueberschrift: Al Hoceïma
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cabo-quilates
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  pfad: chapters/03-al-hoceima/sections/02-reeden-und-sportbootbereich.md
+  ueberschrift: Cabo Quilates
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-afraou
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  pfad: chapters/03-al-hoceima/sections/02-reeden-und-sportbootbereich.md
+  ueberschrift: Pointe Afraou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-betoya-und-punta-negri
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  pfad: chapters/03-al-hoceima/sections/02-reeden-und-sportbootbereich.md
+  ueberschrift: Punta Betoya und Punta Negri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-tramontana
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-melilla-und-nador/sections/01-ueberblick.md
+  ueberschrift: Cala Tramontana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trois-fourches
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-melilla-und-nador/sections/01-ueberblick.md
+  ueberschrift: Cap des Trois Fourches
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-los-farallones
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-melilla-und-nador/sections/01-ueberblick.md
+  ueberschrift: Los Farallones
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-melilla
+  abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  pfad: chapters/04-melilla-und-nador/sections/02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen.md
+  ueberschrift: Melilla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nador
+  abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  pfad: chapters/04-melilla-und-nador/sections/02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen.md
+  ueberschrift: Nador
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-restinga-de-tofino-und-punta-quiviana
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-islas-chafarinas-und-saidia/sections/01-ueberblick.md
+  ueberschrift: Restinga de Tofino und Punta Quiviana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-el-ma
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-islas-chafarinas-und-saidia/sections/01-ueberblick.md
+  ueberschrift: Cap de l'Eau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-islas-chafarinas
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-islas-chafarinas-und-saidia/sections/01-ueberblick.md
+  ueberschrift: Islas Chafarinas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-moulouya
+  abschnitt: sec-05-02-moulouya-und-saidia
+  pfad: chapters/05-islas-chafarinas-und-saidia/sections/02-moulouya-und-saidia.md
+  ueberschrift: Oued Moulouya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-saidia
+  abschnitt: sec-05-02-moulouya-und-saidia
+  pfad: chapters/05-islas-chafarinas-und-saidia/sections/02-moulouya-und-saidia.md
+  ueberschrift: Saïdia
+  ebene: 3
+  bezug: ausgearbeitet

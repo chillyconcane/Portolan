@@ -1,0 +1,48 @@
+bericht: editorial/initialisierung-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Pub. 113 (Nov. 2025): Nr. 22722 unter Ghazaouet, nach Position Ras Kebdana; Nr. 22820 als Jebha, nach Position
+    Pointe des Pêcheurs. Feuer Martil und Hafen Cala Iris (in Pub. 131 genannt) fehlen in Pub. 113. Werkzeug-Feuerabgleich
+    ohne Treffer (0 geprüft), Feuer von Hand übernommen.'
+  richtung: Feuer gegen amtliche marokkanische und spanische Liste prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Marina Smir und Marina Kabila: Liegeplätze, Einklarierung und Verfahren mit der Marine nur aus Pub. 131 (gemeldete
+    Tiefen 3 m bzw. 2,5 m).'
+  richtung: 'Nachlauf: Marinaseiten und Einklarierungsregeln lesen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  art: fakt
+  schweregrad: gering
+  befund: 'Sportbootzone Al Hoceïma: Pressemitteilung der ANP ohne Datum; Tiefen, Funk und Gastbedingungen fehlen.'
+  richtung: 'Nachlauf: ANP- oder Hafenseite lesen.'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  art: fakt
+  schweregrad: gering
+  befund: Yachthafen Melilla (Puerto Noray) und Sportbootliegeplätze Nador nicht in Pub. 131.
+  richtung: 'Nachlauf: Hafenseiten lesen.'
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Islas Chafarinas: Zulässigkeit von Annäherung, Ankern und Landgang für Yachten in Pub. 131 nicht beschrieben; mögliche
+    militärische oder Schutzgebietsbeschränkungen nicht geprüft.'
+  richtung: 'Nachlauf: Regeln für Annäherung, Ankern und Landgang prüfen.'
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-moulouya-und-saidia
+  art: fakt
+  schweregrad: gering
+  befund: Marina Saïdia und Ras Kebdana für Yachten nicht in Pub. 131 beschrieben; 7 Orte ohne Position.
+  richtung: 'Nachlauf: Marinaseiten lesen; Positionen ergänzen.'
+  status: offen
