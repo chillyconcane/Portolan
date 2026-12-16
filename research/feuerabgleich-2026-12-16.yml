@@ -1,0 +1,120 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 7
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 1
+  ohne_kennung: 2
+  anderes_feuer: 0
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: MAKRONISOU / Makronisos, Akra Angalistros
+  nr: '15608'
+  abschnitt: sec-01-02-kea-strasse-und-strom
+  liste:
+    kennung: Fl.(2)W. 14s
+    position: 37°38,7′N 24°06,3′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 4.3
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 14s
+  - Fl(2) W 14s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 32 m; Liste: Feuerhöhe 32 m, Bauwerk 4.3 m'
+- id: fa-02
+  ort: NISOS SIFNOS / Akra Kokkala
+  nr: '15776'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°59,9′N 24°39,3′E
+    feuerhoehe_m: 47
+    bauwerkshoehe_m: 6.7
+    tragweite_sm: 9
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl G 1.5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 31, 47, 8 m; Liste: Feuerhöhe 47 m, Bauwerk 6.7 m'
+- id: fa-03
+  ort: NISOS SIFNOS / Mole, head
+  nr: '15789.1'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°55,8′N 24°44,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 1, 100, 694 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-04
+  ort: NISOS MILOS / Nisis Paximadhi, N. Milos, off SW. point
+  nr: '15888'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°37,8′N 24°19,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3,7, 751 m; Liste: Feuerhöhe 26 m, Bauwerk 4.0 m'
+- id: fa-05
+  ort: NISOS MILOS / Nisis Paximadhi, N. Milos, off SW. point
+  nr: '15888'
+  abschnitt: sec-05-02-suedkueste-kimolos-und-polyaigos
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°37,8′N 24°19,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 11, 12, 2, 200, 3,7, 6, 70 m; Liste: Feuerhöhe 26 m, Bauwerk 4.0 m'
+- id: fa-06
+  ort: Nisos Kimolos, S
+  nr: '15926'
+  abschnitt: sec-05-02-suedkueste-kimolos-und-polyaigos
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 36°46,4′N 24°34,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - LFl W 15s
+  - Fl G 5s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 11, 12, 200, 345, 370, 6 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-07
+  ort: Nisos Folegandros
+  nr: '15932'
+  abschnitt: sec-05-02-suedkueste-kimolos-und-polyaigos
+  liste:
+    kennung: Fl.(3)W. 30s
+    position: 36°38,0′N 24°51,6′E
+    feuerhoehe_m: 70
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 17
+  text_kennung: null
+  status: nur_name
+  hinweis: null

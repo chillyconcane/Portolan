@@ -1,0 +1,118 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Kea: Agios Nikolaos und Korissia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15624, 15628, 15632, 15636
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Kea: Agios Nikolaos und Korissia: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Kea-Straße und Strom: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15608
+  certainty: confirmed
+  sections:
+  - sec-01-02-kea-strasse-und-strom
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Kea-Straße und Strom: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-kea-strasse-und-strom
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Kythnos: Merichas und Apokrousi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15640, 15642, 15644
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Kythnos: Merichas und Apokrousi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Loutra und Agios Stefanos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15648, 15652, 15653
+  certainty: confirmed
+  sections:
+  - sec-02-02-loutra-und-agios-stefanos
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Loutra und Agios Stefanos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-loutra-und-agios-stefanos
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Serifos: Livadi und Koutalas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15760, 15764, 15768, 15769
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Serifos: Livadi und Koutalas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Sifnos: Vathi und Kamares: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15772, 15776, 15784, 15788
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Sifnos: Vathi und Kamares: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Faros und Platy Gialos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15789, 15789.1
+  certainty: confirmed
+  sections:
+  - sec-04-02-faros-und-platy-gialos
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Faros und Platy Gialos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-faros-und-platy-gialos
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Milos: große Bucht und Adamas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15896, 15900, 15904, 15906, 15908
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Milos: große Bucht und Adamas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Südküste, Kimolos und Polyaigos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15888, 15892, 15912, 15916, 15920, 15924, 15926, 15928
+  certainty: confirmed
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Südküste, Kimolos und Polyaigos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos

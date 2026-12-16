@@ -1,43 +1,56 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-kea-strasse
-  name: "Kea-Straße"
-  kind: "Ort"
+  name: Kea-Straße
+  kind: Ort
   sections:
   - sec-01-02-kea-strasse-und-strom
   - sec-01-01-ueberblick
+  position:
+    lat: 37.667
+    lon: 24.250
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Mitte der Kea-Straße nach Seehandbuch (37°40′N 24°15′E), genähert."
 - id: pl-kythnos
-  name: "Kythnos"
-  kind: "Ort"
+  name: Kythnos
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 37.3912
-    lon: 24.4260
+    lon: 24.426
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-loutra
-  name: "Loutra"
-  kind: "Ort"
+  name: Loutra
+  kind: Ort
   sections:
   - sec-02-02-loutra-und-agios-stefanos
   position:
-    lat: 37.4420
+    lat: 37.442
     lon: 24.4249
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-agios-stefanos
-  name: "Agios Stefanos"
-  kind: "Ort"
+  name: Agios Stefanos
+  kind: Ort
   sections:
   - sec-02-02-loutra-und-agios-stefanos
+  position:
+    lat: 37.330
+    lon: 24.430
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Agios Stefanos, Südostseite Kythnos, genähert; im Nachlauf prüfen."
 - id: pl-serifos
-  name: "Serifos"
-  kind: "Ort"
+  name: Serifos
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -46,10 +59,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sifnos
-  name: "Sifnos"
-  kind: "Ort"
+  name: Sifnos
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -58,10 +71,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-faros
-  name: "Faros"
-  kind: "Ort"
+  name: Faros
+  kind: Ort
   sections:
   - sec-04-02-faros-und-platy-gialos
   position:
@@ -70,22 +83,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-platy-gialos
-  name: "Platy Gialos"
-  kind: "Ort"
+  name: Platy Gialos
+  kind: Ort
   sections:
   - sec-04-02-faros-und-platy-gialos
   position:
-    lat: 37.1983
-    lon: 24.5054
-    accuracy: 500
+    lat: 36.930
+    lon: 24.733
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Hafen Platy Gialos nach Molenfeuern Pub. 113 (Nov. 2025)."
 - id: pl-milos
-  name: "Milos"
-  kind: "Ort"
+  name: Milos
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -94,10 +107,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kimolos
-  name: "Kimolos"
-  kind: "Ort"
+  name: Kimolos
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-suedkueste-kimolos-und-polyaigos
@@ -107,10 +120,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-polyaigos
-  name: "Polyaigos"
-  kind: "Ort"
+  name: Polyaigos
+  kind: Ort
   sections:
   - sec-05-02-suedkueste-kimolos-und-polyaigos
   position:
@@ -119,4 +132,270 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-kea
+  name: Kea
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.633
+    lon: 24.333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Inselmitte nach Seehandbuch (37°38′N 24°20′E)."
+- id: pl-agios-nikolaos
+  name: Agios Nikolaos
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.670
+    lon: 24.315
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Kap Agios Nikolaos, Pub. 113 (Nov. 2025)."
+- id: pl-korissia
+  name: Korissia
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.663
+    lon: 24.315
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pierfeuer Livadi/Korissia, Pub. 113 (Nov. 2025)."
+- id: pl-kythnos-strasse
+  name: Kythnos-Straße
+  kind: Meerenge
+  sections:
+  - sec-01-02-kea-strasse-und-strom
+  position:
+    lat: 37.500
+    lon: 24.367
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Mitte der Kythnos-Straße nach Seehandbuch (37°30′N 24°22′E)."
+- id: pl-merichas
+  name: Merichas
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.390
+    lon: 24.395
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Merichas, Pub. 113 (Nov. 2025)."
+- id: pl-apokrousi
+  name: Apokrousi
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.417
+    lon: 24.400
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Buchtmitte nach Seehandbuch (37°25′N 24°24′E), genähert."
+- id: pl-kap-kefalos
+  name: Kap Kefalos
+  kind: Kap
+  sections:
+  - sec-02-02-loutra-und-agios-stefanos
+  position:
+    lat: 37.48333
+    lon: 24.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.11, S. 223, PDF-S. 216: 37°29''N., 24°26''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-koutalas
+  name: Koutalas
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.135
+    lon: 24.455
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Koutalas, genähert; im Nachlauf prüfen."
+- id: pl-livadi
+  name: Livadi
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.143
+    lon: 24.517
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pierfeuer Livadi (Serifos), Pub. 113 (Nov. 2025)."
+- id: pl-piperi
+  name: Piperi
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.3
+    lon: 24.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.9, S. 223, PDF-S. 216: 37°18''N., 24°32''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-vathi
+  name: Vathi
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.927
+    lon: 24.690
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Vathi bei Feuer Kap Maistros, genähert."
+- id: pl-kamares
+  name: Kamares
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.990
+    lon: 24.675
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Hafenfeuer Kamares, Pub. 113 (Nov. 2025)."
+- id: pl-kitriani
+  name: Kitriani
+  kind: Insel
+  sections:
+  - sec-04-02-faros-und-platy-gialos
+  position:
+    lat: 36.900
+    lon: 24.730
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Inselchen Kitriani, genähert; im Nachlauf prüfen."
+- id: pl-antimilos
+  name: Antimilos
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.800
+    lon: 24.233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Inselmitte nach Seehandbuch (36°48′N 24°14′E)."
+- id: pl-bucht-von-milos
+  name: Bucht von Milos
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.717
+    lon: 24.433
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Buchtmitte nach Seehandbuch (36°43′N 24°26′E)."
+- id: pl-adamas
+  name: Adamas
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.725
+    lon: 24.448
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Molenfeuer Marina Adamas, Pub. 113 (Nov. 2025)."
+- id: pl-paximadi
+  name: Paximadi
+  kind: Insel
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.630
+    lon: 24.317
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Paximadi, Pub. 113 (Nov. 2025)."
+- id: pl-provatas
+  name: Provatas
+  kind: Bucht
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.665
+    lon: 24.380
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht Provatas, genähert; im Nachlauf prüfen."
+- id: pl-kap-stili
+  name: Kap Stili
+  kind: Kap
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.667
+    lon: 24.517
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Kapposition nach Seehandbuch (36°40′N 24°31′E)."
+- id: pl-voudia
+  name: Voudia
+  kind: Bucht
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.750
+    lon: 24.533
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Stegfeuer Voudia, Pub. 113 (Nov. 2025)."
+- id: pl-pelekouda
+  name: Pelekouda
+  kind: Kap
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.768
+    lon: 24.528
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Kap Pelekouda, Pub. 113 (Nov. 2025)."
+- id: pl-milos-kimolos-strasse
+  name: Milos-Kimolos-Straße
+  kind: Meerenge
+  sections:
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  position:
+    lat: 36.767
+    lon: 24.540
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Mitte der Straße nach Seehandbuch (36°46′N 24°32′E), genähert."
