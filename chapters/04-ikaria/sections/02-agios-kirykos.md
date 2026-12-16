@@ -12,24 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Agios Kirykos.
+Die Bucht und den Hafen von Agios Kirykos mit Landmarke, Mole, Ankerplatz, Feuer und Behörde beschreiben.
 
 ## Kurzbeschreibung
 
-Agios Kirykos.
+Bucht 6 sm südwestlich von Kap Drapano; Kirche mit blauer Kuppel als Landmarke; Mole 300 m mit Fährliegeplatz auf 6 bis 7 m; Ankern auf 7 bis 9 m, offen zwischen Nordost und Südost.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.26–18.27,19.2–19.4; gedruckte S.273,279–280, PDF-S.259,263–264.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 18.27, S. 273 (PDF-S. 259) stimmt; 3 von 3 Zahlenangaben bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Lage 6 sm südwestlich von Kap Drapano, Dorf, Mole „quayed“ (bisher „befestigter Molenkörper“), Fährliegeplatz. Namensform: Quelle „Ayios Kirikos“, Feuerliste „Limin Kirikou“, Küstenwache „Αγίου Κηρύκου“. Ausgabe 2011, Abschn. 18.25, S. 216: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 20070, S. 315; Angaben im Text unverändert. Amtliche Zweitquelle: Küstenwache, Verzeichnis der Hafenbehörden (Hafenstation Agios Kirykos, direkt gelesen). Ergänzend: my-sea.com und ports.marinelink.com (Suchauszüge): heftige Böen in den Hafen bei Nordwind, Nordmole oft von Ausflugsbooten und kleinen Fähren belegt, ein Hafenteil als Bootshafen genutzt; nur Hinweis, nicht übernommen. Offen: heutige Anlage für Yachten (Bootshafen) amtlich (#556). Webquellen am 05.12.2026 abgerufen. Abschnitt nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.27, S. 271. Feuer Pub. 113 (Nov. 2025) Nr. 20070. Heutige Anlage für Yachten amtlich offen (#556, Befund). Keine Freigabe.
 
 ## Manuskript
 
-Die Bucht von Agios Kirykos schneidet 6 sm südwestlich von Kap Drapano in die Südseite Ikarias ein. Am Ufer steht das Dorf mit einer auffälligen, blau gekuppelten Kirche, die als Landmarke dient.
+### Agios Kirykos
 
-Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6–7 m Wassertiefe und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7–9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist.
+Die Bucht von Agios Kirykos (37°37′N 26°18′E) schneidet 6 sm südwestlich von Kap Drapano in die Südseite Ikarias ein. Am Ufer steht das Dorf mit einer auffälligen, blau gekuppelten Kirche, die als Landmarke dient.
 
-Zuständig ist nach dem Verzeichnis der Küstenwache die Hafenstation Agios Kirykos (Λιμενικός Σταθμός Αγίου Κηρύκου).
+Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6 bis 7 m und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7 bis 9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist. Der Molenkopf zeigt Fl R 3s, 9 m, 4 sm (Stand 2025). Liegeplätze für Yachten sind hier noch nicht beschrieben.
 
-Die Feuerliste (Ausgabe 2025) führt den Molenkopf mit Fl.R. 3s, 9 m und 4 sm.
+Zuständig ist die Hafenstation Agios Kirykos.

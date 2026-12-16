@@ -1,0 +1,222 @@
+datum: '2026-12-15'
+quellcommit: ec1c92b4ba01e7a7d031b64c44c5b937219aaca0
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-bucht-von-vathy
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-vathy/sections/01-ueberblick.md
+  ueberschrift: Bucht von Vathy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vathy
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-vathy/sections/01-ueberblick.md
+  ueberschrift: Vathy
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kokkari
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-vathy/sections/01-ueberblick.md
+  ueberschrift: Kokkari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-prason
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-vathy/sections/01-ueberblick.md
+  ueberschrift: Kap Prason
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prasonisi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-vathy/sections/01-ueberblick.md
+  ueberschrift: Prasonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-gatos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Kap Gatos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-fonias
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Kap Fonias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-asprokavos
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Kap Asprokavos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pythagorio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Pythagorio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-samos-strasse
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Samos-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baytak-adasi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Baytak Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tavsan-adasi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pythagorio/sections/01-ueberblick.md
+  ueberschrift: Tavşan Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karlovasi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/01-ueberblick.md
+  ueberschrift: Karlovasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-pangosi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/01-ueberblick.md
+  ueberschrift: Kap Pangosi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kerkis
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
+  ueberschrift: Kerkis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karvounis
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
+  ueberschrift: Karvounis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-agios-dominikos
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
+  ueberschrift: Kap Agios Dominikos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-marathokampos
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
+  ueberschrift: Bucht von Marathokampos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marathokampos
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  pfad: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
+  ueberschrift: Marathokampos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ikaria
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ikaria/sections/01-ueberblick.md
+  ueberschrift: Ikaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-drapano
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ikaria/sections/01-ueberblick.md
+  ueberschrift: Kap Drapano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-papas
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ikaria/sections/01-ueberblick.md
+  ueberschrift: Kap Papas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-armenistis
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ikaria/sections/01-ueberblick.md
+  ueberschrift: Kap Armenistis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-evdilos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ikaria/sections/01-ueberblick.md
+  ueberschrift: Evdilos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-kirykos
+  abschnitt: sec-04-02-agios-kirykos
+  pfad: chapters/04-ikaria/sections/02-agios-kirykos.md
+  ueberschrift: Agios Kirykos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fourni-inseln
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Fourni-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stenon-fournon
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Stenon Fournon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fourni
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Fourni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-alonaki
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Kap Alonaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chrysomilia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Chrysomilia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thymaina
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Thymaina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-trachili
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Kap Trachili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alatonisi
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-fourni/sections/01-ueberblick.md
+  ueberschrift: Alatonisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-korseon
+  abschnitt: sec-05-02-korseon-und-enger-innerer-weg
+  pfad: chapters/05-fourni/sections/02-korseon-und-enger-innerer-weg.md
+  ueberschrift: Korseon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-sbistokamiyos
+  abschnitt: sec-05-02-korseon-und-enger-innerer-weg
+  pfad: chapters/05-fourni/sections/02-korseon-und-enger-innerer-weg.md
+  ueberschrift: Kap Sbistokamiyos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-poros-fournon
+  abschnitt: sec-05-02-korseon-und-enger-innerer-weg
+  pfad: chapters/05-fourni/sections/02-korseon-und-enger-innerer-weg.md
+  ueberschrift: Poros Fournon
+  ebene: 3
+  bezug: ausgearbeitet

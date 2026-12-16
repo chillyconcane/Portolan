@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
-# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Meerengen und Berge.
 places:
 - id: pl-samos
   name: Samos
@@ -19,7 +17,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bucht-von-vathy
   name: Bucht von Vathy
   aliases:
@@ -28,6 +26,13 @@ places:
   short: Großer Einschnitt am Ostende der Nordküste von Samos.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.75
+    lon: 26.9667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 19.3, Minutenangabe"
 - id: pl-vathy
   name: Vathy
   aliases:
@@ -76,7 +81,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-prason
   name: Kap Prason
   aliases:
@@ -106,7 +111,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-gatos
   name: Kap Gatos
   aliases:
@@ -145,6 +150,13 @@ places:
   short: Kap mit vorgelagerten Gefahren bis 0,7 sm.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 26.89
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "4,3 sm SW von Kap Fonias nach NGA Pub. 132 (2026) Abschn. 19.3, genähert"
 - id: pl-pythagorio
   name: Pythagorio
   aliases:
@@ -171,6 +183,13 @@ places:
   short: Meerenge zwischen Samos und dem Samsun Dağı.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.6833
+    lon: 27.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 19.4, Minutenangabe"
 - id: pl-baytak-adasi
   name: Baytak Adası
   aliases:
@@ -179,6 +198,13 @@ places:
   short: Befeuertes Inselchen in der Samos-Straße.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.6917
+    lon: 27.0167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 20016"
 - id: pl-tavsan-adasi
   name: Tavşan Adası
   aliases:
@@ -188,6 +214,13 @@ places:
   short: Befeuertes Inselchen an der Südwesteinfahrt der Samos-Straße.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 27.0017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 20018"
 - id: pl-zeytin-burnu
   name: Zeytin Burnu
   kind: Kap
@@ -240,7 +273,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-karvounis
   name: Karvounis
   aliases:
@@ -273,6 +306,13 @@ places:
   short: Weite Bucht an der Südküste mit Fallböen und Sprenggebiet.
   sections:
   - sec-03-02-marathokampos-und-fallboeen
+  position:
+    lat: 37.69
+    lon: 26.72
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Bucht zwischen Kap Agios Dominikos und Ormos Koumaiikon, genähert"
 - id: pl-marathokampos
   name: Marathokampos
   aliases:
@@ -288,7 +328,7 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ikaria
   name: Ikaria
   aliases:
@@ -304,7 +344,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-drapano
   name: Kap Drapano
   aliases:
@@ -401,13 +441,20 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-stenon-fournon
   name: Stenon Fournon
   kind: Meerenge
   short: Meerenge zwischen Fourni und Samos mit nordsetzendem Strom.
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 37.63
+    lon: 26.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "zwischen Fourni und dem Südwestende von Samos nach NGA Pub. 132 (2026) Abschn. 18.26, genähert"
 - id: pl-fourni
   name: Fourni
   aliases:
@@ -419,11 +466,11 @@ places:
   - sec-05-02-korseon-und-enger-innerer-weg
   position:
     lat: 37.5768
-    lon: 26.4800
+    lon: 26.48
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-alonaki
   name: Kap Alonaki
   aliases:
@@ -466,12 +513,12 @@ places:
   - sec-05-01-ueberblick
   - sec-05-02-korseon-und-enger-innerer-weg
   position:
-    lat: 37.5830
+    lat: 37.583
     lon: 26.4294
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-trachili
   name: Kap Trachili
   aliases:
@@ -502,7 +549,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-korseon
   name: Korseon
   aliases:
@@ -513,12 +560,12 @@ places:
   sections:
   - sec-05-02-korseon-und-enger-innerer-weg
   position:
-    lat: 37.5830
+    lat: 37.583
     lon: 26.4294
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kap-sbistokamiyos
   name: Kap Sbistokamiyos
   aliases:
@@ -540,6 +587,13 @@ places:
   short: Enge Passage zwischen Thymaina und Fourni.
   sections:
   - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.58
+    lon: 26.45
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "zwischen Thymaina und Fourni nach NGA Pub. 132 (2026) Abschn. 18.26, genähert"
 - id: pl-diaporoi
   name: Diaporoi
   aliases:

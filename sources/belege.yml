@@ -1,0 +1,105 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Vathy: tiefer Einschnitt an der Nordküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20030, 20031, 20031.5, 20031.6, 20032.1, 20033
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Vathy: tiefer Einschnitt an der Nordküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Pythagorio und die südöstliche Anfahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20016, 20018, 20036, 20037, 20038, 20040, 20044, 20048
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Pythagorio und die südöstliche Anfahrt: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Karlovasi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20019, 20021, 20021.1, 20028
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Karlovasi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Marathokampos und Fallböen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20050, 20051, 20051.1, 20051.2, 20052
+  certainty: confirmed
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Marathokampos und Fallböen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Ikaria: Gebirgsküste und Evdilos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20068, 20072, 20076, 20078, 20080
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Ikaria: Gebirgsküste und Evdilos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Agios Kirykos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20070
+  certainty: confirmed
+  sections:
+  - sec-04-02-agios-kirykos
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Agios Kirykos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-agios-kirykos
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Fourni: Inseln und Strom: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20058, 20058.1, 20060, 20064
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Fourni: Inseln und Strom: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Korseon und enger innerer Weg: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20056
+  certainty: confirmed
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Korseon und enger innerer Weg: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg

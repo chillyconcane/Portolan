@@ -1,0 +1,423 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 27
+  uebereinstimmend: 18
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 8
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: Baytak Adasi (T.)
+  nr: '20016'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 37°41,5′N 27°01,0′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 23, 7, 9 m; Liste: Feuerhöhe 23 m, Bauwerk 7.0 m'
+- id: fa-02
+  ort: NISOS SAMOS (GR.) / Limin Karlovasi, N. breakwater, head
+  nr: '20019'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 37°47,9′N 26°41,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4, 5,5, 5,6, 80 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-03
+  ort: NISOS SAMOS (GR.) / E. breakwater, head
+  nr: '20021'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°47,8′N 26°41,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-04
+  ort: NISOS SAMOS (GR.) / E. breakwater, head
+  nr: '20021'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°47,8′N 26°41,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-05
+  ort: NISOS SAMOS (GR.) / W. breakwater, head
+  nr: '20021.1'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°47,8′N 26°41,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-06
+  ort: NISOS SAMOS (GR.) / W. breakwater, head
+  nr: '20021.1'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°47,8′N 26°41,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-07
+  ort: NISOS SAMOS (GR.) / Akra Pangosi, W. side of entrance
+  nr: '20028'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 37°47,8′N 26°40,5′E
+    feuerhoehe_m: 28
+    bauwerkshoehe_m: 8.2
+    tragweite_sm: 11
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 28 m; Liste: Feuerhöhe 28 m, Bauwerk 8.2 m'
+- id: fa-08
+  ort: NISOS SAMOS (GR.) / Akra Kokkari
+  nr: '20030'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 37°46,9′N 26°53,6′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 6 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-09
+  ort: NISOS SAMOS (GR.) / W. breakwater, head
+  nr: '20031.6'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 37°45,3′N 26°58,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 5.2
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 6 m, Bauwerk 5.2 m'
+- id: fa-10
+  ort: NISOS SAMOS (GR.) / W. breakwater, head
+  nr: '20031.6'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 37°45,3′N 26°58,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 5.2
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 5.2 m'
+- id: fa-11
+  ort: NISOS SAMOS (GR.) / Akra Kotzikas
+  nr: '20032.1'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°47,0′N 26°56,9′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 3.7
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 14 m, Bauwerk 3.7 m'
+- id: fa-12
+  ort: NISOS SAMOS (GR.) / Vrak Prasonisi
+  nr: '20033'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 7s
+    position: 37°47,8′N 26°57,7′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 7s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16 m; Liste: Feuerhöhe 16 m, Bauwerk 3.0 m'
+- id: fa-13
+  ort: NISOS SAMOS (GR.) / Akra Gatos
+  nr: '20036'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 14s
+    position: 37°43,5′N 27°04,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 16 m; Liste: Feuerhöhe 16 m, Bauwerk 4.0 m'
+- id: fa-14
+  ort: NISOS SAMOS (GR.) / S. mole, head
+  nr: '20038'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°41,4′N 26°57,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: NISOS SAMOS (GR.) / S. mole, head
+  nr: '20038'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°41,4′N 26°57,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-16
+  ort: NISOS SAMOS (GR.) / Akra Fonias
+  nr: '20040'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 37°41,3′N 26°57,2′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 4s
+  - Fl R 2s
+  - Fl G 2s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 16, 23, 6, 7, 8, 9 m; Liste: Feuerhöhe 15 m, Bauwerk 4.0 m'
+- id: fa-17
+  ort: NISOS SAMOS (GR.) / S. breakwater, head
+  nr: '20044'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 37°41,2′N 26°56,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-18
+  ort: NISOS SAMOS (GR.) / S. breakwater, head
+  nr: '20044'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 37°41,2′N 26°56,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-19
+  ort: NISOS SAMOS (GR.) / Inner Harbor, mole, head
+  nr: '20048'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 37°41,4′N 26°56,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-20
+  ort: NISOS SAMOS (GR.) / Inner Harbor, mole, head
+  nr: '20048'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 37°41,4′N 26°56,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-21
+  ort: NISOS SAMOS (GR.) / Limnonaki Bay
+  nr: '20050'
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  liste:
+    kennung: Fl.G. 2s
+    position: 37°39,6′N 26°46,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 2.7
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 2.7 m'
+- id: fa-22
+  ort: NISOS SAMOS (GR.) / Kolpos Marathokambou, Ormos Koumaiikon,
+  nr: '20051'
+  abschnitt: sec-03-02-marathokampos-und-fallboeen
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°42,0′N 26°44,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7, 9 m; Liste: Feuerhöhe 7 m, Bauwerk 5.8 m'
+- id: fa-23
+  ort: NISOS SAMOS (GR.) / S. mole, head
+  nr: '20051.2'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°42,5′N 26°42,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 4 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-24
+  ort: NISOS SAMOS (GR.) / S. mole, head
+  nr: '20051.2'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°42,5′N 26°42,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) W 14s
+  - Fl G 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 16, 6, 8 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-25
+  ort: NISOS SAMOS (GR.) / Ormos Fournoi, Akra Sbistokamiyos
+  nr: '20056'
+  abschnitt: sec-05-02-korseon-und-enger-innerer-weg
+  liste:
+    kennung: Fl.W.R. 3.5s
+    position: 37°34,4′N 26°28,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 3,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18 m; Liste: Feuerhöhe 18 m, Bauwerk 6.1 m'
+- id: fa-26
+  ort: NISOS IKARIA (GR.) / Akra Pappas
+  nr: '20068'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 20s
+    position: 37°30,7′N 25°58,7′E
+    feuerhoehe_m: 75
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 25
+  text_kennung:
+  - Fl W 20s
+  - Fl(3) W 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 29, 31, 75 m; Liste: Feuerhöhe 75 m, Bauwerk 11.0 m'
+- id: fa-27
+  ort: NISOS IKARIA (GR.) / Akra Armenistis (Strephoni)
+  nr: '20080'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 37°38,4′N 26°04,2′E
+    feuerhoehe_m: 29
+    bauwerkshoehe_m: 3.7
+    tragweite_sm: 11
+  text_kennung:
+  - Fl(3) W 12s
+  - Fl W 7,5s
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 19, 29, 31 m; Liste: Feuerhöhe 29 m, Bauwerk 3.7 m'
