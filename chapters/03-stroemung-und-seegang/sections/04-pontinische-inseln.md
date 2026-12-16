@@ -13,18 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Strömungen um Ponza und Ventotene, schwach bei ruhigem Wetter und kräftig nach Stürmen.
+Der Abschnitt beschreibt den Strom um die Pontinischen Inseln.
 
 ## Kurzbeschreibung
 
-Strömungen um Ponza und Ventotene, schwach bei ruhigem Wetter und kräftig nach Stürmen.
+Schwacher, windabhängiger Strom; kräftiger Strom in den Durchfahrten nach schweren Stürmen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt. Beleg: Pub. 131 (2025) Abschn. 13.19, 13.20. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 
 ## Manuskript
 
-Um die Pontinischen Inseln sind die Ströme gewöhnlich schwach und folgen dem Wind. Nach schweren Stürmen laufen sie in den Durchfahrten zwischen den Inseln oft kräftig.
-
-Die Durchfahrten zwischen Ponza, Palmarola, Ventotene und Santo Stefano sind eng; nach einem Sturm kann der Strom dort für einige Stunden deutlich stärker setzen als die NGA-Unterlagen im Mittel angibt. Für die Passage heißt das: Die Strömung in die Törnplanung einrechnen und bei schwachem Wind nicht auf die eigene Fahrt verlassen. Die NGA-Unterlagen nennt keine Richtwerte für die einzelnen Durchfahrten.
+Um die Pontinischen Inseln sind die Ströme gewöhnlich schwach und folgen dem Wind. Nach schweren Stürmen laufen sie in den engen Durchfahrten zwischen Ponza, Palmarola, Ventotene und Santo Stefano oft für einige Stunden kräftig. Wer bei schwachem Wind eine Durchfahrt plant, rechnet mit dem Strom.

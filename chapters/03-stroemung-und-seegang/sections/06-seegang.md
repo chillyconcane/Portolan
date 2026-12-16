@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Seegang bei Libeccio und Scirocco in den offenen Häfen, Strudel vor Isola di Dino und gefährliche Kreuzsee in der Meerenge.
+Der Abschnitt nennt, wo Seegang und Wirbel die Häfen und Ankerplätze im Revier treffen.
 
 ## Kurzbeschreibung
 
-Seegang bei Libeccio und Scirocco in den offenen Häfen, Strudel vor Isola di Dino und gefährliche Kreuzsee in der Meerenge.
+Libeccio und Scirocco in den offenen Häfen; Wirbel bei Isola di Dino; kurze See in der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geprüft. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 

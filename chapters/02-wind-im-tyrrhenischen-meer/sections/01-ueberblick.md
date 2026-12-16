@@ -13,18 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Zusammenfassung der örtlichen Windangaben aus der Vorlage; kein allgemeiner Windabschnitt für die ganze Küste.
+Der Abschnitt ordnet die örtlichen Windverhältnisse an der tyrrhenischen Küste ein.
 
 ## Kurzbeschreibung
 
-Zusammenfassung der örtlichen Windangaben aus der Vorlage; kein allgemeiner Windabschnitt für die ganze Küste.
+Kein einheitliches Windklima; Küstenausrichtung, Berge und Tageszeit bestimmen den Wind; Land- und Seewind in Latium, Fallwinde und Dünung im Golf von Neapel, Wetterzeichen an der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Quellenreferat entfernt; Belege Pub. 131 (2025) Abschn. 13.3 bis 13.81. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die im Abschnitt genannten Wetterquellen.
 
 ## Manuskript
 
-Die Windverhältnisse an der tyrrhenischen Küste sind in den NGA-Unterlagen bei den einzelnen Häfen beschrieben. Die folgende Übersicht führt diese örtlichen Angaben zusammen; einen allgemeinen Windabschnitt für die ganze Küste enthält das Handbuch nicht (nach der 19. Auflage 2025).
-
-Die folgenden Abschnitte ordnen die Angaben nach Latium, dem Golf von Neapel und Salerno sowie Kalabrien. Sie zeigen kein einheitliches Windklima: Entscheidend sind die jeweilige Küstenausrichtung, die Berge im Hinterland und die Tageszeit. An der offenen Küste Latiums wechseln Land- und Seewind, im Golf von Neapel und vor Salerno prägen Fallwinde und Dünung die Hafeneinfahrten, an der Straße von Messina kommen die besonderen Wetterzeichen der Meerenge hinzu. Wer die NGA-Unterlagen nutzt, muss die örtlichen Angaben deshalb für den jeweiligen Hafen lesen und nicht als Revierdurchschnitt übertragen.
+Ein einheitliches Windklima hat die tyrrhenische Küste nicht. Entscheidend sind die Ausrichtung der Küste, die Berge im Hinterland und die Tageszeit. An der offenen Küste Latiums wechseln Land- und Seewind, im Golf von Neapel und vor Salerno prägen Fallwinde und Dünung die Hafeneinfahrten, an der Straße von Messina kommen die besonderen Wetterzeichen der Meerenge hinzu. Die folgenden Abschnitte ordnen die Angaben nach Latium, dem Golf von Neapel und Salerno sowie Kalabrien; für einzelne Häfen gelten die Angaben in den Revierbänden.

@@ -13,21 +13,23 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Leuchtfeuerverzeichnis Pub. 113, zwei Landmarken und der Hinweis auf aktuelle Kennungen.
+Der Abschnitt nennt das Leuchtfeuerverzeichnis als Grundlage und zwei Hauptfeuer der Ansteuerung.
 
 ## Kurzbeschreibung
 
-Leuchtfeuerverzeichnis Pub. 113, zwei Landmarken und der Hinweis auf aktuelle Kennungen.
+Pub. 113 (November 2025); Capo Miseno und Capo Palinuro; aktuelle Kennungen vor dem Törn prüfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Feuer auf Pub. 113 (Nov. 2025) Nr. 9380, 9652 umgestellt; Bezug auf 2011 entfernt. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Abschnitt genannten italienischen und europäischen Quellen.
 
 ## Manuskript
 
-Die Feuer dieser Küste stehen in Sektion 7 des Leuchtfeuerverzeichnisses Pub. 113. Zwei Landmarken der Ansteuerung:
+Die Feuer dieser Küste stehen im Leuchtfeuerverzeichnis Pub. 113; die Revierbände nennen sie nach dem Stand November 2025. Zwei Hauptfeuer der Ansteuerung:
 
-- **Capo Miseno** am Westeingang des Golfs von Neapel: Fl(2)W 10s, Feuerhöhe 80 m, Tragweite 16 sm.
-- **Capo Palinuro** an der Küste des Cilento: Fl(3)W 15s, Feuerhöhe 206 m, Tragweite 25 sm.
+- **Capo Miseno** am Westeingang des Golfs von Pozzuoli: Fl(2) W 10s, Feuerhöhe 80 m, Tragweite 16 sm (Stand 2025).
+- **Capo Palinuro** an der Küste des Cilento: Fl(3) W 15s, Feuerhöhe 206 m, Tragweite 25 sm (Stand 2025).
 
-Vor dem Törn die aktuellen Kennungen im Leuchtfeuerverzeichnis nachsehen; zwischen 2011 und heute sind Feuer umgebaut, verlegt oder gelöscht worden.
+Feuer werden umgebaut, verlegt oder zeitweise gelöscht; die aktuellen Kennungen stehen in den Nachrichten für Seefahrer und den Avvisi ai Naviganti.

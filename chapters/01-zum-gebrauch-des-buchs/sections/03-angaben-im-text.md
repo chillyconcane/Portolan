@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Konventionen für Kurse, Wind- und Stromrichtungen, Entfernungen, Tiefen, Positionen und Ortsnamen.
+Der Abschnitt legt Einheiten, Richtungsangaben und Schreibweise der Ortsnamen fest.
 
 ## Kurzbeschreibung
 
-Konventionen für Kurse, Wind- und Stromrichtungen, Entfernungen, Tiefen, Positionen und Ortsnamen.
+Kurse und Peilungen, Wind- und Stromrichtung, Entfernungen, Tiefen, Höhen, Positionen und italienische Ortsnamen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Doppelte Fassung als Fließtext entfernt, Feuerschreibweise ergänzt. Keine Freigabe.
 
 Ausgewertet sind die Vorlage, das Quellenverzeichnis und die Projektvorgaben zur Darstellung.
 
@@ -30,5 +32,4 @@ Ausgewertet sind die Vorlage, das Quellenverzeichnis und die Projektvorgaben zur
 - Entfernungen in Seemeilen (sm), Tiefen und Höhen in Metern, Tiefen auf Kartennull.
 - Positionen in Grad und Minuten geografischer Breite und Länge.
 - Ortsnamen italienisch, deutsche Namen beim ersten Auftreten in Klammern, etwa Napoli (Neapel).
-
-Kurse und Peilungen werden rechtweisend und dreistellig in Grad angegeben. Windrichtungen nennen die Richtung, aus der der Wind kommt; Stromrichtungen dagegen die Richtung, in die das Wasser setzt. Entfernungen stehen in Seemeilen, Tiefen und Höhen in Metern. Tiefen beziehen sich auf Kartennull. Positionen werden in Grad und Minuten geografischer Breite und Länge angegeben. Ortsnamen stehen auf Italienisch; beim ersten Auftreten folgt der deutsche Name in Klammern, etwa Napoli (Neapel).
+- Leuchtfeuer mit Kennung, Feuerhöhe und Tragweite und dem Stand der Angabe, etwa Fl(2) W 10s, Feuerhöhe 80 m, Tragweite 16 sm (Stand 2025).

@@ -13,21 +13,21 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Amtliche Seekarten des Istituto Idrografico della Marina und ihre Maßstäbe für das Revier.
+Der Abschnitt nennt die amtlichen Seekarten für das Revier und ihre Bezugsquellen.
 
 ## Kurzbeschreibung
 
-Amtliche Seekarten des Istituto Idrografico della Marina und ihre Maßstäbe für das Revier.
+Karten des Istituto Idrografico della Marina mit Auswahl nach Nummer und Maßstab; Papier- und elektronische Karten.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Sätze über nicht zugeordnete Übersichtskarten und fehlende Sportbootserie entfernt (Befund). Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Abschnitt genannten italienischen und europäischen Quellen.
 
 ## Manuskript
 
-Amtliche Karten gibt das Istituto Idrografico della Marina (IIM) in Genua heraus.
-
-Sein Katalog nennt für dieses Revier unter anderem (Ausgabe 2025, berichtigt bis Nachtrag 14/2026):
+Amtliche Seekarten gibt das Istituto Idrografico della Marina (IIM) in Genua heraus. Sein Katalog nennt für dieses Revier unter anderem (Ausgabe 2025, berichtigt bis Nachtrag 14/2026):
 
 | Nr. | Gebiet | Maßstab |
 |---|---|---|
@@ -36,4 +36,4 @@ Sein Katalog nennt für dieses Revier unter anderem (Ausgabe 2025, berichtigt bi
 | 23 | Capo Milazzo bis Roccella Ionica | 1:100 000 |
 | 138 | Straße von Messina | 1:30 000 |
 
-Die Übersichtskarten für Latium, den Golf von Neapel und Kalabrien ließen sich aus der automatischen Auswertung des Katalogs nicht sicher zuordnen; die Nummern sind vor dem Kauf im Katalog selbst zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale; IIM, ENC). Eine Sportbootserie des IIM war nicht zu finden.
+Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale; IIM, ENC).

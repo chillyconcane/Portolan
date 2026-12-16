@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Wind- und Luftdruckeinfluss auf den Wasserstand, Tidenhub und Sturmflutwirkungen in Neapel und Salerno.
+Der Abschnitt beschreibt Tidenhub und Windstau an der tyrrhenischen Küste.
 
 ## Kurzbeschreibung
 
-Wind- und Luftdruckeinfluss auf den Wasserstand, Tidenhub und Sturmflutwirkungen in Neapel und Salerno.
+Wind und Luftdruck wirken stärker als die Gezeit; Springhub um 0,3 m in Neapel und Reggio; überflutete Kais in Salerno.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geprüft. Keine Freigabe.
 
 Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage sowie die im Abschnitt genannten ergänzenden Quellen.
 

@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt Grenzen der Darstellung gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten für Seefahrer und Hafenverordnungen.
+Der Abschnitt sagt, was Seekarte, Leuchtfeuerverzeichnis und Bekanntmachungen leisten und das Buch nicht.
 
 ## Kurzbeschreibung
 
-Grenzen der Darstellung gegenüber Leuchtfeuerverzeichnis, Seekarten, Nachrichten für Seefahrer und Hafenverordnungen.
+Leuchtfeuer nur zur Ansteuerung; Buch ersetzt keine amtlichen Unterlagen; Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geprüft. Keine Freigabe.
 
 Ausgewertet sind die Vorlage, das Quellenverzeichnis und die Projektvorgaben zur Darstellung.
 
