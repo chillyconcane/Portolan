@@ -1,0 +1,85 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Porto Cervo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.4, 12.11, 12.12, S. 266, 269, PDF-S. 273, 276
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Cervo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8692, 8696, 8700, 8704, 8716, 8720, 8724, 8728, 8732, 8736, 8736.5
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Cala di Volpe und Porto Rotondo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.13, 12.14, S. 269–270, PDF-S. 276–277
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Cala di Volpe und Porto Rotondo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8669, 8669.5, 8670, 8671, 8672, 8676, 8680, 8684, 8686, 8688
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Golfo Aranci und Capo Figari: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.15, 12.17, S. 270–271, PDF-S. 277–278
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Golfo Aranci und Capo Figari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8648, 8656, 8660, 8664
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Olbia und sein langer Innenzugang: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.16, 12.17, 12.18, S. 270–273, PDF-S. 277–280; Größenbegrenzung nach Pub. 131
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Olbia und sein langer Innenzugang: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8612, 8616, 8624, 8632, 8640
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Tavolara und Coda Cavallo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.19, 12.20, S. 273–274, PDF-S. 280–281
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Tavolara und Coda Cavallo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8600
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'San Teodoro bis La Caletta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.20, S. 274, PDF-S. 281
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'San Teodoro bis La Caletta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8592, 8596, 8598
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick

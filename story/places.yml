@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-porto-cervo
-  name: "Porto Cervo"
-  kind: "Hafen"
+  name: Porto Cervo
+  kind: Hafen
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cala-di-volpe
-  name: "Cala di Volpe"
-  kind: "Bucht"
+  name: Cala di Volpe
+  kind: Bucht
   sections:
   - sec-02-01-ueberblick
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-porto-rotondo
-  name: "Porto Rotondo"
-  kind: "Hafen"
+  name: Porto Rotondo
+  kind: Hafen
   sections:
   - sec-02-01-ueberblick
   position:
@@ -35,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golfo-aranci
-  name: "Golfo Aranci"
-  kind: "Golf"
+  name: Golfo Aranci
+  kind: Golf
   sections:
   - sec-03-01-ueberblick
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-figari
-  name: "Capo Figari"
-  kind: "Kap"
+  name: Capo Figari
+  kind: Kap
   sections:
   - sec-03-01-ueberblick
   position:
@@ -59,10 +58,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-olbia
-  name: "Olbia"
-  kind: "Ort"
+  name: Olbia
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -71,34 +70,34 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tavolara
-  name: "Tavolara"
-  kind: "Ort"
+  name: Tavolara
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
     lat: 40.9078
-    lon: 9.7170
+    lon: 9.717
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-coda-cavallo
-  name: "Capo Coda Cavallo"
-  kind: "Kap"
+  name: Capo Coda Cavallo
+  kind: Kap
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 40.8390
+    lat: 40.839
     lon: 9.7132
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-teodoro
-  name: "San Teodoro"
-  kind: "Ort"
+  name: San Teodoro
+  kind: Ort
   sections:
   - sec-06-01-ueberblick
   position:
@@ -107,9 +106,131 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-caletta
-  name: "La Caletta"
-  kind: "Ort"
+  name: La Caletta
+  kind: Ort
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.61667
+    lon: 9.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.20, S. 274, PDF-S. 281: 40°37''N., 9°45''E. Punktzweck: Übersichtspunkt (Hafen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-ferro
+  name: Capo Ferro
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.155
+    lon: 9.52333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8724, S. 138, PDF-S. -: 41° 09.3'' N, 9° 31.4'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golfo-di-congianus
+  name: Golfo di Congianus
+  kind: Golf
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.06667
+    lon: 9.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.13, S. 269, PDF-S. 276: 41°04''N., 9°34''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golfo-di-cugnana
+  name: Golfo di Cugnana
+  kind: Golf
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.065
+    lon: 9.54167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8672, S. 137, PDF-S. -: 41° 03.9'' N, 9° 32.5'' E. Punktzweck: Feuer Punta Ligata,
+      Nordeinfahrtsspitze; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golfo-di-olbia
+  name: Golfo di Olbia
+  kind: Golf
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.95
+    lon: 9.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.16, S. 270, PDF-S. 277: 40°57''N., 9°38''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-ceraso
+  name: Capo Ceraso
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.91667
+    lon: 9.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.17, S. 271, PDF-S. 278: 40°55''N., 9°39''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golfo-spurlatta
+  name: Golfo Spurlatta
+  kind: Golf
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.9
+    lon: 9.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.19, S. 273, PDF-S. 280: 40°54''N., 9°39''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-molara
+  name: Molara
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.86667
+    lon: 9.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.20, S. 274, PDF-S. 281: 40°52''N., 9°44''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-d-ottiolo
+  name: Punta d'Ottiolo
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.73833
+    lon: 9.725
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8598, S. 136, PDF-S. -: 40° 44.3'' N, 9° 43.5'' E. Punktzweck: Feuer Isolotto
+      d''Ottiolo, 1 sm südlich der Spitze; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-isolotti-dei-pedrami
+  name: Isolotti dei Pedrami
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-posada
+  name: Posada
+  kind: Ort
   sections:
   - sec-06-01-ueberblick

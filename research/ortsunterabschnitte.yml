@@ -1,0 +1,126 @@
+datum: '2026-12-16'
+quellcommit: 655018804c7b54a8eac99cf0fc3d987f6807380a
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-ferro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-porto-cervo/sections/01-ueberblick.md
+  ueberschrift: Capo Ferro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-cervo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-porto-cervo/sections/01-ueberblick.md
+  ueberschrift: Porto Cervo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-congianus
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cala-di-volpe-und-porto-rotondo/sections/01-ueberblick.md
+  ueberschrift: Golfo di Congianus
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-di-volpe
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cala-di-volpe-und-porto-rotondo/sections/01-ueberblick.md
+  ueberschrift: Cala di Volpe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-cugnana
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cala-di-volpe-und-porto-rotondo/sections/01-ueberblick.md
+  ueberschrift: Golfo di Cugnana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-rotondo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cala-di-volpe-und-porto-rotondo/sections/01-ueberblick.md
+  ueberschrift: Porto Rotondo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-figari
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golfo-aranci/sections/01-ueberblick.md
+  ueberschrift: Capo Figari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-aranci
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golfo-aranci/sections/01-ueberblick.md
+  ueberschrift: Golfo Aranci
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-olbia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-olbia/sections/01-ueberblick.md
+  ueberschrift: Golfo di Olbia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-ceraso
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-olbia/sections/01-ueberblick.md
+  ueberschrift: Capo Ceraso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olbia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-olbia/sections/01-ueberblick.md
+  ueberschrift: Olbia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-spurlatta
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tavolara-und-capo-coda-cavallo/sections/01-ueberblick.md
+  ueberschrift: Golfo Spurlatta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tavolara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tavolara-und-capo-coda-cavallo/sections/01-ueberblick.md
+  ueberschrift: Tavolara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-molara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tavolara-und-capo-coda-cavallo/sections/01-ueberblick.md
+  ueberschrift: Molara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-coda-cavallo
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-tavolara-und-capo-coda-cavallo/sections/01-ueberblick.md
+  ueberschrift: Capo Coda Cavallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-teodoro
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
+  ueberschrift: San Teodoro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-d-ottiolo
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
+  ueberschrift: Punta d'Ottiolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolotti-dei-pedrami
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
+  ueberschrift: Isolotti dei Pedrami
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-posada
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
+  ueberschrift: Posada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-caletta
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
+  ueberschrift: La Caletta
+  ebene: 3
+  bezug: ausgearbeitet

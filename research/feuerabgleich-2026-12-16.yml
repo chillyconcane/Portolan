@@ -1,0 +1,531 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 28
+  uebereinstimmend: 20
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 3
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: La Caletta, outer mole
+  nr: '8592'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°36,0′N 9°45,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 2
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 160, 4,5, 5, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 2.1 m'
+- id: fa-02
+  ort: La Caletta, outer mole / Inner mole
+  nr: '8596'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°36,6′N 9°45,3′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 2
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 160, 4,5, 5, 8 m; Liste: Feuerhöhe 5 m, Bauwerk 7.0 m'
+- id: fa-03
+  ort: Isolotto d'Ottiolo
+  nr: '8598'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°44,3′N 9°43,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) R 10s
+  - Fl(2) R 10s
+  - Fl(2) R 10s
+  - Fl(2) R 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 232, 5, 971 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-04
+  ort: GOLFO DI OLBIA / Isola Tavolara
+  nr: '8600'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: L.Fl.(2)W. 10s
+    position: 40°55,6′N 9°44,1′E
+    feuerhoehe_m: 72
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 15
+  text_kennung:
+  - LFl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 510, 564, 72 m; Liste: Feuerhöhe 72 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: GOLFO DI OLBIA / Inner mole
+  nr: '8608'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 40°55,2′N 9°43,6′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 3,5, 415, 9 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-06
+  ort: GOLFO DI OLBIA / Capo Ceraso Beacon
+  nr: '8612'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Q.W. 1s
+    position: 40°55,6′N 9°38,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Q W 1s
+  - Fl G 3s
+  - F G
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 218, 24, 3,5, 35, 415, 6, 7, 9 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-07
+  ort: GOLFO DI OLBIA / Golf of Aranci, head of mole, S. side
+  nr: '8648'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.Y. 3s
+    position: 40°59,6′N 9°37,3′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung:
+  - Oc Y 3s
+  - Fl R
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 5, 7,2, 7,7, 71 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: GOLFO DI OLBIA / Golf of Aranci, head of mole, S. side
+  nr: '8648'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Oc.Y. 3s
+    position: 40°59,6′N 9°37,3′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 100 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-09
+  ort: GOLFO DI OLBIA / Head of mole, near launching cradle
+  nr: '8649'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Oc.G. 3s
+    position: 40°59,6′N 9°37,3′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 3,5, 415, 9 m; Liste: Feuerhöhe None m, Bauwerk 7.9 m'
+- id: fa-10
+  ort: GOLFO DI OLBIA / Inner mole, head
+  nr: '8660'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R.(vert.) 2s
+    position: 40°59,7′N 9°36,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 2
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 3,5, 415, 9 m; Liste: Feuerhöhe 5 m, Bauwerk 4.9 m'
+- id: fa-11
+  ort: GOLFO DI OLBIA / Isolotto Figarolo, Golfo di Olbia, entrance, N. side
+  nr: '8664'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°58,7′N 9°38,7′E
+    feuerhoehe_m: 71
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 11
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 3,5, 415, 9 m; Liste: Feuerhöhe 71 m, Bauwerk 5.8 m'
+- id: fa-12
+  ort: Punta Cala Volpe
+  nr: '8665'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.W. 1s
+    position: 41°02,4′N 9°33,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 4s
+  - Fl R 4s
+  - Fl(2) W 6s
+  - Q(3) W 10s
+  - Fl(2) W 6s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 11, 20, 5, 6, 649, 7, 9 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-13
+  ort: Porto Rotondo, shelter mole
+  nr: '8669'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 41°01,8′N 9°32,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 5s
+  - Fl R 2s
+  - Fl G 2s
+  - Fl G 4s
+  - Fl W 3s
+  - Fl G 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 5, 6, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-14
+  ort: Porto Rotondo, shelter mole / N. breakwater
+  nr: '8669.5'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 41°01,8′N 9°32,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl WR 5s
+  - Fl R 2s
+  - Fl G 2s
+  - Fl G 4s
+  - Fl W 3s
+  - Fl G 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 5, 6, 7 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-15
+  ort: Porto Rotondo, shelter mole / S. breakwater
+  nr: '8670'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 41°01,8′N 9°32,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl WR 5s
+  - Fl R 2s
+  - Fl G 2s
+  - Fl G 4s
+  - Fl W 3s
+  - Fl G 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 5, 6, 7 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-16
+  ort: Cala di Volpe, N. cove, E. entrance point
+  nr: '8676'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 41°04,9′N 9°32,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 1
+  text_kennung:
+  - Fl G 4s
+  - Fl R 4s
+  - Fl(2) W 6s
+  - Q(3) W 10s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 20, 5, 6, 649, 7, 9 m; Liste: Feuerhöhe 6 m, Bauwerk 6.1 m'
+- id: fa-17
+  ort: Cala di Volpe, N. cove, E. entrance point / W. entrance point
+  nr: '8680'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°05,0′N 9°32,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 1
+  text_kennung:
+  - Fl G 4s
+  - Fl R 4s
+  - Fl(2) W 6s
+  - Q(3) W 10s
+  - Fl(2) W 6s
+  - Fl G 4s
+  - Fl R 4s
+  - Fl(2) W 6s
+  - Q(3) W 10s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 20, 5, 6, 649, 7, 9 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-18
+  ort: Isole Poveri, S. islet
+  nr: '8684'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°05,2′N 9°34,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 6s
+  - Q(3) W 10s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 30, 32, 5, 6, 7, 77 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-19
+  ort: Porto Cervo, S. entrance point
+  nr: '8692'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°08,2′N 9°32,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 7 m, Bauwerk
+    4.9 m'
+- id: fa-20
+  ort: Porto Cervo, S. entrance point / N. entrance, point
+  nr: '8696'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 41°08,3′N 9°32,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 7 m, Bauwerk
+    4.9 m'
+- id: fa-21
+  ort: Porto Cervo, S. entrance point / Head of bay, range, front
+  nr: '8700'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Iso.R. 2s
+    position: 41°08,0′N 9°31,4′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 27 m, Bauwerk
+    7.9 m'
+- id: fa-22
+  ort: Porto Cervo, S. entrance point / Rear, 270 meters 252°22' from front
+  nr: '8704'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Oc.R. 4s
+    position: 41°08,0′N 9°31,2′E
+    feuerhoehe_m: 47
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 47 m, Bauwerk
+    3.0 m'
+- id: fa-23
+  ort: Porto Cervo, S. entrance point / Inner N. breakwater
+  nr: '8708'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°08,1′N 9°31,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 7 m, Bauwerk
+    4.9 m'
+- id: fa-24
+  ort: Porto Cervo, S. entrance point / Inner reef, S
+  nr: '8712'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 41°08,0′N 9°32,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 7 m, Bauwerk
+    4.9 m'
+- id: fa-25
+  ort: Secche del Cervo
+  nr: '8720'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 41°08,7′N 9°32,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 4
+  text_kennung:
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 139, 14, 2,3, 21, 228, 24, 27, 270, 320, 390, 47, 52, 6, 7, 7,3 m; Liste: Feuerhöhe 6 m, Bauwerk
+    2.1 m'
+- id: fa-26
+  ort: Isola delle Bisce, S. side
+  nr: '8732'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 41°09,7′N 9°31,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl G 3s
+  - Fl WR 5s
+  - Q W 1s
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 14, 21, 24, 27, 270, 320, 4,5, 47, 52, 6, 7 m; Liste: Feuerhöhe 11 m, Bauwerk 9.1 m'
+- id: fa-27
+  ort: Isolotti Monaci
+  nr: '8736'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 41°13,0′N 9°31,0′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 5s
+  - Q W 1s
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  - Fl WR 5s
+  - Q W 1s
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 14, 2,8, 21, 24, 27, 270, 320, 4,5, 47, 52, 6, 7 m; Liste: Feuerhöhe 24 m, Bauwerk 15.8 m'
+- id: fa-28
+  ort: Isolotti Monaci / Secca dei Monaci
+  nr: '8736.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.W. 1s
+    position: 41°13,3′N 9°32,6′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl WR 5s
+  - Q W 1s
+  - Q(3) W 10s
+  - Fl G 4s
+  - Fl R 4s
+  - Iso R 2s
+  - Oc R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 14, 2,8, 21, 24, 27, 270, 320, 4,5, 47, 52, 6, 7 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
