@@ -1,4 +1,7 @@
 {"format":1,"project":{"title":"Bozburun-Halbinsel und Datça","title_short":"Bozburun-Halbinsel und Datça","author":"Peter Löffler","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"","current_section_id":""},
+"matter":[
+{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"writing","approvals":{"writing":true,"section":false},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+],
 "chapters":[
 {"id":"ch-01-suedkueste-bozukkale-serce-und-soeguet","number":1,"title":"Südküste: Bozukkale, Serçe Limanı und Söğüt","subtitle":"","path":"chapters/01-suedkueste-bozukkale-serce-und-soeguet","status":"in_progress","sections_total":4,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
 {"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick: Alobi Burnu bis Boz Burnu","path":"chapters/01-suedkueste-bozukkale-serce-und-soeguet/sections/01-ueberblick.md","status":"revision","fact_check":"requested","approvals":{"writing":true,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}},
