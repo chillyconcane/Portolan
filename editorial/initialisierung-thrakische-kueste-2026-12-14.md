@@ -61,3 +61,4 @@ Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
 - Neu b-016: Feuer bei Büyükçekmece (6.2) stehen nicht in Pub. 113 (offen aus #2420).
 - Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
 - Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
+- Band- und Kurzbeschreibung ausformuliert: Arbeitsstand und interne Entscheidungsdaten entfernt (`beschreibung.py` ohne Befund).
