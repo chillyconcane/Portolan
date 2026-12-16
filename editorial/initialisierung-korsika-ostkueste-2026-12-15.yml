@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-korsika-ostkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Yachthafen Porto-Vecchio: Liegeplätze, Tiefen, Funkkanal, Gastplätze nicht belegt.'
+  richtung: Hafenseite Port de plaisance Porto-Vecchio im Browser prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Yachthafen Campoloro: Tiefen, Liegeplätze, Funkkanal nicht belegt.'
+  richtung: Hafenseite Port de Taverna/Campoloro im Browser prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Solenzara: Tiefen, Liegeplätze, Funkkanal nicht belegt.'
+  richtung: Hafenseite Solenzara im Browser prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  art: fakt
+  schweregrad: gering
+  befund: Ankerregeln (Seegras, Reservate) für Pinarellu, San Ciprianu und den Golf von Porto-Vecchio nicht einzeln geprüft.
+  richtung: Erlasse der Préfecture maritime und Donia prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  art: fakt
+  schweregrad: gering
+  befund: 'Orte ohne Position: Étang de Diane, Favone, Punta di l''Arena.'
+  richtung: Aus Seekarte oder Quelle nachtragen.
+  status: offen

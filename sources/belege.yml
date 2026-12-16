@@ -1,1 +1,105 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Lagunen, offene Küste und Campoloro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.6, S. 265; 11.7, S. 265; 11.8, S. 265–266
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Lagunen, offene Küste und Campoloro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8132, 8136
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Terminal- und Kabelbereiche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, S. 263; 11.6, S. 265; 11.7, S. 265; 11.8, S. 265–266
+  certainty: likely
+  sections:
+  - sec-01-02-terminal-und-kabelbereiche
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Solenzara und die Buchten nach Süden: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.9, S. 266; 11.10, S. 266–267
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Solenzara und die Buchten nach Süden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8137, 8138
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Pinarellu und San Ciprianu: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.10, S. 266–267
+  certainty: likely
+  sections:
+  - sec-02-02-pinarellu-und-san-ciprianu
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Pinarellu und San Ciprianu: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8156
+  certainty: confirmed
+  sections:
+  - sec-02-02-pinarellu-und-san-ciprianu
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Golfzufahrt und äußere Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.11, S. 267; 11.12, S. 267
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Golfzufahrt und äußere Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8148, 8152
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Innerer Hafen und Liegeplatzunterschiede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.11, S. 267; 11.12, S. 267
+  certainty: likely
+  sections:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Innerer Hafen und Liegeplatzunterschiede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8160, 8164, 8168, 8172, 8176
+  certainty: confirmed
+  sections:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+- id: bel-0012
+  src: src-nga-pub140-2025
+  claim: 'Innerer Hafen und Liegeplatzunterschiede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Cerbicale und Toro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.13, S. 267–268
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Cerbicale und Toro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8180
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Rondinara und Santa Manza: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.14, S. 268
+  certainty: likely
+  sections:
+  - sec-04-02-rondinara-und-santa-manza

@@ -44,23 +44,6 @@ references:
   gw:
     kind: web
     version_date: '2026-06-23'
-- id: src-web-meteofrance-mistral
-  type: webpage
-  title: Le mistral, vent régional
-  author:
-  - literal: Météo-France
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://meteofrance.com/meteo-a-z/le-mistral-vent-regional
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-    version_date: '2026-08-05'
 - id: src-web-figaronautisme-mistral-2026
   type: webpage
   title: Le mistral en Méditerranée
@@ -78,24 +61,6 @@ references:
   gw:
     kind: web
     version_date: '2026-03-16'
-- id: src-web-lighthouse-directory-corse
-  type: webpage
-  title: 'Lighthouses of France: Corse (Corsica)'
-  author:
-  - family: Russ Rowlett
-    given: The Lighthouse Directory
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://ibiblio.org/lighthouse/cor.htm
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-    version_date: '2026-07-04'
 - id: src-norm-shom-backup-charts-2021
   type: report
   title: Liste des cartes papier de secours ECDIS, RP2021-003 v1.12
@@ -112,57 +77,6 @@ references:
       - 3
   gw:
     kind: web
-- id: src-norm-shom-repertoire-2026
-  type: report
-  title: Répertoire des principaux documents 2026 und Liste des prix 2026
-  author:
-  - literal: Shom
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://diffusion.shom.fr/media/R_pertoire-2026.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-    version_date: '2026-01-01'
-- id: src-web-dgampa-sauvetage-2024
-  type: webpage
-  title: Sauvetage, remorquage, assistance
-  author:
-  - family: Direction générale des affaires maritimes
-    given: de la pêche et de l’aquaculture
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-corsenetinfos-cross-corse-2023
-  type: webpage
-  title: Depuis Ajaccio, le CROSS Med veille sur les eaux corses
-  author:
-  - literal: Corse Net Infos
-  issued:
-    date-parts:
-    - - 2023
-  URL: https://www.corsenetinfos.corsica/Depuis-Ajaccio-le-CROSS-Med-veille-sur-les-eaux-corses_a72954.html
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-    version_date: '2023-08-18'
 - id: src-web-figaronautisme-semaphores-2026
   type: webpage
   title: 'Sémaphores en Méditerranée: une surveillance permanente'
@@ -206,38 +120,6 @@ references:
     date-parts:
     - - 2026
   URL: https://weather.mailasail.com/Franks-Weather/Marine-Weather-Forecasts-Mediterranean-Adriatic
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-douane-plaisance-hors-ue
-  type: webpage
-  title: Vous naviguez en provenance ou à destination d’un pays non membre de l’Espace Schengen
-  author:
-  - literal: Direction générale des douanes et droits indirects
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.douane.gouv.fr/particuliers/vous-naviguez/vous-naviguez-en-provenance-ou-destination-dun-pays-non-membre-de
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-noonsite-france-clearance
-  type: webpage
-  title: 'France: Clearance'
-  author:
-  - literal: Noonsite
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://v2.noonsite.com/place/france-2/view/clearance
   accessed:
     date-parts:
     - - 2026
@@ -296,22 +178,6 @@ references:
   gw:
     kind: web
     version_date: '2026-04-19'
-- id: src-web-maddalena-permit
-  type: webpage
-  title: Permit to enter the park
-  author:
-  - literal: Parco Nazionale Arcipelago di La Maddalena
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://www.lamaddalenapark.it/pagina191449_permit-to-enter-the-park.html
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
 - id: src-web-yacht-maddalena-2026
   type: webpage
   title: 'Sardegna, La Maddalena: nuove regole senza divieto di ancoraggio'
@@ -413,22 +279,6 @@ references:
   gw:
     kind: web
     version_date: '2022-06-28'
-- id: src-web-mer-flyer-grande-plaisance-2021
-  type: webpage
-  title: 'Grande plaisance: mouillage et herbiers de posidonie'
-  author:
-  - literal: Ministère de la Mer
-  issued:
-    date-parts:
-    - - 2021
-  URL: https://www.mer.gouv.fr/sites/default/files/2021-09/21137_Flyer%20Grande%20plaisance.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
 - id: src-web-figaronautisme-criques-2025
   type: webpage
   title: 'Corse, Sardaigne: ces criques où jeter l’ancre est désormais interdit'
@@ -446,23 +296,6 @@ references:
   gw:
     kind: web
     version_date: '2025-10-26'
-- id: src-web-corsenetinfos-canadair-2021
-  type: webpage
-  title: 'Préfecture maritime de la Méditerranée: ne gênez pas les Canadair'
-  author:
-  - literal: Corse Net Infos
-  issued:
-    date-parts:
-    - - 2021
-  URL: https://www.corsenetinfos.corsica/Prefecture-maritime-de-la-Mediterranee-ne-genez-pas-les-Canadair_a59475.html
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-    version_date: '2021-08-12'
 - id: src-web-yacht-ecopage-2026
   type: webpage
   title: 'Feux de forêt: avions bombardiers d’eau, comment se comporter en tant que skipper'
@@ -508,18 +341,6 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
-- id: src-pnm-cap-corse-navigation
-  type: webpage
-  title: La navigation de plaisance
-  author:
-  - literal: Parc naturel marin du Cap Corse et de l’Agriate
-  URL: https://parc-marin-cap-corse-agriate.fr/editorial/la-navigation-de-plaisance
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 4
-  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
 - id: src-nga-pub140-2025
   type: book
   title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
@@ -540,6 +361,22 @@ references:
   URL: https://msi.nga.mil/Publications
   note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
     Am 15.12.2026 genutzt für Abschnitt 3.2 (Sonderregeln in der Hafenzufahrt Porto-Vecchio, PDF-S. 280). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

@@ -12,16 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Lagunen, offene Küste und Campoloro.
+Die flache Ostküste von Bastia bis Alistro mit Lagune, Landmarken, dem Ankerplatz bei Arco und dem Yachthafen Campoloro beschreiben.
 
 ## Kurzbeschreibung
 
-Lagunen, offene Küste und Campoloro.
+Niedrige Küste vor dem Gebirge, Étang de Biguglia, offener Ankerplatz bei Arco mit sehr gutem Halt, Yachthafen Campoloro, Alistro mit großem Leuchtfeuer und südlich eine sumpfige Küste ohne Schutz.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.6, S. 265; 11.7, S. 265; 11.8, S. 265–266. Feuer Pub. 113 (Nov. 2025) Nr. 8132, 8136. Keine Freigabe.
 
 ## Manuskript
 
-Südlich Bastias begleitet eine schmale bewachsene Nehrung den Étang de Biguglia. Bis Alistro ist die Küste überwiegend niedrig; die Berge stehen weiter landeinwärts. Die Mündung des Golo und die Ebene beim Fium’Alto unterbrechen das Gebirgsbild. Campoloro ist ein durch zwei Wellenbrecher geschützter Yachthafen südlich von Marine de Padulella. Zwischen Alistro und Solenzara folgt dagegen eine niedrige, sumpfige Küste ohne geschützten Ankerplatz. Die bei Arco beschriebenen 20 m über Sand und Seegras bezeichnen eine offene Reede, keinen Hafen.
+Zwischen Bastia und Alistro, auf 27 sm, ist die Küste überwiegend niedrig; die Berge stehen 2 bis 5 sm landeinwärts. 2 sm südlich von Bastia beginnt der Étang de Biguglia, eine 7 sm lange Lagune hinter einer schmalen, bewachsenen Düne.
+
+### Arco
+
+Die Punta di Arcu (Pointe d'Arco), 8 sm südsüdöstlich von Bastia, trägt einen verfallenen Turm und ein weißes Gebäude. Der Mouillage d'Arco, 2 sm nördlich der Spitze, ist ein offener Ankerplatz auf 20 m Sand und Seegras mit sehr gutem Halt. 2,5 sm südlich der Spitze mündet der Golo; 1,2 sm nordwestlich der Mündung stehen von See sichtbare Öltanks. Bis zum Fium'Alto, 5 sm weiter südlich, reicht die flache Ebene stellenweise 4 sm ins Land.
+
+### Campoloro
+
+Südlich des Fium'Alto reichen die Berge wieder bis an den Strand. Marine de Padulella mit mehreren auffälligen, darunter einem sehr weißen Haus liegt 3,5 sm südlich des Fium'Alto, landeinwärts steht einzeln der Glockenturm von San-Nicolao. 2 sm südlich von Marine de Padulella liegt der Yachthafen Campoloro hinter zwei Wellenbrechern; sein Feuer zeigt Fl R 4s, 7 m, 6 sm (Stand 2025). Dahinter erheben sich der Monte San Petrone mit 1767 m und die Pointe de Caldane mit 1724 m.
+
+### Alistro
+
+Die Turmruine Tour d'Alistro steht 11,5 sm südlich des Fium'Alto. 0,8 sm nordwestlich davon trägt ein 23 m hoher Turm das große Feuer Fl(2) W 10s, 93 m, 22 sm (Stand 2025), daneben eine aufgegebene Signalstation. Von hier bis Solenzara, 25 sm weiter südsüdwestlich, ist die Küste niedrig und sumpfig und bietet keinen geschützten Ankerplatz.

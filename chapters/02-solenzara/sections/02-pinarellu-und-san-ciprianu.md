@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Pinarellu und San Ciprianu.
+Fautea, den Golfe de Pinarellu und die Baie de San Ciprianu mit Landmarken, Gefahren und Ankerplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Pinarellu und San Ciprianu.
+Tour de Fautea, Pinarellu mit Turminsel und Felsen in der Einfahrt, Ankern auf 12 bis 15 m bei schlechtem Halt und ohne Ostschutz; San Ciprianu mit Inselchen, Feuer und Ankerplatz für kleine Fahrzeuge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.10, S. 266–267. Feuer Pub. 113 (Nov. 2025) Nr. 8156. Keine Freigabe.
 
 ## Manuskript
 
-Den Golfe de Pinarellu begrenzen im Süden die Insel und ihr auffälliger Turm. In der Einfahrt liegen die Roscana-Felsen. Die NGA nennt im mittleren Golf 12–15 m, schlechten Halt und fehlenden Schutz gegen Ostwind. San Ciprianu besitzt Inseln vor seiner Nordseite; die Quelle beschreibt für kleine Fahrzeuge 6 m und Schutz von West über Nord bis Nordost, aber ebenfalls keinen guten Haltegrund. Diese Angaben sind Stand Juli 2025 und setzen die Beachtung örtlicher Anker- und Seegrasschutzregeln voraus.
+Die Punta de Fautea ist das Ostende eines felsigen Vorgebirges unter der weithin sichtbaren Tour de Fautea; dicht davor liegt die 32 m hohe Île de Fautea.
+
+### Pinarellu
+
+Der Golfe de Pinarellu öffnet sich zwischen einer Spitze 1,2 sm südlich der Punta de Fautea und der 58 m hohen Île de Pinarellu mit einem auffälligen Turm, 1,3 sm weiter südlich. In der Einfahrt liegt die Felsgruppe Îlot Roscana, rot mit weißlichen Köpfen, der größte Fels 9 m hoch. Kleine Fahrzeuge ankern in der Mitte des Golfs auf 12 bis 15 m; der Grund hält schlecht, und gegen Ostwind gibt es keinen Schutz. Die schmale, rötliche Halbinsel Punta Capicciola, 1,5 sm südsüdwestlich der Insel, hat einen Felsen dicht vor ihrer Spitze.
+
+### San Ciprianu
+
+Die Baie de San Ciprianu öffnet sich zwischen der Punta d'Arasu und der Punta San Ciprianu, 1,2 sm südsüdwestlich. Vor der Punta d'Arasu liegen die rötliche, spitze Île de Cornuta und die 24 m hohe, runde Île San Ciprianu. Auf der Punta San Ciprianu zeigt ein 11 m hoher Turm Fl WG 4s, 26 m (Stand 2025). Kleine Fahrzeuge ankern in der Bucht auf 6 m, geschützt von West über Nord bis Nordost; der Grund hält nicht gut.

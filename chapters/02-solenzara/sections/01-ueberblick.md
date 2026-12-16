@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Solenzara und die Buchten nach Süden.
+Solenzara mit Ölterminal, Fliegerhorst und Hafen sowie die Buchten Cannella und Favone nach Süden beschreiben.
 
 ## Kurzbeschreibung
 
-Solenzara und die Buchten nach Süden.
+Ölterminal mit Pflichtfahrwasser und Warteplatz, Sperrgebiet um den Fliegerhorst, Wasserflugzeug-Landegebiet, Ort Solenzara mit Hafenfeuern; südlich felsige Küste mit Cannella und Favone.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.9, S. 266; 11.10, S. 266–267. Feuer Pub. 113 (Nov. 2025) Nr. 8137, 8138 (im Verzeichnis teils unter der Gruppe BASTIA). Keine Freigabe.
 
 ## Manuskript
 
-Der Ort Solenzara steht südlich der gleichnamigen Flussmündung. Der 1.124 m hohe Sommet de Mozza im Westen wirkt wie eine große Säule. Südlich verändert sich die Küste: felsige Ufer werden von pinienbewachsenen Bergen begleitet. Cannella ist an roten Kliffs über dem Strand erkennbar, Favone an einer Kapelle auf der nördlichen Einfahrtsspitze. Die NGA-Passage beschreibt diese Küstenmerkmale, enthält aber keine belastbare Tiefenstaffelung für die Yachtliegeplätze von Solenzara. Das weiter nördlich gelegene Ölterminal und seine beschränkte Wartefläche dürfen damit nicht verwechselt werden.
+### Solenzara
+
+4,5 sm südlich von Calsarello liegt das Ölterminal Solenzara: vier Muringbojen am Ende einer 0,3 sm langen Unterwasserleitung, deren Seeende eine gelb-schwarze Tonne bezeichnet, mit einer Leuchttonne 0,2 sm östlich. Schiffe, die auf das Löschen warten, ankern auf einem Warteplatz mit 300 m Radius auf etwa 18 m bei 41°53,7′N 9°25,5′E. Ein Pflichtfahrwasser für Tanker beginnt 6,5 sm östlich. 1,5 sm nordwestlich des Terminals liegt der Fliegerhorst Solenzara; um ihn reicht ein Sperrgebiet 300 m weit. Bei 42°03,0′N 9°29,2′E liegt ein Landegebiet für Wasserflugzeuge.
+
+Der Fluss Travo mündet 1 sm südwestlich des Terminals; landeinwärts ist er an einer großen Brücke mit einer Kapelle zu erkennen. Das Dorf Solenzara steht 3 sm weiter südlich an der Südseite der Solenzara-Mündung. Der 1124 m hohe Sommet de Mozza, 4 sm westlich, sieht aus wie eine riesige Säule, und am Hang des Mont Santo liegt gut sichtbar das Dorf Sari. Der Hafen von Solenzara ist mit Iso G 4s und Oc(2) R 6s bezeichnet (Stand 2025).
+
+### Favone
+
+Von Solenzara bis zur Punta San Ciprianu, 15 sm weiter südlich, ist die Küste felsig, dicht dahinter stehen kiefernbewachsene Berge. Die Anse de Cannella, 3,5 sm südlich der Solenzara-Mündung, ist an roten Kliffs über ihrem Strand zu erkennen. Die Anse de Favone, 5 sm südlich der Mündung, hat auf ihrer nördlichen Einfahrtsspitze eine auffällige Kapelle.

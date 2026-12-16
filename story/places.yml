@@ -1,32 +1,19 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
-- id: pl-bastia
-  name: "Bastia"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-  position:
-    lat: 42.6975
-    lon: 9.4498
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-campoloro
-  name: "Campoloro"
-  kind: "Ort"
+  name: Campoloro
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
     lat: 42.3353
-    lon: 9.4940
+    lon: 9.494
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-solenzara
-  name: "Solenzara"
-  kind: "Ort"
+  name: Solenzara
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -35,51 +22,60 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-pinarellu
-  name: "Pinarellu"
-  kind: "Ort"
+  name: Pinarellu
+  kind: Ort
   sections:
   - sec-02-02-pinarellu-und-san-ciprianu
   position:
-    lat: 41.6830
+    lat: 41.683
     lon: 9.3745
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-ciprianu
-  name: "San Ciprianu"
-  kind: "Ort"
+  name: San Ciprianu
+  kind: Ort
   sections:
   - sec-02-02-pinarellu-und-san-ciprianu
   position:
-    lat: 42.3010
-    lon: 9.3109
-    accuracy: 500
+    lat: 41.63333
+    lon: 9.35
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: "Pub. 131 (2025) Abschn. 11.10: 41°38'N 9°21'E; ersetzt falschen OSM-Treffer (42°18'N), nicht gegen Seekarte geprüft"
 - id: pl-porto-vecchio
-  name: "Porto-Vecchio"
-  kind: "Hafen"
+  name: Porto-Vecchio
+  kind: Hafen
   sections:
   - sec-03-01-ueberblick
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   position:
     lat: 41.5911
     lon: 9.2794
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cerbicale-inseln
-  name: "Cerbicale-Inseln"
-  kind: "Insel"
+  name: Cerbicale-Inseln
+  kind: Insel
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 41.55
+    lon: 9.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.13, S. None, PDF-S. 267: 41°33''N., 9°22''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-rondinara
-  name: "Rondinara"
-  kind: "Ort"
+  name: Rondinara
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-rondinara-und-santa-manza
@@ -89,10 +85,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-santa-manza
-  name: "Santa Manza"
-  kind: "Ort"
+  name: Santa Manza
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-rondinara-und-santa-manza
@@ -102,10 +98,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-toro
-  name: "Toro"
-  kind: "Ort"
+  name: Toro
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -114,4 +110,84 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-arco
+  name: Arco
+  kind: Ankerplatz
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.56667
+    lon: 9.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.7, S. None, PDF-S. 265: 42°34''N., 9°31''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-alistro
+  name: Alistro
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.26
+    lon: 9.54167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.8, S. None, PDF-S. 265: 42°15,6''N 9°32,5''E (Feuer). Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-etang-de-biguglia
+  name: Étang de Biguglia
+  kind: See
+  sections:
+  - sec-01-02-terminal-und-kabelbereiche
+  position:
+    lat: 42.63333
+    lon: 9.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.6, S. 249, PDF-S. 256: 42°38''N., 9°27''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-lucciana
+  name: Lucciana
+  kind: Ort
+  sections:
+  - sec-01-02-terminal-und-kabelbereiche
+  position:
+    lat: 42.55
+    lon: 9.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.7, S. None, PDF-S. 265: 42°33''N., 9°33''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-etang-de-diane
+  name: Étang de Diane
+  kind: See
+  sections:
+  - sec-01-02-terminal-und-kabelbereiche
+- id: pl-favone
+  name: Favone
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-golfe-de-porto-vecchio
+  name: Golfe de Porto-Vecchio
+  kind: Golf
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.61667
+    lon: 9.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.11, S. 251, PDF-S. 258: 41°37''N., 9°20''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-di-l-arena
+  name: Punta di l'Arena
+  kind: Kap
+  sections:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
