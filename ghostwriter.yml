@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Karpathos, Kasos und Kastellorizo: Kapitel 1 – Karpathos; Kapitel 2 – Kasos; Kapitel 3 – Kastellorizo. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und.'
-  description: 'Karpathos, Kasos und Kastellorizo: Kapitel 1 – Karpathos; Kapitel 2 – Kasos; Kapitel 3 – Kastellorizo. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Karpathos, Kasos und Kastellorizo: die Inseln an den Zufahrten zur Ägäis und ganz im Osten.'
+  description: 'Der Band beschreibt das hohe Karpathos mit dem Hafen Pigadia, den Ankerbuchten der Ostküste, Finiki und dem im Sommer oft gesperrten Naturhafen Tristomo, die Straßen nach Rhodos und Kreta, Kasos mit dem kleinen Hafen Fri und den Kasonisia sowie Kastellorizo vor der türkischen Küste mit seinem geschützten Hafen, dem Golf und der Insel Ro.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-karpathos
     public: true

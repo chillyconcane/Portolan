@@ -12,22 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kastellorizo und der geschützte Hafen.
+Kastellorizo mit seinem Hafen und der Durchfahrt zum Festland beschreiben.
 
 ## Kurzbeschreibung
 
-Kastellorizo und der geschützte Hafen.
+Kastellorizo 273 m hoch, 4 sm westlich von Ulu Burnu, Feuer an der Nordspitze; Hafen in der Reede an der Nordostseite mit engem Kanal 6 bis 12 m, Reede 6 bis 13 m; zwei Insel- und Felsgruppen zur Küste mit mindestens 10,1 m, Fels Besmi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.5.26–5.27,6.11–6.15; gedruckte S.98,106–107, PDF-S.104,111–112.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung):** Manuskript gegen NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Textebene der PDF (SHA-256 aac71644e35d…), Abschn. 5.26, gedruckte S. 98 (PDF-S. 104) geprüft und ergänzt: Lage 4 sm W von Ulu Burnu, Höhe 273 m, Feuer an der Nordspitze, Hafen Meyisti mit engem Kanal 6–12 m, Reede 6–13 m, beengter Ankerplatz im Hafen, Inselgruppen mit 10,1 m und Besmi Adasi. Berichtigt im Ortsregister: Der Skriptvorschlag setzte für den Hafen die Position des Golfs (36°07'N.); der Hafen Meyisti steht in der Quelle mit 36°09'N., 29°37'E. Hafenbehörde laut Verzeichnis der Küstenwache (Suchauszug): Limenikos Stathmos Megistis; Status als Einreisehafen nur aus nicht amtlichen Portalen, nicht übernommen. Zweitquellen: Wikipedia (abgerufen 05.12.2026) und Suchmaschinenauszüge aus Hafen- und Revierportalen (noonsite, CruisersWiki, my-sea, sail-la-vie, PredictWind) nur als Hinweis gelesen, nichts davon übernommen. Die amtlichen Stellen (Hellenische Küstenwache hcg.gr, Hydrographischer Dienst hnhs.gr, Schutzgebietsbehörde necca.gov.gr) und OpenSeaMap/Overpass waren aus der Arbeitsumgebung nicht erreichbar; der Abschnitt ist deshalb noch nicht vollständig geprüft (Rechercheanweisung Punkt 8 und 9). Feuer nur nach Sailing Directions benannt, ohne Kennung; die List of Lights liegt nur in der Ausgabe 2011 vor. Keine Grafik zum Abschnitt in der Quelle. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.25, S. 98 (Megisti, Feuer, Reede, Hafen, Kanal, Gruppen, Besmi). Feuer an der Nordspitze im Verzeichnis als Kap Agios Stefanos. Feuer Pub. 113 (Nov. 2025) Nr. 20572, 20576. Liegeplätze für Yachten im Hafen nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Kastellorizo, in der NGA Nisos Meyisti, ist die größte Insel im Kastellorizo-Golf und liegt 4 sm westlich von Ulu Burnu vor der türkischen Küste. Sie erreicht 273 m und trägt an ihrer Nordspitze ein Feuer.
+### Kastellorizo
 
-Der Hafen Meyisti (Kastellorizon) ist ein kleiner Einschnitt in der Reede Limin Kastellorizon an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal angelaufen, der im mittleren Teil 6–12 m hat. Auf der Reede ankern ortskundige Fahrzeuge in 6–13 m. Der Ankerplatz im Hafen selbst ist beengt; die NGA rät zu Ortskenntnis.
+Kastellorizo, amtlich Megisti (36°09′N 29°35′E), ist die größte Insel im Kastellorizo-Golf und liegt 4 sm westlich von Ulu Burnu vor der türkischen Küste. Sie ist 273 m hoch und trägt an ihrer Nordspitze, Kap Agios Stefanos, ein Feuer.
 
-Auf halbem Weg zwischen der Nordostseite der Insel und dem Festland liegen zwei Gruppen von Inseln und Felsen; zwischen ihnen stehen mindestens 10,1 m. Der Überwasserfels Besmi Adasi liegt in der Mitte der Durchfahrt zwischen diesen Gruppen und den Gefahren, die sich von Kastellorizo nach Osten erstrecken.
+Kap Agios Stefanos Feuer: Fl WR 4,5s, 18 m (Stand 2025).
+
+### Hafen Kastellorizo
+
+Der Hafen Kastellorizo (36°09′N 29°37′E) ist ein kleiner Einschnitt in der Reede an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal mit 6 bis 12 m im mittleren Teil angelaufen. Fahrzeuge mit Ortskenntnis ankern auf der Reede auf 6 bis 13 m. Der Ankerplatz im Hafen ist beengt, Ortskenntnis wird empfohlen. Liegeplätze für Yachten am Kai sind hier noch nicht beschrieben.
+
+Kastellorizo, Ostseite der Einfahrt Feuer: Fl R 2,4s, 10 m, 3 sm (Stand 2025).
+
+### Besmi
+
+Auf halbem Weg zwischen der Nordostseite von Kastellorizo und dem Festland liegen zwei Gruppen von Inseln und Felsen, zwischen denen mindestens 10,1 m stehen. Der Fels Besmi Adası liegt über Wasser in der Mitte der Durchfahrt zwischen diesen Gruppen und den Gefahren, die von Kastellorizo nach E reichen.
