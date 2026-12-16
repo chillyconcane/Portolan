@@ -12,16 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Oropos und Eretria.
+Den südlichen Euböischen Golf im Überblick sowie Oropos, Eretria und Lefkandi beschreiben.
 
 ## Kurzbeschreibung
 
-Oropos und Eretria.
+Südlicher Euböischer Golf 25 sm lang zwischen Kap Agia Marina und Kavaliani bis zum Euripos, Seekabel quer zum Golf; Oropos nach Norden offen, Ankerplatz auf 15 bis 25 m Sand, Funkmasten als Landmarke; Eretria mit Kleinfahrzeughafen und Akropolis, Anfahrt aus Südsüdwest wegen Inselchen und Hindernissen; Lefkandi mit Ziegeleipier und Ankerplatz auf 15 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.10–15.18; gedruckte S.238–240, PDF-S.229–231.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.9 und 15.10, S. 235. Feuer Pub. 113 (Nov. 2025) Nr. 16296, 16300, 16304. Nicht aufgenommen: Amarynthos (Nr. 16295) und Agioi Apostoloi (Nr. 16294), in Pub. 132 nicht beschrieben. Keine Freigabe.
 
 ## Manuskript
 
-Oropos liegt am Südufer des südlichen Euböischen Golfs und ist Nordwind ausgesetzt. Die NGA nennt 15–25 m Sand, bei freizuhaltendem Fahrwasser vor den Fährpiers. Eretria gegenüber besitzt einen Kleinfahrzeughafen hinter einer westlichen Mole und einer östlichen, dammverbundenen Insel. Vor dem Hafen sind mit Ortskenntnis 15 m beschrieben. Die Quelle empfiehlt Anfahrt aus Südsüdwest, weil Inselchen und Unterwasserhindernisse bis 1,4 sm südöstlich und südwestlich des Hafens stehen.
+### Südlicher Euböischer Golf
+
+Der südliche Euböische Golf (Notios Evvoikos Kolpos, 38°20′N 23°55′E) ist 25 sm lang und reicht vom Nordende des Petalischen Golfs bis zur Südeinfahrt des Euripos. Von Süden fährt man zwischen Kap Agia Marina und dem Südwestende von Kavaliani, 1,3 sm nordöstlich, ein. Um die Untiefen bei Eretria (Nea Psara) zu meiden, hält man sich an die Südseite des Golfs. **Seekabel queren den Golf etwa bei 38°22′N 23°53′E; ihre Lage steht in der Seekarte.**
+
+### Kavaliani
+
+Kavaliani (Nisis Kavaliani) ist ein großes, 173 m hohes Inselchen, von einer flachen Bank gesäumt. Auf einem Hügel am Südwestende steht eine auffällige Ruine.
+
+### Oropos
+
+Die kleine Bucht Oropos (Ormos Oropou, 38°20′N 23°48′E) liegt an der Südseite des Golfs und ist Nordwind ausgesetzt. Sie öffnet sich zwischen Kap Oropos und einer befeuerten Spitze 2 sm ostsüdöstlich. Am Buchtkopf liegt ein Dorf mit zwei Fährpiers. In der Bucht ankert man auf 15 bis 25 m Sand und hält das Fahrwasser frei. Vier auffällige, 91 m hohe Funkmasten stehen 1,3 sm westsüdwestlich von Kap Oropos. Skala Oropou zeigt Fl W 4s, 5 m, 7 sm, der Kopf der Pier von Oropos drei Feuer F Or als Dreieck mit der Spitze nach unten, 7 m, 1 sm (Stand 2025).
+
+### Eretria
+
+Eretria (Nea Psara, 38°23′N 23°48′E) ist ein kleiner Ferienort an der Nordseite des Golfs. Vor dem Ort liegt ein Kleinfahrzeughafen, den auch Fähren nutzen; im Westen schützt ihn eine Mole, im Osten ein Inselchen, das über einen Damm mit der Küste verbunden ist. Auf einem 130 m hohen Hügel dicht nördlich der Stadt stehen die auffälligen Ruinen einer Akropolis. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Hafen auf 15 m. Ein Feuer auf einem Fels nahe dem Molenkopf an der Nordwestseite der Einfahrt zeigt Fl WR 1,5s, 7 m, 5/3 sm (Stand 2025).
+
+**Den Hafen steuert man aus Südsüdwest an: Zahlreiche Inselchen und Unterwasserhindernisse liegen neben dem Zufahrtskanal und reichen bis rund 1,4 sm südöstlich und südwestlich des Hafens.**
+
+### Lefkandi
+
+Die kleine Bucht Lefkandi (Ormos Levkandi, 38°25′N 23°40′E) liegt in der Nordwestecke des Golfs. Von der Nordwestseite des Buchtkopfs reicht eine Pier einer Ziegelei hinaus, mit einem 60 m langen Liegeplatz und 7 m Tiefe. Man ankert auf 15 m rund 100 m südöstlich des Pierkopfs. Die Bucht liegt im Lotsenbezirk Chalkis; für Berufsschiffe besteht Lotsenpflicht.

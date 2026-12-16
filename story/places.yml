@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-eretria
-  name: "Eretria"
-  kind: "Ort"
+  name: Eretria
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-oropos
-  name: "Oropos"
-  kind: "Ort"
+  name: Oropos
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,22 +22,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-aliveri
-  name: "Aliveri"
-  kind: "Ort"
+  name: Aliveri
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 38.4091
-    lon: 24.0380
+    lon: 24.038
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-karavos
-  name: "Karavos"
-  kind: "Ort"
+  name: Karavos
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -47,10 +46,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-euripos
-  name: "Euripos"
-  kind: "Ort"
+  name: Euripos
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -59,30 +58,203 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-chalkis
-  name: "Chalkis"
-  kind: "Ort"
+  name: Chalkis
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  position:
+    lat: 38.4667
+    lon: 23.5833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Porthmos Evripou nach NGA Pub. 132 (2026) Abschn. 15.15, S. 236, Minutenangabe"
 - id: pl-suedliche-euripos-zugaenge
-  name: "Südliche Euripos-Zugänge"
-  kind: "Ort"
+  name: Südliche Euripos-Zugänge
+  aliases:
+  - Avlida-Straße
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.4333
+    lon: 23.6167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Stenon Avlidhos nach NGA Pub. 132 (2026) Abschn. 15.12, S. 235, Minutenangabe"
 - id: pl-bruecke
-  name: "Brücke"
-  kind: "Ort"
+  name: Brücke
+  aliases:
+  - Brücke von Chalkis
+  kind: Ort
   sections:
   - sec-03-03-bruecke-wartebecken-und-quellenstand
+  position:
+    lat: 38.4667
+    lon: 23.5833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.16, S. 237, Minutenangabe"
 - id: pl-wartebecken
-  name: "Wartebecken"
-  kind: "Ort"
+  name: Wartebecken
+  aliases:
+  - Notios Limin
+  kind: Ort
   sections:
   - sec-03-03-bruecke-wartebecken-und-quellenstand
-- id: pl-quellenstand
-  name: "Quellenstand"
-  kind: "Ort"
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  position:
+    lat: 38.45
+    lon: 23.5833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Notios Limin nach NGA Pub. 132 (2026) Abschn. 15.14, S. 236, Minutenangabe"
+- id: pl-suedlicher-euboeischer-golf
+  name: Südlicher Euböischer Golf
+  kind: Golf
   sections:
-  - sec-03-03-bruecke-wartebecken-und-quellenstand
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.3333
+    lon: 23.9167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.9, S. 235, Minutenangabe"
+- id: pl-kavaliani
+  name: Kavaliani
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-lefkandi
+  name: Lefkandi
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.4167
+    lon: 23.6667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.10, S. 235, Minutenangabe"
+- id: pl-bucht-von-aliveri
+  name: Bucht von Aliveri
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.3833
+    lon: 24.0333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.9, S. 235, Minutenangabe"
+- id: pl-milaki
+  name: Milaki
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.375
+    lon: 24.0517
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16292, Pierkopf"
+- id: pl-kraftwerk-aliveri
+  name: Kraftwerk Aliveri
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.39
+    lon: 24.0467
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16289, Molenkopf"
+- id: pl-kap-avlis
+  name: Kap Avlis
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.41667
+    lon: 23.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.14, S. 238, PDF-S. 229: 38°25''N., 23°38''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kap-bourtzi
+  name: Kap Bourtzi
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ifalos-passandassi
+  name: Ifalos Passandassi
+  kind: Felsen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.4283
+    lon: 23.6167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16312"
+- id: pl-megalo-vathi
+  name: Megalo Vathi
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.41667
+    lon: 23.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.14, S. 238, PDF-S. 229: 38°25''N., 23°36''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kap-perama
+  name: Kap Perama
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.4433
+    lon: 23.5983
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16316"
+- id: pl-steno-kanal
+  name: Steno-Kanal
+  kind: Meerenge
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.45
+    lon: 23.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.14, S. 239, PDF-S. 230: 38°27''N., 23°35''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-festung-evripou
+  name: Festung Evripou
+  kind: Landmarke
+  sections:
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+- id: pl-vourkari
+  name: Vourkari
+  kind: Bucht
+  sections:
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle

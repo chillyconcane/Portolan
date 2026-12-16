@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Südlicher Euböischer Golf und Euripos: Kapitel 1 – Eretria und Oropos; Kapitel 2 – Aliveri und Karavos; Kapitel 3 – Der Euripos und Chalkis. Der Band begleitet die Planung und Durchführung eines.'
-  description: 'Südlicher Euböischer Golf und Euripos: Kapitel 1 – Eretria und Oropos; Kapitel 2 – Aliveri und Karavos; Kapitel 3 – Der Euripos und Chalkis. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der südliche Euböische Golf und der Euripos: Oropos, Eretria, Lefkandi, Aliveri mit Karavos, die Avlida-Straße, der Steno-Kanal und Chalkis mit Brücke, Strom und Signalen.'
+  description: 'Der südliche Euböische Golf ist der Weg von Attika in den Euripos, die schmalste Stelle der Binnenroute nach Norden. Der Band führt von Oropos und Eretria über Aliveri und Lefkandi durch die betonnte Avlida-Straße und den Steno-Kanal zum Wartebecken Notios Limin und zur Brücke von Chalkis, wo bis 7 kn Strom laufen. Öffnungszeiten, Signale und Feuer tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-eretria-und-oropos
     public: true
