@@ -12,16 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Rafina und die nördliche Attikaküste.
+Kap Velani mit den Kokkinonisia, Rafina mit Hafen, Reede und Verkehrsdienst sowie Agios Andreas beschreiben.
 
 ## Kurzbeschreibung
 
-Rafina und die nördliche Attikaküste.
+Kap Velani niedrig, Kokkinonisia auf flacher Bank mit Kirche und Feuer; Agios Ioannis als Landmarke; Rafina mit Kleinfahrzeughafen bis 6 m, Fähren und Sportboote; Reede auf 18 bis 30 m Sand mit schlechtem Halt, offen nach Süd, Fallböen bei Nordwind; Verkehrsdienst Rafina Traffic UKW 11 und 74.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.6, S. 233–234; die Reede 0,6 sm südlich des Hauptwellenbrechers gehört nach dem Wortlaut zu Rafina (bisher bei Karystos geführt). NGA Pub. 140 (2025) führt Rafina als VTS-Zentrale; Verzeichnis der Küstenwache (Stand 04.12.2026) für UKW 11/74. Feuer Pub. 113 (Nov. 2025) Nr. 16256, 16263–16266. Keine Freigabe.
 
 ## Manuskript
 
-Rafina liegt an einer kleinen sandigen Einbuchtung hinter Mole und Wellenbrecher; die NGA nennt bis 6 m und Fähr- sowie Freizeitschifffahrt. Südlich liegen am niedrigen Kap Velani die Kokkinonisia auf einer flachen Bank. Die damalige VTS-Beschreibung wird durch das aktuelle Küstenwachenverzeichnis ergänzt: Rafina ist am 04.12.2026 mit UKW 11/74 als eigene Stelle geführt. Diese Kontaktangabe bestätigt weder die alten Hafentiefen noch den früher beschriebenen Versuchsbetrieb.
+### Kap Velani
+
+Kap Velani (37°59′N 24°02′E), 6,8 sm nördlich von Kap Koroni, ist ein niedriges Kap. Die beiden Kokkinonisia-Inselchen liegen am Rand einer flachen Bank, die bis 0,4 sm südöstlich des Kaps reicht. Auf dem westlichen Inselchen steht eine auffällige Kirche; das östliche zeigt Fl W 1,5s, 7 m, 4 sm (Stand 2025).
+
+### Agios Ioannis
+
+Agios Ioannis, 2,8 sm südwestlich von Kap Velani, ist der höchste Hügel der Umgebung und trägt auf dem Gipfel eine auffällige Kirche.
+
+### Rafina
+
+Rafina liegt an der kleinen, sandigen Bucht Ormos Rafinas (38°01′N 24°01′E), 2 sm nordnordwestlich von Kap Velani. Vor dem kleinen Ort liegt ein Kleinfahrzeughafen hinter Mole und Wellenbrecher mit bis 6 m, den vor allem Sportboote und Fähren nutzen. Nördlich und südlich des Hafens ziehen sich Villen und Hotels an der Küste entlang. Der Kopf der Südmole zeigt Fl R 3s, 7 m, 3 sm, der innere Kopf der Nordmole Fl G 3s, 9 m, 3 sm und der äußere Fl G 5s, 6 m, 10 sm (Stand 2025).
+
+Man kann in der Bucht ankern, muss bei Nordwind aber mit heftigen Fallböen vom hohen Land rechnen. Der übliche Ankerplatz liegt auf 18 bis 30 m Sand rund 0,6 sm südlich des Hauptwellenbrechers. Die Reede ist allerdings schlecht: Der Grund hält schlecht, und sie ist nach allen südlichen Richtungen offen.
+
+Um Rafina arbeitet der Verkehrsdienst Rafina Traffic auf UKW-Kanal 11, Ausweichkanal 74 (Stand Dezember 2026). Sein Gebiet umfasst die Kafireas-Straße, den südlichen Euböischen Golf bis Kap Agia Marina, den Petalischen Golf und das Seegebiet zwischen Gyaros und Andros. Wer dort fährt, hört UKW-Kanal 16 ständig ab und verfolgt den Verkehrsdienst auf Kanal 11.
+
+### Agios Andreas
+
+Nördlich von Rafina zeigt Agios Andreas Fl W 3s, 6 m, 3 sm (Stand 2025).

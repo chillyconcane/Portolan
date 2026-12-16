@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-athen-attika-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Lavrio: Yachtliegeplätze in Hafen und Marina fehlen; die Quelle beschreibt nur Berufsschiffahrt und Kais.'
+  richtung: Marina Lavrio und Liegeplätze für Yachten aus amtlicher Quelle ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Rafina und Porto Rafti: Liegeplätze für Yachten in den Kleinfahrzeughäfen nicht beschrieben.'
+  richtung: Häfen von Rafina und Porto Rafti mit Tiefen und Liegemöglichkeit ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Karystos: Bauarbeiten am Westwellenbrecher nur mit Stand 2007; Marmari ohne Feuer in Pub. 113 (Nov. 2025).'
+  richtung: Aktuellen Stand des Hafens Karystos und Befeuerung Marmari prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnitt 3.2 hat nur 128 Wörter; Styra, Nea Stira und Rozani (Feuer Nr. 16269, 16270) sind im Band noch nicht beschrieben.
+  richtung: Im Nachlauf Orte an der Euböa-Seite des Nordteils ergänzen oder einem Abschnitt zuordnen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: '10 Orte ohne Position: Ifalos Tripiti, Ifalos Makri, Ifalos Passa, Perati, Pounda, Agios Ioannis, Xero-Passage,
+    Megalo Petali, Akio, Trokhalos.'
+  richtung: Positionen aus Seekarte ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Abschnittstitel 2.1 (Porto Rafti: Inselgeschützte Teilräume) und 3.1 (Karystos: Schutz mit Grenzen) passen nicht
+    zum Ortsstil der übrigen Titel.'
+  richtung: Titel bei der Nacharbeit angleichen.
+  status: offen

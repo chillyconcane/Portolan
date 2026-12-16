@@ -12,16 +12,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Porto Rafti: Inselgeschützte Teilräume.
+Den Petalischen Golf im Überblick sowie Porto Rafti mit Kap Koroni, Raftis, Raftopoula, Perati und den Ankerplätzen bei Pounda beschreiben.
 
 ## Kurzbeschreibung
 
-Porto Rafti: Inselgeschützte Teilräume.
+Petalischer Golf zwischen Kap Sounion und Kap Mandili bis Kap Marathonas; Porto Rafti nach Osten offen, Einfahrt mit Raftis (Statue, Feuer) und Raftopoula, beide beiderseits passierbar; Pounda teilt den Buchtkopf in zwei Buchten mit Kleinfahrzeughäfen; Ankerplätze auf 15 m, Halt mäßig.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.6, S. 233–234. Feuer Pub. 113 (Nov. 2025) Nr. 16252. Keine Freigabe.
 
 ## Manuskript
 
-Porto Rafti öffnet sich gegen Osten. Raftis mit einer großen weißen Statue und Raftopoula liegen im Eingang; beide können nach der NGA beiderseits passiert werden. Die schmale Halbinsel Pounda teilt den Kopf in zwei bewohnte Buchten mit Kleinfahrzeughäfen. Der Ankerraum ist weit, aber stellenweise tief und der Halt schlechter als in Thoriko. Die NGA nennt günstige Plätze auf 15 m südwestlich oder nordöstlich von Pounda.
+### Petalischer Golf
+
+Der Petalische Golf (Kolpos Petalion, 37°50′N 24°15′E) öffnet sich zwischen Kap Sounion und Kap Mandili 29 sm nordöstlich. Er liegt zwischen dem Festland und der Südwestseite des Südostendes von Euböa; seine Nordgrenze liegt bei Kap Marathonas, 29 sm nördlich von Kap Sounion. Die Strömung zwischen den Inseln des Golfs hängt stark vom vorherrschenden Wind ab.
+
+### Porto Rafti
+
+Porto Rafti (Ormos Raftis, auch Ormos Markopoulou, 37°53′N 24°02′E) liegt an der Westseite des Golfs, 5,6 sm nordnordwestlich von Kap Mavrovouni, und ist nach Osten offen. Hinter der nördlichen Einfahrtsspitze erhebt sich der markante, 306 m hohe Berg Oros Perati; westlich des Buchtkopfs steigt das Land zu scharfen, felsigen Hügeln an. Die Ufer sind Ferienort mit zahlreichen Hotels und Villen.
+
+Die Bucht bietet viel Ankerraum, ist aber stellenweise recht tief, und der Halt ist schlechter als in Thoriko. Die besten Plätze liegen auf 15 m rund 0,5 sm südwestlich oder rund 0,2 sm nordöstlich von Kap Pounda.
+
+### Kap Koroni
+
+Kap Koroni, die südliche Einfahrtsspitze, ist das Ende eines auffälligen, 131 m hohen Vorgebirges. Das 41 m hohe Inselchen Koroni liegt dicht vor dessen Ostseite.
+
+### Raftis
+
+Die 93 m hohe Insel Raftis liegt in der Einfahrt, 0,3 sm nordnordöstlich von Kap Koroni. Auf dem Gipfel steht eine große weiße Statue; das Feuer zeigt Fl W 2s, 95 m, 9 sm (Stand 2025). Das kleine, 16 m hohe Inselchen Raftopoula liegt 0,4 sm westnordwestlich davon. Beide Inseln kann man auf beiden Seiten passieren.
+
+### Perati
+
+Das kleine Inselchen Perati liegt rund 0,4 sm vor der Küste, 1,3 sm nördlich der nördlichen Einfahrtsspitze von Porto Rafti.
+
+### Pounda
+
+Kap Pounda ist das Ende einer schmalen Halbinsel, die vom Buchtkopf vorspringt und ihn in zwei Buchten teilt. An beiden stehen kleine Orte mit Kleinfahrzeughäfen.

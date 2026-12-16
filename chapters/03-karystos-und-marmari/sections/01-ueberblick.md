@@ -12,16 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Karystos: Schutz mit Grenzen.
+Kap Mandili mit der Insel Mandili, die Bucht von Karystos mit Paximadhi und den Hafen Karystos beschreiben.
 
 ## Kurzbeschreibung
 
-Karystos: Schutz mit Grenzen.
+Kap Mandili als südöstliche Einfahrtsspitze, Insel Mandili mit hohem Feuer, Passage tief; Bucht von Karystos als Zuflucht bei starkem Nordost vor der Kafireas-Straße; Paximadhi befeuert; Karystos mit Hafen von 2,6 bis 5 m für Kleinfahrzeuge und Fähren; Kapelle und weiße Kirche als Landmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.7, S. 234. Die bisher hier geführte Reede auf 18 bis 30 m gehört zu Rafina und steht jetzt dort. Feuer Pub. 113 (Nov. 2025) Nr. 16228, 16236, 16240; Inner pier Nr. 16236 nach Position Karystos zugeordnet. Bauarbeiten am Westwellenbrecher mit Stand 2007 übernommen. Keine Freigabe.
 
 ## Manuskript
 
-Karystos bietet einen Warteplatz für Fahrzeuge, die bei starkem Nordost nicht durch die Kafireas-Straße kommen. Der Hafen am Buchtenkopf besitzt in der NGA 2,6–5 m; die Außenreede südlich der Hauptmole liegt auf 18–30 m Sand. Der Halt ist dort jedoch schlecht, Südwinde stehen offen hinein und Nordwind erzeugt schwere Fallböen vom Gebirge. Eine Schutzbucht vor Gegenwind ist damit kein uneingeschränkt sicherer Schlechtwetterhafen.
+### Kap Mandili
+
+Kap Mandili (37°57′N 24°31′E) ist die südöstliche Einfahrtsspitze des Petalischen Golfs. Die 87 m hohe Insel Mandili liegt 0,5 sm südsüdöstlich davon. Nahe ihrem Südostende steht auf einem auffälligen, 8 m hohen Bauwerk ein Feuer: Fl(3) W 20s, 83 m, 15 sm (Stand 2025). Die Passage zwischen Insel und Küste ist tief.
+
+### Bucht von Karystos
+
+Die große Bucht von Karystos (Ormos Karistou, 37°59′N 24°26′E) liegt an der nordöstlichen Einfahrt des Petalischen Golfs. Sie dient als Zuflucht für Fahrzeuge, die bei starkem Nordost nicht durch die Kafireas-Straße kommen. Sie öffnet sich zwischen Kap Bouri, 2 sm westnordwestlich von Kap Mandili, und der Insel Paximadhi 4 sm westlich. Auf einem Inselchen an der Westseite der Bucht steht eine auffällige Kapelle.
+
+### Paximadhi
+
+Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi und zeigt Fl W 5s, 27 m, 4 sm (Stand 2025).
+
+### Karystos
+
+Die Stadt Karystos steht am Kopf der Bucht; in ihrer Mitte steht eine auffällige weiße Kirche. Der kleine Hafen mit Kais wird von zwei Wellenbrechern gebildet, hat 2,6 bis 5 m und dient Kleinfahrzeugen und örtlichen Fähren. Am Westwellenbrecher wird gebaut (Stand 2007). Der Kopf der Innenpier zeigt 2 F R senkrecht, 8 m, 3 sm (Stand 2025).
