@@ -1,0 +1,244 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 13
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 6
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: TARABULUS (TRIPOLI) / Jazirat Ramkin
+  nr: '21048'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 3.3s
+    position: 34°29,8′N 35°45,6′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 18
+  text_kennung:
+  - Fl W 3,3s
+  - Fl W 3,3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 22 m; Liste: Feuerhöhe 22 m, Bauwerk 4.9 m'
+- id: fa-02
+  ort: Jubayl, E. side of entrance
+  nr: '21088'
+  abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  liste:
+    kennung: Fl.G. 3s
+    position: 34°06,0′N 35°39,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-03
+  ort: PORT DE JOUNI'E / Ra's Bayrut
+  nr: '21116'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 33°53,8′N 35°28,3′E
+    feuerhoehe_m: 52
+    bauwerkshoehe_m: 27.1
+    tragweite_sm: 22
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 2255, 52 m; Liste: Feuerhöhe 52 m, Bauwerk 27.1 m'
+- id: fa-04
+  ort: BAYRUT (BEIRUT) / N. mole
+  nr: '21120'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 33°54,6′N 35°31,4′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 0,4, 2255, 52 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-05
+  ort: BAYRUT (BEIRUT) / NE end
+  nr: '21121'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)G.
+    position: 33°55,0′N 35°32,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,4, 2255, 52 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-06
+  ort: BAYRUT (BEIRUT) / Breakwater, W. head
+  nr: '21122'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 3s
+    position: 33°54,7′N 35°32,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 0,4, 2255, 52 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-07
+  ort: BAYRUT (BEIRUT) / Elbow
+  nr: '21122.2'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Mo.(D)Y.
+    position: 33°54,7′N 35°32,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,4, 2255, 52 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-08
+  ort: BAYRUT (BEIRUT) / E. head
+  nr: '21122.4'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 3s
+    position: 33°54,7′N 35°32,3′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  - Fl G 5s
+  - Fl(2) R 3s
+  - Fl(2) G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 0,4, 2255, 52 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-09
+  ort: AZ ZAHRANI / Oil Terminal
+  nr: '21152'
+  abschnitt: sec-01-02-sidon-und-zahrani
+  liste:
+    kennung: Fl.R. 2s
+    position: 33°30,1′N 35°20,5′E
+    feuerhoehe_m: 56
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 56 m; Liste: Feuerhöhe 56 m, Bauwerk ? m'
+- id: fa-10
+  ort: AZ ZAHRANI / Range No. 1, front
+  nr: '21156'
+  abschnitt: sec-01-02-sidon-und-zahrani
+  liste:
+    kennung: F.G.
+    position: 33°30,0′N 35°20,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl R 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 21, 230, 56 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-11
+  ort: AZ ZAHRANI / Range No. 2, front
+  nr: '21164'
+  abschnitt: sec-01-02-sidon-und-zahrani
+  liste:
+    kennung: F.R.
+    position: 33°30,0′N 35°20,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 21, 230, 56 m; Liste: Feuerhöhe 16 m, Bauwerk ? m'
+- id: fa-12
+  ort: AZ ZAHRANI / Range No. 3, front
+  nr: '21172'
+  abschnitt: sec-01-02-sidon-und-zahrani
+  liste:
+    kennung: F.G.
+    position: 33°31,0′N 35°21,0′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 21, 230, 56 m; Liste: Feuerhöhe 13 m, Bauwerk ? m'
+- id: fa-13
+  ort: AZ ZAHRANI / Range No. 4, front
+  nr: '21180'
+  abschnitt: sec-01-02-sidon-und-zahrani
+  liste:
+    kennung: F.R.
+    position: 33°30,0′N 35°21,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 21, 230, 56 m; Liste: Feuerhöhe 16 m, Bauwerk ? m'
