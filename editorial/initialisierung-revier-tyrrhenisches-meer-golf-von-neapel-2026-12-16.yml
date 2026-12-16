@@ -1,0 +1,56 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-golf-von-neapel-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Für Forio, Lacco Ameno und Casamicciola Terme fehlen Wassertiefen, Liegeplätze und Ansprechstellen für Sportboote;
+    Pub. 131 beschreibt sie nur knapp.
+  richtung: Hafenangaben aus aktuellem Hafenhandbuch oder Hafenbehörde ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-regno-di-nettuno
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen, Ankerbereiche und Berechtigungsverfahren des Regno di Nettuno sind nicht im Text; nur der Hinweis auf zonierte
+    Regeln.
+  richtung: Aktuellen Zonenplan und Reglement der Schutzgebietsverwaltung auswerten und je Zone kurz darstellen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Hafen Procida und Chiaiolella: Wassertiefen, Liegeplätze und Funkkanal fehlen; Chiaiolella nur aus dem Leuchtfeuerverzeichnis.'
+  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Feuer La Gaiola ist im Leuchtfeuerverzeichnis (Nov. 2025) als zeitweise gelöscht geführt; Kennung deshalb nicht
+    in den Text übernommen.
+  richtung: Aktuellen Zustand über Avvisi ai Naviganti prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sportboothäfen Neapels (Sannazzaro/Mergellina, Santa Lucia, Molosiglio) nur mit Feuern; Tiefen, Liegeplätze, Anmeldung
+    und Marinas fehlen.
+  richtung: Aus aktueller Quelle (Hafenbehörde, Marinas) ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  art: fakt
+  schweregrad: gering
+  befund: 'Hafen Sorrent: Wassertiefen und Liegeplätze für Sportboote fehlen; Marina di Cassano und Marina di Meta nur im
+    Leuchtfeuerverzeichnis.'
+  richtung: Hafenangaben ergänzen, ggf. weitere Kleinhäfen der Halbinsel aufnehmen.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Marina Grande: UKW-Kanal und Liegeplatzbedingungen für Yachten fehlen (Pub. 131 nennt nur Erreichbarkeit über UKW).'
+  richtung: Kanal und Liegeplatzregeln aus aktueller Quelle ergänzen.
+  status: offen

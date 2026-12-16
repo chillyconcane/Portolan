@@ -1,0 +1,282 @@
+datum: '2026-12-16'
+quellcommit: 86d01131e90739bad7f9772a7dd5efe067d1216a
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-ischia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Ischia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-imperatore
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Punta Imperatore
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-forio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Forio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lacco-ameno
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Lacco Ameno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-casamicciola-terme
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Casamicciola Terme
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-d-ischia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Porto d'Ischia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castello-d-ischia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ischia/sections/01-ueberblick.md
+  ueberschrift: Castello d'Ischia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-regno-di-nettuno
+  abschnitt: sec-01-02-regno-di-nettuno
+  pfad: chapters/01-ischia/sections/02-regno-di-nettuno.md
+  ueberschrift: Regno di Nettuno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vivara
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-procida/sections/01-ueberblick.md
+  ueberschrift: Vivara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-procida
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-procida/sections/01-ueberblick.md
+  ueberschrift: Procida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-d-ischia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-procida/sections/01-ueberblick.md
+  ueberschrift: Canale d'Ischia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-di-procida
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-procida/sections/01-ueberblick.md
+  ueberschrift: Canale di Procida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-neapel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Golf von Neapel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-pozzuoli
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Golf von Pozzuoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-miseno
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Capo Miseno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-miseno
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Miseno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pozzuoli
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Pozzuoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bagnoli
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Bagnoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nisida
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Nisida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-della-gaiola
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+  ueberschrift: Punta della Gaiola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baia
+  abschnitt: sec-03-02-baia-und-unterwasserparks
+  pfad: chapters/03-pozzuoli-und-baia/sections/02-baia-und-unterwasserparks.md
+  ueberschrift: Baia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-unterwasserparks
+  abschnitt: sec-03-02-baia-und-unterwasserparks
+  pfad: chapters/03-pozzuoli-und-baia/sections/02-baia-und-unterwasserparks.md
+  ueberschrift: Unterwasserparks
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-neapel
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-neapel/sections/01-ueberblick.md
+  ueberschrift: Neapel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticciolo-sannazzaro
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-neapel/sections/01-ueberblick.md
+  ueberschrift: Porticciolo Sannazzaro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticciolo-di-santa-lucia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-neapel/sections/01-ueberblick.md
+  ueberschrift: Porticciolo di Santa Lucia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticciolo-del-molosiglio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-neapel/sections/01-ueberblick.md
+  ueberschrift: Porticciolo del Molosiglio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-del-greco
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-neapel/sections/01-ueberblick.md
+  ueberschrift: Torre del Greco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-annunziata
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/01-ueberblick.md
+  ueberschrift: Torre Annunziata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglio-di-rovigliano
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/01-ueberblick.md
+  ueberschrift: Scoglio di Rovigliano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castellammare-di-stabia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/01-ueberblick.md
+  ueberschrift: Castellammare di Stabia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-punta-campanella
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Küste bis Punta Campanella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vico-equense
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Vico Equense
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sorrent
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Sorrent
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-sorrento
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Capo di Sorrento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-massa
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Capo di Massa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglio-vervece
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Scoglio Vervece
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-corbo
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Capo Corbo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-campanella
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Punta Campanella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bocca-piccola
+  abschnitt: sec-05-02-sorrent-und-seine-offene-reede
+  pfad: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
+  ueberschrift: Bocca Piccola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capri
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-capri/sections/01-ueberblick.md
+  ueberschrift: Capri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-tiberio
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-capri/sections/01-ueberblick.md
+  ueberschrift: Capo Tiberio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-grande
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-capri/sections/01-ueberblick.md
+  ueberschrift: Marina Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-carena
+  abschnitt: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  pfad: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
+  ueberschrift: Punta Carena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-westkueste
+  abschnitt: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  pfad: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
+  ueberschrift: Westküste
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-piccola
+  abschnitt: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  pfad: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
+  ueberschrift: Marina Piccola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-faraglioni
+  abschnitt: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  pfad: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
+  ueberschrift: Faraglioni
+  ebene: 3
+  bezug: ausgearbeitet

@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-ischia
   name: Ischia
@@ -177,3 +174,405 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-punta-imperatore
+  name: Punta Imperatore
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.71167
+    lon: 13.85333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9328, S. 146, PDF-S. -: 40° 42.7'' N, 13° 51.2'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-forio
+  name: Forio
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.74167
+    lon: 13.85833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9332, S. 146, PDF-S. -: 40° 44.5'' N, 13° 51.5'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-lacco-ameno
+  name: Lacco Ameno
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-casamicciola-terme
+  name: Casamicciola Terme
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.75167
+    lon: 13.91
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9340, S. 146, PDF-S. -: 40° 45.1'' N, 13° 54.6'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porto-d-ischia
+  name: Porto d'Ischia
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.75
+    lon: 13.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.26, S. 310, PDF-S. 317: 40°45''N., 13°57''E. Punktzweck: Hafen; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-castello-d-ischia
+  name: Castello d'Ischia
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.73167
+    lon: 13.965
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9356, S. 146, PDF-S. -: 40° 43.9'' N, 13° 57.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canale-d-ischia
+  name: Canale d'Ischia
+  kind: Passage
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.73333
+    lon: 13.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.27, S. 310, PDF-S. 317: 40°44''N., 13°59''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canale-di-procida
+  name: Canale di Procida
+  kind: Passage
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.76667
+    lon: 14.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.27, S. 310, PDF-S. 317: 40°46''N., 14°03''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-neapel
+  name: Golf von Neapel
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.666666666666664
+    lon: 14.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.28, S. 310, PDF-S. 317: 40°40''N., 14°12''E. Punktzweck: Seegebiet; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-pozzuoli
+  name: Golf von Pozzuoli
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.78333333333333
+    lon: 14.116666666666667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.29, S. 310, PDF-S. 317: 40°47''N., 14°07''E. Punktzweck: Bucht; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-miseno
+  name: Capo Miseno
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.77833
+    lon: 14.08833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9380, S. 147, PDF-S. -: 40° 46.7'' N, 14° 05.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-miseno
+  name: Miseno
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.78333
+    lon: 14.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.30, S. 311, PDF-S. 318: 40°47''N., 14°05''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bagnoli
+  name: Bagnoli
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.80833
+    lon: 14.15833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9404, S. 147, PDF-S. -: 40° 48.5'' N, 14° 09.5'' E. Punktzweck: Pierfeuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-nisida
+  name: Nisida
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.8
+    lon: 14.16333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9400, S. 147, PDF-S. -: 40° 48.0'' N, 14° 09.8'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-della-gaiola
+  name: Punta della Gaiola
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.795
+    lon: 14.18333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9417, S. 147, PDF-S. -: 40° 47.7'' N, 14° 11.0'' E. Punktzweck: Bake; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-unterwasserparks
+  name: Unterwasserparks
+  kind: Schutzgebiet
+  sections:
+  - sec-03-02-baia-und-unterwasserparks
+- id: pl-porticciolo-sannazzaro
+  name: Porticciolo Sannazzaro
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.82667
+    lon: 14.22667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9424, S. 148, PDF-S. -: 40° 49.6'' N, 14° 13.6'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porticciolo-di-santa-lucia
+  name: Porticciolo di Santa Lucia
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.83
+    lon: 14.25
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9432, S. 148, PDF-S. -: 40° 49.8'' N, 14° 15.0'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porticciolo-del-molosiglio
+  name: Porticciolo del Molosiglio
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.83333
+    lon: 14.255
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9440, S. 148, PDF-S. -: 40° 50.0'' N, 14° 15.3'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-torre-del-greco
+  name: Torre del Greco
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.78333
+    lon: 14.36167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9524, S. 148, PDF-S. -: 40° 47.0'' N, 14° 21.7'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-torre-annunziata
+  name: Torre Annunziata
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.745
+    lon: 14.45
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9536, S. 149, PDF-S. -: 40° 44.7'' N, 14° 27.0'' E. Punktzweck: Molenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-scoglio-di-rovigliano
+  name: Scoglio di Rovigliano
+  kind: Felsen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.72833
+    lon: 14.465
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9539.2, S. 149, PDF-S. -: 40° 43.7'' N, 14° 27.9'' E. Punktzweck: Bake; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kueste-bis-punta-campanella
+  name: Küste bis Punta Campanella
+  kind: Seegebiet
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+- id: pl-vico-equense
+  name: Vico Equense
+  kind: Ort
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.66667
+    lon: 14.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.36, S. 321, PDF-S. 328: 40°40''N., 14°26''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-di-sorrento
+  name: Capo di Sorrento
+  kind: Kap
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.63333333333333
+    lon: 14.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.37, S. 321, PDF-S. 328: 40°38''N., 14°21''E. Punktzweck: Kap; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-di-massa
+  name: Capo di Massa
+  kind: Kap
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+- id: pl-scoglio-vervece
+  name: Scoglio Vervece
+  kind: Felsen
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.61833
+    lon: 14.325
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9564, S. 149, PDF-S. -: 40° 37.1'' N, 14° 19.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-corbo
+  name: Capo Corbo
+  kind: Kap
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.6
+    lon: 14.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.38, S. 322, PDF-S. 329: 40°36''N., 14°20''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-campanella
+  name: Punta Campanella
+  kind: Kap
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.57
+    lon: 14.325
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9568, S. 149, PDF-S. -: 40° 34.2'' N, 14° 19.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bocca-piccola
+  name: Bocca Piccola
+  kind: Passage
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+  position:
+    lat: 40.56667
+    lon: 14.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.38, S. 322, PDF-S. 329: 40°34''N., 14°18''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-tiberio
+  name: Capo Tiberio
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.56
+    lon: 14.26333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9576, S. 150, PDF-S. -: 40° 33.6'' N, 14° 15.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-carena
+  name: Punta Carena
+  kind: Kap
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  position:
+    lat: 40.53667
+    lon: 14.19833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9572, S. 150, PDF-S. -: 40° 32.2'' N, 14° 11.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-westkueste
+  name: Westküste
+  kind: Seegebiet
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+- id: pl-faraglioni
+  name: Faraglioni
+  kind: Felsen
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  position:
+    lat: 40.55
+    lon: 14.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.40, S. 323, PDF-S. 330: 40°33''N., 14°15''E. Punktzweck: Punta di Tragara; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
