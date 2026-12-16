@@ -1,22 +1,22 @@
 ---
 id: sec-02-02-nidri-und-syvota-grenzen-der-quelle
 number: '2.2'
-title: 'Nidri und Syvota: Grenzen der Quelle'
+title: Nidri, Syvota und Vasiliki
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.2 Nidri und Syvota: Grenzen der Quelle
+# 2.2 Nidri, Syvota und Vasiliki
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Nidri und Syvota: Grenzen der Quelle.
+Der Abschnitt ordnet Nidri und Syvota ein und beschreibt die Bucht von Vasiliki an der Südküste von Lefkas.
 
 ## Kurzbeschreibung
 
-Nidri und Syvota: Grenzen der Quelle.
+Nidri, Syvota, Bucht von Vasiliki und die Feuer der Südküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,20 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.9–8.10, S. 135–136: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Syvota (nicht im zitierten Abschnitt). Nicht übernommene Hinweise der Quelle: 2 (Abschn. 8.10). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel ohne Quellenbezug. Belege: Pub. 132 (2020) Abschn. 8.9, S. 135; Feuer Pub. 113 (Nov. 2025) Nr. 14576, 14572, 14568. Nidri und Syvota (Kai, Liegeplätze, Versorgung) in Pub. 132 nicht beschrieben; Hafenbeschreibungen über Nachlauf (amtliche bzw. Betreiberquelle). Keine Freigabe.
+
 ## Manuskript
 
-Die NGA beschreibt die Gewässer vor Nidri über die Inselpassagen und Vlycho, arbeitet jedoch keine einzelnen heutigen Nidri-Liegeplätze aus. Für Syvota an der Südostseite Lefkas liegt im gelesenen Abschnitt ebenfalls keine selbständige Hafenbeschreibung vor. Ersatzweise lässt sich daraus keine aktuelle Marinaausstattung ableiten. Im weiteren Südküstenraum beschreibt die NGA-Unterlagen Vasiliki mit gutem Schutz, 22–28 m auf Sand am Buchtenkopf und 18 m westlich des Dorfs. Die örtliche Wind- und Dünungslage bleibt dabei entscheidend.
+### Nidri
+
+Nidri liegt an der Ostküste von Lefkas gegenüber Madouri und Skorpios, am Südende der in Abschnitt 2.1 beschriebenen Gewässer. Anfahrt und Gefahren sind dort beschrieben. Für Kai, Liegeplätze und Versorgung liegt noch keine geprüfte Angabe vor; sie folgt mit der Nachprüfung.
+
+### Syvota
+
+Syvota liegt an der Südostseite von Lefkas. Den gebirgigen Rücken, der in der Südostspitze der Insel ausläuft, krönt der 545 m hohe Oros Poros. Eine geprüfte Hafenbeschreibung mit Tiefen und Liegemöglichkeiten fehlt noch.
+
+### Vasiliki
+
+Die weite, tiefe Bucht von Vasiliki öffnet sich östlich des Kaps Dhoukaton (Lefkatas), der Südwestspitze von Lefkas. Am Buchtende ankert man auf 22 bis 28 m Sand bei ausgezeichnetem Schutz; guter Ankergrund liegt auch auf 18 m etwa 0,5 sm westlich des Dorfes Vasiliki an der Ostseite der Bucht. Der Pierkopf trägt ein Feuer F G, Feuerhöhe 5 m, Tragweite 3 sm, sichtbar von 037° bis 314° (Stand 2025).
+
+Das Kap Dhoukaton trägt ein Feuer auf einem runden Turm auf einem Haus: Fl W 10s, Feuerhöhe 70 m, Tragweite 20 sm (Stand 2025). Vor der Westküste liegt die Insel Sesoula mit Fl W 4,5s, Feuerhöhe 37 m, Tragweite 8 sm (Stand 2025).

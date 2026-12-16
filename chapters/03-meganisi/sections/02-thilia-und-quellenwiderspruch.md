@@ -1,22 +1,22 @@
 ---
 id: sec-03-02-thilia-und-quellenwiderspruch
 number: '3.2'
-title: Thilia und Quellenwiderspruch
+title: Thilia und die Meganisi-Durchfahrt
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.2 Thilia und Quellenwiderspruch
+# 3.2 Thilia und die Meganisi-Durchfahrt
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Thilia und Quellenwiderspruch.
+Der Abschnitt beschreibt den Ankerplatz zwischen Thilia und Meganisi.
 
 ## Kurzbeschreibung
 
-Thilia und Quellenwiderspruch.
+Thilia, Ankerplatz zur Nordwestecke von Meganisi, Kabel in der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 8.9–8.10, S. 135–136: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Position (nicht im zitierten Abschnitt). Nicht übernommene Hinweise der Quelle: 2 (Abschn. 8.10). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Quellenbezug. Belege: Pub. 132 (2020) Abschn. 8.10, S. 135–136. Position Meerenge nach Pub. 132: 38°38′N 20°44′E. Keine Freigabe.
+
 ## Manuskript
 
-Westlich von Meganisis Nordwestteil liegt Thilia. Die NGA nennt für den dazwischenliegenden Ankerraum 18–22 m auf Sand. In der umgebenden Meerenge liegen Unterseekabel mit Ankerverbot in ihrer Nähe. Die im entsprechenden Abschnitt gedruckte Inselposition 38°04′N, 20°47′E widerspricht dem beschriebenen räumlichen Zusammenhang und der im entsprechenden Abschnitt angegebenen Meerenge bei 38°38′N, 20°44′E. Sie wird deshalb weder als gesicherte Position noch für die Gebietsskizze verwendet.
+### Thilia
+
+An der Ostseite der Meerenge, dicht westlich vor dem Nordwestteil von Meganisi, liegt das Inselchen Thilia. In der Passage zwischen Thilia und Meganisi können kleine Fahrzeuge auf 18 bis 22 m Sand ankern. Das ist tief für eine Yacht und verlangt reichlich Kette. Die Unterwasserkabel der Meerenge sind in der Seekarte eingetragen; in ihrer Nähe ist Ankern verboten. Ein Blick auf die Karte vor dem Fallenlassen erspart das Bergen fremder Leitungen.
