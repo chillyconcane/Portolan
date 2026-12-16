@@ -1,0 +1,56 @@
+bericht: editorial/lektorat-restabschnitte-band-2-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-grado
+  schweregrad: mittel
+  art: aufbau
+  befund: Anlagen an der Lagunenzufahrt nur als Einzeiler, Zahlen teils überholt
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-03-grado
+  schweregrad: mittel
+  art: aufbau
+  befund: Sperrgebiet mit Blindgängern etwa 2 sm SW von Grado (Pub. 131, 20.4) fehlt
+  status: erledigt
+- id: b-003
+  abschnitt: sec-01-03-grado
+  schweregrad: gering
+  art: sprache
+  befund: Unklarer Satz zu widersprüchlichen Kanalangaben
+  status: erledigt
+- id: b-004
+  abschnitt: sec-01-03-grado
+  schweregrad: gering
+  art: satzbau
+  befund: Zwei Semikola und Kommaverbindung im Satz zu den Gastplätzen
+  status: erledigt
+- id: b-005
+  abschnitt: sec-01-03-grado
+  schweregrad: gering
+  art: wiederholung
+  befund: Tiefenangaben und Wortdopplungen mehrfach
+  status: erledigt
+- id: b-006
+  abschnitt: sec-08-02-fazanski-kanal
+  schweregrad: gering
+  art: sprache
+  befund: Übungsbetrieb ohne Quelle (b-005 vom 11.12.2026)
+  status: erledigt
+- id: b-007
+  abschnitt: sec-08-02-fazanski-kanal
+  schweregrad: gering
+  art: aufbau
+  befund: Durchfahrtsverbot nach Pub. 131 und VTS-Sektor Pula fehlen
+  status: erledigt
+- id: b-008
+  abschnitt: sec-09-04-ankern-und-sperrgebiete
+  schweregrad: mittel
+  art: aufbau
+  befund: Marina Veruda nur Aufzählungszeile ohne Betreiberbestätigung
+  status: erledigt
+- id: b-009
+  abschnitt: sec-09-04-ankern-und-sperrgebiete
+  schweregrad: gering
+  art: sprache
+  befund: „östlich davon“ ohne Bezug
+  status: erledigt

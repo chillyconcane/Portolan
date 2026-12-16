@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 09.12.2026 (b-007):** Pravilnik o unutarnjem redu u Nacionalnom parku „Brijuni“ (NN 75/2000, Art. 57 bis 61) im Browser auf narodne-novine.nn.hr direkt gelesen; Änderungen nach 2000 nicht geprüft. Aktuelle Gebühren und Genehmigungsverfahren der Parkverwaltung (np-brijuni.hr) nicht gelesen.
 
+**Lektorat 16.12.2026:** Pub. 131 (2025), Abschn. 20.12 und 20.10 gelesen. Der Satz zum Übungsbetrieb (Befund b-005 vom 11.12.2026) stützt sich auf Abschn. 20.12 („Submarines exercise frequently in the N entrance“) und nennt die Quelle jetzt; ergänzt sind das Durchfahrtsverbot ohne Erlaubnis aus derselben Stelle und der VTS-Sektor Pula aus Abschn. 20.10. Pub. 131 gibt für Rt Barbariga „6.4 miles NE“ an; nach den Positionen im Band liegt es NNW, der Text folgt den Positionen. Bericht `editorial/lektorat-restabschnitte-band-2-2026-12-16.md`.
+
 ## Manuskript
 
 Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NNW. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
@@ -41,7 +43,7 @@ Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite l
 
 ### Fažanski kanal – Durchfahrt und Sperrgebiete
 
-Nach der Ordnung des Nationalparks Brijuni (Pravilnik NN 75/2000, Art. 58) ist das Fahren in den Gewässern des Parks nur mit Erlaubnis der Parkverwaltung zulässig. Die Ordnung nennt eine Ausnahme: unschädliche Durchfahrt ohne Anhalten ist erlaubt zwischen der Küste von Sveti Jerolim und der Leuchttonne an Rt Rankun sowie durch einen Teil des Wassers zwischen Sveti Jerolim und Kozada. Wer ohne Erlaubnis im Park angetroffen wird, muss die Gewässer verlassen oder die Erlaubnis einholen (Art. 61). Auch Übungsbetrieb in der Nordeinfahrt ist verzeichnet (2025). Ob und in welchem räumlichen Umfang die Parkgrenzen und diese Regeln heute gelten, ist nicht abschließend geklärt; der Text stammt aus dem Jahr 2000, spätere Änderungen wurden nicht geprüft. Mehrere Seekabel und Leitungen queren den südlichen und mittleren Kanal.
+Nach der Ordnung des Nationalparks Brijuni (Pravilnik NN 75/2000, Art. 58) ist das Fahren in den Gewässern des Parks nur mit Erlaubnis der Parkverwaltung zulässig. Die Ordnung nennt eine Ausnahme: unschädliche Durchfahrt ohne Anhalten ist erlaubt zwischen der Küste von Sveti Jerolim und der Leuchttonne an Rt Rankun sowie durch einen Teil des Wassers zwischen Sveti Jerolim und Kozada. Wer ohne Erlaubnis im Park angetroffen wird, muss die Gewässer verlassen oder die Erlaubnis einholen (Art. 61). Ob und in welchem räumlichen Umfang die Parkgrenzen und diese Regeln heute gelten, ist nicht abschließend geklärt; die Ordnung stammt aus dem Jahr 2000, spätere Änderungen wurden nicht geprüft. Pub. 131 (2025) nennt die Durchfahrt für alle Fahrzeuge ohne vorherige Erlaubnis verboten; in der Nordeinfahrt üben häufig U-Boote. Der Kanal gehört zum Manövriersektor des kroatischen Verkehrsdienstes, Rufname „Pula Traffic“, UKW 9 (Pub. 131, 2025; Meldung vor dem Einlaufen nach Pula siehe 9.4). Mehrere Seekabel und Leitungen queren den südlichen und mittleren Kanal.
 
 ### Fažanski kanal – Angaben des Nationalparks
 
