@@ -1,0 +1,68 @@
+bericht: editorial/initialisierung-tae-kusadasi-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-guezelcamli-und-davutlar
+  art: fakt
+  schweregrad: gering
+  befund: Güzelçamlı und Davutlar werden von der Grundlage nicht beschrieben.
+  richtung: Häfen und Ankerplätze aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-kusadasi
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Gebühren und Abfertigung für Yachten in der Marina Kuşadası sind nicht belegt; Position des Ankergebiets
+    Nr. 1 in der Quelle fehlerhaft.
+  richtung: Marina aus aktueller Quelle ergänzen, Ankergebiet gegen Seekarte prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-04-oezdere
+  art: fakt
+  schweregrad: gering
+  befund: Özdere wird von der Grundlage nicht beschrieben.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-sigacik
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Sığacık: Tiefen, Liegeplätze und Gebühren sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-03-alacati
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina Alaçatı ist nicht beschrieben.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-04-cesme
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina Çeşme und Abfertigung (Grenzhafen) für Yachten sind nicht belegt; Tragweite des Feuers Fener Adası fehlt.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-02-05-dalyan-und-ilica
+  art: fakt
+  schweregrad: gering
+  befund: Häfen Dalyan und Ilıca (Altın Yunus) sind nicht beschrieben; Feuer Nr. 19974 heißt im Verzeichnis Alev Ada, liegt
+    aber bei Toprak Adası.
+  richtung: Hafenangaben ergänzen, Feuername gegen Seekarte prüfen.
+  status: offen
+- id: b-008
+  abschnitt: sec-02-06-golf-von-ildir
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marinas im Südwestteil des Golfs von Ildır und die Lage des Marinesperrgebiets Gerence zu Ankerplatz und Marinas
+    sind nicht beschrieben.
+  richtung: Aus aktueller Seekarte und Revierquelle ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Zwölf neue Ortspositionen (Kaps, Golfe, Buchten) sind genähert und nicht gegen die Seekarte geprüft.
+  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  status: offen

@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Alaçatı Limanı mit Einfahrt, Ufern, Ankergrund und Untiefen.
+Die Küste von Teke Burnu bis Alaçatı mit Sarpdere, dem Golf von Mersin und der Bucht von Alaçatı beschreiben.
 
 ## Kurzbeschreibung
 
-Alaçatı Limanı, großer Einschnitt mit gutem Ankergrund.
+Viele Buchten zwischen Teke Burnu und Ak Burun; Sarpdere für Ortskundige; Golf von Mersin geschützt außer bei SSE, Einfahrt hinter den Dümbelek-Inseln 300 m breit mit 17 m; Alaçatı mit Bozalan Burnu und Feuer, Flachbänke, Ankern auf Schlick mit gutem Halt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Sarpdere und Golf von Mersin ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.9, S. 276–277 (Küste, Sarpdere, Mersin, Dümbelek, Alaçatı). Feuer Pub. 113 (Nov. 2025) Nr. 19987, 19988. Marina Alaçatı nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Der Alaçatı Limanı, 38°14′N 26°23′E, ist ein großer Einschnitt mit hohem Land an beiden Seiten, am Kopf jedoch niedrig und sumpfig. Der Bozalan Burnu, der Osteingang, ist 45 m hoch, von einer auffälligen weißen Klippe gesäumt und mit einem Feuer bezeichnet; 2,5 sm nordnordöstlich steht ein auffälliger Hügel von 216 m, 1,5 sm westnordwestlich ein spitzer Gipfel von 81 m. Die Ufer sind von flachen Bänken gesäumt, vor dem Kopf liegt eine Trockenfläche. Fahrzeuge können im Einschnitt in passender Tiefe ankern; der Grund ist Schlick mit gutem Halt. Ortskenntnis ist ratsam; an klaren, hellen Tagen zeigen die flachen Bänke eine Verfärbung des Wassers.
+### Golf von Mersin
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Küste zwischen Teke Burnu und Ak Burun, 20 sm NW, ist von zahlreichen Buchten eingeschnitten, von denen einige Schutz bieten. Die kleine Bucht Sarpdere öffnet sich 5,6 sm NW von Teke Burnu; sie ist SW-Wind ausgesetzt, gibt kleinen Fahrzeugen mit Ortskenntnis aber Schutz. Der Golf von Mersin (Mersin Körfezi, 38°12′N 26°26′E), 3,5 sm WNW von Sarpdere, schützt vor allen Winden außer aus SSE. Vor seiner Einfahrt liegen die drei Dümbelek-Inselchen; das südliche und äußere, Çiğdem Adası, liegt 1 sm südlich der westlichen Einfahrtsspitze. Fast in der Mitte der Einfahrt liegt ein weiß gestrichener Überwasserfelsen; meist nutzt man das etwa 300 m breite Fahrwasser östlich davon mit mindestens 17 m.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Alaçatı
+
+Die Bucht von Alaçatı (Alaçatı Limanı, 38°14′N 26°23′E) ist ein großer Einschnitt mit hohem Land zu beiden Seiten und einem niedrigen, sumpfigen Scheitel. Ihre östliche Einfahrtsspitze Bozalan Burnu ist 45 m hoch, von einem auffälligen weißen Kliff gesäumt und trägt ein Feuer; 2,5 sm NNE steht ein auffälliger, 216 m hoher Hügel, 1,5 sm WNW ein spitzer Gipfel von 81 m. Die Ufer sind von Flachbänken gesäumt, vor dem Scheitel liegt eine Trockenfläche. Im Einschnitt ankert man auf passender Tiefe über Schlick mit gutem Halt; Ortskenntnis ist ratsam. An klaren, hellen Tagen zeigen sich die Flachbänke deutlich an der Verfärbung des Wassers. Marina und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Bozalan Burnu Feuer: Fl(2) W 5s, 33 m, 7 sm. Westlich der Einfahrt Feuer: Fl Y 5s, 8 m, 5 sm (Stand 2025).

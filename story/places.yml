@@ -1,121 +1,275 @@
 places:
 - id: pl-guezelcamli
-  name: "Güzelçamlı"
-  kind: "Ort"
-  short: "Ort am Südrand des Golfs von Kuşadası."
+  name: Güzelçamlı
+  kind: Ort
+  short: Ort am Südrand des Golfs von Kuşadası.
   position:
     lat: 37.7129
     lon: 27.2266
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-guezelcamli-und-davutlar]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-guezelcamli-und-davutlar
 - id: pl-davutlar
-  name: "Davutlar"
-  kind: "Ort"
-  short: "Ort am Südrand des Golfs von Kuşadası."
+  name: Davutlar
+  kind: Ort
+  short: Ort am Südrand des Golfs von Kuşadası.
   position:
-    lat: 37.7330
+    lat: 37.733
     lon: 27.2944
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-guezelcamli-und-davutlar]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-guezelcamli-und-davutlar
 - id: pl-kusadasi
-  name: "Kuşadası"
-  kind: "Stadt und Hafen"
-  short: "Stadt mit Handelshafen, Fischerbecken und Yachtmarina."
+  name: Kuşadası
+  kind: Stadt und Hafen
+  short: Stadt mit Handelshafen, Fischerbecken und Yachtmarina.
   position:
     lat: 37.8632
     lon: 27.2669
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-kusadasi]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-kusadasi
 - id: pl-oezdere
-  name: "Özdere"
-  kind: "Ort"
-  short: "Ort an der Nordseite des Golfs von Kuşadası."
+  name: Özdere
+  kind: Ort
+  short: Ort an der Nordseite des Golfs von Kuşadası.
   position:
     lat: 38.0153
     lon: 27.1275
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-oezdere]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-oezdere
 - id: pl-sigacik
-  name: "Sığacık"
-  kind: "Ort und Hafen"
-  short: "Dorf am Kopf eines engen Einschnitts mit Burg."
+  name: Sığacık
+  kind: Ort und Hafen
+  short: Dorf am Kopf eines engen Einschnitts mit Burg.
   position:
     lat: 38.1932
-    lon: 26.7860
+    lon: 26.786
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-sigacik]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-sigacik
 - id: pl-alacati
-  name: "Alaçatı"
-  kind: "Ort und Bucht"
-  short: "Großer Einschnitt mit gutem Ankergrund."
+  name: Alaçatı
+  kind: Ort und Bucht
+  short: Großer Einschnitt mit gutem Ankergrund.
   position:
     lat: 38.2848
     lon: 26.3745
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-alacati]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-alacati
 - id: pl-cesme
-  name: "Çeşme"
-  kind: "Ort und Hafen"
-  short: "Kleiner Hafen am Südostkopf der Bucht von Çeşme."
+  name: Çeşme
+  kind: Ort und Hafen
+  short: Kleiner Hafen am Südostkopf der Bucht von Çeşme.
   position:
     lat: 38.3244
-    lon: 26.3030
+    lon: 26.303
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-cesme]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-cesme
 - id: pl-dalyan-cesme
-  name: "Dalyan"
-  kind: "Ort"
-  short: "Ort an der Çeşme-Halbinsel."
+  name: Dalyan
+  kind: Ort
+  short: Ort an der Çeşme-Halbinsel.
   position:
     lat: 38.3558
     lon: 26.3104
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-dalyan-und-ilica]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-dalyan-und-ilica
 - id: pl-ilica
-  name: "Ilıca"
-  kind: "Ort"
-  short: "Ort an der Çeşme-Halbinsel."
+  name: Ilıca
+  kind: Ort
+  short: Ort an der Çeşme-Halbinsel.
   position:
     lat: 38.3084
     lon: 26.3607
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-dalyan-und-ilica]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-dalyan-und-ilica
 - id: pl-golf-von-ildir
-  name: "Golf von Ildır"
-  kind: "Golf"
-  short: "Golf an der Straße von Chios mit Marinas und Hotels."
+  name: Golf von Ildır
+  kind: Golf
+  short: Golf an der Straße von Chios mit Marinas und Hotels.
   position:
     lat: 38.3836
     lon: 26.4768
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-06-golf-von-ildir]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-06-golf-von-ildir
+- id: pl-strasse-von-samos
+  name: Straße von Samos
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.69
+    lon: 27.01
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-baytak-adasi
+  name: Baytak Adası
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.692
+    lon: 27.017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-arslan-burnu
+  name: Arslan Burnu
+  kind: Kap
+  sections:
+  - sec-01-02-guezelcamli-und-davutlar
+  position:
+    lat: 37.817
+    lon: 27.233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kuecuek-menderes
+  name: Küçük Menderes
+  kind: Ort
+  sections:
+  - sec-01-04-oezdere
+  position:
+    lat: 37.94
+    lon: 27.27
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-doganbey
+  name: Doğanbey
+  kind: Bucht
+  sections:
+  - sec-01-04-oezdere
+  position:
+    lat: 38.03
+    lon: 26.88
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-golf-von-sigacik
+  name: Golf von Sığacık
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.12
+    lon: 26.75
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-teke-burnu
+  name: Teke Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.103
+    lon: 26.593
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-golf-von-mersin
+  name: Golf von Mersin
+  kind: Bucht
+  sections:
+  - sec-02-03-alacati
+  position:
+    lat: 38.20
+    lon: 26.43
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ak-burun
+  name: Ak Burun
+  kind: Kap
+  sections:
+  - sec-02-04-cesme
+  position:
+    lat: 38.267
+    lon: 26.233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-bati-burnu
+  name: Batı Burnu
+  kind: Kap
+  sections:
+  - sec-02-04-cesme
+  position:
+    lat: 38.30
+    lon: 26.233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-uec-burunlar
+  name: Üç Burunlar
+  kind: Kap
+  sections:
+  - sec-02-05-dalyan-und-ilica
+  position:
+    lat: 38.383
+    lon: 26.283
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-gerence
+  name: Gerence
+  kind: Bucht
+  sections:
+  - sec-02-06-golf-von-ildir
+  position:
+    lat: 38.43
+    lon: 26.43
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

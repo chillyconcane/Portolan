@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Güzelçamlı und Davutlar ein und benennt die offenen Punkte.
+Die Südostseite des Golfs von Kuşadası mit Arslan Burnu und Yalancı Burnu beschreiben und Güzelçamlı und Davutlar nennen.
 
 ## Kurzbeschreibung
 
-Güzelçamlı und Davutlar am Südrand des Golfs von Kuşadası.
+Arslan Burnu mit Turm und Festungshügel; Riffe bis 1 sm vor der Küste bis Yalancı Burnu; Ölterminal vor Arslan Burnu; Güzelçamlı und Davutlar noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Doppelung zum Strom (1.1) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.5, S. 275 (Golf, Arslan Burnu, Yalancı Burnu, Riffe); 19.6, S. 275–276 (Ölterminal). Güzelçamlı und Davutlar in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Güzelçamlı und Davutlar liegen am Südrand des Golfs von Kuşadası, an der Straße von Samos. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. In der Straße setzt der Strom meist nach Osten und erreicht mitunter 3 bis 4 kn; die Passage verlangt Aufmerksamkeit. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Arslan Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der große Golf von Kuşadası (37°55′N 27°05′E) schneidet zwischen der Nordosteinfahrt der Straße von Samos und Doğanbey Burnu, 22 sm NNW, in die Küste ein. Arslan Burnu (37°49′N 27°14′E) ist eine auffällige Spitze an seiner Südostseite; 0,4 sm ENE steht ein auffälliger Turm, 2,5 sm SE nahe dem Ufer ein einzelner Hügel mit einer Festungsruine. Yalancı Burnu, 21 m hoch und steil, liegt 2,1 sm nördlich von Arslan Burnu. Etwa 0,5 sm SE von Arslan Burnu liegt ein Ölterminal mit mehreren Festmachetonnen, über eine Unterwasserleitung mit dem Land verbunden.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Zwischen Arslan Burnu und Yalancı Burnu reichen Riffe bis etwa 1 sm vor die Küste.
+
+### Güzelçamlı
+
+Der Ort Güzelçamlı liegt an der Südseite des Golfs nahe der Nordosteinfahrt der Straße von Samos. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+
+### Davutlar
+
+Der Ort Davutlar liegt an der Südseite des Golfs zwischen Güzelçamlı und Arslan Burnu. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
