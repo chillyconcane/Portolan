@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Häfen Argelès, Saint-Cyprien, Canet, Sainte-Marie, Barcarès, Port Leucate nur mit Lage und Feuern; Einfahrtstiefen,
+    Gastplätze, Versorgung und Kontakt fehlen in der Quelle.
+  richtung: Im Nachlauf Hafenseiten der Betreiber und Gemeinden lesen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  art: fakt
+  schweregrad: mittel
+  befund: Inhalt der Anordnung 005/2022 (Zonen, Ankerverbote, Bojenfelder) nicht im Text ausgeführt; Ankerplatz Anse de la
+    Ville möglicherweise im Schutzgebiet.
+  richtung: Im Nachlauf Anordnung und Zonenplan der Réserve naturelle marine lesen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Yachtbecken Port-Vendres ohne Tiefen, Liegeplätze und Kontakt.
+  richtung: Im Nachlauf Hafenseite Port-Vendres lesen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Gestrandetes Wrack nördlich Barcarès: ob es heute noch liegt und beleuchtet ist, nicht bestätigt.'
+  richtung: Im Nachlauf Gemeinde- oder Hafenseite Le Barcarès prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-wetter-und-quellenumfang
+  art: fakt
+  schweregrad: mittel
+  befund: Örtlicher Nordwestwind (Tramontane) und Seewetterberichte für den Golfe du Lion nicht beschrieben.
+  richtung: Im Nachlauf Météo-France Marine lesen.
+  status: offen

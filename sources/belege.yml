@@ -1,1 +1,105 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Cap Cerbère und die Felsküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.2, S. 154–155
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Cerbère und die Felsküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6008
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Banyuls-sur-Mer und das Meeresschutzgebiet: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, S. 154; 9.3, S. 155
+  certainty: likely
+  sections:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Banyuls-sur-Mer und das Meeresschutzgebiet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6012
+  certainty: confirmed
+  sections:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Paulilles, Cap Béar und Port-Vendres: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.4, 9.5, S. 155–156
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Paulilles, Cap Béar und Port-Vendres: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6020, 6024, 6028, 6044, 6048, 6052
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Paulilles, Cap Béar und Port-Vendres: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Cap Gros und Collioure: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.6, S. 156
+  certainty: likely
+  sections:
+  - sec-02-02-collioure-und-paulilles
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Gros und Collioure: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6056
+  certainty: confirmed
+  sections:
+  - sec-02-02-collioure-und-paulilles
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Argelès, Saint-Cyprien und Canet: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.6, S. 156
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Argelès, Saint-Cyprien und Canet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6060, 6064, 6068, 6072, 6076, 6077, 6078, 6078.5, 6080
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Canet: Hindernis- und Wrackflächen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.6, S. 156
+  certainty: likely
+  sections:
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Barcarès, Leucate und Cap Leucate: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.6, S. 156
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Barcarès, Leucate und Cap Leucate: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6084, 6088, 6092, 6096, 6097, 6098
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Wind, Nebel und Strom im Roussillon: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, S. 154; 9.5, S. 155
+  certainty: likely
+  sections:
+  - sec-04-02-wetter-und-quellenumfang

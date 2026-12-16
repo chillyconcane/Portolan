@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-cerbere
-  name: "Cerbère"
-  kind: "Ort"
+  name: Cerbère
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-banyuls-sur-mer
-  name: "Banyuls-sur-Mer"
-  kind: "Ort"
+  name: Banyuls-sur-Mer
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-banyuls-und-das-meeresschutzgebiet
@@ -24,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-vendres
-  name: "Port-Vendres"
-  kind: "Ort"
+  name: Port-Vendres
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -36,10 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-collioure
-  name: "Collioure"
-  kind: "Ort"
+  name: Collioure
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-collioure-und-paulilles
@@ -49,27 +48,36 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bear
-  name: "Béar"
-  kind: "Ort"
+  name: Béar
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 42.515
+    lon: 3.13667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6020, S. 100, PDF-S. -: 42° 30.9'' N, 3° 08.2'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
 - id: pl-paulilles
-  name: "Paulilles"
-  kind: "Ort"
+  name: Paulilles
+  kind: Ort
   sections:
   - sec-02-02-collioure-und-paulilles
+  - sec-02-01-ueberblick
   position:
     lat: 42.5054
     lon: 3.1209
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-argeles
-  name: "Argelès"
-  kind: "Ort"
+  name: Argelès
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -78,10 +86,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-saint-cyprien
-  name: "Saint-Cyprien"
-  kind: "Ort"
+  name: Saint-Cyprien
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -90,10 +98,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-canet-en-roussillon
-  name: "Canet-en-Roussillon"
-  kind: "Ort"
+  name: Canet-en-Roussillon
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-canet-hindernis-und-wrackflaechen
@@ -103,15 +111,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-uebergang-zur-niedrigen-sandkueste
-  name: "Übergang zur niedrigen Sandküste"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-barcares
-  name: "Port-Barcarès"
-  kind: "Ort"
+  name: Port-Barcarès
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -120,10 +123,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-leucate
-  name: "Port Leucate"
-  kind: "Hafen"
+  name: Port Leucate
+  kind: Hafen
   sections:
   - sec-04-01-ueberblick
   position:
@@ -132,10 +135,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-barcares
-  name: "Barcarès"
-  kind: "Ort"
+  name: Barcarès
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -144,9 +147,97 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-quellenumfang
-  name: "Quellenumfang"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-cap-cerbere
+  name: Cap Cerbère
+  kind: Kap
   sections:
-  - sec-04-02-wetter-und-quellenumfang
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.44
+    lon: 3.175
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6008, S. 99, PDF-S. -: 42° 26.4'' N, 3° 10.5'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-anse-de-terrambou-und-cap-l-abeille
+  name: Anse de Terrambou und Cap l'Abeille
+  kind: Küstenabschnitt
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-cap-dosne
+  name: Cap Dosne
+  kind: Kap
+  sections:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  position:
+    lat: 42.48333
+    lon: 3.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.3, S. 155, PDF-S. 164: 42°29''N., 3°08''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-meeresschutzgebiet-cerbere-banyuls
+  name: Meeresschutzgebiet Cerbère-Banyuls
+  kind: Schutzgebiet
+  sections:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+- id: pl-cap-castell-und-cap-oullestrell
+  name: Cap Castell und Cap Oullestrell
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.5
+    lon: 3.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.4, S. 155, PDF-S. 164: 42°30''N., 3°08''E. Punktzweck: Übersichtspunkt (Cap Castell);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-gros
+  name: Cap Gros
+  kind: Kap
+  sections:
+  - sec-02-02-collioure-und-paulilles
+  position:
+    lat: 42.53333
+    lon: 3.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.6, S. 156, PDF-S. 165: 42°32''N., 3°06''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kueste-bis-cap-leucate
+  name: Küste bis Cap Leucate
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-sainte-marie-la-mer
+  name: Sainte-Marie-la-Mer
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.72333
+    lon: 3.04
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6078, S. 100, PDF-S. -: 42° 43.4'' N, 3° 02.4'' E. Punktzweck: Feuer (Nordwellenbrecher);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-leucate
+  name: Cap Leucate
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.91
+    lon: 3.055
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6088, S. 101, PDF-S. -: 42° 54.6'' N, 3° 03.3'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

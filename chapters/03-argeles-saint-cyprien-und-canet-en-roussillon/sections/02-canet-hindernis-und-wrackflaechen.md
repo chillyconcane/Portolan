@@ -12,16 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Canet: Hindernis- und Wrackflächen.
+Der Abschnitt beschreibt die Unterwasserhindernisse nordöstlich von Canet-Plage und das betonnte Wrack- und Sperrgebiet in der Ansteuerung südöstlich des Hafens.
 
 ## Kurzbeschreibung
 
-Canet: Hindernis- und Wrackflächen.
+Rechteckige Fläche mit Unterwasserhindernissen 2 sm nordöstlich der Hafeneinfahrt, Sperrgebiet mit befeuert betonntem Wrack 4,25 sm südöstlich, teils in einem Verbotsgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 131 (2025) Abschn. 9.6, S. 156. Keine Freigabe.
+
 ## Manuskript
 
-Nordöstlich Canets beschreibt die NGA eine rechteckige Unterwasserhindernisfläche. Südöstlich der Hafenzufahrt liegt ein durch Leuchttonnen markiertes, beschränktes Wrackgebiet, das teilweise in eine weitere Verbotsfläche übergeht. Die flach aussehende Sandküste erlaubt deshalb keine beliebige Annäherung außerhalb der Hafenfahrwasser. Die Lage der aktuellen Grenzen ist anhand der amtlichen Karte zu bestimmen.
+#### Hindernisse vor Canet-Plage
+
+Etwa 2 sm nordöstlich der Hafeneinfahrt von Canet-Plage liegt eine rechteckige Fläche mit Unterwasserhindernissen.
+
+In der Ansteuerung von Canet-Plage liegt ein Sperrgebiet um ein Wrack, das durch Leuchttonnen bezeichnet ist. Sein Mittelpunkt liegt 4,25 sm südöstlich des Hafens. Es liegt teilweise in einem bestehenden Verbotsgebiet und reicht etwa 1 sm über dessen Ostgrenze nach Nordost hinaus. Die Grenzen beider Flächen zeigt die Seekarte.

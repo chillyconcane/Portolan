@@ -1,22 +1,22 @@
 ---
 id: sec-01-02-banyuls-und-das-meeresschutzgebiet
 number: '1.2'
-title: Banyuls und das Meeresschutzgebiet
+title: Banyuls-sur-Mer und das Meeresschutzgebiet
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Banyuls und das Meeresschutzgebiet
+# 1.2 Banyuls-sur-Mer und das Meeresschutzgebiet
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Banyuls und das Meeresschutzgebiet.
+Der Abschnitt beschreibt Cap Dosne, die zweigeteilte Bucht von Banyuls-sur-Mer mit Marina, Ankerplätzen und Feuer sowie das Meeresschutzgebiet Cerbère-Banyuls mit Fahrtbeschränkungen, Anordnung und Meeresnaturpark.
 
 ## Kurzbeschreibung
 
-Banyuls und das Meeresschutzgebiet.
+Cap Dosne, Baie de Banyuls mit Île Grosse und Île Petite, Anse de la Ville, Marina in der Anse de Fontaulé, Ankerplätze bei Nord- und Nordwestwind und ablandigem Wind, Oststurm, Feuer; Meeresschutzgebiet mit gelben Tonnen, Fischerei- und Einbringungsverbot, Höchstgeschwindigkeiten, Ankerbeschränkung, Anordnung 005/2022, Meeresnaturpark Golfe du Lion.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,11 +24,31 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Abgleichsfassung mit Berichtigungsstand 27.08.2026 (src-nga-pub131-2025), Abschn. 9.1, PDF-S. 167 (Ankerbeschränkung im Meeresschutzgebiet, Meeresnaturpark Golfe du Lion). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Abgleichsfassung 2026 und Anordnung 005/2022 (src-decree-premar-005-2022) übernommen. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.3, S. 155; Abgleichsfassung Stand 27.08.2026, Abschn. 9.1, PDF-S. 167; Feuer Pub. 113 (Nov. 2025) Nr. 6012. Keine Freigabe.
+
 ## Manuskript
 
-Die Marina liegt in der östlichen Anse de Fontaulé, die Anse de la Ville westlich davon vor dem Ort. Die NGA nennt bei Nord- und Nordwestwind 5 bis 6 m über Seegras; Oststurm baut schwere See auf. Der amtliche Regelzugang des Départements veröffentlicht die Navigation, Ankern und Tauchen regelnde Anordnung 005/2022 mit Zonenplan. Diese differenzierten Grenzen sind zusätzlich zur NGA-Übersicht maßgeblich; ein damaliger Ankerplatz über Seegras ist keine heutige Erlaubnis.
+### Cap Dosne
 
-Im Berichtigungsstand 2026 sagt das Seehandbuch ausdrücklich, dass das Ankern im Meeresschutzgebiet vor Banyuls eingeschränkt ist und Fischen sowie alles, was die Umwelt dort gefährdet, verboten bleibt. Es nennt außerdem den Meeresnaturpark Golfe du Lion; seine Grenzen zeigt die Seekarte.
+Cap Dosne liegt 1 sm westnordwestlich von Cap l'Abeille und trägt ein auffälliges gelbes Gebäude.
+
+### Banyuls-sur-Mer
+
+Die Baie de Banyuls reicht von Cap Dosne bis zum 7 m hohen Felsen Île Grosse, 0,2 sm ostsüdöstlich, der über Molen und Wellenbrecher mit dem Land verbunden ist. Die 3 m hohe Île Petite teilt die Bucht: Westlich liegt die Anse de la Ville vor dem Ort, östlich die Anse de Fontaulé mit der durch Wellenbrecher geschützten Marina.
+
+#### Ankern
+
+Bei Nord- und Nordwestwind kann in der Anse de la Ville östlich des Ortes auf 5 bis 6 m über Seegras geankert werden; die Grenzen des Schutzgebiets gehen dabei vor. Starker Ostwind baut schwere See auf. Bei ablandigem Wind liegen mittelgroße Fahrzeuge gut auf 12 m etwa 0,3 sm nordöstlich von Cap Dosne.
+
+#### Feuer
+
+Île Petite, Nordostmole Q R, Feuerhöhe 10 m, Tragweite 6 sm, weiße Säule (Stand 2025).
+
+### Meeresschutzgebiet Cerbère-Banyuls
+
+Zwischen Cap Peyrefite und Banyuls-sur-Mer reicht ein Meeresschutzgebiet bis 0,8 sm seewärts; gelbe Tonnen bezeichnen es. Fischen und das Einbringen von Abfällen sind dort verboten. Innerhalb von 300 m vor der Küste gilt höchstens 5 kn, im übrigen Schutzgebiet höchstens 8 kn. Ankern ist im Schutzgebiet nur eingeschränkt erlaubt, verboten ist alles, was die Umwelt dort gefährdet.
+
+Die Einzelheiten regelt die Anordnung n° 005/2022 über Fahrt, Ankern und Tauchen in der Réserve naturelle marine de Cerbère-Banyuls mit Zonenplan. Sie geht den allgemeinen Angaben vor. Das Schutzgebiet liegt im Meeresnaturpark Golfe du Lion, dessen Grenzen die Seekarte zeigt.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

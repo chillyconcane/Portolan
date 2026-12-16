@@ -1,0 +1,132 @@
+datum: '2026-12-15'
+quellcommit: 034ad88fb5d6706382ce7a5d2f4612adc91358ec
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-cap-cerbere
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/01-ueberblick.md
+  ueberschrift: Cap Cerbère
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cerbere
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/01-ueberblick.md
+  ueberschrift: Anse de Cerbère
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-anse-de-terrambou-und-cap-l-abeille
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/01-ueberblick.md
+  ueberschrift: Anse de Terrambou und Cap l'Abeille
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-dosne
+  abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/02-banyuls-und-das-meeresschutzgebiet.md
+  ueberschrift: Cap Dosne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banyuls-sur-mer
+  abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/02-banyuls-und-das-meeresschutzgebiet.md
+  ueberschrift: Banyuls-sur-Mer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meeresschutzgebiet-cerbere-banyuls
+  abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  pfad: chapters/01-cerbere-und-banyuls-sur-mer/sections/02-banyuls-und-das-meeresschutzgebiet.md
+  ueberschrift: Meeresschutzgebiet Cerbère-Banyuls
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-castell-und-cap-oullestrell
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
+  ueberschrift: Cap Castell und Cap Oullestrell
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paulilles
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
+  ueberschrift: Anse de Paulilles
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bear
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
+  ueberschrift: Cap Béar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-vendres
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
+  ueberschrift: Port-Vendres
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-gros
+  abschnitt: sec-02-02-collioure-und-paulilles
+  pfad: chapters/02-port-vendres-und-collioure/sections/02-collioure-und-paulilles.md
+  ueberschrift: Cap Gros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-collioure
+  abschnitt: sec-02-02-collioure-und-paulilles
+  pfad: chapters/02-port-vendres-und-collioure/sections/02-collioure-und-paulilles.md
+  ueberschrift: Collioure
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-cap-leucate
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
+  ueberschrift: Küste bis Cap Leucate
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-argeles
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
+  ueberschrift: Argelès-sur-Mer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-saint-cyprien
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
+  ueberschrift: Saint-Cyprien
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canet-en-roussillon
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
+  ueberschrift: Canet-en-Roussillon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sainte-marie-la-mer
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
+  ueberschrift: Sainte-Marie-la-Mer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-barcares
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
+  ueberschrift: Port-Barcarès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-barcares
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
+  ueberschrift: Grau Saint-Ange
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-leucate
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
+  ueberschrift: Port Leucate
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-leucate
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
+  ueberschrift: Cap Leucate
+  ebene: 3
+  bezug: ausgearbeitet
