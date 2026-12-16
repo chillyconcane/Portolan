@@ -12,18 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Agathonisi.
+Agathonisi mit Kouneli beschreiben.
 
 ## Kurzbeschreibung
 
-Agathonisi.
+Kleine Insel, 201 m hoch, 9 sm westlich der türkischen Küste, von Inselchen und felsigen Untiefen umgeben, Feuer an der Südwestseite; Kouneli 0,9 sm südlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.31, S. 274: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Agathonisi (Schreibvariante: Quelle „Agathonisis“); Lipsi (nicht im zitierten Abschnitt). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.31, S. 274 vollständig gelesen; Lage 9 sm westlich Menderes Burnu ergänzt. Mehr enthält die Quelle zu Agathonisi nicht. Skriptbefund „Lipsi nicht im zitierten Abschnitt“ betrifft nur den Verweis im Text. Ausgabe 2011 (Abschn. 18.29) gleich. Zweitquellen: Hafenposten der Küstenwache Agathonisi im P.D. 5/2023 genannt; Hafen Agios Georgios und Ankertiefen nur aus Revierportalen (5–10 m, Hinweis), nicht übernommen. Der Quellbild-Vorschlag „PDF-S. 262“ gehört zu Sektor 19 (Kartenübersicht), nicht zu diesem Abschnitt. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.31, S. 272 (Agathonisi/Gaidaros, Feuer, Kouneli). Feuer Pub. 113 (Nov. 2025) Nr. 20084. Hafen und Ankerbuchten nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Agathonisi heißt in der NGA auch Gaidharos. Die kleine, bis 201 m hohe Insel liegt 9 sm westlich von Menderes Burnu vor der türkischen Küste und ist von Inselchen und felsigen Untiefen umgeben. Kouneli liegt rund 0,9 sm südlich und hebt sich mit 56 m deutlich ab. Die NGA-Unterlagen nennt ein Feuer an der Südwestseite, liefert hier jedoch keine vollständige Hafen- oder Ankerplatzbeschreibung. Liegeplatztiefen werden deshalb nicht von Lipsi oder Arki übertragen.
+### Agathonisi
+
+Agathonisi, auch Gaidaros (37°28′N 26°58′E), liegt 9 sm westlich von Menderes Burnu vor der türkischen Küste. Die kleine Insel ist 201 m hoch, von mehreren Inselchen und felsigen Untiefen umgeben und trägt an ihrer Südwestseite ein Feuer. Hafen und Ankerbuchten sind hier noch nicht beschrieben.
+
+Agathonisi, Südspitze Feuer: Fl W 2s, 18 m, 6 sm (Stand 2025).
+
+### Kouneli
+
+Das auffällige Inselchen Kouneli, 56 m hoch, liegt 0,9 sm südlich von Agathonisi.

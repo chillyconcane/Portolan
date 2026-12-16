@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Partheni und Alinda.
+Die Buchten Partheni und Alinda im Norden von Leros mit ihren Zufahrten beschreiben.
 
 ## Kurzbeschreibung
 
-Partheni und Alinda.
+Partheni gegen alle Winde geschützt, bester Ankerplatz für große Fahrzeuge, Zufahrt durch die Farios- oder Archangelos-Durchfahrt, Tripiti dicht westlich passieren; Alinda bei Nordwind geschützt, nach E offen, Hafen Agia Marina, unreiner Grund und Wracks; Agia Kyriaki mit Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.22–18.23, S. 272: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht übernommene Hinweise der Quelle: 4 (Abschn. 18.23; Abschn. 18.23; Abschn. 18.23; Abschn. 18.23). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.22, S. 272 vollständig gelesen; Schornstein, Zufahrten Dhiavlos Farios und Arkhangelos, Tripiti-Passage, Mühlenruine, Ort Alinda und Feuer Agia Kyriaki eingepflegt. Schlusssatz ohne Sachinhalt („mit ihren Gefahren zu lesen“) gestrichen. Ausgabe 2011 (Abschn. 18.20) gleich. Zweitquellen: Flughafen Leros liegt an der Bucht Partheni (ypa.gr). Ein Anker- und Durchfahrverbot der Hafenbehörde vor der Landebahn wird von einer Werft und moor-dock.com berichtet (Stand etwa 2024); nicht übernommen, amtliche Bekanntmachung und Koordinaten fehlen. Schießübungen bei Strongyli und Tripiti am 22.05.2025 laut lerosnews.gr (einmalig). Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.22, S. 269 (Partheni, Schornstein, Farios, Archangelos, Tripiti, Alinda, Agia Marina, Agia Kyriaki, Peganousi). Feuer Pub. 113 (Nov. 2025) Nr. 20132, 20152. Liegeplätze im Hafen Agia Marina nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Partheni im Nordwesten bietet laut NGA Schutz vor allen Winden und guten Halt; für große Fahrzeuge ist es der beste Ankerplatz der Insel. Ein auffälliger Schornstein steht nahe dem Strand am Buchtkopf, geankert wird nach Belieben nahe dem Kopf. Der Zugang führt aus Südwest durch den Dhiavlos Farios oder aus Nordost durch den Dhiavlos Arkhangelos zwischen der Nordküste und den vorgelagerten Inselchen und Felsen. Von Nordost kommend passiert man das äußere Inselchen Tripiti (24 m) dicht westlich und läuft in den Dhiavlos Arkhangelos ein. Archangelos, mit 127 m die größte Insel der westlichen Gruppe, trägt eine auffällige Mühlenruine.
+### Partheni
 
-Alinda im Nordosten schützt bei Nordwind, bleibt nach Osten offen. Der Ort Alinda liegt am Westufer; der kleine Hafen von Agia Marina liegt dicht innerhalb der Einfahrt am Südufer. Vor dem Hafen nennt die NGA 18–33 m als Ankertiefe. Unreiner Grund liegt quer über dem Zugang, Wracks im Innenraum; Ortskenntnis ist erforderlich. Agia Kyriaki, 76 m hoch, liegt 0,6 sm vor der Ostküste und trägt an ihrem Ostende ein Feuer. Marineanlagen und ein ufernahes Beschränkungsgebiet begrenzen zusätzlich die Nutzung von Lakki (Abschnitt 3.1).
+Die Bucht Partheni (37°11′N 26°47′E) schneidet in die Nordwestseite von Leros ein und ist gegen alle Winde geschützt. Sie hat guten Ankergrund und ist der beste Ankerplatz für große Fahrzeuge. Ein auffälliger Schornstein steht nahe dem Strand im Buchtscheitel; geankert wird nach Belieben nahe dem Scheitel. Zufahrten führen von SW durch die Farios-Durchfahrt und von NE durch die Archangelos-Durchfahrt, beide zwischen der Nordküste von Leros und den vorgelagerten Inselchen und Felsen.
+
+### Archangelos
+
+Tripiti (37°13′N 26°49′E), 24 m hoch, ist das nordöstliche und äußere Inselchen einer Gruppe vor dem Ostteil der Nordküste. Wer Partheni ansteuert, passiert dicht westlich von Tripiti und läuft in die Archangelos-Durchfahrt ein. Archangelos (37°12′N 26°46′E), 127 m hoch, ist das größte Inselchen der Gruppe vor dem Westteil der Nordküste und trägt eine auffällige Mühlenruine.
+
+### Alinda
+
+Die Bucht Alinda (37°10′N 26°51′E) schneidet in die Nordostseite von Leros ein. Sie gibt bei Nordwind guten Schutz, ist aber nach E offen. Der Ort Alinda steht am Westufer, der kleine Hafen Agia Marina liegt am Südufer dicht innerhalb der Einfahrt. Vor dem Hafen wird auf 18 bis 33 m geankert. Quer über der Einfahrt liegt unreiner Grund, in der Bucht mehrere Wracks; Ortskenntnis ist nötig. Liegeplätze im Hafen Agia Marina sind hier noch nicht beschrieben.
+
+Alinda Feuer: Fl W 3s, 16 m, 5 sm (Stand 2025).
+
+### Agia Kyriaki
+
+Das Inselchen Agia Kyriaki (37°09′N 26°53′E), 76 m hoch, liegt 0,6 sm vor der Ostseite von Leros und trägt an seinem Ostende ein Feuer. Peganousi, 144 m hoch, liegt 0,5 sm vor der Küste, 1,8 sm SSE des Feuers.
+
+Agia Kyriaki Feuer: Fl(3) W 15s, 21 m, 5 sm (Stand 2025).

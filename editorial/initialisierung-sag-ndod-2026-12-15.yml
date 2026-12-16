@@ -1,0 +1,67 @@
+bericht: editorial/initialisierung-sag-ndod-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Skala (Patmos): Liegeplätze für Yachten nicht belegt.'
+  richtung: Yachtplätze in Skala mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Lipsi und Arki: Liegeplätze im Hafen Lipsi und Ankerbuchten der Arki-Gruppe nicht belegt.'
+  richtung: Hafen Lipsi und Buchten um Arki ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-agathonisi
+  art: fakt
+  schweregrad: gering
+  befund: 'Agathonisi: Hafen und Ankerbuchten nicht belegt.'
+  richtung: Hafen Agios Georgios und Buchten ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Leros: Yachthafen in Lakki und Liegeplätze nicht belegt.'
+  richtung: Yachthafen Lakki und Liegeplätze mit Datum ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-partheni-und-alinda
+  art: fakt
+  schweregrad: gering
+  befund: 'Agia Marina (Leros): Liegeplätze im Hafen nicht belegt.'
+  richtung: Liegeplätze Agia Marina ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kalymnos: Liegeplätze für Yachten im Haupthafen nicht belegt.'
+  richtung: Yachtplätze im Hafen Kalymnos mit Datum ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-02-westkueste-und-pserimos
+  art: fakt
+  schweregrad: gering
+  befund: Telendos und Pserimos ohne Liegeplatzangaben; Feuer Kap Roussa im Verzeichnis 2025 nicht gefunden; Höhe von Nera
+    im Seehandbuch widersprüchlich (58 m und 180 m).
+  richtung: Liegeplätze ergänzen, Feuer Kap Roussa und Höhe Nera prüfen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Astypalea: Liegeplätze für Yachten in Skala und Maltezana nicht belegt.'
+  richtung: Yachtplätze in Skala und Maltezana mit Datum ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Chelia, Hafen Lipsi, Kalapodia, Kouneli, Leros, Leros-Straße, Archangelos, Plati, Ofidousa,
+    Livadi).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

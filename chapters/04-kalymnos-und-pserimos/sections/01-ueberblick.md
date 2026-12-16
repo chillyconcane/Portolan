@@ -12,22 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kalymnos: Haupthafen und Außenbucht.
+Kalymnos im Überblick und den Haupthafen in der Südostbucht beschreiben.
 
 ## Kurzbeschreibung
 
-Kalymnos: Haupthafen und Außenbucht.
+Kalymnos gebirgig mit Ilias 676 m; Hafen am Scheitel der Südostbucht hinter einer Mole, Kais 2,5 bis 6,6 m, Landmarken Kuppelkirche, Kreuz, Uhrturm, Tanks; Ankerplatz 11 m ESE des Molenkopfs, bei starkem Nordwind heftige Fallböen; weiter draußen 22 bis 37 m; Kabel vom Ostufer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.20, S. 271: 4 von 4 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Kalymnos (nicht im zitierten Abschnitt); Tanks (nicht im zitierten Abschnitt). Nicht übernommene Hinweise der Quelle: 1 (Abschn. 18.20). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.20, S. 271 vollständig gelesen; Gipfelhöhen, Buchteinfahrt, Nutzer des Hafens und Ankerposition 270 m OSO Molenkopf eingepflegt. Skriptbefund „Tanks“ ist ein Wortfehler des Werkzeugs. Ausgabe 2011 (Abschn. 18.18) gleich; UKW nennt die NGA für Kalymnos nicht. Zweitquellen: Hafenkasse Kalymnos (portofkalymnos.com) UKW 12; Hafenbehörde (Λιμεναρχείο Καλύμνου) laut hcg.gr am Hafen. Ein griechisches Revierportal nennt Kanal 11 für eine „Kalymnos Marina“ (Hinweis, Widerspruch offen). Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.20, S. 268 (Kalymnos, Gipfel, Hafen, Mole, Kais, Landmarken, Ankerplätze, Fallböen, Kabel). Fischerhafen Vouvali nur aus dem Feuerverzeichnis. Feuer Pub. 113 (Nov. 2025) Nr. 20186, 20187. Liegeplätze für Yachten im Hafen nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Kalymnos ist gebirgig und von mehreren Inselchen umgeben; der Oros Ilias auf dem mittleren Rücken erreicht 676 m, ein weiterer markanter Gipfel 0,2 sm südöstlich davon 663 m.
+### Kalymnos
 
-Kalymnos-Hafen liegt am Kopf einer südöstlichen Bucht, deren Einfahrt zwischen Akra Agios Georgios und dem 3,5 sm ostnordöstlich gelegenen Akra Khali liegt. Eine Mole schützt den Hafen, den Fischer, Kleinfahrzeuge, Fähren und Küstenmotorschiffe nutzen. Die NGA nennt an den Kais 2,5–6,6 m, rund 270 m ostsüdöstlich des Molenkopfs 11 m und weiter draußen 22–37 m auf Schlick, Sand und Bewuchs. Bei starkem Nordwind rät sie von der inneren Reede wegen äußerst heftiger Fallböen ab. Kabel ziehen vom Ostufer in die Bucht. Die Hafenkasse von Kalymnos gibt für den Hafen UKW-Kanal 12 an.
+Kalymnos (37°00′N 27°00′E), eine der größeren Inseln des Dodekanes, liegt 6 sm NW von Kos und ist von mehreren Inselchen umgeben. Die Kalymnos-Straße trennt die gebirgige Insel von Pserimos. Der Gipfel Ilias, 676 m, steht auf dem mittleren Rücken, ein weiterer auffälliger Gipfel von 663 m 0,2 sm SE davon.
 
-Als Landmarken nennt die NGA eine Kirche mit auffälliger Kuppel nahe der Molenwurzel und dicht südwestlich davon ein Kreuz, einen auffälligen Uhrturm an der Nordwestseite des Hafens und mehrere Tanks an der Ostseite.
+### Hafen Kalymnos
+
+Der kleine Hafen Kalymnos (36°57′N 26°59′E) liegt am Ufer des Scheitels einer Bucht, die in die Südostseite der Insel einschneidet, zwischen Kap Agios Georgios und Kap Chali, 3,5 sm ENE. Eine Mole schützt den Hafen; an den Kais sind 2,5 bis 6,6 m Wasser. Ihn nutzen Fischer, Kleinfahrzeuge, Fähren und Küstenmotorschiffe. Nahe der Molenwurzel steht eine Kirche mit auffälliger Kuppel, dicht SW davon ein auffälliges Kreuz; an der Nordwestseite des Hafens steht ein auffälliger Uhrturm, an der Ostseite mehrere auffällige Tanks. Dicht nördlich liegt der Fischerhafen Vouvali.
+
+Geankert wird auf 11 m etwa 270 m ESE des Molenkopfs; bei starkem Nordwind ist dieser Platz nicht zu empfehlen, weil Fallböen mit großer Heftigkeit von den Hügeln herabkommen. Weiter draußen in der Bucht liegt man auf 22 bis 37 m über Schlick, Sand und Kraut. Vom Ostufer ziehen mehrere Seekabel nach S in die Bucht. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Kalymnos, Südmolenkopf Feuer: Fl R 3s, 10 m, 6 sm. Vouvali, Nordmolenkopf Feuer: Fl G 3s, 7 m, 6 sm (Stand 2025).

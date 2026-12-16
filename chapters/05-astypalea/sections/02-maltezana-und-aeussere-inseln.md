@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Maltezana und äußere Inseln.
+Die Bucht Maltezana, Kap Poulari und die Inseln vor der Südost- und Westseite von Astypalea beschreiben.
 
 ## Kurzbeschreibung
 
-Maltezana und äußere Inseln.
+Maltezana bei jedem Wetter geschützt, drei Zufahrten, die östliche Vrissi-Durchfahrt am sichersten, Ankerplatz 24 m; Kap Poulari mit Feuer; Kounoupoi 3 sm südlich; Ofidousa 6 sm westlich mit 8,5-m-Untiefe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 18.4–18.5, S. 267–268: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Abschn. 18.4–18.5, S. 267–268 vollständig gelesen; Kaps der Einfahrt, Inselnamen der Zugänge, Akra Poulari mit Feuer und Kounoupoi ergänzt. Feuer Akra Poulari: LoL 2011 Nr. 20320, 36°34,9'N 26°28,4'E, 0,49 sm von der SD-Position. Zweitquellen: Maltezana (Analipsi) mit Anleger und Riffen in der Zufahrt nach sailingissues.com (Hinweis). Meerespark Südägäis (Entwurf 2026) betrifft nach Presseberichten die südlichen Kykladen, nicht Astypalea. Feuerliste nur Ausgabe 2011 (Pub. 113); aktuelle Kennungen offen. Amtliche Webseiten (hcg.gr, hnhs.gr) waren aus der Arbeitsumgebung nicht direkt abrufbar; amtliche Angaben über die Websuche gelesen, Abruf 05.12.2026. Nicht vollständig geprüft (Punkt 8). Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.5, S. 264–265 (Maltezana, Zufahrten, Glinonisi, Chondronisi, Vrissi, Ankerplatz), 18.4, S. 264 (Kap Poulari, Kounoupoi, Ofidousa). Feuer Pub. 113 (Nov. 2025) Nr. 20300, 20316, 20320. Liegeplätze an der Pier Maltezana nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Maltezana liegt zwischen Akra Diapori und dem 1 sm östlich gelegenen Akra Vrissi und bietet bei jedem Wetter guten Schutz. Inselchen und Felsen quer vor der Einfahrt schützen sie gegen Süden. Drei Zugänge führen hinein; der westliche bleibt kleinen ortskundigen Fahrzeugen vorbehalten, der mittlere zwischen Glinonisi und Khondronisi ist nur rund 200 m breit. Die östliche Vrissi-Passage zwischen Khondronisi und Akra Vrissi bezeichnet die NGA als sichersten und meistgenutzten Weg. In der Mitte liegen 24 m als Ankertiefe.
+### Maltezana
 
-Akra Poulari, die Südostspitze des Nordostteils, trägt ein Feuer. Kounoupoi, 89 m hoch, liegt 3 sm südlich davon als äußerste und größte der Inseln vor der Südostseite; ihr Nord- und Südteil hängen über einen niedrigen Isthmus zusammen. Westlich, 6 sm vor der Westseite, liegt auf einer Bank die klippige Ofidousa (113 m) als äußerste mehrerer Inseln, mit einer 8,5-m-Stelle rund 0,4 sm nördlich ihres Nordendes.
+Die Bucht Maltezana (36°34′N 26°23′E) liegt zwischen Kap Diapori und Kap Vrissi, 1 sm E, und gibt bei jedem Wetter guten Schutz. Zahlreiche Inselchen und Felsen quer vor der Einfahrt schützen sie gegen S; drei Zufahrten führen hinein. Die westliche taugt nur für Kleinfahrzeuge mit Ortskenntnis. Die mittlere zwischen den Inselchen Glinonisi und Chondronisi ist nur 200 m breit befahrbar. Die östliche Vrissi-Durchfahrt zwischen Chondronisi und Kap Vrissi ist die sicherste und meistbenutzte. Kleine Fahrzeuge ankern in der Buchtmitte auf 24 m. Im Ort steht eine Pier mit Feuer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+Chondronisi, Ostseite Feuer: Fl W 4,5s, 15 m, 4 sm. Maltezana, Pierkopf Feuer: Fl G 2s, 7 m, 4 sm (Stand 2025).
+
+### Kap Poulari
+
+Kap Poulari (36°35′N 26°29′E), die Südostspitze des Nordostteils der Insel, trägt ein Feuer. Das Inselchen Kounoupoi, 89 m hoch, liegt 3 sm südlich davon und ist das äußere und größte mehrerer Inselchen vor der Südostseite; sein Nord- und Südteil hängen über einen niedrigen Isthmus zusammen.
+
+Kap Poulari Feuer: Fl(2) W 9s, 31 m, 7 sm (Stand 2025).
+
+### Ofidousa
+
+Ofidousa liegt auf einer Bank 6 sm westlich der Westseite von Astypalea und ist das äußere mehrerer Inselchen vor dem Westende der Insel. Sie ist 113 m hoch und hat steile Kliffs. Etwa 0,4 sm nördlich ihres Nordendes liegt eine Untiefe mit 8,5 m.
