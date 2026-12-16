@@ -1,0 +1,53 @@
+bericht: editorial/initialisierung-siz-ostkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Regeln des Naturschutzgebiets Vendicari und Liegeplätze Marzamemi, Avola, Calabernado nicht belegt.
+  richtung: Anker- und Landungsregeln der Riserva Vendicari und Gastplätze der kleinen Häfen ermitteln.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Siracusa: Betreiber, Gastplätze und Preise der Yachtliegeplätze in Porto Grande und Porto Piccolo nicht belegt.'
+  richtung: Yachthäfen und Stege in Porto Grande und Porto Piccolo mit Tiefen und Datum ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-plemmirio
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Plemmirio: Zonengrenzen, Bojenfelder, Gebühren und Buchung nicht beschrieben.'
+  richtung: Aus dem Reglement 2025 Zonen A bis C, Bojenfelder und Buchungsweg mit Datum übernehmen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Augusta und Brucoli: Yachtliegeplätze nicht belegt.'
+  richtung: Prüfen, ob in Augusta (Darsena, Porticciolo) und Brucoli Gastplätze bestehen, und eintragen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Catania: Yachtliegeplätze und Schutzgebiet Isole Ciclopi (Zonen, Regeln für Sportboote) nicht belegt.'
+  richtung: Yachtliegeplätze im Hafen und Zonen des Schutzgebiets Ciclopi mit Datum ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Riposto: Angaben zu Bauarbeiten veraltet, heutiger Yachthafen nicht beschrieben; Giardini Naxos Liegeplätze nicht
+    belegt.'
+  richtung: Yachthafen Riposto (Liegeplätze, Tiefen, Funk) und Liegeplätze Giardini Naxos mit Datum ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Avola, Porto Ulisse, Santa Maria la Scala, Rada di Taormina, Capo Sant'Alessio, vorhandene
+    Orte).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

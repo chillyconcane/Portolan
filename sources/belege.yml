@@ -1,0 +1,55 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Marzamemi und Vendicari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10232
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Siracusa und Ortigia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10244, 10248, 10250, 10252, 10256, 10260, 10268, 10272
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Plemmirio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10238, 10240, 10241, 10242
+  certainty: confirmed
+  sections:
+  - sec-02-02-plemmirio
+- id: bel-0004
+  src: src-plemmirio-disciplinare-2025
+  claim: 'Plemmirio: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-plemmirio
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Augusta und die Industriegewässer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10308, 10320, 10324, 10328, 10332, 10392, 10396
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-adsp-sicilia-est
+  claim: 'Augusta und die Industriegewässer: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Catania: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10400, 10420, 10422, 10428, 10432
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Riposto und Giardini Naxos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10434, 10436, 10440, 10442
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick

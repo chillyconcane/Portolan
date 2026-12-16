@@ -1,0 +1,354 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 25
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 13
+  anderes_feuer: 1
+  nur_name: 9
+befunde:
+- id: fa-01
+  ort: Marzamemi, mole, head
+  nr: '10232'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R.(vert.) 5s
+    position: 36°44,0′N 15°07,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-02
+  ort: Marzamemi, mole, head / N. breakwater, head
+  nr: '10236'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 36°43,9′N 15°07,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Capo Murro di Porco
+  nr: '10240'
+  abschnitt: sec-02-02-plemmirio
+  liste:
+    kennung: Fl.W. 5s
+    position: 37°00,2′N 15°20,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 17
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 15, 20, 24 m; Liste: Feuerhöhe 34 m, Bauwerk 20.1 m'
+- id: fa-04
+  ort: Capo Murro di Porco / Plemmirio, N
+  nr: '10241'
+  abschnitt: sec-02-02-plemmirio
+  liste:
+    kennung: Fl.Y. 4s
+    position: 37°00,5′N 15°20,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: SIRACUSA / Punta Castelluccio, entrance, S. side
+  nr: '10244'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°02,6′N 15°18,2′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 9
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  - Iso R 2s
+  - Oc W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 21, 25, 27, 4,6, 6,4, 900 m; Liste: Feuerhöhe 21 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: SIRACUSA / Isola dei Cani
+  nr: '10250'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 37°03,6′N 15°18,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4,6, 6,4, 900 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-07
+  ort: SIRACUSA / Caderini, W. shore of Porto Grande,
+  nr: '10252'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Iso.R. 2s
+    position: 37°02,9′N 15°16,4′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 17
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4,6, 6,4, 900 m; Liste: Feuerhöhe 12 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: SIRACUSA / La Darsena, S. entrance, E. side
+  nr: '10260'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 37°03,8′N 15°17,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 5 m; Liste: Feuerhöhe 5 m, Bauwerk 3.0 m'
+- id: fa-09
+  ort: SIRACUSA / S. breakwater, head
+  nr: '10272'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 37°04,1′N 15°17,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4,6, 6,4, 900 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-10
+  ort: Baia dis Panagia, pier, head
+  nr: '10276'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.G.R.(vert.)
+    position: 37°07,1′N 15°16,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 30, 56 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-11
+  ort: Pensola Magnisi, on point, N. side
+  nr: '10308'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 12s
+    position: 37°09,5′N 15°14,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 11, 30, 56 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-12
+  ort: Seno del Priolo, oil pier, head
+  nr: '10316'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.R. 2s
+    position: 37°09,9′N 15°12,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 18, 37 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-13
+  ort: AUGUSTA / Augusta
+  nr: '10337'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 37°13,2′N 15°12,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-14
+  ort: AUGUSTA / Darsena Servizi, W. mole, head
+  nr: '10338'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 37°13,5′N 15°13,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - F G
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 5 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: AUGUSTA / Cala dei Molo, entrance, S. side
+  nr: '10340'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 37°13,9′N 15°12,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-16
+  ort: AUGUSTA / No 2
+  nr: '10368'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.R.G.(vert.)
+    position: 37°12,5′N 15°11,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 24.1
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe 8 m, Bauwerk 24.1 m'
+- id: fa-17
+  ort: AUGUSTA / Water hydrant
+  nr: '10372'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.Y. 3s
+    position: 37°12,6′N 15°11,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-18
+  ort: AUGUSTA / Pier, head
+  nr: '10378'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 37°11,5′N 15°11,4′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-19
+  ort: AUGUSTA / Jetty
+  nr: '10389'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 37°10,4′N 15°12,4′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-20
+  ort: AUGUSTA / W. side
+  nr: '10391'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°10,5′N 15°12,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 18, 30, 37 m; Liste: Feuerhöhe 9 m, Bauwerk 10.1 m'
+- id: fa-21
+  ort: Capo Santa Croce
+  nr: '10392'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.(2)W. 12s
+    position: 37°14,6′N 15°15,4′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: 27.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 30, 300, 56 m; Liste: Feuerhöhe 39 m, Bauwerk 27.1 m'
+- id: fa-22
+  ort: CATANIA / Breakwater, head
+  nr: '10422'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: L.Fl.R. 5s
+    position: 37°29,3′N 15°05,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12,1, 200 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-23
+  ort: Giardini Naxos, mole, head
+  nr: '10434'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 37°49,6′N 15°16,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 300 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-24
+  ort: RIPOSTO / E. mole, head
+  nr: '10440'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°44,1′N 15°12,6′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 280, 8 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-25
+  ort: RIPOSTO / W. mole, head
+  nr: '10442'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 37°44,0′N 15°12,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 280, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
