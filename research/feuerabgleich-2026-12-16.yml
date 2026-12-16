@@ -1,0 +1,194 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 13
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 7
+  anderes_feuer: 0
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: Gioia Tauro, N. breakwater / Punta Pezzo
+  nr: '9720'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)R. 15s
+    position: 38°13,9′N 15°38,2′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 22.9
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(3) R 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 26 m; Liste: Feuerhöhe 26 m, Bauwerk 22.9 m'
+- id: fa-02
+  ort: PORTO DE MESSINA / Punta San Raineri
+  nr: '9768'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°11,6′N 15°34,5′E
+    feuerhoehe_m: 41
+    bauwerkshoehe_m: 42.1
+    tragweite_sm: 22
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 122, 41 m; Liste: Feuerhöhe 41 m, Bauwerk 42.1 m'
+- id: fa-03
+  ort: PORTO DE MESSINA / Punta Secca, peninsula, NE. corner
+  nr: '9772'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.Y. 3s
+    position: 38°11,8′N 15°34,4′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 122, 70 m; Liste: Feuerhöhe 13 m, Bauwerk 11.9 m'
+- id: fa-04
+  ort: PORTO DE MESSINA / Inner mole, head
+  nr: '9782'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°08,0′N 15°31,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 122, 70 m; Liste: Feuerhöhe 5 m, Bauwerk 4.9 m'
+- id: fa-05
+  ort: Capo di Milazzo
+  nr: '9796'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 38°16,2′N 15°13,8′E
+    feuerhoehe_m: 90
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 90 m, Bauwerk 10.1 m'
+- id: fa-06
+  ort: Capo di Milazzo
+  nr: '9796'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 38°16,2′N 15°13,8′E
+    feuerhoehe_m: 90
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: Milazzo, N. mole, head
+  nr: '9800'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.G. 5s
+    position: 38°13,0′N 15°15,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-08
+  ort: Milazzo, N. mole, head
+  nr: '9800'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: L.Fl.G. 5s
+    position: 38°13,0′N 15°15,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: Milazzo, N. mole, head / Harbor platform
+  nr: '9804'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.Y. 3s
+    position: 38°12,5′N 15°16,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-10
+  ort: Milazzo, N. mole, head / S. mole, head
+  nr: '9808'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.R. 5s
+    position: 38°12,9′N 15°14,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-11
+  ort: Milazzo, N. mole, head / Oil Pier No 1, head
+  nr: '9816'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.G.(vert.)
+    position: 38°12,8′N 15°15,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 16 m, Bauwerk ? m'
+- id: fa-12
+  ort: Milazzo, N. mole, head / Pier, head
+  nr: '9820'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 38°12,7′N 15°16,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 135, 50 m; Liste: Feuerhöhe 12 m, Bauwerk ? m'
+- id: fa-13
+  ort: Capo d'Orlando
+  nr: '9856'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: L.Fl.(2)W. 12s
+    position: 38°09,9′N 14°45,0′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 100, 14, 45 m; Liste: Feuerhöhe 27 m, Bauwerk 10.1 m'
