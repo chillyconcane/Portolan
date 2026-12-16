@@ -1,0 +1,33 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Yachthäfen La Spezia (Porto Lotti, Porto Mirabello u. a.) und Lerici in Pub. 131 nicht beschrieben; Pflichtrouten
+    und Schießgebiete für Sportboote nur nach Pub. 131.
+  richtung: 'Nachlauf: Capitaneria La Spezia (Ordinanze), Marinas.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Meeresschutzgebiet Portovenere (Tino, Palmaria): Zonen und Regeln nicht ausgewertet; Meldepflicht bei der Signalstation
+    Palmaria ohne Kanalangabe.'
+  richtung: 'Nachlauf: Parco Naturale Regionale di Porto Venere, Capitaneria.'
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Viareggio: Reedekoordinaten in Pub. 131 widersprüchlich; Marina-Liegeplätze und Einfahrtstiefe (Versandung) ohne
+    Beleg.'
+  richtung: 'Nachlauf: Capitaneria Viareggio, Marina.'
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; 2 Orte ohne Position (Golf von La Spezia, Magra-Mündung).
+  richtung: 'Nachlauf: amtliche Zweitquellen.'
+  status: offen

@@ -1,0 +1,77 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Portovenere und die Inselpassagen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.22, S. 222; 10.23, S. 223
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Portovenere und die Inselpassagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7696, 7700, 7704, 7708, 7720
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'La Spezia, Lerici und die innere Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.23, S. 223; 10.24, S. 223–228
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'La Spezia, Lerici und die innere Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7724, 7789, 7790, 7812, 7820, 7824, 7828
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Marina di Carrara: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.25, S. 228; 10.26, S. 228–229
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Marina di Carrara: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7832, 7836, 7840, 7836, 7840
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-regione-toscana-porti
+  claim: 'Marina di Carrara: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Marina di Massa und Forte dei Marmi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.27, S. 229
+  certainty: likely
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Marina di Massa und Forte dei Marmi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7844, 7848, 7852
+  certainty: confirmed
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Viareggio und die Sandküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.27, S. 229
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Viareggio und die Sandküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7856, 7860, 7864, 7860, 7864
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
