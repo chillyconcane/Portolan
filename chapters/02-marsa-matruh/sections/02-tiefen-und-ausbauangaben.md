@@ -12,16 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Tiefen und Ausbauangaben.
+Tiefen, Kais und den laufenden Ausbau des Hafens Marsa Matruh mit Stand angeben.
 
 ## Kurzbeschreibung
 
-Tiefen und Ausbauangaben.
+Gebaggertes Zufahrtsfahrwasser von 9 m, vier Kais mit 3,3 bis 12 m Tiefe und ein angekündigter Ausbau.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 27–35; PDF-Seiten 37–45.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 2.5, S. 28. Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.6: Kai- und Ausbauangaben unverändert, also seit 2020 nicht nachgeführt. Aktueller Ausbaustand nur bei der Hafenbehörde zu klären (Nachlauf). Keine Freigabe.
 
 ## Manuskript
 
-Die Nutzerfassung nennt für das Fahrwasser eine Baggertiefe von 9 m und Richtbaken für die einzelnen Fahrwasserabschnitte. Die angeführten Kaimauern weisen unterschiedliche Tiefen auf: am 70 m langen Steinkai des Osthafens 6,8–7 m, an einem weiteren 70-m-Kai 3,3–4,6 m. Gleichzeitig beschreibt die NGA umfangreichen Ausbau und nennt teils geplante Anlagen. Diese Werte gehören zum Berichtigungsstand April 2024; die aktuelle Soll- und Isttiefe sowie der tatsächlich verfügbare Liegeplatz sind bei der Hafenverwaltung zu bestätigen.
+Das Zufahrtsfahrwasser ist auf 9 m gebaggert. Im Hafen gibt es vier Kais: im Osthafen einen 70 m langen Steinkai mit 6,8 bis 7 m Wasser, im Westhafen den 1.000 m langen Hauptkai mit 9 bis 12 m, einen weiteren 70 m langen Kai mit 3,3 bis 4,6 m und den 70 m langen Kai des Elektrizitätswerks mit 9 bis 12 m.
+
+Seit Jahren wird der Hafen ausgebaut. Angekündigt sind 1.000 m Kai mit 9 m Wassertiefe und ein Fahrwasser für Schiffe bis 8.000 tdw und 8 m Tiefgang. Wie weit das umgesetzt ist, verraten die Seehandbücher nicht: Die Ausgabe 2026 wiederholt die Angaben von 2020 wörtlich. Bauarbeiten, Baggerschiffe und neue Molen sind daher in der Zufahrt jederzeit möglich, und die tatsächlichen Tiefen erfährt man von der Hafenbehörde, nicht aus dem Buch.

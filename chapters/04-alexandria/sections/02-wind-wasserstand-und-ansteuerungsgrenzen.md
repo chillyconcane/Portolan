@@ -12,16 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Wind, Wasserstand und Ansteuerungsgrenzen.
+Wetter, Wasserstand und die Grenzen der Ansteuerung von Alexandria zusammenfassen.
 
 ## Kurzbeschreibung
 
-Wind, Wasserstand und Ansteuerungsgrenzen.
+Winterliche Schlechtwetterphasen, Windstau bis 0,5 m, Stromversatz vor der Einfahrt, schnell abnehmende Tiefen, Leitungen, Sperr- und Ankerverbotsgebiete.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 27–35; PDF-Seiten 37–45.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 2.11, S. 30, 34–35. Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.11: keine yachtrelevante Abweichung. Keine Freigabe.
 
 ## Manuskript
 
-Im Winter kann schlechtes Wetter den Hafenbetrieb unterbrechen. Starker Westwind kann den Wasserstand um etwa 0,5 m erhöhen; kräftiger Nordwind erzeugt kurze See im Außenhafen. Bei starkem Nordwestwind ist quer vor der Einfahrt mit nördlichem Stromversatz zu rechnen. Außerhalb der Zufahrtskanäle warnt die NGA vor dem raschen Flachwerden zur Küste und vor freiliegenden Unterwasserleitungen. Sperrflächen, militärisch genutzte Bereiche, Wracks und Ankerverbotszonen begrenzen die nutzbaren Wasserflächen. Die Hafenbehörde ist ausdrücklich als Stelle für die aktuellen Tiefen genannt.
+Alexandria kennt zwei deutliche Jahreszeiten mit Übergängen dazwischen. Die Wintermonate sind bewölkt und mild und bringen fast den ganzen Jahresniederschlag; dass der Hafenbetrieb wegen schlechten Wetters ruht, ist dann nicht ungewöhnlich. Der Sommer ist klar, trocken und feucht-warm bei 20 bis 30 °C.
+
+Im Hafen läuft kaum Strom. Bei starkem Nordwest setzt er jedoch quer vor der Einfahrt zum Handelshafen nach Norden. Starker Westwind kann den Wasserstand im Hafen um bis zu 0,5 m anheben; frischer Nordwind baut im Außenhafen eine kurze See auf, die vor Anker liegenden Schiffen nicht gefährlich wird, den Leichterbetrieb aber stoppen kann. Ein kleines Boot vor Anker spürt sie trotzdem.
+
+Die Tiefen nehmen zur Küste hin rasch ab. Außer auf dem Weg in eines der Fahrwasser soll man nicht innerhalb der 35-m-Linie fahren. Vor Alexandria liegen zahlreiche Rohrleitungen, viele nicht eingespült und frei auf dem Grund; wer ankert, prüft vorher die Karte. Ein Sperrgebiet reicht bis 5 sm nordwestlich des Hafens; Schiffe von und nach Port Said dürfen es nur auf dem empfohlenen Weg queren. Dazu kommen mehrere Ankerverbotsgebiete an den Zufahrten, eines um ein Wrack 2 sm nordnordwestlich des Great-Pass-Feuers, mehrere Klappstellen und zwei Messstrecken zur Entmagnetisierung 1,3 sm westlich des Ad-Dukhaylah-Wellenbrechers. Die Lage all dieser Flächen zeigt die Seekarte. Aktuelle Tiefen in Hafen und Fahrwassern gibt die Hafenbehörde.

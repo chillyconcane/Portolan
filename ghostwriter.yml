@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Ägyptens Nordküste – Sollum bis Alexandria: Kapitel 1 – Sollum und die Küste bis Marsa Matruh; Kapitel 2 – Marsa Matruh; Kapitel 3 – El Alamein und die Küste bis Alexandria; Kapitel 4 – Alexandria..'
-  description: 'Ägyptens Nordküste – Sollum bis Alexandria: Kapitel 1 – Sollum und die Küste bis Marsa Matruh; Kapitel 2 – Marsa Matruh; Kapitel 3 – El Alamein und die Küste bis Alexandria; Kapitel 4 – Alexandria. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die ägyptische Mittelmeerküste von Sollum an der libyschen Grenze bis Alexandria: Landmarken, Riffe, Feuer, die wenigen Ankerplätze, Marsa Matruh, die Ölterminals im Khalij al’Arab und der Hafen Alexandria mit seinen Zufahrten.'
+  description: 'Der Band beschreibt die ägyptische Mittelmeerküste vom Golf von Sollum an der libyschen Grenze bis Alexandria. Auf rund 300 sm gibt es für Yachten nur wenige Anlaufmöglichkeiten: Die Bucht von As Sallum ist gesperrt, die Küste bis Marsa Matruh ist riffreich und fast ohne Feuer, Marsa Matruh ist ein Handelshafen hinter Riffen, und im Golf Khalij al’Arab liegen die Ölterminals El Hamra und Sidi Kerir mit ihren Sperrflächen. Alexandria mit Ad Dukhaylah, dem Handelshafen und dem Eastern Harbour ist der Einklarierungshafen dieser Küste. Der Band nennt Landmarken, Gefahren, Feuer mit Stand, Ankerplätze, Lotsenpflicht und Hafenregeln. Er ergänzt die Reviergrundlagen der Serie, die Einreise, Wetter und Funk behandeln. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-sollum-und-die-kueste-bis-marsa-matruh
     public: true

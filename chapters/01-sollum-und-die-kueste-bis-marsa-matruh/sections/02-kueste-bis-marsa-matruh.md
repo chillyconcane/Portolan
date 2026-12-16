@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Küste bis Marsa Matruh.
+Die Küste von Ras Hulaymah bis vor Marsa Matruh mit ihren Riffen, Landmarken und dem einzigen beschriebenen Ankerplatz darstellen.
 
 ## Kurzbeschreibung
 
-Küste bis Marsa Matruh.
+Niedrige, riffreiche Küste mit Gefahren bis 4 sm vor dem Ufer, Gezirat Ishaila, Ras Abu Lahw und die Bucht Marsa Umm ar Rakham.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 27–35; PDF-Seiten 37–45.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.3, S. 27; 2.4, S. 27–28. Abgleich mit NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.3 und 2.4: keine yachtrelevante Abweichung. Kein Feuer zwischen Sidi Barrani und Ras Alam ar Rum im Feuerverzeichnis (Pub. 113, Nov. 2025). Keine Freigabe.
 
 ## Manuskript
 
-Bei Ras Hulaymah steht der Küstenort Sidi Barrani. Seine schmale Einbuchtung bietet nach den NGA-Unterlagen nur ortskundigen Kleinfahrzeugen Schutz gegen nördliche Dünung; die Außenreede bleibt vollständig offen. Bis Ras Abu Lahw säumen zahlreiche Riffe, Untiefen und Felsen die Küste, stellenweise bis 4 sm vor dem Ufer. Marsa Umm ar Rakham liegt innerhalb einer unterbrochenen Riffkette. Der dort beschriebene Schutz gegen Nord- und Westwind ist mit schwieriger Ansteuerung verbunden; die Quelle verlangt Ortskenntnis und vorausgehendes Loten.
+Zwischen Ras Hulaymah und Ras Alam ar Rum, 76 sm ostsüdöstlich, ist die Küste niedrig und felsig, dahinter liegen kleine Sandhügel. Auf dem westlichen Teil bis Ras Abu Lahw liegen zahlreiche Riffe, Untiefen und Felsen, stellenweise bis 4 sm vor dem Ufer. Wer hier entlangfährt, hält entsprechenden Abstand; ein Feuer gibt es auf dieser Strecke nicht, nachts fehlen Landmarken fast ganz.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Gezirat Ishaila
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die 18 m hohe Insel liegt rund 1,9 sm vor der Küste und 18 sm westnordwestlich von Ras Abu Lahw. Sie ist von Felsen umgeben und am Tag eine gute Marke.
+
+### Ras Abu Lahw
+
+Ras Abu Lahw ist eine mäßig hohe, klippige Spitze. Von ihr zieht eine bis 183 m hohe Hügelkette 8 sm nach Süden, die das Kap von See aus kenntlich macht.
+
+### Marsa Umm ar Rakham
+
+Die Bucht liegt 7 sm südöstlich von Ras Abu Lahw. Eine unterbrochene Riffkette, die von der westlichen Einfahrtsspitze 4 sm nach Osten reicht, schützt sie gegen Nord- und Westwind; ein Teil der Riffe, etwa 1,5 sm östlich der Spitze, liegt über Wasser. Ankern ist auf 14 bis 18 m Sand möglich, rund 0,4 sm südöstlich der höchsten Stelle der Riffe. Die Zufahrt gilt ohne Ortskenntnis als gefährlich; das Seehandbuch rät, ein Beiboot zum Loten vorauszuschicken. Mehr als ein Notankerplatz bei westlichem Wetter ist die Bucht für eine fremde Yacht nicht.

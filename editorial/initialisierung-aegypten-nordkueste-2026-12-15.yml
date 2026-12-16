@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-aegypten-nordkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sperrung der Bucht von As Sallum (seit 1974) nur nach Pub. 132; aktueller Stand nicht amtlich belegt.
+  richtung: 'Nachlauf: ägyptische Hafen- oder Küstenwachstelle bzw. Bekanntmachungen prüfen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Ras Alam ar Rum (Pub. 113 Nr. 21420) bei 27°20,4′E, die Spitze nach Pub. 132 bei 27°14′E; rund 5 sm Abweichung.
+  richtung: Gegen Seekarte bzw. NtM prüfen; im Text vorerst Hinweis auf die Seekarte.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-tiefen-und-ausbauangaben
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ausbau und Tiefen des Hafens Marsa Matruh: Pub. 132 von 2026 wiederholt die Angaben von 2020; tatsächlicher Stand
+    unbekannt.'
+  richtung: 'Nachlauf: Hafenbehörde oder Maritime Transport Sector Ägypten.'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegen besuchender Yachten im Eastern Harbour vor dem Yacht Club of Egypt sowie Agentenpflicht und erneutes Einklarieren
+    nur nach Noonsite (Stand unklar).
+  richtung: 'Nachlauf: Yacht Club of Egypt, Alexandria Port Authority; Ergebnis in 4.1 und 4.3 einarbeiten.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Je Abschnitt fehlt eine amtliche Zweitquelle (ägyptische Behörden); für El Dabaa und die Ölterminals nur NGA.
+  richtung: Nachlauf über den Browser; gesperrte Seiten vermerken.
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 12 von 21 Orten ohne Position (u. a. Marsa Baqqush, El Dabaa, Eastern Harbour).
+  richtung: Positionen im Korrekturlauf aus Seekarte bzw. OSM ergänzen.
+  status: offen

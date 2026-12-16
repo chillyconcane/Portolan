@@ -1,0 +1,120 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 7
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 3
+  anderes_feuer: 2
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Alexandria
+  nr: '1300'
+  abschnitt: sec-03-02-el-alamein-und-die-oelterminals
+  liste:
+    kennung: T 320
+    position: 31°09,2′N 29°50,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 284
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 50 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-02
+  ort: Alexandria
+  nr: '1300'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: T 320
+    position: 31°09,2′N 29°50,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 284
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-03
+  ort: Alexandria
+  nr: '1300'
+  abschnitt: sec-04-03-ergaenzende-amtliche-einordnung
+  liste:
+    kennung: T 320
+    position: 31°09,2′N 29°50,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 284
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-04
+  ort: AL ISKANDARIYAH (ALEXANDRIA) / Great Pass, entrance Range, front
+  nr: '21356'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 31°09,3′N 29°50,8′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 19.8
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 4s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 15,5, 21, 210, 5,8, 9 m; Liste: Feuerhöhe 18 m, Bauwerk 19.8 m'
+- id: fa-05
+  ort: AL ISKANDARIYAH (ALEXANDRIA) / Great Pass
+  nr: '21370'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 4s
+    position: 31°10,0′N 29°48,5′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung:
+  - Fl W 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15,5, 21, 210, 5,8, 9 m; Liste: Feuerhöhe 21 m, Bauwerk ? m'
+- id: fa-06
+  ort: AL ISKANDARIYAH (ALEXANDRIA) / Al Dukhaylah AVIATION LIGHT
+  nr: '21416'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Al.Fl.W.G.
+    position: 31°07,7′N 29°48,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 3s
+  - Iso W 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 18,9, 250 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-07
+  ort: Ra's Alam ar Rum / Mersa Matruh, entrance, W. side
+  nr: '21422'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.G.
+    position: 31°22,1′N 27°13,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Q G
+  - Q R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 35, 6, 9 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
