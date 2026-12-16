@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-nationalpark-zustaendige-stelle
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonierung und Ankerregeln im Meeresnationalpark Zakynthos (Laganas) ohne amtliche Karte; nur Verwaltungszuständigkeit
+    belegt.
+  richtung: 'Nachlauf: NECCA bzw. Parkverwaltung Zakynthos, Zonenkarte und Regeln für Yachten.'
+  status: offen
+- id: b-002
+  abschnitt: sec-05-02-kyparissia-quellenluecke
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kyparissia ohne Hafenbeschreibung; Pub. 132 beschreibt den Hafen nicht.
+  richtung: 'Nachlauf: amtliche bzw. Hafenquelle (Einfahrt, Tiefen, Liegeplätze).'
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Zakynthos-Stadt: Yachtliegeplätze und Versorgung ohne Beleg.'
+  richtung: 'Nachlauf: Hafenamt Zakynthos.'
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Kyllini: Hafentiefen, Liegeplätze und Fährbetrieb ohne Beleg.'
+  richtung: 'Nachlauf: Hafenamt Kyllini.'
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Katakolo: Yachtliegeplätze ohne Beleg.'
+  richtung: 'Nachlauf: Hafenquelle.'
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen; Feuer 14879 in Pub. 113 unter
+    Korinthos einsortiert.
+  richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  status: offen

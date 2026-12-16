@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 5.1 | Strofaden und vorgelagerte Inseln | `revision` |
-| 5.2 | Kyparissia: Quellenlücke | `revision` |
+| 5.2 | Kyparissia | `revision` |
 
 ## Kapitelstatus
 

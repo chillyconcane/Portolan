@@ -1,0 +1,120 @@
+datum: '2026-12-15'
+quellcommit: adb15c178062010468f57717043a2c46463d3c03
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-krioneri-kap
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zakynthos-stadt/sections/01-ueberblick.md
+  ueberschrift: Kap Krioneri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zakynthos-stadt
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zakynthos-stadt/sections/01-ueberblick.md
+  ueberschrift: Zakynthos-Stadt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skinari-kap
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zakynthos-stadt/sections/01-ueberblick.md
+  ueberschrift: Kap Skinari und Kap Keri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-zakynthos
+  abschnitt: sec-01-02-aussenreede-und-kabel
+  pfad: chapters/01-zakynthos-stadt/sections/02-aussenreede-und-kabel.md
+  ueberschrift: Reede vor Zakynthos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-laganas-bucht
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/01-ueberblick.md
+  ueberschrift: Bucht von Laganas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-keri-kap
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/01-ueberblick.md
+  ueberschrift: Kap Keri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-laganas-bucht
+  abschnitt: sec-02-02-nationalpark-zustaendige-stelle
+  pfad: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/02-nationalpark-zustaendige-stelle.md
+  ueberschrift: Laganas und der Meeresnationalpark
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kyllini-kap
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-kyllini/sections/01-ueberblick.md
+  ueberschrift: Kap Kyllini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kyllini
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-kyllini/sections/01-ueberblick.md
+  ueberschrift: Kyllini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tripiti-kap
+  abschnitt: sec-03-02-aeussere-gefahren
+  pfad: chapters/03-kyllini/sections/02-aeussere-gefahren.md
+  ueberschrift: Kap Tripiti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mesokanali-riff
+  abschnitt: sec-03-02-aeussere-gefahren
+  pfad: chapters/03-kyllini/sections/02-aeussere-gefahren.md
+  ueberschrift: Mesokanali-Riff
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-munitionsgebiet-kyllini
+  abschnitt: sec-03-02-aeussere-gefahren
+  pfad: chapters/03-kyllini/sections/02-aeussere-gefahren.md
+  ueberschrift: Munitionsversenkungsgebiet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-kyllini-araxos
+  abschnitt: sec-03-02-aeussere-gefahren
+  pfad: chapters/03-kyllini/sections/02-aeussere-gefahren.md
+  ueberschrift: Küste bis Kap Araxos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-katakolou-kap
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-katakolo/sections/01-ueberblick.md
+  ueberschrift: Kap Katakolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-katakolo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-katakolo/sections/01-ueberblick.md
+  ueberschrift: Katakolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uebungsgebiet-katakolo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-katakolo/sections/01-ueberblick.md
+  ueberschrift: Übungsgebiet südöstlich von Katakolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strofaden-inseln
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-kyparissia-und-die-strofaden/sections/01-ueberblick.md
+  ueberschrift: Strofaden
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-proti-insel
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-kyparissia-und-die-strofaden/sections/01-ueberblick.md
+  ueberschrift: Proti und Kap Marathos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kyparissia
+  abschnitt: sec-05-02-kyparissia-quellenluecke
+  pfad: chapters/05-kyparissia-und-die-strofaden/sections/02-kyparissia-quellenluecke.md
+  ueberschrift: Kyparissia
+  ebene: 3
+  bezug: ausgearbeitet

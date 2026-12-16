@@ -1,6 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
-# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
-# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
 places:
 - id: pl-zakynthos-insel
   name: Zakynthos
@@ -16,7 +13,7 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tripiti-kap
   name: Tripiti
   kind: Kap
@@ -30,7 +27,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.13, S. 124, PDF-S. 127: Akra Tripiti 37°50''N, 21°06''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.13, S. 124, PDF-S. 127: Akra Tripiti 37°50''N, 21°06''E; Quellenabgleich
+      05.12.2026'
 - id: pl-katakolou-kap
   name: Katakolou
   kind: Kap
@@ -44,7 +42,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Katakolou 37°38''N, 21°19''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Katakolou 37°38''N, 21°19''E; Quellenabgleich
+      05.12.2026'
 - id: pl-katakolo
   name: Katakolo
   kind: Ort
@@ -58,7 +57,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.10, S. 123, PDF-S. 126: Katakolon 37°39''N, 21°19''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.10, S. 123, PDF-S. 126: Katakolon 37°39''N, 21°19''E; Quellenabgleich
+      05.12.2026'
 - id: pl-marathos-kap
   name: Marathos
   kind: Kap
@@ -73,7 +73,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Marathos 37°03''N, 21°34''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Marathos 37°03''N, 21°34''E; Quellenabgleich
+      05.12.2026'
 - id: pl-strofaden-inseln
   name: Strofaden
   kind: Inseln
@@ -81,3 +82,122 @@ places:
   - Nisoi Strofadhes
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 37.25
+    lon: 21.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 7.9, S. 123, PDF-S. 126: 37°15''N., 21°00''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-krioneri-kap
+  name: Krioneri
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.80667
+    lon: 20.905
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14728, S. 254, PDF-S. -: 37° 48.4'' N, 20° 54.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-zakynthos-stadt
+  name: Zakynthos-Stadt
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.78333
+    lon: 20.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 7.12, S. 123, PDF-S. 126: 37°47''N., 20°54''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-skinari-kap
+  name: Skinari
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.93333
+    lon: 20.7
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14724, S. 254, PDF-S. -: 37° 56.0'' N, 20° 42.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-reede-zakynthos
+  name: Reede vor Zakynthos
+  kind: Ankerplatz
+  sections:
+  - sec-01-02-aussenreede-und-kabel
+- id: pl-laganas-bucht
+  name: Laganas
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-nationalpark-zustaendige-stelle
+- id: pl-keri-kap
+  name: Keri
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.655
+    lon: 20.80833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14740, S. 254, PDF-S. -: 37° 39.3'' N, 20° 48.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kyllini-kap
+  name: Kyllini
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-kyllini
+  name: Kyllini
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-mesokanali-riff
+  name: Mesokanali-Riff
+  kind: Untiefe
+  sections:
+  - sec-03-02-aeussere-gefahren
+- id: pl-munitionsgebiet-kyllini
+  name: Munitionsversenkungsgebiet vor Kyllini
+  kind: Sperrgebiet
+  sections:
+  - sec-03-02-aeussere-gefahren
+- id: pl-kueste-kyllini-araxos
+  name: Küste Kyllini–Araxos
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-02-aeussere-gefahren
+- id: pl-uebungsgebiet-katakolo
+  name: Übungsgebiet südöstlich von Katakolo
+  kind: Sperrgebiet
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-proti-insel
+  name: Proti
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.03333
+    lon: 21.55
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 14904, S. 258, PDF-S. -: 37° 02.0'' N, 21° 33.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kyparissia
+  name: Kyparissia
+  kind: Hafen
+  sections:
+  - sec-05-02-kyparissia-quellenluecke

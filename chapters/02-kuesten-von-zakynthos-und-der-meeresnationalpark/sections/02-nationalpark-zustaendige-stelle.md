@@ -1,22 +1,22 @@
 ---
 id: sec-02-02-nationalpark-zustaendige-stelle
 number: '2.2'
-title: 'Nationalpark: zuständige Stelle'
+title: Meeresnationalpark Zakynthos
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.2 Nationalpark: zuständige Stelle
+# 2.2 Meeresnationalpark Zakynthos
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Nationalpark: zuständige Stelle.
+Der Abschnitt nennt die zuständige Stelle für den Meeresnationalpark Zakynthos und was vor dem Ankern in Laganas zu klären ist.
 
 ## Kurzbeschreibung
 
-Nationalpark: zuständige Stelle.
+Meeresnationalpark Zakynthos: Verwaltung, Zonierung, Ankern in Laganas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht automatisch geprüft: @src-necca-contact-20261204. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Verwaltungsbegriff. Belege: NECCA, Verwaltungseinheiten der Schutzgebiete, Abruf 04.12.2026 (`src-necca-contact-20261204`). Zonierung und Ankerregeln in Laganas ohne amtliche Karte; Nachlauf. Keine Freigabe.
+
 ## Manuskript
 
-Für den Meeresnationalpark und die übrigen Schutzgebiete der Ionischen Inseln führt NECCA am 04.12.2026 eine eigene Verwaltungseinheit für Zakynthos und Ainos. Für die Wahl eines Aufenthalts- oder Ankerplatzes in Laganas sind die aktuelle Zonierung und die Regeln der Parkverwaltung heranzuziehen. Die hier gelesene amtliche Kontaktseite enthält keine vollständige Seekarte der zulässigen Liegeflächen; daraus wird keine pauschale Ankererlaubnis abgeleitet.
+### Laganas und der Meeresnationalpark
+
+Die Bucht von Laganas und Teile der Küste von Zakynthos gehören zum Meeresnationalpark Zakynthos. Er wird von einer eigenen Verwaltungseinheit der griechischen Naturschutzbehörde NECCA für Zakynthos und den Ainos auf Kefalonia betreut.
+
+Eine amtliche Karte der zulässigen Liege- und Ankerflächen liegt hier noch nicht vor. Vor einem Aufenthalt in Laganas sind die aktuelle Zonierung und die Regeln bei der Parkverwaltung zu erfragen. Dass ein Platz frei ist und der Anker hält, bedeutet hier nicht, dass man liegen darf.
