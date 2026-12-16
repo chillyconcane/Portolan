@@ -1,0 +1,32 @@
+bericht: editorial/initialisierung-revier-sardinien-westkueste-oristano-bis-capo-caccia-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marina Oristano (Torre Grande) und Yachtliegeplätze nicht beschrieben; Feuer der Torre Grande ohne eindeutige Zuordnung
+    in Pub. 113; Ankertabelle Oristano in der Quelle zerstört.
+  richtung: Hafen- und Feuerangaben mit italienischer Feuerliste und Hafenhandbuch ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachthäfen Alghero und Fertilia ohne Liegeplatz-, Tiefen- und Funkangaben.
+  richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen und Regeln des Meeresschutzgebiets Capo Caccia – Isola Piana für Sportboote nicht beschrieben.
+  richtung: Zonenkarte und Reglement des AMP einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Zuordnung der Molenfeuer Nr. 8308/8309 zu Bosa nach Position (in Pub. 113 unter Porto Alghero geführt); Marina Bosa
+    ohne Daten.
+  richtung: Feuer und Marina Bosa gegen Seekarte und Hafenhandbuch prüfen.
+  status: offen
