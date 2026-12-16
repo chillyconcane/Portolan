@@ -1,0 +1,85 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Wind und Passage: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.16, 11.18, S. 252–254, PDF-S. 259–261
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Wind und Passage: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7944, 7948, 7952, 8188, 8192, 8196
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Capo Testa und Santa Teresa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.51, S. 293, PDF-S. 300
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Capo Testa und Santa Teresa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8200, 8204, 8204.1, 8208
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Porto Pozzo, Porto Liscia und Palau: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.2, 12.3, S. 265–266, PDF-S. 272–273
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Pozzo, Porto Liscia und Palau: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8748, 8832, 8833, 8834, 8835, 8835.5
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'La Maddalena und die Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.6, 12.7, 12.8, 12.9, S. 267–268, PDF-S. 274–275
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'La Maddalena und die Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8752, 8766, 8768, 8772, 8780, 8784, 8824, 8828, 8829
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Caprera, Spargi und Budelli: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.5, 12.6, 12.7, 12.10, S. 266–269, PDF-S. 273–276
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Caprera, Spargi und Budelli: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8188, 8192, 8196, 8744, 8848
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Arzachena und Tre Monti: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.4, S. 266, PDF-S. 273
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Arzachena und Tre Monti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8740
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick

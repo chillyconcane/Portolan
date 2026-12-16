@@ -1,0 +1,132 @@
+datum: '2026-12-16'
+quellcommit: d043d6bf07a78008c9a9d57d5ebac3aec0e068d0
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-strasse-von-bonifacio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
+  ueberschrift: Straße von Bonifacio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-testa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-teresa-gallura-und-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Capo Testa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-teresa-gallura
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-teresa-gallura-und-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Santa Teresa Gallura
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-falcone
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-teresa-gallura-und-capo-testa/sections/01-ueberblick.md
+  ueberschrift: Punta Falcone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-pozzo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Porto Pozzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-liscia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Porto Liscia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-puddu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Porto Puddu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-sardegna
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Punta Sardegna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palau
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Palau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-orso
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
+  ueberschrift: Capo d'Orso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-maddalena
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-la-maddalena/sections/01-ueberblick.md
+  ueberschrift: La Maddalena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santo-stefano
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-la-maddalena/sections/01-ueberblick.md
+  ueberschrift: Santo Stefano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arcipelago-della-maddalena
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Arcipelago della Maddalena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-razzoli
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Razzoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-maria
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Santa Maria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-budelli
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Budelli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-spargi
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Spargi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-caprera
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
+  ueberschrift: Caprera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-arzachena
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-golf-von-arzachena/sections/01-ueberblick.md
+  ueberschrift: Golf von Arzachena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tre-monti
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-golf-von-arzachena/sections/01-ueberblick.md
+  ueberschrift: Capo Tre Monti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-liscia-di-vacca
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-golf-von-arzachena/sections/01-ueberblick.md
+  ueberschrift: Liscia di Vacca
+  ebene: 3
+  bezug: ausgearbeitet
