@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-athen-euboea-nord-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-03-amtliche-baumeldung-von-2026
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kanal von Stylida: Sperrung nach NAVWARN 1146/2026 (23.09.2026); Aufhebung in der Übersicht vom 04.12.2026 nicht
+    nachgewiesen, Volltext nicht gelesen.'
+  richtung: Gültigkeit und Inhalt der Warnung vor der Freigabe prüfen und Stand setzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-03-amtliche-baumeldung-von-2026
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnitt 4.3 (Amtliche Baumeldung von 2026) besteht nur aus einer Warnung und hat 42 Wörter; Titel nennt keinen
+    Ort.
+  richtung: Mit 4.2 zusammenlegen oder als Kanal von Stylida neu fassen; Titel anpassen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachtliegeplätze in Loutra Edipsou, Limni, Kammena Vourla und Oreoi nicht beschrieben.
+  richtung: Häfen mit Tiefen und Liegemöglichkeiten aus amtlicher Quelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Drei Ortspositionen im Register lagen falsch (Limni auf Kreta, Atalanti bei Piräus, Gardiki in Attika); im Lauf
+    neu gesetzt, Gardiki und Lichaden nur genähert.
+  richtung: Positionen im Nachlauf an der Seekarte prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: '6 Orte ohne Position: Kap Gaidharos, Gaidharos, Research Rock, Bucht Achinos, Erzterminal Stylida, Agios Nikolaos.'
+  richtung: Positionen aus Seekarte ergänzen.
+  status: offen

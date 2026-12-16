@@ -12,16 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Stylida: altes Fahrwasser und Quelle.
+Den Hafen Stylida mit Zufahrt, Pier, Erzterminal, Lotsen und der Rohrleitung von Kap Chiliomili beschreiben.
 
 ## Kurzbeschreibung
 
-Stylida: altes Fahrwasser und Quelle.
+Stylida am Kopf einer flachen Bucht, Hafen für Lamia; gebaggerte Zufahrt 45 m breit auf 4,6 m mit Leitfeuer 315°; Betonpier mit 6 m für Fahrzeuge bis 5 m Tiefgang; Erzterminal 2,1 sm südwestlich; Lotsen UKW 7 oder 12; Ankerverbot an der Rohrleitung von Kap Chiliomili.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.22, S. 239. Feuer Pub. 113 (Nov. 2025) Nr. 16392–16404. Keine Freigabe.
 
 ## Manuskript
 
-Stylida liegt am Kopf einer flachen nördlichen Bucht. Die NGA beschreibt ein 45 m breites, nordwestlich führendes Fahrwasser mit 4,6 m Baggertiefe und Richtlinie 315° rechtweisend. Der quadratische Pier besitzt im Quellenstand 6 m. Ein Erzterminal liegt weiter südwestlich. Quer durch den Golf zieht eine Leitung von Chliomili mit Ankerverbot in ihrer Nähe. Diese ältere Fahrwasserbeschreibung ist keine Bestätigung der aktuellen Passierbarkeit.
+### Stylida
+
+Stylida (Stilis, 38°55′N 22°37′E) ist ein kleiner Ort am Kopf der großen, flachen Bucht Stylida an der Nordseite des Golfs. Der kleine Hafen dient der Stadt Lamia, 8 sm westlich. Man läuft durch eine 45 m breite, nach Nordwest führende Rinne ein, die auf 4,6 m gebaggert ist. Ein Leitfeuer auf dem Kai zeigt LFl Or 10s, 11 m, 8 sm, sichtbar von 300° bis 330°, mit der Richtlinie 315° (Stand 2025); die Rinne ist rund 1 km davon mit Fl R 2s und Fl G 2s, je 7 m, 3 sm bezeichnet. Eine große, quadratische Betonpier, an der Ostseite rund 200 m lang, hat 6 m; Fahrzeuge bis 5 m Tiefgang können festmachen.
+
+### Erzterminal Stylida
+
+Ein Erzterminal mit T-förmiger Pier, Dalben und Festmachertonnen liegt an der Westseite der Bucht, 2,1 sm südwestlich von Stylida. Der Pierkopf ist 80 m lang und hat 9,4 m. Für Fahrzeuge über 1.000 BRZ besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 7 oder 12 erreichbar und kommen auf dem Ankerplatz 0,5 sm südlich der Insel Kaloyiros an Bord. Die Pier der Bucht Agia Marina weiter westlich zeigt F R, 26 m, 3 sm (Stand 2025).
+
+**Eine Rohrleitung führt von Kap Chiliomili nach Nordost quer über den Golf; in ihrer Nähe ist Ankern verboten. Ihre Lage steht in der Seekarte.**

@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Limni und die Ostküste des Golfs.
+Das Terminal Psachna und die Bucht von Limni an der Ostseite des Golfs beschreiben.
 
 ## Kurzbeschreibung
 
-Limni und die Ostküste des Golfs.
+Psachna mit Anlegeplattform vor einer Sojafabrik, Ankerplatz auf 24 m, abgesetzte 10-m-Stelle; Limni in kleiner, ausgesetzter Bucht unter steilen Hügeln; Fabrik mit Schornstein, Liegeplatz vor Anker mit Heckleine zum Ufer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen und Wiederholungstexte (Redaktionsstand, Positionshinweis) aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.18 und 15.19, S. 238. Feuer Pub. 113 (Nov. 2025) Nr. 16348. Keine Freigabe.
 
 ## Manuskript
 
-Limni liegt vor steilen Hügeln am Kopf einer kleinen, ausgesetzten Bucht an Euböas Westküste. Südöstlich nennt die NGA eine Fabrik mit auffälligem Schornstein und damaligen Liegeplätzen mit Heckfeste zum Ufer, jedoch keinen vollständigen aktuellen Yachthafenplan. Im nördlichen Euböischen Golf können bei Nord und Nordost schwere Böen vom Kandili-Gebirge einfallen; auch das südwestliche Hochland erzeugt Fallböen.
+### Psachna
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Terminal Psachna (38°34′N 23°36′E) liegt 3,5 sm ostsüdöstlich von Kap Mnima vor einer auffälligen Sojafabrik. Es besteht aus einer Anlegeplattform mit mehreren Festmachertonnen, die über einen Steg mit dem Ufer verbunden ist; an dessen Wurzel stehen mehrere auffällige Silos. Rund 1,5 sm südwestlich des Terminals liegt Ankergrund auf 24 m mit gutem Halt. **Eine abgesetzte Untiefe mit 10 m liegt rund 0,6 sm südsüdwestlich des Terminals.**
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Limni
+
+Die kleine Bucht von Limni (Ormos Limnis, 38°46′N 23°19′E) an der Ostseite des Golfs ist ausgesetzt. Hinter dem Ort Limni am Buchtkopf steigen steile Hügel an. Eine Fabrik mit auffälligem Schornstein steht 2 sm südöstlich des Orts; Fahrzeuge ankern dicht vor ihr und machen das Heck am Ufer fest. Die Westspitze der Bucht zeigt Fl W 1,5s, 26 m, 5 sm (Stand 2025).

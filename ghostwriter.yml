@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nördlicher Euböischer Golf und Malischer Golf: Kapitel 1 – Larymna; Kapitel 2 – Limni; Kapitel 3 – Loutra Edipsou; Kapitel 4 – Stylida und der Malische Golf; Kapitel 5 – Oreoi-Kanal und Oreoi. Der.'
-  description: 'Nördlicher Euböischer Golf und Malischer Golf: Kapitel 1 – Larymna; Kapitel 2 – Limni; Kapitel 3 – Loutra Edipsou; Kapitel 4 – Stylida und der Malische Golf; Kapitel 5 – Oreoi-Kanal und Oreoi. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Der nördliche Euböische Golf und der Malische Golf: Larymna, Skroponeri, Limni, Atalanti, Loutra Edipsou, die Lichaden, Stylida und der Oreoi-Kanal, mit Feuern, Ankerplätzen und Strom.'
+  description: 'Der nördliche Euböische Golf ist der ruhige Binnenweg von Chalkis nach Norden, aber berüchtigt für Fallböen vom Kandili-Gebirge. Der Band führt von Kap Kakokefali über die Ankerbuchten Skroponeri und Larymna, Limni und die geschützte Reede von Atalanti nach Loutra Edipsou, durch die Knimis-Straße an den Lichaden vorbei in den Malischen Golf nach Stylida und durch den Oreoi-Kanal zur Ägäis. Feuer und Sperrungen tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-larymna
     public: true

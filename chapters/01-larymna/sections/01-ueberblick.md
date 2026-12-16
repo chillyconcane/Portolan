@@ -12,16 +12,46 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Larymna und die südwestlichen Buchten.
+Den nördlichen Euböischen Golf im Überblick mit Fallböen, den Südostteil mit Kap Kakokefali, Kap Mnima und Kap Gaidharos sowie die Buchten Skroponeri und Larymna beschreiben.
 
 ## Kurzbeschreibung
 
-Larymna und die südwestlichen Buchten.
+Nördlicher Euböischer Golf 42 sm lang, Ufer meist steil und frei; heftige Böen vom Kandili-Gebirge bei Nord und Nordost; Kap Kakokefali mit Warteplatz vor dem Euripos; Kap Mnima näher passieren als Kap Gaidharos mit Bank und Wracks; Skroponeri mit geschütztem Ankergrund auf 9 bis 37 m; Larymna mit Inselchen, Kapelle und Erzschmelze, Ankerplatz auf 27 bis 37 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.17 und 15.18, S. 238. Feuer Pub. 113 (Nov. 2025) Nr. 16328–16344. Keine Freigabe.
 
 ## Manuskript
 
-Larymna liegt an der Nordseite des Kopfs der Larmes-Bucht. Ein kleines Inselchen mit Kapelle steht nahe dem Nordufer; zwischen ihm und der südlichen Einfahrt nennt die NGA 27–37 m als Ankerraum. An der Südseite liegen Erzschmelze, auffälliger Schornstein, Kai und Festmachetonnen. Weiter südöstlich bietet Skroponeri unter hohem Land geschützte Ankerflächen auf 9–37 m, günstiger im südwestlichen Winkel. Beide Buchten sind unterschiedliche Hafenräume und keine einheitliche Industriebucht.
+### Nördlicher Euböischer Golf
+
+Der nördliche Euböische Golf (Vorios Evvoikos Kolpos, 38°45′N 23°15′E) ist 42 sm lang und reicht von der Nordeinfahrt der Enge von Chalkis bis zur Südosteinfahrt des Malischen Golfs. Beide Ufer sind meist steil und frei von Gefahren. **Bei Nordost- und Nordwind fallen vom Kandili-Gebirge an der Ostseite des Golfs zeitweise heftige Böen ein; auch vom hohen Land an der Südwestseite ist mit schweren Fallböen zu rechnen.**
+
+### Kap Kakokefali
+
+Kap Kakokefali (38°29′N 23°36′E), ein auffälliges, felsiges Vorgebirge, liegt am Südostende des Golfs, 1,1 sm nordöstlich der Brücke von Chalkis. Das Feuer auf einem auffälligen, 12 m hohen Bauwerk zeigt Fl(2) W 18s, 21 m, 12 sm (Stand 2025). Fahrzeuge, die auf die Durchfahrt durch die Enge warten, können vor dem Kap ankern.
+
+### Nea Artaki
+
+Nördlich von Kap Kakokefali zeigt Nea Artaki an der Küste von Euböa Fl W 1,5s, 8 m, 5 sm (Stand 2025).
+
+### Kap Mnima
+
+Kap Mnima liegt an der Ostseite des Golfs, 7 sm nordnordwestlich von Kap Kakokefali. Ein Feuer auf einem Bauwerk 200 m vor der Küste, 0,2 sm ostsüdöstlich des Kaps, zeigt Fl W 3,5s, 11 m, 6 sm (Stand 2025). Wer den Golf durchfährt, hält sich näher an Kap Mnima als an Kap Gaidharos.
+
+### Kap Gaidharos
+
+Kap Gaidharos, eine niedrige, sandige Spitze an der Südwestseite des Golfs, liegt 4 sm südlich von Kap Mnima. **Vor dem Kap liegt eine flache Bank; gefährliche Wracks sind rund 1 sm nördlich und 2,3 sm nordöstlich gemeldet.** Das felsige, dunkle Inselchen Ktiponisi (Nisos Gaidharos) liegt 2 sm südwestlich des Kaps und hebt sich gut von den sandigen Hügeln dahinter ab.
+
+### Skroponeri
+
+Die Bucht Skroponeri (Ormos Skroponeriou, 38°30′N 23°21′E) liegt an der Südwestseite des Golfs, 7,5 sm westlich von Kap Gaidharos, und ist von hohem Land umgeben. Das steile Inselchen Gatza liegt 0,5 sm ostsüdöstlich der nördlichen Einfahrtsspitze und kann auf beiden Seiten passiert werden. Die Bucht bietet geschützten Ankergrund auf 9 bis 37 m. Der beste Platz liegt im Südwestteil, dicht westlich einer kleinen Halbinsel, die vom Südufer nach Norden reicht.
+
+### Larymna
+
+Die Bucht Larmes (Ormos Larmes, 38°34′N 23°17′E) öffnet sich 4,6 sm nordwestlich von Skroponeri und bietet kleinen Fahrzeugen Ankergrund. Der kleine Ort Larymna steht an der Nordseite des Buchtkopfs. Dicht vor dem Nordufer liegt ein 6 m hohes Inselchen mit auffälliger Kapelle. Zwischen ihm und der südlichen Einfahrtsspitze ankert man auf 27 bis 37 m. An der Südseite der Bucht steht eine Erzschmelze mit auffälligem Schornstein, davor ein Kai und mehrere Festmachertonnen. Das Terminal hört UKW-Kanal 16 ab. Larymna zeigt Fl W 5s, 8 m, 5 sm, der Westkopf des Kais Fl R 5s, 12 m, 9 sm (Stand 2025).
+
+### Kap Stalamata
+
+Weiter nördlich an der Festlandküste zeigt Kap Stalamata Fl(2) W 8s, 15 m, 7 sm (Stand 2025).

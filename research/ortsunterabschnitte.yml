@@ -1,0 +1,264 @@
+datum: '2026-12-16'
+quellcommit: bb405217cf34c866f1396a3d4e014d52172aea6f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-noerdlicher-euboeischer-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Nördlicher Euböischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-kakokefali
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Kap Kakokefali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-artaki
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Nea Artaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-mnima
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Kap Mnima
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-gaidharos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Kap Gaidharos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skroponeri
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Skroponeri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-larymna
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Larymna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-stalamata
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-larymna/sections/01-ueberblick.md
+  ueberschrift: Kap Stalamata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-psachna
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-limni/sections/01-ueberblick.md
+  ueberschrift: Psachna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-limni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-limni/sections/01-ueberblick.md
+  ueberschrift: Limni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-atalanti
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Golf von Atalanti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-insel-atalanti
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Insel Atalanti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gaidharos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Gaidharos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skala-livanates
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Skala Livanates
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-arkitsa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Kap Arkitsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-edipsos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Golf von Edipsos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-loutra-edipsou
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-loutra-edipsou/sections/01-ueberblick.md
+  ueberschrift: Loutra Edipsou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-knimis-strasse
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Knimis-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-lithada
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Kap Lithada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lichaden
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Lichaden
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strongyli
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Strongyli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-research-rock
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Research Rock
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-knimis
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Kap Knimis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kammena-vourla
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Kammena Vourla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-malischer-golf
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Malischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-drepano
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Kap Drepano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-chiliomili
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Kap Chiliomili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-achinos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+  ueberschrift: Bucht Achinos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stylida
+  abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
+  ueberschrift: Stylida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-erzterminal-stylida
+  abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
+  ueberschrift: Erzterminal Stylida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-amtliche-baumeldung-von-2026
+  abschnitt: sec-04-03-amtliche-baumeldung-von-2026
+  pfad: chapters/04-stylida-und-der-malische-golf/sections/03-amtliche-baumeldung-von-2026.md
+  ueberschrift: Kanal von Stylida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oreoi-kanal
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Oreoi-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-vasilina
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Kap Vasilina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-achladi
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Achladi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-agios-sostis
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Kap Agios Sostis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifalos-oreon
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Ifalos Oreon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-argyronisos
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Argyronisos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-stavros
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+  ueberschrift: Kap Stavros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gardiki
+  abschnitt: sec-05-02-oreoi-glyfa-und-gardiki
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
+  ueberschrift: Gardiki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-glyfa
+  abschnitt: sec-05-02-oreoi-glyfa-und-gardiki
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
+  ueberschrift: Glyfa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-nikolaos
+  abschnitt: sec-05-02-oreoi-glyfa-und-gardiki
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
+  ueberschrift: Agios Nikolaos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oreoi
+  abschnitt: sec-05-02-oreoi-glyfa-und-gardiki
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
+  ueberschrift: Oreoi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-neos-pyrgos
+  abschnitt: sec-05-02-oreoi-glyfa-und-gardiki
+  pfad: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
+  ueberschrift: Neos Pyrgos
+  ebene: 3
+  bezug: ausgearbeitet
