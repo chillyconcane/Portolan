@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Finike bis Antalya": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
-  description: "Golf von Finike, Kap Gelidonya und die Westküste des Golfs von Antalya mit Kemer bis zur Stadt Antalya. West: Finike; Kekova und Demre stehen im Band Ölüdeniz bis Kekova. Ost: Antalya; die Küste östlich der Stadt im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Finike über die Westeinfahrt mit Suluada bis Kemer und Antalya mit Altem Hafen und Handelshafen."
+  description_short: 'Die Küste von Finike bis Antalya: Finike, Karaöz, Adrasan, Suluada, Gelidonya, Olympos und Çıralı, Phaselis, Kemer und Antalya, mit Feuern, Ankerplätzen und Hafenregeln.'
+  description: 'Am Yardımcı Burnu biegt die lykische Küste nach Norden in den weiten Golf von Antalya. Der Band beschreibt den kleinen Hafen Finike mit seiner tiefen Reede, die Einfahrt nach Adrasan mit dem Morsefeuer, die großen Feuer am Gelidonya Burnu, Strom und Inseln an der Westeinfahrt, die steile Küste mit Olympos und Phaselis, Kemer mit seiner Marina hinter dem Av Burnu und Antalya mit altem Hafen, Handelshafen, Lotsen, Ankergebieten und Wasserstand bei Wind. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-golf-von-finike
     public: true

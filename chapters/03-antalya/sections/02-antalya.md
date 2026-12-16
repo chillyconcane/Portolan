@@ -12,24 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Antalya mit Altem Hafen, Handelshafen, Tankerliegeplätzen, Lotsenverfahren, Winden und Ankerplatz.
+Stadt und Häfen von Antalya mit altem Hafen, Handelshafen, Feuern, Lotsen, Funk, Ankergebieten und Sperrgebiet beschreiben.
 
 ## Kurzbeschreibung
 
-Antalya mit Altem Hafen und Handelshafen am Kopf des Golfs.
+Stadt auf 30 m hohen Kliffs mit altem Hafen für Yachten; Handelshafen 5 sm südwestlich hinter zwei Molen; Tankerliegeplätze vor der Küste; Lotsenpflicht über 500 BRZ, Hafen und Lotsen auf UKW 12 und 16; Ankergebiete, Sprengstoffreede und militärisches Sperrgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 92–93, PDF-S. 102–104. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.21, PDF-S. 106–107, und NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Türkei PDF-S. 776 (Sperrgebiet am Militärkai). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
-
-Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Lotsenpflicht für ausländische Schiffe über 500 BRZ, neue Lotsenposition, Tankerposition, Manavgat-Position entfallen: Pub. 132, 17. Aufl. 2026, Abschn. 5.21, PDF-S. 106–107. Befund `quellen-abgleich/q6-lyk.md`, A3.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.21, S. 106–107. Feuer Pub. 113 (Nov. 2025) Nr. 20631, 20631.1, 20632, 20636, 20640, 20644. Keine Freigabe.
 
 ## Manuskript
 
-Antalya liegt am Kopf des Golfs. Der alte Hafen vor der Stadt ist klein; der neue Handelshafen 5 sm südwestlich ist durch zwei geschwungene Molen geschützt und nimmt Schiffe bis 9,5 m Tiefgang auf. Zwei Offshore-Tankerliegeplätze liegen 0,4 sm vor der Küste, 2 sm nordöstlich der Hafeneinfahrt. Lotsenpflicht besteht für ausländische Fahrzeuge über 500 BRZ; der Lotse (Rufname Antalya Pilot, UKW 12 oder 16) kommt bei 36°50,5′N 30°37,3′E an Bord, für Tanker bei 36°48,0′N 30°36,7′E, die ETA wird 24 Stunden vorher gemeldet. Im Sommer wehen mäßige Winde aus Nord und West, im Herbst und Winter bis Stärke 6 aus Süd bis Ostsüdost; Südwind macht den Ankerplatz unruhig. Der Ankerplatz für Handelsschiffe liegt etwa 1 sm südöstlich der Südmole. Um einen militärisch genutzten Kai liegt ein Sperrgebiet, das nur mit vorheriger Erlaubnis befahren werden darf; seine Grenzen zeigt die Seekarte.
+### Antalya
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Antalya liegt am Kopf des Golfs auf 30 m hohen Kliffs, umgeben von einem alten Graben und einer Mauer mit zahlreichen Türmen; in der Stadtmitte steht ein auffälliges Minarett. Der kleine alte Hafen vor der Stadt dient vor allem Yachten und kleinen Fahrzeugen; seine Molenköpfe zeigen Fl R 3s und Fl G 3s, 7 m, 4 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+5 sm südwestlich der Stadt liegt der neue Handelshafen hinter zwei geschwungenen Wellenbrechern; der Hauptwellenbrecher zeigt Fl R 3s, 16 m, 7 sm, der Leewellenbrecher Fl G 3s, 16 m, 7 sm (Stand 2025). An seinen Liegeplätzen stehen 6,2 bis 17 m. 3 sm nordöstlich des Hafens fallen mehrere große Tanks an der Küste auf. 0,4 sm vor der Küste, 2 sm nordöstlich der Hafeneinfahrt, liegen zwei Tankerliegeplätze aus Festmachetonnen mit Leitungen zum Land, für Schiffe bis 9,5 m Tiefgang. Schlepper gibt es auf Anforderung.
+
+Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. Der Lotse steigt bei 36°50,5′N 30°37,3′E über, für Tanker bei 36°48,0′N 30°36,7′E; die Ankunftszeit geht 24 Stunden vorher an den Hafen. Hafenkontrolle und Lotsen („Antalya Pilot“) hören auf UKW 12 und 16.
+
+Das Ankergebiet Nr. 1 für Handelsschiffe liegt etwa 1 sm südöstlich des Südwellenbrechers, eine Reede für Sprengstoff etwa 1 sm südsüdöstlich von Sıçan Adası, ein Langzeit-Ankergebiet etwa 1 sm südsüdwestlich der Stadt mit einem Wrack bei 36°52,2′N 30°41,4′E, die Quarantäne- und Sprengstoffreede Nr. 3 etwa 1,9 sm südöstlich des Azmak Burnu. Um einen militärisch genutzten Kai liegt ein Sperrgebiet, das nur mit vorheriger Erlaubnis befahren werden darf; seine Grenzen zeigt die Seekarte.

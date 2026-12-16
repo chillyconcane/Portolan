@@ -1,0 +1,90 @@
+datum: '2026-12-15'
+quellcommit: 51e5c52c0e55dd6cb1fbb15476a695781a7d2abb
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-bunda-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-finike/sections/01-ueberblick.md
+  ueberschrift: Bunda Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-finike
+  abschnitt: sec-01-02-finike
+  pfad: chapters/01-golf-von-finike/sections/02-finike.md
+  ueberschrift: Finike
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karaoez
+  abschnitt: sec-01-03-kumluca-und-karaoez
+  pfad: chapters/01-golf-von-finike/sections/03-kumluca-und-karaoez.md
+  ueberschrift: Karaöz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-adrasan
+  abschnitt: sec-01-04-adrasan
+  pfad: chapters/01-golf-von-finike/sections/04-adrasan.md
+  ueberschrift: Adrasan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yardimci-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/01-ueberblick.md
+  ueberschrift: Yardımcı Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-suluada
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/01-ueberblick.md
+  ueberschrift: Suluada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cavus-burnu
+  abschnitt: sec-02-02-olympos-und-cirali
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/02-olympos-und-cirali.md
+  ueberschrift: Çavuş Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olympos
+  abschnitt: sec-02-02-olympos-und-cirali
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/02-olympos-und-cirali.md
+  ueberschrift: Olympos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ucadalar
+  abschnitt: sec-02-03-phaselis
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/03-phaselis.md
+  ueberschrift: Uçadalar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-phaselis
+  abschnitt: sec-02-03-phaselis
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/03-phaselis.md
+  ueberschrift: Phaselis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kemer
+  abschnitt: sec-02-04-kemer
+  pfad: chapters/02-westeinfahrt-und-suluada/sections/04-kemer.md
+  ueberschrift: Kemer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sican-adasi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-antalya/sections/01-ueberblick.md
+  ueberschrift: Sıçan Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baba-burnu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-antalya/sections/01-ueberblick.md
+  ueberschrift: Baba Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-antalya
+  abschnitt: sec-03-02-antalya
+  pfad: chapters/03-antalya/sections/02-antalya.md
+  ueberschrift: Antalya
+  ebene: 3
+  bezug: ausgearbeitet
