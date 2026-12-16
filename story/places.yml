@@ -1,13 +1,20 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-golf-von-palmas
-  name: "Golf von Palmas"
-  kind: "Golf"
+  name: Golf von Palmas
+  kind: Golf
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.0
+    lon: 8.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.32, S. 283, PDF-S. 290: 39°00''N., 8°30''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-sant-antioco
-  name: "Sant'Antioco"
-  kind: "Ort"
+  name: Sant'Antioco
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -16,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-calasetta
-  name: "Calasetta"
-  kind: "Bucht"
+  name: Calasetta
+  kind: Bucht
   sections:
   - sec-02-01-ueberblick
   position:
@@ -28,10 +35,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-carloforte
-  name: "Carloforte"
-  kind: "Ort"
+  name: Carloforte
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -40,10 +47,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-pietro
-  name: "San Pietro"
-  kind: "Ort"
+  name: San Pietro
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -52,33 +59,116 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-portoscuso
-  name: "Portoscuso"
-  kind: "Hafen"
+  name: Portoscuso
+  kind: Hafen
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 39.2070
+    lat: 39.207
     lon: 8.3809
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-pecora
-  name: "Capo Pecora"
-  kind: "Kap"
+  name: Capo Pecora
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 39.45
+    lon: 8.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.41, S. 287, PDF-S. 294: 39°27''N., 8°23''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-portovesme
-  name: "Portovesme"
-  kind: "Hafen"
+  name: Portovesme
+  kind: Hafen
   sections:
   - sec-04-01-ueberblick
   position:
     lat: 39.1957
-    lon: 8.4070
+    lon: 8.407
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-porto-pino
+  name: Porto Pino
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.95
+    lon: 8.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.32, S. 283, PDF-S. 290: Punta Menga 38°57''N., 8°35''E. Punktzweck: Übersichtspunkt
+      (Punta Menga, Nordwestseite der Bucht); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porto-botte
+  name: Porto Botte
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-sperone
+  name: Capo Sperone
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.95
+    lon: 8.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.34, S. 284, PDF-S. 291: 38°57''N., 8°25''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canale-di-san-pietro
+  name: Canale di San Pietro
+  kind: Meerenge
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.145
+    lon: 8.335
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8419, S. 132, PDF-S. -: 39° 08.7'' N, 8° 20.1'' E. Punktzweck: Ansteuerungsbake
+      im Kanal; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-altano
+  name: Capo Altano
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.23333
+    lon: 8.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.40, S. 287, PDF-S. 294: 39°14''N., 8°22''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-porto-paglia
+  name: Porto Paglia
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-pan-di-zucchero
+  name: Pan di Zucchero
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.33333
+    lon: 8.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.40, S. 287, PDF-S. 294: 39°20''N., 8°24''E. Punktzweck: Übersichtspunkt (Felsen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'

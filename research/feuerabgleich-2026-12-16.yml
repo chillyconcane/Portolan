@@ -1,0 +1,343 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 22
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 19
+befunde:
+- id: fa-01
+  ort: CANALE DI SAN PIETRO / N. mole
+  nr: '8363'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 39°12,0′N 8°22,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-02
+  ort: CANALE DI SAN PIETRO / S. mole
+  nr: '8363.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 39°12,0′N 8°22,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-03
+  ort: CANALE DI SAN PIETRO / No 1
+  nr: '8370'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°11,5′N 8°22,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 5 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: CANALE DI SAN PIETRO / No 2
+  nr: '8371'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°11,6′N 8°22,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 5 m, Bauwerk 6.1 m'
+- id: fa-05
+  ort: CANALE DI SAN PIETRO / Elbow
+  nr: '8376'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°11,7′N 8°23,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: CANALE DI SAN PIETRO / Rear, about 380 meters 273°27' from front
+  nr: '8392'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°08,7′N 8°18,1′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 40 m, Bauwerk 4.9 m'
+- id: fa-07
+  ort: CANALE DI SAN PIETRO / Leading beacon Range, front
+  nr: '8412'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°08,4′N 8°18,6′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: CANALE DI SAN PIETRO / Rear, 1650 meters 241°55' from front
+  nr: '8414'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°08,0′N 8°17,6′E
+    feuerhoehe_m: 75
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 75 m, Bauwerk 4.0 m'
+- id: fa-09
+  ort: CANALE DI SAN PIETRO / Approach beacon
+  nr: '8419'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 10s
+    position: 39°08,7′N 8°20,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-10
+  ort: CANALE DI SAN PIETRO / N. pier, head
+  nr: '8419.75'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.G.(vert.)
+    position: 39°08,9′N 8°18,7′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-11
+  ort: CANALE DI SAN PIETRO / Isola di Sant' Antioco, N. side, outer mole, head
+  nr: '8420'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: 2F.G.(vert.)
+    position: 39°06,8′N 8°22,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 5s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 3s
+  - F R
+  - F G
+  - Fl W 6s
+  - F G
+  - F R
+  - Fl W 5s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 3s
+  - F R
+  - F G
+  - Fl W 6s
+  - F G
+  - F R
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 23, 273, 5, 6, 8 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-12
+  ort: CANALE DI SAN PIETRO / Inner mole, head
+  nr: '8424'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 39°06,8′N 8°22,4′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-13
+  ort: CANALE DI SAN PIETRO / Shoal, N. edge
+  nr: '8426'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.W. 1s
+    position: 39°07,0′N 8°22,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 215 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-14
+  ort: Scoglio Mangiabarche
+  nr: '8428'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 6s
+    position: 39°04,6′N 8°20,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 11
+  text_kennung:
+  - Fl W 6s
+  - F G
+  - F R
+  - Q W 1s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 12, 23, 5, 6, 8 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-15
+  ort: GOLFO DI PALMAS / Entrance channel, outer, E
+  nr: '8438'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°02,7′N 8°29,0′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: GOLFO DI PALMAS / W
+  nr: '8438.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°02,7′N 8°28,9′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: GOLFO DI PALMAS / Inner, E
+  nr: '8439'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°03,1′N 8°28,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: GOLFO DI PALMAS / W
+  nr: '8439.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°03,1′N 8°28,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: GOLFO DI PALMAS / Saint Antioco Ponti
+  nr: '8440'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°03,5′N 8°28,4′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 5s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 3s
+  - F R
+  - F G
+  - Fl W 6s
+  - F G
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 23, 273, 5, 6, 8 m; Liste: Feuerhöhe 23 m, Bauwerk 21.9 m'
+- id: fa-20
+  ort: GOLFO DI PALMAS / SW. head
+  nr: '8444.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 39°03,2′N 8°28,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: GOLFO DI PALMAS / Outer mole, head
+  nr: '8445'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 38°55,6′N 8°43,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: GOLFO DI PALMAS / Inner mole, head
+  nr: '8446'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 38°55,7′N 8°43,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null

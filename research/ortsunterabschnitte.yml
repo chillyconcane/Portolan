@@ -1,0 +1,96 @@
+datum: '2026-12-16'
+quellcommit: 462c1507497247aeddc24b165d485a7bba09aadc
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-palmas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-palmas/sections/01-ueberblick.md
+  ueberschrift: Golf von Palmas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-pino
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-palmas/sections/01-ueberblick.md
+  ueberschrift: Porto Pino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-botte
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-palmas/sections/01-ueberblick.md
+  ueberschrift: Porto Botte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-sperone
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-palmas/sections/01-ueberblick.md
+  ueberschrift: Capo Sperone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sant-antioco
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-antioco-und-calasetta/sections/01-ueberblick.md
+  ueberschrift: Sant'Antioco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-calasetta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sant-antioco-und-calasetta/sections/01-ueberblick.md
+  ueberschrift: Calasetta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-pietro
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-carloforte-und-san-pietro/sections/01-ueberblick.md
+  ueberschrift: San Pietro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-carloforte
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-carloforte-und-san-pietro/sections/01-ueberblick.md
+  ueberschrift: Carloforte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-di-san-pietro
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-carloforte-und-san-pietro/sections/01-ueberblick.md
+  ueberschrift: Canale di San Pietro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portovesme
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Portovesme
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portoscuso
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Portoscuso
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-altano
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Capo Altano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-paglia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Porto Paglia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pan-di-zucchero
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Pan di Zucchero
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-pecora
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
+  ueberschrift: Capo Pecora
+  ebene: 3
+  bezug: ausgearbeitet
