@@ -1,30 +1,42 @@
 ---
 id: sec-01-02-reede-wracks-und-kabel
 number: '1.2'
-title: Reede, Wracks und Kabel
+title: Reede und Hafenbetrieb von Sfax
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Reede, Wracks und Kabel
+# 1.2 Reede und Hafenbetrieb von Sfax
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Reede, Wracks und Kabel.
+Der Abschnitt nennt Ankerplatz, Lotsenregeln und die Gefahren in der Ansteuerung von Sfax.
 
 ## Kurzbeschreibung
 
-Reede, Wracks und Kabel.
+Geschützte Reede mit gutem Halt nordöstlich des Kanalbeginns; Lotsenpflicht über 100 BRZ, Meldung 4 Stunden vorher, nachts nicht empfohlen, für Tanker verboten; Wracks, Untiefe und Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.26–8.38, gedruckte S. 147–152, PDF-S. 156–161. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.28, S. 148, 149, PDF-S. 157, 158. Keine Freigabe.
+
 ## Manuskript
 
-Die NGA beschreibt nordöstlich des äußeren Fahrwasserbeginns geschützte Reede mit gutem Halt auf Schlamm beziehungsweise Sand und Seegras. Ein gefährliches Wrack liegt am nördlichen Kanalrand; weitere Wrack- und Untiefenmeldungen liegen östlich bis südlich. Die 3-m-Meldung südlich des Hafens stammt ausdrücklich von 1962. Südwestlich der Einfahrt beginnt ein Kabel. Nächtliches Einlaufen wird in der Ausgabe trotz verfügbarer Lotsen nicht empfohlen; für Tanker ist Nachtverkehr dort ausgeschlossen. Das sind datierte Betriebsangaben, keine aktuelle Freigabe.
+### Reede von Sfax
+
+Auf der Reede ankert man geschützt in passender Tiefe; der Grund ist meist Schlamm oder Sand mit Seegras und hält gut. Am besten liegt man nordöstlich des Beginns des Zufahrtskanals.
+
+#### Hafenbetrieb
+
+Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 102 (Stand 2025).
+
+#### Gefahren
+
+Dicht an der Nordseite des Kanals, rund 0,7 sm südöstlich der Hafeneinfahrt, liegt ein gefährliches Wrack, 1,2 sm ostsüdöstlich der Einfahrt ein Wrack auf 3,9 m. 1962 wurde rund 2,3 sm südlich der Einfahrt eine Untiefe mit 3 m gemeldet. Dicht südwestlich der Einfahrt führt ein Unterwasserkabel nach SO.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

@@ -1,0 +1,44 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-golf-von-gabes-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Zufahrtskanal Sfax: OMMP nennt 60 bis 150 m Breite, Pub. 131 (2025) 40 m auf 2,5 sm; Text folgt OMMP.'
+  richtung: Aktuelle Kanalbreite und Länge bei der Hafenbehörde bestätigen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplätze in Sfax (Gastplätze, Einklarierung) fehlen.
+  richtung: OMMP Sfax und Revierquellen prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
+  art: fakt
+  schweregrad: mittel
+  befund: 'Häfen El Attaia und Rass Sidi Youssef: Tiefen und Nutzung durch Yachten fehlen.'
+  richtung: Hafenangaben und Seekarte prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  art: fakt
+  schweregrad: mittel
+  befund: Kennung Hauptfeuer Gabès in Pub. 113 als Oc.(2+B) wiedergegeben; als Oc(2+1) gesetzt.
+  richtung: Kennung im aktuellen Leuchtfeuerverzeichnis bestätigen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Houmt Souk: Yachtnutzung, Gastplätze und Zustand des 2024 gelöschten Feuers offen.'
+  richtung: Hafenbehörde Djerba und aktuelle Nachrichten für Seefahrer prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Zarzis: Yachthafen bzw. Gastplätze und Einklarierung für Yachten fehlen.'
+  richtung: OMMP Zarzis und Revierquellen prüfen.
+  status: offen

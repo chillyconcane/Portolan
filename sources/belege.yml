@@ -1,0 +1,166 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Sfax: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.28, S. 148, PDF-S. 157
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Sfax: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21845, 21846, 21847, 21848
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-ommp-sfax-west
+  claim: 'Sfax: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Reede und Hafenbetrieb von Sfax: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.28, S. 148, 149, PDF-S. 157, 158
+  certainty: likely
+  sections:
+  - sec-01-02-reede-wracks-und-kabel
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Von Ras Tina bis Rass Yonga: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.29, S. 149, PDF-S. 158
+  certainty: likely
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras Tina bis Rass Yonga: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21834, 21836
+  certainty: confirmed
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Kerkennah-Bänke und Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.26, S. 147, PDF-S. 156
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Kerkennah-Bänke und Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21852
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Häfen auf Kerkennah und Terminal Ashtart: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.26, 8.27, S. 147, 148, PDF-S. 156, 157
+  certainty: likely
+  sections:
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Golf von Gabès und La Skhira: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.29, 8.30, S. 149, 150, PDF-S. 158, 159
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Gabès und La Skhira: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21826, 21827, 21828, 21832
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-ommp-skhira-west
+  claim: 'Golf von Gabès und La Skhira: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Gabès und Ghannouche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.31, S. 150, 151, PDF-S. 159, 160
+  certainty: likely
+  sections:
+  - sec-03-02-gabes-und-ghannouche
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Gabès und Ghannouche: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21812, 21816, 21820, 21821, 21822
+  certainty: confirmed
+  sections:
+  - sec-03-02-gabes-und-ghannouche
+- id: bel-0015
+  src: src-ommp-gabes-west
+  claim: 'Gabès und Ghannouche: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-gabes-und-ghannouche
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Lotsen und Reede von Gabès: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.31, S. 150, PDF-S. 159
+  certainty: likely
+  sections:
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Djerba und die nördliche Bank: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.33, 8.34, 8.35, S. 151, 152, PDF-S. 160, 161
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Djerba und die nördliche Bank: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21760, 21764, 21776, 21780
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'Adjim und Bahiret el Bou Grara: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.32, 8.33, 8.35, S. 151, 152, PDF-S. 160, 161
+  certainty: likely
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Adjim und Bahiret el Bou Grara: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21758, 21784, 21804, 21805, 21806
+  certainty: confirmed
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+- id: bel-0021
+  src: src-nga-pub131-2025
+  claim: 'Zarzis: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.37, S. 152, PDF-S. 161
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0022
+  src: src-nga-pub113-2025-11
+  claim: 'Zarzis: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21740, 21741
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0023
+  src: src-nga-pub131-2025
+  claim: 'Bis Ras Ajdir: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 8.38, S. 152, PDF-S. 161
+  certainty: likely
+  sections:
+  - sec-05-02-bis-ras-ajdir
+- id: bel-0024
+  src: src-nga-pub113-2025-11
+  claim: 'Bis Ras Ajdir: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21738, 21744.1
+  certainty: confirmed
+  sections:
+  - sec-05-02-bis-ras-ajdir

@@ -1,27 +1,43 @@
 ---
 id: sec-02-02-kleine-haefen-und-offshore-anlagen
 number: '2.2'
-title: Kleine Häfen und Offshore-Anlagen
+title: Häfen auf Kerkennah und Terminal Ashtart
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.2 Kleine Häfen und Offshore-Anlagen
+# 2.2 Häfen auf Kerkennah und Terminal Ashtart
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kleine Häfen und Offshore-Anlagen.
+Der Abschnitt beschreibt die Häfen El Attaia und Rass Sidi Youssef, das Verbotsgebiet am Canal des Kerkennah und den Ölterminal Ashtart.
 
 ## Kurzbeschreibung
 
-Kleine Häfen und Offshore-Anlagen.
+El Attaia mit betonnter Rinne für Ortskundige; Rass Sidi Youssef mit Fähre nach Sfax; Anker- und Fischereiverbot quer über den Kanal; Wracks im Süden; Terminal Ashtart mit Sperrbereich von 3 sm.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.26–8.38, gedruckte S. 147–152, PDF-S. 156–161. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.26, 8.27, S. 147, 148, PDF-S. 156, 157. Keine Freigabe.
+
 ## Manuskript
 
-Chergui besitzt Fischereianlagen im Norden und bei El Attaia, dessen markierter Kanal Ortskenntnis verlangt. Rass Sidi Youssef liegt am Westende Gharbis und ist mit Sfax durch Fährverkehr verbunden. Ein Anker- und Fischereiverbotsgebiet kreuzt den Kanal zwischen Insel und Festland; gefährliche Wracks liegen in den südlichen Zugängen. Weiter südlich liegt der Ashtart-Ölterminal mit Plattform, Lager- und Einpunktliegeplatz. Seine Warte- und Sperrräume sind von der Inselnavigation getrennt und bilden keine allgemeinen Außenliegeplätze.
+### El Attaia
+
+Der kleine Fischereihafen liegt 6 sm südsüdöstlich des Feuers von Chergui; in seiner Nähe steht ein Funkfeuer. Eine betonnte Rinne führt zum Hafen, ihr seewärtiger Beginn liegt 4 sm südsüdöstlich von El Attaia. Ohne Ortskenntnis geht es nicht.
+
+### Rass Sidi Youssef
+
+Am Westende von Gharbi liegt bei Rass Sidi Youssef ein kleiner Hafen. Von hier fährt mehrmals täglich eine Fähre nach Sfax.
+
+#### Verbotsgebiet und Wracks
+
+Vom Westende von Gharbi zieht ein Anker- und Fischereiverbotsgebiet nach NW quer über den Canal des Kerkennah bis zum Festland; die Grenzen zeigt die Seekarte. In den südlichen Zugängen zum Kanal liegen mehrere gefährliche Wracks.
+
+### Terminal Ashtart
+
+Der Ölterminal (34°17' N, 11°23' O) liegt südlich der Bänke, 26 sm südöstlich der Südspitze von Gharbi. Er besteht aus einer befeuerten Plattform mit Fackeln, einem großen Lagerschiff 1 sm südsüdwestlich und einer Einpunkt-Tankerboje 1,5 sm westlich, verbunden durch Kabel und Leitungen. Unbefugtes Annähern ist verboten, ebenso Ankern innerhalb von 3 sm um den Terminal. Er ist auf UKW-Kanal 6, 9 oder 16 erreichbar.

@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-sfax
-  name: "Sfax"
-  kind: "Ort"
+  name: Sfax
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,30 +10,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-wracks
-  name: "Wracks"
-  kind: "Ort"
-  sections:
-  - sec-01-02-reede-wracks-und-kabel
-- id: pl-abweichender-ommp-abrufstand
-  name: "Abweichender OMMP-Abrufstand"
-  kind: "Ort"
-  sections:
-  - sec-01-03-abweichender-ommp-abrufstand
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-kerkennah-inseln
-  name: "Kerkennah-Inseln"
-  kind: "Insel"
+  name: Kerkennah-Inseln
+  kind: Insel
   sections:
   - sec-02-01-ueberblick
-- id: pl-offshore-anlagen
-  name: "Offshore-Anlagen"
-  kind: "Ort"
-  sections:
-  - sec-02-02-kleine-haefen-und-offshore-anlagen
+  position:
+    lat: 34.66667
+    lon: 11.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.26, S. 147, PDF-S. 156: 34°40''N., 11°10''E. Punktzweck: Übersichtspunkt (Inselgruppe);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-gabes
-  name: "Gabès"
-  kind: "Ort"
+  name: Gabès
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-gabes-und-ghannouche
@@ -44,10 +36,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-skhira
-  name: "La Skhira"
-  kind: "Ort"
+  name: La Skhira
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -56,32 +48,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-nordwestlicher-golf
-  name: "Nordwestlicher Golf"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ghannouche
-  name: "Ghannouche"
-  kind: "Ort"
+  name: Ghannouche
+  kind: Ort
   sections:
   - sec-03-02-gabes-und-ghannouche
   position:
-    lat: 33.8990
-    lon: 10.0738
-    accuracy: 500
-    accuracy_unit: m
+    lat: 33.925
+    lon: 10.11167
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-heutiger-quellenvergleich-ohne-tiefengarantie
-  name: "Heutiger Quellenvergleich ohne Tiefengarantie"
-  kind: "Ort"
-  sections:
-  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21812, S. 345, PDF-S. -: 33° 55.5'' N, 10° 06.7'' E. Punktzweck: Feuer Nordmole;
+      kein Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-djerba
-  name: "Djerba"
-  kind: "Ort"
+  name: Djerba
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -90,27 +73,15 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-adjim
-  name: "Adjim"
-  kind: "Ort"
-  sections:
-  - sec-04-02-adjim-und-bahiret-el-bou-grara
-  position:
-    lat: 33.7248
-    lon: 10.7485
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bahiret-el-bou-grara
-  name: "Bahiret el Bou Grara"
-  kind: "Ort"
+  name: Bahiret el Bou Grara
+  kind: Ort
   sections:
   - sec-04-02-adjim-und-bahiret-el-bou-grara
 - id: pl-zarzis
-  name: "Zarzis"
-  kind: "Ort"
+  name: Zarzis
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -119,14 +90,243 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-ajdir
-  name: "Ras Ajdir"
-  kind: "Ort"
+  name: Ras Ajdir
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
-- id: pl-bis-ras-ajdir
-  name: "Bis Ras Ajdir"
-  kind: "Ort"
+  - sec-05-02-bis-ras-ajdir
+  position:
+    lat: 33.16667
+    lon: 11.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.38, S. 152, PDF-S. 161: 33°10''N., 11°33''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-sfax
+  name: Reede von Sfax
+  kind: Reede
+  sections:
+  - sec-01-02-reede-wracks-und-kabel
+- id: pl-ras-tina
+  name: Ras Tina
+  kind: Kap
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+  position:
+    lat: 34.63333
+    lon: 10.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.29, S. 149, PDF-S. 158: 34°38''N., 10°43''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rass-bou-rmada
+  name: Rass Bou Rmada
+  kind: Kap
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+  position:
+    lat: 34.51667
+    lon: 10.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.29, S. 149, PDF-S. 158: 34°31''N., 10°33''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-mahares
+  name: Mahares
+  kind: Ort
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+  position:
+    lat: 34.515
+    lon: 10.49833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21834, S. 345, PDF-S. -: 34° 30.9'' N, 10° 29.9'' E. Punktzweck: Richtfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rass-yonga
+  name: Rass Yonga
+  kind: Kap
+  sections:
+  - sec-01-03-abweichender-ommp-abrufstand
+  position:
+    lat: 34.41667
+    lon: 10.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.29, S. 149, PDF-S. 158: 34°25''N., 10°22''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kerkennah-baenke
+  name: Kerkennah-Bänke
+  kind: Untiefe
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 35.0
+    lon: 11.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.26, S. 147, PDF-S. 156: 35°00''N., 11°30''E. Punktzweck: Übersichtspunkt (Bank);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-el-attaia
+  name: El Attaia
+  kind: Ort
+  sections:
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+- id: pl-rass-sidi-youssef
+  name: Rass Sidi Youssef
+  kind: Ort
+  sections:
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+- id: pl-terminal-ashtart
+  name: Terminal Ashtart
+  kind: Terminal
+  sections:
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+  position:
+    lat: 34.28333
+    lon: 11.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.27, S. 147, PDF-S. 156: 34°17''N., 11°23''E. Punktzweck: Übersichtspunkt (Terminal);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-gabes
+  name: Golf von Gabès
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 33.9
+    lon: 10.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.30, S. 149, PDF-S. 158: 33°54''N., 10°07''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-skhira-el-kedima
+  name: Skhira el Kedima
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 34.33333
+    lon: 10.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.30, S. 149, PDF-S. 158: 34°20''N., 10°10''E. Punktzweck: Übersichtspunkt (Vorsprung);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-gabes
+  name: Reede von Gabès
+  kind: Reede
+  sections:
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+- id: pl-bordj-djellidj
+  name: Bordj Djellidj
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.88667
+    lon: 10.74667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21780, S. 345, PDF-S. -: 33° 53.2'' N, 10° 44.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-houmt-souk
+  name: Houmt Souk
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.88667
+    lon: 10.85667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21776, S. 345, PDF-S. -: 33° 53.2'' N, 10° 51.4'' E. Punktzweck: Hafenfeuer;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rass-taguermess
+  name: Rass Taguermess
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.82333
+    lon: 11.04333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21764, S. 344, PDF-S. -: 33° 49.4'' N, 11° 02.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-aghir
+  name: Aghir
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.75333
+    lon: 11.01167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21760, S. 344, PDF-S. -: 33° 45.2'' N, 11° 00.7'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bordj-kastil
+  name: Bordj Kastil
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-rass-marmour
+  name: Rass Marmour
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 33.61667
+    lon: 11.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.35, S. 152, PDF-S. 161: 33°37''N., 11°03''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rass-el-djorf
+  name: Rass el Djorf
+  kind: Kap
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  position:
+    lat: 33.7
+    lon: 10.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 8.32, S. 151, PDF-S. 160: 33°42''N., 10°43''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canal-d-adjim
+  name: Canal d'Adjim
+  kind: Kanal
+  sections:
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  position:
+    lat: 33.70333
+    lon: 10.60833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21784, S. 345, PDF-S. -: 33° 42.2'' N, 10° 36.5'' E. Punktzweck: Leuchtbake
+      Westeinfahrt; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-burj-al-biban
+  name: Burj al Biban
+  kind: Ort
   sections:
   - sec-05-02-bis-ras-ajdir
