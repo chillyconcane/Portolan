@@ -1,0 +1,168 @@
+datum: '2026-12-16'
+quellcommit: a87e0a0af5659dc53f63fcb864d02cf8d62e5e14
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-oliva
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-oliva-und-gandia/sections/01-ueberblick.md
+  ueberschrift: Oliva
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gandia
+  abschnitt: sec-01-02-gandia
+  pfad: chapters/01-oliva-und-gandia/sections/02-gandia.md
+  ueberschrift: Gandia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-vinyeta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cullera/sections/01-ueberblick.md
+  ueberschrift: La Vinyeta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jucar-muendung
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cullera/sections/01-ueberblick.md
+  ueberschrift: Júcar-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-cullera
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-cullera/sections/01-ueberblick.md
+  ueberschrift: Cap de Cullera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-casa-del-rey
+  abschnitt: sec-02-02-bis-zur-albufera
+  pfad: chapters/02-cullera/sections/02-bis-zur-albufera.md
+  ueberschrift: Casa del Rey
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-perello
+  abschnitt: sec-02-02-bis-zur-albufera
+  pfad: chapters/02-cullera/sections/02-bis-zur-albufera.md
+  ueberschrift: El Perelló
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-albufera-de-valencia
+  abschnitt: sec-02-02-bis-zur-albufera
+  pfad: chapters/02-cullera/sections/02-bis-zur-albufera.md
+  ueberschrift: Albufera de València
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-valencia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-valencia/sections/01-ueberblick.md
+  ueberschrift: València
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-saplaya
+  abschnitt: sec-03-02-niedrige-kueste-und-stromversatz
+  pfad: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
+  ueberschrift: Port Saplaya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-de-farnals
+  abschnitt: sec-03-02-niedrige-kueste-und-stromversatz
+  pfad: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
+  ueberschrift: Port de Farnals
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-del-puig
+  abschnitt: sec-03-02-niedrige-kueste-und-stromversatz
+  pfad: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
+  ueberschrift: Torre del Puig
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-grau-de-murviedro
+  abschnitt: sec-03-02-niedrige-kueste-und-stromversatz
+  pfad: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
+  ueberschrift: Grau de Murviedro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sagunto
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-sagunto/sections/01-ueberblick.md
+  ueberschrift: Puerto de Sagunto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-canet
+  abschnitt: sec-04-02-cap-canet-und-la-llosa
+  pfad: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
+  ueberschrift: Cap de Canet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-de-siles
+  abschnitt: sec-04-02-cap-canet-und-la-llosa
+  pfad: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
+  ueberschrift: Port de Siles
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bajo-punta-la-llosa
+  abschnitt: sec-04-02-cap-canet-und-la-llosa
+  pfad: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
+  ueberschrift: Bajo Punta la Llosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nules
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-burriana-und-castellon/sections/01-ueberblick.md
+  ueberschrift: Nules
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-borriana
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-burriana-und-castellon/sections/01-ueberblick.md
+  ueberschrift: Borriana
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelterminal-castello
+  abschnitt: sec-05-02-castello-und-offshore-terminal
+  pfad: chapters/05-burriana-und-castellon/sections/02-castello-und-offshore-terminal.md
+  ueberschrift: Ölterminal Castelló
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-grau-de-castello
+  abschnitt: sec-05-02-castello-und-offshore-terminal
+  pfad: chapters/05-burriana-und-castellon/sections/02-castello-und-offshore-terminal.md
+  ueberschrift: El Grau de Castelló
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-islas-columbretes
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+  ueberschrift: Illes Columbretes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-illa-grossa
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+  ueberschrift: Illa Grossa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-berganti
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+  ueberschrift: El Bergantí
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-foradada
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+  ueberschrift: La Foradada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-ferrera
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+  ueberschrift: La Ferrera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-placer-de-la-barra-alta
+  abschnitt: sec-06-02-schwere-see-und-schutzstatus
+  pfad: chapters/06-islas-columbretes/sections/02-schwere-see-und-schutzstatus.md
+  ueberschrift: Placer de la Barra Alta
+  ebene: 3
+  bezug: ausgearbeitet

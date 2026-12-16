@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-oliva
-  name: "Oliva"
-  kind: "Ort"
+  name: Oliva
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-gandia
-  name: "Gandia"
-  kind: "Ort"
+  name: Gandia
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-gandia
@@ -24,27 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-cullera
-  name: "Cullera"
-  kind: "Ort"
-  sections:
-  - sec-02-01-ueberblick
-  position:
-    lat: 39.1647
-    lon: -0.2542
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-bis-zur-albufera
-  name: "Bis zur Albufera"
-  kind: "Ort"
-  sections:
-  - sec-02-02-bis-zur-albufera
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-valencia
-  name: "Valencia"
-  kind: "Ort"
+  name: Valencia
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -53,20 +35,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-niedrige-kueste
-  name: "Niedrige Küste"
-  kind: "Ort"
-  sections:
-  - sec-03-02-niedrige-kueste-und-stromversatz
-- id: pl-stromversatz
-  name: "Stromversatz"
-  kind: "Ort"
-  sections:
-  - sec-03-02-niedrige-kueste-und-stromversatz
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sagunto
-  name: "Sagunto"
-  kind: "Ort"
+  name: Sagunto
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -75,22 +47,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-sagunt
-  name: "Sagunt"
-  kind: "Ort"
-  sections:
-  - sec-04-01-ueberblick
-  position:
-    lat: 39.6793
-    lon: -0.2786
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-canet
-  name: "Cap Canet"
-  kind: "Kap"
+  name: Cap Canet
+  kind: Kap
   sections:
   - sec-04-02-cap-canet-und-la-llosa
   position:
@@ -99,39 +59,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-la-llosa
-  name: "La Llosa"
-  kind: "Ort"
-  sections:
-  - sec-04-02-cap-canet-und-la-llosa
-  position:
-    lat: 39.7687
-    lon: -0.2060
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-burriana
-  name: "Burriana"
-  kind: "Ort"
-  sections:
-  - sec-05-01-ueberblick
-  position:
-    lat: 39.8877
-    lon: -0.0846
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-castellon
-  name: "Castellón"
-  kind: "Ort"
-  sections:
-  - sec-05-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-borriana
-  name: "Borriana"
-  kind: "Ort"
+  name: Borriana
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
@@ -140,27 +71,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-castello
-  name: "Castelló"
-  kind: "Ort"
-  sections:
-  - sec-05-02-castello-und-offshore-terminal
-  position:
-    lat: 39.0796
-    lon: -0.5124
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-offshore-terminal
-  name: "Offshore-Terminal"
-  kind: "Ort"
-  sections:
-  - sec-05-02-castello-und-offshore-terminal
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-islas-columbretes
-  name: "Islas Columbretes"
-  kind: "Insel"
+  name: Islas Columbretes
+  kind: Insel
   sections:
   - sec-06-01-ueberblick
   position:
@@ -169,19 +83,208 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-vulkanische-inselgruppen
-  name: "Vulkanische Inselgruppen"
-  kind: "Insel"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-la-vinyeta
+  name: La Vinyeta
+  kind: Gebiet
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.06667
+    lon: -0.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.14, S. 55, PDF-S. 65: 39°04''N., 0°11''W. Punktzweck: Mitte des Gebiets; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-jucar-muendung
+  name: Júcar-Mündung
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.15167
+    lon: -0.23333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5352, S. 85, PDF-S. -: 39° 09.1'' N, 0° 14.0'' W. Punktzweck: Feuer Nordmole;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-de-cullera
+  name: Cap de Cullera
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.18667
+    lon: -0.21667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5360, S. 86, PDF-S. -: 39° 11.2'' N, 0° 13.0'' W. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-casa-del-rey
+  name: Casa del Rey
+  kind: Ort
+  sections:
+  - sec-02-02-bis-zur-albufera
+- id: pl-el-perello
+  name: El Perelló
+  kind: Ort
+  sections:
+  - sec-02-02-bis-zur-albufera
+  position:
+    lat: 39.27833
+    lon: -0.27333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5362, S. 86, PDF-S. -: 39° 16.7'' N, 0° 16.4'' W. Punktzweck: Feuer Ostmole;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-albufera-de-valencia
+  name: Albufera de València
+  kind: Ort
+  sections:
+  - sec-02-02-bis-zur-albufera
+  position:
+    lat: 39.33333
+    lon: -0.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.14, S. 55, PDF-S. 65: 39°20''N., 0°21''W. Punktzweck: Übersichtspunkt (See); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-port-saplaya
+  name: Port Saplaya
+  kind: Ort
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  position:
+    lat: 39.51
+    lon: -0.31833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5424, S. 87, PDF-S. -: 39° 30.6'' N, 0° 19.1'' W. Punktzweck: Feuer Südkopf;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-port-de-farnals
+  name: Port de Farnals
+  kind: Ort
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  position:
+    lat: 39.55833
+    lon: -0.28333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5425, S. 87, PDF-S. -: 39° 33.5'' N, 0° 17.0'' W. Punktzweck: Feuer Wellenbrecher;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-torre-del-puig
+  name: Torre del Puig
+  kind: Ort
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  position:
+    lat: 39.58333
+    lon: -0.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.16, S. 58, PDF-S. 68: 39°35''N., 0°17''W. Punktzweck: Übersichtspunkt (Turm); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-grau-de-murviedro
+  name: Grau de Murviedro
+  kind: Ort
+  sections:
+  - sec-03-02-niedrige-kueste-und-stromversatz
+- id: pl-port-de-siles
+  name: Port de Siles
+  kind: Ort
+  sections:
+  - sec-04-02-cap-canet-und-la-llosa
+  position:
+    lat: 39.67167
+    lon: -0.20167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5449, S. 88, PDF-S. -: 39° 40.3'' N, 0° 12.1'' W. Punktzweck: Feuer Wellenbrecherkopf;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-bajo-punta-la-llosa
+  name: Bajo Punta la Llosa
+  kind: Untiefe
+  sections:
+  - sec-04-02-cap-canet-und-la-llosa
+- id: pl-nules
+  name: Nules
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.82667
+    lon: -0.11167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5454, S. 88, PDF-S. -: 39° 49.6'' N, 0° 06.7'' W. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-oelterminal-castello
+  name: Ölterminal Castelló
+  kind: Ort
+  sections:
+  - sec-05-02-castello-und-offshore-terminal
+  position:
+    lat: 39.94333
+    lon: 0.02667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5476, S. 88, PDF-S. -: 39° 56.6'' N, 0° 01.6'' E. Punktzweck: Feuer Anlegeplattform;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-el-grau-de-castello
+  name: El Grau de Castelló
+  kind: Ort
+  sections:
+  - sec-05-02-castello-und-offshore-terminal
+  position:
+    lat: 39.96833
+    lon: 0.02833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5480, S. 88, PDF-S. -: 39° 58.1'' N, 0° 01.7'' E. Punktzweck: Feuer Ostwellenbrecher;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-illa-grossa
+  name: Illa Grossa
+  kind: Insel
   sections:
   - sec-06-01-ueberblick
-- id: pl-schwere-see
-  name: "Schwere See"
-  kind: "Ort"
+  position:
+    lat: 39.9
+    lon: 0.68667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5504, S. 89, PDF-S. -: 39° 54.0'' N, 0° 41.2'' E. Punktzweck: Feuer Monte Colibrí;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-el-berganti
+  name: El Bergantí
+  kind: Insel
   sections:
-  - sec-06-02-schwere-see-und-schutzstatus
-- id: pl-schutzstatus
-  name: "Schutzstatus"
-  kind: "Ort"
+  - sec-06-01-ueberblick
+- id: pl-la-foradada
+  name: La Foradada
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-la-ferrera
+  name: La Ferrera
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-placer-de-la-barra-alta
+  name: Placer de la Barra Alta
+  kind: Untiefe
   sections:
   - sec-06-02-schwere-see-und-schutzstatus

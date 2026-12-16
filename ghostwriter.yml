@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Oliva und die niedrige Küste
+      title: Oliva
       path: chapters/01-oliva-und-gandia/sections/01-ueberblick.md
     - id: sec-01-02-gandia
       public: false
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Cullera und die Júcar-Mündung
+      title: La Vinyeta, Júcar-Mündung und Cap de Cullera
       path: chapters/02-cullera/sections/01-ueberblick.md
     - id: sec-02-02-bis-zur-albufera
       public: false
-      title: Bis zur Albufera
+      title: Von Cullera bis zur Albufera
       path: chapters/02-cullera/sections/02-bis-zur-albufera.md
   - id: ch-03-valencia
     public: true
@@ -116,11 +116,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: 'València: Hafen und getrennte Sportbootzugänge'
+      title: València
       path: chapters/03-valencia/sections/01-ueberblick.md
     - id: sec-03-02-niedrige-kueste-und-stromversatz
       public: false
-      title: Niedrige Küste und Stromversatz
+      title: Von València bis Sagunt
       path: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
   - id: ch-04-sagunto
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Sagunt und seine Reeden
+      title: Puerto de Sagunto
       path: chapters/04-sagunto/sections/01-ueberblick.md
     - id: sec-04-02-cap-canet-und-la-llosa
       public: false
-      title: Cap Canet und La Llosa
+      title: Cap de Canet und Bajo Punta la Llosa
       path: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
   - id: ch-05-burriana-und-castellon
     public: true
@@ -144,11 +144,11 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Borriana
+      title: Nules und Borriana
       path: chapters/05-burriana-und-castellon/sections/01-ueberblick.md
     - id: sec-05-02-castello-und-offshore-terminal
       public: false
-      title: Castelló und Offshore-Terminal
+      title: Ölterminal und El Grau de Castelló
       path: chapters/05-burriana-und-castellon/sections/02-castello-und-offshore-terminal.md
   - id: ch-06-islas-columbretes
     public: true
@@ -158,11 +158,11 @@ structure:
     sections:
     - id: sec-06-01-ueberblick
       public: false
-      title: Vulkanische Inselgruppen
+      title: Illes Columbretes
       path: chapters/06-islas-columbretes/sections/01-ueberblick.md
     - id: sec-06-02-schwere-see-und-schutzstatus
       public: false
-      title: Schwere See und Schutzstatus
+      title: Placer de la Barra Alta, Seegang und Schutzgebiet
       path: chapters/06-islas-columbretes/sections/02-schwere-see-und-schutzstatus.md
 public:
   show: true
