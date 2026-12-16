@@ -1,0 +1,83 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Oristano und der Handelshafen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.41, 12.42, 12.43, S. 287–289, PDF-S. 294–296
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Oristano und der Handelshafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8344, 8353, 8356
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Oristano und der Handelshafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'San Marco, Mannu und die offene Küste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.43, 12.44, S. 289, PDF-S. 296
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'San Marco, Mannu und die offene Küste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8312, 8316, 8320
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Bosa und die Temo-Mündung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.44, 12.45, S. 290, PDF-S. 297
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Bosa und die Temo-Mündung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8308, 8309
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Alghero und seine westoffene Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.45, S. 290, PDF-S. 297
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Alghero und seine westoffene Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8284, 8286, 8288, 8296
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Porto Conte und Capo Caccia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.46, 12.47, S. 290–291, PDF-S. 297–298
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Conte und Capo Caccia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8276, 8280
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub140-2025
+  claim: 'Porto Conte und Capo Caccia: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick

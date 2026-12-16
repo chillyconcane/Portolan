@@ -1,0 +1,96 @@
+datum: '2026-12-16'
+quellcommit: 404026c816450ab0062fcad314cec299cc1650e8
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-frasca
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-oristano/sections/01-ueberblick.md
+  ueberschrift: Capo Frasca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-oristano
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-oristano/sections/01-ueberblick.md
+  ueberschrift: Golf von Oristano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-grande
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-oristano/sections/01-ueberblick.md
+  ueberschrift: Torre Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oristano
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-oristano/sections/01-ueberblick.md
+  ueberschrift: Oristano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-marco
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
+  ueberschrift: Capo San Marco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-il-catalano
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
+  ueberschrift: Il Catalano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolotto-mal-di-ventre
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
+  ueberschrift: Isolotto Mal di Ventre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-mannu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
+  ueberschrift: Capo Mannu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bosa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-bosa/sections/01-ueberblick.md
+  ueberschrift: Bosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-marargiu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-bosa/sections/01-ueberblick.md
+  ueberschrift: Capo Marargiu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rada-d-alghero
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alghero/sections/01-ueberblick.md
+  ueberschrift: Rada d'Alghero
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alghero
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alghero/sections/01-ueberblick.md
+  ueberschrift: Alghero
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fertilia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-alghero/sections/01-ueberblick.md
+  ueberschrift: Fertilia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-conte
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-capo-caccia-und-porto-conte/sections/01-ueberblick.md
+  ueberschrift: Porto Conte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-caccia
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-capo-caccia-und-porto-conte/sections/01-ueberblick.md
+  ueberschrift: Capo Caccia
+  ebene: 3
+  bezug: ausgearbeitet

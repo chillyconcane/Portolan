@@ -1,43 +1,58 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-golf-von-oristano
-  name: "Golf von Oristano"
-  kind: "Golf"
+  name: Golf von Oristano
+  kind: Golf
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.81667
+    lon: 8.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.41, S. 287, PDF-S. 294: 39°49''N., 8°30''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-capo-mannu
-  name: "Capo Mannu"
-  kind: "Kap"
+  name: Capo Mannu
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
   position:
     lat: 40.0345
-    lon: 8.3820
+    lon: 8.382
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bosa
-  name: "Bosa"
-  kind: "Ort"
+  name: Bosa
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-03-01-ueberblick
   position:
-    lat: 40.2970
+    lat: 40.297
     lon: 8.4986
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-marco
-  name: "San Marco"
-  kind: "Ort"
+  name: Capo San Marco
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 39.86
+    lon: 8.43333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8320, S. 131, PDF-S. -: 39° 51.6'' N, 8° 26.0'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-alghero
-  name: "Alghero"
-  kind: "Ort"
+  name: Alghero
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -46,10 +61,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-caccia
-  name: "Capo Caccia"
-  kind: "Kap"
+  name: Capo Caccia
+  kind: Kap
   sections:
   - sec-05-01-ueberblick
   position:
@@ -58,10 +73,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-porto-conte
-  name: "Porto Conte"
-  kind: "Hafen"
+  name: Porto Conte
+  kind: Hafen
   sections:
   - sec-05-01-ueberblick
   position:
@@ -70,4 +85,84 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-capo-frasca
+  name: Capo Frasca
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.77
+    lon: 8.455
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8356, S. 131, PDF-S. -: 39° 46.2'' N, 8° 27.3'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-torre-grande
+  name: Torre Grande
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-oristano
+  name: Oristano
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.865
+    lon: 8.54333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8344, S. 131, PDF-S. -: 39° 51.9'' N, 8° 32.6'' E. Punktzweck: Feuer Hafen Oristano;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-il-catalano
+  name: Il Catalano
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-isolotto-mal-di-ventre
+  name: Isolotto Mal di Ventre
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.99333
+    lon: 8.30333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8316, S. 131, PDF-S. -: 39° 59.6'' N, 8° 18.2'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-marargiu
+  name: Capo Marargiu
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.33333
+    lon: 8.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.45, S. 290, PDF-S. 297: 40°20''N., 8°23''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-rada-d-alghero
+  name: Rada d'Alghero
+  kind: Reede
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.56667
+    lon: 8.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.45, S. 290, PDF-S. 297: 40°34''N., 8°15''E. Punktzweck: Übersichtspunkt (Reede);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-fertilia
+  name: Fertilia
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
