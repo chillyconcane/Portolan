@@ -7773,7 +7773,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2631,
+        "words": 2777,
         "sections": {
           "total": 5,
           "open": 0,
@@ -7813,7 +7813,7 @@
           },
           {
             "date": "2026-12-16",
-            "words": 2631,
+            "words": 2777,
             "sections": {
               "total": 5,
               "open": 0,
@@ -7825,15 +7825,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-16T08:05:41Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-16T13:26:14+01:00",
+      "last_commit": "Merge pull request #2552 from chillyconcane/claude/project-thread-furh3f",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
