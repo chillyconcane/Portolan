@@ -1,0 +1,69 @@
+bericht: editorial/initialisierung-tae-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: fakt
+  schweregrad: wesentlich
+  befund: In den Revierbänden stehen noch Vermerke „Stand 2011“ aus der alten Ausgabe; die Grundlage ist inzwischen die Ausgabe
+    2026.
+  richtung: Beim ersten Lauf der Revierbände prüfen und den Vermerk durch den Stand der Neuausgabe ersetzen oder als Befund
+    führen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-der-sommerwind-aus-norden
+  art: fakt
+  schweregrad: gering
+  befund: Zeiten und Stärken des Meltem beruhen auf Revierportalen, nicht auf einer amtlichen Klimaquelle.
+  richtung: Gegen Angaben des türkischen Wetterdienstes oder ein Seehandbuch prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-03-gezeiten-und-wasserstand
+  art: fakt
+  schweregrad: gering
+  befund: Für den Tidenhub ist keine Zahl belegt.
+  richtung: Tidenhub für einen Bezugsort (z. B. İzmir) aus amtlicher Quelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-betonnung
+  art: fakt
+  schweregrad: gering
+  befund: Für das Feuer Mehmetçik Burnu nennt das Feuerverzeichnis keine Tragweite (bisher W 19, R 12 sm).
+  richtung: Tragweite gegen aktuelle Seekarte oder türkisches Leuchtfeuerverzeichnis prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-03-seekarten
+  art: fakt
+  schweregrad: wesentlich
+  befund: Aktueller Katalog der amtlichen Seekarten und Yachtkartensätze des SHOD für die Ägäisküste fehlt.
+  richtung: Kartennummern und Kartensätze aus dem aktuellen SHOD-Katalog ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-04-wetterberichte-und-funk
+  art: fakt
+  schweregrad: wesentlich
+  befund: Navtex-Zeiten, UKW-Kanal 67 und Sendezeiten des Wetterdienstes sind nicht gegen das aktuelle Verzeichnis der Funkdienste
+    geprüft.
+  richtung: Gegen aktuelle ITU- oder NGA-Funkdienstliste (Pub. 117) prüfen und Stand setzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-01-einreise-in-die-tuerkei
+  art: fakt
+  schweregrad: wesentlich
+  befund: Einreise, Transitlog, Eignerregel, Grenzhäfen, Abwasserverfahren und Visum (5.1 bis 5.3) tragen keinen Stand und
+    sind nicht gegen aktuelle amtliche Quellen geprüft.
+  richtung: Gegen Ministerium, Zoll und Auswärtiges Amt prüfen und Stand setzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-05-anlanden-auf-inseln
+  art: fakt
+  schweregrad: gering
+  befund: Ob die Genehmigungspflicht für Bozcaada und Gökçeada auch für Yachten in den Inselhäfen gilt, ist nicht belegt.
+  richtung: Bei Hafenamt oder aktueller Revierquelle klären.
+  status: offen
+- id: b-009
+  abschnitt: sec-06-04-schutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liste und Grenzen der Umweltschutzgebiete an der türkischen Ägäisküste fehlen.
+  richtung: Besondere Umweltschutzgebiete (ÖÇK) mit Ankerregeln aus amtlicher Quelle ergänzen.
+  status: offen

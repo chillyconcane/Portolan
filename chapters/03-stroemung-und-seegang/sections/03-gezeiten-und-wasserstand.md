@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten und Wasserstand.
+Sagen, welche Rolle Gezeit und Wind für den Wasserstand spielen.
 
 ## Kurzbeschreibung
 
-Ausstrom der Dardanellen, Strom im Kanal von Bozcaada und in der Straße von Samos, Gezeit und Wasserstand, Seegang bei Meltem.
+Tidenhub gering und für Yachten kaum von Belang; Wind wirkt stärker auf den Wasserstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Keine Zahl zum Tidenhub belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der Tidenhub ist in diesem Revier gering und für die Navigation von Yachten kaum von Belang. Wind wirkt stärker auf den Wasserstand als die Gezeit.
+Der Tidenhub ist in diesem Revier gering und für die Navigation von Yachten kaum von Belang. Wind wirkt stärker auf den Wasserstand als die Gezeit. Zahlen zum Tidenhub in den einzelnen Golfen sind hier noch nicht beschrieben.

@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ortsnamen.
+Erklären, in welcher Schreibweise türkische Namen stehen und wie abweichende Namen genannt werden.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Amtliche türkische Schreibweise mit Sonderzeichen; abweichende Namen der Seekarten und deutsche Namen beim ersten Auftreten in Klammern; Schreibweise keine Aussage über Hoheitsrechte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennung aus dem Text genommen. Keine Freigabe.
 
 ## Manuskript
 
-Türkische Namen stehen in der amtlichen Schreibweise mit allen Sonderzeichen (ç, ğ, ı, ö, ş, ü), die in der englischen Vorlage fehlen. Wo die NGA-Unterlagen einen anderen Namen benutzt, etwa „Kerme Körfezi“ für den Golf von Gökova, wird er beim ersten Auftreten in Klammern genannt, ebenso gebräuchliche deutsche Namen. Die Schreibweise eines Namens ist keine Aussage über Hoheitsrechte.
+Türkische Namen stehen in der amtlichen Schreibweise mit allen Sonderzeichen (ç, ğ, ı, ö, ş, ü), die in englischsprachigen Seekarten und Handbüchern oft fehlen. Wo dort ein anderer Name steht, etwa „Kerme Körfezi“ für den Golf von Gökova, wird er beim ersten Auftreten in Klammern genannt, ebenso gebräuchliche deutsche Namen. Die Schreibweise eines Namens ist keine Aussage über Hoheitsrechte.

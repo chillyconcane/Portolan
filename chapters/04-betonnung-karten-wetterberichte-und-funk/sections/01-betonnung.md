@@ -13,27 +13,27 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Das Betonnungssystem nennen und die wichtigsten Landfallfeuer des Reviers zusammenstellen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, Wetterberichte und Funk.
+IALA-Region A; dichte Befeuerung; Landfallfeuer Mehmetçik Burnu, Kumkale Burnu, Baba Burnu und Teke Burnu mit Kennung, Höhe und Tragweite (Stand 2025).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Feuertabelle nach dem neuen Verzeichnis berichtigt und um die Höhe ergänzt (Kumkale bisher 18 sm ohne Höhe, Baba Burnu 18 sm, Teke Burnu 8 sm unverändert). Feuer Pub. 113 (Nov. 2025) Nr. 16956, 16980, 19696, 19996. Für Mehmetçik Burnu nennt das Verzeichnis keine Tragweite, Befund. Keine Freigabe.
 
 ## Manuskript
 
 Die Türkei und Griechenland liegen in der IALA-Region A: Steuerbord bei einlaufendem Fahrwasser grün, Backbord rot. Die Leuchtfeuer an der Küste sind dicht, die meisten Kaps und Hafeneinfahrten befeuert.
 
-Einige markante Landfallfeuer nach der List of Lights, Ausgabe 2011:
+Einige markante Landfallfeuer (Stand 2025):
 
-| Feuer | Lage | Kennung | Tragweite |
-|---|---|---|---|
-| Mehmetçik Burnu | Nordseite Einfahrt Dardanellen | Blz. WR 5 s | W 19 sm, R 12 sm |
-| Kumkale Burnu | Südseite Einfahrt Dardanellen | Blz. (2) W 10 s | 18 sm |
-| Baba Burnu | Westspitze Anatoliens | Blz. (4) W 20 s | 18 sm |
-| Teke Burnu | Westeinfahrt Golf von Sığacık | Blz. (3) W 15 s | 8 sm |
+| Feuer | Lage | Kennung | Höhe | Tragweite |
+|---|---|---|---|---|
+| Mehmetçik Burnu | Nordseite Einfahrt Dardanellen | Fl WR 5s | 50 m | – |
+| Kumkale Burnu | Südseite Einfahrt Dardanellen | Fl(2) W 10s | 16 m | 18 sm |
+| Baba Burnu | Westspitze Anatoliens | Fl(4) W 20s | 32 m | 18 sm |
+| Teke Burnu | Westeinfahrt Golf von Sığacık | Fl(3) W 15s | 38 m | 8 sm |
 
-Die Angaben dienen nur der Orientierung bei der Törnplanung. Vor der Fahrt mit dem aktuellen Leuchtfeuerverzeichnis abgleichen.
+Die Feuer der Häfen und Kaps stehen in den Revierbänden.

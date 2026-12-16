@@ -13,19 +13,19 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einheiten und Richtungen.
+Die im Buch verwendeten Einheiten, Richtungsangaben und Bezugsgrößen erklären.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Rechtweisende Kurse und Peilungen, Wind aus, Strom nach, Seemeilen, Tiefen auf Kartennull, Höhen über Bezugshöhe, Positionen in Grad und Minuten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Himmelsrichtungen an die Schreibweise der übrigen Bände angeglichen (O → E). Keine Freigabe.
 
 ## Manuskript
 
-- Kurse und Peilungen sind rechtweisend, in Grad von 000° bis 359° im Uhrzeigersinn. Grobe Richtungen werden als Himmelsrichtung geschrieben (N, NO, O …).
+- Kurse und Peilungen sind rechtweisend, in Grad von 000° bis 359° im Uhrzeigersinn. Grobe Richtungen werden als Himmelsrichtung geschrieben (N, NE, E …).
 - Bei Wind zählt die Richtung, aus der er kommt, bei Strom die Richtung, in die er setzt.
 - Distanzen stehen in Seemeilen (sm), kurze Strecken in Metern oder Kabellängen.
 - Tiefen beziehen sich auf das Kartennull, Höhen auf die Bezugshöhe der Seekarte, beide in Metern.

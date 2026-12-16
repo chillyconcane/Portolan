@@ -13,20 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Der Sommerwind aus Norden.
+Den Meltem an der türkischen Ägäisküste mit Zeit, Richtung, Stärke und Böen beschreiben.
 
 ## Kurzbeschreibung
 
-Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzmir und Çandarlı, NO-Winde vor den Dardanellen, Winterwinde.
+Meltem von Mai bis September, vor allem Juni bis August; aus N bis NW, der Küste folgend; meist ab Mittag 4 bis 5 Bft, an manchen Tagen 6 bis 7 Bft auch nachts; Düsen zwischen Küste und Inseln; Fallböen im Lee der Berge, etwa bei Türkbükü.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen, Doppelungen zusammengezogen, Beispiel Kalymnos (griechisch, Serie Südägäis) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.4, S. 275 (Böen in der Straße von Samos), Fallböen Golf von Güllük wie bisher. Zeiten und Stärken des Meltem aus der bisherigen Nachrecherche (Revierportale), nicht gegen Wetterdienst geprüft, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der Meltem, wie die Etesien an der türkischen Küste meist heißen, prägt das Revier von Mai bis September. Die Winde kommen aus nördlichen Richtungen, unmittelbar an der Küste oft aus NW; in den Golfen verändert die Landform ihre Richtung. Für die nördliche Ägäis nennt die NGA-Unterlagen zeitweise kräftigen bis stürmischen Wind. Hohe Inseln und Steilküsten lenken ihn in beschleunigte Böen ab, die im Lee der Berge oft unvermittelt auf das Wasser fallen.
+Der Meltem, wie die Etesien an der türkischen Küste meist heißen, prägt das Revier von Mai bis September, am beständigsten von Juni bis August; einzelne Tage gibt es auch im Mai und Oktober. Er kommt aus N bis NW, unmittelbar an der Küste oft aus NW, und folgt dem Verlauf der Küste; in den Golfen verändert die Landform seine Richtung. Meist setzt er gegen Mittag oder am frühen Nachmittag mit 4 bis 5 Beaufort ein und schläft gegen Sonnenuntergang ein. An manchen Tagen erreicht er 6 bis 7 Beaufort, weht dann auch nachts durch und hält mehrere Tage an.
 
-Typische Fallböenlagen nennt die NGA-Unterlagen für die Reede von Kalymnos und die Täler am Kopf mancher Buchten im Golf von Güllük, etwa bei Türkbükü. Für die Straße von Samos heißt es, die Böen bei Nordwind seien dort schwächer als vor dem Westende von Samos.
-
-Nach Revierportalen weht der Meltem an der türkischen Ägäisküste vor allem von Juni bis August, einzelne Tage gibt es auch im Mai und Oktober. Er kommt aus N bis NW und folgt dem Verlauf der Küste. Meist setzt er gegen Mittag oder am frühen Nachmittag mit 4 bis 5 Beaufort ein und schläft gegen Sonnenuntergang ein. An manchen Tagen erreicht er 6 bis 7 Beaufort, weht dann auch nachts durch und hält mehrere Tage an. In den Durchlässen zwischen der türkischen Küste und den griechischen Inseln wird er wie in einer Düse beschleunigt, und die See steht dort deutlich höher als auf freiem Wasser; an Hängen fallen die Böen stärker ein als draußen.
+In den Durchlässen zwischen der türkischen Küste und den griechischen Inseln wird er wie in einer Düse beschleunigt, und die See steht dort deutlich höher als auf freiem Wasser. Hohe Inseln und Steilküsten lenken ihn in Böen ab, die im Lee der Berge oft unvermittelt auf das Wasser fallen, etwa in den Tälern am Kopf mancher Buchten im Golf von Güllük wie bei Türkbükü. In der Straße von Samos sind die Böen bei Nordwind schwächer als vor dem Westende von Samos.

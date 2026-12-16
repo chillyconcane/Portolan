@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Verkehrstrennung und Großschifffahrt.
+Das Verhalten von Yachten gegenüber der Großschifffahrt vor den Dardanellen nennen.
 
 ## Kurzbeschreibung
 
-Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung, Umweltschutzgebiete.
+Dichter Berufsverkehr im Verkehrstrennungsgebiet; rechtwinklig queren, sonst außerhalb der Fahrwasser bleiben, Verkehrsdienst beachten (4.2).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Verweis auf 4.2 ergänzt. Keine Freigabe.
 
 ## Manuskript
 
-Vor und in den Dardanellen läuft dichter Berufsverkehr im Verkehrstrennungsgebiet. Yachten queren dort rechtwinklig, halten sich sonst außerhalb der Fahrwasser und beachten die Hinweise des Verkehrsdienstes.
+Vor und in den Dardanellen läuft dichter Berufsverkehr im Verkehrstrennungsgebiet (4.2). Yachten queren dort rechtwinklig, halten sich sonst außerhalb der Fahrwasser und beachten die Anweisungen des Verkehrsdienstes.

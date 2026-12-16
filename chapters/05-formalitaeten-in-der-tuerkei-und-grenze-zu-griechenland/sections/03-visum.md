@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Visum.
+Die Visumsregeln für deutsche Staatsangehörige nennen.
 
 ## Kurzbeschreibung
 
-Einklarieren und Transitlog, Abwasser, Grenze zu den griechischen Inseln, Anlandeverbote.
+Bis 90 Tage in 180 Tagen ohne Visum; Reisepass, vorläufiger Reisepass und Personalausweis, auch bis ein Jahr abgelaufen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Stand nicht gegen aktuelle amtliche Reisehinweise geprüft (gemeinsamer Befund mit 5.1). Keine Freigabe.
 
 ## Manuskript
 

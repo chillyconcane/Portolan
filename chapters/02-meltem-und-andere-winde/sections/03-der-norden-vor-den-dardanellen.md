@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Der Norden vor den Dardanellen.
+Die Windverhältnisse im Norden des Reviers um Bozcaada und Gökçeada beschreiben.
 
 ## Kurzbeschreibung
 
-Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzmir und Çandarlı, NO-Winde vor den Dardanellen, Winterwinde.
+Im Kanal von Bozcaada ganzjährig N und NE, stärkste Winde aus NE, im Winter Südstürme möglich; um Gökçeada meist NE, im Sommer warm und trocken, im Winter sehr kalt mit Kaltfronten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text geglättet. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.20, S. 292 (Wind im Kanal von Bozcaada); 20.24, S. 293–294 (Wind um Gökçeada). Keine Freigabe.
 
 ## Manuskript
 
-Im Kanal zwischen Bozcaada und dem Festland dominieren das ganze Jahr Winde aus N und NO, die stärksten aus NO. Rund um Gökçeada (Imroz) weht der Wind am häufigsten aus NO; im Sommer ist er warm und trocken, im Winter sehr kalt, und der Kälteeinbruch kommt oft mit dem Durchzug einer Kaltfront.
+Im Kanal zwischen Bozcaada und dem Festland herrschen das ganze Jahr Winde aus N und NE vor, die stärksten aus NE; im Winter kommen auch Südstürme vor. Rund um Gökçeada (Imroz) weht der Wind am häufigsten aus NE; im Sommer ist er warm und trocken, im Winter sehr kalt, und der Kälteeinbruch kommt oft mit dem Durchzug einer Kaltfront.
