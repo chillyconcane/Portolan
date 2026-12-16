@@ -1,0 +1,118 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Gythio und der Lakonische Golf: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15008, 15012
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Gythio und der Lakonische Golf: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Reede, Fallböen und Schwemmland: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15016, 15020, 15024
+  certainty: confirmed
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Reede, Fallböen und Schwemmland: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-reede-fallboeen-und-schwemmland
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Elafonisos und Neapoli: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15028, 15030, 15036
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Elafonisos und Neapoli: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Maleas: Wind und Strom: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15040, 15044
+  certainty: confirmed
+  sections:
+  - sec-02-02-maleas-wind-und-strom
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Maleas: Wind und Strom: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-maleas-wind-und-strom
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Kythira: westliche und südliche Buchten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15048, 15051, 15052
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Kythira: westliche und südliche Buchten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Ostküste, Diakofti und Agia Pelagia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15050, 15060, 15062, 15064, 15068
+  certainty: confirmed
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Ostküste, Diakofti und Agia Pelagia: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Antikythira und die äußeren Passagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15076, 15080, 15082
+  certainty: confirmed
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Antikythira und die äußeren Passagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Monemvasia: Felsinsel und Hafenräume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15092, 15096
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Monemvasia: Felsinsel und Hafenräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Nördliche Reeden und versunkene Sperre: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15100, 15104
+  certainty: confirmed
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Nördliche Reeden und versunkene Sperre: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Lakonien, Kythira und Monemvasia: Kapitel 1 – Gythio und der Lakonische Golf; Kapitel 2 – Elafonisos und Kap Maleas; Kapitel 3 – Kythira und Antikythira; Kapitel 4 – Monemvasia. Der Band begleitet.'
-  description: 'Lakonien, Kythira und Monemvasia: Kapitel 1 – Gythio und der Lakonische Golf; Kapitel 2 – Elafonisos und Kap Maleas; Kapitel 3 – Kythira und Antikythira; Kapitel 4 – Monemvasia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Lakonien, Kythira und Monemvasia: Gythio, die Mani-Buchten, Elafonisos, Neapoli, Kap Maleas, Kythira, Antikythira und Monemvasia, mit Feuern, Ankerplätzen und Passagen.'
+  description: 'Am Südende der Peloponnes treffen die Wege von Westen in die Ägäis zusammen. Der Band beschreibt den Lakonischen Golf mit Gythio und den Buchten der Mani, die befahrene Elafonisos-Straße und das böige Kap Maleas, Kythira mit seinen wenigen geschützten Plätzen, die Inselchen der Kythira-Passage und das steile Antikythira sowie die Felsinsel Monemvasia mit ihrer Bucht. Feuer tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-gythio-und-der-lakonische-golf
     public: true
