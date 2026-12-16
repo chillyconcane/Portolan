@@ -1,0 +1,36 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Castellammare und San Vito: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9968
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Trapani: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10040
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Favignana und Levanzo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10000
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Marettimo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10004
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Marsala und die Salinenküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10018
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick

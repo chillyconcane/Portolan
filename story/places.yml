@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-castellammare-del-golfo
   name: Castellammare del Golfo
@@ -107,3 +104,125 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Stadtmitte; Schätzung.
+- id: pl-golf-von-castellammare
+  name: Golf von Castellammare
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.0833
+    lon: 12.9167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 131 (2025) Abschn. 15.5 (Breite dort verdruckt)"
+- id: pl-terrasini
+  name: Terrasini
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.1583
+    lon: 13.08
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Terrasini Außenmole, Pub. 113 (Nov. 2025) Nr. 9972"
+- id: pl-balestrate
+  name: Balestrate
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.05
+    lon: 13.0
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 131 (2025) Abschn. 15.6"
+- id: pl-scopello
+  name: Scopello
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.06667
+    lon: 12.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.5, S. 372, PDF-S. 378: 38°04''N., 12°49''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-san-vito
+  name: Capo San Vito
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.18333
+    lon: 12.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.2, S. 370, PDF-S. 376: 38°11''N., 12°44''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-pizzolungo
+  name: Punta Pizzolungo
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.065
+    lon: 12.555
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Punta Pizzolungo, nach Pub. 131 (2025) Abschn. 14.18, Näherung"
+- id: pl-aegadische-inseln
+  name: Ägadische Inseln
+  kind: Inselgruppe
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9667
+    lon: 12.1667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pub. 131 (2025) Abschn. 14.24"
+- id: pl-formica-und-maraone
+  name: Formica und Maraone
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9883
+    lon: 12.4233
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Isolotto Formica, Pub. 113 (Nov. 2025) Nr. 10032"
+- id: pl-isola-grande
+  name: Isola Grande
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.9
+    lon: 12.45
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Punta Tramontana, Pub. 131 (2025) Abschn. 14.20"
+- id: pl-capo-feto
+  name: Capo Feto
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.6617
+    lon: 12.52
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Capo Feto, Pub. 113 (Nov. 2025) Nr. 10076"

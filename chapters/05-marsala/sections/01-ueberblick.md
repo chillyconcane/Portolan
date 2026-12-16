@@ -12,16 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Marsala und die Salinenküste.
+Die Salinenküste zwischen Trapani und Marsala, den Hafen Marsala und die Küste bis Capo Feto beschreiben.
 
 ## Kurzbeschreibung
 
-Marsala und die Salinenküste.
+Flache Küste mit Salinen und Windmühlen, Bank vor Punta Scario; Hafen Marsala hinter drei Wellenbrechern, Ankern nur mit Erlaubnis, Marrobbio und Gefahr bei Südoststurm; Capo Feto mit Gasleitungen nach Tunesien.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 359–364, 370–371; PDF-Seiten 365–370, 376–377.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen, Capo Feto ergänzt (Anschluss an Band 6). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.20, S. 378 (Isola Grande, Punta Scario, Salinen, Capo Boeo), 14.21, S. 378–379 (Marsala, Tiefen, Kanäle, Ankern, Marrobbio), 14.22, S. 379 (Capo Feto, Gasleitungen, Wrack). Feuer Pub. 113 (Nov. 2025) Nr. 10018 Punta Scario, 10064 Marsala Westmole, 10076 Capo Feto. Yachtliegeplätze Marsala nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Zwischen Trapani und Marsala liegt eine niedrige Ebene mit Salinen, Windmühlen und flachen Inseln. Vor Punta Scario greift eine Bank mit weniger als 9 m nach außen. Marsalas Hafen wird durch drei Wellenbrecher geschützt. Die NGA nennt 200 m Einfahrtsbreite, 4,5–6,5 m an Handelskais und 5,2 m Grenztiefgang. Vor dem Hafen werden 11 m über Ton und Seegras beschrieben, jedoch ausschließlich in genehmigten Ankerflächen. Marrobbio kann plötzliche heftige Strömungen auslösen; bei Südoststurm ist die Einfahrt gefährlich. Stand Juli 2025.
+### Isola Grande
+
+Zwischen Trapani und Marsala ist die Küste niedrig und flach, mit weiten Salinen; Windmühlen, die Salz mahlen und Wasser pumpen, prägen das Bild. Punta Tramontana (37°54′N 12°27′E), 7 sm südwestlich von Trapani, ist die Nordspitze der Isola Grande, einer Insel mit vielen Salzgärten und einem Sumpf zum Festland. Von Punta Scario, ihrer Nordwestspitze 1,2 sm westsüdwestlich, reicht eine Bank mit weniger als 9 m hinaus; eine befeuerte Tonne bezeichnet ihr Nordwestende. Capo Boeo (Capo Lilibeo), 5,5 sm südlich von Punta Scario, ist niedrig und mit auffälligen Gebäuden bebaut.
+
+Punta Scario Feuer: Q(9) W 15s, 5 m, 5 sm (Stand 2025).
+
+### Marsala
+
+Marsala (37°47′N 12°26′E) liegt an der Südwestküste hinter drei Wellenbrechern. Landmarken sind die graue Domkuppel und ein 14-stöckiges Haus dicht nordwestlich davon. Die Einfahrt ist 200 m breit; an den Handelskais sind 4,5 bis 6,5 m Wasser. Es gibt Liegeplätze für kleine Fahrzeuge und Yachten. Die Hafenbehörde ist auf UKW-Kanal 12, 14 und 16 von 7 bis 19 Uhr zu erreichen (Stand 2025).
+
+Dicht vor dem Hafen ankert man auf 11 m Ton und Seegras, mit Ortskenntnis, aber nur in einem der beiden genehmigten Ankergebiete und nach Erlaubnis der Hafenbehörde auf Kanal 16. Der Marrobbio löst im Hafen mitunter plötzliche, heftige Ströme aus. Bei Südoststurm ist das Einlaufen gefährlich. Liegeplätze und Tiefen für Yachten sind hier noch nicht beschrieben.
+
+Westmole, innerer Kopf Feuer: Fl(2) W 10s, 19 m, 15 sm (Stand 2025).
+
+### Capo Feto
+
+Capo Feto (37°40′N 12°31′E), 9 sm südöstlich von Marsala, ist sehr niedrig. Kap und Küste sind von Untiefen gesäumt, aber weitgehend frei von Gefahren weiter draußen. 1 sm südöstlich des Kaps landen Gasleitungen an, die nach SW bis Tunesien führen; um sie sind Ankern und Fischen verboten, und in der Sperrfläche östlich des Kaps liegt ein historisches Wrack.
+
+Feuer: LFl W 10s, 14 m, 11 sm (Stand 2025).

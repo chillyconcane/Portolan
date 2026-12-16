@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Trapani und die Ägadischen Inseln: Kapitel 1 – Golf von Castellammare und San Vito lo Capo; Kapitel 2 – Trapani; Kapitel 3 – Favignana und Levanzo; Kapitel 4 – Marettimo; Kapitel 5 – Marsala. Der.'
-  description: 'Trapani und die Ägadischen Inseln: Kapitel 1 – Golf von Castellammare und San Vito lo Capo; Kapitel 2 – Trapani; Kapitel 3 – Favignana und Levanzo; Kapitel 4 – Marettimo; Kapitel 5 – Marsala. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Westsizilien von Punta Raisi über Capo San Vito und Trapani bis Marsala, dazu die Ägadischen Inseln Favignana, Levanzo und Marettimo.'
+  description: 'Der Band beschreibt die Häfen und Ankerplätze im Golf von Castellammare mit Terrasini, Balestrate, Castellammare del Golfo und San Vito Lo Capo, die Thunfischnetze im Sommer, den Landfall Capo San Vito, den Hafen Trapani mit Verkehrsdienst, Sicherheitszonen und Reede, die Ägadischen Inseln mit ihren Feuern, Untiefen und dem Warngebiet wegen Munitionsresten sowie die Salinenküste, den Hafen Marsala und Capo Feto.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-golf-von-castellammare-und-san-vito-lo-capo
     public: true

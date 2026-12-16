@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-siz-trapani-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ankerregel um die Ägadischen Inseln widersprüchlich: Warngebiet (Munitionsreste) gegen Ankererlaubnis der Schutzgebietsverordnung;
+    Liegeplätze Favignana fehlen.'
+  richtung: Seekarte, Verordnung und Genehmigungsseite des Schutzgebiets abgleichen; mit Grundlagenband 6.1 einheitlich fassen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Tiefen und Kanäle der Yachthäfen in Trapani fehlen.
+  richtung: Hafenbehörde und Marinabetreiber nachschlagen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo fehlen; Reichweite des Feuers Punta di Solanto
+    fehlt.
+  richtung: Marinaangaben und Feuerverzeichnis nachschlagen.
+  status: offen
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze und Tiefen für Yachten in Marsala fehlen.
+  richtung: Marinaangaben nachschlagen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze und Bojenfelder Marettimo fehlen; Sperrgebiet 37°46,5′N 11°58,5′E nur als Meldung von 1998.
+  richtung: Verordnung des Schutzgebiets und Seekarte prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Position der Stadtorte (Castellammare, San Vito, Trapani, Marsala) als Schätzung, Punta Pizzolungo genähert.
+  richtung: Positionen an der Seekarte prüfen.
+  status: offen
