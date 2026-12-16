@@ -88,15 +88,15 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Bengasi: niedrige Küste und Hafen'
+      title: 'Bengasi: Hafen'
       path: chapters/01-bengasi/sections/01-ueberblick.md
     - id: sec-01-02-reede-riffe-und-kabel
       public: false
-      title: Reede, Riffe und Kabel
+      title: Ansteuerung und Reede von Bengasi
       path: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
     - id: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
       public: false
-      title: Aktuelle Behördendarstellung und Länderhinweis
+      title: Sicherheitslage in der Kyrenaika
       path: chapters/01-bengasi/sections/03-aktuelle-behoerdendarstellung-und-laenderhinweis.md
   - id: ch-02-tocra-tolmeita-und-marsa-susa
     public: true
@@ -110,7 +110,7 @@ structure:
       path: chapters/02-tocra-tolmeita-und-marsa-susa/sections/01-ueberblick.md
     - id: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
       public: false
-      title: Marsa Susa und die hohe Zwischenküste
+      title: Von Al Haniyah bis Marsa Susa
       path: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
   - id: ch-03-derna
     public: true
@@ -120,11 +120,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Ras al Hilal bis Derna
+      title: Von Ras al Hilal bis Ras Bu Azzah
       path: chapters/03-derna/sections/01-ueberblick.md
     - id: sec-03-02-derna-historischer-hafenstand
       public: false
-      title: 'Derna: historischer Hafenstand'
+      title: 'Derna: Hafen'
       path: chapters/03-derna/sections/02-derna-historischer-hafenstand.md
   - id: ch-04-golf-von-bomba-und-tobruk
     public: true
@@ -148,7 +148,7 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Küste östlich Tobruks
+      title: Von Tobruk bis Ras al Muraysah
       path: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
     - id: sec-05-02-bardia-und-die-landesgrenze
       public: false
