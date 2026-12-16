@@ -20,7 +20,7 @@ Arginonta mit Kalavros und 7-m-Stelle, Ankerplatz 18 bis 27 m nur bei gutem Wett
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.21, S. 268–269 (Arginonta, Kalavros, Untiefe, Ankerplatz, Nera, Safonidi, Telendos, Apano, Agia Kyriaki, Kalolimnos, Pitta, Glaronisia), 18.15, S. 267 (Kapari-Durchfahrt, Pserimos, Kap Roussa, Wrack, Plati, Nekrothikes). Nera im Seehandbuch mit 58 m und 180 m angegeben, Höhe offen. Feuer Kap Roussa im Verzeichnis 2025 nicht gefunden. Feuer Pub. 113 (Nov. 2025) Nr. 20148, 20180, 20192, 20200. Telendos und Hafen Pserimos ohne Liegeplatzangaben, Befund. Keine Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.21, S. 268–269 (Arginonta, Kalavros, Untiefe, Ankerplatz, Nera, Safonidi, Telendos, Apano, Agia Kyriaki, Kalolimnos, Pitta, Glaronisia), 18.15, S. 267 (Kapari-Durchfahrt, Pserimos, Kap Roussa, Wrack, Plati, Nekrothikes). Nera im Seehandbuch mit 58 m und 180 m angegeben, Höhe offen. Das Feuer Kap Roussa führt das Verzeichnis als Ostspitze der Insel. Feuer Pub. 113 (Nov. 2025) Nr. 20148, 20180, 20192, 20196, 20200. Telendos und Hafen Pserimos ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
 ## Manuskript
 
@@ -53,6 +53,8 @@ Kalolimnos Feuer: Fl W 3s, 29 m, 7 sm (Stand 2025).
 ### Pserimos
 
 Pserimos (36°56′N 27°08′E) ist eine kleine Insel von 268 m, stellenweise mit vorgelagerten Inselchen und Felsen. Kap Roussa, die Südspitze, trägt ein Feuer; etwa 0,6 sm südlich davon liegt ein Wrack mit 11 m. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt die Kapari-Durchfahrt zum Kos-Kanal. Hafen und Liegeplätze auf Pserimos sind hier noch nicht beschrieben.
+
+Kap Roussa Feuer: Fl(2) WR 10s, 43 m (Stand 2025).
 
 ### Plati
 

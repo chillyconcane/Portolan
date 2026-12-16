@@ -38,7 +38,7 @@ Offene Befunde in `editorial/initialisierung-sag-ndod-2026-12-15.yml`:
 - b-004 sec-03-01-ueberblick wesentlich fakt: Leros: Yachthafen in Lakki und Liegeplätze nicht belegt.
 - b-005 sec-03-02-partheni-und-alinda gering fakt: Agia Marina (Leros): Liegeplätze im Hafen nicht belegt.
 - b-006 sec-04-01-ueberblick wesentlich fakt: Kalymnos: Liegeplätze für Yachten im Haupthafen nicht belegt.
-- b-007 sec-04-02-westkueste-und-pserimos gering fakt: Telendos und Pserimos ohne Liegeplatzangaben; Feuer Kap Roussa im Verzeichnis 2025 nicht gefunden; Höhe von Ne
+- b-007 sec-04-02-westkueste-und-pserimos gering fakt: Telendos und Pserimos ohne Liegeplatzangaben; Höhe von Ne
 - b-008 sec-05-01-ueberblick gering fakt: Astypalea: Liegeplätze für Yachten in Skala und Maltezana nicht belegt.
 - b-009 sec-01-01-ueberblick gering fakt: Mehrere Positionen genähert (Chelia, Hafen Lipsi, Kalapodia, Kouneli, Leros, Leros-Straße, Archangelos, Plati,
 
