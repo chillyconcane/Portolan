@@ -50,7 +50,7 @@ Bei schlechtem Wetter dürfen Sportboote nach dem Regolamento des Schutzgebiets 
 
 ### Isolotto Lampione
 
-Lampione (Scoglio Lampione, 35°33′N 12°19′E) liegt 32 sm südwestlich von Linosa. Die unbewohnte, 40 m hohe Insel hat eine flache Oberseite und steile Klippen; aus Nordwesten wirkt sie wie eine Mauer im Meer. Das Feuer an ihrer Westseite zeigt Fl(2) W 10s, Feuerhöhe 40 m, Tragweite 7 sm.
+Lampione (Scoglio Lampione, 35°33′N 12°19′E) liegt 32 sm südwestlich von Linosa. Die unbewohnte, 40 m hohe Insel hat eine flache Oberseite und steile Klippen; aus Nordwesten wirkt sie wie eine Mauer im Meer. Das Feuer an ihrer Westseite zeigt Fl(2) W 10s, Feuerhöhe 40 m, Tragweite 10 sm (Reservefeuer 8 sm; Pub. 113, Ausgabe November 2025).
 
 ### Lampedusa
 
