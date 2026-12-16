@@ -1,0 +1,156 @@
+datum: '2026-12-16'
+quellcommit: 817a308e232f10131824f76182ebf724feaedab1
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-liparische-inseln
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Liparische Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lipari
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Lipari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-acquacalda
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Acquacalda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticello
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Porticello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canneto
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Canneto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lipari-hauptort
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lipari/sections/01-ueberblick.md
+  ueberschrift: Lipari (Hauptort)
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vulcano
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vulcano/sections/01-ueberblick.md
+  ueberschrift: Vulcano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-testa-grossa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vulcano/sections/01-ueberblick.md
+  ueberschrift: Testa Grossa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-levante
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vulcano/sections/01-ueberblick.md
+  ueberschrift: Porto di Levante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-salina/sections/01-ueberblick.md
+  ueberschrift: Salina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-malfa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-salina/sections/01-ueberblick.md
+  ueberschrift: Malfa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-marina-salina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-salina/sections/01-ueberblick.md
+  ueberschrift: Santa Marina Salina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rinella
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-salina/sections/01-ueberblick.md
+  ueberschrift: Rinella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-panarea
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-panarea/sections/01-ueberblick.md
+  ueberschrift: Panarea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-pietro
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-panarea/sections/01-ueberblick.md
+  ueberschrift: San Pietro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dattilo-und-lisca-bianca
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-panarea/sections/01-ueberblick.md
+  ueberschrift: Dattilo und Lisca Bianca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-basiluzzo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-panarea/sections/01-ueberblick.md
+  ueberschrift: Basiluzzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stromboli
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-stromboli/sections/01-ueberblick.md
+  ueberschrift: Stromboli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scari-und-ficogrande
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-stromboli/sections/01-ueberblick.md
+  ueberschrift: Scari und Ficogrande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ginostra
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-stromboli/sections/01-ueberblick.md
+  ueberschrift: Ginostra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strombolicchio
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-stromboli/sections/01-ueberblick.md
+  ueberschrift: Strombolicchio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-filicudi
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
+  ueberschrift: Filicudi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-graziano
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
+  ueberschrift: Capo Graziano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-canna
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
+  ueberschrift: La Canna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alicudi
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
+  ueberschrift: Alicudi
+  ebene: 3
+  bezug: ausgearbeitet

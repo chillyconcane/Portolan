@@ -12,20 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Vulcano.
+Die Insel Vulcano mit ihren Küsten, dem Porto di Levante und den Hinweisen zum tätigen Vulkan beschreiben.
 
 ## Kurzbeschreibung
 
-Vulcano.
+Tätiger Gran Cratere im Norden, Vulcanello auf der Nordhalbinsel; Porto di Levante mit Fährmole und Ankerplatz, warmes Schwefelwasser; steile Westküste, Feuer auf Punta dei Porci, Kabelgebiet im Norden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 381–385; PDF-Seiten 387–391.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.23, S. 401–402 (Vulcano, Punta dei Porci, Westküste, Porto di Levante), 15.24, S. 402 (Cala Rossa, Südostküste, Kabelgebiet). Feuer Pub. 113 (Nov. 2025) Nr. 9824 Punta dei Porci. Aktuelle Warnstufe des Zivilschutzes und Porto di Ponente nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Vulcano ist besonders westlich kahl und zerklüftet. Der aktive Gran Cratere beherrscht den Nordteil, Vulcanello bildet die niedriger angeschlossene Nordhalbinsel. Der sandige Isthmus trennt unterschiedliche Küstenexpositionen; die Insel fällt überwiegend steil ab. Südlich liegen felsige Spitzen und nur kleine Buchten mit dunklen Stränden. Die NGA verzeichnet am Nordende ein Kabelgebiet mit Anker- und Fischereiverbot. Hafen- und Reedeangaben können deshalb nicht ohne Zonenkontrolle auf beliebige Stellen beiderseits des Isthmus übertragen werden. Der vulkanische Quellenstand beschreibt keine aktuelle Freigabe zur Annäherung an Gas- oder Ausbruchsbereiche.
+### Vulcano
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Vulcano (38°23′N 14°58′E) ist kahl und zerklüftet, besonders an der Westseite; die Hänge im Süden sind teilweise bebaut. Den Nordteil beherrscht der tätige Gran Cratere (Fossa di Vulcano, 382 m) mit seinen auffälligen Farben nahe dem Gipfel. Das Nordende bildet der erloschene Kegel des Vulcanello, durch einen niedrigen Sandisthmus vom Gran Cratere getrennt; von W oder E gesehen wirkt er wie eine eigene Insel. Die Küsten fallen meist steil ab. Am Nordende der Insel sind wegen Seekabeln Ankern und Fischen in einem in der Karte eingetragenen Gebiet verboten. Die aktuelle Warnstufe des Zivilschutzes für den Vulkan ist hier noch nicht beschrieben; sie ist vor dem Besuch zu prüfen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Südspitze, Punta dei Porci (38°22′N 15°00′E), ist hoch, steil und von Felsen gesäumt; das Feuer ist aus manchen Richtungen verdeckt. An der Südostspitze, Punta Bandiera, steht ein kleiner Schrein mit einem weißen Haus am Hang darüber, dicht südwestlich liegt die kleine Bucht Insenatura di Cannitello mit dunklem Strand.
+
+Punta dei Porci Feuer: Fl(4) W 20s, 35 m, 16 sm (Stand 2025).
+
+### Testa Grossa
+
+Testa Grossa ist ein langes, felsiges Vorgebirge mit senkrechten rötlichen Wänden und bildet die Westspitze der Insel, 1 sm nordwestlich von Capo Secco mit seinem großen rötlichen Felsen. Die ganze Westküste ist steil, zerklüftet, kahl und von Felsen gesäumt. Nördlich davon liegen Punta del Monaco und Capo Grosso, dazwischen die kleine Bucht Cala di Mastro Minico mit einem hellen Felsen in der Mitte.
+
+### Porto di Levante
+
+Porto di Levante (38°25′N 14°58′E) ist eine kleine Bucht an der Ostseite des Isthmus. Am Kopf der Bucht stehen die bunten Felsen Faraglione della Fabrica und ein Haus mit Zinnen und rotem Dach. Eine 85 m lange Mole hat am Kopf 13 m, an der Wurzel 4 m Wasser; sie ist für kleine Fahrzeuge geeignet, der Kopf aber der Fähre vorbehalten. Südlich davon liegt eine kurze Pier für Tragflügelboote mit bis 3,5 m Tiefgang. Im Südteil der Bucht ist das Wasser in Ufernähe warm und schwefelhaltig.
+
+Geankert wird auf 29 m Sand etwa 100 m vom Ufer; Ortskenntnis ist nötig. Vor dem Südufer ist der Grund felsig und zum Ankern ungeeignet. Südöstlich schließt die felsige Cala Rossa zwischen Punta Nere und Punta Luccia an. Liegeplätze für Yachten sind hier noch nicht beschrieben.

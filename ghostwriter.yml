@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Liparische Inseln: Kapitel 1 – Lipari; Kapitel 2 – Vulcano; Kapitel 3 – Salina; Kapitel 4 – Panarea; Kapitel 5 – Stromboli; Kapitel 6 – Filicudi und Alicudi. Der Band begleitet die Planung und.'
-  description: 'Liparische Inseln: Kapitel 1 – Lipari; Kapitel 2 – Vulcano; Kapitel 3 – Salina; Kapitel 4 – Panarea; Kapitel 5 – Stromboli; Kapitel 6 – Filicudi und Alicudi. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Liparischen Inseln: Lipari, Vulcano, Salina, Panarea, Stromboli, Filicudi und Alicudi mit Häfen, Reeden, Ankerplätzen und Feuern.'
+  description: 'Der Band führt um die sieben Vulkaninseln vor der Nordküste Siziliens. Er nennt die Gefahren an den steilen Küsten, die Reede vor Canneto und dem Ort Lipari, den Porto di Levante auf Vulcano, die kleinen Häfen auf Salina, die Ankerplätze vor San Pietro auf Panarea und die Mole von Capo Graziano auf Filicudi. Dazu kommen die Fischereigebiete im Frühjahr, die Sperrflächen um Seekabel und Wracks, das Sperrgebiet vor der Sciara del Fuoco auf Stromboli und die Gasaustritte bei Salina und Panarea.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-lipari
     public: true

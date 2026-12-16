@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-lipari
   name: Lipari
@@ -107,3 +104,226 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Übersichtspunkt der Insel; Schätzung.
+- id: pl-liparische-inseln
+  name: Liparische Inseln
+  kind: Inselgruppe
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5
+    lon: 14.9167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Inselgruppe, Pub. 131 (2025) Abschn. 15.18"
+- id: pl-acquacalda
+  name: Acquacalda
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.52
+    lon: 14.945
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pier östlich Acquacalda, Pub. 131 (2025) Abschn. 15.21 (38°31,2′N 14°56,7′E)"
+- id: pl-porticello
+  name: Porticello
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.51667
+    lon: 14.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.22, S. 383, PDF-S. 389: 38°31''N., 14°58''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canneto
+  name: Canneto
+  kind: Ankerplatz
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.493
+    lon: 14.965
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Rada di Lipari vor Canneto, nach Pub. 131 (2025) Abschn. 15.22, Näherung"
+- id: pl-lipari-hauptort
+  name: Lipari (Hauptort)
+  kind: Stadt
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.48333
+    lon: 14.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.23, S. 383, PDF-S. 389: 38°29''N., 14°58''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-testa-grossa
+  name: Testa Grossa
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.405
+    lon: 14.93
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Westspitze Vulcano, nach Pub. 131 (2025) Abschn. 15.23, Näherung"
+- id: pl-porto-di-levante
+  name: Porto di Levante
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.41667
+    lon: 14.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.23, S. 383, PDF-S. 389: 38°25''N., 14°58''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-malfa
+  name: Malfa
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.58333
+    lon: 14.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.19, S. 382, PDF-S. 388: 38°35''N., 14°50''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-santa-marina-salina
+  name: Santa Marina Salina
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.56
+    lon: 14.873
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Mole Santa Marina Salina, Näherung (Druckfehler in Pub. 131 Abschn. 15.20)"
+- id: pl-rinella
+  name: Rinella
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.545
+    lon: 14.83
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Mole Rinella, nach Pub. 131 (2025) Abschn. 15.20, Näherung"
+- id: pl-san-pietro
+  name: San Pietro
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.637
+    lon: 15.078
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Punta Peppemaria, Pub. 113 (Nov. 2025) Nr. 9840"
+- id: pl-dattilo-und-lisca-bianca
+  name: Dattilo und Lisca Bianca
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.63333
+    lon: 15.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.25, S. 384, PDF-S. 390: 38°38''N., 15°06''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-basiluzzo
+  name: Basiluzzo
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.66667
+    lon: 15.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.25, S. 384, PDF-S. 390: 38°40''N., 15°07''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-scari-und-ficogrande
+  name: Scari und Ficogrande
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.803
+    lon: 15.237
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Insenatura di Ficogrande, nach Pub. 131 (2025) Abschn. 15.25, Näherung"
+- id: pl-ginostra
+  name: Ginostra
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.785
+    lon: 15.19
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Feuer Ginostra Mole, Pub. 113 (Nov. 2025) Nr. 9845"
+- id: pl-strombolicchio
+  name: Strombolicchio
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.81667
+    lon: 15.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 15.25, S. 385, PDF-S. 391: 38°49''N., 15°15''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-capo-graziano
+  name: Capo Graziano
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 38.557
+    lon: 14.577
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Pier bei Capo Graziano, nach Pub. 131 (2025) Abschn. 15.18, Näherung"
+- id: pl-la-canna
+  name: La Canna
+  kind: Fels
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 38.592
+    lon: 14.52
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "Fels La Canna, 0,7 sm vor der Nordwestküste, Näherung"
