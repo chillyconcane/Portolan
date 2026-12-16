@@ -1,27 +1,43 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Küste östlich Tobruks
+title: Von Tobruk bis Ras al Muraysah
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 5.1 Küste östlich Tobruks
+# 5.1 Von Tobruk bis Ras al Muraysah
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Küste östlich Tobruks.
+Der Abschnitt beschreibt die Küste östlich von Tobruk bis Ras al Muraysah mit Untiefen, Felsen und Ankerplätzen.
 
 ## Kurzbeschreibung
 
-Küste östlich Tobruks.
+Marsa Umm ash Shawush für kleine Fahrzeuge; Untiefe 9,8 m, Secca Ahal 5,2 m und Secca Sceich 0,6 m vor der Küste; Felsen und Untiefen bis 1,5 sm bis Ras Azzaz; Ras Azzaz mit Feuer; Ras al Muraysah mit Westwindschutz; flaches Wasser und Versatz zur Küste dazwischen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.23–1.36, gedruckte S. 17–24, PDF-S. 28–35. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.35, S. 23, PDF-S. 34; Feuer Pub. 113 (Nov. 2025) Nr. 21436. Keine Freigabe.
+
 ## Manuskript
 
-Östlich Punta Tobruks liegen isolierte Untiefen mit 9,8 m, Secca Ahal mit 5,2 m und Shiek Rocks mit 0,6 m. Unreiner Grund verbindet die letzteren mit der Küste. Bis Ras Azzaz begleiten Felsen und Untiefen den Ufersaum; zwischen Azzaz und Muraysah verlangt die NGA weiten Abstand wegen flachen Wassers und landwärts setzenden Stroms. Der örtliche Westwindschutz bei Muraysah ist kein Ersatz für die Freihaltung dieser äußeren Gefahren.
+### Marsa Umm ash Shawush
+
+Die kleine Bucht Marsa Umm ash Shawush (32°03' N, 24°01' O) öffnet sich dicht östlich der südlichen Einfahrtsspitze von Tobruk. Kleine Fahrzeuge nutzen sie.
+
+### Untiefen östlich von Tobruk
+
+Rund 4 sm ostsüdöstlich von Punta Tobruk liegt eine einzelne Untiefe mit 9,8 m. Die Secca Ahal mit 5,2 m liegt rund 2,5 sm vor der Küste, 5,5 sm ostsüdöstlich von Punta Tobruk. Die Secca Sceich (Shiek Rocks) mit 0,6 m liegt rund 1 sm vor der Küste, 9 sm ostsüdöstlich; zwischen ihr und dem Ufer, wo eine auffällige Kerbe in der Küste liegt, ist der Grund unrein. Von dort bis Ras Azzaz säumen Felsen und Untiefen die Küste innerhalb von 1,5 sm.
+
+### Ras Azzaz
+
+Ras Azzaz (31°58' N, 24°59' O) liegt 50 sm östlich von Punta Tobruk. Auf der Spitze steht ein 11 m hohes Bauwerk mit dem Feuer Ras Azzaz: Fl W 3s, Feuerhöhe 16 m, Tragweite 10 sm, als zeitweise gelöscht gemeldet (Stand 2025).
+
+### Ras al Muraysah
+
+Ras al Muraysah (31°55' N, 25°02' O), 4,5 sm südöstlich von Ras Azzaz, ist die westliche Einfahrtsspitze des Golfs von Sollum. Mit Ortskenntnis ankert man geschützt gegen Westwind auf der Reede Marsa al Muraysah dicht südlich der Spitze. Zwischen Ras Azzaz und Ras al Muraysah hält man weiten Abstand: Tiefen unter 9 m reichen bis 0,8 sm vor, und der Strom setzt auf die Küste.

@@ -1,0 +1,89 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Bengasi: Hafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21508
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Bengasi: Hafen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Ansteuerung und Reede von Bengasi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21500, 21504
+  certainty: confirmed
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+- id: bel-0004
+  src: src-lpma-ports-west
+  claim: 'Sicherheitslage in der Kyrenaika: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+- id: bel-0005
+  src: src-fcdo-libya-west
+  claim: 'Sicherheitslage in der Kyrenaika: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Tocra und Tolmeita: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21496
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Von Al Haniyah bis Marsa Susa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21488, 21492
+  certainty: confirmed
+  sections:
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras al Hilal bis Ras Bu Azzah: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21484
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Derna: Hafen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21472, 21476, 21480
+  certainty: confirmed
+  sections:
+  - sec-03-02-derna-historischer-hafenstand
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Bomba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21468
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Tobruk und Hariga: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21440, 21444, 21448, 21452
+  certainty: confirmed
+  sections:
+  - sec-04-02-tobruk-und-hariga
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Von Tobruk bis Ras al Muraysah: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21436
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Bardia und die Landesgrenze: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21432
+  certainty: confirmed
+  sections:
+  - sec-05-02-bardia-und-die-landesgrenze

@@ -1,0 +1,210 @@
+datum: '2026-12-16'
+quellcommit: cf01f011e8bbbdd7b42f5656170dfde304780c35
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-bengasi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bengasi/sections/01-ueberblick.md
+  ueberschrift: Bengasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-kurkurah
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Ras Kurkurah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-berenice-reef
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Berenice Reef
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-bengasi
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Reede von Bengasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelterminal-bengasi
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Ölterminal Bengasi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-suwaykir
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Sidi Suwaykir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-driana-reef
+  abschnitt: sec-01-02-reede-riffe-und-kabel
+  pfad: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+  ueberschrift: Driana Reef
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kyrenaika
+  abschnitt: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+  pfad: chapters/01-bengasi/sections/03-aktuelle-behoerdendarstellung-und-laenderhinweis.md
+  ueberschrift: Kyrenaika
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tocra
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/01-ueberblick.md
+  ueberschrift: Tocra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tolmeita
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/01-ueberblick.md
+  ueberschrift: Tolmeita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-haniyah
+  abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
+  ueberschrift: Al Haniyah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-hamamah
+  abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
+  ueberschrift: Ras al Hamamah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-amir
+  abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
+  ueberschrift: Ras Amir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-susa
+  abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  pfad: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
+  ueberschrift: Marsa Susa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-hilal
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-derna/sections/01-ueberblick.md
+  ueberschrift: Ras al Hilal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jazirat-karissah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-derna/sections/01-ueberblick.md
+  ueberschrift: Jazirat Karissah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kraftwerk-derna
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-derna/sections/01-ueberblick.md
+  ueberschrift: Kraftwerk Derna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-bu-azzah
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-derna/sections/01-ueberblick.md
+  ueberschrift: Ras Bu Azzah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-derna
+  abschnitt: sec-03-02-derna-historischer-hafenstand
+  pfad: chapters/03-derna/sections/02-derna-historischer-hafenstand.md
+  ueberschrift: Derna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-at-tin
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Ras at Tin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-bomba
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Golf von Bomba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-umm-al-qarami
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Marsa Umm al Qarami
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-melelao-bay
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Melelao Bay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jazirat-bardaah
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Jazirat Bardaah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jazirat-al-ulbah
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+  ueberschrift: Jazirat al Ulbah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-as-sahl
+  abschnitt: sec-04-02-tobruk-und-hariga
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/02-tobruk-und-hariga.md
+  ueberschrift: Marsa as Sahl
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-al-awdah
+  abschnitt: sec-04-02-tobruk-und-hariga
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/02-tobruk-und-hariga.md
+  ueberschrift: Marsa al'Awdah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-minqar-al-markab
+  abschnitt: sec-04-02-tobruk-und-hariga
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/02-tobruk-und-hariga.md
+  ueberschrift: Minqar al Markab
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tobruk
+  abschnitt: sec-04-02-tobruk-und-hariga
+  pfad: chapters/04-golf-von-bomba-und-tobruk/sections/02-tobruk-und-hariga.md
+  ueberschrift: Tobruk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-umm-ash-shawush
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
+  ueberschrift: Marsa Umm ash Shawush
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-untiefen-oestlich-von-tobruk
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
+  ueberschrift: Untiefen östlich von Tobruk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-azzaz
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
+  ueberschrift: Ras Azzaz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-muraysah
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
+  ueberschrift: Ras al Muraysah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bardia
+  abschnitt: sec-05-02-bardia-und-die-landesgrenze
+  pfad: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/02-bardia-und-die-landesgrenze.md
+  ueberschrift: Bardia
+  ebene: 3
+  bezug: ausgearbeitet

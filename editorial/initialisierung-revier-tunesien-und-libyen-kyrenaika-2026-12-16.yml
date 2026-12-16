@@ -1,0 +1,50 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-kyrenaika-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Grundlage ist Pub. 132 (2020, Stand 2024), abgeglichen mit der Ausgabe 2026 (Erzähltext unverändert); Tiefen teils
+    von 1988, Liegeplatzangaben Bengasi aus Tabellen. Welche Liegeplätze genau geschlossen sind, ist aus der Tabelle 2026
+    nicht sicher zuzuordnen.
+  richtung: Liegeplatzstand Bengasi bei der Hafenbehörde (LPC) prüfen und konkret benennen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zugang und Einklarierung für Yachten in der Kyrenaika sind offen; Reisehinweis Stand 04.12.2026.
+  richtung: Vor Veröffentlichung Reisehinweis neu abrufen und eine Quelle zum Yachtzugang suchen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ras Amir: Pub. 132 nennt 32°56'' N, 21°22'' O, beschreibt die Spitze aber 4 sm nordöstlich von Ras al Hamamah;
+    Pub. 113 Nr. 21492 setzt das Feuer auf 21°42,4'' O. Position aus Pub. 113 übernommen.'
+  richtung: Länge gegen Seekarte prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-tobruk-und-hariga
+  art: fakt
+  schweregrad: mittel
+  befund: 'Hariga: Beschreibung nennt 18,3 m und Tanker bis 190 m/9,1 m, die Liegeplatztabelle 2026 Plätze mit 19 bis 20 m
+    für Tanker bis 290 m, 16 bis 17 m Tiefgang und 152.000 tdw.'
+  richtung: Aktuelle Terminalgrenzen beim Betreiber (AGOCO) klären und Text angleichen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-tobruk-und-hariga
+  art: fakt
+  schweregrad: gering
+  befund: 'Tobruk: Hauptfeuer, Feuer Punta Tobruk und die Feuer am Hariga-Steg sind als zeitweise gelöscht geführt; Richtfeuer
+    nur bei Bedarf.'
+  richtung: Feuerstand vor Veröffentlichung prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Golf von Bomba: Pub. 132 gibt für den Golf dieselbe Position wie für Ras at Tin (32°38'' N, 23°07'' O); Orte im
+    Golf ohne Koordinaten (Umm al Qarami, Melelao Bay, Inseln).'
+  richtung: Positionen aus Seekarte oder OSM ergänzen.
+  status: offen

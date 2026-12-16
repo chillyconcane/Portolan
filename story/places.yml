@@ -1,35 +1,19 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-bengasi
-  name: "Bengasi"
-  kind: "Ort"
+  name: Bengasi
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 32.1200
+    lat: 32.12
     lon: 20.0812
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-riffe
-  name: "Riffe"
-  kind: "Ort"
-  sections:
-  - sec-01-02-reede-riffe-und-kabel
-- id: pl-aktuelle-behoerdendarstellung
-  name: "Aktuelle Behördendarstellung"
-  kind: "Ort"
-  sections:
-  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
-- id: pl-laenderhinweis
-  name: "Länderhinweis"
-  kind: "Ort"
-  sections:
-  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tocra
-  name: "Tocra"
-  kind: "Ort"
+  name: Tocra
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -38,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tolmeita
-  name: "Tolmeita"
-  kind: "Ort"
+  name: Tolmeita
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -50,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-marsa-susa
-  name: "Marsa Susa"
-  kind: "Ort"
+  name: Marsa Susa
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
@@ -63,10 +47,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-derna
-  name: "Derna"
-  kind: "Ort"
+  name: Derna
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-derna-historischer-hafenstand
@@ -76,10 +60,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-al-hilal
-  name: "Ras al Hilal"
-  kind: "Ort"
+  name: Ras al Hilal
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -88,45 +72,277 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golf-von-bomba
-  name: "Golf von Bomba"
-  kind: "Golf"
+  name: Golf von Bomba
+  kind: Golf
   sections:
   - sec-04-01-ueberblick
 - id: pl-tobruk
-  name: "Tobruk"
-  kind: "Ort"
+  name: Tobruk
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-tobruk-und-hariga
   position:
     lat: 32.0774
-    lon: 23.9600
+    lon: 23.96
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-hariga
-  name: "Hariga"
-  kind: "Ort"
+  name: Ölterminal Marsa al Hariga
+  kind: Terminal
   sections:
   - sec-04-02-tobruk-und-hariga
+  position:
+    lat: 32.06
+    lon: 24.00167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Nr. 21450: 32°03.6''N, 24°00.1''E. Punktzweck: Feuer Stegende Ost (Marsa al Hariga); kein
+      Einfahrts-/Ankerwegpunkt. Gesetzt bei der Initialisierung am 2026-12-16.'
 - id: pl-bardia
-  name: "Bardia"
-  kind: "Ort"
+  name: Bardia
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-bardia-und-die-landesgrenze
   position:
-    lat: 31.7560
+    lat: 31.756
     lon: 25.0818
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-kueste-oestlich-tobruks
-  name: "Küste östlich Tobruks"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-ras-kurkurah
+  name: Ras Kurkurah
+  kind: Kap
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+  position:
+    lat: 31.46667
+    lon: 20.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.23, S. 17, PDF-S. 28: 31°28''N., 20°00''E. Punktzweck: Übersichtspunkt
+      (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-berenice-reef
+  name: Berenice Reef
+  kind: Riff
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+  position:
+    lat: 32.01667
+    lon: 19.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.23, S. 17, PDF-S. 28: 32°01''N., 19°56''E. Punktzweck: Übersichtspunkt
+      (Riff); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-bengasi
+  name: Reede von Bengasi
+  kind: Reede
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+- id: pl-oelterminal-bengasi
+  name: Ölterminal Bengasi
+  kind: Terminal
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+  position:
+    lat: 32.18333
+    lon: 20.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.25, S. 19, PDF-S. 30: 32°11''N., 20°05''E. Punktzweck: Übersichtspunkt
+      (Terminal); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sidi-suwaykir
+  name: Sidi Suwaykir
+  kind: Ort
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+  position:
+    lat: 32.33333
+    lon: 20.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.25, S. 19, PDF-S. 30: 32°20''N., 20°17''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-driana-reef
+  name: Driana Reef
+  kind: Riff
+  sections:
+  - sec-01-02-reede-riffe-und-kabel
+- id: pl-kyrenaika
+  name: Kyrenaika
+  kind: Region
+  sections:
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+- id: pl-al-haniyah
+  name: Al Haniyah
+  kind: Ort
+  sections:
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  position:
+    lat: 32.85
+    lon: 21.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.27, S. 20, PDF-S. 31: 32°51''N., 21°31''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-hamamah
+  name: Ras al Hamamah
+  kind: Kap
+  sections:
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+- id: pl-ras-amir
+  name: Ras Amir
+  kind: Kap
+  sections:
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  position:
+    lat: 32.93833
+    lon: 21.70667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21492, S. 340, PDF-S. -: 32° 56.3'' N, 21° 42.4'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-jazirat-karissah
+  name: Jazirat Karissah
+  kind: Felsen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.85
+    lon: 22.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.29, S. 20, PDF-S. 31: 32°51''N., 22°30''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kraftwerk-derna
+  name: Kraftwerk Derna
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.78333
+    lon: 22.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.29, S. 20, PDF-S. 31: 32°47''N., 22°35''E. Punktzweck: Übersichtspunkt
+      (Kraftwerk); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-bu-azzah
+  name: Ras Bu Azzah
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ras-at-tin
+  name: Ras at Tin
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 32.62833
+    lon: 23.11333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21468, S. 340, PDF-S. -: 32° 37.7'' N, 23° 06.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marsa-umm-al-qarami
+  name: Marsa Umm al Qarami
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-melelao-bay
+  name: Melelao Bay
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-jazirat-bardaah
+  name: Jazirat Bardaah
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-jazirat-al-ulbah
+  name: Jazirat al Ulbah
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-marsa-as-sahl
+  name: Marsa as Sahl
+  kind: Bucht
+  sections:
+  - sec-04-02-tobruk-und-hariga
+  position:
+    lat: 32.13333
+    lon: 23.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.33, S. 22, PDF-S. 33: 32°08''N., 23°50''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marsa-al-awdah
+  name: Marsa al'Awdah
+  kind: Bucht
+  sections:
+  - sec-04-02-tobruk-und-hariga
+- id: pl-minqar-al-markab
+  name: Minqar al Markab
+  kind: Kap
+  sections:
+  - sec-04-02-tobruk-und-hariga
+- id: pl-marsa-umm-ash-shawush
+  name: Marsa Umm ash Shawush
+  kind: Bucht
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 32.05
+    lon: 24.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.35, S. 23, PDF-S. 34: 32°03''N., 24°01''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-untiefen-oestlich-von-tobruk
+  name: Untiefen östlich von Tobruk
+  kind: Seegebiet
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-ras-azzaz
+  name: Ras Azzaz
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 31.96667
+    lon: 24.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.35, S. 23, PDF-S. 34: 31°58''N., 24°59''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-muraysah
+  name: Ras al Muraysah
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 31.91667
+    lon: 25.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.35, S. 23, PDF-S. 34: 31°55''N., 25°02''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
