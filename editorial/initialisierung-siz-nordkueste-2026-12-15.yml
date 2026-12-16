@@ -1,0 +1,39 @@
+bericht: editorial/initialisierung-siz-nordkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Tiefen und Kanäle der Yachthäfen in Palermo (Hafen, Arenella, Acquasanta) und der Marina bei Punta
+    Priola fehlen; Kanal von Palermo VTS fehlt.
+  richtung: Hafenbehörde Westsizilien und Marinabetreiber nachschlagen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze Cefalù und Häfen östlich davon (Sant'Agata, Santo Stefano) fehlen.
+  richtung: Marinaangaben nachschlagen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze Termini Imerese, San Nicola l'Arena und Porticello fehlen.
+  richtung: Marinaangaben nachschlagen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Regeln für Yachten in den Zonen B und C des Schutzgebiets Ustica und Liegeplätze im Hafen fehlen.
+  richtung: Regelwerk des Schutzgebiets auswerten.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Sieben Positionen genähert (u. a. Capo Plaia, Porto di Spagna, Aspra, Mondello, Isola delle Femmine, Cala Santa
+    Maria).
+  richtung: Positionen an der Seekarte prüfen.
+  status: offen

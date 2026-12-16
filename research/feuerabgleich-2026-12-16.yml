@@ -1,0 +1,115 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 7
+  uebereinstimmend: 1
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 0
+  nur_name: 2
+befunde:
+- id: fa-01
+  ort: Capo Cefalu
+  nr: '9860'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°02,3′N 14°01,8′E
+    feuerhoehe_m: 80
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: 25
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 269, 80 m; Liste: Feuerhöhe 80 m, Bauwerk 25.9 m'
+- id: fa-02
+  ort: TERMINI IMERESE / Water intake
+  nr: '9870'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°58,7′N 13°45,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1325 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-03
+  ort: TERMINI IMERESE / Inner mole
+  nr: '9876'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 37°59,1′N 13°42,7′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1325 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: PALERMO / Head
+  nr: '9910'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.G. 5s
+    position: 38°07,3′N 13°22,8′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 150, 250, 376, 45, 600, 64 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: PALERMO / S. mole, head
+  nr: '9912'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.R. 5s
+    position: 38°07,6′N 13°22,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 150, 250, 376, 45, 600, 64 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: PALERMO / Inner mole, head
+  nr: '9917.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 38°08,6′N 13°22,3′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 150, 250, 376, 45, 600, 64 m; Liste: Feuerhöhe 11 m, Bauwerk 4.9 m'
+- id: fa-07
+  ort: ISOLA D'USTICA / Cala Santa Maria, mole, head
+  nr: '9960'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 38°42,5′N 13°11,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 156, 81 m; Liste: Feuerhöhe 9 m, Bauwerk 4.0 m'

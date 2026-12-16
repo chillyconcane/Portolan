@@ -1,0 +1,132 @@
+datum: '2026-12-16'
+quellcommit: aa654937d585cf7995332e743c24560687a2e61d
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-sant-agata-di-militello
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cefalu/sections/01-ueberblick.md
+  ueberschrift: Sant'Agata di Militello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-caronia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cefalu/sections/01-ueberblick.md
+  ueberschrift: Caronia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castel-di-tusa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cefalu/sections/01-ueberblick.md
+  ueberschrift: Castel di Tusa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cefalu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cefalu/sections/01-ueberblick.md
+  ueberschrift: Cefalù
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-plaia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: Capo Plaia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-termini-imerese
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: Termini Imerese
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-nicola-l-arena
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: San Nicola l'Arena
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-spagna
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: Porto di Spagna
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticello
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: Porticello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-zafferano
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-termini-imerese/sections/01-ueberblick.md
+  ueberschrift: Capo Zafferano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-palermo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Golf von Palermo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aspra
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Aspra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palermo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Palermo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arenella
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Arenella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mondello
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Mondello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-gallo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Capo Gallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-delle-femmine
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Isola delle Femmine
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baia-di-carini
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-palermo/sections/01-ueberblick.md
+  ueberschrift: Baia di Carini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ustica
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ustica/sections/01-ueberblick.md
+  ueberschrift: Ustica
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-santa-maria
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ustica/sections/01-ueberblick.md
+  ueberschrift: Cala Santa Maria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-cavazzi
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-ustica/sections/01-ueberblick.md
+  ueberschrift: Punta Cavazzi
+  ebene: 3
+  bezug: ausgearbeitet

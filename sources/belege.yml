@@ -1,0 +1,41 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Cefalù und der östliche Küstenbogen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9860
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Termini Imerese: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9890
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Palermo: Reede, Handelshafen und Industrieanlagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9908
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0004
+  src: src-adsp-sicilia-ovest-contatti
+  claim: 'Palermo: Reede, Handelshafen und Industrieanlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Ustica und das Schutzgebiet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9956
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0006
+  src: src-amp-ustica-norme
+  claim: 'Ustica und das Schutzgebiet: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick

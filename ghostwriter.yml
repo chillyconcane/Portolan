@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Nordküste – Cefalù bis Palermo: Kapitel 1 – Cefalù; Kapitel 2 – Termini Imerese; Kapitel 3 – Palermo; Kapitel 4 – Ustica. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung,.'
-  description: 'Nordküste – Cefalù bis Palermo: Kapitel 1 – Cefalù; Kapitel 2 – Termini Imerese; Kapitel 3 – Palermo; Kapitel 4 – Ustica. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Nordküste Siziliens von Capo d''Orlando über Cefalù und Termini Imerese bis Palermo und zur Baia di Carini, dazu die Insel Ustica.'
+  description: 'Der Band beschreibt die Landmarken, Feuer und Leitungen mit Ankerverbot an der Küste östlich von Cefalù, den kleinen Hafen von Cefalù, den Hafen und die Reede von Termini Imerese, die Ankerplätze bei Torre Solanto und Aspra, den Hafen Palermo mit Verkehrsdienst, Reede und Fährzeiten, die Yachthäfen bei Arenella und die Buchten von Mondello und Carini. Auf Ustica nennt er Gefahren, Ankerplätze und die gesperrte Zone A des Meeresschutzgebiets.'
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-cefalu
     public: true
