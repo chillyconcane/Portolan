@@ -1,0 +1,143 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 9
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 2
+  anderes_feuer: 0
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: ISOLE EOLIE / Isola Vulcano, Punta dei Porci, S. head
+  nr: '9824'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 38°22,0′N 14°59,5′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 31.1
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(4) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 35, 382 m; Liste: Feuerhöhe 35 m, Bauwerk 31.1 m'
+- id: fa-02
+  ort: ISOLE EOLIE / Lipari Anchorage, head of Pignatoro Mole
+  nr: '9828'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°28,6′N 14°57,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 180, 29, 5, 7 m; Liste: Feuerhöhe 11 m, Bauwerk 6.1 m'
+- id: fa-03
+  ort: ISOLE EOLIE / Punta Scaliddi
+  nr: '9832'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R.(vert.) 3s
+    position: 38°28,2′N 14°57,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 26, 40, 5, 7 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: ISOLE EOLIE / Isola Panarea, Punta Peppemaria
+  nr: '9840'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 38°38,2′N 15°04,7′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 103, 15, 150, 17,9, 180, 24, 26, 465, 5, 5,9, 500, 9 m; Liste: Feuerhöhe 15 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: ISOLE EOLIE / Isola Stromboli, Isolott Strombolicchio, summit
+  nr: '9844'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°49,1′N 15°15,2′E
+    feuerhoehe_m: 57
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 11
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 50 m; Liste: Feuerhöhe 57 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: ISOLE EOLIE / Isola Filicudi
+  nr: '9846'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(6)W. 15s
+    position: 38°34,9′N 14°31,6′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 174, 5, 50, 70, 774 m; Liste: Feuerhöhe 20 m, Bauwerk 6.1 m'
+- id: fa-07
+  ort: ISOLE EOLIE / Isola Alicudi
+  nr: '9847'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 38°32,0′N 14°21,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 625 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-08
+  ort: ISOLE EOLIE / Capo Faro (Salina)
+  nr: '9848'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 38°34,8′N 14°52,3′E
+    feuerhoehe_m: 56
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 180, 29, 4 m; Liste: Feuerhöhe 56 m, Bauwerk 11.9 m'
+- id: fa-09
+  ort: ISOLE EOLIE / Punta Lingua
+  nr: '9852'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 38°32,2′N 14°52,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 11
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 13 m, Bauwerk 11.0 m'

@@ -12,18 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Stromboli: tiefe Küste und Vulkanrisiko.
+Stromboli mit Vulkan, Sperrgebiet, Orten und Strombolicchio beschreiben und auf die fehlenden sicheren Ankerplätze hinweisen.
 
 ## Kurzbeschreibung
 
-Stromboli: tiefe Küste und Vulkanrisiko.
+Tätiger Vulkan mit Sciara del Fuoco und Sperrgebiet bis 2 sm nordwestlich; Dörfer im Nordosten mit Strand und kleiner Pier, Ginostra im Südwesten; keine sicheren Ankerplätze, Kabelgebiete bei Punta della Lena, Feuer auf Strombolicchio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 381–385; PDF-Seiten 387–391.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.25, S. 402–404 (Stromboli, Sperrgebiet 2 sm NW, Sciara del Fuoco, Orte, keine sicheren Ankerplätze, Kabelgebiet, Strombolicchio, Fischerei). Feuer Pub. 113 (Nov. 2025) Nr. 9844 Strombolicchio, 9845 Ginostra. Vulkan- und Tsunamirisiko, Tsunami 2002: Dipartimento della Protezione Civile (`src-dpc-stromboli`). Aktuelle Alarmstufe und Sperrflächen des Zivilschutzes nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Strombolis steile Flanken fallen zu großen Wassertiefen ab. Die Küstenorte am Nordost- und Ostrand besitzen offene Anlegestellen und Strände; die NGA bezeichnet keinen Ankerplatz als sicher. Kabelgebiete vor Punta della Lena tragen zusätzliche Anker- und Fischereiverbote. Der hohe Felsen Strombolicchio liegt nordnordöstlich davor.
+### Stromboli
 
-Die italienische Zivilschutzbehörde behandelt Stromboli ausdrücklich als Vulkan- und Tsunamirisikogebiet. Ein Hangsturz an der Sciara del Fuoco löst 2002 einen Tsunami aus; daraus folgt die Notwendigkeit eigener Warn- und Evakuierungsplanung. Aktuelle Alarmstufe und Seesperrflächen sind unmittelbar vor dem Aufenthalt amtlich zu prüfen. Die ältere nautische Küstenbeschreibung ist dafür kein Freigabenachweis.
+Stromboli (38°47′N 15°13′E) ist ein einziger, tätiger Vulkankegel; nachts ist der rote Widerschein des Kraters fast immer zu sehen. An der Nordwestseite fällt die Sciara del Fuoco, eine schwärzliche Halde aus Lava, Steinen und Asche, vom Krater steil ins Meer, oft von dichtem weißem Dampf begleitet. Bis 2 sm nordwestlich der Insel reicht ein Sperrgebiet, in das nur Überwachungs- und Forschungsfahrzeuge einfahren dürfen (Stand 2025). Stromboli gilt als Vulkan- und Tsunamigebiet; 2002 löste ein Hangrutsch an der Sciara del Fuoco einen Tsunami aus. Die aktuelle Alarmstufe und die Sperrflächen des Zivilschutzes sind hier noch nicht beschrieben; sie sind vor dem Besuch zu prüfen.
+
+Die Küsten sind meist felsig, zerklüftet und steil. Wegen der großen Tiefen rund um die Insel gibt es keinen sicheren Ankerplatz. Um Stromboli wird viel gefischt; von Mitte April bis Mitte Juli passiert man die Insel mindestens 5 sm östlich.
+
+### Scari und Ficogrande
+
+An der Nordostseite reihen sich von dicht südlich Punta della Lena (38°48′N 15°15′E) bis westlich der Bucht Insenatura di Ficogrande die Dörfer Scari, San Vincenzo, Piscita und San Bartolomeo fast ohne Lücke aneinander. Die Kirche von San Vincenzo ist weiß mit großer Kuppel, die von San Bartolomeo hat einen markanten Glockenturm. Nahe Punta della Lena steht ein Gebäude mit hohem rotem Schornstein; dicht westlich liegt ein Sandstrand mit einer kleinen Pier. Nordöstlich und südöstlich von Punta della Lena sind wegen Seekabeln Ankern und Fischen verboten. Liegeplätze sind hier noch nicht beschrieben.
+
+### Ginostra
+
+Ginostra liegt an der Südwestseite zwischen Punta del Monaco und Punta delle Chiappe und ist an weißen Häusern, der Kirche und einer gewundenen Treppe zur Felsküste zu erkennen. Am Kopf der kleinen Mole steht ein privates Feuer.
+
+Ginostra Molenkopf Feuer: F GR (übereinander), 5 m, 5 sm (Stand 2025).
+
+### Strombolicchio
+
+Strombolicchio (38°49′N 15°15′E) liegt 1 sm nordnordöstlich von Punta della Lena: ein 50 m hoher Fels mit steilen Seiten und unregelmäßigen Spitzen, auf der Ostseite hell mit rötlichen Partien. An der Nordwestseite ist eine Treppe in den Fels gehauen; auf dem Gipfel steht ein weißer runder Turm mit dem Feuer.
+
+Feuer: Fl(3) W 15s, 57 m, 11 sm (Stand 2025).

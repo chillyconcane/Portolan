@@ -1,0 +1,51 @@
+bericht: editorial/initialisierung-siz-liparen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze für Yachten in Lipari (Marina Corta, Marina Lunga, Pignataro) und Stand des gemeldeten Yachthafens fehlen.
+  richtung: Hafenbehörde Lipari und Marinabetreiber nachschlagen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Aktuelle Warnstufe des Zivilschutzes für Vulcano und Liegeplätze im Porto di Levante und Porto di Ponente fehlen.
+  richtung: Dipartimento della Protezione Civile und örtliche Verordnungen nachschlagen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze für Yachten in Santa Marina Salina, Malfa und Rinella fehlen.
+  richtung: Marinaangaben nachschlagen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze und Bojenfelder vor San Pietro (Panarea) fehlen.
+  richtung: Örtliche Verordnung und Betreiber nachschlagen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Aktuelle Alarmstufe und Sperrflächen des Zivilschutzes für Stromboli sowie Anlegemöglichkeiten fehlen.
+  richtung: Verordnungen der Capitaneria und des Zivilschutzes für Stromboli einsehen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Ankerbuchten und Liegeplätze auf Filicudi und Alicudi fehlen.
+  richtung: Revierquellen nachschlagen.
+  status: offen
+- id: b-007
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Acht Positionen genähert (u. a. Canneto, Santa Marina, Rinella, Testa Grossa, Capo Graziano, La Canna).
+  richtung: Positionen an der Seekarte prüfen.
+  status: offen
