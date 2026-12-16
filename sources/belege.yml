@@ -1,0 +1,57 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Golf von Orosei: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.21, S. 275, PDF-S. 282
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Orosei: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8580, 8588
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Arbatax und Tortolì: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.22, 12.23, S. 275–276, PDF-S. 282–283
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Arbatax und Tortolì: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8568, 8569, 8572
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Bellavista bis Ferrato: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.24, 12.25, S. 276–277, PDF-S. 283–284
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Bellavista bis Ferrato: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8560, 8564
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Villasimius und Carbonara: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.25, 12.26, S. 277–278, PDF-S. 284–285
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Villasimius und Carbonara: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8544, 8548, 8550, 8552, 8556
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick

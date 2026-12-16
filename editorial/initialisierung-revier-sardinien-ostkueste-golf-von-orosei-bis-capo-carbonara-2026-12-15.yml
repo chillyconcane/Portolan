@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Registerposition Capo Bellavista lag in Korsika (43°02,7′N); auf Feuer Nr. 8564 korrigiert.
+  richtung: Im Nachlauf gegen Seekarte bestätigen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Marina Villasimius in den Quellstellen nicht beschrieben; Ortseintrag ohne Text entfernt.
+  richtung: Hafen Villasimius aus Hafenhandbuch oder Betreiberseite ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen des Meeresschutzgebiets Capo Carbonara nicht beschrieben; Ankerplätze Porto Giunco und Molentis können in
+    Verbotszonen liegen.
+  richtung: Zonenkarte und Reglement des AMP Capo Carbonara einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Hafen Cala Gonone nur über Feuer und Landmarke; Tiefen und Plätze fehlen.
+  richtung: Hafenangaben Cala Gonone ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
+  richtung: Verwendung klären oder Quelle entfernen.
+  status: offen
