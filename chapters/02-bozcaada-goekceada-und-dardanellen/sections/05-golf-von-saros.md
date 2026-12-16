@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Saros mit Einfahrt, den Saros Adaları, İbrice Burnu und dem Sperrgebiet.
+Die Westküste der Halbinsel Gelibolu mit Küçükkemikli und Büyükkemikli Burnu sowie den Golf von Saros mit Strom, LNG-Terminal, Saros Adaları, Ece Limanı, Yıldız Koyu, İbrice Burnu und Gremea Burnu beschreiben.
 
 ## Kurzbeschreibung
 
-Golf von Saros mit İbrice und Erikli.
+Küçükkemikli Burnu mit Gefallenendenkmälern; Büyükkemikli Burnu mit Feuer; Golf zwischen Büyükkemikli und Gremea Burnu, 17 sm; Strom unregelmäßig und windabhängig; LNG-Terminal Batos Saros mit Ankerverbot; Landeverbote; Schießgebiete; Saros Adaları einzige Gefahren, Ankerplatz 18 bis 27 m; Ece Limanı Ankerplatz 15 m; Yıldız Koyu und Bakla Burnu mit Feuer; İbrice Burnu und Blindgängergebiet; Gremea Burnu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,14 +24,48 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026, Stand 29.10.2026, Abschn. 20.28, PDF-S. 304 (Batos Saros FSRU, neu gegenüber 2020), und NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Türkei, Regulations, PDF-S. 762, und Firing Areas, PDF-S. 750–751 (Gebiete 61, 82, 83, LT-D2). Befunde: Projektordner `quellen-abgleich/q6-tae-2.md` (Teil Q6-TAE-3). Nur fehlende Stellen ergänzt, vorhandener Text unverändert.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.28, S. 294 (Küçükkemikli Burnu, Denkmäler, Büyükkemikli Burnu, Golf, Strom, Batos Saros FSRU); 20.29, S. 294–295 (Saros Adaları, Ece Limanı, Yıldız Koyu, Bakla Burnu, İbrice Burnu, Blindgänger); 20.30, S. 295 (Gremea Burnu). Landeverbote und Schießgebiete wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 16944, 16948. Keine Freigabe.
+
 ## Manuskript
 
-Der Saros Körfezi, 40°30′N 26°15′E, liegt an der Nordwestseite der Halbinsel Gelibolu und wird zwischen dem Büyükkemikli Burnu und dem Gremea Burnu, 17 sm nordnordwestlich, eingefahren. Das Land an beiden Seiten ist bergig, der Strand am Kopf dagegen niedrig. Die Saros Adaları, 40°37′N 26°44′E, am Kopf des Golfs bestehen aus drei Inseln auf einer Bank unter 20 m Tiefe; sie sind die einzigen vorgelagerten Gefahren im Golf, und bei 18 bis 27 m kann geankert werden. Der İbrice Burnu, 40°36′N 26°32′E, ist die einzige hervortretende Landspitze an der Nordseite; aus westlicher Richtung wirkt sie wie eine Insel und kann mit der größten der Saros Adaları verwechselt werden. Etwa 4,5 sm ostnordöstlich von İbrice İskelesi liegt ein Sperrgebiet mit Blindgängern.
+### Küçükkemikli Burnu
 
-Am Kopf des Golfs liegt das schwimmende LNG-Terminal Batos Saros (FSRU) bei 40°38,1′N 26°39,4′E, etwa 4 sm westlich der Saros Adaları. Der Liegeplatz ist mit Dalben 460 m lang. In der Nähe des Terminals ist das Ankern nach dem Seehandbuch (Stand 2026) verboten; für die Schiffe ist ein eigener Ankerplatz bei 40°36,0′N 26°40,1′E ausgewiesen, die Lotsen warten bei 40°35,4′N 26°39,4′E. Wer an den Saros Adaları ankern will, prüft die Lage des Terminals und des Verbotsgebiets in der aktuellen Seekarte.
+Küçükkemikli Burnu (40°17′N 26°14′E), 14,7 sm NNE von Ilyasbaba Burnu, ist eine steile, kliffige Spitze mit vorgelagerter Küstenbank. 4 sm SSE steht nahe der Küste das australische Gefallenendenkmal, 14 m hoch und auffällig; das neuseeländische, 24 m hoch, steht 4 sm SE der Spitze auf einem Hügel und ist ebenfalls auffällig.
 
-Auf den Saros Adaları und an der Küste zwischen den Mündungen des Kavaksuyu und des Güneyli darf nach Pub. 140 (Stand 2026) nicht gelandet werden. Das Handbuch verzeichnet im Golf außerdem die Schieß- und Übungsgebiete Saros und Enez der türkischen Marine und ein Luftschießgebiet; Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt.
+### Büyükkemikli Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Büyükkemikli Burnu (40°19′N 26°13′E) ist eine schmale Spitze am Westende eines 100 m hohen Küstenrückens, mit vorgelagertem Riff. Das Feuer steht auf einem 10 m hohen Bauwerk.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Büyükkemikli Burnu Feuer: Fl W 5s, 14 m, 10 sm (Stand 2025).
+
+### Golf von Saros
+
+Der Golf von Saros (Saros Körfezi, 40°30′N 26°15′E) liegt an der Nordwestseite der Halbinsel Gelibolu und wird zwischen Büyükkemikli Burnu und Gremea Burnu, 17 sm NNW, eingefahren. Das Land an beiden Seiten ist bergig, das Ufer am Kopf flach. Der Strom ist unregelmäßig und scheint vom Wind abzuhängen: Nach einigen Stunden frischem Nordwind setzt er kräftig nach S, lässt der Wind nach, ebenso kräftig in die Gegenrichtung.
+
+Am Kopf des Golfs liegt das schwimmende LNG-Terminal Batos Saros bei 40°38,1′N 26°39,4′E, etwa 4 sm westlich der Saros Adaları. Der Liegeplatz ist mit Dalben und einer 145 m langen Pier insgesamt 460 m lang. Die Lotsen steigen genau südlich bei 40°35,4′N 26°39,4′E über; für die Schiffe des Terminals ist ein Ankerplatz bei 40°36,0′N 26°40,1′E ausgewiesen.
+
+**Vorsicht:** In der Nähe des Terminals ist das Ankern verboten. Auf den Saros Adaları und an der Küste zwischen den Mündungen des Kavaksuyu und des Güneyli darf nicht gelandet werden. Im Golf liegen die Schieß- und Übungsgebiete Saros und Enez der türkischen Marine und ein Luftschießgebiet (Stand 2026); Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt. Die Grenzen zeigt die Seekarte.
+
+### Saros Adaları
+
+Die Saros Adaları (40°37′N 26°44′E) am Kopf des Golfs sind eine Gruppe von drei Inselchen auf einer Bank unter 20 m, die vom Nordufer ausgeht; sie sind die einzigen vorgelagerten Gefahren im Golf. NE des östlichen Inselchens ankert man auf 18 bis 27 m über Sand und Schlick mit gutem Halt. Vor dem Ankern ist die Lage des LNG-Terminals und seines Ankerverbotsgebiets in der Seekarte zu prüfen.
+
+### Ece Limanı
+
+Die kleine Bucht Ece Limanı schneidet 6 sm NE von Büyükkemikli Burnu in die Südostseite des Golfs ein; ein Bach mündet durch ein bebautes Tal in ihren Kopf. Fahrzeuge mit Ortskenntnis ankern auf 15 m über dickem schwarzem Schlick etwa 300 m vor dem Ufer, ENE der westlichen Einfahrtsspitze. Der Grund hält gut, nahe dem Ufer ist er aber unrein, besonders unter den Kliffen. Etwa 0,3 sm östlich der westlichen Einfahrtsspitze ragt vom Ostufer ein Felsriff vor, mit mindestens 7,3 m über seinem Ende.
+
+### Yıldız Koyu
+
+Die kleine Bucht Yıldız Koyu öffnet sich 19 sm NE von Ece Limanı an der schmalsten Stelle der Halbinsel Gelibolu. Dicht westlich liegen rote Kliffe; 5 sm SW steht auf einem Hügel eine Stadt mit mehreren Windmühlen. Bakla Burnu, 3 sm NE der Bucht, trägt ein Feuer; die Küste dazwischen besteht aus unregelmäßigen Kliffen, in der Mitte von flachem, sumpfigem Land unterbrochen.
+
+Bakla Burnu Feuer: Fl W 3s, 16 m, 12 sm (Stand 2025).
+
+### İbrice Burnu
+
+İbrice Burnu (40°36′N 26°32′E) ist die einzige vorspringende Spitze an der Nordseite des Golfs. Von W gesehen wirkt sie wie ein Inselchen und kann mit dem größten der Saros Adaları verwechselt werden.
+
+**Vorsicht:** 4,5 sm ENE von İbrice İskelesi liegt ein Sperrgebiet mit Blindgängern.
+
+### Gremea Burnu
+
+Gremea Burnu (Boztepe Burnu, 40°36′N 26°07′E), die nordwestliche Einfahrtsspitze des Golfs, ist ein abgerundetes Vorgebirge aus niedrigen gelben Kliffen. Die eigentliche Spitze ist zeitweise schwer von den anderen gelben Kliffen der Umgebung zu unterscheiden, lässt sich aber an den Sandstränden zu beiden Seiten erkennen.

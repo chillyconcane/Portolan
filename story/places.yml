@@ -1,135 +1,456 @@
 places:
 - id: pl-burhaniye
-  name: "Burhaniye"
-  kind: "Ort"
-  short: "Ort am Golf von Edremit."
+  name: Burhaniye
+  kind: Ort
+  short: Ort am Golf von Edremit.
   position:
-    lat: 39.5030
+    lat: 39.503
     lon: 26.9807
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-burhaniye-und-oeren]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-burhaniye-und-oeren
 - id: pl-oeren-edremit
-  name: "Ören"
-  kind: "Ort und Marina"
-  short: "Ort mit Marina am Golf von Edremit."
+  name: Ören
+  kind: Ort und Marina
+  short: Ort mit Marina am Golf von Edremit.
   position:
     lat: 39.5001
-    lon: 26.9360
+    lon: 26.936
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-burhaniye-und-oeren]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-burhaniye-und-oeren
 - id: pl-akcay
-  name: "Akçay"
-  kind: "Ort"
-  short: "Ort an der Nordseite des Golfs von Edremit."
+  name: Akçay
+  kind: Ort
+  short: Ort an der Nordseite des Golfs von Edremit.
   position:
     lat: 39.5837
     lon: 26.9231
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-akcay-und-altinoluk]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-akcay-und-altinoluk
 - id: pl-altinoluk
-  name: "Altınoluk"
-  kind: "Ort"
-  short: "Ort an der Nordseite des Golfs von Edremit."
+  name: Altınoluk
+  kind: Ort
+  short: Ort an der Nordseite des Golfs von Edremit.
   position:
     lat: 39.5795
     lon: 26.7378
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-akcay-und-altinoluk]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-akcay-und-altinoluk
 - id: pl-kuecuekkuyu
-  name: "Küçükkuyu"
-  kind: "Ort"
-  short: "Ort an der Südküste der Troas."
+  name: Küçükkuyu
+  kind: Ort
+  short: Ort an der Südküste der Troas.
   position:
     lat: 39.5465
     lon: 26.6045
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-kuecuekkuyu-und-assos]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-kuecuekkuyu-und-assos
 - id: pl-assos
-  name: "Assos"
-  aliases: ["Behramkale"]
-  kind: "Ort und Ruine"
-  short: "Ort an der Südküste der Troas."
+  name: Assos
+  aliases:
+  - Behramkale
+  kind: Ort und Ruine
+  short: Ort an der Südküste der Troas.
   position:
     lat: 39.4889
     lon: 26.3361
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-kuecuekkuyu-und-assos]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-kuecuekkuyu-und-assos
 - id: pl-babakale
-  name: "Babakale"
-  kind: "Ort"
-  short: "Ort an der Westspitze der Troas."
+  name: Babakale
+  kind: Ort
+  short: Ort an der Westspitze der Troas.
   position:
     lat: 39.4797
     lon: 26.0649
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-05-babakale]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-05-babakale
 - id: pl-bozcaada
-  name: "Bozcaada"
-  kind: "Insel und Hafen"
-  short: "Insel mit kleinem Hafen am Nordostende."
+  name: Bozcaada
+  kind: Insel und Hafen
+  short: Insel mit kleinem Hafen am Nordostende.
   position:
     lat: 39.8347
     lon: 26.0702
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-bozcaada]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-bozcaada
 - id: pl-goekceada
-  name: "Gökçeada"
-  aliases: ["Imroz Adası"]
-  kind: "Insel"
-  short: "Insel mit Kuzu Limanı und Kaleköy."
+  name: Gökçeada
+  aliases:
+  - Imroz Adası
+  kind: Insel
+  short: Insel mit Kuzu Limanı und Kaleköy.
   position:
     lat: 40.2004
     lon: 25.9085
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-goekceada]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-goekceada
 - id: pl-golf-von-saros
-  name: "Golf von Saros"
-  kind: "Golf"
-  short: "Golf an der Nordwestseite der Halbinsel Gelibolu."
+  name: Golf von Saros
+  kind: Golf
+  short: Golf an der Nordwestseite der Halbinsel Gelibolu.
   position:
     lat: 40.5379
     lon: 26.5702
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-golf-von-saros]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-golf-von-saros
 - id: pl-enez
-  name: "Enez"
-  kind: "Ort"
-  short: "Ort an der griechischen Grenze."
+  name: Enez
+  kind: Ort
+  short: Ort an der griechischen Grenze.
   position:
-    lat: 40.7250
+    lat: 40.725
     lon: 26.0846
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-06-enez]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-06-enez
+- id: pl-golf-von-edremit
+  name: Golf von Edremit
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.45
+    lon: 26.6667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kiz-adasi
+  name: Kız Adası
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.4167
+    lon: 26.70
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-boz-burun
+  name: Boz Burun
+  kind: Kap
+  sections:
+  - sec-01-02-burhaniye-und-oeren
+  position:
+    lat: 39.43333
+    lon: 26.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.15, S. 296, PDF-S. 278: 39°26''N., 26°48''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kara-burnu
+  name: Kara Burnu
+  kind: Kap
+  sections:
+  - sec-01-03-akcay-und-altinoluk
+  position:
+    lat: 39.5583
+    lon: 26.835
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kadirga-burnu
+  name: Kadırga Burnu
+  kind: Kap
+  sections:
+  - sec-01-04-kuecuekkuyu-und-assos
+  position:
+    lat: 39.513
+    lon: 26.415
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-muesellim-kanal
+  name: Müsellim-Kanal
+  kind: Ort
+  sections:
+  - sec-01-05-babakale
+  position:
+    lat: 39.4167
+    lon: 26.1667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-sivrice-burnu
+  name: Sivrice Burnu
+  kind: Kap
+  sections:
+  - sec-01-05-babakale
+  position:
+    lat: 39.465
+    lon: 26.2417
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kanal-von-bozcaada
+  name: Kanal von Bozcaada
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-tavsan-adalari
+  name: Tavşan Adaları
+  kind: Inselgruppe
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.935
+    lon: 26.06
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-besige-burnu
+  name: Beşige Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.915
+    lon: 26.15
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-esek-adalari
+  name: Eşek Adaları
+  kind: Inselgruppe
+  sections:
+  - sec-02-02-bozcaada
+  position:
+    lat: 39.842
+    lon: 26.105
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kefalo-limani
+  name: Kefalo Limanı
+  kind: Bucht
+  sections:
+  - sec-02-03-goekceada
+  position:
+    lat: 40.17
+    lon: 25.99
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kuzu-limani
+  name: Kuzu Limanı
+  kind: Ort
+  sections:
+  - sec-02-03-goekceada
+  position:
+    lat: 40.2317
+    lon: 25.9517
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kalekoey
+  name: Kaleköy
+  kind: Ort
+  sections:
+  - sec-02-03-goekceada
+  position:
+    lat: 40.2333
+    lon: 25.9017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-pirgoz-burnu
+  name: Pirgoz Burnu
+  kind: Kap
+  sections:
+  - sec-02-03-goekceada
+  position:
+    lat: 40.088
+    lon: 25.757
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kumkale-burnu
+  name: Kumkale Burnu
+  kind: Kap
+  sections:
+  - sec-02-04-eingang-der-dardanellen
+  position:
+    lat: 40.0083
+    lon: 26.1983
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ilyasbaba-burnu
+  name: Ilyasbaba Burnu
+  kind: Kap
+  sections:
+  - sec-02-04-eingang-der-dardanellen
+  position:
+    lat: 40.03333
+    lon: 26.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.25, S. 298, PDF-S. 280: 40°02''N., 26°11''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-dardanellen
+  name: Dardanellen
+  kind: Ort
+  sections:
+  - sec-02-04-eingang-der-dardanellen
+  position:
+    lat: 40.0167
+    lon: 26.20
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kuecuekkemikli-burnu
+  name: Küçükkemikli Burnu
+  kind: Kap
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.2833
+    lon: 26.2333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-bueyuekkemikli-burnu
+  name: Büyükkemikli Burnu
+  kind: Kap
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.31667
+    lon: 26.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.30, S. 300, PDF-S. 282: 40°19''N., 26°13''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-saros-adalari
+  name: Saros Adaları
+  kind: Inselgruppe
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.6167
+    lon: 26.7333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ece-limani
+  name: Ece Limanı
+  kind: Bucht
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.387
+    lon: 26.29
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-yildiz-koyu
+  name: Yıldız Koyu
+  kind: Bucht
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.52
+    lon: 26.70
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ibrice-burnu
+  name: İbrice Burnu
+  kind: Kap
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.60
+    lon: 26.5333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-gremea-burnu
+  name: Gremea Burnu
+  kind: Kap
+  sections:
+  - sec-02-05-golf-von-saros
+  position:
+    lat: 40.60
+    lon: 26.1167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-meric
+  name: Meriç
+  kind: Ort
+  sections:
+  - sec-02-06-enez
+  position:
+    lat: 40.7333
+    lon: 26.05
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

@@ -1,0 +1,143 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Golf von Edremit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Überblick: Golf von Edremit: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Burhaniye und Ören: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19708
+  certainty: confirmed
+  sections:
+  - sec-01-02-burhaniye-und-oeren
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Burhaniye und Ören: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-burhaniye-und-oeren
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Akçay und Altınoluk: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19704, 19703
+  certainty: confirmed
+  sections:
+  - sec-01-03-akcay-und-altinoluk
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Akçay und Altınoluk: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-akcay-und-altinoluk
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Küçükkuyu und Assos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19702
+  certainty: confirmed
+  sections:
+  - sec-01-04-kuecuekkuyu-und-assos
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Küçükkuyu und Assos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-kuecuekkuyu-und-assos
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Babakale: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19700, 19696, 19697, 19697.5
+  certainty: confirmed
+  sections:
+  - sec-01-05-babakale
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Babakale: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-05-babakale
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Inseln und Dardanellen-Eingang: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16884, 16882, 16878, 16878.1, 16878.3
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Inseln und Dardanellen-Eingang: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Bozcaada: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16870, 16868, 16869, 16876, 16864
+  certainty: confirmed
+  sections:
+  - sec-02-02-bozcaada
+- id: bel-0014
+  src: src-nga-pub132-2026
+  claim: 'Bozcaada: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-bozcaada
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Gökçeada: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16940, 16932, 16936, 16936.5
+  certainty: confirmed
+  sections:
+  - sec-02-03-goekceada
+- id: bel-0016
+  src: src-nga-pub132-2026
+  claim: 'Gökçeada: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-goekceada
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Eingang der Dardanellen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16980, 16956, 16968, 16972
+  certainty: confirmed
+  sections:
+  - sec-02-04-eingang-der-dardanellen
+- id: bel-0018
+  src: src-nga-pub132-2026
+  claim: 'Eingang der Dardanellen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-eingang-der-dardanellen
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Saros: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16944, 16948
+  certainty: confirmed
+  sections:
+  - sec-02-05-golf-von-saros
+- id: bel-0020
+  src: src-nga-pub132-2026
+  claim: 'Golf von Saros: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-golf-von-saros
+- id: bel-0021
+  src: src-nga-pub113-2025-11
+  claim: 'Enez: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16943, 16943.1, 16943.2
+  certainty: confirmed
+  sections:
+  - sec-02-06-enez
+- id: bel-0022
+  src: src-nga-pub132-2026
+  claim: 'Enez: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-06-enez

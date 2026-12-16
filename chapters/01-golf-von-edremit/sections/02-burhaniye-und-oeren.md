@@ -12,20 +12,30 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Burhaniye und Ören ein und benennt die offenen Punkte.
+Boz Burun an der Südseite des Golfs beschreiben und Burhaniye und Ören nennen.
 
 ## Kurzbeschreibung
 
-Burhaniye und Ören am Golf von Edremit.
+Boz Burun mit vorgelagerter Untiefe und Feuer; Burhaniye und Ören mit Marina nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 20.15–20.32, gedruckte S. 266–270, PDF-S. 278–282. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, allgemeine Golfbeschreibung (in 1.1) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.15, S. 290–291 (Boz Burun). Feuer Pub. 113 (Nov. 2025) Nr. 19708. Burhaniye und Ören (Marina) in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Burhaniye und Ören liegen am Golf von Edremit. Beide Orte und die Marina von Ören sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Das Nordufer des Golfs ist von Bergland gesäumt, das Südufer hügelig. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Boz Burun
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Boz Burun (39°26′N 26°48′E) liegt 5 sm ENE von Kız Adası an der Südseite des Golfs; der Spitze ist eine Untiefe vorgelagert. Das Feuer steht auf einem 10 m hohen Gitterturm.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Boz Burun Feuer: Fl W 5s, 35 m, 10 sm (Stand 2025).
+
+### Ören
+
+Der Ort Ören liegt am Südostufer des Golfs nahe dem Golfkopf und hat eine Marina. Einfahrt, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Burhaniye
+
+Der Ort Burhaniye liegt östlich von Ören am Kopf des Golfs. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
