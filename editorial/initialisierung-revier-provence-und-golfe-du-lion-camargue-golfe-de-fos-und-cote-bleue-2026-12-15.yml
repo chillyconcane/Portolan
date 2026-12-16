@@ -1,0 +1,31 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen (Port Gardian, Port-Saint-Louis, Saint-Gervais, Port-de-Bouc, Martigues, Carro, Sausset, Carry) ohne
+    Einfahrtstiefen, Gastplätze und Kontakt; die Quelle nennt nur Lage und Schutz.
+  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  art: fakt
+  schweregrad: wesentlich
+  befund: Freileitung über dem Canal de Caronte ohne Durchfahrtshöhe; Öffnungszeiten von Drehbrücke und Klappbrücke fehlen.
+  richtung: Im Nachlauf Seekarte und Hafenseite Martigues prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  art: fakt
+  schweregrad: mittel
+  befund: 'Schleuse Saint-Louis: Betriebszeiten und Anmeldung für Sportboote nicht ermittelt.'
+  richtung: Im Nachlauf Seite des Grand Port Maritime de Marseille lesen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  art: fakt
+  schweregrad: mittel
+  befund: Schutzzonen des Parc Marin ohne Koordinaten und ohne Nummer der Anordnungen.
+  richtung: Im Nachlauf Anordnungen der Préfecture maritime lesen.
+  status: offen

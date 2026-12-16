@@ -1,1 +1,106 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Saintes-Maries-de-la-Mer und Petit Rhône: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.14, S. 163
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Saintes-Maries-de-la-Mer und Petit Rhône: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6330, 6331, 6340
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Beauduc, Faraman und Grand Rhône: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.15, 9.16, S. 163
+  certainty: likely
+  sections:
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Beauduc, Faraman und Grand Rhône: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6344, 6348, 6352, 6356, 6393
+  certainty: confirmed
+  sections:
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Port-Saint-Louis-du-Rhône: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.17, S. 163–164; 9.18, S. 166
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Port-Saint-Louis-du-Rhône: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6404, 6408
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Schleuse und Théy de la Gracieuse: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.17, S. 164, 166; 9.18, S. 166
+  certainty: likely
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Schleuse und Théy de la Gracieuse: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6394, 6395
+  certainty: confirmed
+  sections:
+  - sec-02-02-schleuse-und-aussenbereich
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Golfe de Fos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.17, S. 163–166; 9.19, S. 167
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Golfe de Fos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6396, 6400, 6456, 6460, 6464
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Port-de-Bouc, Caronte und Étang de Berre: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.17, S. 164; 9.20, S. 167–168; 9.21, 9.22, S. 168–169
+  certainty: likely
+  sections:
+  - sec-03-02-port-de-bouc-und-caronte
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Port-de-Bouc, Caronte und Étang de Berre: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6465, 6468, 6472, 6480, 6486, 6488, 6492, 6518.1, 6518.2
+  certainty: confirmed
+  sections:
+  - sec-03-02-port-de-bouc-und-caronte
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Cap Couronne und die Côte Bleue: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.17, S. 163–164; 9.23, 9.24, S. 169
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Couronne und die Côte Bleue: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6540, 6544, 6548, 6548.5, 6549, 6550, 6551, 6552, 6556
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Ankerverbote und Schutzflächen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.1, S. 154; 9.17, S. 166; 9.24, S. 169
+  certainty: likely
+  sections:
+  - sec-04-02-ankerverbote-und-schutzflaechen

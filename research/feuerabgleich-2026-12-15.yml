@@ -1,0 +1,515 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 35
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 4
+  anderes_feuer: 12
+  nur_name: 12
+befunde:
+- id: fa-01
+  ort: Approach Buoy, Saintes Maries-de-la-Mer
+  nr: '6340'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Iso.W. 4s
+    position: 43°23,0′N 4°26,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Iso W 4s
+  - Iso W 4s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-02
+  ort: MARIES / Pointe du Sablom
+  nr: '6344'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 43°21,9′N 4°35,1′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 27.1
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 26 m, Bauwerk 27.1 m'
+- id: fa-03
+  ort: MARIES / Beauduc
+  nr: '6352'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 43°20,7′N 4°33,7′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - VQ(9) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 18, 26, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-04
+  ort: Etang de Faraman
+  nr: '6356'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 43°21,3′N 4°41,2′E
+    feuerhoehe_m: 41
+    bauwerkshoehe_m: 43.0
+    tragweite_sm: 23
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 41, 50 m; Liste: Feuerhöhe 41 m, Bauwerk 43.0 m'
+- id: fa-05
+  ort: Etang de Faraman
+  nr: '6356'
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 43°21,3′N 4°41,2′E
+    feuerhoehe_m: 41
+    bauwerkshoehe_m: 43.0
+    tragweite_sm: 23
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 14,6 m; Liste: Feuerhöhe 41 m, Bauwerk 43.0 m'
+- id: fa-06
+  ort: GOLFE DE FOS / Port-St.-Louis-du-Rhone
+  nr: '6404'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Dir.Q.W.
+    position: 43°23,1′N 4°48,3′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1,6 m; Liste: Feuerhöhe 15 m, Bauwerk 21.0 m'
+- id: fa-07
+  ort: GOLFE DE FOS / Port-St.-Louis-du-Rhone
+  nr: '6404'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Dir.Q.W.
+    position: 43°23,1′N 4°48,3′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 50 m; Liste: Feuerhöhe 15 m, Bauwerk 21.0 m'
+- id: fa-08
+  ort: GOLFE DE FOS / Port-St.-Louis-du-Rhone
+  nr: '6404'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Dir.Q.W.
+    position: 43°23,1′N 4°48,3′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 10
+  text_kennung:
+  - Q W
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 15 m, Bauwerk 21.0 m'
+- id: fa-09
+  ort: GOLFE DE FOS / Canal de St. Louis, S. jetty
+  nr: '6408'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.W.R.
+    position: 43°23,4′N 4°52,3′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Q WR
+  - Q W
+  - Q WR
+  - Q W
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 14 m, Bauwerk 11.9 m'
+- id: fa-10
+  ort: GOLFE DE FOS / Pointe de S. Gervais
+  nr: '6456'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Dir.Q.(2)W.R.G. 12s
+    position: 43°25,7′N 4°56,4′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 46.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 45 m, Bauwerk 46.9 m'
+- id: fa-11
+  ort: GOLFE DE FOS / Lavera
+  nr: '6465'
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  liste:
+    kennung: V.Q.(9)W. 10s
+    position: 43°22,5′N 4°58,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung:
+  - VQ(9) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 16, 30, 5, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-12
+  ort: GOLFE DE FOS / Saint Antoine
+  nr: '6472'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: V.Q.(2)G. 1s
+    position: 43°23,6′N 4°59,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-13
+  ort: GOLFE DE FOS / Saint Chamas, S. breakwater, head
+  nr: '6523'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 43°32,6′N 5°01,9′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 2
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 3 m, Bauwerk 4.9 m'
+- id: fa-14
+  ort: GOLFE DE FOS / Pointe de Berre, jetty, head
+  nr: '6524'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.(4)W.R. 15s
+    position: 43°27,6′N 5°08,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-15
+  ort: GOLFE DE FOS / Pointe de Berre, jetty, head
+  nr: '6524'
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  liste:
+    kennung: Fl.(4)W.R. 15s
+    position: 43°27,6′N 5°08,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: null
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 14,6, 8, 9 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-16
+  ort: GOLFE DE FOS / Port de Berre-l'Etange, W. dike
+  nr: '6526'
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  liste:
+    kennung: Fl.R. 4s
+    position: 43°28,2′N 5°10,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 14,6, 8, 9 m; Liste: Feuerhöhe 4 m, Bauwerk 3.0 m'
+- id: fa-17
+  ort: Cap Couronne
+  nr: '6544'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 43°19,5′N 5°03,2′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 31.1
+    tragweite_sm: 20
+  text_kennung:
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 34 m; Liste: Feuerhöhe 34 m, Bauwerk 31.1 m'
+- id: fa-18
+  ort: Cap Couronne
+  nr: '6544'
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  liste:
+    kennung: Fl.R. 5s
+    position: 43°19,5′N 5°03,2′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 31.1
+    tragweite_sm: 20
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: Sausset-Les-Pins, on SW. jetty
+  nr: '6548'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)R. 12s
+    position: 43°19,7′N 5°06,5′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 3, 30 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-20
+  ort: Sausset-Les-Pins, on SW. jetty
+  nr: '6548'
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  liste:
+    kennung: Fl.(3)R. 12s
+    position: 43°19,7′N 5°06,5′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: Carry-Le-Rouet, E. mole, head
+  nr: '6549'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: V.Q.G.
+    position: 43°19,7′N 5°09,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Carry-Le-Rouet, E. mole, head
+  nr: '6549'
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  liste:
+    kennung: V.Q.G.
+    position: 43°19,7′N 5°09,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: Ilot Eveline, E. of Cap Mejean
+  nr: '6552'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 43°19,8′N 5°14,1′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 23 m; Liste: Feuerhöhe 27 m, Bauwerk 4.9 m'
+- id: fa-24
+  ort: Pointe Esquilladou
+  nr: '6556'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.(4)W.R. 15s
+    position: 43°21,0′N 5°16,7′E
+    feuerhoehe_m: 44
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 44 m, Bauwerk 4.0 m'
+- id: fa-25
+  ort: ENTRANCE / Passe de l'Estaque, entrance to Marseille
+  nr: '6564'
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  liste:
+    kennung: Q.R.
+    position: 43°21,5′N 5°18,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: ENTRANCE / Dique Saint Marie, SW. head
+  nr: '6624'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: V.Q.(2)R.
+    position: 43°17,8′N 5°21,2′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 12
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 20 m, Bauwerk 20.1 m'
+- id: fa-27
+  ort: ENTRANCE / Pointe de la Desirade (Le Pharo)
+  nr: '6628'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.G. 4s
+    position: 43°17,7′N 5°21,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 13 m, Bauwerk 14.9 m'
+- id: fa-28
+  ort: ENTRANCE / Dique du Fort Saint-Jean, head
+  nr: '6636'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.(3)G. 12s
+    position: 43°17,9′N 5°21,5′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 7 m, Bauwerk 7.0 m'
+- id: fa-29
+  ort: Chateau d'If, S. approach to Marseille, E. point
+  nr: '6660'
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 43°16,8′N 5°19,7′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: Basse Saint Esteve
+  nr: '6662'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 43°16,8′N 5°19,1′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'
+- id: fa-31
+  ort: Pointe Rouge, breakwater, head
+  nr: '6676'
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 43°14,8′N 5°21,8′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) R 10s
+  - VQ(9) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 15, 18, 26, 7 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-32
+  ort: Ile de Grand Rouveau
+  nr: '6760'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.(2)W. 6s
+    position: 43°04,8′N 5°46,1′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-33
+  ort: TOULON / Anse du Creux-Saint Georges, W. jetty, head
+  nr: '6824'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 43°04,8′N 5°55,5′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Q WR
+  - Q W
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 14, 15, 7,9, 90 m; Liste: Feuerhöhe 5 m, Bauwerk 4.0 m'
+- id: fa-34
+  ort: TOULON / Grand Jetty, S. head
+  nr: '6832'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 2.5s
+    position: 43°05,3′N 5°55,5′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: Ile Grand Ribaud
+  nr: '6896'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 15s
+    position: 43°01,0′N 6°08,6′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null

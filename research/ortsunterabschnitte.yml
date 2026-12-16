@@ -1,0 +1,168 @@
+datum: '2026-12-15'
+quellcommit: 41788b54e17e843663f99d58dc0922f6f05661ef
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-saintes-maries-de-la-mer
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/01-ueberblick.md
+  ueberschrift: Saintes-Maries-de-la-Mer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-petit-rhone
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/01-ueberblick.md
+  ueberschrift: Petit-Rhône-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-gardian
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/01-ueberblick.md
+  ueberschrift: Port Gardian
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-des-saintes-maries
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
+  ueberschrift: Golfe des Saintes-Maries
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beauduc
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
+  ueberschrift: Pointe de Beauduc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-faraman
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
+  ueberschrift: Faraman
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-grand-rhone
+  abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
+  pfad: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
+  ueberschrift: Grand-Rhône-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-saint-louis-du-rhone
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-saint-louis-du-rhone/sections/01-ueberblick.md
+  ueberschrift: Port-Saint-Louis-du-Rhône
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-de-carteau
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-port-saint-louis-du-rhone/sections/01-ueberblick.md
+  ueberschrift: Port de Carteau
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-schleuse-saint-louis
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  pfad: chapters/02-port-saint-louis-du-rhone/sections/02-schleuse-und-aussenbereich.md
+  ueberschrift: Schleuse Saint-Louis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-they-de-la-gracieuse
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  pfad: chapters/02-port-saint-louis-du-rhone/sections/02-schleuse-und-aussenbereich.md
+  ueberschrift: Théy de la Gracieuse
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-de-fos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/01-ueberblick.md
+  ueberschrift: Golfe de Fos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/01-ueberblick.md
+  ueberschrift: Fos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-saint-gervais
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/01-ueberblick.md
+  ueberschrift: Saint-Gervais
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-de-bouc
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/02-port-de-bouc-und-caronte.md
+  ueberschrift: Port-de-Bouc
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-caronte
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/02-port-de-bouc-und-caronte.md
+  ueberschrift: Canal de Caronte und Martigues
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-etang-de-berre
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  pfad: chapters/03-golfe-de-fos-und-port-de-bouc/sections/02-port-de-bouc-und-caronte.md
+  ueberschrift: Étang de Berre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-couronne
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Cap Couronne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-anse-de-laurons
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Anse de Laurons
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-carro
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Carro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilot-d-aragnon
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Îlot d'Aragnon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sausset-les-pins
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Sausset-les-Pins
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-carry-le-rouet
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Carry-le-Rouet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-mejean
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Cap Méjean
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-de-l-erevine
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Île de l'Erevine
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-esquilladou
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+  ueberschrift: Pointe Esquilladou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cote-bleue
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  pfad: chapters/04-die-cote-bleue/sections/02-ankerverbote-und-schutzflaechen.md
+  ueberschrift: Parc Marin de la Côte Bleue
+  ebene: 3
+  bezug: ausgearbeitet
