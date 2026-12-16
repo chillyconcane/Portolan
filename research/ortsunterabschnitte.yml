@@ -1,0 +1,90 @@
+datum: '2026-12-16'
+quellcommit: 589609089af2ae6c402e9d72dd2c4d8279078cdb
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-goekova
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-goekova/sections/01-ueberblick.md
+  ueberschrift: Golf von Gökova
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goekova-iskelesi
+  abschnitt: sec-01-02-akyaka-und-goekova-iskelesi
+  pfad: chapters/01-golf-von-goekova/sections/02-akyaka-und-goekova-iskelesi.md
+  ueberschrift: Gökova İskelesi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akyaka
+  abschnitt: sec-01-02-akyaka-und-goekova-iskelesi
+  pfad: chapters/01-golf-von-goekova/sections/02-akyaka-und-goekova-iskelesi.md
+  ueberschrift: Akyaka
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ingiliz-limani
+  abschnitt: sec-01-03-english-harbour
+  pfad: chapters/01-golf-von-goekova/sections/03-english-harbour.md
+  ueberschrift: English Harbour
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-soeguet-limani-goekova
+  abschnitt: sec-01-04-soeguet-limani
+  pfad: chapters/01-golf-von-goekova/sections/04-soeguet-limani.md
+  ueberschrift: Söğüt Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sedir-adasi
+  abschnitt: sec-01-05-sedir-adasi
+  pfad: chapters/01-golf-von-goekova/sections/05-sedir-adasi.md
+  ueberschrift: Sedir Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-degirmen-buekue
+  abschnitt: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  pfad: chapters/01-golf-von-goekova/sections/06-degirmen-buekue-yedi-adalar-und-mersincik.md
+  ueberschrift: Değirmen Bükü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yedi-adalar
+  abschnitt: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  pfad: chapters/01-golf-von-goekova/sections/06-degirmen-buekue-yedi-adalar-und-mersincik.md
+  ueberschrift: Yedi Adalar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mersincik
+  abschnitt: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  pfad: chapters/01-golf-von-goekova/sections/06-degirmen-buekue-yedi-adalar-und-mersincik.md
+  ueberschrift: Mersincik
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oeren-goekova
+  abschnitt: sec-01-07-oeren-und-der-golfkopf
+  pfad: chapters/01-golf-von-goekova/sections/07-oeren-und-der-golfkopf.md
+  ueberschrift: Ören
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfkopf
+  abschnitt: sec-01-07-oeren-und-der-golfkopf
+  pfad: chapters/01-golf-von-goekova/sections/07-oeren-und-der-golfkopf.md
+  ueberschrift: Golfkopf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-coekertme
+  abschnitt: sec-01-08-coekertme-kargicik-und-alakisla
+  pfad: chapters/01-golf-von-goekova/sections/08-coekertme-kargicik-und-alakisla.md
+  ueberschrift: Çökertme
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kargicik
+  abschnitt: sec-01-08-coekertme-kargicik-und-alakisla
+  pfad: chapters/01-golf-von-goekova/sections/08-coekertme-kargicik-und-alakisla.md
+  ueberschrift: Kargıcık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alakisla
+  abschnitt: sec-01-08-coekertme-kargicik-und-alakisla
+  pfad: chapters/01-golf-von-goekova/sections/08-coekertme-kargicik-und-alakisla.md
+  ueberschrift: Alakışla
+  ebene: 3
+  bezug: ausgearbeitet

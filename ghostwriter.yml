@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Golf von Gökova": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln..'
-  description: "Golf von Gökova mit Nord- und Südufer, von der Nordküste der Datça-Halbinsel bis zur Südküste der Bodrum-Halbinsel östlich von Bodrum. West: Bodrum ausgenommen (Folgeband). Süd: Datça-Halbinsel; deren Westen steht im Band Bozburun-Halbinsel und Datça. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Akyaka und Gökova İskelesi über die Südbuchten bis Ören und den Golfkopf."
+  description_short: 'Golf von Gökova: von den Zufahrten bei Kos über die Buchten der Südseite und Sedir Adası bis zum Golfkopf bei Akyaka, Ören und Çökertme.'
+  description: 'Der Band beschreibt den 45 sm langen Golf mit seinem steilen Nordufer und den vielen kleinen Buchten der Südseite, die bei ablandigem Wind Schutz geben, die Feuer im Golf, das Erzterminal Gökova İskelesi und die Ankerplätze am Golfkopf in Çamaltı Bükü, Akbük und Gelibolu Limanı. Viele Buchten sind erst knapp beschrieben.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-golf-von-goekova
     public: true

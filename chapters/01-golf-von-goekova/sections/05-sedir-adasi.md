@@ -12,20 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Insel Sedir Adası ein und benennt die offenen Punkte.
+Die Inselgruppe Şehir Adaları mit Sedir Adası und ihrem Feuer nennen und sagen, was noch fehlt.
 
 ## Kurzbeschreibung
 
-Sedir Adası im Golf von Gökova.
+Inselgruppe im inneren Golf mit Feuer auf Orta Ada; Ankern, Landen und Schutzregeln noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Feuer Pub. 113 (Nov. 2025) Nr. 20232 („Şehir Adaları, Orta Ada“, 36°59,9′N 28°12,3′E, Lage bei Sedir Adası), Tragweite fehlt. Insel selbst in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Die Insel Sedir Adası liegt im Golf von Gökova. Sie ist nicht beschrieben; Tiefen, Ankergrund, Landemöglichkeiten und Regeln am Ufer sind nicht belegt und bleiben offen. Für die Anfahrt gilt die Beschreibung des Golfs: Im inneren Teil stehen steile Berge nahe am Wasser, die Buchten der Südseite bieten bei ablandigem Wind Schutz. Wer die Insel anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Sedir Adası
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Sedir Adası gehört zur Inselgruppe Şehir Adaları im inneren Golf; auf deren mittlerer Insel, Orta Ada, steht ein Feuer. Ankerplätze, Anlanden und die Regeln für den Besuch der Insel sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Şehir Adaları, Orta Ada Feuer: Fl WR 10s, 15 m (Stand 2025).

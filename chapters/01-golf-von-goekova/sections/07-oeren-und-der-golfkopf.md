@@ -12,20 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golfkopf mit Ören Burnu, den Ankerplätzen Çamaltıbuku, Akbuku und Gelibolu Limanı und benennt die offenen Punkte der Marina.
+Den Golfkopf mit seinen Ankerbuchten und den Ort Ören mit seiner Marina beschreiben.
 
 ## Kurzbeschreibung
 
-Ören und der Golfkopf mit seinen Ankerplätzen.
+Golfkopf zwischen Ören Burnu und Longoz Burnu; Ankerplätze Çamaltı Bükü 31 m Schlick, Akbük 26 m Sand und Seegras, Gelibolu Limanı 22 m Schlick; Ören mit Marina und Feuern; Marina noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Hügel mit Festungsresten bei Gelibolu Limanı ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.19, S. 268. Feuer Pub. 113 (Nov. 2025) Nr. 20227 (Ören Marina), 20230 (Sancak Burnu). Marina Ören nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der Golfkopf wird zwischen dem Ören Burnu und dem Longoz Burnu, 6,2 sm südöstlich, eingefahren. Ören liegt am Kopf; die Marina des Ortes ist nicht beschrieben, Tiefen, Liegeplätze und Betrieb bleiben offen. Belegt sind die Ankerplätze am Kopf: Im Çamaltıbuku, östlich des Ören Burnu, liegen etwa 0,3 sm vor dem Ufer 31 m über zähem Schlick. Der Akbuku, 7 sm östlich des Ören Burnu, bietet an der Nordseite des Kopfes Ankerplatz bei 26 m über Sand und Seegras; der südöstliche Teil ist flach und felsig. Der Gelibolu Limanı an der Südseite des Golfkopfs bietet guten Ankerplatz bei 22 m über Schlick etwa 0,3 sm vom Kopf entfernt.
+### Ören
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Ort Ören liegt an der Nordküste nahe Ören Burnu, an der Einfahrt zum Golfkopf. An der Marina und auf dem nahen Sancak Burnu stehen Feuer. Tiefen, Liegeplätze und Betrieb der Marina sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Ören Marina Feuer: Fl(2) G 8s, 9 m, 5 sm. Sancak Burnu Feuer: Fl W 3s, 8 m, 8 sm (Stand 2025).
+
+### Golfkopf
+
+Den Golfkopf fährt man zwischen Ören Burnu und Longoz Burnu, 6,2 sm SE, an. In der Bucht Çamaltı Bükü östlich von Ören Burnu ankert man nahe dem Ufer auf 31 m zähem Schlick, etwa 0,3 sm vom Land. Die Bucht Akbük, 7 sm östlich von Ören Burnu, bietet an der Nordseite ihres Scheitels einen Ankerplatz auf 26 m Sand und Seegras; ihr Südostteil ist flach und felsig. Die Bucht Gelibolu Limanı an der Südseite des Golfkopfs, 10 sm ENE von Longoz Burnu, bietet guten Ankergrund auf 22 m Schlick etwa 0,3 sm vor dem Scheitel. Beiderseits des niedrigen Landes am Scheitel stehen kegelförmige Hügel mit Resten antiker Festungen.

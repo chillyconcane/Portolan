@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet den English Harbour ein und benennt die offenen Punkte.
+Die Bucht English Harbour (İngiliz Limanı) an der Südseite des Golfs nennen und sagen, was über sie noch fehlt.
 
 ## Kurzbeschreibung
 
-English Harbour an der Südküste des Golfs.
+Bucht an der Südseite des inneren Golfs; Südufer mit kleinen Buchten, Schutz bei ablandigem Wind; Tiefen, Ankergrund und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.16, gedruckte S. 244, PDF-S. 256–257. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Die Grundlage beschreibt die Bucht nicht (nur Südufer allgemein, 18.16, S. 267), Befund. Keine Freigabe.
 
 ## Manuskript
 
-Der İngiliz Limanı (English Harbour) liegt an der Südküste des Golfs von Gökova. Die Bucht ist nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Für die Anfahrt gilt die Beschreibung des Golfs: Die Südküste besteht aus einer Reihe kleiner Buchten, die bei ablandigem Wind Schutz bieten. Wer den Platz anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### English Harbour
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+English Harbour (İngiliz Limanı) ist eine der kleinen Buchten an der Südseite des inneren Golfs. Wie die übrigen Buchten dieses Ufers gibt sie bei ablandigem Wind Schutz. Tiefen, Ankergrund, Liegeplätze und Einfahrt sind hier noch nicht beschrieben.
