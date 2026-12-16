@@ -37,7 +37,7 @@ Der Prolaz Maknare (44°12'N, 14°56'E) führt nach Osten durch die Inselchen vo
 - Das Velo Zaplo, die Enge 2,5 sm östlich von Golac, führt zwischen der Nordwestspitze von Tun Veli mit Sektorenfeuer (Fl.WG 5 s) und dem Inselchen Tun Mali mit Feuer (Fl.R 3 s), 0,2 sm NW, hindurch.
 - Am Ostende führt das Fahrwasser zwischen der Südseite von Otočić Vrtlac mit Feuer (Fl.W 3 s) und Rt Križ, der Nordwestspitze von Sestrunj, 0,6 sm SO.
 
-Die Kennungen geben den Stand des Feuerverzeichnisses von November 2025 wieder.
+Alle Kennungen: Stand 2025.
 
 #### Strom
 
@@ -45,4 +45,4 @@ Der Flutstrom setzt in der Enge mit 2,5 kn nach Osten und trifft auf den nach No
 
 #### Seekabel und Regeln
 
-Im Prolaz Maknare liegen Seekabel. Nach der kroatischen Verordnung (2025, geändert 2026) ist das Gebiet Sedmovraće um die Durchfahrt für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ gesperrt, außer mit Küstenlotsen oder im Linienverkehr. Tiefgehenden Schiffen empfiehlt das Seehandbuch die Durchfahrt nur bei Tag.
+Im Prolaz Maknare liegen Seekabel. Nach der kroatischen Verordnung (2025, geändert 2026) ist das Gebiet Sedmovraće um die Durchfahrt für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ gesperrt, außer mit Küstenlotsen oder im Linienverkehr. Tiefgehende Schiffe nehmen die Durchfahrt nur bei Tag.

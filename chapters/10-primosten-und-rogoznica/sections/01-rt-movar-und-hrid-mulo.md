@@ -31,15 +31,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-
 ![](bild:img-04-10-primosten-abschnittsuebersicht)
+
 Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split; hier beginnt der Band Mitteldalmatien. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Bei Scirocco und Libeccio steht vor Rt Movar hohe See mit kräftigem Ebbstrom; Wetterlagen und Winde beschreibt der Grundlagenband „Adria Ost – Das Revier im Überblick“.
 
 ### Hrid Mulo
 
 Hrid Mulo (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen. Es trägt ein Feuer auf einem 18 m hohen Turm mit Wohnhaus (Fl.W 5 s, 21 sm, Stand 2025).
 
-Hrid Mulo liegt nahe dem Ostrand des militärischen Schießgebiets P-5, das sich nach dem Planungshandbuch Pub. 140 (Stand 2026) von hier nach Westen bis vor Žirje und die Kornaten erstreckt (7.1). Schießzeiten stehen in den nautischen Warnnachrichten.
+Hrid Mulo liegt nahe dem Ostrand des militärischen Schießgebiets P-5, das sich von hier nach Westen bis vor Žirje und die Kornaten erstreckt (7.1, Stand 2026). Schießzeiten stehen in den nautischen Warnnachrichten.
 
 ### Untiefen und Inselchen vor Rt Movar
 

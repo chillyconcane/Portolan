@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Srednji kanal (44°00'N, 15°13'E) ist tief genug für große Schiffe, wird aber wenig benutzt, vor allem von Fahrzeugen zwischen Šibenik und Zadar, die den Pašmanski kanal nicht befahren können. Er öffnet sich zwischen Otočić Košara (43°53'N, 15°24'E) und dem 1 m hohen Felsen Hrid Galijolica, 1,5 sm SW, und ist in der Mitte meist frei und tief. Košara ist ein steiles, gelbliches Inselchen mit Feuer an der Westseite (Fl.W 5 s); das Feuer auf Galijolica zeigt Fl(2)R 10 s (Stand 2025).
+Der Srednji kanal (44°00'N, 15°13'E) ist tief genug für große Schiffe, wird aber wenig benutzt, am ehesten von Fahrzeugen zwischen Šibenik und Zadar, die den Pašmanski kanal nicht befahren können. Er öffnet sich zwischen Otočić Košara (43°53'N, 15°24'E) und dem 1 m hohen Felsen Hrid Galijolica, 1,5 sm SW, und ist in der Mitte meist frei und tief. Košara ist ein steiles, gelbliches Inselchen mit Feuer an der Westseite (Fl.W 5 s); das Feuer auf Galijolica zeigt Fl(2)R 10 s (Stand 2025).
 
 Die Südwestseite säumen zahlreiche Inseln, am größten Sit und Iž. Zwischen ihnen und der Ostküste von Dugi otok führen mehrere enge Durchfahrten, die gelegentlich Küstenschiffe nutzen; nur mit Ortskenntnis und bei Tag.
 

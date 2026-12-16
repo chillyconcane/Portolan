@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Silba
 
-Silba (44°23'N, 14°42'E) ist in der Mitte flach und hat Hügel an beiden Enden; der höchste Punkt mit 83 m liegt im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein, zwei Kirchtürme sind auffällig. An beiden Küsten liegt ein kleiner Hafen; nach dem Seehandbuch hören sie UKW-Kanal 10 und 16 ab (Stand 2024).
+Silba (44°23'N, 14°42'E) ist in der Mitte flach und hat Hügel an beiden Enden; der höchste Punkt mit 83 m liegt im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein, zwei Kirchtürme sind auffällig. An beiden Küsten liegt ein kleiner Hafen; beide hören UKW-Kanal 10 und 16 ab (Stand 2024).
 
 ![](bild:img-04-03-silba-abschnittsuebersicht)
 

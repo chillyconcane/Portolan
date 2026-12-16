@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steil und tief. Rt Jadrija, das Nordeinfahrtskap, trägt ein Feuer auf einem auffälligen Turm mit Wohnhaus (Fl(2)R 6 s, Stand 2025). Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Feuer (Fl.G 3 s), 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland. Weitere Feuer bezeichnen die Kaps im Kanal.
+Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steilwandig und tief. Rt Jadrija, das nördliche Einfahrtskap, trägt ein Feuer auf einem auffälligen Turm mit Wohnhaus (Fl(2)R 6 s, Stand 2025). Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Feuer (Fl.G 3 s), 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland. Weitere Feuer bezeichnen die Kaps im Kanal.
 
 ![](bild:img-04-09-kanal-sveti-ante-hafenplan)
 
@@ -51,6 +51,6 @@ Der Kanal gehört zum Manövriersektor Šibenik Traffic (UKW-Kanal 9). Nach der 
 - Fischen ist verboten, soweit es im Fahrwasser geschieht und den Verkehr behindert.
 - Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ fahren nur mit Hafenlotsen.
 
-Die Verordnung nennt für den Kanal keine eigene Höchstgeschwindigkeit; in engen Kanälen gilt allgemein höchstens 8 kn. Das Seehandbuch nennt für den Kanal 6 kn (Stand 2024).
+Die Verordnung nennt für den Kanal keine eigene Höchstgeschwindigkeit; in engen Kanälen gilt allgemein eine Höchstgeschwindigkeit von 8 kn. Das Seehandbuch nennt für den Kanal 6 kn (Stand 2024).
 
 Am inneren Ende, ab der Linie Feuer Rt Martinska–Uvala Crnica, beginnt der Bereich der Krka-Mündung mit eigenen Regeln (9.4).

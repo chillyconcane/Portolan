@@ -31,8 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-
 ![](bild:img-04-09-sibenik-abschnittsuebersicht)
+
 Drei Wege führen von See nach Šibenik. Alle münden in den Kanal Sveti Ante (9.2).
 
 ### Šibenski kanal
@@ -58,4 +58,4 @@ Der Verkehrsdienst teilt das Gebiet in zwei Sektoren (Stand 2024):
 - **VTS Šibenik**, Leitsektor, UKW-Kanal 14 und 60: Südostteil des Murterski kanal und die Inseln vor Šibenik.
 - **Šibenik Traffic**, Manövriersektor, UKW-Kanal 9: Luka Šibenik, Südteil der Krka, Kanal Sveti Ante, Uvala Grebaštica, die Zufahrt durch den Šibenski kanal und die Inselchen SO von Zlarin.
 
-Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind nach der Küstenbeschreibung von 2026 über UKW-Kanal 8 erreichbar; sie sollen 24 Stunden vorher angefordert und 2 Stunden vorher bestätigt werden.
+Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind über UKW-Kanal 8 erreichbar (Stand 2026); sie sollen 24 Stunden vorher angefordert und 2 Stunden vorher bestätigt werden.

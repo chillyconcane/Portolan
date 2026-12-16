@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Biograd
 
-Biograd liegt an der Nordostseite des Pašmanski kanal, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Der Kopf der Nordwestmole trägt ein Feuer (Fl(2)G 4 s, Stand 2025). Der Hafen hört nach dem Seehandbuch UKW-Kanal 9, 10 und 16 ab (Stand 2024).
+Biograd liegt an der Nordostseite des Pašmanski kanal, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Der Kopf der Nordwestmole trägt ein Feuer (Fl(2)G 4 s, Stand 2025). Der Hafen hört UKW-Kanal 9, 10 und 16 ab (Stand 2024).
 
 ![](bild:img-04-05-biograd-abschnittsuebersicht)
 

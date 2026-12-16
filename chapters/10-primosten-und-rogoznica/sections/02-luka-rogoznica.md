@@ -35,7 +35,7 @@ Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwi
 
 - Größere Schiffe ankern im Ostteil etwa 0,3 sm östlich des Orts auf 25 bis 30 m, Schlick und Seegras.
 - In der Einfahrt und im Westteil der Bucht ist Ankern verboten; das Verbotsgebiet ist in der Seekarte eingetragen.
-- Der Hafen hört nach dem Seehandbuch UKW-Kanal 10 und 16 ab (Stand 2024).
+- Der Hafen hört UKW-Kanal 10 und 16 ab (Stand 2024).
 
 ### Marina Frapa
 

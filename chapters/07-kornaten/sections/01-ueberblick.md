@@ -56,7 +56,7 @@ In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan i
 
 ### Schießgebiet südwestlich von Žirje
 
-Südwestlich von Žirje und vor dem Südteil der Kornaten liegt nach dem Planungshandbuch Pub. 140 (Stand 2026) das militärische Schießgebiet P-5. Es reicht von der See westlich von Žirje nach Südosten bis in die Gegend von Hrid Mulo (10.1). Schießzeiten stehen in den nautischen Warnnachrichten, die Lage in der aktuellen Seekarte. Das Handbuch richtet sich an die Berufsschifffahrt; ob und in welcher Abgrenzung das Gebiet heute gilt, ist vor der Fahrt zu klären.
+Südwestlich von Žirje und vor dem Südteil der Kornaten liegt das militärische Schießgebiet P-5 (Stand 2026). Es reicht von der See westlich von Žirje nach Südosten bis in die Gegend von Hrid Mulo (10.1). Schießzeiten stehen in den nautischen Warnnachrichten, die Lage in der aktuellen Seekarte. Ob und in welcher Abgrenzung das Gebiet heute gilt, ist vor der Fahrt zu klären.
 
 ### Nationalpark Kornati
 

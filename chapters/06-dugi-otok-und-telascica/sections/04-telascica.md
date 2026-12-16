@@ -40,7 +40,7 @@ Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm 
 
 #### Naturpark
 
-Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpark Kornati; die gegenteilige Angabe im Seehandbuch ist überholt. Jedes Boot braucht für jeden Tag im Naturpark eine gültige Karte; sie gilt bis 12 Uhr des Folgetags. Ihr Preis richtet sich nach der Bootslänge, außerhalb des Parks gekauft ist sie billiger als im Park. Mit der Karte darf man an die Bojen; das größte Bojenfeld mit 45 Bojen liegt vor dem Salzsee Mir. Von der Linie Rt Pod Poljica–Rt Gubac bis zum Buchtende gilt höchstens 10 kn.
+Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpark Kornati; die gegenteilige Angabe im Seehandbuch ist überholt. Jedes Boot braucht für jeden Tag im Naturpark eine gültige Karte; sie gilt bis 12 Uhr des Folgetags. Ihr Preis richtet sich nach der Bootslänge, außerhalb des Parks gekauft ist sie billiger als im Park. Mit der Karte darf man an die Bojen; das größte Bojenfeld mit 45 Bojen liegt vor dem Salzsee Mir. Von der Linie Rt Pod Poljica–Rt Gubac bis zum Buchtende gilt eine Höchstgeschwindigkeit von 10 kn.
 
 #### Gebühren
 

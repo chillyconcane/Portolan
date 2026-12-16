@@ -33,7 +33,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Fahrverbote 
 
 Der Žirjanski kanal (43°40'N, 15°41'E) führt zwischen Žirje und Kakan nach NW. Er ist tief und frei, leicht zu befahren und wird oft von Schiffen auf dem Weg ins Murtersko more genutzt. Mit dem Murtersko more gehört er zum Sperrbereich für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ (7.1).
 
-An Žirje sind nach dem Planungshandbuch Pub. 140 (Stand 2026) die Uvala Stupica Mala und die Durchfahrt zwischen Rt Rasohe und Otočić Mažirina für die Fahrt gesperrt. Ob das Verbot heute gilt, ist vor dem Anlaufen mit berichtigter Karte und bei der Hafenbehörde zu klären.
+An Žirje sind die Uvala Stupica Mala und die Durchfahrt zwischen Rt Rasohe und Otočić Mažirina für die Fahrt gesperrt (Stand 2026). Ob das Verbot heute gilt, ist vor dem Anlaufen mit berichtigter Karte und bei der Hafenbehörde zu klären.
 
 ### Otočić Hrbošnjak
 

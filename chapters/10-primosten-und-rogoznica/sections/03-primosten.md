@@ -45,7 +45,7 @@ Die Marina Kremik hat 393 Plätze für Yachten bis 25 m, UKW-Kanal 17, Tel. +385
 
 ### Luka Primošten
 
-Die Luka Primošten öffnet sich zwischen Rt Kremik und Rt Sela, 0,5 sm NNO. Der Badeort Primošten mit auffälligem Kirchturm liegt an der Nordseite der Bucht und hat einen kleinen Hafen; der Molenkopf trägt ein Feuer (Fl.R 5 s, Stand 2025). Am Ufer stehen viele auffällige Hotels. In der Buchtmitte ankert man auf 16 m, Sand. Der Hafen hört nach dem Seehandbuch UKW-Kanal 10 und 16 ab (Stand 2024).
+Die Luka Primošten öffnet sich zwischen Rt Kremik und Rt Sela, 0,5 sm NNO. Der Badeort Primošten mit auffälligem Kirchturm liegt an der Nordseite der Bucht und hat einen kleinen Hafen; der Molenkopf trägt ein Feuer (Fl.R 5 s, Stand 2025). Am Ufer stehen viele auffällige Hotels. In der Buchtmitte ankert man auf 16 m, Sand. Der Hafen hört UKW-Kanal 10 und 16 ab (Stand 2024).
 
 Das Seehandbuch nennt im Nordostteil der Bucht einen 73 m langen Kai mit 5,5 m Tiefe für Autofähren aus Italien (Stand 2024). Nach heutigen Revier- und Reiseführern legen dort keine Autofähren mehr an, sondern Ausflugs- und kleine Fahrgastboote; Fähren nach Italien fahren ab Split und Zadar.
 

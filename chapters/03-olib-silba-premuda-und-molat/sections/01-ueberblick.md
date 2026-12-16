@@ -35,6 +35,6 @@ Nördlich von Zadar liegen die Außeninseln Molat, Ist, Škarda, Premuda, Silba 
 
 Die Gewässer um die Inseln gehören zum Leitsektor des kroatischen Verkehrsdienstes VTS Zadar (UKW-Kanal 12 und 60, Stand 2024). Für die Berufsschifffahrt ist die Teilnahme Pflicht; Yachten können den Informationsdienst nutzen.
 
-Südwestlich von Premuda liegt nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) das militärische Schießgebiet P-3; es reicht bis vor die Südwestküste von Molat. Schießzeiten stehen in den nautischen Warnnachrichten, die Lage in der aktuellen Seekarte. Ob das Gebiet heute gilt, ist vor der Fahrt zu klären.
+Südwestlich von Premuda liegt das militärische Schießgebiet P-3 (Stand 2026); es reicht bis vor die Südwestküste von Molat. Schießzeiten stehen in den nautischen Warnnachrichten, die Lage in der aktuellen Seekarte. Ob das Gebiet heute gilt, ist vor der Fahrt zu klären.
 
 Eine Autofähre verbindet Zadar-Gaženica über Ist, Olib, Silba und Premuda mit Mali Lošinj. Fahrplan und Anlegestellen ändern sich nach Saison und sind vor der Planung beim Betreiber zu prüfen.

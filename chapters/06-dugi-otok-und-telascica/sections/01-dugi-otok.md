@@ -33,8 +33,8 @@ Korrektur aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzüber
 
 ## Manuskript
 
-
 ![](bild:img-04-06-telascica-abschnittsuebersicht)
+
 Dugi otok (43°59'N, 15°04'E) besteht aus einer Kette aschgrauer, felsiger Hügel. Wer sich der Seeseite von Westen nähert, sieht zuerst die Vela Straža, 338 m, den höchsten Punkt dicht südlich der Inselmitte. Das Nordwestende ist flach und weißlich. Die Südspitze mit der Luka Telašćica und Sali steht in 6.4.
 
 Grenzabfertigung: Božava und Sali sind seit 2023 keine Seegrenzübergänge mehr; die saisonalen Übergänge wurden mit der Änderung der kroatischen Grenzübergangsverordnung gestrichen. Yachten, die von außerhalb des Schengenraums kommen, klarieren im nächsten ständigen Übergang Zadar ein (4.2).
@@ -59,4 +59,4 @@ Am Stadtkai von Brbinj liegen Muringe für etwa 20 Yachten auf 2 bis 4 m. Die F�
 
 ### Gesperrte Buchten an der Nordostküste
 
-Das Planungshandbuch Pub. 140 (Stand 2026) nennt an der Nordostküste von Dugi otok drei Buchten, in denen die Fahrt verboten ist: Zagračina, Dumboka und Bukašin. Nach den angegebenen Positionen liegt die erste dicht bei Božava, die letzte zwischen Božava und Brbinj; die Position der Dumboka ist in der Quelle fehlerhaft. Das Handbuch richtet sich an die Berufsschifffahrt. Ob die Verbote heute gelten und wo sie genau beginnen, ist vor dem Ankern mit berichtigter Karte und Hafenbehörde zu klären.
+An der Nordostküste von Dugi otok ist die Fahrt in drei Buchten verboten (Stand 2026): Zagračina, Dumboka und Bukašin. Zagračina liegt dicht bei Božava, Bukašin zwischen Božava und Brbinj; die Lage der Dumboka ist nicht gesichert. Ob die Verbote heute gelten und wo sie genau beginnen, ist vor dem Ankern mit berichtigter Karte und Hafenbehörde zu klären.

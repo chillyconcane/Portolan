@@ -35,4 +35,4 @@ Rt Deda, 11,8 sm NW von Rt Kristofor, ist das Nordostkap der Uvala Stara Novalja
 
 ### Stara Novalja
 
-Der kleine Ort Stara Novalja liegt an der Nordostseite der Bucht. Sein kleiner Hafen hat 3,5 m Tiefe und dient der Fähre; im Ort steht eine auffällige Kapelle. Dicht westlich des Hafens ankert man auf 27 bis 38 m in Sand und Schlick mit gutem Halt.
+Der Ort Stara Novalja liegt an der Nordostseite der Bucht. Sein kleiner Hafen hat 3,5 m Tiefe und dient der Fähre; im Ort steht eine auffällige Kapelle. Dicht westlich des Hafens ankert man auf 27 bis 38 m in Sand und Schlick mit gutem Halt.

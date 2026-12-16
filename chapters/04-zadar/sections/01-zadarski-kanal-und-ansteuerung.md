@@ -31,9 +31,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-
 ![](bild:img-04-04-zadar-abschnittsuebersicht)
-Der Zadarski kanal setzt den Pašmanski kanal nach NW fort und bildet die Zufahrt nach Zadar; an seinem Nordende öffnet er sich zum Virsko more. Rt Skala (44°12'N, 15°09'E), flach und felsig, ist das Nordosteinfahrtskap, 6 sm NW von Zadar. Rt Radman, 1 sm SO davon, ist bewaldet und auffällig; sein Feuer zeigt Fl.WR 3 s mit einem Rotsektor zwischen 141° und 262° (Stand 2025).
+
+Der Zadarski kanal setzt den Pašmanski kanal nach NW fort und bildet die Zufahrt nach Zadar; an seinem Nordende öffnet er sich zum Virsko more. Rt Skala (44°12'N, 15°09'E), flach und felsig, ist das nordöstliche Einfahrtskap, 6 sm NW von Zadar. Rt Radman, 1 sm SO davon, ist bewaldet und auffällig; sein Feuer zeigt Fl.WR 3 s mit einem Rotsektor zwischen 141° und 262° (Stand 2025).
 
 ### Zadarski kanal – Landmarken
 
@@ -46,4 +46,4 @@ Bei der Ansteuerung von Zadar helfen folgende Landmarken:
 
 ### Schießgebiet im Virsko more
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt südwestlich von Vir das militärische Schießgebiet P-4. Es reicht danach über das Virsko more bis vor das Nordende des Zadarski kanal und liegt damit auf dem Weg von Norden nach Zadar. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt; die Lage zeigt die aktuelle Seekarte. Das Handbuch richtet sich an die Berufsschifffahrt. Ob und in welcher Abgrenzung das Gebiet heute gilt, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.
+Südwestlich von Vir liegt das militärische Schießgebiet P-4 (Stand 2026). Es reicht über das Virsko more bis vor das Nordende des Zadarski kanal und liegt damit auf dem Weg von Norden nach Zadar. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt; die Lage zeigt die aktuelle Seekarte. Ob und in welcher Abgrenzung das Gebiet heute gilt, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Ugljan und Pašman bilden auf ganzer Länge eine Barriere an der Nordostseite des Srednji kanal. Einzige Lücke ist der Prolaz Ždrelac (Mali Ždrelac), eine enge Durchfahrt mit 4 m Tiefe. Das Kastell Sveti Mihovil mit Signalstation am Südhang von Ugljan ist von den meisten Teilen des Srednji kanal aus zu sehen.
+Der Prolaz Ždrelac (Mali Ždrelac) ist die einzige Lücke in der Barriere, die Ugljan und Pašman an der Nordostseite des Srednji kanal bilden, eine enge Durchfahrt mit 4 m Tiefe. Das Kastell Sveti Mihovil mit Signalstation am Südhang von Ugljan ist von den meisten Teilen des Srednji kanal aus zu sehen.
 
 ![](bild:img-04-05-prolaz-zdrelac-skizze)
 
