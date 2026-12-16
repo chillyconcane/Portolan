@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Neue Südzufahrt Civitavecchia: Tiefen, Bezeichnung und Feuer der Einfahrt fehlen.'
+  richtung: Bekanntmachung der Hafenbehörde (Ordinanza) und Seekarte auswerten.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-riva-di-traiano
+  art: fakt
+  schweregrad: mittel
+  befund: 'Riva di Traiano: Tiefen in Einfahrt und Hafen, Gastplätze und UKW-Kanal fehlen.'
+  richtung: Marina-Seite und Portolano auswerten.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Tiber-Marinas (Porto di Roma, Fiumicino, Fiumara Grande): Barre, Tiefen und Liegeplätze fehlen.'
+  richtung: Betreiberseiten und Bekanntmachungen der Capitaneria auswerten.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  art: fakt
+  schweregrad: mittel
+  befund: 'Nettuno: Marina-Angaben (Tiefen, Gastplätze, Kanal) fehlen; Zuordnung der Feuer Pub. 113 Nr. 9204/9208 (Gruppenkennung
+    irreführend) zur Marina unsicher.'
+  richtung: Marina-Seite und Seekarte auswerten.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Secche di Tor Paterno: Grenzen und Regeln für Freizeitboote nur grob beschrieben.'
+  richtung: Regolamento der AMP auswerten.
+  status: offen

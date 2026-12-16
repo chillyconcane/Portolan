@@ -1,0 +1,108 @@
+datum: '2026-12-16'
+quellcommit: f1e79a7f506781b5345059ccf4225183f0501ff1
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-civitavecchia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-civitavecchia-und-riva-di-traiano/sections/01-ueberblick.md
+  ueberschrift: Civitavecchia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-riva-di-traiano
+  abschnitt: sec-01-02-riva-di-traiano
+  pfad: chapters/01-civitavecchia-und-riva-di-traiano/sections/02-riva-di-traiano.md
+  ueberschrift: Riva di Traiano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-linaro
+  abschnitt: sec-01-02-riva-di-traiano
+  pfad: chapters/01-civitavecchia-und-riva-di-traiano/sections/02-riva-di-traiano.md
+  ueberschrift: Capo Linaro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-marinella
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
+  ueberschrift: Santa Marinella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-severa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
+  ueberschrift: Santa Severa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ladispoli-und-palo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
+  ueberschrift: Ladispoli und Palo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-del-maccarese
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
+  ueberschrift: Torre del Maccarese
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fiumicino
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-fiumicino-und-ostia/sections/01-ueberblick.md
+  ueberschrift: Fiumicino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ostia
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-fiumicino-und-ostia/sections/01-ueberblick.md
+  ueberschrift: Lido di Ostia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelterminal-fiumicino
+  abschnitt: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  pfad: chapters/03-fiumicino-und-ostia/sections/02-terminalgewaesser-und-verkehrsbereiche.md
+  ueberschrift: Ölterminal Fiumicino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-verkehrszonen-vor-fiumicino
+  abschnitt: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  pfad: chapters/03-fiumicino-und-ostia/sections/02-terminalgewaesser-und-verkehrsbereiche.md
+  ueberschrift: Verkehrszonen vor Fiumicino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-capo-d-anzio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
+  ueberschrift: Küste bis Capo d'Anzio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-secche-di-tor-paterno
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
+  ueberschrift: Secche di Tor Paterno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-anzio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
+  ueberschrift: Capo d'Anzio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-anzio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
+  ueberschrift: Anzio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nettuno
+  abschnitt: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  pfad: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
+  ueberschrift: Nettuno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gewaesser-vor-anzio-und-nettuno
+  abschnitt: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  pfad: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
+  ueberschrift: Gewässer vor Anzio und Nettuno
+  ebene: 3
+  bezug: ausgearbeitet

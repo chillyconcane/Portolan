@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Handelshafen und neue südliche Zufahrt
+      title: 'Civitavecchia: Hafen und Zufahrten'
       path: chapters/01-civitavecchia-und-riva-di-traiano/sections/01-ueberblick.md
     - id: sec-01-02-riva-di-traiano
       public: false
@@ -102,7 +102,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Santa Marinella und Santa Severa
+      title: Von Santa Marinella bis Maccarese
       path: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
   - id: ch-03-fiumicino-und-ostia
     public: true
@@ -112,7 +112,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Zwei Mündungen, starke Flussströmung
+      title: Fiumicino und Ostia
       path: chapters/03-fiumicino-und-ostia/sections/01-ueberblick.md
     - id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
       public: false
@@ -126,11 +126,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: 'Anzio: beschränkte Einfahrt und offene Reede'
+      title: Von Ostia bis Anzio
       path: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
     - id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
       public: false
-      title: Nettuno und vorgelagerte Hindernisse
+      title: Nettuno und die Gefahren vor Anzio
       path: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
 public:
   show: true
