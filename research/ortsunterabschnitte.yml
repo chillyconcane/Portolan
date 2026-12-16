@@ -1,0 +1,180 @@
+datum: '2026-12-15'
+quellcommit: f6a2a28e012e9cac8c1160badbe4f3d762d09042
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-westalgerische-kueste
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
+  ueberschrift: Westalgerische Küste
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-le-kiss
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
+  ueberschrift: Le Kiss
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-milonia-und-kelah
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
+  ueberschrift: Cap Milonia und Kelah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ghazaouet
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/01-ueberblick.md
+  ueberschrift: Ghazaouet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-figalo
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Cap Figalo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-habibas
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Îles Habibas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-sigale-und-les-moules
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Cap Sigale und Les Moules
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-lindles-und-ile-plane
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Cap Lindles und Île Plane
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baie-des-andalouses
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Baie des Andalouses
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-corales-und-cap-falcon
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  pfad: chapters/01-ghazaouet-und-die-iles-habibas/sections/02-habibas-und-die-inselgefahren.md
+  ueberschrift: Pointe Corales und Cap Falcon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-beni-saf
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-beni-saf/sections/01-ueberblick.md
+  ueberschrift: Beni Saf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-bis-cap-oulassa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-beni-saf/sections/01-ueberblick.md
+  ueberschrift: Küste bis Cap Oulassa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-tarsa
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  pfad: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
+  ueberschrift: Cap Tarsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-honaine
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  pfad: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
+  ueberschrift: Honaïne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-de-mokrane-bis-anse-sidi-medani
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  pfad: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
+  ueberschrift: Île de Mokrane bis Anse Sidi Medani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dzira-es-srhira-und-cap-d-acra
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  pfad: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
+  ueberschrift: Dzira es Srhira und Cap d'Acra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rachgoun
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  pfad: chapters/02-beni-saf/sections/02-rachgoun-und-die-westliche-kueste.md
+  ueberschrift: Rachgoun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-d-oran
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/01-ueberblick.md
+  ueberschrift: Golfe d'Oran
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mers-el-kebir
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/01-ueberblick.md
+  ueberschrift: Mers el-Kébir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oran
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
+  ueberschrift: Oran
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-canastel
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
+  ueberschrift: Pointe Canastel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-l-aiguille
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
+  ueberschrift: Cap de l'Aiguille
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-ferrat-und-cap-carbon
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  pfad: chapters/03-oran-und-mers-el-kebir/sections/02-oran-handelsbecken-strom-und-reede.md
+  ueberschrift: Cap Ferrat und Cap Carbon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-d-arzew
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
+  ueberschrift: Golfe d'Arzew
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-d-arzew
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
+  ueberschrift: Île d'Arzew
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arzew
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
+  ueberschrift: Arzew
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bethioua
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-arzew-und-mostaganem/sections/01-ueberblick.md
+  ueberschrift: Bethioua
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mostaganem
+  abschnitt: sec-04-02-mostaganem
+  pfad: chapters/04-arzew-und-mostaganem/sections/02-mostaganem.md
+  ueberschrift: Mostaganem
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oued-cheliff
+  abschnitt: sec-04-02-mostaganem
+  pfad: chapters/04-arzew-und-mostaganem/sections/02-mostaganem.md
+  ueberschrift: Oued Cheliff
+  ebene: 3
+  bezug: ausgearbeitet

@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ghazaouet: Hafen und Reede | `revision` |
-| 1.2 | Habibas und die Inselgefahren | `revision` |
+| 1.1 | Oued Kiss, Kelah und Ghazaouet | `revision` |
+| 1.2 | Habibas, Île Plane und Cap Falcon | `revision` |
 
 ## Kapitelstatus
 

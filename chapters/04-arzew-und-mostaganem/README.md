@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Arzew und Bethioua | `revision` |
-| 4.2 | Mostaganem | `revision` |
+| 4.1 | Golfe d’Arzew, Arzew und Bethioua | `revision` |
+| 4.2 | Mostaganem und Oued Cheliff | `revision` |
 
 ## Kapitelstatus
 

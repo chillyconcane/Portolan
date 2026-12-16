@@ -1,0 +1,52 @@
+bericht: editorial/initialisierung-revier-marokko-und-algerien-westalgerien-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 113 (Nov. 2025) führt das Hauptfeuer Ghazaouet (Nr. 22700, Nemours) und den Ostwellenbrecher Beni Saf (Nr.
+    22692) unter der Überschrift MERS EL-KEBIR sowie die Feuer von Arzew (Nr. 22540 bis 22560) unter Mostaganem. Zuordnung
+    im Text nach Position.
+  richtung: Zuordnung bei der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sicherheitshinweis für algerische Gewässer stammt aus 1999 (Pub. 131, 6.1). Aktueller Stand zu Sicherheit, Einreise
+    und Formalitäten für Yachten in Algerien fehlt im Band.
+  richtung: Im Nachlauf aktuelle Reise- und Sicherheitshinweise (Auswärtiges Amt) und algerische Einklarierungsregeln für
+    Yachten prüfen und im Grundlagenband ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Für keinen Hafen des Bandes liegen Angaben zu Liegeplätzen oder Versorgung für Sportboote vor; Pub. 131 nennt nur
+    das Becken Vieux Port in Oran als von Sportbooten genutzt.
+  richtung: Hafenseiten (Ghazaouet, Oran, Arzew, Mostaganem) und weitere Quellen auf Sportboothäfen und Gastliegeplätze prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  art: fakt
+  schweregrad: mittel
+  befund: 'Turmfarbe Îles Habibas widersprüchlich: Pub. 131 (6.2) braunes, Pub. 113 Nr. 22684 rotes quadratisches Bauwerk.
+    Text nennt keine Farbe.'
+  richtung: Mit aktueller Karte oder Fotos klären und Farbe ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Kelah als Erzverladehafen mit Verladeanlage (Pub. 131, 6.3) ist wahrscheinlich ein älterer Stand; heutiger Betrieb
+    nicht belegt.
+  richtung: Betriebsstand Kelah über Karten oder Hafenquellen prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  art: fakt
+  schweregrad: gering
+  befund: Bauarbeiten im Vorhafen Oran mit Stand 2018 und nicht von der IMO angenommenes Verkehrstrennungsgebiet (Pub. 131,
+    6.11) ohne neueren Beleg.
+  richtung: Hafenseite Oran und aktuelle Karte auf Abschluss der Arbeiten und Lage des Verkehrstrennungsgebiets prüfen.
+  status: offen
