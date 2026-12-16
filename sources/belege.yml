@@ -1,0 +1,62 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras Ajdir bis Abu Kammash: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21724, 21728
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Zuwara und die offenen Buchten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21712, 21716, 21720, 21722
+  certainty: confirmed
+  sections:
+  - sec-01-02-zuwara-und-die-offenen-buchten
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Mellitah, Zawiya und Offshore-Anlagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21700, 21708
+  certainty: confirmed
+  sections:
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+- id: bel-0004
+  src: src-fcdo-libya-west
+  claim: 'Sicherheitslage in Libyen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Tripolis und seine äußeren Riffe: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21652, 21664, 21672, 21676, 21680, 21692, 21696
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Von Ras Tajura bis Al-Chums: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21636, 21640, 21644, 21648
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Von Al-Chums bis Ras al Barq: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21628, 21632
+  certainty: confirmed
+  sections:
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Misrata: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 21628.5, 21628.6, 21629.5, 21629.5, 21630, 21630.1, 21631, 21631.5
+  certainty: confirmed
+  sections:
+  - sec-03-03-misrata-und-getrennte-quellenstaende
+- id: bel-0009
+  src: src-lpma-misrata-west
+  claim: 'Freizone Misrata: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026

@@ -1,0 +1,89 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 5
+  uebereinstimmend: 0
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: Sirte / Qasr Ahmad, N. breakwater, head
+  nr: '21628.5'
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  liste:
+    kennung: Fl.G. 10s
+    position: 32°22,2′N 15°13,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: Sirte / Qasr Ahmad, N. breakwater, head
+  nr: '21628.5'
+  abschnitt: sec-03-03-misrata-und-getrennte-quellenstaende
+  liste:
+    kennung: Fl.G. 10s
+    position: 32°22,2′N 15°13,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 1.125, 11, 12, 13, 15, 150, 350, 470 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-03
+  ort: Ra's al Hallab
+  nr: '21640'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 32°48,0′N 13°48,1′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 35 m, Bauwerk 21.9 m'
+- id: fa-04
+  ort: Ra's Tajura
+  nr: '21644'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 32°53,7′N 13°23,2′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 35 m; Liste: Feuerhöhe 34 m, Bauwerk ? m'
+- id: fa-05
+  ort: Marsa Zuwaghah
+  nr: '21712'
+  abschnitt: sec-01-02-zuwara-und-die-offenen-buchten
+  liste:
+    kennung: Iso.W. 2s
+    position: 32°48,8′N 12°25,8′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null

@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Küstenraum und Quellenstand
+      title: Von Ras Ajdir bis Abu Kammash
       path: chapters/01-zuwara-und-mellitah/sections/01-ueberblick.md
     - id: sec-01-02-zuwara-und-die-offenen-buchten
       public: false
@@ -100,7 +100,7 @@ structure:
       path: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
     - id: sec-01-04-laenderhinweis-vom-04-12-2026
       public: false
-      title: Länderhinweis vom 04.12.2026
+      title: Sicherheitslage in Libyen
       path: chapters/01-zuwara-und-mellitah/sections/04-laenderhinweis-vom-04-12-2026.md
   - id: ch-02-tripolis
     public: true
@@ -114,11 +114,11 @@ structure:
       path: chapters/02-tripolis/sections/01-ueberblick.md
     - id: sec-02-02-wind-refraktion-und-marrobbio
       public: false
-      title: Wind, Refraktion und Marrobbio
+      title: Wind, Strom und Marrobbio vor Tripolis
       path: chapters/02-tripolis/sections/02-wind-refraktion-und-marrobbio.md
     - id: sec-02-03-hafenbecken-reede-und-gefahren
       public: false
-      title: Hafenbecken, Reede und Gefahren
+      title: Reede, Lotsen und Sperrgebiete von Tripolis
       path: chapters/02-tripolis/sections/03-hafenbecken-reede-und-gefahren.md
   - id: ch-03-al-chums-und-misrata
     public: true
@@ -128,19 +128,19 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Al-Chums und die westliche Zwischenküste
+      title: Von Ras Tajura bis Al-Chums
       path: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
     - id: sec-03-02-bis-misrata-riffe-und-windstrom
       public: false
-      title: 'Bis Misrata: Riffe und Windstrom'
+      title: Von Al-Chums bis Ras al Barq
       path: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
     - id: sec-03-03-misrata-und-getrennte-quellenstaende
       public: false
-      title: Misrata und getrennte Quellenstände
+      title: Misrata
       path: chapters/03-al-chums-und-misrata/sections/03-misrata-und-getrennte-quellenstaende.md
     - id: sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
       public: false
-      title: Amtliche Hafeninformation, Abruf 04.12.2026
+      title: Freizone Misrata
       path: chapters/03-al-chums-und-misrata/sections/04-amtliche-hafeninformation-abruf-04-12-2026.md
 public:
   show: true

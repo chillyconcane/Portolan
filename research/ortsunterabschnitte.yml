@@ -1,0 +1,162 @@
+datum: '2026-12-16'
+quellcommit: e6742d545ab0e3ead1db9cc3d80c85550a60f8da
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-ras-ajdir
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zuwara-und-mellitah/sections/01-ueberblick.md
+  ueberschrift: Ras Ajdir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-at-talijah
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zuwara-und-mellitah/sections/01-ueberblick.md
+  ueberschrift: Ras at Talijah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-abu-kammash
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-zuwara-und-mellitah/sections/01-ueberblick.md
+  ueberschrift: Abu Kammash
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zuwara
+  abschnitt: sec-01-02-zuwara-und-die-offenen-buchten
+  pfad: chapters/01-zuwara-und-mellitah/sections/02-zuwara-und-die-offenen-buchten.md
+  ueberschrift: Zuwara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-zuwaghah
+  abschnitt: sec-01-02-zuwara-und-die-offenen-buchten
+  pfad: chapters/01-zuwara-und-mellitah/sections/02-zuwara-und-die-offenen-buchten.md
+  ueberschrift: Marsa Zuwaghah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsa-sabrathah
+  abschnitt: sec-01-02-zuwara-und-die-offenen-buchten
+  pfad: chapters/01-zuwara-und-mellitah/sections/02-zuwara-und-die-offenen-buchten.md
+  ueberschrift: Marsa Sabrathah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mellitah
+  abschnitt: sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  pfad: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
+  ueberschrift: Mellitah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zawiya
+  abschnitt: sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  pfad: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
+  ueberschrift: Zawiya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelfeld-bouri
+  abschnitt: sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  pfad: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
+  ueberschrift: Ölfeld Bouri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelfeld-al-jurf
+  abschnitt: sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  pfad: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
+  ueberschrift: Ölfeld Al Jurf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-libysche-gewaesser
+  abschnitt: sec-01-04-laenderhinweis-vom-04-12-2026
+  pfad: chapters/01-zuwara-und-mellitah/sections/04-laenderhinweis-vom-04-12-2026.md
+  ueberschrift: Libysche Gewässer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zanzur
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tripolis/sections/01-ueberblick.md
+  ueberschrift: Zanzur
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tripolis
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tripolis/sections/01-ueberblick.md
+  ueberschrift: Tripolis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-seegebiet-vor-tripolis
+  abschnitt: sec-02-02-wind-refraktion-und-marrobbio
+  pfad: chapters/02-tripolis/sections/02-wind-refraktion-und-marrobbio.md
+  ueberschrift: Seegebiet vor Tripolis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-tripolis
+  abschnitt: sec-02-03-hafenbecken-reede-und-gefahren
+  pfad: chapters/02-tripolis/sections/03-hafenbecken-reede-und-gefahren.md
+  ueberschrift: Reede von Tripolis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-tajura
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
+  ueberschrift: Ras Tajura
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-hallab
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
+  ueberschrift: Ras al Hallab
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-misann
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
+  ueberschrift: Ras al Misann
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-chums
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
+  ueberschrift: Al-Chums
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kraftwerk-al-chums
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  pfad: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+  ueberschrift: Kraftwerk Al-Chums
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidi-muftah
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  pfad: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+  ueberschrift: Sidi Muftah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-al-qalb
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  pfad: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+  ueberschrift: Al Qalb
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-al-barq
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  pfad: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+  ueberschrift: Ras al Barq
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-sirte
+  abschnitt: sec-03-02-bis-misrata-riffe-und-windstrom
+  pfad: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+  ueberschrift: Golf von Sirte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-misrata
+  abschnitt: sec-03-03-misrata-und-getrennte-quellenstaende
+  pfad: chapters/03-al-chums-und-misrata/sections/03-misrata-und-getrennte-quellenstaende.md
+  ueberschrift: Misrata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-freizone-misrata
+  abschnitt: sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+  pfad: chapters/03-al-chums-und-misrata/sections/04-amtliche-hafeninformation-abruf-04-12-2026.md
+  ueberschrift: Freizone Misrata
+  ebene: 3
+  bezug: ausgearbeitet
