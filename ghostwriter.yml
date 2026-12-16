@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Benicàssim und Orpesa
+      title: Benicàssim, Cap d’Orpesa und Cap d’Irta
       path: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
   - id: ch-02-peniscola-und-vinaros
     public: true
@@ -102,7 +102,7 @@ structure:
       path: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
     - id: sec-02-02-vinaros
       public: false
-      title: Vinaròs
+      title: Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar
       path: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
   - id: ch-03-ebrodelta-und-sant-carles-de-la-rapita
     public: true
@@ -112,11 +112,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Delta und Els Alfacs
+      title: Ebrodelta und Els Alfacs
       path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
     - id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
       public: false
-      title: La Ràpita und die äußere Deltaküste
+      title: La Ràpita, Punta de la Banya und Cap de Tortosa
       path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
   - id: ch-04-von-l-ampolla-bis-cap-de-salou
     public: true
@@ -126,11 +126,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: L’Ampolla und der nördliche Deltaraum
+      title: Punta del Fangar und Golf de l’Ampolla
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
     - id: sec-04-02-sant-jordi-bis-salou
       public: false
-      title: Sant Jordi bis Salou
+      title: Cap de Sant Jordi bis Cap de Salou
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
 public:
   show: true
