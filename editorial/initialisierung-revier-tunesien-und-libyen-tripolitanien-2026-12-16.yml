@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-revier-tunesien-und-libyen-tripolitanien-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Grundlage für Libyen ist Pub. 132 (2020, Stand 2024); neuere amtliche Seehandbuchausgabe nicht ausgewertet.
+  richtung: Pub. 132 in neuerer Ausgabe oder britisches Admiralty-Handbuch für den Abschnitt heranziehen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Lage und Grenzen der Sperrzonen A bis D nicht im Text genannt.
+  richtung: Koordinaten aus Pub. 132 1.1 bzw. Pub. 140 übernehmen oder auf Karte verweisen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-04-laenderhinweis-vom-04-12-2026
+  art: fakt
+  schweregrad: wesentlich
+  befund: Einreise- und Einklarierungsregeln für Yachten in Libyen fehlen.
+  richtung: Aktuelle Regeln (libysche Behörden, Reisehinweise) prüfen und ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Yachtliegeplatz in Tripolis (Hafen bzw. Marina) fehlt.
+  richtung: Hafenbehörde Tripolis und Revierquellen prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Entfernung Ras Tajura–Ras al Hallab in Pub. 132 verstümmelt; im Text ohne Zahl.
+  richtung: Entfernung aus Seekarte bestimmen.
+  status: offen

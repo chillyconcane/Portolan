@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-zuwara
-  name: "Zuwara"
-  kind: "Ort"
+  name: Zuwara
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-zuwara-und-die-offenen-buchten
@@ -12,10 +11,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mellitah
-  name: "Mellitah"
-  kind: "Ort"
+  name: Mellitah
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-03-mellitah-zawiya-und-offshore-anlagen
@@ -25,20 +24,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-kuestenraum
-  name: "Küstenraum"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-- id: pl-quellenstand
-  name: "Quellenstand"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-zawiya
-  name: "Zawiya"
-  kind: "Ort"
+  name: Zawiya
+  kind: Ort
   sections:
   - sec-01-03-mellitah-zawiya-und-offshore-anlagen
   position:
@@ -47,20 +36,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-offshore-anlagen
-  name: "Offshore-Anlagen"
-  kind: "Ort"
-  sections:
-  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
-- id: pl-laenderhinweis-vom-04-12-2026
-  name: "Länderhinweis vom 04.12.2026"
-  kind: "Ort"
-  sections:
-  - sec-01-04-laenderhinweis-vom-04-12-2026
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-tripolis
-  name: "Tripolis"
-  kind: "Ort"
+  name: Tripolis
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -69,52 +48,250 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-refraktion
-  name: "Refraktion"
-  kind: "Ort"
-  sections:
-  - sec-02-02-wind-refraktion-und-marrobbio
-- id: pl-marrobbio
-  name: "Marrobbio"
-  kind: "Ort"
-  sections:
-  - sec-02-02-wind-refraktion-und-marrobbio
-- id: pl-hafenbecken
-  name: "Hafenbecken"
-  kind: "Hafen"
-  sections:
-  - sec-02-03-hafenbecken-reede-und-gefahren
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-al-chums
-  name: "Al-Chums"
-  kind: "Ort"
+  name: Al-Chums
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
     lat: 32.6522
-    lon: 14.2680
+    lon: 14.268
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-misrata
-  name: "Misrata"
-  kind: "Ort"
+  name: Misrata
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-03-misrata-und-getrennte-quellenstaende
-- id: pl-bis-misrata
-  name: "Bis Misrata"
-  kind: "Ort"
+  position:
+    lat: 32.36833
+    lon: 15.22667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21628.6, S. 343, PDF-S. -: 32° 22.1'' N, 15° 13.6'' E. Punktzweck: Feuer Südwellenbrecher;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-ajdir
+  name: Ras Ajdir
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 33.16667
+    lon: 11.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.2, S. 3, PDF-S. 14: 33°10''N., 11°34''E. Punktzweck: Übersichtspunkt (Kap);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-at-talijah
+  name: Ras at Talijah
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 33.11667
+    lon: 11.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.2, S. 3, PDF-S. 14: 33°07''N., 11°41''E. Punktzweck: Übersichtspunkt (Kap);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-abu-kammash
+  name: Abu Kammash
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 33.06667
+    lon: 11.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.3, S. 3, PDF-S. 14: 33°04''N., 11°49''E. Punktzweck: Übersichtspunkt (Industriehafen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marsa-zuwaghah
+  name: Marsa Zuwaghah
+  kind: Bucht
+  sections:
+  - sec-01-02-zuwara-und-die-offenen-buchten
+  position:
+    lat: 32.81333
+    lon: 12.43
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21712, S. 344, PDF-S. -: 32° 48.8'' N, 12° 25.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marsa-sabrathah
+  name: Marsa Sabrathah
+  kind: Bucht
+  sections:
+  - sec-01-02-zuwara-und-die-offenen-buchten
+- id: pl-oelfeld-bouri
+  name: Ölfeld Bouri
+  kind: Ölfeld
+  sections:
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  position:
+    lat: 33.9
+    lon: 12.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.4, S. 4, PDF-S. 15: 33°54''N., 12°39''E. Punktzweck: Übersichtspunkt (Ölfeld);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-oelfeld-al-jurf
+  name: Ölfeld Al Jurf
+  kind: Ölfeld
+  sections:
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  position:
+    lat: 33.85
+    lon: 12.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.4, S. 4, PDF-S. 15: 33°51''N., 12°02''E. Punktzweck: Übersichtspunkt (Ölfeld);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-libysche-gewaesser
+  name: Libysche Gewässer
+  kind: Seegebiet
+  sections:
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+- id: pl-zanzur
+  name: Zanzur
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 32.83333
+    lon: 13.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.7, S. 5, PDF-S. 16: 32°50''N., 13°04''E. Punktzweck: Übersichtspunkt (Ort);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-seegebiet-vor-tripolis
+  name: Seegebiet vor Tripolis
+  kind: Seegebiet
+  sections:
+  - sec-02-02-wind-refraktion-und-marrobbio
+- id: pl-reede-von-tripolis
+  name: Reede von Tripolis
+  kind: Reede
+  sections:
+  - sec-02-03-hafenbecken-reede-und-gefahren
+  position:
+    lat: 32.93889
+    lon: 13.22333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.8, S. 6, PDF-S. 17: 32°56''19.8"N., 13°13''22.8"E. Punktzweck: Lotsenposition;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-tajura
+  name: Ras Tajura
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.895
+    lon: 13.38667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21644, S. 343, PDF-S. -: 32° 53.7'' N, 13° 23.2'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-hallab
+  name: Ras al Hallab
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.8
+    lon: 13.80167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21640, S. 343, PDF-S. -: 32° 48.0'' N, 13° 48.1'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-misann
+  name: Ras al Misann
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 32.68333
+    lon: 14.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.10, S. 8, PDF-S. 19: 32°41''N., 14°14''E. Punktzweck: Übersichtspunkt (Kap);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kraftwerk-al-chums
+  name: Kraftwerk Al-Chums
+  kind: Ort
   sections:
   - sec-03-02-bis-misrata-riffe-und-windstrom
-- id: pl-amtliche-hafeninformation
-  name: "Amtliche Hafeninformation"
-  kind: "Hafen"
+  position:
+    lat: 32.63333
+    lon: 14.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.12, S. 9, PDF-S. 20: 32°38''N., 14°20''E. Punktzweck: Übersichtspunkt (Kraftwerk);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sidi-muftah
+  name: Sidi Muftah
+  kind: Ort
   sections:
-  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
-- id: pl-abruf-04-12-2026
-  name: "Abruf 04.12.2026"
-  kind: "Ort"
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+- id: pl-al-qalb
+  name: Al Qalb
+  kind: Berg
+  sections:
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  position:
+    lat: 32.49667
+    lon: 14.56167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21632, S. 343, PDF-S. -: 32° 29.8'' N, 14° 33.7'' E. Punktzweck: Feuer Marsa
+      Zlitan; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-barq
+  name: Ras al Barq
+  kind: Kap
+  sections:
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  position:
+    lat: 32.375
+    lon: 15.21
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 21628, S. 343, PDF-S. -: 32° 22.5'' N, 15° 12.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-sirte
+  name: Golf von Sirte
+  kind: Bucht
+  sections:
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  position:
+    lat: 32.0
+    lon: 18.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.14, S. 9, PDF-S. 20: 32°00''N., 18°00''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-freizone-misrata
+  name: Freizone Misrata
+  kind: Ort
   sections:
   - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
