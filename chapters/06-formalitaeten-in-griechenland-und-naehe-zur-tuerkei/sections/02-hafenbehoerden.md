@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafenbehörden.
+Die für Yachten zuständige Behörde und ihre Aufgaben nennen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer und was beim Wechsel zwischen griechischen und türkischen Gewässern gilt.
+Hafenpolizei (Limenarchio) prüft Papiere, Besatzungsliste und Versicherung; Praxis unterschiedlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Angaben aus Pub. 132. Bezeichnung „Limenarchio“ entspricht der heutigen Umschrift (Quelle: „Limenarchion“). Amtliche Stelle (Küstenwache, hcg.gr) in dieser Sitzung nicht abrufbar; offen.
 
+**Initialisierung 16.12.2026:** Text sprachlich geglättet. Keine Freigabe.
+
 ## Manuskript
 
-Zuständig für Yachten ist die Hafenpolizei (Limenarchio, englisch Port Police oder Coast Guard). Sie kontrolliert Schiffspapiere, Besatzungsliste und Versicherung und stempelt bei Bedarf die Bootsdokumente. Die Praxis unterscheidet sich von Hafen zu Hafen; Erfahrungsberichte schildern sie teils widersprüchlich.
+Zuständig für Yachten ist die Hafenpolizei (Limenarchio, englisch Port Police oder Coast Guard). Sie prüft Schiffspapiere, Besatzungsliste und Versicherung und stempelt bei Bedarf die Bootsdokumente. Die Praxis unterscheidet sich von Hafen zu Hafen.
