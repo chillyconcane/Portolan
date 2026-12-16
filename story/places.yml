@@ -1,21 +1,20 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-propriano
-  name: "Propriano"
-  kind: "Ort"
+  name: Propriano
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-propriano
   position:
     lat: 41.6759
-    lon: 8.9040
+    lon: 8.904
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golfe-de-valinco
-  name: "Golfe de Valinco"
-  kind: "Golf"
+  name: Golfe de Valinco
+  kind: Golf
   sections:
   - sec-01-01-ueberblick
   position:
@@ -24,66 +23,35 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ajaccio
-  name: "Ajaccio"
-  kind: "Ort"
+  name: Ajaccio
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
   position:
     lat: 41.9264
     lon: 8.7376
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-golfkuesten
-  name: "Golfküsten"
-  kind: "Ort"
-  sections:
-  - sec-02-01-ueberblick
-- id: pl-hafenraeume-von-ajaccio
-  name: "Hafenräume von Ajaccio"
-  kind: "Hafen"
-  sections:
-  - sec-02-01-ueberblick
-- id: pl-schwell
-  name: "Schwell"
-  kind: "Ort"
-  sections:
-  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
-- id: pl-ergaenzende-amtliche-einordnung
-  name: "Ergänzende amtliche Einordnung"
-  kind: "Ort"
-  sections:
-  - sec-02-03-ergaenzende-amtliche-einordnung
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-iles-sanguinaires
-  name: "Îles Sanguinaires"
-  kind: "Insel"
+  name: Îles Sanguinaires
+  kind: Insel
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 41.8780
+    lat: 41.878
     lon: 8.5934
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-sanguinaires
-  name: "Sanguinaires"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
-  position:
-    lat: 41.8780
-    lon: 8.5934
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-parata
-  name: "La Parata"
-  kind: "Ort"
+  name: La Parata
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -92,10 +60,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-lava
-  name: "Lava"
-  kind: "Ort"
+  name: Lava
+  kind: Ort
   sections:
   - sec-03-02-lava-und-sagone
   position:
@@ -104,10 +72,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sagone
-  name: "Sagone"
-  kind: "Ort"
+  name: Sagone
+  kind: Ort
   sections:
   - sec-03-02-lava-und-sagone
   position:
@@ -116,4 +84,117 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-campomoro
+  name: Campomoro
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-porto-pollo
+  name: Porto Pollo
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-cupabia
+  name: Cupabia
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-di-muro
+  name: Capo di Muro
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.73333
+    lon: 8.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.25, S. 256, PDF-S. 263: 41°44''N., 8°40''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-d-aglio
+  name: Pointe d'Aglio
+  kind: Ort
+  sections:
+  - sec-01-02-propriano
+  position:
+    lat: 41.68333
+    lon: 8.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.24, S. 256, PDF-S. 263: 41°41''N., 8°53''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-isolella
+  name: Isolella
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-porticcio
+  name: Porticcio
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-aspretto
+  name: Aspretto
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.91667
+    lon: 8.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.27, S. 257, PDF-S. 264: 41°55''N., 8°46''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-port-charles-ornano
+  name: Port Charles Ornano
+  kind: Ort
+  sections:
+  - sec-02-03-ergaenzende-amtliche-einordnung
+- id: pl-la-guardiola
+  name: La Guardiola
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.9
+    lon: 8.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.29, S. 258, PDF-S. 265: 41°54''N., 8°43''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-di-feno
+  name: Capo di Feno
+  kind: Kap
+  sections:
+  - sec-03-02-lava-und-sagone
+  position:
+    lat: 41.96667
+    lon: 8.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.30, S. 259, PDF-S. 266: 41°58''N., 8°36''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-de-sagone
+  name: Golfe de Sagone
+  kind: Ort
+  sections:
+  - sec-03-02-lava-und-sagone
+- id: pl-cargese
+  name: Cargèse
+  kind: Ort
+  sections:
+  - sec-03-02-lava-und-sagone
+  position:
+    lat: 42.13333
+    lon: 8.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.31, S. 259, PDF-S. 266: 42°08''N., 8°35''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

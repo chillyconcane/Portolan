@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ankern, Schwell und beschränkte Wasserflächen.
+Wind, Schwell, Ankerplätze, Lotsen, Funk und die beschränkten Wasserflächen im Hafengebiet Ajaccio beschreiben.
 
 ## Kurzbeschreibung
 
-Ankern, Schwell und beschränkte Wasserflächen.
+Vorherrschend Nordostwind, im Winter starke Südwestwinde; kaum Gezeiten; Mouillage de la Ville für kleine, Mouillage des Capucins für große Schiffe; Pflichtzufahrt für Gefahrgutschiffe; Sperr- und Beschränkungsgebiete mit Vorrang großer Schiffe nördlich Scoglietti–Zitadelle; Hafen und Lotsen auf UKW 12 und 16.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 255–259; PDF-Seiten 262–266.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.28, S. 273–274. Keine Freigabe.
 
 ## Manuskript
 
-Südwestwind kann See und Dünung in die Bucht treiben; kräftiger Ostnordostwind macht die Reede ebenfalls unruhig. Die NGA nennt für kleine Fahrzeuge im Mouillage de la Ville 5–7 m bei 115 m Schwojradius, für den größeren Mouillage des Capucins 20–25 m über Schlamm mit sehr gutem Halt. Militärzonen, Terminalbereiche und die Einfahrt zum Stadtbecken besitzen eigene Beschränkungen. Nördlich der Linie Scoglietti–Zitadelle dürfen kleine Fahrzeuge nach den NGA-Unterlagen nur zu Hafen- oder Ankerplätzen ein- oder auslaufen und müssen großen Schiffen freihalten. Quellenstand Juli 2025.
+### Ajaccio
+
+Vorherrschend weht Wind aus Nordost, das Wetter ist das ganze Jahr über mild; im Winter kommen starke Südwestwinde vor. Gezeiten und Ströme sind kaum spürbar, der mittlere Springtidenhub beträgt 0,2 m. Südwestwind kann See und Schwell in den Hafen treiben, und kräftiger Wind aus Südwest oder Ostnordost macht die Reede mäßig unruhig.
+
+Kleine Schiffe ankern im Mouillage de la Ville im Bassin de la Ville auf 5 bis 7 m bei 115 m Schwojkreis. Große Schiffe jeder Größe ankern im Mouillage des Capucins östlich des Bassin des Capucins auf 20 bis 25 m über Schlamm mit ausgezeichnetem Halt. Vor der Einfahrt zum Bassin de la Ville besteht ein Ankerverbotsgebiet. Rund um das Terminal Tahiti sind Ankern und Fischen verboten. In der Bucht liegen mehrere unbefeuerte Festmachetonnen, und etwa 0,3 sm nordnordöstlich der Jetée des Capucins liegt ein Wrack mit mindestens 5 m Wasser darüber (nicht vermessen). Von der westlichen Eingangsspitze der Bucht führen Seekabel nach Süden aus dem Golf und an der Südwestküste entlang.
+
+Für Schiffe über 60 m Länge besteht Lotsenpflicht. Die Lotsen sind rund um die Uhr auf UKW 12 und 16 erreichbar und steigen etwa 0,5 sm ostsüdöstlich der Bake La Citadelle über (41°54,3′N 8°45,3′E); die Station versorgt auch Propriano, Bonifacio, die Straße von Bonifacio und Porto-Vecchio. Die Ankunftszeit ist 24 Stunden vorher zu melden und eine Stunde vorher zu bestätigen. Der Hafen ruft unter „Ajaccio Port“ auf UKW 12 und 16, die Signalstation La Parata auf UKW 10 und 16.
+
+In den Zufahrten liegt eine Pflichtzufahrt, die 15 sm südwestlich des Hafens beginnt. Schiffe über 1.600 BRZ (Bruttoraumzahl) mit Kohlenwasserstoffen oder gefährlichen Stoffen melden die Einfahrt und halten UKW-Hörwache; befahren werden darf sie nach Meldungen nur bei Tag. Um den Fliegerhorst an der Pointe d'Aspretto und um das Appontement Saint-Joseph liegen militärische Sperrgebiete, die nur mit Erlaubnis der Militärbehörden befahren werden dürfen. Liegt ein Gastanker am Appontement Jeanne d'Arc, sind Einfahren und Ankern im Gebiet um den Anleger verboten. Das durch Leuchttonnen bezeichnete Gebiet südwestlich des Flughafens ist gesperrt. Marineflugzeuge üben häufig in der Bucht.
+
+Nördlich der Linie von Les Scoglietti zur Zitadelle liegt ein Gebiet mit Fahrbeschränkung: Segler und kleine Fahrzeuge fahren dort nur, um ein Hafenbecken oder einen Ankerplatz anzulaufen oder zu verlassen, und halten sich von allen Schiffen ab 50 m Länge frei. Baden, Tauchen, Strandboote und Windsurfen sind dort verboten.

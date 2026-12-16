@@ -1,0 +1,126 @@
+datum: '2026-12-15'
+quellcommit: 32321409308e1c235559b6e53fe5ccca5984a337
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-campomoro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/01-ueberblick.md
+  ueberschrift: Campomoro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-pollo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/01-ueberblick.md
+  ueberschrift: Porto Pollo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cupabia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/01-ueberblick.md
+  ueberschrift: Cupabia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-muro
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/01-ueberblick.md
+  ueberschrift: Capo di Muro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-propriano
+  abschnitt: sec-01-02-propriano
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/02-propriano.md
+  ueberschrift: Propriano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-d-aglio
+  abschnitt: sec-01-02-propriano
+  pfad: chapters/01-propriano-und-der-golfe-de-valinco/sections/02-propriano.md
+  ueberschrift: Pointe d'Aglio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolella
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/01-ueberblick.md
+  ueberschrift: Isolella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porticcio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/01-ueberblick.md
+  ueberschrift: Porticcio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aspretto
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/01-ueberblick.md
+  ueberschrift: Aspretto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ajaccio
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/01-ueberblick.md
+  ueberschrift: Ajaccio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ajaccio
+  abschnitt: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/02-ankern-schwell-und-beschraenkte-wasserflaechen.md
+  ueberschrift: Ajaccio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-port-charles-ornano
+  abschnitt: sec-02-03-ergaenzende-amtliche-einordnung
+  pfad: chapters/02-ajaccio-und-sein-golf/sections/03-ergaenzende-amtliche-einordnung.md
+  ueberschrift: Port Charles Ornano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-guardiola
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/01-ueberblick.md
+  ueberschrift: La Guardiola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-parata
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/01-ueberblick.md
+  ueberschrift: Pointe de la Parata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iles-sanguinaires
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/01-ueberblick.md
+  ueberschrift: Îles Sanguinaires
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-feno
+  abschnitt: sec-03-02-lava-und-sagone
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
+  ueberschrift: Capo di Feno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lava
+  abschnitt: sec-03-02-lava-und-sagone
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
+  ueberschrift: Golfe de Lava
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-de-sagone
+  abschnitt: sec-03-02-lava-und-sagone
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
+  ueberschrift: Golfe de Sagone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sagone
+  abschnitt: sec-03-02-lava-und-sagone
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
+  ueberschrift: Sagone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cargese
+  abschnitt: sec-03-02-lava-und-sagone
+  pfad: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
+  ueberschrift: Cargèse
+  ebene: 3
+  bezug: ausgearbeitet
