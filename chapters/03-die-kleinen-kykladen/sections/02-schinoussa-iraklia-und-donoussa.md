@@ -12,16 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Schinoussa, Iraklia und Donoussa.
+Schinoussa, Iraklia und Donoussa mit ihren Buchten und Gefahren beschreiben.
 
 ## Kurzbeschreibung
 
-Schinoussa, Iraklia und Donoussa.
+Schinoussa mit Felsen und Untiefen, Buchten Psili Ammos und Mersini für kleine Fahrzeuge; Iraklia mit steiler Südküste und Feuer an der Bucht Agios Georgios, Avelos-Inselchen; Donoussa mit Gefahren bis 1 sm, Bucht Dendron, Kap Kaloterousa, Wrack, Bouvais.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.18–14.26; gedruckte S.226–228, PDF-S.219–221.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.20, S. 226–227 (Schinoussa, Ofidoussa, Psili Ammos, Mersini, Iraklia, Mikros Avelos, Donoussa, Dendron, Kaloterousa, Wrack Moschonari, Bouvais). Feuer Pub. 113 (Nov. 2025) Nr. 15860, 15864, 15865, 15884, 15948, 15980. Häfen und Liegeplätze der drei Inseln nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Schinoussa ist von Felsen und Untiefen begleitet; Psili Ammos und Mersini sind örtliche Schutzräume für kleine Fahrzeuge. Iraklia steigt an der Südküste steil bis zum Pappas auf und besitzt weitere Inselchen vor West- und Ostseite. Donoussa im Nordosten ist küstennah tief, doch besonders vor Nord-, Nordwest- und Südwestseite stehen Gefahren bis 1 sm vor. Die NGA nennt eine weiße Kapelle am Kopf der südlichen Dendron-Bucht, aber keinen vollständigen Tiefenplan des Inselhafens.
+### Schinoussa
+
+Schinoussa (36°52′N 25°31′E), 133 m hoch, ist eine kleine, unregelmäßig geformte Insel, an vielen Stellen von Felsen und Untiefen gesäumt. Das Inselchen Ofidoussa, 1,3 sm südlich der Südwestspitze, ist das äußere einer Gruppe, die vom Westteil des Südendes nach S reicht. Eine kleine Gruppe von Felsen über Wasser liegt auf einer abgesetzten Bank 1 sm ESE von Kap Psili, der Nordspitze. Die kleine Bucht Psili Ammos an der Ostseite, 1 sm SSE von Kap Psili, und die Bucht Mersini an der Westseite, 1,9 sm SW von Kap Psili, mit Feuer an der Nordwestspitze, nutzen kleine Fahrzeuge mit Ortskenntnis. Liegeplätze in Mersini sind hier noch nicht beschrieben.
+
+Mersini Feuer: Fl W 4s, 10 m, 6 sm (Stand 2025).
+
+### Iraklia
+
+Iraklia (36°50′N 25°27′E) ist klein und hügelig; der Pappas, 418 m, steigt in der Mitte der Südküste steil aus dem Meer. Vor dem Westende und vor dem Nordteil der Ostseite liegen kleine Inselchen. Mikros Avelos (36°50′N 25°24′E), das westliche und kleinere von zwei Inselchen 1 sm SW des Westendes von Iraklia, trägt ein Feuer. An der Bucht Agios Georgios steht ein weiteres Feuer. Liegeplätze im Hafen Agios Georgios sind hier noch nicht beschrieben.
+
+Agios Georgios Feuer: Fl W 1.5s, 21 m, 5 sm. Mikros Avelos Feuer: Fl(3) W 10s, 40 m, 7 sm (Stand 2025).
+
+### Donoussa
+
+Donoussa (37°07′N 25°49′E), 382 m hoch, ist unregelmäßig geformt und bergig. Dicht unter Land ist das Wasser tief, doch Inselchen, Felsen und Untiefen reichen bis etwa 1 sm vor die Nord-, Nordwest- und Südwestküste. Die Bucht Dendron schneidet in die Südseite ein; im Scheitel steht eine auffällige weiße Kapelle an einem Sandstrand. Kap Kaloterousa, die Nordostspitze, trägt ein Feuer. Dicht unter Land an der Südseite von Kap Moschonari liegt ein gefährliches Wrack. Die Felsgruppe Bouvais (37°14′N 25°55′E) liegt 7,8 sm NE von Kap Kaloterousa auf einer Bank, mit Feuer auf dem 50 m hohen größten Fels. Hafen und Liegeplätze auf Donoussa sind hier noch nicht beschrieben.
+
+Kap Kaloterousa Feuer: Fl(3) W 15s, 147 m, 10 sm. Bouvais Feuer: Fl W 8s, 56 m, 12 sm (Stand 2025).

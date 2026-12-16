@@ -1,0 +1,98 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Paros und Antiparos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15816, 15820, 15821, 15824, 15844, 15848
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Paros und Antiparos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Naoussa und Despotiko: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15836, 15840, 15852, 15856
+  certainty: confirmed
+  sections:
+  - sec-01-02-naoussa-und-despotiko
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Naoussa und Despotiko: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-naoussa-und-despotiko
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Naxos: Stadt und Westküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15876, 15880, 15881
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Naxos: Stadt und Westküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Südliche Buchten und Chapman Rock: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Koufonisia und Keros: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15866, 15868, 15869, 15870, 15872
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Koufonisia und Keros: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Schinoussa, Iraklia und Donoussa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15860, 15864, 15865, 15884, 15948, 15980
+  certainty: confirmed
+  sections:
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Schinoussa, Iraklia und Donoussa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Amorgos: Katapola: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15988, 15992, 15996
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Amorgos: Katapola: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Nikouria und Aigiali: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15984, 15985
+  certainty: confirmed
+  sections:
+  - sec-04-02-nikouria-und-aigiali
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Nikouria und Aigiali: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-nikouria-und-aigiali
