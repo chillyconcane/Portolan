@@ -1,0 +1,150 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 9
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 0
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: NISOS SAMOTHRAKI / Limenisko Therma, N. mole, head
+  nr: '16846'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°30,3′N 25°36,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-02
+  ort: NISOS SAMOTHRAKI / Akra Akrotiri
+  nr: '16848'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°28,5′N 25°26,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12 m; Liste: Feuerhöhe 12 m, Bauwerk ? m'
+- id: fa-03
+  ort: NISOS SAMOTHRAKI / Ormos Kamariotissa, breakwater, head
+  nr: '16852'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°28,4′N 25°28,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.4
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk 6.4 m'
+- id: fa-04
+  ort: NISOS SAMOTHRAKI / Zourafa Islet
+  nr: '16860'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°28,6′N 25°50,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: NISOS SAMOTHRAKI / Zourafa Islet
+  nr: '16860'
+  abschnitt: sec-01-02-zourafa-und-entfernungstaeuschung
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°28,6′N 25°50,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 0,6, 15, 30, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: NISOS LIMNOS (GR.) / Aspros Kavos
+  nr: '16892'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°51,0′N 25°14,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 3s
+  - Fl W 3,3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 6 m; Liste: Feuerhöhe 13 m, Bauwerk 4.9 m'
+- id: fa-07
+  ort: NISOS LIMNOS (GR.) / Akra Mourtzeflos
+  nr: '16916'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 14s
+    position: 39°59,1′N 25°02,0′E
+    feuerhoehe_m: 59
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 13
+  text_kennung:
+  - Fl(2) W 14s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 142, 59 m; Liste: Feuerhöhe 59 m, Bauwerk 3.0 m'
+- id: fa-08
+  ort: NISOS LIMNOS (GR.) / Akra Plaka
+  nr: '16920'
+  abschnitt: sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  liste:
+    kennung: Fl.(3)W. 30s
+    position: 40°02,1′N 25°26,7′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 22
+  text_kennung:
+  - Fl(3) W 30s
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12,8, 21, 36, 55, 8 m; Liste: Feuerhöhe 55 m, Bauwerk 21.0 m'
+- id: fa-09
+  ort: EVSTRATOS (GR.) / Akra Tripiti
+  nr: '16928'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°27,8′N 24°59,2′E
+    feuerhoehe_m: 41
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 41, 8 m; Liste: Feuerhöhe 41 m, Bauwerk 4.9 m'

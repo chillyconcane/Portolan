@@ -12,28 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ankergrund, Sperrraum und Ostgefahren.
+Den Ankergrund im inneren Becken von Moudros mit Sperrgebiet und Hafenordnung, Wind und Strom vor der Südküste sowie Kap Plaka, Ifaloi Keros und Kap Agia Irini beschreiben.
 
 ## Kurzbeschreibung
 
-Ankergrund, Sperrraum und Ostgefahren.
+Inneres Becken mit 11 bis 18 m Sand und Schlick, Sperrgebiet im Norden nach Hafenordnung 20/2015; Gallipoli 1915; Ostwind vor der Südküste; Kap Plaka mit großem Feuer und Hafen; Untiefengebiet Ifaloi Keros mit Bake; Kap Agia Irini, Buchten als Schutz bei Weststurm.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.18–20.21,20.28–20.29; gedruckte S.296–299, PDF-S.278–281.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.19–20.20, gedr. S. 297 (PDF-S. 279), vollständig gelesen und eingepflegt (Ankerraum mit Sperrgebiet, Wind, Strom, Akra Plaka, Ifaloi Keros, Akra Ayia Irini). Gestrichen: der Satz zum „flachen Vorfeld“ ohne Quellbeleg. Ausgabe 2011, S. 235: Bauwerk Akra Plaka 18 m (2020: 21 m; Feuerliste 2011: 69 Fuß, rund 21 m); das Sperrgebiet im Nordteil des inneren Beckens fehlt 2011. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16920 und 16920.1, S. 264. Kennung, Feuerhöhe 55 m, Tragweite und Bauwerk (69 Fuß) unverändert; das rote Festfeuer 301°–346° steht 2025 unter eigener Nr. 16920.1 („Lighthouse Base“, F.R., 36 m, 13 sm, über den Keros-Untiefen). Amtlich: Hafenbehörde Limnos, Besonderer Hafenkanonismus Nr. 20/2015 (Entscheidung Φ.514.2/2015) „Ankerverbot in der Bucht von Moudros“, am 05.12.2026 auf oenet.gr direkt gelesen (Eintrag vom 08.07.2015): genehmigter Besonderer Kanonismus des Hafenamts Myrina, Verbot betrifft das Seegebiet in den Grenzen der militärischen Luftwaffeneinheit; Volltext nur für Mitglieder. Gebietsgrenzen, ΦΕΚ und Fortgeltung offen, in #556. Ergänzend: CruisersWiki „Lemnos“ (Riffe, Militär am Flugplatz). oenet.gr am 05.12.2026 direkt gelesen (Teaser, Volltext nur für Mitglieder). Hellenische Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe (403). Nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.18 und 20.19, S. 301. Feuer Pub. 113 (Nov. 2025) Nr. 16920, 16920.1, 16921, 16921.1. Hafenordnung 20/2015 wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Im inneren Becken, Limenas Moudhrou, kann man fast überall auf 11–18 m Sand und Schlick ankern, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
+### Limenas Moudrou
 
-Das Hafenamt Myrina erließ 2015 für die Bucht von Moudros einen besonderen Hafenkanonismus (Nr. 20/2015): Ankern ist im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen lagen bei der Recherche nicht vor; vor dem Ankern im Nordteil beim Hafenamt nachfragen.
+Im inneren Becken, Limenas Moudrou, ankert man fast überall auf 11 bis 18 m Sand und Schlick, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht: Nach der besonderen Hafenordnung des Hafenamts Myrina für die Bucht von Moudros (Nr. 20/2015) ist Ankern im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen sind hier noch nicht beschrieben; vor dem Ankern im Nordteil fragt man beim Hafenamt nach. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
 
-Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres meist aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er. Südlich von Ifaloi Keros setzt der Strom mit etwa 0,2 kn nach Norden.
+Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er.
 
-Akra Plaka, ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt laut Feuerliste in der Ausgabe 2025 Fl.(3)W. 30s, 55 m Feuerhöhe, 22 sm, dazu ein festes rotes Feuer von 301° bis 346°. Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m.
+### Kap Plaka
 
-Ifaloi Keros, ein ausgedehntes Untiefengebiet, liegt 6 bis 10 sm vor dem Nordteil der Ostküste. Die flachste Stelle mit 1,5 m ist durch eine Bake bezeichnet. Über das Gebiet verteilen sich viele felsige Stellen, die man tagsüber meist an der Farbe des Grundes erkennt. Die NGA rät, es weit zu meiden.
+Kap Plaka (40°02′N 25°27′E), ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt Fl(3) W 30s, 55 m, 22 sm; am Sockel zeigt ein festes rotes Feuer F R, 36 m, 13 sm (Stand 2025). Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. Dicht südwestlich des Kaps liegt ein kleiner Hafen; die Molenköpfe zeigen Fl G 3s im Süden und Fl R 3s im Norden, je 8 m und 3 sm (Stand 2025).
 
-Akra Ayia Irini, das niedrige Südostende der Insel, liegt 15,7 sm südsüdwestlich von Akra Plaka. Bei Weststurm findet man in den drei Buchten nördlich davon, im Südteil der Ostküste, vorübergehend Ankerschutz.
+### Ifaloi Keros
+
+Ifaloi Keros (39°56′N 25°34′E), ein ausgedehntes Untiefengebiet, liegt 6 bis 10 sm vor dem Nordteil der Ostküste. Die flachste Stelle mit 1,5 m ist durch eine Bake bezeichnet. Über das Gebiet verteilen sich viele felsige Stellen, die man tagsüber meist an der Farbe des Grundes erkennt; man meidet es weiträumig. Südlich davon setzt der Strom mit etwa 0,2 kn nach Norden.
+
+### Kap Agia Irini
+
+Kap Agia Irini, das niedrige Südostende der Insel, liegt 15,7 sm südsüdwestlich von Kap Plaka. Bei Weststurm findet man in den drei Buchten nördlich davon, im Südteil der Ostküste, vorübergehend Ankerschutz.
