@@ -1,0 +1,327 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 21
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 1
+  ohne_kennung: 2
+  anderes_feuer: 5
+  nur_name: 6
+befunde:
+- id: fa-01
+  ort: El Attaia
+  nr: '1380'
+  abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
+  liste:
+    kennung: KR
+    position: 34°44,6′N 11°18,4′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 308
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: ZARZIS / Main light
+  nr: '21740'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Oc.(2+1)W. 12s
+    position: 33°29,8′N 11°07,2′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 13, 640 m; Liste: Feuerhöhe 15 m, Bauwerk 14.0 m'
+- id: fa-03
+  ort: ZARZIS / Breakwater, head
+  nr: '21741'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)W. 15s
+    position: 33°28,8′N 11°07,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 13, 640 m; Liste: Feuerhöhe 11 m, Bauwerk 9.1 m'
+- id: fa-04
+  ort: ZARZIS / W
+  nr: '21744.2'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Mo.(U)W.R. 6s
+    position: 33°26,9′N 11°17,8′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 13, 640 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-05
+  ort: ZARZIS / E
+  nr: '21744.3'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Mo.(U)W.R. 6s
+    position: 33°26,8′N 11°18,4′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 13, 640 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-06
+  ort: ZARZIS / N
+  nr: '21744.4'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Mo.(U)W.R. 6s
+    position: 33°27,1′N 11°18,2′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 13, 640 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-07
+  ort: ILE DE DJERBA / Djerba-Mellita, AVIATION LIGHT
+  nr: '21772'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Al.Fl.W.G. 10s
+    position: 33°52,4′N 10°47,1′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 25.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 16, 5,5 m; Liste: Feuerhöhe 37 m, Bauwerk 25.9 m'
+- id: fa-08
+  ort: ILE DE DJERBA / Hawmat as Sug (Djerba), on wharf
+  nr: '21776'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Oc.(2)W. 7s
+    position: 33°53,2′N 10°51,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 14
+  text_kennung:
+  - Fl R 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 16, 5,5 m; Liste: Feuerhöhe 9 m, Bauwerk 7.9 m'
+- id: fa-09
+  ort: ILE DE DJERBA / N. side of W. channel entrance
+  nr: '21784'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 9s
+    position: 33°42,2′N 10°36,5′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl R 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 16, 5,5 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-10
+  ort: ILE DE DJERBA / Bordj Adjim, beacon No 1
+  nr: '21804'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 15s
+    position: 33°41,9′N 10°44,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl R 5s
+  - Oc(2) W 7s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 16, 4,5, 8, 9 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-11
+  ort: ILE DE DJERBA / Bordj Adjim, beacon No 1
+  nr: '21804'
+  abschnitt: sec-04-02-adjim-und-bahiret-el-bou-grara
+  liste:
+    kennung: Fl.(3)G. 15s
+    position: 33°41,9′N 10°44,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - F W
+  status: abweichend
+  hinweis: 'Höhen im Satz: 30, 5 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-12
+  ort: Bou Grara
+  nr: '21805'
+  abschnitt: sec-04-02-adjim-und-bahiret-el-bou-grara
+  liste:
+    kennung: Iso.W. 2s
+    position: 33°32,4′N 10°41,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 8
+  text_kennung:
+  - Iso W 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-13
+  ort: QABIS (GABES) / N. jetty, head
+  nr: '21812'
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  liste:
+    kennung: Fl.G. 4s
+    position: 33°55,5′N 10°06,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Oc(2+1) W 12s
+  - Fl G 4s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 13, 4 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-14
+  ort: QABIS (GABES) / S. jetty, head
+  nr: '21816'
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  liste:
+    kennung: Fl.R. 5s
+    position: 33°55,3′N 10°06,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung:
+  - Oc(2+1) W 12s
+  - Fl G 4s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 13, 4 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: QABIS (GABES) / Main light
+  nr: '21820'
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  liste:
+    kennung: Oc.(2+B)W. 12s
+    position: 33°53,6′N 10°06,8′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 20
+  text_kennung:
+  - Oc(2+1) W 12s
+  - Fl G 4s
+  - Fl R 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 11, 13, 4 m; Liste: Feuerhöhe 13 m, Bauwerk 11.0 m'
+- id: fa-16
+  ort: QABIS (GABES) / S. jetty, head
+  nr: '21822'
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  liste:
+    kennung: Fl.R. 5s
+    position: 33°53,7′N 10°07,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Oc(2+1) W 12s
+  - Fl G 4s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 13, 4 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-17
+  ort: AL SKHIRRA / SW. of entrance
+  nr: '21827'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 34°17,1′N 10°05,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl G 3s
+  - F R
+  - Fl(2) G 10s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15,3, 2,1, 275, 3, 32, 6, 7, 80 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-18
+  ort: AL SKHIRRA / Approach, oil terminal
+  nr: '21828'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 34°19,8′N 10°07,9′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: null
+    tragweite_sm: 20
+  text_kennung:
+  - Fl G 3s
+  - F R
+  - Fl(2) G 10s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15,3, 2,1, 275, 3, 32, 6, 7, 80 m; Liste: Feuerhöhe 32 m, Bauwerk ? m'
+- id: fa-19
+  ort: AL SKHIRRA / Oil pier, head
+  nr: '21832'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 34°18,3′N 10°09,3′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 3s
+  - F R
+  - Fl(2) G 10s
+  - Fl R 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1,4, 15,3, 2,1, 275, 3, 32, 6, 7, 80 m; Liste: Feuerhöhe 32 m, Bauwerk ? m'
+- id: fa-20
+  ort: SFAX / S. breakwater, head
+  nr: '21845'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 34°42,8′N 10°46,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 150, 60 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-21
+  ort: SFAX / N. breakwater, head
+  nr: '21846'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 34°42,8′N 10°46,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 11, 150, 60 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'

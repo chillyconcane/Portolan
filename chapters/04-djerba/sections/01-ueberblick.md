@@ -12,16 +12,52 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Djerba und die nördliche Bank.
+Der Abschnitt beschreibt die Nord- und Ostküste von Djerba mit der flachen Nordbank, dem Hafen Houmt Souk und den Landmarken bis Rass Marmour.
 
 ## Kurzbeschreibung
 
-Djerba und die nördliche Bank.
+Bordj Djellidj mit Fort und Feuer; flache Schlamm- und Bewuchsbank vor der Nordküste mit schwerer See schon bei wenig Wind; Wracks und Fischschongebiet; Houmt Souk mit Haupt- und Nebenrinne und Reede; Rass Taguermess mit hohem Feuer und unreinem Grund; Aghir, Bordj Kastil und Rass Marmour.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.26–8.38, gedruckte S. 147–152, PDF-S. 156–161. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.33, 8.34, 8.35, S. 151, 152, PDF-S. 160, 161; Feuer Pub. 113 (Nov. 2025) Nr. 21760, 21764, 21776, 21780. Keine Freigabe.
+
 ## Manuskript
 
-Djerba ist flach und palmenbestanden. Vor der Nordküste liegt eine weite Schlamm- und Bewuchsbank mit weniger als 5,5 m, an deren Außenkante nach NGA schon geringe Windstärken schwere See erzeugen. Bordj Djellidj bildet die Nordwestspitze. Houmt Souks Hafen liegt innerhalb der Flachgründe; die NGA-Unterlagen beschreibt eine Hauptzufahrt und eine nur 15 m breite, auf 4 m gebaggerte Nebenzufahrt für kleine ortskundige Fahrzeuge bei Tag. Der Außenplatz schützt nur gegen südliche Winde.
+### Djerba
+
+Die große Insel Djerba (Jazirat Jerbah; 33°50' N, 10°50' O) ist flach und mit Palmen bestanden. Vor ihrer Nordküste liegt eine Bank aus Schlamm und Bewuchs mit weniger als 5,5 m, die stellenweise bis 3 sm in See reicht. An ihrem Nordrand baut schon wenig Wind schwere See auf.
+
+### Bordj Djellidj
+
+Bordj Djellidj (Burj Jillij; 33°53' N, 10°45' O) ist die südliche Eingangsspitze des Golfs von Gabès und die Nordwestspitze von Djerba. Auf der Spitze steht ein kleines Fort, an seiner Nordwestecke das Feuer auf einem 12 m hohen Bauwerk: Fl R 5s, 16 m, 9 sm (Stand 2025). 1,7 sm ostsüdöstlich steht ein auffälliger Kontrollturm mit Flugplatzfeuer. Gefährliche Wracks liegen rund 8 sm nordwestlich und 13,5 sm nordnordwestlich, ein Fischschongebiet 3,7 sm südwestlich des Forts.
+
+### Houmt Souk
+
+Der kleine Hafen (33°53' N, 10°51' O) liegt 5,5 sm östlich von Bordj Djellidj und wird von kleinen Küstenschiffen genutzt. Das Becken hat 1,5 bis 4,5 m; seine Wellenbrecher reichen 0,2 sm nach N und werden bei Hochwasser überspült. Das Feuer dicht südwestlich des Hafens auf einem 8 m hohen Bauwerk zeigt Oc(2) W 7s, 9 m, 14 sm; 2024 war es vorübergehend gelöscht.
+
+#### Zufahrten
+
+Rund 4 sm nördlich des Feuers liegt eine Ansteuerungsleuchttonne. Von ihr führt die mit Leuchtbaken bezeichnete Hauptrinne nach S zum Hafenbecken. Eine Tonne rund 4,2 sm nordöstlich des Feuers bezeichnet den Rand der Küstenbank. Von dicht südlich dieser Tonne führt eine Nebenrinne nach SSW über das Flach, nur 15 m breit und auf 4 m gebaggert; sie ist für ortskundige kleine Fahrzeuge bei Tag.
+
+#### Ankern
+
+Bei der Ansteuerungstonne ankert man mit gutem Halt, aber offen für alle Winde außer aus S.
+
+### Rass Taguermess
+
+Rass Taguermess (33°49' N, 11°04' O) liegt 10,5 sm ostsüdöstlich von Houmt Souk. Auf einem Hügel 0,5 sm westlich der Spitze steht das Feuer auf einem 49 m hohen Bauwerk: Fl W 5s, Feuerhöhe 64 m, Tragweite 24 sm (Stand 2025). 3,5 sm nordwestlich des Feuers steht an der Küste ein auffälliges Hotel, 2,5 sm südlich der weißen Hügel hinter der Spitze eine auffällige Moschee. Die Spitze ist von Untiefen und unreinem Grund gesäumt; man hält reichlich Abstand. Davor liegen mehrere gefährliche Wracks.
+
+### Aghir
+
+Der Ort liegt 4,7 sm südsüdwestlich von Rass Taguermess. Auf dem auffälligen Fort steht ein 6 m hohes Feuerbauwerk: Fl W 4.5s, 7 m, 9 sm (Stand 2025).
+
+### Bordj Kastil
+
+Das auffällige Kastell (Bordj Castille) steht 5 sm südsüdwestlich von Aghir auf der Spitze einer Halbinsel; mehrere Moscheen im Landesinneren sind von See aus zu sehen. Eine Kette niedriger Inselchen läuft von der Halbinsel nach S und schließt eine flache Bucht ein.
+
+### Rass Marmour
+
+Rass Marmour (33°37' N, 11°03' O) liegt 5,5 sm südöstlich von Bordj Kastil am Nordende einer Hügelkette mit Klippen.

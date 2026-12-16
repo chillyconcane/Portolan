@@ -1,0 +1,186 @@
+datum: '2026-12-16'
+quellcommit: 15681d70851d02ba5f016985dc7f9f0943491de5
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-sfax
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-sfax/sections/01-ueberblick.md
+  ueberschrift: Sfax
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-sfax
+  abschnitt: sec-01-02-reede-wracks-und-kabel
+  pfad: chapters/01-sfax/sections/02-reede-wracks-und-kabel.md
+  ueberschrift: Reede von Sfax
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-tina
+  abschnitt: sec-01-03-abweichender-ommp-abrufstand
+  pfad: chapters/01-sfax/sections/03-abweichender-ommp-abrufstand.md
+  ueberschrift: Ras Tina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-bou-rmada
+  abschnitt: sec-01-03-abweichender-ommp-abrufstand
+  pfad: chapters/01-sfax/sections/03-abweichender-ommp-abrufstand.md
+  ueberschrift: Rass Bou Rmada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mahares
+  abschnitt: sec-01-03-abweichender-ommp-abrufstand
+  pfad: chapters/01-sfax/sections/03-abweichender-ommp-abrufstand.md
+  ueberschrift: Mahares
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-yonga
+  abschnitt: sec-01-03-abweichender-ommp-abrufstand
+  pfad: chapters/01-sfax/sections/03-abweichender-ommp-abrufstand.md
+  ueberschrift: Rass Yonga
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kerkennah-baenke
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kerkennah-inseln/sections/01-ueberblick.md
+  ueberschrift: Kerkennah-Bänke
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kerkennah-inseln
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-kerkennah-inseln/sections/01-ueberblick.md
+  ueberschrift: Kerkennah-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-attaia
+  abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
+  pfad: chapters/02-kerkennah-inseln/sections/02-kleine-haefen-und-offshore-anlagen.md
+  ueberschrift: El Attaia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-sidi-youssef
+  abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
+  pfad: chapters/02-kerkennah-inseln/sections/02-kleine-haefen-und-offshore-anlagen.md
+  ueberschrift: Rass Sidi Youssef
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-terminal-ashtart
+  abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
+  pfad: chapters/02-kerkennah-inseln/sections/02-kleine-haefen-und-offshore-anlagen.md
+  ueberschrift: Terminal Ashtart
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-gabes
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-gabes-und-la-skhira/sections/01-ueberblick.md
+  ueberschrift: Golf von Gabès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skhira-el-kedima
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-gabes-und-la-skhira/sections/01-ueberblick.md
+  ueberschrift: Skhira el Kedima
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-skhira
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-gabes-und-la-skhira/sections/01-ueberblick.md
+  ueberschrift: La Skhira
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ghannouche
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  pfad: chapters/03-gabes-und-la-skhira/sections/02-gabes-und-ghannouche.md
+  ueberschrift: Ghannouche
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gabes
+  abschnitt: sec-03-02-gabes-und-ghannouche
+  pfad: chapters/03-gabes-und-la-skhira/sections/02-gabes-und-ghannouche.md
+  ueberschrift: Gabès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-gabes
+  abschnitt: sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+  pfad: chapters/03-gabes-und-la-skhira/sections/03-heutiger-quellenvergleich-ohne-tiefengarantie.md
+  ueberschrift: Reede von Gabès
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-djerba
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Djerba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bordj-djellidj
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Bordj Djellidj
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-houmt-souk
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Houmt Souk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-taguermess
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Rass Taguermess
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aghir
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Aghir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bordj-kastil
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Bordj Kastil
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-marmour
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-djerba/sections/01-ueberblick.md
+  ueberschrift: Rass Marmour
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rass-el-djorf
+  abschnitt: sec-04-02-adjim-und-bahiret-el-bou-grara
+  pfad: chapters/04-djerba/sections/02-adjim-und-bahiret-el-bou-grara.md
+  ueberschrift: Rass el Djorf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canal-d-adjim
+  abschnitt: sec-04-02-adjim-und-bahiret-el-bou-grara
+  pfad: chapters/04-djerba/sections/02-adjim-und-bahiret-el-bou-grara.md
+  ueberschrift: Canal d'Adjim
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bahiret-el-bou-grara
+  abschnitt: sec-04-02-adjim-und-bahiret-el-bou-grara
+  pfad: chapters/04-djerba/sections/02-adjim-und-bahiret-el-bou-grara.md
+  ueberschrift: Bahiret el Bou Grara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zarzis
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-zarzis-und-ras-ajdir/sections/01-ueberblick.md
+  ueberschrift: Zarzis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-burj-al-biban
+  abschnitt: sec-05-02-bis-ras-ajdir
+  pfad: chapters/05-zarzis-und-ras-ajdir/sections/02-bis-ras-ajdir.md
+  ueberschrift: Burj al Biban
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-ajdir
+  abschnitt: sec-05-02-bis-ras-ajdir
+  pfad: chapters/05-zarzis-und-ras-ajdir/sections/02-bis-ras-ajdir.md
+  ueberschrift: Ras Ajdir
+  ebene: 3
+  bezug: ausgearbeitet

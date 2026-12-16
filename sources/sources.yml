@@ -67,15 +67,19 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
-- id: src-ommp-netz-west
-  type: webpage
-  title: Ports de commerce tunisiens
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
   author:
-  - literal: Office de la Marine Marchande et des Ports
-  URL: https://www.ommp.nat.tn/
-  accessed:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
     date-parts:
-    - - 2026
-      - 12
-      - 4
-  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
