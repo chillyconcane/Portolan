@@ -4193,7 +4193,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4081,
+        "words": 4062,
         "sections": {
           "total": 23,
           "open": 0,
@@ -4220,20 +4220,23 @@
               "written": 23,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 4062,
+            "sections": {
+              "total": 23,
+              "open": 0,
+              "written": 23,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T22:55:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
+      "updated_at": "2026-12-16T10:15:29+01:00",
+      "last_commit": "Merge pull request #2541 from chillyconcane/claude/project-thread-0ff8en-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4284,15 +4287,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T22:55:26Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
+      "updated_at": "2026-12-16T10:15:38+01:00",
+      "last_commit": "Merge pull request #2544 from chillyconcane/claude/project-thread-0ff8en-istanbul-bosporus-und-prinzeninseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4348,20 +4344,23 @@
               "written": 20,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 3865,
+            "sections": {
+              "total": 20,
+              "open": 0,
+              "written": 20,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T22:55:33Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
+      "updated_at": "2026-12-16T10:15:41+01:00",
+      "last_commit": "Merge pull request #2545 from chillyconcane/claude/project-thread-0ff8en-oestliches-marmarameer",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4417,20 +4416,23 @@
               "written": 25,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 6505,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T22:55:40Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
+      "updated_at": "2026-12-16T10:15:32+01:00",
+      "last_commit": "Merge pull request #2542 from chillyconcane/claude/project-thread-0ff8en-suedkueste-und-marmara-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4491,15 +4493,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T22:55:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
+      "updated_at": "2026-12-16T10:15:35+01:00",
+      "last_commit": "Merge pull request #2543 from chillyconcane/claude/project-thread-0ff8en-thrakische-kueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
