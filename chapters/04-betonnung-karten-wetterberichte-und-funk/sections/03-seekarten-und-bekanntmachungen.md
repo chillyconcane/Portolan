@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten und Bekanntmachungen.
+Der Abschnitt sagt, wo es amtliche spanische Seekarten und Nachrichten für Seefahrer gibt.
 
 ## Kurzbeschreibung
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einheiten und Richtungen.
+Der Abschnitt legt Einheiten und Richtungsangaben fest.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Kurse und Peilungen, Wind- und Stromrichtung, Entfernungen, Tiefen, Höhen und Positionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

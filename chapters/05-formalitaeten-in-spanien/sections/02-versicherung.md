@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Versicherung.
+Der Abschnitt nennt die Versicherungspflicht für Sportboote in Spanien.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,10 @@ Papiere, Befähigungsnachweise, Steuern und Abgaben, Regeln für Ankern und Lieg
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 16.12.2026:** Metasatz entfernt; Mindestdeckung als Befund offen. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-In Spanien ist eine Haftpflichtversicherung für Sportboote vorgeschrieben. Die RYA rät, den Nachweis mit spanischer Übersetzung mitzuführen. Die gesetzlich geforderte Mindestdeckung wurde nicht ermittelt.
+In Spanien ist eine Haftpflichtversicherung für Sportboote vorgeschrieben. Die RYA rät, den Nachweis mit spanischer Übersetzung mitzuführen.

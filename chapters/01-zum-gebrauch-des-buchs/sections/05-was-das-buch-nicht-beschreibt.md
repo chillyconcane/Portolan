@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was das Buch nicht beschreibt.
+Der Abschnitt grenzt ab, was das Buch nicht im Einzelnen behandelt.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Leuchtfeuer nur zur Ansteuerung, Großschifffahrtsanlagen nur als Gefahr oder Landmarke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

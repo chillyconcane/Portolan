@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nicht zur Navigation.
+Der Abschnitt sagt, was Seekarte, Leuchtfeuerverzeichnis und Bekanntmachungen leisten und das Buch nicht.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Grenzen des Buchs gegenüber amtlichen Unterlagen; Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
