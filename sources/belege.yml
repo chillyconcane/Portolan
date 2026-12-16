@@ -1,0 +1,32 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Verkehrsregeln in der Straße von Bonifacio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.16, S. 252 bestätigt
+  certainty: likely
+  sections:
+  - sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Verkehrsregeln in der Straße von Bonifacio: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Von Korsika nach Sardinien: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-04-von-korsika-nach-sardinien
+- id: bel-0004
+  src: src-nga-pub140-2025
+  claim: 'Schutzgebiete: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-schutzgebiete
+- id: bel-0005
+  src: src-nga-pub140-2025
+  claim: 'Militärische Übungsgebiete: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-02-militaerische-uebungsgebiete

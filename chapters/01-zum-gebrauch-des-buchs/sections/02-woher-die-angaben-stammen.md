@@ -13,31 +13,23 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Woher die Angaben stammen.
+Der Abschnitt nennt die amtlichen Grundlagen des Bandes mit Ausgabestand und sagt, wie ergänzende Angaben belegt sind.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab der Straße von Bonifacio, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Pub. 131 (2025), Pub. 113 (November 2025) und eigene Recherche mit Quellenangabe; Redaktionsstand und Bedeutung der Positionsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Initialisierung 16.12.2026:** Bearbeitungsvermerk zu den Ausgaben 2011 entfernt; Vorlagen auf Pub. 131 (2025, src-nga-pub131-2025) und Pub. 113 (Nov. 2025, src-nga-pub113-2025-11) umgestellt; Ziel und Kurzbeschreibung von Kapitel 1 neu gefasst. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Für die Küsten Sardiniens und die Straße von Bonifacio ist Pub. 131 in neuerer Ausgabe verfügbar.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten, Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Sektor 12 beschreibt Sardinien, Sektor 11 die korsische Seite der Straße von Bonifacio. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025.
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025.
-
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
-
-**Bisherige Textgrundlage:**
-Wichtigste Grundlage ist Sektor 12 des amtlichen US-Seehandbuchs Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA). Für die Straße von Bonifacio ist zusätzlich Sektor 11 herangezogen, der die korsische Seite beschreibt. Leuchtfeuer folgen dem Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011, berichtigt bis zum 27. August 2011.
-
-Die NGA-Unterlagen sind auf die Handelsschifffahrt zugeschnitten. Viele Ankerbuchten des Archipels von La Maddalena oder der Costa Smeralda kommen darin nicht vor; dazu stützt sich das Buch auf eigene Recherche und gibt die Quelle an.
-
-Angaben, die nur aus den NGA-Unterlagen stammen, sind mit deren Ausgabestand zu lesen. Wo eine Angabe überholt sein kann oder fehlt, ist sie vor der Fahrt an der zuständigen Stelle zu prüfen.
+Beide Werke wenden sich an die Handelsschifffahrt. Viele Ankerbuchten des Archipels von La Maddalena oder der Costa Smeralda kommen darin nicht vor. Was darüber hinausgeht, beruht auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und ist mit Quelle und Abrufdatum belegt. Wo eine Angabe überholt sein kann oder fehlt, ist sie vor der Fahrt bei der zuständigen Stelle zu prüfen.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

@@ -1,0 +1,666 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 49
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 0
+  nur_name: 46
+befunde:
+- id: fa-01
+  ort: STRAIT OF BONIFACIO / Cap Pertusato
+  nr: '7944'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 41°22,0′N 9°11,1′E
+    feuerhoehe_m: 100
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 25
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-06-01-schutzgebiete
+  liste:
+    kennung: Iso.W.R. 4s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-06-01-schutzgebiete
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,2′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: STRAIT OF BONIFACIO / Cap de Feno
+  nr: '7980'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Dir.Fl.(4)W.R. 15s
+    position: 41°23,5′N 9°05,8′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: STRAIT OF BONIFACIO / Isola Santa Maria
+  nr: '8188'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°17,9′N 9°23,0′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: STRAIT OF BONIFACIO / Isola Santa Maria
+  nr: '8188'
+  abschnitt: sec-05-04-von-korsika-nach-sardinien
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°17,9′N 9°23,0′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: STRAIT OF BONIFACIO / Longonsardo (Santa Teresa de Gallura)
+  nr: '8200'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 41°14,7′N 9°11,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: STRAIT OF BONIFACIO / Longonsardo (Santa Teresa de Gallura)
+  nr: '8200'
+  abschnitt: sec-05-04-von-korsika-nach-sardinien
+  liste:
+    kennung: Fl.W.R. 3s
+    position: 41°14,7′N 9°11,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: STRAIT OF BONIFACIO / Entrance Range, front
+  nr: '8204'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Oc.R. 4s
+    position: 41°14,3′N 9°11,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: STRAIT OF BONIFACIO / Rear, 1280 meters 196°30' from front
+  nr: '8204.1'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Fl.R. 4s
+    position: 41°13,6′N 9°11,4′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: STRAIT OF BONIFACIO / Capo Testa
+  nr: '8208'
+  abschnitt: sec-04-02-leuchtfeuer
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 41°14,6′N 9°08,7′E
+    feuerhoehe_m: 67
+    bauwerkshoehe_m: 22.9
+    tragweite_sm: 22
+  text_kennung:
+  - Fl(3)W 12s
+  - Fl W 7,5s
+  - Fl W 6s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 120, 134, 186, 67 m; Liste: Feuerhöhe 67 m, Bauwerk 22.9 m'
+- id: fa-12
+  ort: Isola Asinara
+  nr: '8212'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°07,1′N 8°19,1′E
+    feuerhoehe_m: 80
+    bauwerkshoehe_m: 35.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: GOLFO DELL'ASINARA / Porto Torres
+  nr: '8216'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: L.Fl.(2)W. 10s
+    position: 40°50,2′N 8°23,8′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: GOLFO DELL'ASINARA / Porto Torres
+  nr: '8216'
+  abschnitt: sec-02-01-maestrale
+  liste:
+    kennung: L.Fl.(2)W. 10s
+    position: 40°50,2′N 8°23,8′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: GOLFO DELL'ASINARA / Porto Torres
+  nr: '8216'
+  abschnitt: sec-03-01-gezeiten
+  liste:
+    kennung: L.Fl.(2)W. 10s
+    position: 40°50,2′N 8°23,8′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,3, 0,6 m; Liste: Feuerhöhe 45 m, Bauwerk 20.1 m'
+- id: fa-16
+  ort: GOLFO DELL'ASINARA / Porto Torres
+  nr: '8216'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: L.Fl.(2)W. 10s
+    position: 40°50,2′N 8°23,8′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: PORTO CONTE / Capo Caccia
+  nr: '8276'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°33,6′N 8°09,8′E
+    feuerhoehe_m: 186
+    bauwerkshoehe_m: 24.1
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: Isolotto della Maddalena
+  nr: '8284'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°34,3′N 8°18,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: Isolotto della Maddalena
+  nr: '8284'
+  abschnitt: sec-04-04-seekarten
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°34,3′N 8°18,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: Isolotto della Maddalena / Inner breakwater, head
+  nr: '8285'
+  abschnitt: sec-04-04-seekarten
+  liste:
+    kennung: F.G.
+    position: 40°35,5′N 8°17,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: Alghero AVIATION LIGHT
+  nr: '8300'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Al.Fl.W.G.
+    position: 40°38,0′N 8°17,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Alghero AVIATION LIGHT
+  nr: '8300'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: Al.Fl.W.G.
+    position: 40°38,0′N 8°17,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 5, 6,2 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-23
+  ort: Isolotto di Mal di Ventre, highest point / Oristano
+  nr: '8344'
+  abschnitt: sec-06-02-militaerische-uebungsgebiete
+  liste:
+    kennung: Fl.R. 5s
+    position: 39°51,9′N 8°32,6′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: CANALE DI SAN PIETRO / Isola Piana, N. extremity
+  nr: '8360'
+  abschnitt: sec-06-04-fischerei
+  liste:
+    kennung: Fl.(2)W.R. 8s
+    position: 39°11,6′N 8°19,2′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: CANALE DI SAN PIETRO / Isola di Sant' Antioco, N. side, outer mole, head
+  nr: '8420'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: 2F.G.(vert.)
+    position: 39°06,8′N 8°22,5′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: Capo Sandalo
+  nr: '8432'
+  abschnitt: sec-04-02-leuchtfeuer
+  liste:
+    kennung: Fl.W. 6s
+    position: 39°08,8′N 8°13,4′E
+    feuerhoehe_m: 134
+    bauwerkshoehe_m: 29.9
+    tragweite_sm: 24
+  text_kennung:
+  - Fl W 6s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 120, 134, 186, 67 m; Liste: Feuerhöhe 134 m, Bauwerk 29.9 m'
+- id: fa-27
+  ort: GOLFO DI PALMAS / Saint Antioco Ponti
+  nr: '8440'
+  abschnitt: sec-03-04-seegang
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°03,5′N 8°28,4′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: Arbatax, Mole di Levante, head
+  nr: '8568'
+  abschnitt: sec-06-02-militaerische-uebungsgebiete
+  liste:
+    kennung: F.R.
+    position: 39°56,0′N 9°42,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-29
+  ort: Isola Caprera, on Punta Rossa
+  nr: '8744'
+  abschnitt: sec-06-01-schutzgebiete
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°10,1′N 9°28,2′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-30
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-31
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-01-02-woher-die-angaben-stammen
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-01-04-wofuer-das-buch-nicht-reicht
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-33
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-02-02-strasse-von-bonifacio
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-03-02-stroemung-in-der-strasse-von-bonifacio
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-05-03-papiere
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: LA MADDALENA / La Maddalena Range, front
+  nr: '8760'
+  abschnitt: sec-05-04-von-korsika-nach-sardinien
+  liste:
+    kennung: F.G.
+    position: 41°12,8′N 9°25,1′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: LA MADDALENA / Guardia Vecchia Range, front
+  nr: '8768'
+  abschnitt: sec-04-05-wetterberichte-und-funk
+  liste:
+    kennung: Iso.G. 2s
+    position: 41°12,9′N 9°23,8′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-40
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-01-02-woher-die-angaben-stammen
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-41
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-01-04-wofuer-das-buch-nicht-reicht
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-42
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-02-02-strasse-von-bonifacio
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-03-02-stroemung-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-44
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-45
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-05-03-papiere
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-46
+  ort: Secca di Mezzo Passo, Isola Maddalena, off
+  nr: '8824'
+  abschnitt: sec-05-04-von-korsika-nach-sardinien
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°12,3′N 9°22,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-47
+  ort: Secca del Palau
+  nr: '8828'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: V.Q.(6)+L.Fl.W. 10s
+    position: 41°11,8′N 9°23,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 8.8
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-48
+  ort: Punta Palau
+  nr: '8832'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 41°11,3′N 9°22,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-49
+  ort: Punta Palau / Palau, pier, head
+  nr: '8833'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.Y. 3s
+    position: 41°10,9′N 9°23,2′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null

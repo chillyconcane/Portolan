@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Der Abschnitt zeigt, welche Küsten der Band in welcher Reihenfolge behandelt und wo die Nachbarbände anschließen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab der Straße von Bonifacio, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Umrundung Sardiniens im Uhrzeigersinn ab der Straße von Bonifacio und Abgrenzung zum Band Korsika.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

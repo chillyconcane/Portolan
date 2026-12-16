@@ -21,8 +21,10 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln fü
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 16.12.2026:** Quellenreferat entfernt. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Die NGA-Unterlagen behandelt Formalitäten nur für Handelsschiffe, etwa die Meldepflicht für Tanker vor italienischen Häfen oder die Empfehlung an große Tanker, die Straße von Bonifacio zu meiden. Für Yachten lässt sich daraus nichts ableiten. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
+Für die Handelsschifffahrt gelten eigene Pflichten, etwa die Meldepflicht für Tanker vor italienischen Häfen oder die Empfehlung an große Tanker, die Straße von Bonifacio zu meiden. Yachten betrifft das nicht. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
