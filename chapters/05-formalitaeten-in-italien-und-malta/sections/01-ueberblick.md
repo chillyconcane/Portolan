@@ -13,18 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Überblick“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Den Aufbau des Kapitels zu den Formalitäten erklären und Grenzkontrolle, Zoll und Hafenformalitäten auseinanderhalten.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Anmeldung bei der Ein- und Ausreise zwischen Italien und Malta, Regeln für Yachten aus Nicht-EU-Staaten.
+Für Yachten ist wenig zentral geregelt; Personengrenzkontrolle, Zollstatus des Schiffs und örtliche Hafenformalitäten sind getrennt zu betrachten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Satz über die Herkunft der Angaben umformuliert. Lotsenpflicht ab 15.000 tdw: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 13.77, S. 353–356; Tankermeldung und Hafenstaatkontrolle: Abschn. 15.1, S. 388. Keine Freigabe.
+
 ## Manuskript
 
-Formalitäten sind nur für die Berufsschifffahrt beschrieben: Lotsenpflicht in der Straße von Messina ab 15.000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten ist kaum etwas geregelt. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
+Für die Berufsschifffahrt ist vieles genau geregelt: Lotsenpflicht in der Straße von Messina ab 15.000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten gibt es weniger zentrale Vorschriften; die folgenden Angaben haben den Stand Dezember 2026.
 
-Der Abschnitt trennt drei Dinge, die nicht verwechselt werden dürfen: die Personengrenzkontrolle nach dem Schengener Grenzkodex, den Zollstatus des Schiffs nach dem Unionszollkodex und die örtlichen Hafenformalitäten. Italien und Malta gehören zur EU und zum Schengen-Raum; daraus folgt nicht, dass jede Yacht Unionsware ist oder dass jede Einreise aus einem Drittstaat entfällt. Die Abschnitte 5.2 bis 5.7 führen die zuständigen Stellen, die Papiere, die Einreise, die Gebühren und das Anlaufen der Häfen getrennt auf.
+Drei Dinge sind auseinanderzuhalten: die Personengrenzkontrolle nach dem Schengener Grenzkodex, der Zollstatus des Schiffs nach dem Unionszollkodex und die örtlichen Hafenformalitäten. Italien und Malta gehören zur EU und zum Schengen-Raum; daraus folgt nicht, dass jede Yacht Unionsware ist oder dass jede Einreise aus einem Drittstaat entfällt. Die Abschnitte 5.2 bis 5.7 führen die zuständigen Stellen, die Papiere, die Einreise, die Gebühren und das Anlaufen der Häfen getrennt auf.

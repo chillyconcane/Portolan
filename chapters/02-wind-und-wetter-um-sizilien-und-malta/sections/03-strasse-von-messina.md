@@ -13,15 +13,17 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Straße von Messina“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Die Windverhältnisse in der Straße von Messina im Jahreslauf beschreiben.
 
 ## Kurzbeschreibung
 
-Südwestwinde im Winter an der Nordküste, Scirocco, Mistral-Ausläufer in der Straße von Sizilien, Gewitter im Spätsommer und der Marrobbio, die plötzlichen Wasserstandsschwankungen an der Südwestküste.
+Im Winter Nord und Nordost, bei Schnee auf den kalabrischen Bergen heftig; Südstürme werfen dagegen eine Kreuzsee auf; im März West mit schweren Böen, zu jeder Zeit Fallböen aus den Tälern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.32, S. 407. Keine Freigabe.
 
 ## Manuskript
 

@@ -13,16 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Anlaufen von Häfen“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Auf örtliche Genehmigungen vor dem Ankern auf Reeden hinweisen.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Anmeldung bei der Ein- und Ausreise zwischen Italien und Malta, Regeln für Yachten aus Nicht-EU-Staaten.
+Einzelne Häfen verlangen vor dem Ankern auf der Reede eine Erlaubnis, etwa Marsala über UKW-Kanal 16; die örtlichen Regeln stehen in den Hafenkapiteln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennung und Jahreszahl 2011 aus dem Text genommen; Marsala in der Ausgabe 2025 bestätigt, Pantelleria ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.21, S. 378–379 (Marsala, zwei Ankergebiete, Erlaubnis über Kanal 16); 14.2, S. 362 (Pantelleria, sechs Ankergebiete, Erlaubnis des Hafenamts Trapani). Keine Freigabe.
+
 ## Manuskript
 
-Nach den NGA-Unterlagen verlangen einzelne Häfen eine Genehmigung, bevor auf der Reede geankert wird; in Marsala etwa war 2011 eine Erlaubnis der Hafenbehörde über UKW-Kanal 16 einzuholen. Solche örtlichen Regeln stehen in den Kapiteln zu den Häfen.
+Einzelne Häfen verlangen eine Genehmigung, bevor auf der Reede geankert wird. In Marsala wird nur in den beiden ausgewiesenen Ankergebieten geankert, nach Erlaubnis der Hafenbehörde über UKW-Kanal 16; vor Pantelleria liegen sechs ausgewiesene Ankergebiete, für die das Hafenamt Trapani die Erlaubnis erteilt (Stand 2025). Solche örtlichen Regeln stehen in den Kapiteln zu den Häfen.

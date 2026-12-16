@@ -1,0 +1,31 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub140-2025
+  claim: 'Grundlage und Stand: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-grundlage-und-stand
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Funk: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-05-funk
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Einreise nach Italien: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-04-einreise-nach-italien
+- id: bel-0004
+  src: src-nga-pub140-2025
+  claim: 'Zwischen Italien und Malta: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-06-zwischen-italien-und-malta
+- id: bel-0005
+  src: src-nga-pub140-2025
+  claim: 'Malta: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-02-malta

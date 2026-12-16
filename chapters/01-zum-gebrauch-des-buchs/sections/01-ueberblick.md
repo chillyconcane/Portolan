@@ -13,18 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Überblick“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Aufbau und Fahrtrichtung der Serie Sizilien und Malta erklären und die Abgrenzung zum Band Tyrrhenisches Meer nennen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Die Serie führt im Uhrzeigersinn um Sizilien, von der Straße von Messina über die Liparischen Inseln, Palermo und Trapani zur Südküste und an der Ostküste nach Norden; die letzten Bände gehören Pantelleria, den Pelagischen Inseln und Malta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text sprachlich geglättet. Gliederung nach NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Sektoren 14 und 15, S. 362–419. Keine Freigabe.
+
 ## Manuskript
 
-Der Band führt im Uhrzeigersinn um Sizilien. Ausgangspunkt ist die Straße von Messina; von dort geht es an der Nordostküste nach Westen, zu den Liparischen Inseln, an der Nordküste entlang über Palermo nach Trapani und zu den Ägadischen Inseln. Die Südküste folgt von Mazara del Vallo bis Capo Passero, danach die Ostküste nordwärts bis Taormina. Die beiden letzten Kapitel gehören den Inseln südlich von Sizilien: Pantelleria, Lampedusa und Linosa, dann Malta mit Gozo und Comino. Was für das ganze Revier gilt, steht in diesem ersten Kapitel.
+Die Serie führt im Uhrzeigersinn um Sizilien. Ausgangspunkt ist die Straße von Messina; von dort geht es an der Nordostküste nach Westen, zu den Liparischen Inseln, an der Nordküste entlang über Palermo nach Trapani und zu den Ägadischen Inseln. Die Südküste folgt von Mazara del Vallo bis Capo Passero, danach die Ostküste nordwärts bis Taormina. Die beiden letzten Bände gehören den Inseln südlich von Sizilien: Pantelleria, Lampedusa und Linosa, dann Malta mit Gozo und Comino. Dieser Band behandelt, was für das ganze Revier gilt: Wind und Wetter, Strom und Seegang, Seezeichen, Karten und Funk, Formalitäten und Schutzgebiete.
 
-Die kalabrische Seite der Straße von Messina mit Scilla, Villa San Giovanni und Reggio Calabria beschreibt der Band „Tyrrhenisches Meer“ derselben Reihe.
+Die kalabrische Seite der Straße von Messina mit Scilla, Villa San Giovanni und Reggio Calabria steht im Band „Tyrrhenisches Meer“ derselben Reihe.

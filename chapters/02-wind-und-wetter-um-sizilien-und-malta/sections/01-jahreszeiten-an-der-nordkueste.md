@@ -13,15 +13,17 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Jahreszeiten an der Nordküste“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Die Windverteilung an der Nordküste Siziliens im Jahreslauf beschreiben.
 
 ## Kurzbeschreibung
 
-Südwestwinde im Winter an der Nordküste, Scirocco, Mistral-Ausläufer in der Straße von Sizilien, Gewitter im Spätsommer und der Marrobbio, die plötzlichen Wasserstandsschwankungen an der Südwestküste.
+Von Oktober bis März Südwest, oft stürmisch, nach Kaltfronten Nordwest; im Frühjahr und Herbst Nordost und Südost gleich oft, im Sommer überwiegend Nordost.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388 (Winde Oktober bis März aus SW, September und April NE und SE, Sommer NE). Keine Freigabe.
 
 ## Manuskript
 
@@ -29,4 +31,4 @@ Von Oktober bis März bestimmen Winde aus SW das Wetter vor der Nordküste. Sie 
 
 Zwischen den Hauptlagen sind die Übergänge oft unbeständig: Im Frühjahr wechseln NE- und SE-Lagen mit ersten SW-Stürmen, im Herbst folgen auf ruhige Hochdrucklagen rasch die ersten Herbststürme. Für die Planung zählt weniger die Jahreszeit als die aktuelle Großwetterlage; die Wetterberichte in Abschnitt 4.4 nennen die erwarteten Windrichtungen und Warnungen.
 
-An der Südküste und in der Straße von Sizilien sind die Winde anders verteilt als an der Nordküste. Dort treten im Winter auch kräftige SE-Lagen auf, während der Nordost im Sommer vor Malta und an der Ostküste Siziliens für grobe See sorgen kann. Die Abschnitte 2.3 bis 2.5 beschreiben diese Unterschiede.
+An der Südküste und in der Straße von Sizilien sind die Winde anders verteilt. Dort treten im Winter auch kräftige SE-Lagen auf, während der Nordost vor Malta und an der Ostküste Siziliens grobe See aufbauen kann. Die Abschnitte 2.3 bis 2.5 beschreiben diese Unterschiede.

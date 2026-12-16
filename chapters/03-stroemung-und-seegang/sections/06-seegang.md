@@ -13,15 +13,17 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Seegang“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Sagen, welche Wetterlagen im Revier schwere See aufbauen.
 
 ## Kurzbeschreibung
 
-Gezeitenströme in der Straße von Messina, Oberflächenströme in der Straße von Sizilien und an der Ostküste, Seegang bei Scirocco und Mistral.
+Winterstürme aus Südwest an der Nordküste, Südost an der Südküste und im Golf von Catania, Gregale vor Malta, Kreuzsee bei Wind gegen Strom in der Straße von Messina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Belege wie Abschnitte 2.1, 2.4, 2.5 und 3.4. Keine Freigabe.
 
 ## Manuskript
 

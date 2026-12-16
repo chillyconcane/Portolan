@@ -13,15 +13,17 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ist dem Thema „Ostküste und Ätna“ gewidmet und nennt die für die Planung und Ansteuerung maßgeblichen Bedingungen im Revier.
+Die örtlichen Winde an der Ostküste zwischen Taormina und Siracusa nennen.
 
 ## Kurzbeschreibung
 
-Südwestwinde im Winter an der Nordküste, Scirocco, Mistral-Ausläufer in der Straße von Sizilien, Gewitter im Spätsommer und der Marrobbio, die plötzlichen Wasserstandsschwankungen an der Südwestküste.
+Fallböen an der Fiumara d'Agrò und vom Ätna, Nordoststürme bei Capo Schisò, Ost- und Südostwind bei Capo Mulini, mehrtägige Winterlagen im Golf von Catania, Ostwinde vor Siracusa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388. Keine Freigabe.
 
 ## Manuskript
 
