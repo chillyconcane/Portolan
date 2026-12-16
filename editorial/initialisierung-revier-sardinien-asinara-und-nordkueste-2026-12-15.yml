@@ -1,0 +1,38 @@
+bericht: editorial/initialisierung-revier-sardinien-asinara-und-nordkueste-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Registerposition Isola Rossa lag in der Toskana (42°22′N, OSM-Verwechslung); entfernt, Ort jetzt ohne Position.
+  richtung: Position aus Seekarte oder italienischer Feuerliste nachtragen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Stintino: Quelle nennt 39°56′N (Druckfehler, richtig etwa 40°56′N); Registerposition beibehalten. Yachthäfen Stintino
+    ohne Daten.'
+  richtung: Position gegen Seekarte bestätigen, Hafenangaben ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen, Bojenfelder und Zugangsregeln des Nationalparks Asinara nur allgemein beschrieben.
+  richtung: Zonenkarte und aktuelle Regeln des Parco Nazionale dell'Asinara einarbeiten.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Hafen Castelsardo und Marina Isola Rossa ohne Daten; Abschnitt ohne Feuer.
+  richtung: Hafenangaben und Feuer ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
+  richtung: Verwendung klären oder Quelle entfernen.
+  status: offen
