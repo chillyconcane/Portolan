@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Türkbükü Gölü und Torba Limanı mit ihrem Schutz und benennt die offenen Punkte.
+Die Buchten Büyük Farilya bei Gündoğan, Türkbükü und Torba an der Nordküste der Bodrum-Halbinsel beschreiben.
 
 ## Kurzbeschreibung
 
-Gündoğan, Türkbükü und Torba an der Nordküste.
+Büyük Farilya als schmale, geschützte Bucht für Ortskundige; Konel Adası und Fener Adası mit Feuer; Wellenbrecherfeuer Gündoğan; Türkbükü geschützt außer bei NE bis ESE; Torba und Güvercinlik mit Ankerplatz hinter Inselchen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.29, S. 271 (Büyük Farilya, Konel Adası, Fener Adası, Türkbükü, Torba, Güvercinlik). Feuer Pub. 113 (Nov. 2025) Nr. 20172 („Kara Ada, NW point“, 37°10,5′N 27°21,3′E, Lage bei Fener Adası, Name abweichend), 20174. Liegeplätze in Gündoğan, Türkbükü und Torba nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Gündoğan, Türkbükü und Torba liegen an der Nordküste der Bodrum-Halbinsel. Der Türkbükü Gölü, 2,6 sm ostsüdöstlich des Büyük Farilyabuku eingefahren, bietet Schutz gegen alle Winde außer aus Nordost bis Ostsüdost. Der Torba Limanı und der Güvercinlik Körfezi schneiden in die Südostecke des Golfs ein und bieten Ankerplatz; beide Reeden sind durch die vorgelagerten Inseln geschützt. Angaben zu Liegeplätzen, Versorgung und Betrieb in Gündoğan und Türkbükü sind nicht belegt und bleiben offen.
+### Gündoğan
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die schmale Bucht Büyük Farilya (37°09′N 27°21′E) schneidet 3,8 sm östlich von Wreck Rock in die Südseite des Golfs ein und gibt Fahrzeugen mit Ortskenntnis einen geschützten Ankerplatz; an ihr liegt der Ort Gündoğan, an dessen Wellenbrecher ein Feuer steht. Konel Adası (Büyüktavşan), 118 m hoch, liegt 1,5 sm NE der Buchteinfahrt; dicht NW ihres Nordwestendes liegt das Inselchen Fener Adası (Küçüktavşan) mit einem Feuer an seiner Nordspitze. Liegeplätze für Yachten in Gündoğan sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Gündoğan, Wellenbrecher Feuer: Fl G 5s, 10 m, 5 sm. Fener Adası Feuer: Fl W 5s, 17 m, 10 sm (Stand 2025).
+
+### Türkbükü
+
+Die Bucht Türkbükü (Türkbükü Gölü) öffnet sich 2,6 sm ESE von Büyük Farilya und gibt Schutz vor allen Winden außer aus NE bis ESE. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+### Torba
+
+Die Bucht Torba und die kleine Bucht Güvercinlik schneiden in die Südostecke des Golfs ein und bieten Ankergrund; vorgelagerte Inselchen schützen beide Reeden. Tiefen und Liegeplätze sind hier noch nicht beschrieben.

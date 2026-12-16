@@ -1,0 +1,132 @@
+datum: '2026-12-16'
+quellcommit: 80328774c6c4366aa1c8e75c9f5939f909be2178
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-fener-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Fener Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kara-ada
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Kara Ada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bodrum
+  abschnitt: sec-01-02-bodrum
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/02-bodrum.md
+  ueberschrift: Bodrum
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guembet
+  abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/03-guembet-bitez-und-guemuesluek.md
+  ueberschrift: Gümbet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bitez
+  abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/03-guembet-bitez-und-guemuesluek.md
+  ueberschrift: Bitez
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guemuesluek
+  abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/03-guembet-bitez-und-guemuesluek.md
+  ueberschrift: Gümüşlük
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-inseln-vor-der-westkueste
+  abschnitt: sec-01-04-turgutreis-und-yalikavak
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/04-turgutreis-und-yalikavak.md
+  ueberschrift: Inseln vor der Westküste
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-turgutreis
+  abschnitt: sec-01-04-turgutreis-und-yalikavak
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/04-turgutreis-und-yalikavak.md
+  ueberschrift: Turgutreis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yalikavak
+  abschnitt: sec-01-04-turgutreis-und-yalikavak
+  pfad: chapters/01-bodrum-und-die-suedkueste/sections/04-turgutreis-und-yalikavak.md
+  ueberschrift: Yalıkavak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-guelluek
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/01-ueberblick.md
+  ueberschrift: Golf von Güllük
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tekagac-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/01-ueberblick.md
+  ueberschrift: Tekağaç Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akbuek
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/01-ueberblick.md
+  ueberschrift: Akbük
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guendogan
+  abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/02-guendogan-tuerkbuekue-und-torba.md
+  ueberschrift: Gündoğan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tuerkbuekue
+  abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/02-guendogan-tuerkbuekue-und-torba.md
+  ueberschrift: Türkbükü
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torba
+  abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/02-guendogan-tuerkbuekue-und-torba.md
+  ueberschrift: Torba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guelluek
+  abschnitt: sec-02-03-guelluek
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/03-guelluek.md
+  ueberschrift: Güllük
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kazikli
+  abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/04-iasos-kuyucak-und-kazikli.md
+  ueberschrift: Kazıklı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iasos
+  abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/04-iasos-kuyucak-und-kazikli.md
+  ueberschrift: Iasos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuyucak
+  abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/04-iasos-kuyucak-und-kazikli.md
+  ueberschrift: Kuyucak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-didim
+  abschnitt: sec-02-05-didim
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/05-didim.md
+  ueberschrift: Didim
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-menderes-burnu
+  abschnitt: sec-02-05-didim
+  pfad: chapters/02-nordkueste-und-golf-von-guelluek/sections/05-didim.md
+  ueberschrift: Menderes Burnu
+  ebene: 3
+  bezug: ausgearbeitet

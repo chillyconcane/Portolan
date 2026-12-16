@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet die Buchten an der Südküste der Halbinsel ein und benennt die offenen Punkte.
+Die Buchten Gümbet, Bitez und Gümüşlük nennen und sagen, was über sie noch fehlt.
 
 ## Kurzbeschreibung
 
-Gümbet, Bitez und Gümüşlük an der Südküste der Bodrum-Halbinsel.
+Gümbet und Bitez westlich von Bodrum an der Südküste, Gümüşlük an der Westküste der Halbinsel; Tiefen, Ankergrund und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Lage nach den Ortspositionen berichtigt (Gümüşlük liegt an der Westküste). Die Buchten werden in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Gümbet, Bitez und Gümüşlük liegen an der Südküste der Bodrum-Halbinsel. Die Buchten sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und der Betrieb am Ufer sind nicht belegt und bleiben offen. Die Küste ist stark gegliedert, Schutz bieten die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Gümbet
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Bucht Gümbet liegt an der Südküste der Halbinsel dicht westlich von Bodrum. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Bitez
+
+Die Bucht Bitez liegt westlich von Gümbet an der Südküste. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
+
+### Gümüşlük
+
+Die Bucht Gümüşlük liegt an der Westküste der Halbinsel. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
