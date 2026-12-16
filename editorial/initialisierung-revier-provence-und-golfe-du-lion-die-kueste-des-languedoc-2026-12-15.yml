@@ -1,0 +1,31 @@
+bericht: editorial/initialisierung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen (Gruissan, Narbonne-Plage, Cap d'Agde, Sète, Frontignan, Palavas, La Grande-Motte, Port-Camargue) ohne
+    Einfahrtstiefen, Gastplätze, Versorgung und Kontakt; die Quelle nennt nur Lage und Schutz.
+  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Windpark EOLMED: Betriebsstand und Kennzeichnung nach Inbetriebnahme nicht bestätigt.'
+  richtung: Im Nachlauf Préfecture maritime (Avurnav) prüfen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Sète: Yachthafen und Gastliegeplätze im Text nicht beschrieben; Brückenöffnungen im Canal Maritime fehlen.'
+  richtung: Im Nachlauf Hafenseite Sète und Brückenzeiten prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-la-grande-motte
+  art: fakt
+  schweregrad: gering
+  befund: Zuordnung Grau de Pérols = Port de Carnon aus Feuerpositionen abgeleitet.
+  richtung: Im Nachlauf an der Seekarte bestätigen.
+  status: offen

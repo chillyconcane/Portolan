@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-port-la-nouvelle
-  name: "Port-La-Nouvelle"
-  kind: "Ort"
+  name: Port-La-Nouvelle
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,35 +10,35 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-gruissan
-  name: "Gruissan"
-  kind: "Ort"
+  name: Gruissan
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-gruissan-und-die-zwischenkueste
   position:
-    lat: 43.1070
+    lat: 43.107
     lon: 3.0865
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-narbonne-plage
-  name: "Narbonne-Plage"
-  kind: "Ort"
+  name: Narbonne-Plage
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 43.1600
+    lat: 43.16
     lon: 3.1644
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-d-agde
-  name: "Cap d’Agde"
-  kind: "Kap"
+  name: Cap d’Agde
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-cap-dagde-und-brescou
@@ -49,10 +48,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-brescou
-  name: "Brescou"
-  kind: "Ort"
+  name: Brescou
+  kind: Ort
   sections:
   - sec-02-02-cap-dagde-und-brescou
   position:
@@ -61,22 +60,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sete
-  name: "Sète"
-  kind: "Ort"
+  name: Sète
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
     lat: 43.4014
-    lon: 3.6960
+    lon: 3.696
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-etang-de-thau
-  name: "Étang de Thau"
-  kind: "Ort"
+  name: Étang de Thau
+  kind: Ort
   sections:
   - sec-03-02-etang-de-thau-und-hafennutzung
   position:
@@ -85,15 +84,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-hafennutzung
-  name: "Hafennutzung"
-  kind: "Hafen"
-  sections:
-  - sec-03-02-etang-de-thau-und-hafennutzung
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-frontignan
-  name: "Frontignan"
-  kind: "Ort"
+  name: Frontignan
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -102,23 +96,23 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-grande-motte
-  name: "La Grande-Motte"
-  kind: "Ort"
+  name: La Grande-Motte
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-la-grande-motte
   position:
     lat: 43.5603
-    lon: 4.0860
+    lon: 4.086
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-palavas
-  name: "Palavas"
-  kind: "Ort"
+  name: Palavas
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -127,34 +121,34 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-port-camargue
-  name: "Port-Camargue"
-  kind: "Ort"
+  name: Port-Camargue
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 43.5230
+    lat: 43.523
     lon: 4.1412
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-le-grau-du-roi
-  name: "Le Grau-du-Roi"
-  kind: "Ort"
+  name: Le Grau-du-Roi
+  kind: Ort
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 43.5360
+    lat: 43.536
     lon: 4.1372
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-espiguette
-  name: "Espiguette"
-  kind: "Ort"
+  name: Espiguette
+  kind: Ort
   sections:
   - sec-05-02-espiguette-und-die-wandernde-flachkueste
   position:
@@ -163,4 +157,162 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-grau-de-la-vieille-nouvelle
+  name: Grau de la Vieille Nouvelle
+  kind: Flussmündung
+  sections:
+  - sec-01-02-gruissan-und-die-zwischenkueste
+  position:
+    lat: 43.06667
+    lon: 3.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.8, S. 157, PDF-S. 166: 43°04''N., 3°05''E. Punktzweck: Übersichtspunkt (Mündung);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-aude-muendung
+  name: Aude-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.21
+    lon: 3.24167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6122, S. 102, PDF-S. -: 43° 12.6'' N, 3° 14.5'' E. Punktzweck: Feuer (Ostdeich);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-valras-plage
+  name: Valras-Plage
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.245
+    lon: 3.3
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6108, S. 101, PDF-S. -: 43° 14.7'' N, 3° 18.0'' E. Punktzweck: Feuer (Südwestmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-vias
+  name: Vias
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-herault-muendung-und-agde
+  name: Hérault-Mündung und Agde
+  kind: Flussmündung
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+  position:
+    lat: 43.28
+    lon: 3.44333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6124, S. 102, PDF-S. -: 43° 16.8'' N, 3° 26.6'' E. Punktzweck: Feuer (Ostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-port-du-cap-d-agde
+  name: Port du Cap d'Agde
+  kind: Hafen
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+  position:
+    lat: 43.26833
+    lon: 3.50667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6140, S. 102, PDF-S. -: 43° 16.1'' N, 3° 30.4'' E. Punktzweck: Feuer (Ostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-port-ambonne
+  name: Port Ambonne
+  kind: Hafen
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+  position:
+    lat: 43.29167
+    lon: 3.53
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6148, S. 102, PDF-S. -: 43° 17.5'' N, 3° 31.8'' E. Punktzweck: Feuer (Nordostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-marseillan-plage
+  name: Marseillan-Plage
+  kind: Hafen
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  position:
+    lat: 43.31667
+    lon: 3.56167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6154, S. 102, PDF-S. -: 43° 19.0'' N, 3° 33.7'' E. Punktzweck: Feuer (Westmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-les-quilles
+  name: Les Quilles
+  kind: Hafen
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  position:
+    lat: 43.39167
+    lon: 3.66333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6162, S. 102, PDF-S. -: 43° 23.5'' N, 3° 39.8'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-frontignan-le-peyrade
+  name: Frontignan-Le Peyrade
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.41667
+    lon: 3.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.11, S. 162, PDF-S. 171: 43°25''N., 3°45''E. Punktzweck: Übersichtspunkt (Hafen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-maguelone
+  name: Maguelone
+  kind: Landmarke
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-golfe-d-aigues-mortes
+  name: Golfe d'Aigues-Mortes
+  kind: Bucht
+  sections:
+  - sec-04-02-la-grande-motte
+  position:
+    lat: 43.5
+    lon: 4.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 9.12, S. 162, PDF-S. 171: 43°30''N., 4°05''E. Punktzweck: Übersichtspunkt (Golf); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-grau-de-perols
+  name: Grau de Pérols
+  kind: Hafen
+  sections:
+  - sec-04-02-la-grande-motte
+  position:
+    lat: 43.54
+    lon: 3.97667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 6272, S. 104, PDF-S. -: 43° 32.4'' N, 3° 58.6'' E. Punktzweck: Feuer (Südwestmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-kueste-bis-zum-golfe-de-fos
+  name: Küste bis zum Golfe de Fos
+  kind: Küstenabschnitt
+  sections:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste

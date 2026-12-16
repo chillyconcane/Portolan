@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Die Küste des Languedoc: Kapitel 1 – Port-La-Nouvelle und Gruissan; Kapitel 2 – Von Narbonne-Plage bis Cap d’Agde; Kapitel 3 – Sète und der Étang de Thau; Kapitel 4 – Von Frontignan bis La.'
-  description: 'Die Küste des Languedoc: Kapitel 1 – Port-La-Nouvelle und Gruissan; Kapitel 2 – Von Narbonne-Plage bis Cap d’Agde; Kapitel 3 – Sète und der Étang de Thau; Kapitel 4 – Von Frontignan bis La Grande-Motte; Kapitel 5 – Port-Camargue und Le Grau-du-Roi. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die flache Lagunenküste des Languedoc von Port-la-Nouvelle über Cap d''Agde und Sète bis zur Pointe de l''Espiguette.'
+  description: 'Der Band beschreibt die Küste des Languedoc von Port-la-Nouvelle bis zur Pointe de l''Espiguette. Er führt durch die Kanal- und Mündungshäfen Port-la-Nouvelle, Gruissan, Narbonne-Plage und Valras-Plage, um Cap d''Agde mit Brescou und Port Ambonne, nach Sète mit seinen Einfahrten und dem Étang de Thau und weiter über Frontignan, Palavas-les-Flots und den Golfe d''Aigues-Mortes mit La Grande-Motte bis Le Grau-du-Roi und Port-Camargue. Dazu Wasserstand und Strom, Landmarken der niedrigen Küste, Feuer mit Stand 2025, Sperr- und Verbotsgebiete, Fischereiriffe, der Windpark EOLMED und die Regeln für Sportboote.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: 'Port-la-Nouvelle: Kanal und Wetter'
+      title: Port-la-Nouvelle
       path: chapters/01-port-la-nouvelle-und-gruissan/sections/01-ueberblick.md
     - id: sec-01-02-gruissan-und-die-zwischenkueste
       public: false
-      title: Gruissan und die Zwischenküste
+      title: Grau de la Vieille Nouvelle und Gruissan
       path: chapters/01-port-la-nouvelle-und-gruissan/sections/02-gruissan-und-die-zwischenkueste.md
   - id: ch-02-von-narbonne-plage-bis-cap-dagde
     public: true
@@ -102,11 +102,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Narbonne-Plage bis zur Orb-Mündung
+      title: Narbonne-Plage und Valras-Plage
       path: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
     - id: sec-02-02-cap-dagde-und-brescou
       public: false
-      title: Cap d’Agde und Brescou
+      title: 'Cap d''Agde und Brescou'
       path: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
   - id: ch-03-sete-und-der-etang-de-thau
     public: true
@@ -116,11 +116,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: 'Sète: Strömung und Einfahrten'
+      title: Sète
       path: chapters/03-sete-und-der-etang-de-thau/sections/01-ueberblick.md
     - id: sec-03-02-etang-de-thau-und-hafennutzung
       public: false
-      title: Étang de Thau und Hafennutzung
+      title: Marseillan-Plage, Quilles und der Étang de Thau
       path: chapters/03-sete-und-der-etang-de-thau/sections/02-etang-de-thau-und-hafennutzung.md
   - id: ch-04-von-frontignan-bis-la-grande-motte
     public: true
@@ -130,11 +130,11 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Frontignan und Palavas
+      title: Frontignan, Maguelone und Palavas
       path: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
     - id: sec-04-02-la-grande-motte
       public: false
-      title: La Grande-Motte
+      title: 'Golfe d''Aigues-Mortes und La Grande-Motte'
       path: chapters/04-von-frontignan-bis-la-grande-motte/sections/02-la-grande-motte.md
   - id: ch-05-port-camargue-und-le-grau-du-roi
     public: true
@@ -148,7 +148,7 @@ structure:
       path: chapters/05-port-camargue-und-le-grau-du-roi/sections/01-ueberblick.md
     - id: sec-05-02-espiguette-und-die-wandernde-flachkueste
       public: false
-      title: Espiguette und die wandernde Flachküste
+      title: 'Pointe de l''Espiguette und die Flachküste'
       path: chapters/05-port-camargue-und-le-grau-du-roi/sections/02-espiguette-und-die-wandernde-flachkueste.md
 public:
   show: true

@@ -1,1 +1,147 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Port-la-Nouvelle: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.7, S. 156–157
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Port-la-Nouvelle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6100, 6100.1, 6104
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub140-2025
+  claim: 'Port-la-Nouvelle: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Grau de la Vieille Nouvelle und Gruissan: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.8, S. 157
+  certainty: likely
+  sections:
+  - sec-01-02-gruissan-und-die-zwischenkueste
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Grau de la Vieille Nouvelle und Gruissan: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6106, 6106.5, 6107, 6120
+  certainty: confirmed
+  sections:
+  - sec-01-02-gruissan-und-die-zwischenkueste
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Narbonne-Plage und Valras-Plage: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.8, S. 157–158
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Narbonne-Plage und Valras-Plage: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6108, 6112, 6113, 6115, 6122, 6122.5, 6123
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Cap d''Agde und Brescou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.9, S. 158
+  certainty: likely
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Cap d''Agde und Brescou: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6124, 6128, 6132, 6136, 6140, 6144, 6148, 6152
+  certainty: confirmed
+  sections:
+  - sec-02-02-cap-dagde-und-brescou
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Sète: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.10, S. 158–161
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Sète: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6164, 6168, 6180, 6188, 6200
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Marseillan-Plage, Quilles und der Étang de Thau: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.9, S. 158; 9.10, S. 159
+  certainty: likely
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Marseillan-Plage, Quilles und der Étang de Thau: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6154, 6162, 6236, 6240, 6241, 6244, 6248
+  certainty: confirmed
+  sections:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Frontignan, Maguelone und Palavas: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.11, S. 162
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Frontignan, Maguelone und Palavas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6221, 6222, 6260, 6264, 6268, 6269, 6270
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Golfe d''Aigues-Mortes und La Grande-Motte: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.12, S. 162
+  certainty: likely
+  sections:
+  - sec-04-02-la-grande-motte
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Golfe d''Aigues-Mortes und La Grande-Motte: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6272, 6276
+  certainty: confirmed
+  sections:
+  - sec-04-02-la-grande-motte
+- id: bel-0018
+  src: src-nga-pub131-2025
+  claim: 'Le Grau-du-Roi und Port-Camargue: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.12, S. 162
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub113-2025-11
+  claim: 'Le Grau-du-Roi und Port-Camargue: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6284, 6288, 6292, 6296, 6300, 6304, 6308
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0020
+  src: src-nga-pub131-2025
+  claim: 'Pointe de l''Espiguette und die Flachküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 9.13, S. 162–163
+  certainty: likely
+  sections:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste
+- id: bel-0021
+  src: src-nga-pub113-2025-11
+  claim: 'Pointe de l''Espiguette und die Flachküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 6312, 6320
+  certainty: confirmed
+  sections:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste

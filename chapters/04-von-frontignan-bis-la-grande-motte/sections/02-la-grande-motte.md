@@ -1,27 +1,47 @@
 ---
 id: sec-04-02-la-grande-motte
 number: '4.2'
-title: La Grande-Motte
+title: Golfe d'Aigues-Mortes und La Grande-Motte
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.2 La Grande-Motte
+# 4.2 Golfe d'Aigues-Mortes und La Grande-Motte
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt La Grande-Motte.
+Der Abschnitt beschreibt den Golfe d'Aigues-Mortes mit seinen felsigen Bänken und dem unsicheren Ankergrund, den Hafen Grau de Pérols (Carnon) und den Yachthafen La Grande-Motte.
 
 ## Kurzbeschreibung
 
-La Grande-Motte.
+Golf zwischen Palavas und Pointe de l'Espiguette, Grau de Pérols mit Hochhäusern und Feuern, Kirchturm von Mauguio, La Grande-Motte mit Pyramidenbauten, felsige Bänke bis 1,5 sm vor der Nordküste, Ankern im Golf nicht sicher.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.7–9.13, gedruckte S. 156–163, PDF-S. 165–172. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.12, S. 162; Feuer Pub. 113 (Nov. 2025) Nr. 6272, 6276. Keine Freigabe.
+
 ## Manuskript
 
-La Grande-Motte ist an den pyramidenförmigen Gebäuden erkennbar und durch zwei Wellenbrecher geschützt. Westlich folgen die niedrigen Ufer um Grau de Pérols. Der Golfe d’Aigues-Mortes besitzt parallel zum Nordufer felsige Bänke und Kanten bis weit vor die Küste. Die NGA warnt vor gefährlichem Ankergrund und betrachtet das Ankern im Golf insgesamt nicht als sicher, auch wenn bei Windstille oder Nordwest außerhalb der Bänke vorübergehend gelegen werden kann.
+### Golfe d'Aigues-Mortes
+
+Der Golf reicht von Palavas-les-Flots bis zur Pointe de l'Espiguette, 9 sm ostsüdöstlich. Parallel zur Nordküste ziehen felsige Bänke und Kanten bis 1,5 sm vor die Küste in Tiefen von 14 bis 20 m; dort ist der Grund zum Ankern gefährlich. Bei Windstille oder Nordwest kann außerhalb der Bänke auf größerer Tiefe geankert werden, sicher ist das Ankern im Golf aber nicht.
+
+### Grau de Pérols
+
+Der kleine Hafen (Port de Carnon) liegt 2 sm ostnordöstlich von Palavas-les-Flots hinter Wellenbrechern, gesäumt von mehreren hohen, auffälligen Gebäuden. Zwischen beiden Orten zieht sich eine geschlossene Häuserzeile. 6 sm nordöstlich ist der Kirchturm von Mauguio von See aus zu sehen.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Südwestmole Fl(4) R 15s, Feuerhöhe 9 m, Tragweite 7 sm; Ostmole Fl G 4s.
+
+### La Grande-Motte
+
+Der Yachthafen liegt 5 sm ostnordöstlich von Grau de Pérols zwischen zwei Wellenbrechern. Die pyramidenförmigen Bauten in seiner Umgebung machen ihn unverwechselbar.
+
+#### Feuer
+
+Digue Ouest Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 7 sm (Stand 2025).
