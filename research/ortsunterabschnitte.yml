@@ -1,0 +1,114 @@
+datum: '2026-12-15'
+quellcommit: 7b31a83ae4a5d9af3731095484643e212cc2de53
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kap-spartel
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md
+  ueberschrift: Cap Spartel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-bousaboun
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md
+  ueberschrift: Ras Bousaboun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-banco-de-fenix
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md
+  ueberschrift: Banco de Fénix
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-tanger
+  abschnitt: sec-01-02-tanger-bucht-und-hafen
+  pfad: chapters/01-kap-spartel-und-tanger/sections/02-tanger-bucht-und-hafen.md
+  ueberschrift: Bucht von Tanger
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-malabata
+  abschnitt: sec-01-02-tanger-bucht-und-hafen
+  pfad: chapters/01-kap-spartel-und-tanger/sections/02-tanger-bucht-und-hafen.md
+  ueberschrift: Pointe Malabata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tanger
+  abschnitt: sec-01-03-stadthafen-und-quellenstand
+  pfad: chapters/01-kap-spartel-und-tanger/sections/03-stadthafen-und-quellenstand.md
+  ueberschrift: Tanger
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-altares-und-punta-alboassa
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/01-ueberblick.md
+  ueberschrift: Punta Altares und Punta Alboassa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-grande
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/01-ueberblick.md
+  ueberschrift: Cala Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ksar-es-seghir
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/01-ueberblick.md
+  ueberschrift: Ksar es-Seghir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tanger-med
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/02-tanger-med-und-die-oestlichen-kaps.md
+  ueberschrift: Tanger Med
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-cires
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/02-tanger-med-und-die-oestlichen-kaps.md
+  ueberschrift: Ras Cires
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-almansa
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/02-tanger-med-und-die-oestlichen-kaps.md
+  ueberschrift: Almansa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isla-perejil
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  pfad: chapters/02-tanger-med-und-ksar-es-seghir/sections/02-tanger-med-und-die-oestlichen-kaps.md
+  ueberschrift: Isla Perejil
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jebel-moussa-und-punta-benzu
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ceuta/sections/01-ueberblick.md
+  ueberschrift: Jebel Moussa und Punta Benzú
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-blanca
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ceuta/sections/01-ueberblick.md
+  ueberschrift: Punta Blanca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-ceuta
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ceuta/sections/01-ueberblick.md
+  ueberschrift: Bucht von Ceuta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-halbinsel-almina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ceuta/sections/01-ueberblick.md
+  ueberschrift: Halbinsel Almina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ceuta
+  abschnitt: sec-03-02-hafen-und-reeden
+  pfad: chapters/03-ceuta/sections/02-hafen-und-reeden.md
+  ueberschrift: Ceuta
+  ebene: 3
+  bezug: ausgearbeitet

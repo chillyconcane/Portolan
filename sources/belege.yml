@@ -1,0 +1,104 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Cap Spartel und die südliche Straße: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.14, S. 16; 1.15, S. 16; 1.16, S. 16
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub140-2025
+  claim: 'Cap Spartel und die südliche Straße: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Bucht von Tanger und Pointe Malabata: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.16, S. 16–17; 1.17, S. 18
+  certainty: likely
+  sections:
+  - sec-01-02-tanger-bucht-und-hafen
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Hafen Tanger: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.17, S. 17–18
+  certainty: likely
+  sections:
+  - sec-01-03-stadthafen-und-quellenstand
+- id: bel-0005
+  src: src-tanger-chart-west
+  claim: 'Hafen Tanger: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-stadthafen-und-quellenstand
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Ksar es-Seghir und die Zwischenküste: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.18, S. 19
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Tanger Med und die östlichen Kaps: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.19, S. 19; 1.20, S. 21–22
+  certainty: likely
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Von Jebel Moussa zur Halbinsel Almina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.21, S. 22; 1.22, S. 22
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Hafen Ceuta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 1.23, S. 22–24
+  certainty: likely
+  sections:
+  - sec-03-02-hafen-und-reeden
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Spartel und die südliche Straße: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22896
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Bucht von Tanger und Pointe Malabata: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22872
+  certainty: confirmed
+  sections:
+  - sec-01-02-tanger-bucht-und-hafen
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Hafen Tanger: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22880, 22884, 22885, 22886, 22888, 22892
+  certainty: confirmed
+  sections:
+  - sec-01-03-stadthafen-und-quellenstand
+- id: bel-0013
+  src: src-nga-pub113-2025-11
+  claim: 'Ksar es-Seghir und die Zwischenküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22868
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Tanger Med und die östlichen Kaps: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22864
+  certainty: confirmed
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Hafen Ceuta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 22840, 22844, 22848, 22852, 22856, 22858, 22860, 22862
+  certainty: confirmed
+  sections:
+  - sec-03-02-hafen-und-reeden

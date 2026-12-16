@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Straße von Gibraltar, Südseite: Kapitel 1 – Kap Spartel und Tanger; Kapitel 2 – Tanger Med und Ksar es-Seghir; Kapitel 3 – Ceuta. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Straße von Gibraltar, Südseite: Kapitel 1 – Kap Spartel und Tanger; Kapitel 2 – Tanger Med und Ksar es-Seghir; Kapitel 3 – Ceuta. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Südseite der Straße von Gibraltar von Cap Spartel über Tanger und Tanger Med bis Ceuta, mit Feuern, Reeden und Ankerplätzen.'
+  description: 'Der Band beschreibt die afrikanische Seite der Straße von Gibraltar. Er beginnt mit Cap Spartel, Ras Bousaboun und dem Banco de Fénix, folgt der Bucht von Tanger mit Pointe Malabata und Almirante Rock und beschreibt den Hafen Tanger mit Landmarken, Lotsen- und Meldepflicht, Reeden und Gefahren. Es folgen die Küste über Cala Grande nach Ksar es-Seghir, der Großhafen Tanger Med, Ras Cires, Almansa und Isla Perejil, dann Jebel Moussa, Punta Benzú, Punta Blanca, die Bucht von Ceuta mit der Halbinsel Almina und der Hafen Ceuta. Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -92,11 +92,11 @@ structure:
       path: chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md
     - id: sec-01-02-tanger-bucht-und-hafen
       public: false
-      title: 'Tanger: Bucht und Hafen'
+      title: Bucht von Tanger und Pointe Malabata
       path: chapters/01-kap-spartel-und-tanger/sections/02-tanger-bucht-und-hafen.md
     - id: sec-01-03-stadthafen-und-quellenstand
       public: false
-      title: Stadthafen und Quellenstand
+      title: Hafen Tanger
       path: chapters/01-kap-spartel-und-tanger/sections/03-stadthafen-und-quellenstand.md
   - id: ch-02-tanger-med-und-ksar-es-seghir
     public: true
@@ -120,11 +120,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Halbinsel Almina und Gefahren
+      title: Von Jebel Moussa zur Halbinsel Almina
       path: chapters/03-ceuta/sections/01-ueberblick.md
     - id: sec-03-02-hafen-und-reeden
       public: false
-      title: Hafen und Reeden
+      title: Hafen Ceuta
       path: chapters/03-ceuta/sections/02-hafen-und-reeden.md
 public:
   show: true

@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Halbinsel Almina und Gefahren | `revision` |
-| 3.2 | Hafen und Reeden | `revision` |
+| 3.1 | Von Jebel Moussa zur Halbinsel Almina | `revision` |
+| 3.2 | Hafen Ceuta | `revision` |
 
 ## Kapitelstatus
 
