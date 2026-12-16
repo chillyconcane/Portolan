@@ -1,0 +1,76 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Circeo und Terracina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.18, 13.21, 13.22, S. 306, 307, 309, PDF-S. 313, 314, 316
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Circeo und Terracina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9244, 9248, 9252
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Ponza und Palmarola: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.19, 13.20, S. 306, 307, PDF-S. 313, 314
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Ponza und Palmarola: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9216, 9220, 9224, 9228, 9232, 9236, 9240
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Ventotene und Santo Stefano: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.20, S. 307, PDF-S. 314
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Ventotene und Santo Stefano: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9320, 9324
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub140-2025
+  claim: 'Ventotene und Santo Stefano: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-amp-ventotene-2025
+  claim: 'Ventotene und Santo Stefano: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Gaeta, Formia und die große Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.22, S. 307, 308, PDF-S. 314, 315
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Gaeta, Formia und die große Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9264, 9268, 9272, 9276, 9294, 9308
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Reede von Gaeta und Schutzgebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.22, S. 308, 309, PDF-S. 315, 316
+  certainty: likely
+  sections:
+  - sec-04-02-reedeplaetze-und-schutzflaechen

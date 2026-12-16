@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt folgende Angaben: Ventotene und das östlich anschließende Santo Stefano bilden die südöstliche Inselgruppe und sind Reste eines alten Vulkankraters.
+Der Abschnitt beschreibt Ventotene und Santo Stefano mit Hafen, Feuern und den Regeln des Meeresschutzgebiets.
 
 ## Kurzbeschreibung
 
-Ventotene und das östlich anschließende Santo Stefano bilden die südöstliche Inselgruppe und sind Reste eines alten Vulkankraters.
+Reste eines alten Vulkankraters; Ventotene mit gelber Burg, kleinem Fährhafen und Feuer Porto Nicolo; Santo Stefano mit gelbem Gebäude; Erdrutsche; Meeresschutzgebiet mit Zonen A bis C und Ankerregeln; Abstand 2 sm für Schiffe über 500 BRZ.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,10 +24,18 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 398 (Zugangsverbot über 500 BRZ, Ventotene und Santo Stefano). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.20, S. 307, PDF-S. 314; Schutzgebiet Ventotene (src-amp-ventotene-2025), Stand 2025, abgerufen 04.12.2026; Pub. 140 (src-nga-pub140-2025); Feuer Pub. 113 (Nov. 2025) Nr. 9320, 9324. Keine Freigabe.
+
 ## Manuskript
 
-Ventotene und das östlich anschließende Santo Stefano bilden die südöstliche Inselgruppe und sind Reste eines alten Vulkankraters. Der kleine Fährhafen Ventotenes liegt vor dem Ort an der Nordostseite; eine auffällige gelbe Burg steht am Südende des Orts. Santo Stefano trägt ein großes gelbes Gebäude. Die NGA verzeichnet um beide Inseln Naturreservatsflächen und warnt vor möglichen Küstenabbrüchen an Ventotene. Eigene belastbare Hafentiefen nennt diese Passage nicht.
+### Ventotene
 
-Die Schutzgebietsverwaltung veröffentlicht für 2025 ein ergänzendes Reglement mit nach Aktivität und Fahrzeugklasse unterschiedenen Berechtigungen. Die amtliche Besucherinformation trennt die nicht frei zugängliche Zone A von den weiter gefassten Zonen B und C; Ankern ist dort an geeignete inerte Böden und die jeweiligen Genehmigungsregeln gebunden. Vor der Liegeplatzwahl sind Zone und Berechtigung zu prüfen.
+Ventotene (Isola Ventotene, 40°48' N, 13°26' O) steigt dicht innerhalb seines Südendes auf 139 m an. Am Südende des Ortes an der Nordostküste steht eine große, auffällige gelbe Burg. Vor dem Ort liegt ein kleiner Hafen für Fähren. Das Feuer Porto Nicolo zeigt Fl W 5s, Feuerhöhe 21 m, Tragweite 15 sm, der Kopf des Außenwellenbrechers von Cala Rossano Fl R 5s, Feuerhöhe 8 m, Tragweite 5 sm (Stand 2025). An der Küste kann es zu Erdrutschen kommen.
 
-Für Fahrzeuge über 500 BRZ ist nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) der Zugang bis 2 sm um das Schutzgebiet verboten. Sportboote unter dieser Größe betrifft das nicht; für sie gelten Zonenplan und Reglement des Schutzgebiets.
+### Santo Stefano
+
+Santo Stefano (Isola Santo Stefano, 40°47' N, 13°27' O) liegt dicht östlich von Ventotene und trägt ein auffälliges gelbes Gebäude. Beide Inseln sind Reste eines alten Vulkankraters.
+
+#### Meeresschutzgebiet
+
+Um beide Inseln liegt ein Meeresschutzgebiet. Sein ergänzendes Reglement für 2025 regelt die Berechtigungen nach Tätigkeit und Fahrzeugklasse. Zone A ist nicht frei zugänglich, die Zonen B und C weiter gefasst; geankert wird dort nur auf geeignetem, unbewachsenem Grund und nach den Genehmigungsregeln der jeweiligen Zone. Vor der Wahl eines Liegeplatzes prüft man Zone und Berechtigung. Schiffe über 500 BRZ dürfen bis 2 sm um das Schutzgebiet nicht einfahren (Stand 2026).
