@@ -13,18 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Umfang und Reihenfolge der Serie Türkische Ägäis erklären und die Grenzen zu den Nachbarbänden nennen.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Türkische Ägäisküste von Bozburun bis zum Golf von Saros in sechs Revierbänden von Süden nach Norden; griechische Inseln in Südägäis und Nordägäis, Lykien und Zypern in eigener Serie; Dardanellen und Marmarameer nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text auf die Serie mit sieben Bänden umgestellt (bisher als ein Buch mit Kapiteln beschrieben), Verweis auf Lykien berichtigt. Keine Freigabe.
 
 ## Manuskript
 
-Dieser Band führt an der türkischen Ägäisküste entlang von Süden nach Norden. Er beginnt an der Bucht von Bozburun und am Golf von Gökova, folgt der Bodrum-Halbinsel, dem Golf von Güllük und der Küste bei Didim bis zur Straße von Samos und weiter über Kuşadası, die Halbinsel Çeşme und den Golf von İzmir nach Norden. Von dort geht es über den Golf von Çandarlı, Ayvalık und den Golf von Edremit zum Kap Baba Burnu, an Bozcaada und Gökçeada vorbei bis zum Eingang der Dardanellen und in den Golf von Saros. Kapitel 1 bündelt, was für die ganze Strecke gilt; die folgenden Kapitel nehmen sich je einen Küstenabschnitt vor.
+Die Serie beschreibt die türkische Ägäisküste von Süden nach Norden. Sie beginnt an der Bucht von Bozburun und der Halbinsel Datça, folgt dem Golf von Gökova, der Bodrum-Halbinsel und dem Golf von Güllük bis zur Straße von Samos und führt weiter über Kuşadası, Sığacık und Çeşme in den Golf von İzmir. Von dort geht es über Foça, den Golf von Çandarlı und Ayvalık in den Golf von Edremit, um Kap Baba Burnu herum, an Bozcaada und Gökçeada vorbei bis zur Einfahrt der Dardanellen und in den Golf von Saros. Dieser Band fasst zusammen, was für die ganze Strecke gilt; die sechs Revierbände nehmen sich je einen Küstenabschnitt vor.
 
-Die griechischen Inseln vor der Küste, vom Dodekanes bis Lesbos und Limnos, gehören zu den Bänden Südägäis und Nordägäis. Lykien, die übrige türkische Südküste und Zypern behandelt der Band 2 dieser Reihe. Durch die Dardanellen ins Marmarameer führt keiner der Bände.
+Die griechischen Inseln vor der Küste, vom Dodekanes bis Lesbos und Limnos, stehen in den Serien „Südägäis“ und „Nordägäis“. Lykien, die übrige türkische Südküste und Zypern beschreibt die Serie „Lykien und Zypern“. Durch die Dardanellen ins Marmarameer führt keiner der Bände.

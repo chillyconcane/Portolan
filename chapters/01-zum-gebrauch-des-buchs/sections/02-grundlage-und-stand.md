@@ -13,35 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Erklären, worauf die Angaben der Serie beruhen, wie Stand und Datum gekennzeichnet sind und was das Buch nicht ersetzt.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Abgleich mit einem bis Oktober 2026 berichtigten Seehandbuch, einem Planungshandbuch von 2026 und dem Feuerverzeichnis von November 2025; veränderliche Angaben tragen „(Stand …)“; Lücken stehen als „hier noch nicht beschrieben“ im Text.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
-
-Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge auf Peters Wort übernommen): Pub. 132, 17. Aufl. 2026, und Pub. 140, 18. Aufl. 2025, als Abgleichsausgaben nachgetragen (src-nga-pub140-2025). Befunde `quellen-abgleich/q6-tae-1.md` (V5) und `q6-tae-2.md`.
+**Initialisierung 16.12.2026:** Abschnitt neu gefasst, Quellennennungen, Ausgabenliste, Bearbeitungsstand, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Grundlage: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abgleich der Sektoren 18 bis 20 im Quellenabgleich Q6 (Issue #2308, `quellen-abgleich/q6-tae-1.md`, `q6-tae-2.md`); NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (`src-nga-pub140-2025`); Feuer Pub. 113 (Nov. 2025). Ausgaben 2011 nicht mehr zitiert; „Stand 2011“-Vermerke in den Revierbänden prüft der Nachlauf, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Für die türkische Ägäisküste und die Dardanellenzufahrt ist eine jüngere Fassung von Pub. 132 verfügbar.
+Die Küsten- und Hafenbeschreibungen der Serie sind mit einem Seehandbuch abgeglichen, das bis Oktober 2026 berichtigt ist, die Sperr-, Schieß- und Landungsregeln zusätzlich mit einem Planungshandbuch von 2026 und die Feuer mit dem Feuerverzeichnis von November 2025. Beide Seehandbücher richten sich an die Berufsschifffahrt; kleine Häfen, Marinas und Ankerbuchten kommen dort selten vor. Angaben für Yachten zu Marinas, Gebühren und Formalitäten stammen aus weiteren Quellen.
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
-- NGA, Pub. 132, 17. Auflage 2026, berichtigt bis 29. Oktober 2026: für die Sektoren 18 bis 20 am 15. Dezember 2026 abgeglichen; geändert haben sich nur einzelne Angaben, etwa in Bodrum, im Golf von Güllük, in Kuşadası, İzmir und Aliağa und im Golf von Saros.
-- NGA, Pub. 140, *Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas*, 18. Auflage 2025, berichtigt bis 24. September 2026: Sperr-, Schieß- und Landungsregeln, am 15. Dezember 2026 abgeglichen.
-
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
-
-**Bisherige Textgrundlage:**
-
-Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 132 der National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, mit den Sektoren 18 (türkischer Teil), 19 und 20. Ergänzend dient die *List of Lights* Pub. 113 derselben Behörde, ebenfalls Ausgabe 2011. Beide Werke richten sich an die Berufsschifffahrt. Kleine Häfen, Marinas und Ankerbuchten kommen dort selten oder nur am Rand vor und werden aus weiteren Quellen ergänzt.
-
-Seit 2011 hat sich an der türkischen Küste viel verändert, vor allem bei Marinas, Vorschriften und Funkdiensten. Angaben, die allein auf den NGA-Unterlagen beruhen und noch nicht durch eine neuere Quelle bestätigt sind, tragen den Vermerk „Stand 2011“. Neuere Angaben aus der Nachrecherche tragen Quelle und Stand; was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Angaben, die sich ändern können, tragen ein Datum in der Form „(Stand 2026)“. Was für einen Ort noch fehlt, steht im Text als „hier noch nicht beschrieben“. Das Buch ersetzt weder amtliche Seekarten noch die Nachrichten für Seefahrer; maßgeblich sind die aktuellen Karten und Bekanntmachungen des türkischen Hydrographischen Dienstes und die Weisungen der Hafenbehörden.

@@ -13,18 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Sagen, welche amtlichen Seekarten und Yachtkarten es für das Revier gibt.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, Wetterberichte und Funk.
+Amtliche Seekarten des türkischen Hydrographischen Dienstes (SHOD), dazu Kartensätze für Yachten; Dardanellen in eigenen Seehandbüchern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen, veraltete Ankündigung von 2006 gestrichen. Aktueller Kartenkatalog des SHOD nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Die NGA-Unterlagen arbeitet mit den Seekarten der NGA und verweist für die Dardanellen auf das britische Black Sea Pilot (NP 24). Amtliche türkische Seekarten gibt der Hydrographische Dienst der Türkei heraus.
-
-Der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD) gibt neben den amtlichen Seekarten Kartensätze für Yachten heraus. 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Weitere Sätze bis Ayvalık waren angekündigt.
+Amtliche türkische Seekarten gibt der Hydrographische Dienst der türkischen Marine heraus (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD). Neben den amtlichen Seekarten gibt er Kartensätze für Yachten heraus; 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Welche Sätze heute die Ägäisküste nördlich von Bodrum abdecken, ist hier noch nicht beschrieben. Die Dardanellen selbst beschreiben eigene Seehandbücher.

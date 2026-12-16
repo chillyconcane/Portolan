@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nicht zur Navigation.
+Klarstellen, dass das Buch eine Planungshilfe ist und amtliche Unterlagen nicht ersetzt.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Planungshilfe, keine amtliche Seekarte; aktuelle Unterlagen und Bekanntmachungen an Bord; Verantwortung beim Skipper.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Keine Freigabe.
 
 ## Manuskript
 

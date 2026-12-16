@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur.'
-  description: 'Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“. Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzmir und Çandarlı, NO-Winde vor den Dardanellen, Winterwinde. Ausstrom der Dardanellen, Strom im Kanal von Bozcaada und in der Straße von Samos, Gezeit und Wasserstand, Seegang bei Meltem. IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, Wetterberichte und Funk. Einklarieren und Transitlog, Abwasser, Grenze zu den griechischen Inseln, Anlandeverbote. Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung, Umweltschutzgebiete.'
+  description_short: 'Grundlagen für die türkische Ägäis: Meltem, Land- und Seewind, Ausstrom der Dardanellen, Feuer, Karten, Funk und Wetter, Einreise, Abwasser, Grenze zu Griechenland, Sperr- und Schutzgebiete.'
+  description: 'An der türkischen Ägäisküste bestimmt im Sommer der Meltem den Tag, in den großen Golfen dazu der Seewind. Der Band erklärt Düsen und Fallböen, den Ausstrom der Dardanellen und die Ströme in der Straße von Samos, die Landfallfeuer, die Verkehrstrennung vor den Dardanellen, Seekarten, Funk und Wetterberichte, Transitlog und Abwasserpflicht, die nahe Grenze zu Griechenland, Landungsverbote auf Inseln sowie Marinesperrgebiete, Schießgebiete und Schutzgebiete. Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true
@@ -218,7 +223,7 @@ structure:
       path: chapters/06-sperr-und-schutzgebiete/sections/02-verkehrstrennung-und-grossschifffahrt.md
     - id: sec-06-03-weitere-hinweise-der-vorlage
       public: false
-      title: Weitere Hinweise der Vorlage
+      title: Leitungen, Ankerverbote und Geschwindigkeit
       path: chapters/06-sperr-und-schutzgebiete/sections/03-weitere-hinweise-der-vorlage.md
     - id: sec-06-04-schutzgebiete
       public: false

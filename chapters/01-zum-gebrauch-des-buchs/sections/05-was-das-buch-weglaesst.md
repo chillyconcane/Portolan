@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was das Buch weglässt.
+Sagen, welche Angaben das Buch bewusst nicht oder nur ausnahmsweise enthält.
 
 ## Kurzbeschreibung
 
-Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgrenzung zu den Nachbarbänden, Hinweis „nicht zur Navigation“.
+Feuer nur bei Ansteuerung und Häfen, Sektoren selten; keine Funknavigationshilfen; gut kartierte Gefahren in Buchten nicht immer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tuerkische-aegaeis-grundlagen.yml.
+**Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text an die Revierbände angepasst (dort stehen Feuer am Ort). Keine Freigabe.
 
 ## Manuskript
 
-Einzelne Leuchtfeuer, ihre Kennungen und Sektoren sind nur ausnahmsweise genannt; verbindlich ist das jeweils gültige Leuchtfeuerverzeichnis. Funknavigationshilfen fehlen ganz. Gefahren vor der Küste werden beschrieben, gut kartierte Gefahren innerhalb von Buchten nicht immer.
+Feuer stehen in den Revierbänden bei den Kaps und Häfen, die sie bezeichnen, mit Kennung, Höhe und Tragweite; Sektoren sind nur ausnahmsweise genannt. Verbindlich ist das jeweils gültige Leuchtfeuerverzeichnis. Funknavigationshilfen fehlen ganz. Gefahren vor der Küste werden beschrieben, gut kartierte Gefahren innerhalb von Buchten nicht immer.

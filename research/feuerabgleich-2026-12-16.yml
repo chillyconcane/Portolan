@@ -1,0 +1,1505 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 108
+  uebereinstimmend: 2
+  ohne_periode: 0
+  abweichend: 16
+  ohne_kennung: 0
+  anderes_feuer: 0
+  nur_name: 90
+befunde:
+- id: fa-01
+  ort: BOZCA ADA (T.) / Mermer Burnu
+  nr: '16864'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°48,0′N 26°04,9′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: BOZCA ADA (T.) / Mermer Burnu
+  nr: '16864'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°48,0′N 26°04,9′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: BOZCA ADA (T.) / Mermer Burnu
+  nr: '16864'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°48,0′N 26°04,9′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 35 m, Bauwerk 9.1 m'
+- id: fa-04
+  ort: BOZCA ADA (T.) / Mermer Burnu
+  nr: '16864'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°48,0′N 26°04,9′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-02-03-der-norden-vor-den-dardanellen
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-02-04-winter
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-05-05-anlanden-auf-inseln
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: BOZCA ADA (T.) / Bozcaada, breakwater, entrance, S. side, head
+  nr: '16868'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°50,0′N 26°04,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: BOZCA ADA (T.) / Bati Burnu
+  nr: '16870'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 39°50,2′N 25°57,8′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: BOZCA ADA (T.) / Bati Burnu
+  nr: '16870'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 39°50,2′N 25°57,8′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Besige Burnu
+  nr: '16882'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°54,9′N 26°09,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: Besige Burnu
+  nr: '16882'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°54,9′N 26°09,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: Besige Burnu
+  nr: '16882'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°54,9′N 26°09,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 25 m, Bauwerk 7.9 m'
+- id: fa-16
+  ort: Besige Burnu
+  nr: '16882'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°54,9′N 26°09,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: Besige Burnu
+  nr: '16882'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°54,9′N 26°09,0′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: Tavsan Adasi (T.)
+  nr: '16884'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°56,1′N 26°03,6′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: Tavsan Adasi (T.)
+  nr: '16884'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°56,1′N 26°03,6′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: Tavsan Adasi (T.)
+  nr: '16884'
+  abschnitt: sec-05-05-anlanden-auf-inseln
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°56,1′N 26°03,6′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-21
+  ort: IMROZ ADASI (T.) / Aydinicik Burnu
+  nr: '16940'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 40°09,7′N 26°00,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: IMROZ ADASI (T.) / Aydinicik Burnu
+  nr: '16940'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 40°09,7′N 26°00,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: IMROZ ADASI (T.) / Aydinicik Burnu
+  nr: '16940'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 40°09,7′N 26°00,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 23 m, Bauwerk 3.0 m'
+- id: fa-24
+  ort: IMROZ ADASI (T.) / Aydinicik Burnu
+  nr: '16940'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 40°09,7′N 26°00,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: IMROZ ADASI (T.) / Aydinicik Burnu
+  nr: '16940'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 40°09,7′N 26°00,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: SAROS KORFEZI / Buyuk Kemikli Burnu
+  nr: '16944'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°19,0′N 26°13,2′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 14 m, Bauwerk 7.0 m'
+- id: fa-27
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-01-04-ortsnamen
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-29
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 16 m, Bauwerk 7.9 m'
+- id: fa-31
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: Bakla Burnu, Saros Korfezi
+  nr: '16948'
+  abschnitt: sec-05-05-anlanden-auf-inseln
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°33,4′N 26°44,8′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-33
+  ort: BOGAZI) / Mehmetcik Burnu
+  nr: '16956'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 40°02,6′N 26°10,5′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: BOGAZI) / Mehmetcik Burnu
+  nr: '16956'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 40°02,6′N 26°10,5′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: BOGAZI) / Mehmetcik Burnu
+  nr: '16956'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 40°02,6′N 26°10,5′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 50 m, Bauwerk 25.0 m'
+- id: fa-36
+  ort: BOGAZI) / Mehmetcik Burnu
+  nr: '16956'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 40°02,6′N 26°10,5′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: BOGAZI) / Mehmetcik Burnu
+  nr: '16956'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W.R. 5s
+    position: 40°02,6′N 26°10,5′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 25.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: BOGAZI) / Kumkale Burnu, entrance, S. side
+  nr: '16980'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°00,5′N 26°11,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: BOGAZI) / Kumkale Burnu, entrance, S. side
+  nr: '16980'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°00,5′N 26°11,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-40
+  ort: BOGAZI) / Kumkale Burnu, entrance, S. side
+  nr: '16980'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°00,5′N 26°11,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 18
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 16 m, Bauwerk 6.1 m'
+- id: fa-41
+  ort: BOGAZI) / Kumkale Burnu, entrance, S. side
+  nr: '16980'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°00,5′N 26°11,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-42
+  ort: BOGAZI) / Kumkale Burnu, entrance, S. side
+  nr: '16980'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°00,5′N 26°11,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: BOGAZI) / Karanfil Burnu
+  nr: '16984'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 12s
+    position: 40°06,4′N 26°19,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-44
+  ort: BOGAZI) / Karanfil Burnu
+  nr: '16984'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)R. 12s
+    position: 40°06,4′N 26°19,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-45
+  ort: BOGAZI) / Karanfil Burnu
+  nr: '16984'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)R. 12s
+    position: 40°06,4′N 26°19,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 14 m, Bauwerk 13.1 m'
+- id: fa-46
+  ort: BOGAZI) / Karanfil Burnu
+  nr: '16984'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)R. 12s
+    position: 40°06,4′N 26°19,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-47
+  ort: BOGAZI) / Karanfil Burnu
+  nr: '16984'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)R. 12s
+    position: 40°06,4′N 26°19,7′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-48
+  ort: BOGAZI) / Kanlidere Burnu
+  nr: '16988'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°05,6′N 26°21,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-49
+  ort: BOGAZI) / Kanlidere Burnu
+  nr: '16988'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°05,6′N 26°21,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-50
+  ort: BOGAZI) / Kanlidere Burnu
+  nr: '16988'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°05,6′N 26°21,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 11 m, Bauwerk 10.1 m'
+- id: fa-51
+  ort: BOGAZI) / Kanlidere Burnu
+  nr: '16988'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°05,6′N 26°21,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-52
+  ort: BOGAZI) / Kanlidere Burnu
+  nr: '16988'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°05,6′N 26°21,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-53
+  ort: BOGAZI) / Kepez Burnu, jetty, head
+  nr: '16989'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°06,3′N 26°22,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-54
+  ort: BOGAZI) / Kepez Burnu, jetty, head
+  nr: '16989'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°06,3′N 26°22,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-55
+  ort: BOGAZI) / Kepez Burnu, jetty, head
+  nr: '16989'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°06,3′N 26°22,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe None m, Bauwerk 6.1 m'
+- id: fa-56
+  ort: BOGAZI) / Kepez Burnu, jetty, head
+  nr: '16989'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°06,3′N 26°22,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-57
+  ort: BOGAZI) / Kepez Burnu, jetty, head
+  nr: '16989'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(4)Y. 10s
+    position: 40°06,3′N 26°22,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-58
+  ort: BOGAZI) / Canakkale Kalesi (Cimenlik)
+  nr: '16996'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 40°08,8′N 26°23,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 2.023, 69,3 m; Liste: Feuerhöhe 16 m, Bauwerk 14.0 m'
+- id: fa-59
+  ort: BOGAZI) / Canakkale Kalesi (Cimenlik)
+  nr: '16996'
+  abschnitt: sec-05-01-einreise-in-die-tuerkei
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 40°08,8′N 26°23,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-60
+  ort: BOGAZI) / Canakkale Kalesi (Cimenlik)
+  nr: '16996'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.R.G. 5s
+    position: 40°08,8′N 26°23,9′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 14.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-61
+  ort: BOGAZI) / Nara Burnu
+  nr: '17000'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 40°11,8′N 26°24,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-62
+  ort: BOGAZI) / Nara Burnu
+  nr: '17000'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 40°11,8′N 26°24,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-63
+  ort: BOGAZI) / Nara Burnu
+  nr: '17000'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 40°11,8′N 26°24,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 12 m, Bauwerk 9.1 m'
+- id: fa-64
+  ort: BOGAZI) / Nara Burnu
+  nr: '17000'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 40°11,8′N 26°24,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-65
+  ort: BOGAZI) / Nara Burnu
+  nr: '17000'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 40°11,8′N 26°24,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-66
+  ort: BOGAZI) / Poyraz Burnu
+  nr: '17020'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 5s
+    position: 40°12,2′N 26°22,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-67
+  ort: BOGAZI) / Poyraz Burnu
+  nr: '17020'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)R. 5s
+    position: 40°12,2′N 26°22,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-68
+  ort: BOGAZI) / Poyraz Burnu
+  nr: '17020'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)R. 5s
+    position: 40°12,2′N 26°22,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-69
+  ort: BOGAZI) / Poyraz Burnu
+  nr: '17020'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)R. 5s
+    position: 40°12,2′N 26°22,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-70
+  ort: BOGAZI) / Uzun Burnu
+  nr: '17028'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°16,0′N 26°29,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-71
+  ort: BOGAZI) / Uzun Burnu
+  nr: '17028'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°16,0′N 26°29,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-72
+  ort: BOGAZI) / Uzun Burnu
+  nr: '17028'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°16,0′N 26°29,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 11 m, Bauwerk 10.1 m'
+- id: fa-73
+  ort: BOGAZI) / Uzun Burnu
+  nr: '17028'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°16,0′N 26°29,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-74
+  ort: BOGAZI) / Uzun Burnu
+  nr: '17028'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°16,0′N 26°29,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-75
+  ort: BOGAZI) / Gocuk Burnu, strait, E. side
+  nr: '17032'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°16,7′N 26°34,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-76
+  ort: BOGAZI) / Gocuk Burnu, strait, E. side
+  nr: '17032'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°16,7′N 26°34,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-77
+  ort: BOGAZI) / Gocuk Burnu, strait, E. side
+  nr: '17032'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°16,7′N 26°34,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-78
+  ort: BOGAZI) / Gocuk Burnu, strait, E. side
+  nr: '17032'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°16,7′N 26°34,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-79
+  ort: BOGAZI) / Gocuk Burnu, strait, E. side
+  nr: '17032'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°16,7′N 26°34,3′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-80
+  ort: BOGAZI) / Karakova Burnu
+  nr: '17036'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°19,2′N 26°35,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-81
+  ort: BOGAZI) / Karakova Burnu
+  nr: '17036'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°19,2′N 26°35,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-82
+  ort: BOGAZI) / Karakova Burnu
+  nr: '17036'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°19,2′N 26°35,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 11 m, Bauwerk 10.1 m'
+- id: fa-83
+  ort: BOGAZI) / Karakova Burnu
+  nr: '17036'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°19,2′N 26°35,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-84
+  ort: BOGAZI) / Karakova Burnu
+  nr: '17036'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.R. 6s
+    position: 40°19,2′N 26°35,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-85
+  ort: BOGAZI) / Galata Burnu, on shoal
+  nr: '17040'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°21,4′N 26°37,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-86
+  ort: BOGAZI) / Galata Burnu, on shoal
+  nr: '17040'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°21,4′N 26°37,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-87
+  ort: BOGAZI) / Galata Burnu, on shoal
+  nr: '17040'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°21,4′N 26°37,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-88
+  ort: BOGAZI) / Galata Burnu, on shoal
+  nr: '17040'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°21,4′N 26°37,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-89
+  ort: BOGAZI) / Galata Burnu, on shoal
+  nr: '17040'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 40°21,4′N 26°37,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-90
+  ort: BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-91
+  ort: BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-92
+  ort: BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl WR 5s
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 12 m, Bauwerk 11.0 m'
+- id: fa-93
+  ort: BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-04-02-verkehrstrennung-vor-den-dardanellen
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-94
+  ort: BOGAZI) / Cardak Burnu, on low sandy point
+  nr: '17044'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°23,1′N 26°42,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-95
+  ort: BOGAZI) / Gelibolu
+  nr: '17048'
+  abschnitt: sec-06-04-schutzgebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°24,6′N 26°40,9′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-96
+  ort: Edremit Korfezi (T.), Kara Burnu
+  nr: '19704'
+  abschnitt: sec-01-04-ortsnamen
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 39°33,5′N 26°50,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-97
+  ort: MITILINI STRAIT (T.) / Ayvalik, on Korkut Burnu
+  nr: '19792'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°18,8′N 26°37,9′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-98
+  ort: MITILINI STRAIT (T.) / Kurbaga Burnu, breakwater, head
+  nr: '19799.6'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°13,6′N 26°43,2′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-99
+  ort: Dikili, breakwater, SW arm
+  nr: '19804'
+  abschnitt: sec-05-01-einreise-in-die-tuerkei
+  liste:
+    kennung: F.R.
+    position: 39°04,3′N 26°53,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-100
+  ort: Adatepe Burnu
+  nr: '19808'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Q.(9)W.R. 15s
+    position: 39°00,9′N 26°48,0′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-101
+  ort: CANDARLI KORFEZI (T.) / Ilica Burnu
+  nr: '19822'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°49,5′N 26°53,7′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-102
+  ort: CANDARLI KORFEZI (T.) / Aliaga Limani, W. entrance point, Tasli Burnu
+  nr: '19824'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Q.G.
+    position: 38°50,1′N 26°56,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-103
+  ort: CANDARLI KORFEZI (T.) / E. entrance point, Tuzla Burnu
+  nr: '19824.1'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Q.W.
+    position: 38°49,9′N 26°58,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-104
+  ort: IZMIR KORFEZI (T.) / Aslan Burnu
+  nr: '19838'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°44,4′N 26°44,4′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-105
+  ort: IZMIR KORFEZI (T.) / Degirmen Burnu
+  nr: '19844'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°40,0′N 26°44,7′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-106
+  ort: Kumkale
+  nr: '900'
+  abschnitt: sec-03-01-der-ausstrom-der-dardanellen
+  liste:
+    kennung: '374'
+    position: 39°59,2′N 26°10,8′E
+    feuerhoehe_m: 547
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 200
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-107
+  ort: Kumkale
+  nr: '900'
+  abschnitt: sec-04-01-betonnung
+  liste:
+    kennung: '374'
+    position: 39°59,2′N 26°10,8′E
+    feuerhoehe_m: 547
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 200
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(4) W 20s
+  - Fl(3) W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 16, 32, 38, 50 m; Liste: Feuerhöhe 547 m, Bauwerk 4.9 m'
+- id: fa-108
+  ort: Kumkale
+  nr: '900'
+  abschnitt: sec-06-01-militaerische-sperr-und-warngebiete
+  liste:
+    kennung: '374'
+    position: 39°59,2′N 26°10,8′E
+    feuerhoehe_m: 547
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 200
+  text_kennung: null
+  status: nur_name
+  hinweis: null

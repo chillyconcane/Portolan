@@ -14,7 +14,7 @@ Gebiete nennen, die gesperrt oder geschützt sind oder besondere Vorsicht verlan
 |---|---|---|
 | 6.1 | Militärische Sperr- und Warngebiete | `revision` |
 | 6.2 | Verkehrstrennung und Großschifffahrt | `revision` |
-| 6.3 | Weitere Hinweise der Vorlage | `revision` |
+| 6.3 | Leitungen, Ankerverbote und Geschwindigkeit | `revision` |
 | 6.4 | Schutzgebiete | `revision` |
 
 ## Kapitelstatus
