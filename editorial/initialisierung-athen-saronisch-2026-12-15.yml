@@ -1,0 +1,55 @@
+bericht: editorial/initialisierung-athen-saronisch-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Navstathmos-Enge: höchstzulässiger Tiefgang 10,9 m mit Stand 1998, Antrags- und Nachtregeln nur aus NGA und Pub.
+    140.'
+  richtung: Beim Hafenamt Piräus oder in aktuellen Bekanntmachungen gegenprüfen und Stand setzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-liegeraeume-und-beschraenkungen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachtliegeplätze, Hafenmeister und UKW für Hydra, Poros, Ägina und Methana fehlen; Angaben aus Revierportalen widersprüchlich.
+  richtung: Amtliche Angaben der Küstenwache oder Gemeinden suchen und je Hafen ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-06-02-anavyssos-bis-faliro
+  art: aufbau
+  schweregrad: gering
+  befund: Häfen und Marinas am Küstenbogen Faliro bis Kap Kolias (Alimos, Flisvos, Zea, Mikrolimano, Voula) sind noch nicht
+    beschrieben; die Feuer stehen in Pub. 113 Nr. 15536–15586.
+  richtung: Im Nachlauf eigenen Ort oder Abschnitt vorschlagen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-epidavros-und-die-gebirgige-westkueste
+  art: aufbau
+  schweregrad: gering
+  befund: Nea Epidavros (Feuer Nr. 15296) und der Zugang zum Kanal von Korinth (Pub. 132 Abschn. 13.10) haben im Band keinen
+    Ort.
+  richtung: Zuordnung zu diesem oder einem Nachbarband klären.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-02-dokos-und-die-suedwestlichen-passagen
+  art: buchweit
+  schweregrad: gering
+  befund: 18 Orte ohne Position, u. a. Alexandos, Kap Bisti, Skindos-Bucht, Ifalos Lonev, Platia, Petrokaravo, Bourtzi, Kira,
+    Dorousa, Petronisi, Skrofes-Felsen, Arsida, Kap Kolias.
+  richtung: Positionen aus Seekarte oder Feuerliste ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Bild Piräus-Aufnahme aus der Quelle: Rechte ungeprüft.'
+  richtung: Rechte klären oder Bild ersetzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Ortsüberschrift Kap Krasopilia ist im Register dem Eintrag Akra Tourlos zugeordnet.
+  richtung: Eintrag umbenennen oder eigenen Ort für Kap Tourlos anlegen.
+  status: offen

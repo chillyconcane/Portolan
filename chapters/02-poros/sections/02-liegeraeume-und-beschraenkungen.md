@@ -12,22 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Liegeräume und Beschränkungen.
+Die Ankerplätze in Pogonos und Ormos Porou, die Stadt Poros mit Galatas sowie die Sperrgebiete der Marine beschreiben.
 
 ## Kurzbeschreibung
 
-Liegeräume und Beschränkungen.
+Pogonos Ankergrund auf 15 bis 28 m; Ormos Porou auf 27 bis 34 m Sand mit Kloster; Vidhi mit Wasserterminal; Stadtkais für Yachten bis 3,5 m Tiefgang; Marineschule mit Festmachertonnen; 50-m-Sperrstreifen und Ankerverbot am Westende des Kanals.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.27–12.29,13.1–13.15,13.17–13.29; gedruckte S.201–216, PDF-S.197–211.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 13.3–13.4, S. 205–206 (PDF-S. 200–201) stimmt; Zahlen 15–28 m, 27–34 m und 3,5 m bestätigt. 3,5 m ist der Tiefgang der Yachten an den Stadtkais, keine „damalige“ Grenze; Satz angepasst. Eingepflegt: Kloster an Ormos Porou, Vidhi mit Wasserterminal, Galatas, Marineschule mit Festmachertonnen (Abschn. 13.4, S. 206), 50-m-Sperrstreifen als Warnung (Abschn. 13.3, S. 205). Zweitquellen: amtliche Seiten der Küstenwache (hcg.gr) aus der Arbeitsumgebung nicht abrufbar (HTTP 403); OpenSeaMap über Overpass nicht erreichbar (Serverfehler). Ergänzend nur Hinweise aus Revierportalen (noonsite, ADAC Skipper-Portal): Hafenmeister am Westkai, UKW 09, widersprüchliche Rufnummern; nicht amtlich bestätigt, nicht übernommen. Abschnitt nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.3 und 13.4, S. 204–205. Hafenmeister Poros (Westkai, UKW 09) nur aus Revierportalen, nicht amtlich bestätigt, nicht aufgenommen. Keine Freigabe.
 
 ## Manuskript
 
-In Pogonos nennt die NGA guten Ankergrund auf 15–28 m. Die östliche Bucht Ormos Porou bietet guten Ankergrund auf 27–34 m Sand; an ihrem Nordostufer steht dicht landeinwärts ein auffälliges Kloster. Das Westende von Pogonos bildet die kleine, flache Bucht Vidhi mit einem Wasserterminal und schwimmender Leitung am Kopf.
+### Pogonos
 
-Die Stadt Poros (37°30'N, 23°27'E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang, gegenüber auf dem Festland liegt Galatas. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor.
+In Pogonos liegt guter Ankergrund auf 15 bis 28 m. Das Westende bildet die kleine, flache Bucht Vidhi mit einem Wasserterminal und einer schwimmenden Leitung am Kopf.
 
-**Ein 50 m breiter Uferstreifen an der Bucht Ormos Porou und an der Halbinsel ist für die Schifffahrt gesperrt; einfahren nur mit Erlaubnis der Marinebehörden. Am Westende des südlichen Kanals ist Ankern wegen Kabeln und Leitungen verboten.** Die tiefen Naturhafenflächen sind deshalb nicht überall frei nutzbar.
+### Ormos Porou
+
+Die östliche Bucht Ormos Porou bietet guten Ankergrund auf 27 bis 34 m Sand; an ihrem Nordostufer steht dicht landeinwärts ein auffälliges Kloster.
+
+### Stadt Poros
+
+Die Stadt Poros (37°30′N 23°27′E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor.
+
+**Ein 50 m breiter Uferstreifen an der Bucht Ormos Porou und an der Halbinsel ist für die Schifffahrt gesperrt; einfahren darf man nur mit Erlaubnis der Marinebehörden. Am Westende des südlichen Kanals ist Ankern wegen Kabeln und Leitungen verboten.**
+
+### Galatas
+
+Galatas liegt der Stadt Poros gegenüber auf dem Festland.
