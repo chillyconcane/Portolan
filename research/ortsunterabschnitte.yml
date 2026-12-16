@@ -1,0 +1,138 @@
+datum: '2026-12-15'
+quellcommit: 5ddea56c5c2f1e4deccf8b93ffe61a6a1221fa12
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-thermaischer-golf
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Thermaischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-dermatas
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Kap Dermatas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-platamon
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Platamon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-atherida
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Kap Atherida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-vardaris
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Kap Vardaris
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kavoura
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Kavoura
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-axios
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
+  ueberschrift: Axios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stomio
+  abschnitt: sec-01-02-flussmuendungen-und-ankerangaben
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/02-flussmuendungen-und-ankerangaben.md
+  ueberschrift: Stomio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pinios
+  abschnitt: sec-01-02-flussmuendungen-und-ankerangaben
+  pfad: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/02-flussmuendungen-und-ankerangaben.md
+  ueberschrift: Pinios
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-thessaloniki
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-thessaloniki/sections/01-ueberblick.md
+  ueberschrift: Bucht von Thessaloniki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mikro-emvolo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-thessaloniki/sections/01-ueberblick.md
+  ueberschrift: Kap Mikro Emvolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalamaria
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-thessaloniki/sections/01-ueberblick.md
+  ueberschrift: Kalamaria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thessaloniki
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-thessaloniki/sections/01-ueberblick.md
+  ueberschrift: Thessaloniki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-thessaloniki
+  abschnitt: sec-02-02-vardaris-wasserstand-und-reede
+  pfad: chapters/02-thessaloniki/sections/02-vardaris-wasserstand-und-reede.md
+  ueberschrift: Reede von Thessaloniki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kalochori
+  abschnitt: sec-02-02-vardaris-wasserstand-und-reede
+  pfad: chapters/02-thessaloniki/sections/02-vardaris-wasserstand-und-reede.md
+  ueberschrift: Kalochori
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-epanomi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
+  ueberschrift: Epanomi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tourla
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
+  ueberschrift: Tourla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-megalo-emvolo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
+  ueberschrift: Megalo Emvolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-angelohori
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
+  ueberschrift: Angelohori
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-michaniona
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
+  ueberschrift: Nea Michaniona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-potidea-kanal
+  abschnitt: sec-03-02-nea-moudania-und-potidea
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/02-nea-moudania-und-potidea.md
+  ueberschrift: Potidea-Kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nea-moudania
+  abschnitt: sec-03-02-nea-moudania-und-potidea
+  pfad: chapters/03-epanomi-bis-nea-moudania/sections/02-nea-moudania-und-potidea.md
+  ueberschrift: Nea Moudania
+  ebene: 3
+  bezug: ausgearbeitet

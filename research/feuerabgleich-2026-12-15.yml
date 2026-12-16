@@ -1,0 +1,162 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 9
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 1
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: THERMAIKOS KOLPOS / Stomion, Tsayezi, reef
+  nr: '16564'
+  abschnitt: sec-01-02-flussmuendungen-und-ankerangaben
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°52,1′N 22°44,3′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 3s
+  - Fl G 2s
+  - Fl R 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-02
+  ort: THERMAIKOS KOLPOS / Akra Epanomi
+  nr: '16568'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 18s
+    position: 40°22,6′N 22°53,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 8.8
+    tragweite_sm: 12
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-03
+  ort: THERMAIKOS KOLPOS / Akra Megalo Emvolon
+  nr: '16576'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°30,1′N 22°49,1′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: THERMAIKOS KOLPOS / Akra Megalo Emvolon
+  nr: '16576'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 40°30,1′N 22°49,1′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 10s
+  - F G
+  - Fl R 3s
+  - Fl G 3s
+  - Fl G 2s
+  - Fl R 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 31, 6 m; Liste: Feuerhöhe 31 m, Bauwerk 10.1 m'
+- id: fa-05
+  ort: THERMAIKOS KOLPOS / Nisis Axios (Kavoura)
+  nr: '16584'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 40°30,6′N 22°44,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-06
+  ort: THERMAIKOS KOLPOS / Nisis Axios (Kavoura)
+  nr: '16584'
+  abschnitt: sec-02-02-vardaris-wasserstand-und-reede
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 40°30,6′N 22°44,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,2, 0,5, 0,6 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-07
+  ort: THERMAIKOS KOLPOS / Akra Mikro Emvolon
+  nr: '16596'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 15s
+    position: 40°35,0′N 22°56,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3) G 15s
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 4s
+  - Fl G 4s
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 16, 19, 26, 8, 9 m; Liste: Feuerhöhe 16 m, Bauwerk 6.1 m'
+- id: fa-08
+  ort: THERMAIKOS KOLPOS / Akra Mikro Lighted Buoy
+  nr: '16597'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.G.
+    position: 40°35,0′N 22°55,4′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) G 15s
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 4s
+  - Fl G 4s
+  - Fl G 4s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 16, 19, 26, 8, 9 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-09
+  ort: THERMAIKOS KOLPOS / Akra Kassandra
+  nr: '16640'
+  abschnitt: sec-03-02-nea-moudania-und-potidea
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 39°58,0′N 23°23,0′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 14.3
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 18, 2,7, 35 m; Liste: Feuerhöhe 19 m, Bauwerk 14.3 m'

@@ -12,24 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Epanomi und Emvolo.
+Die Ostküste des Golfs von Epanomi über Tourla und Megalo Emvolo bis Nea Michaniona mit Landmarken, Wracks, Feuern und Schutzgebieten beschreiben.
 
 ## Kurzbeschreibung
 
-Epanomi und Emvolo.
+Sehr niedriges Kap Epanomi mit Sandzunge, 2 sm Abstand; Wracks auf 22 und 25 m; Tourla schwer auszumachen; klippiges Megalo Emvolo mit großem Feuer; Nea Michaniona mit Fischereihafen; Lagunen als Natura-2000-Gebiete.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.2–17.6; gedruckte S.257–259, PDF-S.244–246.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.4, S. 258 (PDF-S. 245) stimmt; 2 sm, 22 m und 25 m mit Ort bestätigt. Berichtigt: Tourla liegt 7,1 sm nordwestlich (nicht „nördlich“) von Epanomi; „höher liegendes Angelohori“ → Quelle: 1 sm SE, prominent. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Leuchttonne an der Sandzunge, weiße Steinhütte, Lagen der Wracks, Hütte und Radarreflektoren bei Tourla, Leuchttonne vor Megalo Emvolo, Wasserturm, Kirche von Nea Michaniona. Feuer gegen Pub. 113 (2011): Nr. 16568 Akra Epanomi Fl.(3)W. 18s, 11 m, 12 sm; Nr. 16576 Megalo Emvolon Fl.W. 10s, 31 m, 15 sm; Nr. 16580–16581.5 Nea Michaniona. Namensform: Quelle „Angelokhori“, „Nea Mikhanniona“. Zweitquellen: amtlich NECCA, Schutzgebietsverwaltung Zentralmakedonien (Abruf 05.12.2026, direkt gelesen): Natura-2000-Gebiet Lagune von Epanomi mit Küstenzone und Sandzunge Mytikas (GR1220012), Lagune von Angelohori (GR1220005, 377,2 ha). Dort heißen die Kaps Megalo Karabournou und Tuzla; die Gleichsetzung mit Megalo Emvolo und Tourla folgt der Lage und ist im Text als Namensform genannt. Ergänzend offen. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16568, 16576 und 16580, S. 257; Nr. 16580.5–16581.5, S. 258. Kennungen, Feuerhöhen und Tragweiten im Text unverändert. Bauwerk 16576 Megalo Emvolo 2011: „Round stone tower and dwelling“ → 2025: „Round tower, dwelling“ (Baustoff nicht mehr genannt); im Text „Steinturm“ zu „Turm“ berichtigt. Feuerhöhen Nea Michaniona Fischereihafen 2011: N-Mole 16580.5 9 m, S-Mole 16580.6 8 m → 2025: 8 m und 7 m; im Text ohne Höhe. Abschnitt nicht vollständig geprüft. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.4, S. 261. Feuer Pub. 113 (Nov. 2025) Nr. 16568, 16576, 16580, 16580.5, 16580.6, 16581, 16581.5. Schutzgebiete nach NECCA wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Epanomi ist eine sehr niedrige, befeuerte Spitze mit nach Südsüdwesten vorspringender Sandzunge, die eine Leuchttonne bezeichnet. Die NGA empfiehlt mindestens 2 sm Abstand. In der Nähe liegen zwei auffällige gestrandete Wracks; eine weiße Steinhütte dicht nordöstlich des Feuers soll besser zu sehen sein als das Feuergerüst selbst. 3,2 sm westnordwestlich und 5,2 sm nordwestlich von Epanomi liegen Wracks mit 22 und 25 m Wasser darüber. Tourla, 7,1 sm nordwestlich, ist eine niedrige Sandnehrung, die nur von Norden oder Süden gut auszumachen ist; 0,5 sm nordöstlich ihrer Spitze stehen eine Hütte und mehrere Radarreflektoren. Das klippige Megalo Emvolo mit seiner alten Befestigung und dem 1 sm südöstlich liegenden Angelohori hebt sich dagegen deutlich ab.
+### Epanomi
 
-Eine Leuchttonne etwa 0,8 sm südwestlich von Megalo Emvolo bezeichnet den Rand der Küstenbank. Als weitere Landmarken nennt die NGA einen Wasserturm aus schwarzem Gerüst 1,8 sm südöstlich des Kaps und in Nea Michaniona, 3 sm südöstlich, eine Kirche mit zwei roten Glockentürmen.
+Kap Epanomi ist eine sehr niedrige, befeuerte Spitze mit einer nach Südsüdwesten vorspringenden Sandzunge, die eine Leuchttonne bezeichnet. Man hält mindestens 2 sm Abstand. In der Nähe liegen zwei auffällige gestrandete Wracks; eine weiße Steinhütte dicht nordöstlich des Feuers ist besser zu sehen als das Feuergerüst selbst. Am Feuer und dicht nordöstlich davon stehen Radarreflektoren. Das Feuer zeigt Fl(3) W 18s, 11 m, 12 sm (Stand 2025). 3,2 sm westnordwestlich und 5,2 sm nordwestlich des Kaps liegen Wracks mit 22 und 25 m Wasser darüber.
 
-Südwestlich des Orts Epanomi stehen die Lagune von Epanomi, ein rund 6,5 km langer Küstenstreifen und die Sandzunge Mytikas als Natura-2000-Gebiet unter Schutz. Auch die 377 ha große Lagune von Angelohori auf der Landseite der Kaps Megalo Karabournou und Tuzla, nördlich von Epanomi, ist Schutzgebiet.
+Südwestlich des Orts Epanomi stehen die Lagune von Epanomi, ein rund 6,5 km langer Küstenstreifen und die Sandzunge Mytikas als Natura-2000-Gebiet unter Schutz.
 
-Die Feuerliste (Ausgabe 2025) führt Epanomi mit Fl.(3)W. 18s, 11 m und 12 sm, Megalo Emvolo mit Fl.W. 10s, 31 m und 15 sm auf einem runden Turm mit Wohnhaus, dazu in Nea Michaniona ein Feuer am Pierkopf (F.G.) und die Molen- und Wellenbrecherköpfe des Fischereihafens.
+### Tourla
+
+Tourla, 7,1 sm nordwestlich von Kap Epanomi, ist eine niedrige Sandnehrung, die nur von Norden oder Süden gut auszumachen ist; 0,5 sm nordöstlich ihrer Spitze stehen eine Hütte und mehrere Radarreflektoren. Auf der Karte des Schutzgebiets heißt das Kap Tuzla.
+
+### Megalo Emvolo
+
+Das klippige Megalo Emvolo (auch Megalo Karabournou) mit seiner alten Befestigung hebt sich deutlich ab. Das Feuer steht auf einem runden Turm mit Wohnhaus und zeigt Fl W 10s, 31 m, 15 sm (Stand 2025). Eine Leuchttonne etwa 0,8 sm südwestlich des Kaps bezeichnet den Rand der Küstenbank. 1,8 sm südöstlich steht ein Wasserturm aus schwarzem Gerüst.
+
+### Angelohori
+
+Angelohori liegt 1 sm südöstlich von Megalo Emvolo und ist von See aus gut zu sehen. Die 377 ha große Lagune von Angelohori auf der Landseite der Kaps ist Natura-2000-Gebiet.
+
+### Nea Michaniona
+
+Nea Michaniona, 3 sm südöstlich von Megalo Emvolo, ist an einer Kirche mit zwei roten Glockentürmen zu erkennen. Am Pierkopf steht ein Feuer mit F G, 6 m, 3 sm (Stand 2025). Der Fischereihafen zeigt an den Molenköpfen Fl R 3s und Fl G 3s, an den Wellenbrecherköpfen Fl G 2s und Fl R 2s, jeweils 3 sm (Stand 2025). Tiefen und Liegeplätze für Yachten sind hier noch nicht beschrieben.

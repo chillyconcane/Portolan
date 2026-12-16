@@ -1,12 +1,80 @@
 belege:
 - id: bel-grafik-20261211-port-of-thessaloniki-aufnahme-aus-der-qu
   src: src-nga-pub132-2020-stand2024
-  claim: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe
-    Auflösung begrenzt Druckgröße. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch
-    nicht bestätigt.
-  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 246 / Druck-S. 259; Original research/graphics/thermaischer-golf/FOTO-port-of-thessaloniki-sec-02-01-ueberblick-pub132-pdf246.jpeg;
-    SHA256 eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca88
+  claim: Schmales, sichtbar älteres und kontrastarmes Hochformat-Luftfoto der Hafenfinger von Thessaloniki; geringe Auflösung begrenzt Druckgröße. Quellenherkunft belegt; individuelle Bildrechte und heutiger Zustand dadurch nicht bestätigt.
+  locator: NGA Pub. 132, 16. Auflage 2020, Stand 06.04.2024, PDF-S. 246 / Druck-S. 259; Original research/graphics/thermaischer-golf/FOTO-port-of-thessaloniki-sec-02-01-ueberblick-pub132-pdf246.jpeg; SHA256 eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca88
   certainty: confirmed
   sections:
   - sec-02-01-ueberblick
   use: image
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Platamonas bis Axios: flache Küstensäume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16560, 16572, 16584
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Platamonas bis Axios: flache Küstensäume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Flussmündungen und Ankerangaben: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16564, 16565, 16565.5
+  certainty: confirmed
+  sections:
+  - sec-01-02-flussmuendungen-und-ankerangaben
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Flussmündungen und Ankerangaben: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-flussmuendungen-und-ankerangaben
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Thessaloniki: Zufahrt und Stadtbild: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16588, 16596, 16600, 16604, 16608, 16612, 16620, 16624, 16628, 16636
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Thessaloniki: Zufahrt und Stadtbild: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Vardaris, Wasserstand und Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16616
+  certainty: confirmed
+  sections:
+  - sec-02-02-vardaris-wasserstand-und-reede
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Vardaris, Wasserstand und Reede: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-vardaris-wasserstand-und-reede
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Epanomi und Emvolo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16568, 16576, 16580, 16580.5, 16580.6, 16581, 16581.5
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Epanomi und Emvolo: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Nea Moudania und Potidea: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-nea-moudania-und-potidea
