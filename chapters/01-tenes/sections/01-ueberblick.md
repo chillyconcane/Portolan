@@ -1,27 +1,79 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Ténès und der abgesetzte Wellenbrecher
+title: Von Cap Ivi bis Ténès
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.1 Ténès und der abgesetzte Wellenbrecher
+# 1.1 Von Cap Ivi bis Ténès
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Ténès und der abgesetzte Wellenbrecher.
+Der Abschnitt beschreibt die Küste von Cap Ivi über Cap Kramis, Pointe Colombi und Cap Kalah bis Ténès sowie den Hafen Ténès mit Einfahrten, Tiefen, Landmarken, Lotsen, Reede, Wracks und Feuern.
 
 ## Kurzbeschreibung
 
-Ténès und der abgesetzte Wellenbrecher.
+Cap Ivi mit Feuer, Djebel Korima, Kef el Asfer als niedrige Gefahrenstelle, Oued Kaddous, Oued Khamis, Cap Kramis, Pointe Colombi und Île Colombi, El Mersa, Cap Kalah und Baie de Mainis, Ténès mit abgesetztem Wellenbrecher, Westeinfahrt, Getreidesilo, Lotsen- und Schlepperpflicht, Sommer- und Winterreede, Wracks, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.17, S. 116–117; 6.18, S. 117; Feuer Pub. 113 (Nov. 2025) Nr. 22492 bis 22520. Keine Freigabe.
+
 ## Manuskript
 
-Ténès besitzt einen abgesetzten Schutzdamm und kann von beiden Enden angelaufen werden. Die NGA bevorzugt die westliche Einfahrt; die östliche eignet sich nur für kleine Fahrzeuge. Sie nennt 6 bis 7 m an den Kais und schwierige Manövrierverhältnisse für größere Schiffe. Stadt und auffälliger Getreidesilo bestimmen das Ansteuerungsbild. Wracks liegen nahe der Hafenzufahrt. Die heutige Einlaufweisung hat Vorrang vor den datierten Tiefgangs- und Lotsenangaben.
+### Cap Ivi
+
+Cap Ivi (Ras Ouillis) ist selbst keine auffällige Landmarke, hat aber Berge im Hintergrund. Von Südwest und Nordost erscheint es als 20 m hohes, steil ins Meer abfallendes Plateau. Dicht westlich steht auf einer großen weißen Sanddüne ein 31 m hoher Fleck dunkler Vegetation. Der 294 m hohe Djebel Korima, 1,5 sm südöstlich, trägt einen markanten rötlichen Wachturm; an seinem Nordosthang liegt ein Dorf.
+
+Feuer (Stand 2025): Cap Ivi Fl W 5s, Feuerhöhe 118 m, Tragweite 31 sm, gelber achteckiger Turm auf rotem Gebäude, sichtbar 064°–244°.
+
+### Kef el Asfer bis Cap Kramis
+
+Kef el Asfer, 7 sm nordöstlich von Cap Ivi, ist eine niedrige, gefährliche Spitze. Bei schlechtem Wetter können die weiter landeinwärts liegenden Hügel dahinter über ihre Entfernung täuschen.
+
+Die Mündung des Oued Kaddous, 13,5 sm nordöstlich von Kef el Asfer, ist von Norden leicht zu erkennen; an ihrer Ostseite steht ein 119 m hoher Kegelberg mit einem Gebäude. Der Oued Khamis, 3 sm weiter nordöstlich, ist nach Westen offen und von West und Nordwest an mehreren großen gelben Sanddünen zu erkennen.
+
+Cap Kramis, 1 sm nordöstlich des Oued Khamis, fällt mit steilen Kliffs ab, die in der Abendsonne rot erscheinen. Djebel Srim (778 m), Djebel Tachta (787 m) und Djebel Hallouda (821 m) stehen 6 bis 9 sm südöstlich des Kaps; zwischen Westnordwest und Nordnordwest gesehen wirken sie wie eine sattelförmige Gruppe.
+
+### Pointe Colombi
+
+Pointe Colombi liegt 15 sm nordöstlich von Cap Kramis. Die 29 m hohe Île Colombi (Îlot Nadji) liegt etwa 0,3 sm vor der Küste, 1 sm westsüdwestlich der Spitze, und ist mit einer Feuerbake bezeichnet.
+
+Feuer (alle Stand 2025): Pointe Colombi Fl(3) W 15s, Feuerhöhe 60 m, Tragweite 26 sm, gelber quadratischer Turm auf rotem Gebäude; Île Colombi Oc(2) G 6s, Feuerhöhe 29 m, Tragweite 5 sm.
+
+### Pointe Rouge und Cap Kalah
+
+Pointe Rouge liegt 8 sm ostnordöstlich von Pointe Colombi. In der Bucht El Mersa dicht östlich der Spitze können kleine Fahrzeuge mit Ortskenntnis ankern. Vor Cap Kalah, 4 sm ostnordöstlich von Pointe Rouge, liegt ein 6 m hoher Felsen. Die Baie de Mainis, 2 sm östlich des Kaps, ist ein weiterer Ankerplatz für kleine Fahrzeuge mit Ortskenntnis. Der 748 m hohe Jebel Bou Mecaoud, 3 sm südsüdwestlich des Kaps, ist markant.
+
+### Ténès
+
+Ténès, 6 sm ostnordöstlich von Cap Kalah, ist ein kleiner Handelshafen für Container, Stückgut, Schütt- und Flüssiggut und wird von einem abgesetzten Wellenbrecher geschützt.
+
+#### Einfahrten und Tiefen
+
+Der Hafen ist von beiden Enden des Wellenbrechers zugänglich. Die Westeinfahrt ist vorzuziehen, die Osteinfahrt eignet sich nur für kleine Fahrzeuge. An insgesamt 420 m Kai sind 6 bis 7 m Wassertiefe; Schiffe bis 120 m Länge und 6,4 m Tiefgang können einlaufen. Für große Schiffe ist das Manövrieren schwierig.
+
+#### Landmarken
+
+Auf der Südwestmole steht ein auffälliges, 47 m hohes Getreidesilo. Die Stadt liegt 1 sm südwestlich des Hafens und ist gut zu sehen.
+
+#### Lotsen
+
+Für Schiffe über 100 NRZ besteht Lotsenpflicht, über 500 BRZ Schlepperpflicht. Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar; ein privater Lotse soll verfügbar sein. Ortskenntnis wird empfohlen.
+
+#### Reede
+
+Im Sommer liegt ein Ankerplatz auf 14 bis 16 m über gut haltendem Sand etwa 0,6 sm nördlich bis nordnordwestlich der Stadt. Im Winter ankert man wegen der Westwinde weiter nordwestlich. Die Reede ist gegen Wind aus West bis Nord offen, die See bricht dann in großem Abstand vor der Küste.
+
+#### Wracks
+
+Ein Wrack liegt etwa auf 36°31'33"N, 1°18'51"E, ein gestrandetes Wrack etwa auf 36°31'34"N, 1°18'55"E.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q W, Feuerhöhe 10 m, Tragweite 10 sm; Ostkopf Iso G 4s, Feuerhöhe 10 m, Tragweite 6 sm; Mole, Nordostkopf Oc(2) R 6s, Feuerhöhe 10 m, Tragweite 8 sm; Mole, Nordwestkopf Oc(2) G 6s, Feuerhöhe 10 m, Tragweite 7 sm; Richtfeuer Dir F WG, Tragweite 8 sm, Steinhütte, weißer Sektor 1°.

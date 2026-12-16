@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Cherchell und seine exponierte Reede | `revision` |
-| 2.2 | Chenoua und Tipasa | `revision` |
+| 2.1 | Cherchell | `revision` |
+| 2.2 | Chenoua, Tipasa und Bou Haroun | `revision` |
 
 ## Kapitelstatus
 
