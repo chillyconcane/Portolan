@@ -1,0 +1,126 @@
+datum: '2026-12-16'
+quellcommit: f19b57b49072a52ffbf11d774f06f444180a0b68
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-gozo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gozo-und-comino/sections/01-ueberblick.md
+  ueberschrift: Gozo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mgarr
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gozo-und-comino/sections/01-ueberblick.md
+  ueberschrift: Mgarr
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-comino
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-gozo-und-comino/sections/01-ueberblick.md
+  ueberschrift: Comino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-valletta
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-valletta-und-grand-harbour/sections/01-ueberblick.md
+  ueberschrift: Valletta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-grand-harbour
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-valletta-und-grand-harbour/sections/01-ueberblick.md
+  ueberschrift: Grand Harbour
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsamxett
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marsamxett-und-msida/sections/01-ueberblick.md
+  ueberschrift: Marsamxett
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sliema
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marsamxett-und-msida/sections/01-ueberblick.md
+  ueberschrift: Sliema
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-msida
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-marsamxett-und-msida/sections/01-ueberblick.md
+  ueberschrift: Msida
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cirkewwa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
+  ueberschrift: Cirkewwa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mellieha
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
+  ueberschrift: Mellieha
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-st-pauls-bay
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
+  ueberschrift: St Paul's Bay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salina-bay
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
+  ueberschrift: Salina Bay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-st-george-s-bay
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
+  ueberschrift: St George's Bay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ponta-taz-zonqor
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Ponta taz-Zonqor
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hurd-bank
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Hurd Bank
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-delimara
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Delimara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marsaxlokk
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Marsaxlokk
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-wied-iz-zurrieq
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Wied iz-Zurrieq
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-filfla
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Filfla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ghajn-tuffieha
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
+  ueberschrift: Ghajn Tuffieha
+  ebene: 3
+  bezug: ausgearbeitet

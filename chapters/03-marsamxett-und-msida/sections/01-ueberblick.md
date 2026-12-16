@@ -12,16 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Marsamxett und Msida.
+Marsamxett mit Sliema, Lazaretto, Msida und Pietà als Yachthafen beschreiben.
 
 ## Kurzbeschreibung
 
-Marsamxett und Msida.
+Nördlicher Hafen zwischen Tigné Point und St Elmo Point; Creeks mit großer Yachtanlage, Quarantäneankerplatz und Marineliegeplätzen; wenig Handel; Tiefen des Grand Harbour nicht übertragbar; Liegeplätze und Pontons nach aktuellem Stand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 349–350, 355–359; PDF-Seiten 355–356, 361–365.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.13, S. 368–369 (Marsamxett, Creeks, Quarantäneankerplatz, Marine, Yachthafen, Ölversorgungsbasis, blaue Flagge, Kabel). Örtliche Bekanntmachungen Transport Malta (`src-tm-notices-2026`) zu Pontonverlegungen, einzeln nicht ausgewertet, Befund. Liegeplätze, Tiefen und Betreiber der Marinas nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Marsamxett liegt nördlich der Valletta-Halbinsel und wird zwischen Tigné und St Elmo erreicht. Sliema, Lazaretto, Msida und Pietà bilden seine Verzweigungen. Die NGA beschreibt eine große Yachtanlage neben begrenzten Marine- und Reparaturnutzungen, aber nur geringe allgemeine Handelsaktivität. Die Tiefenangaben des Grand Harbour sind deshalb nicht auf die inneren Marinafinger von Msida übertragbar. Kabel, Festmachebereiche und örtliche Hafenverbote bestimmen die tatsächlich nutzbaren Flächen. Weil Transport Malta fortlaufend Pontonverlegungen und andere Korrekturen veröffentlicht, benötigen Liegeplatzzuweisung und Einlaufplan einen aktuellen Stand.
+### Marsamxett
+
+Marsamxett, der nördliche Hafen von Valletta, wird zwischen Tigné Point und St Elmo Point angelaufen und verzweigt sich in Sliema Creek, Lazaretto Creek, Msida Creek und Pietà Creek. Der Hafen dient als Quarantäneankerplatz und als Liegeplatz für Marinefahrzeuge, deren Anlagen vor allem der Reparatur kleiner Fahrzeuge dienen. Kailiegeplätze sind knapp, Handel gibt es kaum; außer einer großen Yachtanlage liegt hier eine Versorgungsbasis für die Ölindustrie. Die Tiefen der Hafeneinfahrt gelten nicht für die inneren Creeks. Kabel, Muringfelder und örtliche Verbote bestimmen, welche Flächen tatsächlich nutzbar sind. Die Signale am Grand Harbour, vor allem die blaue Flagge gegen das Auslaufen kleiner Fahrzeuge, gelten auch für Marsamxett.
+
+### Sliema
+
+Sliema Creek öffnet sich an der Nordwestseite von Marsamxett hinter Tigné Point, gegenüber der Altstadt von Valletta; Lazaretto Creek folgt weiter innen an der Insel Manoel. Liegeplätze und Tiefen in beiden Creeks sind hier noch nicht beschrieben.
+
+### Msida
+
+Msida Creek und Pietà Creek bilden den inneren Teil von Marsamxett; hier liegt die große Yachtanlage des Hafens. Transport Malta verlegt dort laufend Pontons und gibt Änderungen bekannt; Liegeplatzzuweisung und Einlaufplan sind deshalb vor dem Anlaufen nach aktuellem Stand zu klären (Stand 2026). Betreiber, Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben.
