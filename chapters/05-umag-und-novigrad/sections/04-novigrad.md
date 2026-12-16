@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Recherche-Sprache aus dem Lesetext genommen und Marina-Angaben entdoppelt (b-002, b-003); Belegstand: 365/50 Plätze und UKW 17 beim Betreiber Marina 21 bestätigt (abgerufen 07.12.2026), die etwa 4 m nur aus Hafenführern. Einfahrt ohne Leitlinie als offene Voraussetzung (b-007). Wellenbrecherfeuer nach Pub. 113 (Nov. 2025) Nr. 11892 als L.Fl (lang), bisher Fl; dazu Nr. 11896, 11900.
 
+**Nachlauf 16.12.2026 (INITIAL #1305, Teilaufträge N3, N3b):** Marina Nautica, Tiefe: Betreiberseite weiter nicht belegt (marinanovigrad.com und nautica-novigrad.com nicht ladbar, nautica.hr falsche Firma). Dritte nennen größten Tiefgang 4 m (ADAC, Portbooker, CruisersWiki), eine Quelle 5 m (unbestätigt), PredictWind „3 m+ bei MLW“; Plätze 225 (ältere Angaben) gegen 365 Wasser- und 50 Landplätze, die der Betreiber Marina 21 bestätigt. Betreiber laut Suche: Nautica Hotels & Resorts, UKW 17. Text bezeichnet die 4 m als Höchsttiefgang aus Drittquellen.
+
 ## Manuskript
 
 ### Luka Novigrad
@@ -43,7 +45,7 @@ Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der 
 
 ### Marina Nautica
 
-Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben (so nur Hafenführer; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze). Die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
+Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Hafenführer und Buchungsportale nennen für die Marina einen größten Tiefgang von etwa 4 m. Das ist eine Angabe Dritter und keine des Betreibers, und sie sagt nichts über die Wassertiefe an den einzelnen Liegeplätzen; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze. Die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
 
 ### Luka Novigrad – Feuer
 

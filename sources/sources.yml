@@ -561,3 +561,24 @@ references:
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
     attribution: Narodne novine 1/2023
     version_date: '2023-01-02'
+- id: src-si-uredba-secoveljske-soline
+  type: legislation
+  title: Uredba o krajinskem parku Sečoveljske soline
+  author:
+  - literal: Vlada Republike Slovenije
+  issued:
+    date-parts:
+    - - 2001
+  container-title: Uradni list RS 29/2001, 46/14 - ZON-C, 48/18
+  URL: https://www.tax-fin-lex.si/dokument/podrobnosti/1ff4255f-c589-4265-85bc-af8ab4a4c7f2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 10
+  note: 'Art. 4 (1) Nr. 13 im Wortlaut gelesen: im ersten Schutzgebiet Fahren, Anhalten und Ankern jedes Fahrzeugs oder Schiffs verboten. Art. 5 und 6 nicht lesbar (Bezahlschranke), Zonenkarte nicht gelesen. Genutzt in 4.1 (Nachlauf 16.12.2026, #1305).'
+  gw:
+    kind: norm
+    license: Amtliches Werk; Rechtsvorschriften sind nach slowenischem Urheberrecht nicht geschützt
+    attribution: Uradni list RS 29/2001
+    version_date: '2018-07-14'
