@@ -1,47 +1,60 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-al-buwairat
-  name: "Al-Buwairat"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-  - sec-01-02-al-buwairat-und-sirte
-- id: pl-sirte
-  name: "Sirte"
-  kind: "Ort"
+  name: Bu'ayrat al Hasun
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-al-buwairat-und-sirte
   position:
-    lat: 31.2060
+    lat: 31.4
+    lon: 15.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.16, S. 11, PDF-S. 22: 31°24''N., 15°44''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sirte
+  name: Sirte
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-al-buwairat-und-sirte
+  position:
+    lat: 31.206
     lon: 16.5836
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-grosser-golf
-  name: "Großer Golf"
-  kind: "Ort"
+  name: Große Syrte
+  kind: Bucht
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 32.0
+    lon: 18.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.14, S. 9, PDF-S. 20: 32°00''N., 18°00''E. Punktzweck: Übersichtspunkt (Golf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-ras-as-sultan
-  name: "Ras as Sultan"
-  kind: "Ort"
+  name: Ras as Sultan
+  kind: Kap
   sections:
   - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
-- id: pl-laenderhinweis-vom-04-12-2026
-  name: "Länderhinweis vom 04.12.2026"
-  kind: "Ort"
-  sections:
-  - sec-01-04-laenderhinweis-vom-04-12-2026
-- id: pl-oelhaefen-der-syrte
-  name: "Ölhäfen der Syrte"
-  kind: "Ort"
-  sections:
-  - sec-02-01-ueberblick
+  position:
+    lat: 31.06667
+    lon: 17.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.16, S. 11, PDF-S. 22: 31°04''N., 17°24''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
 - id: pl-es-sider
-  name: "Es Sider"
-  kind: "Ort"
+  name: Es Sider
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -50,10 +63,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ras-lanuf
-  name: "Ras Lanuf"
-  kind: "Ort"
+  name: Ras Lanuf
+  kind: Ort
   sections:
   - sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
   position:
@@ -62,15 +75,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-betreiberbeschreibung-ras-lanuf
-  name: "Betreiberbeschreibung Ras Lanuf"
-  kind: "Ort"
-  sections:
-  - sec-02-03-betreiberbeschreibung-ras-lanuf
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-brega
-  name: "Brega"
-  kind: "Ort"
+  name: Brega
+  kind: Ort
   sections:
   - sec-02-04-brega-und-die-flache-innere-golfkueste
   position:
@@ -79,16 +87,157 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-zueitina
-  name: "Zueitina"
-  kind: "Ort"
+  name: Terminal Zueitina
+  kind: Terminal
   sections:
   - sec-02-05-zueitina-und-die-ostseite
   position:
-    lat: 30.9523
-    lon: 20.1179
-    accuracy: 500
-    accuracy_unit: m
+    lat: 30.89833
+    lon: 20.06833
+    accuracy: 0.1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub113-2025-11 Nr. 21546: 30°53.9''N, 20°04.1''E. Punktzweck: Feuer Pierkopf Bootshafen; kein Einfahrts-/Ankerwegpunkt.
+      Gesetzt bei der Initialisierung am 2026-12-16.'
+- id: pl-kraftwerk-al-khalij
+  name: Kraftwerk Al Khalij
+  kind: Ort
+  sections:
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  position:
+    lat: 31.24056
+    lon: 16.35389
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.16, S. 11, PDF-S. 22: 31°14''26''''N, 16°21''14''''E. Punktzweck: Tankerboje
+      des Kraftwerks; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-jabal-al-mudawwar
+  name: Jabal al Mudawwar
+  kind: Berg
+  sections:
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  position:
+    lat: 30.83333
+    lon: 17.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.16, S. 11, PDF-S. 22: 30°50''N., 17°43''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-uwayja
+  name: Ras al'Uwayja
+  kind: Kap
+  sections:
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  position:
+    lat: 30.91667
+    lon: 17.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.16, S. 11, PDF-S. 22: 30°55''N., 17°52''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kueste-der-grossen-syrte
+  name: Küste der Großen Syrte
+  kind: Seegebiet
+  sections:
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+- id: pl-offshore-terminal-ras-lanuf
+  name: Offshore-Terminal Ras Lanuf
+  kind: Terminal
+  sections:
+  - sec-02-03-betreiberbeschreibung-ras-lanuf
+  position:
+    lat: 30.555
+    lon: 18.60333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.18, S. 13, PDF-S. 24: 30°33.3''N., 18°36.2''E. Punktzweck: Lotsenposition
+      (Mooring Master) dicht NW der Liegeplätze; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ras-al-ali
+  name: Ras al Ali
+  kind: Kap
+  sections:
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  position:
+    lat: 30.38333
+    lon: 18.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.19, S. 14, PDF-S. 25: 30°23''N., 18°48''E. Punktzweck: Übersichtspunkt
+      (Kap); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-al-uqaylah
+  name: Al Uqaylah
+  kind: Ort
+  sections:
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  position:
+    lat: 30.26667
+    lon: 19.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.19, S. 14, PDF-S. 25: 30°16''N., 19°12''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-jazirat-bu-shu-ayfah
+  name: Jazirat Bu Shu'ayfah
+  kind: Felsen
+  sections:
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+- id: pl-khashm-aritu
+  name: Khashm Aritu
+  kind: Kap
+  sections:
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  position:
+    lat: 30.43333
+    lon: 19.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.19, S. 14, PDF-S. 25: 30°26''N., 19°38''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-jabal-lamaresc
+  name: Jabal Lamaresc
+  kind: Berg
+  sections:
+  - sec-02-05-zueitina-und-die-ostseite
+  position:
+    lat: 30.58333
+    lon: 19.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.21, S. 16, PDF-S. 27: 30°35''N., 19°51''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-tre-scogli
+  name: Tre Scogli
+  kind: Felsen
+  sections:
+  - sec-02-05-zueitina-und-die-ostseite
+  position:
+    lat: 30.9
+    lon: 20.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.21, S. 16, PDF-S. 27: 30°54''N., 20°03''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ez-zueitina
+  name: Ez Zueitina
+  kind: Ort
+  sections:
+  - sec-02-05-zueitina-und-die-ostseite
+  position:
+    lat: 30.95
+    lon: 20.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 1.21, S. 16, PDF-S. 27: 30°57''N., 20°07''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'

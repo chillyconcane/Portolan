@@ -88,11 +88,11 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Großer Golf und Witterung
+      title: 'Große Syrte: Wind und Strom'
       path: chapters/01-al-buwairat-und-sirte/sections/01-ueberblick.md
     - id: sec-01-02-al-buwairat-und-sirte
       public: false
-      title: Al-Buwairat und Sirte
+      title: 'Bu''ayrat al Hasun und Sirte'
       path: chapters/01-al-buwairat-und-sirte/sections/02-al-buwairat-und-sirte.md
     - id: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
       public: false
@@ -100,7 +100,7 @@ structure:
       path: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
     - id: sec-01-04-laenderhinweis-vom-04-12-2026
       public: false
-      title: Länderhinweis vom 04.12.2026
+      title: Sicherheitslage an der Syrte
       path: chapters/01-al-buwairat-und-sirte/sections/04-laenderhinweis-vom-04-12-2026.md
   - id: ch-02-die-oelhaefen-der-syrte
     public: true
@@ -118,15 +118,15 @@ structure:
       path: chapters/02-die-oelhaefen-der-syrte/sections/02-ras-lanuf-hafen-und-aussenliegeplaetze.md
     - id: sec-02-03-betreiberbeschreibung-ras-lanuf
       public: false
-      title: Betreiberbeschreibung Ras Lanuf
+      title: Ras Lanuf nach Betreiberangaben
       path: chapters/02-die-oelhaefen-der-syrte/sections/03-betreiberbeschreibung-ras-lanuf.md
     - id: sec-02-04-brega-und-die-flache-innere-golfkueste
       public: false
-      title: Brega und die flache innere Golfküste
+      title: Von Ras al Ali bis Brega
       path: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
     - id: sec-02-05-zueitina-und-die-ostseite
       public: false
-      title: Zueitina und die Ostseite
+      title: Von Jabal Lamaresc bis Zueitina
       path: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
 public:
   show: true
