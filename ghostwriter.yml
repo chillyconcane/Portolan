@@ -112,7 +112,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Pozzuoli und der innere Golf
+      title: Golf von Pozzuoli, Pozzuoli und Bagnoli
       path: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
     - id: sec-03-02-baia-und-unterwasserparks
       public: false
@@ -126,7 +126,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: 'Neapel: großer Hafen mit dichtem Fährverkehr'
+      title: Neapel
       path: chapters/04-neapel/sections/01-ueberblick.md
   - id: ch-05-castellammare-di-stabia-und-sorrent
     public: true
@@ -136,11 +136,11 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Castellammare di Stabia
+      title: Torre Annunziata und Castellammare di Stabia
       path: chapters/05-castellammare-di-stabia-und-sorrent/sections/01-ueberblick.md
     - id: sec-05-02-sorrent-und-seine-offene-reede
       public: false
-      title: Sorrent und seine offene Reede
+      title: Sorrent und die Halbinsel bis Punta Campanella
       path: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
   - id: ch-06-capri
     public: true

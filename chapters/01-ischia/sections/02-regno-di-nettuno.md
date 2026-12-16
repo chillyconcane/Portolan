@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt behandelt folgende Angaben: Ischia, Procida und Vivara liegen im zonierten Meeresschutzgebiet Regno di Nettuno.
+Der Abschnitt beschreibt das Meeresschutzgebiet Regno di Nettuno um Ischia, Procida und Vivara und die Beschränkungen, die es für Fahrzeuge mit sich bringt.
 
 ## Kurzbeschreibung
 
-Ischia, Procida und Vivara liegen im zonierten Meeresschutzgebiet Regno di Nettuno.
+Zoniertes Meeresschutzgebiet um Ischia, Procida und Vivara mit eigenen Regeln je Zone; Anker- und Fischereiberechtigungen über die Verwaltung; Zugangsverbot innerhalb 2 sm für Fahrzeuge über 500 BRZ.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,11 +24,15 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 398 (Zugangsverbot über 500 BRZ, Regno di Nettuno (Ischia, Procida, Vivara)). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Inhalt erhalten. Belege: Pub. 131 (2025) Abschn. 13.24, 13.25, S. 309, 310, PDF-S. 316, 317; Verfahren für Anker- und Fischereiberechtigungen nach src-amp-nettuno-servizi (Recherche 04.12.2026); 2-sm-Zugangsverbot nach src-nga-pub140-2025. Keine Freigabe.
+
 ## Manuskript
 
-Ischia, Procida und Vivara liegen im zonierten Meeresschutzgebiet Regno di Nettuno. Die Verwaltung bietet ein eigenes Verfahren für Anker- und Fischereiberechtigungen an. Hydrographisch geeigneter Grund bedeutet deshalb keine automatische Ankererlaubnis; die zugehörige Zone und Fahrzeugkategorie sind entscheidend. Recherche: 04.12.2026.
+### Regno di Nettuno
 
-Für Fahrzeuge über 500 BRZ ist nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) der Zugang bis 2 sm um das Schutzgebiet verboten. Sportboote unter dieser Größe betrifft das nicht; für sie gelten Zonenplan und Reglement des Schutzgebiets.
+Ischia, Procida und Vivara liegen im Meeresschutzgebiet Regno di Nettuno. Es ist in Zonen geteilt, für die jeweils eigene Regeln und Beschränkungen gelten; Auskunft geben die örtlichen Behörden. Die Verwaltung vergibt in einem eigenen Verfahren Anker- und Fischereiberechtigungen. Ob man an einer Stelle ankern darf, hängt deshalb von der Zone und der Fahrzeugkategorie ab, nicht allein vom Grund.
+
+Fahrzeuge über 500 BRZ dürfen sich dem Schutzgebiet nicht auf weniger als 2 sm nähern (Stand 2026). Für Sportboote unter dieser Größe gelten Zonenplan und Reglement des Schutzgebiets.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

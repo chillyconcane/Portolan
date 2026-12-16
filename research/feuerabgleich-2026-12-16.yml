@@ -1,0 +1,342 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 22
+  uebereinstimmend: 10
+  ohne_periode: 0
+  abweichend: 1
+  ohne_kennung: 0
+  anderes_feuer: 4
+  nur_name: 7
+befunde:
+- id: fa-01
+  ort: ISOLA D'ISCHIA / Forio, W. mole, head
+  nr: '9332'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R.G. 3s
+    position: 40°44,5′N 13°51,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl RG 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-02
+  ort: ISOLA D'ISCHIA / Castello d' Ischia
+  nr: '9356'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 40°43,9′N 13°57,9′E
+    feuerhoehe_m: 82
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 16
+  text_kennung:
+  - LFl W 6s
+  - LFl W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4, 70, 82, 91 m; Liste: Feuerhöhe 82 m, Bauwerk 3.0 m'
+- id: fa-03
+  ort: ISOLA D'ISCHIA / Castello d' Ischia
+  nr: '9356'
+  abschnitt: sec-01-02-regno-di-nettuno
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 40°43,9′N 13°57,9′E
+    feuerhoehe_m: 82
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: ISOLA D'ISCHIA / Castello d' Ischia
+  nr: '9356'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 40°43,9′N 13°57,9′E
+    feuerhoehe_m: 82
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 16
+  text_kennung:
+  - Q(9) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 4, 5 m; Liste: Feuerhöhe 82 m, Bauwerk 3.0 m'
+- id: fa-05
+  ort: ISOLA DI PROCIDA / Secche Formiche di Vivara
+  nr: '9360'
+  abschnitt: sec-01-02-regno-di-nettuno
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 40°44,6′N 13°58,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: ISOLA DI PROCIDA / Secche Formiche di Vivara
+  nr: '9360'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 40°44,6′N 13°58,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Q(9) W 15s
+  - Q(9) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 109, 4, 5 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-07
+  ort: ISOLA DI PROCIDA / Molo Ponente, head
+  nr: '9363'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: 2F.R.(vert.)
+    position: 40°44,9′N 14°00,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 14,8, 34, 700 m; Liste: Feuerhöhe 9 m, Bauwerk 7.0 m'
+- id: fa-08
+  ort: ISOLA DI PROCIDA / Procida, mole, head
+  nr: '9368'
+  abschnitt: sec-01-02-regno-di-nettuno
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,2′N 14°01,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: ISOLA DI PROCIDA / Procida, mole, head
+  nr: '9368'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,2′N 14°01,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(3) W 10s
+  - Fl G 3s
+  - Fl R 3s
+  - F G
+  - F R
+  - LFl W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 21, 5, 9, 91 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-10
+  ort: ISOLA DI PROCIDA / E. breakwater, head
+  nr: '9372'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°46,1′N 14°01,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(3) W 10s
+  - Fl G 3s
+  - Fl R 3s
+  - F G
+  - F R
+  - LFl W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 21, 5, 9, 91 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-11
+  ort: GOLFO DI POZZUOLI / Capo Miseno
+  nr: '9380'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°46,7′N 14°05,3′E
+    feuerhoehe_m: 80
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 5, 80 m; Liste: Feuerhöhe 80 m, Bauwerk 11.9 m'
+- id: fa-12
+  ort: GOLFO DI POZZUOLI / Molo Caligoliano, breakwater, head
+  nr: '9390'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.G. 4s
+    position: 40°49,4′N 14°06,6′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.8
+    tragweite_sm: 6
+  text_kennung:
+  - Iso G 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 100, 13, 282, 294, 4,5, 445, 5,5, 6,5, 7, 8,2 m; Liste: Feuerhöhe 13 m, Bauwerk 9.8 m'
+- id: fa-13
+  ort: GOLFO DI POZZUOLI / Mole
+  nr: '9408'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 40°48,5′N 14°09,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: GOLFO DI POZZUOLI / La Gaiola
+  nr: '9417'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.Y. 1s
+    position: 40°47,7′N 14°11,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung:
+  - LFl W 15s
+  - LFl W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 5 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: NAPOLI / Diga Foranea Emanuele Filiberto Duca D'Aosta,
+  nr: '9452'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 40°49,6′N 14°18,0′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl R 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 14,8, 18, 34 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-16
+  ort: Torre Annunziata, Molo di Levante, marks shoal
+  nr: '9532'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 40°44,9′N 14°26,9′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) R 6s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 198, 247, 300, 7, 9 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-17
+  ort: STABIA / Marina di Stabia
+  nr: '9539.5'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)Y. 4s
+    position: 40°43,0′N 14°27,0′E
+    feuerhoehe_m: 3
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 114 m; Liste: Feuerhöhe 3 m, Bauwerk ? m'
+- id: fa-18
+  ort: STABIA / Main, 1 km. 187° from head of mole
+  nr: '9540'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°41,3′N 14°28,2′E
+    feuerhoehe_m: 114
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 114 m; Liste: Feuerhöhe 114 m, Bauwerk 15.8 m'
+- id: fa-19
+  ort: STABIA / W. mole, head
+  nr: '9544'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 40°42,0′N 14°28,4′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 114 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-20
+  ort: ISOLA DI CAPRI / Punta Carena
+  nr: '9572'
+  abschnitt: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°32,2′N 14°11,9′E
+    feuerhoehe_m: 73
+    bauwerkshoehe_m: 28.0
+    tragweite_sm: 25
+  text_kennung:
+  - Fl W 3s
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 73 m; Liste: Feuerhöhe 73 m, Bauwerk 28.0 m'
+- id: fa-21
+  ort: ISOLA DI CAPRI / Il Capo, island, NE. point
+  nr: '9576'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°33,6′N 14°15,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 340, 589 m; Liste: Feuerhöhe 12 m, Bauwerk 4.9 m'
+- id: fa-22
+  ort: ISOLA DI CAPRI / Marina Grande, breakwater, head
+  nr: '9580'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°33,5′N 14°14,6′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null

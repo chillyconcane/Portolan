@@ -1,0 +1,140 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Ischia und seine Hafenorte: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.24–13.26, S. 309, 310, PDF-S. 316, 317
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Ischia und seine Hafenorte: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9328, 9332, 9344, 9348, 9352, 9356
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Regno di Nettuno: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.24, 13.25, S. 309, 310, PDF-S. 316, 317
+  certainty: likely
+  sections:
+  - sec-01-02-regno-di-nettuno
+- id: bel-0004
+  src: src-nga-pub140-2025
+  claim: 'Regno di Nettuno: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-regno-di-nettuno
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Procida, Vivara und die Kanäle: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.24, 13.27, S. 309, 310, PDF-S. 316, 317
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Procida, Vivara und die Kanäle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9360, 9362, 9363, 9364, 9368, 9372, 9376
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Golf von Pozzuoli, Pozzuoli und Bagnoli: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.28–13.32, S. 310–312, PDF-S. 317–319
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Pozzuoli, Pozzuoli und Bagnoli: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9380, 9390, 9400, 9417, 9420
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Baia und Unterwasserparks: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.30, S. 311, PDF-S. 318
+  certainty: likely
+  sections:
+  - sec-03-02-baia-und-unterwasserparks
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Baia und Unterwasserparks: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9384
+  certainty: confirmed
+  sections:
+  - sec-03-02-baia-und-unterwasserparks
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Neapel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.33, S. 312–319, PDF-S. 319–326
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Neapel: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9424, 9428, 9432, 9436, 9440, 9444, 9452, 9464, 9475, 9516, 9524
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Torre Annunziata und Castellammare di Stabia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.34, 13.35, S. 319–321, PDF-S. 326–328
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Torre Annunziata und Castellammare di Stabia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9532, 9536, 9539.2, 9540, 9544
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Sorrent und die Halbinsel bis Punta Campanella: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.36–13.38, S. 321, 322, PDF-S. 328, 329
+  certainty: likely
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Sorrent und die Halbinsel bis Punta Campanella: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9552, 9560, 9564, 9568
+  certainty: confirmed
+  sections:
+  - sec-05-02-sorrent-und-seine-offene-reede
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Capri und Marina Grande: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.39, 13.40, S. 322, 323, PDF-S. 329, 330
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Capri und Marina Grande: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9576, 9580, 9584
+  certainty: confirmed
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'Südküste, Faraglioni und Marina Piccola: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.40, S. 322, 323, PDF-S. 329, 330
+  certainty: likely
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Südküste, Faraglioni und Marina Piccola: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9572
+  certainty: confirmed
+  sections:
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
