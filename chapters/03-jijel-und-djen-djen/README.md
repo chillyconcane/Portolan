@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Jijel | `revision` |
-| 3.2 | Djen Djen | `revision` |
+| 3.2 | Djen Djen und die Küste bis Casabianca | `revision` |
 
 ## Kapitelstatus
 

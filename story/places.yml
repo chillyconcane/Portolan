@@ -1,20 +1,19 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-dellys
-  name: "Dellys"
-  kind: "Ort"
+  name: Dellys
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
     lat: 36.9141
-    lon: 3.9130
+    lon: 3.913
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-azeffoun
-  name: "Azeffoun"
-  kind: "Ort"
+  name: Azeffoun
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-azeffoun-und-die-felsige-kueste
@@ -24,10 +23,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bejaia
-  name: "Béjaïa"
-  kind: "Ort"
+  name: Béjaïa
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-bejaia-reede-hafen-und-schwell
@@ -37,10 +36,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-carbon
-  name: "Cap Carbon"
-  kind: "Kap"
+  name: Cap Carbon
+  kind: Kap
   sections:
   - sec-02-01-ueberblick
   position:
@@ -49,10 +48,10 @@ places:
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-jijel
-  name: "Jijel"
-  kind: "Ort"
+  name: Jijel
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -61,10 +60,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-djen-djen
-  name: "Djen Djen"
-  kind: "Ort"
+  name: Djen Djen
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-djen-djen
@@ -74,10 +73,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-collo
-  name: "Collo"
-  kind: "Ort"
+  name: Collo
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -86,10 +85,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-skikda
-  name: "Skikda"
-  kind: "Ort"
+  name: Skikda
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-skikda-und-port-methanier
@@ -99,10 +98,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bougaroun
-  name: "Bougaroun"
-  kind: "Ort"
+  name: Bougaroun
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -111,15 +110,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-port-methanier
-  name: "Port Méthanier"
-  kind: "Hafen"
-  sections:
-  - sec-04-02-skikda-und-port-methanier
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-el-kala
-  name: "El Kala"
-  kind: "Ort"
+  name: El Kala
+  kind: Ort
   sections:
   - sec-06-01-ueberblick
   position:
@@ -128,9 +122,410 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-bis-zur-grenze
-  name: "Bis zur Grenze"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-gesperrte-kuestenzone
+  name: Gesperrte Küstenzone
+  kind: Küstenabschnitt
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-iles-sandja-und-ain-taya
+  name: Îles Sandja und Aïn Taya
+  kind: Inseln
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ilots-agueli
+  name: Îlots Agueli
+  kind: Inseln
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-cap-el-achaichi-und-zemmouri
+  name: Cap el Achaichi und Zemmouri
+  kind: Hafenort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.80333
+    lon: 3.56167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22364, S. 353, PDF-S. -: 36° 48.2'' N, 3° 33.7'' E. Punktzweck: Feuer (Zemmouri,
+      Nordostmole); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-djenet
+  name: Cap Djenet
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.875
+    lon: 3.71667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22362, S. 353, PDF-S. -: 36° 52.5'' N, 3° 43.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-bengut
+  name: Cap Bengut
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.92167
+    lon: 3.89333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22360, S. 353, PDF-S. -: 36° 55.3'' N, 3° 53.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-arbane-millia
+  name: Arbane Millia
+  kind: Insel
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  position:
+    lat: 36.9
+    lon: 4.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.6, S. 126, PDF-S. 135: 36°54''N., 4°03''E. Punktzweck: Übersichtspunkt (Felsen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-tigzirt
+  name: Pointe Tigzirt
+  kind: Kap
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+- id: pl-cap-tedles-und-sidi-khaled
+  name: Cap Tedles und Sidi Khaled
+  kind: Kap
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  position:
+    lat: 36.91667
+    lon: 4.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.6, S. 126, PDF-S. 135: 36°55''N., 4°10''E. Punktzweck: Übersichtspunkt (Cap Tedles);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-de-timliline-und-mers-el-farm
+  name: Pointe de Timliline und Mers el Farm
+  kind: Kap
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+- id: pl-cap-corbelin
+  name: Cap Corbelin
+  kind: Kap
+  sections:
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  position:
+    lat: 36.90833
+    lon: 4.425
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22340, S. 353, PDF-S. -: 36° 54.5'' N, 4° 25.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-sigli
+  name: Cap Sigli
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.89667
+    lon: 4.76
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22336, S. 353, PDF-S. -: 36° 53.8'' N, 4° 45.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-pointe-boulima
+  name: Pointe Boulima
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.81667
+    lon: 4.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.7, S. 127, PDF-S. 136: 36°49''N., 4°59''E. Punktzweck: Übersichtspunkt (Spitze);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-de-bejaia
+  name: Golfe de Béjaïa
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.77333
+    lon: 5.57333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22312, S. 352, PDF-S. -: 36° 46.4'' N, 5° 34.4'' E. Punktzweck: Feuer (Hadjret
+      Tafalkout); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ilot-tazerout
+  name: Îlot Tazerout
+  kind: Insel
+  sections:
+  - sec-03-02-djen-djen
+  position:
+    lat: 36.86667
+    lon: 6.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.12, S. 130, PDF-S. 139: 36°52''N., 6°04''E. Punktzweck: Übersichtspunkt (Inselchen);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ilot-lamein-und-casabianca
+  name: Îlot Lamein und Casabianca
+  kind: Bucht
+  sections:
+  - sec-03-02-djen-djen
+- id: pl-ras-atia
+  name: Ras Atia
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.02333
+    lon: 6.26333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22288, S. 352, PDF-S. -: 37° 01.4'' N, 6° 15.8'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-buchten-suedoestlich-von-cap-bougaroun
+  name: Buchten südöstlich von Cap Bougaroun
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-pointe-djerda
+  name: Pointe Djerda
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.01833
+    lon: 6.58833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22280, S. 352, PDF-S. -: 37° 01.1'' N, 6° 35.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-frao-bis-pointe-esrah
+  name: Ras Frao bis Pointe Esrah
+  kind: Küstenabschnitt
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+  position:
+    lat: 36.96667
+    lon: 6.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.16, S. 131, PDF-S. 140: 36°58''N., 6°38''E. Punktzweck: Übersichtspunkt (Ras Frao);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ile-sridgina-und-cap-est
+  name: Île Sridgina und Cap Est
+  kind: Insel
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+  position:
+    lat: 36.93833
+    lon: 6.88667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22272, S. 352, PDF-S. -: 36° 56.3'' N, 6° 53.2'' E. Punktzweck: Feuer (Île Sridgina);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-stora
+  name: Stora
+  kind: Hafenort
+  sections:
+  - sec-04-02-skikda-und-port-methanier
+  position:
+    lat: 36.905
+    lon: 6.88333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22264, S. 352, PDF-S. -: 36° 54.3'' N, 6° 53.0'' E. Punktzweck: Feuer (Îlot
+      des Singes); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-filfila
+  name: Ras Filfila
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.91667
+    lon: 7.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.18, S. 133, PDF-S. 142: 36°55''N., 7°06''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-el-mersa
+  name: El Mersa
+  kind: Ankerplatz
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.02833
+    lon: 7.255
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22232, S. 351, PDF-S. -: 37° 01.7'' N, 7° 15.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-de-fer
+  name: Cap de Fer
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.08333
+    lon: 7.17667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22228, S. 351, PDF-S. -: 37° 05.0'' N, 7° 10.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-takouch
+  name: Cap Takouch
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.07667
+    lon: 7.39167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22216, S. 351, PDF-S. -: 37° 04.6'' N, 7° 23.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-chetaibi
+  name: Chetaïbi
+  kind: Hafenort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.06667
+    lon: 7.385
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22220, S. 351, PDF-S. -: 37° 04.0'' N, 7° 23.1'' E. Punktzweck: Feuer (Ostmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-matfouch-und-roche-akeine
+  name: Cap Matfouch und Roche Akeine
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.05167
+    lon: 7.51
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22212, S. 351, PDF-S. -: 37° 03.1'' N, 7° 30.6'' E. Punktzweck: Feuer (Roche
+      Akeine); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-du-pain-de-sucre
+  name: Cap du Pain de Sucre
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-ras-el-hamra
+  name: Ras el Hamra
+  kind: Kap
+  sections:
+  - sec-05-02-hafen-und-datierte-tiefen
+  position:
+    lat: 36.96667
+    lon: 7.78333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22208, S. 351, PDF-S. -: 36° 58.0'' N, 7° 47.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golfe-d-annaba
+  name: Golfe d'Annaba
+  kind: Bucht
+  sections:
+  - sec-05-02-hafen-und-datierte-tiefen
+- id: pl-annaba
+  name: Annaba
+  kind: Hafenort
+  sections:
+  - sec-05-02-hafen-und-datierte-tiefen
+  position:
+    lat: 36.90167
+    lon: 7.78
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22180, S. 351, PDF-S. -: 36° 54.1'' N, 7° 46.8'' E. Punktzweck: Feuer (Jetée
+      Sud); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-rosa
+  name: Cap Rosa
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 36.94667
+    lon: 8.23833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 22168, S. 351, PDF-S. -: 36° 56.8'' N, 8° 14.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-canier-buchten
+  name: Canier-Buchten
+  kind: Bucht
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-cap-gros
+  name: Cap Gros
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-monte-rotondo
+  name: Monte Rotondo
+  kind: Berg
   sections:
   - sec-06-02-bis-zur-grenze
+  position:
+    lat: 36.9
+    lon: 8.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.25, S. 137, PDF-S. 146: 36°54''N., 8°32''E. Punktzweck: Übersichtspunkt (Berg); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cap-roux
+  name: Cap Roux
+  kind: Kap
+  sections:
+  - sec-06-02-bis-zur-grenze
+  position:
+    lat: 36.95
+    lon: 8.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.25, S. 137, PDF-S. 146: 36°57''N., 8°37''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ras-tabarqah
+  name: Ras Tabarqah
+  kind: Kap
+  sections:
+  - sec-06-02-bis-zur-grenze
+  position:
+    lat: 36.96667
+    lon: 8.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 7.25, S. 137, PDF-S. 146: 36°58''N., 8°45''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

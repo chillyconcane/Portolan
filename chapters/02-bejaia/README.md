@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Cap Carbon und der Golf | `revision` |
-| 2.2 | Béjaïa: Reede, Hafen und Schwell | `revision` |
+| 2.1 | Von Cap Sigli bis zum Golfe de Béjaïa | `revision` |
+| 2.2 | Béjaïa: Hafen, Reede und Schwell | `revision` |
 
 ## Kapitelstatus
 

@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Dellys und der geregelte Küstenzugang | `revision` |
-| 1.2 | Azeffoun und die felsige Küste | `revision` |
+| 1.1 | Von Cap Matifou bis Dellys | `revision` |
+| 1.2 | Tigzirt, Azeffoun und Cap Corbelin | `revision` |
 
 ## Kapitelstatus
 

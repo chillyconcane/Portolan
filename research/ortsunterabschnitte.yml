@@ -1,0 +1,294 @@
+datum: '2026-12-15'
+quellcommit: 6be37aeab35264b92abebd0dc3d3b334381d790f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-gesperrte-kuestenzone
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Gesperrte Küstenzone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iles-sandja-und-ain-taya
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Îles Sandja und Aïn Taya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilots-agueli
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Îlots Agueli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-el-achaichi-und-zemmouri
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Cap el Achaichi und Zemmouri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-djenet
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Cap Djenet
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-bengut
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Cap Bengut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dellys
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
+  ueberschrift: Dellys
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arbane-millia
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Arbane Millia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-tigzirt
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Pointe Tigzirt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-tedles-und-sidi-khaled
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Cap Tedles und Sidi Khaled
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-de-timliline-und-mers-el-farm
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Pointe de Timliline und Mers el Farm
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-azeffoun
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Azeffoun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-corbelin
+  abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
+  pfad: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
+  ueberschrift: Cap Corbelin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-sigli
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bejaia/sections/01-ueberblick.md
+  ueberschrift: Cap Sigli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-boulima
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bejaia/sections/01-ueberblick.md
+  ueberschrift: Pointe Boulima
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-carbon
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bejaia/sections/01-ueberblick.md
+  ueberschrift: Cap Carbon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-de-bejaia
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-bejaia/sections/01-ueberblick.md
+  ueberschrift: Golfe de Béjaïa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bejaia
+  abschnitt: sec-02-02-bejaia-reede-hafen-und-schwell
+  pfad: chapters/02-bejaia/sections/02-bejaia-reede-hafen-und-schwell.md
+  ueberschrift: Béjaïa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-jijel
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-jijel-und-djen-djen/sections/01-ueberblick.md
+  ueberschrift: Jijel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-djen-djen
+  abschnitt: sec-03-02-djen-djen
+  pfad: chapters/03-jijel-und-djen-djen/sections/02-djen-djen.md
+  ueberschrift: Djen Djen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilot-tazerout
+  abschnitt: sec-03-02-djen-djen
+  pfad: chapters/03-jijel-und-djen-djen/sections/02-djen-djen.md
+  ueberschrift: Îlot Tazerout
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilot-lamein-und-casabianca
+  abschnitt: sec-03-02-djen-djen
+  pfad: chapters/03-jijel-und-djen-djen/sections/02-djen-djen.md
+  ueberschrift: Îlot Lamein und Casabianca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-atia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-collo-und-skikda/sections/01-ueberblick.md
+  ueberschrift: Ras Atia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bougaroun
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-collo-und-skikda/sections/01-ueberblick.md
+  ueberschrift: Cap Bougaroun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-buchten-suedoestlich-von-cap-bougaroun
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-collo-und-skikda/sections/01-ueberblick.md
+  ueberschrift: Buchten südöstlich von Cap Bougaroun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pointe-djerda
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-collo-und-skikda/sections/01-ueberblick.md
+  ueberschrift: Pointe Djerda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-collo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-collo-und-skikda/sections/01-ueberblick.md
+  ueberschrift: Collo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-frao-bis-pointe-esrah
+  abschnitt: sec-04-02-skikda-und-port-methanier
+  pfad: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
+  ueberschrift: Ras Frao bis Pointe Esrah
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ile-sridgina-und-cap-est
+  abschnitt: sec-04-02-skikda-und-port-methanier
+  pfad: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
+  ueberschrift: Île Sridgina und Cap Est
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stora
+  abschnitt: sec-04-02-skikda-und-port-methanier
+  pfad: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
+  ueberschrift: Stora
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skikda
+  abschnitt: sec-04-02-skikda-und-port-methanier
+  pfad: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
+  ueberschrift: Skikda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-filfila
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Ras Filfila
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-mersa
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: El Mersa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-fer
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Cap de Fer
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-takouch
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Cap Takouch
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-chetaibi
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Chetaïbi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-matfouch-und-roche-akeine
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Cap Matfouch und Roche Akeine
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-du-pain-de-sucre
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-annaba/sections/01-ueberblick.md
+  ueberschrift: Cap du Pain de Sucre
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-el-hamra
+  abschnitt: sec-05-02-hafen-und-datierte-tiefen
+  pfad: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
+  ueberschrift: Ras el Hamra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfe-d-annaba
+  abschnitt: sec-05-02-hafen-und-datierte-tiefen
+  pfad: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
+  ueberschrift: Golfe d'Annaba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-annaba
+  abschnitt: sec-05-02-hafen-und-datierte-tiefen
+  pfad: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
+  ueberschrift: Annaba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-rosa
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-el-kala/sections/01-ueberblick.md
+  ueberschrift: Cap Rosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canier-buchten
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-el-kala/sections/01-ueberblick.md
+  ueberschrift: Canier-Buchten
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-gros
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-el-kala/sections/01-ueberblick.md
+  ueberschrift: Cap Gros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-kala
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-el-kala/sections/01-ueberblick.md
+  ueberschrift: El Kala
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-monte-rotondo
+  abschnitt: sec-06-02-bis-zur-grenze
+  pfad: chapters/06-el-kala/sections/02-bis-zur-grenze.md
+  ueberschrift: Monte Rotondo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-roux
+  abschnitt: sec-06-02-bis-zur-grenze
+  pfad: chapters/06-el-kala/sections/02-bis-zur-grenze.md
+  ueberschrift: Cap Roux
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ras-tabarqah
+  abschnitt: sec-06-02-bis-zur-grenze
+  pfad: chapters/06-el-kala/sections/02-bis-zur-grenze.md
+  ueberschrift: Ras Tabarqah
+  ebene: 3
+  bezug: ausgearbeitet

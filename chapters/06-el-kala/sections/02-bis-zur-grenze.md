@@ -1,27 +1,41 @@
 ---
 id: sec-06-02-bis-zur-grenze
 number: '6.2'
-title: Bis zur Grenze
+title: Bis zur tunesischen Grenze
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 6.2 Bis zur Grenze
+# 6.2 Bis zur tunesischen Grenze
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Bis zur Grenze.
+Der Abschnitt beschreibt die Küste östlich von El Kala mit Monte Rotondo und Cap Roux bis zur Grenze nach Tunesien und den ersten Landmarken jenseits davon.
 
 ## Kurzbeschreibung
 
-Bis zur Grenze.
+Monte Rotondo mit Fabrikruine, Cap Roux mit rötlichen Westkliffs, Grenze etwa 1,5 sm östlich von Cap Roux, Ras Tabarqah mit grauen Kliffs, Jazirat Tabarqah mit Burgruine und Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 7.1, 7.4–7.25, gedruckte S. 125–137, PDF-S. 134–146. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.25, S. 137; Feuer Pub. 113 (Nov. 2025) Nr. 22148. Keine Freigabe.
+
 ## Manuskript
 
-Cap Rosa ist felsig und bewachsen mit rötlichen Westkliffs. Die beiden Canier-Buchten schützen nur bedingt vor West bis Westnordwest und bleiben nach Nordost offen. Östlich El Kalas folgen Monte Rotondo und das an roten Westkliffs erkennbare Cap Roux. Die tunesische Grenze liegt östlich davon. Diese Küstenbeschreibung ergänzt keine unbestätigten Einreise- oder Durchfahrtserlaubnisse.
+### Monte Rotondo
+
+Der 178 m hohe Monte Rotondo steht 4 sm östlich von El Kala. An seinem Fuß liegen die Ruinen einer Fabrik mit hohen Schornsteinen.
+
+### Cap Roux
+
+Cap Roux, 8,5 sm ostnordöstlich von El Kala, ist an den rötlichen Kliffs seiner Westseite zu erkennen. Die Grenze zwischen Algerien und Tunesien verläuft etwa 1,5 sm östlich des Kaps.
+
+### Ras Tabarqah
+
+Ras Tabarqah (Cap Tabarka), 6 sm ostnordöstlich von Cap Roux auf tunesischer Seite, besteht aus zerklüfteten grauen Kliffs mit vorgelagerten Felsen; dicht westlich steht ein markantes weißes Haus auf einem Küstenhügel. Die 95 m hohe Insel Jazirat Tabarqah, 0,2 sm vor der Küste und 0,7 sm ostsüdöstlich des Kaps, trägt eine Burgruine mit einem Feuer und ist an ihrem Südende über einen Steindamm mit dem Festland verbunden.
+
+Feuer (Stand 2025): Jazirat Tabarqah Fl W 5s, Feuerhöhe 72 m, Tragweite 17 sm, weißer Turm.

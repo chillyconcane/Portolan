@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Golf von Annaba | `revision` |
-| 5.2 | Hafen und datierte Tiefen | `revision` |
+| 5.1 | Von Ras Filfila bis Cap du Pain de Sucre | `revision` |
+| 5.2 | Golfe d’Annaba und Hafen Annaba | `revision` |
 
 ## Kapitelstatus
 

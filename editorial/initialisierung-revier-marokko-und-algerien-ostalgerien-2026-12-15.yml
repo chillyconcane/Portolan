@@ -1,0 +1,53 @@
+bericht: editorial/initialisierung-revier-marokko-und-algerien-ostalgerien-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Gesperrte Küstenzone zwischen 3°15''E und 4°10''E: Pub. 131 (7.1) nennt 1996 und Stand Dezember 2019; die Längengrenze
+    des Korridors nach Zemmouri ist in der Quelle abgeschnitten (nur 3°33,5''E). Heutiger Stand und Geltung für Yachten offen.'
+  richtung: Aktuelle NAVAREA-III-Warnungen und algerische Bekanntmachungen prüfen; Korridorgrenze Zemmouri aus Karte ergänzen;
+    mit Band Von Ténès bis Algier und Grundlagenband abstimmen.
+  status: offen
+- id: b-002
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Für die Häfen des Bandes fehlen Angaben zu Liegeplätzen, Einklarierung und Versorgung für Sportboote; die Seehandbücher
+    beschreiben Handels-, Öl- und Fischereihäfen.
+  richtung: Im Nachlauf Hafenseiten (Béjaïa, Djen Djen, Annaba) und weitere Quellen zu Sportbootliegeplätzen prüfen; bisherige
+    Hafenquellen wurden mangels Textbezug entfernt.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 113 (Nov. 2025) meldet mehrere Feuer als gelöscht oder zeitweise gelöscht (Zemmouri 2025, Cap Bengut, Wellenbrecher
+    Dellys, Cap Corbelin, Pointe Djerda 2024).
+  richtung: Aktuellen Betriebsstand vor dem Abschluss mit Navigationswarnungen prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 113 ordnet Cap Corbelin und Azeffoun (Nr. 22340, 22344) unter DELLYS, die Djenet-Mole (Nr. 22362.2) als DELLYS
+    / Jetty und die Mole Pointe du Cimetière bei El Kala (Nr. 22166) unter MANZIL BU RUQAYBAH ein; Zuordnung im Text nach
+    Position. Zemmouri ist dort als Courbet-Marine geführt.
+  richtung: Zuordnung bei der nächsten Ausgabe gegenprüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Pub. 131 (7.13) nennt für Ras Atia ein 15 m hohes Bauwerk; Pub. 113 Nr. 22288 führt das Feuer als Ras el Moghreb
+    (weißer Turm). Gleiche Position, Name unterschiedlich.
+  richtung: Namensform bei der Durchsicht vereinheitlichen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-02-bis-zur-grenze
+  art: fakt
+  schweregrad: gering
+  befund: Abschnitt 6.2 enthält mit Ras Tabarqah und Jazirat Tabarqah zwei Orte jenseits der Grenze; sie sind als erste Landmarken
+    in Tunesien beschrieben.
+  richtung: Mit der Serie Tunesien und Libyen abstimmen, ob die Angaben dort stehen und hier gekürzt werden.
+  status: offen
