@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-korsika-grundlagen-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-06-ankern-ueber-seegraswiesen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Weitere korsische Ankerverbotszonen über Seegras (Erlasse der Préfecture maritime) nicht ermittelt; bekannt sind
+    nur 206/2020, 251/2023, 095/2021.
+  richtung: Erlassliste der Préfecture maritime de la Méditerranée und Donia im Browser prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-04-06-wetterberichte
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kanäle, Sender und Zeiten des Küstenbulletins Stand Guide marine Oktober 2022; Uhrzeiten nicht ermittelt.
+  richtung: Aktuellen Guide marine von Météo-France abrufen und Zeiten eintragen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-02-grosse-leuchtfeuer
+  art: fakt
+  schweregrad: gering
+  befund: Tragweiten der Sektorenfeuer Lavezzi, Razzoli, Senetosa nur aus Pub. 113 von 2011; im Auszug 2025 fehlen sie.
+  richtung: Gegen SHOM-Leuchtfeuerverzeichnis oder Pub. 113 (2025) im PDF prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-04-nationalpark-la-maddalena
+  art: fakt
+  schweregrad: gering
+  befund: Ticketpreise La Maddalena und Regeln eines gemeinsamen Meeresparks der Straße von Bonifacio nicht ermittelt.
+  richtung: Parkseite lamaddalenapark.it im Browser prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-03-einreise-und-papiere
+  art: fakt
+  schweregrad: gering
+  befund: Mehrwertsteuer und vorübergehende Verwendung für Drittstaaten-Yachten, Versicherungspflicht, Führerscheinanerkennung
+    nicht ermittelt.
+  richtung: Seiten des französischen Zolls und der DGAMPA prüfen.
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Titel 1.2 „Vorlagen und ihr Alter“ und 5.2 „Was die Vorlage regelt“ beschreiben den Quellbezug, nicht den Inhalt.
+  richtung: Umbenennen, etwa „Grundlagen und Stand“ und „Regeln für die Berufsschifffahrt“; Entscheidung Peter.
+  status: offen

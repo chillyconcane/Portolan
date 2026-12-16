@@ -13,19 +13,19 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strom in der Straße von Bonifacio.
+Die windgetriebenen Ströme in der Straße von Bonifacio mit Richtung und Geschwindigkeit beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an der Westküste, Schwell in offenen Buchten.
+Schwacher Gezeitenstrom, aber kräftige Triftströme: nach West bis 3 kn bei Ostwind, nach Ost bis 4 kn bei Westwind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.1, 11.16. Keine Freigabe.
 
 ## Manuskript
 
-Anders in der Straße von Bonifacio. Der Gezeitenstrom ist dort schwach und unbeständig, der Wind erzeugt aber kräftige Triftströme:
+In der Straße von Bonifacio ist der Gezeitenstrom schwach und unbeständig, der Wind erzeugt aber kräftige Triftströme:
 
 | Wind aus | Strom setzt nach | Geschwindigkeit bis |
 |---|---|---|
@@ -33,6 +33,4 @@ Anders in der Straße von Bonifacio. Der Gezeitenstrom ist dort schwach und unbe
 | West | Ost | 4 kn |
 | Ost | West | 3 kn |
 
-An anderer Stelle nennt die NGA-Unterlagen für den meist nach Osten setzenden Strom der Straße bis zu 3 kn nach schweren Nordweststürmen.
-
-Bei Westwind laufen Wind und Strom gemeinsam nach Osten. Wer gegen den Wind nach Westen will, hat dann auch den Strom gegen sich; über Grund kommt die Yacht entsprechend langsam voran.
+Meist setzt der Strom nach Osten; nach schweren Nordweststürmen erreicht er bis 3 kn. Bei Westwind laufen Wind und Strom gemeinsam nach Osten. Wer dann nach Westen will, hat Wind und Strom gegen sich und kommt über Grund nur langsam voran.

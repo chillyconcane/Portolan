@@ -13,20 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nationalpark La Maddalena.
+Die Regeln des italienischen Nationalparks La Maddalena für Yachten beschreiben: Ticket, Geschwindigkeiten, Ankerzonen und Durchfahrtskorridore.
 
 ## Kurzbeschreibung
 
-Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, militärische Übungsgebiete.
+Ticketpflicht für Fahren, Festmachen und Ankern, gestaffelt nach Länge; seit Juni 2026 7 kn bis 500 m und 10 kn bis 1000 m vor der Küste; Ankern in MB-Zonen nur auf Sand und tagsüber, MA-Zonen gesperrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Ticket nach der Parkverwaltung (`src-web-maddalena-permit`); Parkordnung 2026 nach YACHT (`src-web-yacht-maddalena-2026`), April 2026, und dem Portolano von Il Frangente (`src-book-frangente-portolano-13-2026`), Nachtrag Juni 2026. Lage des Archipels nach Pub. 131 (2025) Abschn. 11.18. Keine Freigabe.
 
 ## Manuskript
 
-Auf der sardischen Seite liegt der italienische Nationalpark La Maddalena. Wer in seinen Gewässern fahren, festmachen oder ankern will, braucht ein Ticket des Parks. Privatleute beantragen es online unter autorizzazioni.lamaddalenapark.it oder im Parkbüro in La Maddalena; online gibt es 5 % Nachlass. Der Preis richtet sich nach der Bootslänge, Segelyachten zahlen 40 % weniger. Beträge nennt die Parkseite nicht.
+Den Südteil der Straße von Bonifacio bildet der Archipel von La Maddalena vor der Nordküste Sardiniens; er ist italienischer Nationalpark. Wer in seinen Gewässern fahren, festmachen oder ankern will, braucht ein Ticket des Parks. Privatleute beantragen es online unter autorizzazioni.lamaddalenapark.it, mit 5 % Nachlass, oder im Parkbüro in La Maddalena. Der Preis richtet sich nach der Bootslänge, Segelyachten zahlen 40 % weniger; Beträge sind nicht ermittelt.
 
-Seit dem 2. Juni 2026 gilt nach YACHT (April 2026) eine neue Parkordnung, zunächst als Versuch für 2026 und 2027. Innerhalb von 500 m vor der Küste sind höchstens 7 kn erlaubt, zwischen 500 und 1000 m höchstens 10 kn. Nach dem Portolano von Il Frangente (Nachtrag Juni 2026) ist das Ankern in den Zonen MB nur auf Sand oder Schlamm erlaubt, und vom 1. Juni bis 30. Oktober nur zwischen Sonnenauf- und Sonnenuntergang. In den Zonen MA sind Fahrt und Aufenthalt verboten. In einigen Buchten, darunter Cala Corsara und Cala Connari auf Spargi, Cala Santa Maria und Porto Madonna, halten von Juni bis September ausgewiesene Durchfahrtskorridore frei, in denen nicht geankert werden darf.
+Seit dem 2. Juni 2026 gilt eine neue Parkordnung, zunächst als Versuch für 2026 und 2027. Innerhalb von 500 m vor der Küste sind höchstens 7 kn erlaubt, zwischen 500 und 1000 m höchstens 10 kn. In den Zonen MB darf nur auf Sand oder Schlamm geankert werden, vom 1. Juni bis 30. Oktober nur zwischen Sonnenauf- und Sonnenuntergang. In den Zonen MA sind Fahrt und Aufenthalt verboten. In einigen Buchten, darunter Cala Corsara und Cala Connari auf Spargi, Cala Santa Maria und Porto Madonna, halten von Juni bis September ausgewiesene Durchfahrtskorridore frei, in denen nicht geankert werden darf.
 
-Ein gemeinsamer internationaler Meerespark der Straße von Bonifacio ist in den ausgewerteten Quellen nicht beschrieben; Einzelheiten dazu sind nicht ermittelt.
+Regeln eines gemeinsamen französisch-italienischen Meeresparks der Straße von Bonifacio, die über die beiden Schutzgebiete hinausgehen, sind nicht ermittelt.

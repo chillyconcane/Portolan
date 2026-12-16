@@ -13,36 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Vorlagen und ihr Alter.
+Erklären, auf welchen Grundlagen der Band beruht, wie Stand und Datum der Angaben gekennzeichnet sind und was nicht belegt ist.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des Buchs.
+Amtliche Seehandbücher und Leuchtfeuerverzeichnis der NGA, ergänzt durch französische und italienische Behörden und Revierportale; veränderliche Angaben tragen ein Datum, Unbelegtes ist als nicht ermittelt gekennzeichnet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Verweise auf die Ausgaben von 2011 entfernt. Grundlagen: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`), Sektor 11; List of Lights Pub. 113, Stand November 2025 (`src-nga-pub113-2025-11`); NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`). Die Ausgaben 2011 (`src-book-nga-pub-131-2011`, `src-book-nga-pub-113-2011`) bleiben im Quellenverzeichnis als frühere Textgrundlage. Keine Freigabe.
 
 ## Manuskript
 
-Für Korsika und die Straße von Bonifacio steht eine jüngere Ausgabe von Pub. 131 zur Verfügung.
+Die Grundlage bilden die Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA): das Handbuch für das westliche Mittelmeer, Pub. 131, in der 19. Auflage von 2025, in dem Korsika den Sektor 11 bildet, das Leuchtfeuerverzeichnis Pub. 113 mit Stand November 2025 und das Planungshandbuch Pub. 140 von 2025. Diese Werke richten sich an die Berufsschifffahrt. Marinas, kleine Häfen und Ankerbuchten behandeln sie knapp oder gar nicht.
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025.
-
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
-
-**Bisherige Textgrundlage:**
-
-Den Rahmen liefern zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA), beide aus dem Jahr 2011:
-
-- Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage. Korsika steht dort im Sektor 11.
-- Pub. 113, *List of Lights, Radio Aids and Fog Signals* für die Westküsten Europas und Afrikas und das Mittelmeer.
-
-Beide Werke richten sich an die Berufsschifffahrt. Marinas, kleine Häfen und Ankerbuchten behandeln sie knapp oder gar nicht. Was die Vorlagen nicht hergeben, stammt aus eigener Recherche und ist mit Quelle und Abrufdatum belegt.
-
-Seit 2011 haben sich Häfen, Seezeichen, Funkkanäle und Vorschriften verändert. Angaben, die nur auf den Vorlagen beruhen, tragen deshalb den Zusatz „Stand 2011“. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Was die NGA nicht enthält, stammt aus den Veröffentlichungen französischer und italienischer Behörden, vom Wetterdienst Météo-France, vom hydrographischen Dienst SHOM und aus Revierportalen für Segler. Häfen, Seezeichen, Funkkanäle und Vorschriften ändern sich. Angaben, die sich erfahrungsgemäß ändern, tragen deshalb ein Datum, etwa „Stand 2025“ bei Leuchtfeuern oder den Monat einer Regelung. Was sich nicht belegen ließ, ist als nicht ermittelt gekennzeichnet.

@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wind bei Ajaccio.
+Den vorherrschenden Wind im Golf von Ajaccio und den Winterwind aus Südwest beschreiben.
 
 ## Kurzbeschreibung
 
-Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und in der Straße von Bonifacio, Fallböen unter hohen Küsten, Gewitter.
+Meist Nordost und mildes Wetter, im Winter kräftiger Südwest mit See und Schwell bis in den Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.28. Keine Freigabe.
 
 ## Manuskript
 
-Im Golf von Ajaccio überwiegt nach den NGA-Unterlagen Wind aus Nordost, das Wetter ist das ganze Jahr über mild. Im Winter kann dagegen starker Südwestwind auftreten, der See und Schwell bis in den Hafen schickt.
+Im Golf von Ajaccio weht meist Wind aus Nordost, und das Wetter ist das ganze Jahr über mild. Im Winter kommt kräftiger Südwestwind vor; er schickt See und Schwell bis in den Hafen.

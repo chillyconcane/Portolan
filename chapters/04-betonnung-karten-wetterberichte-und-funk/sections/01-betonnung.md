@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Das Betonnungssystem und die Grenzen von Tonnen als Standortbestimmung erklären.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+IALA-Region A mit Rot an Backbord; Tonnen können vertreiben oder erlöschen, ein Standort wird mit festen Landmarken bestätigt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Betonnungssystem Frankreich nach NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`). Keine Freigabe.
 
 ## Manuskript
 
-Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Die NGA-Unterlagen weist darauf hin, dass Tonnen vertreiben, sinken oder erlöschen können; ein Standort lässt sich deshalb nie allein an einer Tonne festmachen, sondern nur zusammen mit Peilungen auf feste Objekte an Land.
+Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Tonnen können vertreiben, sinken oder erlöschen. Ein Standort lässt sich deshalb nie allein an einer Tonne festmachen, sondern nur zusammen mit Peilungen auf feste Objekte an Land oder mit GPS.

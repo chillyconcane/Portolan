@@ -13,18 +13,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Militärische Gebiete.
+Die militärischen Sperrgebiete um Korsika auflisten.
 
 ## Kurzbeschreibung
 
-Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, militärische Übungsgebiete.
+Sperrgebiet um den Fliegerhorst Solenzara, Marinebereiche in Ajaccio und Bonifacio, Übungsflüge über der Bucht von Ajaccio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.9, 11.19, 11.27, 11.28. Keine Freigabe.
 
 ## Manuskript
 
-- Rund um den Fliegerhorst Solenzara reicht ein Sperrgebiet 300 m weit.
-- Im Golf von Ajaccio sind die Bereiche bei der Marinebasis an der Pointe d’Aspretto und am Appontement Saint-Joseph ohne Erlaubnis gesperrt; ein weiteres Sperrgebiet liegt am Appontement Jeanne d’Arc. Über der Bucht üben Flugzeuge des Marinefliegerstützpunkts.
+- Rund um den Fliegerhorst Solenzara, 1,5 sm nordwestlich des Ölterminals, reicht ein Sperrgebiet 300 m weit.
+- Im Golf von Ajaccio sind die Bereiche an der Marinebasis Pointe d'Aspretto und am Appontement Saint-Joseph ohne Erlaubnis der Militärbehörden gesperrt. Über der Bucht üben die Flugzeuge des Marinefliegerstützpunkts häufig.
 - In Bonifacio sind einzelne Kais und Wasserflächen der Marine vorbehalten.

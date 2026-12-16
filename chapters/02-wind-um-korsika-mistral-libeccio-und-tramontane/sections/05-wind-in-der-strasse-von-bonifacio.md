@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wind in der Straße von Bonifacio.
+Den Düseneffekt in der Straße von Bonifacio mit Jahreszeiten, Drehungen und Tagesgang beschreiben.
 
 ## Kurzbeschreibung
 
-Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und in der Straße von Bonifacio, Fallböen unter hohen Küsten, Gewitter.
+Im Sommer West, im Winter Nordost; der Wind nimmt in der Enge zu, dreht an den Eingängen, flaut nachts ab und ist mittags am stärksten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.16. Keine Freigabe.
 
 ## Manuskript
 
@@ -33,4 +33,4 @@ Die Straße zwischen Korsika und Sardinien wirkt wie eine Düse. Der Wind nimmt 
 - Nordwestwind kann sich sehr schnell entwickeln.
 - In der Regel flaut der Wind nachts ab und erreicht um die Mittagszeit seine größte Stärke.
 
-Für eine Durchfahrt in Ost-West-Richtung bei Westwind folgt daraus, dass der frühe Morgen meist ruhiger ist als der Nachmittag.
+Wer bei Westwind nach Westen durch die Straße will, hat deshalb am frühen Morgen meist ruhigere Bedingungen als am Nachmittag.

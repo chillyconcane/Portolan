@@ -13,16 +13,16 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Schreibweisen.
+Die Schreibweise der Orts- und Gewässernamen im Buch erklären.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angaben, Grenzen des Buchs.
+Amtliche französische Namen mit Akzenten, gebräuchliche korsische Form beim ersten Auftreten in Klammern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-korsika-grundlagen.yml.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich überarbeitet. Schreibweisen der NGA ohne Akzente nach Pub. 131 (2025) Abschn. 11.5, 11.12. Keine Freigabe.
 
 ## Manuskript
 
-Korsika ist zweisprachig beschildert. Ortsnamen stehen in der amtlichen französischen Form, die korsische Form folgt beim ersten Auftreten in Klammern, wenn sie an Ort und Stelle gebräuchlich ist, zum Beispiel Porto-Vecchio (Portivechju). Die NGA-Unterlagen lässt Akzente weg; dieses Buch setzt sie.
+Korsika ist zweisprachig beschildert. Ortsnamen stehen in der amtlichen französischen Form; die korsische Form folgt beim ersten Auftreten in Klammern, wenn sie an Ort und Stelle gebräuchlich ist, zum Beispiel Porto-Vecchio (Portivechju). Englischsprachige Seehandbücher und viele Karten lassen die Akzente weg und schreiben etwa Porto Vecchio oder Ile Lavezzi. Dieses Buch setzt die Akzente und Bindestriche der französischen Schreibung.

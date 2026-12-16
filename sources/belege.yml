@@ -460,3 +460,194 @@ belege:
   - sec-06-07-militaerische-gebiete
   - sec-06-08-kabel-leitungen-und-wracks
   - sec-06-09-loeschflugzeuge
+- id: bel-0037
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, Sektorplan
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0038
+  src: src-nga-pub140-2025
+  claim: 'Vorlagen und ihr Alter: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-vorlagen-und-ihr-alter
+- id: bel-0039
+  src: src-nga-pub131-2025
+  claim: 'Schreibweisen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.5, 11.12
+  certainty: likely
+  sections:
+  - sec-01-03-schreibweisen
+- id: bel-0040
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.3
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0041
+  src: src-nga-pub131-2025
+  claim: 'Libeccio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.5
+  certainty: likely
+  sections:
+  - sec-02-02-libeccio
+- id: bel-0042
+  src: src-nga-pub131-2025
+  claim: 'Mistral und Tramontane: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.21, 11.22, 11.23
+  certainty: likely
+  sections:
+  - sec-02-03-mistral-und-tramontane
+- id: bel-0043
+  src: src-nga-pub131-2025
+  claim: 'Wind bei Ajaccio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.28
+  certainty: likely
+  sections:
+  - sec-02-04-wind-bei-ajaccio
+- id: bel-0044
+  src: src-nga-pub131-2025
+  claim: 'Wind in der Straße von Bonifacio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.16
+  certainty: likely
+  sections:
+  - sec-02-05-wind-in-der-strasse-von-bonifacio
+- id: bel-0045
+  src: src-nga-pub131-2025
+  claim: 'Nebel als Vorbote: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.33
+  certainty: likely
+  sections:
+  - sec-02-06-nebel-als-vorbote
+- id: bel-0046
+  src: src-nga-pub131-2025
+  claim: 'Gezeiten und Wasserstand: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, 11.5, 11.28
+  certainty: likely
+  sections:
+  - sec-03-01-gezeiten-und-wasserstand
+- id: bel-0047
+  src: src-nga-pub131-2025
+  claim: 'Strom an den Küsten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1
+  certainty: likely
+  sections:
+  - sec-03-02-strom-an-den-kuesten
+- id: bel-0048
+  src: src-nga-pub131-2025
+  claim: 'Strom in der Straße von Bonifacio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, 11.16
+  certainty: likely
+  sections:
+  - sec-03-03-strom-in-der-strasse-von-bonifacio
+- id: bel-0049
+  src: src-nga-pub131-2025
+  claim: 'Seegang: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.2, 11.23, 11.28, 11.35, 11.38, 11.41
+  certainty: likely
+  sections:
+  - sec-03-04-seegang
+- id: bel-0050
+  src: src-nga-pub140-2025
+  claim: 'Betonnung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+- id: bel-0051
+  src: src-nga-pub113-2025-11
+  claim: 'Große Leuchtfeuer: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7944, 7948, 7952, 7980, 7988, 8004, 8036, 8044, 8100, 8136, 8148, 8196, 8208
+  certainty: confirmed
+  sections:
+  - sec-04-02-grosse-leuchtfeuer
+- id: bel-0052
+  src: src-nga-pub131-2025
+  claim: 'Missweisung und magnetische Störungen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, 11.5, 11.16
+  certainty: likely
+  sections:
+  - sec-04-03-missweisung-und-magnetische-stoerungen
+- id: bel-0053
+  src: src-nga-pub131-2025
+  claim: 'Funk: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.5, 11.12, 11.16, 11.28
+  certainty: likely
+  sections:
+  - sec-04-05-funk
+- id: bel-0054
+  src: src-nga-pub131-2025
+  claim: 'Was die Vorlage regelt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.1, 11.5, 11.19, 11.28
+  certainty: likely
+  sections:
+  - sec-05-02-was-die-vorlage-regelt
+- id: bel-0055
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.28
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0056
+  src: src-nga-pub140-2025
+  claim: 'Überblick: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+- id: bel-0057
+  src: src-nga-pub131-2025
+  claim: 'Naturreservate: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.13, 11.15, 11.21, 11.34, 11.41
+  certainty: likely
+  sections:
+  - sec-06-02-naturreservate
+- id: bel-0058
+  src: src-nga-pub131-2025
+  claim: 'Straße von Bonifacio und Lavezzi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.15
+  certainty: likely
+  sections:
+  - sec-06-03-strasse-von-bonifacio-und-lavezzi
+- id: bel-0059
+  src: src-nga-pub131-2025
+  claim: 'Nationalpark La Maddalena: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.18
+  certainty: likely
+  sections:
+  - sec-06-04-nationalpark-la-maddalena
+- id: bel-0060
+  src: src-nga-pub140-2025
+  claim: 'Ankern über Seegraswiesen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-06-ankern-ueber-seegraswiesen
+- id: bel-0061
+  src: src-nga-pub131-2025
+  claim: 'Militärische Gebiete: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.9, 11.19, 11.27, 11.28
+  certainty: likely
+  sections:
+  - sec-06-07-militaerische-gebiete
+- id: bel-0062
+  src: src-nga-pub131-2025
+  claim: 'Kabel, Leitungen und Wracks: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.5, 11.14, 11.15, 11.28, 11.36, 11.41
+  certainty: likely
+  sections:
+  - sec-06-08-kabel-leitungen-und-wracks
+- id: bel-0063
+  src: src-nga-pub131-2025
+  claim: 'Löschflugzeuge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.9, 11.12, 11.14, 11.36, 11.38, 11.41
+  certainty: likely
+  sections:
+  - sec-06-09-loeschflugzeuge
+- id: bel-0064
+  src: src-nga-pub140-2025
+  claim: 'Löschflugzeuge: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-06-09-loeschflugzeuge
