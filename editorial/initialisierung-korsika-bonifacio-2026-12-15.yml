@@ -1,0 +1,40 @@
+bericht: editorial/initialisierung-korsika-bonifacio-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-hafenraeume-und-ankerflaechen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Bonifacio: Liegeplatzzahl, Tiefen an den Kais, Funkkanal und Anmeldung der Marina fehlen (Text 158 Wörter
+    bei 855 Wörtern Quellstellen).'
+  richtung: Hafenhandbuch oder Website des Hafens Bonifacio prüfen und Liegeplätze, Tiefen, Kanal ergänzen (mit Stand).
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Ansteuerung Bonifacio aus der Quelle (2149 Wörter) nur knapp wiedergegeben; Einfahrtsfeuer und Leitmarken prüfen.
+  richtung: Ansteuerung und Einfahrtsfeuer im Abschnitt ausbauen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-reservat-und-ruhebereiche
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Reservat Bouches de Bonifacio: aktuelle Ankerzonen und der Plan zu Erlass 235/2023 nur summarisch; Abschnitt kurz
+    (41 % des Bandmedians).'
+  richtung: Aktuelle Regeln und Zonenplan beim Office de l'Environnement de la Corse / Préfecture maritime prüfen und mit
+    Stand ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Passage de la Piantarella und Ratino ohne Position in den Orten.
+  richtung: Positionen aus Seekarte oder Quelle ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: Roccapina (Bucht und Löwenfelsen) war als Ort angelegt, wird im Text aber nicht beschrieben; Ort entfernt.
+  richtung: Entscheiden, ob Roccapina als Ankerbucht zwischen Figari und Olmeto einen eigenen Ort bekommt.
+  status: offen

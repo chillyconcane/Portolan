@@ -1,0 +1,204 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 12
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 1
+  ohne_kennung: 1
+  anderes_feuer: 0
+  nur_name: 3
+befunde:
+- id: fa-01
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 53 m; Liste: Feuerhöhe 27 m, Bauwerk 11.9 m'
+- id: fa-02
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Q(3) W 10s
+  - Oc(2) WR 6s
+  - Oc(2) WR 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 16, 22, 27, 3,1 m; Liste: Feuerhöhe 27 m, Bauwerk 11.9 m'
+- id: fa-03
+  ort: STRAIT OF BONIFACIO / Ile Lavezzi
+  nr: '7948'
+  abschnitt: sec-03-02-reservat-und-ruhebereiche
+  liste:
+    kennung: Oc.(2)W.R. 6s
+    position: 41°20,1′N 9°15,5′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 27 m, Bauwerk 11.9 m'
+- id: fa-04
+  ort: STRAIT OF BONIFACIO / Ile Cavallo
+  nr: '7950'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Iso.W.R.G. 4s
+    position: 41°21,7′N 9°15,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung:
+  - Iso WRG 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 37 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-05
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung:
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 53 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-06
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung:
+  - Q(3) W 10s
+  - Q(3) W 10s
+  - Q(3) W 10s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 16, 22, 27, 3,1 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-07
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-03-02-reservat-und-ruhebereiche
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-08
+  ort: STRAIT OF BONIFACIO / Ecueil Lavezzi Rock
+  nr: '7952'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 41°19,0′N 9°15,3′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 9
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 0,2, 0,8, 3,9 m; Liste: Feuerhöhe 18 m, Bauwerk 21.9 m'
+- id: fa-09
+  ort: STRAIT OF BONIFACIO / Perduto Rock
+  nr: '7960'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 41°22,0′N 9°19,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 28.0
+    tragweite_sm: 11
+  text_kennung:
+  - Q(3) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16 m; Liste: Feuerhöhe 16 m, Bauwerk 28.0 m'
+- id: fa-10
+  ort: STRAIT OF BONIFACIO / Perduto Rock
+  nr: '7960'
+  abschnitt: sec-03-02-reservat-und-ruhebereiche
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 41°22,0′N 9°19,0′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 28.0
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 16 m, Bauwerk 28.0 m'
+- id: fa-11
+  ort: Les Moines
+  nr: '7984'
+  abschnitt: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 41°26,8′N 8°54,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 32.9
+    tragweite_sm: 9
+  text_kennung:
+  - LFl W 15s
+  status: abweichend
+  hinweis: 'Höhen im Satz: 17, 26, 31, 6 m; Liste: Feuerhöhe 26 m, Bauwerk 32.9 m'
+- id: fa-12
+  ort: STRAIT OF BONIFACIO / Isola Razzoli
+  nr: '8196'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 2.5s
+    position: 41°18,4′N 9°20,4′E
+    feuerhoehe_m: 77
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 2,5s
+  - Oc(2) WR 6s
+  - Fl(2) W 6s
+  - Fl(2) W 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 53 m; Liste: Feuerhöhe 77 m, Bauwerk 11.9 m'

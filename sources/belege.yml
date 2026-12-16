@@ -1,1 +1,117 @@
-belege: []
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Windverstärkung und Strom in der Meerenge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 269–270
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Windverstärkung und Strom in der Meerenge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7948, 7952, 8196
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Windstrom und Verkehrsführung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 270
+  certainty: likely
+  sections:
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Windstrom und Verkehrsführung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7944
+  certainty: confirmed
+  sections:
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Fjordartiger Hafen unter den Kalkkliffs: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.17, S. 269; 11.19, S. 270–271
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Fjordartiger Hafen unter den Kalkkliffs: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7964, 7968, 7976
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Hafenräume und Ankerflächen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.19, S. 270–271
+  certainty: likely
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0008
+  src: src-nga-pub140-2025
+  claim: 'Hafenräume und Ankerflächen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0009
+  src: src-bonifacio-reglements
+  claim: 'Hafenräume und Ankerflächen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Lavezzi, Cavallo und ihre Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.15, S. 268; 11.18, S. 270
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Lavezzi, Cavallo und ihre Gefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7948, 7950, 7952, 7960
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Reservat und Ruhebereiche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.15, S. 268
+  certainty: likely
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
+- id: bel-0013
+  src: src-premar-lavezzi-2023
+  claim: 'Reservat und Ruhebereiche: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Figari und die Olmeto-Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.20, S. 271
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0015
+  src: src-nga-pub113-2025-11
+  claim: 'Figari und die Olmeto-Gefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7980, 7986
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Les Moines und die Küste nach Nordwesten: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 11.21, S. 271
+  certainty: likely
+  sections:
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: 'Les Moines und die Küste nach Nordwesten: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7984, 7988
+  certainty: confirmed
+  sections:
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten

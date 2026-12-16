@@ -1,107 +1,58 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-strasse-von-bonifacio
-  name: "Straße von Bonifacio"
-  kind: "Ort"
+  name: Straße von Bonifacio
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
   position:
     lat: 41.3118
     lon: 9.1812
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-windverstaerkung
-  name: "Windverstärkung"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-- id: pl-strom-in-der-meerenge
-  name: "Strom in der Meerenge"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-- id: pl-windstrom
-  name: "Windstrom"
-  kind: "Ort"
-  sections:
-  - sec-01-02-windstrom-und-verkehrsfuehrung
-- id: pl-verkehrsfuehrung
-  name: "Verkehrsführung"
-  kind: "Ort"
-  sections:
-  - sec-01-02-windstrom-und-verkehrsfuehrung
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-bonifacio
-  name: "Bonifacio"
-  kind: "Ort"
+  name: Bonifacio
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-04-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
   position:
     lat: 41.3872
     lon: 9.1591
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-fjordartiger-hafen-unter-den-kalkkliffs
-  name: "Fjordartiger Hafen unter den Kalkkliffs"
-  kind: "Hafen"
-  sections:
-  - sec-02-01-ueberblick
-- id: pl-hafenraeume
-  name: "Hafenräume"
-  kind: "Hafen"
-  sections:
-  - sec-02-02-hafenraeume-und-ankerflaechen
-- id: pl-ankerflaechen
-  name: "Ankerflächen"
-  kind: "Ort"
-  sections:
-  - sec-02-02-hafenraeume-und-ankerflaechen
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-lavezzi-inseln
-  name: "Lavezzi-Inseln"
-  kind: "Insel"
+  name: Lavezzi-Inseln
+  kind: Insel
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 41.35
+    lon: 9.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: Pub. 131 Abschn. 11.15 (41°21′N 9°15′E)
 - id: pl-cavallo
-  name: "Cavallo"
-  kind: "Ort"
+  name: Cavallo
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 42.5119
-    lon: 8.6738
-    accuracy: 500
+    lat: 41.36167
+    lon: 9.26333
+    accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-reservat
-  name: "Reservat"
-  kind: "Ort"
-  sections:
-  - sec-03-02-reservat-und-ruhebereiche
-- id: pl-ruhebereiche
-  name: "Ruhebereiche"
-  kind: "Ort"
-  sections:
-  - sec-03-02-reservat-und-ruhebereiche
-- id: pl-roccapina
-  name: "Roccapina"
-  kind: "Ort"
-  sections:
-  - sec-04-01-ueberblick
-  position:
-    lat: 41.4978
-    lon: 8.9304
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: Pub. 113 Nr. 7950 (41°21,7′N 9°15,9′E), Pub. 131 Abschn. 11.15
 - id: pl-figari
-  name: "Figari"
-  kind: "Ort"
+  name: Figari
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -110,9 +61,91 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-les-moines
-  name: "Les Moines"
-  kind: "Ort"
+  name: Les Moines
+  kind: Ort
   sections:
   - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  position:
+    lat: 41.45
+    lon: 8.9
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: Pub. 131 Abschn. 11.21 (41°27′N 8°54′E)
+- id: pl-capo-pertusato
+  name: Capo Pertusato
+  kind: Kap
+  sections:
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  position:
+    lat: 41.36667
+    lon: 9.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.17, S. 253, PDF-S. 260: 41°22''N., 9°11''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-passage-de-la-piantarella
+  name: Passage de la Piantarella
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ratino
+  name: Ratino
+  kind: Ort
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
+- id: pl-cap-de-feno
+  name: Cap de Feno
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.38333
+    lon: 9.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.20, S. 254, PDF-S. 261: 41°23''N., 9°06''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-tour-d-olmeto
+  name: Tour d'Olmeto
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.48333
+    lon: 8.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.20, S. 255, PDF-S. 262: 41°29''N., 8°59''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capu-di-zivia
+  name: Capu di Zivia
+  kind: Kap
+  sections:
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  position:
+    lat: 41.51667
+    lon: 8.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.21, S. 255, PDF-S. 262: 41°31''N., 8°50''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-senetosa
+  name: Senetosa
+  kind: Kap
+  sections:
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  position:
+    lat: 41.56667
+    lon: 8.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.21, S. 255, PDF-S. 262: 41°34''N., 8°47''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

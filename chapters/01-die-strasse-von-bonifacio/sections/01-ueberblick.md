@@ -12,16 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Windverstärkung und Strom in der Meerenge.
+Die Straße von Bonifacio mit Breite, Tiefen, Wind und der Durchfahrt bei Tag und Nacht beschreiben.
 
 ## Kurzbeschreibung
 
-Windverstärkung und Strom in der Meerenge.
+6,5 sm breite Meerenge, Hauptpassage 3 sm zwischen Lavezzi und Razzoli mit mindestens 53 m; Düseneffekt mit West im Sommer und Nordost im Winter; Durchfahrt nach den großen Feuern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 269–270. Feuer Pub. 113 (Nov. 2025) Nr. 7948, 7952, 8196. Keine Freigabe.
 
 ## Manuskript
 
-Die Straße von Bonifacio ist insgesamt etwa 6,5 sm breit; Inseln und Gefahren verengen die Hauptpassage auf rund 3 sm. Zwischen Lavezzi und Razzoli nennt die NGA im Fahrwasser mindestens 53 m. Im Sommer herrschen Westwinde, im Winter Nordostwinde vor. Die Meerenge verstärkt und dreht den Wind. Nachts lässt er häufig nach und erreicht mittags erneut große Stärke; Nordwestwind kann rasch aufkommen.
+### Straße von Bonifacio
+
+Die Straße von Bonifacio trennt Korsika von Sardinien. Sie ist 6,5 sm breit, doch Inseln und Gefahren engen die Hauptpassage auf 3 sm ein: Sie führt zwischen dem Écueil de Perduto und dem Écueil de Lavezzi im Norden und der Isola Razzoli und der Punta Falcone, der Nordspitze Sardiniens, im Süden hindurch. Im Fahrwasser zwischen den Îles Lavezzi und Razzoli ist es nirgends flacher als 53 m. Bei klarem Wetter sind von Ost und West zuerst die hohen Berge im Süden Korsikas zu sehen. Die Nordseite der Straße besteht zwischen der Punta di u Sperone und dem Capo Pertusato aus zerklüfteten roten Granitkliffs, um Bonifacio aus fast waagrechten Plateaus aus weißem Kalk.
+
+Im Sommer weht der Wind in der Straße vorwiegend aus West, im Winter aus Nordost. In der Enge nimmt er zu und dreht: am Osteingang von Nordwest auf Südwest, am Westeingang von Nordost auf Südost. Nordwestwind kann sich sehr schnell entwickeln. Meist flaut der Wind nachts ab und erreicht mittags seine größte Stärke.
+
+Bei Tag macht die Durchfahrt keine Schwierigkeiten. Nachts hält man von Nord oder Nordost kommend das Feuer Razzoli, Fl WR 2,5s, in 180° oder mehr, bis das Feuer Lavezzi, Iso WR 4s, in 270° peilt, und steuert dann südwestlich durch die Mitte zwischen Razzoli und dem Écueil de Lavezzi. Nach dem roten Sektor von Razzoli geht man auf Westkurs und hält Razzoli achteraus in 080°, bis der Écueil de Lavezzi mit seinem Feuer Fl(2) W 6s, 18 m, 9 sm querab im Norden liegt. Von West kommend steuert man auf Razzoli mit einer Peilung unter 093° und bleibt südlich seines roten Sektors; nach dem roten Sektor von Lavezzi geht es nach Nordost hinaus (Feuer Stand 2025).
