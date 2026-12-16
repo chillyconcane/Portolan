@@ -122,7 +122,7 @@ structure:
       path: chapters/04-gaeta-und-formia/sections/01-ueberblick.md
     - id: sec-04-02-reedeplaetze-und-schutzflaechen
       public: false
-      title: Reedeplätze und Schutzflächen
+      title: Reede von Gaeta und Schutzgebiete
       path: chapters/04-gaeta-und-formia/sections/02-reedeplaetze-und-schutzflaechen.md
 public:
   show: true

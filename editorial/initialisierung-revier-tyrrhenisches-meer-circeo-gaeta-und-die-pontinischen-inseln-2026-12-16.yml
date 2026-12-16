@@ -1,0 +1,30 @@
+bericht: editorial/initialisierung-revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'San Felice Circeo: Marina ohne Beschreibung (Tiefen, Liegeplätze, Feuer); Registereintrag ohne eigene Überschrift.'
+  richtung: Marina-Seite und Pub. 113 auswerten, Ort ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ponza: Gastliegeplätze, Bojenfelder und Ankerregeln der Saison fehlen; Sperrzonen wegen Erdrutsch nur allgemein.'
+  richtung: Ordinanze der Capitaneria Gaeta/Ponza auswerten.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Ventotene: Zonengrenzen und Ankerflächen nur allgemein; Hafen Cala Rossano ohne Tiefen.'
+  richtung: Disciplinare und Zonenkarte der AMP auswerten.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Gaeta und Formia: Marinas und Gastliegeplätze fehlen; Ölsteg und Offshore-Liegeplatz Stand 2001.'
+  richtung: Betreiberseiten und Capitaneria auswerten.
+  status: offen

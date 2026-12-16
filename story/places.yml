@@ -1,6 +1,3 @@
-# Ortsregister (#124). Initialisierung 11.12.2026: Orte aus den Abschnittstiteln und Manuskripten.
-# Positionen mit source: estimate sind Übersichtspunkte aus der Kartenlage, nicht aus der Vorlage abgeglichen.
-# Fehlende Positionen sind bewusst offen und im Initialisierungsbericht dokumentiert.
 places:
 - id: pl-san-felice-circeo
   name: San Felice Circeo
@@ -133,3 +130,70 @@ places:
     accuracy_unit: sm
     source: estimate
     note: Schätzung aus der Kartenlage; nicht aus der Vorlage abgeglichen.
+- id: pl-kueste-bis-capo-circeo
+  name: Küste bis Capo Circeo
+  kind: Seegebiet
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-circeo
+  name: Capo Circeo
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 41.22167
+    lon: 13.06833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9244, S. 55, PDF-S. -: 41° 13.3'' N, 13° 04.1'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-golf-von-gaeta
+  name: Golf von Gaeta
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-zannone
+  name: Zannone
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.96667
+    lon: 13.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.20, S. 307, PDF-S. 314: 40°58''N., 13°03''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-scoglio-della-botte
+  name: Scoglio della Botte
+  kind: Felsen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.85
+    lon: 13.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.20, S. 307, PDF-S. 314: 40°51''N., 13°06''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sperlonga
+  name: Sperlonga
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-rada-di-gaeta
+  name: Rada di Gaeta
+  kind: Reede
+  sections:
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  position:
+    lat: 41.21667
+    lon: 13.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.22, S. 307, PDF-S. 314: 41°13''N., 13°35''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'

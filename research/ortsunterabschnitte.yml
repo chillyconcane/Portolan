@@ -1,0 +1,96 @@
+datum: '2026-12-16'
+quellcommit: 3e184b1400a9e7d3e62434bf050a30abe2dc3ace
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kueste-bis-capo-circeo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md
+  ueberschrift: Küste bis Capo Circeo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-circeo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md
+  ueberschrift: Capo Circeo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-gaeta
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md
+  ueberschrift: Golf von Gaeta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-terracina
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md
+  ueberschrift: Terracina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pontinische-inseln
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
+  ueberschrift: Pontinische Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palmarola
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
+  ueberschrift: Palmarola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ponza
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
+  ueberschrift: Ponza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zannone
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
+  ueberschrift: Zannone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglio-della-botte
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-ponza-und-palmarola/sections/01-ueberblick.md
+  ueberschrift: Scoglio della Botte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ventotene
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ventotene-und-santo-stefano/sections/01-ueberblick.md
+  ueberschrift: Ventotene
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santo-stefano
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ventotene-und-santo-stefano/sections/01-ueberblick.md
+  ueberschrift: Santo Stefano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sperlonga
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-gaeta-und-formia/sections/01-ueberblick.md
+  ueberschrift: Sperlonga
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gaeta
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-gaeta-und-formia/sections/01-ueberblick.md
+  ueberschrift: Gaeta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-formia
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-gaeta-und-formia/sections/01-ueberblick.md
+  ueberschrift: Formia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rada-di-gaeta
+  abschnitt: sec-04-02-reedeplaetze-und-schutzflaechen
+  pfad: chapters/04-gaeta-und-formia/sections/02-reedeplaetze-und-schutzflaechen.md
+  ueberschrift: Rada di Gaeta
+  ebene: 3
+  bezug: ausgearbeitet
