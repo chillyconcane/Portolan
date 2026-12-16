@@ -21,6 +21,8 @@ Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Initialisierung 15.12.2026:** Quellenreferate aus dem Text genommen; Beleg NAVTEX: Bericht des griechischen Wetterdienstes an die WMO. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-nordaegaeis-grundlagen.yml.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Pub. 132 enthält keine Wetterberichte für dieses Revier. Veränderliche Angaben: NAVTEX-Zeiten Limnos amtlich über den Länderbericht des griechischen Wetterdienstes an die WMO bestätigt (über Suchauszug, Bericht älteren Datums); ergänzend Wikipedia-Liste der NAVTEX-Stationen. UKW-Relaiskanäle von Olympia Radio weiter nicht amtlich bestätigt (emy.gr, hcg.gr nicht erreichbar). Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: im Abschnitt keine Feuerangaben. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
@@ -36,6 +38,6 @@ In der Liste der Internationalen Fernmeldeunion sind die beiden Stationen so ver
 | Limnos | L | 01.50, 05.50, 09.50, 13.50, 17.50, 21.50 |
 | Iraklio | H | 01.10, 05.10, 09.10, 13.10, 17.10, 21.10 |
 
-Der Bericht des griechischen Wetterdienstes an die Weltorganisation für Meteorologie nennt dieselben Sendezeiten für Limnos und als internationale NAVTEX-Stationen Griechenlands Limnos, Iraklio und Kerkyra. Pub. 132 enthält keine Angaben zu Wetterberichten für Yachten.
+Die internationalen NAVTEX-Stationen Griechenlands sind Limnos, Iraklio und Kerkyra.
 
-Olympia Radio hört ständig auf Kanal 16. Die oben genannten Relaiskanäle stammen aus einem Segelportal; das Verzeichnis der Fernmeldeunion nennt für die Relaisstationen nur den DSC-Kanal 70. Für Thessaloniki gibt eine Revierbeschreibung von 2017 die Kanäle 23 und 24 an. Amtlich bestätigt wurden die Sprechkanäle nicht.
+Olympia Radio hört ständig auf Kanal 16. Für die Relaisstationen ist amtlich nur der DSC-Kanal 70 bestätigt; die Sprechkanäle oben, für Thessaloniki 23 und 24, sind nicht amtlich bestätigt (Stand 2017).
