@@ -1,134 +1,473 @@
 places:
 - id: pl-karaburun
-  name: "Karaburun"
-  kind: "Ort und Halbinsel"
-  short: "Ort an der Karaburun-Halbinsel."
+  name: Karaburun
+  kind: Ort und Halbinsel
+  short: Ort an der Karaburun-Halbinsel.
   position:
     lat: 38.6354
     lon: 26.5098
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-karaburun-und-mordogan]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-karaburun-und-mordogan
 - id: pl-mordogan
-  name: "Mordoğan"
-  kind: "Ort"
-  short: "Ort an der Karaburun-Halbinsel."
+  name: Mordoğan
+  kind: Ort
+  short: Ort an der Karaburun-Halbinsel.
   position:
     lat: 38.5148
     lon: 26.6218
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-02-karaburun-und-mordogan]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-02-karaburun-und-mordogan
 - id: pl-urla-iskelesi
-  name: "Urla İskele"
-  kind: "Ort und Hafen"
-  short: "Ort am Golf von Urla."
+  name: Urla İskele
+  kind: Ort und Hafen
+  short: Ort am Golf von Urla.
   position:
     lat: 38.3228
     lon: 26.7673
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-03-urla-iskelesi-und-guelbahce]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
 - id: pl-izmir
-  name: "İzmir"
-  kind: "Stadt und Hafen"
-  short: "Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen."
+  name: İzmir
+  kind: Stadt und Hafen
+  short: Stadt am Kopf des Golfs mit Altem Hafen und Handelshafen.
   position:
     lat: 38.4193
     lon: 27.1285
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-01-04-izmir]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-01-04-izmir
 - id: pl-eski-foca
-  name: "Eski Foça"
-  kind: "Ort und Hafen"
-  short: "Stadt an der Bucht von Foça."
+  name: Eski Foça
+  kind: Ort und Hafen
+  short: Stadt an der Bucht von Foça.
   position:
     lat: 38.6689
     lon: 26.7548
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-eski-foca-und-yeni-foca]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-eski-foca-und-yeni-foca
 - id: pl-yeni-foca
-  name: "Yeni Foça"
-  kind: "Ort"
-  short: "Ort an der Küste nördlich von Foça."
+  name: Yeni Foça
+  kind: Ort
+  short: Ort an der Küste nördlich von Foça.
   position:
     lat: 38.7405
     lon: 26.8382
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-02-eski-foca-und-yeni-foca]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-02-eski-foca-und-yeni-foca
 - id: pl-aliaga
-  name: "Aliağa"
-  kind: "Hafen"
-  short: "Kleiner Hafen mit Raffinerie."
+  name: Aliağa
+  kind: Hafen
+  short: Kleiner Hafen mit Raffinerie.
   position:
     lat: 38.8034
     lon: 26.9714
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-03-aliaga]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-03-aliaga
 - id: pl-candarli
-  name: "Çandarlı"
-  kind: "Ort und Hafen"
-  short: "Ort am Golf von Çandarlı mit Festung."
+  name: Çandarlı
+  kind: Ort und Hafen
+  short: Ort am Golf von Çandarlı mit Festung.
   position:
     lat: 38.9375
     lon: 26.9329
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-04-candarli]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-04-candarli
 - id: pl-dikili
-  name: "Dikili"
-  kind: "Ort und Hafen"
-  short: "Kleiner Hafen am Kopf einer Bucht."
+  name: Dikili
+  kind: Ort und Hafen
+  short: Kleiner Hafen am Kopf einer Bucht.
   position:
-    lat: 39.0750
+    lat: 39.075
     lon: 26.8892
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-05-dikili]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-05-dikili
 - id: pl-ayvalik
-  name: "Ayvalık"
-  kind: "Stadt und Hafen"
-  short: "Stadt am Ayvalık Limanı."
+  name: Ayvalık
+  kind: Stadt und Hafen
+  short: Stadt am Ayvalık Limanı.
   position:
     lat: 39.3181
     lon: 26.6917
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-06-ayvalik-und-cunda]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-06-ayvalik-und-cunda
 - id: pl-cunda
-  name: "Cunda"
-  aliases: ["Alibey Adası"]
-  kind: "Insel und Ort"
-  short: "Insel mit Ferienort Alibey im Ayvalık Limanı."
+  name: Cunda
+  aliases:
+  - Alibey Adası
+  kind: Insel und Ort
+  short: Insel mit Ferienort Alibey im Ayvalık Limanı.
   position:
     lat: 39.3604
     lon: 26.6473
     accuracy: 1000
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-  sections: [sec-02-06-ayvalik-und-cunda]
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+- id: pl-golf-von-izmir
+  name: Golf von İzmir
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.55
+    lon: 26.75
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kara-burun
+  name: Kara Burun
+  kind: Kap
+  sections:
+  - sec-01-02-karaburun-und-mordogan
+  position:
+    lat: 38.66
+    lon: 26.3633
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-bueyuekada
+  name: Büyükada
+  kind: Insel
+  sections:
+  - sec-01-02-karaburun-und-mordogan
+  position:
+    lat: 38.6633
+    lon: 26.5183
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-uzan-ada
+  name: Uzan Ada
+  kind: Insel
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
+  position:
+    lat: 38.5
+    lon: 26.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 19.23, S. 285, PDF-S. 269: 38°30''N., 26°43''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-hekim-adasi
+  name: Hekim Adası
+  kind: Insel
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
+- id: pl-guelbahce-koerfezi
+  name: Gülbahçe Körfezi
+  kind: Bucht
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
+  position:
+    lat: 38.43333
+    lon: 26.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 19.24, S. 285, PDF-S. 269: 38°26''N., 26°39''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cicek-adalari
+  name: Çiçek Adaları
+  kind: Inselgruppe
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
+  position:
+    lat: 38.40
+    lon: 26.7833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-guezelbahce
+  name: Güzelbahçe
+  kind: Ort
+  sections:
+  - sec-01-03-urla-iskelesi-und-guelbahce
+  position:
+    lat: 38.3783
+    lon: 26.885
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kapan-burnu
+  name: Kapan Burnu
+  kind: Kap
+  sections:
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  position:
+    lat: 38.554
+    lon: 26.83
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-cilazman-burnu
+  name: Çilazman Burnu
+  kind: Kap
+  sections:
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  position:
+    lat: 38.45
+    lon: 26.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 19.23, S. 285, PDF-S. 269: 38°27''N., 26°54''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cali-burnu
+  name: Çalı Burnu
+  kind: Kap
+  sections:
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  position:
+    lat: 38.4205
+    lon: 26.9377
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-aslan-burnu
+  name: Aslan Burnu
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.75
+    lon: 26.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 20.9, S. 293, PDF-S. 275: 38°45''N., 26°44''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-strasse-von-mytilini
+  name: Straße von Mytilini
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.1667
+    lon: 26.6667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-venedik-kayalari
+  name: Venedik Kayaları
+  kind: Ort
+  sections:
+  - sec-02-02-eski-foca-und-yeni-foca
+  position:
+    lat: 38.6183
+    lon: 26.745
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-leventler-limani
+  name: Leventler Limanı
+  kind: Bucht
+  sections:
+  - sec-02-02-eski-foca-und-yeni-foca
+  position:
+    lat: 38.63333
+    lon: 26.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 19.22, S. 285, PDF-S. 269: 38°38''N., 26°45''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ilica-burnu
+  name: Ilıca Burnu
+  kind: Kap
+  sections:
+  - sec-02-03-aliaga
+  position:
+    lat: 38.825
+    lon: 26.895
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-nemrut
+  name: Nemrut
+  kind: Ort
+  sections:
+  - sec-02-03-aliaga
+  position:
+    lat: 38.7667
+    lon: 26.9167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-golf-von-candarli
+  name: Golf von Çandarlı
+  kind: Bucht
+  sections:
+  - sec-02-04-candarli
+  position:
+    lat: 38.8667
+    lon: 26.9167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-tavsan-adasi
+  name: Tavşan Adası
+  kind: Insel
+  sections:
+  - sec-02-04-candarli
+  position:
+    lat: 38.8517
+    lon: 26.8867
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-mardalik-adasi
+  name: Mardalık Adası
+  kind: Insel
+  sections:
+  - sec-02-04-candarli
+  position:
+    lat: 38.9167
+    lon: 26.8167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-bademli-limani
+  name: Bademli Limanı
+  kind: Bucht
+  sections:
+  - sec-02-05-dikili
+  position:
+    lat: 39.0167
+    lon: 26.8
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-madra-cayi
+  name: Madra Çayı
+  kind: Ort
+  sections:
+  - sec-02-05-dikili
+  position:
+    lat: 39.1717
+    lon: 26.7667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kurbaga-burnu
+  name: Kurbağa Burnu
+  kind: Kap
+  sections:
+  - sec-02-05-dikili
+  position:
+    lat: 39.2267
+    lon: 26.72
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-egribucak-burnu
+  name: Eğribucak Burnu
+  kind: Kap
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+  position:
+    lat: 39.2833
+    lon: 26.6167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ciplakada
+  name: Çıplakada
+  kind: Insel
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+  position:
+    lat: 39.2833
+    lon: 26.6017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-tatlisu-koerfezi
+  name: Tatlısu Körfezi
+  kind: Bucht
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+- id: pl-maden-adasi
+  name: Maden Adası
+  kind: Insel
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+  position:
+    lat: 39.3833
+    lon: 26.5833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-yumurta-adasi
+  name: Yumurta Adası
+  kind: Insel
+  sections:
+  - sec-02-06-ayvalik-und-cunda
+  position:
+    lat: 39.32
+    lon: 26.5267
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

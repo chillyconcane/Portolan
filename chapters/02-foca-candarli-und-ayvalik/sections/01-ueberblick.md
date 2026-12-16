@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Küste zwischen Foça und Ayvalık mit den vorgelagerten Inseln und Untiefen.
+Die Küste vom Aslan Burnu bis Ayvalık mit dem Aslan Burnu und der Straße von Mytilini im Überblick beschreiben.
 
 ## Kurzbeschreibung
 
-Küste von Foça bis Ayvalık.
+Aslan Burnu mit Feuer als Grenze zwischen Golf von İzmir und Golf von Çandarlı; Straße von Mytilini zwischen Lesbos und Festland, mindestens 3,5 sm breit, tief und frei; Südeinfahrt Akra Malea bis Maltepe Burnu, Nordeinfahrt Akra Skamia bis Maden Adası; Maltepe Burnu unter dem 765 m hohen Kara Dağ.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.21–19.27 und 20.12–20.14, gedruckte S. 256–266, PDF-S. 268–278. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen; Foça-Teil nach 2.2 verschoben. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.9, S. 287 (Aslan Burnu); 20.13, S. 290 (Straße von Mytilini, Maltepe Burnu, Kara Dağ). Feuer Pub. 113 (Nov. 2025) Nr. 19838. Keine Freigabe.
+
 ## Manuskript
 
-Zwischen dem Aslan Burnu und Ayvalık liegt eine stark gegliederte Küste mit mehreren Golfs. Der Foça Limanı ist eine kleine Bucht an der Ostseite des Golfs von İzmir, 4,3 sm südlich des Aslan Burnu; die Küste dazwischen ist von mehreren Inseln und Untiefen gesäumt, die bis etwa 1 sm seewärts reichen. Die Insel Fener Adası liegt an der Nordseite der Einfahrt, 4,2 sm südsüdwestlich des Aslan Burnu, und trägt an der Westseite ein Feuer. Der Deve Burnu, 34 m hoch, ist eine kleine, dunkle, felsige Halbinsel an der Südseite der Einfahrt; über einen niedrigen, sandigen Isthmus mit dem Festland verbunden, wirkt sie wie eine Insel.
+### Aslan Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Aslan Burnu (38°45′N 26°44′E) ist das steile Ende eines hohen Landrückens, der etwa 3 sm SSE auf 380 m ansteigt. Die Spitze trennt den Golf von İzmir vom Golf von Çandarlı und trägt ein Feuer. Zwischen dem Aslan Burnu und Ayvalık ist die Küste stark gegliedert, mit mehreren Golfen, Buchten und vorgelagerten Inseln.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Aslan Burnu Feuer: Fl(2) W 10s, 40 m, 10 sm (Stand 2025).
+
+### Straße von Mytilini
+
+Die Straße von Mytilini (39°10′N 26°40′E) führt zwischen der Ostküste von Lesbos und dem türkischen Festland. Das Fahrwasser ist mindestens 3,5 sm breit, tief und frei von Gefahren. Von Süden fährt man zwischen Akra Malea, der Südostspitze von Lesbos, und Maltepe Burnu, 9,5 sm ESE, ein; von Norden zwischen Akra Skamia, der Nordostspitze von Lesbos, und Maden Adası, 11 sm östlich. Maltepe Burnu (38°57′N 26°48′E), 3,2 sm NW von Kemikli Burun, ist ein steiles Vorgebirge und das Westende des Kara Dağ, der etwa 2 sm WNW auf 765 m ansteigt.

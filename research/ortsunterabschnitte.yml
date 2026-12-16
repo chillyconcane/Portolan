@@ -1,0 +1,240 @@
+datum: '2026-12-16'
+quellcommit: e795e76bd9e8d2b66b1171332eb5280453f4b5e4
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-golf-von-izmir
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/01-ueberblick.md
+  ueberschrift: Golf von İzmir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kara-burun
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/02-karaburun-und-mordogan.md
+  ueberschrift: Kara Burun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bueyuekada
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/02-karaburun-und-mordogan.md
+  ueberschrift: Büyükada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karaburun
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/02-karaburun-und-mordogan.md
+  ueberschrift: Karaburun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mordogan
+  abschnitt: sec-01-02-karaburun-und-mordogan
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/02-karaburun-und-mordogan.md
+  ueberschrift: Mordoğan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uzan-ada
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Uzan Ada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-hekim-adasi
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Hekim Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guelbahce-koerfezi
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Gülbahçe Körfezi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cicek-adalari
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Çiçek Adaları
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-urla-iskelesi
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Urla İskele
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guezelbahce
+  abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/03-urla-iskelesi-und-guelbahce.md
+  ueberschrift: Güzelbahçe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-izmir
+  abschnitt: sec-01-04-izmir
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/04-izmir.md
+  ueberschrift: İzmir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kapan-burnu
+  abschnitt: sec-01-05-einfahrt-und-cilazman-burnu
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/05-einfahrt-und-cilazman-burnu.md
+  ueberschrift: Kapan Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cilazman-burnu
+  abschnitt: sec-01-05-einfahrt-und-cilazman-burnu
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/05-einfahrt-und-cilazman-burnu.md
+  ueberschrift: Çilazman Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cali-burnu
+  abschnitt: sec-01-05-einfahrt-und-cilazman-burnu
+  pfad: chapters/01-karaburun-und-golf-von-izmir/sections/05-einfahrt-und-cilazman-burnu.md
+  ueberschrift: Çalı Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aslan-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/01-ueberblick.md
+  ueberschrift: Aslan Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strasse-von-mytilini
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/01-ueberblick.md
+  ueberschrift: Straße von Mytilini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-eski-foca
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/02-eski-foca-und-yeni-foca.md
+  ueberschrift: Eski Foça
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yeni-foca
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/02-eski-foca-und-yeni-foca.md
+  ueberschrift: Yeni Foça
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-venedik-kayalari
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/02-eski-foca-und-yeni-foca.md
+  ueberschrift: Venedik Kayaları
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-leventler-limani
+  abschnitt: sec-02-02-eski-foca-und-yeni-foca
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/02-eski-foca-und-yeni-foca.md
+  ueberschrift: Leventler Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilica-burnu
+  abschnitt: sec-02-03-aliaga
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/03-aliaga.md
+  ueberschrift: Ilıca Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aliaga
+  abschnitt: sec-02-03-aliaga
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/03-aliaga.md
+  ueberschrift: Aliağa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nemrut
+  abschnitt: sec-02-03-aliaga
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/03-aliaga.md
+  ueberschrift: Nemrut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-candarli
+  abschnitt: sec-02-04-candarli
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/04-candarli.md
+  ueberschrift: Golf von Çandarlı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tavsan-adasi
+  abschnitt: sec-02-04-candarli
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/04-candarli.md
+  ueberschrift: Tavşan Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-candarli
+  abschnitt: sec-02-04-candarli
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/04-candarli.md
+  ueberschrift: Çandarlı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mardalik-adasi
+  abschnitt: sec-02-04-candarli
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/04-candarli.md
+  ueberschrift: Mardalık Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bademli-limani
+  abschnitt: sec-02-05-dikili
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/05-dikili.md
+  ueberschrift: Bademli Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dikili
+  abschnitt: sec-02-05-dikili
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/05-dikili.md
+  ueberschrift: Dikili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-madra-cayi
+  abschnitt: sec-02-05-dikili
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/05-dikili.md
+  ueberschrift: Madra Çayı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kurbaga-burnu
+  abschnitt: sec-02-05-dikili
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/05-dikili.md
+  ueberschrift: Kurbağa Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-egribucak-burnu
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Eğribucak Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ciplakada
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Çıplakada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tatlisu-koerfezi
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Tatlısu Körfezi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ayvalik
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Ayvalık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cunda
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Cunda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-maden-adasi
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Maden Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yumurta-adasi
+  abschnitt: sec-02-06-ayvalik-und-cunda
+  pfad: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
+  ueberschrift: Yumurta Adası
+  ebene: 3
+  bezug: ausgearbeitet

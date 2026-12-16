@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Golf von İzmir bis Ayvalık": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und.'
-  description: "Karaburun-Halbinsel, Golf von İzmir, Foça, Golf von Çandarlı, Dikili und Ayvalık mit Cunda. Grenzen: Süd: Karaburun-Halbinsel; Nord: Ayvalık; der Golf von Edremit im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Karaburun und Mordoğan über İzmir und Foça bis Çandarlı, Dikili, Ayvalık und Cunda."
+  description_short: 'Golf von İzmir bis Ayvalık: von der Karaburun-Halbinsel über İzmir, Foça, Aliağa und Çandarlı bis Dikili, Ayvalık und Cunda.'
+  description: 'Der Band beschreibt den Golf von İzmir mit Verkehrsdienst, Marinesperrgebieten und Seebrise, die Durchfahrten bei Uzan Ada, den Hafen İzmir mit Fahrwasser, Pelikan-Bänken und geringeren Tiefen als in der Karte, die Bucht von Foça mit ihrem Sperrgebiet, die Industriehäfen Aliağa und Nemrut, den Ankerplatz von Çandarlı, die enge Einfahrt nach Bademli, den Hafen Dikili sowie die flache Einfahrt durch den Dalyan Boğazı nach Ayvalık und Cunda.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-karaburun-und-golf-von-izmir
     public: true

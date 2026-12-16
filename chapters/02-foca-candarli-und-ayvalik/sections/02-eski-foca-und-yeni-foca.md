@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Eski Foça am Foça Limanı mit Ankerplatz und Feuer; Yeni Foça bleibt offen.
+Den Foça Limanı mit Eski Foça, Fener Adası und Deve Burnu, die Venedik Kayaları und Leventler Limanı beschreiben und Yeni Foça nennen.
 
 ## Kurzbeschreibung
 
-Eski Foça und Yeni Foça an der Bucht von Foça.
+Foça Limanı 4,3 sm südlich vom Aslan Burnu, Küste mit Inselchen und Untiefen bis 1 sm; Fener Adası mit Feuer; Bank im Inneren, Kai an der Nordostseite; Ankern auf 18 m; Feuer am Südufer; Deve Burnu; Marinesperrgebiet bis etwa 3 sm; Yeni Foça nicht beschrieben; Venedik Kayaları mit Feuer; Leventler Limanı mit Jettys und Befahrensverbot vor der Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,12 +24,32 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Türkei, Appendix IV, PDF-S. 775 (Foca Harbor Naval Prohibited Area). Ausdehnung aus den Eckpunkten geschätzt, keine Koordinaten übernommen. Befunde: Projektordner `quellen-abgleich/q6-tae-2.md`. Nur fehlende Stellen ergänzt, vorhandener Text unverändert.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.22, S. 280 (Foça, Fener Adası, Ankerplatz, Deve Burnu, Venedik Kayaları); 19.23, S. 280 (Leventler Limanı); 19.26, S. 280–281 (Befahrensverbot vor Leventler Limanı). Sperrgebiet Foça wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 19840 (dort „Foca, Oglak Adasi“), 19844 (Değirmen Burnu), 19856 (dort „Azaplar Kayalari“), 19848, 19852. Yeni Foça nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Eski Foça, 38°40′N 26°45′E, ist eine kleine Stadt an der Ostseite des Foça Limanı. Die Ufer des inneren Teils sind von einer flachen Bank gesäumt, die Nordostseite ist mit Kai befestigt. Kleine Fahrzeuge und Fischerboote mit Ortskenntnis ankern bei 18 m Wassertiefe in der Bucht; ein Feuer steht an der Nordspitze eines kleinen Vorsprungs am Südufer. Yeni Foça ist nicht beschrieben; Tiefen, Liegeplätze und Betrieb bleiben offen.
+### Eski Foça
 
-Das Planungshandbuch Pub. 140 (Stand 2026) verzeichnet vor Eski Foça ein Marinesperrgebiet, das von der Küste bei der Stadt nach Westen und Süden bis etwa 3 sm in den Foça Limanı reicht. Fahrzeuge dürfen nicht hineinfahren. Die Grenzen zeigt die Seekarte; vor dem Ankern in der Bucht ist die Lage danach zu prüfen.
+Die kleine Stadt Foça (Eski Foça, 38°40′N 26°45′E) liegt an der Ostseite des Foça Limanı, einer kleinen Bucht an der Ostseite des Golfs von İzmir 4,3 sm südlich vom Aslan Burnu. Der Küste dazwischen sind mehrere Inselchen und Untiefen bis etwa 1 sm vorgelagert. Das Inselchen Fener Adası an der Nordseite der Buchteinfahrt, 4,2 sm SSW vom Aslan Burnu, trägt an seiner Westseite ein Feuer. Deve Burnu an der Südseite der Einfahrt ist eine 34 m hohe, kleine, dunkle und steile Halbinsel; ein niedriger, sandiger Isthmus verbindet sie mit dem Festland, sodass sie wie eine Insel aussieht.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Ufer im inneren Teil der Bucht säumt eine flache Bank, die Nordostseite ist mit Kai befestigt. Kleine Fahrzeuge und Fischerboote mit Ortskenntnis ankern in der Bucht auf 18 m. Ein Feuer steht an der Nordspitze eines kleinen Vorsprungs am Südufer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Vor Foça liegt ein Marinesperrgebiet, das von der Küste bei der Stadt nach W und S bis etwa 3 sm in den Foça Limanı reicht (Stand 2026). Fahrzeuge dürfen nicht hineinfahren. Die Grenzen zeigt die Seekarte; vor dem Ankern in der Bucht ist die Lage danach zu prüfen.
+
+Fener Adası Feuer: Fl W 5s, 25 m, 10 sm. Değirmen Burnu Feuer: Fl W 5s, 17 m, 8 sm (Stand 2025).
+
+### Yeni Foça
+
+Der Ort Yeni Foça liegt an der Küste nördlich von Foça zum Aslan Burnu hin. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+
+### Venedik Kayaları
+
+Das gefährliche Riff Venedik Kayaları (38°37′N 26°45′E) liegt 0,6 sm vor der Küste, 2,3 sm SSE von Deve Burnu. Teile ragen über Wasser; das Riff ist befeuert.
+
+Venedik Kayaları Feuer: Fl(2) W 10s, 10 m, 5 sm (Stand 2025).
+
+### Leventler Limanı
+
+Die kleine Bucht Leventler Limanı (38°38′N 26°45′E) öffnet sich dicht NE der Venedik Kayaları. Am Kopf ragen mehrere Jettys mit 3,8 bis 6 m Wassertiefe vom Ufer vor. Vor der Einfahrt liegt ein Gebiet, in dem das Befahren ohne Erlaubnis verboten ist; die Grenzen zeigt die Seekarte.
+
+Leventler Limanı Feuer: F R, 8 m, 2 sm. Turm Feuer: F G, 8 m, 2 sm (Stand 2025).

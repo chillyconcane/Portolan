@@ -12,20 +12,34 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Çandarlı mit Einfahrt, Winden, dem Ort und dem Ankerplatz.
+Den Golf von Çandarlı mit Einfahrt, Winden, Lotsen, Tavşan Adası, Pırasa Adası, İkiz Adaları, Çandarlı und Mardalık Adası beschreiben.
 
 ## Kurzbeschreibung
 
-Çandarlı am Golf von Çandarlı.
+Golf zwischen Aslan Burnu und Kemikli Burun; gegliederte, teils sumpfige Ufer; Nordwinde im Sommer, Wolken auf dem Kara Dağ als Vorzeichen; Lotsenpflicht ab 500 BRZ; Tavşan Adası und Pırasa Adası mit Feuer; İkiz Adaları mit Untiefen; Çandarlı mit Festung und Ankerplatz 7 bis 15 m Schlick; Mardalık Adası mit Turmruine.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.21–19.27 und 20.12–20.14, gedruckte S. 256–266, PDF-S. 268–278. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.9, S. 287 (Golf, Winde, Lotsen); 20.10, S. 287 (Tavşan Adası, Pırasa Adası, İkiz Adaları, Değirmenada Burnu, Çandarlı, Ankerplatz, Mardalık Adası). Feuer Pub. 113 (Nov. 2025) Nr. 19816 (dort „Tavson Adasi“), 19812. Feuerhöhen größer als die Inselhöhen, Befund. Hafen Çandarlı nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Der Çandarlı Körfezi, 38°52′N 26°55′E, liegt unmittelbar nordöstlich des Golfs von İzmir und wird zwischen dem Aslan Burnu und dem Kemikli Burun, 12 sm nordnordöstlich, eingefahren. Die unregelmäßigen Ufer sind von mehreren Buchten eingeschnitten, die durch bolde Landspitzen getrennt sind; stellenweise sind sie niedrig und sumpfig. Im Sommer wehen Nordwinde zeitweise stark, sonst herrschen Land- und Seewinde; starke Nordwinde kündigen sich oft durch Wolken auf dem Gipfel des Kara Dağ an, im Winter sind Nord- und Nordostwinde häufig. Der Değirmenada Burnu, 38°55′N 26°56′E, liegt 4 sm östlich des Kemikli Burun; im Ort Çandarlı steht eine auffällige Festung 0,6 sm nordnordwestlich davon. Östlich der Landzunge kann bei 7 bis 15 m über Schlick geankert werden.
+### Golf von Çandarlı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Golf von Çandarlı (Çandarlı Körfezi, 38°52′N 26°55′E) liegt unmittelbar NE des Golfs von İzmir und wird zwischen dem Aslan Burnu und Kemikli Burun, 12 sm NNE, eingefahren. Seine unregelmäßigen Ufer sind von mehreren Buchten eingeschnitten, die steile Landspitzen trennen; stellenweise sind sie flach und sumpfig. Im Sommer wehen die Nordwinde zeitweise kräftig, sonst herrschen Land- und Seewind; starke Nordwinde kündigen sich oft durch Wolken auf dem Gipfel des Kara Dağ an. Im Winter sind Winde aus N und NE häufig. Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht; die Lotsen steigen an drei Positionen im Südteil des Golfs über.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Tavşan Adası
+
+Das 41 m hohe Inselchen Tavşan Adası (38°51′N 26°53′E) liegt 1,5 sm NNW vom Ilıca Burnu; auf dem Gipfel steht das Feuer auf einem auffälligen, 6 m hohen Bauwerk. Pırasa Adası, 37 m hoch, liegt 0,8 sm NE und ist ebenfalls befeuert. Die İkiz Adaları, zwei felsige Inselchen mit vorgelagerten Untiefen, liegen im Nordteil des Golfs 1,6 sm NNE von Pırasa Adası.
+
+Tavşan Adası Feuer: Fl(3) W 10s, 61 m, 10 sm. Pırasa Adası Feuer: Fl W 5s, 44 m, 10 sm (Stand 2025).
+
+### Çandarlı
+
+Değirmenada Burnu (38°55′N 26°56′E), 4 sm östlich von Kemikli Burun, ist das Ende einer Landzunge, die vom Nordufer nach Süden in den Golf ragt. Im Ort Çandarlı steht 0,6 sm NNW davon eine auffällige Festung. Östlich der Landzunge kann auf 7 bis 15 m über Schlick mit gutem Halt geankert werden. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Mardalık Adası
+
+Mardalık Adası (38°55′N 26°49′E) liegt 1,5 sm westlich von Kemikli Burun und ist mit 125 m das größte einer Gruppe von Inselchen und Felsen vor der Nordosteinfahrt des Golfs. An ihrer Südwestseite steht eine auffällige Turmruine.
