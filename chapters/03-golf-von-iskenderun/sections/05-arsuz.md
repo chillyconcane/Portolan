@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Arsuz (Ulucinar) mit Moschee, Ruinen und Ankerplatz.
+Arsuz und den Akıncı Burnu als Südosteingang des Golfs mit Feuer und Ankerplatz beschreiben.
 
 ## Kurzbeschreibung
 
-Arsuz (Ulucinar) an der Ostseite des Golfs von İskenderun.
+Hoher, steiler Akıncı Burnu mit Feuer; Dorf Arsuz mit weißer Moschee und Mauerresten; Ankerplatz auf 8 m Sand für kleine Fahrzeuge mit Ortskenntnis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.3, S. 95; Abschn. 5.4, S. 95. Feuer Pub. 113 (Nov. 2025) Nr. 20832. Keine Freigabe.
 
 ## Manuskript
 
-Arsuz (Ulucinar) ist ein kleines Dorf 7,5 sm nordöstlich des Akıncı Burnu. Es ist an einer auffälligen weißen Moschee und den Ruinen seiner alten Mauern zu erkennen. Kleine Fahrzeuge mit Ortskenntnis ankern bei 8 m über Sand vor dem Dorf. Weitere Liegeplätze, Versorgung und Betrieb am Ufer sind nicht beschrieben und bleiben offen.
+### Akıncı Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Akıncı Burnu (36°19′N 35°47′E) ist der Südosteingang des Golfs von İskenderun. Das Kap ist hoch und steil; es ist das Westende des Kızıl Dağlar, das 4 sm ostsüdöstlich 1.698 m erreicht. Am Nordteil des Kaps steht ein 5 m hohes Feuerbauwerk mit Fl(2) W 5s, 109 m, 20 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Arsuz
+
+Arsuz (Uluçınar) ist ein kleines Dorf 7,5 sm nordöstlich des Akıncı Burnu. Eine auffällige weiße Moschee und die Reste alter Mauern kennzeichnen es. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Dorf auf 8 m über Sand. Weitere Liegeplätze, Versorgung und Betrieb am Ufer sind hier noch nicht beschrieben.

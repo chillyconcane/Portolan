@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Alanya bis İskenderun": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
-  description: "Ostküste des Golfs von Antalya, Kilikien und der Golf von İskenderun bis zur syrischen Grenze. West: östlich von Antalya (Side, Manavgat); Antalya steht im Band Finike bis Antalya. Ost: syrische Grenze; Syrien im Band Ägypten und Levante. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von Side und Alanya über Anamur, Taşucu und Mersin bis Karataş, Yumurtalık, İskenderun und Arsuz."
+  description_short: 'Die Küste von Side bis İskenderun: Side, Alanya, Gazipaşa, Anamur, Aydıncık, Taşucu, Kızkalesi, Mersin, Karataş, Yumurtalık, İskenderun und Arsuz, mit Feuern, Ankerplätzen und Hafenregeln.'
+  description: 'Östlich von Side rückt das Taurusgebirge an die Küste. Der Band beschreibt Alanya unter seiner Burg mit Lotsen und Ankerplätzen, die hohe, buchtenarme Küste bis zum Anamur Burnu, den kleinen Schutzhafen Soğuksu Limanı, Taşucu mit Dana Adası und den Untiefen am İncekum Burnu, die Burgen von Kızkalesi, den Großhafen Mersin mit Verkehrsregelung und schließlich den weiten Golf von İskenderun mit seinen Fallwinden, Karataş, Yumurtalık, İskenderun und Arsuz. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: "Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-golf-von-antalya-side-bis-alanya
     public: true

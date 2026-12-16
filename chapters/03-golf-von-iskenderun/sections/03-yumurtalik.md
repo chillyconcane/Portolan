@@ -12,20 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Yumurtalık mit Ort, Ölterminal und den Tiefen.
+Die Bucht Yumurtalık Limanı mit Einfahrt, Schutzlage, Feuer und Ölterminal beschreiben.
 
 ## Kurzbeschreibung
 
-Yumurtalık mit Ölterminal am Nordende des Golfs von İskenderun.
+Bucht zwischen Yumurtalık und Devegeçeği Burnu, gegen alle Winde außer Ost und Südost geschützt; innen sehr flach mit Lagunen; Feuer nordöstlich des Ortes; Bootshafen versandet; Ölterminal südöstlich des Liman Burnu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt sprachlich gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.10, S. 100. Feuer Pub. 113 (Nov. 2025) Nr. 20768, 20772. Keine Freigabe.
 
 ## Manuskript
 
-Der Yumurtalık Limanı, 36°45′N 35°43′E, wird zwischen dem Ort Yumurtalık und dem Devegeçeği Burnu, 4,5 sm südwestlich, eingefahren. Der Einschnitt reicht nach Westen und ist gegen alle Winde außer Ost und Südost geschützt; in den inneren Teilen ist er sehr flach, an den West- und Südufern liegen zahlreiche Lagunen. Ein Feuer steht auf einem 10 m hohen Bauwerk nordöstlich des Ortes; eine 8 m hohe Insel mit massivem Gebäude liegt dicht östlich. Der Bootshafen vor dem Ort ist nach Berichten versandet. Das Ölterminal Yumurtalık liegt 1,5 sm südöstlich des Liman Burnu als Offshore-Liegeplatz an einer Unterwasserleitung; es nimmt Tanker bis 20.000 dwt und 10,3 m Tiefgang auf.
+### Yumurtalık
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Yumurtalık Limanı (36°45′N 35°43′E) wird zwischen dem Ort Yumurtalık und dem Devegeçeği Burnu, 4,5 sm südwestlich, eingefahren. Die Bucht reicht nach Westen und ist gegen alle Winde außer Ost und Südost geschützt. Ihre inneren Teile sind sehr flach, an den West- und Südufern liegen zahlreiche Lagunen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Nordöstlich des Ortes steht ein 10 m hohes Feuerbauwerk mit Fl(2) W 10s, 40 m, 10 sm (Stand 2025); dicht östlich liegt eine 8 m hohe Insel mit einem massiven Gebäude. Der Bootshafen vor dem Ort ist versandet (Stand 2026); sein Wellenbrecher zeigt Fl R 5s, 8 m, 5 sm (Stand 2025).
+
+### Ölterminal Yumurtalık
+
+Das Ölterminal liegt 1,5 sm südöstlich des Liman Burnu als Liegeplatz vor der Küste an einer Unterwasserleitung. Es nimmt Tanker bis 20.000 tdw und 10,3 m Tiefgang auf. Yachten halten Abstand.

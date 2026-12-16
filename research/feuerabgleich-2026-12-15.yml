@@ -1,0 +1,567 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 39
+  uebereinstimmend: 10
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 11
+  nur_name: 18
+befunde:
+- id: fa-01
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: FINIKE KORFEZI / Gelidonya Burnu
+  nr: '20616'
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°12,6′N 30°26,3′E
+    feuerhoehe_m: 227
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 14, 18, 193, 318, 68 m; Liste: Feuerhöhe 227 m, Bauwerk 9.1 m'
+- id: fa-03
+  ort: Alanya
+  nr: '20656'
+  abschnitt: sec-01-03-alanya
+  liste:
+    kennung: Fl.W. 20s
+    position: 36°31,6′N 32°00,7′E
+    feuerhoehe_m: 209
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 20
+  text_kennung:
+  - Fl W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 209, 230, 6 m; Liste: Feuerhöhe 209 m, Bauwerk 6.1 m'
+- id: fa-04
+  ort: Selinti Burnu
+  nr: '20660'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°14,2′N 32°17,8′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Selinti Burnu
+  nr: '20660'
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°14,2′N 32°17,8′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl(2) W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 14, 18, 193, 318, 68 m; Liste: Feuerhöhe 33 m, Bauwerk 7.9 m'
+- id: fa-06
+  ort: Anamur Burnu
+  nr: '20664'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°01,2′N 32°48,1′E
+    feuerhoehe_m: 68
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: Anamur Burnu
+  nr: '20664'
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°01,2′N 32°48,1′E
+    feuerhoehe_m: 68
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl(2) W 5s
+  - Fl(2) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 14, 18, 193, 318, 68 m; Liste: Feuerhöhe 68 m, Bauwerk 10.1 m'
+- id: fa-08
+  ort: Anamur Burnu
+  nr: '20664'
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°01,2′N 32°48,1′E
+    feuerhoehe_m: 68
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 3s
+  - Fl G 5s
+  - Fl(2) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 151, 23, 43, 7 m; Liste: Feuerhöhe 68 m, Bauwerk 10.1 m'
+- id: fa-09
+  ort: Soguksu Limani, Aydincik, E. side of entrance
+  nr: '20668'
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°08,1′N 33°20,7′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 23, 7 m; Liste: Feuerhöhe 23 m, Bauwerk 4.0 m'
+- id: fa-10
+  ort: Limankalesi, Aghaliman Burnu
+  nr: '20676'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°16,5′N 33°50,5′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: Limankalesi, Aghaliman Burnu
+  nr: '20676'
+  abschnitt: sec-02-04-tasucu-und-silifke
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°16,5′N 33°50,5′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13, 7 m; Liste: Feuerhöhe 23 m, Bauwerk 7.9 m'
+- id: fa-12
+  ort: Tasucu, breakwater, head
+  nr: '20680'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 36°18,9′N 33°52,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Tasucu, breakwater, head
+  nr: '20680'
+  abschnitt: sec-02-04-tasucu-und-silifke
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 36°18,9′N 33°52,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 140, 163, 274, 4, 6, 7, 70, 8 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-14
+  ort: Tasucu, breakwater, head / Inner breakwater, head
+  nr: '20684'
+  abschnitt: sec-02-04-tasucu-und-silifke
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 36°19,0′N 33°52,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 140, 163, 274, 4, 6, 7, 70, 8 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-15
+  ort: Incekum Burnu
+  nr: '20696'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 36°13,8′N 33°57,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: Incekum Burnu
+  nr: '20696'
+  abschnitt: sec-02-04-tasucu-und-silifke
+  liste:
+    kennung: Fl.W. 10s
+    position: 36°13,8′N 33°57,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 10s
+  - Fl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 7 m; Liste: Feuerhöhe 13 m, Bauwerk 11.9 m'
+- id: fa-17
+  ort: MERSIN LIMANI / Mersin
+  nr: '20708'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°47,1′N 34°37,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: MERSIN LIMANI / Mersin
+  nr: '20708'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 36°47,1′N 34°37,1′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 15
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 14 m, Bauwerk 11.9 m'
+- id: fa-19
+  ort: MERSIN LIMANI / S. breakwater, head
+  nr: '20712'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°47,1′N 34°38,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: MERSIN LIMANI / S. breakwater, head
+  nr: '20712'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°47,1′N 34°38,5′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 4.9 m'
+- id: fa-21
+  ort: MERSIN LIMANI / Elbow
+  nr: '20716'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Dir.Fl.W.R. 5s
+    position: 36°47,1′N 34°38,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: MERSIN LIMANI / Elbow
+  nr: '20716'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Dir.Fl.W.R. 5s
+    position: 36°47,1′N 34°38,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 10 m, Bauwerk 3.0 m'
+- id: fa-23
+  ort: MERSIN LIMANI / N. breakwater, head
+  nr: '20720'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°47,3′N 34°38,6′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: MERSIN LIMANI / N. breakwater, head
+  nr: '20720'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Fl.G. 3s
+    position: 36°47,3′N 34°38,6′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 4.9 m'
+- id: fa-25
+  ort: MERSIN LIMANI / Coal and Ore Quay
+  nr: '20722'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)R. 12s
+    position: 36°48,2′N 34°39,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-26
+  ort: MERSIN LIMANI / Coal and Ore Quay
+  nr: '20722'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Fl.(2+1)R. 12s
+    position: 36°48,2′N 34°39,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 9 m, Bauwerk ? m'
+- id: fa-27
+  ort: MERSIN LIMANI / Harbor Range, front
+  nr: '20724'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.G. 3s
+    position: 36°48,5′N 34°39,6′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-28
+  ort: MERSIN LIMANI / Harbor Range, front
+  nr: '20724'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Oc.G. 3s
+    position: 36°48,5′N 34°39,6′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 17.1
+    tragweite_sm: 7
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 19 m, Bauwerk 17.1 m'
+- id: fa-29
+  ort: MERSIN LIMANI / Rear, about 189 meters 40° from front
+  nr: '20728'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Oc.G. 3s
+    position: 36°48,5′N 34°40,6′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-30
+  ort: MERSIN LIMANI / Rear, about 189 meters 40° from front
+  nr: '20728'
+  abschnitt: sec-02-06-mersin
+  liste:
+    kennung: Oc.G. 3s
+    position: 36°48,5′N 34°40,6′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 7
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 20, 9 m; Liste: Feuerhöhe 24 m, Bauwerk 20.1 m'
+- id: fa-31
+  ort: Deli Burnu
+  nr: '20752'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°43,4′N 34°54,5′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: Deli Burnu
+  nr: '20752'
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°43,4′N 34°54,5′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 14, 18, 193, 318, 68 m; Liste: Feuerhöhe 17 m, Bauwerk 14.9 m'
+- id: fa-33
+  ort: Fener Burnu
+  nr: '20756'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 10s
+    position: 36°32,4′N 35°20,4′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 20
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6, 50 m; Liste: Feuerhöhe 38 m, Bauwerk 11.9 m'
+- id: fa-34
+  ort: Fener Burnu
+  nr: '20756'
+  abschnitt: sec-03-02-karatas
+  liste:
+    kennung: Fl.W. 10s
+    position: 36°32,4′N 35°20,4′E
+    feuerhoehe_m: 38
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 20
+  text_kennung:
+  - Fl W 10s
+  - Fl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 38 m; Liste: Feuerhöhe 38 m, Bauwerk 11.9 m'
+- id: fa-35
+  ort: Karatas, main breakwater, head
+  nr: '20760'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°33,4′N 35°23,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6, 50 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-36
+  ort: Karatas, main breakwater, head
+  nr: '20760'
+  abschnitt: sec-03-02-karatas
+  liste:
+    kennung: Fl.R. 5s
+    position: 36°33,4′N 35°23,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 10s
+  - Fl R 5s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 12, 38, 9 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-37
+  ort: Karatas, main breakwater, head / SE
+  nr: '20766'
+  abschnitt: sec-03-02-karatas
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 36°33,4′N 35°23,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 10s
+  - Fl R 5s
+  - Fl G 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 12, 38, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 10.1 m'
+- id: fa-38
+  ort: Yumurtalik / Devegecegi
+  nr: '20776'
+  abschnitt: sec-03-03-yumurtalik
+  liste:
+    kennung: Fl.W. 3s
+    position: 36°43,0′N 35°42,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-39
+  ort: Botas Liman, pier, head
+  nr: '20788'
+  abschnitt: sec-03-03-yumurtalik
+  liste:
+    kennung: Mo.(U)R. 16s
+    position: 36°51,9′N 35°56,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10,3 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'

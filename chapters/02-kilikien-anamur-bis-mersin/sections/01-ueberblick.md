@@ -12,20 +12,18 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die kilikische Küste von Anamur Burnu über den Golf von Taşucu bis Mersin.
+Die kilikische Küste von Anamur bis Mersin mit Buchten, Untiefen, Strömungen und Sperrgebieten einordnen.
 
 ## Kurzbeschreibung
 
-Kilikische Küste zwischen Anamur Burnu und Mersin.
+Felsige, hohe Küste bis Taşucu, danach Dünen und Flussmündungen; Untiefen am İncekum Burnu und an der Göksu-Mündung; U-Boot-Übungen zwischen İncekum und dem Golf von İskenderun.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.13, S. 104; Abschn. 5.14, S. 104; Abschn. 5.17, S. 105. Keine Freigabe.
 
 ## Manuskript
 
-Der Anamur Burnu, 36°01′N 32°48′E, ist der Osteingang des Golfs von Antalya; er ist bold und steil, ein Feuer steht auf einem 10 m hohen Bauwerk. Zwischen dem Kap und der Bucht von Ayios Yeoryios auf Zypern liegt eine unterseeische Wasserleitung, die in Tiefen über 280 m alle 500 m am Grund verankert ist und mindestens 250 m unter der Wasseroberfläche bleibt. Östlich folgt der Golf von Taşucu (Taşucu Körfezi), eine ziemlich große Bucht zwischen dem İncekum Burnu und dem Ovacık Burnu, 14 sm südwestlich. Das Ostufer ist überwiegend niedrig und von Sanddünen gesäumt, das Westufer hoch und steil. In der Südwestecke liegt die Insel Dana Adası, 36°11′N 33°47′E, 274 m hoch, mit zahlreichen Ruinen an der Nordwestseite und einem Feuer an der Nordostspitze.
+Vom Anamur Burnu bis zum Ovacık Burnu ist die Küste hoch und felsig; kleine Einschnitte wie Soğuksu Limanı bieten kleinen Fahrzeugen Schutz. Östlich davon öffnet sich der Golf von Taşucu. Sein Westufer ist hoch, sein Ostufer besteht aus Dünen bis zum flachen İncekum Burnu, vor dem Untiefen weit hinausreichen. Weiter nordöstlich mündet der Göksu mit starker Strömung, bevor die Küste an Kızkalesi und Erdemli vorbei in die Bucht von Mersin übergeht.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Zwischen dem Golf von İskenderun und dem İncekum Burnu üben U-Boote. Rund 8 sm nordöstlich von Ayaskahvesi liegt ein Gebiet mit Messgeräten.

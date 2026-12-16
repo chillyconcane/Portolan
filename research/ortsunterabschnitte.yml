@@ -1,0 +1,174 @@
+datum: '2026-12-15'
+quellcommit: 0f12222cef000e2039f7f1938fca84e79845403b
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-kara-burnu
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/01-ueberblick.md
+  ueberschrift: Kara Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-side
+  abschnitt: sec-01-02-side-und-manavgat
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/02-side-und-manavgat.md
+  ueberschrift: Side
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-manavgat
+  abschnitt: sec-01-02-side-und-manavgat
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/02-side-und-manavgat.md
+  ueberschrift: Manavgat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alanya
+  abschnitt: sec-01-03-alanya
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/03-alanya.md
+  ueberschrift: Alanya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-selinti-burnu
+  abschnitt: sec-01-04-gazipasa
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/04-gazipasa.md
+  ueberschrift: Selinti Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gazipasa
+  abschnitt: sec-01-04-gazipasa
+  pfad: chapters/01-golf-von-antalya-side-bis-alanya/sections/04-gazipasa.md
+  ueberschrift: Gazipaşa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-anamur-burnu
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/02-anamur-und-bozyazi.md
+  ueberschrift: Anamur Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kizil-burnu
+  abschnitt: sec-02-02-anamur-und-bozyazi
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/02-anamur-und-bozyazi.md
+  ueberschrift: Kızıl Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-soguksu-limani
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/03-aydincik-und-soguksu.md
+  ueberschrift: Soğuksu Limanı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ovacik
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/03-aydincik-und-soguksu.md
+  ueberschrift: Ovacık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ovacik-burnu
+  abschnitt: sec-02-03-aydincik-und-soguksu
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/03-aydincik-und-soguksu.md
+  ueberschrift: Ovacık Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tasucu
+  abschnitt: sec-02-04-tasucu-und-silifke
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/04-tasucu-und-silifke.md
+  ueberschrift: Taşucu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dana-adasi
+  abschnitt: sec-02-04-tasucu-und-silifke
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/04-tasucu-und-silifke.md
+  ueberschrift: Dana Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-incekum-burnu
+  abschnitt: sec-02-04-tasucu-und-silifke
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/04-tasucu-und-silifke.md
+  ueberschrift: İncekum Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-goeksu-muendung
+  abschnitt: sec-02-05-kizkalesi-und-erdemli
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/05-kizkalesi-und-erdemli.md
+  ueberschrift: Göksu-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-susanoglu
+  abschnitt: sec-02-05-kizkalesi-und-erdemli
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/05-kizkalesi-und-erdemli.md
+  ueberschrift: Susanoğlu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kizkalesi
+  abschnitt: sec-02-05-kizkalesi-und-erdemli
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/05-kizkalesi-und-erdemli.md
+  ueberschrift: Kızkalesi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ayaskahvesi
+  abschnitt: sec-02-05-kizkalesi-und-erdemli
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/05-kizkalesi-und-erdemli.md
+  ueberschrift: Ayaskahvesi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mersin
+  abschnitt: sec-02-06-mersin
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/06-mersin.md
+  ueberschrift: Mersin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karaduvar
+  abschnitt: sec-02-06-mersin
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/06-mersin.md
+  ueberschrift: Karaduvar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-deli-burnu
+  abschnitt: sec-02-06-mersin
+  pfad: chapters/02-kilikien-anamur-bis-mersin/sections/06-mersin.md
+  ueberschrift: Deli Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karatas-burnu
+  abschnitt: sec-03-02-karatas
+  pfad: chapters/03-golf-von-iskenderun/sections/02-karatas.md
+  ueberschrift: Karataş Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karatas
+  abschnitt: sec-03-02-karatas
+  pfad: chapters/03-golf-von-iskenderun/sections/02-karatas.md
+  ueberschrift: Karataş
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-yumurtalik
+  abschnitt: sec-03-03-yumurtalik
+  pfad: chapters/03-golf-von-iskenderun/sections/03-yumurtalik.md
+  ueberschrift: Yumurtalık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oelterminal-yumurtalik
+  abschnitt: sec-03-03-yumurtalik
+  pfad: chapters/03-golf-von-iskenderun/sections/03-yumurtalik.md
+  ueberschrift: Ölterminal Yumurtalık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-iskenderun
+  abschnitt: sec-03-04-iskenderun
+  pfad: chapters/03-golf-von-iskenderun/sections/04-iskenderun.md
+  ueberschrift: İskenderun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akinci-burnu
+  abschnitt: sec-03-05-arsuz
+  pfad: chapters/03-golf-von-iskenderun/sections/05-arsuz.md
+  ueberschrift: Akıncı Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arsuz
+  abschnitt: sec-03-05-arsuz
+  pfad: chapters/03-golf-von-iskenderun/sections/05-arsuz.md
+  ueberschrift: Arsuz
+  ebene: 3
+  bezug: ausgearbeitet

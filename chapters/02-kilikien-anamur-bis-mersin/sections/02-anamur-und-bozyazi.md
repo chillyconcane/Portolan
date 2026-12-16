@@ -12,22 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt das Kap Anamur Burnu und benennt die offenen Punkte der Orte.
+Anamur Burnu mit Feuer und Ankerplätzen sowie die Küste bis Kızıl Burnu beschreiben.
 
 ## Kurzbeschreibung
 
-Anamur und Bozyazı an der kilikischen Küste.
+Südlichste Spitze Kleinasiens mit Feuer; Ankerplatz östlich des Kaps auf feinem Sand; Fischfarmen westlich; Kızıl Burnu mit Burghügel; Häfen Anamur und Bozyazı noch zu ergänzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.17, PDF-S. 105 (Fischzuchtanlagen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.17, S. 105. Feuer Pub. 113 (Nov. 2025) Nr. 20664. Keine Freigabe.
 
 ## Manuskript
 
-Anamur liegt an der kilikischen Küste beim Anamur Burnu, dem Osteingang des Golfs von Antalya. Das Kap ist bold und steil, ein Feuer steht auf einem 10 m hohen Bauwerk. Vor der Küste beim Kap liegen nach der Ausgabe 2026 der Pub. 132 zwei Fischzuchtanlagen, bei 35°58,5′N 32°45,3′E und bei 35°59,4′N 32°43,8′E; sie sind in der Seekarte eingetragen. Die Orte Anamur und Bozyazı mit ihren Häfen sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Anamur Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Anamur Burnu (36°01′N 32°48′E) trägt ein 10 m hohes Feuerbauwerk mit Fl(2) W 5s, 68 m, 20 sm (Stand 2025). Dahinter steht ein 318 m hoher Hügel mit zwei Kuppeln. 0,7 sm ostsüdöstlich des Feuers ankert man auf 18 m über feinem Sand; bei Ost- und Nordwind bricht dort die See. Bei Westwind liegt man östlich des Kaps auf 14 m.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Am Kap endet eine Wasserleitung. Westlich liegen Fischfarmen auf 35°58,5′N 32°45,3′E und 35°59,4′N 32°43,8′E.
+
+### Kızıl Burnu
+
+Der Kızıl Burnu (36°04′N 33°05′E) ist 193 m hoch. 5 sm westnordwestlich steht ein Burghügel über einem verfallenen Anleger und einem Dorf. Die Fischerhäfen von Anamur und Bozyazı mit Tiefen und Liegeplätzen sind hier noch nicht beschrieben.

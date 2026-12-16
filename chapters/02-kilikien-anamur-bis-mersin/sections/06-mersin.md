@@ -12,22 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Hafen von Mersin mit Molen, Verkehrslenkung und Ankerplätzen.
+Den Großhafen Mersin mit Verkehrsregelung, Lotsenpflicht, Ankerplätzen, Gefahren und Wetter sowie die Küste bis Deli Burnu beschreiben.
 
 ## Kurzbeschreibung
 
-Mersin, großer Hafen am Kopf des Golfs von Mersin.
+Großer Hafen am Kopf der Bucht von Mersin; VTS-Pflicht und Meldung 24 Stunden vorher; Lotsenpflicht; Sperrgebiet am Marinestützpunkt; Abwasserleitung und Unterwasserwellenbrecher; Fischerhäfen Karaduvar; Deli Burnu mit Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026 (Register nga-pub-132-2026), Abschn. 5.12, PDF-S. 101–104 (Militärhafen, Einzelboje mit Wrack, Bauarbeiten 2024). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.11, S. 100; Abschn. 5.12, S. 101. Feuer Pub. 113 (Nov. 2025) Nr. 20712, 20720, 20744, 20748, 20752. Keine Freigabe.
 
 ## Manuskript
 
-Mersin ist ein großer Hafen am Kopf des Golfs von Mersin, 2 sm westlich von Karadıvar. Der Hafen ist durch ausgedehnte Molen geschützt. Die Teilnahme am Verkehrslenkungssystem Mersin VTS ist für Fahrzeuge über 20 m Länge und für Fahrzeuge mit gefährlicher Ladung in türkischen Gewässern Pflicht; ein Segelplan wird 24 Stunden vor der Einfahrt über das Meldesystem MERSINRAP eingereicht. Im Golf liegen drei Ankerplätze, darunter ein Sprengstoff-Ankerplatz und der Quarantäne-Ankerplatz. Im Nordostteil des inneren Hafens liegt ein Marinestützpunkt in einem Sperrgebiet; die Einfahrt braucht die Erlaubnis der türkischen Marine. Etwa 2,3 sm südöstlich der Hafeneinfahrt liegt eine Tanker-Einzelboje, dicht nördlich davon ein gefährliches Wrack. Nach einer Meldung von 2024 wird im Westteil des Hafens ein Pier verlängert. Angaben zu Liegeplätzen und Abfertigung für Yachten sind nicht belegt und bleiben offen.
+### Mersin
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Mersin (36°48′N 34°38′E) ist ein großer Hafen am Kopf der Bucht von Mersin, 2 sm westlich von Karaduvar. Die Molenköpfe zeigen Fl R 3s, 10 m, 7 sm am Südwellenbrecher und Fl G 3s, 9 m, 7 sm am Nordwellenbrecher (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Teilnahme an Mersin VTS ist für Fahrzeuge über 20 m Länge und für Fahrzeuge mit gefährlicher Ladung vorgeschrieben; ein Fahrtplan (MERSINRAP) geht 24 Stunden vorher ein (Stand 2026). Ein Lotse ist für ausländische Fahrzeuge ab 150 BRZ und türkische ab 1.000 BRZ vorgeschrieben; die Ankunft wird 24 Stunden vorher gemeldet, mit gefährlicher Ladung 48 Stunden.
+
+Vor dem Hafen liegen drei Ankerplätze, darunter einer für Sprengstoff und einer für Quarantäne. Im Nordostteil des Innenhafens liegt ein Marinestützpunkt mit Sperrgebiet. 0,5 sm südsüdöstlich des Knicks im Südwestwellenbrecher endet eine Abwasserleitung, markiert mit einer Leuchttonne; westlich des Knicks liegt ein Unterwasserwellenbrecher. 2,3 sm südöstlich liegt eine Tankerboje mit einem Wrack in der Nähe.
+
+Im Winter wehen Stürme, im Sommer gibt es morgens Nebel. Der Springtidenhub beträgt 0,3 m; der Wind ändert den Wasserstand um bis zu 0,6 m. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+
+### Karaduvar
+
+Karaduvar liegt 11 sm nordwestlich des Deli Burnu und hat zwei Fischerhäfen. Die Molenköpfe zeigen Fl R 4s und Fl G 4s, 5 sm (Stand 2025). Kazanlı liegt 3 sm östlich; dort steht ein weißes Denkmal mit silberner Kuppel. 0,8 sm nordöstlich stehen Tanks einer Raffinerie, eine Fackel und ein Mast.
+
+### Deli Burnu
+
+Der Deli Burnu trägt ein Feuer auf einem 10 m hohen Turm mit Fl(2) W 5s, 12 m, 8 sm (Stand 2025). Eine Sandzunge reicht 1 sm hinaus. Die Küste bis Karataş, 24 sm südöstlich, ist Strand mit einem Salzsee dahinter.

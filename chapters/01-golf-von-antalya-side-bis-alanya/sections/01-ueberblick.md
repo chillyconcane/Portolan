@@ -12,20 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Ostküste des Golfs von Antalya mit Anamur Burnu, Selinti Burnu und den Annäherungen.
+Die Ostküste des Golfs von Antalya zwischen Side und Anamur mit Gebirge, Landmarken und Gefahren einordnen.
 
 ## Kurzbeschreibung
 
-Ostküste des Golfs von Antalya zwischen Antalya und Anamur Burnu.
+Weiter, tiefer Golf zwischen Anamur Burnu und Gelidonya; im Osten das Taurusgebirge dicht an der Küste; Kara Burnu und Figla Burnu als Landmarken; Sondertonne vor Baba Burnu.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.18, S. 105; Abschn. 5.20, S. 106. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Antalya (Antalya Körfezi) liegt zwischen dem Anamur Burnu und dem Yardımcı Burnu (Taşlık Burnu), 116 sm westlich; an seinen Seiten stehen die parallelen Ketten des Taurus. Die Annäherung ist überwiegend frei; die einzigen Gefahren sind mehrere Inseln dicht unter der Westküste. Etwa 1,5 sm vor der Küste, 9,5 sm westlich des Anamur Burnu, wurde ein gefährliches Wrack gemeldet. Der Selinti Burnu, 28 sm westnordwestlich des Anamur Burnu, trägt ein Feuer auf einem 8 m hohen Gittermast. 19 sm westnordwestlich des Kaps liegen die ausgedehnten Ruinen von Antiochia; von den Bergwerken an diesem Küstenabschnitt sind mitunter helle Lichter zu sehen.
+Der Golf von Antalya (Antalya Körfezi, 36°30′N 31°00′E) ist weit und tief. Seine Ostküste von Side bis zum Anamur Burnu wird vom Taurusgebirge begleitet, das bis dicht an die Küste herantritt. Die Küste ist bis auf wenige Buchten offen; Schutz bieten die Häfen von Alanya und die kleinen Fischerhäfen. Etwa 15 sm südöstlich des Baba Burnu liegt eine leuchtende Sondertonne.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Kara Burnu
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Kara Burnu (36°39′N 31°40′E) ist eine steile, mit dunklen Bäumen bewachsene Spitze und von See gut auszumachen. 5 sm südöstlich liegt der Figla Burnu mit einer kleinen Insel, Klippen und Ruinen.

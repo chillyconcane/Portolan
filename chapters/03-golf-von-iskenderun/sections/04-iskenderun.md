@@ -12,22 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Hafen von İskenderun mit Außen- und Innenhafen, Molen und Offshore-Liegeplätzen.
+Den Hafen İskenderun mit Außen- und Innenhafen, Feuern, Ankerplätzen und Gefahren bei der Ansteuerung beschreiben.
 
 ## Kurzbeschreibung
 
-İskenderun mit Außen- und Innenhafen am Südostende des Golfs.
+Großer Hafen mit Außen- und Innenhafen im Südostteil des Golfs; Molenfeuer; Ankerplatz Nr. 1 auf 42 bis 55 m, Sprengstoff-Ankerplatz Nr. 2; kein Ankern nahe der Einfahrt; nachts Vorsicht bei Ansteuerung aus West wegen plötzlich abnehmender Tiefe; Fallwinde.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 5, gedruckte S. 81–91, PDF-S. 93–101. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025 (Register nga-pub-140-2025), Türkei PDF-S. 762, 777 (Sicherheitsgebiete im Golf von İskenderun). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.5, S. 96. Feuer Pub. 113 (Nov. 2025) Nr. 20820, 20822, 20824, 20824.5, 20825, 20826. Keine Freigabe.
 
 ## Manuskript
 
-Der Hafen von İskenderun besteht aus einem Außen- und einem Innenhafen. Er ist an der Ostseite durch eine Bergkette und an der Westseite durch eine ausgedehnte Mole geschützt. Drei Offshore-Liegeplätze liegen dicht nordöstlich des Außenhafens. Am Kopf des Golfs sind zahlreiche Ankerplätze ausgewiesen, darunter Quarantäne- und Sprengstoff-Ankerplätze; die genaue Lage ergibt sich aus der Seekarte. Der Golf ist schweren, unvorhersehbaren Stürmen ausgesetzt. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt im Golf mehrere Sicherheitsgebiete: Das Gebiet am Marinestützpunkt İskenderun ist gesperrt, die Gebiete an den Industrieanlagen Sugözü und İsdemir dürfen nur mit Erlaubnis der zuständigen Stelle befahren werden. Ihre Grenzen zeigt die Seekarte. Angaben zu Liegeplätzen für Yachten und zur Abfertigung sind nicht belegt und bleiben offen.
+### İskenderun
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+İskenderun liegt im Südostteil des Golfs und besteht aus einem Außen- und einem Innenhafen, beide von Wellenbrechern geschützt. Der Westwellenbrecher zeigt Oc G 3s, 13 m, 7 sm, der Ostwellenbrecher Fl(2) R 5s, 10 m, 5 sm (Stand 2025). Im Innenhafen stehen Oc R 3s, 9 m, 5 sm und Fl(2) G 5s, 6 m, 5 sm, am Fischerhafen Fl G 3s, 7 m, und Fl R 3s, 8 m, je 5 sm (Stand 2025).
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Ankerplatz Nr. 1 liegt auf 42 bis 55 m, 3 sm nordwestlich des Westwellenbrecherkopfs; der Sprengstoff-Ankerplatz Nr. 2 auf 40 bis 51 m, 1,9 sm nordnordwestlich. Nahe der Einfahrt ist Ankern verboten. Wer aus Westen ansteuert, besonders nachts, fährt vorsichtig: Vor den Küstenspitzen nimmt die Tiefe plötzlich ab, und vor dem hohen Land dahinter ist der Abstand zur Küste schwer zu schätzen. Von den Bergen fallen gelegentlich plötzliche Winde bis 100 kn auf den Hafen herab. Liegeplätze für Yachten sind hier noch nicht beschrieben.
