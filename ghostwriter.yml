@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Scilla und die Reeden am Nordeingang
+      title: Palmi, Bagnara, Scilla und der Nordeingang der Meerenge
       path: chapters/01-scilla/sections/01-ueberblick.md
   - id: ch-02-villa-san-giovanni-und-reggio-calabria
     public: true
@@ -112,11 +112,11 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Capo dell’Armi, Bova und Spartivento
+      title: 'Capo dell''Armi, Saline und Bova Marina'
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
     - id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
       public: false
-      title: Spartivento und die südliche Küstenreede
+      title: Torre Mozza und Capo Spartivento
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
 public:
   show: true

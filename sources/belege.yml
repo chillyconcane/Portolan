@@ -1,0 +1,77 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Palmi, Bagnara, Scilla und der Nordeingang der Meerenge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.75–13.77, S. 335–338, PDF-S. 342–345
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Palmi, Bagnara, Scilla und der Nordeingang der Meerenge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9705, 9706, 9708
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Villa San Giovanni: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.78–13.80, S. 338, 339, PDF-S. 345, 346
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Villa San Giovanni: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9716, 9720, 9724, 9728
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Reggio Calabria und Pentimele: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.81, 13.82, S. 339–341, PDF-S. 346–348
+  certainty: likely
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Reggio Calabria und Pentimele: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9736, 9740
+  certainty: confirmed
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+- id: bel-0007
+  src: src-adsp-stretto
+  claim: 'Reggio Calabria und Pentimele: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-reggio-calabria-und-pentimele
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Capo dell''Armi, Saline und Bova Marina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.83, 13.84, S. 341, 342, PDF-S. 348, 349
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Capo dell''Armi, Saline und Bova Marina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9744, 9748, 9752, 9760
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Torre Mozza und Capo Spartivento: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.85, S. 342, PDF-S. 349
+  certainty: likely
+  sections:
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Torre Mozza und Capo Spartivento: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10580
+  certainty: confirmed
+  sections:
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede

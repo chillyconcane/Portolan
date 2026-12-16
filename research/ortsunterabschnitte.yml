@@ -1,0 +1,126 @@
+datum: '2026-12-16'
+quellcommit: 66a9dce74d54b262c5c8319f507698290bc5ecc7
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-palmi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-scilla/sections/01-ueberblick.md
+  ueberschrift: Palmi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bagnara-calabra
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-scilla/sections/01-ueberblick.md
+  ueberschrift: Bagnara Calabra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scilla
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-scilla/sections/01-ueberblick.md
+  ueberschrift: Scilla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-paci
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-scilla/sections/01-ueberblick.md
+  ueberschrift: Capo Paci
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-strasse-von-messina
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-scilla/sections/01-ueberblick.md
+  ueberschrift: Straße von Messina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-cavallo-und-porticello
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
+  ueberschrift: Torre Cavallo und Porticello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-pezzo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
+  ueberschrift: Punta Pezzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-villa-san-giovanni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
+  ueberschrift: Villa San Giovanni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-catona-und-gallico
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
+  ueberschrift: Catona und Gallico
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reggio-calabria
+  abschnitt: sec-02-02-reggio-calabria-und-pentimele
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/02-reggio-calabria-und-pentimele.md
+  ueberschrift: Reggio Calabria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pentimele
+  abschnitt: sec-02-02-reggio-calabria-und-pentimele
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/02-reggio-calabria-und-pentimele.md
+  ueberschrift: Rada di Pentimele
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-pellaro
+  abschnitt: sec-02-02-reggio-calabria-und-pentimele
+  pfad: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/02-reggio-calabria-und-pentimele.md
+  ueberschrift: Punta di Pellaro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-dell-armi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Capo dell'Armi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-saline-ioniche
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Saline Ioniche
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-melito-di-porto-salvo
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Melito di Porto Salvo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bova-marina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Bova Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-san-giovanni
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Punta San Giovanni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-mozza
+  abschnitt: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
+  ueberschrift: Torre Mozza
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-spartivento
+  abschnitt: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
+  ueberschrift: Capo Spartivento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-di-spropoli
+  abschnitt: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  pfad: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
+  ueberschrift: Punta di Spropoli
+  ebene: 3
+  bezug: ausgearbeitet
