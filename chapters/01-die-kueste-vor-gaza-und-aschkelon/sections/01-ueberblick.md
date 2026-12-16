@@ -12,18 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Gaza: Küstenform und Zugangslage.
+Die Küste vor Gaza von Tall Rafah bis vor Aschkelon beschreiben und die Sperrung der Seezone vor Gaza unmissverständlich darstellen.
 
 ## Kurzbeschreibung
 
-Gaza: Küstenform und Zugangslage.
+Dünenküste mit Kliffen und den Orten Khan Yunis und Gaza; die Seezone vor Gaza ist für fremde Schiffe gesperrt und wird von der israelischen Marine blockiert.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47–54; PDF-Seiten 57–64.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.2, S. 47; 3.1, S. 47. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.1 und 3.2: keine Abweichung. Blockade und Sicherheitsgebiete L und M nach NGA Pub. 140, 18. Aufl. 2025, Israel, PDF-S. 372 und 375 (`src-nga-pub140-2025`). Reisewarnung FCDO (`src-fcdo-israel-regional-2026`), Abruf 04.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Vor Tall Rafah und Gaza prägen wandernde Sandhügel das Küstenbild; abschnittsweise treten Kliffs hervor. Die Stadt Gaza liegt hinter einem Gürtel höherer Dünen. Die NGA beschreibt den Strom im Normalfall als schwach und wechselnd, nach westlichen Frühjahrsstürmen jedoch nordsetzend. Ihre Angaben zu Bauwerken, Hafenanlagen und Grenzen der maritimen Zone geben den Stand der Nutzerfassung April 2024 wieder und erlauben keine Aussage über deren heutigen Bestand oder Zugang.
+Vor der ganzen Küste Israels und Gazas liegen Schieß-, Sicherheits- und Sperrgebiete, deren Regeln die Fahrt teilweise oder ganz beschränken; ihre Grenzen zeigt die Seekarte. Wer sich einem solchen Gebiet nähert, ruft die israelische Marine auf UKW-Kanal 16 und folgt ihren Anweisungen.
 
-Die am 04.12.2026 geprüfte amtliche britische Reiseinformation warnt weiterhin vor Reisen nach Gaza und bezeichnet die Lage in Israel und den angrenzenden Grenzräumen als konfliktbelastet. Diese Landreiseinformation bestätigt keine Öffnung von Seewegen. Ein aktueller amtlicher Nachweis einer freien zivilen Ansteuerung Gazas liegt für diesen Text nicht vor. Historische Entfernungs- und Zonenangaben werden deshalb nicht als heutige Durchfahrts- oder Einlauferlaubnis wiedergegeben.
+### Gaza
+
+Bei Tall Rafah verläuft die Grenze zwischen Ägypten und dem Gazastreifen. Die Küste trägt hier vereinzelt Bäume und kleine Haine, überwiegend aber wellige Sandhügel; bei klarem Wetter sind die Gebirgszüge im Landesinneren weit hinaus zu sehen. 7 sm nordöstlich von Tall Rafah beginnt eine bis 21 m hohe Kliffreihe, die sich rund 5 sm an der Küste entlangzieht. Das Dorf Khan Yunis, 4,5 sm ostnordöstlich von Tall Rafah, ist von See aus zu sehen, verschwimmt aber leicht mit dem sandigen Vordergrund.
+
+Die Stadt Gaza liegt 2 sm landeinwärts hinter 31 bis 46 m hohen Wanderdünen. Zwei Minarette sind gelegentlich zwischen den Dünen zu erkennen, ein auffälliges Grabmal steht auf einem flachen, deutlich höheren Hügel 1 sm südöstlich der Stadt. Vor der Stadt soll eine Pier hinter einem Wellenbrecher liegen. Der Strom ist meist schwach und wechselnd; während und nach Weststürmen im Frühjahr setzt er mit bis zu 0,5 kn nach Nord.
+
+Für fremde Schiffe ist die Seezone vor dem Gazastreifen gesperrt. Sie reicht nach der Vereinbarung zwischen Israel und der Palästinensischen Autonomiebehörde 20 sm seewärts, und die israelische Marine setzt dort eine Seeblockade durch. Wer sich nähert, hält Funkkontakt mit der Marine auf UKW-Kanal 16 und muss mit Kontrolle und Durchsuchung rechnen. Die britische Reiseinformation rät von Reisen nach Gaza ab und beschreibt die Lage in Israel und den Grenzräumen als konfliktbelastet. Einen Hafen, den eine Yacht hier anlaufen könnte, gibt es nicht; die Küste vor Gaza ist weiträumig zu umfahren.

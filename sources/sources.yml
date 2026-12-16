@@ -61,3 +61,56 @@ references:
       - 12
       - 4
   note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: 18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025). Am 15.12.2026 genutzt für Abschnitt
+    1.1 (Italien, Gesundheitszulassung, PDF-S. 395–396) und 1.7 (Zugangsverbot über 500 BRZ am Meeresschutzgebiet Porto Cesareo,
+    PDF-S. 398). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-noonsite-israel
+  type: webpage
+  title: Noonsite – Israel, Formalities and Clearance (Ashkelon, Haifa, Herzliya)
+  author:
+  - literal: World Cruising Club (Noonsite)
+  URL: https://noonsite.com/place/israel/formalities
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  note: Seglerinformationsseite; Hafenseiten zuletzt 2017 bis 2022 aktualisiert. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

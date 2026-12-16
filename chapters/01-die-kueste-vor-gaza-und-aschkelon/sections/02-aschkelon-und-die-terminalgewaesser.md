@@ -12,20 +12,26 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Aschkelon und die Terminalgewässer.
+Aschkelon mit Ölterminal, Landmarken, Feuern und Marina sowie die Gasplattform Mari-B beschreiben.
 
 ## Kurzbeschreibung
 
-Aschkelon und die Terminalgewässer.
+Ölterminal am Ende der Eilat-Aschkelon-Leitung mit Ansteuerungsweg und Sperrflächen, die Stadt mit auffälligen Landmarken, eine Marina als Einklarierungshafen und die Meldepflicht an der Plattform Mari-B.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47–54; PDF-Seiten 57–64.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Abschn. 3.3 nur in NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), PDF-S. 58–59; Mari-B nach derselben Ausgabe, Abschn. 3.4, und NGA Pub. 140, 18. Aufl. 2025, Israel, PDF-S. 374 und 377 (`src-nga-pub140-2025`). Feuer Pub. 113 (Nov. 2025) Nr. 21272, 21272.1, 21272.15, 21272.2, 21272.3, 21273 (im Verzeichnis teils unter der Gruppe JAFFA). Marina als Einklarierungshafen und Sicherheitszone der Gasplattform nach Noonsite (`src-web-noonsite-israel`), Stand 2017 bis 2022. Keine Freigabe.
 
 ## Manuskript
 
-Aschkelon besitzt ein Offshoreölterminal mit mehreren über Unterwasserleitungen angeschlossenen Festmacheanlagen. Die NGA beschreibt eine kartierte Ansteuerungsroute und einen erlaubnispflichtigen Bereich um die Liegeplätze. Der Meeresgrund geht vor der Küste von Sand in Schlamm über; die damaligen Reedeangaben gelten nur außerhalb der Verbotsflächen. Nach westlichen Stürmen kann nordsetzender Strom auftreten. Terminalgewässer sind kein frei nutzbarer Schutz- oder Ankerplatz.
+### Aschkelon
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Ölterminal Aschkelon liegt 8 sm nordöstlich von Gaza am Ende der Überlandleitung von Eilat. Ein 4 sm breiter empfohlener Ansteuerungsweg führt hin. Vier Tankerliegeplätze vor der Küste sind über Unterwasserleitungen angeschlossen, dazu ein Kohlesteg; ein großes Tanklager am Terminal ist weithin zu sehen und trägt ein Feuer. Der Strom ist meist schwach; während und nach Weststürmen im Frühjahr setzt er mit etwa 0,5 kn nach Nord.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Die Stadt liegt 2 sm nördlich des Terminals und ist an ihren zahlreichen Obsthainen gut zu erkennen, die sich deutlich von der Ödnis nördlich und südlich abheben. Von der alten Stadt sind die mächtigen Wälle an der Süd- und Südostseite geblieben. Das weiße Grabmal En Nabi Hsein steht zwischen Bäumen auf einer Anhöhe 0,7 sm ostsüdöstlich der Stadt. Das Feuer Tel Ashqelon zeigt Fl(2) W 10s, der Hafen am Terminal ist an seinen Wellenbrecherköpfen mit Fl(2) G 6s und Fl(2) R 10s bezeichnet (Stand 2025). Für Tanker besteht Lotsenpflicht, die Lotsen kommen aus Aschdod.
+
+Nördlich davon liegt die Marina von Aschkelon; ihr äußerer Wellenbrecher zeigt Fl(2) G 5s mit 7 sm Tragweite, der innere ein rotes Blitzfeuer (Stand 2025). Nach Seglerberichten ist sie einer der Häfen, in denen Yachten nach Israel einklarieren, und für Yachten aus Zypern günstig gelegen. Liegeplätze und Tiefen der Marina sind für diesen Stand nicht belegt.
+
+### Mari-B
+
+Rund 20 sm westsüdwestlich von Aschdod, bei 31°44′N 34°18′E, steht die Gasförderplattform Mari-B mit einem Morsefeuer Mo(U) W (Stand 2025). Wer in den Umkreis von 5 sm einfährt, meldet sich über UKW-Kanal 16 bei der Plattform, beim Seenotleitzentrum Haifa oder bei der Marine mit dem Namen seines Fahrzeugs. Seglerberichte nennen um eine Gasplattform vor Aschkelon eine größere Sicherheitszone, die einen weiten Umweg erzwingen kann. Weitere Gasfelder vor der Küste sind Noa, Arie, Dalit, Mira, Tamar und Leviathan; an den Bohreinheiten ist Vorsicht geboten.

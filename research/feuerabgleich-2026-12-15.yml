@@ -1,0 +1,229 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 14
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 2
+  ohne_kennung: 1
+  anderes_feuer: 7
+  nur_name: 0
+befunde:
+- id: fa-01
+  ort: Akko (Acre), S. of town / Akko Harbor, breakwater, head
+  nr: '21208'
+  abschnitt: sec-04-02-akko-und-rosch-hanikra
+  liste:
+    kennung: Q.(3)R. 5s
+    position: 32°55,1′N 35°04,2′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 1
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 12, 38, 4,5, 45, 6, 79, 8, 8,2, 8,8 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-02
+  ort: Har Karmel (Mount Carmel)
+  nr: '21212'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 32°49,7′N 34°58,1′E
+    feuerhoehe_m: 179
+    bauwerkshoehe_m: 20.4
+    tragweite_sm: 30
+  text_kennung:
+  - Fl W 5s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 179 m, Bauwerk 20.4 m'
+- id: fa-03
+  ort: HAIFA / Main breakwater, head
+  nr: '21216'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 4s
+    position: 32°49,7′N 35°01,0′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-04
+  ort: HAIFA / Elbow
+  nr: '21218'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Iso.W. 5s
+    position: 32°49,5′N 35°00,5′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 11 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: HAIFA / Lee breakwater, head
+  nr: '21220'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 32°49,4′N 35°00,5′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 9.4
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 14 m, Bauwerk 9.4 m'
+- id: fa-06
+  ort: HAIFA / Karmel Container Terminal, Basin
+  nr: '21221'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Q.Bu.
+    position: 32°48,9′N 35°00,8′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 11 m, Bauwerk 7.0 m'
+- id: fa-07
+  ort: HAIFA / W. corner
+  nr: '21221.4'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 5s
+    position: 32°49,2′N 35°00,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 6 m, Bauwerk 3.0 m'
+- id: fa-08
+  ort: HAIFA / E. corner
+  nr: '21221.6'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 10s
+    position: 32°49,3′N 35°00,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 6 m, Bauwerk 3.0 m'
+- id: fa-09
+  ort: HAIFA / N. breakwater, head
+  nr: '21228'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Q.(2)R. 5s
+    position: 32°49,0′N 35°01,4′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 179, 20, 5 m; Liste: Feuerhöhe 10 m, Bauwerk ? m'
+- id: fa-10
+  ort: Herzlia Marina, breakwater
+  nr: '21238'
+  abschnitt: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+  liste:
+    kennung: Fl.G. 5s
+    position: 32°10,0′N 34°47,8′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: 12
+  text_kennung:
+  - Fl G 5s
+  - Al Fl W
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 15 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-11
+  ort: TEL AVIV / Marina, breakwater
+  nr: '21252'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(5)G. 20s
+    position: 32°05,3′N 34°46,0′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(5) G 20s
+  - Fl(5) G 20s
+  - Fl(2) R 5s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-12
+  ort: JAFFA / Breakwater, head
+  nr: '21256'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 32°03,3′N 34°45,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(5) G 20s
+  - Fl(2) R
+  - Fl G 4s
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-13
+  ort: JAFFA / Range, front
+  nr: '21257'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 32°03,3′N 34°45,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(5) G 20s
+  - Fl(2) R
+  - Fl G 4s
+  status: abweichend
+  hinweis: null
+- id: fa-14
+  ort: JAFFA / Rear, 55 meters 129° from front
+  nr: '21258'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 32°03,3′N 34°45,1′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl(5) G 20s
+  - Fl(2) R
+  - Fl G 4s
+  status: abweichend
+  hinweis: null
