@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Attika und der Petalische Golf: Kapitel 1 – Lavrio; Kapitel 2 – Porto Rafti und Rafina; Kapitel 3 – Karystos und Marmari; Kapitel 4 – Petalii-Inseln. Der Band begleitet die Planung und Durchführung.'
-  description: 'Attika und der Petalische Golf: Kapitel 1 – Lavrio; Kapitel 2 – Porto Rafti und Rafina; Kapitel 3 – Karystos und Marmari; Kapitel 4 – Petalii-Inseln. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Attika und der Petalische Golf: Makronisos-Straße, Lavrio, Thoriko, Porto Rafti, Rafina, Karystos, Marmari, die Petalii-Inseln und Agia Marina, mit Feuern, Ankerplätzen und Verkehrsdiensten.'
+  description: 'Der Petalische Golf verbindet Kap Sounion mit dem südlichen Euböischen Golf. Der Band führt durch die Makronisos-Straße nach Lavrio und zu den Ankerbuchten Thoriko und Agios Nikolaos, an der attischen Küste nach Porto Rafti und Rafina, auf der Euböa-Seite nach Karystos und Marmari und zwischen den Petalii-Inseln und den Inselchen des Nordteils bis Agia Marina. Feuer und Verkehrsdienste tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-lavrio
     public: true

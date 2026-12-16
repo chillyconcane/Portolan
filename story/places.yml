@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet (Pilot).
 places:
 - id: pl-lavrio
-  name: "Lavrio"
-  kind: "Ort"
+  name: Lavrio
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,15 +10,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-makronisos-strasse
-  name: "Makronisos-Straße"
-  kind: "Ort"
+  name: Makronisos-Straße
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.6667
+    lon: 24.0833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.3, S. 232, Minutenangabe"
 - id: pl-porto-rafti
-  name: "Porto Rafti"
-  kind: "Hafen"
+  name: Porto Rafti
+  kind: Hafen
   sections:
   - sec-02-01-ueberblick
   position:
@@ -28,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-rafina
-  name: "Rafina"
-  kind: "Ort"
+  name: Rafina
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-rafina-und-die-noerdliche-attikakueste
@@ -41,10 +47,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-karystos
-  name: "Karystos"
-  kind: "Ort"
+  name: Karystos
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -53,10 +59,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-marmari
-  name: "Marmari"
-  kind: "Ort"
+  name: Marmari
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   - sec-03-02-marmari-und-die-xero-passage
@@ -66,19 +72,374 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-petalii-inseln
-  name: "Petalii-Inseln"
-  kind: "Insel"
+  name: Petalii-Inseln
+  kind: Insel
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 38.0
+    lon: 24.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.6, S. 234, Minutenangabe"
 - id: pl-verdougi
-  name: "Verdougi"
-  kind: "Ort"
+  name: Verdougi
+  aliases:
+  - Verdougi-Inseln
+  kind: Ort
   sections:
   - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.19
+    lon: 24.0933
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16272, nordwestliches Inselchen"
 - id: pl-agia-marina
-  name: "Agia Marina"
-  kind: "Hafen"
+  name: Agia Marina
+  kind: Hafen
   sections:
   - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.19
+    lon: 24.0667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16285, Pier"
+- id: pl-makronisos
+  name: Makronisos
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.7
+    lon: 24.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.3, S. 235, PDF-S. 226: 37°42''N., 24°08''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kap-angalistros
+  name: Kap Angalistros
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 24.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.3, S. 235, PDF-S. 226: 37°39''N., 24°06''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ifalos-tripiti
+  name: Ifalos Tripiti
+  kind: Untiefe
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ifalos-makri
+  name: Ifalos Makri
+  kind: Untiefe
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-fonias
+  name: Kap Fonias
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.68333
+    lon: 24.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.3, S. 235, PDF-S. 226: 37°41''N., 24°04''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-ifalos-passa
+  name: Ifalos Passa
+  kind: Felsen
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-gaidhouromandra
+  name: Gaidhouromandra
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.695
+    lon: 24.0617
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15614"
+- id: pl-kap-ergastiria
+  name: Kap Ergastiria
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.7133
+    lon: 24.065
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 15616"
+- id: pl-bucht-von-lavrio
+  name: Bucht von Lavrio
+  kind: Bucht
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+  position:
+    lat: 37.7167
+    lon: 24.0667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.4, S. 232, Minutenangabe"
+- id: pl-thoriko
+  name: Thoriko
+  kind: Bucht
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+  position:
+    lat: 37.7333
+    lon: 24.0667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.4, S. 233, Minutenangabe"
+- id: pl-agios-nikolaos
+  name: Agios Nikolaos
+  kind: Bucht
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+  position:
+    lat: 37.75
+    lon: 24.0667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.5, S. 233, Minutenangabe"
+- id: pl-avlaki
+  name: Avlaki
+  kind: Bucht
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+  position:
+    lat: 37.7833
+    lon: 24.0833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.5, S. 233, Minutenangabe"
+- id: pl-petalischer-golf
+  name: Petalischer Golf
+  kind: Golf
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.8333
+    lon: 24.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.6, S. 233, Minutenangabe"
+- id: pl-kap-koroni
+  name: Kap Koroni
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.877
+    lon: 24.04
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "0,3 sm SSW des Feuers Raftis (Pub. 113 Nr. 16252) nach NGA Pub. 132 (2026) Abschn. 15.6, genähert"
+- id: pl-raftis
+  name: Raftis
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.88333
+    lon: 24.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.6, S. 236, PDF-S. 227: 37°53''N., 24°02''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-perati
+  name: Perati
+  kind: Insel
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-pounda
+  name: Pounda
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-kap-velani
+  name: Kap Velani
+  kind: Kap
+  sections:
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  position:
+    lat: 37.98333
+    lon: 24.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.6, S. 236, PDF-S. 227: 37°59''N., 24°02''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-agios-ioannis
+  name: Agios Ioannis
+  kind: Berg
+  sections:
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+- id: pl-agios-andreas
+  name: Agios Andreas
+  kind: Feuer
+  sections:
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  position:
+    lat: 38.0717
+    lon: 24.0017
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16266"
+- id: pl-kap-mandili
+  name: Kap Mandili
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.95
+    lon: 24.5167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.7, S. 234, Minutenangabe"
+- id: pl-bucht-von-karystos
+  name: Bucht von Karystos
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9833
+    lon: 24.4333
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.7, S. 234, Minutenangabe"
+- id: pl-paximadhi
+  name: Paximadhi
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.9567
+    lon: 24.3867
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16240"
+- id: pl-xero-passage
+  name: Xero-Passage
+  kind: Meerenge
+  sections:
+  - sec-03-02-marmari-und-die-xero-passage
+- id: pl-megalo-petali
+  name: Megalo Petali
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-kap-vigla
+  name: Kap Vigla
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.08333
+    lon: 24.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 15.8, S. 237, PDF-S. 228: 38°05''N., 24°12''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-akio
+  name: Akio
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-dipsa
+  name: Dipsa
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.1117
+    lon: 24.1167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16268"
+- id: pl-kap-marathonas
+  name: Kap Marathonas
+  kind: Kap
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.1167
+    lon: 24.05
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 132 (2026) Abschn. 15.8, S. 234, Minutenangabe"
+- id: pl-kap-strongilo
+  name: Kap Strongilo
+  kind: Kap
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.1167
+    lon: 24.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "5,7 sm O von Kap Marathonas nach NGA Pub. 132 (2026) Abschn. 15.8, genähert"
+- id: pl-trokhalos
+  name: Trokhalos
+  kind: Hafen
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+- id: pl-kap-agia-marina
+  name: Kap Agia Marina
+  kind: Kap
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.2
+    lon: 24.0733
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16284"
+- id: pl-stouronisia
+  name: Stouronisia
+  kind: Insel
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+  position:
+    lat: 38.1883
+    lon: 24.17
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "List of Lights Pub. 113 (Nov. 2025), Nr. 16276, Inselchen Kouneli"

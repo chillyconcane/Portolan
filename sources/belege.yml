@@ -1,0 +1,98 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Lavrio und Makronisos-Straße: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15608
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Lavrio und Makronisos-Straße: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Warten und Verkehrsdienst: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15617, 15618, 15620
+  certainty: confirmed
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Warten und Verkehrsdienst: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-warten-und-verkehrsdienst
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Porto Rafti: Inselgeschützte Teilräume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16252
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Porto Rafti: Inselgeschützte Teilräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Rafina und die nördliche Attikaküste: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16256, 16263
+  certainty: confirmed
+  sections:
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+- id: bel-0008
+  src: src-nga-pub132-2026
+  claim: 'Rafina und die nördliche Attikaküste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Karystos: Schutz mit Grenzen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16228, 16236, 16240
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub132-2026
+  claim: 'Karystos: Schutz mit Grenzen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Marmari und die Xero-Passage: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-marmari-und-die-xero-passage
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Petalii-Inseln und ihre nördlichen Nachbarn: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16244, 16268
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Petalii-Inseln und ihre nördlichen Nachbarn: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Verdougi und Agia Marina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 16272, 16276, 16280, 16284, 16285
+  certainty: confirmed
+  sections:
+  - sec-04-02-verdougi-und-agia-marina
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Verdougi und Agia Marina: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-02-verdougi-und-agia-marina

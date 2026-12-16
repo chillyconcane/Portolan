@@ -1,0 +1,258 @@
+datum: '2026-12-16'
+quellcommit: 83602c49682a74e5815a2dbb8b02641711efb6af
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-makronisos-strasse
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Makronisos-Straße
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-makronisos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Makronisos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-angalistros
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Kap Angalistros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifalos-tripiti
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Ifalos Tripiti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifalos-makri
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Ifalos Makri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-fonias
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Kap Fonias
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ifalos-passa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Ifalos Passa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gaidhouromandra
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Gaidhouromandra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lavrio
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Lavrio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-ergastiria
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-lavrio/sections/01-ueberblick.md
+  ueberschrift: Kap Ergastiria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-lavrio
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  pfad: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
+  ueberschrift: Bucht von Lavrio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-thoriko
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  pfad: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
+  ueberschrift: Thoriko
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-nikolaos
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  pfad: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
+  ueberschrift: Agios Nikolaos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-avlaki
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  pfad: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
+  ueberschrift: Avlaki
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-petalischer-golf
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Petalischer Golf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-rafti
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Porto Rafti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-koroni
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Kap Koroni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-raftis
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Raftis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-perati
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Perati
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pounda
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+  ueberschrift: Pounda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-velani
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  pfad: chapters/02-porto-rafti-und-rafina/sections/02-rafina-und-die-noerdliche-attikakueste.md
+  ueberschrift: Kap Velani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-ioannis
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  pfad: chapters/02-porto-rafti-und-rafina/sections/02-rafina-und-die-noerdliche-attikakueste.md
+  ueberschrift: Agios Ioannis
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rafina
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  pfad: chapters/02-porto-rafti-und-rafina/sections/02-rafina-und-die-noerdliche-attikakueste.md
+  ueberschrift: Rafina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agios-andreas
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  pfad: chapters/02-porto-rafti-und-rafina/sections/02-rafina-und-die-noerdliche-attikakueste.md
+  ueberschrift: Agios Andreas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-mandili
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
+  ueberschrift: Kap Mandili
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bucht-von-karystos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
+  ueberschrift: Bucht von Karystos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paximadhi
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
+  ueberschrift: Paximadhi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karystos
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
+  ueberschrift: Karystos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-xero-passage
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  pfad: chapters/03-karystos-und-marmari/sections/02-marmari-und-die-xero-passage.md
+  ueberschrift: Xero-Passage
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marmari
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  pfad: chapters/03-karystos-und-marmari/sections/02-marmari-und-die-xero-passage.md
+  ueberschrift: Marmari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-petalii-inseln
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-petalii-inseln/sections/01-ueberblick.md
+  ueberschrift: Petalii-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-megalo-petali
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-petalii-inseln/sections/01-ueberblick.md
+  ueberschrift: Megalo Petali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-vigla
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-petalii-inseln/sections/01-ueberblick.md
+  ueberschrift: Kap Vigla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-akio
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-petalii-inseln/sections/01-ueberblick.md
+  ueberschrift: Akio
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dipsa
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-petalii-inseln/sections/01-ueberblick.md
+  ueberschrift: Dipsa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-marathonas
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Kap Marathonas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-strongilo
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Kap Strongilo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trokhalos
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Trokhalos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kap-agia-marina
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Kap Agia Marina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-verdougi
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Verdougi-Inseln
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stouronisia
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Stouronisia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-agia-marina
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  pfad: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
+  ueberschrift: Agia Marina
+  ebene: 3
+  bezug: ausgearbeitet

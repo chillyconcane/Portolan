@@ -12,16 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Marmari und die Xero-Passage.
+Die Xero-Passage zwischen den Petalii-Inseln und Euböa mit den Untiefen im Südzugang und den Hafen Marmari beschreiben.
 
 ## Kurzbeschreibung
 
-Marmari und die Xero-Passage.
+Xero-Passage zwischen den beiden großen Petalii-Inseln und Euböa, im Norden durch Bänke verengt, mindestens 11 m; zwei Untiefen bis 1,2 sm vor der Küste im Südzugang; Marmari mit Kleinfahrzeughafen für Yachten, Fähren und Fischer, Ankerplatz auf 22 bis 31 m Schlick.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.6, S. 234. Für Marmari kein Feuer in Pub. 113 (Nov. 2025) gefunden. Keine Freigabe.
 
 ## Manuskript
 
-Marmari liegt vor niedriger Küste an der Ostseite einer kleinen Bucht. Ein Molenkörper schützt den Hafen für Fähren, Fischerei und Yachten. Vor dem Ort nennt die NGA 22–31 m Schlick. Die Xero-Passage zwischen den Petalii-Inseln und Euböa verengt sich im Norden durch vorspringende Bänke und besitzt mindestens 11 m; südlich liegen zwei weitere Untiefen im Zugang. Die Strömung zwischen den Inseln ist kräftig und windabhängig.
+### Xero-Passage
+
+Die schmale Xero-Passage (Stenon Xero) führt zwischen den beiden größeren Petalii-Inseln und der Küste von Euböa hindurch. An ihrem Nordende reichen Bänke von beiden Ufern hinaus und verengen das Fahrwasser, das mindestens 11 m hat. Zwischen den Inseln läuft die Strömung kräftig und richtet sich nach dem vorherrschenden Wind. **Wer die Passage von Süden ansteuert, meidet zwei Untiefen, die bis 1,2 sm vor der Küste liegen, 3,5 sm nordwestlich von Paximadhi.**
+
+### Marmari
+
+Marmari (38°03′N 24°19′E) liegt an der Ostseite einer kleinen Bucht vor niedriger Küste; die Gebäude des Orts sind gut zu sehen. Vor dem Ort liegt ein Kleinfahrzeughafen hinter einer Mole, den Yachten, örtliche Fähren und Fischer nutzen. Dicht vor dem Ort ankert man auf 22 bis 31 m Schlick.

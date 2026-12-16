@@ -12,16 +12,54 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Lavrio und Makronisos-Straße.
+Die Makronisos-Straße mit Makronisos, ihren drei Gefahren und den Feuern an beiden Ufern sowie die Gaidhouromandra-Bucht und den Hafen Lavrio beschreiben.
 
 ## Kurzbeschreibung
 
-Lavrio und Makronisos-Straße.
+Makronisos-Straße mindestens 1,5 sm breit, Mitte tief und frei; Gefahren Ifalos Passa, Ifalos Makri und Ifalos Tripiti; Makronisos hügelig bis 281 m mit Feuer auf Kap Angalistros; Kap Fonias befeuert; Gaidhouromandra mit zwei Buchten für kleine Fahrzeuge auf 5 m; Lavrio als Naturhafen mit Kais von 5 bis 7 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.3 und 15.4, S. 232–233. Feuer Pub. 113 (Nov. 2025) Nr. 15608–15616.1. Keine Freigabe.
 
 ## Manuskript
 
-Lavrio liegt an der Westseite einer kleinen Naturbucht. Schornsteine auf den Hängen und eine große Halde an der südlichen Einfahrt prägen die in der NGA beschriebene Industrieansicht. Die damaligen Hauptliegeplätze besitzen 5–7 m. Vor der nördlichen Einfahrtsspitze Ergastiria liegt eine 5-m-Riffstelle. Im größeren Makronisos-Kanal bleibt die Mitte tief und frei, doch Passa, Makri und Tripiti bilden eigenständige Gefahren, darunter ein fast überspülter Felsen und eine 3-m-Stelle.
+### Makronisos-Straße
+
+Die Makronisos-Straße (Dhiavlos Makronisou, 37°40′N 24°05′E) bildet den südwestlichen Zugang zum Petalischen Golf. Sie führt zwischen der zerklüfteten, unregelmäßigen Festlandküste im Westen und der Insel Makronisos im Osten hindurch und ist mindestens 1,5 sm breit. Das mittlere Fahrwasser ist tief und frei; die Gefahren liegen an den Rändern: Ifalos Passa, Ifalos Makri und Ifalos Tripiti.
+
+### Makronisos
+
+Makronisos (37°42′N 24°08′E) ist hügelig und zerklüftet, mit steilen Küsten. Der Gipfel Korifi Tripiti, 281 m, steht 1 sm südlich von Kap Tripiti, der Nordspitze der Insel. Ein auffälliger, 173 m hoher Hügel steht 2,3 sm nördlich der Südspitze.
+
+### Kap Angalistros
+
+Kap Angalistros (37°39′N 24°06′E), eine steile Spitze, bildet das Südende von Makronisos und zeigt Fl(2) W 14s, 32 m, 12 sm, sichtbar von 207° bis 168° (Stand 2025).
+
+### Ifalos Tripiti
+
+**Ifalos Tripiti, ein gefährliches Riff, liegt rund 0,5 sm nordwestlich von Kap Tripiti. Es bricht meist auch bei ruhigem Wetter; in der Umgebung sind mehrere Wracks gemeldet.**
+
+### Ifalos Makri
+
+**Ifalos Makri mit 3 m geringster Tiefe liegt rund 0,5 sm vor der Westküste von Makronisos, 2,2 sm nordnordwestlich von Kap Angalistros.** Man hält sich weit davon frei.
+
+### Kap Fonias
+
+Kap Fonias (37°41′N 24°04′E) liegt 3 sm nordöstlich von Kap Sounion. Das Feuer an der Südseite des auffälligen Kaps zeigt Fl W 2,5s, 13 m, 6 sm (Stand 2025).
+
+### Ifalos Passa
+
+**Ifalos Passa, ein einzeln liegender, fast überspülter Fels, liegt rund 0,3 sm vor der Küste, 1,3 sm südwestlich von Kap Fonias.** Er ist die äußerste Gefahr an diesem Küstenstück.
+
+### Gaidhouromandra
+
+Die kleine Bucht Gaidhouromandra öffnet sich zwischen Kap Fonias und Kap Perdhika 0,8 sm nordnordwestlich. Kleine Fahrzeuge finden Schutz in zwei Buchten beiderseits einer Landzunge im Nordwestteil; mit Ortskenntnis ankern sie auf 5 m Schlick mit gutem Halt. Das Feuer der Bucht zeigt Fl R 3s, 8 m, 12 sm (Stand 2025).
+
+### Lavrio
+
+Lavrio (Lavrion, 37°43′N 24°04′E) steht an der West- und Nordwestseite einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet. Eine große Halde aus Erzabraum auf der südlichen Einfahrtsspitze und vier große Schornsteine auf den steilen Hängen hinter der Stadt sind auffällig. Mehrere Kais und Piers dienen Erzfrachtern, Autofähren, Fischern und Kleinfahrzeugen. Der Zentralkai ist 100 m lang und hat 5,3 m, die L-förmige Passagierpier einen 130 m langen Liegeplatz mit 5 bis 7 m. Der Kopf der Nordmole zeigt Fl G 3s, 8 m, 9 sm (Stand 2025).
+
+### Kap Ergastiria
+
+Kap Ergastiria, das Ostende einer kleinen, hügeligen Halbinsel, bildet die nördliche Einfahrtsspitze der Bucht von Lavrio und zeigt Fl W 1,5s, 8 m, 4 sm (Stand 2025). **Rund 250 m südöstlich davon liegt ein Riff mit 5 m, durch eine Tonne bezeichnet.**
