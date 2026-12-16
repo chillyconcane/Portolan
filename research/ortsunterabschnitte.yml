@@ -1,0 +1,150 @@
+datum: '2026-12-16'
+quellcommit: 5e86e32ff91a17cbfc7bc5572c38efe7f5abe889
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-tarragona
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-tarragona/sections/01-ueberblick.md
+  ueberschrift: Tarragona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-tarragona
+  abschnitt: sec-01-02-molen-wirbel-und-reedezuweisung
+  pfad: chapters/01-tarragona/sections/02-molen-wirbel-und-reedezuweisung.md
+  ueberschrift: Reede von Tarragona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-la-mora
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/01-ueberblick.md
+  ueberschrift: Punta de la Mora
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-gros
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/01-ueberblick.md
+  ueberschrift: Cap Gros
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vilanova-i-la-geltru
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/01-ueberblick.md
+  ueberschrift: Vilanova i la Geltrú
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sitges
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  ueberschrift: Sitges
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vallcarca
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  ueberschrift: Vallcarca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-garraf
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  ueberschrift: Garraf
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-playa-de-vallbona
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  ueberschrift: Playa de Vallbona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-llobregat-muendung
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  ueberschrift: Llobregat-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-barcelona
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-barcelona/sections/01-ueberblick.md
+  ueberschrift: Barcelona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-von-barcelona
+  abschnitt: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  pfad: chapters/03-barcelona/sections/02-wind-wasserstand-und-ansteuerungsverkehr.md
+  ueberschrift: Reede von Barcelona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-besos
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: Besòs
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-badalona-und-mongat
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: Badalona und Mongat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-masnou
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: El Masnou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-premia-de-mar
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: Premià de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vilassar-de-mar
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: Vilassar de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mataro
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+  ueberschrift: Mataró
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-el-balis
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: El Balís
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-caldes-d-estrac
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: Caldes d’Estrac
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arenys-de-mar
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: Arenys de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canet-de-mar
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: Canet de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sant-pol-de-mar
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: Sant Pol de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-calella
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  ueberschrift: Calella
+  ebene: 3
+  bezug: ausgearbeitet

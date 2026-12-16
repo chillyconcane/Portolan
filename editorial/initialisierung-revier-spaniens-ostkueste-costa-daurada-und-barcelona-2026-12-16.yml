@@ -1,0 +1,32 @@
+bericht: editorial/initialisierung-revier-spaniens-ostkueste-costa-daurada-und-barcelona-2026-12-16.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Kleine Yachthäfen zwischen Cap Gros und Vilanova (Roda de Berà, Segur de Calafell, Cunit u. a.) nur pauschal erwähnt;
+    Feuer in Pub. 113 vorhanden.
+  richtung: Häfen mit Feuern, Tiefen und Funk ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen Barcelonas (Port Vell, Port Olímpic, Port Fòrum, Badalona) ohne Zufahrt, Plätze und Funk; Durchfahrtsregeln
+    für Sportboote in den Hafeneinfahrten nicht beschrieben.
+  richtung: Mit Port de Barcelona und Betreiberseiten ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  art: fakt
+  schweregrad: gering
+  befund: 'Lotsenübernahme Nordeinfahrt: Pub. 131 (2025) 41°20,7′ N, frühere Textfassung (Stand August 2026) 41°20,8′ N.'
+  richtung: Gegen aktuelle Bekanntmachung der Lotsen Barcelona prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  art: fakt
+  schweregrad: gering
+  befund: Feuer der Yachthäfen Sitges, Vallbona und Ginesta nicht eingetragen; Zuordnung Pub. 113 Nr. 5745–5747 unsicher.
+  richtung: Mit Seekarte zuordnen und ergänzen.
+  status: offen
