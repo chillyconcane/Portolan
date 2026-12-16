@@ -12,16 +12,44 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Santorini: Kaldera und Zugänge.
+Santorini mit dem Kraterbecken, seinen drei Zufahrten und den Inseln am Kraterrand beschreiben.
 
 ## Kurzbeschreibung
 
-Santorini: Kaldera und Zugänge.
+Thira als Rest eines ringförmigen Vulkans mit Profitis Ilias; Kraterbecken mit dunklen Kliffs, Zufahrten von SW (12 m), W (18 m) und N (0,8 sm breit, tief); Palea und Nea Kameni in der Mitte; Thirasia, Aspronisi mit Ankerplatz, Mansell-Riff 2,7 m, Untiefe Kolombos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.13–14.18; gedruckte S.224–226, PDF-S.217–219.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.10, S. 222–223 (Thira, Profitis Ilias, Kap Akrotiri, Kraterbecken, Zufahrten, Palea und Nea Kameni), 14.11, S. 223 (Thirasia, Aspronisi, Mansell-Riff, Kolombos), 14.12, S. 223 (Kabel Thira–Thirasia). Feuer Pub. 113 (Nov. 2025) Nr. 15952, 15956, 15964, 15968. Keine Freigabe.
 
 ## Manuskript
 
-Santorinis Inselgruppe bildet den Rest eines ehemaligen ringförmigen Vulkans. Dunkle, 150–300 m hohe Kliffs begrenzen die Kaldera; Palea und Nea Kameni steigen in deren Mitte aus großer Tiefe. Die nördliche Einfahrt zwischen Thira und Thirasia ist rund 0,8 sm breit und sehr tief. Die westliche und südwestliche Einfahrt besitzen nach der NGA dagegen Barren mit 18 beziehungsweise 12 m. Aspronisi und das isolierte Mansell-Riff mit 2,7 m liegen im westlichen Vorfeld.
+### Santorini
+
+Santorini, amtlich Thira (36°24′N 25°24′E), ist die größte Insel einer Gruppe, die als Rest einer ringförmigen Vulkaninsel übrig ist. Thirasia und Aspronisi liegen am Westrand des Kraters, Palea und Nea Kameni steigen in seiner Mitte aus großer Tiefe. Der kegelförmige Gipfel Profitis Ilias, 566 m, steht im Südostteil der Insel und trägt ein großes, auffälliges weißes Kloster, das von weitem wie eine Schneekuppe leuchtet; dicht daneben stehen zwei Funkmasten. Im Nordteil stehen drei weitere auffällige Gipfel von über 300 m. Die Küsten sind an vielen Stellen von Felsen und Riffen gesäumt; 0,7 sm NW von Kap Kamari, der Ostspitze, soll ein auffälliger Schornstein stehen. Kap Akrotiri (36°21′N 25°21′E), die Südwestspitze, trägt ein Feuer auf einem auffälligen Bauwerk.
+
+Kap Akrotiri Feuer: Fl W 5s, 100 m, 24 sm (Stand 2025).
+
+### Kraterbecken
+
+Die Westseite der Insel bildet ein tiefes Becken, den Krater eines untermeerischen Vulkans, umgeben von dunklen Kliffs aus Vulkangestein, 150 bis 300 m hoch. Es hat drei Zufahrten. Die südwestliche führt zwischen Kap Akrotiri und Aspronisi hindurch und hat über der Barre mindestens 12 m. Die westliche zwischen Aspronisi und Thirasia hat über der Barre mindestens 18 m. Die nördliche zwischen Thirasia und Thira ist 0,8 sm breit und in der Mitte sehr tief; an ihrer Südseite trägt die Nordwestspitze von Thira bei Ammoudi ein Feuer, ein weiteres steht am Kap Nikolaos. Zwischen Thira und Thirasia liegt ein Seekabel, in seiner Nähe ist Ankern verboten.
+
+Ammoudi Feuer: Fl W 4s, 71 m, 10 sm. Kap Nikolaos Feuer: Fl G 2s, 8 m, 4 sm (Stand 2025).
+
+### Palea und Nea Kameni
+
+Palea Kameni, 97 m hoch und dunkel, liegt 2,7 sm NNE von Kap Akrotiri. Nea Kameni, 134 m hoch und aus massiver Lava, liegt dicht NE davon und trägt ein Feuer. Beide Inseln bilden den Pfropfen des Vulkans.
+
+Nea Kameni Feuer: Fl W 3s, 8 m, 5 sm (Stand 2025).
+
+### Thirasia
+
+Thirasia (36°26′N 25°20′E) ist niedrig und felsig und an mehreren Stellen von Felsen gesäumt.
+
+### Aspronisi
+
+Aspronisi (36°23′N 25°21′E), 61 m hoch mit auffällig weißem Gipfel, liegt 1,6 sm NNW von Kap Akrotiri und ist von Untiefen umgeben. Bei gutem Wetter wird vorübergehend auf 16 bis 18 m über Sand und Kraut geankert, etwa 0,3 sm südlich ihres Südwestendes. Das abgesetzte Mansell-Riff mit mindestens 2,7 m liegt etwa 1,7 sm NW von Aspronisi; man hält weiten Abstand.
+
+### Kolombos
+
+Die einzeln liegende Untiefe Kolombos (36°31′N 25°28′E) liegt 3,5 sm NE von Kap Kolombos, der Nordostspitze von Thira. Sie hat mindestens 18 m, besteht aus Schlacke und ist der Rest einer Vulkaninsel.

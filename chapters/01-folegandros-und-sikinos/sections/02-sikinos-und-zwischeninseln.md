@@ -12,20 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sikinos und Zwischeninseln.
+Die Passage zwischen Folegandros und Sikinos, Sikinos mit Skala und die Straße nach Ios beschreiben.
 
 ## Kurzbeschreibung
 
-Sikinos und Zwischeninseln.
+Adelfia, Kardiotissa und Kalogeros mit Untiefen 4,5 und 6,7 m in der Passage; Sikinos als kahle Insel mit Hafen Skala und Ankerplatz auf 6 m; Straße zwischen Sikinos und Ios 3 sm breit, tief und frei.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.13–14.18; gedruckte S.224–226, PDF-S.217–219.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.13, S. 223–224 (Passage, Adelfia, Kardiotissa, Kalogeros, Untiefen), 14.14, S. 224 (Sikinos, Skala, Sikinos-Ios-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15940, 15941. Liegeplätze im Hafen Skala nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Zwischen Folegandros und Sikinos liegen Adelfia, Kardiotissa, Kalogeros und mehrere Untiefen. Eine 4,5-m-Stelle liegt nordwestlich der westlichen Adelfia-Insel, eine 6,7-m-Stelle westlich Kalogeros. Sikinos selbst ist felsig und kahl; Skala an der Südostseite besitzt einen kleinen Hafen und eine beschriebene 6-m-Ankerstelle im Zentrum. Die Straße nach Ios ist dagegen rund 3 sm breit, tief und frei.
+### Passage zwischen Folegandros und Sikinos
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Passage zwischen Folegandros und Sikinos ist teilweise durch Inselchen und Untiefen versperrt, in den meisten der schmalen Kanäle ist das Wasser aber tief. Die zwei kleinen Adelfia-Inseln liegen 1,5 sm NE der Südostspitze von Folegandros, mit vorgelagerten Felsen; die östliche ist 93 m hoch, die westliche 55 m. Eine abgesetzte Untiefe mit 4,5 m liegt 0,4 sm NW der westlichen Insel.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Kardiotissa
+
+Kardiotissa, 154 m hoch, liegt 1,6 sm NE der Adelfia-Inseln und ist das größte Inselchen der Passage. Das kleine Kalogeros liegt 1,1 sm östlich ihres Nordostendes und 0,3 sm SW der Südwestspitze von Sikinos, ein Fels über Wasser dicht vor seinem Nordwestende. Etwa 0,6 sm WSW von Kalogeros liegt in Fahrwassermitte eine Untiefe mit 6,7 m. Sie zeigt sich meist durch eine plötzliche Änderung der Wasserfarbe; man passiert sie westlich.
+
+### Sikinos
+
+Sikinos (36°41′N 25°07′E), 552 m hoch, ist felsig und kahl und an mehreren Stellen von kleinen Inselchen und Felsen gesäumt.
+
+### Skala
+
+Die kleine Bucht Skala schneidet in die Mitte der Südostküste von Sikinos ein; ihre Osteinfahrtsspitze trägt ein Feuer. Um die Bucht steht eine Siedlung mit einem kleinen Hafen für Kleinfahrzeuge. Kleine Fahrzeuge ankern in der Buchtmitte auf 6 m. Liegeplätze und Tiefen im Hafen sind hier noch nicht beschrieben.
+
+Skala, Osteinfahrt Feuer: Fl W 5s, 18 m, 8 sm. Molenkopf Feuer: Fl R 3s, 8 m, 5 sm (Stand 2025).
+
+### Sikinos-Ios-Straße
+
+Die Straße zwischen der Nordostspitze von Sikinos und der Westspitze von Ios (36°43′N 25°13′E) ist 3 sm breit, tief und frei von Gefahren.

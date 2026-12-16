@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-folegandros
-  name: "Folegandros"
-  kind: "Ort"
+  name: Folegandros
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,10 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sikinos
-  name: "Sikinos"
-  kind: "Ort"
+  name: Sikinos
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   - sec-01-02-sikinos-und-zwischeninseln
@@ -24,15 +23,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-zwischeninseln
-  name: "Zwischeninseln"
-  kind: "Insel"
+  name: Zwischeninseln
+  kind: Insel
   sections:
   - sec-01-02-sikinos-und-zwischeninseln
+  position:
+    lat: 36.66
+    lon: 25.03
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-ios
-  name: "Ios"
-  kind: "Ort"
+  name: Ios
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -41,15 +47,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-oestliche-buchten
-  name: "Östliche Buchten"
-  kind: "Bucht"
+  name: Östliche Buchten
+  kind: Bucht
   sections:
   - sec-02-02-oestliche-buchten
+  position:
+    lat: 36.69
+    lon: 25.38
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-santorini
-  name: "Santorini"
-  kind: "Ort"
+  name: Santorini
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -58,10 +71,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-anafi
-  name: "Anafi"
-  kind: "Ort"
+  name: Anafi
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -70,4 +83,309 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-vathi
+  name: Vathi
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.61
+    lon: 24.90
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-karavostasi
+  name: Karavostasi
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.61667
+    lon: 24.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.16, S. 225, PDF-S. 218: 36°37''N., 24°57''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-passage-zwischen-folegandros-und-sikinos
+  name: Passage zwischen Folegandros und Sikinos
+  kind: Meerenge
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+  position:
+    lat: 36.65
+    lon: 25.02
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kardiotissa
+  name: Kardiotissa
+  kind: Insel
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+  position:
+    lat: 36.64
+    lon: 25.01
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-skala
+  name: Skala
+  kind: Hafen
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+  position:
+    lat: 36.675
+    lon: 25.14
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-sikinos-ios-strasse
+  name: Sikinos-Ios-Straße
+  kind: Meerenge
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+  position:
+    lat: 36.72
+    lon: 25.22
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-hafen-ios
+  name: Hafen Ios
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.723
+    lon: 25.27
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-manganari
+  name: Manganari
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.66
+    lon: 25.35
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-tris-klisies
+  name: Tris Klisies
+  kind: Bucht
+  sections:
+  - sec-02-02-oestliche-buchten
+  position:
+    lat: 36.68
+    lon: 25.37
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kalamos
+  name: Kalamos
+  kind: Bucht
+  sections:
+  - sec-02-02-oestliche-buchten
+  position:
+    lat: 36.71
+    lon: 25.40
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-anidros
+  name: Anidros
+  kind: Insel
+  sections:
+  - sec-02-02-oestliche-buchten
+  position:
+    lat: 36.633
+    lon: 25.683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kraterbecken
+  name: Kraterbecken
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.41
+    lon: 25.40
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-palea-und-nea-kameni
+  name: Palea und Nea Kameni
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.40
+    lon: 25.40
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-thirasia
+  name: Thirasia
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.43333
+    lon: 25.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.14, S. 225, PDF-S. 218: 36°26''N., 25°20''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-aspronisi
+  name: Aspronisi
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.383
+    lon: 25.35
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kolombos
+  name: Kolombos
+  kind: Untiefe
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.51667
+    lon: 25.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.14, S. 225, PDF-S. 218: 36°31''N., 25°28''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-skala-thira
+  name: Skala Thira
+  kind: Hafen
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  position:
+    lat: 36.41667
+    lon: 25.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.13, S. 224, PDF-S. 217: 36°25''N., 25°26''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-athinios
+  name: Athinios
+  kind: Hafen
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  position:
+    lat: 36.387
+    lon: 25.428
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-exomitis
+  name: Exomitis
+  kind: Reede
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  position:
+    lat: 36.345
+    lon: 25.44
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-vlychada
+  name: Vlychada
+  kind: Hafen
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  position:
+    lat: 36.336
+    lon: 25.435
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-hafen-anafi
+  name: Hafen Anafi
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.342
+    lon: 25.77
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-ftena-und-flini
+  name: Ftena und Flini
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.305
+    lon: 25.785
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-pachia
+  name: Pachia
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.267
+    lon: 25.833
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-makra
+  name: Makra
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.26667
+    lon: 25.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.15, S. 225, PDF-S. 218: 36°16''N., 25°53''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-christiani-inseln
+  name: Christiani-Inseln
+  kind: Inselgruppe
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.25
+    lon: 25.20
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

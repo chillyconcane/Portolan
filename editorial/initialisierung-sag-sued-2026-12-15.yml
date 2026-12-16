@@ -1,0 +1,46 @@
+bericht: editorial/initialisierung-sag-sued-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Karavostasi: Liegeplätze und Tiefen im Hafen nicht belegt.'
+  richtung: Yachtplätze im Hafen Karavostasi mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-sikinos-und-zwischeninseln
+  art: fakt
+  schweregrad: gering
+  befund: 'Skala (Sikinos): Liegeplätze im Hafen nicht belegt.'
+  richtung: Liegeplätze im Hafen Skala ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ios: Gastplätze, Wellenschutz und Betreiber im Hafen nicht belegt.'
+  richtung: Yachtplätze im Hafen Ios mit Datum ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-haefen-und-aeussere-ankerstellen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Santorini: Yachthafen Vlychada nur aus dem Feuerverzeichnis bekannt; Zufahrt, Tiefen, Versandung und Liegeplätze
+    nicht belegt; Athinios ohne Yachtangaben.'
+  richtung: Yachthafen Vlychada beschreiben, Liegemöglichkeiten in Athinios und Ammoudi prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Anafi: Liegeplätze im Hafen nicht belegt.'
+  richtung: Liegeplätze im Hafen Anafi ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Vathi, Passage und Kardiotissa, Skala, Buchten auf Ios, Kraterbecken, Exomitis, Ftena
+    und Flini, Christiani-Inseln, Altbestand).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen
