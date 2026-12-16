@@ -1,0 +1,642 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 43
+  uebereinstimmend: 17
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 1
+  anderes_feuer: 4
+  nur_name: 21
+befunde:
+- id: fa-01
+  ort: Nisis Kavkanas, E. head
+  nr: '16712'
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  liste:
+    kennung: Fl.(3)W. 18s
+    position: 40°36,9′N 23°48,5′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 5.5
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(3) W 18s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 16, 23, 54 m; Liste: Feuerhöhe 23 m, Bauwerk 5.5 m'
+- id: fa-02
+  ort: Ormos Stavros, mole, head
+  nr: '16716'
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°40,1′N 23°42,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 130, 25, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-03
+  ort: LIMIN KAVALAS / Akra Kara Orman
+  nr: '16736'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°55,8′N 24°24,8′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 4.3
+    tragweite_sm: 15
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 33 m; Liste: Feuerhöhe 33 m, Bauwerk 4.3 m'
+- id: fa-04
+  ort: Nea Karvali, breakwater
+  nr: '16752'
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  liste:
+    kennung: Fl.G. 4s
+    position: 40°57,0′N 24°28,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 8.5
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 300, 400, 8, 9,3 m; Liste: Feuerhöhe 10 m, Bauwerk 8.5 m'
+- id: fa-05
+  ort: Nea Karvali, breakwater
+  nr: '16752'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 4s
+    position: 40°57,0′N 24°28,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 8.5
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Nisis Thasopoula
+  nr: '16772'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 4.5s
+    position: 40°49,5′N 24°43,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 4,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 112, 26 m; Liste: Feuerhöhe 26 m, Bauwerk 5.8 m'
+- id: fa-07
+  ort: Nisis Thasopoula
+  nr: '16772'
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  liste:
+    kennung: Fl.W.R. 4.5s
+    position: 40°49,5′N 24°43,0′E
+    feuerhoehe_m: 26
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: NISOS THASOS / Prinos, A, B, D, F
+  nr: '16775'
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°47,8′N 24°29,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 25 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-09
+  ort: NISOS THASOS / Prinos, A, B, D, F
+  nr: '16775'
+  abschnitt: sec-04-02-limenaria-und-prinos
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°47,8′N 24°29,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 5s
+  - Mo(U) W 15s
+  - Mo(U) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 40, 5 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-10
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 85 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-11
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-12
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(2) W 10s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 9 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-13
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-14
+  ort: NISOS THASOS / Thasos, W. breakwater, head
+  nr: '16776'
+  abschnitt: sec-04-02-limenaria-und-prinos
+  liste:
+    kennung: Fl.G. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: NISOS THASOS / E. breakwater, head
+  nr: '16780'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 8 m, Bauwerk 7.3 m'
+- id: fa-16
+  ort: NISOS THASOS / E. breakwater, head
+  nr: '16780'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 2s
+    position: 40°46,9′N 24°42,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.3
+    tragweite_sm: 4
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 7.3 m'
+- id: fa-17
+  ort: NISOS THASOS / Panagia Marina, N. breakwater, head
+  nr: '16781'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°46,9′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 18, 7, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-18
+  ort: NISOS THASOS / Panagia Marina, N. breakwater, head
+  nr: '16781'
+  abschnitt: sec-04-02-limenaria-und-prinos
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°46,9′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 35 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-19
+  ort: NISOS THASOS / S. breakwater, head
+  nr: '16781.1'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,8′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-20
+  ort: NISOS THASOS / S. breakwater, head
+  nr: '16781.1'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°46,8′N 24°42,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-21
+  ort: NISOS THASOS / Pier, head
+  nr: '16782.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°47,0′N 24°36,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-22
+  ort: NISOS THASOS / Pier, head
+  nr: '16782.5'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°47,0′N 24°36,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-23
+  ort: NISOS THASOS / Akra Prinos
+  nr: '16784'
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°45,7′N 24°33,8′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 25 m; Liste: Feuerhöhe 5 m, Bauwerk 4.0 m'
+- id: fa-24
+  ort: NISOS THASOS / Akra Prinos
+  nr: '16784'
+  abschnitt: sec-04-02-limenaria-und-prinos
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°45,7′N 24°33,8′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl W 5s
+  - Mo(U) W 15s
+  - Mo(U) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 40, 5 m; Liste: Feuerhöhe 5 m, Bauwerk 4.0 m'
+- id: fa-25
+  ort: NISOS THASOS / N. mole, head
+  nr: '16785.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°43,8′N 24°32,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-26
+  ort: NISOS THASOS / N. mole, head
+  nr: '16785.5'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°43,8′N 24°32,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-27
+  ort: NISOS THASOS / N. mole, head
+  nr: '16786.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°42,6′N 24°31,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-28
+  ort: NISOS THASOS / N. mole, head
+  nr: '16786.5'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°42,6′N 24°31,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-29
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl R 2s
+  - Fl(2) R 8s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 1.305, 10, 11, 200, 8,4 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-30
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-02-02-wetter-und-vorgelagerte-anlagen
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  - Fl G 4s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 0,5, 10, 12, 400, 8, 85 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-31
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-32
+  ort: NISOS THASOS / Notia Kavala, K
+  nr: '16787'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Mo.(U)W. 15s
+    position: 40°42,0′N 24°26,4′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-33
+  ort: NISOS THASOS / Mole, head
+  nr: '16789'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°38,7′N 24°30,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 7,5 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-34
+  ort: NISOS THASOS / Mole, head
+  nr: '16789'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°38,7′N 24°30,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 2s
+  - Fl R 2s
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1.129, 11, 7, 8 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-35
+  ort: NISOS THASOS / Akra Stavros Babouras
+  nr: '16792'
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°36,4′N 24°46,4′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl R 3s
+  - Fl R 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 130, 25, 7 m; Liste: Feuerhöhe 35 m, Bauwerk 3.0 m'
+- id: fa-36
+  ort: NISOS THASOS / Akra Stavros Babouras
+  nr: '16792'
+  abschnitt: sec-04-02-limenaria-und-prinos
+  liste:
+    kennung: Fl.W. 3s
+    position: 40°36,4′N 24°46,4′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 7
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 141, 26, 35 m; Liste: Feuerhöhe 35 m, Bauwerk 3.0 m'
+- id: fa-37
+  ort: Akra Baloustra, fishing harbor, E. breakwater,
+  nr: '16793'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°55,7′N 24°58,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl G 3s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-38
+  ort: ORMOS VISTONIAS / Akra Fanari
+  nr: '16796'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.W. 8s
+    position: 40°57,4′N 25°07,8′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 8s
+  - Fl G 2s
+  - Fl G 5s
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4,3, 40, 7 m; Liste: Feuerhöhe 40 m, Bauwerk ? m'
+- id: fa-39
+  ort: ORMOS VISTONIAS / Lagos Entrance Range, front
+  nr: '16808'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: F.Or.
+    position: 41°00,3′N 25°07,7′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 4, 5, 7 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-40
+  ort: Alexandroupolis
+  nr: '16836'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 40°50,6′N 25°52,5′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 23.2
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10, 182, 2.467, 5,6 m; Liste: Feuerhöhe 31 m, Bauwerk 23.2 m'
+- id: fa-41
+  ort: Alexandroupolis
+  nr: '16836'
+  abschnitt: sec-06-02-reede-und-unsichere-wetterlagen
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 40°50,6′N 25°52,5′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 23.2
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 31 m, Bauwerk 23.2 m'
+- id: fa-42
+  ort: Alexandroupolis / N. breakwater, head
+  nr: '16840'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 40°50,5′N 25°53,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10, 182, 2.467, 5,6 m; Liste: Feuerhöhe 8 m, Bauwerk 5.8 m'
+- id: fa-43
+  ort: Alexandroupolis / S. breakwater
+  nr: '16844'
+  abschnitt: sec-06-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°50,0′N 25°53,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.6
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 10, 182, 2.467, 5,6 m; Liste: Feuerhöhe 10 m, Bauwerk 4.6 m'

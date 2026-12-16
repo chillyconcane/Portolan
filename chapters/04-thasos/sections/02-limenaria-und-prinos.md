@@ -12,28 +12,42 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Limenaria und Prinos.
+Die Südost-, Süd- und Westküste von Thasos mit Kaps, Inselchen, Limenaria, den kleinen Häfen der Westküste, Kap Prinos und dem Ölfeld Prinos beschreiben.
 
 ## Kurzbeschreibung
 
-Limenaria und Prinos.
+Kap Boumboras mit Feuer, Gramvousa und Koinira; Kap Salonikios mit Inselchen Panagia; Kap Atspas mit Feuer; Limenaria mit Molenhafen, verflachter Einfahrt und Ankerplatz; Rachoni, Sotiras, Kallirachi; Kap Prinos; Förderplattformen, Leitung, Ankerverbot, neue Plattform 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.15–17.26; gedruckte S.261–264, PDF-S.248–251.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 17.18, gedr. S. 262 (PDF-S. 249), vollständig gelesen und eingepflegt (Boumboras, Gramvousa, Koinira, Salonikios, Panagia, Atspas, Limenaria, Prinos, Plattformen). Korrektur: Der Ankerplatz 35–40 m liegt in einer Bucht an der Nordostseite von Akra Prinos. Ausgabe 2011, Abschn. 17.18, S. 205: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16775 (S. 261), 16787, 16792 („Akra Stavros Babouras“ = Akra Boumboras; S. 262); Akra Atspas in der Feuerliste „Akra Achpas“ (Nr. 16788, S. 262). Nr. 16792 Feuerhöhe 2011: 34 m → 2025: 35 m, im Text berichtigt. Nr. 16790 (Limenaria, Mole; 2011: Fl.G. 3s, S. 293) ist in der Ausgabe 2025 nicht mehr geführt; im Text vermerkt. Nr. 16775: 2025 zusätzlich rote Feuer Mo.(U)R. 15s auf den Verbindungsbrücken, Nebelsignal als Sirene geführt; Text dadurch nicht berührt. Ergänzend: Balkan Green Energy News, 12.3.2026 (CO₂-Speichergenehmigung). Offen: dauerhaftes Sperrgebiet um die Plattformen (Navwarn 1426/2026 gilt nur bis 10.01.2027). Nachprüfung 05.12.2026 nach Netzfreigabe: Hafengesellschaften Kavala und Alexandroupolis, NECCA und HNHS (Navwarns, alle 38 Listenseiten nach Orten des Bands durchsucht) direkt abgerufen; Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe, dort nur Suchauszüge; EEA-Natura-2000-Datenbogen nicht erreichbar (503); OpenSeaMap/Overpass brach ab. Amtlich nachgeprüft: HNHS Navwarn 366/2026 (Flachstellen Limenaria, Potamia; Kanal 12), 1227/2022 (Grundberührung Limenaria), 1426/2026 (Plattformaufbau 21.11.2026–10.01.2027). Nachrecherche 08.12.2026 (#556): Prinos „erschöpft“ widerlegt; Wiederaufnahme der Förderung nach Energean-Jahresbericht 19.03.2026 (nur Suchauszug). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.13, S. 268. Feuer Pub. 113 (Nov. 2025) Nr. 16775, 16782, 16782.5, 16784, 16785, 16785.5, 16786, 16786.5, 16787, 16788, 16792. Warnnachrichten und Energean wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
 
-Akra Boumboras, das Südostende der Insel, ist von Felsen umgeben und trägt ein Feuer; die Feuerliste in der Ausgabe 2025 nennt es „Akra Stavros Babouras“, Fl.W. 3s, 35 m Feuerhöhe, 7 sm. 6 sm nördlich liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche, 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer das 141 m hohe Koinira.
+### Kap Boumboras
 
-Akra Salonikios, das Südende der Insel, liegt 6,4 sm südwestlich von Akra Boumboras und ist von einer Untiefe gesäumt. Das 35 m hohe Inselchen Panagia liegt 0,8 sm südwestlich davon; vor seinem Südostende stehen zwei Überwasserfelsen.
+Kap Boumboras (Stavros, 40°37′N 24°47′E), das Südostende der Insel, ist von Felsen umgeben und zeigt Fl W 3s, 35 m, 7 sm (Stand 2025). 6 sm nördlich liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche, 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer das 141 m hohe Koinira.
 
-Akra Atspas mit Feuer liegt 7,3 sm nordwestlich von Akra Salonikios, die Bucht Limenaria öffnet sich 3 sm südöstlich davon. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer; für den Molenkopf nennt die Feuerliste 2011 ein Feuer Fl.G. 3s; in der Ausgabe 2025 ist es nicht mehr geführt. Mit Ortskenntnis ankert man auf 11–16 m rund 100 m südöstlich des Hafens.
+### Kap Salonikios
 
-Die Einfahrt von Limenaria ist durch Anschwemmungen verflacht. Eine Warnnachricht von 2026 nennt zwei Flachstellen bei 40°37,48'N, 24°34,37'E und 40°37,42'N, 24°34,45'E, eine dritte vor Potamia an der Ostküste bei 40°42,58'N, 24°45,68'E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest.
+Kap Salonikios, das Südende der Insel, liegt 6,4 sm südwestlich von Kap Boumboras und ist von einer Untiefe gesäumt. Das 35 m hohe Inselchen Panagia liegt 0,8 sm südwestlich davon; vor seinem Südostende stehen zwei Überwasserfelsen.
 
-Akra Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Akra Atspas und trägt ein Feuer. Ortskundige ankern auf 35–40 m in einer Bucht an der Nordostseite der Spitze. Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Akra Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland, in ihrer Nähe ist Ankern verboten. Die Plattformen zeigen laut Feuerliste (Ausgabe 2025) gleichgeschaltete weiße Feuer Mo.(U) 15s und geben ein Nebelsignal.
+### Kap Atspas
 
-Das Ölfeld Prinos ist nicht erschöpft: Die Förderung, 2025 unterbrochen, hat der Betreiber Energean nach seinem Jahresbericht vom März 2026 wieder aufgenommen. Anfang 2026 erhielt die Energean-Tochter EnEarth von der griechischen Genehmigungsbehörde eine Speichergenehmigung über 25 Jahre, um dort CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird im Feld eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4'N und 40°48,3'N sowie 24°28,9'E und 24°30,7'E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand.
+Kap Atspas liegt 7,3 sm nordwestlich von Kap Salonikios und zeigt Fl(2) W 10s, 14 m, 7 sm (Stand 2025).
+
+### Limenaria
+
+Die Bucht Limenaria öffnet sich 3 sm südöstlich von Kap Atspas. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer. Mit Ortskenntnis ankert man auf 11 bis 16 m rund 100 m südöstlich des Hafens. Die Einfahrt ist durch Anschwemmungen verflacht: Eine Warnung von 2026 nennt zwei Flachstellen bei 40°37,48′N 24°34,37′E und 40°37,42′N 24°34,45′E, eine dritte vor Potamia an der Ostküste bei 40°42,58′N 24°45,68′E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest.
+
+### Westküste von Thasos
+
+An der Westküste liegen kleine Molenhäfen: Rachoni mit Fl G 3s an der Mole und Fl R 3s am Pier, Sotiras und Kallirachi mit Fl G 3s an der Süd- und Fl R 3s an der Nordmole, jeweils 7 bis 8 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+
+### Kap Prinos
+
+Kap Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Kap Atspas und zeigt Fl W 5s, 5 m, 7 sm (Stand 2025). Mit Ortskenntnis ankert man auf 35 bis 40 m in einer Bucht an der Nordostseite der Spitze.
+
+### Ölfeld Prinos
+
+Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Kap Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland; in ihrer Nähe ist Ankern verboten. Die Plattformen im Feld Prinos und die Plattform Notia Kavala zeigen Mo(U) W 15s, 18 m, 10 sm und geben ein Nebelsignal (Stand 2025). Die Förderung, 2025 unterbrochen, läuft wieder (Stand März 2026); Anfang 2026 erhielt die Betreibertochter EnEarth eine Genehmigung, im Feld 25 Jahre lang CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4′N und 40°48,3′N sowie 24°28,9′E und 24°30,7′E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand.

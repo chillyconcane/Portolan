@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-nordaegaeis-thrakien-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Thasos-Stadt und Panagia Marina: Tiefen, Liegeplätze und Funkkanal für Yachten fehlen'
+  richtung: Hafenangaben bei Hafenstation Thasos oder aus Revierführer ergänzen
+  status: offen
+- id: b-002
+  abschnitt: sec-04-02-limenaria-und-prinos
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Limenaria und Häfen der Westküste: Hafenfeuer Limenaria nicht in Pub. 113 (Nov. 2025), Tiefen und Liegeplätze fehlen'
+  richtung: Feuer und Hafenangaben beim Hydrographischen Dienst und Hafenamt Thasos klären
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  art: fakt
+  schweregrad: gering
+  befund: 'Strymonmündung: letzter Stand 1986; Häfen Asprovalta, Karyani und Stavros ohne Tiefen'
+  richtung: Aktuellen Zustand aus Warnnachrichten oder Revierführer ergänzen
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-nestos-und-kuestenbaenke
+  art: fakt
+  schweregrad: gering
+  befund: 'Nestosdelta: Fahr- und Ankerregeln für Sportboote nicht ermittelt'
+  richtung: Bei NECCA Nestos–Vistonida nachfragen
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Häfen Fanari, Imeros, Agios Charalambos und Makri: nur Feuer belegt, Tiefen und Liegeplätze fehlen'
+  richtung: Hafenangaben aus Revierführer oder Hafenamt ergänzen
+  status: offen

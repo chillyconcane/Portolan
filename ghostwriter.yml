@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Thrakische Küste und Thasos: Kapitel 1 – Strymonischer Golf; Kapitel 2 – Kavala; Kapitel 3 – Keramoti; Kapitel 4 – Thasos; Kapitel 5 – Porto Lagos und Fanari; Kapitel 6 – Alexandroupolis. Der Band.'
-  description: 'Thrakische Küste und Thasos: Kapitel 1 – Strymonischer Golf; Kapitel 2 – Kavala; Kapitel 3 – Keramoti; Kapitel 4 – Thasos; Kapitel 5 – Porto Lagos und Fanari; Kapitel 6 – Alexandroupolis. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Thrakische Küste und Thasos: Strymonischer Golf, Kavala, Keramoti, Thasos mit Limenas, Limenaria und Prinos, Porto Lagos, Fanari und Alexandroupolis, mit Feuern, Ankerplätzen, Warnungen und Regeln.'
+  description: 'Vom Strymonischen Golf bis an die türkische Grenze ist die Küste meist niedrig, mit Flussmündungen, Lagunen und flachen Bänken. Der Band beschreibt die Golfe von Orfanou und Kavala, die Thasos-Straße, die Insel Thasos mit ihren kleinen Häfen und dem Ölfeld, die versandenden Fischerhäfen, Porto Lagos mit seinem Kanal und Alexandroupolis mit Reede und neuer Betonnung. Feuer, Warnungen und Regeln tragen ihren Stand.'
   target_audience: ''
   book_type: ''
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-strymonischer-golf
     public: true

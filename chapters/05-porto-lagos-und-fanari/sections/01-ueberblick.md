@@ -12,24 +12,42 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Porto Lagos und Fanari.
+Die Bucht Vistonia mit Kap Baloustra, Kap Fanari, Porto Lagos und die Küste weiter bis Makri mit Kaps, Felsen und kleinen Häfen beschreiben.
 
 ## Kurzbeschreibung
 
-Porto Lagos und Fanari.
+Bucht zwischen Kap Baloustra und Kap Fanari; Fischerhafen bei Baloustra; Fanari mit Hotel, Feuer und Bootshafen; Porto Lagos mit Richtfeuern, Kanal mindestens 4,3 m, Versandung, UKW 12 oder 19, Lotsenpflicht über 1.000 BRZ; Kap Kourousmilou mit Felsen, Maronia, Makri; Lagunen als Natura-2000-Gebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.15–17.26; gedruckte S.261–264, PDF-S.248–251.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 17.23–17.24, gedr. S. 263 (PDF-S. 250), vollständig gelesen und eingepflegt (Akra Baloustra, Akra Fanari, Lagos mit Richtlinie, Tonne, Kanal 12/19). Skriptbefund „Lagos nicht im zitierten Abschnitt“ ist ein Zuordnungsfehler (17.24). Ausgabe 2011, Abschn. 17.24, S. 206: gleichlautend. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16793–16794, 16796, 16800, 16808–16824, S. 262. Nr. 16808/16812 (Richtfeuer Lagos) 2011: F.Y. → 2025: F.Or., im Text berichtigt. Nr. 16816, 16820, 16828 (Kanalfeuer) in der Ausgabe 2025 nicht mehr geführt; der Text nennt sie nicht einzeln. Übrige unverändert. Amtlich: NECCA (Verwaltung in Porto Lagos). Ergänzend: Portbooker und sea-seek nur als Hinweis (wenige Gastplätze, Westkai), nicht übernommen. Offen: aktuelle Tiefen; Lotsenpflicht ab 1.000 BRZ nicht ins Manuskript übernommen (Berufsschifffahrt). Nachprüfung 05.12.2026 nach Netzfreigabe: Hafengesellschaften Kavala und Alexandroupolis, NECCA und HNHS (Navwarns, alle 38 Listenseiten nach Orten des Bands durchsucht) direkt abgerufen; Küstenwache (hcg.gr) und CruisersWiki sperren automatische Abrufe, dort nur Suchauszüge; EEA-Natura-2000-Datenbogen nicht erreichbar (503); OpenSeaMap/Overpass brach ab. Amtlich nachgeprüft: NECCA (GR1130010 bestätigt); HNHS Navwarn 318/2023 (Fanari). Navwarn 899/2024 (Tonne Lagos-Kanal gelöscht) nicht übernommen, Stand unklar. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.17, S. 270. Neu aus der Ausgabe 2026: Lotsenpflicht über 1.000 BRZ und ETA 48 und 24 Stunden vorher für Lagos; Küste Kourousmilou bis Makri. Feuer Pub. 113 (Nov. 2025) Nr. 16793, 16794, 16796, 16800, 16808, 16812, 16824, 16830, 16830.1, 16832, 16834, 16835. Keine Freigabe.
 
 ## Manuskript
 
-Die Bucht Vistonia (Ormos Vistonias) liegt zwischen Akra Baloustra, 9,8 sm nordöstlich von Akra Nestos, und Akra Fanari, 6,5 sm ostnordöstlich. Auf Akra Baloustra steht eine auffällige Kirche, 0,8 sm westlich liegt ein kleiner Fischerhafen hinter Wellenbrechern.
+### Bucht Vistonia
 
-Akra Fanari, der östliche Eingangspunkt der Bucht, trägt ein markantes Hotel und ein Feuer; die Feuerliste in der Ausgabe 2025 gibt Fl.W. 8s, 40 m Feuerhöhe, 6 sm an, auf einem Wasserturm. Dicht nordnordwestlich des Feuers liegt ein kleiner Bootshafen; für seine Einfahrt besteht seit 2023 eine Warnung wegen unzuverlässiger Tiefen. Ein auffälliges Kloster und ein auffälliges Silo stehen 3 sm nordnordöstlich beziehungsweise 3 sm nördlich der Spitze.
+Die Bucht Vistonia (40°58′N 25°05′E) liegt zwischen Kap Baloustra, 9,8 sm nordöstlich von Kap Nestos, und Kap Fanari, 6,5 sm ostnordöstlich. Die Lagunen um Porto Lagos und der Vistonida-See sind Natura-2000-Gebiet (GR1130010) und gehören zum Bereich der Schutzgebietsverwaltung der NECCA in Porto Lagos.
 
-Porto Lagos (Lagos) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis zu 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt und ist durch eine befeuerte Richtlinie angezeigt, in der Feuerliste (Ausgabe 2025) zwei orangefarbene Festfeuer in 023,5°. Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Akra Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19.
+### Kap Baloustra
 
-Die Lagunen um Porto Lagos und der Vistonida-See sind Natura-2000-Gebiet (GR1130010). Sie gehören wie das Nestosdelta zum Bereich der Schutzgebietsverwaltung der NECCA, die in Porto Lagos sitzt.
+Auf Kap Baloustra steht eine auffällige Kirche. 0,8 sm westlich liegt ein kleiner Fischerhafen hinter Wellenbrechern; ihre Köpfe zeigen Fl G 3s im Osten und Fl R 3s im Westen, je 7 m und 3 sm (Stand 2025).
+
+### Fanari
+
+Kap Fanari (40°57′N 25°08′E), der östliche Eingangspunkt der Bucht, trägt ein markantes Hotel und auf einem Wasserturm ein Feuer mit Fl W 8s, 40 m, 6 sm (Stand 2025). Dicht nordnordwestlich des Feuers liegt ein kleiner Bootshafen; der Kopf seines Südwellenbrechers zeigt Fl G 2s, 7 m, 3 sm (Stand 2025), und für seine Einfahrt besteht seit 2023 eine Warnung wegen unzuverlässiger Tiefen. Ein auffälliges Kloster und ein auffälliges Silo stehen 3 sm nordnordöstlich und 3 sm nördlich der Spitze.
+
+### Porto Lagos
+
+Porto Lagos (41°00′N 25°07′E) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt; zwei orangefarbene Festfeuer in 023,5° zeigen die Richtlinie, 5 und 7 m hoch, 3 sm, und die Ostseite der inneren Einfahrt trägt Fl G 1,5s, 4 m, 3 sm (Stand 2025). Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Kap Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19. Für Schiffe über 1.000 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; sie melden ihre Ankunft 48 und 24 Stunden vorher (Stand 2026).
+
+### Kap Kourousmilou
+
+Kap Kourousmilou (40°56′N 25°16′E), ein felsiger Vorsprung 6,5 sm ostsüdöstlich von Kap Fanari, hat die Felsgruppe Mermingia vor sich, die bis 0,5 sm hinausreicht. Der kleine Hafen von Imeros in der Nähe zeigt Fl G 5s am Nordwellenbrecher und Fl G 2s an der Westmole, 9 und 7 m, je 3 sm (Stand 2025). Kap Achladas liegt 5,1 sm ostsüdöstlich von Kap Kourousmilou am Westende auffälliger roter Klippen.
+
+### Maronia
+
+Kap Maronia, 14 sm ostsüdöstlich von Kap Kourousmilou, liegt am Fuß eines auffälligen Bergs, der 2 sm landeinwärts 678 m erreicht. Der Hafen von Agios Charalambos an dieser Küste zeigt am Molenkopf Fl G 3s, 10 m, 3 sm (Stand 2025).
+
+### Makri
+
+Kap Makri (40°51′N 25°44′E) liegt 7 sm westlich des Hafens Alexandroupolis. 1 sm östlich davon liegt ein Bootshafen hinter Wellenbrechern, 0,5 sm weiter östlich eine rote Klippe. Die Molenköpfe zeigen Fl R 4s im Westen und Fl G 4s im Osten, je 7 m und 3 sm (Stand 2025). Von dicht nördlich des Kaps zieht ein Bergrücken 2 sm landeinwärts nach Ostnordost; er steht hinter dem niedrigen Land um Alexandroupolis.
