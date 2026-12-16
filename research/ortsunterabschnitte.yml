@@ -1,0 +1,114 @@
+datum: '2026-12-16'
+quellcommit: 34b9f908cd8549975c3d8d53a1458af515aa9fdb
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-granitola
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mazara-del-vallo/sections/01-ueberblick.md
+  ueberschrift: Capo Granitola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mazara-del-vallo
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-mazara-del-vallo/sections/01-ueberblick.md
+  ueberschrift: Mazara del Vallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marinella
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sciacca/sections/01-ueberblick.md
+  ueberschrift: Marinella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-san-marco
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sciacca/sections/01-ueberblick.md
+  ueberschrift: Capo San Marco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sciacca
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sciacca/sections/01-ueberblick.md
+  ueberschrift: Sciacca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-rossello
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-porto-empedocle/sections/01-ueberblick.md
+  ueberschrift: Capo Rossello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-empedocle
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-porto-empedocle/sections/01-ueberblick.md
+  ueberschrift: Porto Empedocle
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-licata
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-licata/sections/01-ueberblick.md
+  ueberschrift: Licata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gela
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-gela-und-scoglitti/sections/01-ueberblick.md
+  ueberschrift: Gela
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-scoglitti
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-gela-und-scoglitti/sections/01-ueberblick.md
+  ueberschrift: Scoglitti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-scaramia
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
+  ueberschrift: Capo Scaramia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-ragusa
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
+  ueberschrift: Marina di Ragusa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pozzallo
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
+  ueberschrift: Pozzallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolotto-porri
+  abschnitt: sec-06-01-ueberblick
+  pfad: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
+  ueberschrift: Isolotto Porri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-delle-correnti
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
+  ueberschrift: Isola delle Correnti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-portopalo
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
+  ueberschrift: Portopalo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-passero
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
+  ueberschrift: Capo Passero
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marzamemi
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
+  ueberschrift: Marzamemi
+  ebene: 3
+  bezug: ausgearbeitet
