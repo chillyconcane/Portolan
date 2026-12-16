@@ -1,0 +1,144 @@
+datum: '2026-12-16'
+quellcommit: c50056bf0ef0d2f8b3254cfe1c68c85668a663c4
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-benicassim
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
+  ueberschrift: Benicàssim
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-d-orpesa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
+  ueberschrift: Cap d’Orpesa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-d-irta
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
+  ueberschrift: Cap d’Irta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-peniscola
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
+  ueberschrift: Peníscola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-benicarlo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
+  ueberschrift: Benicarló
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vinaros
+  abschnitt: sec-02-02-vinaros
+  pfad: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
+  ueberschrift: Vinaròs
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sol-del-riu
+  abschnitt: sec-02-02-vinaros
+  pfad: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
+  ueberschrift: Sol del Riu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-les-cases-d-alcanar
+  abschnitt: sec-02-02-vinaros
+  pfad: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
+  ueberschrift: Les Cases d’Alcanar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cargadero-de-alcanar
+  abschnitt: sec-02-02-vinaros
+  pfad: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
+  ueberschrift: Cargadero de Alcanar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ebrodelta
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
+  ueberschrift: Ebrodelta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-els-alfacs
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
+  ueberschrift: Els Alfacs
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-la-rapita
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
+  ueberschrift: La Ràpita
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-de-la-banya
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
+  ueberschrift: Punta de la Banya
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-illa-de-buda
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
+  ueberschrift: Illa de Buda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-tortosa
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
+  ueberschrift: Cap de Tortosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-fangar
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
+  ueberschrift: Punta del Fangar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-l-ampolla
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
+  ueberschrift: L’Ampolla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-sant-jordi
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: Cap de Sant Jordi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-l-ametlla-de-mar
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: L’Ametlla de Mar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-l-hospitalet-de-l-infant
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: L’Hospitalet de l’Infant
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cambrils
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: Cambrils
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-salou
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: Salou
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cap-de-salou
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  ueberschrift: Cap de Salou
+  ebene: 3
+  bezug: ausgearbeitet

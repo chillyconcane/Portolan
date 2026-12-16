@@ -1,0 +1,99 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Benicàssim, Cap d’Orpesa und Cap d’Irta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, S. 62, PDF-S. 72
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Benicàssim, Cap d’Orpesa und Cap d’Irta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5514, 5516, 5518, 5519
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Peníscola und Benicarló: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, S. 62, PDF-S. 72
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Peníscola und Benicarló: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5520, 5536
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, S. 62, PDF-S. 72
+  certainty: likely
+  sections:
+  - sec-02-02-vinaros
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5544, 5552, 5556, 5560, 5564
+  certainty: confirmed
+  sections:
+  - sec-02-02-vinaros
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Ebrodelta und Els Alfacs: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.22, 3.23, S. 62–63, PDF-S. 72–73
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Ebrodelta und Els Alfacs: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5592
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'La Ràpita, Punta de la Banya und Cap de Tortosa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.24, 3.25, S. 63, PDF-S. 73
+  certainty: likely
+  sections:
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'La Ràpita, Punta de la Banya und Cap de Tortosa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5568, 5572, 5576, 5580, 5598, 5599
+  certainty: confirmed
+  sections:
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Punta del Fangar und Golf de l’Ampolla: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.26, S. 63–64, PDF-S. 73–74
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Punta del Fangar und Golf de l’Ampolla: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5600, 5604, 5608
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Cap de Sant Jordi bis Cap de Salou: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.27, S. 64, PDF-S. 74
+  certainty: likely
+  sections:
+  - sec-04-02-sant-jordi-bis-salou
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Cap de Sant Jordi bis Cap de Salou: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5610, 5612, 5614, 5615, 5616, 5620, 5624, 5632
+  certainty: confirmed
+  sections:
+  - sec-04-02-sant-jordi-bis-salou

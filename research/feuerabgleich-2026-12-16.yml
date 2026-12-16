@@ -1,0 +1,267 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 16
+  uebereinstimmend: 9
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 6
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: Peniscola
+  nr: '5520'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)W. 15s
+    position: 40°21,5′N 0°24,5′E
+    feuerhoehe_m: 56
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 23
+  text_kennung:
+  - Fl(3) R 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 56 m, Bauwerk 11.0 m'
+- id: fa-02
+  ort: Peniscola / Fish pier, head
+  nr: '5524'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)R. 9s
+    position: 40°21,3′N 0°24,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) R 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 7 m, Bauwerk 6.1 m'
+- id: fa-03
+  ort: Peniscola / E. breakwater
+  nr: '5528'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 40°21,2′N 0°24,1′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(3) R 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 15 m, Bauwerk 7.0 m'
+- id: fa-04
+  ort: Benicarlo, on E. breakwater, head
+  nr: '5532'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 5s
+    position: 40°21,2′N 0°24,1′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3) R 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 13 m, Bauwerk 4.9 m'
+- id: fa-05
+  ort: Benicarlo, on E. breakwater, head / On S. breakwater, head
+  nr: '5536'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)R. 9s
+    position: 40°24,8′N 0°26,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) R 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 4.0 m'
+- id: fa-06
+  ort: Benicarlo, on E. breakwater, head / Fish pier, head
+  nr: '5540'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)R. 15s
+    position: 40°24,9′N 0°26,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) R 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-07
+  ort: Benicarlo, on E. breakwater, head / Inner harbor entrance, E. side, esplanade pier
+  nr: '5541'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 40°24,8′N 0°26,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 1
+  text_kennung:
+  - Fl(3) R 9s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 8 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-08
+  ort: San Carlos de la Rapita, Punta Sanieta
+  nr: '5576'
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  liste:
+    kennung: Oc.(4)R. 10s
+    position: 40°36,5′N 0°35,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 565, 6, 90 m; Liste: Feuerhöhe 10 m, Bauwerk 7.0 m'
+- id: fa-09
+  ort: Cabo Tortosa
+  nr: '5598'
+  abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  liste:
+    kennung: Fl.W.R. 6s
+    position: 40°42,9′N 0°55,7′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 6s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18 m; Liste: Feuerhöhe 18 m, Bauwerk ? m'
+- id: fa-10
+  ort: Punta del Fangar
+  nr: '5600'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)W. 12s
+    position: 40°47,4′N 0°46,1′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2+1) W 12s
+  - Fl R 5s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 18, 20, 4, 6 m; Liste: Feuerhöhe 20 m, Bauwerk 18.0 m'
+- id: fa-11
+  ort: Punta del Fangar / La Ampolla, breakwater, head
+  nr: '5604'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 40°49,0′N 0°43,0′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl R 5s
+  - Fl G 5s
+  - Fl R 5s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 4, 6 m; Liste: Feuerhöhe 4 m, Bauwerk 3.0 m'
+- id: fa-12
+  ort: Ametlla del Mar, breakwater, head
+  nr: '5612'
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 40°52,7′N 0°48,2′E
+    feuerhoehe_m: 17
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3) G 9s
+  - Fl(4) G 11s
+  - Fl G 5s
+  - Fl(3) G 9s
+  - Fl(4) G 11s
+  - Fl G 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 17, 9 m; Liste: Feuerhöhe 17 m, Bauwerk 10.1 m'
+- id: fa-13
+  ort: Cambrils, W. mole, head
+  nr: '5616'
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 41°03,7′N 1°03,6′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(2) R 7s
+  - Fl(3) G 9s
+  - Fl(2) G 8s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 15, 9 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-14
+  ort: Embarcadero de Salou, dique de levante
+  nr: '5624'
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  liste:
+    kennung: Fl.(2)G. 8s
+    position: 41°04,4′N 1°07,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(2) R 7s
+  - Fl(3) G 9s
+  - Fl(2) G 8s
+  - Fl(4) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 12, 120, 13, 15, 43, 9 m; Liste: Feuerhöhe 9 m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: Cabo de Salou
+  nr: '5632'
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 41°03,3′N 1°10,3′E
+    feuerhoehe_m: 43
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 23
+  text_kennung:
+  - Fl(2) R 7s
+  - Fl(3) G 9s
+  - Fl(2) G 8s
+  - Fl(4) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 11, 12, 120, 13, 15, 43, 9 m; Liste: Feuerhöhe 43 m, Bauwerk 11.0 m'
+- id: fa-16
+  ort: Cabo de Salou Light
+  nr: '720'
+  abschnitt: sec-04-02-sant-jordi-bis-salou
+  liste:
+    kennung: '364'
+    position: 41°03,3′N 1°10,3′E
+    feuerhoehe_m: 528
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 291
+  text_kennung:
+  - Fl(2) R 7s
+  - Fl(3) G 9s
+  - Fl(2) G 8s
+  - Fl(4) W 20s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 11, 12, 120, 13, 15, 43, 9 m; Liste: Feuerhöhe 528 m, Bauwerk 4.9 m'

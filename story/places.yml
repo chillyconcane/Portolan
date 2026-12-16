@@ -1,20 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
-- id: pl-oropesa
-  name: "Oropesa"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-  position:
-    lat: 39.9172
-    lon: -5.1748
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
 - id: pl-benicassim
-  name: "Benicàssim"
-  kind: "Ort"
+  name: Benicàssim
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,22 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-orpesa
-  name: "Orpesa"
-  kind: "Ort"
-  sections:
-  - sec-01-01-ueberblick
-  position:
-    lat: 40.0932
-    lon: 0.1358
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-peniscola
-  name: "Peníscola"
-  kind: "Ort"
+  name: Peníscola
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -47,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-vinaros
-  name: "Vinaròs"
-  kind: "Ort"
+  name: Vinaròs
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-vinaros
@@ -60,58 +35,34 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-benicarlo
-  name: "Benicarló"
-  kind: "Ort"
+  name: Benicarló
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 40.4180
-    lon: 0.4230
+    lat: 40.418
+    lon: 0.423
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ebrodelta
-  name: "Ebrodelta"
-  kind: "Ort"
+  name: Ebrodelta
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
     lat: 40.5722
-    lon: 0.6430
+    lon: 0.643
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-sant-carles-de-la-rapita
-  name: "Sant Carles de la Ràpita"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
-  position:
-    lat: 40.6178
-    lon: 0.5900
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-delta
-  name: "Delta"
-  kind: "Ort"
-  sections:
-  - sec-03-01-ueberblick
-  position:
-    lat: 40.5722
-    lon: 0.6430
-    accuracy: 500
-    accuracy_unit: m
-    source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-els-alfacs
-  name: "Els Alfacs"
-  kind: "Ort"
+  name: Els Alfacs
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -120,46 +71,208 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-la-rapita
-  name: "La Ràpita"
-  kind: "Ort"
+  name: La Ràpita
+  kind: Ort
   sections:
   - sec-03-02-la-rapita-und-die-aeussere-deltakueste
   position:
     lat: 40.6178
-    lon: 0.5900
+    lon: 0.59
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-l-ampolla
-  name: "L'Ampolla"
-  kind: "Ort"
+  name: L'Ampolla
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
     lat: 40.8122
-    lon: 0.7070
+    lon: 0.707
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-cap-de-salou
-  name: "Cap de Salou"
-  kind: "Kap"
+  name: Cap de Salou
+  kind: Kap
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-sant-jordi-bis-salou
-- id: pl-sant-jordi
-  name: "Sant Jordi"
-  kind: "Ort"
+  position:
+    lat: 41.055
+    lon: 1.17167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5632, S. 91, PDF-S. -: 41° 03.3'' N, 1° 10.3'' E. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-d-orpesa
+  name: Cap d’Orpesa
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.08333
+    lon: 0.14667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5516, S. 89, PDF-S. -: 40° 05.0'' N, 0° 08.8'' E. Punktzweck: Feuer auf dem
+      Kap; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-d-irta
+  name: Cap d’Irta
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.26
+    lon: 0.30167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5518, S. 89, PDF-S. -: 40° 15.6'' N, 0° 18.1'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-sol-del-riu
+  name: Sol del Riu
+  kind: Ort
+  sections:
+  - sec-02-02-vinaros
+- id: pl-les-cases-d-alcanar
+  name: Les Cases d’Alcanar
+  kind: Ort
+  sections:
+  - sec-02-02-vinaros
+  position:
+    lat: 40.55167
+    lon: 0.53333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5556, S. 90, PDF-S. -: 40° 33.1'' N, 0° 32.0'' E. Punktzweck: Feuer Südwellenbrecher;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cargadero-de-alcanar
+  name: Cargadero de Alcanar
+  kind: Ort
+  sections:
+  - sec-02-02-vinaros
+  position:
+    lat: 40.57167
+    lon: 0.55667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5564, S. 90, PDF-S. -: 40° 34.3'' N, 0° 33.4'' E. Punktzweck: Feuer Zementkai;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-de-la-banya
+  name: Punta de la Banya
+  kind: Kap
+  sections:
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  position:
+    lat: 40.56
+    lon: 0.66167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5568, S. 90, PDF-S. -: 40° 33.6'' N, 0° 39.7'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-illa-de-buda
+  name: Illa de Buda
+  kind: Insel
+  sections:
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+- id: pl-cap-de-tortosa
+  name: Cap de Tortosa
+  kind: Kap
+  sections:
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  position:
+    lat: 40.715
+    lon: 0.92833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5598, S. 91, PDF-S. -: 40° 42.9'' N, 0° 55.7'' E. Punktzweck: Plattformfeuer
+      2 sm östlich des Kaps; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-punta-del-fangar
+  name: Punta del Fangar
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.79
+    lon: 0.76833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5600, S. 91, PDF-S. -: 40° 47.4'' N, 0° 46.1'' E. Punktzweck: Feuer 1,5 sm östlich
+      der Spitze; kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cap-de-sant-jordi
+  name: Cap de Sant Jordi
+  kind: Kap
   sections:
   - sec-04-02-sant-jordi-bis-salou
   position:
-    lat: 40.5087
-    lon: 0.3314
-    accuracy: 500
-    accuracy_unit: m
+    lat: 40.91667
+    lon: 0.83333
+    accuracy: 1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub131-2025 Abschn. 3.27, S. 64, PDF-S. 74: 40°55''N., 0°50''E. Punktzweck: Übersichtspunkt (Kap); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-l-ametlla-de-mar
+  name: L’Ametlla de Mar
+  kind: Ort
+  sections:
+  - sec-04-02-sant-jordi-bis-salou
+  position:
+    lat: 40.87833
+    lon: 0.80333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5612, S. 91, PDF-S. -: 40° 52.7'' N, 0° 48.2'' E. Punktzweck: Feuer Wellenbrecher;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-l-hospitalet-de-l-infant
+  name: L’Hospitalet de l’Infant
+  kind: Ort
+  sections:
+  - sec-04-02-sant-jordi-bis-salou
+  position:
+    lat: 40.98667
+    lon: 0.92667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5615, S. 91, PDF-S. -: 40° 59.2'' N, 0° 55.6'' E. Punktzweck: Feuer Damm; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-cambrils
+  name: Cambrils
+  kind: Ort
+  sections:
+  - sec-04-02-sant-jordi-bis-salou
+  position:
+    lat: 41.06
+    lon: 1.06167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5620, S. 91, PDF-S. -: 41° 03.6'' N, 1° 03.7'' E. Punktzweck: Feuer Ostmole;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-salou
+  name: Salou
+  kind: Ort
+  sections:
+  - sec-04-02-sant-jordi-bis-salou
+  position:
+    lat: 41.07333
+    lon: 1.13
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5624, S. 91, PDF-S. -: 41° 04.4'' N, 1° 07.8'' E. Punktzweck: Feuer Damm; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
