@@ -1,0 +1,274 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 18
+  uebereinstimmend: 11
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 1
+  nur_name: 6
+befunde:
+- id: fa-01
+  ort: NISOS EVVOIA / Akra Kafirevs, Nisis Arapis
+  nr: '16424'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 38°09,5′N 24°36,1′E
+    feuerhoehe_m: 34
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 34 m; Liste: Feuerhöhe 34 m, Bauwerk ? m'
+- id: fa-02
+  ort: NISOS EVVOIA / Ormos Petrion, entrance, N. side
+  nr: '16428'
+  abschnitt: sec-01-02-petries-und-das-noerdliche-vorfeld
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°24,5′N 24°12,5′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200 m; Liste: Feuerhöhe 40 m, Bauwerk ? m'
+- id: fa-03
+  ort: Nisis Prasoudha
+  nr: '16432'
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  liste:
+    kennung: Fl.W. 5s
+    position: 38°40,0′N 24°15,0′E
+    feuerhoehe_m: 42
+    bauwerkshoehe_m: 17.4
+    tragweite_sm: 16
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 42 m; Liste: Feuerhöhe 42 m, Bauwerk 17.4 m'
+- id: fa-04
+  ort: Nisis Prasoudha / Platana, breakwater, head
+  nr: '16435'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.Y. 2s
+    position: 38°36,7′N 24°07,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - Fl Y 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-05
+  ort: Nisis Prasoudha / Ormos Kimis, S. breakwater
+  nr: '16436'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 1.5s
+    position: 38°37,0′N 24°08,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung:
+  - Fl Y 2s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 22, 7 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-06
+  ort: NISOI VORIAI SPORADHES / Akra Lithari
+  nr: '16444'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.(3)W. 30s
+    position: 38°46,5′N 24°40,8′E
+    feuerhoehe_m: 96
+    bauwerkshoehe_m: 12.2
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(3) W 30s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 96 m; Liste: Feuerhöhe 96 m, Bauwerk 12.2 m'
+- id: fa-07
+  ort: NISOI VORIAI SPORADHES / Treis Boukes
+  nr: '16445'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.G. 3s
+    position: 38°45,7′N 24°37,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 131, 40 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-08
+  ort: NISOI VORIAI SPORADHES / Sarakino Island
+  nr: '16446'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.W. 4s
+    position: 38°45,4′N 24°37,5′E
+    feuerhoehe_m: 62
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl W 4s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 131, 40, 62, 8 m; Liste: Feuerhöhe 62 m, Bauwerk ? m'
+- id: fa-09
+  ort: NISOI VORIAI SPORADHES / Marmara Point
+  nr: '16447'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°45,6′N 24°34,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 24 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-10
+  ort: NISOI VORIAI SPORADHES / Marmara Point
+  nr: '16447'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 38°45,6′N 24°34,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl(2) W 10s
+  - Fl W 4s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 131, 40, 62, 8 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-11
+  ort: NISOI VORIAI SPORADHES / Ormos Linaria
+  nr: '16452'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W.R.G. 2.5s
+    position: 38°50,0′N 24°32,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung:
+  - Fl WRG 2,5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 35, 46, 7 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-12
+  ort: NISOI VORIAI SPORADHES / Podhi, Vrakhonisis Notio
+  nr: '16456'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°00,0′N 24°29,0′E
+    feuerhoehe_m: 71
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 3s
+  - Fl W
+  - Fl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12,8, 31, 42, 71 m; Liste: Feuerhöhe 71 m, Bauwerk ? m'
+- id: fa-13
+  ort: NISOI VORIAI SPORADHES / Nisis Vorio Podhi
+  nr: '16460'
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  liste:
+    kennung: Fl.W. 10s
+    position: 39°01,0′N 24°28,0′E
+    feuerhoehe_m: 42
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 31, 42 m; Liste: Feuerhöhe 42 m, Bauwerk 6.1 m'
+- id: fa-14
+  ort: NISOI VORIAI SPORADHES / Alonnisos, N. end
+  nr: '16468.1'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°16,3′N 23°56,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: NISOI VORIAI SPORADHES / Akra Telion, Alonnisos, SW. point
+  nr: '16472'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 12s
+    position: 39°08,5′N 23°49,8′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: NISOS EUVOIA / Mandoudi, loading pier, head
+  nr: '16508'
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  liste:
+    kennung: 2 F.R. (horiz.)
+    position: 38°49,5′N 23°31,6′E
+    feuerhoehe_m: 36
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 33 m; Liste: Feuerhöhe 36 m, Bauwerk ? m'
+- id: fa-17
+  ort: NISOS EUVOIA / Levkonisia
+  nr: '16512'
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°57,0′N 23°27,0′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: null
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14,6, 21 m; Liste: Feuerhöhe 21 m, Bauwerk ? m'
+- id: fa-18
+  ort: NISOS EUVOIA / Akra Artemision
+  nr: '16516'
+  abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
+  liste:
+    kennung: Fl.(2)W.R. 15s
+    position: 39°03,0′N 23°20,2′E
+    feuerhoehe_m: 62
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: null
+  text_kennung:
+  - Fl(2) WR 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 17, 62, 72 m; Liste: Feuerhöhe 62 m, Bauwerk 18.9 m'
