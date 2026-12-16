@@ -1,0 +1,220 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 14
+  uebereinstimmend: 7
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 3
+  anderes_feuer: 3
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: Nisos Folegandros
+  nr: '15932'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 30s
+    position: 36°38,0′N 24°51,6′E
+    feuerhoehe_m: 70
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 17
+  text_kennung:
+  - Fl(3) W 30s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 311, 415, 70 m; Liste: Feuerhöhe 70 m, Bauwerk 11.0 m'
+- id: fa-02
+  ort: Nisos Folegandros
+  nr: '15932'
+  abschnitt: sec-01-02-sikinos-und-zwischeninseln
+  liste:
+    kennung: Fl.(3)W. 30s
+    position: 36°38,0′N 24°51,6′E
+    feuerhoehe_m: 70
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 17
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 4,5, 55, 93 m; Liste: Feuerhöhe 70 m, Bauwerk 11.0 m'
+- id: fa-03
+  ort: Nisos Folegandros / Ormos Karavostasi, N. entrance point
+  nr: '15936'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W.R. 6s
+    position: 36°37,0′N 24°57,2′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: null
+  text_kennung:
+  - Fl WR 6s
+  - Q G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 12, 15, 8 m; Liste: Feuerhöhe 15 m, Bauwerk 4.0 m'
+- id: fa-04
+  ort: Nisos Folegandros / Mole, head
+  nr: '15937'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.G.
+    position: 36°37,0′N 24°57,0′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 30s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 12, 311, 415, 70 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-05
+  ort: Nisos Sikinos, Ormos Skala, E. entrance
+  nr: '15940'
+  abschnitt: sec-01-02-sikinos-und-zwischeninseln
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°40,5′N 25°09,0′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 8
+  text_kennung:
+  - Fl W 5s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 4,5, 55, 552, 6, 6,7, 8, 93 m; Liste: Feuerhöhe 18 m, Bauwerk 4.0 m'
+- id: fa-06
+  ort: Nisos Sikinos, Ormos Skala, E. entrance / Skala, mole, head
+  nr: '15941'
+  abschnitt: sec-01-02-sikinos-und-zwischeninseln
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°40,5′N 25°08,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 5
+  text_kennung:
+  - Fl W 5s
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 18, 6, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 5.8 m'
+- id: fa-07
+  ort: Nisos Ios, Ormos Iou, Akra Fanari
+  nr: '15944'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 36°43,2′N 25°15,5′E
+    feuerhoehe_m: 33
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 9
+  text_kennung:
+  - Fl W 5s
+  - Fl G 2s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 33, 8 m; Liste: Feuerhöhe 33 m, Bauwerk 9.1 m'
+- id: fa-08
+  ort: Nisos Thira, Vlikhadhes, marina, W. mole, head
+  nr: '15950'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°20,1′N 25°26,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 18, 300, 566 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-09
+  ort: Nisos Thira, Vlikhadhes, marina, W. mole, head
+  nr: '15950'
+  abschnitt: sec-03-02-haefen-und-aeussere-ankerstellen
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°20,1′N 25°26,1′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung:
+  - Q R
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-10
+  ort: Nisos Thira, Vlikhadhes, marina, W. mole, head / Thira Skala
+  nr: '15960'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.R.
+    position: 36°25,0′N 25°25,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 18, 300, 566 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-11
+  ort: Nisos Thira, Vlikhadhes, marina, W. mole, head / Thira Skala
+  nr: '15960'
+  abschnitt: sec-03-02-haefen-und-aeussere-ankerstellen
+  liste:
+    kennung: Q.R.
+    position: 36°25,0′N 25°25,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Q R
+  - Q R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-12
+  ort: Anafi, mole, head
+  nr: '15969'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 36°20,5′N 25°46,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 6.7
+    tragweite_sm: 5
+  text_kennung:
+  - Fl R 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 128, 200, 223, 3, 579 m; Liste: Feuerhöhe 11 m, Bauwerk 6.7 m'
+- id: fa-13
+  ort: Thira
+  nr: '890'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: THR
+    position: 36°24,0′N 25°28,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 307
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 18, 300, 566 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-14
+  ort: Thira
+  nr: '890'
+  abschnitt: sec-03-02-haefen-und-aeussere-ankerstellen
+  liste:
+    kennung: THR
+    position: 36°24,0′N 25°28,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 307
+  text_kennung:
+  - Q R
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe None m, Bauwerk ? m'

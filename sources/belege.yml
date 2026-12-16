@@ -1,0 +1,85 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Folegandros und seine Inselpassagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15932, 15936, 15937
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Folegandros und seine Inselpassagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Sikinos und Zwischeninseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15940, 15941
+  certainty: confirmed
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+- id: bel-0004
+  src: src-nga-pub132-2026
+  claim: 'Sikinos und Zwischeninseln: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-sikinos-und-zwischeninseln
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Ios: Hafenbucht und Süden: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15944, 15945
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub132-2026
+  claim: 'Ios: Hafenbucht und Süden: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Östliche Buchten: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-oestliche-buchten
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Santorini: Kaldera und Zugänge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15952, 15956, 15964, 15968
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Santorini: Kaldera und Zugänge: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Häfen und äußere Ankerstellen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15950, 15950.2, 15954, 15960
+  certainty: confirmed
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Häfen und äußere Ankerstellen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Anafi und die südlichen Außengefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 15969, 15976
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Anafi und die südlichen Außengefahren: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
