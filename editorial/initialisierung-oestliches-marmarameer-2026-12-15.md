@@ -57,3 +57,4 @@ Abgleich mit dem Stand der übrigen Serien. Keine Abschnitte geschlossen.
 - Ausführlichkeit (Vorprüfung): 4.2, 4.3, 5.2, 5.3, 6.2, 7.2 kurz (vgl. b-006); Prüfung im Strukturlektorat.
 - Prüfbericht (`initialisierung_pruefen.py`): 0 Fehler, KI-Muster 0, Beschreibung ohne Befund, `###`-Überschriften ohne Ortszuordnung 0.
 - Offene Befunde stehen als Gruppe „Nachlauf“ im INITIAL-Issue des Bandes.
+- Band- und Kurzbeschreibung ausformuliert: Arbeitsstand und interne Entscheidungsdaten entfernt (`beschreibung.py` ohne Befund).
