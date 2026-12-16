@@ -572,7 +572,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3244,
+        "words": 3271,
         "sections": {
           "total": 11,
           "open": 0,
@@ -599,20 +599,23 @@
               "written": 11,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 3271,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-16T12:36:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.16 (4913292)",
+      "updated_at": "2026-12-16T14:31:20+01:00",
+      "last_commit": "Merge pull request #2553 from chillyconcane/claude/project-thread-6n9c1x",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -8006,7 +8009,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2874,
+        "words": 2882,
         "sections": {
           "total": 3,
           "open": 0,
@@ -8073,20 +8076,23 @@
               "written": 3,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 2882,
+            "sections": {
+              "total": 3,
+              "open": 0,
+              "written": 3,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-16T12:49:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.16 (4913292)",
+      "updated_at": "2026-12-16T14:31:23+01:00",
+      "last_commit": "Merge pull request #2554 from chillyconcane/claude/project-thread-6n9c1x-pantelleria",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
