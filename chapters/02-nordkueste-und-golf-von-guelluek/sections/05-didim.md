@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Didim mit Marina ein und benennt die offenen Punkte.
+Didim nennen und die Küste nördlich des Golfs von Güllük bis zur Mündung des Menderes beschreiben.
 
 ## Kurzbeschreibung
 
-Didim mit Marina am Nordrand des Bandes.
+Didim mit Marina noch nicht beschrieben, Grenzhafen; Menderes Burnu 7 sm nördlich von Tekağaç Burnu, niedrig und sumpfig mit Flussmündung; flache Küste mit Lagunen bis Samsun Dağı.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Lage berichtigt: Didim liegt nordöstlich von Tekağaç Burnu, nicht an der Straße von Samos. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.31, S. 272 (Menderes Burnu, Küste bis Samsun Dağı). Didim und Marina in der Grundlage nicht beschrieben; Grenzhafen nach Band 1 (5.1), Befund. Keine Freigabe.
 
 ## Manuskript
 
-Didim liegt am Nordrand des Bandes an der Küste zur Straße von Samos. Der Ort und die Marina sind nicht beschrieben; Tiefen, Liegeplätze, Versorgung, Abfertigung und Betrieb sind nicht belegt und bleiben offen. Die Küste ist stark gegliedert, Schutz bieten die Buchten. Wer Didim anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Didim
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Ort Didim liegt nordöstlich von Tekağaç Burnu an der Nordseite der Einfahrt zum Golf von Güllük. Er ist Grenzhafen für die Einreise in die Türkei. Hafen, Marina, Liegeplätze und Abfertigung sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Menderes Burnu
+
+Menderes Burnu (Düzburun, 37°28′N 27°10′E), 7 sm nördlich von Tekağaç Burnu, ist eine niedrige, sumpfige Landspitze, durch die ein Fluss ins Meer mündet. Von hier zieht eine niedrige Küste 10 sm nach N bis zum Fuß des großen Vorgebirges Samsun Dağı; ihr Ufer ist stellenweise von den Mündungen dicht dahinter liegender Lagunen unterbrochen. Am Nordende dieser Strecke steigt ein Gebirgszug steil an.

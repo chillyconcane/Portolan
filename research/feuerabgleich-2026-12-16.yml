@@ -1,0 +1,340 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 23
+  uebereinstimmend: 4
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 5
+  anderes_feuer: 5
+  nur_name: 9
+befunde:
+- id: fa-01
+  ort: MANDALYA KORFEZI (T.) / Tekagac Burnu
+  nr: '20160'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 15s
+    position: 37°21,4′N 27°11,7′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 15s
+  - Fl W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 111, 15 m; Liste: Feuerhöhe 15 m, Bauwerk 11.9 m'
+- id: fa-02
+  ort: MANDALYA KORFEZI (T.) / Akbuk-Panayir Adasi
+  nr: '20162'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 37°19,6′N 27°19,7′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 10, 16, 18, 29 m; Liste: Feuerhöhe 35 m, Bauwerk 7.9 m'
+- id: fa-03
+  ort: MANDALYA KORFEZI (T.) / Gulluk
+  nr: '20164'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 37°14,2′N 27°35,3′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 18
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 111 m; Liste: Feuerhöhe 14 m, Bauwerk 7.0 m'
+- id: fa-04
+  ort: MANDALYA KORFEZI (T.) / Gulluk
+  nr: '20164'
+  abschnitt: sec-02-03-guelluek
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 37°14,2′N 27°35,3′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(2) W 5s
+  - Fl(2) Y 8s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 150, 196, 8,5, 9 m; Liste: Feuerhöhe 14 m, Bauwerk 7.0 m'
+- id: fa-05
+  ort: MANDALYA KORFEZI (T.) / Gulluk
+  nr: '20164'
+  abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 37°14,2′N 27°35,3′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: MANDALYA KORFEZI (T.) / Incegol Burnu
+  nr: '20168'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 37°13,8′N 27°30,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 15, 33 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-07
+  ort: MANDALYA KORFEZI (T.) / Incegol Burnu
+  nr: '20168'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.W. 3s
+    position: 37°13,8′N 27°30,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-08
+  ort: MANDALYA KORFEZI (T.) / Incegol Burnu
+  nr: '20168'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 37°13,8′N 27°30,3′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 10
+  text_kennung:
+  - Fl W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 111, 15 m; Liste: Feuerhöhe 13 m, Bauwerk 9.1 m'
+- id: fa-09
+  ort: Gundogan, breakwater
+  nr: '20174'
+  abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
+  liste:
+    kennung: Fl.G. 5s
+    position: 37°07,6′N 27°20,7′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 5
+  text_kennung:
+  - Fl G 5s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 118, 17 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-10
+  ort: KOS CHANNEL (T.) / Fener Burnu
+  nr: '20208'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°57,9′N 27°15,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  - Fl(2) W 15s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15, 33 m; Liste: Feuerhöhe 15 m, Bauwerk 9.1 m'
+- id: fa-11
+  ort: KOS CHANNEL (T.) / Fener Burnu
+  nr: '20208'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°57,9′N 27°15,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 15 m, Bauwerk 9.1 m'
+- id: fa-12
+  ort: KOS CHANNEL (T.) / Fener Burnu
+  nr: '20208'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 15s
+    position: 36°57,9′N 27°15,9′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung:
+  - Fl W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 111, 15 m; Liste: Feuerhöhe 15 m, Bauwerk 9.1 m'
+- id: fa-13
+  ort: BODRUM LIMANI / Bodrum, W. breakwater
+  nr: '20216'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°01,9′N 27°25,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 22, 385 m; Liste: Feuerhöhe 8 m, Bauwerk 7.0 m'
+- id: fa-14
+  ort: BODRUM LIMANI / Bodrum, W. breakwater
+  nr: '20216'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°01,9′N 27°25,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 8 m, Bauwerk 7.0 m'
+- id: fa-15
+  ort: BODRUM LIMANI / Bodrum, W. breakwater
+  nr: '20216'
+  abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
+  liste:
+    kennung: Fl.R. 5s
+    position: 37°01,9′N 27°25,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: BODRUM LIMANI / E. breakwater, head
+  nr: '20220'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 37°01,9′N 27°25,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 22, 385 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-17
+  ort: BODRUM LIMANI / E. breakwater, head
+  nr: '20220'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.G. 5s
+    position: 37°01,9′N 27°25,5′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 8 m, Bauwerk 6.1 m'
+- id: fa-18
+  ort: BODRUM LIMANI / Outer Harbor, pier, head
+  nr: '20221'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)Y. 8s
+    position: 37°01,4′N 27°26,1′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 22, 385 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-19
+  ort: BODRUM LIMANI / Outer Harbor, pier, head
+  nr: '20221'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.(3)Y. 8s
+    position: 37°01,4′N 27°26,1′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 11 m, Bauwerk ? m'
+- id: fa-20
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 15, 33 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-21
+  ort: Orak Adasi / Ince Burnu
+  nr: '20240'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.(2)W. 5s
+    position: 36°48,8′N 27°38,5′E
+    feuerhoehe_m: 48
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 48 m, Bauwerk 7.9 m'
+- id: fa-22
+  ort: Deveboynu Burnu
+  nr: '20452'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°41,2′N 27°21,8′E
+    feuerhoehe_m: 104
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(2) W 15s
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 15, 33 m; Liste: Feuerhöhe 104 m, Bauwerk 9.1 m'
+- id: fa-23
+  ort: Deveboynu Burnu
+  nr: '20452'
+  abschnitt: sec-01-02-bodrum
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 36°41,2′N 27°21,8′E
+    feuerhoehe_m: 104
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 0,6 m; Liste: Feuerhöhe 104 m, Bauwerk 9.1 m'

@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Zufahrten zum Golf von Gökova mit Kos Channel und Südkannel sowie die Insel Kara Ada.
+Die Südküste der Bodrum-Halbinsel mit Fener Burnu, den Gefahren vor dem Kos-Kanal und der Insel Kara Ada beschreiben.
 
 ## Kurzbeschreibung
 
-Bodrum-Halbinsel mit den Zufahrten in den Golf von Gökova.
+Kos-Kanal als Nordzufahrt zum Golf von Gökova, Nordseite tief; Fener Burnu mit Feuer, Felsen und Magpie Rock 1,2 m; Kargı Adası mit Feuer; Kara Ada 385 m vor Bodrum mit Fahrwasser 22 m an der Nordostseite.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen; Südzufahrt zum Golf von Gökova an Band 3 abgegeben. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.15, S. 267 (Kos-Kanal, Fener Burnu, Magpie Rock, Kargı Adası); 18.18, S. 268 (Kara Ada). Feuer Pub. 113 (Nov. 2025) Nr. 20208, 20212, 20224 (Kara Ada bei 36°59,8′N 27°25,5′E, Pub. 132 nennt für die Insel 27°30′E). Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Gökova wird über zwei Fahrwasser erreicht. Der Kos Channel, die nördliche Zufahrt, führt zwischen dem Kap Skandharion (Ammoglossa) an der Ostspitze von Kos und dem Festland im Norden; angefahren wird er aus Südwesten über den Dhiavlos Kapari zwischen Kos und Pserimos. Die südliche Zufahrt führt zwischen dem Kap Ayios Fokas, der Südostspitze von Kos, und dem Deveboynu Burnu, 10,4 sm südlich. In der südöstlichen Anfahrt zum Bodrum Limanı liegt die Insel Kara Ada, 36°58′N 27°30′E; sie ist 385 m hoch, trägt ein Feuer am Nordwestende, und entlang ihrer Nordostseite führt ein Fahrwasser mit 22 m Tiefe in die Bucht.
+### Fener Burnu
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Kos-Kanal (36°56′N 27°16′E), die nördliche Zufahrt zum Golf von Gökova, führt zwischen Kap Skandarion auf Kos und dem Festland hindurch; man nutzt seine Nordseite, wo es tief ist. Fener Burnu (Hüseyin, 36°58′N 27°16′E), die nordwestliche Einfahrtsspitze des Kanals und die Südwestecke der Bodrum-Halbinsel, trägt ein Feuer auf einem auffälligen Bauwerk.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Etwa 0,3 sm SW des Kaps liegt ein Überwasserfelsen mit Untiefen ringsum, bezeichnet durch eine Bake. Magpie Rock mit 1,2 m liegt etwa 0,5 sm vor der Küste 0,8 sm SE von Fener Burnu. Das kleine Inselchen Kargı Adası, 1,4 sm östlich von Magpie Rock, ist von Untiefen gesäumt und trägt ein Feuer.
+
+Fener Burnu Feuer: Fl(2) W 15s, 15 m, 14 sm. Kargı Adası Feuer: Fl W 5s, 33 m, 8 sm (Stand 2025).
+
+### Kara Ada
+
+Die 385 m hohe Insel Kara Ada (36°58′N 27°30′E) liegt in der südöstlichen Zufahrt zur Bucht von Bodrum und trägt an ihrem Nordwestende ein Feuer. Entlang ihrer Nordostseite führt ein Fahrwasser mit 22 m in die Bucht.
+
+Kara Ada Feuer: Fl(2) W 5s, 7 m, 5 sm (Stand 2025).

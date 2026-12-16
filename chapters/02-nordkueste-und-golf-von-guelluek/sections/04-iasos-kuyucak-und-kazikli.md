@@ -12,20 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Iasos, Kuyucak und Kazıklı ein und benennt die offenen Punkte.
+Die Bucht Kazıklı mit ihren Ankerplätzen beschreiben und Iasos und Kuyucak nennen.
 
 ## Kurzbeschreibung
 
-Iasos, Kuyucak und Kazıklı im Golf von Güllük.
+Kazıklı 4 sm NNW von İncegöl Burnu, Ankern 15 bis 22 m Schlick, kleine Fahrzeuge 7 bis 11 m in einer schmalen Bucht; Toprak Adası mit Untiefen 10,8 und 7,3 m; Iasos und Kuyucak noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.30, S. 271–272 (Kazıklı, Toprak Adası). Iasos und Kuyucak in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Iasos, Kuyucak und Kazıklı liegen im Golf von Güllük. Die Plätze sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Ufer des Golfs sind von zahlreichen Buchten eingeschnitten, Schutz bieten die Buchten und die vorgelagerten Inseln. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Kazıklı
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Bucht Kazıklı (Kazıklı Limanı) öffnet sich 4 sm NNW von İncegöl Burnu und gibt Fahrzeugen mit Ortskenntnis Schutz. Nahe dem Scheitel ankert man auf 15 bis 22 m Schlick; kleine Fahrzeuge finden geschützte 7 bis 11 m in einer schmalen Bucht, die in die Nordwestseite des Scheitels einschneidet. Das 37 m hohe Inselchen Toprak Adası liegt 3,3 sm WSW der nördlichen Einfahrtsspitze.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Etwa 2 sm SSE und 1 sm östlich von Toprak Adası liegen einzelne Untiefen mit 10,8 m und 7,3 m.
+
+### Iasos
+
+Die antike Stadt Iasos liegt an einer Bucht im Golf von Güllük. Tiefen, Ankergrund und Liegeplätze sind hier noch nicht beschrieben.
+
+### Kuyucak
+
+Tiefen, Ankergrund und Liegeplätze der Bucht Kuyucak sind hier noch nicht beschrieben.

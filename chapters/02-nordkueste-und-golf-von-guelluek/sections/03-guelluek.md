@@ -12,20 +12,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Asın mit dem Ort Güllük, der Burg und den offenen Punkten der Marina.
+Den Golf von Asın mit dem Ort und Hafen Güllük, der Burg und den Feuern beschreiben.
 
 ## Kurzbeschreibung
 
-Güllük am Golf von Asın.
+Bucht an der Ostseite des Golfs, von Hügeln geschützt; Burg auf einem Vorsprung im Scheitel; Güllük an einer kleinen Bucht im SE; Erzpier 150 m für 8,5 m Tiefgang; İncegöl Burnu und weitere Feuer; Marina noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Lage des Orts berichtigt (an einer kleinen Bucht im SE, nicht am Ufer der Burg), Erzpier ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.29, S. 271 (Asın, Burg, Güllük, Erzpier); 18.30, S. 271–272 (İncegöl Burnu). Feuer Pub. 113 (Nov. 2025) Nr. 20164, 20164.1, 20165, 20166, 20168. Marina und Liegeplätze nicht belegt, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Güllük liegt am Golf von Asın (Asen), 37°12′N 27°32′E, der in die Ostseite des Golfs von Güllük einschneidet und durch die umliegenden Hügel geschützt ist. Auf dem Gipfel eines Vorsprungs am Kopf der Bucht steht eine auffällige Burg; der Ort Güllük liegt an ihrem Ufer. Die Marina des Ortes ist nicht beschrieben; Tiefen, Liegeplätze, Versorgung und Betrieb sind nicht belegt und bleiben offen. Wer Güllük anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Güllük
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Der Golf von Asın (Asen, 37°12′N 27°32′E) schneidet in die Ostseite des Golfs von Güllük ein und ist von den umgebenden Hügeln geschützt. Seine nordwestliche Einfahrtsspitze İncegöl Burnu (37°14′N 27°30′E) ist ein Sporn, der 0,7 sm ENE seines Endes auf 196 m ansteigt; auf ihr steht das Feuer auf einem auffälligen Turm. Auf dem Gipfel eines Vorsprungs im Scheitel steht eine auffällige Burg. Das Dorf Güllük liegt an der Nordostseite einer kleinen Bucht an der Südostseite des Golfs von Asın. Vom Scheitel dieser Bucht reicht ein Tiefwasserpier zum Erzverladen 150 m nach NW; dort werden Schiffe bis 8,5 m Tiefgang abgefertigt. Marina, Liegeplätze und Versorgung für Yachten sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+İncegöl Burnu Feuer: Fl W 3s, 13 m, 10 sm. Karaburun Feuer: Fl R 5s, 18 m, 5 sm. Yılan Ada Feuer: Fl G 5s, 14 m, 7 sm. Güllük Feuer: Fl(2) W 5s, 14 m, 18 sm. Nordostmolenkopf Feuer: Fl(2) Y 8s, 9 m, 5 sm (Stand 2025).

@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Bodrum-Halbinsel und Golf von Güllük": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten.'
-  description: "Bodrum-Halbinsel rundum, Golf von Güllük mit Iasos und Güllük, Didim. Grenzen: Süd und Ost: Bodrum gehört hierher, der Golf von Gökova östlich davon im Vorband. Nord: Didim; die Straße von Samos im Folgeband. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Buchten und Ankerplätze von Bodrum über Gümbet, Bitez, Turgutreis und Yalıkavak bis Gündoğan, Türkbükü, Torba, Güllük und Didim."
+  description_short: 'Bodrum-Halbinsel und Golf von Güllük: von Fener Burnu und Bodrum über die Inseln vor Turgutreis bis Gündoğan, Türkbükü, Güllük, Kazıklı und Didim.'
+  description: 'Der Band beschreibt den Hafen Bodrum mit Innenhafen, Marina, Kreuzfahrtpier und Ankergebieten, die Gefahren am Kos-Kanal, die Inselkette vor der Westküste mit dem Karabakla-Kanal und den Kardak-Felsen, den Golf von Güllük mit seinen Fischzuchten, dem Sperrgebiet um Tekağaç Burnu und den Ankerbuchten Akbük, Büyük Farilya, Türkbükü, Torba und Kazıklı sowie Güllük im Golf von Asın. Viele Buchten und Marinas sind erst knapp beschrieben.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-bodrum-und-die-suedkueste
     public: true

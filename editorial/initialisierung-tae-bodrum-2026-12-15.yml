@@ -1,0 +1,67 @@
+bericht: editorial/initialisierung-tae-bodrum-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Kara Ada (Nr. 20224) liegt bei 27°25,5′E, die Insel nach Pub. 132 bei 27°30′E; Zuordnung zur Nordwestspitze
+    prüfen.
+  richtung: Gegen aktuelle Seekarte prüfen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-bodrum
+  art: fakt
+  schweregrad: wesentlich
+  befund: Liegeplätze, Gebühren und Abfertigung für Yachten in Bodrum (Karada Marina, Milta Marina) sind nicht belegt.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gümbet, Bitez und Gümüşlük werden von der Grundlage nicht beschrieben.
+  richtung: Tiefen, Ankergrund und Liegeplätze aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-04-turgutreis-und-yalikavak
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marinas Turgutreis und Yalıkavak sind nicht beschrieben.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze in Gündoğan, Türkbükü und Torba sind nicht belegt; das Feuer Nr. 20172 heißt im Verzeichnis Kara Ada,
+    liegt aber bei Fener Adası.
+  richtung: Liegeplätze ergänzen, Feuername gegen Seekarte prüfen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-03-guelluek
+  art: fakt
+  schweregrad: wesentlich
+  befund: Marina und Liegeplätze für Yachten in Güllük sind nicht belegt.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
+  art: fakt
+  schweregrad: gering
+  befund: Iasos und Kuyucak werden von der Grundlage nicht beschrieben.
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-02-05-didim
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Didim: Marina, Liegeplätze und Abfertigung (Grenzhafen) sind nicht belegt.'
+  richtung: Aus aktueller Revierquelle ergänzen.
+  status: offen
+- id: b-009
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Sieben neue Ortspositionen (Kaps, Golf, Inselgruppe) sind genähert und nicht gegen die Seekarte geprüft.
+  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  status: offen

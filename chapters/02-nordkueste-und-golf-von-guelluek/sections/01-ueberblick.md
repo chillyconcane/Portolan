@@ -12,24 +12,38 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Golf von Güllük (Mandalya Körfezi) mit seinen Ufern, Buchten und dem Feuer an Tekağaç Burnu.
+Den Golf von Güllük mit Einfahrt, Gefahren, Feuern, Sperrgebieten und der Bucht Akbük beschreiben.
 
 ## Kurzbeschreibung
 
-Golf von Güllük (Mandalya Körfezi).
+Golf zwischen der Halbinsel mit Ince Burnu und Tekağaç Burnu, 14 sm NNW; Fischzuchten östlich 27°19,5′E; Wreck Rock (Gemitaşı) mit Feuer; Farmakonisi; Tekağaç Burnu mit Feuer und militärischem Sperrgebiet; Bucht Akbük mit Ankerplatz 11 bis 18 m, Panayır Adası mit Feuer, Marinesperrgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 18.15–18.18 und 18.29–18.31, gedruckte S. 244–248, PDF-S. 256–260. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
-
-Ergänzung aus den neuen NGA-Ausgaben am 15.12.2026 (Quellenabgleich Q6, Issue #2308): Fischzuchten im Golf (Pub. 132, 17. Aufl. 2026, Abschn. 18.29, PDF-S. 281), militärisches Sperrgebiet um Tekağaç Burnu (Abschn. 18.31, PDF-S. 282; src-nga-pub132-2026) und Marinesperrgebiet in der Bucht Akbük Limanı (Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Anhang IV, PDF-S. 775; src-nga-pub140-2025); nur fehlende Stellen ergänzt, vorhandener Text unverändert.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.29, S. 271 (Golf, Fischzuchten, Wreck Rock, Farmakonisi); 18.30, S. 271–272 (Akbük, Panayır Adası, Kurueyrik); 18.31, S. 272 (Tekağaç Burnu, Sperrgebiet). Marinesperrgebiet Akbük nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (`src-nga-pub140-2025`), wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 20160, 20162, 20175. Keine Freigabe.
 
 ## Manuskript
 
-Der Golf von Güllük (Mandalya Körfezi), 37°15′N 27°20′E, wird zwischen dem Nordende einer Halbinsel, deren Nordwestspitze der İnce Burnu ist, und dem Tekağaç Burnu, 14 sm nordnordwestlich, eingefahren. Die Ufer des großen Golfs sind von zahlreichen Buchten eingeschnitten. Der Tekağaç Burnu, 37°21′N 27°13′E, ist der Nordwesteingang; ein Feuer steht auf einem 12 m hohen Turm auf der Landspitze. Im Südosten des Golfs liegen der Torba Limanı und der Güvercinlik Körfezi, beide mit Ankerplatz und durch vorgelagerte Inseln geschützt.
+### Golf von Güllük
 
-Um den Tekağaç Burnu liegt ein militärisches Sperrgebiet; die Einfahrt ist verboten (Stand 2026). Ein kleines Marinesperrgebiet führt das amerikanische Planungshandbuch Pub. 140 außerdem an der Küste der Bucht Akbük Limanı, die das Nordufer des Golfs einschneidet; auch dort darf kein Fahrzeug hinein. Ihre Grenzen sind vor dem Anlaufen in der aktuellen Seekarte zu prüfen. Östlich von 27°19,5′E sind im Golf zahlreiche Fischzuchtanlagen angelegt.
+Der große Golf von Güllük (Mandalya Körfezi, 37°15′N 27°20′E) öffnet sich zwischen dem Nordende der Halbinsel mit Ince Burnu und Tekağaç Burnu, 14 sm NNW. Seine Ufer sind von zahlreichen Buchten eingeschnitten, von denen einige Ankergrund bieten; stellenweise liegen Inselchen und Felsen davor. Vor der Halbinsel an der Südseite der Einfahrt liegen mehrere Untiefen und Felsen. Die griechische Insel Farmakonisi (37°17′N 27°07′E), 111 m hoch mit einem Feuer auf dem Gipfel, liegt in der nördlichen Zufahrt 5,5 sm SW von Tekağaç Burnu.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+**Vorsicht:** Der 6 m hohe, auffällige Felsen Wreck Rock (Gemitaşı) liegt 1,3 sm NNE von Ince Burnu und ist von unreinem Grund umgeben; er ist die nördlichste und äußerste Gefahr hier. Östlich von 27°19,5′E liegen im Golf zahlreiche Fischzuchtanlagen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Gemitaşı Feuer: Iso W 3s, 12 m, 7 sm (Stand 2025).
+
+### Tekağaç Burnu
+
+Tekağaç Burnu (37°21′N 27°13′E), die nordwestliche Einfahrtsspitze des Golfs, ist eine vorspringende Spitze mit einem Feuer auf einem auffälligen Turm.
+
+**Vorsicht:** Um Tekağaç Burnu liegt ein militärisches Sperrgebiet; die Einfahrt ist verboten (Stand 2026).
+
+Tekağaç Burnu Feuer: Fl W 15s, 15 m, 10 sm (Stand 2025).
+
+### Akbük
+
+Die Bucht Akbük (Akbük Limanı, 37°21′N 27°21′E) schneidet in das Nordufer des Golfs ein und bietet Schutz, doch ihre Einfahrt ist von Inselchen und Untiefen verstellt und ihre Ufer sind von einer Flachbank gesäumt. Panayır Adası, 29 m hoch, liegt in der westlichen Zufahrt 1 sm südlich der westlichen Einfahrtsspitze und trägt ein Feuer; kleine Fahrzeuge mit Ortskenntnis passieren sie nördlich, das Hauptfahrwasser führt östlich an ihr vorbei und hat mindestens 10 m. Im Nordostteil der Bucht ankert man auf 11 bis 18 m Schlick; das Dorf Akbük steht an der Ostseite des Scheitels. In der Bucht Kurueyrik an der Südwestseite ankert man auf 11 bis 16 m.
+
+**Vorsicht:** An der Küste der Bucht liegt ein kleines Marinesperrgebiet, in das kein Fahrzeug einfahren darf; seine Grenzen zeigt die Seekarte (Stand 2026).
+
+Panayır Adası Feuer: Fl(3) W 15s, 35 m, 10 sm (Stand 2025).
