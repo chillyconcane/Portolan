@@ -1,20 +1,19 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-paros
-  name: "Paros"
-  kind: "Ort"
+  name: Paros
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
     lat: 37.0651
-    lon: 25.1920
+    lon: 25.192
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-antiparos
-  name: "Antiparos"
-  kind: "Ort"
+  name: Antiparos
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -23,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-naoussa
-  name: "Naoussa"
-  kind: "Ort"
+  name: Naoussa
+  kind: Ort
   sections:
   - sec-01-02-naoussa-und-despotiko
   position:
@@ -35,10 +34,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-despotiko
-  name: "Despotiko"
-  kind: "Ort"
+  name: Despotiko
+  kind: Ort
   sections:
   - sec-01-02-naoussa-und-despotiko
   position:
@@ -47,37 +46,58 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-naxos
-  name: "Naxos"
-  kind: "Ort"
+  name: Naxos
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 37.0600
+    lat: 37.06
     lon: 25.4708
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-suedliche-buchten
-  name: "Südliche Buchten"
-  kind: "Bucht"
+  name: Südliche Buchten
+  kind: Bucht
   sections:
   - sec-02-02-suedliche-buchten-und-chapman-rock
+  position:
+    lat: 36.98
+    lon: 25.45
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-chapman-rock
-  name: "Chapman Rock"
-  kind: "Ort"
+  name: Chapman Rock
+  kind: Ort
   sections:
   - sec-02-02-suedliche-buchten-und-chapman-rock
+  position:
+    lat: 36.99
+    lon: 25.40
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-kleinen-kykladen
-  name: "Kleinen Kykladen"
-  kind: "Ort"
+  name: Kleinen Kykladen
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 36.9
+    lon: 25.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
 - id: pl-koufonisia
-  name: "Koufonisia"
-  kind: "Ort"
+  name: Koufonisia
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -86,10 +106,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-keros
-  name: "Keros"
-  kind: "Ort"
+  name: Keros
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -98,22 +118,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-schinoussa
-  name: "Schinoussa"
-  kind: "Ort"
+  name: Schinoussa
+  kind: Ort
   sections:
   - sec-03-02-schinoussa-iraklia-und-donoussa
   position:
-    lat: 36.8730
+    lat: 36.873
     lon: 25.5178
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-iraklia
-  name: "Iraklia"
-  kind: "Ort"
+  name: Iraklia
+  kind: Ort
   sections:
   - sec-03-02-schinoussa-iraklia-und-donoussa
   position:
@@ -122,10 +142,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-donoussa
-  name: "Donoussa"
-  kind: "Ort"
+  name: Donoussa
+  kind: Ort
   sections:
   - sec-03-02-schinoussa-iraklia-und-donoussa
   position:
@@ -134,10 +154,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-amorgos
-  name: "Amorgos"
-  kind: "Ort"
+  name: Amorgos
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -146,10 +166,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-nikouria
-  name: "Nikouria"
-  kind: "Ort"
+  name: Nikouria
+  kind: Ort
   sections:
   - sec-04-02-nikouria-und-aigiali
   position:
@@ -158,10 +178,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-aigiali
-  name: "Aigiali"
-  kind: "Ort"
+  name: Aigiali
+  kind: Ort
   sections:
   - sec-04-02-nikouria-und-aigiali
   position:
@@ -170,4 +190,187 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-parikia
+  name: Parikia
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.087
+    lon: 25.148
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-trio
+  name: Trio
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.0
+    lon: 25.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.20, S. 226, PDF-S. 219: 37°00''N., 25°14''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-marmara
+  name: Marmara
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.03
+    lon: 25.25
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-paros-naxos-strasse
+  name: Paros-Naxos-Straße
+  kind: Meerenge
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.05
+    lon: 25.30
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-naxos-stadt
+  name: Naxos-Stadt
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.107
+    lon: 25.372
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-prokopi
+  name: Prokopi
+  kind: Bucht
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  position:
+    lat: 37.08
+    lon: 25.33
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kap-roga
+  name: Kap Roga
+  kind: Kap
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  position:
+    lat: 36.98
+    lon: 25.42
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kalando
+  name: Kalando
+  kind: Bucht
+  sections:
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  position:
+    lat: 36.97
+    lon: 25.50
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kleine-kykladen
+  name: Kleine Kykladen
+  kind: Inselgruppe
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.9
+    lon: 25.55
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-antikeri
+  name: Antikeri
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.85
+    lon: 25.683
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-kopria
+  name: Kopria
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.98333
+    lon: 25.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.25, S. 228, PDF-S. 221: 36°59''N., 25°38''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-gramvousa
+  name: Gramvousa
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.818
+    lon: 25.745
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-katapola
+  name: Katapola
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.83333
+    lon: 25.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2020-stand2024 Abschn. 14.18, S. 226, PDF-S. 219: 36°50''N., 25°52''E. Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-kalotiri
+  name: Kalotiri
+  kind: Bucht
+  sections:
+  - sec-04-02-nikouria-und-aigiali
+  position:
+    lat: 36.875
+    lon: 25.90
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"
+- id: pl-liadi
+  name: Liadi
+  kind: Insel
+  sections:
+  - sec-04-02-nikouria-und-aigiali
+  position:
+    lat: 36.9
+    lon: 26.167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen Seekarte geprüft"

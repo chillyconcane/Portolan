@@ -1,0 +1,52 @@
+bericht: editorial/initialisierung-sag-mitte-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Parikia und Antiparos: Liegeplätze für Yachten nicht belegt.'
+  richtung: Yachtplätze und Tiefen in Parikia und Antiparos mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-naoussa-und-despotiko
+  art: fakt
+  schweregrad: gering
+  befund: 'Naoussa: Liegeplätze für Yachten nicht belegt.'
+  richtung: Yachtplätze im Hafen Naoussa mit Datum ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Naxos-Stadt: Yachthafen und Liegeplätze nicht belegt.'
+  richtung: Yachthafen Naxos (Plätze, Tiefen, Betreiber) mit Datum ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Koufonisia: Hafen Pargianos ohne Liegeplätze und Tiefen.'
+  richtung: Liegeplätze und Tiefen im Hafen Koufonisia ergänzen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-schinoussa-iraklia-und-donoussa
+  art: fakt
+  schweregrad: gering
+  befund: 'Schinoussa, Iraklia und Donoussa: Häfen und Liegeplätze nicht belegt.'
+  richtung: Häfen der drei Inseln mit Liegeplätzen ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Katapola und Aigiali: Liegeplätze für Yachten nicht belegt.'
+  richtung: Yachtplätze in Katapola und Aigiali mit Datum ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Parikia, Marmara, Paros-Naxos-Straße, Naxos-Stadt, Buchten im Süden von Naxos, Kleine
+    Kykladen, Antikeri, Gramvousa, Kalotiri, Liadi).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

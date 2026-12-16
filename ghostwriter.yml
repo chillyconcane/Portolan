@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Mittlere Kykladen: Kapitel 1 – Paros und Antiparos; Kapitel 2 – Naxos; Kapitel 3 – Die Kleinen Kykladen; Kapitel 4 – Amorgos. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Mittlere Kykladen: Kapitel 1 – Paros und Antiparos; Kapitel 2 – Naxos; Kapitel 3 – Die Kleinen Kykladen; Kapitel 4 – Amorgos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die mittleren Kykladen: Paros, Antiparos, Naxos, die Kleinen Kykladen und Amorgos.'
+  description: 'Der Band beschreibt die Ansteuerung von Parikia zwischen Riffen und Inselketten, den großen Naturhafen Naoussa, die Bucht Despotiko, die Stadt Naxos mit Frouros und Chapman Rock, die Ankerbuchten an der Südküste von Naxos, das Inselfeld um Koufonisia mit seinen flachen Durchfahrten sowie Katapola und Aigiali auf Amorgos mit ihren Fallböen.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-paros-und-antiparos
     public: true
