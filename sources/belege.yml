@@ -1,0 +1,99 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Tarragona: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.28, S. 64–67, PDF-S. 74–77
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Tarragona: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5682, 5689
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Reede und Gefahren vor Tarragona: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.28, S. 66–67, PDF-S. 76–77
+  certainty: likely
+  sections:
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Cap Gros bis Vilanova i la Geltrú: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.29, S. 67–68, PDF-S. 77–78
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Cap Gros bis Vilanova i la Geltrú: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5691.5, 5691.6, 5708, 5712
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Sitges, Garraf und die Küste zum Llobregat: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.29, S. 68, PDF-S. 78
+  certainty: likely
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Sitges, Garraf und die Küste zum Llobregat: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5736, 5740, 5744, 5752
+  certainty: confirmed
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Barcelona: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.30, S. 68–73, PDF-S. 78–83
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Barcelona: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5750, 5760, 5761, 5762
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Wind, Lotsen und Reeden vor Barcelona: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.30, S. 68–73, PDF-S. 78–83
+  certainty: likely
+  sections:
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Besòs bis Mataró: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.31, 3.32, S. 74–75, PDF-S. 84–85
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Besòs bis Mataró: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5870, 5875, 5875.4
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'El Balís bis Calella: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 3.33, S. 75, PDF-S. 85
+  certainty: likely
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'El Balís bis Calella: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 5876, 5884, 5888
+  certainty: confirmed
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys

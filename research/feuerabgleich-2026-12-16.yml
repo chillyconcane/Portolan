@@ -1,0 +1,437 @@
+date: '2026-12-16'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 31
+  uebereinstimmend: 6
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 2
+  nur_name: 23
+befunde:
+- id: fa-01
+  ort: TARRAGONA / Head
+  nr: '5641.2'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)R. 10s
+    position: 41°05,3′N 1°12,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 8 m, Bauwerk 2.1 m'
+- id: fa-02
+  ort: TARRAGONA / SE. head
+  nr: '5641.5'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.Y. 5s
+    position: 41°05,3′N 1°12,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 6 m, Bauwerk 2.1 m'
+- id: fa-03
+  ort: TARRAGONA / W. corner
+  nr: '5665'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)R. 14.5s
+    position: 41°05,8′N 1°13,4′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-04
+  ort: TARRAGONA / SE. head
+  nr: '5676'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)R. 14.5s
+    position: 41°06,3′N 1°14,5′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 7 m, Bauwerk 4.0 m'
+- id: fa-05
+  ort: TARRAGONA / E. side, S. head
+  nr: '5679'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°06,3′N 1°14,6′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 4 m, Bauwerk 2.1 m'
+- id: fa-06
+  ort: TARRAGONA / NW. head
+  nr: '5682.2'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°04,7′N 1°12,8′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 9 m, Bauwerk 3.0 m'
+- id: fa-07
+  ort: TARRAGONA / E. breakwater, spur, head
+  nr: '5684'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 8s
+    position: 41°05,4′N 1°13,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 8 m, Bauwerk 4.0 m'
+- id: fa-08
+  ort: TARRAGONA / Outer breakwater
+  nr: '5689'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 10s
+    position: 41°06,3′N 1°15,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-09
+  ort: TARRAGONA / Inner breakwater
+  nr: '5691'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 10s
+    position: 41°06,4′N 1°15,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 4 m, Bauwerk 0.9 m'
+- id: fa-10
+  ort: Villanueva y Geltru
+  nr: '5708'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 8s
+    position: 41°13,0′N 1°44,2′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 19
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: Villanueva y Geltru / N. extremity
+  nr: '5716'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 10s
+    position: 41°12,6′N 1°44,0′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 1
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: Garraf, E. mole, head
+  nr: '5740'
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 41°14,9′N 1°54,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung:
+  - Fl(3) G 9s
+  - Fl(3) R 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4, 7 m; Liste: Feuerhöhe 7 m, Bauwerk 3.0 m'
+- id: fa-13
+  ort: Garraf, E. mole, head / W. mole, head
+  nr: '5744'
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  liste:
+    kennung: Fl.(3)R. 9s
+    position: 41°15,0′N 1°54,1′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) G 9s
+  - Fl(3) R 9s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4, 7 m; Liste: Feuerhöhe 4 m, Bauwerk 3.0 m'
+- id: fa-14
+  ort: Barcelona Approach Buoy
+  nr: '5750'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Mo.(A)W. 10s
+    position: 41°16,9′N 2°10,9′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe None m, Bauwerk 4.9 m'
+- id: fa-15
+  ort: Rio Llobregat
+  nr: '5752'
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°19,5′N 2°09,1′E
+    feuerhoehe_m: 32
+    bauwerkshoehe_m: 31.1
+    tragweite_sm: 23
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 32 m; Liste: Feuerhöhe 32 m, Bauwerk 31.1 m'
+- id: fa-16
+  ort: BARCELONA / Entrance Channel, E. breakwater, head
+  nr: '5761'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 41°19,0′N 2°10,4′E
+    feuerhoehe_m: 16
+    bauwerkshoehe_m: 13.1
+    tragweite_sm: 10
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 16 m, Bauwerk 13.1 m'
+- id: fa-17
+  ort: BARCELONA / S. breakwater, elbow
+  nr: '5762'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 41°18,8′N 2°10,0′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 14 m, Bauwerk 4.0 m'
+- id: fa-18
+  ort: BARCELONA / Head
+  nr: '5763'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 41°19,1′N 2°09,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 8 m, Bauwerk 4.0 m'
+- id: fa-19
+  ort: BARCELONA / SW. corner
+  nr: '5763.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: V.Q.(2)W. 5s
+    position: 41°17,8′N 2°09,2′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 14 m, Bauwerk ? m'
+- id: fa-20
+  ort: BARCELONA / E. breakwater, elbow
+  nr: '5766'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 7s
+    position: 41°19,6′N 2°10,2′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-21
+  ort: BARCELONA / Spur
+  nr: '5767'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 9s
+    position: 41°20,0′N 2°10,2′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-22
+  ort: BARCELONA / Quay, S. head
+  nr: '5777'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.R. 1s
+    position: 41°20,2′N 2°09,9′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-23
+  ort: BARCELONA / N. head
+  nr: '5777.5'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Q.R. 1s
+    position: 41°20,3′N 2°09,9′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-24
+  ort: BARCELONA / S. corner
+  nr: '5793.1'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 11s
+    position: 41°22,2′N 2°11,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 6 m, Bauwerk 3.0 m'
+- id: fa-25
+  ort: BARCELONA / W. head
+  nr: '5796'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)G. 14.5s
+    position: 41°22,4′N 2°11,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 115, 80 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-26
+  ort: Masnou
+  nr: '5874'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(3)G. 10s
+    position: 41°28,5′N 2°18,8′E
+    feuerhoehe_m: 1
+    bauwerkshoehe_m: 0.9
+    tragweite_sm: 2
+  text_kennung:
+  - Fl(2) G 12s
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 10, 175, 18, 6, 69, 7, 9 m; Liste: Feuerhöhe 1 m, Bauwerk 0.9 m'
+- id: fa-27
+  ort: Premia de mar
+  nr: '5875'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 41°29,3′N 2°21,9′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 3.0
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 200, 7 m; Liste: Feuerhöhe 6 m, Bauwerk 3.0 m'
+- id: fa-28
+  ort: Mataro harbor
+  nr: '5875.4'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: Fl.(4)G. 16s
+    position: 41°31,6′N 2°26,7′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung:
+  - Fl(4) G 16s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 15 m; Liste: Feuerhöhe 15 m, Bauwerk ? m'
+- id: fa-29
+  ort: El Balis, yacht basin
+  nr: '5876'
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  liste:
+    kennung: Fl.(4)G. 12s
+    position: 41°33,4′N 2°30,4′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: 2.1
+    tragweite_sm: 2
+  text_kennung:
+  - Fl(4) G 12s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 15,7, 4 m; Liste: Feuerhöhe 4 m, Bauwerk 2.1 m'
+- id: fa-30
+  ort: Calella
+  nr: '5888'
+  abschnitt: sec-04-02-el-balis-caldetes-und-arenys
+  liste:
+    kennung: Fl.(3+2)W. 20s
+    position: 41°36,5′N 2°38,7′E
+    feuerhoehe_m: 50
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(3+2) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10, 50, 8 m; Liste: Feuerhöhe 50 m, Bauwerk 10.1 m'
+- id: fa-31
+  ort: Rio Llobregat Light
+  nr: '740'
+  abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  liste:
+    kennung: '365'
+    position: 41°19,5′N 2°09,1′E
+    feuerhoehe_m: 530
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 288
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 32 m; Liste: Feuerhöhe 530 m, Bauwerk 4.9 m'

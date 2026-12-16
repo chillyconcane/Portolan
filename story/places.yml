@@ -1,8 +1,7 @@
-# Ortsregister, aus Kapitel- und Abschnittstiteln abgeleitet.
 places:
 - id: pl-tarragona
-  name: "Tarragona"
-  kind: "Ort"
+  name: Tarragona
+  kind: Ort
   sections:
   - sec-01-01-ueberblick
   position:
@@ -11,20 +10,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-wirbel
-  name: "Wirbel"
-  kind: "Ort"
-  sections:
-  - sec-01-02-molen-wirbel-und-reedezuweisung
-- id: pl-reedezuweisung
-  name: "Reedezuweisung"
-  kind: "Ort"
-  sections:
-  - sec-01-02-molen-wirbel-und-reedezuweisung
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-vilanova-i-la-geltru
-  name: "Vilanova i la Geltrú"
-  kind: "Ort"
+  name: Vilanova i la Geltrú
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   position:
@@ -33,10 +22,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-sitges
-  name: "Sitges"
-  kind: "Ort"
+  name: Sitges
+  kind: Ort
   sections:
   - sec-02-01-ueberblick
   - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
@@ -46,22 +35,22 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-garraf
-  name: "Garraf"
-  kind: "Ort"
+  name: Garraf
+  kind: Ort
   sections:
   - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
   position:
-    lat: 41.2610
-    lon: 1.8045
-    accuracy: 500
+    lat: 41.24833
+    lon: 1.9
+    accuracy: 200
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: Feuer Ostmole Port de Garraf, Pub. 113 (Nov. 2025) Nr. 5740 (41°14,9′ N 1°54,0′ E)
 - id: pl-barcelona
-  name: "Barcelona"
-  kind: "Ort"
+  name: Barcelona
+  kind: Ort
   sections:
   - sec-03-01-ueberblick
   position:
@@ -70,25 +59,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-wasserstand
-  name: "Wasserstand"
-  kind: "Ort"
-  sections:
-  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
-- id: pl-ansteuerungsverkehr
-  name: "Ansteuerungsverkehr"
-  kind: "Ort"
-  sections:
-  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
-- id: pl-maresme-von-el-masnou
-  name: "Maresme von El Masnou"
-  kind: "Ort"
-  sections:
-  - sec-04-01-ueberblick
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-arenys-de-mar
-  name: "Arenys de Mar"
-  kind: "Ort"
+  name: Arenys de Mar
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-el-balis-caldetes-und-arenys
@@ -98,10 +72,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-el-masnou
-  name: "El Masnou"
-  kind: "Ort"
+  name: El Masnou
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -110,10 +84,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-mataro
-  name: "Mataró"
-  kind: "Ort"
+  name: Mataró
+  kind: Ort
   sections:
   - sec-04-01-ueberblick
   position:
@@ -122,10 +96,10 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-el-balis
-  name: "El Balís"
-  kind: "Ort"
+  name: El Balís
+  kind: Ort
   sections:
   - sec-04-02-el-balis-caldetes-und-arenys
   position:
@@ -134,16 +108,135 @@ places:
     accuracy: 500
     accuracy_unit: m
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
-- id: pl-caldetes
-  name: "Caldetes"
-  kind: "Ort"
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-reede-von-tarragona
+  name: Reede von Tarragona
+  kind: Reede
+  sections:
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+- id: pl-punta-de-la-mora
+  name: Punta de la Mora
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-cap-gros
+  name: Cap Gros
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 41.13167
+    lon: 1.395
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5691.5, S. 93, PDF-S. -: 41° 07.9'' N, 1° 23.7'' E. Punktzweck: Feuer Torredembarra;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-vallcarca
+  name: Vallcarca
+  kind: Ort
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  position:
+    lat: 41.23667
+    lon: 1.86667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5736, S. 94, PDF-S. -: 41° 14.2'' N, 1° 52.0'' E. Punktzweck: Hafenfeuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-playa-de-vallbona
+  name: Playa de Vallbona
+  kind: Ort
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+- id: pl-llobregat-muendung
+  name: Llobregat-Mündung
+  kind: Ort
+  sections:
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  position:
+    lat: 41.325
+    lon: 2.15167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5752, S. 94, PDF-S. -: 41° 19.5'' N, 2° 09.1'' E. Punktzweck: Feuer Río Llobregat;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-reede-von-barcelona
+  name: Reede von Barcelona
+  kind: Reede
+  sections:
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+- id: pl-besos
+  name: Besòs
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.41667
+    lon: 2.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 3.31, S. 74, PDF-S. 84: 41°25''N., 2°14''E. Punktzweck: Flussmündung; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-badalona-und-mongat
+  name: Badalona und Mongat
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-premia-de-mar
+  name: Premià de Mar
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 41.48833
+    lon: 2.365
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5875, S. 96, PDF-S. -: 41° 29.3'' N, 2° 21.9'' E. Punktzweck: Hafenfeuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-vilassar-de-mar
+  name: Vilassar de Mar
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-caldes-d-estrac
+  name: Caldes d’Estrac
+  kind: Ort
   sections:
   - sec-04-02-el-balis-caldetes-und-arenys
   position:
-    lat: 41.3227
-    lon: 2.0979
-    accuracy: 500
-    accuracy_unit: m
+    lat: 41.56667
+    lon: 2.53333
+    accuracy: 1
+    accuracy_unit: sm
     source: text
-    note: "OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft"
+    note: 'src-nga-pub131-2025 Abschn. 3.33, S. 75, PDF-S. 85: 41°34''N., 2°32''E. Punktzweck: Übersichtspunkt (Ort); kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
+- id: pl-canet-de-mar
+  name: Canet de Mar
+  kind: Ort
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+- id: pl-sant-pol-de-mar
+  name: Sant Pol de Mar
+  kind: Ort
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+- id: pl-calella
+  name: Calella
+  kind: Ort
+  sections:
+  - sec-04-02-el-balis-caldetes-und-arenys
+  position:
+    lat: 41.60833
+    lon: 2.645
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 5888, S. 97, PDF-S. -: 41° 36.5'' N, 2° 38.7'' E. Punktzweck: Feuer Calella;
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-16.'
