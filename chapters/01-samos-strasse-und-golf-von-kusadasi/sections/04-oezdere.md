@@ -12,20 +12,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Özdere ein und benennt die offenen Punkte.
+Die Nordseite des Golfs von Kuşadası von der Mündung des Küçük Menderes bis Doğanbey Burnu beschreiben und Özdere nennen.
 
 ## Kurzbeschreibung
 
-Özdere an der Nordseite des Golfs von Kuşadası.
+Kavo Mikron Taliane mit Brückenruine; Mündung des Küçük Menderes, Ephesos; Schönwetterankerplatz unter 18 m; Bucht Doğanbey (Lebedos) nach S offen; Doğanbey Adası mit Feuer; Felsen in Wasserhöhe; Özdere noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.6, S. 275–276 (Felsen 38°01,3′N 26°53,3′E); 19.7, S. 276 (Kavo Mikron Taliane, Küçük Menderes, Ephesos, Ankerplatz, Doğanbey). Feuer Pub. 113 (Nov. 2025) Nr. 20000. Özdere in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Özdere liegt an der Nordseite des Golfs von Kuşadası. Der Ort und seine Bucht sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Der Golf ist im Inneren tief, Schutz bieten die Buchten. Wer Özdere anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Küçük Menderes
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Kavo Mikron Taliane (37°58′N 27°15′E) liegt 6,5 sm nördlich von Kuşadası; 0,2 sm östlich steht eine auffällige Brückenruine. Der Fluss Küçük Menderes mündet 1,7 sm SSE der Spitze in den Golf; das Land an der Mündung ist niedrig und mit Binsen bewachsen, an vielen Stellen sind noch die Steindämme zu sehen, die den Fluss einst fassten. 3,5 sm östlich der Mündung liegen die Ruinen des antiken Hafens von Ephesos. Bei gutem Wetter kann man vorübergehend auf der Küstenbank etwa 0,8 sm SW der Brückenruine auf weniger als 18 m ankern; bei der Annäherung lotet man häufig.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Özdere
+
+Der Ort Özdere liegt an der Nordseite des Golfs von Kuşadası. Hafen, Ankerplatz und Liegeplätze sind hier noch nicht beschrieben.
+
+### Doğanbey
+
+Doğanbey Burnu (38°02′N 26°52′E) ist die nördliche Einfahrtsspitze des Golfs; dicht WSW liegt das Felsinselchen Körmen Adası. Östlich davon öffnet sich die große Bucht Doğanbey (Lebedos), die nach S ganz offen ist; hinter ihr stehen 3 bis 4 sm landeinwärts Berge von 400 bis 800 m. Der Büyükçay mündet über ein kleines Delta 4 sm NW von Sünger Burnu, der östlichen Einfahrtsspitze; das Inselchen Sıçan Adası liegt 0,5 sm vor der Mündung. Im Scheitel liegt die runde Halbinsel Kısık, über einen sandigen Hals mit dem Ufer verbunden, mit mehreren auffälligen Ruinen. Das 52 m hohe Inselchen Doğanbey Adası, 0,7 sm SSE von Doğanbey Burnu, ist von Überwasserfelsen umgeben und trägt ein Feuer.
+
+**Vorsicht:** Bei 38°01,3′N 26°53,3′E ist ein Felsen in Wasserhöhe gemeldet.
+
+Doğanbey Adası Feuer: Fl(2) W 5s, 51 m, 8 sm (Stand 2025).

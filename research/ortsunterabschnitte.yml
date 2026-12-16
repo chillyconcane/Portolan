@@ -1,0 +1,138 @@
+datum: '2026-12-16'
+quellcommit: 484148dc4059e2eeed0b947060d6c37f123c06d8
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-strasse-von-samos
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/01-ueberblick.md
+  ueberschrift: Straße von Samos
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baytak-adasi
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/01-ueberblick.md
+  ueberschrift: Baytak Adası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-arslan-burnu
+  abschnitt: sec-01-02-guezelcamli-und-davutlar
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/02-guezelcamli-und-davutlar.md
+  ueberschrift: Arslan Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-guezelcamli
+  abschnitt: sec-01-02-guezelcamli-und-davutlar
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/02-guezelcamli-und-davutlar.md
+  ueberschrift: Güzelçamlı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-davutlar
+  abschnitt: sec-01-02-guezelcamli-und-davutlar
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/02-guezelcamli-und-davutlar.md
+  ueberschrift: Davutlar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kusadasi
+  abschnitt: sec-01-03-kusadasi
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/03-kusadasi.md
+  ueberschrift: Kuşadası
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kuecuek-menderes
+  abschnitt: sec-01-04-oezdere
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/04-oezdere.md
+  ueberschrift: Küçük Menderes
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-oezdere
+  abschnitt: sec-01-04-oezdere
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/04-oezdere.md
+  ueberschrift: Özdere
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-doganbey
+  abschnitt: sec-01-04-oezdere
+  pfad: chapters/01-samos-strasse-und-golf-von-kusadasi/sections/04-oezdere.md
+  ueberschrift: Doğanbey
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-sigacik
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/01-ueberblick.md
+  ueberschrift: Golf von Sığacık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-teke-burnu
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/01-ueberblick.md
+  ueberschrift: Teke Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sigacik
+  abschnitt: sec-02-02-sigacik
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/02-sigacik.md
+  ueberschrift: Sığacık
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-mersin
+  abschnitt: sec-02-03-alacati
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/03-alacati.md
+  ueberschrift: Golf von Mersin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-alacati
+  abschnitt: sec-02-03-alacati
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/03-alacati.md
+  ueberschrift: Alaçatı
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ak-burun
+  abschnitt: sec-02-04-cesme
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/04-cesme.md
+  ueberschrift: Ak Burun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bati-burnu
+  abschnitt: sec-02-04-cesme
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/04-cesme.md
+  ueberschrift: Batı Burnu
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cesme
+  abschnitt: sec-02-04-cesme
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/04-cesme.md
+  ueberschrift: Çeşme
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uec-burunlar
+  abschnitt: sec-02-05-dalyan-und-ilica
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/05-dalyan-und-ilica.md
+  ueberschrift: Üç Burunlar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dalyan-cesme
+  abschnitt: sec-02-05-dalyan-und-ilica
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/05-dalyan-und-ilica.md
+  ueberschrift: Dalyan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ilica
+  abschnitt: sec-02-05-dalyan-und-ilica
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/05-dalyan-und-ilica.md
+  ueberschrift: Ilıca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golf-von-ildir
+  abschnitt: sec-02-06-golf-von-ildir
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/06-golf-von-ildir.md
+  ueberschrift: Golf von Ildır
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gerence
+  abschnitt: sec-02-06-golf-von-ildir
+  pfad: chapters/02-sigacik-alacati-und-cesme/sections/06-golf-von-ildir.md
+  ueberschrift: Gerence
+  ebene: 3
+  bezug: ausgearbeitet

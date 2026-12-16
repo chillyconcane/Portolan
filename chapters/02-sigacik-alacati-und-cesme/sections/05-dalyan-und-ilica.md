@@ -12,20 +12,36 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt ordnet Dalyan und Ilıca ein und benennt die offenen Punkte.
+Die Küste nördlich von Çeşme mit Üç Burunlar und Toprak Adası beschreiben und Dalyan und Ilıca nennen.
 
 ## Kurzbeschreibung
 
-Dalyan und Ilıca an der Çeşme-Halbinsel.
+Üç Burunlar mit Felsen auf einer Bank bis 1,6 sm nördlich; Toprak Adası mit Feuer; Dalyan mit Feuer; Ilıca mit Yachthafenfeuern; Häfen und Liegeplätze noch nicht beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Üç Burunlar und Toprak Adası ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.19, S. 279 (Üç Burunlar, Toprak Adası). Feuer Pub. 113 (Nov. 2025) Nr. 19973 (Dalyan), 19974 („Alev Ada“, Lage gleich Toprak Adası), 19972, 19972.1 (Altın Yunus, Lage bei Ilıca). Häfen Dalyan und Ilıca nicht beschrieben, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Dalyan und Ilıca liegen an der Çeşme-Halbinsel. Beide Orte sind nicht beschrieben; Tiefen, Ankergrund, Liegeplätze und Betrieb sind nicht belegt und bleiben offen. Die Küste ist stark gegliedert, Schutz bieten die Buchten. Wer die Plätze anläuft, prüft Einfahrt und Grund mit aktuellem Kartenstand.
+### Üç Burunlar
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Üç Burunlar (38°23′N 26°17′E) ist das niedrige Ende eines schmalen, abfallenden Vorgebirges nördlich von Çeşme. Das kleine Inselchen Toprak Adası, 0,9 sm NNW, besteht aus losem rotem Gestein und trägt ein Feuer.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+**Vorsicht:** Auf einer Flachbank mit mindestens 2,8 m, die bis 1,6 sm nördlich der Spitze reicht, liegen mehrere Felsen. Vor Üç Burunlar liegt ein Marinesperrgebiet (2.6).
+
+Toprak Adası Feuer: Q(9) W 15s, 24 m, 10 sm (Stand 2025).
+
+### Dalyan
+
+Der Ort Dalyan liegt an der Küste zwischen Çeşme und Üç Burunlar; dort steht ein Feuer. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+
+Dalyan Feuer: Fl W 5s, 10 m, 7 sm (Stand 2025).
+
+### Ilıca
+
+Der Ort Ilıca liegt östlich von Çeşme an der Südseite des Golfs von Ildır; am Yachthafen Altın Yunus stehen zwei Wellenbrecherfeuer. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+
+Altın Yunus, Wellenbrecherköpfe Feuer: Fl R 3s und Fl G 3s, 6 m, 2 sm (Stand 2025).

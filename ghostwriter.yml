@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: '"Kuşadası bis Çeşme": . Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen.'
-  description: "Straße von Samos, Golf von Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı und dem Golf von Ildır. Grenzen: Süd: Straße von Samos; Nord: Golf von Ildır; die Karaburun-Halbinsel im Folgeband. Samos selbst steht im Band Südägäis. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Der Band beschreibt Ansteuerung, Häfen und Ankerplätze von der Straße von Samos über Kuşadası und Sığacık bis Alaçatı, Çeşme und in den Golf von Ildır."
+  description_short: 'Kuşadası bis Çeşme: von der Straße von Samos über den Golf von Kuşadası, Sığacık und Alaçatı bis Çeşme und den Golf von Ildır.'
+  description: 'Der Band beschreibt die Strömung und die Grenze in der Straße von Samos, den Hafen Kuşadası mit Marina, Reede und Schwell, die nach Süden offene Bucht Doğanbey, den Golf von Sığacık mit dem ummauerten Dorf und seiner Marina, die geschützten Buchten Mersin und Alaçatı, die Südeinfahrt der Straße von Chios mit Fener Adası und Kaloyeri, den Hafen Çeşme sowie den Golf von Ildır mit den Kumuthi-Inseln und den Marinesperrgebieten bei Gerence.'
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -90,6 +90,11 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-samos-strasse-und-golf-von-kusadasi
     public: true

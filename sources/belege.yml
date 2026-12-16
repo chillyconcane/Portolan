@@ -1,0 +1,124 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Straße von Samos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20016, 20018
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Straße von Samos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2026
+  claim: 'Güzelçamlı und Davutlar: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-02-guezelcamli-und-davutlar
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Kuşadası: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20004, 20008, 20012, 20013, 20014
+  certainty: confirmed
+  sections:
+  - sec-01-03-kusadasi
+- id: bel-0005
+  src: src-nga-pub132-2026
+  claim: 'Kuşadası: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-03-kusadasi
+- id: bel-0006
+  src: src-nga-pub113-2025-11
+  claim: 'Özdere: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 20000
+  certainty: confirmed
+  sections:
+  - sec-01-04-oezdere
+- id: bel-0007
+  src: src-nga-pub132-2026
+  claim: 'Özdere: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-04-oezdere
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Überblick: Sığacık Körfezi und Çeşme: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19996
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2026
+  claim: 'Überblick: Sığacık Körfezi und Çeşme: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Sığacık: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19998, 19998.5
+  certainty: confirmed
+  sections:
+  - sec-02-02-sigacik
+- id: bel-0011
+  src: src-nga-pub132-2026
+  claim: 'Sığacık: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-sigacik
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Alaçatı: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19987, 19988
+  certainty: confirmed
+  sections:
+  - sec-02-03-alacati
+- id: bel-0013
+  src: src-nga-pub132-2026
+  claim: 'Alaçatı: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-03-alacati
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Çeşme: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19976, 19978, 19980, 19984
+  certainty: confirmed
+  sections:
+  - sec-02-04-cesme
+- id: bel-0015
+  src: src-nga-pub132-2026
+  claim: 'Çeşme: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-04-cesme
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Dalyan und Ilıca: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19973, 19974, 19972, 19972.1
+  certainty: confirmed
+  sections:
+  - sec-02-05-dalyan-und-ilica
+- id: bel-0017
+  src: src-nga-pub132-2026
+  claim: 'Dalyan und Ilıca: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-05-dalyan-und-ilica
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Golf von Ildır: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 19970
+  certainty: confirmed
+  sections:
+  - sec-02-06-golf-von-ildir
+- id: bel-0019
+  src: src-nga-pub132-2026
+  claim: 'Golf von Ildır: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-06-golf-von-ildir

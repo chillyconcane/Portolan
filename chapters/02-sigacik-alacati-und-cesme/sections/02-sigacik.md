@@ -12,20 +12,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Sığacık mit dem engen Einschnitt, der Mauer, der Burg und der Moschee.
+Den Ort Sığacık mit Einfahrt, Landmarken, Ankerplatz, Hafen und Marina beschreiben.
 
 ## Kurzbeschreibung
 
-Sığacık am Kopf eines engen Einschnitts.
+Dorf am Südostende eines engen Einschnitts im NE des Golfs; Einfahrt schwer zu erkennen, auffälliges Tal 2,5 sm W; Mauer, Burg und Moschee; Eşek Adası mit Feuer; Ankern bei gutem Wetter 27 bis 37 m; Kleinfahrzeughafen hinter Mole und Yachtmarina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Eşek Adası, Ankerplatz, Hafen und Marina ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.8, S. 276. Feuer Pub. 113 (Nov. 2025) Nr. 19998, 19998.5. Liegeplätze und Gebühren der Marina nicht belegt, Befund. Keine Freigabe.
+
 ## Manuskript
 
-Sığacık, 38°12′N 26°47′E, ist ein Dorf am Südostkopf eines engen Einschnitts, der über den Sığacık Limanı im Nordosten der Bucht erreicht wird. Die Einfahrt ist aus der Ferne nicht leicht zu erkennen; ein tiefes Tal 2,5 sm westlich ist jedoch auffällig und erscheint als Öffnung im Land. Das Dorf ist von einer Mauer umschlossen; vor dem Ort steht eine Burg, dicht südöstlich davon eine auffällige Moschee. Angaben zu Liegeplätzen und Versorgung sind nicht belegt und bleiben offen.
+### Sığacık
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Dorf Sığacık (38°12′N 26°47′E) steht am Südostende eines engen Einschnitts, den man durch die Bucht Sığacık Limanı im Nordostteil des Golfs erreicht. Die Einfahrt ist aus der Ferne nicht leicht zu erkennen; ein tiefes Tal 2,5 sm westlich fällt dagegen auf und wirkt wie eine Öffnung im Land. Das Dorf ist von einer Mauer umschlossen, davor steht eine Burg, dicht SE davon eine auffällige Moschee. Dicht vor der südlichen Einfahrtsspitze des Einschnitts liegt das Inselchen Eşek Adası mit einem Feuer; bei gutem Wetter ankert man WSW des Feuers auf 27 bis 37 m. Vor dem Dorf liegen ein Kleinfahrzeughafen hinter einer Mole und eine Yachtmarina. Liegeplätze und Gebühren für Yachten sind hier noch nicht beschrieben.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Eşek Adası Feuer: Fl W 10s, 9 m, 5 sm. Sığacık Limanı, Nordwellenbrecherkopf Feuer: Fl G 4s, 9 m, 2 sm (Stand 2025).
