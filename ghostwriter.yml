@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Westkykladen: Kapitel 1 – Kea; Kapitel 2 – Kythnos; Kapitel 3 – Serifos; Kapitel 4 – Sifnos; Kapitel 5 – Milos und Kimolos. Der Band begleitet die Planung und Durchführung eines Törns mit.'
-  description: 'Westkykladen: Kapitel 1 – Kea; Kapitel 2 – Kythnos; Kapitel 3 – Serifos; Kapitel 4 – Sifnos; Kapitel 5 – Milos und Kimolos. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Die Westkykladen von Kea bis Milos: Kea, Kythnos, Serifos, Sifnos, Milos, Kimolos und Polyaigos.'
+  description: 'Der Band beschreibt die Kea-Straße mit ihrem starken Südweststrom bei Meltemi, den Naturhafen Agios Nikolaos mit Korissia, Merichas und Loutra auf Kythnos, die Buchten Livadi und Koutalas auf Serifos, Kamares, Vathi, Faros und Platy Gialos auf Sifnos sowie die große Bucht von Milos mit Adamas, die Milos-Kimolos-Straße und die Gefahren um Kap Stili und Paximadi.'
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-kea
     public: true

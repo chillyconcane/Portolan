@@ -1,0 +1,44 @@
+bericht: editorial/initialisierung-sag-west-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Korissia: Gastplätze, Betreiber und Tiefen der Yachtliegeplätze nicht belegt.'
+  richtung: Liegeplätze für Yachten in Korissia und in der Bucht Agios Nikolaos mit Datum ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Merichas und Loutra: Gastplätze für Yachten nicht belegt.'
+  richtung: Liegeplätze, Tiefen und Versorgung in Merichas und Loutra ergänzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Livadi (Serifos): Liegeplätze im Hafen nicht belegt.'
+  richtung: Liegeplätze und Tiefen im Hafen Livadi ergänzen.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Kamares (Sifnos): Liegeplätze im Hafen nicht belegt; Feuer auf Kap Stavros im Verzeichnis 2025 nicht gefunden.'
+  richtung: Liegeplätze Kamares ergänzen und Feuer Kap Stavros prüfen.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Adamas: Liegeplätze, Tiefen und Betreiber nicht belegt; Kimolos ohne Liegeplatzangaben.'
+  richtung: Angaben zur Marina Adamas und zum Hafen Psathi auf Kimolos mit Datum ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Mehrere Positionen genähert (Agios Stefanos, Koutalas, Kitriani, Provatas, Straßen, vorhandene Orte aus Altbestand).
+  richtung: Positionen im Nachlauf an der Karte prüfen.
+  status: offen

@@ -12,16 +12,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Faros und Platy Gialos.
+Die Buchten Faros und Platy Gialos an der Südküste von Sifnos und das Inselchen Kitriani beschreiben.
 
 ## Kurzbeschreibung
 
-Faros und Platy Gialos.
+Faros zwischen Kap Stavros und Chrysopigi mit Ankerplatz 10 bis 12 m; Platy Gialos nach SE offen, Ankerplatz 12 m, Fallböen bei starkem Nordwind; Kitriani und 8,8-m-Stelle im Südwesten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.1–14.12; gedruckte S.221–224, PDF-S.214–217.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.6, S. 221 (Kitriani, Faros, Chrysopigi, Platy Gialos). Feuer Pub. 113 (Nov. 2025) Nr. 15789, 15789.1. Feuer auf Kap Stavros im Verzeichnis 2025 nicht gefunden, Befund. Keine Freigabe.
 
 ## Manuskript
 
-Faros an der Südküste besitzt vor dem Dorf eine beschriebene 10–12-m-Ankerstelle auf festem Sand. Die kirchengekrönte kleine Insel Chrysopigi begrenzt den Zugang. Platy Gialos weiter südwestlich ist nach Südosten offen; die NGA nennt 12 m Sand und Bewuchs, warnt aber bei starkem Nordwind vor so heftigen Fallböen, dass der Platz unsicher wird. Kitriani und eine südlich vorgelagerte 8,8-m-Stelle begrenzen den südwestlichen Küstenraum.
+### Faros
+
+Die Bucht Faros schneidet 3,2 sm NE von Kap Kontos in die Südküste ein. Ihren Ostrand bildet Kap Stavros, ein von Felsen gesäumtes Vorgebirge mit Feuer, ihren Westrand das niedrige Inselchen Chrysopigi mit seiner Kirche, dicht unter Land 0,2 sm WSW von Kap Stavros. Kleine Fahrzeuge ankern etwa 200 m vor dem Dorf im Scheitel auf 10 bis 12 m über festem Sand.
+
+### Platy Gialos
+
+Die Bucht Platy Gialos öffnet sich 1,3 sm SW von Kap Stavros und liegt nach SE offen. Etwa 300 m vor dem Scheitel wird auf 12 m über Sand und Kraut geankert; Ortskenntnis ist nötig. Bei starkem Nordwind ist die Bucht unsicher, weil heftige Böen vom hohen Land fallen. Der kleine Hafen hat Feuer an beiden Molenköpfen.
+
+Molenköpfe Feuer: Fl G 3s und Fl R 3s, je 8 m, 3 sm (Stand 2025).
+
+### Kitriani
+
+Das Inselchen Kitriani, 103 m hoch, liegt etwa 0,3 sm vor der Küste 0,7 sm östlich von Kap Kontos, der Südwestspitze von Sifnos. Etwa 0,8 sm südlich davon liegt eine Untiefe mit mindestens 8,8 m.

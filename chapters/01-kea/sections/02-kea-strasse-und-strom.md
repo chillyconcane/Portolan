@@ -12,20 +12,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kea-Straße und Strom.
+Die Kea-Straße und die Kythnos-Straße mit Strom und Windwirkung beschreiben.
 
 ## Kurzbeschreibung
 
-Kea-Straße und Strom.
+Kea-Straße 8 sm breit und frei, Süd- bis Südweststrom 2 bis 3 kn, bei starkem Nordwind 5 bis 7 kn, Schwierigkeiten für kleine Fahrzeuge nach Nordost; Kythnos-Straße 6 sm breit mit kräftigem Südweststrom im Sommer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.1–14.12; gedruckte S.221–224, PDF-S.214–217.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+**Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.1, S. 219 (Strom Kafireas- und Kea-Straße, Warnung), 14.9, S. 221–222 (Kea-Straße, Kythnos-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15608. Keine Freigabe.
 
 ## Manuskript
 
-Die offene Straße zwischen Kea und Makronisos ist in der Mitte tief und frei. Der allgemeine Süd- bis Südweststrom erreicht nach der NGA meist 2–3 kn, bei sehr starkem Nordwind auch 5–7 kn. Kleine oder schwach motorisierte Fahrzeuge können deshalb bei einer Passage nordostwärts Schwierigkeiten haben. Auch in der südlichen Kythnos-Straße erzeugt Sommerwind kräftigen Südweststrom. Die tiefen breiten Passagen sind damit nicht automatisch leicht gegenan zu befahren.
+### Kea-Straße
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Die Kea-Straße (37°40′N 24°15′E) trennt Kea von Makronisos. Sie ist 8 sm breit und in der Mitte frei von Gefahren. Der Süd- bis Südweststrom aus der Kafireas-Straße setzt sich durch sie fort, meist mit 2 bis 3 kn, bei sehr starkem Nordwind mit 5 bis 7 kn. Kleine und schwach motorisierte Fahrzeuge haben deshalb Schwierigkeiten, die Straße nach NE zu durchfahren; bei Meltemi ist auch für Yachten mit Wind und Strom gegenan zu rechnen.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Makronisos, Kap Angalistros Feuer: Fl(2) W 14s, 32 m, 12 sm (Stand 2025).
+
+### Kythnos-Straße
+
+Die Kythnos-Straße (37°30′N 24°22′E) zwischen Kea und Kythnos ist 6 sm breit und frei von Gefahren. Im Sommer treibt der Wind einen kräftigen Strom nach SW durch die Mitte der Straße.
