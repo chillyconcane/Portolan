@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Ergänzung 17.12.2026 (Ausführlichkeit, NACHARBEIT #1631, Entwurf):** Abschnitt nach dem Strukturlektorat vom 16.12.2026 mit belegbaren Angaben ergänzt. Quellen: Betreiberseite D-Marin Borik (d-marin.com, gelesen 17.12.2026: 170 Plätze, 30 m, UKW 17, Position, Kran 5 t); Revierverzeichnisse CruisersWiki, PredictWind, Total Croatia Sailing, Noonsite, my-sea (Vitrenjak: Segelklub Uskok, Platzzahl, Gastplätze; Borik: Tiefen, Tankmöglichkeit), Websuche 17.12.2026. Vitrenjak-Angaben nicht beim Betreiber bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Zadar – Stadthafen
@@ -60,12 +62,15 @@ Die Marina Zadar an der Ostseite des Stadthafens hat rund 300 Plätze und hört 
 
 ### Marina Vitrenjak
 
-Die Marina Vitrenjak, 0,5 sm nördlich, hat rund 500 Plätze, überwiegend für kleinere Boote.
+Die Marina Vitrenjak liegt 0,5 sm nördlich der Hafeneinfahrt an der Festlandküste. Sie gehört dem Segelklub Uskok und ist ganzjährig geöffnet. Sieben betonierte Stege tragen nach Verzeichnissen rund 500 Plätze und Yachten bis 20 m, dazu kommen etwa 50 Landplätze (Stand 2026). Fast alle Plätze belegen Boote aus Zadar; für Gäste bleiben 10 bis 30, und im Juli und August sind auch diese meist vergeben. Wer hier über Nacht bleiben will, meldet sich vorher an und hält Marina Borik oder Marina Zadar als Ausweichplatz bereit.
 
 ### Marina Borik
 
-Die Marina Borik, 1 sm NW, hat 185 Plätze für Yachten bis 40 m, UKW-Kanal 17, Tel. +385 23 333 036.
+Die Marina Borik liegt 1 sm NW des Stadthafens im Hotel- und Badeviertel Borik; die Marina gibt ihre Position mit 44°07'47"N, 15°12'36"E an. Betreiber ist D-Marin. Die Marina nennt 170 Plätze für Yachten bis 30 m und hört UKW-Kanal 17 ab, Tel. +385 23 333 036 (Stand 2026). Verzeichnisse geben in der Einfahrt 6,5 m und an den Stegen 2 bis 6 m an; den zulässigen Tiefgang (meist mit 3,5 m genannt) erfragt man vor dem Anlaufen.
 
+- Wasser und Strom gibt es rund um die Uhr an den Plätzen.
+- An Land stehen ein Konsolenkran für 5 t und Landplätze für Boote; kleinere Arbeiten an Motor und Elektrik werden erledigt.
+- Ob an der Marina selbst getankt werden kann, nennen die Quellen unterschiedlich; sicher ist die Tankstelle im Stadthafen Zadar, rund 1 sm entfernt.
 ### Marina Dalmacija
 
 Die Marina Dalmacija in Sukošan, etwa 6 sm SO der Stadt, ist mit rund 1.200 Plätzen eine der größten Marinas der Adria. Tiefen bis 7 m, UKW-Kanal 17, Tel. +385 23 200 300; an der Einfahrt liegt eine Tankstelle. Rt Podvara bei Sukošan trägt ein Feuer mit Rotsektor (Fl.WR 5 s, rot 207° bis 318°, Stand 2025).
