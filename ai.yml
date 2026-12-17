@@ -1,3 +1,7 @@
 ai:
   default_provider: openhands
   default_model: deepseek-v4.1-flash
+  cloud_consent:
+    granted: true
+    granted_at: '2026-12-17T01:22:50.583Z'
+    granted_by: chillyconcane
