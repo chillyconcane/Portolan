@@ -243,3 +243,59 @@ belege:
   certainty: confirmed
   sections:
   - sec-07-03-losinjski-kanal-und-osor
+- id: bel-b005-20261217-01
+  src: src-hr-grenzgesetz-151-2022
+  claim: Ein Sportboot aus einem Drittstaat muss beim Einlaufen über die Außengrenze auf dem kürzesten üblichen Weg einen Hafen mit Seegrenzübergang anlaufen; ausgenommen bleibt die harmlose Durchfahrt.
+  locator: Art. 10, neuer Art. 17 Abs. 2
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-02
+  src: src-hr-grenzgesetz-151-2022
+  claim: Anlegen außerhalb eines Seegrenzübergangs erlaubt die zuständige Polizeidienststelle nur im Einvernehmen mit Hafenkapitän und Zollamt; bei höherer Gewalt darf ein Sportboot einen anderen Hafen anlaufen und der Hafenbetreiber verständigt die Grenzkontrolle.
+  locator: Art. 10 (Art. 17 Abs. 4) und Art. 13 (Art. 20 Abs. 3–5)
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-03
+  src: src-hr-grenzgesetz-83-2013
+  claim: Bei Ankunft aus dem Ausland und vor der Ausreise sind der Grenzpolizei die Besatzungs- und Passagierliste zu übergeben und die Ausweispapiere vorzulegen; Änderungen im Personenbestand sind zu melden.
+  locator: Art. 43 Abs. 5 und Abs. 12 (Verweis auf Anhang VI Nr. 3.1.2 und 3.1.4 des Schengen-Grenzkodex); Strafrahmen geändert durch NN 114/2022
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-04
+  src: src-hr-grenzgesetz-83-2013
+  claim: An- und Abmustern außerhalb eines Grenzübergangs ist nur zur Rettung von Menschen zulässig.
+  locator: Art. 20 Abs. 1; ergänzt durch NN 151/2022 Art. 13
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-05
+  src: src-cu-plovila-razonodu-2026
+  claim: Den Unionswarenstatus eines Schiffs belegen eine T2L-Bescheinigung oder eine Rechnung mit den vorgeschriebenen Angaben; Schiffe ohne Unionswarenstatus können vorübergehend eingeführt werden, wenn sie außerhalb des Zollgebiets der Union registriert sind und von dort ansässigen Personen genutzt werden.
+  locator: Abschnitt „CARINSKI I POREZNI STATUS STRANIH BRODICA I JAHTI“
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-06
+  src: src-hr-seegrenzen-1-2023
+  claim: An den ständigen Seegrenzübergängen nimmt die Hafenkapitanie ihre Aufgaben durchgehend wahr, außer an den Übergängen nach Art. 26 (nur Personenverkehr).
+  locator: Art. 1 (Art. 3 Abs. 5 der Verordnung)
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-07
+  src: src-cu-seegrenzzollaemter-2024
+  claim: Für Rijeka (Brajdica) ist eine Grenzabfertigung von 00.00 bis 24.00 Uhr und eine Warenabfertigung von 07.30 bis 15.30 Uhr verzeichnet; für Raša-Bršica und Mali Lošinj ist kein eigenes Grenzzollamt aufgeführt.
+  locator: Tabelle „Pomorske luke RH“
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-b005-20261217-08
+  src: src-hr-seegrenzen-1-2023
+  claim: Mali Lošinj ist nur für den internationalen Personenverkehr als Seegrenzübergang ausgewiesen; eine Warenabfertigung ist damit nicht benannt.
+  locator: Art. 4, neuer Art. 26
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick

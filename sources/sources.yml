@@ -657,3 +657,73 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-hr-grenzgesetz-83-2013
+  type: legislation
+  title: Zakon o nadzoru državne granice, NN 83/2013
+  author:
+  - literal: Hrvatski sabor
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2013_07_83_1738.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 17
+  note: Grundfassung am 17.12.2026 gelesen; Art. 17, 20 und 43 Abs. 5 in der durch NN 114/2022 und NN 151/2022 geänderten Fassung.
+  gw:
+    kind: web
+- id: src-hr-grenzgesetz-151-2022
+  type: legislation
+  title: Zakon o izmjenama i dopunama Zakona o nadzoru državne granice, NN 151/2022
+  author:
+  - literal: Hrvatski sabor
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2022_12_151_2348.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 17
+  note: Art. 10–13 ändern Art. 17, 19 und 20 (Anlaufpflicht, höhere Gewalt, Anlanden außerhalb des Grenzübergangs).
+  gw:
+    kind: web
+- id: src-hr-grenzgesetz-114-2022
+  type: legislation
+  title: Zakon o izmjenama Zakona o nadzoru državne granice, NN 114/2022
+  author:
+  - literal: Hrvatski sabor
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2022_10_114_1709.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 17
+  note: Ändert nur die Geldstrafen der Art. 42–46 auf Euro; Art. 43 Abs. 5 (Besatzungs- und Passagierliste) bleibt inhaltlich unverändert.
+  gw:
+    kind: web
+- id: src-cu-plovila-razonodu-2026
+  type: webpage
+  title: 'Carinska uprava: Carinski i porezni status stranih brodica i jahti (Plovila za razonodu)'
+  author:
+  - literal: Ministarstvo financija, Carinska uprava
+  URL: https://carina.gov.hr/pristup-informacijama/propisi-i-sporazumi/carinsko-postupanje/fizicke-osobe-2715/vozila-i-plovila/plovila-za-razonodu/2774
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 17
+  note: Elektronisch gelesen; Aussagen zu Unionswarenstatus (T2L oder Rechnung) und vorübergehender Verwendung.
+  gw:
+    kind: web
+- id: src-cu-seegrenzzollaemter-2024
+  type: dataset
+  title: 'Popis graničnih carinskih ureda na pomorskim lukama RH i kontakti (Stand 1. März 2024)'
+  author:
+  - literal: Ministarstvo financija, Carinska uprava
+  URL: https://carina.gov.hr/UserDocsImages/dokumenti/GCU-POMORSKE%20LUKE%20RH%20-%20adresar%2001.03.24..xlsx?vel=13674
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 17
+  note: Tabellenauszug am 17.12.2026; Rijeka Brajdica 14 mit Grenzabfertigung 00.00–24.00 und Warenabfertigung 07.30–15.30; kein eigener Eintrag für Raša-Bršica oder Mali Lošinj.
+  gw:
+    kind: web
