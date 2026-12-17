@@ -48,13 +48,16 @@ befunde:
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Nachlauf 10.12.2026: Erstmeldung/Jahresmeldung e-Nautika sowie rechtliche Seegrenzstellen Rijeka, Raša-Bršica
-    und Mali Lošinj mit Primärquellen eingegrenzt. Konkrete Yachtabfertigung, Verfügbarkeit und ergänzende nationale
-    Crew-/Zollverfahren bleiben offen. Allgemeiner Gebühren-/Meldebeleg ersetzt keine Grenz- oder Zollabfertigung.
-    Bericht: editorial/nachlauf-kvarner-kapitel-1-2026-12-10.md.'
-  richtung: Zuständige aktuelle Ankunfts-/Grenz-/Zollverfahren und praktische Abfertigung im Revier belegen; bereits
-    bestätigte rechtliche Hafenbenennung und Jahresmeldeabgrenzung erhalten.
-  status: offen
+  befund: 'Nachlauf 17.12.2026: Anlaufpflicht zum Seegrenzübergang, Besatzungs-/Passagierliste, Anlandeverbot außerhalb
+    des Übergangs und Ausnahmen bei höherer Gewalt am Gesetzestext belegt (ZNDG Art. 17, 20, 43 Abs. 5 in der Fassung
+    NN 114/2022 und NN 151/2022). Zollstatus mit T2L/Rechnung und vorübergehende Verwendung bei der Carinska uprava
+    belegt. Praktische Abfertigung im Revier: Rijeka Brajdica mit Grenzabfertigung 00.00–24.00 und Warenabfertigung
+    07.30–15.30 (Zollverzeichnis Stand 01.03.2024); für Raša-Bršica und Mali Lošinj kein eigenes Grenzzollamt
+    aufgeführt. Konkrete Anlaufstelle, Liegeplatz und Abfertigungszeit je Boot bleiben vor der Ankunft zu klären und
+    stehen so im Text. Bericht: editorial/ankunft-formalitaeten-kvarner-2026-12-17.md.'
+  richtung: Belegte Verfahren und die verbleibende örtliche Bestätigungspflicht im Lesetext erhalten; keine Zusage
+    über Liegeplätze oder Abfertigungszeiten daraus ableiten.
+  status: erledigt
   quelle: research/restpunkte-umgebung-2026-12-07.md
 - id: b-006
   abschnitt: book
