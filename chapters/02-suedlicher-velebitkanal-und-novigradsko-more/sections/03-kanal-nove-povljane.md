@@ -2,11 +2,11 @@
 id: sec-02-03-kanal-nove-povljane
 number: '2.3'
 title: Kanal Nove Povljane
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Kanal Nove Povljane
@@ -29,4 +29,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Kanal Nove Povljane (44°19'N, 15°05'E) öffnet sich zwischen Vir und dem Südostende von Pag und führt 5 sm nach SO in den Ninski zaljev. Am inneren Ende engen Untiefen das Fahrwasser auf etwa 250 m mit 8 m Tiefe ein. Fahrzeugen mit mehr als 6 m Tiefgang wird von dem Kanal abgeraten. Vor dem Hafen von Povljana steht ein rotes Feuer (Fl R 3s, Stand 2025).
+Der Kanal Nove Povljane (44°19'N, 15°05'E) öffnet sich zwischen Vir und dem Südostende von Pag und führt 5 sm nach SO in den Ninski zaljev. Am inneren Ende engen Untiefen das Fahrwasser auf etwa 250 m mit 8 m Tiefe ein. Fahrzeugen mit mehr als 6 m Tiefgang wird von dem Kanal abgeraten. Vor dem Hafen von Povljana steht ein rotes Feuer (Fl.R 3 s, Stand 2025).

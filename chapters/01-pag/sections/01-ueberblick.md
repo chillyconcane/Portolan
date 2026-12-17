@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.1 Überblick
@@ -31,13 +31,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ![](bild:img-04-01-norddalmatien-uebersicht)
 
-Pag (44°25'N, 15°04'E) ist lang, schmal und stark zerrissen. Die Insel liegt nordwestlich und westlich der Festlandsküste und begrenzt den südlichen Velebitski kanal, auch Planinski kanal genannt, auf seiner Südwestseite. Mehrere tief einschneidende Buchten bieten guten Schutz. Höchster Punkt ist der Sveti Vid mit 349 m nahe der Inselmitte; er steigt steil an, trägt eine auffällige Kapelle und ist auch vor den höheren Bergen des Festlands gut auszumachen.
+Pag (44°25'N, 15°04'E) ist eine lange, schmale Insel mit stark zerrissener Küste. Die Insel liegt nordwestlich und westlich der Festlandsküste und begrenzt den südlichen Velebitski kanal, auch Planinski kanal genannt, auf seiner Südwestseite. Mehrere tief einschneidende Buchten bieten guten Schutz. Höchster Punkt ist der Sveti Vid mit 349 m nahe der Inselmitte; er steigt steil an, trägt eine auffällige Kapelle und ist auch vor den höheren Bergen des Festlands gut auszumachen.
 
-Die Häfen der Insel sind nach Lage geordnet: Paški zaljev und Pag-Stadt an der Ostseite (1.2), Stara Novalja am Nordostufer (1.3), Rt Lun und der Paški kanal im Nordwesten (1.4), Šimuni und Novalja an der Westküste (1.5). Die Südspitze mit den Ljubačka vrata und dem Ninsko-Ljubački kanal steht in 2.2.
+Die Häfen der Insel folgen in diesem Kapitel nach ihrer Lage: Paški zaljev und Pag-Stadt an der Ostseite (1.2), Stara Novalja am Nordostufer (1.3), Rt Lun und der Paški kanal im Nordwesten (1.4), Šimuni und Novalja an der Westküste (1.5). Die Südspitze mit den Ljubačka vrata und dem Ninsko-Ljubački kanal steht in 2.2.
 
 ### Velebitski kanal und Bora
 
-Der mittlere Velebitski kanal zieht zwischen dem Festland und der Ostseite von Pag nach NW. Sein Nordostufer ist hoch und steil, das Südwestufer niedriger und flach geneigt. Das Fahrwasser ist tief, frei und leicht zu befahren, liegt aber den häufigen Nordwestwinden voll offen.
+Der mittlere Velebitski kanal zieht zwischen dem Festland und der Ostseite von Pag nach NW. Sein Nordostufer ist hoch und steil, das Südwestufer niedriger und flach geneigt. Das Fahrwasser ist tief und frei von Gefahren, liegt aber den häufigen Nordwestwinden voll offen.
 
 #### Bora
 

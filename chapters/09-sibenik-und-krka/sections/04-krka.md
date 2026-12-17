@@ -2,11 +2,11 @@
 id: sec-09-04-krka
 number: '9.4'
 title: Krka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.4 Krka
@@ -56,7 +56,7 @@ Die Šibenski most (D8) überspannt die Krka mit einem Bogen; die Fahrbahn liegt
 
 #### Nationalpark
 
-Skradin liegt am Rand des Nationalparks Krka. Nach der im November 2026 abgerufenen Preisliste des Parks für 2027 gibt es keine Gebühr für private Boote; bezahlt wird der Eintritt je Person. Erwachsene zahlen 2027 von Januar bis März sowie im November und Dezember 7 €, im April, Mai und Oktober 20 € und von Juni bis September 40 € (ab 15 Uhr 30 €). Die Parkkarte schließt das Boot von Skradin zum Skradinski buk ein; es fährt vom 1. April bis 31. Oktober.
+Skradin liegt am Rand des Nationalparks Krka. Nach der Preisliste des Parks für 2027 (Stand November 2026) gibt es keine Gebühr für private Boote; bezahlt wird der Eintritt je Person. Erwachsene zahlen 2027 von Januar bis März sowie im November und Dezember 7 €, im April, Mai und Oktober 20 € und von Juni bis September 40 € (ab 15 Uhr 30 €). Die Parkkarte schließt das Boot von Skradin zum Skradinski buk ein; es fährt vom 1. April bis 31. Oktober.
 
 ### Prokljansko jezero
 

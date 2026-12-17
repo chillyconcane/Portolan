@@ -2,11 +2,11 @@
 id: sec-08-03-pirovacki-zaljev
 number: '8.3'
 title: Murter und Vodice
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.3 Murter und Vodice
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Pirovački zaljev
 
-Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwischen Murter und dem Festland. Man erreicht ihn von NW durch eine verwinkelte Zufahrt, die Inselchen und flache Felsgründe teilweise versperren; das Fahrwasser hat in der Mitte 6,4 m und verlangt Ortskenntnis. Otočić Artica mit Feuer (Fl W 5s, Stand 2025) liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak.
+Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwischen Murter und dem Festland. Man erreicht ihn von NW durch eine verwinkelte Zufahrt, die Inselchen und flache Felsgründe teilweise versperren; das Fahrwasser hat in der Mitte 6,4 m und verlangt Ortskenntnis. Otočić Artica mit Feuer (Fl.W 5 s, Stand 2025) liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak.
 
 - Im Inneren ankert man fast überall bei allen Winden geschützt auf 13 bis 24 m, Schlick.
 - Große Schiffe ankern außerhalb, etwa 0,7 sm nördlich von Artica auf 30 m, Schlick.
@@ -51,12 +51,12 @@ Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m.
 
 Die ACI Marina Jezera an der Südostküste von Murter, gut 1 sm südlich der Brücke, hat rund 225 Plätze, UKW-Kanal 17, Tel. +385 22 439 295. Die größte Bootslänge wird mit 20 bis 25 m angegeben; vor dem Anlaufen beim Betreiber erfragen. Das Inselchen Školjić hält den Ostwind ab.
 
-Ansteuerungsbezug: Das Orientierungsfeuer auf Otočić Maslinjak (Fl G 3s) liegt nach Betreiberangabe auf 43°46,1'N, 15°41,0'E, nach dem Feuerverzeichnis auf 43°46,1'N, 15°40,7'E (Stand 2025); maßgeblich ist die Seekarte. Es ist vom Feuer am Wellenbrecher der Marina zu unterscheiden.
+Ansteuerungsbezug: Das Orientierungsfeuer auf Otočić Maslinjak (Fl.G 3 s) liegt nach Betreiberangabe auf 43°46,1'N, 15°41,0'E, nach dem Feuerverzeichnis auf 43°46,1'N, 15°40,7'E (Stand 2025); maßgeblich ist die Seekarte. Es ist vom Feuer am Wellenbrecher der Marina zu unterscheiden.
 
 ### Weitere Marinas auf Murter und am Festland
 
-Auf Murter liegen außerdem die Marinas Hramina und Betina an der Nordküste; ihre Molenköpfe tragen Feuer (Hramina Fl R 3s, Betina Fl G 5s, Stand 2025). Am Festland liegen Marinas in Pirovac, Tribunj und Vodice (ACI). Für die Marina Betina nennen Verzeichnisse rund 190 Plätze, für die ACI Marina Vodice 398 bis 415 Plätze und Yachten bis 25 m (Stand 2026).
+Auf Murter liegen außerdem die Marinas Hramina und Betina an der Nordküste; ihre Molenköpfe tragen Feuer (Hramina Fl.R 3 s, Betina Fl.G 5 s, Stand 2025). Am Festland liegen Marinas in Pirovac, Tribunj und Vodice (ACI). Für die Marina Betina nennen Verzeichnisse rund 190 Plätze, für die ACI Marina Vodice 398 bis 415 Plätze und Yachten bis 25 m (Stand 2026).
 
 ### Vodice – Einfahrt
 
-In der Einfahrt von Vodice liegt eine Untiefe, die man nur an Steuerbord runden kann. Nachts liegt sie im Dunkelsektor des Feuers am Südmolenkopf (Fl R 5s); es ist nur zwischen 096° und 033° sichtbar (Stand 2025).
+In der Einfahrt von Vodice liegt eine Untiefe, die man nur an Steuerbord runden kann. Nachts liegt sie im Dunkelsektor des Feuers am Südmolenkopf (Fl.R 5 s); es ist nur zwischen 096° und 033° sichtbar (Stand 2025).

@@ -2,11 +2,11 @@
 id: sec-01-03-stara-novalja
 number: '1.3'
 title: Stara Novalja
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.3 Stara Novalja
@@ -31,8 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rt Deda
 
-Rt Deda, 11,8 sm NW von Rt Kristofor, ist das Nordostkap der Uvala Stara Novalja. Sein Leuchtfeuer steht auf 44°36,3'N, 14°52,3'E und zeigt Fl W 5s (Stand 2025). Die Bucht ist tief und leicht zugänglich; bis auf ihr flaches inneres Ende ist sie frei von Gefahren.
+Rt Deda, 11,8 sm NW von Rt Kristofor, ist das Nordostkap der Uvala Stara Novalja. Sein Leuchtfeuer steht auf 44°36,3'N, 14°52,3'E und zeigt Fl.W 5 s (Stand 2025). Die Bucht ist tief und leicht zugänglich; bis auf ihr flaches inneres Ende ist sie frei von Gefahren.
 
 ### Stara Novalja
 
-Der kleine Ort Stara Novalja liegt an der Nordostseite der Bucht. Sein kleiner Hafen hat 3,5 m Tiefe und dient der Fähre; im Ort steht eine auffällige Kapelle. Dicht westlich des Hafens ankert man auf 27 bis 38 m in Sand und Schlick mit gutem Halt.
+Der Ort Stara Novalja liegt an der Nordostseite der Bucht. Sein kleiner Hafen hat 3,5 m Tiefe und dient der Fähre; im Ort steht eine auffällige Kapelle. Dicht westlich des Hafens ankert man auf 27 bis 38 m in Sand und Schlick mit gutem Halt.

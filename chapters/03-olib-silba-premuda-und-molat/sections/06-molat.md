@@ -2,11 +2,11 @@
 id: sec-03-06-molat
 number: '3.6'
 title: Molat
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.6 Molat
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Molat (44°14'N, 14°51'E) bildet mit seinem Südende die Nordseite des Prolaz Maknare (6.3). Vor der Westseite liegen zahlreiche Inselchen und Untiefen. Das größte und äußerste, Tramerka, 1,5 sm vor der Küste, ist 51 m hoch und an seinem Doppelbuckel zu erkennen. Etwa 0,5 sm SO davon liegt der flache Felsen Greben Bačvica, an dem die See oft bricht. Vor der Ostküste verläuft etwa 1 sm vor dem Ufer eine Reihe von Inselchen und Untiefen.
 
-Rt Bonaster, die Südwestspitze von Molat, trägt ein Feuer (Fl(4)W 15s, Stand 2025).
+Rt Bonaster, die Südwestspitze von Molat, trägt ein Feuer (Fl(4)W 15 s, Stand 2025).
 
 ### Brguljski zaljev
 

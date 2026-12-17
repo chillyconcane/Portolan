@@ -31,17 +31,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-
 ![](bild:img-04-09-sibenik-abschnittsuebersicht)
+
 Drei Wege führen von See nach Šibenik. Alle münden in den Kanal Sveti Ante (9.2).
 
 ### Šibenski kanal
 
-Von Süden ist der direkteste und am leichtesten zu befahrende Weg die Durchfahrt zwischen Rt Rat, der Südostspitze von Zlarin, und dem Nordwestende von Otočić Dvainka, 0,4 sm SO. Danach führt der Šibenski kanal (43°40'N, 15°52'E) nach NW zum Kanal Sveti Ante. Beide Einfahrtsseiten tragen Feuer: Rt Rat Fl(2)W 5s, Dvainka Fl W 5s (Stand 2025). Die Einfahrt erkennt man an der Lücke zwischen dem größeren Zlarin und den kleineren Inselchen östlich davon. Bei den Seekabeln zwischen Zlarin und Zablaće ist Ankern verboten.
+Von Süden ist der direkteste und am leichtesten zu befahrende Weg die Durchfahrt zwischen Rt Rat, der Südostspitze von Zlarin, und dem Nordwestende von Otočić Dvainka, 0,4 sm SO. Danach führt der Šibenski kanal (43°40'N, 15°52'E) nach NW zum Kanal Sveti Ante. Beide Einfahrtsseiten tragen Feuer: Rt Rat Fl(2)W 5 s, Dvainka Fl.W 5 s (Stand 2025). Die Einfahrt erkennt man an der Lücke zwischen dem größeren Zlarin und den kleineren Inselchen östlich davon. Bei den Seekabeln zwischen Zlarin und Zablaće ist Ankern verboten.
 
 ### Zlarinski kanal
 
-Der Zlarinski kanal (43°41'N, 15°49'E) führt an der Südwestseite von Zlarin entlang. Man läuft etwa in der Mitte zwischen Rt Rat und dem Inselchen Komorica, 1,5 sm SW, ein; Komorica trägt ein Feuer (Fl(2)R 8s, Stand 2025). Der Kanal ist tief und frei und dient als Ausweichweg für Fahrzeuge, die durch die Šibenska vrata laufen.
+Der Zlarinski kanal (43°41'N, 15°49'E) führt an der Südwestseite von Zlarin entlang. Man läuft etwa in der Mitte zwischen Rt Rat und dem Inselchen Komorica, 1,5 sm SW, ein; Komorica trägt ein Feuer (Fl(2)R 8 s, Stand 2025). Der Kanal ist tief und frei und dient als Ausweichweg für Fahrzeuge, die durch die Šibenska vrata laufen.
 
 ### Šibenska vrata
 
@@ -58,4 +58,4 @@ Der Verkehrsdienst teilt das Gebiet in zwei Sektoren (Stand 2024):
 - **VTS Šibenik**, Leitsektor, UKW-Kanal 14 und 60: Südostteil des Murterski kanal und die Inseln vor Šibenik.
 - **Šibenik Traffic**, Manövriersektor, UKW-Kanal 9: Luka Šibenik, Südteil der Krka, Kanal Sveti Ante, Uvala Grebaštica, die Zufahrt durch den Šibenski kanal und die Inselchen SO von Zlarin.
 
-Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind nach der Küstenbeschreibung von 2026 über UKW-Kanal 8 erreichbar; sie sollen 24 Stunden vorher angefordert und 2 Stunden vorher bestätigt werden.
+Für die Berufsschifffahrt ist die Teilnahme Pflicht. Lotsen sind über UKW-Kanal 8 erreichbar (Stand 2026); sie sollen 24 Stunden vorher angefordert und 2 Stunden vorher bestätigt werden.

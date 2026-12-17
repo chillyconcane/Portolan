@@ -2,11 +2,11 @@
 id: sec-05-02-pasmanski-kanal
 number: '5.2'
 title: Pašmanski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Pašmanski kanal
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar; durch ihn kommen Schiffe bis 6,4 m Tiefgang. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Die größte, Otočić Babac mit Feuer an der Westspitze (Fl(2)W 5s, Stand 2025), teilt ihn in zwei Durchfahrten:
+Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar; durch ihn kommen Schiffe bis 6,4 m Tiefgang. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Das größte Inselchen, Otočić Babac mit Feuer an der Westspitze (Fl(2)W 5 s, Stand 2025), teilt ihn in zwei Durchfahrten:
 
 - Die **Ostdurchfahrt** hat mindestens 6,5 m, ist gut bezeichnet, leicht zu befahren und dient meist dem Verkehr nach Norden.
 - Die **Westdurchfahrt** hat mindestens 7,8 m und dient meist dem Verkehr nach Süden. Untiefen bei Babac engen sie auf etwa 250 m ein; empfohlen sind höchstens 6,4 m Tiefgang.
@@ -52,8 +52,8 @@ Auch außerhalb des Tjesnac gilt nach derselben Verordnung innerhalb von 300 m v
 
 #### Sperrbereich südlich Rt Podvara
 
-Nach dem Seehandbuch ist die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
+Die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
 
 ### Otočić Ostarije
 
-Otočić Ostarije (43°55'N, 15°28'E) liegt dicht vor dem Festland. Dicht SW davon steht im Flachwasser eine befeuerte Bake (Fl W 3s, sichtbar 292° bis 140°, Stand 2025).
+Otočić Ostarije (43°55'N, 15°28'E) liegt dicht vor dem Festland. Dicht SW davon steht im Flachwasser eine befeuerte Bake (Fl.W 3 s, sichtbar 292° bis 140°, Stand 2025).

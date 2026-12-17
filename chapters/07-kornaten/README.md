@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Prolaz Proversa, Sperrbereich für große Schiffe, Nationalpark mit Karten und Gebühren, ACI Marina Piškera und Žut.
+Überblick mit Sperrbereich, Schießgebiet und Nationalpark (7.1), Kornat und Prolaz Proversa (7.2), Žut (7.3), Piškera (7.4).
 
 ## Ziel des Kapitels
 
@@ -13,6 +13,9 @@ Den Nationalpark Kornaten beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 7.1 | Überblick | `revision` |
+| 7.2 | Kornat und Prolaz Proversa | `planned` |
+| 7.3 | Žut | `planned` |
+| 7.4 | Piškera | `planned` |
 
 ## Kapitelstatus
 

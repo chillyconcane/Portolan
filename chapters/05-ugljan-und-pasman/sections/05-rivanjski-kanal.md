@@ -2,11 +2,11 @@
 id: sec-05-05-rivanjski-kanal
 number: '5.5'
 title: Rivanjski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Rivanjski kanal
@@ -29,10 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Rivanjski kanal (44°10'N, 15°00'E) setzt den Srednji kanal nach NW fort und führt zwischen Rivanj und Sestrunj hindurch; er dient meist dem Verkehr zwischen Srednji und Zadarski kanal. Die Otočići Tri Sestrice, eine Gruppe von Inselchen und Felsen, reichen bis 2 sm NW von Rt Zanavin, der Nordwestspitze von Rivanj. Das Feuer auf dem südöstlichen Inselchen der Gruppe zeigt Fl(2)WR 5s, das auf Rt Zanavin Fl G 3s (Stand 2025).
+Der Rivanjski kanal (44°10'N, 15°00'E) setzt den Srednji kanal nach NW fort und führt zwischen Rivanj und Sestrunj hindurch; er dient meist dem Verkehr zwischen Srednji und Zadarski kanal. Die Otočići Tri Sestrice, eine Gruppe von Inselchen und Felsen, reichen bis 2 sm NW von Rt Zanavin, der Nordwestspitze von Rivanj. Das Feuer auf dem südöstlichen Inselchen der Gruppe zeigt Fl(2)WR 5 s, das auf Rt Zanavin Fl.G 3 s (Stand 2025).
 
 Fahrzeuge nach Zadar können die enge Durchfahrt zwischen dem südlichen Inselchen der Gruppe und Rt Zanavin nehmen. An beiden Seiten des Fahrwassers liegen Gefahren.
 
-Plićina Sajda, ein steiler Felsgrund mit 4,5 m, liegt etwa 1 sm NNO der Nordspitze von Rivanj. Eine befeuerte Bake bezeichnet ihn als Einzelgefahr (Fl(2)W 10s, Stand 2025).
+Plićina Sajda, ein steiler Felsgrund mit 4,5 m, liegt etwa 1 sm NNO der Nordspitze von Rivanj. Eine befeuerte Bake bezeichnet ihn als Einzelgefahr (Fl(2)W 10 s, Stand 2025).
 
 Der Gezeitenstrom im Rivanjski kanal kann zur Springzeit 4 kn erreichen. In den engen Durchfahrten der Umgebung ist dann große Vorsicht geboten.

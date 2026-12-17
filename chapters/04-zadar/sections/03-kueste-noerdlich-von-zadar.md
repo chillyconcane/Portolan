@@ -2,11 +2,11 @@
 id: sec-04-03-kueste-noerdlich-von-zadar
 number: '4.3'
 title: Küste nördlich von Zadar
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.3 Küste nördlich von Zadar
@@ -35,7 +35,7 @@ Die Reede Sidrište Zaton ist eine kleine Bucht zwischen Rt Skala und Rt Artić,
 
 ### Vir
 
-Vir (44°18'N, 15°04'E) steigt sanft zu einem kahlen Doppelgipfel von 112 m an. An der Westseite steht ein Feuer auf einem 21 m hohen Turm mit Wohnhaus (Fl W 10s, 11 sm, Stand 2025).
+Vir (44°18'N, 15°04'E) steigt sanft zu einem kahlen Doppelgipfel von 112 m an. An der Westseite steht ein Feuer auf einem 21 m hohen Turm mit Wohnhaus (Fl.W 10 s, 11 sm, Stand 2025).
 
 ### Privlački zaton
 

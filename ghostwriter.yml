@@ -8,11 +8,11 @@ project:
   language: de
   translations_planned: []
   description_short: 'Revierband der Serie Adria: Norddalmatien.'
-  description: Küste und Inseln von Pag und dem südlichen Velebitski kanal über Novigradsko more,
-    die Außeninseln nördlich von Zadar, Zadar, Ugljan und Pašman, Dugi otok und die Kornaten bis Murter,
-    Šibenik mit der Krka und Primošten bis Rt Movar. Eigenständige Revierbeschreibung mit Ortsgliederung,
-    Skizzen und interner Belegführung; aktuelle örtliche Verfahren und variable Angaben mit ausgewiesenen
-    Prüfgrenzen.
+  description: 'Der Band beschreibt Küste und Inseln Norddalmatiens: Pag und den südlichen Velebitski kanal,
+    das Novigradsko more, die Außeninseln nördlich von Zadar, Zadar selbst, Ugljan und Pašman, Dugi otok mit
+    Telašćica, die Kornaten, Murter, Šibenik mit der Krka sowie Primošten und Rogoznica bis Rt Movar. Häfen,
+    Marinas, Ankerplätze und Durchfahrten sind nach Orten gegliedert und mit Skizzen versehen; veränderliche
+    Angaben wie Verkehrsregeln, Gebühren und Liegeplatzzahlen tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: draft
@@ -245,6 +245,15 @@ structure:
       public: false
       title: Überblick
       path: chapters/07-kornaten/sections/01-ueberblick.md
+    - id: sec-07-02-kornat-und-prolaz-proversa
+      title: Kornat und Prolaz Proversa
+      path: chapters/07-kornaten/sections/02-kornat-und-prolaz-proversa.md
+    - id: sec-07-03-zut
+      title: Žut
+      path: chapters/07-kornaten/sections/03-zut.md
+    - id: sec-07-04-piskera
+      title: Piškera
+      path: chapters/07-kornaten/sections/04-piskera.md
   - id: ch-08-murter-und-vodice
     public: true
     title: Murter und Vodice

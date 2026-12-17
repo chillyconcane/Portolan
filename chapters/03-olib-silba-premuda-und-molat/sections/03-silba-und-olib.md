@@ -31,13 +31,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Silba
 
-Silba (44°23'N, 14°42'E) ist in der Mitte flach und hat Hügel an beiden Enden; der höchste Punkt mit 83 m liegt im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein, zwei Kirchtürme sind auffällig. An beiden Küsten liegt ein kleiner Hafen; nach dem Seehandbuch hören sie UKW-Kanal 10 und 16 ab (Stand 2024).
+Silba (44°23'N, 14°42'E) ist in der Mitte flach und hat Hügel an beiden Enden; der höchste Punkt mit 83 m liegt im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein, zwei Kirchtürme sind auffällig. An beiden Küsten liegt ein kleiner Hafen; beide hören UKW-Kanal 10 und 16 ab (Stand 2024).
 
 ![](bild:img-04-03-silba-abschnittsuebersicht)
 
 #### Osthafen, Žalić und Sv. Ante
 
-Im Osthafen am Silbanski kanal liegen Muringe für etwa 20 Yachten; der Wellenbrecherkopf trägt ein rotes Feuer (Fl R 2s, Stand 2025). Der Hafen ist nach NO offen und bei Bora ungeeignet. Den Westhafen Žalić mit Feuer am Molenkopf (Fl W 3s) belegen meist einheimische Boote. In der Bucht Sv. Ante im Südwesten der Insel liegen rund 20 Bojen.
+Im Osthafen am Silbanski kanal liegen Muringe für etwa 20 Yachten; der Wellenbrecherkopf trägt ein rotes Feuer (Fl.R 2 s, Stand 2025). Der Hafen ist nach NO offen und bei Bora ungeeignet. Den Westhafen Žalić mit Feuer am Molenkopf (Fl.W 3 s) belegen meist einheimische Boote. In der Bucht Sv. Ante im Südwesten der Insel liegen rund 20 Bojen.
 
 ### Olib
 
@@ -45,7 +45,7 @@ Olib (44°23'N, 14°47'E) ist ähnlich gebaut: in der Mitte niedrig, an beiden E
 
 #### Hafen
 
-Am langen Fähranleger liegen auf beiden Seiten Muringe bei 2 bis 4 m Wassertiefe, mit Wasser und Strom. Nördlich und südlich davon liegen Bojen; vor dem Hafen ankert man auf 8 m in Sand. Bei Westwind ist der Platz ungeschützt. Der Wellenbrecherkopf trägt ein Feuer mit Rotsektor (Fl WR 3s, rot 144° bis 165°, Stand 2025).
+Am langen Fähranleger liegen auf beiden Seiten Muringe bei 2 bis 4 m Wassertiefe, mit Wasser und Strom. Nördlich und südlich davon liegen Bojen; vor dem Hafen ankert man auf 8 m in Sand. Bei Westwind ist der Platz ungeschützt. Der Wellenbrecherkopf trägt ein Feuer mit Rotsektor (Fl.WR 3 s, rot 144° bis 165°, Stand 2025).
 
 ### Planik
 

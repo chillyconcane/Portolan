@@ -29,13 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwischen Rt Konj und Rt Gradina, 0,5 sm NO; Rt Gradina trägt ein Feuer (Fl R 5s, Stand 2025). Die 72 m hohe Insel Rogoznica teilt die Bucht und ist im Norden durch einen Damm mit dem Ufer verbunden. Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel und hat einen Kai für kleine Fahrzeuge mit 2 bis 3,4 m Tiefe.
+Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwischen Rt Konj und Rt Gradina, 0,5 sm NO; Rt Gradina trägt ein Feuer (Fl.R 5 s, Stand 2025). Die 72 m hohe Insel Rogoznica teilt die Bucht und ist im Norden durch einen Damm mit dem Ufer verbunden. Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel und hat einen Kai für kleine Fahrzeuge mit 2 bis 3,4 m Tiefe.
 
 ![](bild:img-04-10-luka-rogoznica-hafenplan)
 
 - Größere Schiffe ankern im Ostteil etwa 0,3 sm östlich des Orts auf 25 bis 30 m, Schlick und Seegras.
 - In der Einfahrt und im Westteil der Bucht ist Ankern verboten; das Verbotsgebiet ist in der Seekarte eingetragen.
-- Der Hafen hört nach dem Seehandbuch UKW-Kanal 10 und 16 ab (Stand 2024).
+- Der Hafen hört UKW-Kanal 10 und 16 ab (Stand 2024).
 
 ### Marina Frapa
 
