@@ -12174,8 +12174,8 @@
       "author": "Peter Löffler",
       "chapters_total": 10,
       "chapters_approved": 0,
-      "sections_total": 40,
-      "sections_approved": 22,
+      "sections_total": 43,
+      "sections_approved": 0,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12185,20 +12185,20 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 10383,
+        "words": 10387,
         "sections": {
-          "total": 40,
+          "total": 43,
           "open": 0,
-          "written": 40,
-          "approved": 22
+          "written": 43,
+          "approved": 0
         },
         "history": [
           {
             "date": "2026-12-04",
             "words": 6665,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 40
             }
@@ -12207,8 +12207,8 @@
             "date": "2026-12-05",
             "words": 7059,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 40
             }
@@ -12217,8 +12217,8 @@
             "date": "2026-12-07",
             "words": 7069,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 39
             }
@@ -12227,8 +12227,8 @@
             "date": "2026-12-08",
             "words": 9954,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 30
             }
@@ -12237,8 +12237,8 @@
             "date": "2026-12-09",
             "words": 9954,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 28
             }
@@ -12247,8 +12247,8 @@
             "date": "2026-12-12",
             "words": 9962,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 25
             }
@@ -12257,25 +12257,28 @@
             "date": "2026-12-15",
             "words": 10383,
             "sections": {
-              "total": 40,
-              "open": 0,
+              "total": 43,
+              "open": 3,
               "written": 40,
               "approved": 22
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 10387,
+            "sections": {
+              "total": 43,
+              "open": 0,
+              "written": 43,
+              "approved": 0
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-17T01:40:38Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-17T14:28:03Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
