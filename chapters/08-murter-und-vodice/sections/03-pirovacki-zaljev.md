@@ -37,7 +37,7 @@ Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwis
 
 - Im Inneren ankert man fast überall bei allen Winden geschützt auf 13 bis 24 m, Schlick.
 - Große Schiffe ankern außerhalb, etwa 0,7 sm nördlich von Artica auf 30 m, Schlick.
-- Das Dorf Pirovac am Nordostufer hat einen kleinen Hafen.
+- Das Dorf Pirovac am Nordostufer hat einen kleinen Hafen; der Südkopf des Kais trägt ein Feuer (Fl(2)G 5 s, Stand 2025).
 
 Lotsen aus Šibenik stehen auch für Murter, Tisno und Vodice zur Verfügung.
 
@@ -70,10 +70,6 @@ Betina liegt östlich von Murter an der Nordküste der Insel, mit eigener Werftt
 - Verzeichnisse nennen 190 bis 240 Plätze im Wasser und rund 100 an Land, auf 3 bis 8 m (Stand 2026). Die Marina ist ganzjährig geöffnet.
 - Die Werft hat mehrere Travellifte, darunter einen für sehr große Fahrzeuge; Wartung, Reparatur und Reinigung werden vor Ort erledigt.
 - Wasser und Strom an allen Plätzen; Restaurant, Laden, Wechselstube.
-
-### Pirovac
-
-Pirovac am Nordostufer des Pirovački zaljev hat einen kleinen Hafen (siehe oben). Der Südkopf des Kais trägt ein Feuer (Fl(2)G 5 s, Stand 2025).
 
 ### Marina Tribunj
 

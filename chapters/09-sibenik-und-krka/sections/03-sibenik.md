@@ -37,7 +37,7 @@ Die Luka Šibenik ist ein langes, schmales Becken zwischen hohem Land, im Innere
 - Ein ausgewiesenes Ankergebiet der Berufsschifffahrt liegt vor der Hafeneinfahrt in der Zufahrt von SO zwischen Zlarin und dem Festland.
 - Becken und Hafen gehören zum Manövriersektor Šibenik Traffic, UKW-Kanal 9 (Stand 2024).
 
-#### Hafenbehörde und Durchfahrt
+### Hafenbehörde und Durchfahrt
 
 Durch den Kanal Sveti Ante (9.2) setzt ständig ein Strom seewärts; die Hafenbehörde gibt üblich 2 kn an, im Sommer bis herunter auf 0,5 kn, im Winter bis 3 kn. Im Kanal gilt höchstens 6 kn; Ankern im Kanal und vor seiner Einfahrt ist verboten. Die Hafenbehörde (Lučka kapetanija) Šibenik ist unter Tel. +385 22 217 214 erreichbar, die Lotsen über UKW-Kanal 8 (Stand 2026).
 
@@ -56,7 +56,7 @@ Die Marina Mandalina liegt im Ostteil der Bucht von Šibenik, in der Uvala Sveti
 
 ### Solaris
 
-Die Solaris Yacht Marina liegt 6 km südlich der Stadt im Hotelgelände Solaris, auf einer Halbinsel bei Zablaće und vor Wind geschützt. Ihre Position wird mit 43°42'00"N, 15°53'20"E angegeben. Die Einfahrt bezeichnet ein Feuer (Fl(2)G 5 s), der Wellenbrecherkopf von Zablaće ein weiteres (Fl.G 3 s, Stand 2025).
+Die Solaris Yacht Marina liegt rund 2 sm südlich der Stadt im Hotelgelände Solaris, auf einer Halbinsel bei Zablaće und vor Wind geschützt. Ihre Position wird mit 43°42'00"N, 15°53'20"E angegeben. Die Einfahrt bezeichnet ein Feuer (Fl(2)G 5 s), der Wellenbrecherkopf von Zablaće ein weiteres (Fl.G 3 s, Stand 2025).
 
 - Verzeichnisse nennen rund 200 Plätze im Wasser und 200 an Land (Stand 2026). In der Marina ist es nur etwa 2,5 m tief; sie eignet sich für Yachten bis 2 m Tiefgang und bis etwa 14 m Länge.
 - UKW-Kanal 17.
@@ -64,7 +64,7 @@ Die Solaris Yacht Marina liegt 6 km südlich der Stadt im Hotelgelände Solaris,
 
 ### Zaton
 
-Zaton liegt nordwestlich der Stadt am oberen Ende der Bucht von Šibenik, rund 10 km entfernt, dort wo die Krka in die Bucht von Šibenik mündet; gegenüber der Einfahrt öffnet sich das Prokljansko jezero (9.4). Die tiefe Uvala Zaton schützt gegen alle Winde und Seegang.
+Zaton liegt nordwestlich der Stadt am oberen Ende der Bucht von Šibenik, dort wo die Krka in die Bucht mündet; gegenüber der Einfahrt öffnet sich das Prokljansko jezero (9.4). Die tiefe Uvala Zaton schützt gegen alle Winde und Seegang.
 
 - Die private Marina Zaton am Westende der Bucht hat 30 bis 35 Plätze an Muringen mit Wasser und Strom, an einem rund 200 m langen Steg parallel zum Ufer, auf 1 bis 4 m (Stand 2026). Sie dient vor allem Dauerliegern, nimmt aber Gäste für ein, zwei Nächte auf. Ein Charterunternehmen hat hier seine Basis; Rezeption, Sanitärgebäude, Laden und Restaurant gehören dazu.
 - Im Ort selbst liegen am rund 50 m langen Ortskai etwa zwölf Muringe auf mindestens 2 m. Die übrigen Betonkais rund um die Bucht sind flach.
