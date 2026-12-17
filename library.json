@@ -12192,7 +12192,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 10387,
+        "words": 13019,
         "sections": {
           "total": 43,
           "open": 0,
@@ -12279,20 +12279,23 @@
               "written": 43,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-17",
+            "words": 13019,
+            "sections": {
+              "total": 43,
+              "open": 0,
+              "written": 43,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-17T14:28:03Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-17T20:14:45+01:00",
+      "last_commit": "Merge pull request #2558 from chillyconcane/claude/project-thread-ai7qk7",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
