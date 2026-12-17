@@ -11991,7 +11991,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6924,
+        "words": 7124,
         "sections": {
           "total": 42,
           "open": 0,
@@ -12048,20 +12048,23 @@
               "written": 42,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-17",
+            "words": 7124,
+            "sections": {
+              "total": 42,
+              "open": 0,
+              "written": 42,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-17T01:39:57Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "pending": 0,
+      "updated_at": "2026-12-17T06:12:01+01:00",
+      "last_commit": "Kvarner 1.1: Ankunfts-, Grenz- und Zollverfahren belegt (b-005) (#2556)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
