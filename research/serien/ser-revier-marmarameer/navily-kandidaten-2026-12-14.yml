@@ -1,0 +1,794 @@
+# Kandidatenliste aus Navily (Issue #1626). Ungeprüft; keine Buchpositionen, kein Beleg.
+format: 1
+serie: ser-revier-marmarameer
+stand: '2026-12-14'
+zweck: 'Kandidatenliste für die Ortsgliederung der Ortsbände, aus den Navily-Einträgen in Issue #1626
+  übernommen. Kein Beleg, keine Buchposition.'
+quelle:
+  id: navily
+  authority: supplementary
+  abruf: '2026-12-08'
+  erfasst_in: 'Issue #1626'
+  nutzungsbedingungen: am 2026-12-14 nicht abrufbar (HTTP 403); bis zur Klärung keine Kommentartexte übernehmen
+pruefstatus:
+  ungeprueft: aus Navily übernommen, nichts geprüft
+  lage_geprueft: Name und Lage gegen Fachquelle geprüft
+  position_geprueft: Position gegen OpenSeaMap oder Betreiberangabe geprüft
+  verworfen: kein Ankerplatz, Hafen oder Anleger
+baende:
+- band: 2
+  titel: Südküste und Marmara-Inseln
+  branch: buch/revier-marmarameer-suedkueste-und-marmara-inseln
+  eintraege: 43
+  orte:
+  - name: Güneyli
+    art: M
+    lat: 40.508
+    lon: 26.693
+    kommentare: 0
+    status: ungeprueft
+  - name: Villapark
+    art: A
+    lat: 40.494
+    lon: 26.81
+    kommentare: 2
+    status: ungeprueft
+  - name: Kemer
+    art: A
+    lat: 40.424
+    lon: 27.065
+    kommentare: 6
+    status: ungeprueft
+  - name: Kemer
+    art: A
+    lat: 40.423
+    lon: 27.066
+    kommentare: 14
+    status: ungeprueft
+  - name: Kemer Fishing Port
+    art: M
+    lat: 40.422
+    lon: 27.066
+    kommentare: 2
+    status: ungeprueft
+  - name: Uzundere Piknik Alani
+    art: A
+    lat: 40.428
+    lon: 27.072
+    kommentare: 1
+    status: ungeprueft
+  - name: Değirmencik Barınak
+    art: M
+    lat: 40.45
+    lon: 27.121
+    kommentare: 0
+    status: ungeprueft
+  - name: Sahmelek Plagi
+    art: A
+    lat: 40.436
+    lon: 27.204
+    kommentare: 1
+    status: ungeprueft
+  - name: Karabiga
+    art: M
+    lat: 40.402
+    lon: 27.308
+    kommentare: 2
+    status: ungeprueft
+  - name: Klarya Koyu
+    art: A
+    lat: 40.448
+    lon: 27.312
+    kommentare: 1
+    status: ungeprueft
+  - name: Karabiga
+    art: A
+    lat: 40.407
+    lon: 27.316
+    kommentare: 3
+    status: ungeprueft
+  - name: Mavikoy
+    art: A
+    lat: 40.534
+    lon: 27.51
+    kommentare: 6
+    status: ungeprueft
+  - name: Outside Avşa Port / Mavikoy Marina
+    art: A
+    lat: 40.532
+    lon: 27.51
+    kommentare: 4
+    status: ungeprueft
+  - name: Mavikoy Marina
+    art: M
+    lat: 40.535
+    lon: 27.51
+    kommentare: 10
+    status: ungeprueft
+  - name: Yigitlar
+    art: M
+    lat: 40.5
+    lon: 27.525
+    kommentare: 7
+    status: ungeprueft
+  - name: Çınarlı Harbour
+    art: A
+    lat: 40.608
+    lon: 27.533
+    kommentare: 2
+    status: ungeprueft
+  - name: Çinarli
+    art: A
+    lat: 40.619
+    lon: 27.533
+    kommentare: 2
+    status: ungeprueft
+  - name: Port Marmara
+    art: M
+    lat: 40.585
+    lon: 27.559
+    kommentare: 17
+    status: ungeprueft
+  - name: Alonya Park
+    art: A
+    lat: 40.466
+    lon: 27.567
+    kommentare: 1
+    status: ungeprueft
+  - name: Harmanli
+    art: A
+    lat: 40.484
+    lon: 27.596
+    kommentare: 4
+    status: ungeprueft
+  - name: Avize Bay
+    art: A
+    lat: 40.577
+    lon: 27.605
+    kommentare: 2
+    status: ungeprueft
+  - name: Paşalimanı Bay
+    art: A
+    lat: 40.484
+    lon: 27.607
+    kommentare: 10
+    status: ungeprueft
+  - name: Baba bay
+    art: A
+    lat: 40.657
+    lon: 27.611
+    kommentare: 4
+    status: ungeprueft
+  - name: Balikli
+    art: A
+    lat: 40.46
+    lon: 27.627
+    kommentare: 9
+    status: ungeprueft
+  - name: Saraylar Fisher’s Harbour
+    art: M
+    lat: 40.654
+    lon: 27.66
+    kommentare: 6
+    status: ungeprueft
+  - name: Pasalimani Adasi
+    art: M
+    lat: 40.463
+    lon: 27.66
+    kommentare: 0
+    status: ungeprueft
+  - name: Topagac
+    art: A
+    lat: 40.598
+    lon: 27.664
+    kommentare: 3
+    status: ungeprueft
+  - name: Topağaç
+    art: M
+    lat: 40.604
+    lon: 27.665
+    kommentare: 1
+    status: ungeprueft
+  - name: Abrouz Beach
+    art: A
+    lat: 40.657
+    lon: 27.669
+    kommentare: 6
+    status: ungeprueft
+  - name: Akin Villa
+    art: A
+    lat: 40.607
+    lon: 27.689
+    kommentare: 2
+    status: ungeprueft
+  - name: Asmali Koy
+    art: M
+    lat: 40.616
+    lon: 27.707
+    kommentare: 14
+    status: ungeprueft
+  - name: Motto Beach
+    art: A
+    lat: 40.418
+    lon: 27.765
+    kommentare: 1
+    status: ungeprueft
+  - name: Erdek
+    art: M
+    lat: 40.395
+    lon: 27.789
+    kommentare: 2
+    status: ungeprueft
+  - name: Erdek Balıkesir
+    art: A
+    lat: 40.39
+    lon: 27.794
+    kommentare: 5
+    status: ungeprueft
+  - name: Ormanli
+    art: A
+    lat: 40.513
+    lon: 27.836
+    kommentare: 1
+    status: ungeprueft
+  - name: Tatlisu
+    art: A
+    lat: 40.411
+    lon: 27.932
+    kommentare: 3
+    status: ungeprueft
+  - name: Kum Limani
+    art: A
+    lat: 40.422
+    lon: 27.953
+    kommentare: 2
+    status: ungeprueft
+  - name: Bandirma Central
+    art: A
+    lat: 40.359
+    lon: 27.962
+    kommentare: 1
+    status: ungeprueft
+  - name: Bandirma
+    art: M
+    lat: 40.355
+    lon: 27.968
+    kommentare: 0
+    status: ungeprueft
+  - name: Cayagzi
+    art: M
+    lat: 40.492
+    lon: 27.974
+    kommentare: 1
+    status: ungeprueft
+  - name: Bandırma
+    art: M
+    lat: 40.362
+    lon: 27.975
+    kommentare: 0
+    status: ungeprueft
+  - name: Cakiloy
+    art: A
+    lat: 40.46
+    lon: 28.025
+    kommentare: 2
+    status: ungeprueft
+  - name: Fener Adasi
+    art: A
+    lat: 40.454
+    lon: 28.081
+    kommentare: 1
+    status: ungeprueft
+- band: 3
+  titel: Thrakische Küste
+  branch: buch/revier-marmarameer-thrakische-kueste
+  eintraege: 27
+  orte:
+  - name: Sarkoi West
+    art: A
+    lat: 40.608
+    lon: 27.107
+    kommentare: 3
+    status: ungeprueft
+  - name: Port Şarköy
+    art: M
+    lat: 40.609
+    lon: 27.111
+    kommentare: 12
+    status: ungeprueft
+  - name: Murefte Harbour
+    art: M
+    lat: 40.678
+    lon: 27.265
+    kommentare: 2
+    status: ungeprueft
+  - name: Hoşköy
+    art: A
+    lat: 40.707
+    lon: 27.312
+    kommentare: 1
+    status: ungeprueft
+  - name: Hoskoy
+    art: M
+    lat: 40.71
+    lon: 27.314
+    kommentare: 2
+    status: ungeprueft
+  - name: Kumbag
+    art: M
+    lat: 40.866
+    lon: 27.461
+    kommentare: 0
+    status: ungeprueft
+  - name: Tekirdag Old Port
+    art: M
+    lat: 40.975
+    lon: 27.515
+    kommentare: 1
+    status: ungeprueft
+  - name: Pier and Old Marina
+    art: A
+    lat: 40.974
+    lon: 27.516
+    kommentare: 1
+    status: ungeprueft
+  - name: Tekirdağ Yat Limani
+    art: M
+    lat: 40.976
+    lon: 27.525
+    kommentare: 4
+    status: ungeprueft
+  - name: Kanli Liman
+    art: A
+    lat: 40.968
+    lon: 27.926
+    kommentare: 13
+    status: ungeprueft
+  - name: Marmara Ereglisi
+    art: A
+    lat: 40.972
+    lon: 27.959
+    kommentare: 1
+    status: ungeprueft
+  - name: Marmara Ereglisi
+    art: A
+    lat: 40.982
+    lon: 27.967
+    kommentare: 2
+    status: ungeprueft
+  - name: (ohne Namen)
+    art: A
+    lat: 41.041
+    lon: 28.039
+    kommentare: 0
+    status: ungeprueft
+  - name: Silivri
+    art: A
+    lat: 41.075
+    lon: 28.231
+    kommentare: 2
+    status: ungeprueft
+  - name: Silivri Southern Anchorage
+    art: A
+    lat: 41.07
+    lon: 28.242
+    kommentare: 1
+    status: ungeprueft
+  - name: Silivri Limani
+    art: M
+    lat: 41.073
+    lon: 28.242
+    kommentare: 4
+    status: ungeprueft
+  - name: Güzelce
+    art: A
+    lat: 41.001
+    lon: 28.507
+    kommentare: 1
+    status: ungeprueft
+  - name: Guzelce Marina
+    art: M
+    lat: 40.999
+    lon: 28.509
+    kommentare: 4
+    status: ungeprueft
+  - name: Baba Burnu
+    art: A
+    lat: 40.993
+    lon: 28.549
+    kommentare: 1
+    status: ungeprueft
+  - name: Mimarsinan Balikci Barinagi
+    art: M
+    lat: 41.014
+    lon: 28.564
+    kommentare: 0
+    status: ungeprueft
+  - name: Mimarsinan
+    art: A
+    lat: 41.016
+    lon: 28.568
+    kommentare: 1
+    status: ungeprueft
+  - name: Kiyi Istanbul Marina
+    art: M
+    lat: 41.016
+    lon: 28.58
+    kommentare: 8
+    status: ungeprueft
+  - name: Buyucekmece
+    art: A
+    lat: 41.012
+    lon: 28.592
+    kommentare: 12
+    status: ungeprueft
+  - name: Büyükçekmece Koyu
+    art: A
+    lat: 40.996
+    lon: 28.595
+    kommentare: 2
+    status: ungeprueft
+  - name: Dereağzı
+    art: A
+    lat: 40.963
+    lon: 28.608
+    kommentare: 2
+    status: ungeprueft
+  - name: West Istanbul Marina
+    art: M
+    lat: 40.962
+    lon: 28.661
+    kommentare: 14
+    status: ungeprueft
+  - name: Avcılar Balıkcı Barınağı
+    art: M
+    lat: 40.971
+    lon: 28.716
+    kommentare: 0
+    status: ungeprueft
+- band: 4
+  titel: Istanbul, Bosporus und Prinzeninseln
+  branch: buch/revier-marmarameer-istanbul-bosporus-und-prinzeninseln
+  eintraege: 42
+  orte:
+  - name: Küçükçekmece
+    art: A
+    lat: 40.988
+    lon: 28.772
+    kommentare: 0
+    status: ungeprueft
+  - name: YEŞİLKÖY
+    art: M
+    lat: 40.955
+    lon: 28.823
+    kommentare: 0
+    status: ungeprueft
+  - name: BARUTHANE (ATAKÖY)
+    art: A
+    lat: 40.971
+    lon: 28.862
+    kommentare: 3
+    status: ungeprueft
+  - name: Ataköy MegaYatch
+    art: M
+    lat: 40.97
+    lon: 28.869
+    kommentare: 0
+    status: ungeprueft
+  - name: Atakoy marina
+    art: M
+    lat: 40.971
+    lon: 28.876
+    kommentare: 8
+    status: ungeprueft
+  - name: Yenikapi Sahili
+    art: A
+    lat: 41.0
+    lon: 28.937
+    kommentare: 1
+    status: ungeprueft
+  - name: Ayvansaray
+    art: A
+    lat: 41.041
+    lon: 28.944
+    kommentare: 1
+    status: ungeprueft
+  - name: Camiikebir
+    art: A
+    lat: 41.033
+    lon: 28.958
+    kommentare: 1
+    status: ungeprueft
+  - name: Yenikapı
+    art: A
+    lat: 41.001
+    lon: 28.963
+    kommentare: 4
+    status: ungeprueft
+  - name: Sivri Ada
+    art: A
+    lat: 40.876
+    lon: 28.974
+    kommentare: 1
+    status: ungeprueft
+  - name: Karakoy
+    art: A
+    lat: 41.021
+    lon: 28.979
+    kommentare: 1
+    status: ungeprueft
+  - name: Moda Istanbul/ Kiziltoprak
+    art: A
+    lat: 40.979
+    lon: 29.033
+    kommentare: 9
+    status: ungeprueft
+  - name: Fenerbahçe
+    art: M
+    lat: 40.971
+    lon: 29.035
+    kommentare: 2
+    status: ungeprueft
+  - name: Setur Kalamis Marina
+    art: M
+    lat: 40.976
+    lon: 29.038
+    kommentare: 9
+    status: ungeprueft
+  - name: Kınalıada
+    art: A
+    lat: 40.906
+    lon: 29.044
+    kommentare: 0
+    status: ungeprueft
+  - name: Bebek Koyu
+    art: A
+    lat: 41.075
+    lon: 29.046
+    kommentare: 0
+    status: ungeprueft
+  - name: Göztepe Bay
+    art: A
+    lat: 40.966
+    lon: 29.048
+    kommentare: 1
+    status: ungeprueft
+  - name: Kalpazankaya Plajı
+    art: A
+    lat: 40.878
+    lon: 29.053
+    kommentare: 2
+    status: ungeprueft
+  - name: Mezarlic
+    art: A
+    lat: 40.885
+    lon: 29.056
+    kommentare: 1
+    status: ungeprueft
+  - name: Kınalıada Ferry Port
+    art: A
+    lat: 40.912
+    lon: 29.056
+    kommentare: 2
+    status: ungeprueft
+  - name: Istmarin Tarabya
+    art: M
+    lat: 41.138
+    lon: 29.056
+    kommentare: 0
+    status: ungeprueft
+  - name: İstinye İşpark
+    art: M
+    lat: 41.114
+    lon: 29.057
+    kommentare: 0
+    status: ungeprueft
+  - name: Yelkenli
+    art: M
+    lat: 41.172
+    lon: 29.065
+    kommentare: 0
+    status: ungeprueft
+  - name: Burgazadası
+    art: A
+    lat: 40.878
+    lon: 29.071
+    kommentare: 1
+    status: ungeprueft
+  - name: Kasık Adası South
+    art: A
+    lat: 40.882
+    lon: 29.077
+    kommentare: 4
+    status: ungeprueft
+  - name: Kaşık Adası
+    art: A
+    lat: 40.884
+    lon: 29.078
+    kommentare: 1
+    status: ungeprueft
+  - name: Cliff of Mazur
+    art: A
+    lat: 40.868
+    lon: 29.08
+    kommentare: 0
+    status: ungeprueft
+  - name: Mia
+    art: M
+    lat: 41.108
+    lon: 29.082
+    kommentare: 0
+    status: ungeprueft
+  - name: Özeller Marina
+    art: M
+    lat: 40.954
+    lon: 29.085
+    kommentare: 1
+    status: ungeprueft
+  - name: (ohne Namen)
+    art: A
+    lat: 41.136
+    lon: 29.086
+    kommentare: 1
+    status: ungeprueft
+  - name: Ada Beach Club
+    art: A
+    lat: 40.87
+    lon: 29.086
+    kommentare: 10
+    status: ungeprueft
+  - name: Beykoz
+    art: A
+    lat: 41.126
+    lon: 29.097
+    kommentare: 0
+    status: ungeprueft
+  - name: Heybeliada Harbour
+    art: A
+    lat: 40.88
+    lon: 29.1
+    kommentare: 1
+    status: ungeprueft
+  - name: Küçükyalı B.B
+    art: M
+    lat: 40.943
+    lon: 29.105
+    kommentare: 1
+    status: ungeprueft
+  - name: Dilburnu
+    art: A
+    lat: 40.858
+    lon: 29.11
+    kommentare: 2
+    status: ungeprueft
+  - name: Idealtepe
+    art: A
+    lat: 40.934
+    lon: 29.11
+    kommentare: 2
+    status: ungeprueft
+  - name: Eskibağ
+    art: A
+    lat: 40.848
+    lon: 29.112
+    kommentare: 2
+    status: ungeprueft
+  - name: İdealtepe
+    art: M
+    lat: 40.931
+    lon: 29.114
+    kommentare: 0
+    status: ungeprueft
+  - name: Büyükada Belediye Tesisi
+    art: A
+    lat: 40.854
+    lon: 29.126
+    kommentare: 1
+    status: ungeprueft
+  - name: Dolci Buyukada
+    art: A
+    lat: 40.875
+    lon: 29.134
+    kommentare: 1
+    status: ungeprueft
+  - name: Büyükada marina
+    art: M
+    lat: 40.874
+    lon: 29.137
+    kommentare: 0
+    status: ungeprueft
+  - name: Sedef
+    art: A
+    lat: 40.854
+    lon: 29.145
+    kommentare: 0
+    status: ungeprueft
+- band: 5
+  titel: Östliches Marmarameer
+  branch: buch/revier-marmarameer-oestliches-marmarameer
+  eintraege: 14
+  orte:
+  - name: Armutlu
+    art: A
+    lat: 40.514
+    lon: 28.795
+    kommentare: 1
+    status: ungeprueft
+  - name: Armutlu
+    art: M
+    lat: 40.509
+    lon: 28.827
+    kommentare: 3
+    status: ungeprueft
+  - name: İGDE ALTI PİLAJI
+    art: A
+    lat: 40.509
+    lon: 28.83
+    kommentare: 3
+    status: ungeprueft
+  - name: Armutlu
+    art: A
+    lat: 40.508
+    lon: 28.841
+    kommentare: 1
+    status: ungeprueft
+  - name: Bayir
+    art: A
+    lat: 40.505
+    lon: 28.853
+    kommentare: 3
+    status: ungeprueft
+  - name: Fistikli Koyu
+    art: A
+    lat: 40.476
+    lon: 28.896
+    kommentare: 1
+    status: ungeprueft
+  - name: Esenköy - Taka Beach
+    art: A
+    lat: 40.613
+    lon: 28.949
+    kommentare: 1
+    status: ungeprueft
+  - name: Esenköy
+    art: M
+    lat: 40.619
+    lon: 28.954
+    kommentare: 2
+    status: ungeprueft
+  - name: Kapakli
+    art: M
+    lat: 40.459
+    lon: 28.97
+    kommentare: 1
+    status: ungeprueft
+  - name: Çınarcık Taşliman
+    art: A
+    lat: 40.648
+    lon: 29.13
+    kommentare: 0
+    status: ungeprueft
+  - name: (ohne Namen)
+    art: A
+    lat: 40.82
+    lon: 29.274
+    kommentare: 1
+    status: ungeprueft
+  - name: Setur Yalova Marina
+    art: M
+    lat: 40.661
+    lon: 29.277
+    kommentare: 7
+    status: ungeprueft
+  - name: Viaport marina
+    art: M
+    lat: 40.816
+    lon: 29.319
+    kommentare: 6
+    status: ungeprueft
+  - name: Acar
+    art: M
+    lat: 40.816
+    lon: 29.324
+    kommentare: 0
+    status: ungeprueft
