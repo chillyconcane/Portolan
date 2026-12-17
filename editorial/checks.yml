@@ -574,3 +574,99 @@ checks:
     sec-07-04-piskera: sha256:a3cca3538b48da83
   report: editorial/lektorat-norddalmatien-2026-12-16.md
   notes: 8
+- id: pr-015
+  kind: structure
+  scope:
+  - sec-04-02-zadar
+  date: '2026-12-17'
+  result: passed
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-04-02-zadar: sha256:83642467d0a48495
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-17'
+  result: passed
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-05-01-ueberblick: sha256:bb51d81a7508fa17
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 0
+- id: pr-017
+  kind: structure
+  scope:
+  - sec-07-02-kornat-und-prolaz-proversa
+  date: '2026-12-17'
+  result: passed
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-07-02-kornat-und-prolaz-proversa: sha256:7175e5439769f858
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 0
+- id: pr-018
+  kind: structure
+  scope:
+  - sec-07-04-piskera
+  date: '2026-12-17'
+  result: passed
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-07-04-piskera: sha256:c3f8d8de9720fe1a
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 0
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-06-01-dugi-otok
+  date: '2026-12-17'
+  result: passed_with_notes
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-06-01-dugi-otok: sha256:745eab9f3979fe26
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 1
+- id: pr-020
+  kind: structure
+  scope:
+  - sec-07-03-zut
+  date: '2026-12-17'
+  result: passed_with_notes
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-07-03-zut: sha256:6131266b44d87769
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 1
+- id: pr-021
+  kind: structure
+  scope:
+  - sec-08-03-pirovacki-zaljev
+  date: '2026-12-17'
+  result: passed_with_notes
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-08-03-pirovacki-zaljev: sha256:fa9b30eda2c6be38
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 1
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-09-03-sibenik
+  date: '2026-12-17'
+  result: passed_with_notes
+  time: '18:28'
+  commit: 9e02ae3dec8eab9400f3249544c8628026bfaf7a
+  digests:
+    sec-09-03-sibenik: sha256:6df9977f552628ab
+  report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+  notes: 1

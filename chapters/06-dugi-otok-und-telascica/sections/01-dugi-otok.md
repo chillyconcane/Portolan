@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Korrektur aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang nach Uredba o graničnim prijelazima, NN 79/2013 in der Fassung NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
 
+**Ergänzung 17.12.2026 (Ausführlichkeit, NACHARBEIT #1631, Entwurf):** Abschnitt nach dem Strukturlektorat vom 16.12.2026 mit belegbaren Angaben ergänzt. Quellen: Betreiber Baotić Yachting (Marina Veli Rat, Webseite und Infobroschüre 2023: 200 Plätze, ganzjährig, Tiefen laut FAQ); yachtdigest, yachtingincroatia, angelina.hr (Ansteuerung, Schwell bei NW, Strom/Wasser); PredictWind (Božava, Kaiabschnitte, Plätze); NGA Pub. 113, Nov. 2025 (12868, 12876). Websuche und Browser 17.12.2026. Tiefenangaben Veli Rat widersprüchlich, offen. Keine Freigabe.
+
 ## Manuskript
 
 ![](bild:img-04-06-telascica-abschnittsuebersicht)
@@ -45,13 +47,21 @@ Rt Veli Rat (44°09'N, 14°49'E), die Nordwestspitze, trägt auf einem auffälli
 
 ### Marina Veli Rat
 
-Die Marina Veli Rat im Zaliv Pantera an der Nordwestküste liegt sehr geschützt. Die Einfahrt in den Zaliv Pantera bezeichnet ein Feuer auf Rt Tanki (Fl.R 3 s, Stand 2025).
+Die Marina Veli Rat liegt im innersten Teil des Zaliv Pantera, in der Uvala Čuna an der Nordwestküste. Die Einfahrt in den Zaliv Pantera bezeichnet ein Feuer auf Rt Tanki (Fl.R 3 s, Stand 2025). Innerhalb der Bucht ziehen sich Untiefen von der Küste her; man passiert die grüne Leuchttonne an ihrer Südseite und hält sich an das betonnte Fahrwasser.
+
+Die Marina gehört zu Baotić Yachting und ist ganzjährig geöffnet. Der Betreiber nennt 200 Plätze, ältere Verzeichnisse 110 Plätze für Yachten bis 20 m (Stand 2026). Sie gilt bei fast allen Winden als sicher; bei starkem NW kann etwas Schwell hereinlaufen. Zu den Tiefen weichen die Angaben stark voneinander ab: Der Betreiber nennt im Fahrwasser der Bucht 12 bis 13 m und an der Marina 10 bis 12 m, Revierverzeichnisse geben an den Stegen 2 bis 4 m an. Wer mehr als 2 m Tiefgang hat, fragt vor dem Anlaufen nach einem passenden Platz, Tel. +385 23 378 072.
+
+- An den Plätzen gibt es Wasser und Strom, nach älteren Angaben nur morgens und abends für einige Stunden und über eine Chipkarte.
+- An Land: Rezeption, Duschen und Toiletten, ein kleiner Lebensmittelladen.
+- Im Nordteil der Bucht liegen Bojenfelder vor dem Kiesstrand und vor dem Ort Veli Rat. In der Bucht ankert man nach Betreiberangabe auf mindestens 9 m.
 
 Standort- und Kontaktpunkt der Marina: 44°08'36,2"N, 14°50'53,1"E. Die Position ist nicht als Einfahrtswegpunkt ausgewiesen.
 
 ### Božava
 
-Božava an der Nordostküste hat drei Liegemöglichkeiten. In der Einfahrt stehen 7 bis 8 m; geschützt ist man außer bei Süd. Das Feuer auf Rt Sveta Nedjelja zeigt Fl.G 3 s (Stand 2025).
+Božava liegt an der Nordostküste in einer Bucht, die gegen alle Winde außer Süd gut geschützt ist; der innere Teil hält auch Süd teilweise ab. In der Einfahrt stehen 7 bis 8 m. Das Feuer auf Rt Sveta Nedjelja zeigt Fl.G 3 s (Stand 2025).
+
+Der nautische Teil des Hafens besteht aus zwei Kaiabschnitten, einem von 160 m und einem von 38 m Länge; der übrige Hafen dient dem Linienverkehr und den Booten des Ortes. Yachten machen an der Südseite des Wellenbrechers fest. Dort finden 10 bis 15 Yachten Platz, mit Stromanschluss (Stand 2026). Der Kai ist klein; in der Saison lohnt es sich, den Platz vorher zu reservieren. Wer leer ausgeht, ankert nicht in den gesperrten Buchten nebenan (siehe unten).
 
 ### Brbinj und Uvala Lučina
 
