@@ -6,6 +6,7 @@ ai:
   accesses:
     openhands:
       enabled: true
+      model: openhands/deepseek-v4.1-flash
     anthropic:
       enabled: true
     google:
