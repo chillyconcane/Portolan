@@ -15,7 +15,7 @@ Dieses Repository ist ein GhostWriter-Repository: ein einzelnes Buch, eine **Bib
 9. **Grenzen:** Nie Secret-Werte lesen oder ausgeben, kein ganzes Buch im Chat, Figuren in sexuellen oder sexualisierten Szenen immer eindeutig erwachsen (#307), Freigaben nur mit ausdrücklicher Bestätigung (`START.md`).
 10. **Antwortstil „Kurz und klar“ (#698, #921):** Steht in `assistant.yml` `answer_style: kurz-und-klar`, den Skill `ghostwriter-kurz-und-klar` vor der ersten Antwort lesen und jede Chat-Antwort vor dem Senden daran messen (Ergebnis zuerst, höchstens fünf Punkte, eine Frage); „Kurz und klar an/aus“ im Chat geht vor.
 
-11. **Sitzungen erreichen (#1393):** Kürzester Weg, und der Nachbar ist erreichbar. Eine schlafende Sitzung wird über die OpenHands-API geweckt (`POST /api/v1/app-conversations/{uuid}/send-message` mit `run: true`, bei `409` vorher `POST /api/v1/sandboxes/{id}/resume`, vollständige UUID). Die Queue ist ein Protokoll, kein Wecker. In einem langen Gespräch den Zustand prüfen (API, Repository, Lauf) statt die Anleitung aus dem Gedächtnis nachzubeten.
+11. **Sitzungen erreichen (#1393):** Kürzester Weg, und der Nachbar ist erreichbar. Eine schlafende Sitzung wird über die OpenHands-API geweckt (`POST /api/v1/app-conversations/{uuid}/send-message` mit `run: true`, bei `409` vorher `POST /api/v1/sandboxes/{id}/resume`, vollständige UUID). Die Queue ist ein Protokoll, kein Wecker. In einem langen Gespräch den Zustand prüfen (API, Repository, Lauf) statt die Anleitung aus dem Gedächtnis nachzubeten. Der Chat ist nicht der Speicher: Ablaufgründe, Übergabe und Rollenregister stehen in [`docs/SITZUNGSSTART.md`](docs/SITZUNGSSTART.md), „Ablaufdatum des Gesprächsankers“ (#1410).
 
 
 **Auswahlfragen im Gespräch:** Bei passenden Entscheidungen wenige verständliche Optionen und eine eigene Antwort anbieten; dazwischen frei sprechen. Keine Durchklickstrecke. Unterstützte Frageelemente bzw. vorhandene Karten nutzen, sonst Text. Details: `docs/QUALITAETSSICHERUNG.md`, „Gezielte Auswahlfragen im Gespräch“. Freigaben und Speicheraufträge bleiben eigene Schritte; eine anstehende Freigabe wird aber als eigene Auswahl angeboten („Abschnitt 3.2 freigeben“, „Noch ändern“, „Später“) statt als „sag …“-Satz zum Abtippen. Der Klick ist die ausdrückliche Bestätigung (`START.md`, „Freigaben“, „Freigabe im Chat“).
@@ -45,11 +45,3 @@ Prüfen, Bauen, Hochladen, Mergen und Veröffentlichen bleiben getrennt. Ein Upl
 ---
 
 <p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>
-
-<!-- ghostwriter-plugins: Anfang (erzeugt mit python scripts/plugins.py wrappers, nicht von Hand ändern) -->
-## Eingeschaltete Plugins
-
-Vor einer Aufgabe, die zu einem dieser Plugins passt, dessen Hülle vollständig lesen. Plugins lockern keine Kernregeln: Freigaben nur mit ausdrücklicher Bestätigung, Prüfung und Qualitätssicherung wie im Kern, kein ganzes Buch im Chat, Budget und Kosten bleiben beim Kern. Im Zweifel gilt `START.md`.
-
-- **Erinnerung** 0.2.0: `.claude/skills/plugin-erinnerung/SKILL.md`; Befehle: Anekdote erfassen (AN), Anekdoten (AN), Material einbringen (ME)
-<!-- ghostwriter-plugins: Ende -->
