@@ -170,13 +170,16 @@ befunde:
   richtung: Nach dem Abschließen der Abschnitte Probedruck erzeugen.
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
-- id: b-017
-  abschnitt: book
-  art: aufbau
-  schweregrad: gering
-  befund: Im Quellenverzeichnis stehen Einträge aus dem Positionsabgleich ohne Urheber oder mit Arbeitstiteln (z. B. „dmarin-borik
-    – Positionsabgleich“).
-  richtung: 'Titel und Urheber dieser Einträge in sources/sources.yml lesbar fassen oder sie zu einem Betreibereintrag zusammenlegen.
-    Stand 08.12.2026 (Vervollständigung): Titel und Urheber der Positionsquellen lesbar gefasst.'
+- id: b-018
+  abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  art: fakt
+  schweregrad: mittel
+  befund: 'Zwei Sätze im Lesetext ohne Beleg: Ankerbuchten bei Caska und Zubovići (in NGA Pub. 132 Abschn. 11.20 nicht
+    genannt; beide Orte stehen im Ortsplan unter 1.5, ihre Identität ist dort offen) und die Aussage, der Stadthafen liege
+    „recht offen“ (in keiner Quelle der Belegzuordnung).'
+  richtung: 'Inhaltsprüfung 18.12.2026: alle übrigen Sätze am Original bestätigt; die beiden unbelegten Sätze aus dem Lesetext
+    entfernt, Belege je Satz in research/beleguebertragung-2026-12-08.yml ergänzt. Für eine spätere Ergänzung fehlen Belege:
+    Nordwestteil des Paški zaljev (Caska, Zubovići) und Exposition des Stadthafens von Pag; im Nachlauf bei Hafenbehörde
+    Pag, Betreiber oder amtlicher Quelle belegen, dann wieder aufnehmen. Kein Abschnittsabschluss.'
   status: erledigt
-  quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
+  quelle: editorial/inhaltliche-pruefung-paski-zaljev-2026-12-18.md

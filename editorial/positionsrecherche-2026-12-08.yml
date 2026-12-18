@@ -13,8 +13,13 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Unterschiedliche Betreiberpositionen: 44°3′14″ N, 15°18′1″ E; 44°3′10″ N, 15°18′4″ E'
-  richtung: Punktzweck/Bezugsstelle klären; nicht mitteln oder als Einfahrt ausgeben.
-  status: offen
+  richtung: 'Punktzweck/Bezugsstelle klären; nicht mitteln oder als Einfahrt ausgeben. Stand 18.12.2026 (Nachprüfung): Die
+    Betreiberseite nennt als Marinakoordinate 44,053891 N, 15,300288 E (44°03,23′N, 15°18,02′E); der Registerwert 44°03,2′N,
+    15°18,0′E ist deren Rundung. Die zweite Angabe (44°03,10′N, 15°18,04′E) liegt rund 140 m SSO davon im Bereich der landseitigen
+    Servicepunkte derselben Betreiberkarte (Ladestationen bei 44,052821 N, 15,301374 E; Erste Hilfe bei 44,052579 N, 15,301398
+    E). Sie bezeichnet keinen Liegeplatz und keine Einfahrt. Damit sind beide Bezugsstellen getrennt; der Registerwert bleibt
+    der Marinastandort, kein Ansteuerungspunkt.'
+  status: erledigt
   quelle: src-positionen-dmarin-dalmacija-20261208
 - id: b-003
   abschnitt: sec-09-03-sibenik

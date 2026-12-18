@@ -339,9 +339,9 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Paški zaljev (44°28''N, 15°01''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+    note: 'Übernommen aus chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md: Paški zaljev (44°28''N, 15°01''E). Übersichtspunkt
+      des benannten Objekts, kein Einfahrts-/Ankerwegpunkt. Am 18.12.2026 am Original bestätigt: NGA Pub. 132, 16. Aufl.
+      2020, berichtigt bis 06.04.2024, Abschn. 11.20, gedruckte S. 184.'
 - id: pl-pag-stadt
   name: Pag-Stadt
   kind: Ort
@@ -946,8 +946,10 @@ places:
     accuracy: 0.2
     accuracy_unit: sm
     source: estimate
-    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 44°3′14″N,
-      15°18′1″E und 44°3′10″N, 15°18′4″E; gerundet auf 44°03,2''N, 15°18,0''E. Marinastandort, kein Ansteuerungspunkt.'
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberseite D-Marin (Abruf 18.12.2026)
+      nennt als Marinakoordinate 44,053891 N, 15,300288 E, gerundet auf 44°03,2''N, 15°18,0''E. Die zweite Angabe der Seite
+      (44°03,10''N, 15°18,04''E) liegt rund 140 m SSO davon bei den landseitigen Servicepunkten (Ladestationen, Erste Hilfe)
+      und bezeichnet weder Liegeplatz noch Einfahrt. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-luka-gazenica
   name: Luka Gaženica
   kind: Hafen
