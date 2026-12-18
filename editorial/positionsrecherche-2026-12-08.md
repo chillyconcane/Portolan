@@ -34,3 +34,12 @@ Alle fünf betroffenen Manuskriptabschnitte waren bereits revision mit erlaubtem
 ## Vorwort
 
 Nach eigener ausdrücklicher Chatfreigabe ein Vorwort mit dem bestätigten Hinweis zu Punktzweck, Genauigkeit und Navigationsgrenzen angelegt. Schreiben erlaubt, kein neuer Abschluss. Die pauschale Warnung ersetzt weder belegte Ortszuordnung noch einen konkreten Punktzweck.
+
+## Fortschreibung 18.12.2026: Befund b-002 (Marina Dalmacija)
+
+Gelesen wurde die Betreiberseite `https://www.d-marin.com/en/marinas/dalmacija/` am 18.12.2026. Sie führt eine Marinakoordinate und eine Karte mit zahlreichen Punkten.
+
+- **Marinakoordinate:** 44,053891 N, 15,300288 E, also 44°03,23′N, 15°18,02′E. Der Registerwert 44°03,2′N, 15°18,0′E ist die Rundung dieser Angabe, kein Mittelwert der beiden früher gelesenen Werte.
+- **Zweite Angabe (44°03,10′N, 15°18,04′E):** liegt rund 140 m SSO der Marinakoordinate, im Bereich der landseitigen Servicepunkte derselben Karte. Die nächstgelegenen Punkte sind die Ladestationen (44,052821 N, 15,301374 E, etwa 5 m nördlich und 20 m westlich der Angabe) und die Erste-Hilfe-Stelle (44,052579 N, 15,301398 E). Welcher der beiden Punkte die gerundete Angabe erzeugt hat, lässt sich aus dem Abruf vom 18.12.2026 nicht mehr sicher entscheiden.
+- **Ergebnis:** Beide Bezugsstellen sind getrennt. Die zweite Angabe bezeichnet weder Liegeplatz noch Einfahrt. Der Registerwert bleibt der Marinastandort und kein Ansteuerungspunkt; er wurde nicht geändert. Befund b-002 in `positionsrecherche-2026-12-08.yml` ist damit erledigt.
+- **Grenzen:** Der Abruf bestätigt nur die Zuordnung der Punkte auf der Betreiberseite, keine Betriebs-, Tiefgang- oder Aktualitätszusage. Borik (b-001) und Mandalina (b-003) wurden nicht erneut geprüft.
