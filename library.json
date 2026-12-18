@@ -12294,6 +12294,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-17T20:14:45+01:00",
       "last_commit": "Merge pull request #2558 from chillyconcane/claude/project-thread-ai7qk7",
       "editions": [],
