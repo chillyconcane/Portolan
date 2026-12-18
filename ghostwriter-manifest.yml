@@ -13,7 +13,7 @@ name: GhostWriter
 
 # Programmversion. Wird beim Merge eines Versionsschritts nach main erhöht.
 # Ein Buch wird nie auf eine ältere Version zurückgesetzt.
-version: 1.9.18
+version: 1.9.20
 
 upstream:
   repo: ploeffler/GhostWriter
@@ -51,21 +51,23 @@ managed:
   - scripts/
   - integrations/             # offizielle Chat-Anbindungen; Installation im Client bleibt ausdrücklich
   - templates/
+  - daten/                    # erzeugte Messdaten, z. B. Rechenzeit je Auftrag (#1417, #1406)
   - assets/
   - .github/workflows/
 
 # Workflows, die nur im Hauptrepository laufen (#1380): Das Update liefert sie in Buch- und Bibliotheksrepos
-# nicht aus und entfernt vorhandene Kopien. Erkennungsregel: Die Datei trägt die Bedingung
+# nicht aus und entfernt vorhandene Kopien. Erkennungsregel: Jeder Job des Workflows trägt die Bedingung
 # `github.repository == 'ploeffler/GhostWriter'`; check_docs.py prüft, dass Liste und Dateien zusammenpassen.
+# Eine Bedingung an einem einzelnen Step macht den Workflow nicht upstream-only (#1495, cleanup.yml).
 # Eigene Workflows einer Bibliothek (own-*.yml) stehen hier nie.
 upstream_only:
-  - .github/workflows/cleanup.yml
   - .github/workflows/merge-watch.yml
   - .github/workflows/model-watch.yml
   - .github/workflows/pages.yml
   - .github/workflows/queue-watch.yml
   - .github/workflows/release-prepare.yml
   - .github/workflows/release.yml
+  - .github/workflows/session-watch.yml
 
 # Gehören dem Buch; werden beim Update nie geändert (außer durch Migrationen
 # in scripts/migrate_project.py und die Übersichtsdatei)
@@ -98,6 +100,7 @@ book:
   - quellen/                # eingebrachtes Material: Originale, Aufbereitung, Markierungen (#574)
   - sources/                # Quellenverzeichnis und Belege des Buchs (#789); Programm und Update fassen sie nie an
   - assistant.yml           # Assistenten-Profil (#136): Repo, Git-Benutzer, Autor, Stimme
+  - profil/                  # persönliche Designvorgabe je Login (#1448): nur design und updated, nie Geheimnisse
   # Der persönliche Skill .claude/skills/<skill>/ (aus assistant.yml) steht absichtlich nicht
   # hier: Er gibt es nur im Buch, ein Update fasst ihn deshalb nie an; .claude/skills/ als
   # Ganzes hier aufzunehmen würde den allgemeinen Skill bei jedem Update zurücksetzen.
