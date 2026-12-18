@@ -12,6 +12,10 @@ Three dedicated pages provide the visual workflows:
 
 **For text-led books, not photo books or picture-led collections:** One scene corresponds to one section, with at most one media item. With the [detailed outline](MEDIA-LAYOUT.en.md#detailed-outline) switched on, the limit is one media item per subsection (#707). See [media within a section](MEDIA-LAYOUT.en.md) for planned positions, wrapping and size controls.
 
+## Getting started with OpenHands
+
+OpenHands is an agentic path that works directly in the repository. The short route in five steps: connect the repository, send the start prompt from `START.md`, start the first session, open the book and begin. OpenHands handles chat, files, GitHub, tests and previews without a local installation. GhostWriter charges nothing extra; your OpenHands plan applies. Details, roles and limits: [Chat apps → Getting started with OpenHands](CHAT-APPS.en.md#getting-started-with-openhands-1373).
+
 ## 1. Create a repository
 
 1. Open the [GhostWriter repository](https://github.com/ploeffler/GhostWriter) and select **Use this template → Create a new repository**.
@@ -205,6 +209,10 @@ When you open the web app (`https://ploeffler.github.io/GhostWriter/app/`) in a 
 6. **Done:** opens the bookshelf.
 
 Every step can be skipped; “End setup” goes to the previous start page. Only what you click is saved (language, checked token, chosen library). Restart: **Settings › Connections › Einrichtung erneut starten** or **Geführte Einrichtung starten** on the start page. Not yet validated on a real device.
+
+### Local models with thinking mode
+
+Models with a thinking mode, such as `qwen3`, answer through the OpenAI-compatible interface with thinking switched on; on a CPU one paragraph then takes about 40 s instead of 3 s. That interface cannot switch thinking off. Create a separate model with `think: false` in the server - in Open WebUI under **Workspace › Models** - and pick exactly that model in the app; LM Studio and Ollama have their own switches. The settings repeat the hint at the model field (#1391).
 
 ## Switching plugins on and off
 
