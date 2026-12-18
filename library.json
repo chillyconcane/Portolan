@@ -11648,7 +11648,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3569,
+        "words": 3753,
         "sections": {
           "total": 8,
           "open": 0,
@@ -11715,20 +11715,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-17",
+            "words": 3753,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-17T01:39:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.18 (3b0130f)",
+      "updated_at": "2026-12-18T11:58:46+01:00",
+      "last_commit": "Merge pull request #2557 from chillyconcane/claude/project-thread-4m1h7f-roccella",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
