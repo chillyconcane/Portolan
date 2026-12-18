@@ -12,6 +12,10 @@ Die drei grafischen Übersichten haben eigene Seiten:
 
 **Für textorientierte Bücher, nicht für Bildbände oder Fotobücher:** Eine Szene entspricht einem Abschnitt; pro Abschnitt höchstens ein Medium. Mit eingeschalteter [Feingliederung](MEDIENPLATZIERUNG.md#feingliederung) gilt ein Medium je Unterabschnitt (#707). Die geplanten Positionen, Textumfluss und Größenwahl erklärt [Medien im Abschnitt](MEDIENPLATZIERUNG.md).
 
+## Einstieg mit OpenHands
+
+OpenHands ist ein agentischer Zugang, der direkt im Repository arbeitet. Der Kurzweg in fünf Schritten: Repository verbinden, Startprompt aus `START.md` schicken, erste Sitzung starten, Buch öffnen, loslegen. OpenHands übernimmt Chat, Dateien, GitHub, Tests und Vorschauen ohne lokale Installation. GhostWriter berechnet nichts zusätzlich; es gilt der Tarif deines OpenHands-Zugangs. Details, Rollen und Grenzen: [Chat-Apps → Einstieg mit OpenHands](CHAT-APPS.md#einstieg-mit-openhands-1373).
+
 ## 1. Repository anlegen
 
 1. Öffne das [GhostWriter-Repository](https://github.com/ploeffler/GhostWriter) und wähle **Use this template → Create a new repository**.
@@ -224,6 +228,8 @@ In **Bibliothek-Einstellungen › KI-Zugänge der Bibliothek** stehen fünf Zug�
 ## OpenAI-kompatible Schnittstelle (Open WebUI)
 
 Der frühere „lokale Server“ heißt jetzt **OpenAI-kompatible Schnittstelle (z. B. Open WebUI)**. Die Basis-URL wird **ohne** `/v1` eingetragen; die App hängt `/v1/models` und `/v1/chat/completions` selbst an. Vorgabe ist `http://127.0.0.1:3000` (Open WebUI); wer LM Studio nutzt, trägt `http://127.0.0.1:1234` selbst ein. Ein Token ist optional und bleibt im Browser (`LOCAL_API_KEY`). **Modelle holen** füllt die Auswahl, Freitext bleibt möglich. **Verbindung testen** schickt nur „Antworte mit OK.“ und nennt Antwortzeit und Modellkennung, keinen Buchinhalt. Der Server muss die Herkunft dieser App per CORS erlauben; die Adresse steht unter **Für Fachleute › Herkunft dieser App**. In `providers.yml` steht der eigene Eintrag `local_openwebui` mit `base_url` und `model` (#1303).
+
+**Denkmodus abschalten (#1391):** Modelle mit Denkmodus, etwa `qwen3`, antworten über diese Schnittstelle mit eingeschaltetem Denken; auf der CPU dauert ein Absatz dann rund 40 s statt 3 s. Über die OpenAI-Schnittstelle lässt sich das Denken nicht abschalten. Lege im Server ein eigenes Modell mit `think: false` an – in Open WebUI unter **Arbeitsbereich › Modelle** – und wähle genau dieses Modell hier; LM Studio und Ollama haben dafür eigene Einstellungen. Die Einstellungen wiederholen den Hinweis am Modellfeld.
 
 ## OpenHands-Aufträge aus der Web-App
 
