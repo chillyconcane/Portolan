@@ -13,7 +13,9 @@ places:
     accuracy_unit: sm
     source: text
     note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°58''E;
-      Quellenabgleich 05.12.2026'
+      Quellenabgleich 05.12.2026. NGA Pub. 113, November 2025, Nr. 13346 setzt das Leuchtfeuer auf 43°29,6''N,
+      15°58,1''E, rund 0,4 sm südlich; nicht gemittelt, Kap- und Feuerpunkt bleiben getrennt (Inhaltsprüfung
+      19.12.2026).'
 - id: pl-rt-movar
   name: Rt Movar
   kind: Kap

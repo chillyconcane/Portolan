@@ -182,3 +182,141 @@ quellenlisten_bis_2026_12_08:
   liste: '- NGA, Pub. 132 (2011), 10.12, 10.13 und 10.15.
 
     - Recherche 27.11.2026 (Lauf run-001): TZ Komiža, Total Croatia News, croatiatraveller, kimkim, loudavymkrokem.'
+
+# Satzweiser Beleg der Inhaltsprüfung vom 19.12.2026 (Abschnitt 1.1). Die
+# Abschnittsmarker oben bleiben als Herkunftsnachweis der Initialisierung stehen.
+satzbelege:
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar.
+  original: |
+    10.34: „Rt Ploca (43°30'N., 15°58'E.), located 3 miles NW of Otocic Arkandel …“; „Rt Movar (43°30'N., 15°57'E.),
+    located 1 mile NW of Rt Ploca“.
+  absatzanfang: Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar.
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  - src-nga-pub113-2025-11, Nr. 13346
+  satz: |
+    Das steile Kap aus weißlichem Fels trägt ein Leuchtfeuer (Fl.G. 5 s, Feuerhöhe 9 m, Nenntragweite 5 sm; Stand 2025)
+    und die auffällige Ruine einer Kapelle; Felsen säumen den Fuß.
+  original: |
+    10.34: „marked by a light, is a steep headland which consists of whitish rock. It is surmounted by the conspicuous
+    ruins of a chapel and fringed by rocks.“ Pub. 113 Nr. 13346: Rt Ploca, 43° 29.6´ N 15° 58.1´ E, Fl.G. period 5s,
+    Höhe 30 ft/9 m, Nenntragweite 5 M, grüner Turm mit Galerie auf Sockel (Bauwerk 26 ft), Sichtbarkeit 288°–198°.
+  absatzanfang: Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar.
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Ein heller Hügel 0,8 sm NNW hebt sich gut gegen die dunklen Berge im Hinterland ab.
+  original: |
+    10.34: „A hill, standing 0.8 mile NNW of the headland, is prominent from seaward because its light color shows up
+    easily against the darker mountains inland.“
+  absatzanfang: Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar.
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    0,5 sm OSO liegt Otočić Melevrin, an dem die See häufig bricht.
+  original: |
+    10.34: „Otocic Melevrin, over which the sea often breaks, lies 0.5 mile ESE of the headland.“
+  absatzanfang: Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar.
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  - src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163
+  satz: |
+    Um das Kap läuft starker Strom: Der Küstenstrom setzt mit etwa 0,5 kn nach NW, der Ebbstrom verstärkt ihn auf bis
+    zu 1 kn.
+  original: |
+    10.34: „The currents in the vicinity of Rt Ploca are strong …“; 10.1: „Between Rt Podkapec and Rt Movar, the coastal
+    current flows toward the NW … with a mean velocity of 0.5 knot. … the ebb is stronger than the flood. When the ebb
+    flows in the same direction as the coastal current, the resultant velocity may reach 1 knot along the open coast …“
+  absatzanfang: Um das Kap läuft starker Strom
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  - src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163
+  satz: |
+    Auflandiger Wind erzeugt dort beträchtliche Wirbel; bei Scirocco und Libeccio steht vor Rt Movar hohe See mit
+    kräftigem Ebbstrom.
+  original: |
+    10.34: „… onshore winds are reported to cause considerable eddies around it.“; 10.1: „The scirocco and the libeccio
+    cause high seas and strong ebb tidal currents near Rt Movar and on the W sides of the islands.“
+  absatzanfang: Um das Kap läuft starker Strom
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Otočić Arkanđel (43°28'N, 16°02'E), 72 m hoch, steil und mit Buschwerk bewachsen, liegt 3 sm SO von Rt Ploča dicht
+    vor der Festlandsküste an der Nordseite der Westeinfahrt in den Drvenički kanal.
+  original: |
+    10.34: „Otocic Arkandel (43°28'N., 16°02'E.), 72m high, lies close offshore on the N side of the W entrance to
+    Drvenicki Kanal. It is steeply sloped and scrub covered.“
+  absatzanfang: Otočić Arkanđel (43°28'N, 16°02'E), 72 m hoch
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Die auffällige Ruine an seiner Nordostseite macht ihn leicht kenntlich.
+  original: |
+    10.34: „This islet can easily be recognized by the conspicuous ruins standing on its NE side.“
+  absatzanfang: Otočić Arkanđel (43°28'N, 16°02'E), 72 m hoch
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Die Festlandsküste ist hier steil und felsig, mit vielen kleinen Buchten.
+  original: |
+    10.34: „The mainland coast in this vicinity is steep and rocky with numerous small bights and coves.“
+  absatzanfang: Otočić Arkanđel (43°28'N, 16°02'E), 72 m hoch
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  - src-nga-pub113-2025-11, Nr. 13344
+  satz: |
+    Otočić Muljica liegt 0,4 sm westlich des Westendes von Arkanđel und trägt an seinem Südostende ein Leuchtfeuer
+    (Fl.W. 3 s, Feuerhöhe 15 m, Nenntragweite 5 sm; Stand 2025).
+  original: |
+    10.34: „Otocic Muljica, partly overgrown with shrubs, lies 0.4 mile W of the W end of Otocic Arkandel. A light is
+    shown from a structure, 5m high, standing on the SE end of this islet.“ Pub. 113 Nr. 13344: Otocic Muljica,
+    43° 28.4´ N 16° 00.7´ E, Fl.W. period 3s, Höhe 49 ft/15 m, Nenntragweite 5 M, weißer Turm mit Säule und Galerie
+    (Bauwerk 16 ft ≈ 5 m).
+  absatzanfang: Otočić Muljica liegt 0,4 sm westlich
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Etwa 0,5 sm NW davon liegt der kahle, gelbliche Felsen Hridi Muljica; die See bricht gelegentlich darüber.
+  original: |
+    10.34: „Hridi Muljica, an above-water rock, lies about 0.5 mile NW of Otocic Muljica. This bare rock is yellowish in
+    color; the sea occasionally breaks over it.“
+  absatzanfang: Otočić Muljica liegt 0,4 sm westlich
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Die Uvala Stari Trogir öffnet sich 0,8 sm NO von Muljica.
+  original: |
+    10.34: „… Uvala Stari Trogir, an inlet, which lies 0.8 mile NE of Otocic Muljica.“
+  absatzanfang: Die Uvala Stari Trogir öffnet sich
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Im Nordostteil ankern Großfahrzeuge auf 20 bis 31 m, Sand.
+  original: |
+    10.34: „Anchorage can be obtained by large vessels, in depths of 20 to 31m, sand, in the NE part of Uvala Stari
+    Trogir …“
+  absatzanfang: Die Uvala Stari Trogir öffnet sich
+- abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174
+  satz: |
+    Von Westen kommend nördlich an Hridi Muljica vorbeilaufen.
+  original: |
+    10.34: „Vessels entering this inlet from the W are advised to pass N of Hridi Muljice.“
+  absatzanfang: Die Uvala Stari Trogir öffnet sich
