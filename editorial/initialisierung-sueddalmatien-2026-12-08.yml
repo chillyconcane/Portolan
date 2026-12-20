@@ -16,9 +16,16 @@ befunde:
   schweregrad: wesentlich
   befund: 'Fahrverbote nur nach Pub. 132 (2024) bzw. Pub. 131 (2025): 500 m Rt Ražnjić (1.1), 300 m Lastovo-Südwestküste
     (5.2), 500 m Rt Gruj (6.1), 300 m Palagruža (5.5). In NN 52/2025 und NN 40/2026 keine Sonderregel gefunden (Nachrecherche
-    #556). Lučka kapetanija Dubrovnik oder HHI-Peljar/Oglas za pomorce. Bandübergreifend wie Mitteldalmatien b-011.'
+    #556). Lučka kapetanija Dubrovnik oder HHI-Peljar/Oglas za pomorce. Bandübergreifend wie Mitteldalmatien b-011.
+    Ergebnis 20.12.2026: Alle vier Angaben im Original bestätigt (Pub. 132, Abschn. 10.5, 10.8, 10.10; Pub. 131, Abschn.
+    18.3). Die amtlichen kroatischen Grundlagen enthalten keine Sperre: Pravilnik o sigurnosti pomorske plovidbe NN
+    52/2025 Art. 49, 55 und 72, Oglas za pomorce 11/2026 (Neufassung des Kapitels Posebni uvjeti sigurnosti pomorske
+    plovidbe) und die Parkordnung des Naturparks Lastovsko otočje NN 154/2009. Rt Ražnjić steht dort nur als Grenzpunkt
+    des Pelješki kanal. 1.1 nennt die geprüften Grundlagen; 5.2, 6.1 und 5.5 bleiben unverändert. Offen bleibt die
+    amtliche Bestätigung durch Hafenbehörde oder HHI für den Einzelfall und der Abgleich mit der 17. Auflage 2026 von
+    Pub. 132.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-04-03-stonski-kanal-und-ston
   art: fakt
@@ -122,4 +129,38 @@ befunde:
   befund: scripts/sections.py slug_of() ersetzt nur ä/ö/ü/ß; diakritische Zeichen wie č fallen weg (sec-01-04-kor-ula-…).
     Issue im Hauptrepo ploeffler/GhostWriter anlegen (aus dieser Sitzung nicht möglich).
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-016
+  abschnitt: sec-02-02-peljeski-kanal
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pelješki kanal (2.2) und Koločepski kanal (7.6) folgen im Verbotstatbestand der Pub. 132 (2024): Verbot für
+    Fahrzeuge über 500 BRT, Gefahrgut und nicht gasfrei bescheinigte Fahrzeuge, Ausnahme unter 5.000 BRT mit Lotse vom
+    1.10. bis 31.3. Die geltende Verordnung NN 52/2025, Art. 55, fasst es anders: Verbot für Frachtschiffe ab 500 BRZ,
+    alle Tanker und alle Gefahrgutschiffe; die Ausnahme gilt für Schiffe mit Zielhafen im Gebiet und verlangt Küstenlotsen
+    und Zustimmung der VTS, ohne Zeitfenster und ohne 5.000-BRZ-Grenze (Stand nach Oglas za pomorce 11/2026).'
+  richtung: Beide Abschnitte am Wortlaut der Verordnung neu fassen und die Seehandbuch-Angabe nur als abweichende ältere
+    Fassung nennen.
+  status: offen
+- id: b-017
+  abschnitt: sec-03-03-neretva
+  art: fakt
+  schweregrad: gering
+  befund: 'Neretva (3.3, bisher b-006): Die Meldepflicht ist amtlich belegt. NN 52/2025, Art. 68, verlangt die Meldung
+    bei der Hafenbehörde Ploče über UKW im VTS-Sektor vor der Tonne Gumanac und beim Auslaufen 1,5 sm vor der Mündung;
+    zulässig sind Fahrzeuge bis 4,5 m Tiefgang und 80 m Länge, Höchstgeschwindigkeit 5 kn an Schiffen, Anlagen und
+    Orten, sonst 7 kn; Rogotin-Brücke 16 m, unter dem Bogen 14 m, an den Pfeilern 11 m über Hochwasser. Damit ist die
+    bisherige Kennzeichnung „nur über Portale belegt“ überholt.'
+  richtung: 3.3 mit dem amtlichen Wortlaut nachziehen und den Befund b-006 schließen.
+  status: offen
+- id: b-018
+  abschnitt: book
+  art: buchweit
+  schweregrad: mittel
+  befund: '1.1 verweist für die allgemeinen kroatischen Mindestabstände zur Küste und für Fahrverbote auf den Grundlagenband
+    „Das Revier im Überblick“. Dessen Branch führt derzeit keinen Abschnitt dazu: Kapitel 2 bis 6 behandeln Wind, Strom,
+    Navigation, Gefahren und Schutzgebiete sowie Formalitäten, aber weder Mindestabstände noch Fahrverbote; die frühere
+    Stelle 7.7 gibt es nicht mehr. Der Verweis geht damit zurzeit ins Leere und betrifft alle Adria-Bände.'
+  richtung: 'Im Grundlagenband einen Abschnitt zu Mindestabständen und Fahrverboten anlegen, Grundlage NN 52/2025 Art. 49
+    und 72, oder die Verweise der Regionalbände an die neue Gliederung anpassen; im zentralen Register auf main vormerken.'
   status: offen

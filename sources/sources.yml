@@ -454,3 +454,66 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-hr-pravilnik-sigurnost-plovidbe-2025
+  type: legislation
+  title: Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  author:
+  - literal: Republika Hrvatska, Ministarstvo mora, prometa i infrastrukture
+  issued:
+    date-parts:
+    - - 2025
+      - 3
+      - 21
+  URL: https://narodne-novine.nn.hr/eli/sluzbeni/2025/52/pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 20
+  note: 'Narodne novine 52/2025 vom 21.03.2025, elektronisch gelesen am 20.12.2026 (Amtsblatt
+    des Tages, 152 S.). Geprüft: Art. 49 Mindestabstände zur Küste (50, 150 und 300 m nach Länge),
+    Art. 55 Pelješki und Koločepski kanal (Rt Ražnjić nur als Grenzpunkt), Art. 68 Neretva,
+    Art. 72 National- und Naturparks. Änderung NN 40/2026 hier nicht im Wortlaut gelesen; der
+    aktuelle Stand wurde über die Berichtigungsliste des HHI (src-hhi-ozp-2026-11) geprüft.'
+  gw:
+    kind: web
+- id: src-hhi-ozp-2026-11
+  type: report
+  title: Oglas za pomorce br. 11/2026, Berichtigungen zum Peljar (Jadransko more – hrvatska obala, 2025)
+  author:
+  - literal: Hrvatski hidrografski institut (HHI), Split
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.hhi.hr/proizvodi-i-usluge/sluzbene-navigacijske-i-ostale-publikacije/detalj/pubid/5657
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 20
+  note: 'Amtliche Berichtigungsliste zum kroatischen Küstenhandbuch, am 20.12.2026 als PDF gelesen
+    (OZP 11/2026, 13 S.). Enthält die vollständige Neufassung des Kapitels „Posebni uvjeti
+    sigurnosti pomorske plovidbe“ (Glava II der Verordnung NN 52/2025). An den vier Stellen des
+    Bandes (Rt Ražnjić, Lastovo-Südwestküste, Rt Gruj, Palagruža) steht dort keine Sperre.'
+  gw:
+    kind: web
+- id: src-hr-pp-lastovo-pravilnik-2009
+  type: legislation
+  title: Pravilnik o unutarnjem redu u Parku prirode „Lastovsko otočje“
+  author:
+  - literal: Javna ustanova Park prirode Lastovsko otočje
+  issued:
+    date-parts:
+    - - 2009
+      - 12
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2009_12_154_3811.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 20
+  note: 'Narodne novine 154/2009, am 20.12.2026 gelesen. Art. 57–59 regeln Festmachen und Ankern
+    (nur an gekennzeichneten Plätzen) und die Eintrittspflicht; ein Fahrverbot entlang der
+    Küste enthält die Parkordnung nicht.'
+  gw:
+    kind: web

@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiete P-6 bis P-8 PDF-S. 184–185, Sperrgebiete Malo more und Stonski kanal PDF-S. 187. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-5.md`.
 
+**Rechtsgrundlagen-Prüfung 20.12.2026 (Befund b-002):** Die vier Fahrverbote des Bandes gegen die amtlichen kroatischen Grundlagen geprüft: Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025, Art. 49 (Mindestabstände zur Küste), Art. 55 (Pelješki und Koločepski kanal) und Art. 72 (National- und Naturparks), dazu Oglas za pomorce 11/2026 des HHI, das das Kapitel „Posebni uvjeti sigurnosti pomorske plovidbe“ vollständig neu fasst, und die Parkordnung des Naturparks Lastovsko otočje (NN 154/2009). An keiner der vier Stellen steht eine Sperre. Die Angaben des Seehandbuchs sind im Original bestätigt: Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024, Abschn. 10.5 (Rt Gruj, S. 164), 10.8 (Lastovo-Südwestküste, S. 165) und 10.10 (Rt Ražnjić, S. 165); Pub. 131, 19. Aufl. 2025, Abschn. 18.3 (Palagruža, S. 437). Bericht `editorial/fahrverbote-adria-b6-2026-12-20.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Gebrauch und Redaktionsstand
@@ -37,7 +39,7 @@ Dieser Band behandelt Süddalmatien: die Inseln Korčula, Lastovo mit Sušac und
 
 Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Die Betreiberangaben der ACI-Marinas Korčula und Slano sind im Dezember 2026 beim Betreiber nachgelesen. Übrige Platzzahlen, Bootslängen, Kanäle, Telefonnummern und Gebühren stammen aus Revierportalen vom November 2026 und sind vor dem Anlaufen beim Betreiber zu bestätigen. Abweichende Prüfstände einzelner Revierangaben sind beim jeweiligen Ort ausgewiesen.
 
-Fahrverbote, die nur im Seehandbuch verzeichnet sind und für die hier keine geltende kroatische Rechtsgrundlage belegt ist, sind beim jeweiligen Ort als solche gekennzeichnet. Die allgemeinen kroatischen Mindestabstände zur Küste stehen im Grundlagenband.
+Fahrverbote, die nur im Seehandbuch verzeichnet sind und für die hier keine geltende kroatische Rechtsgrundlage belegt ist, sind beim jeweiligen Ort als solche gekennzeichnet. Verglichen wurden dafür die kroatische Verordnung über die Sicherheit der Seeschifffahrt (NN 52/2025) und die Berichtigungen des amtlichen kroatischen Küstenhandbuchs (Oglas za pomorce 11/2026). Die allgemeinen kroatischen Mindestabstände zur Küste stehen im Grundlagenband.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
 
@@ -51,7 +53,7 @@ Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt im Gebiet dieses
 
 Korčula (42°57'N, 17°00'E) liegt an der Nordseite des Lastovski kanal. Eine bewaldete Bergkette zieht über die ganze Länge der Insel. Höchster Punkt ist das Brdo Klupa, 568 m, 9 sm westlich von Rt Ražnjić; das Brdo Kom, 510 m, steht 6,5 sm weiter westlich und ist an seinem Doppelgipfel zu erkennen.
 
-- **Rt Ražnjić**, die Südostspitze, ist eine kahle Landzunge mit einem Steinhaufen und Kreuz und trägt ein Leuchtfeuer auf einem weißen viereckigen Turm. Das Seehandbuch verzeichnet innerhalb von 500 m um das Kap ein Fahrverbot (Berichtigungsstand 2024); eine geltende kroatische Rechtsgrundlage ist hier nicht belegt.
+- **Rt Ražnjić**, die Südostspitze, ist eine kahle Landzunge mit einem Steinhaufen und Kreuz und trägt ein Leuchtfeuer auf einem weißen viereckigen Turm. Das Seehandbuch verzeichnet innerhalb von 500 m um das Kap ein Fahrverbot (Berichtigungsstand 2024). Die kroatische Verordnung führt das Kap nur als Grenzpunkt des Pelješki kanal (Abschnitt 2.2); eine Sperre enthält sie nicht.
 - **Rt Velo Dance**, die Südwestspitze, ist von Felsen gesäumt und trägt ein Leuchtfeuer.
 - **Otočić Proizd** (42°59'N, 16°37'E) liegt 3,5 sm NNW von Rt Velo Dance dicht vor der Küste und bildet die Nordwestspitze von Korčula. Das buschbewachsene Inselchen ist von Untiefen und Felsen umgeben; an seiner Westspitze steht ein Leuchtfeuer auf einem 8 m hohen Turm.
 
