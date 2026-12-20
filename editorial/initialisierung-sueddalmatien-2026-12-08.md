@@ -72,3 +72,7 @@ Peter hat Revierkenntnis zu Neum geliefert: einziger Seehafen und Einreisehafen 
 - Grenzkontrollgesetz 2025 (Službeni glasnik BiH 7/2025), Art. 23–24: Genehmigung der Hafenbehörde für ausländische Sportboote; Grenzkontrolle in einem Hafen mit See- oder Flussgrenzübergang.
 
 Bewertung: Ein ständiger Seegrenzübergang ist nicht belegt, ein zeitweiser Übergang für 2023 statistisch schon. Der heutige Abfertigungsweg für Yachten bleibt offen; b-005 bleibt offen, Abschnitt 4.2 bleibt auf Überarbeitung. Nicht abrufbar aus der Arbeitsumgebung: pogled.ba, podaci.net, boatview.io; der Browser auf Peters Gerät war in diesem Lauf nicht verfügbar.
+
+## Nachtrag 20.12.2026: Fahrverbote ohne belegte Rechtsgrundlage (b-002)
+
+b-002 ist geprüft und erledigt: Die vier Fahrverbote (Rt Ražnjić, Lastovo-Südwestküste, Rt Gruj, Palagruža) stehen im Original der Pub. 132 (2020, berichtigt 2024) und der Pub. 131 (2025). Die amtlichen kroatischen Grundlagen enthalten keine Sperre an diesen Stellen; Rt Ražnjić erscheint in der Verordnung NN 52/2025 nur als Grenzpunkt des Pelješki kanal. Lesetext nur in 1.1 nachgezogen, 5.2, 6.1 und 5.5 unverändert. Bericht: `editorial/fahrverbote-adria-b6-2026-12-20.md`. Neu aufgenommen: b-016 (Pelješki und Koločepski kanal gegenüber der Verordnung), b-017 (amtliche Meldepflicht auf der Neretva), b-018 (fehlender Grundlagenabschnitt zu Mindestabständen und Fahrverboten, bandübergreifend).
