@@ -31,21 +31,30 @@ befunde:
   abschnitt: sec-01-02-einfahrt
   art: fakt
   schweregrad: wesentlich
-  befund: 'Mala vrata: Längenbeschränkung 20 m nach HHI-Berichtigung 24-3/25 (Pravilnik o sigurnosti pomorske plovidbe, Glava
-    II) bestätigt. Die Sperre für alle Fahrzeuge 1.4.–1.10. steht nur in Pub. 132 („it is reported“); im HHI-Berichtigungsverzeichnis
-    bis OZP 3/2026 nicht enthalten. Im Text als nicht belegt gekennzeichnet. Bandübergreifend wie Süddalmatien b-002 und Mitteldalmatien
-    b-011 (Eintrag für research/nachpruefungen.yml auf main ergänzen).'
+  befund: 'Mala vrata: Längenbeschränkung 20 m nach HHI-Berichtigung 24-3/25 und 26-4/25 sowie im
+    Volltext der Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025, Art. 56, bestätigt. Die Sperre
+    für alle Fahrzeuge 1.4.–1.10. steht auch in Pub. 132, 17. Aufl. 2026, Abschn. 9.26, weiter nur als
+    Meldung („it is reported“); die Verordnung und das HHI-OZP 11/2026 führen sie nicht. Am 21.12.2026
+    im Text auf Art. 56 und die 17. Auflage 2026 umgestellt; als nicht belegt gekennzeichnet. Erledigt.
+    Bandübergreifend wie Süddalmatien b-002 und Mitteldalmatien b-011 (Eintrag research/nachpruefungen.yml
+    auf main bleibt).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-01-01-ansteuerung-von-dubrovnik
   art: fakt
   schweregrad: wesentlich
-  befund: 'Lokrum: Landgang ab 9.15 Uhr, Festmacheverbot und die Gebühr von 4 €/m vor der Altstadt (1.4) nur nach Revierportalen;
-    bei Lučka kapetanija Dubrovnik bzw. Lokrum-Verwaltung bestätigen. Rohrleitungsarbeiten im Lokrumski prolaz sind eine vorübergehende
-    Bekanntmachung (22(T)-1/25); vor Veröffentlichung auf Fortbestand prüfen.'
+  befund: 'Lokrum: Landgangszeit und Festmacheverbot am 21.12.2026 geklärt. Die Verhaltensregeln des
+    Reservats erlauben den Aufenthalt nur zwischen Ankunft des ersten und Abfahrt des letzten Bootes
+    und schließen die Insel außerhalb der Saison; der Sommerfahrplan ab 25.08.2025 fährt um 9.00 Uhr
+    ab, der Winterfahrplan ab 09.11.2026 um 10.00 Uhr. Die frühere Angabe „ab 9.15 Uhr“ war die Ankunft
+    des ersten Sommerbootes. Ein pauschales Festmacheverbot an der ganzen Insel ist amtlich nicht belegt;
+    der Text nennt jetzt die Verbote nach Pravilnik NN 52/2025, Art. 53 (Ankern über Kabeln und Rohrleitungen,
+    Festmachen an Einleitungen, Schädigung der Ufervegetation). Die Rohrleitungsarbeiten im Lokrumski
+    prolaz (18(T)-1/25, 22(T)-1/25) sind im OZP 11/2026 nicht mehr enthalten; der Text sagt das und
+    verlangt eine Prüfung vor Ort. Erledigt; die Gebühr vor der Altstadt ist als b-021 abgetrennt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-02-03-zupski-zaljev
   art: fakt
@@ -181,4 +190,16 @@ befunde:
   befund: 'Sperren nur aus Pub. 132 (bandübergreifend, Register research/nachpruefungen.yml auf main): Mala vrata 1.4.–1.10.
     (1.2), Ankerverbot östlich Volujica–Rotac (7.2), Tivatski zaliv (4.2). Eintrag ergänzen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-021
+  abschnitt: sec-01-04-stara-luka
+  art: fakt
+  schweregrad: gering
+  befund: 'Ankern vor der Altstadt: Die Gebühr von 4 € je Meter Bootslänge stammt weiterhin nur aus Revierportalen
+    (November 2026). Am 21.12.2026 bei der Lučka uprava Dubrovnik (portdubrovnik.hr, Tarife und Pravilnik o redu u luci)
+    und bei der Lučka uprava Dubrovačko-neretvanske županije (ludnz.hr, Pristojba za vez und Brodska ležarina) gesucht;
+    kein veröffentlichter Satz von 4 €/m für Yachten. Der Lesetext behält die Angabe mit dem Hinweis „bei der Hafenbehörde
+    zu bestätigen“. Abgetrennt von b-005 (Lokrum erledigt).'
+  richtung: Satz bei der zuständigen Hafenbehörde oder dem Konzessionär erfragen und mit Datum belegen; bis dahin als
+    unbestätigte Revierangabe kennzeichnen.
   status: offen
