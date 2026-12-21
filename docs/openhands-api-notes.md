@@ -108,7 +108,7 @@ Eine Sandbox trägt mehrere Sitzungen. Der Sitzungsdatensatz führt `sandbox_id`
 
 Die Sandbox ist der teure Teil, die Sitzung darauf billig. Die Bibliotheks- und Kettenwiederverwendung oben gilt nur für App-Sitzungen. Sind alle Aufträge eines Workers beendet, die Übergabe gesichert und kein Anschlussauftrag offen, entfernt CODEBOSS (nicht der Worker selbst) dessen Sandbox mit `DELETE /api/v1/sandboxes/{id}`, statt sie nur zu pausieren. Eine pausierte Worker-Sandbox ist nur ein Notfall. Schläft ein Worker ein, startet CODEBOSS ihn neu oder verwirft ihn; kein anderer Worker wartet darauf. Die Zahl laufender Sitzungen im Blick behalten.
 
-**In der App:** Der Anker je `repo#branch` steht unter `gw.ki.openhands.anchor[repo]` mit `{conversation_id, sandbox_id, at}`. Der Chat hängt sich an diese Sitzung (`conversation_id`) und startet **keine** neue. Deshalb wird `sandbox_workspace: "same"` bei uns nicht verwendet. Es gibt kein automatisches Anlegen.
+**In der App:** Der Anker je `repo#branch` steht unter `gw.ki.openhands.anchor[repo]` mit `{conversation_id, sandbox_id, at}`. Der Chat hängt sich an diese Sitzung (`conversation_id`) und startet **keine** neue. Seit #1509 (Wahl F2 A) nutzen Buchsitzungen wie die Figurengespräche `sandbox_workspace: "same"`; damit gilt die Regel „ein Schreiber je Ordner“ (oben). Eine seit 14 Tagen unbenutzte Sandbox baut die App beim nächsten Start nach Rückfrage neu auf (F2 C). Es gibt kein automatisches Anlegen.
 
 **Koordinationsregel (kein App-Verhalten):** Das Löschen der Worker-Sandboxes macht CODEBOSS von Hand nach der oben genannten Bedingung; es gibt dafür weder eine Löschautomatik noch Heartbeat oder Watchdog.
 
@@ -128,7 +128,19 @@ Die Plattform pausiert eine Sandbox, wenn `idle_time` den Wert `runtime_idle_tim
 
 - **Was als Aktivität zählt:** Arbeit am Agent-Server (Dateioperationen, Agentenschritte, Heartbeat). Ein reiner Zustandsabruf (`GET /api/v1/sandboxes`, `GET /server_info`) setzt den Zähler **nicht** zurück.
 - **Vorwärmen (in der App umgesetzt):** `apps/web/vorwaermen-web.js` prüft bei Rückkehr in den Tab und bei der ersten Eingabe nach fünf Minuten Pause den Zustand. `PAUSED` → `POST /api/v1/sandboxes/{id}/resume` im Hintergrund; `MISSING` → nur Hinweis „Neu initialisieren“, nichts anlegen. Höchstens ein Lauf je Minute, nur mit Schlüssel, Bibliothekszustimmung und offenem Buch.
-- **Offen: Heartbeat.** Ein harmloser Befehl (`true`) über den Agent-Server (`POST /api/bash/execute_bash_command` mit dem Sitzungsschlüssel der Sandbox) würde als Aktivität zählen, ohne LLM-Lauf und ohne neuen Sandbox-Start. Endpunkt und Bezug des Sitzungsschlüssels sind hier **nicht belegt**; sie müssen an einem echten Konto geprüft werden, bevor die App sie verwendet.
+- **Befehl am Agent-Server (belegt, Handprobe 20.12.2026):** `POST {conversation_url}/bash/execute_bash_command` mit Kopfzeile `X-Session-API-Key: <session_api_key>` und Rumpf `{"command": "...", "timeout": 60}`. `conversation_url` endet bereits auf `/api` – ein zusätzliches `/api/bash/...` oder der App-Host selbst liefert `404`. Beide Werte stehen in `GET /api/v1/app-conversations?ids=<Kennung>`; sie sind nur gesetzt, solange die Laufzeit steht. Antwort ist ein `BashOutput` mit `stdout`, `stderr`, `exit_code`. Ein solcher Befehl zählt als Aktivität, ohne LLM-Lauf und ohne neuen Sandbox-Start – damit ist der Heartbeat aus #1545 technisch möglich, aber noch nicht eingebaut.
+
+## Arbeitsordner und Buch-Branch (#1581, Handprobe 20.12.2026)
+
+`selected_branch` wirkt **nur beim ersten Anlegen** eines Arbeitsordners. Eine zweite Sitzung mit `sandbox_workspace: "same"` erbt den vorhandenen Ordner samt Branch; ein abweichendes `selected_branch` wird stillschweigend ignoriert. Gemessen in einer frischen Sandbox mit `ploeffler/gw-test`:
+
+| Sitzung | Vorgabe | Ordner danach |
+|---|---|---|
+| erste Sitzung | `selected_branch: buch/krimi` | `buch/krimi` @ `18cbac8` |
+| zweite Sitzung, `same` | `selected_branch: buch/der-balkon-gegenueber` | weiterhin `buch/krimi` @ `18cbac8` |
+| Bibliotheks-Anker ohne Branch | – | Arbeitsbranch `openhands-workspace-…` (vom Standardbranch) |
+
+Folge für den Buch-Anker: der Ordner trägt den Branch, mit dem er zuerst angelegt wurde, nicht den des offenen Buchs. Deshalb steht im Kontextpaket die Anweisung `git fetch origin && git checkout <Branch>`; nach dem ersten Senden steht der Ordner damit nachweislich auf `buch/krimi` @ `18cbac8`. In derselben Sandbox gibt es genau einen Ordner (`/workspace/project/<repo>`), kein zweiter Checkout entsteht.
 
 ## Zwei Fallen
 
