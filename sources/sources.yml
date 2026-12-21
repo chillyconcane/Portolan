@@ -283,7 +283,131 @@ references:
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 im
-    Quellenabgleich Q6 (#2308) genutzt: Kotor, Minenwarnung gestrichen und Lotsenkanäle (Abschn. 9.22, PDF-S. 163) für 5.4; Bar, Lotsenübernahme (Abschn. 9.13, PDF-S. 160) für 7.2.'
+    Quellenabgleich Q6 (#2308) genutzt: Kotor, Minenwarnung gestrichen und Lotsenkanäle (Abschn. 9.22, PDF-S. 163) für 5.4; Bar, Lotsenübernahme (Abschn. 9.13, PDF-S. 160) für 7.2. Am 21.12.2026 für 1.1 (Lokrum, Kabel und Rohrleitung; Abschn. 9.24 und 9.26) und 1.2 (Mala vrata, Sommersperre weiter nur als Meldung; Abschn. 9.26) gelesen.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-hhi-pravilnik-plovidba-2025
+  type: legislation
+  title: Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  author:
+  - literal: Ministarstvo mora, prometa i infrastrukture
+  issued:
+    date-parts:
+    - - 2025
+      - 3
+      - 21
+  container-title: Narodne novine
+  volume: '52'
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_52_685.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'NN 52/2025 vom 21.03.2025, am 21.12.2026 im Volltext gelesen. Art. 49 (Mindestabstände zur Küste), Art. 53 (Sidrenje i privez uz obalu: Verbote für Ankern über Kabeln und Rohrleitungen, Festmachen an Einleitungen und an der Ufervegetation) und Art. 56 (Plovidba područjem Malih Vrata: Verbot nur für Fahrzeuge über 20 m).'
+  gw:
+    kind: norm
+    version_date: '2025-03-21'
+    license: Amtlicher Rechtstext; kein Urheberrechtsschutz
+    attribution: Narodne novine, NN 52/2025
+- id: src-hhi-ozp-2025-01
+  type: report
+  title: Oglas za pomorce, br. 1/2025
+  author:
+  - literal: Hrvatski hidrografski institut
+  issued:
+    date-parts:
+    - - 2025
+      - 1
+  publisher: Hrvatski hidrografski institut
+  publisher-place: Split
+  URL: https://www.hhi.hr/e-servisi/oglas-za-pomorce/detalj/ozpid/5527
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'Amtliche Berichtigungen und Warnungen, Ausgabe Siječanj 2025 (PDF ozp202501.pdf, veröffentlicht 03.02.2025),
+    am 21.12.2026 geladen und gelesen. Berichtigungen 18(T)-1/25 und 22(T)-1/25: Rohrleitungsarbeiten im N-Teil
+    des Lokrumski prolaz bei 42°38,37''N, 018°07,25''E, zunächst bis auf Weiteres; im OZP 11/2026 nicht mehr geführt.'
+  gw:
+    kind: book
+    license: Nur bibliografischer Verweis; kein Text im Repository.
+- id: src-hhi-ozp-2025-04
+  type: report
+  title: Oglas za pomorce, br. 4/2025
+  author:
+  - literal: Hrvatski hidrografski institut
+  issued:
+    date-parts:
+    - - 2025
+      - 4
+  publisher: Hrvatski hidrografski institut
+  publisher-place: Split
+  URL: https://www.hhi.hr/e-servisi/oglas-za-pomorce/detalj/ozpid/5632
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'Amtliche Berichtigungen und Warnungen, Ausgabe Travanj 2025 (PDF ozp202504.pdf, veröffentlicht 05.05.2025),
+    am 21.12.2026 geladen und gelesen. Berichtigung 26-4/25 zu den Karten INT 3414, 100-28, 50-20 und PLAN 83:
+    für Mala vrata nur die Längenbegrenzung 20 m, keine Sommersperre.'
+  gw:
+    kind: book
+    license: Nur bibliografischer Verweis; kein Text im Repository.
+- id: src-hhi-ozp-2026-11
+  type: report
+  title: Oglas za pomorce, br. 11/2026
+  author:
+  - literal: Hrvatski hidrografski institut
+  issued:
+    date-parts:
+    - - 2026
+      - 11
+  publisher: Hrvatski hidrografski institut
+  publisher-place: Split
+  URL: https://www.hhi.hr/e-servisi/oglas-za-pomorce/detalj/ozpid/6455
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'Amtliche Berichtigungen und Warnungen, Ausgabe Studeni 2026 (PDF ozp202611.pdf, veröffentlicht 02.12.2026),
+    am 21.12.2026 vollständig geladen und gelesen. Keine laufende Meldung zu Lokrumski prolaz; Mala vrata nur mit
+    der Längenbegrenzung 20 m. Grundlage für den Stand Dezember 2026 in 1.1 und 1.2.'
+  gw:
+    kind: book
+    license: Nur bibliografischer Verweis; kein Text im Repository.
+- id: src-web-lokrum-pravila
+  type: webpage
+  title: 'Pravila ponašanja / Code of Conduct, Rezervat Lokrum'
+  author:
+  - literal: Javna ustanova Rezervat Lokrum
+  URL: https://www.lokrum.hr/storage/useful-links/Lokrum-Pravila%20ponasanja.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'Offizielle Verhaltensregeln des Reservats, am 21.12.2026 gelesen: Aufenthalt auf der Insel nur zwischen Ankunft des ersten und Abfahrt des letzten offiziellen Bootes; außerhalb der Saison und ohne gültige Eintrittskarte kein Zutritt.'
+  gw:
+    kind: web
+- id: src-web-lokrum-plovidbeni-red
+  type: webpage
+  title: Plovidbeni red / Boat Schedule, Rezervat Lokrum
+  author:
+  - literal: Javna ustanova Rezervat Lokrum
+  URL: https://www.lokrum.hr/storage/useful-links/11-2026%20Lokrum%20-%20Plovidbeni%20red_1.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 21
+  note: 'Offizieller Bootsfahrplan, am 21.12.2026 gelesen: Winterfahrplan ab 09.11.2026 mit erster Abfahrt 10.00 Uhr
+    und letzter Rückfahrt 16.00 Uhr; Sommerfahrplan ab 25.08.2025 mit erster Abfahrt 9.00 Uhr und letzter Rückfahrt
+    19.00 Uhr (https://www.lokrum.hr/storage/useful-links/Lokrum-raspored%20plovidbe.pdf). Betreiberseite am
+    21.12.2026: Insel bis 03.02.2027 geschlossen.'
+  gw:
+    kind: web

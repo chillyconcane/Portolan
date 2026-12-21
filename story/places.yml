@@ -22,8 +22,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: Manuskripttext 42°38'N, 18°07'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
-      08.12.2026
+    note: Manuskripttext 42°38'N, 18°07'E nach NGA Pub. 132 (2020, Stand 2024) und 17. Aufl. 2026, Übersichtspunkt, kein Navigationswegpunkt;
+      21.12.2026
 - id: pl-rt-petka
   name: Rt Petka
   kind: Kap

@@ -71,3 +71,8 @@ Alle 29 abgeschlossenen Abschnitte für den Auftrag wieder geöffnet und Schreib
 Auf Peters Hinweis zwei Verzeichnisse geprüft: harbourmaps.com zeigt Karten nur mit Benutzerkonto (nicht angelegt, nicht genutzt). boatzip.com führt für Montenegro nur die Lazure Marina, deren Kontaktdaten der Betreiberseite widersprechen, und für Dubrovnik nur die ACI Marina; als Quelle nicht übernommen. Stattdessen Betreiberseiten gelesen: Marina Frapa Dubrovnik (b-001 erledigt, 1.3 nachgeführt) und Lazure Marina (Teil von b-009 erledigt, 3.3 nachgeführt, Ort im Register ergänzt). Die Seite marina-bar.me ist eine geparkte Domain; Marina Bar nach dem Verzeichnis mySea als Verzeichnisangabe in 7.2 ergänzt. Marina Budva nach dem Verzeichnis mySea als Verzeichnisangabe in 6.4 ergänzt; Bestätigung beim Betreiber offen. Keine Freigabe. Keine Codeänderungen.
 
 Die mySea-Angaben zu Marina Budva und Marina Bar stehen nach Autorenentscheidung von Peter (08.12.2026) als Verzeichnisangaben im Text, obwohl die Nutzungsbedingungen von mySea eine Veröffentlichung nur mit schriftlicher Erlaubnis zulassen (#1083, fq-007). Befund b-009 bleibt bis zur Betreiberbestätigung offen.
+
+## Nachprüfung 21.12.2026 (Lokrum und Mala vrata)
+
+Siehe `editorial/lokrum-mala-vrata-2026-12-21.md`. b-005 (Lokrum) und b-004 (Mala vrata) sind erledigt; die Gebühr vor der Altstadt ist als b-021 abgetrennt und bleibt offen. 1.1 und 1.2 im Text nachgeführt, die Redaktionsstand-Zeile um die 17. Auflage 2026 und das OZP 11/2026 ergänzt. Kein Abschnittsabschluss, keine Freigabe.
+
