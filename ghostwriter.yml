@@ -121,7 +121,7 @@ structure:
       title: Villasimius und Carbonara
       path: chapters/04-villasimius-und-capo-carbonara/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
