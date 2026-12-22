@@ -140,7 +140,7 @@ structure:
       title: Riposto und Giardini Naxos
       path: chapters/05-riposto-und-giardini-naxos/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
