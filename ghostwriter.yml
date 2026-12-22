@@ -179,7 +179,7 @@ structure:
       title: Wetter und Lotsen im Raum Tunis
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/05-tunis-wetterentwicklung-und-kanalbetrieb.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
