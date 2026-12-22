@@ -25,6 +25,8 @@ Selten Nebel, Seenebel im Frühjahr und Frühsommer, Dunst im Sommer, klare Näc
 
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1.
 
+**Strukturlektorat 22.12.2026:** Geltungsbereich klargestellt (Angaben nach Pub. 132 Abschn. 4.1 gelten für Zypern), Verweis auf den Dunst vor Mersin in 2.1. Keine neuen Fakten. Befunde: Projektordner `lektorat/lykien-zypern-band1/strukturlektorat-2026-12-22.md`. Keine Freigabe.
+
 ## Manuskript
 
-Nebel ist selten. Seenebel tritt ab April auf, mit dem Höhepunkt im Juni; bei Larnaka liegt im Juni und Juli an zwei bis drei Tagen im Monat für etwa zwei Stunden um Sonnenaufgang dichter Küstennebel. Weiter westlich ist die Sicht öfter eingeschränkt, aber weniger stark. Im Sommer liegt über dem Meer häufig Dunst, meist am Morgen, manchmal den ganzen Tag; die Nächte sind klar. Die Nordküste bleibt von nennenswertem Nebel weitgehend frei.
+Um Zypern ist Nebel selten. Seenebel tritt ab April auf, mit dem Höhepunkt im Juni; bei Larnaka liegt im Juni und Juli an zwei bis drei Tagen im Monat für etwa zwei Stunden um Sonnenaufgang dichter Küstennebel. Weiter westlich ist die Sicht öfter eingeschränkt, aber weniger stark. Im Sommer liegt über dem Meer häufig Dunst, meist am Morgen, manchmal den ganzen Tag; die Nächte sind klar. Die Nordküste bleibt von nennenswertem Nebel weitgehend frei. Für die türkische Südküste ist nur der sommerliche Morgendunst vor Mersin belegt (Abschnitt 2.1).
