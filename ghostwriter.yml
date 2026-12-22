@@ -137,7 +137,7 @@ structure:
       title: 'Algier: Lotsen, Reeden und Cap Matifou'
       path: chapters/04-algier/sections/02-wasserstand-reeden-und-verkehr.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
