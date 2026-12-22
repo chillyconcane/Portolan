@@ -109,7 +109,7 @@ structure:
       title: Hafen und vorgelagerte Gewässer
       path: chapters/02-alcudia/sections/02-hafen-und-vorgelagerte-gewaesser.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
