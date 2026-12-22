@@ -220,7 +220,7 @@ structure:
       path: chapters/07-beylikduzu-und-west-istanbul-marina/sections/03-west-istanbul-marina.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
