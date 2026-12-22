@@ -2898,3 +2898,31 @@ checks:
   report: research/kapitel-2-faktenabgleich-2026-12-11.md
   note: Editionsgenauer NGA-Abgleich von 2.1 am Original (14.12.2026); alle Aussagen bestätigt, frühere Fundstellen berichtigt, keine Manuskriptänderung.
   notes: 1
+- id: pr-203
+  kind: structure
+  scope:
+  - sec-05-01-gefahren-und-aktuelle-warnungen
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-22'
+  result: passed
+  time: '22:56'
+  commit: 8edce1a71ccd687b3fa16194b081feda50247e3d
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:61de3b6661187e3f
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:db272b540201a8d0
+  report: editorial/strukturlektorat-kapitel-2-5-2026-12-22.md
+  note: 'Fassung nach #2308; S-01 behoben (Sperr- und Schießgebiete eigener Unterabschnitt), Ausführlichkeit ausreichend.'
+  notes: 0
+- id: pr-204
+  kind: structure
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-22'
+  result: failed
+  time: '22:56'
+  commit: 8edce1a71ccd687b3fa16194b081feda50247e3d
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:3978ff89e8fea9aa
+  report: editorial/strukturlektorat-kapitel-2-5-2026-12-22.md
+  note: S-02 behoben (libera pratica verschoben); S-03 Teilung offen, zusammen mit INITIAL-Einklarieren (#1304).
+  notes: 2
