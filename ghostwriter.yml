@@ -146,7 +146,7 @@ structure:
       title: Filicudi und Alicudi
       path: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
