@@ -11893,10 +11893,10 @@
       },
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 0,
+        "claude": 1,
         "other": 1
       },
       "updated_at": "2026-12-22T13:32:53Z",
