@@ -142,7 +142,7 @@ structure:
       title: Les Moines und die Küste nach Nordwesten
       path: chapters/04-von-bonifacio-bis-roccapina/sections/02-les-moines-und-die-kueste-nach-nordwesten.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
