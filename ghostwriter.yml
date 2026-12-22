@@ -143,7 +143,7 @@ structure:
       title: Es Port und Genehmigungen
       path: chapters/05-cabrera/sections/02-es-port-und-genehmigungen.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
