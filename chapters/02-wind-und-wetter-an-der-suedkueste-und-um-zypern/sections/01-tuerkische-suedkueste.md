@@ -29,19 +29,21 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.1, 5.4, 5.5, 5.13, 5.22,
 
 **Streckauftrag 22.12.2026 (W1-D-E):** Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Sektor 5 gezielt nach Wind, Böen, Gelidonya, Anamur, Kekova, Kaş, Fethiye, Kemer durchsucht; ebenso die Ausgaben 2011 und 2020 und Pub. 140 (Turkey). Keine Angaben zu Fallböen oder zum Wind an der lykischen Küste über Abschn. 5.1, 5.21 und 5.31 hinaus. Ergänzt: Kap Gelidonya als windiges Kap nach Kadir Kır, Hürriyet (Kolumne „Gelidonya Feneri“, abgerufen 22.12.2026, hurriyet.com.tr/yazarlar/kadir-kir). Weiter offen: Fallböen am Kap Anamur, Wind zwischen Fethiye und Kemer (braucht Revierführer oder MGM-Stationsdaten). Keine Freigabe.
 
+**Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
+
 ## Manuskript
 
 Im äußersten Nordosten des Mittelmeers ist der Wind unstet. Von November bis Februar überwiegt Nordwind, von März bis September Südwind. Meist weht es schwach bis mäßig, Flauten sind häufig; im Winter kann aus Nordost Sturm kommen. Berge und Täler lenken den Wind stark ab, sodass er sich schon zwischen benachbarten Orten deutlich unterscheidet.
 
 ### Marmaris bis Finike
 
-Der Meltem der Ägäis reicht an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf. Für den Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, ist das Wetter das ganze Jahr über gut, mit gelegentlich kräftigem Wind im Winter.
+Der Meltem der Ägäis reicht an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf. Am Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, ist das Wetter das ganze Jahr über gut; nur im Winter weht es gelegentlich kräftig.
 
 ### Golf von Antalya
 
-Kap Gelidonya (Taşlık Burnu), das mit seinem Leuchtfeuer auf 227 m Höhe den Golf im Westen begrenzt, ist nach türkischen Segelberichten ein Kap, an dem fast immer kräftiger Wind steht. Wer es auf dem Weg von Finike nach Kemer rundet, refft besser vorher als mittendrin.
+Am Kap Gelidonya (Taşlık Burnu), das den Golf im Westen begrenzt und ein Leuchtfeuer auf 227 m Höhe trägt, steht nach türkischen Segelberichten fast immer kräftiger Wind. Wer es auf dem Weg von Finike nach Kemer rundet, refft rechtzeitig vor dem Kap.
 
-Im Golf von Antalya kommt der Sommerwind mäßig aus Nord und West. Im Herbst und Winter weht es öfter mit bis zu Stärke 6 aus Süd bis Ostsüdost; dann wird die Reede unruhig und Schwell läuft in den Hafen.
+Im Golf von Antalya kommt der Sommerwind mäßig aus Nord und West. Im Herbst und Winter weht es öfter mit bis zu Windstärke 6 aus Süd bis Ostsüdost; dann wird die Reede von Antalya unruhig und Schwell läuft in den Hafen.
 
 ### Mersin
 
@@ -49,4 +51,4 @@ Vor Mersin sind Starkwind und Sturm im Winter häufig; im Sommer liegt morgens o
 
 ### Golf von İskenderun
 
-Der Golf von İskenderun gilt als Revier für heftige Unwetter, die ohne lange Vorwarnung aufziehen. Bei İskenderun bleibt es im Frühwinter meist ruhig, unterbrochen von Böen und Nordstürmen. Im März nehmen Winde aus Süd und Südost zu, zeitweise mit starkem Südwest. Von Mai bis September herrschen leichter Südwest und ein Wechsel von Land- und Seewind.
+Der Golf von İskenderun ist für heftige Unwetter bekannt, die ohne lange Vorwarnung aufziehen. Bei İskenderun bleibt es im Frühwinter meist ruhig, unterbrochen von Böen und Nordstürmen. Im März nehmen Winde aus Süd und Südost zu, zeitweise mit starkem Südwest. Von Mai bis September herrschen leichter Südwest und ein Wechsel von Land- und Seewind.
