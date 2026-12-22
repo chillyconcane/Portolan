@@ -124,7 +124,7 @@ structure:
       title: Brücke, Wartebecken und Quellenstand
       path: chapters/03-der-euripos-und-chalkis/sections/03-bruecke-wartebecken-und-quellenstand.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
