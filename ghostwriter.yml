@@ -137,7 +137,7 @@ structure:
       title: Port-Miou
       path: chapters/04-cassis/sections/02-port-miou-und-heutige-liegenutzung.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
