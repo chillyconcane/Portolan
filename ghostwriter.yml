@@ -220,7 +220,7 @@ structure:
       path: chapters/07-kueste-bis-bandirma/sections/02-guzelyali-und-kumyaka.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
