@@ -136,7 +136,7 @@ structure:
       path: chapters/01-golf-von-goekova/sections/08-coekertme-kargicik-und-alakisla.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
