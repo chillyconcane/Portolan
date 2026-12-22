@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Stadthafen Piran aus 4.3 hierher verschoben, Ansteuerung und Hafenfeuer ergänzt, Ortsgliederung mit `####`. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11852, 11856. Gastplätze, Tiefe 3 m und UKW 16 nur Stand 2011 der Vorlage, aktuell nicht bestätigt. Grenzübergänge: Uredba o določitvi mejnih prehodov v Republiki Sloveniji (Uradni list RS 18/15, 50/23), unamtlich konsolidierte Fassung im Register PISRS (ID URED6875) im Browser direkt gelesen 09.12.2026: Koper und Piran als Seegrenzübergänge ständig in Betrieb, Izola nicht mehr aufgeführt (frühere Verordnung 1999/2008 nach PISRS außer Kraft), Portorož nur als Flughafen. Nachlauf b-005 dazu erledigt.
 
+**Nachlauf 22.12.2026 (INITIAL #1305, Q3b, K-03):** Feuer Rt Madona nach Pub. 113 Nr. 11848 bei 45°31,8'N, 13°33,8'E, die Molen von Piran bei 45°31,5'N, 13°34,0'E: das Feuer steht rund 0,3 sm NNW davon, an der West- bis Nordwestspitze, nicht an der Nordspitze. Molenfeuer nach Nr. 11852 (Fl.G 3s, 7 m, 4 sm, grüne Säule, Quermole, Südseite) und Nr. 11856 (Fl.R 3s, 7 m, 4 sm, rotes viereckiges Mauerwerk, Nordseite); die frühere Beschreibung „roter runder Turm“ und „Ziegelturm“ entfiel. Leitung 2 sm NW von Piran mit Leuchttonne und Naturschutzgebiet bei Rt Madona mit drei Tonnen nach Pub. 131 Abschn. 20.18 bestätigt.
+
 ## Manuskript
 
 ### Piran – Überblick
@@ -33,13 +35,13 @@ Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf der Halbinsel, die in R
 
 ### Piran – Ansteuerung
 
-Das Feuer auf Rt Madona steht an der Nordspitze der Halbinsel (4.1). Die Hafeneinfahrt liegt südöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s von einem roten runden Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s von einem Ziegelturm (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten).
+Das Feuer auf Rt Madona (45°31,8'N, 13°33,8'E, 4.1) steht an der West- bis Nordwestspitze der Halbinsel. Die Hafeneinfahrt liegt rund 0,3 sm südsüdöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s, 7 m, 4 sm von einem roten viereckigen gemauerten Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s, 7 m, 4 sm von einer grünen Säule (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten).
 
 ### Piran – Gefahren und Naturschutzgebiet
 
-- Von Piran führt eine Abwasserleitung 2 sm nach Nordwesten; ihr seeseitiges Ende bezeichnet eine befeuerte Tonne. Entlang der Leitung sind Ankern und Fischen verboten.
+- Von Piran führt eine Abwasserleitung 2 sm nach Nordwesten; ihr seeseitiges Ende bezeichnet eine befeuerte Tonne. Entlang der Leitung sind Ankern und Fischen verboten (Pub. 131, Abschn. 20.18).
 - Etwa 5 sm nordnordwestlich von Rt Madona liegt ein Wrack auf 11 m.
-- Dicht vor der Küste bei Rt Madona liegt ein Naturschutzgebiet, dessen Grenzen drei Tonnen bezeichnen. Ankern, Fischen, die Durchfahrt mit Maschinenantrieb und jede Unterwassertätigkeit sind dort verboten.
+- Dicht vor der Küste bei Rt Madona liegt ein Naturschutzgebiet, dessen Grenzen drei Tonnen bezeichnen. Ankern, Fischen, die Durchfahrt mit Maschinenantrieb und jede Unterwassertätigkeit sind dort verboten (Pub. 131, Abschn. 20.18).
 
 ### Piran – Stadthafen
 
