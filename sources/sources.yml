@@ -644,7 +644,25 @@ references:
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications
   note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
-    Am 15.12.2026 genutzt für Abschnitt 4.5 (Verkehrstrennungsgebiete Spanien, PDF-S. 708). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+    Am 15.12.2026 genutzt für Abschnitt 4.5 (Verkehrstrennungsgebiete Spanien, PDF-S. 708); am 22.12.2026 für 2.1 und 2.2 (Mittelmeer, Winde und regionale Winde, S. 439–442, 452). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-alomar-grimalt-2008
+  type: paper-conference
+  title: Un modelo de simultaneidad de las brisas marinas en Mallorca
+  author:
+  - literal: Gabriel Alomar-Garau und Miquel Grimalt Gelabert
+  URL: https://repositorio.aemet.es/bitstream/20.500.11765/8542/1/001_VI-2008-ALOMAR.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  issued:
+    date-parts:
+    - - 2008
+  note: 'Beitrag zum VI. Kongress der Asociación Española de Climatología (2008), im Repositorium der AEMET. Daten dreier AEMET-Stationen 1993–2003. Am 22.12.2026 für Abschnitt 2.1 genutzt (Häufigkeit und Gleichzeitigkeit der Seebrise).'
+  gw:
+    kind: web
+
