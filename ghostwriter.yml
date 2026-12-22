@@ -155,7 +155,7 @@ structure:
       title: Bardia und die Landesgrenze
       path: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/02-bardia-und-die-landesgrenze.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
