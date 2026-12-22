@@ -2,11 +2,11 @@
 id: sec-03-03-izola
 number: '3.3'
 title: Izola
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Izola
@@ -29,13 +29,15 @@ Marina Izola: Kapazität, Grenzmaße, Kanal und Schwellhinweis aus der Erstreche
 
 Überarbeitung 09.12.2026 nach Sprachlektorat (editorial/kapitel-03-sprachlektorat-2026-12-09.md): Bearbeitungsvermerke („nicht aktuell bestätigt“, „aus früherer Recherche“) durch Stand und Handlungshinweis ersetzt, Einzelpunkt als Satz (b-006, b-007, b-009).
 
+**Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Feuer Izola nach Pub. 113 Nr. 11836 bis 11844: Rt Petelin bestätigt, Tragweiten der Molenfeuer 4 sm statt 3 sm. Der Satz, das Nordmolenfeuer sei bei starkem Nordost unzuverlässig, ist in Pub. 113 nicht belegt und gestrichen; falls eine Quelle dafür gefunden wird, wieder aufnehmen. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
+
 ## Manuskript
 
 Izola (italienisch Isola, 45°32'N, 13°39'E) liegt im Südwestteil der Bucht und füllt eine kleine Halbinsel ganz aus. An ihrer Westseite liegt ein von zwei Molen geschützter Hafen, der Yachten, Fischern und Passagierschiffen vorbehalten ist. In diesem Hafen liegt die Marina Izola. Ob es daneben öffentliche Plätze für Gäste gibt, ist ungeklärt; vor dem Anlaufen erfragen.
 
 ### Izola – Feuer
 
-Rt Petelin trägt Fl 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 3 sm, die Südmole Fl(2)R 10s, 6 m, 3 sm. Das Feuer der Nordmole ist bei starkem Nordost unzuverlässig (Stand November 2025).
+Rt Petelin trägt Fl 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 4 sm, die Südmole Fl(2)R 10s, 6 m, 4 sm (Stand November 2025).
 
 ### Marina Izola
 
