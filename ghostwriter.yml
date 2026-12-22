@@ -133,7 +133,7 @@ structure:
       title: Nettuno und die Gefahren vor Anzio
       path: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
