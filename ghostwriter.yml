@@ -142,7 +142,7 @@ structure:
       title: Saint-Florent und innere Liegeflächen
       path: chapters/04-saint-florent-und-die-agriates/sections/02-saint-florent-und-innere-liegeflaechen.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
