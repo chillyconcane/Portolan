@@ -15,7 +15,7 @@ Akzeptiere zusätzlich zu den deutschen Befehlen die folgenden englischen Entspr
 | `Front and back matter`, `Images 3.2` | `Vor- und Nachspann`, `Bilder 3.2` |
 | `Suggest characters`, `Characters`, `Character <Name>` | `Figuren vorschlagen`, `Figuren`, `Figur <Name>` |
 | `Talk to <Name>`, `End conversation` | `Figurengespräch <Name>`, `Gespräch beenden` |
-| `Speak as <Name>`, `Speak as <Name>: book`, `…: research`, `…: book + research` | `Als <Name> sprechen`, `Als <Name> sprechen: Buch`, `…: Recherche`, `…: Buch + Recherche` |
+| `Speak as <Name>`, `Speak as <Name>: book`, `…: series`, `…: research`, `…: book + series`, `…: book + research` | `Als <Name> sprechen`, `Als <Name> sprechen: Buch`, `…: Serienwissen`, `…: Recherche`, `…: Buch + Serienwissen`, `…: Buch + Recherche` |
 | `Proof`, `Edition`, `Settings`, `AI services` | `Probedruck`, `Auflage`, `Einstellungen`, `KI-Dienste` |
 | `Export manuscript`, `Export manuscript chapter 3` | `Manuskript ausgeben`, `Manuskript ausgeben Kapitel 3` |
 | `Check out chapters 3–5`, `Check out book` | `Auschecken Kapitel 3–5`, `Auschecken Buch` |
