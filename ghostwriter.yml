@@ -176,7 +176,7 @@ structure:
       path: chapters/03-golf-von-iskenderun/sections/05-arsuz.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
