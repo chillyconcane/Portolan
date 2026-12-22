@@ -137,7 +137,7 @@ structure:
       title: Strömung und geregelter Zugang
       path: chapters/04-gibraltar/sections/02-stroemung-und-geregelter-zugang.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
