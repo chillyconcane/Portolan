@@ -165,7 +165,7 @@ structure:
       title: Häfen und wetterabhängige Reede
       path: chapters/06-menton/sections/02-haefen-und-wetterabhaengige-reede.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
