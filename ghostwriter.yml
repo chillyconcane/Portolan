@@ -7,13 +7,16 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Wind, Strom, Verkehrsführung und Formalitäten zwischen Cabo Trafalgar
-    und Cabo de Palos.
-  description: 'Überblicksband für die Törnplanung an Spaniens Südküste und auf der
-    Nordseite der Straße von Gibraltar: Wind, Strömung und Wasserstand, Verkehrstrennung,
-    Seezeichen und Informationswege, getrennte Personen-, Schiffs- und Zollverfahren
-    sowie Orca-, Sperr- und Schutzgebietshinweise. Örtliche Hafenansteuerungen stehen
-    in den regionalen Bänden.'
+  description_short: Wind, Strömung, Verkehrsführung, Formalitäten und Schutzgebiete
+    an Spaniens Südküste zwischen Cabo Trafalgar und Cabo de Palos.
+  description: 'Überblicksband für die Törnplanung an Spaniens Südküste von Cabo Trafalgar
+    bis Cabo de Palos, mit Gibraltar, der Küste bei Málaga, der Costa Tropical, Almería,
+    Cabo de Gata, Cartagena und der vorgelagerten Isla de Alborán. Behandelt werden
+    Levante und Poniente, Strömung, Gezeiten und Seegang in der Straße von Gibraltar,
+    Verkehrstrennungsgebiet, Gibraltar VTS, Betonnung und Leuchtfeuer, die Formalitäten
+    in Spanien und Gibraltar mit den Meldungen einer Yacht im Revier sowie Orcas, Wale,
+    Meeresschutzgebiete, Sperrgebiete und Wracks. Örtliche Hafenansteuerungen stehen
+    in den vier regionalen Bänden der Serie.'
   target_audience: 'Skipper, die einen Törn an der spanischen Südküste oder die Passage
     durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung
     zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins:
