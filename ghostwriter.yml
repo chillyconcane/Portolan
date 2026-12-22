@@ -135,7 +135,7 @@ structure:
       title: Savona und Varazze
       path: chapters/05-savona-und-varazze/sections/02-ergaenzende-amtliche-einordnung.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
