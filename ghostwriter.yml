@@ -151,7 +151,7 @@ structure:
       title: Moulouya und Saïdia
       path: chapters/05-islas-chafarinas-und-saidia/sections/02-moulouya-und-saidia.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
