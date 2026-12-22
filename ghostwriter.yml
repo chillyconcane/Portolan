@@ -165,7 +165,7 @@ structure:
       title: Placer de la Barra Alta, Seegang und Schutzgebiet
       path: chapters/06-islas-columbretes/sections/02-schwere-see-und-schutzstatus.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
