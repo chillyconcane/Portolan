@@ -157,7 +157,7 @@ structure:
       title: Südküste, Faraglioni und Marina Piccola
       path: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
