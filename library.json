@@ -11382,7 +11382,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7300,
+        "words": 7542,
         "sections": {
           "total": 32,
           "open": 0,
@@ -11439,20 +11439,23 @@
               "written": 32,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 7542,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-21T14:06:04Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "pending": 0,
+      "updated_at": "2026-12-22T06:13:28+01:00",
+      "last_commit": "Merge pull request #2565 from chillyconcane/ghostwriter/buch/test-albanien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
