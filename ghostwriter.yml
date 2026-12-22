@@ -146,7 +146,7 @@ structure:
       title: Ergänzende amtliche Einordnung
       path: chapters/04-alexandria/sections/03-ergaenzende-amtliche-einordnung.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
