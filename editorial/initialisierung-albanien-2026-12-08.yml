@@ -81,12 +81,17 @@ befunde:
   schweregrad: mittel
   befund: 'Kosten: Agentenkosten nur als Seglerbericht 2019 (etwa 50 € Sarandë); Höhe von Navigationsgebühr und Leuchtfeuerabgabe
     nicht belegt. Revierquellen 08.12.2026 (Hinweis von Peter): DSV (März 2026) nennt 50–100 € für den Agenten; in 1.1 ergänzt.
-    Amtliche Gebühren weiter nicht belegt. Auskunft Saranda Summer Tours & Yachting (E-Mail 08.12.2026, Betreiberangabe, nicht
-    amtlich): Agenturgebühr nur auf Anfrage nach Bootstyp, Länge und Personen; 27 € Liegegebühr am Kai Sarandë (Zeitraum nicht
-    genannt, weicht vom Tarif der Hafenverwaltung ab), wer ankert, zahlt nur die Agenturgebühr; in 1.1 und 9.3 eingearbeitet.
-    Navigationsgebühr und Leuchtfeuerabgabe nicht beantwortet, weiter nicht belegt.'
-  richtung: Amtliche Gebühren (Navigationsgebühr, Leuchtfeuerabgabe) beim Hafenkapitanat erfragen oder Tarif lesen. Antwort
-    Agent Sarandë eingegangen (Agenturgebühr nur auf Anfrage).
+    Auskunft Saranda Summer Tours & Yachting (E-Mail 08.12.2026, Betreiberangabe, nicht amtlich): Agenturgebühr nur auf Anfrage
+    nach Bootstyp, Länge und Personen; 27 € Liegegebühr am Kai Sarandë (Zeitraum nicht genannt, weicht vom Tarif der Hafenverwaltung
+    ab), wer ankert, zahlt nur die Agenturgebühr; in 1.1 und 9.3 eingearbeitet. 22.12.2026: Tarifordnung im Original gelesen
+    (gemeinsamer Erlass Nr. 3069 vom 14.06.2016, Fletorja Zyrtare Nr. 128/2016, geändert am 16.05.2017, src-urdher-al-3069-2016):
+    Yachten, Motorboote und Segelboote unter 100 GT höchstens 10 € Liegegebühr am Kai je Tag, Lotsen 0,01 €/GT mit mindestens
+    5 €, halbe Tarife unter albanischer Flagge, Agenturprovision für das Einziehen der Hafengebühr höchstens 2 %. Eine eigene
+    Navigations- oder Leuchtfeuerabgabe führen weder diese Ordnung noch der Durrës-Tarif 2021 (src-web-apd-tarifat-2021); die
+    Handbuchangabe dazu ist damit eingeordnet, die Erhebung vor Ort bleibt zu prüfen. In 1.1 nachgeführt. Bericht: editorial/einreise-gebuehren-bojana-2026-12-22.md. Offen bleiben allein
+    die 27 € der Agentur (Zeitraum und Grund unklar) und die Frage, ob eine Leuchtfeuerabgabe örtlich erhoben wird.'
+  richtung: Nur noch örtlich klären, ob eine Leuchtfeuer- oder Navigationsabgabe erhoben wird, und die 27 € der Agentur Sarandë
+    nach Zeitraum und Grund aufschlüsseln. Der amtliche Gebührenrahmen ist belegt.
   status: offen
 - id: b-008
   abschnitt: sec-07-01-karaburun
@@ -122,8 +127,13 @@ befunde:
   schweregrad: mittel
   befund: 'Bojana: Mündungsposition in Pub. 132 (Abschn. 9.12) identisch mit Kep i Rodonit, Quellfehler, nicht übernommen.
     Befahrbarkeit der Grenzmündung und Seegrenzübergang zu Montenegro für Sportboote offen. Betrifft 1.1, 1.3; möglicherweise
-    auch Band 7.'
-  richtung: Position aus aktueller Seekarte/OSM im Korrekturlauf; Grenzverfahren amtlich belegen.
+    auch Band 7. 22.12.2026: Grenzverfahren geklärt. Die Anlage der Anweisung Nr. 469/2016 (src-udh-al-469-2016) führt mit
+    Montenegro nur die Landübergänge Hani i Hotit, Muriqan, Bashkim und Grabon (außer Betrieb) sowie den Eisenbahnübergang
+    Bajzë; ein See- oder Flussübergang an der Bojana besteht nicht, auch die Übersicht der Staatspolizei (src-asp-pkk-2024)
+    nennt keinen. Wer aus Montenegro einläuft, klariert in Shëngjin ein; in 1.1 nachgeführt. Offen bleibt die Position der
+    Mündung aus aktueller Seekarte und die Frage, ob Sportboote den Grenzfluss befahren dürfen. Bericht: editorial/einreise-gebuehren-bojana-2026-12-22.md.'
+  richtung: Position der Mündung aus aktueller Seekarte im Korrekturlauf; Befahrbarkeit der Bojana für Sportboote bei Hafenkapitanat
+    Shëngjin erfragen. Grenzverfahren ist belegt.
   status: offen
 - id: b-011
   abschnitt: sec-05-04-seman-und-shkumbin
@@ -228,11 +238,18 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: 'Einreise: Eine amtliche Liste der Einklarierungshäfen bzw. Grenzübergangsstellen für Yachten und der in Gesetz
-    Nr. 43/2020 Art. 13 Abs. 4 vorgesehene Ministerratsbeschluss zum Verfahren wurden nicht gefunden; Liste im Text weiter
-    nach Hafenhandbüchern und Seglerberichten gekennzeichnet. Keine Anleitung der Seeverwaltung zum Meldesystem für ausländische
-    Yachten.'
-  richtung: Grenz- und Migrationspolizei sowie Seeverwaltung (Hafenkapitanat) befragen; Fletorja Zyrtare nach dem Durchführungsbeschluss
-    durchsuchen.
+    Nr. 43/2020 Art. 13 Abs. 4 vorgesehene Ministerratsbeschluss zum Verfahren wurden zunächst nicht gefunden; Liste im Text
+    nach Hafenhandbüchern und Seglerberichten gekennzeichnet. 22.12.2026: Amtliche Liste gefunden und eingearbeitet. Anlage
+    1 der Anweisung Nr. 469 vom 22.08.2016 zum Grenzkontrollgesetz Nr. 71/2016 (src-udh-al-469-2016, Fletorja Zyrtare 2016,
+    S. 20567–20571) führt sechs Seegrenzübergänge (Durrës, Shëngjin, Vlorë, Himarë, Sarandë, Limion), alle international und
+    rund um die Uhr, Limion nur für Frachtschiffbesatzungen; die Übersicht der Staatspolizei (src-asp-pkk-2024) nennt acht,
+    zusätzlich Porto Romano und Petrolifera für den Treibstoffumschlag. Widerspruch zu b-004 aufgelöst: Himarë steht amtlich
+    als Seegrenzübergang, die Agentur meldet für die Praxis keine Abfertigung; beide Angaben stehen jetzt in 1.1 und 8.3.
+    Der Ministerratsbeschluss nach Art. 13 Abs. 4 war auch am 22.12.2026 weder im Gesetzblatt noch im Aktenverzeichnis der
+    Seeverwaltung zu finden; das ist als negativer Befund im Text und in research/abrufe-2026-12-22.yml festgehalten. Bericht: editorial/einreise-gebuehren-bojana-2026-12-22.md. Keine
+    Anleitung der Seeverwaltung zum Meldesystem für ausländische Yachten.'
+  richtung: Liste und Rechtsgrundlage sind belegt; offen bleibt allein der Durchführungsbeschluss nach Art. 13 Abs. 4. Beim
+    Hafenkapitanat oder über den Agenten nach dem aktuellen Stand fragen; Fletorja Zyrtare weiter beobachten.
   status: offen
 - id: b-024
   abschnitt: sec-08-02-porto-palermo

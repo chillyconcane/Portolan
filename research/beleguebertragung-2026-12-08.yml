@@ -184,3 +184,27 @@ abschnitte:
     Liegeplätze für Yachten offen.
 - section_id: sec-09-04-ksamil-und-butrint
   markers: []
+
+nachtrag_2026-12-22:
+  anlass: Queue Adria (#2276), INITIAL Band 8 (#1311), Abschnitt 1.1; Befunde b-007, b-010, b-023.
+  quellen: [src-udh-al-469-2016, src-asp-pkk-2024, src-urdher-al-3069-2016, src-law-al-43-2020, src-web-apd-tarifat-2021, src-interview-saranda-summer-tours-2026]
+  aussagen:
+  - aussage: 'Acht Seegrenzübergänge; Durrës, Vlorë, Sarandë, Shëngjin und Himarë für Personenverkehr,
+      Porto Romano und Petrolifera für Treibstoffumschlag, Limion nur Frachtschiffbesatzungen.'
+    beleg: src-asp-pkk-2024 (Übersicht der Grenzübergangsstellen, Bestand November 2024)
+  - aussage: 'Rechtsgrundlage der Liste; Seehäfen rund um die Uhr für den internationalen Verkehr;
+      Limion nur Frachtschiffbesatzungen.'
+    beleg: src-udh-al-469-2016, Anlage 1, Nr. 3 bis 8
+  - aussage: 'Himarë ohne Einschränkung in der amtlichen Liste; Abfertigung derzeit nicht.'
+    beleg: src-udh-al-469-2016, Anlage 1, Nr. 6; src-interview-saranda-summer-tours-2026; src-web-dsv-revierinfo-albanien (Himarë nur im Sommer)
+  - aussage: 'Liegegebühr für Yachten, Motorboote und Segelboote unter 100 BRZ höchstens 10 € je Tag;
+      Lotsen 0,01 € je BRZ, mindestens 5 €; halbe Tarife unter albanischer Flagge; Agenturprovision
+      für das Einziehen der Hafengebühr höchstens 2 %; keine eigene Navigations- oder Leuchtfeuerabgabe.'
+    beleg: src-urdher-al-3069-2016, Kap. 1.2.2 Buchst. d samt Hinweis, Kap. 2.1.1, Kap. 3.1, Kap. 4.1
+  - aussage: 'Hafen Durrës 2021: Yachten und Segelfahrzeuge von der Hafen- und Kanalgebühr befreit.'
+    beleg: src-web-apd-tarifat-2021
+  - aussage: 'Der in Art. 13 Abs. 4 vorgesehene Ministerratsbeschluss war bis Dezember 2026 nicht auffindbar.'
+    beleg: src-law-al-43-2020, Art. 13 Abs. 4; negativer Befund in research/abrufe-2026-12-22.yml (Gesetzblatt, Aktenverzeichnis der Seeverwaltung)
+  - aussage: 'Bojana kein Grenzübergang; mit Montenegro nur Land- und Eisenbahnübergänge; Einlaufen
+      aus Montenegro über Shëngjin.'
+    beleg: src-udh-al-469-2016, Anlage 1, Nr. 28 bis 32

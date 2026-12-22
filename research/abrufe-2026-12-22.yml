@@ -1,0 +1,59 @@
+datum: '2026-12-22'
+weg: Elektronischer Abruf aus der Cloud-Umgebung (curl) und gerenderte Seite im Browser für qbz.gov.al; Textebene der PDF- und DOCX-Originale gelesen.
+anlass: 'Queue Adria (#2276), INITIAL Band 8 (#1311), Abschnitt 1.1: Befunde b-007 (Kosten), b-010 (Bojana), b-023 (Einreise, Einklarierungshäfen, Durchführungsbeschluss).'
+hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand. Rechtsstand der Akte jeweils gesondert vermerkt.
+abrufe:
+- url: https://dpdetare.gov.al/vendime-te-km-dhe-udhezimet-urdherat/
+  quelle: src-web-dpdetare-kapitenerite
+  ergebnis: gelesen
+  inhalt: Aktenverzeichnis der Seeverwaltung; führt den gemeinsamen Erlass Nr. 3069/2016 und die
+    Anweisung Nr. 82/2024 mit Stand „për verifikim juridik“. Kein Ministerratsbeschluss zu Art. 13
+    Abs. 4 des Gesetzes Nr. 43/2020 aufgeführt.
+  abschnitte: '1.1'
+- url: https://dpdetare.gov.al/wp-content/uploads/2026/09/tabela_cms_aktet_DPD_te_klasifikuara.xlsx
+  quelle: src-web-dpdetare-kapitenerite
+  ergebnis: gelesen
+  inhalt: Register der 132 geführten Akten (Stand September 2026). Enthält Gesetz Nr. 43/2020 (AKT-0049),
+    VKM Nr. 845/2020 zu den touristischen Aktivitäten (AKT-0128), die Hafentarife Vlorë/Sarandë/Shëngjin
+    (AKT-0104) und Durrës (AKT-0090); keinen Beschluss zum Verfahren nach Art. 13 Abs. 4.
+  abschnitte: '1.1'
+- url: https://asp.gov.al/wp-content/uploads/2024/11/Udhezim-nr.-469-date-22.08.16-PER-LISTEN-E-PKK-DHE-ZONAVE-TRANSIT-i-miratuar.pdf
+  quelle: src-udh-al-469-2016
+  ergebnis: gelesen
+  inhalt: Anlage 1 der Anweisung Nr. 469/2016 mit 32 Grenzübergangsstellen. Seegrenzübergänge Durrës,
+    Shëngjin, Vlorë, Himarë, Sarandë und Limion, alle international und 24 Stunden; Limion nur
+    für Besatzungen von Frachtschiffen. Mit Montenegro nur die Landübergänge Hani i Hotit, Muriqan,
+    Bashkim, Grabon (außer Betrieb) und der Eisenbahnübergang Bajzë. Kein See- oder Flussübergang
+    an der Bojana.
+  abschnitte: '1.1'
+- url: https://asp.gov.al/wp-content/uploads/2024/11/Kufiri-Shteteror-dhe-Pikat-e-Kalimit-Kufitar-ne-Republiken-e-Shqiperise.docx
+  quelle: src-asp-pkk-2024
+  ergebnis: gelesen
+  inhalt: Übersicht der Staatspolizei (Bestand November 2024) mit 32 Grenzübergangsstellen, davon
+    acht Seegrenzübergänge; nennt zusätzlich Porto Romano und Petrolifera für den Treibstoffumschlag.
+    Mit Griechenland drei, mit Italien fünf Seegrenzübergänge. Ohne Rechtsstand und ohne Datum
+    der Fortschreibung.
+  abschnitte: '1.1'
+- url: https://qbz.gov.al/eli/urdher/2016/06/14/3069
+  quelle: src-urdher-al-3069-2016
+  ergebnis: gelesen
+  inhalt: Gemeinsamer Erlass Nr. 3069 vom 14.06.2016, Fletorja Zyrtare Nr. 128/2016. Höchsttarife
+    für Vlorë, Sarandë und Shëngjin; Yachten unter 100 GT 10 € Liegegebühr je Tag, Lotsen 0,01 €/GT
+    (mindestens 5 €), halbe Tarife unter albanischer Flagge, Agenturprovision für das Einziehen
+    der Hafengebühr höchstens 2 %. Keine Navigations- oder Leuchtfeuerabgabe.
+  abschnitte: '1.1'
+- url: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  quelle: src-law-al-43-2020
+  ergebnis: gelesen
+  inhalt: Gesetz Nr. 43/2020 in der konsolidierten Fassung (Änderungen 2024). Art. 13 Abs. 1 bis
+    4 im Wortlaut geprüft; Abs. 4 sieht einen Ministerratsbeschluss zu Verfahren, beteiligten
+    Stellen und Unterlagen vor. Prüfsumme des Originals unverändert.
+  abschnitte: '1.1'
+- url: https://dpdetare.gov.al/wp-content/uploads/2024/09/vendim-2020-10-28-845.pdf
+  quelle: src-web-dpdetare-kapitenerite
+  ergebnis: gelesen
+  inhalt: VKM Nr. 845 vom 28.10.2020 zu den touristischen Aktivitäten auf Grund von Art. 4 Abs.
+    2 des Gesetzes Nr. 43/2020. Regelt gewerbliche und private Freizeitschifffahrt, nicht das
+    Einreiseverfahren nach Art. 13; Punkt 8 nennt die 18-Monats-Frist ab der Eingangsmeldung beim
+    Hafenkapitanat. Nicht in den Lesetext übernommen.
+  abschnitte: —
