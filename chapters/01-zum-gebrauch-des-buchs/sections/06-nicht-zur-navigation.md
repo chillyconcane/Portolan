@@ -29,6 +29,4 @@ Das Buch ersetzt weder berichtigte Seekarten noch Leuchtfeuerverzeichnisse, Hafe
 
 Vor einer konkreten Fahrt sind die Unterlagen für die Route zusammenzustellen. Dazu gehören die aktuelle Wetter- und Seegangsvorhersage, amtliche Warnnachrichten sowie die örtlichen Anordnungen für Ziel und Ausweichplatz. Elektronische Karten benötigen ebenso einen nachvollziehbaren Berichtigungsstand wie Papierkarten. Eine Bildschirmvergrößerung verbessert nicht die zugrunde liegende Vermessung.
 
-Eine Reservierungsbestätigung ersetzt nur die darin bezeichnete Leistung. Sie erlaubt weder eine beliebige Zufahrt noch das Ankern außerhalb des zugewiesenen Bereichs. Ebenso ist die Navigationsgenehmigung eines Schutzgebiets von einer Übernachtungs- oder Tauchgenehmigung zu unterscheiden.
-
 Alle Angaben ohne Gewähr. Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für Schiff und Besatzung trägt der Skipper.

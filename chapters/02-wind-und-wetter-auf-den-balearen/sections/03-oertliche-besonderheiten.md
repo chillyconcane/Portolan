@@ -27,7 +27,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.3, und den Prüfbe
 
 An einem Kap können verschiedene Seiten der Küste gleichzeitig unterschiedliche Windrichtungen aufweisen. Das gilt auch für das Cap d’Artrutx an Menorcas Südwestspitze. Der Wind im Lee einer Insel ist deshalb nicht ohne Weiteres auf die anschließende freie Strecke übertragbar.
 
-Vor Palma kann im Winter neben nordöstlichen und nordwestlichen Winden auch S- und SW-Wind Seegang verursachen. Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt. Im geschützten Hafenbecken können daher ruhige Verhältnisse herrschen, während draußen bereits Dünung steht.
+Vor Palma kann im Winter auch S- und SW-Wind Seegang verursachen. Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt. Im geschützten Hafenbecken können daher ruhige Verhältnisse herrschen, während draußen bereits Dünung steht.
 
 Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden. Bei südöstlichen bis südwestlichen Winden kann die Sicht erheblich eingeschränkt sein. Die gleiche Einfahrt kann somit je nach Lage durch Seegang oder schlechte Sicht erschwert werden. Die von N- und NO-Wind erzeugte Querströmung wird in Abschnitt 3.1 behandelt.
 

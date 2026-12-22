@@ -29,6 +29,6 @@ Im Winterhalbjahr sind kräftige nördliche Windlagen besonders zu beachten. Auf
 
 Die Namen Tramuntana und Mistral bezeichnen regionale Windsysteme beziehungsweise deren Einfluss auf das Revier. Sie ersetzen keine örtliche Wind- und Seegangsvorhersage. Insbesondere darf aus einer allgemeinen Nordlage nicht auf dieselbe Richtung und Stärke an jeder Inselküste geschlossen werden.
 
-An Mallorcas steiler Nordwestküste fehlen auf längeren Strecken geschützte Zufluchten. In den Buchten von Pollença und Alcúdia kann bei Sturm aus NO und O schwere See mit Dünung stehen. Im Kanal zwischen Mallorca und Menorca baut Nordwind grobe See auf. Diese Belastungen sind im Seehandbuch ausdrücklich beschrieben.
+An Mallorcas steiler Nordwestküste fehlen auf längeren Strecken geschützte Zufluchten; bei starkem auflandigem Wind ist dort weiter Abstand zu halten. Den Seegang in den Buchten von Pollença und Alcúdia und im Kanal zwischen Mallorca und Menorca behandelt Abschnitt 3.3.
 
 Ein Wechsel auf die südliche Inselseite ist keine pauschale Lösung für jede Wetterentwicklung: Südliche Störungen können die Schutzverhältnisse umkehren. Bei der Hafenwahl ist deshalb die erwartete Winddrehung während des gesamten Aufenthalts einzubeziehen, ebenso die Möglichkeit, einen anderen Hafen rechtzeitig zu erreichen.

@@ -31,4 +31,4 @@ Die Seebrise kann nach einer windschwachen Nacht im Tagesverlauf zunehmen und sp
 
 Für die Planung ist die Orientierung der jeweiligen Küste entscheidend. Ein örtlicher Seewind kann eine tagsüber gut nutzbare Segelstrecke schaffen, zugleich aber den offenen Ankerplatz auflandig belasten. Nachlassender Wind beseitigt bereits vorhandenen Schwell nicht sofort. Bei einer Überfahrt vom Festland müssen deshalb Abfahrtsgebiet, freie See und Zielküste getrennt in der Vorhersage betrachtet werden.
 
-AEMET stellt für die Balearen Küsten- und Seewetterinformationen bereit. Maßgeblich sind deren Ausgabe- und Gültigkeitszeiten sowie die Warnungen, nicht allein die Jahreszeit.
+Maßgeblich sind die Ausgabe- und Gültigkeitszeiten der Vorhersagen und die Warnungen, nicht allein die Jahreszeit. Die Wetterprodukte der AEMET stehen in Abschnitt 4.4.

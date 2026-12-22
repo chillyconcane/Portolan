@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.5, und den Prüfbe
 
 ## Manuskript
 
-Dieser Band beschreibt gemeinsame Bedingungen des Reviers. Er enthält keine vollständige Folge von Hafenansteuerungen, Liegeplätzen und Versorgungsmöglichkeiten. Hinweise auf einzelne Buchten oder Kaps erklären beispielsweise Windabdeckung, Brandung oder Strömung; sie sind keine ausgearbeitete Route dorthin.
+Dieser Band beschreibt gemeinsame Bedingungen des Reviers. Er enthält keine vollständige Folge von Hafenansteuerungen, Liegeplätzen und Versorgungsmöglichkeiten. Hinweise auf einzelne Buchten oder Kaps erklären beispielsweise Windabdeckung, Brandung oder Strömung; sie sind keine ausgearbeitete Route dorthin. Ein Terminal, eine beschriebene Reede oder eine lotsenpflichtige Handelshafenzufahrt ist nicht ohne Weiteres ein nutzbarer Platz für eine Yacht.
 
 Die Leuchtfeuer in Abschnitt 4.2 sind eine Auswahl wichtiger Küstenfeuer. Sektoren, Nahbereichsfeuer, weitere Seezeichen und Berichtigungen müssen dem vollständigen maßgeblichen Verzeichnis entnommen werden. Ebenso stellt die Auswahl von Gefahren im Text kein vollständiges Verzeichnis aller Untiefen und Hindernisse dar. Seehandbuch, Seekarten und weitere erforderliche nautische Unterlagen sind gemeinsam zu verwenden.
 

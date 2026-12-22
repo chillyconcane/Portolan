@@ -17,11 +17,13 @@ Kartenmaßstab und laufende Berichtigung für die konkrete Route zusammenstellen
 
 ## Kurzbeschreibung
 
-Amtliche spanische Seekarten, Nachrichten für Seefahrer und Grenzen von Detailplänen.
+Amtliche spanische Seekarten, Nachrichten für Seefahrer, Grenzen von Detailplänen und Verkehrstrennungsgebiete auf dem Weg vom Festland.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.3, und den Prüfbericht `editorial/kapitel-04-pruefung-2026-12-07.md`.
+
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Spanien PDF-S. 708 (Verkehrstrennungsgebiete). Absatz im Strukturlektorat vom 22.12.2026 aus 4.5 hierher verschoben. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
 ## Manuskript
 
@@ -32,3 +34,5 @@ Bei jeder Karte sind Ausgabe, Berichtigungsstand und Bezugssystem zu prüfen. Ei
 *Avisos* zur Kartenberichtigung und kurzfristige nautische Warnnachrichten erfüllen unterschiedliche Aufgaben. Eine fertig berichtigte Karte enthält nicht automatisch jede später verbreitete Übungs- oder Sperrmeldung. Vor Abfahrt muss deshalb auch der Zugang zu den laufenden Informationen für die Route feststehen.
 
 Kartenpreise und Vertriebswege ändern sich. Ein alter Katalogpreis wird hier nicht als heutiger Einzelblattpreis angegeben. Bei elektronischen Karten sind Produkt, Lizenz, Abdeckung und tatsächlich verfügbarer Berichtigungszugang zusammen zu prüfen; der Name einer App allein beschreibt diese Eigenschaften nicht.
+
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt im spanischen Mittelmeer die von der IMO angenommenen Verkehrstrennungsgebiete in der Straße von Gibraltar, vor Cabo de Gata, vor Cabo de Palos und vor Cabo de la Nao sowie ein staatliches in der Ansteuerung von Castellón. Wer vom Festland über Cabo de la Nao nach Ibiza oder Mallorca fährt, quert das Verkehrstrennungsgebiet vor dem Kap auf kürzestem Weg und hört auf Kanal 16 mit.

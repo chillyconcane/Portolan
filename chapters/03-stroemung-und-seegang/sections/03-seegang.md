@@ -31,4 +31,4 @@ Im Kanal zwischen Mallorca und Menorca kann Nordwind grobe See aufbauen. Die Pas
 
 Bei Los Trocados an der schmalen Verbindung zwischen Formentera und s’Espalmador kann die See über die niedrige Landzunge brechen. Die Nähe von Land oder flachem Sand bedeutet dort keinen sicheren Schutz. Solche örtlichen Beispiele sind Gefahrenhinweise, keine Empfehlungen für eine Passage bei Schlechtwetter.
 
-Für eine Hafen- oder Buchtenentscheidung sind Einfahrtsrichtung, Wassertiefe und mögliche Schwellwirkung im Liegebereich gemeinsam zu betrachten. Das gilt auch für Bojenplätze: Eine zugelassene und reservierte Boje hebt die wetterbedingte Begrenzung des Platzes nicht auf.
+Für eine Hafen- oder Buchtenentscheidung sind Einfahrtsrichtung, Wassertiefe und mögliche Schwellwirkung im Liegebereich gemeinsam zu betrachten.
