@@ -31,17 +31,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 09.12.2026 (b-008):** Pravilnik o redu u luci i uvjetima korištenja luke Pula na lučkom području Lučke uprave Pula (März 2018, 24 Seiten, gescannt; Datei von lup.hr, Art. 9, 10, 16, 17, 24, 33 gelesen). Eine neuere Fassung wurde nicht gesucht. Die Zuständigkeit für Ankern außerhalb des Hafens (Lučka kapitanija, Vinkuranska vala) bleibt offen; „Pravilnik o redu na sidrištu Vinkuranska vala“ liegt bei lup.hr, nicht gelesen.
 
+**Einarbeitung 22.12.2026 (Q3c, b-008):** Pub. 131 (19. Aufl., Stand 27.08.2026), Abschn. 20.10: Ankern in 11 bis 35 m Schlick, Mooringbojen im äußeren und inneren Hafen, Erlaubnis der Marinebehörde; verboten zwischen Veli Brijun und Festland sowie im äußeren Teil der Luka Pula; Sperrgebiet 3 sm SW Rt Kumpar (Sprengstoff, Ankern und Fischen verboten). lup.hr (Hafenbehörde, aktuell): Ankern NW des Riječki gat, Schlick; Auskunft Ankern/Privat +385 52 215 224. Der Widerspruch „Ankerplätze im äußeren Hafen“ gegen „Verbot im äußeren Teil“ liegt in Pub. 131 selbst; der Text trennt die Quellen. Keine Hafenordnung nach 2018 gefunden.
+
 **Lektorat 16.12.2026 (Strukturlektorat mit Ausführlichkeit):** Betreiberseite marina-veruda.hr (deutsche Fassung) direkt gelesen: 19 Stege, Boote bis 40 m und 4 m Tiefgang, 250 Landplätze und 50 im Trockendock, Kräne 10 und 30 t, UKW 17, Position 44°50,35'N, 13°50,58'E (passt zum Ortsregister). Zahl der Wasserliegeplätze nicht genannt. Bericht `editorial/lektorat-restabschnitte-band-2-2026-12-16.md`.
 
 ## Manuskript
 
 ### Luka Pula – Ankern
 
-Im Hafen sind mehrere Ankerplätze auf 11 bis 35 m über Schlick verzeichnet, dazu mehrere Festmachertonnen im äußeren und inneren Hafen. Für das Ankern ist eine behördliche Genehmigungspflicht beschrieben (2025). Welche Stelle heute für die konkrete Position zuständig ist, ist vor Ort zu klären.
+Im Hafen sind mehrere Ankerplätze auf 11 bis 35 m über Schlick verzeichnet, dazu Festmachertonnen im äußeren und inneren Hafen. Ankern und Festmachen an den Tonnen bedürfen der Erlaubnis der Marinebehörde (Pub. 131, 2025). Die Hafenbehörde (Lučka kapetanija Pula, lup.hr) nennt als Ankerplatz die Fläche nordwestlich des Riječki gat über Schlick; Auskunft zum Ankern und zur Privatschifffahrt gibt die Behörde unter +385 52 215 224.
 
 Die Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) lässt Festmachen und Ankern im Hafen Pula nur mit deren Genehmigung zu (Art. 24). Sie nennt zwei Ankerplätze: Vela draga, dort gegen Gebühr „ohne Verwendung von Ankervorrichtungen“, und einen Platz außerhalb des Wellenbrechers, dort gegen Gebühr nur für Schiffe, die Passagiere oder Ladung umschlagen. Schiffe ohne solchen Umschlag ankern nach besonderer Absprache mit der Hafenkontrollstelle der Verwaltung auf einem der beiden Plätze (Art. 9 und 10). Lage und Grenzen beider Plätze nennt die Ordnung im Text nicht. Wer in den Hafen oder dessen Manövrierbereich einläuft, meldet sich 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16 und 17) und meldet die Ankunft unverzüglich bei der Hafenkapitanerie (Art. 33).
 
-- Im äußeren Teil der Luka Pula ist Ankern verboten (Pub. 131, 2025); zu den Brijuni siehe Kapitel 8. Die Hafenordnung von 2018 nennt dagegen einen Ankerplatz außerhalb des Wellenbrechers; beide Angaben sind nicht abgeglichen, und die Genehmigung der Hafenverwaltung gilt in jedem Fall.
+- Verboten ist Ankern nach Pub. 131 (2025) im Gebiet zwischen Veli Brijun und dem Festland und im äußeren Teil der Luka Pula; zu den Brijuni siehe Kapitel 8. Die Hafenordnung von 2018 nennt dagegen einen Ankerplatz außerhalb des Wellenbrechers und die Hafenbehörde einen Platz nordwestlich des Riječki gat. Die Quellen trennen die Gebiete nicht scharf; die genaue Abgrenzung von Verbot und Ankerplatz lässt sich dem Text nicht entnehmen und ist telefonisch bei der Hafenbehörde zu klären. Die Genehmigung der Hafenverwaltung gilt in jedem Fall.
 - Mehrere Seekabel liegen im Hafenbereich.
 - 3 sm SW von Rt Kumpar liegt ein Sperrgebiet, in dem wegen verstreuter Sprengkörper am Grund Ankern und Fischen verboten sind.
 - Eine Gebühr allein begründet keine Ankererlaubnis. Die Hafenbehörde (9.3) muss Position und Zulässigkeit bestätigen; der Grund ist stellenweise unrein.
