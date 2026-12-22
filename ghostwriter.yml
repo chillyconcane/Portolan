@@ -151,7 +151,7 @@ structure:
       title: Reede, Lotsen und Funk in Alicante
       path: chapters/05-alicante/sections/02-reede-und-winterlicher-wind.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
