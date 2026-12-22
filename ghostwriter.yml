@@ -137,7 +137,7 @@ structure:
       title: El Balís bis Calella
       path: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
