@@ -200,15 +200,24 @@ structure:
     sections:
     - id: sec-05-01-spanien
       public: false
-      title: Spanien
+      title: 'Spanien: Einreise und Hafenankunft'
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/01-spanien.md
+    - id: sec-05-02-spanien-befaehigung-und-schiffsunterlage
+      title: 'Spanien: Befähigung und Schiffsunterlagen'
+      path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-spanien-befaehigung-und-schiffsunterlage.md
+    - id: sec-05-03-spanien-zoll-und-steuern
+      title: 'Spanien: Zoll und Steuern'
+      path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-spanien-zoll-und-steuern.md
+    - id: sec-05-04-spanien-hafenabgaben-und-abwasser
+      title: 'Spanien: Hafenabgaben und Abwasser'
+      path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/04-spanien-hafenabgaben-und-abwasser.md
     - id: sec-05-02-gibraltar
       public: false
       title: Gibraltar
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-gibraltar.md
     - id: sec-05-03-meldepflicht-der-berufsschifffahrt
       public: false
-      title: Meldepflicht der Berufsschifffahrt
+      title: Meldungen einer Yacht im Revier
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-meldepflicht-der-berufsschifffahrt.md
   - id: ch-06-sperr-und-schutzgebiete
     public: true

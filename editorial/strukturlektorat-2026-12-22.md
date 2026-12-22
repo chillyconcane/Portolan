@@ -134,4 +134,11 @@ Die Diagnose bezieht sich auf Commit `65ea649` (Prüfprotokoll `pr-053`). Danach
 - **S-12:** 1.1 nennt die vier Regionalbände.
 - **S-01 (teilweise):** reine Schlussmoral gestrichen in 2.1, 2.3, 2.4, 3.4, 6.2, 6.4, 6.5. Die übrigen Vorbehalte bleiben für den Schreibauftrag „strecken“ und das Sprachlektorat.
 
-Offen bleiben S-01 (Rest), S-02, S-04, S-07 bis S-11 und alle Ergebnisse „strecken“. Das Strukturlektorat ist erst nach diesen Schritten zu wiederholen. Kein Status, keine Freigabe geändert.
+Nach Peters Entscheidung vom 23.12.2026, eigener Commit:
+
+- **S-10:** 5.1 Spanien in vier Abschnitte geteilt: 5.1 Einreise und Hafenankunft, 5.2 Befähigung und Schiffsunterlagen, 5.3 Zoll und Steuern, 5.4 Hafenabgaben und Abwasser. Text unverändert übernommen. Gibraltar wird 5.5.
+- **S-04:** Variante (b): bisher 5.3, jetzt 5.6 „Meldungen einer Yacht im Revier“, als Übersichtstabelle aus den im Band belegten Meldungen (4.1, 4.2, 4.5, 5.1, 5.3, 5.5, 6.1). Keine neuen Fakten.
+- Querverweise in 1.2 und 4.2 nachgezogen.
+- **S-11:** Skizzenaufträge in #265 eingetragen.
+
+Offen bleiben S-01 (Rest), S-02, S-07 bis S-09 und alle Ergebnisse „strecken“. Das Strukturlektorat ist erst nach diesen Schritten zu wiederholen. Kein Status, keine Freigabe geändert.

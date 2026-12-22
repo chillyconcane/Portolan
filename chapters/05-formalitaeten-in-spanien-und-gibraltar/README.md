@@ -12,9 +12,12 @@ Getrennte Personeneinreise, Schiffsunterlagen, Hafen- und Zollverfahren in Spani
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Spanien | `revision` |
-| 5.2 | Gibraltar | `revision` |
-| 5.3 | Meldepflicht der Berufsschifffahrt | `ready_for_approval` |
+| 5.1 | Spanien: Einreise und Hafenankunft | `revision` |
+| 5.2 | Spanien: Befähigung und Schiffsunterlagen | `ready_for_approval` |
+| 5.3 | Spanien: Zoll und Steuern | `ready_for_approval` |
+| 5.4 | Spanien: Hafenabgaben und Abwasser | `ready_for_approval` |
+| 5.5 | Gibraltar | `revision` |
+| 5.6 | Meldungen einer Yacht im Revier | `ready_for_approval` |
 
 ## Kapitelstatus
 

@@ -29,4 +29,4 @@ Planungsstand dieses Bands ist der 7. Dezember 2026. Die nautischen Küstenangab
 
 Die rechtlichen Angaben und Diensteangebote gelten jeweils im ausgewiesenen Umfang. Für Gibraltar ist die Fassung der Port Rules vom 6. August 2026 berücksichtigt. Die Orca-Empfehlungen sind auf den amtlichen Informationsstand vom 1. April 2026 abgeglichen. Die verwendeten Recherchequellen stehen in einem einzigen Verzeichnis am Buchende.
 
-Funkbetriebspläne, Grenzabfertigung und Zollanwendung sind vor einer konkreten Reise zusätzlich aktuell zu bestätigen; die Abschnitte 4.5, 5.1 und 5.2 nennen jeweils, was offen ist.
+Funkbetriebspläne, Grenzabfertigung und Zollanwendung sind vor einer konkreten Reise zusätzlich aktuell zu bestätigen; die Abschnitte 4.5, 5.1, 5.3 und 5.5 nennen jeweils, was offen ist.

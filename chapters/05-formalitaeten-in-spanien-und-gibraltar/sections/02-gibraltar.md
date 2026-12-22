@@ -1,6 +1,6 @@
 ---
 id: sec-05-02-gibraltar
-number: '5.2'
+number: "5.5"
 title: Gibraltar
 status: revision
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 5.2 Gibraltar
+# 5.5 Gibraltar
 
 ## Ziel des Abschnitts
 
