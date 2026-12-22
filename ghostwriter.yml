@@ -128,7 +128,7 @@ structure:
       title: Diba-Bucht und Yachttransit
       path: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/02-diba-bucht-und-yachttransit.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
