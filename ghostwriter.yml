@@ -166,7 +166,7 @@ sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
-  show: true
+  show: false
 cover:
   image: cover/front.png
   front: cover/front.png
