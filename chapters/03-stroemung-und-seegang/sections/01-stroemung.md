@@ -17,11 +17,11 @@ Regionale Strömungsmuster von örtlichen Versetzungen trennen.
 
 ## Kurzbeschreibung
 
-Festlandströmung und windabhängiger Strom vor Maó ohne unbelegte allgemeine Geschwindigkeitswerte.
+Festlandströmung und windabhängiger Strom in Freu Gran, Freu de Dragonera, Canal de Cabrera und vor Maó ohne unbelegte allgemeine Geschwindigkeitswerte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.1, und den Prüfbericht `editorial/kapitel-03-pruefung-2026-12-07.md`.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.1, und den Prüfbericht `editorial/kapitel-03-pruefung-2026-12-07.md`. Erweiterung vom 22. Dezember 2026: `research/balearen-strecken-2026-12-22.md`.
 
 ## Manuskript
 
@@ -29,6 +29,13 @@ Die Strömung im westlichen Mittelmeer lässt sich für eine Yacht nicht allein 
 
 Örtliche Stromgeschwindigkeiten an Festlandabschnitten sind an ihre Windlage und Lage gebunden; sie lassen sich nicht auf alle Inselkanäle übertragen. Für eine allgemeine Vorausberechnung der Passage werden hier keine einheitlichen Werte angegeben. Ein beobachteter Versatz muss unterwegs mit der Entwicklung von Wind und Seegang verglichen werden.
 
-Vor Maó sind örtliche Querströmungen zu beachten: Vor der Einfahrt erzeugen Winde aus N und NO einen nach SW setzenden Strom; bei SW-Wind kann sich die Richtung umkehren. Ein belastbarer Geschwindigkeitswert wird hier nicht angegeben. Die Wirkung ist bei der Ansteuerung zusätzlich zur Dünung zu beurteilen.
+In den Durchfahrten zwischen den Inseln hängt der Strom vor allem vom Wind ab. Die Pub. 131 nennt dafür vier Stellen:
+
+- Im Freu Gran zwischen Eivissa und Formentera ist der Strom bei Sturm stark und unregelmäßig. Er setzt häufig gegen den Wind und erzeugt dann schwere See.
+- Im 0,4 sm breiten Freu de Dragonera zwischen der Illa Dragonera und Mallorcas Westspitze wird unregelmäßiger Strom gemeldet.
+- Im Canal de Cabrera zwischen Mallorcas Südspitze und der Illa Foradada im Cabrera-Archipel setzt je nach Windrichtung starker Strom nach O oder W. Die Durchfahrt selbst ist frei von Gefahren.
+- Vor der Einfahrt von Maó erzeugen Winde aus N und NO einen starken, nach SW setzenden Strom. Er ist fast beständig; nur bei SW-Wind kehrt sich die Richtung um.
+
+Für keine dieser Stellen ist ein belastbarer Geschwindigkeitswert angegeben. In Maó ist der Strom bei der Ansteuerung zusätzlich zur Dünung zu beurteilen. Im Freu Gran läuft der Strom gegen den Wind über einen Rücken mit einzelnen flachen Stellen; wer die Durchfahrt bei Sturm wählt, um einen Umweg zu sparen, spart ihn selten.
 
 Ein Strom längs der Küste und ein Versatz quer zur Einfahrt haben unterschiedliche Folgen. Entscheidend ist, ob der tatsächlich beobachtete Kurs über Grund mit der geplanten Annäherung vereinbar bleibt. Ein allgemeines Urteil „schwacher Strom“ ersetzt diese Prüfung im Nahbereich nicht.
