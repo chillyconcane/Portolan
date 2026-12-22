@@ -131,7 +131,7 @@ structure:
       title: Gioia und der Containerhafen
       path: chapters/05-golf-von-gioia/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
