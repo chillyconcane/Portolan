@@ -47,7 +47,9 @@ Ankerverbote sind in den dafür vorgesehenen Karten und Veröffentlichungen des 
 
 Vor dem Fallenlassen des Ankers ist der gesamte benötigte Raum zu betrachten: die Lage des Schiffs, der Schwojkreis, der Verlauf der Kette und der Abstand zu Nachbarliegern. Ein freier Platz auf dem Wasser ist keine Zusage, dass der Grund dort zum Ankern freigegeben ist. Schutzgebietsregeln und Verkehrsanordnungen sind zusätzlich zu berücksichtigen.
 
-Kroatien hat außerdem dauerhafte Sperrgebiete ausgewiesen, etwa um die Inseln Palagruža und Goli Otok, vor Teilen der Küsten von Lastovo, Vis und Brač, vor Prevlaka und im Brijuni-Archipel. Dazu kommen militärische Schießgebiete, unter anderem im Korčulanski und Lastovski kanal, südlich von Mljet und vor der Boka Kotorska; wann sie genutzt werden, geben die nautischen Warnnachrichten bekannt. Lage und Grenzen stehen in den Ortsbänden und in der aktuellen Karte (Planungshandbuch Pub. 140, Stand 2026).
+### Sperr- und Schießgebiete
+
+Kroatien hat dauerhafte Sperrgebiete ausgewiesen, etwa um die Inseln Palagruža und Goli Otok, vor Teilen der Küsten von Lastovo, Vis und Brač, vor Prevlaka und im Brijuni-Archipel. Dazu kommen militärische Schießgebiete, unter anderem im Korčulanski und Lastovski kanal, südlich von Mljet und vor der Boka Kotorska; wann sie genutzt werden, geben die nautischen Warnnachrichten bekannt. Lage und Grenzen stehen in den Ortsbänden und in der aktuellen Karte (Planungshandbuch Pub. 140, Stand 2026).
 
 ### Veränderungen durch Arbeiten und Veranstaltungen
 
