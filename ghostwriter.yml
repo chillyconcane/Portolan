@@ -133,7 +133,7 @@ structure:
       title: Cap de Sant Jordi bis Cap de Salou
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
