@@ -135,7 +135,7 @@ structure:
       title: Levanto und die Cinque Terre
       path: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
