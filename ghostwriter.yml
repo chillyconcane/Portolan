@@ -132,7 +132,7 @@ structure:
       title: Lava und Sagone
       path: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
