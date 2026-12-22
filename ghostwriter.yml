@@ -192,7 +192,7 @@ structure:
       path: chapters/05-prinzeninseln/sections/04-bueyuekada-und-sedef-adasi.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
