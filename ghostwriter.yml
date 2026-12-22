@@ -159,7 +159,7 @@ structure:
       title: Santa Eulària und der Weg nach Eivissa
       path: chapters/05-santa-eularia-und-die-ostkueste/sections/02-santa-eularia-und-der-weg-nach-eivissa.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
