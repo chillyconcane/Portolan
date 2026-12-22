@@ -151,7 +151,7 @@ structure:
       title: Torrox und Nerja
       path: chapters/05-caleta-de-velez-und-nerja/sections/02-torrox-und-nerja.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
