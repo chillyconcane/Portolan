@@ -2,11 +2,11 @@
 id: sec-02-02-porto-di-trieste
 number: '2.2'
 title: Porto di Trieste
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.2 Porto di Trieste
@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480. Zahlen, Wind- und Funkangaben: 10 von 15 in der Quelle bestätigt; 5 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Feuerkennungen nach Pub. 113 (Nov. 2025) Nr. 11676 (Faro della Vittoria, Turm 223 ft = 68 m bestätigt), 11680, 11688, 11696, 11700; Zuordnung Porto Doganale nur über Lage und Name, Bacino Sacchetta in Pub. 113 nicht geführt. Lage Marina San Giusto zur Sacchetta weiter offen. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
+
 ## Manuskript
 
 ### Triest
@@ -33,7 +35,7 @@ Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat ein
 
 #### Ansteuerung
 
-Dunst verdeckt die Landmarken oft bis auf kurze Entfernung; bei klarem Wetter sind die Berge hinter der Küste gut zu sehen, am höchsten der Monte Nanos (1.300 m), 14 sm NO. Auffälligstes Zeichen ist der Faro della Vittoria 0,5 sm nördlich des Hafens, ein 68 m hoher Steinturm mit Bronzestatue, der ein Leuchtfeuer trägt. Weitere Landmarken sind zwei Gruppen von je vier Funkmasten 0,4 sm OSO des Leuchtturms, ein 110 m hoher Fernsehmast auf dem Monte Concanello und auf dem Monte Grisa der pyramidenförmige Tempio Mariano, der im Sommer nachts beleuchtet ist.
+Dunst verdeckt die Landmarken oft bis auf kurze Entfernung; bei klarem Wetter sind die Berge hinter der Küste gut zu sehen, am höchsten der Monte Nanos (1.300 m), 14 sm NO. Auffälligstes Zeichen ist der Faro della Vittoria 0,5 sm nördlich des Hafens, ein 68 m hoher Steinturm mit Bronzestatue, der ein Leuchtfeuer trägt: Fl(2)W 10 s, Feuerhöhe 115 m, Tragweite 21 sm (Feuerverzeichnis November 2025). Weitere Landmarken sind zwei Gruppen von je vier Funkmasten 0,4 sm OSO des Leuchtturms, ein 110 m hoher Fernsehmast auf dem Monte Concanello und auf dem Monte Grisa der pyramidenförmige Tempio Mariano, der im Sommer nachts beleuchtet ist.
 
 #### Fahrwasser, Funk und Verkehrsregelung
 
@@ -42,6 +44,10 @@ Die Berufsschifffahrt läuft über den Canale Nord ein, Tanker über den Canale 
 Das Queren des Canale Nord ist vorher mit der Lotsenstation abzustimmen; andernfalls muss ein Lotse an Bord sein (Stand 2025). Die konkrete Freigabe für eine Yacht ist vor Ort einzuholen. Die Lotsenstation arbeitet auf UKW-Kanal 14, das Operations Center auf Kanal 16.
 
 Für Triest VTS ist die Teilnahme ab 300 BRZ (Bruttoraumzahl) oder 45 m Schiffslänge vorgeschrieben (Stand 2025); Meldungen laufen auf UKW-Kanal 11. Lotsenstation, Operations Center und VTS erfüllen verschiedene Aufgaben; die Kanäle sind nicht austauschbar.
+
+#### Feuer der Einfahrten
+
+Am abgesetzten Wellenbrecher vor dem Canale Nord zeigt der Südkopf Fl.R 3 s, 7 m, 6 sm, der Nordkopf Fl.G 3 s, 10 m, 8 sm. In den Porto Doganale weisen die Molo Fratelli Bandiera Fl.R 5 s, 7 m, 5 sm und der Ostkopf des Wellenbrechers Fl(2)G 4 s, 7 m, 5 sm (Feuerverzeichnis November 2025). Die Zuordnung zum Porto Doganale ergibt sich nur aus Lage und Namen; in der Seekarte gegenprüfen. Für das Bacino Sacchetta führt das Feuerverzeichnis keine Feuer.
 
 #### Wind und Wasserstand
 

@@ -2,11 +2,11 @@
 id: sec-02-01-sistiana-bis-barcola
 number: '2.1'
 title: Sistiana bis Barcola
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Sistiana bis Barcola
@@ -24,6 +24,8 @@ Lageplan Sistiana bis Punta Sottile. Sistiana, die Küste bis Miramare, Valle Gr
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.7, S. 468. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
+**Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Meeresschutzgebiete nach Pub. 131 Abschn. 20.21: Verbot nur für Schiffe über 500 BRZ, für Yachten keine Aussage; Prüfhinweis bleibt. Liegemöglichkeiten Sistiana bis Barcola weiter offen. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
 
 ## Manuskript
 
@@ -53,4 +55,4 @@ Vor dieser Küste verläuft zwischen Duino und Triest eine Wasserleitung am Grun
 
 Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2025).
 
-Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht.
+Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht. Fahren, Ankern und Halten sind in den Meeresschutzgebieten vor Triest für Schiffe über 500 BRZ verboten (Pub. 131, 2025); für Yachten nennt die Quelle keine Regel.
