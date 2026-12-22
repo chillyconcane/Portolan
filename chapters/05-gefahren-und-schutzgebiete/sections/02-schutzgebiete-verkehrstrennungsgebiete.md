@@ -27,7 +27,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Übersicht d
 
 ## Manuskript
 
-Stand der beschriebenen Regeln: 7. Dezember 2026.
+Stand der beschriebenen Regeln: 7. Dezember 2026; Übersicht der Verkehrstrennungsgebiete nach Pub. 140, Stand 24. September 2026.
 
 ### Zwei unterschiedliche Arten von Einschränkungen
 
@@ -51,6 +51,6 @@ Fahrzeuge unter 20 Metern Länge und Segelfahrzeuge dürfen die sichere Durchfah
 
 Für die Planung müssen Lage und Verlauf des konkreten Verkehrstrennungsgebiets aus den aktuellen Unterlagen bekannt sein. Das gilt auch für angrenzende Bereiche und die Enden der Verkehrswege. Dort ist besondere Vorsicht erforderlich. Ankern innerhalb des Verkehrstrennungsgebiets und nahe seinen Enden ist soweit praktisch möglich zu vermeiden. Eine scheinbar freie Fläche ist daher nicht ohne Weiteres ein geeigneter Warte- oder Ankerplatz.
 
-In der Adria bestehen Verkehrstrennungsgebiete in der nördlichen Adria und vor Koper nach IMO-Regelung, in Kroatien zusätzlich nach nationaler Regelung bei Palagruža und in der Vela Vrata zwischen Istrien und Cres; an der italienischen Ostküste liegen solche Gebiete unter anderem vor Bari, Brindisi und Tarent. Ihre genaue Lage ist der aktuellen Karte zu entnehmen.
+Nach IMO-Regelung bestehen Verkehrstrennungsgebiete in der nördlichen Adria und vor Koper. Kroatien hat zusätzlich nationale Verkehrstrennungsgebiete bei Palagruža und in der Vela Vrata zwischen Istrien und Cres festgelegt. An der italienischen Ostküste liegen solche Gebiete unter anderem vor Bari, Brindisi und Tarent.
 
 In einem VTS-Gebiet kommen gegebenenfalls Teilnahme- und Meldeverfahren hinzu. Koper VTS unterscheidet dafür definierte Schiffsgruppen und Größen. Abschnitt 3.2 erläutert die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und Anweisung. Die Teilnahme am Verkehrsdienst ersetzt weder die geltenden Ausweichregeln noch die Verantwortung des Schiffsführers. Vor dem Einlaufen sind die für das eigene Fahrzeug einschlägigen Verfahren zu prüfen.

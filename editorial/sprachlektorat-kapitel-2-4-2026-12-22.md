@@ -60,3 +60,7 @@ Die alten Absätze tragen weiter den sachlichen, unpersönlichen Ton des Bandes;
 ## Grenzen
 
 Kapitel 2 und 3 übernehmen das Ergebnis vom 11.12.2026 nach Textabgleich, ohne erneute Lektüre (Stufe gering). Rechtschreibung und Zeichensetzung sind mitgelesen, ersetzen aber die Schlusskorrektur nicht; diese ist für 4.1 und 4.2 zu wiederholen. Keine gerenderte Ausgabe. Kein Ergebnis setzt eine Freigabe.
+
+## Korrekturschleife
+
+L-01 bis L-06 sind in einem eigenen Commit nach dieser Diagnose behoben (4.1, 4.2, Kapitel-README). Nachlesen beider Abschnitte nach der Korrektur: kein neuer Befund. Offen bleibt H-01 für den Faktenabgleich.
