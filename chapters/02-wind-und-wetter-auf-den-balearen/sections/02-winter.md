@@ -21,7 +21,7 @@ Nordlagen, Herkunft und Verlauf von Tramuntana und Mistral, der Llevant aus Oste
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.2, und den Prüfbericht `editorial/kapitel-02-pruefung-2026-12-07.md`. Erweiterung vom 22. Dezember 2026: `research/balearen-strecken-2026-12-22.md`.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.2, und den Prüfbericht `editorial/kapitel-02-pruefung-2026-12-07.md`. Erweiterung vom 22. Dezember 2026: Belegtabelle im Projektordner (`lektorat/balearen-1/belege-strecken-2026-12-22.md`), Quellen `src-nga-pub131-2025`, `src-nga-pub140-2025`, `src-nga-lol113-2025-11`, `src-alomar-grimalt-2008`.
 
 ## Manuskript
 
