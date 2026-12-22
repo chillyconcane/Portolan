@@ -142,3 +142,10 @@ Nach Peters Entscheidung vom 23.12.2026, eigener Commit:
 - **S-11:** Skizzenaufträge in #265 eingetragen.
 
 Offen bleiben S-01 (Rest), S-02, S-07 bis S-09 und alle Ergebnisse „strecken“. Das Strukturlektorat ist erst nach diesen Schritten zu wiederholen. Kein Status, keine Freigabe geändert.
+
+Schreibauftrag „strecken“ mit Recherche (22.12.2026, eigener Commit, Stufe gering):
+
+- **Ausgebaut:** 1.4 (Namensformen, Gattungswörter), 2.1 (Entstehung, Häufigkeit, Dauer, Stärke, Sturmsignale Gibraltar), 2.3 (Vendaval, Terral, Solano, Leveche, Brisen), 2.4 (Taró, Nebelstatistik Tarifa, Sicht bei Levante und Poniente), 3.4 (Strom in den Hafeneinfahrten Gibraltar, Phasen nach HW Tarifa, Punta Carnero), 4.3 (Almadraba-Lagen, Saison, Kennzeichnung), 6.4 (Übungsgebiete nach Pub. 140, Hafensignale, Sperrzone Gibraltar, Versenkungsgebiete), 6.5 (Kabel, Leitungen, Ankerverbote je Hafen).
+- **S-02 (teilweise):** 5.1 mit Tabelle der Einklarierungshäfen (Orden INT/859/2023) und Verweis auf Regionalband und Kapitel. Die Matrix der Länderpaare bleibt offen.
+- **Quellen:** Pub. 131 (berichtigt bis 27.08.2026), Pub. 140 (berichtigt bis 24.09.2026), INM 1990, AME-Jornadas 2024, López Carmona/Izquierdo, AEMETblog 2018, BOE; neu in `sources/sources.yml`.
+- **Nicht gefunden:** Stromstärken in Knoten vor den Einfahrten Gibraltars (3.4; Admiralty Tidal Stream Atlas nicht zugänglich), aktuelle Avisos a los Navegantes zu den Almadrabas 2026 (4.3).

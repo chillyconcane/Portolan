@@ -21,14 +21,20 @@ approvals:
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md. Ausbau: src-nga-pub140-2025 (Mittelmeer: Winde, Vendaval, Solano, Leveche); src-inm-pedraza-1990; src-ame-escudero-vinas-terral-2024; src-nga-pub131-2025 Abs. 2.12; Ausbau 22.12.2026.
 
 ## Manuskript
 
-Östlich der Meerenge verändern Küstenform, Gelände und örtliche Brisen die Windverhältnisse. Die Bedingungen vor der Costa del Sol und im Alboránmeer lassen sich deshalb nicht aus einem einzigen Windwert für Tarifa ableiten. Für eine längere Etappe müssen Küsten- und Hochseevorhersage zur Route passen.
+Zwischen Gibraltar und Sardinien überwiegen Winde aus Ost und West. In der Meerenge und im Alboránmeer treten Starkwind und Sturm wegen der Düsenwirkung häufiger auf als im übrigen westlichen Mittelmeer; Hauptzeit für starken Wind ist der Winter. Im Sommer ist der Wind auf offener See meist schwach, an der Küste bestimmt dann die Tagesbrise das Bild: Seewind am Tag mit 11 bis 16 kn, Landwind in der Nacht mit 5 bis 9 kn. Küstenform, Gelände und örtliche Brisen verändern die Verhältnisse von Bucht zu Bucht, sodass ein einzelner Windwert für Tarifa nichts über die Costa del Sol aussagt. Für eine längere Etappe müssen Küsten- und Hochseevorhersage zur Route passen.
 
-Vor Málaga kann Südostwind schweren Schwell im Vorhafen erzeugen. Das geschützte Hafenbecken gibt dann keinen verlässlichen Eindruck von der Einfahrt. Auch nach abflauendem örtlichem Wind kann Dünung fortbestehen.
+Die örtlichen Winde östlich der Meerenge:
 
-Im Herbst können Gewitter und Starkregen die Sicht sowie die Sicherheit von Fahrt und Liegeplatz beeinträchtigen. Die Bezeichnung DANA beschreibt eine Wetterlage, aber keine feste Windstärke oder örtliche Gewitterwahrscheinlichkeit. Für die Fahrtentscheidung zählen die aktuellen Warnungen, ihre räumliche Abdeckung und der Zeitraum bis zur sicheren Ankunft.
+- **Levante** aus Ost bis Ostsüdost staut Wolken an den Küstenbergen der Costa del Sol und bringt dort gelegentlich Nieselregen. Hält er an, baut er im Alboránmeer eine lange Dünung auf.
+- **Poniente** aus West bringt Schauer und kräftigen Regen, am meisten zwischen Málaga und Motril, wenig bei Almería.
+- **Vendaval** ist ein stürmischer Südwest an der spanischen Mittelmeerküste und in der Meerenge. Er kommt mit Tiefs aus Westen im Spätherbst, Winter und zeitigen Frühjahr und bringt oft Gewitter und heftige Böen.
+- **Terral** heißt jeder ablandige Wind; vor Málaga hat er eigene Züge. In einem schmalen Küstenstreifen um die Stadt lässt er die Temperatur innerhalb weniger Kilometer um mehr als 10 °C steigen. Er tritt als heißer Sommerwind auf, als kühlerer Wind auch im Herbst, Winter und Frühjahr. Am Abend des 26. Juli 2021 zeichnete die Wetterstation im Hafen von Málaga während einer Terral-Lage eine plötzliche Böenspitze auf, örtlich Minigalerna genannt. Der ablandige Wind kann kaltes Tiefenwasser an die Oberfläche ziehen; dann bildet sich zuweilen Seenebel (Taró, siehe 2.4).
+- **Solano** aus Südost bis Ost ist an der Südostküste ein heißer, feuchter Sommerwind, **Leveche** ein heißer, staubbeladener Wind zwischen Südost und Südwest vor einem Tief an der Südostküste.
 
-Vor Kaps und an steilen Küsten sind örtliche Böen gesondert zu berücksichtigen.
+Vor Málaga kann Südostwind schweren Schwell im Vorhafen erzeugen. Das geschützte Hafenbecken gibt dann keinen Eindruck von der Einfahrt, und Dünung kann den örtlichen Wind überdauern.
+
+Im Herbst können Gewitter und Starkregen Sicht, Fahrt und Liegeplatz beeinträchtigen. DANA bezeichnet eine Wetterlage mit einem abgeschnürten Höhentief, keine bestimmte Windstärke; maßgeblich sind die Warnungen für das Seegebiet und der Zeitraum bis zur sicheren Ankunft. Vor Kaps und an Steilküsten treten zusätzlich örtliche Böen auf.

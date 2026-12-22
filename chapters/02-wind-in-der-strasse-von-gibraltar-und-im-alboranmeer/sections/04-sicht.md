@@ -21,12 +21,14 @@ Sichtgrenzen, Leuchtfeuererkennung und Orientierung bei dichtem Verkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md. Ausbau: src-lopez-izquierdo-nieblas-estrecho; src-aemetblog-taro-2018; src-inm-pedraza-1990; src-nga-pub140-2025 (Mittelmeer: Klima); src-nga-pub131-2025 Abs. 2.1, 2.3; Ausbau 22.12.2026.
 
 ## Manuskript
 
-Dunst, Nebel, Niederschlag und Gegenlicht können die optische Orientierung einschränken. Flache Küsten vor hohem Hinterland sind besonders schwer einzuschätzen; die Entfernung zu Land darf nicht allein aus dem Eindruck vom Cockpit abgeleitet werden.
+In der Straße von Gibraltar liegt die Sicht im Mittel an etwa 160 Tagen im Jahr unter 10 km. Echter Nebel ist seltener: Tarifa zählte im Mittel 1961 bis 1990 rund 14 Nebeltage im Jahr, die meisten im Juli und August. Der Sommernebel der Meerenge und der Costa del Sol heißt örtlich Taró. Er entsteht, wenn feuchte Luft über kühleres Auftriebswasser streicht, meist in der zweiten Nachthälfte, und löst sich nach Sonnenaufgang auf, in der Regel bis Mittag. Die häufigste Nebellage ist Levante; danach folgt der Übergang von Levante zu schwachem West oder Südwest.
 
-Eine erwartete Leuchtfeuertragweite ist keine zugesagte Sichtweite. Das nicht erkannte Feuer kann durch Wetter, Abschattung oder einen Ausfall erklärt sein; daraus folgt nicht unmittelbar, dass das Schiff an einer anderen Position steht. Position und Fahrtverlauf sind mit geeigneten unabhängigen Mitteln abzugleichen.
+Auch ohne Nebel trübt Levante die Sicht durch Dunst und zuweilen Saharastaub. Poniente räumt die Luft nach dem Frontdurchgang auf und bringt meist gute Sicht. Im übrigen Mittelmeer ist schlechte Sicht im Winter häufiger, im Sommer ist sie meist sehr gut, nur bei großen Städten liegt am frühen Morgen oft Nebel.
 
-Bei eingeschränkter Sicht kommen in der Meerenge dichter Verkehr, Fähren und örtliche Strömung hinzu. Geschwindigkeit, Ausguck und verfügbare Ausweichmöglichkeiten müssen zur tatsächlichen Lage passen.
+Flache Küsten vor hohem Hinterland sind schwer einzuschätzen. Pub. 131 nennt die Ebene Campo de Dalías bei Almería, deren Rand vor den hohen Bergen mit dem Horizont verschwimmt und näher wirkt, als er ist. Bei schlechter Sicht wurde das Tal zwischen Sierra Carbonera und dem Felsen von Gibraltar von Osten her schon für die Einfahrt in die Meerenge gehalten.
+
+Die Tragweite eines Leuchtfeuers ist keine Sichtweite. Ein nicht erkanntes Feuer kann durch Dunst, Abschattung oder einen Ausfall erklärt sein; Position und Fahrtverlauf sind dann mit unabhängigen Mitteln abzugleichen. In der Meerenge kommen bei eingeschränkter Sicht dichter Verkehr, Schnellfähren und Strom hinzu; Geschwindigkeit, Ausguck, Radar und Schallsignale richten sich danach.

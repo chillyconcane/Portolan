@@ -33,6 +33,17 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 Für die Menschen an Bord sind Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente maßgeblich; die Yachtflagge überträgt keine Einreiserechte. Bei gemischter Besatzung ist jede Person einzeln zu betrachten. Spanien gehört zum Schengen-Raum. Die besonderen Regeln für private Sportbootfahrten zwischen Schengen-Häfen sind von der Ankunft über eine Außengrenze und von Hafen- oder Zollmeldungen zu unterscheiden. Eine EU-Flagge befreit nicht allgemein von Ankunfts- und Abfahrtsverfahren.
 
-Vor einem grenzüberschreitenden Anlauf muss feststehen, welche Personenkontrolle und welche Ankunftsmeldung erforderlich sind und welcher Hafen die konkrete Yacht abfertigt. Das amtliche Seegrenzstellenverzeichnis mit Stand Oktober 2026 führt im Revier unter anderem Bahía de Algeciras, La Línea de la Concepción, Málaga, Motril und Almería. Die Nennung bestätigt die organisatorische Zuordnung, aber nicht die Abfertigung jeder Privatyacht an jedem Liegeplatz oder zu jeder Uhrzeit. Konkreter Meldeweg und zuständige Abfertigungsstelle bleiben vorab zu bestätigen. Eine Marinareservierung ersetzt diese Bestätigung nicht. Für die Ankunft über eine Außengrenze sind die festgesetzten Verkehrsstunden der Grenzübergangsstelle zu beachten. Auch bei Sportbootfahrten zwischen Schengen-Häfen bleiben risikobezogene Kontrollen möglich.
+Vor einem grenzüberschreitenden Anlauf muss feststehen, welche Personenkontrolle und welche Ankunftsmeldung erforderlich sind und welcher Hafen die konkrete Yacht abfertigt. Seegrenzstellen im Revier sind nach der Liste der Grenzübergangsstellen (Orden INT/859/2023, konsolidierte Fassung, Stand Dezember 2025; Verzeichnis des Innenministeriums, Stand Oktober 2026) die in der Tabelle am Ende dieses Abschnitts genannten Häfen. Die Nennung bestätigt die organisatorische Zuordnung, aber nicht die Abfertigung jeder Privatyacht an jedem Liegeplatz oder zu jeder Uhrzeit. Konkreter Meldeweg und zuständige Abfertigungsstelle bleiben vorab zu bestätigen. Eine Marinareservierung ersetzt diese Bestätigung nicht. Für die Ankunft über eine Außengrenze sind die festgesetzten Verkehrsstunden der Grenzübergangsstelle zu beachten. Auch bei Sportbootfahrten zwischen Schengen-Häfen bleiben risikobezogene Kontrollen möglich.
 
 Die Sonderregel für einen anderen Hafen erfordert die Benachrichtigung der Hafenbehörde und die Einlaufgestattung. Die Hafenbehörde verständigt die nächstgelegene Grenzübergangsstelle. Die Personenliste muss den Grenzschutzbeamten spätestens bei Ankunft vorliegen. Bei der Kontrolle sind die technischen Merkmale des Schiffs und die Namen aller Personen an Bord vorzulegen; Kopien gehen an die Behörden des Ein- und Ausreisehafens, eine weitere bleibt bei den Schiffspapieren während des Aufenthalts in den Hoheitsgewässern. Höhere Gewalt ist gesondert geregelt und begründet keine allgemeine freie Hafenwahl.
+
+| Land | Einklarierungshafen | Regionalband, Kapitel |
+|---|---|---|
+| Spanien | Puerto de Tarifa | Straße von Gibraltar – Nordseite, Kapitel 2 |
+| Spanien | Puerto de Bahía de Algeciras | Straße von Gibraltar – Nordseite, Kapitel 3 |
+| Spanien | Puerto de La Línea de la Concepción | Straße von Gibraltar – Nordseite, Kapitel 3 (Bucht von Gibraltar) |
+| Spanien | Puerto de Málaga | Costa del Sol, Kapitel 4 |
+| Spanien | Puerto de Motril | Costa Tropical und Almería, Kapitel 1 |
+| Spanien | Puerto de Almería | Costa Tropical und Almería, Kapitel 3 |
+| Spanien | Puerto de Cartagena | Cabo de Gata bis Cabo de Palos, Kapitel 5 |
+| Gibraltar | Gibraltar, Abfertigung in den Marinas (5.5) | Straße von Gibraltar – Nordseite, Kapitel 4 |
