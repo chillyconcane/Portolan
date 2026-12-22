@@ -151,7 +151,7 @@ structure:
       title: Le Lavandou
       path: chapters/05-bormes-les-mimosas-und-le-lavandou/sections/02-le-lavandou.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
