@@ -7,11 +7,13 @@ project:
   author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Grundlagen des Reviers Adria.
-  description: 'Überblick über die Adria als Segelrevier: Wind und Wetter, Strömung
-    und Wasserstand, nautische Informationen, Gefahren und Schutzgebiete sowie getrennte
-    Grundlagen zu Crew-Einreise, Schiffsformalitäten und Zoll. Keine Hafenansteuerungs-
-    oder vollständige Einklarierungsanleitung.'
+  description_short: 'Grundlagen für Törns in der Adria: Wetter, Strömung, Navigation, Gefahren und Formalitäten.'
+  description: Der Band legt die Grundlagen für Törns in der Adria von Italien über Slowenien, Kroatien
+    und Bosnien und Herzegowina bis Montenegro und Albanien. Er beschreibt Bora, Scirocco
+    (Jugo), Maestral und Gewitter, Küstenströme, Gezeiten und Windstau, Seekarten, Nachrichten
+    für Seefahrer, Wetter- und Verkehrsdienste, Gefahren, Schutzgebiete und Verkehrstrennungsgebiete
+    sowie Einreise, Dokumente und örtliche Regeln. Hafenansteuerungen und eine vollständige
+    Einklarierungsanleitung gehören nicht dazu.
   target_audience: Skipper mit Wissen auf Segelscheinniveau, die ihre Törns eigenverantwortlich
     planen; Grundbegriffe von Navigation und Seemannschaft werden vorausgesetzt.
   book_type: Fachbuch
