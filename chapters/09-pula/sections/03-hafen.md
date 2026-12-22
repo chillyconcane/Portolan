@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 09.12.2026:** Meldung bei Pula Traffic, Lotsenpflicht ab 500 BRZ (Yachten ab 1000 BRZ), Geschwindigkeitsgrenzen und Schlepper nach Pravilnik o redu u luci Pula (März 2018, Art. 16, 17, 21 bis 23), Datei von lup.hr, gelesen von einem Scan; neuere Fassung nicht gesucht.
 
+**Einarbeitung 22.12.2026 (Q3c):** Pula als ständiger Seegrenzübergang nur für Personen (Uredba NN 79/2013 mit NN 1/2023, Bericht port-of-entry-uebersicht vom 09.12.2026; nicht neu gegen narodne-novine geprüft); Satz im Text gilt bereits so. Lotsenpflicht „über“ statt „ab“ 500 BRZ nach Pub. 131, Abschn. 20.10 („over 500 gt“).
+
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang Pula nach NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
 
 ## Manuskript
@@ -57,7 +59,7 @@ Kennungen nach Stand November 2025.
 
 Die Hafenbehörde Pula hört UKW-Kanal 9 ab, die Lotsenstation Kanal 8 (Stand 2025). Pula ist seit 2023 ständiger Seegrenzübergang, aber nur für Personen; die Hafenbehörde ist dort nicht ständig besetzt. Yachten, die von außerhalb des Schengen-Raums kommen, klären vor dem Anlaufen mit der Hafenbehörde, ob und wo in Pula die Grenzabfertigung möglich ist.
 
-Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) meldet sich, wer in den Hafen einläuft, 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16, 17). Hafenlotsen sind für Schiffe ab 500 BRZ und für Yachten ab 1000 BRZ Pflicht; die Lotsen steigen bei 44°52,3'N, 13°46,9'E über (Art. 21). Im Hafengebiet sind Schlepper und Schlepperassistenz nicht gesichert (Art. 22). Bis zur Insel Sveti Andrija gilt höchstens 8 kn, im inneren Hafen höchstens 5 kn (Art. 23).
+Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) meldet sich, wer in den Hafen einläuft, 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16, 17). Hafenlotsen sind für Schiffe über 500 BRZ und für Yachten über 1000 BRZ Pflicht (Pub. 131, 2025; Seelotsungsverordnung NN 52/2025); die Lotsen steigen bei 44°52,3'N, 13°46,9'E über (Hafenordnung, Art. 21). Im Hafengebiet sind Schlepper und Schlepperassistenz nicht gesichert (Art. 22). Bis zur Insel Sveti Andrija gilt höchstens 8 kn, im inneren Hafen höchstens 5 kn (Art. 23).
 
 ### ACI Marina Pula
 
