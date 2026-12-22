@@ -150,7 +150,7 @@ structure:
       path: chapters/02-sigacik-alacati-und-cesme/sections/06-golf-von-ildir.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
