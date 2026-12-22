@@ -142,7 +142,7 @@ structure:
       title: Rondinara und Santa Manza
       path: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/02-rondinara-und-santa-manza.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
