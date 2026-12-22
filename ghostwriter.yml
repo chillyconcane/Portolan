@@ -151,7 +151,7 @@ structure:
       title: 'Pointe de l''Espiguette und die Flachküste'
       path: chapters/05-port-camargue-und-le-grau-du-roi/sections/02-espiguette-und-die-wandernde-flachkueste.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
