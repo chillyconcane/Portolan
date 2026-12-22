@@ -137,7 +137,7 @@ structure:
       title: Wind, Nebel und Strom im Roussillon
       path: chapters/04-port-barcares-und-port-leucate/sections/02-wetter-und-quellenumfang.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
