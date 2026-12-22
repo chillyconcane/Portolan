@@ -156,7 +156,7 @@ structure:
       path: chapters/03-antalya/sections/02-antalya.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
