@@ -129,7 +129,7 @@ structure:
       title: Von Jabal Lamaresc bis Zueitina
       path: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
