@@ -126,7 +126,7 @@ structure:
       title: Ustica und das Schutzgebiet
       path: chapters/04-ustica/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
