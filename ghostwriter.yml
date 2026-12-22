@@ -146,7 +146,7 @@ structure:
       title: Nördliche Reeden und versunkene Sperre
       path: chapters/04-monemvasia/sections/02-noerdliche-reeden-und-versunkene-sperre.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
