@@ -146,7 +146,7 @@ structure:
       path: chapters/02-nordkueste-und-golf-von-guelluek/sections/05-didim.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
