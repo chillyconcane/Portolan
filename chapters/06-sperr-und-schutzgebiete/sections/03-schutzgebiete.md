@@ -17,7 +17,7 @@ Meeres- und Küstenschutzgebiete sowie Brutstrände im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Göcek mit Bojenpflicht ab 2026, Lara-Toxeftra und Akamas auf Zypern, offene Schutzgebiete.
+Göcek mit Bojenpflicht ab 2026, Kemer und Kaş-Kekova, Patara und Köyceğiz-Dalyan, Lara-Toxeftra und Akamas auf Zypern, Meeresreservate vor der Südküste Zyperns.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,8 @@ Fachabgleich gegen Hürriyet Daily News (22.2.2026), Yachting Magazine (16.2.202
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Zypern PDF-S. 206 (Meeresreservate). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-lyk.md`.
 
+**Streckauftrag 22.12.2026 (W1-D-E, Nachlauf b-005):** Kaş-Kekova, Patara, Köyceğiz-Dalyan ergänzt. Belege: Antalya Valiliği, Genelge 2026/10 vom 19.10.2026 (berichtet von Antalya Körfez 19.10.2026, Deniz Haber 20.10.2026, Likya'nın Sesi); Tabiat Varlıklarını Koruma GM, Seite Köyceğiz-Dalyan (tvk.csb.gov.tr); Ausweisungsjahre Kaş-Kekova und Patara 1990, Köyceğiz-Dalyan 1988 (Türkiye Turizm Ansiklopedisi; Hürriyet zu Patara); nächtliche Strandsperren und Bußgeld 2026 (Haberiniz/DHA, Mai 2026); Halteverbot über den Ruinen bei Kekova nach Ghost of Kaş (örtlicher Führer). Offen: genaue Seegrenzen der drei Gebiete (Karte der Behörde), ob die Genelge auch für private Yachten gilt, Fahrregeln im Dalyan-Kanal. Keine Freigabe.
+
 ## Manuskript
 
 An der lykischen Küste und auf Zypern gibt es Meeres- und Küstenschutzgebiete mit Regeln zum Ankern und Fischen, dazu Brutstrände von Meeresschildkröten.
@@ -34,6 +36,14 @@ An der lykischen Küste und auf Zypern gibt es Meeres- und Küstenschutzgebiete 
 ### Göcek
 
 Seit der Saison 2026 dürfen Yachten in den ausgewiesenen Buchten des Schutzgebiets Fethiye-Göcek nicht mehr ankern, sondern nur an gebührenpflichtigen Bojen festmachen, die vorher online oder per App zu reservieren sind. Betreiber ist die türkische Umweltagentur (TÜÇA). Erlaubt sind höchstens drei Tage in einer Bucht und elf Tage in allen Buchten zusammen; die Gebühr richtet sich nach der Bootsgröße. Rund 880 Bojen stehen in der Hochsaison oft deutlich mehr Booten gegenüber. Einige Buchten bleiben zum Ankern offen. Boote ohne Grau- und Schwarzwassertank dürfen in den Buchten von Göcek nicht ankern. Die Buchten schützen Seegraswiesen und sind Lebensraum der Mittelmeer-Mönchsrobbe.
+
+### Kemer und Kaş-Kekova
+
+Kaş-Kekova ist seit 1990 Besonderes Umweltschutzgebiet (Özel Çevre Koruma Bölgesi); zuständig ist die Generaldirektion für den Schutz von Naturgütern (Tabiat Varlıklarını Koruma Genel Müdürlüğü) des Umweltministeriums. Ein Rundschreiben der Provinz Antalya vom 19. Oktober 2026 (Genelge 2026/10) verbietet Ausflugs- und Tourbooten um die Inseln Üçadalar vor Kemer das Ankern ganz; sie machen an den wenigen Bojen fest. In den empfindlichen Buchten von Kekova soll außer im Notfall nicht geankert werden, sondern an Bojen oder mit virtuellem Anker; geschützt werden die Seegraswiesen aus Posidonia. Das Rundschreiben richtet sich an die gewerblichen Boote; ob es auch private Yachten bindet, sagt es nicht. Wer den Anker auf Sand statt auf Seegras legt, muss die Frage nicht klären. Kontrolliert wird durch Küstenwache und Hafenämter. Über den versunkenen Ruinen an Kekova Adası ist Halten, Ankern, Schwimmen und Tauchen verboten; die Ausflugsboote fahren dort langsam auf festgelegtem Weg vorbei.
+
+### Patara und Köyceğiz-Dalyan
+
+Patara (seit 1990) und Köyceğiz-Dalyan mit dem Strand İztuzu (seit 1988) sind ebenfalls Besondere Umweltschutzgebiete. Beide Strände gehören zu den wichtigsten Brutplätzen der Unechten Karettschildkröte (Caretta caretta) im Mittelmeer; an İztuzu brütet auch die Grüne Meeresschildkröte. Von Mai bis in den Herbst sind sie, wie auch Çıralı, nachts von 20 bis 8 Uhr gesperrt; Feuer, Zelte und Fahrzeuge sind verboten. 2026 lag das Bußgeld bei rund 699 000 Lira, für Firmen beim Dreifachen. Wer vor diesen Stränden ankert und abends mit dem Beiboot an Land will, verlegt den Ausflug besser auf den Tag.
 
 ### Lara-Toxeftra und Akamas (Zypern)
 
