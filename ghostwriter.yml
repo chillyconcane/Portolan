@@ -116,7 +116,7 @@ structure:
       title: Golf von Teulada
       path: chapters/03-golf-von-teulada/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
