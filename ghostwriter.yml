@@ -128,7 +128,7 @@ structure:
       title: Ras Ibn Hani bis Ras al Bassit
       path: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
