@@ -123,7 +123,7 @@ structure:
       title: Le Brusc, Embiez, Rouveau und Cap Sicié
       path: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
