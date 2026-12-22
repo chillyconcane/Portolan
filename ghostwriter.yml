@@ -148,7 +148,7 @@ structure:
       title: Oreoi, Glyfa und Gardiki
       path: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
