@@ -135,7 +135,7 @@ structure:
       title: Meeresschutzgebiet Infreschi und Masseta
       path: chapters/05-palinuro-und-marina-di-camerota/sections/02-meeresschutzgebiet-infreschi-und-masseta.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
