@@ -116,7 +116,7 @@ structure:
       title: Lampedusa, Linosa und Lampione
       path: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
