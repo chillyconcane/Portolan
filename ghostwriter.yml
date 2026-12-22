@@ -137,7 +137,7 @@ structure:
       title: Mostaganem und Oued Cheliff
       path: chapters/04-arzew-und-mostaganem/sections/02-mostaganem.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
