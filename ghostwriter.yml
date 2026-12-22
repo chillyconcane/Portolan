@@ -325,7 +325,7 @@ ai_disclosure:
   mode: functions
   placement: imprint
 public:
-  show: true
+  show: false
 sources:
   enabled: true
   bibliography:
