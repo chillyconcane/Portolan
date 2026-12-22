@@ -119,7 +119,7 @@ structure:
       title: Torre Mozza und Capo Spartivento
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
