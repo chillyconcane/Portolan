@@ -136,7 +136,7 @@ structure:
       title: Marsala und die Salinenküste
       path: chapters/05-marsala/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
