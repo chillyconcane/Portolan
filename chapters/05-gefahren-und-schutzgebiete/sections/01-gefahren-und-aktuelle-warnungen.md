@@ -27,7 +27,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): kroatische S
 
 ## Manuskript
 
-Stand der beschriebenen Regeln: 7. Dezember 2026.
+Stand der beschriebenen Regeln: 7. Dezember 2026; Sperr- und Schießgebiete nach Pub. 140, Stand 24. September 2026.
 
 ### Kartenbild und aktuelle Lage
 
@@ -49,7 +49,7 @@ Vor dem Fallenlassen des Ankers ist der gesamte benötigte Raum zu betrachten: d
 
 ### Sperr- und Schießgebiete
 
-Kroatien hat dauerhafte Sperrgebiete ausgewiesen, etwa um die Inseln Palagruža und Goli Otok, vor Teilen der Küsten von Lastovo, Vis und Brač, vor Prevlaka und im Brijuni-Archipel. Dazu kommen militärische Schießgebiete, unter anderem im Korčulanski und Lastovski kanal, südlich von Mljet und vor der Boka Kotorska; wann sie genutzt werden, geben die nautischen Warnnachrichten bekannt. Lage und Grenzen stehen in den Ortsbänden und in der aktuellen Karte (Planungshandbuch Pub. 140, Stand 2026).
+Kroatien hat dauerhafte Sperrgebiete ausgewiesen, etwa um die Inseln Palagruža und Goli Otok, vor Teilen der Küsten von Lastovo, Vis und Brač, vor Prevlaka und im Brijuni-Archipel. Dazu kommen militärische Schießgebiete, unter anderem im Korčulanski kanal und im Lastovski kanal, südlich von Mljet und vor der Boka Kotorska; wann sie genutzt werden, geben die nautischen Warnnachrichten bekannt. Die Aufzählung folgt dem Planungshandbuch Pub. 140 (Stand 2026); Lage und Grenzen stehen in den Bänden zu den einzelnen Revieren und in der aktuellen Karte.
 
 ### Veränderungen durch Arbeiten und Veranstaltungen
 
