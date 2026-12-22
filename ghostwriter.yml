@@ -151,7 +151,7 @@ structure:
       title: El Port de la Selva, Llançà, Colera und Portbou
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
