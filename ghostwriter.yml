@@ -128,7 +128,7 @@ structure:
       title: Reede und Verkehrsräume
       path: chapters/03-bastia/sections/02-reede-und-verkehrsraeume.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
