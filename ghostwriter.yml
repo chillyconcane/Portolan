@@ -137,7 +137,7 @@ structure:
       title: Zwischenraum und Kabel
       path: chapters/04-die-iles-de-lerins/sections/02-zwischenraum-und-kabel.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
