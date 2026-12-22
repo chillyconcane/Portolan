@@ -151,7 +151,7 @@ structure:
       title: Salakta und Ras Kaboudia
       path: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
