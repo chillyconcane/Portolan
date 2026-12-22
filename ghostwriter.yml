@@ -184,7 +184,7 @@ structure:
       title: Westlicher Zugang und innerer Golf
       path: chapters/07-salamis-und-der-golf-von-elefsina/sections/02-westlicher-zugang-und-innerer-golf.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
