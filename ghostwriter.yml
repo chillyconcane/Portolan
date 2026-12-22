@@ -240,7 +240,7 @@ structure:
       path: chapters/07-bandirma-und-die-kueste-bis-mudanya/sections/04-kueste-bis-mudanya.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
