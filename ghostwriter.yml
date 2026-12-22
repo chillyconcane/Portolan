@@ -137,7 +137,7 @@ structure:
       title: Port de Sóller
       path: chapters/04-soller-und-die-nordwestkueste/sections/02-port-de-soller.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
