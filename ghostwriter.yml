@@ -121,7 +121,7 @@ structure:
       title: Portoscuso, Portovesme und Pecora
       path: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
