@@ -125,7 +125,7 @@ structure:
       title: Reede von Gaeta und Schutzgebiete
       path: chapters/04-gaeta-und-formia/sections/02-reedeplaetze-und-schutzflaechen.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
