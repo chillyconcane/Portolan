@@ -159,7 +159,7 @@ structure:
       title: Bis Ras Ajdir
       path: chapters/05-zarzis-und-ras-ajdir/sections/02-bis-ras-ajdir.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
