@@ -142,7 +142,7 @@ structure:
       title: Hafen und äußere Reede
       path: chapters/04-tripoli/sections/02-hafen-und-aeussere-reede.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
