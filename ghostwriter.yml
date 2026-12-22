@@ -154,7 +154,7 @@ structure:
       path: chapters/02-foca-candarli-und-ayvalik/sections/06-ayvalik-und-cunda.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
