@@ -165,7 +165,7 @@ structure:
       title: Bis zur tunesischen Grenze
       path: chapters/06-el-kala/sections/02-bis-zur-grenze.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
