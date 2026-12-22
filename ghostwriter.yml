@@ -137,7 +137,7 @@ structure:
       title: Reede von Dénia und Algar de l’Almadrava
       path: chapters/04-denia/sections/02-aeussere-reede-und-algar-de-lalmadrava.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
