@@ -154,7 +154,7 @@ structure:
       path: chapters/02-bozcaada-goekceada-und-dardanellen/sections/06-enez.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
