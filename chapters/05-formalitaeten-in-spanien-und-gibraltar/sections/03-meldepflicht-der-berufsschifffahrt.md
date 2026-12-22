@@ -1,7 +1,7 @@
 ---
 id: sec-05-03-meldepflicht-der-berufsschifffahrt
-number: '5.3'
-title: Meldepflicht der Berufsschifffahrt
+number: "5.6"
+title: Meldungen einer Yacht im Revier
 status: ready_for_approval
 fact_check: requested
 approvals:
@@ -9,15 +9,15 @@ approvals:
   section: false
 ---
 
-# 5.3 Meldepflicht der Berufsschifffahrt
+# 5.6 Meldungen einer Yacht im Revier
 
 ## Ziel des Abschnitts
 
-Verkehrs-, Hafen-, Grenz- und Zollmeldungen nach ihrem jeweiligen Zweck unterscheiden.
+Übersicht der Meldungen einer Yacht im Revier mit Anlass, Empfänger, Weg und Stand, als Planungshilfe zu den Kapiteln 4 bis 6.
 
 ## Kurzbeschreibung
 
-Verkehrs-, Hafen-, Grenz- und Zollmeldungen nach ihrem jeweiligen Zweck unterscheiden.
+Übersicht der Meldungen einer Yacht im Revier mit Anlass, Empfänger, Weg und Stand, als Planungshilfe zu den Kapiteln 4 bis 6.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,23 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Meldepflichten sind nach Zweck und Anwendungsbereich zu unterscheiden. Eine Meldung an einen Verkehrsdienst, eine Hafenankunftsmeldung, Grenzkontrolle, Zollanmeldung und ein berufsschifffahrtsbezogenes Kontrollsystem sind nicht dasselbe Verfahren.
+Im Revier treffen Verkehrsdienste, Hafenbehörden, Grenzkontrolle, Zoll und Seenotrettung zusammen. Jede Meldung hat einen eigenen Empfänger und Zweck; eine erledigte Meldung deckt keine der anderen ab. Die Größe einer Yacht allein befreit nicht von einer Meldung, und eine für Handelsschiffe formulierte Pflicht gilt nicht ohne Prüfung auch für Yachten.
 
-Aus der Größe einer Yacht allein folgt keine allgemeine Befreiung. Umgekehrt darf eine Formulierung für Handelsschiffe nicht ohne Prüfung zu einer zusätzlichen Yachtpflicht erklärt werden. Für GIBREP sind die Fahrzeuggruppen in Abschnitt 4.1, für Gibraltar die Hafen- und Yachtverfahren in den Abschnitten 4.2 und 5.2 maßgeblich.
+Die Übersicht fasst die Meldungen dieses Bands zusammen. Einzelheiten, Stände und offene Punkte stehen in den genannten Abschnitten.
 
-Für die Vorbereitung sind Zuständigkeit, Empfänger, Frist und die verlangten Daten jeder tatsächlich einschlägigen Meldung festzuhalten. Eine erfolgreiche Übermittlung bestätigt zunächst den Eingang; eine Genehmigung oder Einlaufanweisung muss gesondert erkennbar sein.
+| Anlass | Empfänger | Weg | Anwendung auf Yachten | Abschnitt |
+|---|---|---|---|---|
+| Westwärts in das GIBREP-Gebiet (5° 15,0′ W bis 5° 58,0′ W) | Tarifa Traffic | UKW 10, ergänzend 67 (Stand Juli 2025) | Pflicht ab 300 BRZ und für weitere Fahrzeuggruppen; keine pauschale Sportbootausnahme | 4.1 |
+| Ostwärts in das GIBREP-Gebiet | Tanger Traffic | UKW 69, ergänzend 68 (Stand Juli 2025) | wie westwärts | 4.1 |
+| Abfahrt aus Hafen oder Ankerplatz im GIBREP-Gebiet | nähere Station | wie oben | wie oben | 4.1 |
+| Zufahrt Gibraltar | Gibraltar VTS | UKW 12, Meldung und Hörwache (Stand Juli 2025) | vorgesehen für Fahrzeuge über 8 m; vollständiger Meldeplan für Yachten nicht bestätigt | 4.2 |
+| Ankunft in Gibraltar | Marina, HM Customs, Einreisebehörde | Crew-, Passagier- und Vorratserklärung elektronisch, meist über den Marinabetreiber (Port Rules, Fassung 6. August 2026) | Pflicht | 5.5 |
+| Ankunft in Spanien über eine Schengen-Außengrenze | Grenzübergangsstelle | Personenliste spätestens bei Ankunft; Verkehrsstunden der Grenzübergangsstelle | Pflicht; Meldeweg und Abfertigungsstelle vorab bestätigen | 5.1 |
+| Anlauf eines anderen Hafens nach der Sonderregel | Hafenbehörde, die die Grenzübergangsstelle verständigt | Benachrichtigung und Einlaufgestattung | nur nach Sonderregel | 5.1 |
+| Nicht-Unionsyacht in vorübergehender Verwendung | Zoll | Anmeldung durch schlüssiges Handeln oder mündlich mit Begleitdokument nach Anhang 71-01 | nach Zollstatus und Ansässigkeit | 5.3 |
+| Orca-Sichtung oder -Interaktion | nächste spanische Seenotrettungsleitstelle | UKW 16 (amtlicher Hinweisstand April 2026) | zu melden | 6.1 |
+| Seenot | Seenotrettung | UKW 16, DSC-Alarm auf Kanal 70 | – | 4.5 |
+
+Für jede einschlägige Meldung vor der Fahrt Empfänger, Frist, Kanal oder Portal und die verlangten Daten festhalten. Eine Eingangsbestätigung ist noch keine Genehmigung oder Einlaufanweisung; diese muss gesondert erkennbar sein.
+
+Mit Stand Dezember 2026 nicht bestätigt sind ein vollständiger Melde- und Hörwacheplan für Yachten bei Gibraltar VTS sowie der heutige Personen- und Zollablauf zwischen Gibraltar und Spanien (Abschnitte 4.2 und 5.5).

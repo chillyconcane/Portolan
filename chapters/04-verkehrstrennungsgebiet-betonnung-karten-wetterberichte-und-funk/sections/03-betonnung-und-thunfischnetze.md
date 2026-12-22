@@ -29,4 +29,4 @@ Spanien und Gibraltar liegen in der IALA-Region A. Laterale Zeichen bezeichnen b
 
 Vor den Küsten der Meerenge stehen saisonal feste Thunfischfanganlagen, Almadrabas. Netze und zugehörige Verankerungen können erheblichen Raum beanspruchen. Das Fehlen eines auffälligen Fischereifahrzeugs beweist keine freie Passage.
 
-Aktuelle Lage, äußere Grenzen und Kennzeichnung sind vor einer Küstenpassage aus Karte, Warnnachrichten und örtlichen Anordnungen zu ermitteln. Die heutige vollständige Kennzeichnung der Anlagen ist hier noch nicht bestätigt. Eine Lücke zwischen sichtbaren Zeichen ist keine zugesagte Durchfahrt durch ein Netzgebiet.
+Aktuelle Lage, äußere Grenzen und Kennzeichnung sind vor einer Küstenpassage aus Karte, Warnnachrichten und örtlichen Anordnungen zu ermitteln. Die vollständige Kennzeichnung der Anlagen ist mit Stand Dezember 2026 nicht bestätigt. Eine Lücke zwischen sichtbaren Zeichen ist keine Durchfahrt durch ein Netzgebiet.

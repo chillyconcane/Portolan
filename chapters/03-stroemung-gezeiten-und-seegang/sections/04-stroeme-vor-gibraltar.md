@@ -29,4 +29,4 @@ Vor Gibraltar setzt der Strom je nach Phase nach Norden oder Süden und durchstr
 
 Beim Anlaufen zählt deshalb der beobachtete Versatz vor der tatsächlich benutzten Einfahrt. Eine Fahrt über Grund entlang der geplanten Linie beweist nicht, dass die Bugrichtung ebenfalls parallel dazu liegt. Das Manöver muss mit ausreichendem Raum und der verfügbaren Steuerwirkung geplant werden.
 
-Die Ausrichtung frei ankernder Schiffe kann einen Hinweis auf die Strömung liefern. Wind, Festmacher und örtliche Wirbel können diesen Eindruck jedoch beeinflussen. Die Beobachtung ersetzt weder die eigene Positions- und Geschwindigkeitskontrolle noch eine erforderliche Einlaufanweisung.
+Die Ausrichtung frei ankernder Schiffe kann einen Hinweis auf die Strömung liefern. Wind, Festmacher und örtliche Wirbel können diesen Eindruck jedoch beeinflussen.

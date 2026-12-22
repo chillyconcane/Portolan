@@ -29,6 +29,6 @@ In der Straße von Gibraltar sind Levante aus Osten und Poniente aus Westen die 
 
 Ein fester Zuschlag von zwei oder drei Beaufortstufen auf jede Vorhersage ist keine belastbare Rechenregel. Vor dem Auslaufen sind die Vorhersage für die Meerenge, Böenwarnungen und der Zeitraum der gesamten Passage zu betrachten. Auch ein gegenüber der Vorhersage früher oder später einsetzender Windwechsel muss in die Planung passen.
 
-Der Wind wirkt mit dem Gezeitenstrom zusammen. Steht er gegen den Strom, kann kurze steile See entstehen. Ein achterlicher Wind allein macht die Fahrt deshalb nicht günstig. Für die Auswahl des Zeitfensters sind Windentwicklung, erwarteter Versatz und die Kabbelungsgebiete in Kapitel 3 gemeinsam zu beurteilen.
+Der Wind wirkt mit dem Gezeitenstrom zusammen. Steht er gegen den Strom, kann kurze steile See entstehen. Für die Auswahl des Zeitfensters sind Windentwicklung, erwarteter Versatz und die Kabbelungsgebiete in Kapitel 3 gemeinsam zu beurteilen.
 
 Eine Wolkenfahne am Felsen kann bei östlicher Anströmung auftreten. Ihr Fehlen ist keine Entwarnung für heftige Böen. Schutz im Hafen oder hinter einem Kap lässt sich nicht unmittelbar auf die anschließende freie Strecke übertragen.

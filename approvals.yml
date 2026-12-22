@@ -223,3 +223,27 @@ entries:
   commit: c40a888713898856cc292df63f10c8d0dd603f38
   note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
     Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-02-spanien-befaehigung-und-schiffsunterlage
+  action: granted
+  at: '2026-12-22T23:38:51+00:00'
+  by: chat
+  commit: ff76dc10a718865c5db050b08633b63b1b1c3ba1
+  note: Teilung von 5.1 Spanien auf Peters Anweisung im Lektorats-Thread (23.12.2026);
+    keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-03-spanien-zoll-und-steuern
+  action: granted
+  at: '2026-12-22T23:38:51+00:00'
+  by: chat
+  commit: ff76dc10a718865c5db050b08633b63b1b1c3ba1
+  note: Teilung von 5.1 Spanien auf Peters Anweisung im Lektorats-Thread (23.12.2026);
+    keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-04-spanien-hafenabgaben-und-abwasser
+  action: granted
+  at: '2026-12-22T23:38:51+00:00'
+  by: chat
+  commit: ff76dc10a718865c5db050b08633b63b1b1c3ba1
+  note: Teilung von 5.1 Spanien auf Peters Anweisung im Lektorats-Thread (23.12.2026);
+    keine Abschlussfreigabe.

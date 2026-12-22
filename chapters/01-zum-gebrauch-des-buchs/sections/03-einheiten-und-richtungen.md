@@ -27,7 +27,9 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 Peilungen und Kurse sind rechtweisend. Winkel werden im Uhrzeigersinn von 000° bis 360° gezählt; allgemeine Richtungen erscheinen als Himmelsrichtungen. Windrichtungen bezeichnen die Herkunft, Stromrichtungen den Versatz: Ostwind kommt aus Osten, Oststrom setzt nach Osten.
 
-Entfernungen stehen in Seemeilen (sm), kurze Strecken in Metern. Eine Seemeile entspricht 1.852 m, eine Kabellänge einem Zehntel davon. Geschwindigkeiten stehen in Knoten (kn), Tiefen und Höhen in Metern. Positionen bestehen aus Breite und Länge in Grad und Minuten; die gerundeten Leuchtfeuerpositionen sind Zuordnungshilfen und keine Ansteuerungswegpunkte.
+Entfernungen stehen in Seemeilen (sm), kurze Strecken in Metern. Eine Seemeile entspricht 1.852 m, eine Kabellänge einem Zehntel davon. Geschwindigkeiten stehen in Knoten (kn), Tiefen und Höhen in Metern. Positionen bestehen aus Breite und Länge in Grad und Minuten.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
 
 Kartentiefe und Wasserstand müssen vor einer Tiefenberechnung auf dasselbe Bezugsniveau bezogen werden. Höhen eines Feuers und seines Bauwerks sind verschiedene Angaben. Hochwasserhöhe und Tidenhub dürfen ebenfalls nicht gleichgesetzt werden; Abschnitt 3.3 erklärt die Unterschiede.
 

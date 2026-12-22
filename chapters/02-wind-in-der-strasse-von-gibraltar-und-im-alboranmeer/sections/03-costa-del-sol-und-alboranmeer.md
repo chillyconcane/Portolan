@@ -31,4 +31,4 @@ Vor Málaga kann Südostwind schweren Schwell im Vorhafen erzeugen. Das geschüt
 
 Im Herbst können Gewitter und Starkregen die Sicht sowie die Sicherheit von Fahrt und Liegeplatz beeinträchtigen. Die Bezeichnung DANA beschreibt eine Wetterlage, aber keine feste Windstärke oder örtliche Gewitterwahrscheinlichkeit. Für die Fahrtentscheidung zählen die aktuellen Warnungen, ihre räumliche Abdeckung und der Zeitraum bis zur sicheren Ankunft.
 
-Vor Kaps und an steilen Küsten sind örtliche Böen gesondert zu berücksichtigen. Aus einer geschützten Abfahrtsbucht folgt kein dauerhaft ruhiges Zeitfenster für die nächste Küstenstrecke.
+Vor Kaps und an steilen Küsten sind örtliche Böen gesondert zu berücksichtigen.
