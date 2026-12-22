@@ -119,7 +119,7 @@ structure:
       title: Giannutri
       path: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
