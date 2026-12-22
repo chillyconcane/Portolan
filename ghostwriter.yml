@@ -176,7 +176,7 @@ structure:
       path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou/sections/06-morphou-bucht.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
