@@ -121,7 +121,7 @@ structure:
       title: Isola Rossa bis Capo Testa
       path: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
