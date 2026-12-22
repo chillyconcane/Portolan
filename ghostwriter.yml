@@ -135,7 +135,7 @@ structure:
       title: Porto Ercole und Ansedonia
       path: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
