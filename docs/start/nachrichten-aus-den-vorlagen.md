@@ -18,7 +18,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Figuren vorschlagen` | Figuren aus dem Text des aktuellen Bereichs vorschlagen (Abschnitt 0, „Figuren“, Schritt 6) |
 | `Figuren`, `Figur <Name>` | Liste der Figuren bzw. das Formular einer Figur (Abschnitt 0, „Figuren“) |
 | `Figurengespräch <Name>`, `Gespräch beenden` | Im Chat mit einer Figur sprechen bzw. das Gespräch beenden; speichert nichts (Abschnitt 0, „Figuren“, Schritt 8) |
-| `Als <Name> sprechen`, `Als <Name> sprechen: Buch \| Recherche \| Buch + Recherche` | Umgekehrtes Figurengespräch: du oder die Person selbst spricht als Figur, der Assistent antwortet aus der gewählten Wissensgrundlage; Ende mit `Gespräch beenden` (Abschnitt 0, „Figuren“, Schritt 9) |
+| `Als <Name> sprechen`, `Als <Name> sprechen: Buch \| Serienwissen \| Recherche \| Buch + Serienwissen \| Buch + Recherche` | Umgekehrtes Figurengespräch: du oder die Person selbst spricht als Figur, der Assistent antwortet aus der gewählten Wissensgrundlage, je Aussage mit Herkunft; Ende mit `Gespräch beenden` (Abschnitt 0, „Figuren“, Schritt 9) |
 | `Neues Kapitel` | Formular „Neues Kapitel“ |
 | `Probedruck` | Probedruck starten (wie `edition.proof`) |
 | `Zwischenstand speichern` | Hinweisdurchsicht: die bisherigen Antworten als einen Commit sichern (`python3 scripts/hinweise.py . checkpoint [--push-to ghostwriter/<buch>]`, #609) |
