@@ -30,3 +30,5 @@ Der Band erklärt revierweite Bedingungen und ausgewählte örtliche Gefahren. E
 Die acht Küstenfeuer in Abschnitt 4.4 sind eine Auswahl. Vollständige Sektoren, Nahbereichsfeuer, weitere Seezeichen und laufende Berichtigungen sind für die konkrete Route zusätzlich erforderlich. Die Angaben zum Schiffsverkehr ersetzen weder die aktuelle Karte noch ein vorgeschriebenes Meldeverfahren.
 
 Industrielle Anlagen in der Bucht von Algeciras und die militärisch genutzten Teile von Gibraltar oder Cartagena werden nur soweit behandelt, wie sie die übergeordnete Yachtplanung beeinflussen. Eine beschriebene Zufahrt ist keine Einlaufberechtigung.
+
+Handelshafenzufahrten, Tankerliegeplätze und Ankerreeden sind nicht automatisch für Sportboote nutzbar. Die Verfügbarkeit eines Angebots ist von der Berechtigung der Crew, der Zulassung des Schiffs und einer tatsächlich erteilten Genehmigung zu unterscheiden.

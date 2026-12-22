@@ -33,7 +33,7 @@ Das spanische Instituto Hidrográfico de la Marina gibt amtliche Karten und Avis
 
 AEMET stellt Küsten- und Hochseeprodukte bereit. Die Vorhersagegebiete für die Meerenge und das Alboránmeer sind passend zur Route auszuwählen. Ausgabezeit, Gültigkeit, Böen, Seegang und Sicht gehören zum Abgleich. Ein Küstenbericht für den Ausgangshafen deckt nicht automatisch die gesamte Überfahrt ab.
 
-Die am 7. Dezember 2026 direkt gelesenen Salvamento-Seiten veröffentlichen folgende NAVTEX-Pläne. Ein fachliches Ausgabedatum ist auf diesen Seiten nicht ausgewiesen; das Abrufdatum ist kein Nachweis störungsfreien Betriebs am Reisetag. Alle Zeiten sind UTC.
+NAVTEX-Sendepläne von Salvamento Marítimo, Stand Dezember 2026; ein Ausgabedatum ist nicht veröffentlicht. Alle Zeiten sind UTC.
 
 | Sender | Sprache, Frequenz und Kennung | Wetterberichte | Sendeplätze für nautische Warnungen |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Die am 7. Dezember 2026 direkt gelesenen Salvamento-Seiten veröffentlichen folg
 
 Tarifa führt unter anderem die Vorhersagegebiete Estrecho, Alborán und Palos; Valencia/Cabo la Nao umfasst ebenfalls Alborán und Palos. Senderwahl und Nachrichtenfilter müssen die gesamte Route abdecken. Die veröffentlichten Sendeplätze sind keine Zusage, dass an jedem Termin eine neue Warnung vorliegt.
 
-Der getrennte UKW-Küstenfunkplan nennt für Huelva, Cádiz, Tarifa, Málaga und Motril Wetterberichte um 02:00, 11:15 und 16:33 UTC. Die Arbeitskanäle sind Huelva 61, Cádiz 63, Tarifa 83, Málaga 61 und Motril 81. Für Cabo de Gata, Melilla, Cartagena und Cabo la Nao gelten 04:10, 13:03 und 18:10 UTC auf Kanal 5, 1, 65 beziehungsweise 4. Die Aussendungen werden auf Kanal 16 angekündigt. Diese Küstenfunkstellen sind nicht mit den Seenotrettungsleitstellen gleichzusetzen. Insbesondere gehört Kanal 83 zum Wetterfunk der Küstenfunkstelle Tarifa; der amtlich bereitgestellte Sicherheitsleitfaden nennt für CCS Tarifa Kanal 16 und Arbeitskanal 10 sowie MMSI 002240994. Dessen Ablagejahr bestätigt keinen vollständig neu geprüften SAR-Betriebsplan.
+Der getrennte UKW-Küstenfunkplan nennt für Huelva, Cádiz, Tarifa, Málaga und Motril Wetterberichte um 02:00, 11:15 und 16:33 UTC. Die Arbeitskanäle sind Huelva 61, Cádiz 63, Tarifa 83, Málaga 61 und Motril 81. Für Cabo de Gata, Melilla, Cartagena und Cabo la Nao gelten 04:10, 13:03 und 18:10 UTC auf Kanal 5, 1, 65 beziehungsweise 4. Die Aussendungen werden auf Kanal 16 angekündigt. Diese Küstenfunkstellen sind nicht mit den Seenotrettungsleitstellen gleichzusetzen. Insbesondere gehört Kanal 83 zum Wetterfunk der Küstenfunkstelle Tarifa; der amtlich bereitgestellte Sicherheitsleitfaden nennt für CCS Tarifa Kanal 16 und Arbeitskanal 10 sowie MMSI 002240994. Diese Angaben sind kein vollständiger SAR-Betriebsplan.
 
 Für den Not- und Anrufsprechfunk dient UKW-Kanal 16; DSC-Kanal 70 ist ein digitaler Alarmkanal und kein Sprechfunkkanal. Bei einer Orca-Sichtung oder Interaktion ist die nächste spanische Seenotrettungsleitstelle über Kanal 16 zu verständigen (amtlicher Hinweisstand April 2026). Eine nachfolgende Arbeitsfrequenz ist nach Anweisung zu benutzen.
 

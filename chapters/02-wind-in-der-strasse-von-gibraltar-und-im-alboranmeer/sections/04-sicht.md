@@ -29,4 +29,4 @@ Dunst, Nebel, Niederschlag und Gegenlicht können die optische Orientierung eins
 
 Eine erwartete Leuchtfeuertragweite ist keine zugesagte Sichtweite. Das nicht erkannte Feuer kann durch Wetter, Abschattung oder einen Ausfall erklärt sein; daraus folgt nicht unmittelbar, dass das Schiff an einer anderen Position steht. Position und Fahrtverlauf sind mit geeigneten unabhängigen Mitteln abzugleichen.
 
-Bei eingeschränkter Sicht kommen in der Meerenge dichter Verkehr, Fähren und örtliche Strömung hinzu. Geschwindigkeit, Ausguck und verfügbare Ausweichmöglichkeiten müssen zur tatsächlichen Lage passen. Eine Wettervorhersage vom Morgen ersetzt die weitere Beobachtung nicht.
+Bei eingeschränkter Sicht kommen in der Meerenge dichter Verkehr, Fähren und örtliche Strömung hinzu. Geschwindigkeit, Ausguck und verfügbare Ausweichmöglichkeiten müssen zur tatsächlichen Lage passen.

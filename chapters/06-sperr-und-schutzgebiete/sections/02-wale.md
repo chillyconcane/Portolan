@@ -25,7 +25,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Die Meerenge ist Lebensraum und Durchzugsgebiet für Wale und andere Meeressäuger. Wachsamkeit und eine angepasste Geschwindigkeit sind unabhängig davon erforderlich, ob für ein bestimmtes Gebiet eine zusätzliche Geschwindigkeitsregel gilt. Ein nicht gesichtetes Tier ist kein Nachweis einer freien Fahrspur.
+Die Meerenge ist Lebensraum und Durchzugsgebiet für Wale und andere Meeressäuger. Wachsamkeit und eine angepasste Geschwindigkeit sind unabhängig davon erforderlich, ob für ein bestimmtes Gebiet eine zusätzliche Geschwindigkeitsregel gilt.
 
 Das aktive Annähern und Beobachten ist von einer unerwarteten Begegnung während der Passage zu unterscheiden. Für das kritische Gebiet Ensenada de Barbate, Conil und Banco Majuán ist Walbeobachtung vom 1. März bis 31. August untersagt; das betrifft gewerbliche, private und wissenschaftliche Beobachtung im geregelten Bereich. Diese zeitliche Regel ist keine Schließung der gesamten Meerenge.
 

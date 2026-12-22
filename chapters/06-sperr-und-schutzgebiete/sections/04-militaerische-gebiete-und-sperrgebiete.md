@@ -29,6 +29,6 @@ In der Meerenge und im Alboránmeer bestehen militärisch genutzte Gebiete, Übu
 
 Ältere Hinweise auf versenkte Munition südöstlich von Europa Point und südlich von Cartagena sind Gefahrenhinweise, keine heutigen Sperrgebietskoordinaten. Ein Abstand von einem historischen Mittelpunkt definiert weder die aktuelle Grenze noch eine sicher befahrbare Außenseite. Die geltenden Bereiche und Zeiten sind aus Karte, Warnnachrichten und behördlichen Anordnungen zu entnehmen.
 
-Bei U-Boot-Übungen oder einer zeitweiligen Sperre muss die betroffene Fläche nach Lage, Ausdehnung und Gültigkeit eindeutig erfasst werden. Die Route ist so zu ändern, dass dadurch keine neue Gefährdung an Bänken, Netzen oder Verkehrswegen entsteht. Eine frühere ungehinderte Passage beweist keine heutige Freigabe.
+Bei U-Boot-Übungen oder einer zeitweiligen Sperre muss die betroffene Fläche nach Lage, Ausdehnung und Gültigkeit eindeutig erfasst werden. Die Route ist so zu ändern, dass dadurch keine neue Gefährdung an Bänken, Netzen oder Verkehrswegen entsteht.
 
 Sperrfläche, Ankerverbot und empfohlener Abstand sind verschiedene Angaben. Eine erlaubte Durchfahrt schließt ein Ankerverbot nicht aus; eine über Funk erhaltene allgemeine Auskunft ersetzt keine erforderliche Genehmigung.

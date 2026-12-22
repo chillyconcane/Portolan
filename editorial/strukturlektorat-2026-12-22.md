@@ -126,4 +126,12 @@ Die Gliederung folgt dem Grundgerüst der Revierübersichten (Gebrauch, Wind, St
 
 ## Korrekturen
 
-Diagnose ohne Textänderung. Die Korrekturen aus Schritt 1 stehen im folgenden Commit desselben Entwurfs-PR und sind dort einzeln aufgeführt. Kein Status, keine Freigabe geändert.
+Die Diagnose bezieht sich auf Commit `65ea649` (Prüfprotokoll `pr-053`). Danach im selben Entwurfs-PR, eigener Commit, ohne Recherche und ohne neue Fakten ausgeführt:
+
+- **S-03:** 4.2 Port-Rules-Absatz durch Verweis auf 5.2 ersetzt; in 5.2 die Fassung der Port Rules (6. August 2026) ergänzt.
+- **S-05:** Pflichtsatz Positionsangaben (bestätigter Ausgangstext) in 1.3 eingesetzt; Absatz zu Handelshafenzufahrten von 1.2 nach 1.5 verschoben.
+- **S-06:** Arbeitsstands- und Referatsformeln umformuliert in 1.2, 4.1 (zwei Stellen), 4.2, 4.3, 4.5 (zwei Stellen), 5.1, 5.2 (vier Stellen), 6.3. Offene Punkte bleiben als Leseraussage mit Stand sichtbar.
+- **S-12:** 1.1 nennt die vier Regionalbände.
+- **S-01 (teilweise):** reine Schlussmoral gestrichen in 2.1, 2.3, 2.4, 3.4, 6.2, 6.4, 6.5. Die übrigen Vorbehalte bleiben für den Schreibauftrag „strecken“ und das Sprachlektorat.
+
+Offen bleiben S-01 (Rest), S-02, S-04, S-07 bis S-11 und alle Ergebnisse „strecken“. Das Strukturlektorat ist erst nach diesen Schritten zu wiederholen. Kein Status, keine Freigabe geändert.
