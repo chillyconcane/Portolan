@@ -3301,6 +3301,20 @@ entries:
   note: 'Nachlauf Band 2 (INITIAL #1305, N3): Offenheit der Ankerlage eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
 - kind: section
   action: revoked
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  at: '2026-12-22T23:10:00+00:00'
+  by: chat
+  commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
+  note: 'Nachlauf Band 2 (INITIAL #1305, Q3b): belegte Faktenpunkte eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  at: '2026-12-22T23:10:00+00:00'
+  by: chat
+  commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
+  note: 'Nachlauf Band 2 (INITIAL #1305, Q3b): belegte Faktenpunkte eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
   id: sec-02-01-sistiana-bis-barcola
   at: '2026-12-22T23:10:00+00:00'
   by: chat
@@ -3334,15 +3348,3 @@ entries:
   by: chat
   commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
   note: 'Nachlauf Band 2 (INITIAL #1305, Q3a): Faktenbefunde Kapitel 1 bis 3 eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
-  id: sec-06-01-kueste-von-rt-zub-bis-porec
-  at: '2026-12-22T23:10:00+00:00'
-  by: chat
-  commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
-  note: 'Nachlauf Band 2 (INITIAL #1305, Q3b): belegte Faktenpunkte eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
-- kind: section
-  action: revoked
-  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
-  at: '2026-12-22T23:10:00+00:00'
-  by: chat
-  commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
-  note: 'Nachlauf Band 2 (INITIAL #1305, Q3b): belegte Faktenpunkte eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
