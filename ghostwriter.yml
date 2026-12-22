@@ -172,7 +172,7 @@ structure:
       path: chapters/03-datca-halbinsel/sections/05-knidos.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
