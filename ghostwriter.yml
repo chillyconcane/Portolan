@@ -148,7 +148,7 @@ structure:
       title: Vorgelagerte Bänke
       path: chapters/03-rund-um-formentera/sections/05-vorgelagerte-baenke.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
