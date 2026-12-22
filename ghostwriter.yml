@@ -142,7 +142,7 @@ structure:
       title: Verdougi und Agia Marina
       path: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
