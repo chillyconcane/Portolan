@@ -11443,7 +11443,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-21T14:06:04Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
