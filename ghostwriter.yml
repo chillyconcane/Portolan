@@ -135,7 +135,7 @@ structure:
       title: Piombino und der Kanal nach Elba
       path: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
