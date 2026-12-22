@@ -146,7 +146,7 @@ structure:
       path: chapters/02-kekova-demre-und-kastellorizo/sections/05-uebergang-kastellorizo.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
