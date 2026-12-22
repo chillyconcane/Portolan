@@ -165,7 +165,7 @@ structure:
       title: Bis Cap de Palos
       path: chapters/06-von-cartagena-bis-cabo-de-palos/sections/02-bis-cap-de-palos.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
