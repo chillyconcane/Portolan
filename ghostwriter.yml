@@ -160,7 +160,7 @@ structure:
       path: chapters/03-golf-von-fethiye/sections/04-fethiye.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
