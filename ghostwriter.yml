@@ -7,11 +7,15 @@ project:
   author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: 'Revierband der Serie Adria: Golf von Triest, Slowenien und Westistrien.'
-  description: Ausgewählte Küstenabschnitte, Häfen, Marinas und Ankerlagen von Grado
-    über Triest und Slowenien bis Rt Marlera. Eigenständige Revierbeschreibung mit
-    Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche Verfahren
-    und variable Angaben mit ausgewiesenen Prüfgrenzen.
+  description_short: 'Revierband für Skipper: Küste und Häfen vom Golf von Triest über Slowenien und
+    die Westküste Istriens bis Rt Marlera, mit Ansteuerung, Liegeplätzen und Gefahren.'
+  description: 'Dieser Band beschreibt die Küste vom Lagunengebiet bei Grado und Monfalcone über
+    Triest und die slowenische Küste mit Koper, Izola, Piran und Portorož bis zur Westküste
+    Istriens mit Umag, Novigrad, Poreč, Rovinj, den Brijuni und Pula, und endet an der Südspitze
+    bei Medulin, Kap Kamenjak und Rt Marlera. Je Ort stehen Ansteuerung, Häfen, Marinas und
+    Ankerlagen, Wetterschutz, Versorgung, Gefahren und Formalitäten für Skipper, die ihren Törn
+    selbst planen. Angaben, die sich ändern können, sind als solche gekennzeichnet und vor der
+    Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen
     und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe
     der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
