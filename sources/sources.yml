@@ -664,3 +664,81 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-udh-al-469-2016
+  type: legislation
+  title: Udhëzim Nr. 469, datë 22.08.2016 „Për listën e pikave të kalimit kufitar dhe zonave transit në Republikën e Shqipërisë“
+  authority: Ministria e Punëve të Brendshme
+  issued:
+    date-parts:
+    - - 2016
+      - 8
+      - 22
+  URL: https://asp.gov.al/wp-content/uploads/2024/11/Udhezim-nr.-469-date-22.08.16-PER-LISTEN-E-PKK-DHE-ZONAVE-TRANSIT-i-miratuar.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  note: 'Anweisung zum Grenzkontrollgesetz Nr. 71/2016, Art. 23 Abs. 2; Fletorja Zyrtare 2016,
+    S. 20567–20571, in Kraft seit 22.10.2016. Anlage 1 führt die Grenzübergangsstellen mit Art,
+    Nachbarstaat, zugelassenen Personengruppen und Fahrzeugen sowie Öffnungszeiten: sechs Seegrenzübergänge
+    (Durrës, Shëngjin, Vlorë, Himarë, Sarandë, Limion), alle international und rund um die Uhr,
+    Limion nur für Besatzungen von Frachtschiffen; mit Montenegro ausschließlich Land- und Eisenbahnübergänge,
+    kein See- oder Flussübergang. Am 22.12.2026 elektronisch gelesen (Textebene), SHA-256 beginnt mit d2ded2363c12.'
+  gw:
+    kind: norm
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Policia e Shtetit (ASP)'
+    show_url: true
+    snapshot: sha256:d2ded2363c12ea54a7e6f99c9f250c7b052a5b36828baf680d5b58d92317b154
+    version_date: '2016-08-22'
+- id: src-asp-pkk-2024
+  type: webpage
+  title: Informacion mbi Kufirin Shtetëror dhe Pikat e Kalimit Kufitar të Republikës së Shqipërisë
+  author:
+  - literal: Policia e Shtetit (Drejtoria e Departamentit për Kufirin dhe Migracionin)
+  URL: https://asp.gov.al/wp-content/uploads/2024/11/Kufiri-Shteteror-dhe-Pikat-e-Kalimit-Kufitar-ne-Republiken-e-Shqiperise.docx
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  note: 'Übersicht der Staatspolizei über den Staatsgrenzverlauf und die 32 Grenzübergangsstellen,
+    Datei im Bestand von November 2024. Acht Seegrenzübergänge: Porti Durrës, Porti Vlorë, Porti
+    Sarandë, Porti Shëngjin, Porti Himarë, Porto Romano und Petrolifera für den Treibstoffumschlag
+    sowie Limion; mit Griechenland drei Seegrenzübergänge, mit Italien fünf. Am 22.12.2026 elektronisch
+    gelesen, SHA-256 beginnt mit caa0d2a204f7. Behördenangabe ohne Rechtsstand; die Anlage der Anweisung
+    Nr. 469/2016 führt sechs Seegrenzübergänge.'
+  gw:
+    kind: web
+- id: src-urdher-al-3069-2016
+  type: legislation
+  title: Urdhër i përbashkët Nr. 3069, datë 14.6.2016 „Për përcaktimin e tarifave të shërbimeve portuale në portet detare Vlorë, Sarandë dhe Shëngjin“
+  authority: Ministria e Transportit dhe Infrastrukturës; Ministria e Financave
+  issued:
+    date-parts:
+    - - 2016
+      - 6
+      - 14
+  URL: https://qbz.gov.al/eli/urdher/2016/06/14/3069
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  note: 'Fletorja Zyrtare Nr. 128/2016, veröffentlicht am 13.07.2016; Höchsttarife für Vlorë,
+    Sarandë und Shëngjin. Kap. 1.2.2 Buchst. d: Yachten, Motorboote und Segelboote unter 100 GT
+    10 € Liegegebühr je Tag; Kap. 2.1.1: Lotsen 0,01 €/GT, mindestens 5 €; Hinweis 1.2.2: halbe
+    Tarife für Fahrzeuge unter albanischer Flagge; Kap. 3.1: Agenturprovision für das Einziehen
+    der Hafengebühr höchstens 2 %. Keine eigene Navigations- oder Leuchtfeuerabgabe. Geändert
+    durch den gemeinsamen Erlass Nr. 6132/1 vom 16.05.2017. Am 22.12.2026 elektronisch gelesen
+    (Textebene), SHA-256 beginnt mit dae2a268705d; das Aktenverzeichnis der Seeverwaltung führt
+    den Erlass als „për verifikim juridik“ und veröffentlicht keine konsolidierte Fassung.'
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/urdher/2016/06/14/3069
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:dae2a268705dedf9e637755abef712d919b2e4959a2de9348995bcb5e2596f8f
+    version_date: '2017-05-16'

@@ -17,7 +17,7 @@ Die Bucht von Spile mit dem Hafen von Himarë.
 
 ## Kurzbeschreibung
 
-Gryk e Spiles, Hafen Himarë mit Zollstelle, kein Einklarieren, Ankerplatz.
+Gryk e Spiles, Hafen Himarë mit Zollstelle, Einklarieren nach Agenturauskunft derzeit nicht, Ankerplatz.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachtrag 09.12.2026:** Schriftliche Auskunft der Yachtagentur Saranda Summer Tours & Yachting, Sarandë (E-Mail vom 08.12.2026, src-interview-saranda-summer-tours-2026), als Betreiberangabe eingearbeitet (Einklarieren, b-004). Nicht amtlich; Antwort des Hafenkapitanats Vlorë steht aus.
 
+**Nachrecherche 22.12.2026 (Queue Adria, #2276):** Die amtliche Liste der Seegrenzübergänge (Anweisung Nr. 469 vom 22.08.2016, src-udh-al-469-2016; Übersicht der Staatspolizei, src-asp-pkk-2024) führt Himarë ohne Einschränkung und rund um die Uhr; die Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) meldet für die Praxis keine Abfertigung. Beides steht jetzt im Text. Befund b-023 in editorial/initialisierung-albanien-2026-12-08.yml nachgeführt.
+
 ## Manuskript
 
 ### Gryk e Spiles
@@ -37,4 +39,4 @@ Die Gryk e Spiles öffnet sich 2,5 sm NW von Porto Palermo. Die kleine Einbuchtu
 
 ### Hafen Himarë
 
-An der Bucht liegt die Stadt Himarë, ihr Hafen am Nordende des Strands von Spile. Der kleine Hafen hat eine Zollstelle und dient im Sommer, von Juni bis September, auch einer Fährlinie nach Korfu. Ältere Hafenhandbücher und Seglerberichte führen Himarë als sommerlichen Einklarierungshafen. Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) kann man hier nicht einklarieren; zum Einklarieren Sarandë oder Vlorë anlaufen (siehe 1.1). Zuständig ist das Hafenkapitanat Vlorë. Tiefen, Liegeplätze für Yachten und Seezeichen des Hafens sind in den ausgewerteten Quellen nicht beschrieben; vor dem Anlaufen beim Agenten erfragen.
+An der Bucht liegt die Stadt Himarë, ihr Hafen am Nordende des Strands von Spile. Der kleine Hafen hat eine Zollstelle und dient im Sommer, von Juni bis September, auch einer Fährlinie nach Korfu. Die amtliche Liste der Seegrenzübergänge führt Himarë ohne Einschränkung und rund um die Uhr (siehe 1.1); abgefertigt wird dort nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) derzeit aber nicht. Zum Einklarieren Sarandë oder Vlorë anlaufen und die Auskunft vorher beim Agenten einholen. Zuständig ist das Hafenkapitanat Vlorë. Tiefen, Liegeplätze für Yachten und Seezeichen des Hafens sind in den ausgewerteten Quellen nicht beschrieben; vor dem Anlaufen beim Agenten erfragen.
