@@ -25,8 +25,10 @@ Türkischer Wetterdienst und Küstenfunk, Navtex Antalya, Küstenwache und MRCC,
 
 Fachabgleich gegen MGM (mgm.gov.tr, 3.12.2026), Cyprus Department of Meteorology (2.12.2026), noonsite und Wikipedia-Navtexliste (nicht amtlich). Offen (Nachlauf): Rufnummer der zyprischen Seenotleitstelle, Zuständigkeit für Seenotfälle vor Nordzypern, Stationskennbuchstaben.
 
+**Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
+
 ## Manuskript
 
 Der Türkische Wetterdienst (Meteoroloji Genel Müdürlüğü, MGM) lässt Seewetter über die Küstenfunkstellen auf UKW-Kanal 67 senden: einen Bericht auf Türkisch und Englisch um 07:00 und 19:00 UTC, eine 72-Stunden-Vorhersage auf Türkisch um 09:00 und 19:30 UTC und Warnungen zu den Berichtszeiten sowie sofort nach Eingang. Zwischen 07:30 und 19:30 UTC folgen alle zwei Stunden Beobachtungen. Für Ägäis und Mittelmeer ist die Station Antalya zuständig, für Marmarameer und Dardanellen İstanbul. Navtex auf 518 kHz sendet Antalya für das östliche Mittelmeer (ab 00:50 UTC alle vier Stunden). Die Kennbuchstaben der Stationen stimmen zwischen den Quellen nicht überein; maßgeblich ist das jeweils gültige Verzeichnis der Funkdienste. Die türkische Küstenwache (Sahil Güvenlik) ist über UKW 16 und telefonisch unter 158 erreichbar; Seenotleitstelle ist das MRCC Ankara.
 
-Der Wetterdienst der Republik Zypern veröffentlicht eine tägliche Seewettervorhersage für vier Küstenzonen (West, Süd, Ost, Nord) bis 8 km vor der Küste, mit Wind in Beaufort, Seegang, Sicht und nummerierten Warnungen; die Zeiten sind Ortszeit. Ein Navtex-Sender auf Zypern sendet unter dem Kennbuchstaben M auf 518 kHz ab 02:00 UTC alle vier Stunden; Cyprus Radio hört ständig auf UKW 16 und 26.
+Der Wetterdienst der Republik Zypern veröffentlicht eine tägliche Seewettervorhersage für vier Küstenzonen (West, Süd, Ost, Nord) bis 8 km vor der Küste, mit Wind in Beaufort, Seegang, Sicht und nummerierten Warnungen; die Zeiten sind Ortszeit. Navtex Zypern sendet unter dem Kennbuchstaben M auf 518 kHz ab 02:00 UTC alle vier Stunden; Cyprus Radio hört ständig auf UKW 16 und 26.

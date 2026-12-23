@@ -29,9 +29,11 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 4.10, 5.22,
 
 **Strukturlektorat 22.12.2026:** Nachgetragenen Absatz (Q6) in die Liste eingearbeitet, nach türkischer Küste (West nach Ost) und Zypern gegliedert; Doppelung U-Boote und britische Hoheitsgebiete aufgelöst (Verweis auf 5.5), Sperrgebiet Kap Andreas aus 3.2 verwiesen. Keine neuen Fakten. Befunde: Projektordner `lektorat/lykien-zypern-band1/strukturlektorat-2026-12-22.md`. Keine Freigabe.
 
+**Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
+
 ## Manuskript
 
-Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (Stand 2026). Übungen werden mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten werden über Nachrichten für Seefahrer und Navtex bekanntgegeben. Navigationswarnungen verbreiten die Navtex-Sender Antalya und Zypern. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute.
+Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (Stand 2026). Übungen werden mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten geben die Nachrichten für Seefahrer und die Navtex-Sender Antalya und Zypern bekannt. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute.
 
 ### Türkische Südküste
 

@@ -25,13 +25,15 @@ IALA-Region A, markante Landfallfeuer, Orientierungswert der Angaben, Fischfarme
 
 Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1 und 5.1 (Fischfarmen); Landfallfeuer nach List of Lights (Ausgabe 2011), für dieses Revier nicht in der November-2025-Teilausgabe enthalten. Offen (Nachlauf): Kennungen an der aktuellen List of Lights prüfen.
 
+**Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
+
 ## Manuskript
 
-Die Türkei und Zypern liegen in der IALA-Region A: Steuerbord bei einlaufendem Fahrwasser grün, Backbord rot. Die großen Kaps sind mit weit reichenden Feuern besetzt.
+Die Türkei und Zypern liegen in der IALA-Region A: von See kommend an Steuerbord grün, an Backbord rot. Die großen Kaps tragen weit reichende Feuer.
 
 ### Landfallfeuer
 
-Die Übersicht nennt einige markante Landfallfeuer (Stand 2025). Sie dient der Törnplanung; vor der Fahrt ist mit dem gültigen Leuchtfeuerverzeichnis abzugleichen.
+Die Übersicht nennt einige markante Landfallfeuer (Stand 2025). Sie dient der Törnplanung; vor der Fahrt ist sie mit dem gültigen Leuchtfeuerverzeichnis abzugleichen.
 
 | Feuer | Lage | Kennung | Höhe | Tragweite |
 |---|---|---|---|---|
@@ -43,4 +45,4 @@ Die Übersicht nennt einige markante Landfallfeuer (Stand 2025). Sie dient der T
 
 ### Fischfarmen
 
-Vor Zypern und an der türkischen Südküste liegen stellenweise Fischfarmen dicht unter der Küste. Sie sind in der Regel mit befeuerten Tonnen bezeichnet, können aber auch schlecht bezeichnet, unbeleuchtet oder nicht in der Karte eingetragen sein. Abstand halten.
+Vor Zypern und an der türkischen Südküste liegen stellenweise Fischfarmen dicht unter der Küste. Sie sind in der Regel mit befeuerten Tonnen bezeichnet, können aber auch mangelhaft gekennzeichnet, unbeleuchtet oder nicht in der Karte eingetragen sein. Abstand halten.
