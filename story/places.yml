@@ -8,12 +8,12 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 38.04
-    lon: 14.02
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.03496
+    lon: 14.02446
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-termini-imerese
   name: Termini Imerese
   aliases:
@@ -23,12 +23,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 37.98
-    lon: 13.7
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 37.98365
+    lon: 13.69555
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-palermo
   name: Palermo
   aliases:
@@ -38,12 +38,12 @@ places:
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 38.12
-    lon: 13.36
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.11123
+    lon: 13.35244
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golf-von-palermo
   name: Golf von Palermo
   aliases:
