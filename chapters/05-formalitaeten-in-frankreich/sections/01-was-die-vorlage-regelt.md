@@ -25,6 +25,8 @@ Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebüh
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Browser-Nachlauf 23.12.2026:** Versicherung (Service-Public F2725, 20.08.2026), Führerschein (mer.gouv.fr) und Bordpapiere (douane.gouv.fr) belegt; Bericht `lektorat/provence-1/browser-nachlauf-2026-12-23.md`. Keine Freigabe.
+
 **Strecken 23.12.2026:** Ergänzt nach Europäische Kommission, „Frequently Asked Questions on: Rules for private boats“ (2018), mit Verweis auf Art. 250 bis 253 Zollkodex der Union und Art. 217 Delegierte Verordnung (EU) 2015/2446. Nur belegbare Angaben; Belege: Projektordner `lektorat/provence-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 ## Manuskript
@@ -37,7 +39,7 @@ An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiff
 
 Yachten unter der Flagge eines Staats außerhalb der EU dürfen nach den Zollregeln der Union (Hinweise der Europäischen Kommission, 2018) bis zu 18 Monate ohne Zoll und Mehrwertsteuer in der EU fahren, wenn sie danach wieder ausgeführt werden (vorübergehende Verwendung). Dafür genügt meist das Überqueren der Zollgrenze; der Zoll kann aber eine Erklärung oder eine Sicherheit verlangen. Die Frist gilt für die ganze EU, nicht für einen einzelnen Staat, und lässt sich nur in Ausnahmefällen verlängern. Verlässt die Yacht die EU, beginnt bei der Rückkehr eine neue Frist; eine Mindestzeit außerhalb der EU schreiben die Zollregeln nicht vor. Bleibt die Yacht länger, werden Zoll und Mehrwertsteuer fällig.
 
-Nicht ermittelt sind eine Versicherungspflicht für ausländische Yachten und die Anerkennung ausländischer Führerscheine.
+Eine Haftpflichtversicherung für Sportboote ist in Frankreich nach Service-Public (Stand 20. August 2026) freiwillig; Pflicht ist sie erst ab 300 Bruttoraumzahl. Einzelne Häfen und Marinas verlangen für einen Liegeplatz trotzdem einen Versicherungsnachweis. Für Segelyachten verlangt Frankreich in Seegewässern keinen Bootsführerschein; ein internationaler Führerschein für die Sportschifffahrt existiert nicht. Wer unter fremder Flagge fährt, klärt die Anerkennung seines Führerscheins nach Angaben des französischen Meeresministeriums bei den Behörden; für Boote unter französischer Flagge gilt ab 4,5 kW Motorleistung die Führerscheinpflicht. An Bord bleiben nach dem Zoll für Boote unter fremder Flagge der Schiffspass (Registrierungsnachweis) und die Ausweise aller Personen an Bord.
 
 Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die Häfen des Languedoc und der Provence ist nicht ermittelt.
 

@@ -23,6 +23,8 @@ Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wass
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Browser-Nachlauf 23.12.2026:** Tabellenwerte Port-Vendres, Sète und Marseille gegen Pub. 131 (Extrakt) bestätigt; Port-Vendres Hub höchstens 0,23 m, Höchststand 0,57 m (Point Marée aus SHOM-Daten); Bericht `lektorat/provence-1/browser-nachlauf-2026-12-23.md`. Keine Freigabe.
+
 **Strecken 23.12.2026:** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Stand 27.08.2026, Tabellen „Tidal Ranges“ für Port-Vendres (9.5), Sète (9.10) und Marseille (9.27). Nur belegbare Angaben; Belege: Projektordner `lektorat/provence-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 ## Manuskript

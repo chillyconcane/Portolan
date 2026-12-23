@@ -43,4 +43,4 @@ Leuchtfeuer für die Ansteuerung zwischen Cerbère und dem Cap Sicié (Stand 202
 | Île du Grand Rouveau | 43°04,8' N 5°46,1' E | Oc(2) W 6s | 45 m | 15 sm |
 | Cap Sicié | 43°02,8' N 5°51,5' E | Fl(2) W 6s | 47 m | 9 sm |
 
-Maßgeblich bleibt das amtliche Leuchtfeuerverzeichnis des SHOM („Feux et signaux de brume“).
+Position, Kennung, Feuerhöhe und Tragweite der elf Feuer stimmen mit der List of Lights der NGA (Pub. 113, Ausgabe November 2025) überein. Maßgeblich bleibt das amtliche Leuchtfeuerverzeichnis des SHOM („Feux et signaux de brume“); ein Abgleich mit dessen Ausgabe liegt nicht vor.
