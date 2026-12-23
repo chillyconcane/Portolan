@@ -27,4 +27,4 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Einzelne Häfen verlangen eine Genehmigung, bevor auf der Reede geankert wird. In Marsala wird nur in den beiden ausgewiesenen Ankergebieten geankert, nach Erlaubnis der Hafenbehörde über UKW-Kanal 16; vor Pantelleria liegen sechs ausgewiesene Ankergebiete, für die das Hafenamt Trapani die Erlaubnis erteilt (Stand 2025). Solche örtlichen Regeln stehen in den Kapiteln zu den Häfen.
+Einzelne Häfen verlangen eine Genehmigung, bevor auf der Reede geankert wird. In Marsala ist das Ankern nur in den beiden ausgewiesenen Ankergebieten zulässig, nach Erlaubnis der Hafenbehörde über UKW-Kanal 16; vor Pantelleria liegen sechs ausgewiesene Ankergebiete, für die das Hafenamt Trapani die Erlaubnis erteilt (Stand 2025). Solche örtlichen Regeln stehen in den Hafenkapiteln der jeweiligen Bände.

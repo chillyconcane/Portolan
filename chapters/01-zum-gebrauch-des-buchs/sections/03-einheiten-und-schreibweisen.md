@@ -31,5 +31,5 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 - Beim Wind zählt die Richtung, aus der er weht, beim Strom die Richtung, in die er setzt.
 - Entfernungen stehen in Seemeilen (sm), Tiefen und Höhen in Metern; Tiefen beziehen sich auf das Kartennull.
 - Positionen sind in Grad und Minuten nördlicher Breite und östlicher Länge angegeben.
-- Leuchtfeuer werden mit den internationalen Abkürzungen beschrieben, zum Beispiel Fl(2) W 10s für zwei weiße Blitze alle zehn Sekunden; der Zusatz „(Stand 2025)“ nennt den Stand des Leuchtfeuerverzeichnisses.
+- Leuchtfeuer werden mit den internationalen Abkürzungen beschrieben, zum Beispiel Fl(2)W 10 s für zwei weiße Blitze alle zehn Sekunden; der Zusatz „(Stand 2025)“ nennt den Stand des Leuchtfeuerverzeichnisses.
 - Ortsnamen erscheinen in der Landessprache, beim ersten Auftreten mit dem deutschen Namen in Klammern, etwa Siracusa (Syrakus). In Malta gelten Maltesisch und Englisch; viele Orte haben zwei Namen, etwa Għawdex und Gozo oder Marsaxlokk und Marsa Scirocco.

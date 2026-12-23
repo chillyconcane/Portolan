@@ -31,7 +31,7 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südoststürme an der Südküste und im Golf von Catania sowie der Gregale vor Malta auf. Starke Mistrallagen bauen an der Nordküste Siziliens 5 bis 6 m hohe See auf. Beim Sturm im November 2022 maß die Wellenboje vor Mazara del Vallo eine signifikante Wellenhöhe von 3,7 m aus Südwest. In der Straße von Messina entsteht bei gegenläufigem Wind und Strom eine kurze, steile Kreuzsee.
+Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südoststürme an der Südküste und im Golf von Catania sowie der Gregale vor Malta auf. Bei starken Mistrallagen wird die See an der Nordküste Siziliens 5 bis 6 m hoch. Beim Sturm im November 2022 maß die Wellenboje vor Mazara del Vallo eine signifikante Wellenhöhe von 3,7 m aus Südwest. In der Straße von Messina entsteht bei gegenläufigem Wind und Strom eine kurze, steile Kreuzsee.
 
 In den Häfen zeigt sich der Seegang als Schwell. In Porto Empedocle setzt Wind aus S bis W schweren Schwell in den Hafen. In Villa San Giovanni an der Meerenge werfen Stürme aus W bis NW, besonders im Februar und März, eine schwere See auf, die in den Hafen läuft; bei NW gilt dort schon das Einlaufen und Liegen als gefährlich. In Valletta bleibt nach einer aufgehobenen Sturmwarnung ein schwarzer Ball, nachts ein rotes Licht, als Schwellwarnung stehen, bis die See unter 1,5 m gefallen ist (Stand 2025).
 
