@@ -17,9 +17,11 @@ Die besonderen Gebühren im Revier nennen.
 
 ## Kurzbeschreibung
 
-Durchfahrtsgebühr und Öffnungstage der Brücke von Chalkida.
+Durchfahrtsgebühr, Öffnungstage seit August 2025, Schließung an Feiertagen und bei Schlechtwetter, Kontakt der Hafenbehörde Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Öffnungstage nach OLNE berichtigt: Seit 08.08.2025 öffnet die Brücke montags, mittwochs, freitags und sonntags (olne.gr, Meldung „Operation of Evripos Bridge – New Schedule“, gleichlautend evriposbridge.gr 28.08.2025). Der frühere Satz „im Sommer 2025 mittwochs und samstags geschlossen“ widerspricht dem und wurde ersetzt. Schließtage 2026 nach OLNE-Meldungen (21.01. Wetter, 22.02., 25.03., 10.–12.04., 01.05.); Öffnungszeit stromabhängig, täglich festgelegt (OLNE FAQ „Timetable of Old Evripos Bridge“); Kontakt Hafenbehörde Chalkida +30 22210 28888 (OLNE). Schlechtwetter: Pub. 132 (2026) 15.16, S. 237. Gebührenhöhe nur aus Foren (YBW: 35 €, sonntags 61 €), nicht übernommen. Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.
 
@@ -27,4 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Neben den Liegegebühren der Häfen und Marinas fällt für die Passage der Brücke von Chalkida eine Durchfahrtsgebühr an, die vorab im Büro des Hafenbetreibers im Hafen von Chalkida zu bezahlen ist. Die Brücke öffnet nicht jeden Tag; im Sommer 2025 blieb sie mittwochs und samstags geschlossen. Termine und Gebühr nennt die Hafenbehörde Chalkida.
+Neben den Liegegebühren der Häfen und Marinas fällt für die Passage der Brücke von Chalkida eine Durchfahrtsgebühr an, die vorab im Büro des Hafenbetreibers (OLNE) im Hafen von Chalkida zu bezahlen ist.
+
+Die Brücke öffnet nicht jeden Tag. Seit dem 8. August 2025 öffnet sie für die Schifffahrt montags, mittwochs, freitags und sonntags, jeweils abends oder nachts; die Uhrzeit richtet sich nach dem Strom in der Enge und wird für jeden Tag neu festgelegt. An Feiertagen bleibt sie oft geschlossen, 2026 etwa am 25. März, von Karfreitag bis Ostersonntag und am 1. Mai. Bei schlechtem Wetter oder starkem Wind öffnet sie auch bei günstigem Strom nicht, wenn eine sichere Durchfahrt nicht gewährleistet ist. Termine, Uhrzeit und Gebühr nennt die Hafenbehörde Chalkida unter +30 22210 28888 (Stand 2026).

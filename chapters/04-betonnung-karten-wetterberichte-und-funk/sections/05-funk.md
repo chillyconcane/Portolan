@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die UKW-Kanäle von Hafenbehörden, Verkehrsdiensten und Lotsen im Revier nennen.
+Seenotrettung und die UKW-Kanäle von Hafenbehörden, Verkehrsdiensten und Lotsen im Revier nennen.
 
 ## Kurzbeschreibung
 
-Hafenpolizei und Küstenwache, Piraeus Traffic, Lavrio und Rafina Traffic, Kanal von Korinth, Lotsen, Brücke von Chalkida.
+Seenot über JRCC Piräus, Notruf 108 und 112, Hafenpolizei und Küstenwache, Piraeus Traffic, Lavrio und Rafina Traffic, Kanal von Korinth, Lotsen, Brücke von Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Seenotrettung ergänzt (S11): JRCC Piräus, fünf RSC, Dauerwache der Küstenfunkstellen, Kontakt JRCC nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), Greece, Search and Rescue, S. 327 (PDF-S. 339); Rufnummer 108 der Küstenwache und 112 nach gov.gr (Liste der nationalen Notrufnummern). hcg.gr aus der Arbeitsumgebung gesperrt (Akamai 403). Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellennennungen aus dem Text genommen. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Sektoren 13 und 15. Keine Freigabe.
 
@@ -29,6 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
+- **Seenot:** Die Seenotrettung im griechischen Gebiet koordiniert die Leitstelle der Küstenwache in Piräus (JRCC Piräus). Ihr unterstehen fünf regionale Unterzentren, darunter Chania für die südwestliche Ägäis. Küstenfunkstellen hören die internationalen Notfrequenzen ständig ab. Notruf auf See über UKW-Kanal 16 oder DSC; per Telefon erreicht man die Küstenwache unter 108, den europäischen Notruf unter 112. Die Leitstelle selbst: Telefon +30 210 4112500, E-Mail jrccpgr@hcg.gr (Stand 2025).
 - **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar, in der Regel auf Kanal 12; die Küstenwache hört auf Kanal 16. Einzelne Häfen und Marinas arbeiten auf eigenen Kanälen; sie stehen in den Revierbänden beim jeweiligen Hafen.
 - **Piräus:** In der Ansteuerung von Piräus arbeitet ein Verkehrsdienst (Piraeus Traffic) auf den UKW-Kanälen 13, 14 und 15. Teilnahmepflichtig sind Berufsfahrzeuge über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Gefahrgutschiffe und Schiffe mit mehr als 50 Fahrgästen. Eine Yacht unter 40 m fällt nicht darunter, hört den Kanal in der Ansteuerung aber sinnvollerweise mit. Der Hafenkapitän von Piräus arbeitet auf Kanal 19.
 - **Lavrio und Rafina:** Für die Gewässer um Kap Sounion, die Kea-Straße und die Makronisos-Straße hört man Kanal 16 ständig und den Verkehrsdienst Lavrio Traffic auf Kanal 71 (Ausweichkanal 74) mitzuhören. Für die Kafireas-Straße, den Südlichen Euböischen Golf und den Petalischen Golf gilt dasselbe für Rafina Traffic auf Kanal 11 (Ausweichkanal 74). Beide Dienste laufen versuchsweise, die Teilnahme ist freiwillig.

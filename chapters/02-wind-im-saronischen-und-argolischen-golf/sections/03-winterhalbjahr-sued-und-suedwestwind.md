@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Winterlagen beschreiben, die das Einlaufen in den Saronischen Golf erschweren.
+Die Winterlagen und Gewitter beschreiben, die das Einlaufen in den Saronischen Golf erschweren und Törns im Herbst und Winter prägen.
 
 ## Kurzbeschreibung
 
-Tiefs von November bis März, Süd- und Südwestwind im Saronischen Golf, Drehen auf West und Nordwest nach Regen.
+Tiefs von November bis März, Süd- und Südwestwind im Saronischen Golf, Drehen auf West und Nordwest nach Regen, Gewitter vor allem im Herbst und über See auch im Winter.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Gewitter ergänzt: Blitzklimatologie Griechenland mit Herbst als Hauptzeit und Oktober als blitzreichstem Monat („Cloud-to-ground lightning activity over Greece: Spatio-temporal analysis and impacts“, Atmospheric Research, PII S0169809515002483, Kurzfassung); Gewitter über See vor allem im Herbst und Winter, Wintergewitter seltener, schwächer, aber länger, größer und schneller ziehend („Thunderstorm climatology in the Mediterranean using cloud-to-ground lightning observations“, Atmospheric Research, PII S0169809517309948, ZEUS-Netz des Nationalen Observatoriums Athen, Kurzfassung). Winterlagen im Argolischen Golf, um Kythira und in den Euböa-Golfen: Pub. 132 (2026) 12.1, 15.1 ohne Angaben, keine amtliche Klimaquelle erreichbar (emy.gr), nicht ergänzt. Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.
 
@@ -27,4 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen. Zu Seegang und Schwell in den nach Süden offenen Buchten siehe 3.6.
+Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen.
+
+Gewitter bringt in Griechenland vor allem der Herbst; der Oktober ist der Monat mit den meisten Blitzen. Während im Sommer die Gewitter über dem Land und den Bergen entstehen, auch über Attika, liegen sie im Herbst und Winter vorwiegend über der See. Wintergewitter sind seltener und schwächer als die sommerlichen, halten aber länger an, sind ausgedehnter und ziehen schneller. Zu Seegang und Schwell in den nach Süden offenen Buchten siehe 3.6.

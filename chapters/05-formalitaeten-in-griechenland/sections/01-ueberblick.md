@@ -13,13 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Auf das Formalitätenkapitel einstimmen.
+Auf das Formalitätenkapitel einstimmen und seine Grenzen nennen.
 
 ## Kurzbeschreibung
 
-Meldepflicht nur für Handelsschiffe, Formalitäten für Yachten ändern sich häufig.
+Meldepflicht nur für Handelsschiffe, Formalitäten für Yachten ändern sich häufig, Angaben ohne Gewähr.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Hinweis „Angaben ohne Gewähr“ nach Revierübersichten §7 ergänzt (S10). Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellenreferat aus dem Text genommen. Keine Freigabe.
 
@@ -30,3 +32,5 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 ## Manuskript
 
 Die Meldepflicht beim Anlaufen und Verlassen von EU-Häfen betrifft die Hafenstaatkontrolle von Handelsschiffen, nicht Sportboote. Die Formalitäten für Yachten ändern sich häufig; die folgenden Angaben sind vor jeder Reise zu prüfen.
+
+**Angaben ohne Gewähr:** Regeln, Gebühren und Kontakte in diesem Kapitel tragen den Stand, an dem sie geprüft wurden. Maßgeblich ist, was die griechischen Behörden zur Zeit der Reise verlangen; bei Widersprüchen gilt die Auskunft der zuständigen Hafenbehörde.
