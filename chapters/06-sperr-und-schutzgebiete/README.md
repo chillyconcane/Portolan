@@ -12,12 +12,12 @@ Die Sperr- und Schutzgebiete zwischen Toulon und Menton so beschreiben, dass der
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
+| 6.1 | Überblick | `approved` |
 | 6.2 | Nationalpark Port-Cros | `revision` |
-| 6.3 | Île du Levant und die Reede von Toulon | `revision` |
-| 6.4 | Weitere Gebiete | `revision` |
+| 6.3 | Île du Levant und die Reede von Toulon | `approved` |
+| 6.4 | Weitere Gebiete | `approved` |
 | 6.5 | Ankern über Seegraswiesen | `revision` |
-| 6.6 | Löschflugzeuge | `revision` |
+| 6.6 | Löschflugzeuge | `approved` |
 
 ## Kapitelstatus
 

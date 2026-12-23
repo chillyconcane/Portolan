@@ -12,7 +12,7 @@ Die Formalitäten für Einreise, Zoll, Papiere und Liegeplätze in Frankreich un
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Überblick | `approved` |
 | 5.2 | Frankreich | `revision` |
 | 5.3 | Monaco | `revision` |
 

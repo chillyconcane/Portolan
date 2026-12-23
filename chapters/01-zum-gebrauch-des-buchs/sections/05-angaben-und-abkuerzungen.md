@@ -2,11 +2,11 @@
 id: sec-01-05-angaben-und-abkuerzungen
 number: '1.5'
 title: Angaben und Abkürzungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Angaben und Abkürzungen

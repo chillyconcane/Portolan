@@ -12,11 +12,11 @@ Betonnung, große Leuchtfeuer, Seekarten, Verkehrsregeln, Funk und Wetterbericht
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
-| 4.2 | Große Leuchtfeuer | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Große Leuchtfeuer | `approved` |
 | 4.3 | Seekarten | `revision` |
-| 4.4 | Funk und Verkehrsregeln | `revision` |
-| 4.5 | Wetterberichte | `revision` |
+| 4.4 | Funk und Verkehrsregeln | `approved` |
+| 4.5 | Wetterberichte | `approved` |
 
 ## Kapitelstatus
 

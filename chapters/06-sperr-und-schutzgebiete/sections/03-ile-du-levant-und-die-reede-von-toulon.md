@@ -2,11 +2,11 @@
 id: sec-06-03-ile-du-levant-und-die-reede-von-toulon
 number: '6.3'
 title: Île du Levant und die Reede von Toulon
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Île du Levant und die Reede von Toulon

@@ -2,11 +2,11 @@
 id: sec-06-06-loeschflugzeuge
 number: '6.6'
 title: Löschflugzeuge
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.6 Löschflugzeuge

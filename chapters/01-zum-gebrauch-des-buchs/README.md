@@ -12,17 +12,17 @@ Erklären, welches Gebiet der Band abdeckt, auf welchen Quellen und auf welchem 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage | `revision` |
-| 1.3 | Wie aktuell die Angaben sind | `revision` |
-| 1.4 | Namen | `revision` |
-| 1.5 | Angaben und Abkürzungen | `revision` |
-| 1.6 | Was dieses Buch nicht ersetzt | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage | `approved` |
+| 1.3 | Wie aktuell die Angaben sind | `approved` |
+| 1.4 | Namen | `approved` |
+| 1.5 | Angaben und Abkürzungen | `approved` |
+| 1.6 | Was dieses Buch nicht ersetzt | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

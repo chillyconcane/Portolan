@@ -12,14 +12,14 @@ Gezeiten, Windstau, Strom und Seegang an der Côte d’Azur so beschreiben, dass
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Gezeiten und Wasserstand | `revision` |
-| 3.2 | Strom | `revision` |
-| 3.3 | Seegang und Schwell | `revision` |
+| 3.1 | Gezeiten und Wasserstand | `approved` |
+| 3.2 | Strom | `approved` |
+| 3.3 | Seegang und Schwell | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

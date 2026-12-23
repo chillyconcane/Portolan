@@ -12,16 +12,16 @@ Die Winde zwischen Toulon und Menton so beschreiben, dass der Skipper Mistral, O
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Mistral | `revision` |
-| 2.3 | Ost- und Südostwind | `revision` |
-| 2.4 | Sommerwind an der Riviera | `revision` |
-| 2.5 | Wind und Häfen | `revision` |
+| 2.1 | Überblick | `approved` |
+| 2.2 | Mistral | `approved` |
+| 2.3 | Ost- und Südostwind | `approved` |
+| 2.4 | Sommerwind an der Riviera | `approved` |
+| 2.5 | Wind und Häfen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
