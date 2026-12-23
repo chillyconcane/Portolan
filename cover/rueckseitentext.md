@@ -1,7 +1,7 @@
-Korfu und die Küste von Epirus eröffnen das Revier im Norden. Paxos, Preveza und der Amvrakische Golf führen weiter zum Raum um Lefkas.
+Dieser Grundlagenband behandelt das Ionische Meer von Korfu bis zur Westküste der Peloponnes und zum Golf von Korinth.
 
-Kefalonia, Ithaka und Zakynthos gliedern das Ionische Meer. Die Westküste der Peloponnes, Messenien und die Mani ergänzen die Festlandseite.
+Der Band beschreibt den sommerlichen Maistro, Fallböen an Inseln und Kaps sowie die Strömung in Meerengen. Karten, Küstenfunk und Wetterberichte stehen neben den griechischen Formalitäten und den Regeln in Sperr- und Schutzgebieten.
 
-Nach Osten schließen der Golf von Patras und der Golf von Korinth an. Der Kanal von Korinth bildet einen eigenen Abschnitt dieser Verbindung.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
