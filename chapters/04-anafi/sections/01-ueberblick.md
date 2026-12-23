@@ -22,6 +22,8 @@ Anafi hügelig und kahl mit Hafen hinter einem Wellenbrecher und Ankerplatz auf 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.12, S. 223 (Anafi, Agios Ilias, Hafen, Ftena, Flini, Pachia, Makra), 14.10, S. 222 (Christiani, Askania, Eschati). Feuer Pub. 113 (Nov. 2025) Nr. 15969, 15976. Liegeplätze im Hafen Anafi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Anafi: Pub. 132 (2026, Abschn. 14.12) nennt nur den kleinen Hafen für Kleinfahrzeuge (Wellenbrecher, Anleger, Ankern auf 3 m stehen im Text); Liegeplätze nicht belegt. Der Hafenplan 423/7 des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Anafi
