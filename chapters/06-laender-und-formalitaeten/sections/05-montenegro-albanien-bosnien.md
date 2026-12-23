@@ -2,11 +2,11 @@
 id: sec-06-05-montenegro-albanien-bosnien
 number: '5.5'
 title: 'Montenegro, Albanien, Bosnien und Herzegowina'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Montenegro, Albanien, Bosnien und Herzegowina

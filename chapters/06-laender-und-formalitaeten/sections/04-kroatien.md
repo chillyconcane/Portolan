@@ -2,11 +2,11 @@
 id: sec-06-04-kroatien
 number: '5.4'
 title: 'Kroatien'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Kroatien

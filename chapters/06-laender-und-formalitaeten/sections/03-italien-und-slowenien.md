@@ -2,11 +2,11 @@
 id: sec-06-03-italien-und-slowenien
 number: '5.3'
 title: 'Italien und Slowenien'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Italien und Slowenien

@@ -2,11 +2,11 @@
 id: sec-06-02-schiffsunterlagen-und-zoll
 number: '5.2'
 title: 'Schiffsunterlagen und Zoll'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Schiffsunterlagen und Zoll
