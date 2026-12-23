@@ -129,15 +129,8 @@
         ],
         "goals": {}
       },
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T17:12:32Z",
+      "pending": 0,
+      "updated_at": "2026-12-23T17:26:21Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3175,7 +3168,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-23T12:55:44Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
       "editions": [],
