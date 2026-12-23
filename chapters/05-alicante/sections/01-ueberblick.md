@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.7, 3.8, S. 50–52, PDF-S. 60–62; Feuer Pub. 113 (Nov. 2025) Nr. 4676, 4680, 4682.5, 4684, 4688, 4692, 4696, 4700. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Marina Alicante: nach der Betreiberseite (Abruf 23.12.2026) 290 m Einfahrtsbreite und 13 m Tiefe (B.M.V.E.), keine Liegeplätze und kein Funkkanal; Ortspositionen brauchen Seekarte oder OSM. Befund b-005 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Bahía de Alicante

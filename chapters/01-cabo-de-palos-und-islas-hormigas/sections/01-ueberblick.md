@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.3, S. 48–49, PDF-S. 58–59; Feuer Pub. 113 (Nov. 2025) Nr. 4600, 4604, 4608, 4616. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Wellenmessboje vor Cabo de Palos: Pub. 131 (Abgleichsfassung 2026, Abschn. 3.3) nennt unverändert die Meldung von 1993; neuere Angabe nicht gefunden. Befund b-002 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Cabo de Palos
