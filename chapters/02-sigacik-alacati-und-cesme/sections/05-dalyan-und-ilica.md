@@ -24,6 +24,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Üç Burunlar und Toprak Adası ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.19, S. 279 (Üç Burunlar, Toprak Adası). Feuer Pub. 113 (Nov. 2025) Nr. 19973 (Dalyan), 19974 („Alev Ada“, Lage gleich Toprak Adası), 19972, 19972.1 (Altın Yunus, Lage bei Ilıca). Häfen Dalyan und Ilıca nicht beschrieben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuername Toprak Adası: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 19974 („Alev Ada“, 38°23,3′ N 26°16,4′ E, Q(9) W 15s) und Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.19, S. 279 (Toprak Adası 38°23′N 26°16′E, Feuer) beschreiben dieselbe Stelle. Der Namensteil von Befund b-007 ist damit geklärt; die Hafenangaben bleiben offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Üç Burunlar
