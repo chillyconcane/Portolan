@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt U-Boot-Übungsgebiete.
+Die U-Boot-Übungsgebiete des Reviers nennen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Übungsgebiete im Saronischen Golf und südöstlich von Kap Sambateki.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

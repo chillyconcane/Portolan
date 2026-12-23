@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Schutzgebiete.
+Den Stand der Schutzgebiete und Schutzvorschriften im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Keine Meeresschutzgebiete im Revier, Wrackschutz, Meeressäuger vor Kap Tenaro, geplante Meeresparks außerhalb, offene Punkte zu Natura 2000 und archäologischen Zonen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

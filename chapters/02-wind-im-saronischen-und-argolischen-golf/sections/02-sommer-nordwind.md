@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sommer: Nordwind.
+Zeit, Stärke und Wirkung des Meltemi für die Törnplanung beschreiben.
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Meltemi von Mai bis September, Tagesgang und Starkwindlagen, offene Strecken um Kap Sounion, Kafireas- und Kea-Straße.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Im Sommer weht über der Ägäis der Meltemi, ein beständiger Nordwind, der in der mittleren Ägäis aus Nord, in der südlichen eher aus Nordwest kommt. Seine Zeit reicht von etwa Mitte Mai bis Mitte September; rund 70 Prozent der Meltemitage fallen auf Juni bis September, am häufigsten und stärksten weht er im Juli und August. Typisch setzt er am frühen Nachmittag mit 4 bis 5 Bft ein und schläft gegen Sonnenuntergang ein. Nicht selten erreicht er aber 5 bis 7 Bft, hält dann auch nachts durch und weht mehrere Tage, gelegentlich bis zu zehn; in Einzelfällen sind 7 bis 8 Bft möglich, und er kann bei klarem Himmel ohne Vorzeichen aufkommen. Zwischen Euböa und Andros wird er wie durch eine Düse verstärkt, und auf den Leeseiten hoher Inseln wie Euböa und Kea fallen kräftige Böen. Die Golfe liegen weitgehend im Schutz des Festlands; Stärke und Häufigkeit des Meltemi im Saronischen und Argolischen Golf und in den Euböa-Golfen sind hier noch nicht eigens beschrieben. Voll trifft der Meltemi die offenen Strecken: die Passage um Kap Sounion, die Kafireas-Straße zwischen Euböa und Andros und die Kea-Straße. Starker Nordwind beschleunigt dort den ohnehin südwärts setzenden Strom erheblich (siehe 3.3), und für langsame Fahrzeuge wird die Durchfahrt zeitweise unmöglich; nordwestlich von Kap Sounion bietet dann die Bucht von Legrena Schutz.
-
-In den Golfen zwischen Euböa und dem Festland lenken die Küstengebirge den Nordwind um. Unter den Bergen Euböas fallen bei Nord- und Nordostwind böige Winde herab, besonders an der Ostseite des Nördlichen Euböischen Golfs unter dem Kandili-Gebirge; auch vom hohen Land an der Südwestseite dieses Golfs sind schwere Böen zu erwarten.
+Im Sommer weht über der Ägäis der Meltemi, ein beständiger Nordwind, der in der mittleren Ägäis aus Nord, in der südlichen eher aus Nordwest kommt. Seine Zeit reicht von etwa Mitte Mai bis Mitte September; rund 70 Prozent der Meltemitage fallen auf Juni bis September, am häufigsten und stärksten weht er im Juli und August. Typisch setzt er am frühen Nachmittag mit 4 bis 5 Bft ein und schläft gegen Sonnenuntergang ein. Nicht selten erreicht er aber 5 bis 7 Bft, hält dann auch nachts durch und weht mehrere Tage, gelegentlich bis zu zehn; in Einzelfällen sind 7 bis 8 Bft möglich, und er kann bei klarem Himmel ohne Vorzeichen aufkommen. Die Golfe liegen weitgehend im Schutz des Festlands; Stärke und Häufigkeit des Meltemi im Saronischen und Argolischen Golf und in den Euböa-Golfen sind hier noch nicht eigens beschrieben. Voll trifft der Meltemi die offenen Strecken: die Passage um Kap Sounion, die Kafireas-Straße zwischen Euböa und Andros und die Kea-Straße. Starker Nordwind beschleunigt dort den ohnehin südwärts setzenden Strom erheblich; zu Durchfahrt, Ausweichwegen und Schutzbuchten siehe 3.3.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Land- und Seewind.
+Den sommerlichen Tagesgang im Argolischen Golf für die Tagesplanung beschreiben.
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Seewind ab Mittag und Landwind in der Nacht im Argolischen Golf, wechselhafter Wind um Dokos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Im Argolischen Golf ist der Tagesgang im Sommer stark, aber unregelmäßig. Der Seewind setzt gegen 11 Uhr aus Südsüdost ein, erreicht gegen 16 Uhr meist 4 bis 5 Bft und weht bis 20 oder 22 Uhr. Danach folgt ein Landwind aus Nordnordost, der bis etwa 6 Uhr früh anhält; danach ist es still, bis der Seewind wieder einsetzt. Vor Hydra flaut der östliche Seewind oft gerade bei der Insel Dokos ab, und in der schmalen Dokos-Straße zwischen Dokos und dem Festland ist der Wind fast immer wechselhaft, mit häufigen Flauten unter dem kahlen Hochland von Dokos. In der Petasi-Straße zwischen Hydra und Dokos fallen wegen des hohen, steilen Landes auf beiden Seiten zeitweise schwere Böen aus wechselnden Richtungen ein..
+Im Argolischen Golf ist der Tagesgang im Sommer stark, aber unregelmäßig. Der Seewind setzt gegen 11 Uhr aus Südsüdost ein, erreicht gegen 16 Uhr meist 4 bis 5 Bft und weht bis 20 oder 22 Uhr. Danach folgt ein Landwind aus Nordnordost, der bis etwa 6 Uhr früh anhält; danach ist es still, bis der Seewind wieder einsetzt. Vor Hydra flaut der östliche Seewind oft gerade bei der Insel Dokos ab, und in der schmalen Dokos-Straße zwischen Dokos und dem Festland ist der Wind fast immer wechselhaft, mit häufigen Flauten unter dem kahlen Hochland von Dokos.

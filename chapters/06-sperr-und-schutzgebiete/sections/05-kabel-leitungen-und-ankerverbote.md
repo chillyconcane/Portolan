@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kabel, Leitungen und Ankerverbote.
+Die Ankerverbote wegen Seekabeln und Leitungen nennen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Ankerverbote vom Argolischen über den Saronischen Golf bis zur Enge von Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Zahlreiche Seekabel und Rohrleitungen queren die Kanäle und Buchten des Reviers. Über ihnen ist das Ankern, oft auch das Fischen verboten. Betroffen sind unter anderem das Westende des Kanals von Poros, die Umgebung von Psyttalia vor Piräus und die gesamte Enge von Chalkida, in der wegen der Kabel und Leitungen überhaupt nicht geankert werden darf. Vor den Öl- und Gasterminals im Golf von Elefsina und bei Megara gelten weitere Ankerverbote und Sperrflächen.
+Zahlreiche Seekabel und Rohrleitungen queren die Kanäle und Buchten des Reviers. Über ihnen ist das Ankern, oft auch das Fischen verboten.
 
-Weitere Ankerverbote wegen Seekabeln gelten zwischen der Nordostseite von Spetses und dem Festland, zwischen Spetsopoula und Spetses, zwischen Kap Metochi und der Nordküste von Hydra, dort auch mit Fischereiverbot, zwischen der Halbinsel Methana und Ägina sowie Angistri, im Umkreis von 300 m um Kap Keos bei Drapetsona am Nordrand von Piräus und bei Kap Avlis sowie in der Steno-Passage südlich von Chalkida, jeweils mit Fischereiverbot. Außerdem verläuft eine Rohrleitung zwischen Ägina und Salamis, um die Ankern, Baggern, Fischen und Tauchen verboten sind.
+Im Argolischen und Saronischen Golf gelten Ankerverbote wegen Seekabeln zwischen der Nordostseite von Spetses und dem Festland, zwischen Spetsopoula und Spetses, zwischen Kap Metochi und der Nordküste von Hydra, dort auch mit Fischereiverbot, am Westende des Kanals von Poros und zwischen der Halbinsel Methana und Ägina sowie Angistri. Zwischen Ägina und Salamis verläuft eine Rohrleitung, um die Ankern, Baggern, Fischen und Tauchen verboten sind. Vor Piräus betrifft es die Umgebung von Psyttalia und den Umkreis von 300 m um Kap Keos bei Drapetsona am Nordrand von Piräus, dort mit Fischereiverbot. Vor den Öl- und Gasterminals im Golf von Elefsina und bei Megara gelten weitere Ankerverbote und Sperrflächen.
+
+In der gesamten Enge von Chalkida darf wegen der Kabel und Leitungen überhaupt nicht geankert werden. Südlich davon gelten Anker- und Fischereiverbote bei Kap Avlis und in der Steno-Passage.

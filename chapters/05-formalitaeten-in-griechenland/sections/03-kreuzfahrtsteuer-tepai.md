@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kreuzfahrtsteuer (TEPAI).
+Die Kreuzfahrtsteuer TEPAI mit Beträgen und Zahlungsregeln beschreiben.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Steuerpflicht über 7 m, eTEPAI, Monatsbeträge, Fristen, Nachlässe und Befreiungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Fallböen und Düsen.
+Die Stellen nennen, an denen hohes Land oder Engen den Wind böig machen oder verstärken.
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Fallböen und Düsen von Kap Tenaro über Hydra, Poros und Ägina bis Attika, Kafireas-Straße und Euböa-Golfe, mit Verhaltensregel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,11 +27,13 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- **Kap Tenaro und Westseite des Lakonischen Golfs:** Bei starkem Nordwind fallen schwere Böen vom hohen Land auf die Küste; die von den Bergen an der Westseite des Golfs sind besonders heftig. Die schmale Bucht Vathi gleich nördlich von Kap Kisternes ist Böen aus allen Richtungen ausgesetzt..
+- **Kap Tenaro und Westseite des Lakonischen Golfs:** Bei starkem Nordwind fallen schwere Böen vom hohen Land auf die Küste; die von den Bergen an der Westseite des Golfs sind besonders heftig. Die schmale Bucht Vathi gleich nördlich von Kap Kisternes ist Böen aus allen Richtungen ausgesetzt.
 - **Kap Maleas und Elafonisos-Straße:** Wetter und Wind wechseln hier häufig und plötzlich. Westlich des Kaps kann Nordwest wehen, während östlich davon Nord oder Nordost steht. Am Kap selbst fallen oft heftige Böen aus den Bergen.
-- **Golf von Hydra:** Bei starkem Nordost wirbeln Böen aus allen Richtungen über das Wasser.
+- **Golf von Hydra und Petasi-Straße:** Bei starkem Nordost wirbeln Böen aus allen Richtungen über das Wasser. In der Petasi-Straße zwischen Hydra und Dokos fallen wegen des hohen, steilen Landes auf beiden Seiten zeitweise schwere Böen aus wechselnden Richtungen ein.
 - **Poros und Ägina:** Im tiefen Fahrwasser zwischen Poros und der Insel Modi ist der Wind wegen des hohen Landes unstet; im schmalen Kanal zwischen Ägina und Moni dreht er ständig.
 - **Golf von Epidavros:** Bei jedem Wind fallen Böen von den umliegenden Bergen in den kleinen Golf.
 - **Ostküste Attikas:** In Buchten unter hohem Land, etwa der Bucht von Agia Marina, fallen bei Nordwind gelegentlich sehr heftige Böen ein.
+- **Kafireas-Straße und Kea:** Zwischen Euböa und Andros wird der Meltemi wie durch eine Düse verstärkt; auf den Leeseiten hoher Inseln wie Euböa und Kea fallen kräftige Böen.
+- **Euböa-Golfe:** Die Küstengebirge lenken den Nordwind um. Unter den Bergen Euböas fallen bei Nord- und Nordostwind böige Winde herab, besonders an der Ostseite des Nördlichen Euböischen Golfs unter dem Kandili-Gebirge; auch vom hohen Land an der Südwestseite dieses Golfs sind schwere Böen zu erwarten.
 
 Bei Nordwind unter hohen Küsten früh reffen und Abstand vom Ufer halten; die Lage hinter dem nächsten Kap kann eine ganz andere sein als am Liegeplatz.

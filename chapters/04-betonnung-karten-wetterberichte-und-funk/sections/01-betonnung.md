@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Das Betonnungssystem und seine Lücken im Revier erklären.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+IALA-Region A, spärliche Betonnung außerhalb der Häfen, Sonderzeichen vor Piräus und im Golf von Elefsina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Griechenland gehört zur IALA-Region A: Von See kommend liegen rote Lateralzeichen an Backbord, grüne an Steuerbord. Kardinal-, Einzelgefahren- und Fahrwassermitte-Zeichen entsprechen dem in Europa gewohnten System. Außerhalb der großen Häfen ist die Betonnung spärlich; viele Untiefen und Klippen sind nur durch Leuchtfeuer auf den Kaps oder gar nicht gekennzeichnet.
 
-In der Ansteuerung von Piräus, im Golf von Elefsina und vor den Ölterminals liegen zahlreiche Sonderzeichen. Gelbe Kegeltonnen markieren dort unter anderem das Sperrgebiet vor dem Treibstofflager der Marine östlich von Kap Petritis an der Westseite von Salamis und die Grenze des Flachwassers an dessen Steg.
+In der Ansteuerung von Piräus, im Golf von Elefsina und vor den Ölterminals liegen zahlreiche Sonderzeichen. Gelbe Kegeltonnen markieren dort unter anderem Sperrgebiete der Marine (siehe 6.4).

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Auf das Windkapitel einstimmen und die beiden Grundlagen samt örtlichen Besonderheiten benennen.
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Sommerlicher Nordwind und winterliche Südlagen, dazu Land- und Seewind und Fallböen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

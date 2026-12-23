@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Die maßgeblichen amtlichen und privaten Seekarten des Reviers nennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+Blätter des griechischen Hydrographischen Dienstes je Revierteil, Kartendatum ED50, Imray G14 und Hartis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Zahlreiche Sperr- und Ankerverbotsflächen sind dort genauer eingetragen, als ein Text sie beschreiben kann. Kabeltrassen, Übungsgebiete und Verkehrstrennungsgebiete sind der aktuellen Karte zu entnehmen.
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Sperr- und Ankerverbotsflächen, Kabeltrassen, Übungsgebiete und Verkehrstrennungsgebiete sind der aktuellen Karte zu entnehmen (siehe Kapitel 6).
 
 Der Katalog des griechischen Hydrographischen Dienstes führt für das Revier unter anderem diese Blätter:
 

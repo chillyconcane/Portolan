@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Auf das Kapitel einstimmen und den Vorrang der Seekarte nennen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Militär-, Hafen- und Industrieanlagen nahe den Segelrevieren; Seekarte und Nachrichten für Seefahrer maßgeblich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

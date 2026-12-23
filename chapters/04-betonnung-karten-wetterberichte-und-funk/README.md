@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+IALA-Region A, Ansteuerungsfeuer, griechische Seekarten, Wetterberichte, UKW-Kanäle und Hafensignale in Piräus.
 
 ## Ziel des Kapitels
 

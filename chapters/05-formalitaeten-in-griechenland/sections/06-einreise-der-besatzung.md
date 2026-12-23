@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einreise der Besatzung.
+Die Einreise der Personen getrennt vom Schiff erklären.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Schengen-Raum, Grenzkontrollstelle für Drittstaatsangehörige, Ein- und Ausreisesystem EES seit April 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

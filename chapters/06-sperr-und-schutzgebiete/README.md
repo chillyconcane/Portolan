@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Verkehrstrennungsgebiet vor Piräus, U-Boot-Übungsgebiete, militärische Sperrgebiete im Saronischen Golf und an der Küste Attikas, Ankerverbote über Kabeln, Schutzgebiete.
 
 ## Ziel des Kapitels
 

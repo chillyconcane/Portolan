@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafenbehörden.
+Sagen, welche Behörde Yachten kontrolliert und was sie prüft.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Hafenpolizei (Limenarchio) mit Kontrolle von Schiffspapieren, Besatzungsliste und Versicherung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

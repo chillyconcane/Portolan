@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Auf das Formalitätenkapitel einstimmen.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Meldepflicht nur für Handelsschiffe, Formalitäten für Yachten ändern sich häufig.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

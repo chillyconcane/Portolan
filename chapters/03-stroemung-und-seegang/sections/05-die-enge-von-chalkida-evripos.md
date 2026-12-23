@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Die Enge von Chalkida (Evripos).
+Gezeitenstrom und Stauwasser im Evripos so erklären, dass die Durchfahrt planbar wird.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Tidenhub, Strom bis 7 kn, Avlida-Kanal, Seiches, kurzes Stauwasser, Durchfahrt nur mit dem Strom oder bei Stauwasser.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,8 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-An der engsten Stelle zwischen Euböa und dem Festland, unter der alten Schiebebrücke von Chalkida, steigt und fällt das Wasser bei Springzeit um etwa 0,8 m, bei Nippzeit um etwa 0,5 m. Im südlich anschließenden Becken ist der Tidenhub dagegen klein, und das Hochwasser tritt im Evripos rund eine Stunde und zwölf Minuten später ein. Aus diesem Gefälle entsteht ein Gezeitenstrom, der bei Springzeit bis zu 7 kn erreicht.
+An der engsten Stelle zwischen Euböa und dem Festland, unter der alten Schiebebrücke von Chalkida, steigt und fällt das Wasser bei Springzeit um etwa 0,8 m, bei Nippzeit um etwa 0,5 m. Im südlich anschließenden Becken ist der Tidenhub dagegen klein, und das Hochwasser tritt im Evripos rund eine Stunde und zwölf Minuten später ein. Aus diesem Gefälle entsteht ein Gezeitenstrom, der bei Springzeit bis zu 7 kn erreicht. Im südlich davor gelegenen Avlida-Kanal erreicht er gelegentlich 2 kn, meist bleibt er deutlich schwächer.
 
 Der Strom kentert mehrmals am Tag. Zusätzlich schwingt das Wasser in beiden Becken in kleinen Eigenschwingungen (Seiches). Rund um die Springzeit, bis etwa vier Tage davor und danach, spielen sie keine Rolle. In der übrigen Zeit können sie die Stromrichtung bei schwachem Strom unter 1 kn häufig und unregelmäßig umkehren. Das Stauwasser dauert oft nur etwa zehn Minuten und kann bis zu einer Viertelstunde früher oder später eintreten als berechnet.
 
-Die Durchfahrt ist deshalb nur bei Stauwasser oder mit dem Strom sinnvoll; die Brücke öffnet in der Regel nur unter diesen Bedingungen. In der Enge und ihren Zufahrten gibt es Stellen, die flacher sind als in der Karte angegeben (Vermerk 2016). Einzelheiten zu Brücke, Anmeldung und Signalen stehen im Band „Südlicher Euböischer Golf und Euripos“, Kapitel 3. Im südlich davor gelegenen Avlida-Kanal erreicht der Gezeitenstrom gelegentlich 2 kn, meist bleibt er deutlich schwächer.
+Die Durchfahrt ist deshalb nur bei Stauwasser oder mit dem Strom sinnvoll; die Brücke öffnet in der Regel nur unter diesen Bedingungen. In der Enge und ihren Zufahrten gibt es Stellen, die flacher sind als in der Karte angegeben (Vermerk 2016). Einzelheiten zu Brücke, Anmeldung und Signalen stehen im Band „Südlicher Euböischer Golf und Euripos“, Kapitel 3 „Der Euripos und Chalkis“.
