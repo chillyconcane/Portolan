@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.31, 1.32, S. 22, PDF-S. 33; Feuer Pub. 113 (Nov. 2025) Nr. 21468. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-006 bleibt offen: Pub. 132 (2026) gibt für den Golf von Bumbah dieselbe Position wie für Ras at Tin; Koordinaten der Orte im Golf nicht ermittelt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras at Tin
