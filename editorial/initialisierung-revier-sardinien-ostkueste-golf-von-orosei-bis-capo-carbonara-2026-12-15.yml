@@ -6,13 +6,14 @@ befunde:
   schweregrad: gering
   befund: Registerposition Capo Bellavista lag in Korsika (43°02,7′N); auf Feuer Nr. 8564 korrigiert.
   richtung: Im Nachlauf gegen Seekarte bestätigen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Marina Villasimius in den Quellstellen nicht beschrieben; Ortseintrag ohne Text entfernt.
   richtung: Hafen Villasimius aus Hafenhandbuch oder Betreiberseite ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) beschreibt keine Marina Villasimius; Hafendaten liegen in keiner vorhandenen amtlichen Quelle vor.'
   status: offen
 - id: b-003
   abschnitt: sec-04-01-ueberblick

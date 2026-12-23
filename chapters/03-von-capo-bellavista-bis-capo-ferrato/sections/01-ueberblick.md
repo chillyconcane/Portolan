@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.24, 12.25, S. 276–277, PDF-S. 283–284; Feuer Pub. 113 (Nov. 2025) Nr. 8560, 8564. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Position Capo Bellavista: Pub. 113 (Nov. 2025, Nr. 8564) setzt das Feuer auf 39°55,9′N 9°43,0′E; das liegt bei Arbatax an der Ostküste Sardiniens und bestätigt die Korrektur der Registerposition von Korsika auf das Feuer Nr. 8564. Ein Abgleich mit der Seekarte blieb aus, weil sie nicht vorliegt. Befund b-001 (Bericht 15.12.) erledigt. Der Text bleibt unverändert. Keine Freigabe.
+
 ## Manuskript
 
 ### Capo Bellavista
