@@ -8397,6 +8397,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:52:51+01:00",
       "last_commit": "Merge pull request #2898 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-grundlagen",
       "editions": [],
@@ -8551,6 +8558,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:52:48+01:00",
       "last_commit": "Merge pull request #2897 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-malta",
       "editions": [],
@@ -8623,6 +8637,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:52:54+01:00",
       "last_commit": "Merge pull request #2899 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
       "editions": [],
@@ -8705,6 +8726,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:52:59+01:00",
       "last_commit": "Merge pull request #2901 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
       "editions": [],
@@ -8827,6 +8855,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:53:02+01:00",
       "last_commit": "Merge pull request #2902 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
       "editions": [],
@@ -8899,6 +8934,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:53:05+01:00",
       "last_commit": "Merge pull request #2903 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
       "editions": [],
@@ -8971,6 +9013,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:53:07+01:00",
       "last_commit": "Merge pull request #2904 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
       "editions": [],
@@ -9053,6 +9102,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T23:53:10+01:00",
       "last_commit": "Merge pull request #2905 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
       "editions": [],
