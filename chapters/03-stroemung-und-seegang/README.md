@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Schwache Gezeiten, windabhängige Ströme, Kafireas- und Kea-Straße, Wasserstand, Gezeitenstrom im Evripos bei Chalkida, Seegang und Schwell.
+Schwache Gezeiten, windabhängige Ströme, Kafireas- und Kea-Straße, Wasserstand, Gezeitenstrom im Euripos bei Chalkida, Seegang und Schwell.
 
 ## Ziel des Kapitels
 
@@ -16,7 +16,7 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 | 3.2 | Strömung in den Golfen und an den Kaps | `revision` |
 | 3.3 | Kafireas-Straße und Kea-Straße | `revision` |
 | 3.4 | Wasserstand | `revision` |
-| 3.5 | Die Enge von Chalkida (Evripos) | `revision` |
+| 3.5 | Die Enge von Chalkida (Euripos) | `revision` |
 | 3.6 | Seegang | `revision` |
 
 ## Kapitelstatus

@@ -7,7 +7,7 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Grundlagen für das Revier rund um Athen: Meltemi und Golfwinde, Strömung in den Straßen und im Evripos, Feuer, Karten, Funk und Wetter, Formalitäten in Griechenland, Verkehrstrennung, Sperrgebiete und Schutzgebiete.'
+  description_short: 'Grundlagen für das Revier rund um Athen: Meltemi und Golfwinde, Strömung in den Straßen und im Euripos, Feuer, Karten, Funk und Wetter, Formalitäten in Griechenland, Verkehrstrennung, Sperrgebiete und Schutzgebiete.'
   description: 'Rund um Athen liegen geschützte Golfe neben offenen Straßen, in denen der Meltemi und ein südsetzender Strom zusammenkommen. Der Band erklärt die Winde der Golfe und an Kap Sounion, die Strömung in der Kafireas- und der Kea-Straße und in der Enge von Chalkida, die großen Landfallfeuer, Seekarten, Funk und Wetterberichte, die griechischen Formalitäten von TEPAI bis Transit Log sowie Verkehrstrennung vor Piräus, Sperrgebiete und Kabeltrassen. Regeln und Gebühren tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
@@ -153,7 +153,7 @@ structure:
       path: chapters/03-stroemung-und-seegang/sections/04-wasserstand.md
     - id: sec-03-05-die-enge-von-chalkida-evripos
       public: false
-      title: Die Enge von Chalkida (Evripos)
+      title: Die Enge von Chalkida (Euripos)
       path: chapters/03-stroemung-und-seegang/sections/05-die-enge-von-chalkida-evripos.md
     - id: sec-03-06-seegang
       public: false
