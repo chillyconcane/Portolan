@@ -39,6 +39,6 @@ Im Revier arbeiten mehrere Verkehrsdienste (VTS). Teilnahmepflichtig sind jeweil
 
 Für die Seenotrettung in griechischen Gewässern ist das gemeinsame Rettungsleitzentrum der Küstenwache in Piräus (JRCC Piräus) zuständig. Das Seenotrettungsgebiet ist in fünf Teilgebiete geteilt; das Ionische Meer gehört zum Teilgebiet der Rettungsunterzentrale Patras (RSC Patra). Küstenfunkstellen hören ständig auf den internationalen Notfrequenzen. Kontakte nach Pub. 140 (2025):
 
-- **RSC Patra (Ionisches Meer):** Telefon +30 261 3615400 und +30 261 3615401, E-Mail patra@hcg.gr.
+- **RSC Patra (Ionisches Meer):** Telefon +30 2613 615400 und +30 2613 615401, E-Mail patra@hcg.gr.
 - **JRCC Piräus:** Telefon unter anderem +30 210 4112500, E-Mail jrccpgr@hcg.gr.
 - **Notrufnummer der Küstenwache:** 108. Der europäische Notruf 112 verbindet ebenfalls mit der Küstenwache.
