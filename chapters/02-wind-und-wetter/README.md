@@ -12,15 +12,15 @@ Die wichtigsten Wind- und Wetterlagen der Adria und ihre Auswirkungen auf Wind, 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Bora an beiden Küsten | `revision` |
+| 1.1 | Bora an beiden Küsten | `approved` |
 | 1.2 | Scirocco (Jugo) | `approved` |
 | 1.3 | Maestral | `approved` |
 | 1.4 | Gewitter | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Die vier Abschnitte sind zusammengeführt, am 7. Dezember 2026 nach dem gemeinsamen Regelwerk überarbeitet und am 9. Dezember 2026 nach dem Strukturlektorat umgegliedert; der Sendeplan der Küstenfunkstellen steht seitdem in Abschnitt 3.2. Die Lektorate dieser Fassung stehen im Prüfprotokoll (`editorial/checks.yml`) und im NACHARBEIT-Issue #1628; frühere Prüfberichte gelten für ihre damalige Fassung. Die Abschnittsfreigaben stehen aus.
+Die vier Abschnitte sind zusammengeführt, am 7. Dezember 2026 nach dem gemeinsamen Regelwerk überarbeitet und am 9. Dezember 2026 nach dem Strukturlektorat umgegliedert; der Sendeplan der Küstenfunkstellen steht seitdem in Abschnitt 3.2. Die Lektorate dieser Fassung stehen im Prüfprotokoll (`editorial/checks.yml`) und im NACHARBEIT-Issue #1628; frühere Prüfberichte gelten für ihre damalige Fassung. Alle vier Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
