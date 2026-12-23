@@ -43,6 +43,7 @@ befunde:
   schweregrad: gering
   befund: Lagertanker Tazerka bei 36°36'N 11°41'E nur nach Pub. 131 (Stand 2025); ob er noch liegt, nicht geprüft.
   richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026), Abschn. 14.3, führt den Lagertanker unverändert bei 36°36′N 11°41′E; ob er heute dort liegt, belegen nur Avvisi ai Naviganti oder NAVAREA III, die nicht ausgewertet sind.'
   status: offen
 - id: b-006
   abschnitt: book
@@ -51,7 +52,7 @@ befunde:
   befund: 'Positionen: 12 von 24 Orten mit Übersichtspunkt aus Pub. 131; Kaps und Häfen ohne eigene Position (Punta Tracino,
     Punta Bue Marino, Porto Dietro Isola, Porto di Scauri u. a.).'
   richtung: Korrekturlauf mit OSM; confirmed setzt nur Peter.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: book
   art: fakt
@@ -59,4 +60,5 @@ befunde:
   befund: 'Zweitquellen je Abschnitt (amtlich, ergänzend) nur für 3.1 (Regolamento); 1.1 ohne amtliche Zweitquelle; Forenbereiche
     nicht in #1083 vorgemerkt; EU-Grundlagen np-20261207-eu-grundlagen nicht abgeglichen.'
   richtung: 'Nachlauf und Queue #1083.'
+  frage: 'Nicht ermittelt (23.12.2026): Amtliche Zweitquellen für 1.1 und die EU-Grundlagen (np-20261207-eu-grundlagen) sind nicht ausgewertet; das ist ein Auftrag für die Queue, kein geringer Einzelbefund.'
   status: offen
