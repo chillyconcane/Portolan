@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-reede-fallboeen-und-schwemmland
 number: '1.2'
-title: Reede, Fallböen und Schwemmland
+title: Mani-Buchten und Ostseite des Golfs
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Reede, Fallböen und Schwemmland
+# 1.2 Mani-Buchten und Ostseite des Golfs
 
 ## Ziel des Abschnitts
 

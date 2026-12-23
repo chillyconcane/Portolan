@@ -97,7 +97,7 @@ structure:
       path: chapters/01-gythio-und-der-lakonische-golf/sections/01-ueberblick.md
     - id: sec-01-02-reede-fallboeen-und-schwemmland
       public: false
-      title: Reede, Fallböen und Schwemmland
+      title: Mani-Buchten und Ostseite des Golfs
       path: chapters/01-gythio-und-der-lakonische-golf/sections/02-reede-fallboeen-und-schwemmland.md
   - id: ch-02-elafonisos-und-kap-maleas
     public: true
