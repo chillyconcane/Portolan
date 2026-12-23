@@ -27,6 +27,7 @@ befunde:
   schweregrad: gering
   befund: 'Bauwerkshöhe Kap Kavoulia: Pub. 132 nennt 9 m, Pub. 113 14 m; im Text weggelassen.'
   richtung: Mit Karte oder griechischem Leuchtfeuerverzeichnis klären.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 16.12, S. 246) nennt 9 m, Pub. 113 (Nov. 2025, Nr. 16528, wie 2011) 14,0 m (46 ft). Die amtlichen Quellen widersprechen sich; der Text nennt weiterhin keine Höhe.'
   status: offen
 - id: b-005
   abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
@@ -34,4 +35,5 @@ befunde:
   schweregrad: gering
   befund: 14 Orte ohne Position (u. a. Kap Arapis, Bucht von Platanias, Kap Angistri, Bucht von Sourpi).
   richtung: Positionen aus Seekarte nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Positionen der 14 Orte stehen in keiner vorhandenen Quelle; Seekarte oder OSM nötig.'
   status: offen
