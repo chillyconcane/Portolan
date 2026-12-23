@@ -192,6 +192,13 @@ places:
   kind: Ort
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 31.33333
+    lon: 30.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Ortsindex, S. 312: 31°20''N., 30°04''E. (Pub. 140, 2025, S. 224: 31°19''N., 30°04''E.). Punktzweck: Übersichtspunkt (Ort); kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-kap-burullus
   name: Kap Burullus
   kind: Ort

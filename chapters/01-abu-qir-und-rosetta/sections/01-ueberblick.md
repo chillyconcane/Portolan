@@ -22,6 +22,8 @@ Flache Bucht östlich von Alexandria mit Nelson Island und Riffen im Südwesten,
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.13, S. 37; 2.1, S. 27 (Abstandsregel, Annäherungssektoren). Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 2.1 und 2.13: keine Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21328, 21330, 21326. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Position Abu Qir (31°20′N 30°04′E) aus Pub. 132 (2026), Ortsindex S. 312, ins Ortsregister übernommen; b-005 bleibt für die übrigen Orte offen. Keine Freigabe.
+
 ## Manuskript
 
 Östlich von Alexandria beginnt das Nildelta mit einer sehr niedrigen, sandigen Küste, die von See aus spät auftaucht. Vor dieser Küste liegen Gasfelder, Plattformen, Bohrköpfe und Rohrleitungen; manche Bohrköpfe ragen 7 m vom Grund auf und sind nicht alle in der Karte. Ägypten verlangt von allen Fahrzeugen, die ägyptische Häfen anlaufen oder verlassen, am Tag 12 sm und nachts 24 sm Abstand von der Küste. Wer zwischen ägyptischen Häfen fahren darf, hält sich an die in den Nachrichten für Seefahrer bekanntgegebenen Küstenwege; zwischen Alexandria und Port Said liegt ein empfohlener Weg außerhalb der Gefahren- und Sperrgebiete. Gesperrte Flächen können bis 25 sm vor die Küste reichen. Einzelheiten zur Anmeldung stehen im Grundlagenband der Serie.
