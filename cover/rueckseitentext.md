@@ -1,7 +1,7 @@
-Die Côte Vermeille und das Roussillon bilden den westlichen Auftakt. Die Küste des Languedoc führt weiter entlang des Golfe du Lion.
+Dieser Grundlagenband behandelt die französische Mittelmeerküste zwischen Cerbère und Cap Sicié.
 
-Camargue, Golfe de Fos und Côte Bleue gliedern den Übergang zur Provence. Küstenform und größere Buchten prägen diesen Raum.
+Mistral und Tramontane, Ostwetterlagen, Küstenstrom und Seegang bestimmen die Gliederung der Wetter- und Wasserkapitel. Es folgen nautische Informationen, französische Formalitäten und die Regeln der Sperr- und Schutzgebiete, darunter die Calanques.
 
-Marseille und die Calanques schließen im Osten an. Über La Ciotat reicht das Revier bis zum Cap Sicié.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
