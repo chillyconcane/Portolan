@@ -273,7 +273,7 @@ structure:
       path: chapters/07-sperr-und-schutzgebiete/sections/03-athos.md
     - id: sec-07-04-militaerische-sperrgebiete
       public: false
-      title: Militärische Sperrgebiete
+      title: Sperrgebiete und Anlagen
       path: chapters/07-sperr-und-schutzgebiete/sections/04-militaerische-sperrgebiete.md
     - id: sec-07-05-grenzgewaesser-zur-tuerkei
       public: false
