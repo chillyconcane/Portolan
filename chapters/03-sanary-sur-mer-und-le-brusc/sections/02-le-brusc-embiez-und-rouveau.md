@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Cap Sicié aus der Quelle ergänzt. Belege: Pub. 131 (2025) Abschn. 9.34, 9.35, S. 179–180; Feuer Pub. 113 (Nov. 2025) Nr. 6760, 6772, 6776, 6780, 6784, 6788. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Kapelle auf dem Westgipfel des Cap Sicié: Die regionale Tourismusseite der Region Provence-Alpes-Côte d’Azur (`src-paca-notre-dame-du-mai-2026`, Abruf 23.12.2026) nennt sie Notre-Dame-du-Mai (auch Notre-Dame-de-Bonne-Garde), 1625 erbaut, auf dem Gipfel des Cap Sicié in 352 m Höhe; Pub. 131 nennt Notre-Dame-de-la-Garde. Name im Text ergänzt. SHOM und IGN lagen nicht vor. Befund b-002 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Le Brusc
@@ -62,7 +64,7 @@ Wegen Seekabeln liegt zwischen dem Südende der Île des Embiez und dem Festland
 
 ### Cap Sicié
 
-Das dunkle Vorgebirge 3,5 sm ostsüdöstlich der Île des Embiez steigt zu zwei kleinen Gipfeln mit einem Sattel dazwischen an. Auf dem Ostgipfel stehen die Ruinen einer alten Signalstation, auf dem Westgipfel eine auffällige Kapelle mit einem Mast dicht westlich. Das Feuer steht am Fuß des Kaps. Etwa 0,2 sm südöstlich liegt ein Felsfleck mit 4,5 m. 0,5 sm ostnordöstlich ragen die Deux Frères auf, zwei dunkle, zerklüftete und sehr auffällige Felsen von 20 und 15 m Höhe. 8 sm südlich des Kaps liegt ein Gebiet mit versenkter Munition.
+Das dunkle Vorgebirge 3,5 sm ostsüdöstlich der Île des Embiez steigt zu zwei kleinen Gipfeln mit einem Sattel dazwischen an. Auf dem Ostgipfel stehen die Ruinen einer alten Signalstation, auf dem Westgipfel die auffällige Kapelle Notre-Dame-du-Mai mit einem Mast dicht westlich. Das Feuer steht am Fuß des Kaps. Etwa 0,2 sm südöstlich liegt ein Felsfleck mit 4,5 m. 0,5 sm ostnordöstlich ragen die Deux Frères auf, zwei dunkle, zerklüftete und sehr auffällige Felsen von 20 und 15 m Höhe. 8 sm südlich des Kaps liegt ein Gebiet mit versenkter Munition.
 
 #### Feuer
 

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Pflichtzonen des Nationalparks (src-calanques-west, Abrufstand 04.12.2026) beibehalten. Belege: Pub. 131 (2025) Abschn. 9.31, S. 179. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.31, S. 185 geprüft: schlechter Haltegrund aus Schlamm und Seegras, Ankern innerhalb 0,3 sm vor der Küste wegen des steilen Abfalls, guter Platz 0,3 sm nordöstlich der Hafeneinfahrt und auf 14 m 0,7 sm nordöstlich, die beiden beschränkten Ankerflächen und das Hindernis mit den genannten Positionen; stimmt überein. Die Pflichtzonen des Nationalparks (Abruf 04.12.2026) waren nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Rade de Ceyreste
