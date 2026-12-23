@@ -19,8 +19,8 @@ Die wichtigsten Wind- und Wetterlagen der Adria und ihre Auswirkungen auf Wind, 
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Die vier Abschnitte sind zusammengeführt, am 7. Dezember 2026 nach dem gemeinsamen Regelwerk überarbeitet und am 9. Dezember 2026 nach dem Strukturlektorat umgegliedert; der Sendeplan der Küstenfunkstellen steht seitdem in Abschnitt 3.2. Die Lektorate dieser Fassung stehen im Prüfprotokoll (`editorial/checks.yml`) und im NACHARBEIT-Issue #1628; frühere Prüfberichte gelten für ihre damalige Fassung. Alle vier Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
+Die vier Abschnitte sind zusammengeführt, am 7. Dezember 2026 nach dem gemeinsamen Regelwerk überarbeitet und am 9. Dezember 2026 nach dem Strukturlektorat umgegliedert; der Sendeplan der Küstenfunkstellen steht seitdem in Abschnitt 3.2. Die Lektorate dieser Fassung stehen im Prüfprotokoll (`editorial/checks.yml`) und im NACHARBEIT-Issue #1628; frühere Prüfberichte gelten für ihre damalige Fassung. Am 23. Dezember 2026 waren alle vier Abschnitte und das Kapitel abgeschlossen. Für die sprachliche Nacharbeit an Abschnitt 1.1 wurde das Kapitel wieder geöffnet.

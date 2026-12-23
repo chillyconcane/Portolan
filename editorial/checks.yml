@@ -3132,3 +3132,27 @@ checks:
   report: editorial/abschnitt-5-4-lektorat-2026-12-23.md
   note: Fassung mit Unterabschnitt Erstanlauf aus einem Drittland (PR 2761).
   notes: 0
+- id: pr-221
+  kind: language
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: '18:02'
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+  report: editorial/abschnitt-1-1-sprachnachpruefung-2026-12-23.md
+  notes: 0
+- id: pr-222
+  kind: proofreading
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: '18:02'
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+  report: editorial/abschnitt-1-1-sprachnachpruefung-2026-12-23.md
+  notes: 0
