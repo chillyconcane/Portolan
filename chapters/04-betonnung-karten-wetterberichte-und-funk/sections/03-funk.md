@@ -29,6 +29,8 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.6, 4.12, 5.34.
 
 **Schlusskorrektur 23.12.2026 (W1-D-K):** Zahlenschreibweise angeglichen (`1000 BRZ`). Keine neuen Fakten. Befunde: Projektordner `lektorat/lykien-zypern-band1/schlusskorrektur-2026-12-23.md`. Keine Freigabe.
 
+**Beleg Lotsengrenzen 23.12.2026:** „über 500 BRZ“ (ausländische Schiffe) und „ab 1000 BRZ“ (türkische Schiffe) stehen so in Pub. 132, 17. Aufl. 2026, Abschn. 5.33 Marmaris, PDF-Seite 110 („more than 500 grt … Turkish vessels of 1,000 grt or more“). Wortlaut stimmt mit dem Text überein. Keine Freigabe.
+
 ## Manuskript
 
 Lotsen und Hafenbehörden der großen Häfen sind über UKW erreichbar. In Marmaris ruft man den Lotsen eine Stunde vor Ankunft auf Kanal 14 oder 16; Lotsenpflicht besteht dort für ausländische Schiffe über 500 BRZ und für türkische ab 1000 BRZ (Stand 2026), Yachten liegen meist darunter. Im Marinestützpunkt Aksaz östlich von Marmaris hören die Lotsen auf UKW 6, 14, 16 und 67 und werden auf Kanal 6 als „Aksaz Control“ gerufen. In Famagusta (Gazimağusa) ist der Lotse für alle Schiffe über 300 BRZ vorgeschrieben und auf Kanal 6 oder 16 zu erreichen. Limassol hat einen Verkehrsdienst (VTS); die Hafenkontrolle hört auf UKW 10 und 16, die Lotsen auf Kanal 10.
