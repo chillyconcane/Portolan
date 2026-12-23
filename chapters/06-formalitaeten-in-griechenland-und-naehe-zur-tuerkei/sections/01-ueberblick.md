@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Das Kapitel behandelt, was eine Yacht in Griechenland an Abfertigung, Papieren und Abgaben braucht: die zuständigen Hafenbehörden (6.2), die Kreuzfahrtsteuer TEPAI (6.3), die Bootsdokumente DEKPA und Transit Log (6.4), Versicherung und Papiere an Bord (6.5), die Einreise der Besatzung mit den Häfen mit Grenzkontrollstelle und den Fahrten zwischen Griechenland, der Türkei und Bulgarien (6.6), die Seegrenze zur Türkei (6.7) und die Gebühren (6.8). Besatzung und Schiff werden getrennt abgefertigt: Für die Personen zählen Staatsangehörigkeit und Schengen-Raum, für die Yacht Flagge, Länge und Zollstatus.
+Das Kapitel behandelt, was eine Yacht in Griechenland an Abfertigung, Papieren und Abgaben braucht: die zuständigen Hafenbehörden (6.2), die Kreuzfahrtsteuer TEPAI (6.3), die Bootsdokumente DEKPA und Transit Log (6.4), Versicherung und Papiere an Bord (6.5), die Einreise der Besatzung, die Häfen mit Grenzkontrollstelle und die Fahrten zwischen Griechenland, der Türkei und Bulgarien (6.6), die Seegrenze zur Türkei (6.7) und die Gebühren (6.8). Besatzung und Schiff werden getrennt abgefertigt: Für die Personen zählen Staatsangehörigkeit und Schengen-Raum, für die Yacht Flagge, Länge und Zollstatus.
 
 Die Meldepflicht beim Anlaufen und Verlassen von EU-Häfen betrifft die Hafenstaatkontrolle von Handelsschiffen, nicht Sportboote.
 

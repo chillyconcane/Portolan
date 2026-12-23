@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Auch in der Nordägäis ist der Meltemi der Wind, nach dem sich die Sommerplanung richtet. Er weht hier oft etwas weniger regelmäßig als in den Kykladen, kann aber ebenso kräftig werden, und an den hohen Inseln und Halbinseln fällt er als heftige Bö herab. Sein alter Name ist Etesien.
+Auch in der Nordägäis ist der Meltemi der Wind, nach dem sich die Sommerplanung richtet. Er weht hier oft etwas weniger regelmäßig als in den Kykladen, kann aber ebenso kräftig werden, und an den hohen Inseln und Halbinseln fällt er in heftigen Böen herab. Sein alter Name ist Etesien.

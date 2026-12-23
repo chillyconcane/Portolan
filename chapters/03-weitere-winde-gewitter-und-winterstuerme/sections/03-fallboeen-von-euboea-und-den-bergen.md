@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-An der Ostküste Euböas fallen bei Nordost die Winde von den Bergen. Über die Westseite des Nördlichen Euböischen Golfs berichtet der Band „Rund um Athen“. Zur Steilküste zwischen Kap Kafireas und Kap Ochthonia siehe 2.3. In die Bucht von Mandoudi mit dem Erzverladeplatz Kymassi läuft bei Nord und Südost Schwell, sodass der Ankerplatz unhaltbar wird.
+An der Ostküste Euböas fällt der Wind bei Nordost von den Bergen. Die Westseite des Nördlichen Euböischen Golfs beschreibt der Band „Rund um Athen“. Zur Steilküste zwischen Kap Kafireas und Kap Ochthonia siehe 2.3. In die Bucht von Mandoudi mit dem Erzverladeplatz Kymassi läuft bei Nord und Südost Schwell, sodass der Ankerplatz unhaltbar wird.
 
 Vor Volos kommt der Wind im Winter vorherrschend aus Nordnordost, im Sommer aus Südsüdost; im Herbst und Winter weht zeitweise starker Nordwest. Seitenwind oder Strom können das Einlaufen in den Hafen von Volos erschweren.

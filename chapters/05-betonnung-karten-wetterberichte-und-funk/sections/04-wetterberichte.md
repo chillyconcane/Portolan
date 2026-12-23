@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet vor allem die Küstenfunkstelle Limnos über NAVTEX auf 518 kHz; sie deckt unter anderem die nordwestliche und nordöstliche Ägäis, das Thrakische Meer, den Thermaischen Golf, die mittlere Ägäis und das Meer um Samos ab. Für Ikaria, Fourni und Samos überträgt auch die Station Iraklio die Berichte. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Pilio für Volos und Skiathos (Kanal 60), Sfendami bei Thessaloniki (Kanal 23), Thasos (Kanal 85), Limnos (Kanal 82), Mytilini (Kanal 01) und Chios (Kanal 85); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16.
+Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet vor allem die Küstenfunkstelle Limnos über NAVTEX auf 518 kHz; sie deckt unter anderem die nordwestliche und nordöstliche Ägäis, das Thrakische Meer, den Thermaischen Golf, die mittlere Ägäis und das Meer um Samos ab. Für Ikaria, Fourni und Samos überträgt auch die Station Iraklio die Berichte. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte auf Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Pilio für Volos und Skiathos (Kanal 60), Sfendami bei Thessaloniki (Kanal 23), Thasos (Kanal 85), Limnos (Kanal 82), Mytilini (Kanal 01) und Chios (Kanal 85); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16.
 
 In der Liste der Internationalen Fernmeldeunion sind die beiden Stationen so verzeichnet:
 
