@@ -1,1 +1,8 @@
-entries: []
+entries:
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:26.596815+00:00'
+  by: chillyconcane
+  commit: 9b48beda66812fb02d04c20955755ab4782a7bcb
+  note: content_sha256=02f777af68364481844fd05683592d32c68ab1084403915122ed3550e62755d3
