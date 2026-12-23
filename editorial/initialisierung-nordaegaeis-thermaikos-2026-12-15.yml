@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Hafen Stomio: nur Molenfeuer aus Pub. 113 belegt, Tiefen und Liegeplätze fehlen'
   richtung: Hafen im Nachlauf mit Hafenamt, Hafenhandbuch oder Revierführer beschreiben
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) führt Stomio nicht; Tiefen und Liegeplätze liegen in keiner vorhandenen Quelle vor.'
   status: offen
 - id: b-002
   abschnitt: sec-02-01-ueberblick
@@ -28,6 +29,7 @@ befunde:
   schweregrad: gering
   befund: 'ESSA vor Kalochori und Kabelsperrgebiet: Grenzen und Auflagen nicht beschrieben'
   richtung: Grenzen aus der Seekarte oder vom Hafenamt Thessaloniki übernehmen
+  frage: 'Nicht ermittelt (23.12.2026): Grenzen des ESSA vor Kalochori und des Kabelsperrgebiets sind nur in der Seekarte oder beim Hafenamt Thessaloniki zu ermitteln; keine vorhandene Quelle enthält sie.'
   status: offen
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -35,4 +37,5 @@ befunde:
   schweregrad: gering
   befund: 'Nationalpark Axios-Loudias-Aliakmonas: Auflagen für Yachten (Ankern, Befahren) nicht beschrieben'
   richtung: Auflagen nach ΦΕΚ 294/Δ/2018 bei NECCA prüfen
+  frage: 'Nicht ermittelt (23.12.2026): Die Auflagen nach ΦΕΚ 294/Δ/2018 liegen nicht im Wortlaut vor; keine vorhandene Quelle nennt Regeln für Yachten.'
   status: offen
