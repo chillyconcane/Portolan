@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seegang.
+Die Stellen mit nennenswertem Seegang und Schwell benennen.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen.
+Sommerlicher Seegang, Welle im östlichen Golf von Korinth, See vor dem Lefkas-Kanal, Barre des Acheloos, Winterschwell vor Navarino.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Das Betonnungssystem und die Dichte der Betonnung im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+IALA-Region A, spärliche Betonnung außerhalb der Fährhäfen, unbezeichnete Riffe, betonnte Fahrwasser im Lefkas-Kanal und vor Igoumenitsa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

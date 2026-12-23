@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Golf von Patras und die Meerenge von Rio.
+Strom und Gezeiten im Golf von Patras und an der Brücke Rio-Antirrio für die Passage beschreiben.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen.
+Windstrom bei Kap Araxos, Tidenhub vor Patras, Gezeitenstrom in der Meerenge von Rio mit Windeinfluss, Zeitpunkt der Durchfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

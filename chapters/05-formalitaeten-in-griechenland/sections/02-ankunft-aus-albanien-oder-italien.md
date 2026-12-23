@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ankunft aus Albanien oder Italien.
+Die Einreise aus Albanien und Italien und den Zollstatus der Yacht unterscheiden.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Einklarieren in Korfu bei Ankunft aus Albanien, Schengen-Fahrt aus Italien, Unionsware und vorübergehende Verwendung, Rechtsgrundlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Wer aus der Adria kommt, erreicht Griechenland meist in Korfu. Griechenland gehört zur EU und zum Schengen-Raum, Albanien nicht. Wer von Sarandë oder einem anderen albanischen Hafen kommt, reist also aus einem Drittstaat ein und klariert in einem Hafen mit Grenzkontrollstelle ein, in diesem Revier in der Regel in Korfu-Stadt. Wer aus Italien kommt, reist innerhalb des Schengen-Raums. Ein Erfahrungsbericht von 2025 empfiehlt im Ionischen Meer Korfu und Kefalonia als Einreisehäfen mit vergleichsweise einfachem Verfahren. Welche Häfen des Reviers derzeit amtlich als Grenzübergangsstellen für Yachten zugelassen sind und wie die Ankunft aus Albanien im Einzelnen abläuft, wurde nicht ermittelt. Vor der Überfahrt aus Albanien lohnt eine Anfrage bei der Hafenpolizei in Korfu.
 
-Für die Zollbehandlung ist der Status der Yacht entscheidend. Eine in der EU zugelassene und versteuerte Yacht gilt in der Regel als Unionsware; eine außerhalb der EU zugelassene Yacht kann unter den Voraussetzungen der vorübergehenden Verwendung zollfrei bleiben. Die Einzelheiten regelt die Delegierte Verordnung (EU) 2015/2446, insbesondere Art. 136, 139, 141, 163, 165 und 212–218. Der Leitfaden der Kommission für Sportboote erläutert die praktischen Folgen, ist aber nicht rechtsverbindlich. Ob eine konkrete Yacht Unionsware ist, lässt sich nicht aus der Flagge allein ableiten; entscheidend sind Registrierung, Zollstatus und die tatsächlichen Umstände. EU-Gebiet, Zollgebiet und Umsatzsteuergebiet sind nicht deckungsgleich. Für die Personengrenzkontrolle gilt der Schengener Grenzkodex.
+Für die Zollbehandlung ist der Status der Yacht entscheidend. Eine in der EU zugelassene und versteuerte Yacht gilt in der Regel als Unionsware; eine außerhalb der EU zugelassene Yacht kann unter den Voraussetzungen der vorübergehenden Verwendung zollfrei bleiben. Die Einzelheiten regelt die Delegierte Verordnung (EU) 2015/2446, insbesondere Art. 136, 139, 141, 163, 165 und 212–218. Der Leitfaden der Kommission für Sportboote erläutert die praktischen Folgen, ist aber nicht rechtsverbindlich. Ob eine konkrete Yacht Unionsware ist, lässt sich nicht aus der Flagge allein ableiten; entscheidend sind Registrierung, Zollstatus und die tatsächlichen Umstände. EU-Gebiet, Zollgebiet und Umsatzsteuergebiet sind nicht deckungsgleich.

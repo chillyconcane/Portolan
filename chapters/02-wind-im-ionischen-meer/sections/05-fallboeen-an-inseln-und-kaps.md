@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Fallböen an Inseln und Kaps.
+Die bekannten Böenstellen an hohen Inseln und Kaps benennen.
 
 ## Kurzbeschreibung
 
-Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps.
+Böen in Argostoli und Vathi, Verhalten unter hohen Inseln, Vasiliki, Syvota, Kalamos und Kastos, Düse zwischen Kefalonia und Ithaka.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,8 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 - **Kefalonia, Golf von Argostoli:** Im Winter herrschen Nordost und Südost, im Sommer Nordwest; im Winter fallen häufig schwere Böen von den Bergen.
 - **Ithaka, Bucht von Vathi:** Im Winter treten oft heftige Böen aus West und Nordwest auf.
-- **Messenischer Golf:** Der Nordost aus dem Golf ist böig und dreht unvermittelt.
-- **Golf von Korinth:** Der Nordost nimmt zur Meerenge von Rio hin zu.
 
 Unter den hohen Inseln Kefalonia, Ithaka und Lefkas und vor der Mani gilt im Sommer wie im Winter: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind hinter dem nächsten Kap aus einer ganz anderen Richtung kommt.
 

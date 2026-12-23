@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Reviergrenzen, Nachbarbände und Aufbau der Reihe so festhalten, dass der Skipper den passenden Band findet.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Revier von Korfu bis Kap Tenaro und zum Kanal von Korinth, Anschluss an Ostadria und Rund um Athen, Reihenfolge der Regionalbände.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Dieser Band beschreibt die griechische Westküste vom Nordende Korfus bis zur Südspitze der Peloponnes und von dort ostwärts durch den Golf von Patras und den Golf von Korinth bis zum Kanal von Korinth. Er schließt im Norden an den Band „Ostadria“ an, der an der albanischen Küste bei Sarandë endet, und übergibt am Kap Tenaro an den Band „Rund um Athen“, der mit Lakonien, Kythira und dem Argolischen Golf fortfährt. Wer durch den Kanal von Korinth in den Saronischen Golf will, findet die Fortsetzung ebenfalls dort.
 
-Die Kapitel folgen der Route von Norden nach Süden: Korfu und die Küste von Epirus, Paxos mit Preveza und dem Amvrakischen Golf, Lefkas mit dem Binnenmeer zwischen den Inseln und dem Festland, Kefalonia und Ithaka, Zakynthos mit der Westküste der Peloponnes und schließlich Messenien und die Mani. Die beiden letzten Kapitel wenden sich nach Osten in den Golf von Patras und den Golf von Korinth. Wer umgekehrt fährt, liest die Kapitel und die Abschnitte darin von hinten nach vorn.
+Die Regionalbände der Reihe folgen der Route von Norden nach Süden: Korfu und die Küste von Epirus, Paxos mit Preveza und dem Amvrakischen Golf, Lefkas mit dem Binnenmeer zwischen den Inseln und dem Festland, Kefalonia und Ithaka, Zakynthos mit der Westküste der Peloponnes und schließlich Messenien und die Mani. Die beiden letzten Bände wenden sich nach Osten in den Golf von Patras und den Golf von Korinth. Wer umgekehrt fährt, liest die Bände und die Kapitel darin von hinten nach vorn.
 
- Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
+Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Regionalband.

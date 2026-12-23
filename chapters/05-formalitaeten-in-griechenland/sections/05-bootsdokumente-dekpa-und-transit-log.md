@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Bootsdokumente: DEKPA und Transit Log.
+Die griechischen Bootsdokumente nach Flagge und ihr Verfahren beschreiben.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+DEKPA für EU-Yachten, elektronisches Transit Log für Yachten außerhalb der EU, Gültigkeit, Stempel, Bußgelder, Überwinterung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

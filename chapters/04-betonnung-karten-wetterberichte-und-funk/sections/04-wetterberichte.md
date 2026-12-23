@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Die Wege zu Seewetterberichten im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+NAVTEX Kerkyra mit Seegebieten und Sendezeiten, Olympia Radio über UKW-Relais, Stand der Bestätigung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

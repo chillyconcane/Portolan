@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Leuchtfeuer.
+Die für die Ansteuerung wichtigsten Leuchtfeuer mit Kennung und Stand zusammenstellen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+Landfallfeuer von Othoni bis Kap Melangavi, Feuer an der Meerenge von Rio-Antirrio, Grenzen der Angaben, Ausfälle kleiner Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

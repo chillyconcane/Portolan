@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Offenlegen, auf welchen Quellen und welchem Stand die Angaben beruhen und wie ungeprüfte Angaben gekennzeichnet sind.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Pub. 132 und Pub. 113 als Grundlage, Kennzeichnung „Stand 2011“, Prüfvermerke, Redaktionsstand, Grenzen von Positionsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

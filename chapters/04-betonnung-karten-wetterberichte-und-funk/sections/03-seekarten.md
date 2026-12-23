@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Die amtlichen Seekarten des Reviers und ihre Grenzen benennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+Vorrang der griechischen Seekarten, Blätter vom Übersegler bis zum Golf von Korinth, Bezugssysteme ED50 und WGS 84.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

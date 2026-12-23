@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Meeresnationalpark Zakynthos.
+Die Regeln des Meeresnationalparks in der Bucht von Laganas für Yachten darstellen.
 
 ## Kurzbeschreibung
 
-Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+Zonen A bis C, Fahr- und Ankerverbote, Geschwindigkeitsgrenze, Strandzeiten, offene Punkte zu Grenzen und Saison.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

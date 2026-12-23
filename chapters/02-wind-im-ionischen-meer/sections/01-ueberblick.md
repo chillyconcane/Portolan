@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Auf das Windkapitel einstimmen und die Ausnahmen vom ruhigen Sommerbild benennen.
 
 ## Kurzbeschreibung
 
-Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps.
+Ruf als ruhiges Revier, Fallböen, Gewitterböen und das Winterhalbjahr als Ausnahmen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

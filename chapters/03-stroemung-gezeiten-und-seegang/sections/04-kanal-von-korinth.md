@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kanal von Korinth.
+Den Strom im Kanal von Korinth für die Durchfahrt beschreiben.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen.
+Strom im Sechsstundenwechsel, Durchfahrt gegen den Strom, Vorsicht an der Nordwesteinfahrt bei Nordwind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Im Kanal wechselt der Strom etwa alle sechs Stunden die Richtung und erreicht rund 2,5 kn, je nach Wind auch mehr oder weniger. Am günstigsten ist die Durchfahrt gegen den Strom, weil das Schiff dann besser steuert. Bei Nordwind ist an der Nordwesteinfahrt besondere Vorsicht geboten. Einzelheiten zur Durchfahrt in Kapitel 11.
+Im Kanal wechselt der Strom etwa alle sechs Stunden die Richtung und erreicht rund 2,5 kn, je nach Wind auch mehr oder weniger. Am günstigsten ist die Durchfahrt gegen den Strom, weil das Schiff dann besser steuert. Bei Nordwind ist an der Nordwesteinfahrt besondere Vorsicht geboten. Einzelheiten zur Durchfahrt im Band „Kanal von Korinth und Golf von Korinth“.
