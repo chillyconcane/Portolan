@@ -805,3 +805,17 @@ entries:
   by: chat
   commit: 62c5ec8c1fd690a290adf8d9e49ba0c8b6ef12bd
   note: content_sha256=469de3114d9f554e088d631473f6973b98aa27f9ef473842d08278e4a859bfc0
+- kind: section
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: revoked
+  at: '2026-12-23T08:55:00+00:00'
+  by: chat
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  note: 'Text nach dem Abschluss geändert (Neum-Abfertigung eingearbeitet); neu abschließen.'
+- kind: section
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: granted
+  at: '2026-12-23T08:55:00+00:00'
+  by: chat
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  note: content_sha256=6bb99efcbaf66d7899545fb34fcde4e07d7823704e238faad9ad53c322374375
