@@ -2,11 +2,11 @@
 id: sec-04-04-dardanellen-samothraki-und-limnos
 number: '4.4'
 title: Dardanellen, Samothraki und Limnos
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Dardanellen, Samothraki und Limnos

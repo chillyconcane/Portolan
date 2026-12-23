@@ -12,7 +12,7 @@ Formalitäten in Griechenland und Nähe zur Türkei so beschreiben, dass der Ski
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
+| 6.1 | Überblick | `approved` |
 | 6.2 | Hafenbehörden | `revision` |
 | 6.3 | Kreuzfahrtsteuer (TEPAI) | `revision` |
 | 6.4 | Bootsdokumente: DEKPA und Transit Log | `revision` |

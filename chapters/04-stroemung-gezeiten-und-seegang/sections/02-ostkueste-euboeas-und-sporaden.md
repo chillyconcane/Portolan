@@ -2,11 +2,11 @@
 id: sec-04-02-ostkueste-euboeas-und-sporaden
 number: '4.2'
 title: Ostküste Euböas und Sporaden
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Ostküste Euböas und Sporaden

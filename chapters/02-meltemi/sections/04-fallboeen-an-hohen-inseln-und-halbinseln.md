@@ -2,11 +2,11 @@
 id: sec-02-04-fallboeen-an-hohen-inseln-und-halbinseln
 number: '2.4'
 title: Fallböen an hohen Inseln und Halbinseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Fallböen an hohen Inseln und Halbinseln

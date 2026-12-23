@@ -2,11 +2,11 @@
 id: sec-02-03-wo-der-meltemi-voll-trifft
 number: '2.3'
 title: Wo der Meltemi voll trifft
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Wo der Meltemi voll trifft

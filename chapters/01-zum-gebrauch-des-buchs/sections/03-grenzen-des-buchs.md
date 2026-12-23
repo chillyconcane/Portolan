@@ -2,11 +2,11 @@
 id: sec-01-03-grenzen-des-buchs
 number: '1.3'
 title: Grenzen des Buchs
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.3 Grenzen des Buchs

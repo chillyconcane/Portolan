@@ -12,15 +12,15 @@ Meltemi so beschreiben, dass der Skipper den Abschnitt der Route selbst planen k
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Zeit, Richtung und Stärke | `revision` |
-| 2.3 | Wo der Meltemi voll trifft | `revision` |
-| 2.4 | Fallböen an hohen Inseln und Halbinseln | `revision` |
+| 2.1 | Überblick | `approved` |
+| 2.2 | Zeit, Richtung und Stärke | `approved` |
+| 2.3 | Wo der Meltemi voll trifft | `approved` |
+| 2.4 | Fallböen an hohen Inseln und Halbinseln | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

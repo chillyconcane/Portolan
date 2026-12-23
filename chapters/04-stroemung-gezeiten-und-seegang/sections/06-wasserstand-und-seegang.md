@@ -2,11 +2,11 @@
 id: sec-04-06-wasserstand-und-seegang
 number: '4.6'
 title: Wasserstand und Seegang
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.6 Wasserstand und Seegang

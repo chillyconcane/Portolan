@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Strömung an der Ostküste Euböas, in den Sporaden, vor Chalkidiki und Thasos, vor den Dardanellen und zwischen Lesbos, Chios und Samos; Wasserstand und Seegang bei Nordwind.
 
 ## Ziel des Kapitels
 
@@ -12,17 +12,17 @@ Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt d
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
-| 4.2 | Ostküste Euböas und Sporaden | `revision` |
-| 4.3 | Thermaischer Golf, Chalkidiki und Thasos | `revision` |
-| 4.4 | Dardanellen, Samothraki und Limnos | `revision` |
-| 4.5 | Lesbos, Chios und Samos | `revision` |
-| 4.6 | Wasserstand und Seegang | `revision` |
+| 4.1 | Überblick | `approved` |
+| 4.2 | Ostküste Euböas und Sporaden | `approved` |
+| 4.3 | Thermaischer Golf, Chalkidiki und Thasos | `approved` |
+| 4.4 | Dardanellen, Samothraki und Limnos | `approved` |
+| 4.5 | Lesbos, Chios und Samos | `approved` |
+| 4.6 | Wasserstand und Seegang | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

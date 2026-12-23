@@ -2,11 +2,11 @@
 id: sec-05-05-funk-und-verkehrsdienste
 number: '5.5'
 title: Funk und Verkehrsdienste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Funk und Verkehrsdienste
