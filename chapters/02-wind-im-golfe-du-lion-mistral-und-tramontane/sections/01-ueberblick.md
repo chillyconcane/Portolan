@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Das Windgeschehen im Golfe du Lion im Jahreslauf so einordnen, dass der Skipper Sturmhäufigkeit und Tagesgang abschätzen kann.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Ruf des Golfs, vorherrschende Winde, Sturmhäufigkeit im Winter, See- und Landwind im Sommer, Gewitter im Herbst.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

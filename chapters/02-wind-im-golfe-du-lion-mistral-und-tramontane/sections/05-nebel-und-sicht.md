@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nebel und Sicht.
+Nebel und schlechte Sicht so beschreiben, dass der Skipper weiß, wann und wo er damit rechnen muss.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Nebel bei Ostwind zwischen Port-Vendres und Cap Leucate, Sicht vor Marseille, Nebel im Winter, Strahlungsnebel, Staub aus Nordafrika.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -29,12 +29,12 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- Bei starkem Wind zwischen Nordost und Südost bricht die See vor der Einfahrt von Port-la-Nouvelle zeitweise und erschwert das Einlaufen.
-- Südwestwind macht die Einfahrt von Port-de-Bouc oft schwierig.
-- Der nach Süden offene Golfe de Fos hat bei starkem Südwest- und Südostwind schwere See.
-
 Für Mistral und Tramontane nennen die ausgewerteten Quellen keine Wellenhöhen, nur die kurze, steile See (siehe Abschnitte 2.2 und 2.3; Étang de Berre 2.6). Wie hoch die See bei Südost werden kann, zeigt ein Sturm im März 2025. Zwischen einem Tief über der Iberischen Halbinsel und einem Hoch über Italien erwartete man im Golfe du Lion Böen bis 60 kn, an der Küste mehr als 4 m und auf offener See 5 bis 6 m Wellenhöhe.
 
 Messungen bestätigen solche Höhen. Nach den Sturmberichten der Umweltbehörde DREAL zeichneten die Messbojen vor Leucate und Sète bei den Winterstürmen der Jahre 2003 bis 2008 signifikante Wellenhöhen von mehr als 4 m auf. Im November 2007 waren es nach DREAL 4,6 m vor Leucate; für die Boje vor Sète (CANDHIS 03404) nennt die Auswertung des Cerema (2014) für den Sturm vom 21. November 2007 4,4 m, im Januar 2008 (4. Januar) 4,9 m. Die Boje vor Sète maß im Februar 2007 4,8 m und im Oktober 2009 4,7 m. Die signifikante Wellenhöhe ist der Mittelwert des höchsten Drittels der Wellen; einzelne Wellen werden deutlich höher.
+
+- Bei starkem Wind zwischen Nordost und Südost bricht die See vor der Einfahrt von Port-la-Nouvelle zeitweise und erschwert das Einlaufen.
+- Südwestwind macht die Einfahrt von Port-de-Bouc oft schwierig.
+- Der nach Süden offene Golfe de Fos hat bei starkem Südwest- und Südostwind schwere See.
 
 Wie stark die Hafeneinfahrten an der Lagunenküste versanden und welche Tiefen dort heute gelten, ist nicht ermittelt; Auskunft geben die Hafenmeistereien und die aktuellen Seekarten.
