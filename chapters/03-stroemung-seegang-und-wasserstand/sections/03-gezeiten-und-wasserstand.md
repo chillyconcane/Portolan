@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Gezeit ist schwach. In Port-Vendres steigt das Wasser bei Springzeit um etwa 0,4 m, bei Nippzeit um 0,3 m; in Marseille ist der Hub zu vernachlässigen.
+Die Gezeit ist schwach. In Port-Vendres liegt das Hochwasser bei Springzeit im Mittel 0,4 m, bei Nippzeit 0,3 m über Kartennull; der Hub zwischen mittlerem Springhoch- und Springniedrigwasser beträgt nur 0,2 m. In Marseille ist der Hub zu vernachlässigen.
 
 Pub. 131 (Stand 2026) nennt für drei Häfen diese Wasserstände in Metern über Kartennull:
 
