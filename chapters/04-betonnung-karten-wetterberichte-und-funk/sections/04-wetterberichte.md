@@ -17,7 +17,7 @@ Sagen, wo und wann Seewetterberichte für Sizilien und Malta zu empfangen sind.
 
 ## Kurzbeschreibung
 
-Italien: Meteomar im Internet und auf UKW, Navtex aus Sellia Marina und La Maddalena; Malta: Valletta VTS auf UKW-Kanal 11 und Navtex Malta.
+Italien: Meteomar im Internet und auf UKW, Navtex aus Sellia Marina und La Maddalena; Malta: Valletta VTS sendet auf UKW-Kanal 11, Navtex Malta, Seewetter im Internet beim Flughafen Malta, Warnungen bei Transport Malta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,10 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen. Belege: Meteomar auf UKW-Kanal 68 nach Round Robin, 2026, und iz0kba, 2026 (Seglerquellen, amtlich nicht bestätigt, Befund); Navtex: IIM, Radioservizi per la navigazione, Teil II, Stand 2026 (Augusta dort nicht mehr geführt); Valletta VTS Kanal 11: Transport Malta, Bekanntmachung 05/2026, und NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.7, S. 364 (Sendezeiten in UTC, Winter 07:03, 11:03, 17:03, 22:03, Sommer eine Stunde früher, entspricht 08:03, 12:03, 18:03, 23:03 Ortszeit). Keine Freigabe.
 
+**Strecken 23.12.2026:** Seewetterübersicht und 72-Stunden-Vorhersage auf maltairport.com/weather, Navigationswarnungen und Bekanntmachungen bei Transport Malta: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Malta PDF-S. 436–437. Befund S10 (Kanal 11 oder 12): Sendung auf Kanal 11 nach NGA Pub. 131 (2025) Abschn. 14.7, S. 347; Anruf und Meldungen auf Kanal 12 nach Pub. 140, Malta PDF-S. 437, und Government Gazette Malta 20.10.2026 (Sécurité Pembroke auf Kanal 12 und 16); kein Widerspruch, im Text klargestellt. Feste Sendezeiten der italienischen Küstenfunkstellen weiter offen. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 **Italien.** Den Seewetterbericht Meteomar gibt der Wetterdienst der Luftwaffe (Aeronautica Militare) heraus; im Internet steht er auf meteoam.it. Auf UKW-Kanal 68 läuft er als ständige Bandansage; feste Sendezeiten der Küstenfunkstellen und der Guardia Costiera sind hier noch nicht beschrieben. Navtex für das Ionische Meer und die Ostküste Siziliens sendet Sellia Marina in Kalabrien, auf 518 kHz unter der Kennung V auf Englisch, Wetterberichte um 07:30 und 19:30 UTC, und auf 490 kHz unter W auf Italienisch. Für das Tyrrhenische Meer sendet La Maddalena unter R, Wetterberichte um 06:50 und 18:50 UTC (Stand 2026).
 
-**Malta.** Valletta VTS sendet Navigationswarnungen und Wetterberichte für die Küstengewässer bis 50 sm auf UKW-Kanal 11 um 08:03, 12:03, 18:03 und 23:03 Uhr Ortszeit (Stand 2026). Navtex Malta sendet auf 518 kHz unter der Kennung O alle vier Stunden ab 02:20 UTC. Wo der maltesische Wetterdienst seine Seewetterberichte im Internet veröffentlicht, ist hier noch nicht beschrieben.
+**Malta.** Valletta VTS sendet Navigationswarnungen und Wetterberichte für die Küstengewässer bis 50 sm auf UKW-Kanal 11 um 08:03, 12:03, 18:03 und 23:03 Uhr Ortszeit (Stand 2026). Kanal 11 ist nur der Sendekanal; angerufen wird Valletta VTS auf Kanal 12 (Abschnitt 4.5). Navtex Malta sendet auf 518 kHz unter der Kennung O alle vier Stunden ab 02:20 UTC. Eine Seewetterübersicht und eine Vorhersage für 72 Stunden auf Englisch und Maltesisch veröffentlicht der Flughafen Malta auf maltairport.com/weather; Navigationswarnungen und Bekanntmachungen für Seefahrer stellt Transport Malta auf Englisch ins Netz (Stand 2025). Sturm- und Gregalesignale im Grand Harbour beschreibt Abschnitt 2.5.

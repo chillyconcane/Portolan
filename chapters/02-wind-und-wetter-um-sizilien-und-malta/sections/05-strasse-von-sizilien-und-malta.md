@@ -17,7 +17,7 @@ Die Winde beschreiben, die in der Straße von Sizilien und vor Malta das Einlauf
 
 ## Kurzbeschreibung
 
-Der Gregale baut vor dem Grand Harbour grobe See auf; bei Südoststurm ist das Einlaufen in Marsala und Catania gefährlich; wie oft Scirocco und Mistral die Straße erreichen, ist offen.
+Der Gregale baut vor dem Grand Harbour grobe See auf, Valletta zeigt dafür eigene Sturm- und Gregalesignale; an der Südküste ist Südost der gefährlichste Wind, das Einlaufen in Porto Empedocle, Marsala und Catania kann dann gefährlich werden; wie oft Scirocco und Mistral die Straße erreichen, ist offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,8 +27,12 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Strukturlektorat 23.12.2026:** Seegang bei Mistrallagen und Wellenboje Mazara del Vallo nach 3.6 verschoben. Keine Freigabe.
 
+**Strecken 23.12.2026:** Sturm- und Gregalesignale Valletta: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Malta PDF-S. 438 (Signals). Porto Empedocle (SW- und SE-Wind, Schwell bei S bis W) und Licata (SE gefährlichster Wind): NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.31 und 14.32, S. 365. Häufigkeit von Scirocco und Mistral weiter nicht belegt (Pub. 140 hat keine Klimawerte für das Revier, Malta Met Office nicht ausgewertet), Befund. Belege: Projektordner `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
-Der Gregale, maltesisch Grigal, ein kräftiger Nordost, baut vor der Einfahrt in den Grand Harbour von Valletta grobe See und Dünung auf; das Einlaufen kann dann gefährlich werden. Auch in Marsala und Catania ist das Einlaufen bei Sturm aus SE gefährlich.
+Der Gregale, maltesisch Grigal, ein kräftiger Nordost, baut vor der Einfahrt in den Grand Harbour von Valletta grobe See und Dünung auf; das Einlaufen kann dann gefährlich werden. Valletta kündigt Starkwind mit Signalen am Palace Tower und an Fort St. Angelo an. Ein schwarzer Kegel mit der Spitze nach oben, nachts drei grüne Lichter im Dreieck mit der Spitze nach oben, steht für Sturm oder starken Wind aus W über N bis E; zeigt die Spitze nach unten, kommt der Wind aus E über S bis W. Für den Gregale gibt es eigene Signale: zwei schwarze Kegel übereinander, Spitzen oben, nachts zwei grüne Lichter übereinander, für Wind aus N bis E der Stärke 5 bis 7; drei Kegel oder drei grüne Lichter für Stärke 8 und mehr. Ein schwarzer Ball, nachts ein rotes Licht, zeigt Wind ab Stärke 5 aus 010° bis 120° im Hafen an (Stand 2025).
+
+An der Südküste Siziliens gilt Südost als der gefährlichste Wind, so bei Licata. Starker Wind aus SW und SE macht das Einlaufen in Porto Empedocle zeitweise gefährlich. Auch in Marsala und Catania ist das Einlaufen bei Sturm aus SE gefährlich.
 
 Wie oft Scirocco oder Ausläufer des Mistrals die Straße von Sizilien und Malta erreichen, ist hier noch nicht beschrieben.

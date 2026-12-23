@@ -17,13 +17,15 @@ Sagen, welche amtlichen Seekarten für Sizilien und Malta gelten und wo man sie 
 
 ## Kurzbeschreibung
 
-Italienische Karten des Istituto Idrografico della Marina in Genua, auch als elektronische Karten; für Malta britische Admiralty-Karten, etwa BA 211.
+Italienische Karten des Istituto Idrografico della Marina in Genua, Übersichtskarten 1:100 000 für die ganze Küste, auch als elektronische Karten; für Malta britische Admiralty-Karten BA 194, 211, 2537 und 2538, für die Straße von Sizilien BA 2123 und 2124.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Satz zu den US-Kartenserien und Quellennennungen aus dem Text genommen. Kartennummern: IIM, Catalogo generale, Ausgabe 2025, berichtigt bis Nachtrag 14/2026, maschinell ausgewertet; ENC: IIM, ENC. BA 211: Transport Malta, Bekanntmachung 059/2026. Nummern und vollständige Liste der Admiralty-Karten für Malta offen, Befund. Keine Freigabe.
+
+**Strecken 23.12.2026:** Weitere IIM-Karten: IHO, Liste der italienischen Papierkarten mit ENC-Zellen („Backup paper charts“), Stand Mai 2019 (nicht gegen den Katalog 2025 geprüft). Admiralty-Karten: Transport Malta, Bekanntmachungen 36/2026 vom 5.6.2026 (BA 194, 2537, 2538) und 52/2026 (BA 194, 2123, 2124, 2537, 2538, Int. 301); Government Gazette Malta 20.10.2026 (BA 211, 2537, 2538). Kartentitel nach diesen Bekanntmachungen. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 ## Manuskript
 
@@ -40,4 +42,21 @@ Für Sizilien und die Liparischen Inseln führt der Katalog des IIM unter andere
 | 248 | Lipari, Vulcano und Salina | 1:30 000 |
 | 249 | Panarea und Stromboli | 1:30 000 |
 
-Die Nummern sind vor dem Kauf im Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC. Malta liegt teilweise auf einer italienischen Übersichtskarte von Capo Rossello bis Augusta mit den Maltesischen Inseln. Die maltesischen Bekanntmachungen beziehen sich auf die britische Admiralty-Karte BA 211; die übrigen Admiralty-Karten für Malta sind hier noch nicht beschrieben.
+Für die übrigen Küsten und Inseln nennt eine Liste des IIM von 2019 unter anderem diese Karten:
+
+| Nr. | Gebiet | Maßstab |
+|---|---|---|
+| 16 | Capo Rama bis Capo Zafferano und Ustica | 1:100 000 |
+| 17 | Capo Rama bis Marsala und Ägadische Inseln | 1:100 000 |
+| 18 | Marsala bis Sciacca | 1:100 000 |
+| 19 | Sciacca bis Licata | 1:100 000 |
+| 22 | Capo Santa Croce bis Messina und Capo dell'Armi | 1:100 000 |
+| 240 | Lampedusa | 1:20 000 |
+| 243 | Linosa | 1:25 000 |
+| 251 | Ustica | 1:30 000 |
+| 253 | Pantelleria | 1:30 000 |
+| 260 | Trapani bis Marsala und Ägadische Inseln | 1:50 000 |
+
+Dazu kommen Hafenpläne, etwa Palermo (255), Trapani (257), Siracusa (269), Augusta (271) und Catania (272). Die Nummern sind vor dem Kauf im Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC. Malta liegt teilweise auf einer italienischen Übersichtskarte von Capo Rossello bis Augusta mit den Maltesischen Inseln.
+
+Die maltesischen Bekanntmachungen für Seefahrer beziehen sich auf die britischen Admiralty-Karten BA 194 (Ansteuerung von Malta und Gozo), BA 2537 (Gozo, Comino und Nordteil Maltas), BA 2538 (Malta) und BA 211. Für die Straße von Sizilien nennen sie BA 2123 (Capo Granitola bis Capo Passero) und BA 2124 (Lampedusa bis Capo Passero) (Stand 2026).

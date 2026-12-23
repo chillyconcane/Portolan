@@ -17,7 +17,7 @@ Sagen, welche Gebühren und Steuern für ausländische Yachten in Italien und Ma
 
 ## Kurzbeschreibung
 
-Keine jährliche Abgabe für ausländische Sportboote; Liegegebühren, Gebühren der Hafenbehörde und Zollstatus getrennt betrachten; Tarife in Malta veröffentlichen die Betreiber.
+Keine jährliche Abgabe für ausländische Sportboote; Liegegebühren, Gebühren der Hafenbehörde, Gebühren der Meeresschutzgebiete und Zollstatus getrennt betrachten; Abfertigung in Malta gebührenfrei, Tarife veröffentlichen die Betreiber.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,8 +27,12 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Strukturlektorat 23.12.2026:** Verweis auf die EU-Grundlagen an 5.1 angepasst. Keine Freigabe.
 
+**Strecken 23.12.2026:** Schutzgebietsgebühren: siehe 6.1 (Disciplinare Egadi 2025, Plemmirio 2022). Gebührenfreie Abfertigung Malta: wie 5.6 (noonsite). Liegegebühren in staatlichen Häfen Italiens und Hafengebühren Malta weiter offen (transport.gov.mt aus der Cloud gesperrt, Betreibertarife nicht amtlich auffindbar), Befund. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 Eine jährliche Abgabe für ausländische Sportboote erhebt Italien nicht; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien. Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest; sie sind hier noch nicht beschrieben.
 
-Für die Praxis sind drei Posten zu trennen: Liege- oder Ankergebühr am Ort, Hafen- und Verwaltungsgebühren der Capitaneria di Porto und die steuerliche Behandlung des Schiffs. Die Liegegebühr wird meist am Steg oder bei der Marina abgerechnet; in staatlichen Becken kann sie über die Hafenbehörde laufen. Eine Quittung ist bei späteren Kontrollen nützlich. Ob für die Yacht Einfuhrzoll oder Mehrwertsteuer anfällt, hängt vom Zollstatus und vom Nutzungszeitraum ab; die Grundlagen stehen in den Abschnitten 5.1 und 5.4. Malta erhebt eigene Hafengebühren; die Betreiber veröffentlichen ihre Tarife.
+Für die Praxis sind drei Posten zu trennen: Liege- oder Ankergebühr am Ort, Hafen- und Verwaltungsgebühren der Capitaneria di Porto und die steuerliche Behandlung des Schiffs. Die Liegegebühr wird meist am Steg oder bei der Marina abgerechnet; in staatlichen Becken kann sie über die Hafenbehörde laufen. Eine Quittung ist bei späteren Kontrollen nützlich. In Meeresschutzgebieten kommen Gebühren für die Genehmigung zum Ankern oder für Bojen hinzu, gestaffelt nach Länge und Dauer; Beispiele stehen in Abschnitt 6.1. Ob für die Yacht Einfuhrzoll oder Mehrwertsteuer anfällt, hängt vom Zollstatus und vom Nutzungszeitraum ab; die Grundlagen stehen in den Abschnitten 5.1 und 5.4.
+
+Malta erhebt eigene Hafengebühren; die Betreiber der Marinas veröffentlichen ihre Tarife. Die Abfertigung durch den Zoll selbst ist gebührenfrei (Abschnitt 5.6).
