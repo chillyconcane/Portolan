@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.13, S. 124; Feuer Pub. 113 (Nov. 2025) Nr. 14880, 14878, 14879 (14879 in der Liste unter „Korinthos“ einsortiert, Lage Kyllini). Hafenanlagen und Fährbetrieb in Kyllini ohne aktuellen Beleg; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer Nr. 14879 als Kyllini, Nordmole (Pub. 113, Nov. 2025: 37°56,2′N 21°09,0′E, Fl G 3 s) bestätigt, Zuordnung nach der Lage neben Nr. 14878 (Südmole); die Gruppenzuordnung „Korinthos“ im Auszug des Verzeichnisses ist nicht eindeutig. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Kyllini

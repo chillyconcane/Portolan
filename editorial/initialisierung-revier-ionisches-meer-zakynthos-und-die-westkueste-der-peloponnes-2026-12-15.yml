@@ -21,6 +21,7 @@ befunde:
   schweregrad: gering
   befund: 'Zakynthos-Stadt: Yachtliegeplätze und Versorgung ohne Beleg.'
   richtung: 'Nachlauf: Hafenamt Zakynthos.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.12 nennt Handelskai (500 m, 5 bis 6,7 m) und Hafentiefen von 2 bis 4 m; Yachtliegeplätze und Versorgung stehen nicht darin.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -28,6 +29,7 @@ befunde:
   schweregrad: gering
   befund: 'Kyllini: Hafentiefen, Liegeplätze und Fährbetrieb ohne Beleg.'
   richtung: 'Nachlauf: Hafenamt Kyllini.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.13 beschreibt Limin Killinis nur als Kleinfahrzeughafen mit Wellenbrecher und Ankerplatz auf 9 bis 11 m; Hafentiefen, Liegeplätze und Fährbetrieb fehlen.'
   status: offen
 - id: b-005
   abschnitt: sec-04-01-ueberblick
@@ -35,6 +37,7 @@ befunde:
   schweregrad: gering
   befund: 'Katakolo: Yachtliegeplätze ohne Beleg.'
   richtung: 'Nachlauf: Hafenquelle.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.10 nennt für Katakolo 600 m Handelsliegeplatz mit 3 bis 8 m; Yachtliegeplätze fehlen.'
   status: offen
 - id: b-006
   abschnitt: book
@@ -43,4 +46,5 @@ befunde:
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen; Feuer 14879 in Pub. 113 unter
     Korinthos einsortiert.
   richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  frage: 'Teilweise (23.12.2026): Feuer Nr. 14879 gehört zu Kyllini (Nordmole, Fl G 3 s, 37°56,2′N 21°09,0′E, neben 14878 Südmole 37°56,1′N 21°09,0′E), nicht zum Golf von Korinth; der Auszug des Verzeichnisses führt es unter der Gruppe Korinthiakos Kolpos. Nicht ermittelt: Abgleich mit Pub. 132 (2026) und amtliche Zweitquelle je Abschnitt.'
   status: offen
