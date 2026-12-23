@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Wind aus Ost bis Südost ist seltener als der Mistral und weht auf die Küste zu:
 
-- In der Bucht von Collioure ist man bei Wind zwischen Nordost und Ostsüdost gefährlich ungeschützt.
+- In der Bucht von Collioure liegt man bei Wind zwischen Nordost und Ostsüdost gefährlich ungeschützt.
 - Bei Port-Vendres gehören Ost- und Südostwind zu den stärksten Winden; Unwetter gehen oft mit ihnen einher.
 - Bei Sète bringt Südostwind auf offener See häufig schwere Stürme.
 - Der Golfe de Fos liegt nach Süden offen (Seegang siehe Abschnitt 3.4); im Westteil des Golfs findet man mäßigen Schutz vor West und Südwest.
