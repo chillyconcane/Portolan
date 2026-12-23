@@ -17,9 +17,11 @@ Sagen, wo und bei welchem Wind Seegang und Schwell Buchten und Kaps unsicher mac
 
 ## Kurzbeschreibung
 
-Kurze steile See in den Golfen, Südwind im Saronischen Golf, Schwell bei Neapoli, Kapsali, Avlemonas und vor Kap Kapello, Kreuzsee an Steilküsten.
+Kurze steile See in den Golfen, Südwind im Saronischen Golf, Schwell aus Südost bei Ägina, Schwell bei Neapoli, Kapsali, Avlemonas und vor Kap Kapello, Kreuzsee an Steilküsten.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Ergänzt: Winde aus Südost bis Südsüdost bei Ägina schwächer, aber mit hohen Wellen und Schwell (Remote Sensing 13, 2021, 4462, Abschn. 2.1, nach der Station Ägina des Nationalen Observatoriums Athen). Seegang bei Meltemi auf den offenen Strecken (Sounion, Kafireas- und Kea-Straße, Kythira–Antikythira): Pub. 132 (2011, 2020, 2026) Sektoren 12–15 ohne Angaben, nur Reiseseiten und Revierportale gefunden; nicht ergänzt, Abschnitt insoweit knapp. Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellennennung aus dem Text genommen; heutiger Name der Bucht Ormos Fana Kopia offen (Befund). Keine Freigabe.
 
@@ -29,4 +31,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher, und die Bucht von Agios Nikolaos vor Avlemonas an der Ostküste der Insel steht bei Süd- und Südostwind unter schwerem Schwell. Bei Nord- und Nordostwind steht vor Kap Kapello, der Südostspitze von Kythira, schwerer Schwell; das Kap ist weiträumig zu runden. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht Ormos Fana Kopia an der Westküste von Kythira.
+Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Bei Ägina wehen Winde aus Südost bis Südsüdost zwar meist schwächer als der Nordwind, bauen aber hohe Wellen und Schwell auf.
+
+Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher, und die Bucht von Agios Nikolaos vor Avlemonas an der Ostküste der Insel steht bei Süd- und Südostwind unter schwerem Schwell. Bei Nord- und Nordostwind steht vor Kap Kapello, der Südostspitze von Kythira, schwerer Schwell; das Kap ist weiträumig zu runden. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht Ormos Fana Kopia an der Westküste von Kythira.
