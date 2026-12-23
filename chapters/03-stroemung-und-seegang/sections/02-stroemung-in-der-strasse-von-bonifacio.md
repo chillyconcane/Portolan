@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strömung in der Straße von Bonifacio.
+Der Abschnitt beschreibt die Windströme in der Straße von Bonifacio und ihre Stärke.
 
 ## Kurzbeschreibung
 
-Strömung in der Straße von Bonifacio und an der Westküste, Seegang bei Mistral an der West- und Nordküste.
+Schwache Gezeitenströme, Windstrom nach Richtung und Stärke, Gegenstrom und steile See.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Gezeitenströme sind in der Meerenge schwach und unregelmäßig, der Wind erzeugt dagegen kräftige Ströme. Der Strom setzt bei NW-Wind mit bis zu 2 kn nach E, bei Westwind mit bis zu 4 kn nach E und bei Ostwind mit bis zu 3 kn nach W. Vor La Maddalena wurde bei starkem Westwind ebenfalls ein östlicher Strom von bis zu 4 kn beobachtet. Nach schweren Nordweststürmen erreicht der meist östlich setzende Strom 3 kn. Wer die Straße gegen den Wind quert, rechnet mit Gegenstrom und kurzer, steiler See.
+Gezeitenströme sind in der Meerenge schwach und unregelmäßig, der Wind erzeugt dagegen kräftige Ströme. Der Strom setzt bei NW-Wind mit bis zu 2 kn nach E, bei Westwind mit bis zu 4 kn nach E und bei Ostwind mit bis zu 3 kn nach W. Vor La Maddalena wurde bei starkem Westwind ebenfalls ein östlicher Strom von bis zu 4 kn beobachtet. Nach schweren Nordweststürmen erreicht der meist östlich setzende Strom 3 kn. Wer die Straße gegen den Wind durchfährt, rechnet mit Gegenstrom und kurzer, steiler See.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Der Abschnitt nennt die amtlichen Seekarten und sagt, was nur in der Seekarte steht.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Seekarten des Istituto Idrografico della Marina, Bezug und Berichtigung, magnetische Anomalien an der Ostküste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -40,4 +40,4 @@ Amtliche Seekarten gibt das Istituto Idrografico della Marina (IIM) in Genua her
 
 Dazu kommen Hafenpläne, etwa für La Maddalena und Cagliari. Die Nummern stammen aus einer automatischen Auswertung des Katalogs und sind vor dem Kauf im Katalog selbst zu prüfen. Für die Ostküste zwischen Olbia und Capo Carbonara und den Südwesten zwischen Capo Spartivento und Capo San Marco fehlen in der Liste die Blätter; sie sind im Katalog nachzuschlagen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale). Berichtigt werden die Karten über die Nachrichten für Seefahrer des IIM (Avvisi ai naviganti). Eine Sportbootserie des IIM und ein eigenes Kartenangebot des Nationalparks La Maddalena waren nicht zu finden.
 
-Manches, was für Yachten wichtig ist, steht nur in der Seekarte und nicht im Text der Seehandbücher: die Grenzen der Sperr- und Schutzgebiete, die Trassen der Seekabel etwa im Golfo Spurlatta und vor Cagliari und die Großbojen vor Capo di San Marco. Für diese Stellen braucht man das Blatt im größten Maßstab. Zwischen Golfo Aranci und Arbatax sind örtliche Ablenkungen des Magnetkompasses gemeldet worden; auf diesem Stück die Kompasskurse mit GPS oder Peilungen gegenprüfen.
+Manches, was für Yachten wichtig ist, steht nur in der Seekarte und nicht im Text der Seehandbücher: die Grenzen der Sperr- und Schutzgebiete, die Trassen der Seekabel etwa im Golfo Spurlatta und vor Cagliari und die Großbojen vor Capo di San Marco. Für diese Stellen braucht man das Blatt im größten Maßstab. Zwischen Golfo Aranci und Arbatax sind örtliche magnetische Anomalien gemeldet worden; auf diesem Stück die Kompasskurse mit GPS oder Peilungen gegenprüfen.

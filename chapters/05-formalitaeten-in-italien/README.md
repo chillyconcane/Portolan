@@ -6,7 +6,7 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln fü
 
 ## Ziel des Kapitels
 
-Formalitäten in Italien so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Formalitäten so beschreiben, dass der Skipper weiß, welche Papiere, Meldungen und Genehmigungen er braucht.
 
 ## Abschnitte
 

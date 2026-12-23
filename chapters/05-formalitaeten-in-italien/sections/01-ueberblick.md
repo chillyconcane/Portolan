@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Der Abschnitt zeigt, welche Formalitäten für eine Yacht auf Sardinien gelten und wo sie im Kapitel stehen.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten, Ein- und Ausreise zwischen Korsika und Sardinien.
+Formalitäten für EU-Yachten, Wegweiser zu Behörden, Papieren, Einreise und Nationalpark.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

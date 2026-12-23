@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Strömung in der Straße von Bonifacio und an der Westküste, Seegang bei Mistral an der West- und Nordküste.
+Geringer Tidenhub, Windstrom in der Straße von Bonifacio, großräumige Strömung und Strom vor einzelnen Häfen, Seegang bei Maestrale an West- und Nordküste.
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Gezeiten, Strom und Seegang so beschreiben, dass der Skipper Versatz und schwere See einplant.
 
 ## Abschnitte
 

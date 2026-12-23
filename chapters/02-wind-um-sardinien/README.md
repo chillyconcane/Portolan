@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Mistral (Maestrale) und seine Düsenwirkung in der Straße von Bonifacio, Scirocco und Libeccio, Gewitter im Spätsommer.
+Maestrale (Mistral) und seine Düsenwirkung in der Straße von Bonifacio, Winde an Süd- und Ostküste, Scirocco, Libeccio und Gewitter.
 
 ## Ziel des Kapitels
 
-Wind um Sardinien so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Winde um Sardinien so beschreiben, dass der Skipper Wetterlagen erkennt und Starkwind einplant.
 
 ## Abschnitte
 

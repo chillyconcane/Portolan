@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Leuchtfeuer.
+Der Abschnitt nennt die wichtigsten Landfallfeuer mit Kennung, Höhe und Tragweite.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Landfallfeuer Capo Testa, Capo Carbonara, Capo Sandalo und Capo Caccia nach Pub. 113.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nationalpark La Maddalena.
+Der Abschnitt erklärt die Genehmigungspflicht im Nationalpark La Maddalena und die Regeln für Charter und Vermietung.
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten, Ein- und Ausreise zwischen Korsika und Sardinien.
+Ticket des Parks, Bezahlung und Bußgeld, Zulassungen für Charter und Vermietung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
