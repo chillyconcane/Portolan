@@ -384,6 +384,104 @@ entries:
   by: chat
   commit: fcd5725b6974c447a8692eef2b5bb6cb480dd113
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: content_sha256=0eb4b587a250f1cb8652a48f6e5158b79d41ccc06be77a6ab3b8c300a42f50a5
+- kind: writing
+  id: sec-02-03-mistral-und-tramontane
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-03-mistral-und-tramontane
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: content_sha256=e86c09ba155e7de108d16b7a1f043f1646504c5d313401dfc11d342e80189a14
+- kind: writing
+  id: sec-03-02-strom-an-den-kuesten
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-03-02-strom-an-den-kuesten
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: content_sha256=8a75e4481e6276191d3f251e4bc8846d5be46127829218265adf4fc179a0a29a
+- kind: writing
+  id: sec-04-03-missweisung-und-magnetische-stoerungen
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-04-03-missweisung-und-magnetische-stoerungen
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: content_sha256=442e3d77be4df4099e2a406b91a6098093fc49163f688e07cce3c7a7689c4973
+- kind: writing
+  id: sec-06-02-naturreservate
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-02-naturreservate
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: content_sha256=dbce5ee2385ce606be062ff45757f347369c9419429bdcfcaa1ad646b80d0ebe
+- kind: chapter
+  id: ch-02-wind-um-korsika-mistral-libeccio-und-tramontane
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-stroemung-und-seegang
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-06-sperr-und-schutzgebiete
+  action: granted
+  at: '2026-12-23T08:40:00+00:00'
+  by: chat
+  commit: 945469bd75e1a2a809adcd519d28f52d0df4b543
 - kind: writing
   id: sec-05-03-einreise-und-papiere
   action: granted

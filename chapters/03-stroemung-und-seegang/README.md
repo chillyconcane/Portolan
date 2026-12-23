@@ -13,14 +13,14 @@ Gezeiten, Strom und Seegang um Korsika so beschreiben, dass der Skipper sie bei 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Gezeiten und Wasserstand | `approved` |
-| 3.2 | Strom an den Küsten | `revision` |
+| 3.2 | Strom an den Küsten | `approved` |
 | 3.3 | Strom in der Straße von Bonifacio | `approved` |
 | 3.4 | Seegang | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

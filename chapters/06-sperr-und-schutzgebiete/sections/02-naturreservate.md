@@ -2,11 +2,11 @@
 id: sec-06-02-naturreservate
 number: '6.2'
 title: Naturreservate
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Naturreservate
