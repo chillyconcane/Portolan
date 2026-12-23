@@ -7858,6 +7858,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-23T13:03:26Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
       "editions": [],
