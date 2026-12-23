@@ -23,7 +23,7 @@ befunde:
   schweregrad: gering
   befund: Campomoro, Porto Pollo, Cupabia, Isolella, Porticcio, Golfe de Sagone und Port Charles Ornano ohne Position.
   richtung: Positionen aus Seekarte oder Quelle ergänzen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
   art: fakt
@@ -31,6 +31,7 @@ befunde:
   befund: 'Pflichtzufahrt Ajaccio: Quelle verweist auf Abschn. 11.1; Grenzen, Meldekanal und Gültigkeit für Yachten nicht
     geprüft.'
   richtung: Mit Abschn. 11.1 und aktueller Préfecture-maritime-Regel abgleichen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 11.27) nennt für Ajaccio keine Pflichtzufahrt für Yachten; Abschn. 11.1 und die aktuelle Regel der Préfecture maritime liegen nicht vor.'
   status: offen
 - id: b-005
   abschnitt: sec-03-02-lava-und-sagone
@@ -38,4 +39,5 @@ befunde:
   schweregrad: gering
   befund: Hafen Cargèse nur über Feuer beschrieben (Liegeplätze, Tiefen fehlen).
   richtung: Hafenangaben Cargèse ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 11.31) beschreibt Cargèse nur als Dorf mit Türmen und dem Riff Marifaja, nicht den Hafen; Liegeplätze und Tiefen nicht ermittelt.'
   status: offen
