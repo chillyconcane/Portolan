@@ -22,6 +22,10 @@ Höchste und nördlichste Kykladeninsel mit Schnee im Winter; Kap Agios Kosmas u
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.25, S. 229 (Andros), 14.26, S. 229–230 (Kap Agios Kosmas, Korthi, Kastro, Tourlitis, Mole, Ankerplatz, Kap Gria). Feuer Pub. 113 (Nov. 2025) Nr. 15676, 15680, 15684, 15688, 15692. Liegeplätze Andros-Stadt nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt für Batsi einen kleinen Hafen für Kleinfahrzeuge, den Fahrzeugfähren nutzen, und Ankerplatz in der Außenbucht auf 11 bis 14 m Sand; für Gavrio gibt es nur die Einfahrt der Bucht mit den Gavrionnisia, für Andros-Stadt nichts. Der Text enthält diese Angaben schon; Gastplätze für Yachten sind nicht belegt. Der Hafenplan 421/7 „Bays and Harbours of Andros Island“ des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Andros
