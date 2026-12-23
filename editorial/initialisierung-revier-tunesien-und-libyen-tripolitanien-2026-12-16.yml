@@ -13,7 +13,7 @@ befunde:
   schweregrad: gering
   befund: Lage und Grenzen der Sperrzonen A bis D nicht im Text genannt.
   richtung: Koordinaten aus Pub. 132 1.1 bzw. Pub. 140 übernehmen oder auf Karte verweisen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-01-04-laenderhinweis-vom-04-12-2026
   art: fakt
@@ -27,6 +27,7 @@ befunde:
   schweregrad: gering
   befund: Yachtliegeplatz in Tripolis (Hafen bzw. Marina) fehlt.
   richtung: Hafenbehörde Tripolis und Revierquellen prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 1.2 bis 1.8 (Tripolis, S. 3-7) nennt weder Marina noch Yachtliegeplatz; keine vorhandene Quelle belegt ihn, Hafenbehörde Tripolis nicht geprüft.'
   status: offen
 - id: b-005
   abschnitt: sec-03-01-ueberblick
