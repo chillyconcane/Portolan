@@ -2,11 +2,11 @@
 id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
 number: '2.4'
 title: 'Winterhalbjahr: Süd, Nordost und Scirocco'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Winterhalbjahr: Süd, Nordost und Scirocco

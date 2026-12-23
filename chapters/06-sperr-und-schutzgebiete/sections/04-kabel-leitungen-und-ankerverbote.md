@@ -2,11 +2,11 @@
 id: sec-06-04-kabel-leitungen-und-ankerverbote
 number: '6.4'
 title: Kabel, Leitungen und Ankerverbote
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.4 Kabel, Leitungen und Ankerverbote
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Seekabel und Rohrleitungen queren zahlreiche Kanäle und Buchten; über ihnen ist das Ankern, oft auch das Fischen verboten. Beispiele sind der breite Streifen zwischen Korfu und der Festlandküste nordwestlich von Igoumenitsa, die Meerenge von Meganisi, die Durchfahrten zwischen Kalamos, Kastos und dem Festland, die Enge von Preveza und die Durchfahrt zwischen der Insel Vido und Korfu-Stadt. Im Lefkas-Kanal selbst ist das Ankern im Fahrwasser verboten, in der Meerenge von Rio ebenso. Im Golf von Patras arbeiten viele Fischer paarweise im Abstand von etwa 0,5 sm mit einem Netz dazwischen; zwischen zwei solchen Booten nie hindurchfahren.
+Seekabel und Rohrleitungen queren zahlreiche Kanäle und Buchten; über ihnen ist das Ankern, oft auch das Fischen verboten. Beispiele sind der breite Streifen zwischen Korfu und der Festlandküste nordwestlich von Igoumenitsa, die Meerenge von Meganisi, die Durchfahrten zwischen Kalamos, Kastos und dem Festland und die Enge von Preveza. Auch zwischen der Insel Vido und Korfu-Stadt liegt ein Kabel; das Handbuch nennt dort kein ausdrückliches Ankerverbot, die Seekarte zeigt die Lage. Im Lefkas-Kanal selbst ist das Ankern im Fahrwasser verboten, in der Meerenge von Rio ebenso. Im Golf von Patras arbeiten viele Fischer paarweise im Abstand von etwa 0,5 sm mit einem Netz dazwischen; zwischen zwei solchen Booten nie hindurchfahren.
