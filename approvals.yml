@@ -1,1 +1,15 @@
-entries: []
+entries:
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:26.771352+00:00'
+  by: chillyconcane
+  commit: bbb3b5799f25912c305aaa5156ea844df4df3a65
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:26.771352+00:00'
+  by: chillyconcane
+  commit: bbb3b5799f25912c305aaa5156ea844df4df3a65
+  note: content_sha256=6b96b3f0a573c98b24d6fceaf4cbd5411a63c6a94d98956a49a36ed89dfeb014
