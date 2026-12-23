@@ -384,4 +384,24 @@ entries:
   by: chat
   commit: fcd5725b6974c447a8692eef2b5bb6cb480dd113
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
-
+- kind: writing
+  id: sec-05-03-einreise-und-papiere
+  action: granted
+  at: '2026-12-23T08:19:55+00:00'
+  by: chat
+  commit: 9d4e616ac7e2bf3ebe7ed4f190a6d11ba8ea6ff9
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-05-03-einreise-und-papiere
+  action: granted
+  at: '2026-12-23T08:19:55+00:00'
+  by: chat
+  commit: 9d4e616ac7e2bf3ebe7ed4f190a6d11ba8ea6ff9
+  note: content_sha256=dd088ef79d7d821432d48620501de7db2b0eec6d1fa013727aee0d0b596ab6e3
+- kind: chapter
+  id: ch-05-formalitaeten-in-frankreich
+  action: granted
+  at: '2026-12-23T08:19:55+00:00'
+  by: chat
+  commit: 9d4e616ac7e2bf3ebe7ed4f190a6d11ba8ea6ff9
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

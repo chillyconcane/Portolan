@@ -755,3 +755,25 @@ references:
   note: Segelyachten auf See ohne Führerschein; kein internationaler Führerschein; Arrêté vom 6. Juli 2011 zu ausländischen Titeln.
   gw:
     kind: web
+- id: src-legal-code-transports-l5241-1-1
+  type: legislation
+  title: Code des transports, Article L5241-1-1
+  author:
+  - literal: République française
+  issued:
+    date-parts:
+    - - 2016
+      - 6
+      - 22
+  URL: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032741824
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Französische Regeln zu Führerschein und Sicherheitsausrüstung für Boote von Personen mit Wohnsitz in Frankreich, gleich welcher Flagge, in den Hoheitsgewässern. Wortlaut über Suchauszug von Légifrance gelesen.
+  gw:
+    kind: norm
+    license: Amtliches Werk, nach Art. L122-5 CPI frei zitierbar; kein Urheberrechtsschutz für Rechtsnormen
+    attribution: République française, Journal officiel
+    version_date: '2016-06-22'

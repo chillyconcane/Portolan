@@ -777,3 +777,10 @@ belege:
   certainty: confirmed
   sections:
   - sec-06-02-naturreservate
+- id: bel-0083
+  src: src-legal-code-transports-l5241-1-1
+  claim: 'Einreise und Papiere: Personen mit Wohnsitz in Frankreich unterliegen in französischen Hoheitsgewässern auch unter fremder Flagge den französischen Regeln für Führerschein und Sicherheitsausrüstung'
+  locator: Art. L5241-1-1
+  certainty: confirmed
+  sections:
+  - sec-05-03-einreise-und-papiere
