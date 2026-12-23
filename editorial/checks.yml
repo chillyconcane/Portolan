@@ -670,3 +670,16 @@ checks:
     sec-09-03-sibenik: sha256:6df9977f552628ab
   report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
   notes: 1
+- id: pr-023
+  kind: analysis:fact_check
+  scope:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  date: '2026-12-18'
+  result: passed
+  time: '12:00'
+  commit: 696da4de0
+  digests:
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:5856aa456322de2d
+  report: editorial/inhaltliche-pruefung-paski-zaljev-2026-12-18.md
+  note: Nachgetragen am 23.12.2026; zwei unbelegte Sätze entfernt.
+  notes: 0
