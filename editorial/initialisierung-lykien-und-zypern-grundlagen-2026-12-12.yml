@@ -48,7 +48,7 @@ befunde:
   schweregrad: gering
   befund: Gebühren und aktuelle Details der digitalen Abwasseranwendung DAU sind offen.
   richtung: Betreiberseite der Anwendung prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Gebühren der DAU nennt keine amtliche Quelle im Projekt; Noonsite sagt nur, dass Pump-out-Stellen eine nach Region unterschiedliche Gebühr verlangen. Betreiberseite der Anwendung nötig.'
+  frage: 'Nicht ermittelt (23.12.2026): Gebühren der DAU nennt keine amtliche Quelle im Projekt; Noonsite sagt nur, dass Pump-out-Stellen eine nach Region unterschiedliche Gebühr verlangen. Betreiberseite der Anwendung nötig. Browser-Nachlauf 23.12.2026: Noonsite bestätigt die DAU (löst die Blue Card ab, Registrierung je Schiff); eine Gebührenangabe war nicht abrufbar (Seite lieferte HTTP 403), keine Betreiberseite gefunden.'
   status: offen
 - id: b-008
   abschnitt: sec-05-03-kastellorizo
