@@ -22,6 +22,8 @@ Gebirgsumschlossener Golf, offen von West bis Nord; Felsküste von Senetosa bis 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.21, S. 271; 11.22, S. 271–272; 11.24, S. 272; 11.25, S. 272–273. Feuer Pub. 113 (Nov. 2025) Nr. 8004. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Campomoro, Porto Pollo, Cupabia, Isolella, Porticcio, Port Charles Ornano und Golfe de Sagone: Positionen aus OpenStreetMap (Abruf 23.12.2026) im Ortsregister ergänzt, Seekartenabgleich offen. Befund b-003 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Golfe de Valinco (41°40′N 8°49′E) öffnet sich zwischen der Pointe di Camo Moro und dem 9 sm nordwestlich gelegenen Capo di Muro und reicht 6 sm nach Ostnordost. Berge schließen ihn ein. Bei Ost- und Südwind bietet er guten Schutz, gegen Wind zwischen West und Nord ist er offen. Über dem Golfende stehen die Pointe di Furchiccioli, 1.535 m hoch und 5 sm nordöstlich, mit kahlem Grat und steiler Westflanke, die Pointe di Buturetu, 870 m, mit einem zitadellenartigen Felsen über dem Dorf Olmeto, und die doppelgipflige Pointe Savaziglia, 669 m, über Viggianello. Von Propriano laufen zahlreiche Seekabel nach Westen in den Golf.

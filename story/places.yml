@@ -90,16 +90,37 @@ places:
   kind: Ort
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 41.62882
+    lon: 8.816469
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-porto-pollo
   name: Porto Pollo
   kind: Bucht
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 41.71069
+    lon: 8.795171
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-cupabia
   name: Cupabia
   kind: Bucht
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 41.73874
+    lon: 8.785457
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-di-muro
   name: Capo di Muro
   kind: Kap
@@ -131,11 +152,25 @@ places:
   kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 41.84548
+    lon: 8.759487
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-porticcio
   name: Porticcio
   kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 41.88939
+    lon: 8.803327
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-aspretto
   name: Aspretto
   kind: Ort
@@ -154,6 +189,13 @@ places:
   kind: Ort
   sections:
   - sec-02-03-ergaenzende-amtliche-einordnung
+  position:
+    lat: 41.92887
+    lon: 8.740594
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-la-guardiola
   name: La Guardiola
   kind: Ort
@@ -185,6 +227,13 @@ places:
   kind: Ort
   sections:
   - sec-03-02-lava-und-sagone
+  position:
+    lat: 42.04844
+    lon: 8.66619
+    accuracy: 3000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-cargese
   name: Cargèse
   kind: Ort
