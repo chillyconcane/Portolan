@@ -15,6 +15,7 @@ befunde:
   schweregrad: gering
   befund: Yachtliegeplätze im Grand Harbour (Marinas, Betreiber, Tiefen) nicht belegt.
   richtung: Marinas im Grand Harbour mit Liegeplätzen, Tiefen und Funk ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -29,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: 'Nordküste: Ankerverbote, Badezonen und Bojenfelder in Mellieha, St Paul''s und St George''s nicht belegt.'
   richtung: Örtliche Regeln der Buchten bei Transport Malta prüfen und ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Schwimmbereiche 2026 stehen in Transport Malta, Local Notices to Mariners Nr. 76/2026 (siehe Grundlagenband, 6.2); der Wortlaut mit den Zonen von Mellieha, St Paul''s und St George''s ist nicht gelesen, Bojenfelder sind nicht belegt.'
   status: offen
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -36,6 +38,7 @@ befunde:
   schweregrad: gering
   befund: 'Marsaxlokk und Birzebbuga: Liegeplätze für Yachten nicht belegt.'
   richtung: Prüfen, ob und wo Yachten in Marsaxlokk liegen können, und eintragen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-006
   abschnitt: sec-04-01-ueberblick
@@ -44,4 +47,5 @@ befunde:
   befund: Mehrere Positionen genähert (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha, vorhandene Orte); St George's
     Point im Seehandbuch mit falscher Breite.
   richtung: Positionen im Nachlauf an der Karte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): St George''s Point ist im Text mit 35°56′N berichtigt (Pub. 131 druckt 36°56′N); die übrigen Positionen (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha) brauchen die Seekarte, die im Projekt nicht vorliegt.'
   status: offen
