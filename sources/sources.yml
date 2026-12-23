@@ -1304,8 +1304,9 @@ references:
     - - 2026
       - 12
       - 7
-  note: Art.4 nennt sechs ständige maritime Personengrenzübergänge; Art.5 streicht saisonale Grenzübergänge.
-    Keine vollständige Gesamtliste aller Seegrenzstellen oder Betriebszeiten daraus abgeleitet.
+  note: Art.1 (Hafenbehörde an ständigen Seegrenzübergängen ununterbrochen besetzt, außer Art. 26), Art.4
+    (sechs ständige maritime Personengrenzübergänge) und Art.5 (saisonale Grenzübergänge gestrichen); am
+    23.12.2026 erneut gelesen. Gesamtliste zusammen mit NN79/2013 Art. 24 und 25; keine Betriebszeiten.
   issued:
     date-parts:
     - - 2023
@@ -1381,3 +1382,183 @@ references:
   note: 'Kapitel 3: Fundstellen in research/kapitel-3-nachpruefung-2026-12-10.md.'
   gw:
     kind: web
+- id: src-law-al-43-2020
+  type: legislation
+  title: Ligj Nr. 43/2020 „Për aktivitetet e turizmit detar“
+  authority: Kuvendi i Republikës së Shqipërisë
+  issued:
+    date-parts:
+    - - 2020
+      - 4
+      - 23
+  URL: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  note: Fletorja Zyrtare Nr. 118/2020, akt https://qbz.gov.al/akt/62725; konsolidierte Fassung mit den
+    Änderungen durch Ligj 99/2024 und 105/2024. Art. 2 (Geltungsbereich), Art. 13 (Einfahrt, Antrag vor
+    Ankunft über das Hafenkapitanat, höchstens 18 Monate) und Art. 15 (freie Bewegung, Ausreise) am 08.12.2026
+    im Browser gelesen; Prüfsumme gegen die Angabe auf qbz.gov.al abgeglichen.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/ligj/2020/04/23/43
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:9c4f16388c5f20c4976b1d6778ac49a24f996523f3e5aa585f70948a51202bbe
+    version_date: '2024-09-19'
+- id: src-web-dsv-revierinfo-albanien
+  type: report
+  title: Revierinfo Albanien
+  author:
+  - literal: Deutscher Segler-Verband, Abteilung Fahrten- und Freizeitsegeln
+  publisher: Deutscher Segler-Verband (DSV)
+  container-title: DSV-Downloads, Revierinformationen
+  issued:
+    date-parts:
+    - - 2026
+      - 3
+  URL: https://www.dsv.org/downloads/revierinformation-albanien/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: PDF, 10 S., Stand März 2026, „Angaben ohne Gewähr“. Einreisehäfen Sarandë, Vlorë, Durrës, Shëngjin;
+    Agent 50–100 €; Hafenmeister über Kanal 12 oder 16; Sazan teilweise Sperrgebiet (kein Ankern, kein
+    Landgang, Durchfahrt teils eingeschränkt). Verbandsinformation, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-adac-skipper-revier-albanien
+  type: webpage
+  title: Segelrevier Albanien – Revierinfos & Marinas
+  author:
+  - literal: ADAC Skipper
+  publisher: ADAC
+  container-title: ADAC Skipper, Reviere
+  URL: https://skipper.adac.de/revier/revier-albanien
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Revierseite mit Regeln und Bestimmungen; Einklarierungshäfen „unter anderem“ Durrës, Vlorë, Sarandë,
+    Shëngjin; Unterlagen; Abstände zu Badezonen. Stand nicht genannt, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-luckekapetanije-me
+  type: webpage
+  title: 'Lučke kapetanije Crne Gore: Vinjete za jahte'
+  author:
+  - literal: Lučke kapetanije Crne Gore
+  URL: https://luckekapetanije.me
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Mitteilung vom 17.03.2025 zur digitalen Vignette (Antrag und Zahlung online über is.luckekapetanije.me,
+    Abholung bei der Hafenbehörde). Am 08.12.2026 im Browser gelesen; Beträge 2026 nicht gelesen.
+  gw:
+    kind: web
+- id: src-web-noonsite
+  type: webpage
+  title: noonsite
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: 'Revier- und Einklarierungsportal; Montenegro (Einreisehäfen, Stand 28.03.2025, Nachrecherche
+    #556), Kroatien (Cavtat, Gruž). Ergänzende, nicht amtliche Quelle; nicht zur Navigation.'
+  gw:
+    kind: web
+- id: src-hr-border-uredba-79-2013
+  type: legislation
+  title: Uredba o graničnim prijelazima Republike Hrvatske, NN79/2013
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2013_06_79_1630.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Art. 24 (Rijeka, Ploče, mit Inspektionsdiensten) und Art. 25 (Zadar, Šibenik, Split, Dubrovnik,
+    Raša-Bršica) im Amtsblatt gelesen; Art. 26 und 27 durch NN1/2023 ersetzt bzw. gestrichen. Konsolidierte
+    Fassung auf zakon.hr (nicht amtlich) zur Gegenprobe.
+  issued:
+    date-parts:
+    - - 2013
+      - 6
+      - 21
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Uredba o graničnim prijelazima Republike Hrvatske,
+      NN79/2013
+    version_date: '2013-06-21'
+- id: src-eu-bcp-italien-2026-6541
+  type: legislation
+  title: Update of the list of border crossing points as referred to in Article 2(8) of Regulation (EU)
+    2016/399 (Schengen Borders Code), C/2026/6541
+  author:
+  - literal: Europäische Kommission, Amtsblatt der Europäischen Union, Reihe C
+  URL: https://eur-lex.europa.eu/eli/C/2026/6541/oj/eng
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  issued:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Liste Italien (ersetzt C/2025/6766), Seegrenzen Nr. 1 bis 111 mit zuständiger Polizei gelesen;
+    Adriahäfen von Trieste bis Santa Maria di Leuca ausgewertet. Keine Öffnungszeiten.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original.
+    attribution: Amtsblatt der Europäischen Union, C/2026/6541
+    version_date: '2026-12-11'
+- id: src-si-policija-pomorski-prehodi
+  type: webpage
+  title: Mejni prehodi za mednarodni pomorski promet
+  author:
+  - literal: Policija Republike Slovenije, Postaja pomorske policije Koper
+  URL: https://www.policija.si/o-slovenski-policiji/organiziranost/policijske-uprave/pu-koper/policijske-enote-pu-kp/postaja-pomorske-policije-koper/mejni-prehodi-za-mednarodni-pomorski-promet
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Zwei Grenzübergänge Koper und Piran, beide ganzjährig durchgehend besetzt; Piran für Fahrzeuge
+    bis 3 m Tiefgang, überwiegend Sportboote. Grundlage Uredba o določitvi mejnih prehodov (PISRS URED6875),
+    deren Volltext aus der Cloud nicht abrufbar war.
+  gw:
+    kind: web
+- id: src-hr-pomorski-zakonik-2004
+  type: legislation
+  title: Pomorski zakonik, NN181/2004
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2004_12_181_3142.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  issued:
+    date-parts:
+    - - 2004
+      - 12
+      - 21
+  note: Art. 21 (friedliche Durchfahrt durch das Küstenmeer, kürzester üblicher Weg, Anhalten und Ankern
+    nur in den genannten Fällen) in der Ursprungsfassung gelesen; spätere Änderungen des Gesetzes nicht
+    auf diesen Artikel geprüft.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Pomorski zakonik, NN181/2004
+    version_date: '2004-12-21'
