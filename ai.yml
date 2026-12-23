@@ -1,6 +1,6 @@
 ai:
-  default_provider: openhands
-  default_model: deepseek-v4.1-flash
+  default_provider: anthropic
+  default_model: claude-sonnet-5-5
   cloud_consent:
     granted: true
     granted_at: '2026-12-17T01:22:50.583Z'
@@ -11,18 +11,18 @@ ai:
       model: ''
       key_name: OPENHANDS_API_KEY
       type: openhands
-      position: 1
+      position: 2
       limit_runs: null
       limit_eur: 20
-      boss: true
     anthropic:
-      enabled: false
+      enabled: true
       model: ''
       key_name: ANTHROPIC_API_KEY
       type: anthropic
-      position: 2
+      position: 1
       limit_runs: null
       limit_eur: null
+      boss: true
     google:
       enabled: false
       model: ''
