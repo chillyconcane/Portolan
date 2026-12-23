@@ -80,9 +80,10 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ai_disclosure  # noqa: E402
+import blocks  # noqa: E402
 from render_view import (GLOSSARY_REF, MARKER_TEXT, MATTER, MATTER_SIGNED, TYPESETTING_DEFAULT,  # noqa: E402
                          german_key, glossary_anchor, glossary_entries, glossary_ref_term, load, matter_items,
-                         section_file)
+                         number_headings, section_file)
 
 
 def readme_parts(base, chapter):
@@ -300,12 +301,14 @@ def section_heading(chapter, section, number, si, numbered):
     return [f'## {section["title"]}', '']
 
 
-def chapter_markdown(base, chapter, number, proof=False, plan=False, numbered=False):
+def chapter_markdown(base, chapter, number, proof=False, plan=False, numbered=False, config=None):
     """(Markdown, ausgelassene Abschnitte, Marker) eines Kapitels.
     proof=True (Probedruck): auch nicht freigegebene Abschnitte, mit Statusvermerk und hervorgehobenen Markern.
     plan=True („Manuskript ausgeben“, #260, setzt proof voraus): Abschnitte ohne Manuskript als Block „Geplant“.
-    numbered=True (Lesefassung, #289): Kapitel- und Abschnittsnummer in den Überschriften."""
+    numbered=True (Lesefassung, #289): Kapitel- und Abschnittsnummer in den Überschriften; ohne
+    `typesetting.number_headings` (#1400) bleiben sie auch dort weg."""
     subtitle, sources = readme_parts(base, chapter)
+    numbered = numbered and number_headings(config if config is not None else load(base)[1])
     out = [f'# {number} {chapter["title"]}' if numbered else f'# {chapter["title"]}', '']
     if subtitle:
         out += [f'*{subtitle}*', '']
@@ -399,7 +402,7 @@ def reading_markdown(base, config, key, date='', *, proposal=None):
         head, _, _, manuscript = section_file(base, s)
         states.append(status_line(base, s, head, manuscript))
     done = sum(1 for x in states if x == 'abgeschlossen')
-    body = chapter_markdown(base, ch, cnum, proof=True, plan=True, numbered=True)[0]
+    body = chapter_markdown(base, ch, cnum, proof=True, plan=True, numbered=True, config=config)[0]
     title, _, rest = body.partition('\n')
     md = '\n'.join([title, '', f'*Lesefassung · {done} von {len(states)} Abschnitten abgeschlossen{stand}*', rest])
     return f'Kapitel-{cnum:02d}-{file_slug(ch["title"])}.md', readable(md)
@@ -417,16 +420,32 @@ def series_glossary_extra(base, config, entries):
         return []
     have = {t.casefold() for t, _ in entries}
     refs = set()
-    paths = [s['path'] for ch in config['structure']['chapters'] for s in ch['sections']] + [i['path'] for _, i in matter_items(config)]
+    paths = ([s['path'] for ch in config['structure']['chapters'] for s in ch['sections']]
+             + [i['path'] for _, i in matter_items(config) if i.get('path')])   # Plugin-Teile haben keine Datei (#1825)
     for p in paths:
         if (base / p).is_file():
             refs |= {glossary_ref_term(m).casefold() for m in GLOSSARY_REF.finditer((base / p).read_text(encoding='utf-8'))}
     return [(x['term'], x['text']) for x in terms if x['term'].casefold() in refs and x['term'].casefold() not in have]
 
 
+def plugin_part_markdown(base, item, config=None):
+    """(Markdown, Freigabe, Fehler) eines Teils, den ein Plugin liefert (kind: plugin, #1825): der Hook `back_matter`
+    des Plugins bekommt `part`. Plugin-Teile brauchen keine Freigabe; ein Fehler wird zum Hinweis, das Buch bleibt stehen."""
+    language = str(((config or {}).get('project') or {}).get('lang') or 'de')
+    text, error = blocks.part_markdown(base, item, language)
+    if error:
+        return '', False, error
+    return (text + '\n') if text else '', True, None
+
+
 def matter_markdown(base, item, proof=False, config=None, plan=False):
     """(Markdown, freigegeben, Marker) eines Teils von Vor- oder Nachspann (#57).
     Nicht freigegeben: leeres Markdown, außer im Probedruck (mit Statusvermerk)."""
+    if (item or {}).get('kind') == 'plugin':   # Plugin-Teil (#1825): kein Manuskript, kein Abschluss
+        md, approved, error = plugin_part_markdown(base, item, config)
+        if error and proof:
+            md = f'[Plugin-Teil fehlt: {error}]{{.gwstatus}}\n\n'
+        return md, approved, []
     head, _, _, manuscript = section_file(base, item)
     approval = head.get('approvals') or {}
     digest = hashlib.sha256(manuscript.encode('utf-8')).hexdigest()
@@ -510,7 +529,7 @@ def book_body(parts, matter, disclosure=None, bibliography=''):
 def matter_notes(matter):
     """Hinweise (keine Hinderungsgründe): nicht freigegebene Teile fehlen in der Auflage."""
     return [f'{item["title"]} ist nicht abgeschlossen und fehlt in der Auflage.'
-            for _, item, _, approved, _ in matter if not approved]
+            for _, item, _, approved, _ in matter if not approved and item.get('kind') != 'plugin']
 
 
 def find_chapter(config, key):
@@ -571,7 +590,7 @@ def book_parts(base, config, proof=False, plan=False, only=None):
                             and chapter_approval.get('action') == 'granted')
         if not chapter_approved and not proof:
             continue
-        md, skipped, markers = chapter_markdown(base, ch, i, proof, plan)
+        md, skipped, markers = chapter_markdown(base, ch, i, proof, plan, config=config)
         parts.append((i, ch, md, skipped, markers))
     return parts
 
