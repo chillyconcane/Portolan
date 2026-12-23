@@ -640,3 +640,118 @@ references:
   note: Gegründet 15.07.2016 (Décret n° 2016-963), 6.830 km², von nördlich Bastia bis Belgodère.
   gw:
     kind: web
+- id: src-norm-meteofrance-guide-marine-2026
+  type: report
+  title: Guide marine 2026
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://meteofrance.fr/sites/default/files/files/editorial/Guide%20MARINE%202026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: S. 6–7, Côte de Corse (Sender, Sendezeiten, BMS H+04, Monaco Radio).
+  gw:
+    kind: web
+- id: src-norm-dirm-tableau-ap-mouillage-2026
+  type: report
+  title: Arrêtés préfectoraux réglementant le mouillage (tableau 2026)
+  author:
+  - literal: Direction interrégionale de la mer Méditerranée
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.dirm.mediterranee.developpement-durable.gouv.fr/IMG/pdf/tableau_ap_mouillage_2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Korsika-Erlasse 095/2021, 319/2022, 168/2023, 156/2024; Rahmen 123/2019, 157/2024 (geändert 177/2026), 077/2025.
+  gw:
+    kind: web
+- id: src-web-premar-saint-florent-2024
+  type: webpage
+  title: Le préfet maritime de la Méditerranée réglemente le golfe de Saint-Florent (2B)
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.premar-mediterranee.gouv.fr/communiques-presse/securite-en-mer-et-protection-de-l-environnement-marin-le-prefet-maritime-de-la-mediterranee-reglemente-le-golfe-de-saint-florent-2b
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Arrêté 179/2024 vom 03.06.2024, 20 kn jenseits 300 m bis etwa 1000 m.
+  gw:
+    kind: web
+- id: src-web-corsenetinfos-pmibb
+  type: webpage
+  title: 'Coopération Corse-Sardaigne: un travail commun pour le Parc marin international des Bouches de Bonifacio'
+  author:
+  - literal: Corse Net Infos
+  URL: https://www.corsenetinfos.corsica/Cooperation-Corse-Sardaigne-Un-travail-commun-pour-le-Parc-marin-international-des-bouches-de-Bonifacio_a23223.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Gründung des Parc marin international am 7.12.2012, Träger GECT.
+  gw:
+    kind: web
+- id: src-web-ec-faq-private-boats
+  type: webpage
+  title: 'Frequently Asked Questions on: Rules for private boats'
+  author:
+  - literal: Europäische Kommission, GD Steuern und Zollunion
+  issued:
+    date-parts:
+    - - 2018
+  URL: https://taxation-customs.ec.europa.eu/document/download/fa095d6b-45dd-4c7a-94c7-bad21d0473a9_en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Vorübergehende Verwendung privater Boote, 18 Monate (Art. 217 Buchst. e UCC-DA), Verlängerung nach Art. 251 Abs. 3 UZK.
+  gw:
+    kind: web
+- id: src-web-figaronautisme-assurance-2022
+  type: webpage
+  title: 'Propriétaires de bateau: l''assurance est-elle obligatoire ?'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2022
+      - 12
+      - 12
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2022-12-12/56722-proprietaires-de-bateau-l-assurance-est-elle-obligatoire
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Mit MAIF; Bootsversicherung in Frankreich nicht Pflicht.
+  gw:
+    kind: web
+- id: src-web-mer-permis-plaisance
+  type: webpage
+  title: 'Le permis plaisance: permis de conduire les bateaux de plaisance à moteur'
+  author:
+  - literal: Ministère de la Mer
+  URL: https://www.mer.gouv.fr/le-permis-plaisance-permis-de-conduire-les-bateaux-de-plaisance-moteur
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Segelyachten auf See ohne Führerschein; kein internationaler Führerschein; Arrêté vom 6. Juli 2011 zu ausländischen Titeln.
+  gw:
+    kind: web

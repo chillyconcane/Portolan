@@ -21,7 +21,7 @@ Tabelle der Landfall- und Passagenfeuer von Cap Corse bis Revellata und der sard
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Tabelle mit dem Leuchtfeuerverzeichnis abgeglichen und um Cap de Feno und Capo Testa ergänzt. Feuer Pub. 113 (Nov. 2025) Nr. 7944, 7948, 7952, 7980, 7988, 8004, 8036, 8044, 8100, 8136, 8148, 8196, 8208. Bei den Sektorenfeuern Lavezzi, Razzoli und Senetosa enthält der ausgewertete Auszug keine Tragweite; die Werte stammen aus der Ausgabe 2011 (`src-book-nga-pub-113-2011`). Vergleich mit dem Lighthouse Directory (`src-web-lighthouse-directory-corse`), Juli 2026. Keine Freigabe.
+**Initialisierung 15.12.2026:** Tabelle mit dem Leuchtfeuerverzeichnis abgeglichen und um Cap de Feno und Capo Testa ergänzt. Feuer Pub. 113 (Nov. 2025) Nr. 7944, 7948, 7952, 7980, 7988, 8004, 8036, 8044, 8100, 8136, 8148, 8196, 8208. Tragweiten der Sektorenfeuer Lavezzi (Nr. 7948), Razzoli (8196) und Senetosa (7988) im Faktenabgleich 23.12.2026 (b-003) gegen Pub. 113, Ausgabe 2025, bestätigt; die Tabelle stimmt mit 2025 überein. Vergleich mit dem Lighthouse Directory (`src-web-lighthouse-directory-corse`), Juli 2026. Keine Freigabe.
 
 ## Manuskript
 

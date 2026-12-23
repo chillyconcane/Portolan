@@ -23,6 +23,8 @@ Schwacher Gezeitenstrom, aber kräftige Triftströme: nach West bis 3 kn bei Ost
 
 **Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.1, 11.16. Keine Freigabe.
 
+**Faktenabgleich 23.12.2026:** Tabelle nach Pub. 131 (2025) Abschn. 11.16 (Nordwestwind bis 2 kn), Sturmwert 3 kn nach Abschn. 11.1 („after strong NW gales“); beide Angaben im Text unterschieden.
+
 ## Manuskript
 
 In der Straße von Bonifacio ist der Gezeitenstrom schwach und unbeständig, der Wind erzeugt aber kräftige Triftströme:
@@ -33,4 +35,4 @@ In der Straße von Bonifacio ist der Gezeitenstrom schwach und unbeständig, der
 | West | Ost | 4 kn |
 | Ost | West | 3 kn |
 
-Meist setzt der Strom nach Osten; nach schweren Nordweststürmen erreicht er bis 3 kn. Bei Westwind setzt er also in Windrichtung. Wer dann nach Westen will, hat Wind und Strom gegen sich und kommt über Grund nur langsam voran.
+Meist setzt der Strom nach Osten. Nordwestwind treibt ihn gewöhnlich mit bis zu 2 kn, nach schweren Nordweststürmen erreicht er bis 3 kn. Bei Westwind setzt er also in Windrichtung. Wer dann nach Westen will, hat Wind und Strom gegen sich und kommt über Grund nur langsam voran.
