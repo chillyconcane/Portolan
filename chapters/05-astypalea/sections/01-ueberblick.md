@@ -22,6 +22,8 @@ Zwei felsige Inselteile mit schmalem Isthmus; Kap Flouda mit Feuer; Chora mit Bu
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.4, S. 264 (Astypalea, Gipfel, Kap Flouda), 18.5, S. 264–265 (Chora, Burg, Livadi, Skala, Ankerplatz, Fallböen, Hauptkai). Feuer Pub. 113 (Nov. 2025) Nr. 20308, 20312, 20313, 20314. Liegeplätze für Yachten in Skala nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-008 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Skala: Der Hauptkai mit 100 m und 5 bis 5,9 m für Fähren steht im Text (Pub. 132, 2026, Abschn. 18.5). Maltezana: Pub. 132 beschreibt gute Zuflucht und die Zufahrten, aber keine Liegeplätze. Yachtplätze in beiden Orten nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Astypalea

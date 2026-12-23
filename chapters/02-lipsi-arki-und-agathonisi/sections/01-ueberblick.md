@@ -22,6 +22,8 @@ Lipsi aus Kalkstein mit Hafen im Südwesten und Kabeln in der Zufahrt; Kalapodia
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.24, S. 269–270 (Lipsi, Hafen, Kirche, Kabel, Kalapodia, Saraki, Frangos, Chalavra, Aspronisia, Manoli, Arki). Hafeneinteilung in Bereiche aus dem Altbestand ohne Beleg gestrichen. Feuer Pub. 113 (Nov. 2025) Nr. 20112, 20117, 20120, 20124, 20128. Liegeplätze im Hafen Lipsi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Lipsi: Pub. 132 (2026, Abschn. 18.24) nennt nur einen kleinen Hafen für Kleinfahrzeuge im Osten des Buchtscheitels; der Hafenplan 422/4 „Lipsoi Bay and Harbour“ des Hydrographischen Dienstes liegt hier nicht vor. Arki: Die Gruppe gilt dort als unwichtig und ist mit Abstand zu befahren; Ankerbuchten nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Lipsi

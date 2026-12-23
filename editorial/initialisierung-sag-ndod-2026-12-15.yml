@@ -13,6 +13,7 @@ befunde:
   schweregrad: gering
   befund: 'Lipsi und Arki: Liegeplätze im Hafen Lipsi und Ankerbuchten der Arki-Gruppe nicht belegt.'
   richtung: Hafen Lipsi und Buchten um Arki ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Lipsi: Pub. 132 (2026, Abschn. 18.24) nennt nur einen kleinen Hafen für Kleinfahrzeuge im Osten des Buchtscheitels; der Hafenplan 422/4 „Lipsoi Bay and Harbour“ des Hydrographischen Dienstes liegt hier nicht vor. Arki: Die Gruppe gilt dort als unwichtig und ist mit Abstand zu befahren; Ankerbuchten nicht belegt.'
   status: offen
 - id: b-003
   abschnitt: sec-02-02-agathonisi
@@ -20,6 +21,7 @@ befunde:
   schweregrad: gering
   befund: 'Agathonisi: Hafen und Ankerbuchten nicht belegt.'
   richtung: Hafen Agios Georgios und Buchten ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 18.31) nennt Agathonisi nur als Insel mit Feuer an der Südwestseite; Hafen Agios Georgios und Ankerbuchten sind dort nicht beschrieben. Der Hafenplan 422/5 „Agios Georgios and Poros Bay (Agathonisi Island)“ des Hydrographischen Dienstes besteht, liegt hier aber nicht vor.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -34,6 +36,7 @@ befunde:
   schweregrad: gering
   befund: 'Agia Marina (Leros): Liegeplätze im Hafen nicht belegt.'
   richtung: Liegeplätze Agia Marina ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) enthält keine Hafenangaben zu Agia Marina auf Leros; Liegeplätze nicht belegt. Als Einklarierungshafen steht der Ort im Grundlagenband (Abschn. 6.7).'
   status: offen
 - id: b-006
   abschnitt: sec-04-01-ueberblick
@@ -48,6 +51,7 @@ befunde:
   schweregrad: gering
   befund: Telendos und Pserimos ohne Liegeplatzangaben; Höhe von Nera im Seehandbuch widersprüchlich (58 m und 180 m).
   richtung: Liegeplätze ergänzen, Höhe Nera prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Telendos und Pserimos: Pub. 132 (2026, Abschn. 18.21 und 18.15) nennt keine Liegeplätze. Nera: Derselbe Absatz gibt 58 m und 180 m an, ebenso die Ausgaben 2011 und 2020; eine zweite Quelle liegt nicht vor, und Pub. 113 führt für Nera kein Feuer.'
   status: offen
 - id: b-008
   abschnitt: sec-05-01-ueberblick
@@ -55,6 +59,7 @@ befunde:
   schweregrad: gering
   befund: 'Astypalea: Liegeplätze für Yachten in Skala und Maltezana nicht belegt.'
   richtung: Yachtplätze in Skala und Maltezana mit Datum ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Skala: Der Hauptkai mit 100 m und 5 bis 5,9 m für Fähren steht im Text (Pub. 132, 2026, Abschn. 18.5). Maltezana: Pub. 132 beschreibt gute Zuflucht und die Zufahrten, aber keine Liegeplätze. Yachtplätze in beiden Orten nicht belegt.'
   status: offen
 - id: b-009
   abschnitt: sec-01-01-ueberblick
@@ -63,4 +68,5 @@ befunde:
   befund: Mehrere Positionen genähert (Chelia, Hafen Lipsi, Kalapodia, Kouneli, Leros, Leros-Straße, Archangelos, Plati, Ofidousa,
     Livadi).
   richtung: Positionen im Nachlauf an der Karte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: offen
