@@ -15,6 +15,7 @@ befunde:
   befund: 'Split: Kanäle und Hafendaten nach portsplit.hr bestätigt; Lotsenkanal 8 statt 12 im Seehandbuch.
     Örtliche Hafenordnung (Geschwindigkeit, Liegeverbote für Sportboote) nicht gefunden.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Die örtliche Hafenordnung von Split (Geschwindigkeit, Liegeverbote für Sportboote) war in den Quellen nicht auffindbar.'
   status: offen
 - id: b-003
   abschnitt: sec-01-03-trogirski-zaljev
@@ -32,6 +33,7 @@ befunde:
   befund: 'Kaštela: Galija nach Feuerverzeichnis 2025 und OpenSeaMap mit Leuchtfeuer auf Turm bezeichnet;
     gelbe Tonne liegt etwa 0,5 sm östlich. Lage und Art der Tonne gegen amtliche Seekarte bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Lage und Art der Tonne bei Galija sind ohne amtliche Seekarte nicht entscheidbar.'
   status: offen
 - id: b-005
   abschnitt: sec-03-01-ueberblick
@@ -40,6 +42,7 @@ befunde:
   befund: 'Stipanska: Seehandbuch nennt die Position von Rt Ražanj; Lesetext und Register nutzen die Feuerposition
     2011; heutige Karte bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Position von Rt Ražanj nach dem Seehandbuch und die Feuerposition 2011 liegen nicht gleich; die heutige Karte lag nicht vor.'
   status: offen
 - id: b-006
   abschnitt: sec-04-04-nordkueste-pucisca-supetar-sutivan
@@ -55,7 +58,8 @@ befunde:
   befund: 'Dugi Rat: Positionsangabe der Quelle fehlerhaft; Registerpunkt nur abgeleitet (2,3 sm W von
     Omiš).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): Dugi Rat nach OpenStreetMap bei 43,447°N, 16,638°E; der abgeleitete Punkt (2,3 sm W von Omiš) liegt innerhalb 1 sm. In story/places.yml als Schätzung eingetragen.'
+  status: erledigt
 - id: b-008
   abschnitt: sec-05-04-makarska-riviera-bis-gradac
   art: fakt
@@ -93,6 +97,7 @@ befunde:
   befund: 'Biševo: Eintritts- und Bootsregelung der Modra špilja nicht bestätigt; Biševski kanal-Position
     der Quelle (42°00'') fehlerhaft und nicht übernommen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Eine amtliche Eintritts- und Bootsregelung für die Modra špilja war in den Quellen nicht auffindbar; die Position des Biševski kanal bleibt ohne Beleg.'
   status: offen
 - id: b-013
   abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
@@ -110,6 +115,7 @@ befunde:
   befund: 'Ortsregister: 56 Orte ohne belastbare Position (research/ortsverknuepfungen-2026-12-08.yml);
     keine Nachbarposition als Ersatz eingetragen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 56 Orte übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
   status: offen
 - id: b-015
   abschnitt: book
