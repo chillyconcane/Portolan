@@ -177,6 +177,13 @@ places:
   kind: Ort
   sections:
   - sec-03-02-vorgelagerte-untiefen
+  position:
+    lat: 42.60744
+    lon: 8.861965
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-lozari
   name: Lozari
   kind: Ort
