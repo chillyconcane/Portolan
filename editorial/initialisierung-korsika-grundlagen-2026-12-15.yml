@@ -36,9 +36,9 @@ befunde:
   schweregrad: gering
   befund: Mehrwertsteuer und vorübergehende Verwendung für Drittstaaten-Yachten, Versicherungspflicht, Führerscheinanerkennung
     nicht ermittelt.
-  richtung: 'Teilweise 23.12.2026: vorübergehende Verwendung, Versicherung, Führerscheine unter französischer Flagge eingearbeitet
-    (PR #2751); offen: Führerscheine auf Yachten unter fremder Flagge.'
-  status: offen
+  richtung: 'Erledigt 23.12.2026: vorübergehende Verwendung, Versicherung, Führerscheine (Arrêté 6.7.2011, Art. L5241-1-1
+    Code des transports) eingearbeitet (PR #2751 und Folge-PR).'
+  status: erledigt
 - id: b-006
   abschnitt: book
   art: aufbau

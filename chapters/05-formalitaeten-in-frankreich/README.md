@@ -14,12 +14,12 @@ Die Formalitäten in Frankreich so erklären, dass der Skipper Einreise, Papiere
 |---|---|---|
 | 5.1 | Überblick | `approved` |
 | 5.2 | Regeln für die Berufsschifffahrt | `approved` |
-| 5.3 | Einreise und Papiere | `revision` |
+| 5.3 | Einreise und Papiere | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat, Schlusskorrektur und Faktenabgleich vom 23. Dezember 2026 bestanden. Alle drei Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
