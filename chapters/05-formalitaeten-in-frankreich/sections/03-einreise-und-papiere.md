@@ -2,11 +2,11 @@
 id: sec-05-03-einreise-und-papiere
 number: '5.3'
 title: Einreise und Papiere
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Einreise und Papiere
@@ -23,7 +23,7 @@ Innerhalb von Schengen keine Grenzkontrolle; aus Drittstaaten Grenzübergangsste
 
 **Initialisierung 15.12.2026:** Abschnitt überarbeitet. Grenzübergang und Meldeformular nach dem französischen Zoll (`src-web-douane-plaisance-hors-ue`), Stand Juni 2024; Praxis nach Noonsite (`src-web-noonsite-france-clearance`), Mai 2025. Keine Freigabe.
 
-**Faktenabgleich 23.12.2026 (b-005):** Vorübergehende Verwendung nach den FAQ der EU-Kommission (`src-web-ec-faq-private-boats`), Art. 217 Buchst. e UCC-DA, Art. 251 Abs. 3 UZK; Versicherung nach Figaro Nautisme mit MAIF, 12.12.2022 (`src-web-figaronautisme-assurance-2022`); Führerscheine nach dem Meeresministerium (`src-web-mer-permis-plaisance`). Offen: Anerkennung ausländischer Führerscheine auf Yachten unter fremder Flagge.
+**Faktenabgleich 23.12.2026 (b-005):** Vorübergehende Verwendung nach den FAQ der EU-Kommission (`src-web-ec-faq-private-boats`), Art. 217 Buchst. e UCC-DA, Art. 251 Abs. 3 UZK; Versicherung nach Figaro Nautisme mit MAIF, 12.12.2022 (`src-web-figaronautisme-assurance-2022`); Führerscheine nach dem Meeresministerium (`src-web-mer-permis-plaisance`). Yachten unter fremder Flagge nach Art. L5241-1-1 Code des transports, in Kraft seit 22.06.2016 (`src-legal-code-transports-l5241-1-1`); Flaggenstaatsregel für Nichtansässige im Umkehrschluss.
 
 ## Manuskript
 
@@ -35,7 +35,7 @@ An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiff
 
 Eine Yacht aus einem Drittstaat, die die EU wieder verlassen soll, kommt beim Einlaufen in die vorübergehende Verwendung (admission temporaire) und bleibt damit frei von Zoll und Mehrwertsteuer. Sie gilt für die ganze EU, nicht für einzelne Staaten, und erlaubt die private Nutzung für höchstens 18 Monate; verlängert wird nur in Ausnahmefällen. Verlässt die Yacht die EU nicht rechtzeitig, werden Zoll und Mehrwertsteuer fällig. Nach einem Aufenthalt außerhalb der EU beginnt eine neue Frist; eine Mindestdauer draußen schreibt das Zollrecht nicht vor.
 
-Eine Versicherungspflicht für Sportboote besteht in Frankreich nicht. Für Segelyachten verlangt Frankreich auf See keinen Führerschein, für Motorboote den Permis plaisance; welche ausländischen Führerscheine auf Booten unter französischer Flagge gelten, etwa bei Charteryachten, regelt das Arrêté vom 6. Juli 2011. Einen internationalen Sportbootführerschein gibt es nicht. Ob für Yachten unter fremder Flagge die Regeln des Flaggenstaats genügen, ist nicht ermittelt.
+Eine Versicherungspflicht für Sportboote besteht in Frankreich nicht. Für Segelyachten verlangt Frankreich auf See keinen Führerschein, für Motorboote den Permis plaisance; welche ausländischen Führerscheine auf Booten unter französischer Flagge gelten, etwa bei Charteryachten, regelt das Arrêté vom 6. Juli 2011. Einen internationalen Sportbootführerschein gibt es nicht. Gehört eine Yacht unter fremder Flagge jemandem mit Hauptwohnsitz in Frankreich oder nutzt eine solche Person sie, gelten in französischen Hoheitsgewässern die französischen Regeln für Führerschein und Sicherheitsausrüstung. Für Eigner und Nutzer ohne Wohnsitz in Frankreich gilt diese Pflicht nicht; für sie bleiben die Vorschriften des Flaggenstaats maßgeblich.
 
 Da auch Italien zum Schengen-Raum gehört, verlangt die Fahrt nach Sardinien keine besonderen Formalitäten. Wer in den Gewässern des Nationalparks La Maddalena fahren, festmachen oder ankern will, braucht ein Ticket des Parks (Abschnitt 6.4).
 
