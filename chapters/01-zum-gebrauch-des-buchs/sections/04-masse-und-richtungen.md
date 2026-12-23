@@ -30,4 +30,4 @@ Rechtweisende Kurse, Wind aus und Strom nach, Seemeilen, Kartennull, Positionen 
 - Entfernungen stehen in Seemeilen (sm), kurze Strecken in Metern oder Kabellängen.
 - Tiefen gelten ab Kartennull, Höhen ab der Bezugshöhe der Seekarte, beide in Metern.
 - Positionen sind in Grad und Minuten nördlicher Breite und östlicher Länge angegeben.
-- Leuchtfeuer werden mit den internationalen Abkürzungen beschrieben, zum Beispiel Fl(2) W 10s für zwei weiße Blitze alle zehn Sekunden; der Zusatz „(Stand 2025)“ nennt den Stand des Leuchtfeuerverzeichnisses.
+- Leuchtfeuer werden mit den internationalen Abkürzungen beschrieben, zum Beispiel Fl(2)W 10 s für zwei weiße Blitze alle zehn Sekunden; der Zusatz „(Stand 2025)“ nennt den Stand des Leuchtfeuerverzeichnisses.
