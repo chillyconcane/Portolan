@@ -2,11 +2,11 @@
 id: sec-01-04-namen-masse-und-richtungen
 number: '1.4'
 title: Namen, Maße und Richtungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Namen, Maße und Richtungen

@@ -2,11 +2,11 @@
 id: sec-04-05-lesbos-chios-und-samos
 number: '4.5'
 title: Lesbos, Chios und Samos
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.5 Lesbos, Chios und Samos

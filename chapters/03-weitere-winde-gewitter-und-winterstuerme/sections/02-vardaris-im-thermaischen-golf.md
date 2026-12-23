@@ -2,11 +2,11 @@
 id: sec-03-02-vardaris-im-thermaischen-golf
 number: '3.2'
 title: Vardaris im Thermaischen Golf
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Vardaris im Thermaischen Golf

@@ -2,11 +2,11 @@
 id: sec-03-03-fallboeen-von-euboea-und-den-bergen
 number: '3.3'
 title: Fallböen von Euböa und den Bergen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Fallböen von Euböa und den Bergen

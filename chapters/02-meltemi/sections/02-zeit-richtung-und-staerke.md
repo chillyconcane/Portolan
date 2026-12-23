@@ -2,11 +2,11 @@
 id: sec-02-02-zeit-richtung-und-staerke
 number: '2.2'
 title: Zeit, Richtung und Stärke
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Zeit, Richtung und Stärke

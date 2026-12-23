@@ -2,25 +2,25 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
+Revier, Anschlussbände und Route der Regionalbände, Quellen und Stand, Grenzen des Buchs, Namen, Maße und Richtungen.
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zeigen, worauf der Band beruht, was er abdeckt und wo seine Grenzen liegen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Grenzen des Buchs | `revision` |
-| 1.4 | Namen, Maße und Richtungen | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Grenzen des Buchs | `approved` |
+| 1.4 | Namen, Maße und Richtungen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

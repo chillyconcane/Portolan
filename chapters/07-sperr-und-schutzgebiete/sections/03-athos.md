@@ -2,11 +2,11 @@
 id: sec-07-03-athos
 number: '7.3'
 title: Athos
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Athos

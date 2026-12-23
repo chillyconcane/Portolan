@@ -2,11 +2,11 @@
 id: sec-07-06-kabel-leitungen-und-ankerverbote
 number: '7.6'
 title: Kabel, Leitungen und Ankerverbote
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.6 Kabel, Leitungen und Ankerverbote
