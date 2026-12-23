@@ -861,3 +861,46 @@ entries:
   by: chat
   commit: c00feb28c7fde52a88c7734fd9da8864e527fe00
   note: content_sha256=8f431f7fc5d14b1fbbc3e856890bec5e4a088cc601efc27778b01218118d983b
+- kind: section
+  id: sec-02-01-bora
+  action: revoked
+  at: '2026-12-23T17:01:56.229421+00:00'
+  by: chillyconcane
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  note: Ausdrücklicher Auftrag zur sprachlichen Korrektur mit Nachprüfung.
+- kind: writing
+  id: sec-02-01-bora
+  action: revoked
+  at: '2026-12-23T17:01:56.230080+00:00'
+  by: chillyconcane
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  note: Schreibfreigabe beim Wiederöffnen zurückgenommen.
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: revoked
+  at: '2026-12-23T17:01:56.230512+00:00'
+  by: chillyconcane
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  note: Abschnitt 1.1 zur sprachlichen Korrektur wieder geöffnet.
+- kind: writing
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-23T17:01:56.231289+00:00'
+  by: chillyconcane
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  note: Auftrag zur Behebung sprachlicher Hinweise in diesem Abschnitt.
+- kind: section
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-23T17:02:21.599025+00:00'
+  by: chillyconcane
+  commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
+  note: content_sha256=e62cec13cabe1eeb72170a8ddcceac276ee95c9b89e676d4ad6138967e845bac
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-23T17:06:52.090563+00:00'
+  by: chillyconcane
+  commit: 62a85ae67e4343d07a899e5f42d06bd6d2308913
+  note: Ausdrücklicher Kapitelabschluss nach gezielter Prüfung der sprachlichen Änderung
+    in Abschnitt 1.1. Zusammenhang und Querverweise der vier Abschnitte geprüft.

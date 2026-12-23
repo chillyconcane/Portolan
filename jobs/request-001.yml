@@ -1,0 +1,6 @@
+type: analysis
+requested_at: "2026-12-23T16:07:01+01:00"
+requested_by: web-app
+analysis:
+  kind: summaries
+  scope: "book"
