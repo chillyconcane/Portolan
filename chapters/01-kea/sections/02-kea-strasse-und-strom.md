@@ -22,6 +22,8 @@ Kea-Straße 8 sm breit und frei, Süd- bis Südweststrom 2 bis 3 kn, bei starkem
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.1, S. 219 (Strom Kafireas- und Kea-Straße, Warnung), 14.9, S. 221–222 (Kea-Straße, Kythnos-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15608. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 7 Feuer, davon 2 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
 ## Manuskript
 
 ### Kea-Straße
