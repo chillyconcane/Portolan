@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.25, S. 137; Feuer Pub. 113 (Nov. 2025) Nr. 22148. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-006: Ras Tabarqah und Jazirat Tabarqah stehen übereinstimmend auch im Band Tunesien, Kapitel 1.1 (Pub. 131, 2026, Abschn. 7.25, S. 141); keine Kürzung ohne redaktionelle Entscheidung, Befund bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Monte Rotondo

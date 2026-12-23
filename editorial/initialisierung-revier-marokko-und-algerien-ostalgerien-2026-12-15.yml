@@ -42,7 +42,7 @@ befunde:
   befund: Pub. 131 (7.13) nennt für Ras Atia ein 15 m hohes Bauwerk; Pub. 113 Nr. 22288 führt das Feuer als Ras el Moghreb
     (weißer Turm). Gleiche Position, Name unterschiedlich.
   richtung: Namensform bei der Durchsicht vereinheitlichen.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-06-02-bis-zur-grenze
   art: fakt
@@ -50,4 +50,5 @@ befunde:
   befund: Abschnitt 6.2 enthält mit Ras Tabarqah und Jazirat Tabarqah zwei Orte jenseits der Grenze; sie sind als erste Landmarken
     in Tunesien beschrieben.
   richtung: Mit der Serie Tunesien und Libyen abstimmen, ob die Angaben dort stehen und hier gekürzt werden.
+  frage: 'Geprüft, nicht gekürzt (23.12.2026): Ras Tabarqah und Jazirat Tabarqah stehen im Band Tunesien (Kapitel 1, Tabarka, 1.1) ausführlich und mit Abschn. 7.25 (Pub. 131, S. 141) übereinstimmend; hier bleiben sie als erste Landmarken jenseits der Grenze. Ob die Doppelung bleibt, ist eine redaktionelle Entscheidung, keine Quellenfrage.'
   status: offen

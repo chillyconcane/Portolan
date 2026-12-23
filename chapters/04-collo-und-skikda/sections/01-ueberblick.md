@@ -24,13 +24,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.1, S. 125; 7.13, 7.14, 7.15, S. 130; Feuer Pub. 113 (Nov. 2025) Nr. 22276, 22280, 22284, 22288. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005: Ras Atia (Moghreb) und Feuer Ras el Moghreb (Pub. 113 Nov. 2025 Nr. 22288, 37°01,4′N 6°15,8′E) sind dieselbe Stelle: Pub. 131 (2026) Abschn. 7.13, S. 134, nennt Ras Atia (Moghreb) bei 37°01′N 6°16′E mit einem 15 m hohen Bauwerk (Verzeichnis: weißer Turm, 49 ft). Namensform im Feuerabsatz angeglichen. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Atia
 
 Ras Atia (Moghreb), 2,5 sm nordnordöstlich des Îlot Lamein, trägt ein Feuer. Die Bucht Mersa Damous, 2,3 sm ostnordöstlich, ist an einigen Häusern mit roten Dächern auf einem Kliff an ihrer Westseite zu erkennen; an ihrem Ende liegt eine auffällige Schlucht.
 
-Feuer (Stand 2025): Ras el Moghreb Fl W 5s, Feuerhöhe 30 m, Tragweite 7 sm, weißer Turm.
+Feuer (Stand 2025): Ras Atia (im Feuerverzeichnis Ras el Moghreb) Fl W 5s, Feuerhöhe 30 m, Tragweite 7 sm, weißer Turm.
 
 ### Cap Bougaroun
 
