@@ -87,27 +87,27 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage
-      public: false
+      public: true
       title: Grundlage
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage.md
     - id: sec-01-03-stand-der-angaben
-      public: false
+      public: true
       title: Stand der Angaben
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-stand-der-angaben.md
     - id: sec-01-04-ortsnamen
-      public: false
+      public: true
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-zahlen-und-richtungen
-      public: false
+      public: true
       title: Zahlen und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-zahlen-und-richtungen.md
     - id: sec-01-06-was-das-buch-nicht-leistet
-      public: false
+      public: true
       title: Was das Buch nicht leistet
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-was-das-buch-nicht-leistet.md
   - id: ch-02-wind-im-golfe-du-lion-mistral-und-tramontane
@@ -117,11 +117,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/01-ueberblick.md
     - id: sec-02-02-mistral
-      public: false
+      public: true
       title: Mistral
       path: chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/02-mistral.md
     - id: sec-02-03-tramontane
@@ -133,11 +133,11 @@ structure:
       title: Ost- und Südostwind
       path: chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/04-ost-und-suedostwind.md
     - id: sec-02-05-nebel-und-sicht
-      public: false
+      public: true
       title: Nebel und Sicht
       path: chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/05-nebel-und-sicht.md
     - id: sec-02-06-etang-de-berre
-      public: false
+      public: true
       title: Étang de Berre
       path: chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/06-etang-de-berre.md
   - id: ch-03-stroemung-seegang-und-wasserstand
@@ -151,11 +151,11 @@ structure:
       title: Küstenstrom
       path: chapters/03-stroemung-seegang-und-wasserstand/sections/01-kuestenstrom.md
     - id: sec-03-02-strom-vor-haefen-und-kanaelen
-      public: false
+      public: true
       title: Strom vor Häfen und Kanälen
       path: chapters/03-stroemung-seegang-und-wasserstand/sections/02-strom-vor-haefen-und-kanaelen.md
     - id: sec-03-03-gezeiten-und-wasserstand
-      public: false
+      public: true
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-seegang-und-wasserstand/sections/03-gezeiten-und-wasserstand.md
     - id: sec-03-04-seegang
@@ -209,11 +209,11 @@ structure:
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-meeresschutzgebiete
-      public: false
+      public: true
       title: Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/02-meeresschutzgebiete.md
     - id: sec-06-03-nationalpark-der-calanques
-      public: false
+      public: true
       title: Nationalpark der Calanques
       path: chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-der-calanques.md
     - id: sec-06-04-meeresnaturpark-golfe-du-lion-und-reserve-cerberebanyuls
@@ -221,7 +221,7 @@ structure:
       title: Meeresnaturpark Golfe du Lion und Reserve Cerbère–Banyuls
       path: chapters/06-sperr-und-schutzgebiete/sections/04-meeresnaturpark-golfe-du-lion-und-reserve-cerberebanyuls.md
     - id: sec-06-05-ankern-ueber-seegraswiesen
-      public: false
+      public: true
       title: Ankern über Seegraswiesen
       path: chapters/06-sperr-und-schutzgebiete/sections/05-ankern-ueber-seegraswiesen.md
     - id: sec-06-06-kuenstliche-riffe-und-fischgruende
@@ -233,11 +233,11 @@ structure:
       title: Militärische Gebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/07-militaerische-gebiete.md
     - id: sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks
-      public: false
+      public: true
       title: Verbotszonen über Kabeln und an Wracks
       path: chapters/06-sperr-und-schutzgebiete/sections/08-verbotszonen-ueber-kabeln-und-an-wracks.md
     - id: sec-06-09-wasserflugzeuge
-      public: false
+      public: true
       title: Wasserflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/09-wasserflugzeuge.md
 public:
