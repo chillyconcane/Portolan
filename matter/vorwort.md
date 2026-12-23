@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -16,12 +16,12 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 ## Manuskript
 
-### Gebrauch und Redaktionsstand
+### Gebrauch und Planungsstand
 
-Dieser Band fasst zusammen, was für die ganze Küste Korsikas gilt: Wind und Wetter mit Libeccio, Mistral und dem Düseneffekt in der Straße von Bonifacio, Strom und Seegang, Betonnung, die großen Leuchtfeuer, Seekarten, Funk und Wetterberichte, die Einreise mit der Yacht sowie die Schutz- und Sperrgebiete von den Bouches de Bonifacio über Scandola bis zum Nationalpark La Maddalena. Häfen, Ankerplätze und Ansteuerungen beschreiben die Bände 2 bis 6 der Serie. Vorschriften, Schutzzonen und Funkkanäle ändern sich; sie tragen ein Datum und sind vor der Fahrt zu prüfen.
+Der Band behandelt Wind, Strömung und Seegang rund um Korsika, besonders in der Straße von Bonifacio. Er erläutert Seezeichen, Seekarten, Funk, Wetterberichte und die Formalitäten für Yachten. Dazu kommen Schutz- und Sperrgebiete von Scandola bis zu den Bouches de Bonifacio und dem Nationalpark La Maddalena. Die Bände 2 bis 6 beschreiben Häfen, Ankerplätze und Ansteuerungen.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Planungsstand ist Dezember 2026. Zu den Grundlagen zählen das Seehandbuch NGA Pub. 131 in der 19. Auflage von 2025 und das Leuchtfeuerverzeichnis NGA Pub. 113 vom November 2025. Die belegten Ausgaben und Stände nennt das Quellenverzeichnis. Lücken bei örtlichen Angaben sind im Text kenntlich gemacht. Vorschriften, Schutzzonen und Funkkanäle vor der Fahrt anhand aktueller Unterlagen prüfen.
 
 ### Positionsangaben
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Aus den Positionen allein lassen sich weder eine vollständige Ansteuerung noch sichere Passierpunkte ableiten. Maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
