@@ -2926,3 +2926,105 @@ checks:
   report: editorial/strukturlektorat-kapitel-2-5-2026-12-22.md
   note: S-02 behoben (libera pratica verschoben); S-03 Teilung offen, zusammen mit INITIAL-Einklarieren (#1304).
   notes: 2
+- id: pr-205
+  kind: analysis:fact_check
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: 07:27
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-02-01-bora: sha256:8d482235b750a70c
+  report: editorial/abschnitt-1-1-faktennachtrag-2026-12-23.md
+  note: b-001 und b-002 eingearbeitet; alle Aussagen durch das Protokoll vom 10.12.2026 gedeckt.
+  notes: 0
+- id: pr-206
+  kind: structure
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: 07:27
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-02-01-bora: sha256:8d482235b750a70c
+  report: editorial/abschnitt-1-1-faktennachtrag-2026-12-23.md
+  note: Ausführlichkeit unverändert ausreichend für den Überblicksband.
+  notes: 0
+- id: pr-207
+  kind: language
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: 07:27
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-02-01-bora: sha256:8d482235b750a70c
+  report: editorial/abschnitt-1-1-faktennachtrag-2026-12-23.md
+  notes: 0
+- id: pr-208
+  kind: proofreading
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-23'
+  result: passed
+  time: 07:27
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-02-01-bora: sha256:8d482235b750a70c
+  report: editorial/abschnitt-1-1-faktennachtrag-2026-12-23.md
+  notes: 0
+- id: pr-209
+  kind: analysis:fact_check
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 07:28
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:8706e52e9d04ccf9
+  report: editorial/abschnitt-5-5-neuabschluss-2026-12-23.md
+  note: Fassung mit amtlicher Hafenliste Montenegro (ad8a09c).
+  notes: 0
+- id: pr-210
+  kind: structure
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 07:28
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:8706e52e9d04ccf9
+  report: editorial/abschnitt-5-5-neuabschluss-2026-12-23.md
+  note: Fassung mit amtlicher Hafenliste Montenegro (ad8a09c).
+  notes: 0
+- id: pr-211
+  kind: language
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 07:28
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:8706e52e9d04ccf9
+  report: editorial/abschnitt-5-5-neuabschluss-2026-12-23.md
+  note: Fassung mit amtlicher Hafenliste Montenegro (ad8a09c).
+  notes: 0
+- id: pr-212
+  kind: proofreading
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 07:28
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:8706e52e9d04ccf9
+  report: editorial/abschnitt-5-5-neuabschluss-2026-12-23.md
+  note: Fassung mit amtlicher Hafenliste Montenegro (ad8a09c).
+  notes: 0

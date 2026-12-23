@@ -763,3 +763,31 @@ entries:
   by: chat
   commit: 08263308bc1edd691da8554041a20c10f2bc8434
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-23T07:30:00+00:00'
+  by: chat
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  note: content_sha256=8d482235b750a70cbfa1fbfd5999bc9e599961f0784265c46321a57f92a27c7c
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-23T07:30:00+00:00'
+  by: chat
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: revoked
+  at: '2026-12-23T07:30:00+00:00'
+  by: chat
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  note: 'Text nach dem Abschluss geändert (ad8a09c, amtliche Hafenliste Montenegro); neu abschließen.'
+- kind: section
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: granted
+  at: '2026-12-23T07:30:00+00:00'
+  by: chat
+  commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
+  note: content_sha256=8706e52e9d04ccf9913924fa8a91d56f7a6206890d2b1643cc33c7622753ab4d
