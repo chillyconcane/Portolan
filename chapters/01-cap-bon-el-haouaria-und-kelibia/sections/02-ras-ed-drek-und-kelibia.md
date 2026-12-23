@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.14, 8.15, S. 144, 145, PDF-S. 153, 154; Feuer Pub. 113 (Nov. 2025) Nr. 21977, 21978, 21979, 21980, 21982, 21985, 21985.1. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-002 bleibt offen: Pub. 131 (2026) Abschn. 8.17 beschreibt den Hafen Kélibia als kleinen Hafen für Kleinfahrzeuge und Yachten mit Ortskenntnis; Gastliegeplätze und Einklarierung nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras ed Drek
