@@ -53,7 +53,7 @@ checks:
     sec-09-04-prvic-und-senjska-vrata: sha256:6003a27536b56b0e
     sec-09-05-senj: sha256:6d38027a82030e90
   report: editorial/initialisierung-kvarner-2026-12-07.md
-  note: 42 vollständige Abschnitte redaktionell gegliedert, Beschreibungen/Verweise sowie Orts-/Bildzuordnung geprüft.
+  note: 42 vollständige Abschnitte redaktionell gegliedert, Beschreibungen/Verweise sowie Orts-/Bildzuordnung geprüft. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
   notes: 0
 - id: pr-002
   kind: language
@@ -107,7 +107,7 @@ checks:
     sec-09-04-prvic-und-senjska-vrata: sha256:6003a27536b56b0e
     sec-09-05-senj: sha256:6d38027a82030e90
   report: editorial/initialisierung-kvarner-2026-12-07.md
-  note: Herausgeberstimme und vollständiger Lesetext geprüft; fachliche Restpunkte getrennt.
+  note: Herausgeberstimme und vollständiger Lesetext geprüft; fachliche Restpunkte getrennt. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
   notes: 0
 - id: pr-003
   kind: proofreading
@@ -161,7 +161,7 @@ checks:
     sec-09-04-prvic-und-senjska-vrata: sha256:6003a27536b56b0e
     sec-09-05-senj: sha256:6d38027a82030e90
   report: editorial/initialisierung-kvarner-2026-12-07.md
-  note: Schlusskorrektur Lesetext; kein endgültiger Drucksatzabzug.
+  note: Schlusskorrektur Lesetext; kein endgültiger Drucksatzabzug. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
   notes: 0
 - id: pr-004
   kind: story_memory
