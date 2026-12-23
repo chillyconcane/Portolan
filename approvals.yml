@@ -3348,3 +3348,24 @@ entries:
   by: chat
   commit: 9ae679be1d281ba04a27fef2d7dd01534426fe6d
   note: 'Nachlauf Band 2 (INITIAL #1305, Q3a): Faktenbefunde Kapitel 1 bis 3 eingearbeitet; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: granted
+  id: sec-07-01-limski-kanal
+  at: '2026-12-23T08:36:52+00:00'
+  by: ploeffler
+  commit: 2aa7a8ed65e65fd1adb70e6fd9d84a6784166961
+  note: content_sha256=b65bff734f0c68525546c654fb64c5856dfb226f0469ceed8b27fdb3430166a4
+- kind: section
+  action: granted
+  id: sec-08-02-fazanski-kanal
+  at: '2026-12-23T08:36:52+00:00'
+  by: ploeffler
+  commit: 2aa7a8ed65e65fd1adb70e6fd9d84a6784166961
+  note: content_sha256=bcbf28968f20d4cabcc6330ce69b5fbcf71057e8d2dd7f9c57c75588ea0e603d
+- kind: section
+  action: granted
+  id: sec-09-04-ankern-und-sperrgebiete
+  at: '2026-12-23T08:36:52+00:00'
+  by: ploeffler
+  commit: 2aa7a8ed65e65fd1adb70e6fd9d84a6784166961
+  note: content_sha256=89efec2458a04ce9fb45328cc4fe8d0aac9e37ec6d7a856724d5db64722a2ab2

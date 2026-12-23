@@ -17,5 +17,10 @@ Band 2 Golf von Triest, Slowenien und Westistrien. Abschnitte 7.1, 7.2, 8.2, 9.3
 - 9.4: Abgrenzung Ankerverbot (äußerer Hafen) und Ankerplätze liegt in den Quellen selbst; Text trennt die Quellen und verweist auf die Hafenbehörde.
 - 7.2: Frist Lotsenanforderung Rovinj (72 h Pub. 131, 24 h Verordnung) bleibt als Hinweis im Text.
 
+## Nachtrag 23.12.2026 (Peters Vorgaben)
+- 7.1: Text nennt jetzt, dass auf amtlichen Seiten keine Einzelheiten zu finden waren; Hinweis bleibt bewusst offen.
+- 8.2: Richtung mit OSM geprüft: Rt Barbariga (OSM 44,9858 N, 13,7354 E) liegt von Rt Kristo (abgeleitet, 2,3 sm südlich Fažana) etwa 335° und 6,4 sm entfernt; NNW bestätigt, „NE“ in Pub. 131 ist ein Quellenfehler. Erledigt.
+- 9.4: Hinweis von Peter akzeptiert.
+
 ## Ergebnis
-Alle drei Prüfarten bestanden für 7.1, 7.2, 8.2, 9.3, 9.4. Schließen: erst nach Peters Entscheidung zu den offenen Hinweisen.
+Alle drei Prüfarten bestanden für 7.1, 7.2, 8.2, 9.3, 9.4. Schließen 7.1, 8.2, 9.4 nach Peters Entscheidung vom 23.12.2026. 7.2 und 9.3 bleiben offen (Faktenhinweise nicht entschieden).
