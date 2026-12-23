@@ -1,7 +1,7 @@
 ---
 id: sec-01-02-vorlagen-und-ihr-alter
 number: '1.2'
-title: Vorlagen und ihr Alter
+title: Grundlagen und Stand
 status: revision
 fact_check: requested
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.2 Vorlagen und ihr Alter
+# 1.2 Grundlagen und Stand
 
 ## Ziel des Abschnitts
 

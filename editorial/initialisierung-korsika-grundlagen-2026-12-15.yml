@@ -42,5 +42,6 @@ befunde:
   art: aufbau
   schweregrad: gering
   befund: Titel 1.2 „Vorlagen und ihr Alter“ und 5.2 „Was die Vorlage regelt“ beschreiben den Quellbezug, nicht den Inhalt.
-  richtung: Umbenennen, etwa „Grundlagen und Stand“ und „Regeln für die Berufsschifffahrt“; Entscheidung Peter.
-  status: offen
+  richtung: 'Umbenannt im Strukturlektorat 23.12.2026: 1.2 „Grundlagen und Stand“, 5.2 „Regeln für die Berufsschifffahrt“
+    (Kennung und Dateiname unverändert).'
+  status: erledigt
