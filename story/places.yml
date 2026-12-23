@@ -143,6 +143,13 @@ places:
   kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 43.39603
+    lon: 10.43405
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-secche-di-vada
   name: Secche di Vada
   kind: Untiefe
@@ -161,11 +168,25 @@ places:
   kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 43.26978
+    lon: 10.59726
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-castagneto
   name: Castagneto
   kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 43.16074
+    lon: 10.611
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-punta-del-molino
   name: Punta del Molino
   kind: Kap
