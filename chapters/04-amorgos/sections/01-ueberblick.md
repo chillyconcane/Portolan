@@ -22,6 +22,8 @@ Bergige Insel mit Kliffs; Kap Kalotiri und Gramvousa mit schmaler Durchfahrt, be
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.15, S. 224 (Amorgos, Kap Kalotiri, Gramvousa, Katapola), 14.16, S. 224 (Kap Korax, Südküste). Feuer Pub. 113 (Nov. 2025) Nr. 15988, 15992, 15996. Liegeplätze Katapola nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-006 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Katapola und Aigiali: Pub. 132 (2026, Abschn. 14.16 und 14.18) nennt für Katapola den 60 m langen Hauptkai und für Aigiali einen 95 m langen Liegeplatz mit bis 6 m (beides im Text); Yachtplätze stehen dort nicht. Der Hafenplan 423/4 „Katapola Bay and Harbour (Amorgos Island)“ des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Amorgos
