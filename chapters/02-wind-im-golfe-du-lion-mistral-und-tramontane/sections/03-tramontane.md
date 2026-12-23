@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-An der Küste des Roussillon heißt der Nordwestwind Tramontane. Bei Port-Vendres fällt starker Nordwestwind durch eine Senke in den Hügeln hinter dem Hafen und behindert die Fahrt. Lange Perioden mit kräftigem Nordwind treiben vor Port-Vendres einen Strom nach Südost (siehe Abschnitt 1.3).
+An der Küste des Roussillon heißt der Nordwestwind Tramontane. Bei Port-Vendres fällt starker Nordwestwind durch eine Senke in den Hügeln hinter dem Hafen und behindert die Fahrt. Lange Perioden mit kräftigem Nordwind treiben vor Port-Vendres einen Strom nach Südost (siehe Abschnitt 3.2).
 
 Die Tramontane weht nach Météo-France aus Nordwest bis Nord vom Roussillon bis ins Tal der Aude und in den Westen des Hérault. Sie entsteht bei einem Hoch im Westen, über der Iberischen Halbinsel oder Südwestfrankreich, und Tiefdruck über dem zentralen Mittelmeer; die Lücke zwischen Pyrenäen und Zentralmassiv wirkt als Düse. In exponierten Lagen erreichen die Böen regelmäßig mehr als 100 km/h, bei Perpignan ausnahmsweise etwa 150 km/h (Figaro Nautisme, März 2026).
 
