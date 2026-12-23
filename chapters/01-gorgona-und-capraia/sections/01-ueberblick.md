@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.33, S. 238–239; Nationalpark, FAQ (src-pnat-faq), abgerufen 15.12.2026; Feuer Pub. 113 (Nov. 2025) Nr. 8852, 8856, 8860, 8864, 8872, 8876. Nr. 8852 bis 8860 stehen in Pub. 113 unter La Maddalena, liegen nach Position aber auf Gorgona; Capraia-Position in Pub. 131 (9°39' E) weicht von Pub. 113 ab; Feuer Trattoio fehlt in Pub. 113 (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Gorgona-Feuer nach Pub. 113 (Nov. 2025) der Position nach Gorgona zugeordnet; Capraia-Länge 9°39′ E in Pub. 131 weicht von Pub. 113 und OSM (etwa 9°50′ E) ab und steht nicht im Text. Punta del Trattoio nicht ermittelt, Befund b-001 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Toskanischer Archipel

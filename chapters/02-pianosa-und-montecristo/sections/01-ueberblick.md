@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 10.41, S. 241–242; Nationalpark, FAQ (src-pnat-faq), abgerufen 15.12.2026; Feuer Pub. 113 (Nov. 2025) Nr. 8968, 8972. Nr. 8972 steht in Pub. 113 unter Elba, liegt nach Position aber in Cala San Giovanni auf Pianosa (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pub. 113 (Nov. 2025) Nr. 8972 „Cala San Giovanni, mole, head“ (42°35,0′ N 10°06,0′ E) liegt nach Position auf Pianosa (OSM-Ausdehnung 42°34′–42°37′ N, 10°03′–10°06′ E), wie im Text; die Gruppierung unter Elba im Verzeichnis ist unerheblich. Elenco Fari nicht herangezogen. Befund b-003 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Pianosa
