@@ -1562,3 +1562,37 @@ references:
     license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
     attribution: Republika Hrvatska, Narodne novine, Pomorski zakonik, NN181/2004
     version_date: '2004-12-21'
+- id: src-it-dlgs-171-2005-art59
+  type: legislation
+  title: Codice della nautica da diporto, D.Lgs. 18 luglio 2005, n. 171, Art. 59 (Formalitäten bei Ankunft und Abfahrt)
+  author:
+  - literal: Repubblica Italiana, Normattiva
+  URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-18;171~art59
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Art. 59 am 23.12.2026 auf Normattiva gelesen (Fassung in Kraft seit 13.02.2018).
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original.
+    attribution: Normattiva, D.Lgs. 171/2005, Art. 59
+    version_date: '2018-02-13'
+- id: src-it-salute-lps-2023
+  type: speech
+  title: Libera pratica sanitaria, Stato dell'Arte e nuove prospettive (Ministero della Salute, 13.09.2023)
+  author:
+  - literal: Ministero della Salute, Direzione generale della prevenzione sanitaria
+  URL: https://www.guardiacostiera.gov.it/portale/documents/d/guest/08-ministero-della-salute-libera-pratica-sanitaria-emswe-13-sett-2023-dott-iodice
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Vortragsfolien auf guardiacostiera.gov.it; Frist 12 bis 4 Stunden vor ETA, Unterlagen, NSIS USMAF. Gilt für Schiffe, nicht ausdrücklich für Sportboote.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original.
+    attribution: Ministero della Salute, Libera pratica sanitaria, 2023
+    version_date: '2023-09-13'
