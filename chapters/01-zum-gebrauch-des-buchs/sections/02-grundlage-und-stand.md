@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.2, und den Prüfbe
 
 ## Manuskript
 
-Planungsstand dieses Bands ist der 7. Dezember 2026. Die nautischen Küstenangaben beruhen auf dem Berichtigungsstand vom 5. Juli 2025; die ausgewählten Leuchtfeuer sind mit Informationsstand vom 15. November 2025 dargestellt. Die rechtlichen Angaben und Diensteangebote haben jeweils ihren ausgewiesenen Stand. Spätere Änderungen sind vor der Reise zusätzlich einzubeziehen.
+Planungsstand dieses Bands ist der 7. Dezember 2026. Die nautischen Küstenangaben beruhen auf NGA Pub. 131, 19. Ausgabe 2025, in der bis 27. August 2026 berichtigten Fassung (Ausgangsstand der Ausgabe: 5. Juli 2025; der Abschnitt zu den Balearen ist im Text unverändert); die ausgewählten Leuchtfeuer sind mit Informationsstand vom 15. November 2025 dargestellt. Die rechtlichen Angaben und Diensteangebote haben jeweils ihren ausgewiesenen Stand. Spätere Änderungen sind vor der Reise zusätzlich einzubeziehen.
 
 Ausgabe, Berichtigungsstand und Abrufdatum sind zu unterscheiden. Ein neuer Abruf bestätigt keine neue Ausgabe und keine unveränderte heutige Gültigkeit. Verwendete Recherchequellen stehen in einem einzigen Verzeichnis am Buchende.
 
