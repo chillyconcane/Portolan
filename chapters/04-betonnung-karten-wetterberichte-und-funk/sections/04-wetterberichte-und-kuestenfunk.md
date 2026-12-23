@@ -17,9 +17,11 @@ Nennt Navtex-Sender und UKW-Wetterberichte für das Revier.
 
 ## Kurzbeschreibung
 
-Navtex Tarifa, Cabo de la Nao, Ain Taya, NAVAREA III, SASEMAR-Wetter auf UKW.
+Navtex Tarifa, Cabo de la Nao, Ain Taya, NAVAREA III, SASEMAR-Wetter auf UKW, algerische Küstenfunkstellen, DGM-Warnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** S13 behoben: algerisches Küstenfunknetz nach Pub. 140 (2025, Stand 24.9.2026), Algerien, gedr. S. 6; Alger Radio 7TA nach Pub. 131 (2025, Stand 27.8.2026), PDF-S. 139; DGM-Warnung nach Le Matin 27.1.2026. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellenreferat entfernt. Keine Freigabe.
 
@@ -45,4 +47,8 @@ Auf UKW senden die spanischen Küstenfunkstellen der Seenotrettung SASEMAR Wette
 | Almería | 10, 67, 73 | ungerade Stunden + 15 min |
 | Algeciras | 74 | 03:15, 05:15, 07:15, 11:15, 15:15, 19:15, 23:15 |
 
-Wie die Wetterdienste Marokkos (DGM) und Algeriens (ONM) Seewetter für Yachten verbreiten und welche Küstenfunkstellen beider Länder Wetter senden, ist nicht ermittelt.
+Algerien betreibt außer dem Navtex-Sender Ain Taya ein Netz von Küstenfunkstellen, die ständig auf den internationalen Notfrequenzen hören (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Algerien). Über Alger Radio, Rufzeichen 7TA, können Schiffe zum Beispiel ihre Ankunft in Dellys anmelden (Pub. 131, 19. Aufl. 2025, Stand 27.8.2026).
+
+Der marokkanische Wetterdienst DGM gibt bei schwerem Wetter Vorwarnungen mit den erwarteten Wellenhöhen heraus, auch für die Mittelmeerküste; die Landespresse verbreitet sie. Im Januar 2026 kündigte er etwa 3 bis 4,5 m zwischen Al Hoceïma und Saïdia an (Le Matin, 27.1.2026).
+
+Welche Küstenfunkstellen Marokkos und Algeriens Wetter auf UKW senden und wie der algerische Wetterdienst ONM Seewetter verbreitet, ist nicht ermittelt.

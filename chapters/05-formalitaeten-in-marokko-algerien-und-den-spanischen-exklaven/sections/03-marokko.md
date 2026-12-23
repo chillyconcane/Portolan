@@ -17,9 +17,11 @@ Beschreibt Einklarieren, Aufenthalt und Einfuhrregeln in Marokko.
 
 ## Kurzbeschreibung
 
-Einklarierungshäfen, Ablauf, Meldungen unterwegs, Pass und Visum, Drohnen und Devisen.
+Einklarierungshäfen, Ablauf, Meldungen unterwegs, Pass und Visum, Drohnen und Devisen, Aufenthaltsdauer der Yacht.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Aufenthaltsdauer der Yacht nach ADII-Leitfaden in der Wiedergabe von Le360 (8.8.2023) und Bladi (Rundschreiben 5574/313 vom 11.2.2016), Leitfaden selbst nicht eingesehen; Österreich nach BMEIA (Stand 23.12.2026); Schweiz (EDA) ohne Angabe gefunden. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Einklarierungshäfen gegen Pub. 131 (2025) Abschn. 5.3, S. 96 und 5.10, S. 98 bestätigt. Keine Freigabe.
 
@@ -35,8 +37,8 @@ Marokko gehört nicht zum Schengen-Raum. Bei Marina Smir und Marina Kabila über
 
 **Unterwegs.** In jedem Hafen sind Ankunft und Abfahrt bei Polizei, Zoll und Hafen zu melden; noonsite rechnet jeweils mit etwa drei Stunden. Ankern zwischen den Häfen und Anlanden mit dem Beiboot brauchen eine Erlaubnis der Gendarmerie Royale oder des Hafenmeisters.
 
-**Pass und Visum.** Deutsche brauchen für Aufenthalte bis zu 90 Tagen kein Visum. Der Reisepass muss bei der Einreise noch mindestens sechs Monate gültig sein; der Personalausweis genügt nicht. Wer länger bleibt, braucht eine Verlängerung bei der Ausländerpolizei (AA, Stand 3.12.2026). Regeln für Österreicher und Schweizer sind nicht ermittelt.
+**Pass und Visum.** Deutsche brauchen für Aufenthalte bis zu 90 Tagen kein Visum. Der Reisepass muss bei der Einreise noch mindestens sechs Monate gültig sein; der Personalausweis genügt nicht. Wer länger bleibt, braucht eine Verlängerung bei der Ausländerpolizei (AA, Stand 3.12.2026). Für Österreicher gilt dasselbe: kein Visum bis 90 Tage, Reisepass bei der Einreise noch mindestens sechs Monate gültig (BMEIA, Stand 23.12.2026). Regeln für Schweizer sind nicht ermittelt.
 
 **Was an Bord Ärger macht.** Drohnen dürfen nicht eingeführt werden; der Zoll behält sie ein, in Tanger bis zur Ausreise (AA; noonsite 2025). Dirham dürfen nur bis 2.000 MAD bar mitgeführt werden, Devisen über 100.000 MAD sind anzumelden (AA). Regeln für Satellitentelefone und Handfunkgeräte sind nicht ermittelt.
 
-**Aufenthalt der Yacht.** Wie lange eine Yacht mit dem Einfuhrpapier im Land bleiben darf, ist nicht ermittelt.
+**Aufenthalt der Yacht.** Nach dem Leitfaden der marokkanischen Zollverwaltung (ADII) darf eine Yacht, deren Eigner seinen gewöhnlichen Wohnsitz im Ausland hat, mit der vorübergehenden Einfuhr 18 Monate im Land bleiben, wenn die Formalitäten in einem Yachthafen erledigt wurden, sonst sechs Monate. Die sechs Monate lassen sich auf 18 Monate verlängern, wenn die Yacht für länger in eine Marina geht. Nutzen darf sie nur der Inhaber des Einfuhrpapiers, und zwar privat; Verleihen oder Vermieten braucht eine Erlaubnis des Zolls. Bei der Ausreise legt der Skipper das Papier beim Zoll vor. Wer die Frist überzieht, muss die Yacht ausführen oder verzollen und zahlt in beiden Fällen eine Buße. Der Leitfaden selbst ist nicht eingesehen; die Angaben stammen aus Presseberichten von 2023, die sich auf ihn und auf ein Rundschreiben des Zolls vom 11.2.2016 stützen (Le360, 8.8.2023; Bladi, 2023), und sind vor dem Törn beim Zoll zu bestätigen.

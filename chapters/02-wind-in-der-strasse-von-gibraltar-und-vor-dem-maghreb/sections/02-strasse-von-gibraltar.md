@@ -17,9 +17,11 @@ Beschreibt die Windverhältnisse an der Südseite der Straße von Gibraltar.
 
 ## Kurzbeschreibung
 
-Jahresgang vor Tanger und Ceuta, Sturmböen am Felsen, Fallböen, fehlende Häufigkeitsstatistik.
+Jahresgang vor Tanger und Ceuta, Sturmböen am Felsen, Fallböen, Jahreszeiten und Dauer von Levante und Vendaval.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Levante-Jahreszeiten und -Dauer, Vendaval, Sturmhäufigkeit nach Pub. 140 (2025, Stand 24.9.2026), Kapitel Mittelmeer, gedr. S. 440–442 (PDF 452–454); Belege `lektorat/marokko-algerien-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellenreferat entfernt. Keine Freigabe.
 
@@ -38,4 +40,6 @@ Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest
 
 Wie hart es in der Meerenge zugehen kann, zeigen die Werte von der Nordseite: Am Felsen von Gibraltar sind bei Weststurm Böen über 70 kn gemessen worden, bei Oststurm 60 kn. Bei Westwind ziehen Kaltfronten mit heftigen Böen durch, danach bilden sich oft schwere Gewitterschauer. Bei kräftigem Westwind fallen östlich des Felsens heftige Fallböen.
 
-Wie oft Levante und Poniente in den einzelnen Monaten wehen und wie lange eine Lage typischerweise anhält, ist aus einer aktuellen Quelle nicht ermittelt.
+Der Levante setzt ein, wenn über Mitteleuropa hoher Luftdruck liegt und über dem südwestlichen Mittelmeer ein Tief. Am häufigsten und am stärksten weht er von Oktober bis Dezember und von Februar bis Mai; eine Lage hält meist zwei bis drei Tage an. Der Vendaval ist ein stürmischer Südwest, der im Spätherbst, im Winter und im frühen Frühjahr mit einem Tief aus Westen kommt, oft mit Gewittern und heftigen Böen. Weil die Meerenge den Wind bündelt, sind Sturmlagen hier und im Alborán-Meer häufiger als im übrigen südlichen Mittelmeer. Mit den stärksten Winden ist von September bis März zu rechnen (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Kapitel Mittelmeer).
+
+Eine Auszählung der Levante- und Poniente-Tage je Monat für Tanger oder Ceuta ist nicht ermittelt.
