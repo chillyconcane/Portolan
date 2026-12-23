@@ -22,6 +22,8 @@ Küstenfeuer Tabarja, Byblos mit kleinem historischem Hafen, Ras Amchit mit Feue
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.15, S. 57; 3.17, S. 60. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.18 und 3.19: Hafen Selaata nur in dieser Ausgabe. Feuer Pub. 113 (Nov. 2025) Nr. 21076, 21080, 21084, 21088, 21092. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 weiter offen: Für den alten Hafen von Byblos nennen Pub. 132 (2026) Abschn. 3.17 und 3.18 weder Tiefen noch Liegeplätze; nichts erfunden. Keine Freigabe.
+
 ## Manuskript
 
 4,8 sm nördlich von Jounieh mündet der Nahr Ibrahim; 2,5 sm landeinwärts überspannt ihn eine auffällige Brücke. 1,8 sm südsüdwestlich der Mündung steht auf einem Gittermast das Feuer Tabarja, Fl W 3s, 5 sm (Stand 2025).
