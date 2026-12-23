@@ -28,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: Skantzoura ohne Ankerbuchten.
   richtung: Ankerplätze Skantzoura mit Parkregeln ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 16.10, S. 245) beschreibt Skantzoura nur als Insel (39°05′N 24°06′E) ohne Ankerplätze; Ankerbuchten und Parkregeln stehen in keiner vorhandenen Quelle.'
   status: offen
 - id: b-005
   abschnitt: sec-05-02-kyra-panagia-gioura-und-psathoura
@@ -35,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: 19 Orte ohne Position (u. a. Gioura, Piperi, Planitis, Akra Kastro, Dhasia).
   richtung: Positionen aus Seekarte nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Positionen dieser Orte stehen in keiner vorhandenen Quelle (Pub. 132 nennt nur gerundete Lagen einzelner Inseln); Seekarte oder OSM nötig.'
   status: offen
