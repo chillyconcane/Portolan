@@ -35,7 +35,7 @@ befunde:
   befund: 'Ormos Mesta: Seehandbuch druckt auch 2026 die Länge 26°56′E (östlich der Insel); verwendet ist die Feuerposition
     Kap Oura.'
   richtung: An Seekarte bestätigen.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-05-02-antipsara-lageangabe-der-quelle
   art: fakt
@@ -43,6 +43,7 @@ befunde:
   befund: 'Antipsara: Seehandbuch-Koordinaten passen nicht zur Lage; Ortsregister nutzt OpenStreetMap. Abschnittstitel nennt
     noch die Quelle.'
   richtung: Position an Seekarte prüfen; Titel bei der Durchsicht ändern, etwa „Antipsara und Schutzgebiet“.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt keine Feuer auf Antipsara, die Seekarte liegt nicht vor; die Position bleibt offen. Die Titeländerung (Index, Belegliste und Cover-Spezifikation führen den Titel) bleibt der Durchsicht vorbehalten.'
   status: offen
 - id: b-007
   abschnitt: sec-03-01-ueberblick
@@ -50,4 +51,5 @@ befunde:
   schweregrad: gering
   befund: 'Volissos: Tiefe und Grund des Ankerplatzes sowie zuständige Behörde fehlen.'
   richtung: Hafenhandbuch, Verzeichnis der Küstenwache.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 19.11, S. 277) nennt Volissos nur als kleinen, flachen Hafen mit Wellenbrecher und Ankern 0,5 sm südlich der Burg; Tiefe, Grund und Behörde stehen in keiner vorhandenen Quelle.'
   status: offen
