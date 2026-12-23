@@ -25,6 +25,8 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Marsaxlokk ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388 (Sizilien); 14.15, S. 374 (Strom vor Marsaxlokk). Strom vor dem Ostende Maltas bis zur Hurd Bank aus der bisherigen Fassung, in der Ausgabe 2025 nicht nachgeschlagen. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Strom vor dem Ostende Maltas bis zur Hurd Bank bestätigt: NGA Pub. 131, 19. Aufl. 2025, Stand 27.8.2026 (`src-nga-pub131-2025`) Abschn. 14.14 (Strom nach S vor dem Ostende, bei Nordwind stärker, bis zur Hurd Bank beobachtet). Das Sperrgebiet vor Lampedusa ist im Text bereits berichtigt (Fakten 23.12.2026, Abschnitt 6.3). Keine Freigabe.
+
 ## Manuskript
 
 Die Ströme um Sizilien sind unregelmäßig und folgen überwiegend dem Wind.
