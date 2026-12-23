@@ -22,6 +22,8 @@ Untiefen bis 0,8 sm vor Ras Baldat al Malik, der Gartenort Jableh mit Kleinfahrz
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.24, S. 67. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.25: keine Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21006 (im Verzeichnis als El Burj unter Al Ladhiqiyah), 21012, 21016. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-004 weiter offen: Tiefen und Liegeplätze des Kleinfahrzeughafens Jableh nennt Pub. 132 (2026) nicht; nichts ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 Ras Baldat al Malik liegt an der Südseite der Mündung des Nahr Sinn, dicht nördlich des Ölterminals Baniyas. Felsen und Untiefen reichen hier bis 0,8 sm hinaus und sind durch eine Leuchttonne bezeichnet.
