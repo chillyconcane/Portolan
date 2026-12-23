@@ -22,6 +22,7 @@ befunde:
   befund: Amarynthos und Agioi Apostoloi (Feuer Nr. 16295, 16294) sowie Almyropotamos und Boufalo (Nr. 16286, 16287) haben
     im Band keinen Ort.
   richtung: Im Nachlauf Orte ergänzen oder dem Band Petalischer Golf zuordnen.
+  frage: 'Nicht umgesetzt (23.12.2026): Neue Orte oder die Zuordnung zum Band Petalischer Golf sind eine Strukturentscheidung. Belegt sind die Feuer Nr. 16295, 16294, 16286 und 16287 in Pub. 113 (Nov. 2025).'
   status: offen
 - id: b-004
   abschnitt: sec-03-03-bruecke-wartebecken-und-quellenstand
@@ -29,11 +30,12 @@ befunde:
   schweregrad: gering
   befund: Abschnittstitel 3.3 (Brücke, Wartebecken und Quellenstand) passt nicht mehr zum Inhalt.
   richtung: Titel bei der Nacharbeit anpassen, z. B. Brücke von Chalkis.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: buchweit
   schweregrad: gering
   befund: '4 Orte ohne Position: Kavaliani, Kap Bourtzi, Festung Evripou, Vourkari.'
   richtung: Positionen aus Seekarte ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.9 und 15.15 nennen für Kavaliani, Kap Bourtzi, Festung Evripou und Vourkari keine eigenen Koordinaten. Seekarte oder OSM nötig.'
   status: offen
