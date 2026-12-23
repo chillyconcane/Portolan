@@ -7,6 +7,7 @@ befunde:
   befund: Für Forio, Lacco Ameno und Casamicciola Terme fehlen Wassertiefen, Liegeplätze und Ansprechstellen für Sportboote;
     Pub. 131 beschreibt sie nur knapp.
   richtung: Hafenangaben aus aktuellem Hafenhandbuch oder Hafenbehörde ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-002
   abschnitt: sec-01-02-regno-di-nettuno
@@ -22,6 +23,7 @@ befunde:
   schweregrad: gering
   befund: 'Hafen Procida und Chiaiolella: Wassertiefen, Liegeplätze und Funkkanal fehlen; Chiaiolella nur aus dem Leuchtfeuerverzeichnis.'
   richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -46,6 +48,7 @@ befunde:
   befund: 'Hafen Sorrent: Wassertiefen und Liegeplätze für Sportboote fehlen; Marina di Cassano und Marina di Meta nur im
     Leuchtfeuerverzeichnis.'
   richtung: Hafenangaben ergänzen, ggf. weitere Kleinhäfen der Halbinsel aufnehmen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-007
   abschnitt: sec-06-01-ueberblick
@@ -53,4 +56,5 @@ befunde:
   schweregrad: gering
   befund: 'Marina Grande: UKW-Kanal und Liegeplatzbedingungen für Yachten fehlen (Pub. 131 nennt nur Erreichbarkeit über UKW).'
   richtung: Kanal und Liegeplatzregeln aus aktueller Quelle ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 nennt für Marina Grande keinen UKW-Kanal. Marina-Portale nennen für den Porto Turistico di Capri Kanal 71 (drei Portale), ein Charterportal Kanal 12; amtliche Quelle fehlt (Hafenamt Capri, Ordinanza 28/2013 nicht gelesen).'
   status: offen
