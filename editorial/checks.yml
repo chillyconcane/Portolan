@@ -459,3 +459,15 @@ checks:
   report: editorial/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
   note: Fachliche Restpunkte und Quellenlücken im Kapitelbericht; kein Beginn der drei Nacharbeits-Lektorate.
   notes: 1
+- id: pr-022
+  kind: analysis:fact_check
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-17'
+  result: passed_with_notes
+  time: '12:00'
+  commit: 99c8e8402
+  digests:
+    sec-01-01-ueberblick: sha256:f5bf2e2e0f3f234e
+  report: editorial/ankunft-formalitaeten-kvarner-2026-12-17.md
+  note: 'Nachgetragen am 23.12.2026: b-005 (Ankunfts-, Grenz- und Zollverfahren) belegt; Grenzen im Bericht.'
