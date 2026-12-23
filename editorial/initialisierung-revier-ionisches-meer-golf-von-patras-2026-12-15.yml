@@ -14,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: 'Krioneri: Pier 3,7 m und Rinne 4 m ohne Jahresangabe.'
   richtung: 'Nachlauf: aktueller Stand Hafen Krioneri.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, Abschn. 7.19 nennt den Pier mit 3,7 m ohne Jahresangabe; eine neuere Angabe liegt in den vorhandenen Quellen nicht vor.'
   status: offen
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -21,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: 'Marina Patras: Liegeplätze, Tiefen, Versorgung ohne Beleg; Hafenamt-Kontakt Stand 2024.'
   richtung: 'Nachlauf: Marina-Betreiber, Hafenamt Patras.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.17 nennt nur eine ausgedehnte Marina nördlich des Haupthafens und die Kontakte des Hafenmeisters; Liegeplätze, Tiefen und Versorgung der Marina stehen in keiner vorhandenen Quelle.'
   status: offen
 - id: b-004
   abschnitt: sec-02-02-wetter-strom-und-reede
@@ -28,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: Bauarbeiten im Hafen Patras nur mit Stand 2013 gemeldet; heutiger Zustand offen.
   richtung: 'Nachlauf: Hafengesellschaft Patras.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.17 führt die Arbeiten im Hafen weiter mit „Stand 2013“; ein neuerer Stand liegt nicht vor.'
   status: offen
 - id: b-005
   abschnitt: sec-03-01-ueberblick
@@ -43,4 +46,5 @@ befunde:
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) Abschn. 7.14–7.20 gelesen, inhaltlich gleich.
   richtung: 'Nachlauf: amtliche Zweitquellen (Hafenämter, HNHS).'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) ist abgeglichen und inhaltlich gleich; amtliche Zweitquellen (Hafenämter, HNHS) liegen im Projekt nicht vor.'
   status: offen
