@@ -1538,6 +1538,20 @@ references:
     deren Volltext aus der Cloud nicht abrufbar war.
   gw:
     kind: web
+- id: src-si-uredba-mejni-prehodi
+  type: legislation
+  title: Uredba o določitvi mejnih prehodov v Republiki Sloveniji, Uradni list RS 18/15 und 50/23
+  author:
+  - literal: Vlada Republike Slovenije
+  URL: https://pisrs.si/pregledPredpisa?id=URED6875
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Art. 5, neuradno prečiščeno besedilo št. 1 (PISRS) im Browser gelesen; Seegrenzübergänge Koper und Piran, ununterbrochener Betrieb.
+  gw:
+    kind: web
 - id: src-hr-pomorski-zakonik-2004
   type: legislation
   title: Pomorski zakonik, NN181/2004
