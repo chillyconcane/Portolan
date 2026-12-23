@@ -22,6 +22,10 @@ Kap Kastellos mit Feuer und Bucht Elaaris; Kap Agioi Theodoroi mit Untiefe Karpa
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.12, S. 107 (Kap Kastellos, Elaaris, Agioi Theodoroi, Untiefe Karpathos, Palaiokastron, Chalkias, Arkasa, Finiki, Sokastro, Agia Irini, Vourgounda, Tristomo), 6.13, S. 107 (Diafani, Pier, Wrack), 6.14, S. 107–108 (Saria, Palatia, Alimounda, Paraspori). Feuer Pub. 113 (Nov. 2025) Nr. 20366, 20368, 20372, 20374, 20376, 20380. Liegeplätze Finiki und Diafani nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 6 Feuer, davon 3 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Finiki: Pub. 132 (2026) nennt nur die kleine Bucht mit Wellenbrecher und den Kai an der Westseite für Kleinfahrzeuge mit Ortskenntnis (steht im Text). Diafani: keine Hafenangaben, nur Pier und Feuer (Pub. 113, 2025, Nr. 20372 und 20374). Liegeplätze und Tiefen nicht belegt; der Hafenplan 445/1 „Bays and Harbours of Kassos and Karpathos Islands“ des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Kastellos
