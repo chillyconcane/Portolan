@@ -20,7 +20,7 @@ befunde:
   schweregrad: wesentlich
   befund: IIM-Kartennummern maschinell aus dem Katalog gelesen; Admiralty-Karten für Malta fehlen bis auf BA 211.
   richtung: Nummern im Catalogo generale prüfen, Admiralty-Karten für Malta ergänzen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-04-04-wetterberichte
   art: fakt

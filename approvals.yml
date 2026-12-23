@@ -303,3 +303,10 @@ entries:
   by: chat
   commit: 33d5c74f688345e41f533a52bff2dae734bb17dc
   note: content_sha256=4fb4be93e75f9a0e8b603620939008834db5cc410fe6008a284dfbb327437eac
+- kind: section
+  id: sec-04-03-seekarten
+  action: granted
+  at: '2026-12-23T14:55:00+00:00'
+  by: chat
+  commit: 957ccd36279c81042d5c3ca76a1d262e5f365406
+  note: content_sha256=b792d5de0a8e97903195692ebbc65a8472b7a401c044cbd6cc4846f3822ad8e7

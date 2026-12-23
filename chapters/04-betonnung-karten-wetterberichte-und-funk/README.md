@@ -14,7 +14,7 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 |---|---|---|
 | 4.1 | Betonnung | `approved` |
 | 4.2 | Leuchtfeuer | `approved` |
-| 4.3 | Seekarten | `revision` |
+| 4.3 | Seekarten | `approved` |
 | 4.4 | Wetterberichte | `revision` |
 | 4.5 | Funk | `approved` |
 
