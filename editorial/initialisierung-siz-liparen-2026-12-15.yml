@@ -20,6 +20,7 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze für Yachten in Santa Marina Salina, Malfa und Rinella fehlen.
   richtung: Marinaangaben nachschlagen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-004
   abschnitt: sec-04-01-ueberblick
@@ -27,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze und Bojenfelder vor San Pietro (Panarea) fehlen.
   richtung: Örtliche Verordnung und Betreiber nachschlagen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -41,6 +43,7 @@ befunde:
   schweregrad: gering
   befund: Ankerbuchten und Liegeplätze auf Filicudi und Alicudi fehlen.
   richtung: Revierquellen nachschlagen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
   status: offen
 - id: b-007
   abschnitt: sec-01-01-ueberblick
@@ -48,4 +51,5 @@ befunde:
   schweregrad: gering
   befund: Acht Positionen genähert (u. a. Canneto, Santa Marina, Rinella, Testa Grossa, Capo Graziano, La Canna).
   richtung: Positionen an der Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: offen
