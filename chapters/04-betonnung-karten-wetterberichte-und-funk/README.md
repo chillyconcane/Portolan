@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
 
 ## Ziel des Kapitels
 

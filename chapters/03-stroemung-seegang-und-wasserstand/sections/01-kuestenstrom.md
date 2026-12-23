@@ -17,7 +17,7 @@ Der Abschnitt erklärt Küstenstrom.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

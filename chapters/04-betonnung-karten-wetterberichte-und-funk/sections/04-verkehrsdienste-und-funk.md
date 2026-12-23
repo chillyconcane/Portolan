@@ -17,7 +17,7 @@ Der Abschnitt erklärt Verkehrsdienste und Funk.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
