@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: Registerposition Isola Rossa lag in der Toskana (42°22′N, OSM-Verwechslung); entfernt, Ort jetzt ohne Position.
   richtung: Position aus Seekarte oder italienischer Feuerliste nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Isola Rossa (Gallura) kein Feuer, Pub. 131 nennt nur die Insel Isola Rossa bei Bosa; eine Position für den Ort lässt sich aus den vorhandenen Quellen nicht ableiten, Seekarte oder Elenco Fari nötig.'
   status: offen
 - id: b-002
   abschnitt: sec-01-01-ueberblick
@@ -14,6 +15,7 @@ befunde:
   befund: 'Stintino: Quelle nennt 39°56′N (Druckfehler, richtig etwa 40°56′N); Registerposition beibehalten. Yachthäfen Stintino
     ohne Daten.'
   richtung: Position gegen Seekarte bestätigen, Hafenangaben ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Position bestätigt: Pub. 113 (Nov. 2025, Nr. 8264 und 8264.5) setzt die Hafenfeuer von Stintino auf 40°56,2′N 8°13,9′E, also 40°56′N (nicht 39°56′N). Yachthafenangaben für Stintino liegen in keiner vorhandenen Quelle vor.'
   status: offen
 - id: b-003
   abschnitt: sec-01-01-ueberblick
@@ -28,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: Hafen Castelsardo und Marina Isola Rossa ohne Daten; Abschnitt ohne Feuer.
   richtung: Hafenangaben und Feuer ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt weder für Castelsardo noch für Isola Rossa ein Feuer unter diesem Namen; Hafendaten stehen in keiner vorhandenen Quelle.'
   status: offen
 - id: b-005
   abschnitt: book
