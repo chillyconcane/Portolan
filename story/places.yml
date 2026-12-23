@@ -143,9 +143,9 @@ places:
   - sec-02-05-strasse-von-sizilien-und-malta
   - sec-06-02-malta
   position:
-    lat: 35.9
-    lon: 14.51
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 35.899
+    lon: 14.51366
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
