@@ -26,3 +26,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 ## Manuskript
 
 Die Vorlagen sind von 2011. Hafenanlagen, Liegeplatzregeln, Funkkanäle und Schutzgebiete haben sich seither an vielen Stellen geändert. Angaben, die allein aus den Vorlagen stammen, sind mit „Stand 2011“ gekennzeichnet. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.

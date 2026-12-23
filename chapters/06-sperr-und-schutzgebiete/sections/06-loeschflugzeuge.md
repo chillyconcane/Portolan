@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-In der Rade de Villefranche und vor Beaulieu nehmen gelegentlich Löschflugzeuge Wasser auf. Im Golfe de la Napoule und im Golfe Juan liegen Landebereiche für Wasserflugzeuge.
+Im Golfe de la Napoule und im Golfe Juan liegen Landebereiche für Wasserflugzeuge.
 
 Im Sommer nehmen Löschflugzeuge ohne Vorwarnung Wasser in ruhigen, offenen Buchten auf und überfliegen dazu die gewählte Landeachse sehr tief. Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) müssen dann alle Boote und Taucher die Achse sofort auf rechtwinkligem Kurs um mindestens 0,25 sm verlassen; die Fläche bleibt bis eine Stunde nach dem letzten Flugzeug frei. Als Wasseraufnahmeflächen an dieser Küste nennt das Handbuch Toulon, Hyères, Saint-Tropez, Saint-Raphaël, Villefranche und Beaulieu.
