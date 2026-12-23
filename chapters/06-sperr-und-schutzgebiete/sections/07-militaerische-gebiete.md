@@ -27,4 +27,4 @@ Sperrgebiet um den Fliegerhorst Solenzara, Marinebereiche in Ajaccio und Bonifac
 
 - Rund um den Fliegerhorst Solenzara, 1,5 sm nordwestlich des Ölterminals, reicht ein Sperrgebiet 300 m weit.
 - Im Golf von Ajaccio sind die Bereiche an der Marinebasis Pointe d'Aspretto und am Appontement Saint-Joseph ohne Erlaubnis der Militärbehörden gesperrt. Über der Bucht üben die Flugzeuge des Marinefliegerstützpunkts häufig.
-- In Bonifacio sind einzelne Kais und Wasserflächen der Marine vorbehalten.
+- Der Hafen von Bonifacio ist ein geregelter Bereich. Einzelne Kais und Wasserflächen sind der französischen Marine vorbehalten und dürfen nur mit Erlaubnis des Marinekommandanten benutzt werden.

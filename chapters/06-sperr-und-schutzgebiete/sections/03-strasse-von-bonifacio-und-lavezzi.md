@@ -21,7 +21,7 @@ Badestrände nur über Kanäle mit 5 kn, Ankerverbote bei Rondinara, Piana und C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Regeln des Reservats nach Figaro Nautisme (`src-web-figaronautisme-bonifacio-2026`, `src-web-figaronautisme-lavezzi-2026`), Juni und April 2026; Tauch- und Fischverbot und Leitung zu den Lavezzi nach Pub. 131 (2025) Abschn. 11.15. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Regeln des Reservats nach Figaro Nautisme (`src-web-figaronautisme-bonifacio-2026`, `src-web-figaronautisme-lavezzi-2026`), Juni und April 2026; Tauch- und Fischverbot nach Pub. 131 (2025) Abschn. 11.15. Keine Freigabe.
 
 ## Manuskript
 
@@ -32,4 +32,4 @@ Die Südküste von Rondinara bis zu den Îles Lavezzi gehört zum Naturreservat 
 - Bei den Lavezzi ankern Yachten unter 24 m nur in den saisonal ausgewiesenen Ankerzonen, etwa in der Cala di Chiesa, der Cala di U Grecu, der Cala di U Ghiuncu und der Cala Lazarina, sonst erst jenseits der 40-m-Tiefenlinie. Für Yachten ab 24 m gilt ein eigener Erlass.
 - Die strengen Schutzzonen dürfen nur an bestimmten Landestellen betreten werden. Speerfischen ist dort verboten, in den Zonen ohne Entnahme jedes Fischen. Um die Lavezzi sind Tauchen und Fischen allgemein verboten.
 
-Im April 2026 hat die Préfecture maritime für fünf Jahre vier Zonen gesperrt, in denen Fahren, Ankern und Anhalten verboten sind: im Norden der Insel Lavezzi und um die Inseln Ratino, Porraggia und Perduto. Sie schützen brütende Seevögel. Zwischen dem Nordende der Lavezzi und der Südküste Korsikas liegt eine Unterwasserleitung, über der nicht geankert wird.
+Im April 2026 hat die Préfecture maritime für fünf Jahre vier Zonen gesperrt, in denen Fahren, Ankern und Anhalten verboten sind: im Norden der Insel Lavezzi und um die Inseln Ratino, Porraggia und Perduto. Sie schützen brütende Seevögel. Zur Unterwasserleitung zwischen den Lavezzi und der Südküste Korsikas siehe Abschnitt 6.8.

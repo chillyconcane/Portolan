@@ -97,7 +97,7 @@ structure:
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-vorlagen-und-ihr-alter
       public: false
-      title: Vorlagen und ihr Alter
+      title: Grundlagen und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-vorlagen-und-ihr-alter.md
     - id: sec-01-03-schreibweisen
       public: false
@@ -205,7 +205,7 @@ structure:
       path: chapters/05-formalitaeten-in-frankreich/sections/01-ueberblick.md
     - id: sec-05-02-was-die-vorlage-regelt
       public: false
-      title: Was die Vorlage regelt
+      title: Regeln für die Berufsschifffahrt
       path: chapters/05-formalitaeten-in-frankreich/sections/02-was-die-vorlage-regelt.md
     - id: sec-05-03-einreise-und-papiere
       public: false

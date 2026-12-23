@@ -21,7 +21,7 @@ Innerhalb von Schengen keine Grenzkontrolle; aus Drittstaaten Grenzübergangsste
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Grenzübergang und Meldeformular nach dem französischen Zoll (`src-web-douane-plaisance-hors-ue`), Stand Juni 2024; Praxis nach Noonsite (`src-web-noonsite-france-clearance`), Mai 2025; Bojenfeld Girolata nach Figaro Nautisme (`src-web-figaronautisme-girolata-2025`). Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt überarbeitet. Grenzübergang und Meldeformular nach dem französischen Zoll (`src-web-douane-plaisance-hors-ue`), Stand Juni 2024; Praxis nach Noonsite (`src-web-noonsite-france-clearance`), Mai 2025. Keine Freigabe.
 
 ## Manuskript
 
@@ -33,4 +33,4 @@ An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiff
 
 Frankreich und Italien gehören beide zum Schengen-Raum; die Fahrt nach Sardinien ist eine Fahrt zwischen Schengen-Staaten ohne besondere Formalität. Wer in den Gewässern des Nationalparks La Maddalena fahren, festmachen oder ankern will, braucht ein Ticket des Parks (Abschnitt 6.4).
 
-Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht ermittelt. Das Bojenfeld von Girolata ist im Juli und August vorher zu reservieren (Stand Juni 2025).
+Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht ermittelt.
