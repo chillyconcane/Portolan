@@ -29,6 +29,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 403 (Verkehrsüberwachung). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
+**Geringe Befunde 23.12.2026:** Cagliari VTS: Pub. 131 (2025, 12.28, S. 288) verlangt von Fahrzeugen, die die beiden Annäherungspunkte P und Y vor der Reede ansteuern, die Meldung beim Operationszentrum oder bei den Lotsen auf UKW 14 oder 16; als Satz in den Text übernommen. Für die VTS Olbia nennt Pub. 131 (12.18, S. 281) keinen Arbeitskanal, nur das Hafenkapitanat auf UKW 11 und 16. Befund b-008 (Bericht 15.12.) bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 In der Meerenge besteht ein Verkehrstrennungsgebiet mit einem Meldesystem für die Berufsschifffahrt, Rufname Bonifacio Traffic. Es umfasst den Umkreis von 20 sm um Bonifacio. Meldungen nehmen die italienische Küstenwache in La Maddalena und der französische Marine-Signalposten Pertusato auf Korsika entgegen. Gemeldet wird nach älteren Angaben auf UKW-Kanal 10, Anruf auch auf 16.
@@ -37,4 +39,4 @@ Seit dem 1. Dezember 1998 gilt in der Meerenge ein von der IMO empfohlener Weg f
 
 Weitere Verkehrstrennungsgebiete liegen in der Ansteuerung von Olbia und Golfo Aranci, vor Cagliari und vor den Ölterminals von Sarroch.
 
-Verkehrsüberwachungsdienste (VTS) bestehen für den Hafen von Olbia, verpflichtend für Schiffe ab 50 BRZ, und für die Reede von Cagliari.
+Verkehrsüberwachungsdienste (VTS) bestehen für den Hafen von Olbia, verpflichtend für Schiffe ab 50 BRZ, und für die Reede von Cagliari. Wer die Annäherungspunkte vor der Reede von Cagliari ansteuert, meldet sich beim Operationszentrum oder bei den Lotsen auf UKW-Kanal 14 oder 16.
