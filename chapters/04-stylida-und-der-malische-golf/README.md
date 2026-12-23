@@ -6,7 +6,7 @@
 |---|---|---|
 | 4.1 | Malischer Golf und Lichaden | `revision` |
 | 4.2 | Stylida: altes Fahrwasser und Quelle | `revision` |
-| 4.3 | Amtliche Baumeldung von 2026 | `revision` |
+| 4.3 | Baumeldung für den Kanal von Stylida | `revision` |
 
 ## Kapitelstatus
 
