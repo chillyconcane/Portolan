@@ -691,3 +691,116 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+
+- id: src-gu-dm-1997-12-12-amp-porto-cesareo
+  type: document
+  title: Decreto 12 dicembre 1997 – Istituzione dell'area naturale marina protetta «Porto Cesareo» (Gazzetta Ufficiale n. 45
+    del 24.02.1998, S. 29–31)
+  author:
+  - literal: Ministero dell'Ambiente
+  issued:
+    date-parts:
+    - - 1997
+      - 12
+      - 12
+  URL: https://www.gazzettaufficiale.it/eli/gu/1998/02/24/45/sg/pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Bildscan ohne Textebene, mit Texterkennung ausgewertet und am Seitenbild geprüft.
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Gazzetta Ufficiale della Repubblica Italiana
+    version_date: '1998-02-24'
+- id: src-cp-gallipoli-ord-120-2025-disciplinare-amp-porto-cesareo
+  type: document
+  title: Ordinanza n. 120/2025 – Disciplinare provvisorio delle attività consentite nell'Area Marina Protetta «Porto Cesareo»,
+    annualità 2025
+  author:
+  - literal: Capitaneria di porto di Gallipoli
+  issued:
+    date-parts:
+    - - 2025
+      - 8
+      - 19
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314876/1717491/Ordinanza+n.120-2025+Disciplinare+Provvisorio+delle+Attivit+Consentite+nellAMP+Porto+Cesareo+Annualit+2025+-+pdf.pdf/5000034f-a3db-8f4f-b856-5c36bba8fcb7
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Bildscan ohne Textebene, mit Texterkennung ausgewertet und am Seitenbild geprüft.
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Gallipoli
+    version_date: '2025-08-19'
+- id: src-cp-gallipoli-ord-13-2013-500-gt
+  type: document
+  title: Ordinanza n. 13/2013 – Limiti di navigazione per navi superiori a 500 GT nell'ambito del Circondario marittimo di
+    Gallipoli
+  author:
+  - literal: Capitaneria di porto di Gallipoli
+  issued:
+    date-parts:
+    - - 2013
+      - 5
+      - 15
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314876/1717491/Ordinanza+avvicinamento+unit+superiori+500+GT+AMP+Porto+Cesareo+-+pdf.pdf/89429bf3-b82e-1bac-1c32-4cf4ba8008f2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Gallipoli
+    version_date: '2013-05-15'
+- id: src-cp-taranto-ord-356-2026-verkehrstrennung
+  type: document
+  title: Ordinanza n. 356/2026 – Revisione dello schema di separazione del traffico di accesso alla rada Mar Grande e nuovo
+    schema per l'accesso al porto esterno (in vigore dal 08.03.2027)
+  author:
+  - literal: Capitaneria di porto di Taranto
+  issued:
+    date-parts:
+    - - 2026
+      - 12
+      - 16
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314289/0/Ordinanza+n.+356-2026+%28nuovi+schemi+di+separazione+del+traffico+del+porto+di+Taranto%29.pdf/ecaaddaa-5928-3b86-475b-a8cc20e6c8fa
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Bildscan ohne Textebene, mit Texterkennung ausgewertet und am Seitenbild geprüft.
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Taranto
+    version_date: '2026-12-16'
+- id: src-cp-taranto-ord-141-2025-diporto
+  type: document
+  title: Ordinanza n. 141/2025 – Regolamento sulla nautica da diporto nell'ambito del Circondario marittimo di Taranto
+  author:
+  - literal: Capitaneria di porto di Taranto
+  issued:
+    date-parts:
+    - - 2025
+      - 5
+      - 13
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314289/1420384/Regolamento+sulla+nautica+da+diporto+Ord.+141+del+13.05.2025+-+pdf/a7efbc3e-0672-24f3-833e-183b90de1a58
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Taranto
+    version_date: '2025-05-13'
