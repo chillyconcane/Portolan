@@ -21,6 +21,8 @@ Ankerverbote vom Argolischen über den Saronischen Golf bis zur Enge von Chalkid
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** Pub. 132 (2026) 13.7, S. 206 nennt für die Rohrleitung Ägina–Salamis weiter 37°44′N 23°00′E und 37°56′N 23°30′E sowie Anker-, Bagger-, Fischerei- und Tauchverbot im Sperrgebiet; die erste Länge liegt westlich von Ägina (vermutlich Druckfehler). Text nennt bewusst keine Koordinaten und verweist auf die Karte; Lage im Revierband nach Seekarte prüfen. Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Quellennennungen aus dem Text genommen. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.
