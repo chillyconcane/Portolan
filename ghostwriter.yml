@@ -87,15 +87,15 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
-      public: false
+      public: true
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-namen-masse-und-richtungen
-      public: false
+      public: true
       title: Namen, Maße und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md
   - id: ch-02-wind-im-ionischen-meer
@@ -105,7 +105,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/02-wind-im-ionischen-meer/sections/01-ueberblick.md
     - id: sec-02-02-sommer-nordwest-und-tagesgang
@@ -113,11 +113,11 @@ structure:
       title: 'Sommer: Nordwest und Tagesgang'
       path: chapters/02-wind-im-ionischen-meer/sections/02-sommer-nordwest-und-tagesgang.md
     - id: sec-02-03-golf-von-patras-und-golf-von-korinth
-      public: false
+      public: true
       title: Golf von Patras und Golf von Korinth
       path: chapters/02-wind-im-ionischen-meer/sections/03-golf-von-patras-und-golf-von-korinth.md
     - id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
-      public: false
+      public: true
       title: 'Winterhalbjahr: Süd, Nordost und Scirocco'
       path: chapters/02-wind-im-ionischen-meer/sections/04-winterhalbjahr-sued-nordost-und-scirocco.md
     - id: sec-02-05-fallboeen-an-inseln-und-kaps
@@ -131,27 +131,27 @@ structure:
     status: approved
     sections:
     - id: sec-03-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md
     - id: sec-03-02-allgemeine-stroemung
-      public: false
+      public: true
       title: Allgemeine Strömung
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-allgemeine-stroemung.md
     - id: sec-03-03-golf-von-patras-und-die-meerenge-von-rio
-      public: false
+      public: true
       title: Golf von Patras und die Meerenge von Rio
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-golf-von-patras-und-die-meerenge-von-rio.md
     - id: sec-03-04-kanal-von-korinth
-      public: false
+      public: true
       title: Kanal von Korinth
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-kanal-von-korinth.md
     - id: sec-03-05-preveza-und-der-lefkas-kanal
-      public: false
+      public: true
       title: Preveza und der Lefkas-Kanal
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-preveza-und-der-lefkas-kanal.md
     - id: sec-03-06-seegang
-      public: false
+      public: true
       title: Seegang
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
@@ -161,7 +161,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
-      public: false
+      public: true
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
@@ -187,7 +187,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/05-formalitaeten-in-griechenland/sections/01-ueberblick.md
     - id: sec-05-02-ankunft-aus-albanien-oder-italien
@@ -195,11 +195,11 @@ structure:
       title: Ankunft aus Albanien oder Italien
       path: chapters/05-formalitaeten-in-griechenland/sections/02-ankunft-aus-albanien-oder-italien.md
     - id: sec-05-03-hafenbehoerden
-      public: false
+      public: true
       title: Hafenbehörden
       path: chapters/05-formalitaeten-in-griechenland/sections/03-hafenbehoerden.md
     - id: sec-05-04-kreuzfahrtsteuer-tepai
-      public: false
+      public: true
       title: Kreuzfahrtsteuer (TEPAI)
       path: chapters/05-formalitaeten-in-griechenland/sections/04-kreuzfahrtsteuer-tepai.md
     - id: sec-05-05-bootsdokumente-dekpa-und-transit-log
@@ -229,7 +229,7 @@ structure:
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-militaerische-sperr-und-uebungsgebiete
-      public: false
+      public: true
       title: Militärische Sperr- und Übungsgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/02-militaerische-sperr-und-uebungsgebiete.md
     - id: sec-06-03-wasserflugzeuge
@@ -237,7 +237,7 @@ structure:
       title: Wasserflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/03-wasserflugzeuge.md
     - id: sec-06-04-kabel-leitungen-und-ankerverbote
-      public: false
+      public: true
       title: Kabel, Leitungen und Ankerverbote
       path: chapters/06-sperr-und-schutzgebiete/sections/04-kabel-leitungen-und-ankerverbote.md
     - id: sec-06-05-meeresnationalpark-zakynthos
