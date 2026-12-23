@@ -87,27 +87,27 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage
-      public: false
+      public: true
       title: Grundlage
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage.md
     - id: sec-01-03-wie-aktuell-die-angaben-sind
-      public: false
+      public: true
       title: Wie aktuell die Angaben sind
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-wie-aktuell-die-angaben-sind.md
     - id: sec-01-04-namen
-      public: false
+      public: true
       title: Namen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-namen.md
     - id: sec-01-05-angaben-und-abkuerzungen
-      public: false
+      public: true
       title: Angaben und Abkürzungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-angaben-und-abkuerzungen.md
     - id: sec-01-06-was-dieses-buch-nicht-ersetzt
-      public: false
+      public: true
       title: Was dieses Buch nicht ersetzt
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-was-dieses-buch-nicht-ersetzt.md
   - id: ch-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
@@ -117,23 +117,23 @@ structure:
     status: approved
     sections:
     - id: sec-02-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/01-ueberblick.md
     - id: sec-02-02-mistral
-      public: false
+      public: true
       title: Mistral
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/02-mistral.md
     - id: sec-02-03-ost-und-suedostwind
-      public: false
+      public: true
       title: Ost- und Südostwind
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/03-ost-und-suedostwind.md
     - id: sec-02-04-sommerwind-an-der-riviera
-      public: false
+      public: true
       title: Sommerwind an der Riviera
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/04-sommerwind-an-der-riviera.md
     - id: sec-02-05-wind-und-haefen
-      public: false
+      public: true
       title: Wind und Häfen
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/05-wind-und-haefen.md
   - id: ch-03-stroemung-und-seegang
@@ -143,15 +143,15 @@ structure:
     status: approved
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
-      public: false
+      public: true
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten-und-wasserstand.md
     - id: sec-03-02-strom
-      public: false
+      public: true
       title: Strom
       path: chapters/03-stroemung-und-seegang/sections/02-strom.md
     - id: sec-03-03-seegang-und-schwell
-      public: false
+      public: true
       title: Seegang und Schwell
       path: chapters/03-stroemung-und-seegang/sections/03-seegang-und-schwell.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
@@ -161,23 +161,23 @@ structure:
     status: approved
     sections:
     - id: sec-04-01-betonnung
-      public: false
+      public: true
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-grosse-leuchtfeuer
-      public: false
+      public: true
       title: Große Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-grosse-leuchtfeuer.md
     - id: sec-04-03-seekarten
-      public: false
+      public: true
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-funk-und-verkehrsregeln
-      public: false
+      public: true
       title: Funk und Verkehrsregeln
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-funk-und-verkehrsregeln.md
     - id: sec-04-05-wetterberichte
-      public: false
+      public: true
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md
   - id: ch-05-formalitaeten-in-frankreich-und-monaco
@@ -187,7 +187,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/05-formalitaeten-in-frankreich-und-monaco/sections/01-ueberblick.md
     - id: sec-05-02-frankreich
@@ -205,19 +205,19 @@ structure:
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-nationalpark-port-cros
-      public: false
+      public: true
       title: Nationalpark Port-Cros
       path: chapters/06-sperr-und-schutzgebiete/sections/02-nationalpark-port-cros.md
     - id: sec-06-03-ile-du-levant-und-die-reede-von-toulon
-      public: false
+      public: true
       title: Île du Levant und die Reede von Toulon
       path: chapters/06-sperr-und-schutzgebiete/sections/03-ile-du-levant-und-die-reede-von-toulon.md
     - id: sec-06-04-weitere-gebiete
-      public: false
+      public: true
       title: Weitere Gebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/04-weitere-gebiete.md
     - id: sec-06-05-ankern-ueber-seegraswiesen
@@ -225,7 +225,7 @@ structure:
       title: Ankern über Seegraswiesen
       path: chapters/06-sperr-und-schutzgebiete/sections/05-ankern-ueber-seegraswiesen.md
     - id: sec-06-06-loeschflugzeuge
-      public: false
+      public: true
       title: Löschflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/06-loeschflugzeuge.md
 public:
