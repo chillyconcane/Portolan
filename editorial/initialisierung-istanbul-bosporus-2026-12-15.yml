@@ -44,6 +44,7 @@ befunde:
   schweregrad: gering
   befund: 'B4-06: Kartal ohne Feuer und Liegeplatzangaben.'
   richtung: Seekarte, Betreiber (Nachlauf).
+  frage: 'Nicht ermittelt (23.12.2026): Feuerteil geprüft: Pub. 113 (Nov. 2025) führt zwischen Büyükada (40°52,5′ N 29°07,5′ E) und Pendik Burnu (40°52,1′ N 29°14,4′ E) kein Feuer bei Kartal, der Text „weder Feuer noch Liegeplätze“ stimmt damit für Feuer. Liegeplätze: keine Quelle im Projekt; Seekarte oder Betreiber nötig.'
   status: offen
 - id: b-007
   abschnitt: book
