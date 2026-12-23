@@ -20,6 +20,7 @@ befunde:
   schweregrad: gering
   befund: 'Strymonmündung: letzter Stand 1986; Häfen Asprovalta, Karyani und Stavros ohne Tiefen'
   richtung: Aktuellen Zustand aus Warnnachrichten oder Revierführer ergänzen
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt zur Strymonmündung keinen neueren Stand als 1986; Tiefen der Häfen Asprovalta, Karyani und Stavros stehen in keiner vorhandenen Quelle.'
   status: offen
 - id: b-004
   abschnitt: sec-03-02-nestos-und-kuestenbaenke
@@ -27,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: 'Nestosdelta: Fahr- und Ankerregeln für Sportboote nicht ermittelt'
   richtung: Bei NECCA Nestos–Vistonida nachfragen
+  frage: 'Nicht ermittelt (23.12.2026): Fahr- und Ankerregeln für Sportboote im Nestosdelta stehen in keiner vorhandenen Quelle; NECCA Nestos–Vistonida müsste befragt werden.'
   status: offen
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -34,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: 'Häfen Fanari, Imeros, Agios Charalambos und Makri: nur Feuer belegt, Tiefen und Liegeplätze fehlen'
   richtung: Hafenangaben aus Revierführer oder Hafenamt ergänzen
+  frage: 'Nicht ermittelt (23.12.2026): Für Fanari, Imeros, Agios Charalambos und Makri liegen nur die Feuer (Pub. 113) vor; Tiefen und Liegeplätze stehen in keiner vorhandenen Quelle.'
   status: offen
