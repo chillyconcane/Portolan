@@ -19,7 +19,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Megalonisi: Turmhöhe im Seehandbuch 15 m, im Feuerverzeichnis 13,1 m; im Text nicht genannt.'
-  frage: Welche Turmhöhe gilt?
+  frage: 'Welche Turmhöhe gilt? Nicht ermittelt (23.12.2026): Ein Feuer Megalonisi ist in Pub. 113 (Nov. 2025) unter diesem Namen nicht zu finden; die Turmhöhe (15 m gegen 13,1 m) lässt sich nicht belegen. Im Text wird keine Höhe genannt.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -27,6 +27,7 @@ befunde:
   schweregrad: gering
   befund: 'Feuer Garbia: Feuerverzeichnis nennt Nisos Garbia; Gleichsetzung mit Vrachonisis Kalloni nur nach der Position.'
   richtung: Name an Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025, Nr. 19720) führt „Nisos Garbia, N. end of island“, 39°04,6′N 26°04,8′E, Fl W 3s, am Eingang des Golfs von Kalloni; die Namensgleichheit mit Vrachonisis Kalloni ist ohne Seekarte nicht zu bestätigen.'
   status: offen
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -34,6 +35,7 @@ befunde:
   schweregrad: gering
   befund: 'Marina Mytilini: Liegeplätze, Länge, Tiefe und Kanal nur nach Betreiberangabe.'
   richtung: Mit Hafenhandbuch oder Hafenamt abgleichen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 132 (2026) enthalten keine Angaben zur Marina Mytilini; Plätze, Länge, Tiefe und Kanal sind nur nach Betreiberangabe, eine amtliche Quelle liegt nicht vor.'
   status: offen
 - id: b-006
   abschnitt: sec-06-01-ueberblick
