@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.33, 1.34, S. 22, 23, PDF-S. 33, 34; Feuer Pub. 113 (Nov. 2025) Nr. 21440, 21444, 21448, 21452. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 bleibt offen: Pub. 113 (Nov. 2025) führt die Feuer am Hariga-Steg weiter mit Stand 1996, auch zeitweise gelöscht; ein neuerer Feuerstand liegt nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Marsa as Sahl
