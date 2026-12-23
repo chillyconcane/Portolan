@@ -62,7 +62,8 @@ befunde:
   befund: 'Neretva: Meldung von Sportbooten bei der Hafenbehörde Ploče/Ploče Traffic nur nach Portalen; amtliche
     Regel für Sportboote im Manövriersektor.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): Meldepflicht amtlich belegt (NN 52/2025, Art. 68; siehe b-017); Text in 3.3 nachgezogen.'
+  status: erledigt
 - id: b-007
   abschnitt: sec-06-01-ueberblick
   art: fakt
@@ -78,6 +79,7 @@ befunde:
   befund: 'Naturpark Lastovsko otočje: Eintritt, Liegegebühren 2026; laut Suchauszug später um Sušac mit 500-m-Meeresstreifen
     erweitert – Gesetz (zakon.hr) lesen und ggf. in 5.5 nachtragen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Das Gesetz zur Erweiterung des Naturparks Lastovsko otočje um Sušac wurde nicht gelesen; zakon.hr lag in diesem Lauf nicht vor.'
   status: offen
 - id: b-009
   abschnitt: sec-07-02-kolocep-und-kolocepska-vrata
@@ -85,6 +87,7 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze auf Koločep und Ankerbucht Saplunara (Mljet) nicht beschrieben; bei Bedarf ergänzen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Quellen nennen keine Liegeplätze auf Koločep und keine Ankerbucht Saplunara; ohne Beleg wird nichts ergänzt.'
   status: offen
 - id: b-010
   abschnitt: sec-05-03-gefahren-um-lastovo
@@ -92,6 +95,7 @@ befunde:
   schweregrad: gering
   befund: 'Glavat: Bauwerkshöhe widersprüchlich (Pub. 132: 5 m; Pub. 113, 2025: 62 ft); im Text keine Höhe.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 13944 Otočić Glavat: Feuerhöhe 148 ft = 45 m, Bauwerkshöhe 62 (Einheit der Liste); die „5 m“ aus Pub. 132 ließen sich dort nicht auffinden. Der Text nennt keine Höhe, das bleibt so.'
   status: offen
 - id: b-011
   abschnitt: sec-01-01-ueberblick
@@ -99,6 +103,7 @@ befunde:
   schweregrad: gering
   befund: 46 Positionslücken (research/ortsverknuepfungen-2026-12-08.yml) im OSM-Korrekturlauf abgleichen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 46 Lücken übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
   status: offen
 - id: b-012
   abschnitt: sec-01-04-korcula-stadt-und-lumbarda
@@ -129,6 +134,7 @@ befunde:
   befund: scripts/sections.py slug_of() ersetzt nur ä/ö/ü/ß; diakritische Zeichen wie č fallen weg (sec-01-04-kor-ula-…).
     Issue im Hauptrepo ploeffler/GhostWriter anlegen (aus dieser Sitzung nicht möglich).
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Ein Issue im Hauptrepo ploeffler/GhostWriter kann aus diesem Thread nicht angelegt werden (Repo außerhalb des Zugriffs).'
   status: offen
 - id: b-016
   abschnitt: sec-02-02-peljeski-kanal
@@ -152,7 +158,8 @@ befunde:
     Orten, sonst 7 kn; Rogotin-Brücke 16 m, unter dem Bogen 14 m, an den Pfeilern 11 m über Hochwasser. Damit ist die
     bisherige Kennzeichnung „nur über Portale belegt“ überholt.'
   richtung: 3.3 mit dem amtlichen Wortlaut nachziehen und den Befund b-006 schließen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): 3.3 mit dem amtlichen Wortlaut nachgezogen (NN 52/2025, Art. 68).'
+  status: erledigt
 - id: b-018
   abschnitt: book
   art: buchweit
