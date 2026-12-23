@@ -6,7 +6,7 @@ befunde:
   schweregrad: gering
   befund: Arbeitskanal des VTS-Sektors Babakale nicht angegeben; Kanal steht nur in einer verschränkten Kontakttabelle.
   richtung: Kanal am Original oder bei der Küstensicherheitsbehörde prüfen und ergänzen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-02-burhaniye-und-oeren
   art: fakt
@@ -41,6 +41,7 @@ befunde:
   schweregrad: gering
   befund: Kanal von Bozcaada ohne Position.
   richtung: Position aus der Seekarte setzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.20) beschreibt den Kanal nur als Durchfahrt zwischen Bozcaada und Festland; eine Position ist daraus nicht ableitbar. Seekarte oder OSM nötig.'
   status: offen
 - id: b-007
   abschnitt: sec-02-02-bozcaada
@@ -55,6 +56,7 @@ befunde:
   schweregrad: gering
   befund: Feuer der Eşek Adaları im Feuerverzeichnis nicht gefunden; Feuer Ortafener Adası liegt nahe der beschriebenen Lage.
   richtung: Zuordnung und Kennung prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.20) nennt ein Feuer auf dem westlichen, kleineren Inselchen ohne Kennung. Pub. 113 (Nov. 2025) hat keinen Eintrag „Esek Adalari“ bei Bozcaada; Ortafener Adası (Nr. 16876, 39°50,5′ N 26°05,6′ E, Fl W 3s) liegt nahe, die Gleichsetzung ist ohne Seekarte nicht belegt.'
   status: offen
 - id: b-009
   abschnitt: sec-02-03-goekceada
@@ -62,7 +64,7 @@ befunde:
   schweregrad: gering
   befund: Feuer Kefalo Burnu steht im Verzeichnis unter „Aydinicik Burnu“.
   richtung: Namen und Zuordnung prüfen.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-02-03-goekceada
   art: fakt
@@ -84,7 +86,7 @@ befunde:
   befund: Breite des Kumkale Burnu in der Grundlage 40°41′N, als Druckfehler für 40°00′N gewertet; Tragweite des Feuers Mehmetçik
     fehlt im Verzeichnis.
   richtung: Position und Tragweite prüfen.
-  status: offen
+  status: erledigt
 - id: b-013
   abschnitt: sec-02-06-enez
   art: fakt
@@ -98,4 +100,5 @@ befunde:
   schweregrad: gering
   befund: 25 Ortspositionen genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen die Seekarte geprüft.
   richtung: Positionen gegen Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
   status: offen
