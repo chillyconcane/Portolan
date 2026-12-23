@@ -22,6 +22,8 @@ Handelshafen 5 sm westlich der Damietta-Mündung mit Verkehrstrennungsgebiet, ge
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 2.19, S. 39–40. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 2.19: Tidenhub-Tabelle (HAT 0,8 m) und Kontakte neu, sonst keine yachtrelevante Abweichung. Feuer Pub. 113 (Nov. 2025) Nr. 21317, 21317.1, 21318, 21318.5. Liegeplätze für Yachten nicht beschrieben. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-003 weiter offen: Für Yachten in Damietta belegt keine vorhandene Quelle Liegeplätze oder Verfahren; Text unverändert, Hinweis auf Anmeldung über einen Agenten bleibt. Keine Freigabe.
+
 ## Manuskript
 
 Der Seehafen Damietta (Dumyat) und die Nilmündung gleichen Namens sind zwei verschiedene Ziele. Der Hafen liegt 5 sm westlich der Mündung an der offenen Küste und ist ein künstliches Becken hinter zwei Wellenbrechern; ein auf 5 m gebaggerter Kanal für Schuten verbindet ihn mit dem Fluss. Ein auffälliges Silo steht an der Ostseite des Beckens.
