@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.1, 1.2, 1.3, S. 3, PDF-S. 14; Feuer Pub. 113 (Nov. 2025) Nr. 21724, 21728. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-002: Eckpunkte der Sperrzonen A bis D aus NGA Pub. 132, 17. Aufl. 2026, Abschn. 1.1, S. 2 (Reihenfolge wie in der Quelle) in den Text übernommen. Die Punkte von Zone C stehen in der Quelle nicht in Umlaufreihenfolge; ob Tippfehler, ist nicht geklärt, daher ohne Umdeutung übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Ajdir
@@ -32,7 +34,7 @@ Ras Ajdir (33°10' N, 11°34' O) ist eine niedrige, unauffällige Spitze mit ein
 
 #### Hinweise für libysche Gewässer
 
-Die libysche Küste reicht von Ras Ajdir 860 sm nach O bis zur ägyptischen Grenze; die wichtigsten Häfen sind Tripolis, Bengasi und Tobruk. Der größte Teil der Küste ist nur in kleinem Maßstab vermessen. Hindernisse unter Land sind in den Karten nur angedeutet, viele fehlen ganz. Vier Sperrgebiete (Zonen A bis D) sind eingerichtet; ihre Grenzen zeigt die Seekarte. Vor vielen Fischerhäfen reichen Thunfischnetze bis 6 sm in See. U-Boote üben vor der Küste. Um viele Unterwasserkabel liegen Schutzzonen; wer ein Kabel beschädigt, muss mit hohen Strafen rechnen. Im Winter wehen oft starke Winde und zuweilen Sturm aus NW; wer auf einer Reede liegt, ankert nachts weiter draußen.
+Die libysche Küste reicht von Ras Ajdir 860 sm nach O bis zur ägyptischen Grenze; die wichtigsten Häfen sind Tripolis, Bengasi und Tobruk. Der größte Teil der Küste ist nur in kleinem Maßstab vermessen. Hindernisse unter Land sind in den Karten nur angedeutet, viele fehlen ganz. Vier Sperrgebiete (Zonen A bis D) sind eingerichtet. Eckpunkte nach dem Seehandbuch: Zone A 32°52,8′N 13°24,5′E, 32°57,7′N 13°24,5′E, 32°57,7′N 13°18,0′E, 32°53,8′N 13°22,3′E; Zone B 32°53,7′N 13°20,6′E, 32°55,9′N 13°18,0′E, 32°55,9′N 13°15,0′E, 32°54,5′N 13°15,0′E; Zone C 31°09,0′N 19°42,0′E, 31°09,0′N 19°19,0′E, 31°56,0′N 19°42,0′E, 31°56,0′N 19°19,0′E; Zone D 32°58,0′N 13°06,0′E, 32°53,0′N 13°06,0′E, 32°58,0′N 12°48,0′E, 32°52,0′N 12°44,0′E. Maßgeblich ist die Seekarte. Vor vielen Fischerhäfen reichen Thunfischnetze bis 6 sm in See. U-Boote üben vor der Küste. Um viele Unterwasserkabel liegen Schutzzonen; wer ein Kabel beschädigt, muss mit hohen Strafen rechnen. Im Winter wehen oft starke Winde und zuweilen Sturm aus NW; wer auf einer Reede liegt, ankert nachts weiter draußen.
 
 ### Ras at Talijah
 

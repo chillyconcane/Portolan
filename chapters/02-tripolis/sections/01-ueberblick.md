@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.7, 1.8, S. 5, 6, PDF-S. 16, 17; Feuer Pub. 113 (Nov. 2025) Nr. 21652, 21664, 21672, 21676, 21680, 21692, 21696. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-004 bleibt offen: Pub. 132 (2026) Abschn. 1.2 bis 1.8 nennt für Tripolis keinen Yachtliegeplatz; nichts ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Zanzur
