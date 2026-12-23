@@ -104,3 +104,31 @@ entries:
   by: chat
   commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: writing
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-23T15:10:00+00:00'
+  by: chat
+  commit: bb5e18ff948c761d47d77495a69a9d1defe34896
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-23T15:10:00+00:00'
+  by: chat
+  commit: bb5e18ff948c761d47d77495a69a9d1defe34896
+  note: content_sha256=9d7bf6b7104fc5e4337076dae263245416fc98094408a3a64889b62a3de5982f
+- kind: writing
+  id: sec-06-03-seekabel-und-rohrleitungen
+  action: granted
+  at: '2026-12-23T15:10:00+00:00'
+  by: chat
+  commit: bb5e18ff948c761d47d77495a69a9d1defe34896
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-03-seekabel-und-rohrleitungen
+  action: granted
+  at: '2026-12-23T15:10:00+00:00'
+  by: chat
+  commit: bb5e18ff948c761d47d77495a69a9d1defe34896
+  note: content_sha256=70d80998c9c07c2fdca6eea7b1540fcfd315f163fc59c7aed5d578d9ae1caa1c
