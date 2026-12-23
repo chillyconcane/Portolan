@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln in Hafenzufahrten, 5-kn-Streifen). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Geringe Befunde 23.12.2026:** Wetterberichtszeiten und UKW-Kanäle der CROSS: Eine aktuelle Veröffentlichung von Météo-France/CROSS Méditerranée mit Sendezeiten wurde nicht gefunden (Suche 23.12.2026), Angaben im Text unverändert. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 Die großen Häfen Marseille und Fos haben eigene Verkehrsdienste. Für Handelsschiffe ist die Teilnahme Pflicht; Rufnamen sind „Marseille Port Control“ und „Fos Port Control“. Vor dem Golfe de Fos ist eine Annäherungszone eingerichtet, in der die Hafenbehörde von Port-de-Bouc den Verkehr regelt. Lotsen sind über UKW-Kanal 12, 14 oder 16 zu erreichen.
