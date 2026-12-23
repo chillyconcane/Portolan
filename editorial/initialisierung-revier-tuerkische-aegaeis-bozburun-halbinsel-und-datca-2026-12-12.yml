@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: "Tiefen und Ankergrund von Bozukkale stammen aus Pub. 132 (2020); keine Lotung, kein Betreiberbeleg."
   richtung: "Im Nachlauf gegen aktuelle Seekarte und Hafeninformation prüfen."
+  frage: 'Nicht ermittelt (23.12.2026): Der Text folgt bereits der 17. Auflage 2026 (Pub. 132, Abschn. 5.34, S. 100: 60 m im Eingang, 20 m am Kopf, 7 m Sand, 18 m etwa 300 m vor dem Strand); die Angaben sind damit gegen die neueste NGA-Ausgabe abgeglichen. Lotung, Seekarte und Hafeninformation liegen nicht vor.'
   status: offen
 - id: b-002
   abschnitt: sec-01-03-serce-limani
@@ -55,6 +56,7 @@ befunde:
   schweregrad: gering
   befund: "Das Wasserflugzeug-Betriebsgebiet südlich Palamutbuku Adası ist nur aus Pub. 132 (2020) belegt."
   richtung: "Gültigkeit und Grenzen bei der zuständigen Stelle prüfen."
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt ein Wasserflugzeug-Landegebiet nur bei Marmaris (Abschn. 5.31, 1,2 sm SW von Kütük Burun), keine Gültigkeit und Grenzen für Palamutbükü; Anfrage bei der zuständigen Stelle nötig.'
   status: offen
 - id: b-009
   abschnitt: sec-03-05-knidos
@@ -69,4 +71,5 @@ befunde:
   schweregrad: gering
   befund: "Ortsregister: 12 Orte ohne Position; die Ortsplanung liefert keine geprüften Koordinaten."
   richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  frage: 'Nicht ermittelt (23.12.2026): Für die 12 Orte liefern Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine Koordinaten; OSM-Abgleich oder Seekarte nötig, keine Position erfinden.'
   status: offen
