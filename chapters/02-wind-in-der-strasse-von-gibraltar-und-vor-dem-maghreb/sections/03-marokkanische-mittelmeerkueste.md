@@ -2,11 +2,11 @@
 id: sec-02-03-marokkanische-mittelmeerkueste
 number: '2.3'
 title: Marokkanische Mittelmeerküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Marokkanische Mittelmeerküste
