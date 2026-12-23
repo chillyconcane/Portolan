@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Nachlauf 09.12.2026 (Browser, Verordnungsportal guardiacostiera.gov.it):** Gelesen und eingearbeitet: Verordnung 32/2025 Secca di Campobello (`src-decree-ucm-pantelleria-ord-32-2`), Art. 1 und Rende noto; Verordnung 26/2017 Meldepflicht für Fahrzeuge unter fremder Flagge ohne AIS (`src-decree-ucm-pantelleria-ord-26-2`), Art. 1, 3, 4; Verordnung 16/2023 Anlegestellen (`src-decree-ucm-pantelleria-ord-16-2`), Art. 1 und 2. Nationalpark nach DPR 28.07.2016, genannt in Verordnung 26/2017. Nicht lesbar (Bildscans ohne Textebene): Verordnung 06/2021 (Hafen und Reede, sechs Ankergebiete) und 08/2021 (Sportboote); offen im Nachlauf.
 
+**Geringe Befunde 23.12.2026:** Lagertanker Tazerka: NGA Pub. 131, 19. Aufl. 2025, Stand 27.8.2026, Abschn. 14.3 führt ihn unverändert bei 36°36′N 11°41′E; ob er noch liegt, ist nicht geprüft (Avvisi ai Naviganti, NAVAREA III nicht ausgewertet). Keine Freigabe.
+
 ## Manuskript
 
 Pantelleria (Isola di Pantelleria, Mitte etwa 36°48′N 12°00′E) liegt 46 sm ostsüdöstlich von Kap Bon und damit näher an Tunesien als an Sizilien. Die gebirgige Vulkaninsel wird von der 834 m hohen Montagna Grande beherrscht; ihre Küste ist überwiegend hoch und felsig. Der Küstenstrom ändert Richtung und Stärke mit dem Wind. Die Ankerplätze, die das Seehandbuch nennt, liegen auf 16 bis 29 m Wassertiefe und setzen fast alle Ortskenntnis voraus; welcher davon passt, entscheidet der Wind des Tages.
