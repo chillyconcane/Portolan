@@ -6323,7 +6323,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4294,
+        "words": 4166,
         "sections": {
           "total": 31,
           "open": 0,
@@ -6360,20 +6360,23 @@
               "written": 31,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4166,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:20:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T11:47:24+01:00",
+      "last_commit": "Merge pull request #2796 from chillyconcane/claude/project-thread-ugyjch",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7356,7 +7359,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4008,
+        "words": 3935,
         "sections": {
           "total": 25,
           "open": 0,
@@ -7413,20 +7416,23 @@
               "written": 25,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 3935,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:22:58Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T11:49:25+01:00",
+      "last_commit": "Sardinien Band 1: Strukturlektorat mit Ausführlichkeit (#2794)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -7763,7 +7769,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 4892,
+        "words": 4842,
         "sections": {
           "total": 32,
           "open": 0,
@@ -7830,20 +7836,23 @@
               "written": 32,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4842,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:23:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T11:47:44+01:00",
+      "last_commit": "Merge pull request #2795: Sizilien und Malta Band 1, Strukturlektorat",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -12708,86 +12717,6 @@
       "last_edition": null,
       "series": "ser-revier-adria",
       "volume": 11
-    },
-    {
-      "branch": "lektorat/provence-1-struktur-2026-12-23",
-      "title": "Provence und Golfe du Lion – Reviergrundlagen",
-      "title_short": "Provence und Golfe du Lion – Reviergrundlagen",
-      "slug": "provence-und-golfe-du-lion-reviergrundlagen",
-      "language": "de",
-      "status": "ready",
-      "current_edition": 0,
-      "work_branch": "ghostwriter/lektorat/provence-1-struktur-2026-12-23",
-      "author": "",
-      "chapters_total": 6,
-      "chapters_approved": 0,
-      "sections_total": 31,
-      "sections_approved": 0,
-      "cost": {
-        "amount": null,
-        "estimated": false,
-        "text": "–"
-      },
-      "data_version": 1,
-      "migration_pending": false,
-      "auto_merge": false,
-      "progress": {
-        "words": 4166,
-        "sections": {
-          "total": 31,
-          "open": 0,
-          "written": 31,
-          "approved": 0
-        },
-        "history": [
-          {
-            "date": "2026-12-04",
-            "words": 4918,
-            "sections": {
-              "total": 31,
-              "open": 0,
-              "written": 31,
-              "approved": 0
-            }
-          },
-          {
-            "date": "2026-12-12",
-            "words": 4049,
-            "sections": {
-              "total": 31,
-              "open": 0,
-              "written": 31,
-              "approved": 0
-            }
-          },
-          {
-            "date": "2026-12-15",
-            "words": 4294,
-            "sections": {
-              "total": 31,
-              "open": 0,
-              "written": 31,
-              "approved": 0
-            }
-          },
-          {
-            "date": "2026-12-23",
-            "words": 4166,
-            "sections": {
-              "total": 31,
-              "open": 0,
-              "written": 31,
-              "approved": 0
-            }
-          }
-        ],
-        "goals": {}
-      },
-      "pending": 0,
-      "updated_at": "2026-12-23T10:28:16Z",
-      "last_commit": "Strukturlektorat Provence und Golfe du Lion Band 1: Verschieben, Streichen, Verweise",
-      "editions": [],
-      "last_edition": null
     }
   ],
   "sessions": [],
