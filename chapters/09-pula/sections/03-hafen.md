@@ -2,11 +2,11 @@
 id: sec-09-03-hafen
 number: '9.3'
 title: Hafen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.3 Hafen
@@ -35,6 +35,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Einarbeitung 22.12.2026 (Q3c):** Pula als ständiger Seegrenzübergang nur für Personen (Uredba NN 79/2013 mit NN 1/2023, Bericht port-of-entry-uebersicht vom 09.12.2026; nicht neu gegen narodne-novine geprüft); Satz im Text gilt bereits so. Lotsenpflicht „über“ statt „ab“ 500 BRZ nach Pub. 131, Abschn. 20.10 („over 500 gt“).
 
+**Prüfung 23.12.2026 (Peter):** b-013 Tiefenrichtung: Pub. 131, Abschn. 20.10 nennt keine Richtung („Depths in the middle of the inner harbor decrease from 27 to 9m“); der Text gibt jetzt nur die Spanne an. Kais Sveti Petar, Rijeka, Ugljan: 900 m, 4 bis 9 m längsseits (Pub. 131, Abschn. 20.10). ACI Marina Pula: 215 Liegeplätze, 55 m und 28 m, UKW 17 (aci-marinas.com, abgerufen 23.12.2026).
+
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübergang Pula nach NN 1/2023 (src-hr-uredba-granicni-prijelazi-nn1-2023).
 
 ## Manuskript
@@ -42,9 +44,10 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Seegrenzübe
 Hinter der Einfahrt (9.2) teilen die Inselchen Sveta Katarina und Sveti Andrija sowie die flache Landzunge Sveti Petar mit einem Zementwerk den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen ACI Marina Pula, der Marinestützpunkt und mehrere Umschlaganlagen.
 
 - Im äußeren Hafen nimmt die Tiefe von 37 m in der Einfahrt auf 22 m südlich von Sveti Andrija ab. Große Schiffe fahren südlich und östlich dieser Insel mit über 18 m Wasser.
-- In der Mitte des inneren Hafens nimmt die Tiefe von 27 auf 9 m ab.
+- In der Mitte des inneren Hafens liegen die Tiefen zwischen 27 und 9 m.
 - An der Ostseite des äußeren Hafens, 1 sm SO von Rt Kristo, liegt ein Ölsteg mit Tanklager.
 - Die Kais vor der Stadt haben 3 bis 6,1 m Wassertiefe und werden von Fähren, Fischern und Küstenschiffen genutzt.
+- Die Kais Sveti Petar, Rijeka und Ugljan bieten zusammen 900 m Liegeplatz bei 4 bis 9 m Wassertiefe längsseits.
 
 ### Luka Pula – Feuer im Hafen
 
@@ -63,7 +66,7 @@ Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, St
 
 ### ACI Marina Pula
 
-ACI Marina Pula liegt im inneren Hafen an der Riva vor dem Stadtzentrum und ist ganzjährig geöffnet: rund 190 Plätze, UKW 17 (Stand vor 2026; vor dem Anlaufen beim Betreiber erfragen).
+ACI Marina Pula liegt im inneren Hafen an der Riva vor dem Stadtzentrum und ist ganzjährig geöffnet: 215 Liegeplätze für Boote bis 55 m (Tagesplatz) und 28 m (Jahresplatz), UKW 17 (aci-marinas.com, abgerufen 23. Dezember 2026).
 
 ### Marina Polesana
 

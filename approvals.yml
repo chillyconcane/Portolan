@@ -3383,3 +3383,17 @@ entries:
   by: ploeffler
   commit: e1ec445e85d04b2ac85e811fe8700b435fb99f50
   note: content_sha256=35c6583124fb47c06af26da131b0c9712535c699c0b72d34853d20e1c1234965
+- kind: section
+  action: granted
+  id: sec-07-02-luka-rovinj
+  at: '2026-12-23T08:59:09+00:00'
+  by: ploeffler
+  commit: 7bc7a4c759434612adc143b21aadd58c4bcb578a
+  note: content_sha256=dfcf1ecb740373f27be2ea023d42cbfa3026dd9912a4e211acea6743183f364b
+- kind: section
+  action: granted
+  id: sec-09-03-hafen
+  at: '2026-12-23T08:59:09+00:00'
+  by: ploeffler
+  commit: 7bc7a4c759434612adc143b21aadd58c4bcb578a
+  note: content_sha256=d5ee8ecde11a8c4b08756102ca3278554621e16919afa4afdcc148929252c252
