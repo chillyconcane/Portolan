@@ -17,15 +17,19 @@ Entstehung und Wirkung von Mistral und Tramontane an Korsika beschreiben, mit de
 
 ## Kurzbeschreibung
 
-Mistral aus dem Rhônetal kommt als West- bis Nordwestwind an, die Tramontane aus Nord; Valinco, Campo Moro, Propriano und Latoniccia sind bei Nordwest heikel.
+Mistral aus dem Rhônetal kommt als West- bis Nordwestwind an, die Tramontane als kalter Wind aus Nord bis Nordost vor allem im Norden der Insel; Valinco, Campo Moro, Propriano und Latoniccia sind bei Nordwest heikel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 **Initialisierung 15.12.2026:** Abschnitt überarbeitet. Belege: Pub. 131 (2025) Abschn. 11.21, 11.22, 11.23. Entstehung nach Météo-France (`src-web-meteofrance-mistral`); Seegang nach Figaro Nautisme (`src-web-figaronautisme-mistral-2026`). Keine Freigabe.
 
+**Strecken 23.12.2026:** Tramontane nach NGA Pub. 140 (2025), Mediterranean Sea, Regional winds Nr. 38, PDF-S. 454 (`src-nga-pub140-2025`); Bedeutung in Languedoc und Roussillon nach Office québécois de la langue française, Grand dictionnaire terminologique (`src-web-oqlf-tramontane`). Pub. 131 (2025) Sektor 11 nennt die Tramontane nicht. Belege: `lektorat/korsika-1/belege-strecken-2026-12-23.md` im Projektordner.
+
 ## Manuskript
 
-Der Mistral entsteht, wenn Südostfrankreich am Rand eines atlantischen Hochs in nordwestlicher Strömung liegt und sich zugleich im Golf von Genua ein Tief bildet; oft folgt er einer Kaltfront. Das Rhônetal bündelt die Luft wie eine Düse. Über See reicht er bis Korsika und kommt dort aus West bis Nordwest an. Am stärksten ist er im Winter und Frühjahr, und er hält mehrere Tage, mitunter über eine Woche an. Ein blauer, trockener Himmel täuscht: Die See baut sich rasch auf, während der Wind noch zunimmt. Die Tramontane weht aus Nord.
+Der Mistral entsteht, wenn Südostfrankreich am Rand eines atlantischen Hochs in nordwestlicher Strömung liegt und sich zugleich im Golf von Genua ein Tief bildet; oft folgt er einer Kaltfront. Das Rhônetal bündelt die Luft wie eine Düse. Über See reicht er bis Korsika und kommt dort aus West bis Nordwest an. Am stärksten ist er im Winter und Frühjahr, und er hält mehrere Tage, mitunter über eine Woche an. Ein blauer, trockener Himmel täuscht: Die See baut sich rasch auf, während der Wind noch zunimmt.
+
+Die Tramontane ist ein kalter Wind aus Nord bis Nordost. An Korsika trifft sie vor allem den Norden der Insel. Wie der Mistral setzt sie ein, wenn nach einem Tief über dem Mittelmeer ein Hoch von Westen nachrückt. Das Wetter ist dabei meist schön, mit vereinzelten Schauern. Wer französische Wetterberichte liest, stolpert leicht über den Namen: Im Languedoc und im Roussillon bezeichnet er einen Nordwestwind, nicht den Nordwind über Nordkorsika.
 
 An der Westküste wirkt sich Nordwestwind so aus:
 

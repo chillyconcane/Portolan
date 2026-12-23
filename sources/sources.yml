@@ -535,3 +535,108 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-corsenetinfos-orages-2024
+  type: webpage
+  title: 'Orages : la Corse placée en vigilance jaune ce mardi'
+  author:
+  - literal: Corse Net Infos
+  issued:
+    date-parts:
+    - - 2024
+      - 8
+      - 27
+  URL: https://www.corsenetinfos.corsica/Orages-la-Corse-placee-en-vigilance-jaune-ce-mardi_a79922.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Bericht über eine Gewitterwarnung von Météo-France; Beispiel für Sommergewitter über dem Gebirge mit Übergreifen auf die Küste.
+  gw:
+    kind: web
+- id: src-web-oqlf-tramontane
+  type: webpage
+  title: tramontane (Fiche terminologique)
+  author:
+  - literal: Office québécois de la langue française
+  URL: https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17569100/tramontane
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Definition: Nordwestwind in Bas-Languedoc und Roussillon (Vauge 1980).'
+  gw:
+    kind: web
+- id: src-paper-sciascia-corsica-channel
+  type: article-journal
+  title: 'Current reversal and associated variability within the Corsica Channel: the 2004 case study'
+  author:
+  - family: Sciascia
+    given: Roberta
+  - family: Magaldi
+    given: Marcello G.
+  - family: Vetrano
+    given: Anna
+  issued:
+    date-parts:
+    - - 2018
+  container-title: Deep-Sea Research Part I (eingereichtes Manuskript)
+  URL: https://iris.cnr.it/retrieve/a910da74-bae9-4967-a55c-aacf809a9c44/CorsicaChannel_manuscript.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  gw:
+    kind: article
+- id: src-web-noaa-wmm-2025
+  type: webpage
+  title: Magnetic Field Calculators, World Magnetic Model WMM-2025
+  author:
+  - literal: NOAA National Centers for Environmental Information
+  URL: https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Missweisung für 23.12.2026 an fünf Punkten um Korsika berechnet (Werte im Beleg).
+  gw:
+    kind: web
+- id: src-legal-decret-2017-426-rn-iles-cap-corse
+  type: legislation
+  title: Décret n° 2017-426 du 28 mars 2017 portant création de la réserve naturelle nationale des îles du Cap Corse (Haute-Corse)
+  author:
+  - literal: République française
+  issued:
+    date-parts:
+    - - 2017
+      - 3
+      - 28
+  URL: https://aida.ineris.fr/reglementation/decret-ndeg-2017-426-280317-portant-creation-reserve-naturelle-iles-cap-corse-haute
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: JORF vom 30.03.2017; gelesen Art. 1, 9, 10, 14 bis 18.
+  gw:
+    kind: norm
+    license: Amtliches Werk, nach Art. L122-5 CPI frei zitierbar; kein Urheberrechtsschutz für Rechtsnormen
+    attribution: République française, Journal officiel
+    version_date: '2017-03-30'
+- id: src-web-ofb-pnm-cap-corse-agriate
+  type: webpage
+  title: Le Parc naturel marin du Cap Corse et de l'Agriate
+  author:
+  - literal: Office français de la biodiversité
+  URL: https://ofb.gouv.fr/le-parc-naturel-marin-du-cap-corse-et-de-agriate
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Gegründet 15.07.2016 (Décret n° 2016-963), 6.830 km², von nördlich Bastia bis Belgodère.
+  gw:
+    kind: web
