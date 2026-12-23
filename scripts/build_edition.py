@@ -67,6 +67,7 @@ Schriftgröße, Titelseite, Impressum, Inhaltsverzeichnis und dessen Tiefe.
 Vorlagen in templates/book/:
   header.tex      Zusätze für den PDF-Satz (KOMA-Script scrbook, XeLaTeX)
   merkkasten.lua  Pandoc-Filter: Zitatblöcke „**Merkkasten** …“ als Kasten
+  tabellen.lua    Pandoc-Filter: unsichtbarer Zellenanfang, damit lange Wörter trennen (#1864)
   epub.css        Stil des EPUB
 Die DOCX-Vorlage (reference.docx) entsteht bei jedem Lauf aus Pandocs Vorlage
 mit Seitenformat, Schrift und dem Absatzformat „Merkkasten“ (python-docx).
@@ -282,6 +283,8 @@ def feedback_pdf_src(base, config, ts, meta, body, chapter_headers, tmp):
 def layout_tex(ts, meta):
     """Zusätze für den PDF-Satz aus den Ausgabeoptionen (#68); leer bei den Vorgaben (Satz wie bisher)."""
     out = []
+    if not ts.get('number_headings', True):   # #1400: Abschnittsnummern aus Überschrift und Inhaltsverzeichnis nehmen
+        out.append('\\setcounter{secnumdepth}{-1}')
     hf = ts.get('heading_font', 'same')
     if hf == 'sans' or (hf == 'same' and is_sans(ts['font'])):
         out.append('\\setkomafont{disposition}{\\sffamily\\bfseries}\\setkomafont{chapter}{\\sffamily\\Large\\bfseries}')
@@ -869,6 +872,7 @@ def render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedicat
             if fmt == 'pdf' and front_cover:   # Vorderseite (#324): Innenteil bleibt ohne sie (Umschlag, Broschüre)
                 target = tmp / 'innenteil-bildschirm.pdf'
             cmd = ['pandoc', '--from', 'markdown+smart', '--lua-filter', str(BOOK / 'merkkasten.lua'),
+                   '--lua-filter', str(BOOK / 'tabellen.lua'),
                    f'--top-level-division={top_level}', '-o', str(target)]
             if ts.get('toc'):
                 cmd += ['--toc', f'--toc-depth={int(ts.get("toc_depth", 1))}']
