@@ -16,6 +16,7 @@ befunde:
   befund: Gasthäfen und Marinas der Rada di Portoferraio (u. a. Anlage westlich der Darsena mit Privatfeuern Pub. 113 Nr.
     8920, 8924) in Pub. 131 nicht beschrieben.
   richtung: 'Nachlauf: Liegeplätze, Tiefen und Funk der Yachthäfen aus Hafen- oder Marinaseiten ergänzen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.38) beschreibt die Gasthäfen der Rada di Portoferraio nicht; Pub. 113 führt nur die Privatfeuer Nr. 8920 und 8924. Liegeplätze, Tiefen und Funk der Marinas nicht ermittelt (Hafenseiten nicht ausgewertet).'
   status: offen
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -24,7 +25,7 @@ befunde:
   befund: Pub. 113 Nr. 8935 (Fl G 3s) steht unter Portoferraio, liegt nach Position 42°49,0' N, 10°25,8' E aber in Rio Marina;
     im Text Rio Marina zugeordnet.
   richtung: Zuordnung in amtlicher Feuerliste (Elenco Fari) prüfen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -32,6 +33,7 @@ befunde:
   befund: Pub. 113 Nr. 8960 und 8964 stehen unter Porto Azzurro, liegen nach Position aber in Marina di Campo; im Text Marina
     di Campo zugeordnet. Nr. 8956 (Pierwurzel) mit Feuerhöhe 34 m auffällig.
   richtung: Zuordnung und Kennungen in amtlicher Feuerliste prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Zuordnung bestätigt: Pub. 113 Nr. 8960 (42°44,5′ N 10°14,4′ E) und Nr. 8964 (42°44,6′ N 10°14,3′ E) liegen bei Marina di Campo, Nr. 8956 heißt dort selbst „Marina di Campo, pier, root“. Feuerhöhe Nr. 8956 gedruckt mit 112 ft (34 m), weißer Pfosten auf gelbem Gebäude; eine Gegenprobe in der italienischen Feuerliste (Elenco Fari) liegt nicht vor.'
   status: offen
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -48,4 +50,5 @@ befunde:
   befund: Liegeplätze für Yachten in Porto Azzurro, Marina di Campo, Marciana Marina, Rio Marina und Cavo nur mit Pub.-131-Grundangaben;
     4 Orte ohne Position (Isolotti Gemini, Ortano/Canelle, Punta Nera, Punta Acquaviva).
   richtung: 'Nachlauf: Hafenseiten der Häfen lesen, Positionen aus Pub. 113 oder Karte ergänzen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.35) beschreibt Isolotti Gemini (1 sm NW von Capo della Calamita) und Capo Ortano (1 sm S von Rio Marina) nur relativ, ohne Koordinate; Punta Nera, Punta Acquaviva und Punta delle Canelle sind in OSM nicht auffindbar. Liegeplätze der Häfen: Hafenseiten nicht ausgewertet.'
   status: offen
