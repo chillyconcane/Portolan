@@ -131,7 +131,7 @@ structure:
       path: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
     - id: sec-04-03-amtliche-baumeldung-von-2026
       public: false
-      title: Amtliche Baumeldung von 2026
+      title: Baumeldung für den Kanal von Stylida
       path: chapters/04-stylida-und-der-malische-golf/sections/03-amtliche-baumeldung-von-2026.md
   - id: ch-05-oreoi-kanal-und-oreoi
     public: true

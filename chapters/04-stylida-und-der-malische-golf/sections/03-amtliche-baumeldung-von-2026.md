@@ -1,14 +1,14 @@
 ---
 id: sec-04-03-amtliche-baumeldung-von-2026
 number: '4.3'
-title: Amtliche Baumeldung von 2026
+title: Baumeldung für den Kanal von Stylida
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.3 Amtliche Baumeldung von 2026
+# 4.3 Baumeldung für den Kanal von Stylida
 
 ## Ziel des Abschnitts
 
