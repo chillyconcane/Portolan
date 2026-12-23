@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: Häufigkeit von Scirocco und Mistral-Ausläufern in der Straße von Sizilien nicht belegt.
   richtung: Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Klimawerte für die Straße von Sizilien; Wetterdienstdaten (Aeronautica Militare, Malta Met Office) sind nicht ausgewertet. Für Luqa (Malta) steht eine Statistik im Text.'
   status: offen
 - id: b-002
   abschnitt: sec-03-04-strasse-von-messina
@@ -43,6 +44,7 @@ befunde:
   schweregrad: gering
   befund: Hafengebühren in Malta, vorübergehende Verwendung für Yachten aus Drittstaaten und Regeln für Crew ohne Visum fehlen.
   richtung: Bei Transport Malta und dem maltesischen Zoll nachschlagen.
+  frage: 'Nicht ermittelt (23.12.2026): Zoll und vorübergehende Verwendung sind im Text belegt, Hafengebühren stehen nach 5.5; zu Crew ohne Visum liegt keine amtliche Quelle im Projekt vor (Transport Malta und Zoll nicht ausgewertet).'
   status: offen
 - id: b-007
   abschnitt: sec-06-01-meeresschutzgebiete
@@ -60,6 +62,7 @@ befunde:
   schweregrad: gering
   befund: Liste der Sperrgebiete für die Badesaison 2026 in Malta fehlt.
   richtung: Bekanntmachungen von Transport Malta für 2026 durchsehen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Fundstelle ist im Text benannt (Transport Malta, Local Notices to Mariners Nr. 76/2026 mit Änderungen 86, 130, 187/2026), aber das PDF mit den Koordinaten der Schwimmbereiche war nicht lesbar (Download blockiert, Browser-Nachlauf 23.12.2026); die Liste fehlt weiter.'
   status: offen
 - id: b-009
   abschnitt: sec-03-03-strom-an-den-kuesten
@@ -68,4 +71,4 @@ befunde:
   befund: Strom vor dem Ostende Maltas bis zur Hurd Bank und Sperrgebiet vor Lampedusa (6.3) stammen aus der Fassung vor 2025
     und sind in der Ausgabe 2025 nicht nachgeschlagen.
   richtung: In Pub. 131 (2025) Abschn. 14.4 bis 14.14 nachschlagen.
-  status: offen
+  status: erledigt
