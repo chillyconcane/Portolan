@@ -12,15 +12,15 @@ Gemeinsame Schengen-Einreiseregeln nach Fahrtverlauf und persönlichem Crewstatu
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Schengen-Raum und Crew | `writing` |
-| 5.2 | Schiffsunterlagen und Zoll | `writing` |
-| 5.3 | Italien und Slowenien | `writing` |
-| 5.4 | Kroatien | `writing` |
-| 5.5 | Montenegro, Albanien, Bosnien und Herzegowina | `writing` |
+| 5.1 | Schengen-Raum und Crew | `approved` |
+| 5.2 | Schiffsunterlagen und Zoll | `approved` |
+| 5.3 | Italien und Slowenien | `approved` |
+| 5.4 | Kroatien | `approved` |
+| 5.5 | Montenegro, Albanien, Bosnien und Herzegowina | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

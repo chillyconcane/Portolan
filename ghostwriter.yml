@@ -163,7 +163,7 @@ structure:
     public: true
     title: Länder und Formalitäten
     path: chapters/06-laender-und-formalitaeten
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-laenderbezogener-abgleich
       public: false
