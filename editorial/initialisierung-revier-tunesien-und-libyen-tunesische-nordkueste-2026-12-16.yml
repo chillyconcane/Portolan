@@ -7,6 +7,7 @@ befunde:
   befund: Yachtliegeplätze im Hafen Tabarka (Gastplätze, Tiefen, Kontakt, Einklarierung) fehlen; Pub. 131 nennt nur Fischerei
     und Yachten.
   richtung: Port de plaisance Tabarka (OMMP bzw. Betreiber) prüfen und ergänzen.
+  frage: 'Teilweise erledigt (23.12.2026): Tiefen 2,5 bis 4,2 m und die Nutzung durch Fischer und Yachten stehen nach Pub. 131 (2026) Abschn. 7.26, S. 141, im Text. Nicht ermittelt: Gastplätze, Kontakt und Einklarierung; keine vorhandene Quelle, OMMP- oder Betreiberseite nicht geprüft.'
   status: offen
 - id: b-002
   abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
@@ -28,6 +29,7 @@ befunde:
   schweregrad: gering
   befund: 'Yachthafen Ghar el Melh: Einfahrts- und Liegeplatztiefen sowie Versandung fehlen.'
   richtung: Hafenbehörde bzw. Betreiber und aktuelle Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.8, S. 146, nennt nur ''a yacht harbor close NE of the entrance'' ohne Tiefen oder Versandung; keine weitere vorhandene Quelle.'
   status: offen
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -35,6 +37,7 @@ befunde:
   schweregrad: gering
   befund: 'Hafen Sidi Bou Saïd: Tiefen, Gastplätze und Kontakt fehlen.'
   richtung: Port de plaisance Sidi Bou Saïd prüfen und ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.9, S. 146, nennt nur einen kleinen Hafen hinter Wellenbrechern für Fischer und Yachten und das Feuer Sidi Bou Said; Tiefen, Gastplätze und Kontakt stehen dort nicht.'
   status: offen
 - id: b-006
   abschnitt: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis

@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.9, S. 142; Feuer Pub. 113 (Nov. 2025) Nr. 22040, 22044, 22048. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 bleibt offen: Pub. 131 (2026) Abschn. 8.9 nennt für Sidi Bou Said nur einen kleinen Hafen für Fischer und Yachten, keine Tiefen oder Gastplätze. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Carthage

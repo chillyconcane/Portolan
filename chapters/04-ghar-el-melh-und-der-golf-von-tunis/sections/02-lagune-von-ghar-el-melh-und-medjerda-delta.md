@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.8, S. 142; Feuer Pub. 113 (Nov. 2025) Nr. 22060, 22062. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-004 bleibt offen: Pub. 131 (2026) Abschn. 8.8 nennt für den Yachthafen Ghar el Melh keine Tiefen und keine Versandung. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Tunis
