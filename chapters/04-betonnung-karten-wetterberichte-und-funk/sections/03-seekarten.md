@@ -27,6 +27,8 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Strecken 23.12.2026:** Weitere IIM-Karten: IHO, Liste der italienischen Papierkarten mit ENC-Zellen („Backup paper charts“), Stand Mai 2019 (nicht gegen den Katalog 2025 geprüft). Admiralty-Karten: Transport Malta, Bekanntmachungen 36/2026 vom 5.6.2026 (BA 194, 2537, 2538) und 52/2026 (BA 194, 2123, 2124, 2537, 2538, Int. 301); Government Gazette Malta 20.10.2026 (BA 211, 2537, 2538). Kartentitel nach diesen Bekanntmachungen. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
+**Browser-Nachlauf 23.12.2026:** IIM, Catalogo generale I.I. 3001 (aufgearbeitet bis Fascicolo 06/2026, marina.difesa.it, Auszug): alle Nummern der beiden Tabellen und der genannten Hafenpläne vorhanden. Berichtigt: Linosa (243) hat den Maßstab 1:20 000 (bisher 1:25 000); ergänzt: Karte 20 (Licata bis Marina di Avola). Karte 260 im Katalog 1:50 000, Ausgabe 12/2020. Keine Freigabe.
+
 ## Manuskript
 
 Amtliche Seekarten der italienischen Gewässer gibt das Istituto Idrografico della Marina (IIM) in Genua heraus, für Malta gelten die Karten des britischen UK Hydrographic Office.
@@ -42,7 +44,7 @@ Für Sizilien und die Liparischen Inseln führt der Katalog des IIM unter andere
 | 248 | Lipari, Vulcano und Salina | 1:30 000 |
 | 249 | Panarea und Stromboli | 1:30 000 |
 
-Für die übrigen Küsten und Inseln nennt eine Liste des IIM von 2019 unter anderem diese Karten:
+Für die übrigen Küsten und Inseln führt der Katalog ebenfalls unter anderem diese Karten (Katalog I.I. 3001, Stand Fascicolo Avvisi ai Naviganti 06/2026):
 
 | Nr. | Gebiet | Maßstab |
 |---|---|---|
@@ -50,9 +52,10 @@ Für die übrigen Küsten und Inseln nennt eine Liste des IIM von 2019 unter and
 | 17 | Capo Rama bis Marsala und Ägadische Inseln | 1:100 000 |
 | 18 | Marsala bis Sciacca | 1:100 000 |
 | 19 | Sciacca bis Licata | 1:100 000 |
+| 20 | Licata bis Marina di Avola | 1:100 000 |
 | 22 | Capo Santa Croce bis Messina und Capo dell'Armi | 1:100 000 |
 | 240 | Lampedusa | 1:20 000 |
-| 243 | Linosa | 1:25 000 |
+| 243 | Linosa | 1:20 000 |
 | 251 | Ustica | 1:30 000 |
 | 253 | Pantelleria | 1:30 000 |
 | 260 | Trapani bis Marsala und Ägadische Inseln | 1:50 000 |
