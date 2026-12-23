@@ -38,7 +38,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7875,
+        "words": 7895,
         "sections": {
           "total": 12,
           "open": 0,
@@ -105,20 +105,23 @@
               "written": 12,
               "approved": 5
             }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 7895,
+            "sections": {
+              "total": 12,
+              "open": 0,
+              "written": 12,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:07:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T01:02:03+01:00",
+      "last_commit": "Merge pull request #2715 from chillyconcane/claude/project-thread-jglvq5",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -651,7 +654,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5839,
+        "words": 6917,
         "sections": {
           "total": 28,
           "open": 0,
@@ -688,20 +691,33 @@
               "written": 28,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 6995,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 6917,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:08:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T01:16:47+01:00",
+      "last_commit": "Merge pull request #2722 from chillyconcane/claude/project-thread-1i5xkt",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1315,7 +1331,7 @@
       "author": "",
       "chapters_total": 6,
       "chapters_approved": 0,
-      "sections_total": 28,
+      "sections_total": 31,
       "sections_approved": 0,
       "cost": {
         "amount": null,
@@ -1326,11 +1342,11 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5614,
+        "words": 7856,
         "sections": {
-          "total": 28,
+          "total": 31,
           "open": 0,
-          "written": 28,
+          "written": 31,
           "approved": 0
         },
         "history": [
@@ -1338,8 +1354,8 @@
             "date": "2026-12-04",
             "words": 3688,
             "sections": {
-              "total": 28,
-              "open": 0,
+              "total": 31,
+              "open": 3,
               "written": 28,
               "approved": 0
             }
@@ -1348,8 +1364,8 @@
             "date": "2026-12-07",
             "words": 5527,
             "sections": {
-              "total": 28,
-              "open": 0,
+              "total": 31,
+              "open": 3,
               "written": 28,
               "approved": 0
             }
@@ -1358,9 +1374,29 @@
             "date": "2026-12-15",
             "words": 5614,
             "sections": {
-              "total": 28,
-              "open": 0,
+              "total": 31,
+              "open": 3,
               "written": 28,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 7788,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 7856,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
               "approved": 0
             }
           }
@@ -1375,8 +1411,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-22T13:10:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T01:11:59+01:00",
+      "last_commit": "Merge pull request #2720 from chillyconcane/claude/project-thread-a5rchw",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -3966,7 +4002,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3213,
+        "words": 3793,
         "sections": {
           "total": 25,
           "open": 0,
@@ -4003,20 +4039,33 @@
               "written": 25,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 3753,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 3793,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-22T13:16:04Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T01:15:29+01:00",
+      "last_commit": "Merge pull request #2721 from chillyconcane/claude/project-thread-80niwz",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -11798,7 +11847,7 @@
       "chapters_total": 10,
       "chapters_approved": 6,
       "sections_total": 38,
-      "sections_approved": 14,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11808,12 +11857,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 11071,
+        "words": 11731,
         "sections": {
           "total": 38,
           "open": 0,
           "written": 38,
-          "approved": 14
+          "approved": 7
         },
         "history": [
           {
@@ -11915,20 +11964,40 @@
               "written": 38,
               "approved": 14
             }
+          },
+          {
+            "date": "2026-12-22",
+            "words": 11731,
+            "sections": {
+              "total": 38,
+              "open": 0,
+              "written": 38,
+              "approved": 7
+            }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 11731,
+            "sections": {
+              "total": 38,
+              "open": 0,
+              "written": 38,
+              "approved": 7
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
       "open_pulls": {
-        "total": 4,
+        "total": 1,
         "changes": 0,
         "chat": 0,
-        "claude": 3,
+        "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-23T00:15:22+01:00",
-      "last_commit": "Merge pull request #2575 from chillyconcane/claude/websichtbarkeit-test-golf-von-triest-slowenien-und-westistrien",
+      "updated_at": "2026-12-22T23:54:42Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
