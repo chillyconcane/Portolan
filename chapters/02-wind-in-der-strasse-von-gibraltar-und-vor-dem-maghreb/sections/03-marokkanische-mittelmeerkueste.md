@@ -25,7 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Von März bis Oktober kommt der Wind an der Rifküste meist aus dem Nordostquadranten, im übrigen Jahr aus Südwest bis Nordwest. Im Sommer weht an der marokkanischen Küste häufig Ostwind, während an der gegenüberliegenden spanischen Küste gleichzeitig Westwind herrscht. Ostwind kündigt sich oft durch feuchtere Luft, Dunst und diesiges Wetter an. Im Ostteil der Küste sind sommerliche Flauten häufig.
+Von März bis Oktober kommt der Wind an der Rifküste meist aus dem Nordostquadranten, im übrigen Jahr aus Südwest bis Nordwest. Im Sommer weht an der marokkanischen Küste häufig Ostwind, während an der gegenüberliegenden spanischen Küste gleichzeitig Westwind herrscht. Ostwind kündigt sich oft durch feuchtere Luft und Dunst an. Im Ostteil der Küste sind sommerliche Flauten häufig.
 
 Stürme aus Nordwest und Nordost können schwer sein, sind hier aber seltener als im nördlichen Mittelmeer. Südsturm kommt praktisch nicht vor.
 

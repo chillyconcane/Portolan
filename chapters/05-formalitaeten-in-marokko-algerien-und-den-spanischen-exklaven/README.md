@@ -6,7 +6,7 @@ Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanis
 
 ## Ziel des Kapitels
 
-Formalitäten in Marokko, Algerien und den spanischen Exklaven so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Stellt die Einreise- und Abfertigungsregeln für Marokko, Algerien und die spanischen Gebiete so zusammen, dass der Skipper jede Etappe über eine Grenze vorbereiten kann und weiß, was vor dem Törn noch zu klären ist.
 
 ## Abschnitte
 

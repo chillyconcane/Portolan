@@ -6,7 +6,7 @@ Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gek
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zeigt, wie der Band aufgebaut ist, worauf seine Angaben beruhen und wie Stand und Quellen gekennzeichnet sind, damit der Skipper weiß, was er dem Buch entnehmen kann und wofür er amtliche Unterlagen braucht.
 
 ## Abschnitte
 

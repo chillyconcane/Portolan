@@ -6,7 +6,7 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 
 ## Ziel des Kapitels
 
-Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Fasst Betonnung, Seekarten, Verkehrsüberwachung, Wetterberichte und Seenotrettung so zusammen, dass der Skipper weiß, welche Unterlagen er an Bord braucht und wen er über Funk erreicht.
 
 ## Abschnitte
 

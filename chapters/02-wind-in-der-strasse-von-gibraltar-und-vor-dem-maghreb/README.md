@@ -6,7 +6,7 @@ Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco,
 
 ## Ziel des Kapitels
 
-Wind in der Straße von Gibraltar und vor dem Maghreb so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Beschreibt die Windverhältnisse von der Straße von Gibraltar bis zur algerischen Küste so, dass der Skipper Wetterlagen und Jahreszeiten für die Törnplanung einschätzen kann.
 
 ## Abschnitte
 

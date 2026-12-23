@@ -33,7 +33,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - In der Meerenge fahren Schnellfähren. Ihr Schwell kann kleine Fahrzeuge und deren Liegeplätze nahe dem Ufer und auf flachen Bänken gefährden.
 - Das ganze Jahr, besonders von April bis August, halten sich in der Meerenge Pottwale auf.
 - Vor der marokkanischen Mittelmeerküste liegen Schießgebiete: ein Sektor mit 25 sm Halbmesser zwischen 270° und 000° um 35°22′ N, 4°04′ W, ein Gebiet zwischen etwa 35°40′ und 35°42′ N sowie 4°05′ und 4°16′ W, außerdem ein 2 sm breiter Streifen vor der Küste von nördlich Melilla bis Punta Tarquiat.
-- Vor Algerien wird geschossen in einem Sektor mit 1.000 m Halbmesser zwischen 350° und 010° von Fort Mers el-Kébir, auf einem Streifen von 2,25 sm vor der Küste zwischen Oued el Hamach und Bordj el Kiffan, dessen Nordgrenze Leuchttonnen markieren, und nördlich von Cap Matifou.
+- Schießgebiete vor Algerien liegen in einem Sektor mit 1.000 m Halbmesser zwischen 350° und 010° von Fort Mers el-Kébir, auf einem Streifen von 2,25 sm vor der Küste zwischen Oued el Hamach und Bordj el Kiffan, dessen Nordgrenze Leuchttonnen markieren, und nördlich von Cap Matifou.
 - In der Meerenge und zwischen den Islas Chafarinas und dem Festland liegen Seekabel, zwischen den Chafarinas auch Fischfarmen und alte, außer Betrieb genommene Kabel. Ankern über Kabeln ist zu vermeiden.
 - Fischfallen und Fischfarmen an der marokkanischen Küste werden oft versetzt und sind bis 4 sm vor der Küste ein Hindernis.
 - Um die Îles Habibas laufen die Ströme stark und unregelmäßig; in der Passage zum Festland hält man mindestens 1 sm Abstand von den Inseln.

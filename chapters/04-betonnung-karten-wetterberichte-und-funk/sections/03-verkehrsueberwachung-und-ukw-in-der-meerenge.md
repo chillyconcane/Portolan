@@ -32,6 +32,6 @@ Die Straße von Gibraltar wird von zwei Verkehrszentralen überwacht (Einzelheit
 | Tarifa Traffic (MRCC Tarifa) | Spanien | 10 | 67 |
 | Tanger Traffic (CSTM Tanger) | Marokko | 69 | 68 |
 
-Beide Zentralen senden regelmäßig Warnungen sowie Verkehrs-, Navigations- und Wetterlagen, auf Englisch und bei Bedarf auf Spanisch, Französisch oder Arabisch. Auf Anfrage geben sie einem Schiff seinen Standort, Kurs und Geschwindigkeit oder nennen den Verkehr in der Nähe. Die Verkehrszentrale von Tanger Med ist auf UKW-Kanal 14 zu erreichen.
+Beide Zentralen senden regelmäßig Warnungen, Verkehrslagen sowie Navigations- und Wetterinformationen, auf Englisch und bei Bedarf auf Spanisch, Französisch oder Arabisch. Auf Anfrage geben sie einem Schiff seine Position, seinen Kurs und seine Geschwindigkeit oder nennen den Verkehr in der Nähe. Die Verkehrszentrale von Tanger Med ist auf UKW-Kanal 14 zu erreichen.
 
 Wie man Häfen in Marokko und Algerien beim Einlaufen ruft, steht in den Abschnitten 5.3 und 5.5. Die Arbeitskanäle der einzelnen Marinas sind nicht ermittelt.

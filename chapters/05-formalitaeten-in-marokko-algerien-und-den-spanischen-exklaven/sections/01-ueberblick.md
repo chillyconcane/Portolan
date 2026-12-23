@@ -31,6 +31,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Die Einreise mit einer Yacht lässt sich aus den Seehandbüchern nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieses Kapitel trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.
 
-Abschnitt 5.2 nennt die Abfertigungshäfen der drei Staaten und beantwortet für jede Etappe, ob vor der Abfahrt und bei der Ankunft ein solcher Hafen anzulaufen ist. Die Abschnitte 5.3 bis 5.5 behandeln Marokko, die spanischen Gebiete und Algerien, Abschnitt 5.6 die geschlossene Grenze zwischen Marokko und Algerien.
+Abschnitt 5.2 nennt die Abfertigungshäfen der drei Staaten und stellt für jede Etappe zusammen, ob vor der Abfahrt und bei der Ankunft ein solcher Hafen anzulaufen ist. Die Abschnitte 5.3 bis 5.5 behandeln Marokko, die spanischen Gebiete und Algerien, Abschnitt 5.6 die geschlossene Grenze zwischen Marokko und Algerien.
 
 Alle Angaben in diesem Kapitel sind ohne Gewähr. Einreise- und Zollregeln ändern sich oft ohne Ankündigung, und in den Häfen wird mitunter anders verfahren, als Vorschriften und Seglerberichte es beschreiben. Jede Angabe trägt deshalb ihre Quelle und ihren Stand; verbindlich sind die Auskünfte der Botschaften, Zollverwaltungen und Hafenbehörden vor der Abfahrt.

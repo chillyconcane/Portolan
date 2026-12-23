@@ -49,7 +49,7 @@ Ob auch Kabila, M’diq, Nador oder Tanger Med Yachten abfertigen, ist nicht bes
 
 ### Zwei Fragen je Etappe
 
-Für jede direkte Fahrt von einem Land ins nächste stellen sich zwei Fragen: Muss man vor der Abfahrt in einem Abfertigungshafen ausklarieren? Muss man bei der Ankunft zuerst einen Abfertigungshafen anlaufen? Ein „Nein“ heißt nicht, dass keine Formalitäten anfallen.
+Für jede direkte Fahrt von einem Land ins nächste stellen sich zwei Fragen: Muss man vor der Abfahrt in einem Abfertigungshafen ausklarieren? Muss man bei der Ankunft zuerst einen Abfertigungshafen anlaufen? Auch wo kein Abfertigungshafen vorgeschrieben ist, können Formalitäten anfallen.
 
 | Etappe | Ausklarieren vor der Abfahrt | Einklarieren bei der Ankunft |
 |---|---|---|

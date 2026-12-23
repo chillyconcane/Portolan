@@ -33,4 +33,4 @@ Die spanischen Islas Chafarinas, etwa 27 sm östlich von Melilla, sind ein Schut
 
 Der Nationalpark Al Hoceïma steht seit 2009 auf der Liste der Schutzgebiete von mediterraner Bedeutung (SPAMI) des Barcelona-Übereinkommens. Für Algerien stehen die Îles Habibas und das Meeresreservat Banc des Kabyles auf derselben Liste; beide wurden zuletzt 2023 überprüft, und für die Habibas waren danach Abhilfemaßnahmen ab 2025 vorgesehen (UNEP/MAP, Beschluss IG.19/14, 2009; SPAMI-Liste, Stand 2014; RAC/SPA, Überprüfungsberichte 2017 und 2023).
 
-Die Liste sagt nichts darüber, was eine Yacht in diesen Gebieten darf; das regeln die Staaten selbst. Für den Nationalpark Al Hoceïma, die Îles Habibas, den Banc des Kabyles und den Nationalpark El Kala sind Regeln zu Befahren, Ankern und Fischen nicht ermittelt.
+Die Liste sagt nichts darüber, was eine Yacht in diesen Gebieten darf; das regeln die Staaten selbst. Für den Nationalpark Al Hoceïma, die Îles Habibas, den Banc des Kabyles und den Nationalpark El Kala sind Regeln für das Befahren, Ankern und Fischen nicht ermittelt.

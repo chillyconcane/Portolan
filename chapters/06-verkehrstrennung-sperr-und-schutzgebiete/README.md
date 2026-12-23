@@ -6,7 +6,7 @@ Das Verkehrstrennungsgebiet in der StraÃŸe von Gibraltar, Meldepflichten, militÃ
 
 ## Ziel des Kapitels
 
-Verkehrstrennung, Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Beschreibt Verkehrstrennung, Sperrgebiete, weitere Gefahren, Sicherheitslage und Schutzgebiete so, dass der Skipper die Route um diese Gebiete und Risiken herum planen kann.
 
 ## Abschnitte
 
