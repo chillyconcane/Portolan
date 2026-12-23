@@ -177,6 +177,13 @@ places:
   kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 43.80208
+    lon: 7.718166
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-nero
   name: Capo Nero
   kind: Kap
@@ -208,6 +215,13 @@ places:
   kind: Ort
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 43.831
+    lon: 7.849082
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-san-lorenzo
   name: Capo San Lorenzo
   kind: Kap
@@ -252,6 +266,13 @@ places:
   kind: Kap
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 43.9265
+    lon: 8.127769
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-mele
   name: Capo Mele
   kind: Kap
@@ -270,6 +291,13 @@ places:
   kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 43.94954
+    lon: 8.143822
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-laigueglia
   name: Laigueglia
   kind: Ort
@@ -314,16 +342,37 @@ places:
   kind: Insel
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 44.02517
+    lon: 8.227278
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-albenga
   name: Albenga
   kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 44.04925
+    lon: 8.213123
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-ceriale
   name: Ceriale
   kind: Ort
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 44.09631
+    lon: 8.23302
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-pietra-ligure
   name: Pietra Ligure
   kind: Ort
@@ -355,11 +404,25 @@ places:
   kind: Ort
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 44.22725
+    lon: 8.419177
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-isola-di-bergeggi
   name: Isola di Bergeggi
   kind: Insel
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 44.23441
+    lon: 8.445005
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-di-vado
   name: Capo di Vado
   kind: Kap
@@ -404,3 +467,10 @@ places:
   kind: Ort
   sections:
   - sec-05-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.34632
+    lon: 8.544434
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
