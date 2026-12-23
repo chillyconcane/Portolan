@@ -2,11 +2,11 @@
 id: sec-04-06-hafensignale-in-piraeus
 number: '4.6'
 title: Hafensignale in Piräus
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.6 Hafensignale in Piräus

@@ -2,11 +2,11 @@
 id: sec-02-04-land-und-seewind
 number: '2.4'
 title: Land- und Seewind
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Land- und Seewind

@@ -12,11 +12,11 @@ Die Windlagen des Reviers so beschreiben, dass der Skipper Passagen und Liegepl�
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Überblick | `approved` |
 | 2.2 | Sommer: Nordwind | `revision` |
 | 2.3 | Winterhalbjahr: Süd- und Südwestwind | `revision` |
-| 2.4 | Land- und Seewind | `revision` |
-| 2.5 | Fallböen und Düsen | `revision` |
+| 2.4 | Land- und Seewind | `approved` |
+| 2.5 | Fallböen und Düsen | `approved` |
 
 ## Kapitelstatus
 

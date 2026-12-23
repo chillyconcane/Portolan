@@ -2,11 +2,11 @@
 id: sec-02-05-fallboeen-und-duesen
 number: '2.5'
 title: Fallböen und Düsen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Fallböen und Düsen

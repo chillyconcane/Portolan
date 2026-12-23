@@ -12,11 +12,11 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Strömung in den Golfen und an den Kaps | `revision` |
-| 3.3 | Kafireas-Straße und Kea-Straße | `revision` |
-| 3.4 | Wasserstand | `revision` |
-| 3.5 | Die Enge von Chalkida (Euripos) | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Strömung in den Golfen und an den Kaps | `approved` |
+| 3.3 | Kafireas-Straße und Kea-Straße | `approved` |
+| 3.4 | Wasserstand | `approved` |
+| 3.5 | Die Enge von Chalkida (Euripos) | `approved` |
 | 3.6 | Seegang | `revision` |
 
 ## Kapitelstatus

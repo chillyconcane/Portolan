@@ -2,11 +2,11 @@
 id: sec-03-03-kafireas-strasse-und-kea-strasse
 number: '3.3'
 title: Kafireas-Straße und Kea-Straße
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Kafireas-Straße und Kea-Straße

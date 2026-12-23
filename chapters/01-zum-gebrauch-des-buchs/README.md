@@ -12,14 +12,14 @@ Zeigen, wie Reihe und Band aufgebaut sind und worauf die Angaben beruhen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Namen, Maße und Richtungen | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Namen, Maße und Richtungen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle drei Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
