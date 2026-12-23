@@ -24,6 +24,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.13, S. 290 (Eğribucak Burnu, Çanak Tepe, Çıplakada, Tatlısu Körfezi); 20.14, S. 290 (Ayvalık Limanı, Dalyan Boğazı, Alibey, Ayvalık, Ankerplatz, Yumurta Adası, Güneş Kayası, Güneş Adası, Maden Adası, Küçükmaden Adası). Feuer Pub. 113 (Nov. 2025) Nr. 19788, 19792, 19796, 19799, 19799.3, 19799.5, 19784, 19780. Feuerhöhe Güneş Adası größer als die Inselhöhe, Befund. Yachthafen Ayvalık und Hafen Cunda (Liegeplätze) nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Güneş Adası: Insel 45 m (Pub. 132, 2026, Abschn. 20.14, S. 300), Feuer an der Südseite 66 m bei 4,9 m Turm (Pub. 113 Nr. 19780, 2011 und 2025 gleich); Widerspruch nicht ermittelt, b-021 offen. Tatlısu Körfezi: Quelle nennt nur „SE of the cape“, keine Position ableitbar, b-022 offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Eğribucak Burnu

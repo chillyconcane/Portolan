@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.22, S. 280 (Foça, Fener Adası, Ankerplatz, Deve Burnu, Venedik Kayaları); 19.23, S. 280 (Leventler Limanı); 19.26, S. 280–281 (Befahrensverbot vor Leventler Limanı). Sperrgebiet Foça wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 19840 (dort „Foca, Oglak Adasi“), 19844 (Değirmen Burnu), 19856 (dort „Azaplar Kayalari“), 19848, 19852. Yeni Foça nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Fener Adası = Pub. 113 (Nov. 2025) Nr. 19840 „Foca, Oglak Adasi“ (38°40,5′N 26°42,8′E, Fl W, 25 m, 10 sm); Venedik Kayaları = Nr. 19856 „Azaplar Kayalari“ (38°37,1′N 26°44,7′E, Fl(2) W, 10 m, 5 sm). Lage und Kennung passen; Verzeichnisnamen im Text ergänzt. Befund b-013 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Eski Foça
@@ -36,7 +38,7 @@ Die Ufer im inneren Teil der Bucht säumt eine flache Bank, die Nordostseite ist
 
 **Vorsicht:** Vor Foça liegt ein Marinesperrgebiet, das von der Küste bei der Stadt nach W und S bis etwa 3 sm in den Foça Limanı reicht (Stand 2026). Fahrzeuge dürfen nicht hineinfahren. Die Grenzen zeigt die Seekarte; vor dem Ankern in der Bucht ist die Lage danach zu prüfen.
 
-Fener Adası Feuer: Fl W 5s, 25 m, 10 sm. Değirmen Burnu Feuer: Fl W 5s, 17 m, 8 sm (Stand 2025).
+Fener Adası Feuer (im Feuerverzeichnis „Oglak Adasi“): Fl W 5s, 25 m, 10 sm. Değirmen Burnu Feuer: Fl W 5s, 17 m, 8 sm (Stand 2025).
 
 ### Yeni Foça
 
@@ -46,7 +48,7 @@ Der Ort Yeni Foça liegt an der Küste nördlich von Foça zum Aslan Burnu hin. 
 
 Das gefährliche Riff Venedik Kayaları (38°37′N 26°45′E) liegt 0,6 sm vor der Küste, 2,3 sm SSE von Deve Burnu. Teile ragen über Wasser; das Riff ist befeuert.
 
-Venedik Kayaları Feuer: Fl(2) W 10s, 10 m, 5 sm (Stand 2025).
+Venedik Kayaları Feuer (im Feuerverzeichnis „Azaplar Kayalari“): Fl(2) W 10s, 10 m, 5 sm (Stand 2025).
 
 ### Leventler Limanı
 

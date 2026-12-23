@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.24, S. 280 (Uzan Ada, Menteş Geçidi, Hekim Adası); 19.25, S. 280 (Gülbahçe Körfezi, Çiçek Adaları, Ankergebiete Nr. 3 und 4); 19.26, S. 280–281 (Urla Limanı, Karantina Adası, Adacık, Feuer Kayıkbaşı 1993, Ankerverbot Uzan Ada, Verklappungsgebiet). Sperrgebiete wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 19864 (dort „Uzun Ada“), 19868 (dort „Kortas Island“, Lage passt zum Feuer nördlich von Yassıca Ada), 19870, 19870.1, 19870.2, 19871. Hafen Urla İskele und Güzelbahçe (Liegeplätze) nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Güzelbahçe 18 sm in Pub. 113 Nov. 2025 und 2011 übereinstimmend (Nr. 19871); das Verzeichnis nennt die Nenntragweite, die von der Feuerhöhe unabhängig ist, daher kein Widerspruch. Feuer nördlich Yassıca Ada = Nr. 19868 „Kortas Island“ (38°25,2′N 26°47,7′E, Fl W, 7 m, 10 sm); Verzeichnisname im Text ergänzt. Befund b-007 erledigt. Hekim Adası weiter ohne Position (Kireç Burnu ohne Koordinate in den Quellen), b-008 offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Uzan Ada
@@ -48,7 +50,7 @@ Der Gülbahçe Körfezi (38°26′N 26°39′E) ist ein kleiner Golf im Südwest
 
 Die Çiçek Adaları (38°24′N 26°47′E) sind eine Gruppe von Inselchen und Felsen vor dem Südostufer des Golfs. Ihr östliches Inselchen ist die 29 m hohe Yassıca Ada, 2,3 sm SSE von Hekim Adası; das Feuer steht auf einem Felsen 0,4 sm nördlich ihres Nordendes. In der Nähe liegen das Ankergebiet Nr. 3 um 38°23,9′N 26°51,4′E und das Sprengstoffankergebiet Nr. 4 um 38°23,9′N 26°49,5′E; 1,9 sm NE von Yassıca Ada liegt ein Verklappungsgebiet. Alle drei zeigt die Seekarte.
 
-Yassıca Ada Feuer: Fl W 5s, 7 m, 10 sm (Stand 2025).
+Yassıca Ada Feuer (im Feuerverzeichnis „Kortas Island“): Fl W 5s, 7 m, 10 sm (Stand 2025).
 
 ### Urla İskele
 
