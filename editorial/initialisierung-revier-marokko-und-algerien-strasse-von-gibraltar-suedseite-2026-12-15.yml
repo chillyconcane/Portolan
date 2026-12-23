@@ -7,6 +7,7 @@ befunde:
   befund: Pub. 131 (2025) Abschn. 1.17 gibt die Länge der Reede Nr. 2 als 5°47’85”W an (ungültige Sekundenangabe); im Text
     ohne Position, Lage nach Karte.
   richtung: Position in Karte oder Hafenunterlagen von Tanger prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131, 19. Aufl. 2025 (Stand 27.8.2026) Abschn. 1.17, S. 20, führt die Länge von Reede Nr. 2 weiterhin als 5°47''85"W; eine gültige Länge ist aus den vorhandenen Quellen nicht ableitbar (Reede Nr. 1: 5°49''21,0"W, Nr. 3: 5°47''13,2"W). Text bleibt ohne Position, Lage nach Karte.'
   status: offen
 - id: b-002
   abschnitt: sec-01-03-stadthafen-und-quellenstand
@@ -23,6 +24,7 @@ befunde:
   befund: Pub. 131 Abschn. 1.18 enthält einen Absatz zu einer Spitze mit Gebäuden und einer Bucht (Schutz bei West und Südwest,
     10 m bis 0,2 sm vor dem Strand) ohne erkennbaren Ortsnamen (Satz fehlt in der Quelle); nicht übernommen.
   richtung: Ortsbezug in der gedruckten Ausgabe oder Pub. 131 (2026) prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Der Satz zur Landspitze mit Gebäuden fehlt auch in Pub. 131 (2026) Abschn. 1.17, S. 21 (dort hängt er unverändert an Monte San Simonito); die Bucht ist ''dicht östlich der Spitze'', der Spitzenname fehlt. Gedruckte Ausgabe nicht verfügbar. Nicht übernommen.'
   status: offen
 - id: b-004
   abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
@@ -30,6 +32,7 @@ befunde:
   schweregrad: gering
   befund: Feuer von Tanger Med (Wellenbrecher, Nebenmole) nicht in Pub. 113 (Nov. 2025) gefunden; Yachtbedingungen nicht beschrieben.
   richtung: 'Nachlauf: Feuerliste und Hafenseite Tanger Med prüfen.'
+  frage: 'Nicht ermittelt (23.12.2026): In Pub. 113 (Nov. 2025) liegt zwischen Punta Cires (Nr. 22864) und Ksar es Srhir (Nr. 22868) kein Feuer für Tanger Med; Pub. 131 (2026) Abschn. 1.19 beschreibt die Becken ohne Feuerkennungen und ohne Yachtbedingungen. Hafenseite Tanger Med nicht geprüft.'
   status: offen
 - id: b-005
   abschnitt: sec-03-02-hafen-und-reeden
@@ -37,6 +40,7 @@ befunde:
   schweregrad: gering
   befund: Puerto Deportivo Ceuta (Yachthafen) nicht in Pub. 131 beschrieben.
   richtung: 'Nachlauf: Hafenseite Ceuta lesen und ergänzen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 1.20-1.22 und 5.3 nennen für Ceuta keinen Yachthafen (Puerto Deportivo); keine vorhandene Quelle belegt ihn.'
   status: offen
 - id: b-006
   abschnitt: book
@@ -45,4 +49,5 @@ befunde:
   befund: Feuerabgleich des Werkzeugs fand für diesen Band keine Feuer im Bandauszug (0 geprüft); Feuer von Hand aus Pub.
     113 Nr. 22840–22896 übernommen. 3 Orte ohne Position (Cala Grande, Almansa, Isla Perejil).
   richtung: Feuer stichprobenartig gegen amtliche Liste prüfen; Positionen ergänzen.
+  frage: 'Teilweise geprüft (23.12.2026): Feuer Nr. 22840-22896 stimmen mit Pub. 113 (Nov. 2025) überein (Ceuta 22840-22863, Punta Cires 22864, Ksar es Srhir 22868, Baie de Tanger 22872-22892, Cap Spartel 22896). Nicht ermittelt: Positionen von Cala Grande, Almansa und Isla Perejil; Pub. 131 gibt nur Entfernungen; eine amtliche Gegenliste liegt nicht vor.'
   status: offen

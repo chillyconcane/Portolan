@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 1.19, S. 19; 1.20, S. 21–22; Feuer Pub. 113 (Nov. 2025) Nr. 22864. Feuer von Tanger Med nicht in Pub. 113 gefunden; Liegeplätze für Yachten nicht beschrieben; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-004 bleibt offen: Pub. 113 (Nov. 2025) enthält kein Feuer von Tanger Med (zwischen Nr. 22864 und 22868); Yachtbedingungen nicht belegt. b-006: Feuer 22840-22896 gegen Pub. 113 stichprobenhaft bestätigt, Positionen von Cala Grande, Almansa und Isla Perejil weiter nicht ermittelt. Keine Freigabe.
+
 ## Manuskript
 
 ### Tanger Med
