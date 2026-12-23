@@ -22,6 +22,8 @@ Büyük Farilya als schmale, geschützte Bucht für Ortskundige; Konel Adası un
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.29, S. 271 (Büyük Farilya, Konel Adası, Fener Adası, Türkbükü, Torba, Güvercinlik). Feuer Pub. 113 (Nov. 2025) Nr. 20172 („Kara Ada, NW point“, 37°10,5′N 27°21,3′E, Lage bei Fener Adası, Name abweichend), 20174. Liegeplätze in Gündoğan, Türkbükü und Torba nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuername: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 20172 steht als „Kara Ada, NW. point“ im Verzeichnis, liegt aber bei 37°10,5′ N 27°21,3′ E an Fener Adası (Pub. 132, 2026, Abschn. 18.30). Der Namensteil von Befund b-005 ist damit geklärt; die Liegeplätze bleiben offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Gündoğan
