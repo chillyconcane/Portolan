@@ -7,6 +7,7 @@ befunde:
   befund: Allgemeine Windstatistik für das mittlere und südliche Tyrrhenische Meer und Häufigkeit sommerlicher Mistrallagen
     fehlen.
   richtung: Klimadaten (z. B. Aeronautica Militare, Mittelmeer-Handbuch) auswerten.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Windstatistik für das mittlere und südliche Tyrrhenische Meer; Wetterdienstdaten (Aeronautica Militare) sind nicht ausgewertet.'
   status: offen
 - id: b-002
   abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
@@ -23,6 +24,7 @@ befunde:
   befund: Nummern der IIM-Übersichtskarten für Latium, Golf von Neapel und Kalabrien nicht sicher zugeordnet; keine Angabe
     zu einer Sportbootserie.
   richtung: Katalog des IIM direkt prüfen und Tabelle ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Das IIM-Gesamtverzeichnis I.I. 3001 (Fassung 06/2026) war nicht vollständig lesbar; ob eine Sportbootserie besteht und welche Nummern Latium, Golf von Neapel und Kalabrien abdecken, ist nicht belegt.'
   status: offen
 - id: b-004
   abschnitt: sec-04-05-wetterberichte
@@ -39,13 +41,14 @@ befunde:
   befund: Hinweise auf Kontrollen und Bußgelder gegen Yachten ohne Meldung bei Messina Traffic stammten aus Seglerberichten
     und sind entfernt.
   richtung: Mit amtlicher Quelle (Capitaneria Messina, Ordinanza) klären, ob Meldung für Sportboote verlangt wird.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-05-02-behoerden
   art: fakt
   schweregrad: gering
   befund: Abstandsregeln der Badeverordnungen nur allgemein; Fundstellen der Ordinanze der Capitanerie im Revier fehlen.
   richtung: Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sammeln.
+  frage: 'Nicht ermittelt (23.12.2026): Die Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sind nicht gesammelt; Beispiel für die Fundstelle: guardiacostiera.gov.it (Capri, Ordinanza 16/2026). Eigener Sammelauftrag nötig.'
   status: offen
 - id: b-007
   abschnitt: sec-05-04-einreise
@@ -61,6 +64,7 @@ befunde:
   schweregrad: gering
   befund: Jährliche Abgaben für ausländische Sportboote und Liegegebühren staatlicher Häfen nicht gesammelt.
   richtung: Aktuelle Gebührenordnungen ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Aktuelle Gebührenordnungen der Häfen und Abgaben für ausländische Sportboote liegen im Projekt nicht vor; Sammlung braucht einen eigenen Rechercheauftrag.'
   status: offen
 - id: b-009
   abschnitt: sec-06-02-heutige-meeresschutzgebiete
@@ -69,4 +73,5 @@ befunde:
   befund: 'Offen: Inkrafttreten der Durchführungsbestimmungen Castellabate, Disciplinare Infreschi 2026, Regeln für Sportboote
     im Parco sommerso di Gaiola; Angaben Regno di Nettuno und Punta Campanella teils automatisch ausgewertet.'
   richtung: Reglements der Verwaltungen direkt prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Reglements der Verwaltungen (Castellabate, Infreschi, Gaiola, Regno di Nettuno, Punta Campanella) sind nicht im Wortlaut gelesen.'
   status: offen

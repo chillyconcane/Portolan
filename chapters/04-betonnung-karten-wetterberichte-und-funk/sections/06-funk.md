@@ -25,6 +25,8 @@ Kanal 16 und Notnummer 1530; Messina Traffic mit Kanälen und Teilnahmepflicht; 
 
 Ausgewertet sind NGA Pub. 131 (2025), Pub. 113 (List of Lights) und die im Abschnitt genannten italienischen und europäischen Quellen.
 
+**Geringe Befunde 23.12.2026:** Teilnahme am Verkehrsdienst Messina für Sportboote geklärt: Marina Militare, Istituto Idrografico, Avvisi ai Naviganti 4/2015, Nr. 4.63 (Pflicht für Passagier- und Handelsschiffe ab 300 BRZ; Sportboote unter 45 m freiwillig); Guardia Costiera, „VTS dello Stretto di Messina – Manuale utente“ (März 2015; Hörwache Kanal 16 und 10 für alle Fahrzeuge im Sicherheitsgebiet); Ordinanza der Capitaneria di porto Messina Nr. 45/2018 (Verkehrstrennung und VTS-Gebiet, genannt in Ordinanza Nr. 71/2026); NGA Pub. 131, Stand 27.8.2026, Abschn. 13.77 stimmt überein. Der Text ist unverändert. Keine Freigabe.
+
 ## Manuskript
 
 - Not- und Anrufkanal ist UKW-Kanal 16. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
