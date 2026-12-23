@@ -17,7 +17,7 @@ Fasst die wenigen belegten Windangaben für die algerische Küste zusammen.
 
 ## Kurzbeschreibung
 
-Cap Bougaroun, Cap de Fer, Golf von Arzew, mittlere Windstärken, Seewind, Scirocco und Gewitter.
+Cap Bougaroun, Cap de Fer, Golfe d'Arzew, mittlere Windstärken, Seewind, Scirocco und Gewitter.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golf von Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
+Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golfe d'Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
 
 Über dem Mittelmeer erreicht der Wind im Winter im Mittel 12 bis 17 kn, im Sommer 5 bis 9 kn. Zwischen der Straße von Gibraltar und Sardinien überwiegen das ganze Jahr Ost- und Westwinde. Von April bis Oktober stellt sich ein regelmäßiger Seewind ein: Er setzt gegen 7 oder 8 Uhr ein, ist zwischen 13 und 14 Uhr am stärksten und schläft gegen 18 bis 19 Uhr ein. Er erreicht meist 11 bis 16 kn und reicht 10 bis 20 sm auf See hinaus; der nächtliche Landwind bleibt mit 5 bis 9 kn schwächer.
 

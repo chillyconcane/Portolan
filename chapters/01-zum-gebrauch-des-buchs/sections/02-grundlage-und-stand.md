@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Verwendet sind die Südseite von Sektor 1 (Straße von Gibraltar), Sektor 5 (Marokko), Sektor 6 (Westalgerien bis Cap Matifou) und Sektor 7 (Ostalgerien). Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025; einzelne Stellen sind mit dem Berichtigungsstand vom 27. August 2026 abgeglichen und tragen diesen Stand im Text. Verwendet sind die Südseite von Sektor 1 (Straße von Gibraltar), Sektor 5 (Marokko), Sektor 6 (Westalgerien bis Cap Matifou) und Sektor 7 (Ostalgerien). Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025.
 
 Pub. 131 richtet sich an die Berufsschifffahrt. Marinas, Fischerhäfen und Ankerplätze kommen nur am Rand vor, Einreiseregeln für Sportboote gar nicht. Diese Teile stützen sich auf Angaben amtlicher Stellen, Betreiberseiten und Revierveröffentlichungen und sind dort einzeln nachgewiesen.
 
