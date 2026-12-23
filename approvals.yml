@@ -3369,3 +3369,17 @@ entries:
   by: ploeffler
   commit: 2aa7a8ed65e65fd1adb70e6fd9d84a6784166961
   note: content_sha256=89efec2458a04ce9fb45328cc4fe8d0aac9e37ec6d7a856724d5db64722a2ab2
+- kind: section
+  action: revoked
+  id: sec-08-02-fazanski-kanal
+  at: '2026-12-23T08:52:25+00:00'
+  by: ploeffler
+  commit: e1ec445e85d04b2ac85e811fe8700b435fb99f50
+  note: Textkorrektur auf Peters Wunsch 23.12.2026
+- kind: section
+  action: granted
+  id: sec-08-02-fazanski-kanal
+  at: '2026-12-23T08:52:25+00:00'
+  by: ploeffler
+  commit: e1ec445e85d04b2ac85e811fe8700b435fb99f50
+  note: content_sha256=35c6583124fb47c06af26da131b0c9712535c699c0b72d34853d20e1c1234965
