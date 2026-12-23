@@ -247,3 +247,17 @@ entries:
   commit: ff76dc10a718865c5db050b08633b63b1b1c3ba1
   note: Teilung von 5.1 Spanien auf Peters Anweisung im Lektorats-Thread (23.12.2026);
     keine Abschlussfreigabe.
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.500649+00:00'
+  by: chillyconcane
+  commit: fd7e266a492dff7533d5bb5843f45e276bd99fc5
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.500649+00:00'
+  by: chillyconcane
+  commit: fd7e266a492dff7533d5bb5843f45e276bd99fc5
+  note: content_sha256=0cae8e73338aa27bd5385178609041a97b0fdb58851950acc8404859bc15fd00
