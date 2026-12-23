@@ -324,11 +324,25 @@ places:
   kind: Fischerhafen
   sections:
   - sec-02-06-mersin
+  position:
+    lat: 36.805
+    lon: 34.69667
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 113 (Nov. 2025), Nr. 20744, Kopf der Hauptmole 36°48,3′ N 34°41,8′ E; nicht gegen Seekarte geprüft"
 - id: pl-deli-burnu
   name: Deli Burnu
   kind: Kap
   sections:
   - sec-02-06-mersin
+  position:
+    lat: 36.73
+    lon: 34.91167
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: "NGA Pub. 113 (Nov. 2025), Nr. 20752, Feuerposition 36°43,8′ N 34°54,7′ E; nicht gegen Seekarte geprüft"
 - id: pl-karatas-burnu
   name: Karataş Burnu
   kind: Kap

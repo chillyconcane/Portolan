@@ -34,4 +34,5 @@ befunde:
   schweregrad: gering
   befund: '6 Orte ohne Position: Ovacık, Göksu-Mündung, Susanoğlu, Karaduvar, Deli Burnu, Ölterminal Yumurtalık.'
   richtung: Positionen aus Seekarte oder Feuerverzeichnis nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): 2 von 6 Orten ergänzt (Deli Burnu und Karaduvar aus Pub. 113, Nov. 2025). Für Ovacık, Göksu-Mündung, Susanoğlu (Persenti) und den Ölterminal Yumurtalık nennen Pub. 132 (2026) und Pub. 113 keine Koordinaten; Seekarte oder OSM nötig.'
   status: offen
