@@ -13,7 +13,7 @@ befunde:
   schweregrad: gering
   befund: Feuer Ras Alam ar Rum (Pub. 113 Nr. 21420) bei 27°20,4′E, die Spitze nach Pub. 132 bei 27°14′E; rund 5 sm Abweichung.
   richtung: Gegen Seekarte bzw. NtM prüfen; im Text vorerst Hinweis auf die Seekarte.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-02-tiefen-und-ausbauangaben
   art: fakt
@@ -43,4 +43,5 @@ befunde:
   schweregrad: gering
   befund: 12 von 21 Orten ohne Position (u. a. Marsa Baqqush, El Dabaa, Eastern Harbour).
   richtung: Positionen im Korrekturlauf aus Seekarte bzw. OSM ergänzen.
+  frage: 'Teilweise erledigt (23.12.2026): 3 Positionen aus Pub. 132 (2026) ergänzt (Khalij Abu Hasha''ifah, Khalij al Hikmah, El Dabaa). Nicht ermittelt: Marsa Baqqush, Marsa Umm ar Rakham, Marsa Al Fallih, Ras Abu Hasha''ifah, Ras al Hikmah, Gezirat Ishaila, El Hamra, Ad Dukhaylah, Eastern Harbour; die Quellen nennen dazu keine Koordinate, Seekarte oder OSM nötig.'
   status: offen

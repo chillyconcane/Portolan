@@ -22,6 +22,8 @@ Die Bucht Khalij Abu Hasha’ifah mit Marsa Al Fallih und Marsa Baqqush, Ras al 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 2.6, S. 28; 2.7, S. 28. Hafen El Dabaa nur nach NGA Pub. 132, 17. Aufl. 2026, Abschn. 2.7 (`src-book-nga-pub132-2026`); Zugang für Yachten nicht belegt. Kein Feuer zwischen Ras Alam ar Rum und Ras el Shaqiq im Feuerverzeichnis (Pub. 113, Nov. 2025). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Positionen von Khalij Abu Hasha’ifah, Khalij al Hikmah und El Dabaa aus Pub. 132 (2026) Abschn. 2.6 und 2.7, S. 27, in das Ortsregister übernommen; Befund b-006 bleibt für die übrigen Orte offen. Keine Freigabe.
+
 ## Manuskript
 
 Östlich von Ras Alam ar Rum öffnet sich eine Folge flacher Buchten. Riffe liegen bis 3 sm vor dem Ufer; die Hügel im Hinterland, rund 5 sm landeinwärts, sind die einzigen weiträumigen Marken. Zwischen dem Feuer von Ras Alam ar Rum und dem von Ras el Shaqiq bei El Alamein, gut 90 sm, zeigt das Feuerverzeichnis kein Küstenfeuer.

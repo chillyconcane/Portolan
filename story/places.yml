@@ -122,6 +122,13 @@ places:
   kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 31.26667
+    lon: 27.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 2.6, S. 27: 31°16''N., 27°35''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-marsa-al-fallih
   name: Marsa Al Fallih
   kind: Ort
@@ -142,11 +149,25 @@ places:
   kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 31.15
+    lon: 28.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 2.7, S. 27: 31°09''N., 28°00''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-el-dabaa
   name: El Dabaa
   kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 31.08333
+    lon: 28.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 2.7, S. 27: 31°05''N., 28°27''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-el-hamra-el-alamein
   name: El Hamra (El Alamein)
   kind: Ort
