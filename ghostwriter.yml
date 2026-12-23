@@ -158,7 +158,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-betonnung
       public: false

@@ -348,3 +348,40 @@ entries:
   by: chat
   commit: aa53bfd64a6fd90fe4ea132fa54570f0a57b4899
   note: content_sha256=7d5895be19a03cdba160ee3ef19d1d0dd575d098064eb39d6e99fd63b659f8d0
+- kind: writing
+  id: sec-04-03-seekarten
+  action: granted
+  at: '2026-12-23T10:13:34+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-04-03-seekarten
+  action: granted
+  at: '2026-12-23T10:13:34+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: content_sha256=7330ca4667f4da4efc4bef860f1a85c9271841d2fa39f92678e10b60457a08bf
+- kind: writing
+  id: sec-06-02-nationalpark-port-cros
+  action: granted
+  at: '2026-12-23T10:13:34+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-02-nationalpark-port-cros
+  action: granted
+  at: '2026-12-23T10:13:34+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: content_sha256=9eed009155c64d2146ea6fce5bd0fbce53a78eb2ba9134b74f5522da87ca9cfc
+- kind: chapter
+  id: ch-04-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-23T10:30:00+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: alle Abschnitte
+    geschlossen, Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden,
+    Faktenpunkte erledigt, keine offene Rückfrage.'

@@ -14,14 +14,14 @@ Betonnung, große Leuchtfeuer, Seekarten, Verkehrsregeln, Funk und Wetterbericht
 |---|---|---|
 | 4.1 | Betonnung | `approved` |
 | 4.2 | Große Leuchtfeuer | `approved` |
-| 4.3 | Seekarten | `revision` |
+| 4.3 | Seekarten | `approved` |
 | 4.4 | Funk und Verkehrsregeln | `approved` |
 | 4.5 | Wetterberichte | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
