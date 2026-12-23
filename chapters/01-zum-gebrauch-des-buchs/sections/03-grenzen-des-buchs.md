@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grenzen des Buchs.
+Zeigen, wo das Buch und die amtlichen Unterlagen an Grenzen stoßen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
+Vorrang amtlicher Karten und Bekanntmachungen, Vermessungslücken im Skiathos-Kanal und in der Bucht von Thessaloniki, Luftspiegelung im Thermaischen Golf, schlecht bezeichnete Fischfarmen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

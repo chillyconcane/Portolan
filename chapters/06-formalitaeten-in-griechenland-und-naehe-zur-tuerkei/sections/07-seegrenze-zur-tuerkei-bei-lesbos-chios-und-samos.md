@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Die Formalitäten bei Fahrten zwischen den ostägäischen Inseln und der Türkei beschreiben.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Einreise aus der Türkei, Erfahrungen in Mytilini und Petra, Aus- und Einklarieren bei Fahrten in die Türkei und zurück.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,8 +29,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Lesbos, Chios und Samos liegen nur wenige Seemeilen vor der türkischen Küste. Die Straße von Samos misst an der engsten Stelle 1,6 km; die Grenze verläuft dort nördlich des Inselchens Baytak Adası. Den genauen Verlauf der Seegrenze zeigt die Seekarte. Die Türkei gehört weder zur EU noch zum Schengen-Raum. Wer aus türkischen Gewässern kommt, reist aus einem Drittstaat ein und muss zuerst einen griechischen Hafen mit Grenzkontrollstelle anlaufen. Die amtliche Liste der EU vom Mai 2025 führt dafür in der Ostägäis Mytilini, Chios, Vathy und Pythagorio, im Sommer auch Petra und Plomari auf Lesbos und Karlovasi auf Samos; weiter nördlich unter anderem Kavala, Alexandroupoli und Myrina auf Limnos (vollständige Liste in 6.6). In Mytilini gilt das Verfahren als streng, und Yachten müssen am Zoll- und Fähranleger festmachen, der für sie schlecht geeignet ist. Wer in Petra einreist, erledigt DEKPA und Abschluss im nahen Mithymna; als Alternative wird Chios genannt. Mithymna ist keine Grenzübergangsstelle.
+Lesbos, Chios und Samos liegen nur wenige Seemeilen vor der türkischen Küste. Den Verlauf der Seegrenze beschreibt 7.5. Die Türkei gehört weder zur EU noch zum Schengen-Raum. Wer aus türkischen Gewässern kommt, reist aus einem Drittstaat ein und muss zuerst einen griechischen Hafen mit Grenzkontrollstelle anlaufen. Die Häfen mit Grenzkontrollstelle nennt 6.6. In Mytilini gilt das Verfahren als streng, und Yachten müssen am Zoll- und Fähranleger festmachen, der für sie schlecht geeignet ist. Wer in Petra einreist, erledigt DEKPA und Abschluss im nahen Mithymna; als Alternative wird Chios genannt. Mithymna ist keine Grenzübergangsstelle.
 
-Umgekehrt ist vor der Fahrt in die Türkei in Griechenland auszuklarieren. Die Regeln für die türkische Seite beschreibt der Band „Türkische Ägäis“. Am Nordufer des Müsellim-Kanals zwischen der Nordküste von Lesbos und dem türkischen Festland, also auf der türkischen Seite, ist das Anlanden verboten.
+Umgekehrt ist vor der Fahrt in die Türkei in Griechenland auszuklarieren. Die Regeln für die türkische Seite beschreibt der Band „Türkische Ägäis“.
 
-Beim Ausklarieren prüfen zuerst Zoll und Passkontrolle Pässe und Schiffspapiere, dann erteilt die Hafenpolizei die Ausreiseerlaubnis. Kommt die Yacht zurück, meldet sie sich in umgekehrter Folge zuerst bei Zoll und Passkontrolle, danach bei der Hafenpolizei; jede Fahrt in die Türkei und zurück ist anzumelden und zu genehmigen. Die TEPAI wird monatsweise erhoben und bei früherer Abreise nicht erstattet. Ob nach einem kurzen Abstecher ein neuer Monat fällig wird und ob DEKPA oder Transit Log neu ausgestellt werden müssen, ist hier noch nicht beschrieben; vor der Fahrt bei der Hafenpolizei nachfragen.
+Beim Ausklarieren prüfen zuerst Zoll und Passkontrolle Pässe und Schiffspapiere, dann erteilt die Hafenpolizei die Ausreiseerlaubnis. Kommt die Yacht zurück, meldet sie sich in umgekehrter Folge zuerst bei Zoll und Passkontrolle, danach bei der Hafenpolizei; jede Fahrt in die Türkei und zurück ist anzumelden und zu genehmigen. Ob nach einem kurzen Abstecher ein neuer TEPAI-Monat fällig wird (siehe 6.3) und ob DEKPA oder Transit Log neu ausgestellt werden müssen, ist hier noch nicht beschrieben; vor der Fahrt bei der Hafenpolizei nachfragen.

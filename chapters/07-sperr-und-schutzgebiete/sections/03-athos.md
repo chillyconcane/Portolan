@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Athos.
+Die Regeln vor der Mönchsrepublik Athos beschreiben.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+500-m-Abstand mit Rechtsgrundlage, Landeverbot, Dafni, Pilgerzugang mit Diamonitirion.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Halbinsel Athos ist eine selbstverwaltete Mönchsrepublik mit zwanzig Klöstern im nördlichen Teil der Halbinsel. Landgang ist nur mit Genehmigung erlaubt, Frauen dürfen die Halbinsel nicht betreten. Kein Fahrzeug darf sich den Küsten der Halbinsel auf weniger als 500 m nähern, aus welchem Grund auch immer: Das gilt für Durchfahrt, Besichtigung, Ankern und Fischen, und es gilt unabhängig davon, wer an Bord ist. Grundlage ist die Besondere Hafenordnung des Athos Nr. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019); ausgenommen sind nur die dort genannten Fahrzeuge, und das Mindestbußgeld beträgt 200 €. Auch die Ausflugsboote zeigen die Klöster aus diesem Abstand. Fremde Boote dürfen nicht anlanden. Der Hafen von Dafni ist nach demselben Bericht für Yachten mit Kiel ungeeignet, und der Antrag eines Seglers, mit der eigenen Yacht einzulaufen, wurde abgelehnt. Wer die Halbinsel als Pilger besucht, braucht ein Einreisedokument (Diamonitirion), das vorher zu beschaffen ist; die Zahl der Besucher ist begrenzt, für nicht orthodoxe Pilger auf zehn am Tag. An der Südostküste fallen zudem heftige Böen vom Athos-Gipfel (siehe 2.4).
-
-Pilger und Besucher werden in Dafni gelandet, das 7,2 sm nordwestlich des befeuerten Kaps Pinnes liegt und einen kleinen Pier hat.
+Die Halbinsel Athos ist eine selbstverwaltete Mönchsrepublik mit zwanzig Klöstern im nördlichen Teil der Halbinsel. Landgang ist nur mit Genehmigung erlaubt, Frauen dürfen die Halbinsel nicht betreten. Kein Fahrzeug darf sich den Küsten der Halbinsel auf weniger als 500 m nähern, aus welchem Grund auch immer: Das gilt für Durchfahrt, Besichtigung, Ankern und Fischen, und es gilt unabhängig davon, wer an Bord ist. Grundlage ist die Besondere Hafenordnung des Athos Nr. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019); ausgenommen sind nur die dort genannten Fahrzeuge, und das Mindestbußgeld beträgt 200 €. Auch die Ausflugsboote zeigen die Klöster aus diesem Abstand. Fremde Boote dürfen nicht anlanden. Pilger und Besucher werden in Dafni gelandet, das 7,2 sm nordwestlich des befeuerten Kaps Pinnes liegt und einen kleinen Pier hat. Der Hafen von Dafni ist nach demselben Bericht für Yachten mit Kiel ungeeignet, und der Antrag eines Seglers, mit der eigenen Yacht einzulaufen, wurde abgelehnt. Wer die Halbinsel als Pilger besucht, braucht ein Einreisedokument (Diamonitirion), das vorher zu beschaffen ist; die Zahl der Besucher ist begrenzt, für nicht orthodoxe Pilger auf zehn am Tag. An der Südostküste fallen zudem heftige Böen vom Athos-Gipfel (siehe 2.4).

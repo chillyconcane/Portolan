@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Leuchtfeuer.
+Die wichtigen Ansteuerungsfeuer des Reviers zusammenstellen.
 
 ## Kurzbeschreibung
 
-Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
+Landfallfeuer von Skyros bis Ikaria, ergänzende Feuer für Thasos, Samothraki, Chios und Samos (Stand 2025), Ausfälle kleiner Feuer, Bauwerke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

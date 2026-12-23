@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Das Betonnungssystem und die besonders bezeichneten Fahrwasser erklären.
 
 ## Kurzbeschreibung
 
-Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
+IALA-Region A, spärliche Betonnung, Bucht von Thessaloniki, Fahrwasser in den Golf von Kalloni und die Bucht von Gera, Rinne nach Lagos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Griechenland gehört zur IALA-Region A: Von See kommend liegen rote Lateralzeichen an Backbord, grüne an Steuerbord. Kardinal-, Einzelgefahren- und Fahrwassermitte-Zeichen folgen dem in Europa üblichen System. Außerhalb der großen Häfen ist die Betonnung spärlich; viele Untiefen zwischen den Sporaden und vor der thrakischen Küste sind dagegen nur über Leuchtfeuer an Land oder gar nicht gekennzeichnet.
 
-In der Bucht von Thessaloniki markieren zwei Leuchttonnen mit Racon den Rand der Küstenbänke westlich von Kap Mikro Emvolo; eine empfohlene Ansteuerungsroute steht in der Karte, und in den Zufahrten zum Thermaischen Golf gilt ein Verkehrstrennungsgebiet. In den Golf von Kalloni führt ein mit Tonnen und Baken bezeichnetes Fahrwasser, an der engsten Stelle nur 64 m breit. In die Bucht von Gera auf Lesbos führt ein betonntes Fahrwasser, das bei Tag und gutem Wetter ohne Lotsen zu befahren ist; nachts und bei schlechter Sicht soll man nicht ein- oder auslaufen. Nach Lagos an der thrakischen Küste führt eine gebaggerte Rinne mit Tonnen, Baken und Richtfeuer; sie versandet, die aktuelle Tiefe erfragt man über UKW.
+In der Bucht von Thessaloniki markieren zwei Leuchttonnen mit Racon den Rand der Küstenbänke westlich von Kap Mikro Emvolo; eine empfohlene Ansteuerungsroute steht in der Karte (Verkehrstrennungsgebiet siehe 5.5). In den Golf von Kalloni führt ein mit Tonnen und Baken bezeichnetes Fahrwasser, an der engsten Stelle nur 64 m breit. In die Bucht von Gera auf Lesbos führt ein betonntes Fahrwasser, das bei Tag und gutem Wetter ohne Lotsen zu befahren ist; nachts und bei schlechter Sicht soll man nicht ein- oder auslaufen. Nach Lagos an der thrakischen Küste führt eine gebaggerte Rinne mit Tonnen, Baken und Richtfeuer; sie versandet, die aktuelle Tiefe erfragt man über UKW.

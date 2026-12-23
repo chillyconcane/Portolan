@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Das Kapitel Formalitäten einordnen.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Meldepflicht nur für Handelsschiffe, Stand und Prüfpflicht der folgenden Angaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

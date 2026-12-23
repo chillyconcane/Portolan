@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Gezeiten und Ursachen der Strömung im Revier einordnen.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Gezeitenwasserstände von Thessaloniki und Volos, windabhängige Strömung, Ausstrom aus den Dardanellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

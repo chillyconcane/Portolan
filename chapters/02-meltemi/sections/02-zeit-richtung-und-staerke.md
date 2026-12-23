@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Zeit, Richtung und Stärke.
+Jahreszeit, Richtung, Stärke und Tagesgang des Meltemi im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten.
+Kafireas-Straße, Thessaloniki, Chios, Samos, Lesbos und Limnos; Hauptzeit Mitte Mai bis Mitte September, Tagesgang und Dauer, Unterschiede zwischen Sporaden und Chalkidiki.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Seehandbücher nennen den Meltemi Etesien. In der Kafireas-Straße zwischen Euböa und Andros ist Nordwind von November bis März und vor allem von Mai bis September am wahrscheinlichsten; im Sommer bläst er dort oft mit großer Kraft, auch wenn ringsum gutes Wetter herrscht. Südwind ist in der Straße selten. Vor Thessaloniki weht der Etesien im Sommer zeitweise sehr kräftig, erreicht Sturmstärke und wirbelt an Land Staub auf. Um Chios herrschen von April bis Oktober Nordwinde vor, um Samos von März bis Oktober Nordwest. Vor Lesbos kommt der Sommerwind meist aus Nord und Ost, vor der Südküste von Limnos überwiegt den größten Teil des Jahres Ostwind.
+In der Kafireas-Straße zwischen Euböa und Andros ist Nordwind von November bis März und vor allem von Mai bis September am wahrscheinlichsten. Südwind ist in der Straße selten; zur Stärke im Sommer siehe 2.3. Vor Thessaloniki weht der Etesien im Sommer zeitweise sehr kräftig, erreicht Sturmstärke und wirbelt an Land Staub auf. Um Chios herrschen von April bis Oktober Nordwinde vor, um Samos von März bis Oktober Nordwest. Vor Lesbos kommt der Sommerwind meist aus Nord und Ost, vor der Südküste von Limnos überwiegt den größten Teil des Jahres Ostwind.
 
 Über der ganzen Ägäis hat der Meltemi seine Hauptzeit von etwa Mitte Mai bis Mitte September; in Einzelfällen bringt er es auf 7 bis 8 Bft und kann ohne Vorzeichen bei klarem Himmel aufkommen. Im Juli und August weht er am häufigsten und am stärksten. An einem typischen Tag nimmt er am frühen Nachmittag auf 4 bis 5 Bft zu und lässt gegen Abend nach; nicht selten erreicht er aber 5 bis 7 Bft, weht dann durch die Nacht und hält mehrere Tage, gelegentlich bis zu zehn.
 

@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter, Winterlagen und Saison.
 
 ## Ziel des Kapitels
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gebühren.
+Die Gebühren im Revier nennen.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Liege- und Gemeindegebühren, Eintrittskarte für Zone A des Meeresnationalparks.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Die amtlichen Seekarten des Reviers nennen.
 
 ## Kurzbeschreibung
 
-Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
+Was die Karte genauer zeigt, Skiathos-Kanal, Blätter des griechischen Hydrographischen Dienstes nach Teilrevier, Kartendatum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Kabeltrassen, Sperrflächen, Fischfarmen, historische Wracks und Ankerverbote sind in der Karte genauer eingetragen, als ein Text sie beschreiben kann. Im Skiathos-Kanal ist die Vermessung unvollkommen, und bei Nordost treiben dort häufig Seegras und Treibholz.
+Kabeltrassen, Sperrflächen, Fischfarmen, historische Wracks und Ankerverbote sind in der Karte genauer eingetragen, als ein Text sie beschreiben kann. Im Skiathos-Kanal, der unvollkommen vermessen ist (siehe 1.3), treiben bei Nordost häufig Seegras und Treibholz.
 
 Aus dem Katalog des griechischen Hydrographischen Dienstes betreffen unter anderem diese Blätter das Revier:
 

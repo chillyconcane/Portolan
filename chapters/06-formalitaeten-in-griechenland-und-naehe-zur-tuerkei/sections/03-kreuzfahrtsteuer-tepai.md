@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kreuzfahrtsteuer (TEPAI).
+Die griechische Kreuzfahrtsteuer für Yachten erklären.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Pflicht ab 7 m, Antrag über eTEPAI, Monatssätze, Zahlungsfristen und Ermäßigungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wasserstand und Seegang.
+Wasserstand und Seegang im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Absenkung bei Nordwind in Thessaloniki und Alexandroupolis, Seegang bei Meltemi, Schwell in der Bucht von Vathy und vor Molyvos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Anhaltender Nordwind senkt den Wasserstand im Hafen von Thessaloniki um bis zu 0,6 m und auch im Hafen von Alexandroupolis merklich. Der Seegang wird bei Meltemi an den offenen Küsten kurz und steil, besonders wo Wind und Strom gegeneinander laufen. Von März bis Oktober läuft bei Nordwest oft schwerer Schwell in die Bucht von Vathy auf Samos. Vor Molyvos (Mithymna) an der Nordküste von Lesbos baut der Sommerwind aus Nord und Ost Schwell auf der Reede auf. Auf der Reede von Alexandroupolis dreht der Strom ankernde Schiffe quer zur See.
+Anhaltender Nordwind senkt den Wasserstand im Hafen von Thessaloniki um bis zu 0,6 m und auch im Hafen von Alexandroupolis merklich. Der Seegang wird bei Meltemi an den offenen Küsten kurz und steil, besonders wo Wind und Strom gegeneinander laufen. Von März bis Oktober läuft bei Nordwest oft schwerer Schwell in die Bucht von Vathy auf Samos. Vor Molyvos (Mithymna) an der Nordküste von Lesbos baut der Sommerwind aus Nord und Ost Schwell auf der Reede auf.

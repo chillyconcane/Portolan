@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Bootsdokumente: DEKPA und Transit Log.
+Die Bootsdokumente für die Fahrt in Griechenland erklären.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+DEKPA für Yachten unter EU-Flagge, elektronisches Transit Log über myAADE, Gültigkeit, Stempel und Bußgelder.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

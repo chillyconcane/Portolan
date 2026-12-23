@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Fallböen von Euböa und den Bergen.
+Fallwinde an Euböa und die Windverhältnisse vor Volos beschreiben.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Ostküste Euböas, Schwell in der Bucht von Mandoudi bei Kymassi, Jahreszeitenwinde und Einlaufen vor Volos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-An der Ostküste Euböas fallen bei Nordost die Winde von den Bergen. Über die Westseite des Nördlichen Euböischen Golfs berichtet der Band „Rund um Athen“. Für die Ostseite gilt hier: Die Steilküste zwischen Kap Kafireas und Kap Ochthonia bietet kaum Schutz, und starker Nordost wirft dort schwere See auf. In die Bucht von Mandoudi mit dem Erzverladeplatz Kymassi läuft bei Nord und Südost Schwell, sodass der Ankerplatz unhaltbar wird.
+An der Ostküste Euböas fallen bei Nordost die Winde von den Bergen. Über die Westseite des Nördlichen Euböischen Golfs berichtet der Band „Rund um Athen“. Zur Steilküste zwischen Kap Kafireas und Kap Ochthonia siehe 2.3. In die Bucht von Mandoudi mit dem Erzverladeplatz Kymassi läuft bei Nord und Südost Schwell, sodass der Ankerplatz unhaltbar wird.
 
 Vor Volos kommt der Wind im Winter vorherrschend aus Nordnordost, im Sommer aus Südsüdost; im Herbst und Winter weht zeitweise starker Nordwest. Seitenwind oder Strom können das Einlaufen in den Hafen von Volos erschweren.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Dardanellen, Samothraki und Limnos.
+Die Strömung vor den Dardanellen und um Samothraki und Limnos beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Ausstrom der Dardanellen, Westküste von Gelibolu, Hasen-Inseln und Bozcaada, Riff Zourafa, Untiefen von Keros.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

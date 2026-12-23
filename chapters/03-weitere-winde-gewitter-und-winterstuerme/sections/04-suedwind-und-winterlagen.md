@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Südwind und Winterlagen.
+Die Wetterlagen des Winterhalbjahrs und ihre Folgen für Häfen und Reeden beschreiben.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Südwind auf der Reede von Alexandroupolis, Winterwinde um Chios und Limnos, Böen bei Kap Melanios, Winter-Nordost in der Bucht von Skopelos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Im Winterhalbjahr ziehen Tiefs über die Nordägäis. Südwind macht dann nach Süden offene Häfen und Reeden unbrauchbar: Vor Alexandroupolis hat die Reede guten Ankergrund, aber keinen Schutz gegen Südwest, der dort schwere See aufwirft; der Strom längs der Küste dreht ankernde Schiffe quer zur See, und sie rollen stark. Bei auflandigem Sturm zwischen Südost und Westsüdwest ist die Reede nicht sicher.
 
-Um Chios sind die Winde im Winter wechselhaft, Nord und Südwest kommen am häufigsten vor; im Herbst und Winter wird Nordost zeitweise stark und bringt erheblichen Schwell. An der Nordwestküste von Chios bei Kap Melanios fallen bei Südoststurm schwere Böen von den Hügeln. Vor Limnos weht im Winter neben dem vorherrschenden Ost häufig Nordost; von April bis Juni sind die Winde wechselhaft. In der Bucht von Skopelos entsteht im Winter bei Nordost eine kurze, schwere See, dann ankert man dort nur im Notfall.
+Um Chios sind die Winde im Winter wechselhaft, Nord und Südwest kommen am häufigsten vor; im Herbst und Winter wird Nordost zeitweise stark und bringt erheblichen Schwell. An der Nordwestküste von Chios bei Kap Melanios fallen bei Südoststurm schwere Böen von den Hügeln. Vor Limnos weht im Winter neben dem vorherrschenden Ost häufig Nordost. In der Bucht von Skopelos entsteht im Winter bei Nordost eine kurze, schwere See, dann ankert man dort nur im Notfall.

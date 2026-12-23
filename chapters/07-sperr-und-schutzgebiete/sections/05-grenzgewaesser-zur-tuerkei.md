@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grenzgewässer zur Türkei.
+Das Verhalten an der Seegrenze zur Türkei beschreiben.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Grenzverlauf vor Lesbos, Chios und Samos, Straße von Samos, kein Fahren in türkischen Gewässern ohne Einklarieren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Seegrenze zur Türkei verläuft dicht vor Lesbos, Chios und Samos. In der Straße von Samos verläuft sie nördlich des Inselchens Baytak Adası. Fahren in türkischen Gewässern ohne Einklarieren ist nicht erlaubt; wer entlang der Grenze segelt, bleibt mit Hilfe der Karte und des Kartenplotters auf der griechischen Seite. Den Verlauf der Seegrenze zeigt die Seekarte; wie die Küstenwachen beider Länder heute mit Yachten in Grenznähe umgehen, ist hier noch nicht beschrieben.
+Die Seegrenze zur Türkei verläuft dicht vor Lesbos, Chios und Samos. Die Straße von Samos misst an der engsten Stelle 1,6 km; die Grenze verläuft dort nördlich des Inselchens Baytak Adası. Fahren in türkischen Gewässern ohne Einklarieren ist nicht erlaubt; wer entlang der Grenze segelt, bleibt mit Hilfe der Karte und des Kartenplotters auf der griechischen Seite. Den Verlauf der Seegrenze zeigt die Seekarte; wie die Küstenwachen beider Länder heute mit Yachten in Grenznähe umgehen, ist hier noch nicht beschrieben.

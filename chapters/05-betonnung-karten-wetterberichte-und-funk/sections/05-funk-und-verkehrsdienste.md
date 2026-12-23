@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Funk und Verkehrsdienste.
+Die Funkkanäle der Behörden und Verkehrsdienste zusammenstellen.
 
 ## Kurzbeschreibung
 
-Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
+Kanäle der Hafenbehörden und einer Marina, Lotsen und Verkehrstrennung vor Thessaloniki und Volos, Dardanellen, türkische Stationen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

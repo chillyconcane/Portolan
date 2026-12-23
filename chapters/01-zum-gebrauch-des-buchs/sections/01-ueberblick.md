@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Reviergrenzen, Nachbarbände und Aufbau der Reihe zeigen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
+Revier von der Ostküste Euböas bis zum Evros und von Limnos bis Samos, Anschluss an „Rund um Athen“, „Südägäis“ und „Türkische Ägäis“, Route der Regionalbände, Nördliche Sporaden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,8 +31,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Dieser Band beschreibt die nördliche Ägäis von der Ostküste Euböas bis zur Mündung des Evros an der türkischen Grenze und die griechischen Inseln vor der türkischen Küste von Limnos bis Samos. Im Südwesten schließt er an den Band „Rund um Athen“ an, der am Oreoi-Kanal zwischen Euböa und dem Festland endet; im Süden übernimmt der Band „Südägäis“ mit den Kykladen und dem Dodekanes. Die türkische Küste gegenüber Lesbos, Chios und Samos behandelt der Band „Türkische Ägäis“.
 
-Die Kapitel folgen einer Route im Uhrzeigersinn: zuerst die Ostküste Euböas mit Skyros, dann die Nördlichen Sporaden und der Pagasitische Golf, der Thermaische Golf mit Thessaloniki, die drei Finger der Chalkidiki, die thrakische Küste mit Thasos bis Alexandroupolis. Von dort geht es über Samothraki, Limnos und Agios Efstratios nach Süden zu den großen Inseln der Ostägäis: Lesbos, Chios mit Oinousses und Psara, schließlich Samos, Ikaria und Fourni.
+Die Regionalbände der Reihe folgen einer Route im Uhrzeigersinn: zuerst die Ostküste Euböas mit Skyros, dann die Nördlichen Sporaden und der Pagasitische Golf, der Thermaische Golf mit Thessaloniki, die drei Finger der Chalkidiki, die thrakische Küste mit Thasos bis Alexandroupolis. Von dort geht es über Samothraki, Limnos und Agios Efstratios nach Süden zu den großen Inseln der Ostägäis: Lesbos, Chios mit Oinousses und Psara, schließlich Samos, Ikaria und Fourni.
 
 Zu den Nördlichen Sporaden nördlich von Euböa zählen als Hauptinseln Skyros, Skiathos, Skopelos und Alonissos; die ganze Gruppe liegt in einem Meeresschutzgebiet (siehe 7.2).
 
-Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
+Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Regionalband.

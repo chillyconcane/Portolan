@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Zeigen, wo und wann Seewetterberichte zu empfangen sind.
 
 ## Kurzbeschreibung
 
-Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
+NAVTEX Limnos und Iraklio mit Sendezeiten, Olympia Radio über UKW-Relaisstationen, Sturmwarnungen auf Kanal 16.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

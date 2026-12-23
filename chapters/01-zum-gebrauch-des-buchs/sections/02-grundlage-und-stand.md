@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Offenlegen, auf welchen Quellen und welchem Stand die Angaben beruhen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
+Pub. 132 (2020, abgeglichen mit 2026) und Pub. 113 (November 2025), ergänzende Quellen, Sektoren des Seehandbuchs, Kennzeichnung veränderlicher Angaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

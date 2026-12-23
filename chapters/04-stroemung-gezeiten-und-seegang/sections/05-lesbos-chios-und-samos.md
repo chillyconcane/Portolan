@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Lesbos, Chios und Samos.
+Die Strömung in den Durchfahrten um Lesbos, Chios und Samos beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Einfahrt des Golfs von Kalloni, Straße von Chios, Psara, Straße von Samos, Durchfahrten bei Fourni.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
