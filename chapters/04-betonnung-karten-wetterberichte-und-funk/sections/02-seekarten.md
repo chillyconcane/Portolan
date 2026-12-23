@@ -31,6 +31,8 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 5.0; Kartensätze nach noo
 
 **Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Amtliche Seekarten Zyperns: Das Manuskript nennt bereits das Department of Lands and Surveys als hydrographische Behörde (Gesetz 96(I)/2014) und die vom UKHO im Namen der Republik hergestellten elektronischen Karten (Nationalbericht an die MBSHC, iho.int, Abschn. 1.2.1, 3.1); für Papierkarten und nationale Kartenwerke steht dort „Nothing to report“. Befund b-004 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Für die türkische Küste gibt der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD) amtliche Seekarten heraus. Er veröffentlicht die Berichtigungen dazu wöchentlich als Bekanntmachungen für Seefahrer („İlanlar Bülteni“) und stellt Navigationswarnungen auf Türkisch und Englisch auf seine Website (shodb.gov.tr).
