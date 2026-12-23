@@ -37,4 +37,4 @@ Ergänzung aus den neuen NGA-Ausgaben am 15.12.2026 (Quellenabgleich Q6-ION-1, I
 - **Golf von Patras:** Pub. 140 führt zwei Übungsgebiete für Minenkriegführung, eines vor der Nordküste östlich von Mesolongi und eines vor der Südküste westlich von Patras. Außerdem ist nach dem Handbuch die Fahrt in einem 450 m breiten Streifen vor der Küste östlich von Kap Araxos ohne Erlaubnis der Marine verboten. Ob er mit dem Sperrgebiet beim Kap zusammenfällt, zeigt die aktuelle Seekarte.
 - **Katakolo:** Ein weiteres Übungsgebiet für Minenkriegführung liegt an der Küste südöstlich von Katakolo.
 
-Die Übungsgebiete für Minenkriegführung werden nach Pub. 140 nur zeitweise genutzt und 48 Stunden vor Beginn der Übungen bekanntgemacht. Pub. 140 ist ein Planungshandbuch für die Berufsschifffahrt; die Grenzen stehen in der aktuellen Seekarte.
+Die Übungsgebiete für Minenkriegführung werden nach Pub. 140 nur zeitweise genutzt und 48 Stunden vor Beginn der Übungen bekannt gemacht. Pub. 140 ist ein Planungshandbuch für die Berufsschifffahrt; die Grenzen stehen in der aktuellen Seekarte.
