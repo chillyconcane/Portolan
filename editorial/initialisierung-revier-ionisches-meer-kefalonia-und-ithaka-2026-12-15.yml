@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Kioni nur über Feuer belegt; Vathi: Liegeplätze für Yachten ohne aktuellen Beleg.'
   richtung: 'Nachlauf: Hafenamt Ithaka bzw. Gemeinde.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 8.5 bis 8.7 nennt für Vathi und Kioni keine Yachtliegeplätze; Kioni bleibt nur über das Molenfeuer belegt (Pub. 113 Nr. 14654).'
   status: offen
 - id: b-002
   abschnitt: sec-02-01-ueberblick
@@ -13,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: 'Fiskardo: Liegeplätze, Versorgung, örtliche Regeln ohne Beleg.'
   richtung: 'Nachlauf: Hafen- bzw. Gemeindequellen.'
+  frage: 'Nicht ermittelt (23.12.2026): Fiskardo kommt in Pub. 132 (2026) nicht vor; Liegeplätze, Versorgung und örtliche Regeln lassen sich aus den vorhandenen Quellen nicht belegen.'
   status: offen
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -20,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: Fährverbindungen Sami–Patras/Pisaetos aus dem Altstand entfernt; aktueller Stand fehlt.
   richtung: 'Nachlauf: Fährbetreiber, nur falls für Yachten relevant.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 8.5 nennt Sami nur als Hafen mit zwei Molen für Küstenfahrer und Fähren (5 bis 7 m); Verbindungen und Fahrpläne stehen in keiner vorhandenen Quelle.'
   status: offen
 - id: b-004
   abschnitt: sec-03-02-poros-und-die-suedostkueste
@@ -27,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: 'Poros: Tiefen und Liegeplätze im Hafen ohne Beleg.'
   richtung: 'Nachlauf: Hafenquelle.'
+  frage: 'Nicht ermittelt (23.12.2026): Zu Tiefen und Liegeplätzen im Hafen Poros nennt Pub. 132 (2026) nichts; Poros erscheint dort nur als Landmarke (Abschn. 8.5).'
   status: offen
 - id: b-005
   abschnitt: sec-04-02-argostoli-innere-bucht-und-hindernisse
@@ -34,6 +38,7 @@ befunde:
   schweregrad: gering
   befund: 'Argostoli: Hafenamt-Kontakt Stand 2024 (UKW 12, kefalonia@hcg.gr); Yachtliegeplätze/Marina ohne Beleg.'
   richtung: 'Nachlauf: hcg.gr, Marina-Betreiber.'
+  frage: 'Teilweise (23.12.2026): Kontakt des Hafenamts bestätigt, Pub. 132 (2026), Abschn. 8.3: UKW-Kanal 12, E-Mail kefalonia@hcg.gr. Nicht ermittelt: Yachtliegeplätze und Marina; Pub. 132 nennt nur den Handelskai (210 m, 5,5 bis 7 m).'
   status: offen
 - id: b-006
   abschnitt: book
@@ -41,6 +46,7 @@ befunde:
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen.
   richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  frage: 'Nicht ermittelt (23.12.2026): Ein Gesamtabgleich mit Pub. 132 (2026) ist keine geringe Einzelprüfung; gezielt geprüft sind die Punkte b-001 bis b-005 dieses Berichts.'
   status: offen
 - id: b-007
   abschnitt: sec-04-01-ueberblick
