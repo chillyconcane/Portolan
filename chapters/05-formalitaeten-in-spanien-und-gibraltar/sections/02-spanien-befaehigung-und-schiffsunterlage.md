@@ -25,6 +25,6 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Für die Schiffsführung gelten unterschiedliche Regeln je nach Flagge, Staatsangehörigkeit und gegebenenfalls Wohnsitz des Skippers. Für spanische Flagge ist die Anerkennung ausländischer Titel gesondert geregelt. Ein ICC oder ein beliebiger Heimatschein ist deshalb nicht pauschal für jede Charterkonstellation ausreichend.
+Für die Schiffsführung gelten unterschiedliche Regeln je nach Flagge, Staatsangehörigkeit und gegebenenfalls Wohnsitz des Skippers. Für Yachten unter spanischer Flagge ist die Anerkennung ausländischer Titel gesondert geregelt. Ein ICC oder ein beliebiger Heimatschein ist deshalb nicht pauschal für jede Charterkonstellation ausreichend.
 
 Die Schiffsmappe enthält Registrierung, Eigentums- oder Nutzungsnachweis, Versicherungs- und Funkunterlagen sowie die für den Einsatz einschlägigen Befähigungsnachweise. Spanien verlangt Haftpflichtschutz für die erfassten Motorboote und motorlosen Boote über 6 m; für ausländische Fahrzeuge bestehen entsprechende Anforderungen im Zusammenhang mit spanischen Hafenanläufen. Der Nachweis der laufenden Pflichtdeckung muss an Bord verfügbar sein.

@@ -25,7 +25,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Spanien weist im Revier zahlreiche Übungsgebiete der Marine aus. Sie sind nicht dauernd gesperrt; genutzt werden sie nach Ankündigung in Warnnachrichten (Kapitel 4.5). Pub. 140 (Stand 2025) nennt unter anderem:
+Spanien weist im Revier zahlreiche Übungsgebiete der Marine aus. Sie sind nicht dauernd gesperrt; genutzt werden sie nach Ankündigung in Warnnachrichten (Abschnitt 4.5). Pub. 140 (Stand 2025) nennt unter anderem:
 
 | Gebiet | Lage | Nutzung |
 |---|---|---|
@@ -39,7 +39,7 @@ Spanien weist im Revier zahlreiche Übungsgebiete der Marine aus. Sie sind nicht
 | M-Gebiete | Küstengewässer und vorgelagerte Seegebiete von Mesa de Roldán über Villaricos und Cabo Cope bis Cabo Tinoso und Cabo de Palos | Über- und Unterwasserübungen, Minenabwehr, Tauchen, Torpedoschießen |
 | LED-22 | südlich von Cartagena, etwa 36°56′ bis 37°13′ N, 0°45′ bis 1°15′ W | Flugabwehrübungen |
 
-Cartagena ist Marinestützpunkt; seine militärischen Hafenbereiche sind von den Sportboothäfen getrennt. U-Boote üben östlich der Meerenge, auch außerhalb der in der Karte vermerkten U-Boot-Übungsgebiete und nicht immer mit Ankündigung. Wird die Zufahrt zu einem spanischen Hafen wegen Manövern beschränkt, zeigt eine Signalstelle bei Tag drei Bälle, bei Nacht drei rote Lichter senkrecht übereinander. Ein Schiff, das dann ein- oder auslaufen will, zeigt bei Tag die Lotsenflagge, gibt bei Nacht Licht- oder Schallzeichen und wartet auf ein Wachboot; ruft oder schießt das Wachboot, ist sofort zu stoppen.
+Cartagena ist Marinestützpunkt; seine militärischen Hafenbereiche sind von den Sportboothäfen getrennt. U-Boote üben östlich der Meerenge, auch außerhalb der in der Karte vermerkten U-Boot-Übungsgebiete und nicht immer mit Ankündigung. Wird die Zufahrt zu einem spanischen Hafen wegen Manövern beschränkt, zeigt eine Signalstelle bei Tag drei Bälle, bei Nacht drei rote Lichter senkrecht übereinander. Ein Schiff, das dann ein- oder auslaufen will, zeigt bei Tag die Lotsenflagge, gibt bei Nacht Licht- oder Schallzeichen und wartet auf ein Wachboot; ruft das Wachboot an oder gibt es einen Warnschuss ab, ist sofort aufzustoppen.
 
 Vor Gibraltar besteht eine Sperrzone von 2,5 sm seewärts der Start- und Landebahn auf der Ostseite. Östlich von Gibraltar liegen zwei Bereiche, in denen Schiffe in langsamer Fahrt Proviant übernehmen: ein Kreis mit 1 sm Halbmesser um 36°07,0′ N, 5°15,5′ W und einer mit 2,5 sm um 36°02,0′ N, 5°15,0′ W. Pub. 131 (Stand August 2026) verzeichnet Versenkungsgebiete für Sprengstoff 2,7 sm südöstlich von Europa Point und 8 sm südlich von Cartagena; ihre Grenzen stehen in der Seekarte.
 

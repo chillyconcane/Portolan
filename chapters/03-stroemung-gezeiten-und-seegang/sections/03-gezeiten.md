@@ -27,7 +27,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 Gezeitenhöhen sind Angaben über einem Bezugsniveau. Der Tidenhub ist dagegen der Unterschied zwischen Hoch- und Niedrigwasser. Eine Hochwasserhöhe darf nicht als vollständiger Hub ausgegeben werden.
 
-Beispiele aus dem nautischen Bearbeitungsstand Juli 2025; alle Höhen über örtlichem Kartennull:
+Die folgenden Beispiele haben den nautischen Stand Juli 2025; alle Höhen gelten über örtlichem Kartennull.
 
 | Ort | Mittleres Springhochwasser (MHWS) | Mittleres Springniedrigwasser (MLWS) | Daraus berechneter mittlerer Springtidenhub |
 |---|---:|---:|---:|

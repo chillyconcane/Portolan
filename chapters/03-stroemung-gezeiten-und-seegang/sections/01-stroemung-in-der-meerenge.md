@@ -25,10 +25,10 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Durch die Straße von Gibraltar erfolgt ein Austausch zwischen Atlantik und Mittelmeer. Der oberflächennahe Einstrom wird durch Gezeitenstrom, Wind und die örtliche Küstenform verändert. Ein überall gleichmäßig ostsetzender Strom von 2 bis 3 kn ist deshalb keine geeignete Grundlage für die Passageplanung.
+Durch die Straße von Gibraltar tauschen Atlantik und Mittelmeer Wasser aus. Der oberflächennahe Einstrom wird durch Gezeitenstrom, Wind und die örtliche Küstenform verändert. Ein überall gleichmäßig ostsetzender Strom von 2 bis 3 kn ist deshalb keine geeignete Grundlage für die Passageplanung.
 
-Als Orientierung mit Bearbeitungsstand Juli 2025 beginnt in der Mitte der Meerenge der Oststrom etwa bei Hochwasser Gibraltar, der Weststrom rund sechs Stunden später. Gegen die Küsten hin kann das Kentern früher erfolgen. Diese Zuordnung ersetzt keine aktuelle örtliche Stromvorhersage.
+Als Anhalt (nautischer Stand Juli 2025) beginnt in der Mitte der Meerenge der Oststrom etwa bei Hochwasser Gibraltar, der Weststrom rund sechs Stunden später. Unter Land kann der Strom früher kentern. Diese Zuordnung ersetzt keine aktuelle örtliche Stromvorhersage.
 
 Die örtlichen Erfahrungswerte unterscheiden sich: Südlich von Cabo Trafalgar erreicht der Strom im mittleren westlichen Teil etwa 1 kn, südlich von Punta Camarinal etwa 1,7 kn. Im engeren östlichen Teil sind in der Mitte bis 2 kn in beiden Richtungen, küstennah bis 3 kn beschrieben. Das sind keine garantierten Höchstwerte und keine Zusage eines bestimmten Versatzes.
 
-**Eine pauschale Empfehlung, wegen eines Gegenstroms dicht unter Land zu fahren, ist ungeeignet.** Bänke, Netze, Kabbelungen, Küstenverkehr und mögliche Sperren begrenzen die nutzbare Strecke. Das Zeitfenster ist mit geeigneten aktuellen Strom- und Gezeitenunterlagen für die gewählte Route zu bestimmen; die beobachtete Fahrt über Grund bleibt unterwegs zu kontrollieren.
+**Dicht unter Land zu fahren, um einem Gegenstrom auszuweichen, taugt nicht als Faustregel.** Bänke, Netze, Kabbelungen, Küstenverkehr und mögliche Sperren begrenzen die nutzbare Strecke. Das Zeitfenster ist mit geeigneten aktuellen Strom- und Gezeitenunterlagen für die gewählte Route zu bestimmen; die beobachtete Fahrt über Grund bleibt unterwegs zu kontrollieren.

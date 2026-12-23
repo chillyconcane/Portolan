@@ -25,7 +25,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-In der Straße von Gibraltar liegt die Sicht im Mittel an etwa 160 Tagen im Jahr unter 10 km. Echter Nebel ist seltener: Tarifa zählte im Mittel 1961 bis 1990 rund 14 Nebeltage im Jahr, die meisten im Juli und August. Der Sommernebel der Meerenge und der Costa del Sol heißt örtlich Taró. Er entsteht, wenn feuchte Luft über kühleres Auftriebswasser streicht, meist in der zweiten Nachthälfte, und löst sich nach Sonnenaufgang auf, in der Regel bis Mittag. Die häufigste Nebellage ist Levante; danach folgt der Übergang von Levante zu schwachem West oder Südwest.
+In der Straße von Gibraltar liegt die Sicht im Mittel an etwa 160 Tagen im Jahr unter 10 km. Echter Nebel ist seltener: Tarifa zählte im Mittel 1961 bis 1990 rund 14 Nebeltage im Jahr, die meisten im Juli und August. Der Sommernebel der Meerenge und der Costa del Sol heißt örtlich Taró. Er entsteht, wenn feuchte Luft über kühleres Auftriebswasser streicht, meist in der zweiten Nachthälfte, und löst sich nach Sonnenaufgang auf, in der Regel bis Mittag. Am häufigsten tritt Nebel bei Levante auf, danach beim Übergang von Levante zu schwachem West oder Südwest.
 
 Auch ohne Nebel trübt Levante die Sicht durch Dunst und zuweilen Saharastaub. Poniente räumt die Luft nach dem Frontdurchgang auf und bringt meist gute Sicht. Im übrigen Mittelmeer ist schlechte Sicht im Winter häufiger, im Sommer ist sie meist sehr gut, nur bei großen Städten liegt am frühen Morgen oft Nebel.
 

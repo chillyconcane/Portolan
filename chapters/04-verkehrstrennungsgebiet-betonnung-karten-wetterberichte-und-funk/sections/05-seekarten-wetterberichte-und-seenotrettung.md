@@ -33,7 +33,7 @@ Das spanische Instituto Hidrográfico de la Marina gibt amtliche Karten und Avis
 
 AEMET stellt Küsten- und Hochseeprodukte bereit. Die Vorhersagegebiete für die Meerenge und das Alboránmeer sind passend zur Route auszuwählen. Ausgabezeit, Gültigkeit, Böen, Seegang und Sicht gehören zum Abgleich. Ein Küstenbericht für den Ausgangshafen deckt nicht automatisch die gesamte Überfahrt ab.
 
-NAVTEX-Sendepläne von Salvamento Marítimo, Stand Dezember 2026; ein Ausgabedatum ist nicht veröffentlicht. Alle Zeiten sind UTC.
+Die NAVTEX-Sendepläne von Salvamento Marítimo haben den Stand Dezember 2026; ein Ausgabedatum ist nicht veröffentlicht. Alle Zeiten sind UTC.
 
 | Sender | Sprache, Frequenz und Kennung | Wetterberichte | Sendeplätze für nautische Warnungen |
 | --- | --- | --- | --- |
@@ -48,4 +48,4 @@ Der getrennte UKW-Küstenfunkplan nennt für Huelva, Cádiz, Tarifa, Málaga und
 
 Für den Not- und Anrufsprechfunk dient UKW-Kanal 16; DSC-Kanal 70 ist ein digitaler Alarmkanal und kein Sprechfunkkanal. Bei einer Orca-Sichtung oder Interaktion ist die nächste spanische Seenotrettungsleitstelle über Kanal 16 zu verständigen (amtlicher Hinweisstand April 2026). Eine nachfolgende Arbeitsfrequenz ist nach Anweisung zu benutzen.
 
-Eine Internetverbindung ist keine gesicherte Versorgung auf See. Berichte und Warnungen müssen über tatsächlich verfügbare Empfangswege zugänglich sein. Ein weiterer nutzbarer Zugang ist für den Ausfall der ersten Verbindung vorzusehen. Aktuelle Ausfälle, Änderungen und ergänzende Verkehrsdienstmeldungen sind vor der konkreten Reise abzugleichen.
+Eine Internetverbindung ist keine gesicherte Versorgung auf See. Berichte und Warnungen müssen über tatsächlich verfügbare Empfangswege zugänglich sein. Für den Ausfall der ersten Verbindung gehört ein zweiter Empfangsweg an Bord. Aktuelle Ausfälle, Änderungen und ergänzende Verkehrsdienstmeldungen sind vor der konkreten Reise abzugleichen.

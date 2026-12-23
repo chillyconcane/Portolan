@@ -25,4 +25,4 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Hafenentgelte und gesetzliche Abgaben sind im konkreten Angebot auseinanderzuhalten. Ob T-0 oder T-5 enthalten sind, lässt sich nicht allgemein aus einer Liegegebühr ableiten. Für Abwasser gilt ebenfalls kein vereinfachtes Schema „innerhalb 12 sm verboten, außerhalb immer erlaubt“. Anwendungsbereich, Behandlung, Abstand von der maßgeblichen Basislinie, Bedingungen der Abgabe und strengere Hafen- oder Schutzgebietsregeln sind gemeinsam zu prüfen.
+Hafenentgelte und gesetzliche Abgaben sind im konkreten Angebot auseinanderzuhalten. Ob die Abgaben T-0 (Tasa de ayudas a la navegación, Seezeichenabgabe) oder T-5 (Abgabe für Sport- und Freizeitboote) enthalten sind, lässt sich nicht allgemein aus einer Liegegebühr ableiten. Für Abwasser gilt ebenfalls kein vereinfachtes Schema „innerhalb 12 sm verboten, außerhalb immer erlaubt“. Anwendungsbereich, Behandlung, Abstand von der maßgeblichen Basislinie, Bedingungen der Abgabe und strengere Hafen- oder Schutzgebietsregeln sind gemeinsam zu prüfen.

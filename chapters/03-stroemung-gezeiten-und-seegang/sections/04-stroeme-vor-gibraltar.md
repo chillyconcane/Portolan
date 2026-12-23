@@ -38,4 +38,4 @@ In der South Entrance (180 m breit) läuft der Strom etwa entlang der Linie zwis
 
 In der Bucht setzt der Strom entlang der Küste bei Punta Carnero kräftig von Nordwest bis Nordost; Pub. 131 verzeichnet dort zahlreiche Unfälle und rät, nicht dicht unter Land zu fahren. Auch auf dem Ankerplatz östlich von Gibraltar kann der Strom stark sein.
 
-Die Ausrichtung frei ankernder Schiffe vor dem Hafen gibt einen Hinweis auf die Stromrichtung, Wind und Wirbel können ihn verfälschen. Maßgeblich für das Manöver ist der Versatz, der vor der tatsächlich benutzten Einfahrt beobachtet wird.
+Die Ausrichtung frei ankernder Schiffe vor dem Hafen gibt einen Hinweis auf die Stromrichtung; Wind und Wirbel können das Bild verfälschen. Maßgeblich für das Manöver ist der Versatz, der vor der tatsächlich benutzten Einfahrt beobachtet wird.
