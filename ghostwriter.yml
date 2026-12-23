@@ -188,7 +188,7 @@ structure:
       path: chapters/05-formalitaeten-in-italien/sections/03-papiere.md
     - id: sec-05-04-von-korsika-nach-sardinien
       public: false
-      title: Von Korsika nach Sardinien
+      title: Einreise und Zoll
       path: chapters/05-formalitaeten-in-italien/sections/04-von-korsika-nach-sardinien.md
     - id: sec-05-05-nationalpark-la-maddalena
       public: false

@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Ein großes Seegebiet östlich von Sardinien, das bis etwa 12° E reicht, wird für Raketenschießübungen genutzt. Bei Capo Frasca an der Westküste liegt ein Anker- und Fischverbotsgebiet, dessen Grenzen in der Seekarte stehen.
+Ein großes Seegebiet östlich von Sardinien, das bis etwa 12° E reicht, wird für Raketenschießübungen genutzt.
 
 Bei Capo Frasca gibt es zwei Bereiche: einen inneren, in dem wegen des Schießplatzes Ankern, Fischen und Baden dauerhaft verboten sind, und ein umgebendes Gebiet (T812), in dem Fahren, Ankern und Fischen von Montag bis Freitag zwischen 7.30 und 17.30 Uhr verboten sind, und zwar vom 7. Januar bis 31. Mai und vom 1. Oktober bis 21. Dezember. Außerhalb dieser Zeiten ist das umgebende Gebiet frei. Grenzen und aktuelle Sperrzeiten stehen in der Seekarte und in den Verordnungen der Capitaneria Oristano.
 
