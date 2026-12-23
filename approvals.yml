@@ -791,3 +791,17 @@ entries:
   by: chat
   commit: 24b1b2a677bd7266cafa765483a4b33e1146bc29
   note: content_sha256=8706e52e9d04ccf9913924fa8a91d56f7a6206890d2b1643cc33c7622753ab4d
+- kind: section
+  id: sec-03-01-kuestenstroeme
+  action: revoked
+  at: '2026-12-23T07:52:23+00:00'
+  by: chat
+  commit: 62c5ec8c1fd690a290adf8d9e49ba0c8b6ef12bd
+  note: 'Otranto-Hinweis: Satz zu Ein- und Ausstrom ergänzt (Peters Entscheidung 23.12.2026; Beleg Pub. 140 S. 429 und 431).'
+- kind: section
+  id: sec-03-01-kuestenstroeme
+  action: granted
+  at: '2026-12-23T07:52:23+00:00'
+  by: chat
+  commit: 62c5ec8c1fd690a290adf8d9e49ba0c8b6ef12bd
+  note: content_sha256=469de3114d9f554e088d631473f6973b98aa27f9ef473842d08278e4a859bfc0
