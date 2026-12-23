@@ -23,12 +23,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 38.19
-    lon: 15.55
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.19376
+    lon: 15.55421
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-milazzo
   name: Milazzo
   aliases:
@@ -38,12 +38,12 @@ places:
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 38.22
-    lon: 15.24
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.2208
+    lon: 15.24151
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-milazzo
   name: Capo Milazzo
   aliases: []
@@ -83,12 +83,12 @@ places:
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 38.15
-    lon: 14.97
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.1389
+    lon: 14.96482
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-d-orlando
   name: Capo d’Orlando
   aliases:
@@ -98,12 +98,12 @@ places:
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 38.14
-    lon: 14.73
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.15957
+    lon: 14.74507
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-capo-calava
   name: Capo Calavà
   aliases: []
