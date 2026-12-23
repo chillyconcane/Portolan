@@ -251,3 +251,15 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-paca-notre-dame-du-mai-2026
+  type: webpage
+  title: Chapelle Notre-Dame du Mai, Six-Fours-les-Plages
+  author:
+  - literal: Comité Régional du Tourisme Provence-Alpes-Côte d'Azur
+  URL: https://provence-alpes-cotedazur.com/offres/chapelle-notre-dame-du-mai-six-fours-les-plages-fr-2887545/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Regionale Tourismusseite, Abruf 23.12.2026; Name der Kapelle auf dem Gipfel des Cap Sicié.
