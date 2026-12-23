@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 (19. Auflage 2025) und wie geprüfte Angaben gekennzeichnet.'
-  description: 'Aufbau, Reihenfolge der Kapitel von Norden nach Süden, Vorlage Pub. 131 (19. Auflage 2025) und wie geprüfte Angaben gekennzeichnet sind. Libeccio, Scirocco und Maestrale, Tramontana im Winter, Land- und Seewinde an der Küste, Gewitter im Spätsommer. Schwache Oberflächenströme, Strömung in der Straße von Messina, Seegang bei Libeccio an der offenen Küste. IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen. Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln für Yachten aus Nicht-EU-Staaten. Meeresschutzgebiete (Isole di Ventotene e Santo Stefano, Regno di Nettuno, Punta Campanella, Cilento, Capo Vaticano), Sperrgebiete vor Militär- und Industriehäfen.'
+  description_short: 'Grundlagen des Tyrrhenischen Meers mit Wetter, Strömung, Navigation, italienischen Formalitäten und Schutzgebieten.'
+  description: 'Grundlagen für die tyrrhenische Küste von Latium über Kampanien bis Kalabrien. Der Band behandelt Libeccio, Scirocco und Maestrale, Strömung und Seegang an offenen Küsten und in der Straße von Messina. Karten, Wetterberichte und Küstenfunk ergänzen die italienischen Formalitäten und die Regeln für Sperr- und Schutzgebiete. Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true

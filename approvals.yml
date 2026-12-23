@@ -239,3 +239,17 @@ entries:
   commit: 015a23f8cc74a7daae3ede4a0729c3991d7437de
   note: Schreibfreigabe im Rahmen des Nutzerauftrags „Nächste Serie, gleiches Programm“ vom 11.12.2026 für Tyrrhenisches
     Meer – Reviergrundlagen; keine Abschnitts- oder Textfreigabe.
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:26.937973+00:00'
+  by: chillyconcane
+  commit: 9fa86c2f5aeeff19f40efc53da6ed0593ea9fbcd
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:26.937973+00:00'
+  by: chillyconcane
+  commit: 9fa86c2f5aeeff19f40efc53da6ed0593ea9fbcd
+  note: content_sha256=d47b3cbac9873c339171ad5e4f73b4a6f8c072145a58b0875600ce6b4055d66c
