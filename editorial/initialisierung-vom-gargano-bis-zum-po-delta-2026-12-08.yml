@@ -86,6 +86,7 @@ befunde:
   befund: 'Hauptfeuer Pescara (Nr. 11146): Pub. 131 (2025) nennt einen 30 m hohen Silo als Träger, Pub. 113 (November 2025)
     ein weißes zweistöckiges Gebäude mit 12 m Feuerhöhe. Der Lesetext nennt beide Angaben.'
   richtung: Mit aktuellem Foto oder Avvisi ai naviganti klären.
+  frage: 'Nicht ermittelt (23.12.2026): Aktuelles Foto oder Avviso ai naviganti zum Träger des Hauptfeuers Pescara liegt nicht vor; beide Angaben stehen im Text.'
   status: offen
 - id: b-009
   abschnitt: sec-03-04-ortona
@@ -111,6 +112,7 @@ befunde:
   befund: Feuer Bellaria nach Pub. 131 (2025), 18.26 (17 m, 0,2 sm SW des Molenkopfs), steht weder in Pub. 113 (2025) noch
     in der Ausgabe 2011. Lesetext nennt die Lücke.
   richtung: Avvisi ai naviganti bzw. Elenco fari prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt kein Feuer Bellaria; Avvisi ai naviganti und das Elenco fari lagen nicht vor.'
   status: offen
 - id: b-012
   abschnitt: sec-01-01-ueberblick
@@ -144,6 +146,7 @@ befunde:
   befund: 'Feuer mit vorübergehendem Ausfall nach Pub. 113 (2025): Pescara Wellenbrecher West (2018), Giulianova Sporn (2021),
     Porto San Giorgio Außenmole (2020), Ravenna Ansteuerungsbake (2024). Aktueller Stand offen.'
   richtung: Avvisi ai naviganti des Istituto Idrografico prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Avvisi ai naviganti des Istituto Idrografico lagen nicht vor; aktueller Stand der vier Feuer unbekannt.'
   status: offen
 - id: b-016
   abschnitt: sec-01-05-monte-d-elio-und-lago-di-lesina
@@ -151,6 +154,7 @@ befunde:
   schweregrad: gering
   befund: Monte d’Elio, Torre Mileto und die Fortore-Mündung nur relativ beschrieben; keine Positionen.
   richtung: Im Korrekturlauf mit Seekarte oder OSM belegen.
+  frage: 'Nicht ermittelt (23.12.2026): OSM-Nominatim (23.12.2026) findet nur Torre Mileto (41,9286°N, 15,6212°E); Monte d’Elio und die Fortore-Mündung sind dort nicht eindeutig. Ohne passenden Ortseintrag in story/places.yml nicht übernommen.'
   status: offen
 - id: b-017
   abschnitt: book
@@ -160,6 +164,7 @@ befunde:
     in Band 14 (Adria West – Reviergrundlagen). Alte Querverweise „siehe 3.7“ (1.2) und „siehe 1.3“ (6.3) entfernt bzw. auf
     Band 14 umgestellt. Bandtitel und -nummern vor der Veröffentlichung gegen die Serienübersicht prüfen.'
   richtung: Serienübersicht abgleichen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Serienübersicht lag in diesem Lauf nicht vor; Bandtitel und -nummern vor der Veröffentlichung abgleichen.'
   status: offen
 - id: b-018
   abschnitt: sec-09-02-porto-corsini-ravenna
@@ -168,6 +173,7 @@ befunde:
   befund: Fahrwassertiefe Porto Corsini 10,1 m nach Pub. 131 (2025) mit Stand 2021; die Meldung größerer Änderungen von 2008
     aus der alten Fassung ist entfallen. Weitere Yachthäfen in Marina di Ravenna nicht beschrieben.
   richtung: Hafenbehörde Ravenna (AdSP) und Avvisi prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Meldungen der Hafenbehörde Ravenna und Avvisi lagen nicht vor; die Tiefe 10,1 m bleibt nach Pub. 131 (2025) mit Stand 2021.'
   status: offen
 - id: b-019
   abschnitt: sec-01-03-vieste
@@ -176,6 +182,7 @@ befunde:
   befund: Telefonnummern der Marinabetreiber im Lesetext (Vieste, Pescara, Ancona, Fano, Rimini, Ravenna, Schutzgebiet Cerrano).
     Änderungsanfällig.
   richtung: 'Entscheidung Peter: im Lesetext belassen oder in einen Anhang verschieben.'
+  frage: 'Nicht ermittelt (23.12.2026): Entscheidung von Peter (Telefonnummern im Lesetext belassen oder in einen Anhang), keine Quelle.'
   status: offen
 - id: b-020
   abschnitt: sec-01-01-ueberblick
