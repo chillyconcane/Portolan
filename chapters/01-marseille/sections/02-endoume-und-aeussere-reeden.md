@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.25, S. 170; 9.27, S. 177; Feuer Pub. 113 (Nov. 2025) Nr. 6656, 6674, 6676. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.25 und 9.27, S. 169–171, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6656, 6674, 6676 geprüft: Pointe d’Endoume mit Îles d’Endoume (Bank unter 10 m, Fort), Felsflecken mit 8,5 m, Banc du Sourdaras mit 1,6 m und Leuchtbake, Notre-Dame de la Garde, Reede nicht empfohlen bei Westwind, Ankergebiete Marseille-Nord, Sainte-Marie und Rade d’Endoume (21 bis 26 m und 11 bis 13 m), Port du Prado, Pointe Rouge sowie die drei Feuer stimmen überein. Der Satz zur Ankerbeschränkung ab 24 m Länge war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Pointe d'Endoume
