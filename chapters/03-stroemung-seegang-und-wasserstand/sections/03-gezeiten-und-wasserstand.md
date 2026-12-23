@@ -17,7 +17,7 @@ Der Abschnitt erklärt Gezeiten und Wasserstand.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -41,7 +41,7 @@ Der Wind verändert den Wasserstand stärker:
 
 | Ort | Senkung | Hebung |
 |---|---|---|
-| Port-La-Nouvelle | bis 0,4 m bei Nordwest | bis 0,5 m bei Südost, einmal 1,5 m bei anhaltendem starkem Südost |
+| Port-la-Nouvelle | bis 0,4 m bei Nordwest | bis 0,5 m bei Südost, einmal 1,5 m bei anhaltendem starkem Südost |
 | Sète | | meist höchstens 0,2 m, beobachtet bis 1 m |
 | Port-Saint-Louis-du-Rhône | bis 0,5 m bei Nord und Nordwest | bei Südost |
 | Marseille | | bis 0,2 m bei starkem auflandigem Wind |

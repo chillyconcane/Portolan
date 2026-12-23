@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten, Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025, Sektor 9 (Frankreich vom Cap Cerbère bis zur italienischen Grenze). Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten, Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025, Sektor 9 (Frankreich vom Cap Cerbère bis zur italienischen Grenze); einzelne Angaben folgen dem Berichtigungsstand vom August 2026 und tragen den Vermerk „Stand 2026“. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025. Klima, Strömungen und einige Regeln der Préfecture maritime stammen aus dem Planungshandbuch derselben Behörde, Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140, 18. Auflage 2025, berichtigt bis 24. September 2026.
 
-Beide Werke wenden sich an die Handelsschifffahrt. Für die zahlreichen Yachthäfen zwischen Banyuls und Sanary geben sie wenig her. Was darüber hinausgeht, beruht auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und ist mit Quelle und Abrufdatum belegt.
+Die drei Werke wenden sich an die Handelsschifffahrt. Für die zahlreichen Yachthäfen zwischen Banyuls und Sanary geben sie wenig her. Was darüber hinausgeht, beruht auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und ist mit Quelle und Abrufdatum belegt.

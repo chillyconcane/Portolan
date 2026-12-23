@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
 
 ## Ziel des Kapitels
 

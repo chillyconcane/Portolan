@@ -17,7 +17,7 @@ Der Abschnitt erklärt Seegang.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- Bei starkem Wind zwischen Nordost und Südost bricht die See vor der Einfahrt von Port-La-Nouvelle zeitweise und erschwert das Einlaufen.
+- Bei starkem Wind zwischen Nordost und Südost bricht die See vor der Einfahrt von Port-la-Nouvelle zeitweise und erschwert das Einlaufen.
 - Südwestwind macht die Einfahrt von Port-de-Bouc oft schwierig.
 - Der nach Süden offene Golfe de Fos hat bei starkem Südwest- und Südostwind schwere See.
 
