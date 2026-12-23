@@ -22,6 +22,10 @@ Kap Korakas mit Feuer; Naoussa als großer, sicherer Naturhafen mit Agios Ioanni
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.17, S. 224–225 (Strongylo, Despotiko, Bucht Despotiko, Tsimintiri, Kap Korakas, Naoussa, Tza-Kamaki, Agios Ioannis, Plastira, Langeri). Feuer Pub. 113 (Nov. 2025) Nr. 15836, 15840, 15852, 15856. Liegeplätze im Hafen Naoussa nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 6 Feuer, davon 3 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Ormos Naousis als großen, sicheren Naturhafen, der mehrere Schiffe aufnehmen kann, nennt aber keine Yachtliegeplätze; der Text enthält diese Angaben bereits. Keine Freigabe.
+
 ## Manuskript
 
 ### Naoussa

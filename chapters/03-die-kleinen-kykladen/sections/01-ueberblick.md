@@ -22,6 +22,8 @@ Feld aus Inseln und Felsen südöstlich von Naxos; Koufonisia mit Kanal 5 bis 7 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.20, S. 226–227 (Antikeri, Keros, Plaki, Koufonisia, Kopria, Makares). Feuer Pub. 113 (Nov. 2025) Nr. 15866, 15868, 15869, 15870, 15872. Hafen Koufonisia (Liegeplätze, Tiefen) nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt Koufonisia nur mit dem Feuer an der Westseite von Ano Koufonisos, ohne Angaben zum Hafen Pargianos. Der Hafenplan 34 „Bays and Harbours of Islands Paros – Schoinoussa – Donoussa – Irakleia and Koufonissos“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Kleine Kykladen

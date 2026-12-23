@@ -22,6 +22,8 @@ Schinoussa mit Felsen und Untiefen, Buchten Psili Ammos und Mersini für kleine 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.20, S. 226–227 (Schinoussa, Ofidoussa, Psili Ammos, Mersini, Iraklia, Mikros Avelos, Donoussa, Dendron, Kaloterousa, Wrack Moschonari, Bouvais). Feuer Pub. 113 (Nov. 2025) Nr. 15860, 15864, 15865, 15884, 15948, 15980. Häfen und Liegeplätze der drei Inseln nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Schinoussa und Iraklia als Inseln mit Felsen und Untiefen, zu Donoussa findet sich kein Treffer; Häfen und Liegeplätze nicht belegt. Der Hafenplan 34 des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Schinoussa

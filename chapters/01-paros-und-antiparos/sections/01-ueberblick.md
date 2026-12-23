@@ -22,6 +22,8 @@ Paros als runder Berg mit zwei Gipfeln, von Inselchen und Riffen gesäumt; Parik
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.17, S. 224–225 (Antiparos, Portes, Antiparos-Straße, Paros, Trio, Kratzi, Marmara, Amarides), 14.18, S. 225 (Parikia, Kaki Skala, Paros-Naxos-Straße). Breite von Kap Kratzi im Seehandbuch als 37°38′N gedruckt, richtig 37°03′N (Feuer Pub. 113: 37°02,8′N). Feuer Pub. 113 (Nov. 2025) Nr. 15816, 15820, 15821, 15824, 15844, 15848. Liegeplätze Parikia und Antiparos nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-007 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Paros
