@@ -1,7 +1,7 @@
-Die Kykladen bilden den westlichen und mittleren Teil des Bands. Ihre nördlichen, mittleren und südlichen Inselgruppen werden als eigene Räume betrachtet.
+Dieser Grundlagenband behandelt die Südägäis von den Kykladen über Kreta bis zum Dodekanes.
 
-Der Dodekanes führt weiter nach Osten und Südosten. Rhodos, Karpathos, Kasos und Kastellorizo ergänzen diese Inselkette.
+Der Band behandelt den Meltemi und andere Wetterlagen, die Strömung in den Durchfahrten und den Seegang. Karten, Funk und Wetterberichte ergänzen die griechischen Formalitäten, den Wechsel zur Türkei sowie Sperr- und Schutzgebiete.
 
-Kreta schließt das Revier im Süden ab. Nordküste sowie West- und Südküste bilden unterschiedliche Abschnitte der großen Insel.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
