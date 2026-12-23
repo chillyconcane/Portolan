@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Quellennennungen aus dem Text genommen; widersprüchliche Angaben zum Tagesgang zusammengefasst. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, bestätigt nur Teile des Abschnitts: stetiger Nordwest im Sommer um Rhodos (Abschn. 6.2), Nordwind im Kafireas-Kanal besonders von Mai bis September und auch von November bis März (14.27), Nordwest als fast einziger sommerlicher Störwind an Kretas Nordküste, nach Westen schwächer, aber nie ganz verschwindend (6.16). Die Stärkeangaben (20 bis 25 kn, 7 bis 8 Bft, See bis 4 m), der Tagesgang und die Dauer bis zu zehn Tagen stehen in keiner vorhandenen amtlichen Quelle. Keine Freigabe.
+
 ## Manuskript
 
 Der Meltemi ist ein beständiger Wind aus nördlichen Richtungen, der im Sommer über der Ägäis weht. Seine Hauptzeit reicht von etwa Mitte Mai bis Mitte September; am häufigsten und kräftigsten weht er im Juli und August. In der Kafireas-Straße ist Nordwind von Mai bis September am wahrscheinlichsten, häufig auch von November bis März. Vor Naxos herrschen Winde zwischen Nord und Nordost. Um Rhodos weht im Sommer ein steter Nordwest, und Wind aus West ist fast durchgehend; die Ostküste gibt dann Schutz, doch wird der Wind dort zuweilen so heftig, dass keine Verbindung zum Land mehr möglich ist. An der Nordküste Kretas kommt er fast immer aus Nordwest und ist dort im Sommer der einzige Wind, der die Navigation ernsthaft erschwert; nach Westen hin lässt er nach, ganz verschwindet er aber nie.

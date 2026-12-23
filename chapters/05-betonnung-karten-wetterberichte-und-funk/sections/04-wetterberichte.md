@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Quellennennungen aus dem Text genommen. Sprechkanäle der Relaisstationen nicht amtlich bestätigt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Eine amtliche Liste der Relaiskanäle liegt nicht vor; amtlich ist weiter nur der DSC-Kanal 70 verzeichnet. Vier nichtamtliche Listen (sailingissues.com, nautilia-yachting.com, aegeansails.gr und die Olympia-Radio-Übersicht auf sailingissues.com) nennen dieselben Kanäle wie der Text: Syros 04, Astypalea 23, Rhodos 63, Moustakos 04, Knossos 83, Phaistos 27 und Sitia 85. Keine Freigabe.
+
 ## Manuskript
 
 Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet vor allem die Küstenfunkstelle Iraklio über NAVTEX auf 518 kHz; sie deckt unter anderem die mittlere Ägäis, die südwestliche und südöstliche Ägäis, das Meer um Samos, Rhodos, Karpathos und Kastellorizo sowie das Kretische Meer ab. Limnos überträgt ebenfalls die Berichte für die mittlere Ägäis und das Meer um Samos.

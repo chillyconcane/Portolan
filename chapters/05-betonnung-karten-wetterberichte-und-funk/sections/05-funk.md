@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Quellennennungen aus dem Text genommen, Liste als Fließtext gefasst. Amtliche Gesamtliste der Hafenkanäle fehlt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Eine amtliche Liste der UKW-Kanäle der Hafenbehörden des Reviers steht in keiner vorhandenen Quelle (Pub. 132, 2026; Nachrecherche vom 08.12.2026). Der Text bleibt bei den belegten Angaben: Rhodos, Heraklion, Patmos und Chania Kanal 12, Syros 7 und 12, Souda 10, 12 und 16. Keine Freigabe.
+
 ## Manuskript
 
 Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar, in Rhodos, Heraklion, Patmos und Chania auf Kanal 12, in Syros auf Kanal 7 und 12 (Stand 2025). Kanal 12 ist allgemein der übliche Kanal der Hafenbehörden; manche Häfen und Marinas arbeiten auf anderen Kanälen. Die Hafenkontrolle der Bucht von Souda auf Kreta hört auf Kanal 10, 12 und 16; Übungen der Marine werden dort auf Kanal 12 und 16 angekündigt.
