@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Île du Levant und die Reede von Toulon.
+Beschreibt die militärischen Sperr- und Übungsgebiete um die Île du Levant und bei Toulon.
 
 ## Kurzbeschreibung
 
-Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerverbote über Seegras.
+Einschränkungen um die Île du Levant, Erprobungsgelände der DGA, Übungsgebiete und Munitionsreste bei Toulon, Aktivierung über Nachrichten für Seefahrer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

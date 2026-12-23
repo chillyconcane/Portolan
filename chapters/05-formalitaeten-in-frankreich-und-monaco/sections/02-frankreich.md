@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Frankreich.
+Erklärt, was Skipper bei Einreise, Papieren und Zoll in Frankreich beachten müssen.
 
 ## Kurzbeschreibung
 
-Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzbuchung, Einlaufen in Monaco.
+Einreise aus dem Schengen-Raum und aus Drittstaaten, 53 zugelassene Sportboothäfen, Papiere an Bord, vorübergehende Verwendung für Nicht-EU-Yachten, Liegeplatzgebühren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

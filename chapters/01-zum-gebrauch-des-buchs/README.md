@@ -6,7 +6,7 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Erklären, welches Gebiet der Band abdeckt, auf welchen Quellen und auf welchem Stand er beruht, wie Namen und Angaben zu lesen sind und was er nicht ersetzt.
 
 ## Abschnitte
 

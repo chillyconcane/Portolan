@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Weitere Gebiete.
+Nennt die übrigen Sperrgebiete der Küste von West nach Ost und das Pelagos-Schutzgebiet.
 
 ## Kurzbeschreibung
 
-Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerverbote über Seegras.
+Kabel-, Anker- und Fischverbote von Porquerolles bis Menton, Flughafen Nizza, Hubschrauberlandeplatz Monaco, Pelagos-Schutzgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

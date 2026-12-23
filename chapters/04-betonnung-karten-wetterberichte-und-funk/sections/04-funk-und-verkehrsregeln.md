@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Funk und Verkehrsregeln.
+Erklärt die Verkehrsregeln in den großen Reeden und wie man CROSS Med und die Häfen Monacos erreicht.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+Regeln in Cannes, Villefranche, Nizza und Toulon, Vorrang der Berufsschifffahrt, CROSS Méditerranée mit Kanal 16 und 196, Kanäle in Monaco.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,7 +33,7 @@ Die Funkangaben der NGA-Unterlagen richten sich an die Berufsschifffahrt. Für Y
 - **Rade de Villefranche:** Auch hier haben Segler keinen Vorrang vor Maschinenfahrzeugen. Bis 1 sm südlich des inneren Buchtendes gelten höchstens 5 kn.
 - **Nizza:** Südlich der Hafeneinfahrt liegt ein Sperrgebiet, das bis 1 sm seewärts reicht.
 
-Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) gelten Regeln dieser Art für Segler und kleine Fahrzeuge in den Zufahrten und Ankerflächen von Toulon und Nizza: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und von Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese Schiffe nicht, und Sportboote fahren dort nur, um einen Hafen anzulaufen oder zu verlassen oder einen Ankerplatz einzunehmen oder zu verlassen. Schwimmen, Tauchen, Windsurfen und Strandgeräte sind in diesen Flächen verboten. Entlang der ganzen französischen Küste und um die Inseln gilt in einem 300 m breiten Streifen vor dem Ufer höchstens 5 kn, außer in diesen Hafenzufahrten.
+Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) gelten Regeln dieser Art für Segler und kleine Fahrzeuge in den Zufahrten und Ankerflächen von Toulon und Nizza: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und von Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese Schiffe nicht, und Sportboote fahren dort nur, um einen Hafen anzulaufen oder zu verlassen oder einen Ankerplatz einzunehmen oder zu verlassen. Schwimmen, Tauchen, Windsurfen und Strandgeräte sind in diesen Flächen verboten. Zur Höchstgeschwindigkeit im 300-m-Streifen vor dem Ufer siehe Abschnitt 4.1.
 
 Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig, für die Küste wie für Korsika. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das französische Meeresministerium rät, UKW dem Telefon vorzuziehen (Stand März 2024). Die MMSI lautet nach Figaro Nautisme (Februar 2026) 002275400.
 

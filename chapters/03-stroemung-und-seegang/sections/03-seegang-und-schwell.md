@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seegang und Schwell.
+Zeigt, welche Häfen bei Schwell aus Süd und Ost unruhig werden und wie Seegangsangaben zu lesen sind.
 
 ## Kurzbeschreibung
 
-Ligurischer Strom, Seegang bei Mistral um die Îles d’Hyères, Schwell in den Häfen.
+Schwell in Saint-Raphaël, Nizza, Monaco und bei den Îles de Lérins, „mer totale“ und signifikante Wellenhöhe, Dünungsarten, CANDHIS-Messbojen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

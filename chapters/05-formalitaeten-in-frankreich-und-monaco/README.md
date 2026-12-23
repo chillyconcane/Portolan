@@ -6,7 +6,7 @@ Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzbuchun
 
 ## Ziel des Kapitels
 
-Formalitäten in Frankreich und Monaco so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Formalitäten für Einreise, Zoll, Papiere und Liegeplätze in Frankreich und Monaco so erklären, dass der Skipper die Ankunft vorbereiten kann.
 
 ## Abschnitte
 

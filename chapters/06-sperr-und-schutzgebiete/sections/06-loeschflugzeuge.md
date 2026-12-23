@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Löschflugzeuge.
+Erklärt, wie sich Yachten verhalten müssen, wenn Löschflugzeuge Wasser aufnehmen.
 
 ## Kurzbeschreibung
 
-Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerverbote über Seegras.
+Landebereiche für Wasserflugzeuge, Wasseraufnahme ohne Vorwarnung, Ausweichen um 0,25 sm, Wasseraufnahmeflächen an der Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wind und Häfen.
+Zeigt, wo Yachten bei Mistral östlich von Toulon Schutz finden und welche Häfen bei Nordwest unruhig werden.
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Saint-Raphaël bei Nordwest, Schutzbuchten nach Pub. 131: Cavalaire, Briande, Golf von Saint-Tropez, Bougnon, Agay, Cannes.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

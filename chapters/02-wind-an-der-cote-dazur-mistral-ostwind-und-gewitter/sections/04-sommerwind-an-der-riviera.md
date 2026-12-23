@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sommerwind an der Riviera.
+Beschreibt das Windgeschehen im Sommer: Ost- und Westwind, Land- und Seewind und Gewitter.
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Sommerwinde bei Cannes und Nizza, Land- und Seewind, Windsee, Gewitter und Wasserhosen, Böenbegriffe der Bulletins.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

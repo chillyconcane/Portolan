@@ -6,7 +6,7 @@ Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewin
 
 ## Ziel des Kapitels
 
-Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Winde zwischen Toulon und Menton so beschreiben, dass der Skipper Mistral, Ostwind, Sommerbrisen und Gewitter einschätzen und bei Mistral einen geschützten Platz wählen kann.
 
 ## Abschnitte
 

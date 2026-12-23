@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Nennt die amtlichen Seekarten des SHOM für die Küste von Toulon bis Menton.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+Kartennummern und Gebiete, Maßstäbe, Preis 2026, Raster- und Vektorkarten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

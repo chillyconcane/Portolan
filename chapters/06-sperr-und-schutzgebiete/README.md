@@ -6,7 +6,7 @@ Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerver
 
 ## Ziel des Kapitels
 
-Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Sperr- und Schutzgebiete zwischen Toulon und Menton so beschreiben, dass der Skipper weiß, wo Fahrt, Ankern, Fischen oder Tauchen eingeschränkt sind und wo die gültigen Erlasse stehen.
 
 ## Abschnitte
 
