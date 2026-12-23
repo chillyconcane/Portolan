@@ -15,7 +15,7 @@ befunde:
   befund: Feuer auf Punta Sardegna nicht eindeutig in Pub. 113 zugeordnet (Nr. 8836 als Punta Coda Sardegna geführt); Kennung
     daher nicht genannt.
   richtung: Mit italienischer Feuerliste (Elenco dei Fari) abgleichen und Kennung ergänzen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -23,6 +23,7 @@ befunde:
   befund: Yachthäfen und Liegeplätze in La Maddalena (u. a. Cala Gavetta) und die Marina Palau sind ohne Daten zu Plätzen,
     Tiefen und Kontakt.
   richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.8) beschreibt in La Maddalena nur die beiden Handelskais; Yachthäfen, Plätze, Tiefen und Kontakte liegen in keiner vorhandenen amtlichen Quelle vor.'
   status: offen
 - id: b-004
   abschnitt: sec-05-01-ueberblick
