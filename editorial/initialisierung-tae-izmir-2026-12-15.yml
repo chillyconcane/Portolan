@@ -7,7 +7,7 @@ befunde:
   befund: Kanäle der fünf VTS-Sektoren aus einer verschränkten Kontakttabelle zugeordnet (Babakale 10, Dikili 11, Aliağa 69,
     İzmir 13, Çeşme 14).
   richtung: Zuordnung gegen eine amtliche Liste des İzmir VTS prüfen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-02-karaburun-und-mordogan
   art: fakt
@@ -28,7 +28,7 @@ befunde:
   schweregrad: gering
   befund: Feuer Büyükada steht im Feuerverzeichnis unter „Eski Saip, on Buyukada“.
   richtung: Namen und Zuordnung prüfen.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
   art: fakt
@@ -50,13 +50,14 @@ befunde:
   befund: Feuer Güzelbahçe mit 18 sm Tragweite bei 14 m Höhe auffällig; Feuer nördlich Yassıca Ada im Verzeichnis als „Kortas
     Island“.
   richtung: Tragweite und Namenszuordnung prüfen.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
   art: fakt
   schweregrad: gering
   befund: Hekim Adası ohne Position (nur Lage zu Kireç Burnu bekannt).
   richtung: Position aus der Seekarte setzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 nennt nur 1,2 sm SE von Kireç Burnu; Kireç Burnu hat in den Quellen keine Koordinate. Seekarte oder OSM nötig.'
   status: offen
 - id: b-009
   abschnitt: sec-01-04-izmir
@@ -71,6 +72,7 @@ befunde:
   schweregrad: gering
   befund: Baggertiefe der Zufahrt Alsancak mit Stand 1980 angegeben.
   richtung: Aktuelle Tiefe prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, Abschn. 19.27 nennt weiter 12 m (1980); eine neuere Tiefenangabe liegt nicht vor.'
   status: offen
 - id: b-011
   abschnitt: sec-02-02-eski-foca-und-yeni-foca
@@ -92,13 +94,14 @@ befunde:
   schweregrad: gering
   befund: Feuer Fener Adası im Verzeichnis als „Foca, Oglak Adasi“, Feuer Venedik Kayaları als „Azaplar Kayalari“.
   richtung: Namen und Zuordnung prüfen.
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: sec-02-03-aliaga
   art: fakt
   schweregrad: gering
   befund: 'Aliağa und Nemrut: kein Liegeplatz für Yachten belegt.'
   richtung: Prüfen, ob Yachten hier anlegen können, sonst so belassen.
+  frage: 'Nicht ermittelt (23.12.2026): Keine vorhandene Quelle belegt einen Yachtliegeplatz oder ein Anlegeverbot für Yachten; der Aliağa Limanı ist besonderes Sicherheitsgebiet (Pub. 132, 2026).'
   status: offen
 - id: b-015
   abschnitt: sec-02-04-candarli
@@ -106,6 +109,7 @@ befunde:
   schweregrad: gering
   befund: Feuerhöhen Tavşan Adası 61 m und Pırasa Adası 44 m höher als die Inselhöhen 41 und 37 m.
   richtung: Feuerhöhen oder Inselhöhen prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pırasa Adası ist stimmig (37 m + Turm 6,1 m ≈ 44 m, Pub. 113 Nr. 19812). Tavşan Adası bleibt widersprüchlich: 41 m + 6 m gegen 61 m (Pub. 113 Nr. 19816, 2011 und 2025 gleich).'
   status: offen
 - id: b-016
   abschnitt: sec-02-04-candarli
@@ -120,7 +124,7 @@ befunde:
   schweregrad: gering
   befund: Feuer Pisa Burnu im Verzeichnis als „Adatepe Burnu“.
   richtung: Namen und Zuordnung prüfen.
-  status: offen
+  status: erledigt
 - id: b-018
   abschnitt: sec-02-05-dikili
   art: fakt
@@ -148,6 +152,7 @@ befunde:
   schweregrad: gering
   befund: Feuerhöhe Güneş Adası 66 m höher als die Inselhöhe 45 m.
   richtung: Feuerhöhe oder Inselhöhe prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 19780 nennt 66 m bei 4,9 m Turm an der Südseite, Pub. 132 (2026, Abschn. 20.14) 45 m Inselhöhe; beide Ausgaben des Feuerverzeichnisses gleich. Seekarte nötig.'
   status: offen
 - id: b-022
   abschnitt: sec-02-06-ayvalik-und-cunda
@@ -155,6 +160,7 @@ befunde:
   schweregrad: gering
   befund: Tatlısu Körfezi ohne Position.
   richtung: Position aus der Seekarte setzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.13) nennt nur „SE of the cape“; keine Position ableitbar. Seekarte oder OSM nötig.'
   status: offen
 - id: b-023
   abschnitt: sec-01-01-ueberblick
@@ -162,4 +168,5 @@ befunde:
   schweregrad: gering
   befund: 26 Ortspositionen genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen die Seekarte geprüft.
   richtung: Positionen gegen Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
   status: offen

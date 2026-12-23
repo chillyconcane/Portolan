@@ -24,6 +24,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.9, S. 287 (Golf, Winde, Lotsen); 20.10, S. 287 (Tavşan Adası, Pırasa Adası, İkiz Adaları, Değirmenada Burnu, Çandarlı, Ankerplatz, Mardalık Adası). Feuer Pub. 113 (Nov. 2025) Nr. 19816 (dort „Tavson Adasi“), 19812. Feuerhöhen größer als die Inselhöhen, Befund. Hafen Çandarlı nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pırasa Adası stimmig: Insel 37 m (Pub. 132, 2026, Abschn. 20.10, S. 297) plus Gitterturm 6,1 m (Pub. 113 Nr. 19812, „summit“) ergibt rund 44 m. Tavşan Adası widersprüchlich: Insel 41 m plus Bauwerk 6 m gegen Feuerhöhe 61 m (Nr. 19816, 2011 und 2025 gleich); nicht ermittelt, Befund b-015 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Çandarlı

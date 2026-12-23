@@ -24,13 +24,15 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.13, S. 290 (Bademli Limanı, Baston Adaları, Garip Adası, Pisa Burnu, Dikili, Madra Çayı, Kurbağa Burnu). Feuer Pub. 113 (Nov. 2025) Nr. 19808 (dort „Adatepe Burnu“, Lage passt zu Pisa Burnu), 19804, 19804.5, 19800, 19799.6. Versorgung und Liegeplätze für Yachten in Dikili nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pisa Burnu = Pub. 113 (Nov. 2025) Nr. 19808 „Adatepe Burnu“ (39°00,9′N 26°48,0′E, Q(9) WR, 31 m, W 10/R 6 sm); Lage und Kennung passen. Verzeichnisname im Text ergänzt. Befund b-017 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bademli Limanı
 
 Die schmale Bucht Bademli Limanı (39°01′N 26°48′E) öffnet sich 3,7 sm nördlich von Maltepe Burnu. In ihrer Südwestanfahrt liegen die beiden Baston Adaları; das äußere Inselchen Garip Adası ist 24 m hoch und liegt 0,9 sm vor der Küste. Die weißen Kliffe an ihren Südenden heben sich gut gegen die rotbraunen Kliffe des Festlands ab. Pisa Burnu, die nördliche Einfahrtsspitze, trägt ein Feuer; ihr sind Untiefen bis etwa 1,2 sm nach W vorgelagert. Das Einfahrtsfahrwasser ist nur etwa 100 m breit und mindestens 6,1 m tief. Im äußeren Teil der Bucht stehen 6 bis 11 m, der innere Teil ist flach.
 
-Pisa Burnu Feuer: Q(9) WR 15s, 31 m, W 10 sm, R 6 sm (Stand 2025).
+Pisa Burnu Feuer (im Feuerverzeichnis „Adatepe Burnu“): Q(9) WR 15s, 31 m, W 10 sm, R 6 sm (Stand 2025).
 
 ### Dikili
 

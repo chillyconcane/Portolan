@@ -34,6 +34,7 @@ befunde:
   schweregrad: gering
   befund: "Aliağa ist als Berufsschifffahrtshafen beschrieben; Yachtangaben fehlen."
   richtung: "Im Nachlauf prüfen, ob eine Yachtnutzung zulässig ist."
+  frage: 'Nicht ermittelt (23.12.2026): Die Quellen (Pub. 132, 2026) beschreiben nur Industrie- und Raffinerieanlagen und ein Sicherheitsgebiet; ob Yachten anlegen dürfen, belegt keine vorhandene Quelle. Gleicher Befund wie b-014 im Bericht vom 15.12.2026.'
   status: offen
 - id: b-006
   abschnitt: sec-02-06-ayvalik-und-cunda
@@ -48,4 +49,4 @@ befunde:
   schweregrad: gering
   befund: "Ortsregister ohne Positionen; die Ortsplanung liefert keine geprüften Koordinaten."
   richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
-  status: offen
+  status: erledigt
