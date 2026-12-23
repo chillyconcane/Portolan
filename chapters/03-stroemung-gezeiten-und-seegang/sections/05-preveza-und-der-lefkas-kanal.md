@@ -2,11 +2,11 @@
 id: sec-03-05-preveza-und-der-lefkas-kanal
 number: '3.5'
 title: Preveza und der Lefkas-Kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.5 Preveza und der Lefkas-Kanal

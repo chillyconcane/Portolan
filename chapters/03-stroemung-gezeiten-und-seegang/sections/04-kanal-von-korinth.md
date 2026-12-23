@@ -2,11 +2,11 @@
 id: sec-03-04-kanal-von-korinth
 number: '3.4'
 title: Kanal von Korinth
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.4 Kanal von Korinth

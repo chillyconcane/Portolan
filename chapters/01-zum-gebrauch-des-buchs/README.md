@@ -2,24 +2,24 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aufbau des Bandes und der Reihe, Quellen und Stand der Angaben (Pub. 132, Pub. 113, Pub. 140), Kennzeichnung geprüfter Angaben sowie Namen, Maße und Richtungen.
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zeigen, welches Gebiet der Band abdeckt, worauf seine Angaben beruhen und wie Namen, Maße und Richtungen zu lesen sind.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Namen, Maße und Richtungen | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Namen, Maße und Richtungen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle drei Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

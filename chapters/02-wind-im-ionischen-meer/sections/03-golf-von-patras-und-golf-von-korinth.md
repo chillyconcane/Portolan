@@ -2,11 +2,11 @@
 id: sec-02-03-golf-von-patras-und-golf-von-korinth
 number: '2.3'
 title: Golf von Patras und Golf von Korinth
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Golf von Patras und Golf von Korinth
