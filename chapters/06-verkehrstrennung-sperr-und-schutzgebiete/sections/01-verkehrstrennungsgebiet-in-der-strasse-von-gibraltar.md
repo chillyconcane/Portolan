@@ -37,6 +37,4 @@ Meldepflichtig sind Schiffe ab 300 BRZ, Schiffe mit gefährlicher oder umweltsch
 
 Im amerikanischen Seehandbuch Pub. 131 ist der Text zu GIBREP und zur Verkehrstrennung zwischen den Berichtigungsständen Juli 2025 und August 2026 unverändert. Welche Regeln darüber hinaus für Sportboote in den Küstenverkehrszonen gelten, ist nicht ermittelt.
 
-In der Meerenge herrscht sehr dichter Verkehr: Durchgangsschiffe, Fähren zwischen Tarifa, Algeciras und Gibraltar auf der einen und Ceuta, Tanger und Tanger Med auf der anderen Seite, dazu Schnellfähren. Von April bis August halten sich Wale in der Meerenge auf. In dieser Zeit sind höchstens 13 kn und guter Ausguck empfohlen.
-
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) warnt, dass manche Schnellfähren in der Meerenge hohe Wellen erzeugen; sie können kleine Fahrzeuge, Boote an ufernahen Liegeplätzen und Fahrzeuge über flachen Bänken gefährden.
+In der Meerenge herrscht sehr dichter Verkehr: Durchgangsschiffe, Fähren zwischen Tarifa, Algeciras und Gibraltar auf der einen und Ceuta, Tanger und Tanger Med auf der anderen Seite, dazu Schnellfähren. Zum Schwell der Schnellfähren und zu den Walen siehe Abschnitt 6.4.

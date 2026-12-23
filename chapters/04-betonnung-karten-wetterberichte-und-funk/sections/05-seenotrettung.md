@@ -36,6 +36,6 @@ In Marokko koordiniert eine nationale Kommission für Suche und Rettung die Eins
 | MRCC Rabat | +212 537 625877 | mrcc.morocco@maritimerescue.gov.ma |
 | MRCC Algier | +213 21 203184, +213 23 974147, +213 23 974148 | mcc_algiers@mdn.dz |
 
-In Algerien koordiniert die Küstenwache Suche und Rettung; ein Netz von Küstenfunkstellen hört ständig auf den Notfrequenzen (Tabelle und Angaben: Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Das Verzeichnis der Meldestellen für Meeresverschmutzungen von REMPEC nennt für Algerien das Centre National des Opérations de Surveillance et de Sauvetage en Mer (CNOSS) als ständig erreichbare Stelle (REMPEC, 2025).
+In Algerien koordiniert die Küstenwache Suche und Rettung, gestützt auf das Küstenfunknetz aus Abschnitt 4.4 (Tabelle und Angaben: Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Das Verzeichnis der Meldestellen für Meeresverschmutzungen von REMPEC nennt für Algerien das Centre National des Opérations de Surveillance et de Sauvetage en Mer (CNOSS) als ständig erreichbare Stelle (REMPEC, 2025).
 
 Wie die Such- und Rettungsgebiete Marokkos und Algeriens abgegrenzt sind und wer an der marokkanischen Küste östlich der Meerenge die Einsätze führt, ist nicht ermittelt. Im Notfall gelten wie überall UKW-Kanal 16 und DSC auf Kanal 70.
