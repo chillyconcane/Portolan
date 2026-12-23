@@ -2,11 +2,11 @@
 id: sec-02-02-strasse-von-bonifacio
 number: '2.2'
 title: Straße von Bonifacio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Straße von Bonifacio
