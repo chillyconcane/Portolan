@@ -14,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: Ansteuerung Bonifacio aus der Quelle (2149 Wörter) nur knapp wiedergegeben; Einfahrtsfeuer und Leitmarken prüfen.
   richtung: Ansteuerung und Einfahrtsfeuer im Abschnitt ausbauen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Einfahrtsfeuer stimmen mit Pub. 113 (Nov. 2025) überein (Nr. 7964 Madonetta Fl(3) R 12s, 28 m, 6 sm; Nr. 7968 Arenella Oc(2) R 6s, 3 sm; Nr. 7976 Cacavento Fl G 4s, 5 sm). Leitmarken oder Richtfeuer der Einfahrt nennt Pub. 131 (2025, Abschn. 11.19) nicht; Seekarte oder Hafenhandbuch nötig.'
   status: offen
 - id: b-003
   abschnitt: sec-03-02-reservat-und-ruhebereiche
@@ -30,6 +31,7 @@ befunde:
   schweregrad: gering
   befund: Passage de la Piantarella und Ratino ohne Position in den Orten.
   richtung: Positionen aus Seekarte oder Quelle ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Ratino mit OSM-Position eingetragen (Île Ratino, 41,3756° N 9,2465° E). Die Passage de la Piantarella ist in OSM und in Pub. 131 (2025, Abschn. 11.19) kein Punktobjekt; keine Position ableitbar, Seekarte nötig.'
   status: offen
 - id: b-005
   abschnitt: sec-04-01-ueberblick
@@ -37,4 +39,5 @@ befunde:
   schweregrad: gering
   befund: Roccapina (Bucht und Löwenfelsen) war als Ort angelegt, wird im Text aber nicht beschrieben; Ort entfernt.
   richtung: Entscheiden, ob Roccapina als Ankerbucht zwischen Figari und Olmeto einen eigenen Ort bekommt.
+  frage: 'Nicht umgesetzt (23.12.2026): Gliederungsentscheidung (eigener Ort Roccapina), keine Quellenfrage; Pub. 131 (2025) beschreibt Roccapina nicht. Bleibt offen.'
   status: offen

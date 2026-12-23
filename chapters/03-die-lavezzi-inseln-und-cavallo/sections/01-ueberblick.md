@@ -22,6 +22,8 @@ Zwei Hauptinseln mit vielen Riffen; Cavallo und Lavezzi durch unreinen Grund ver
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.15, S. 268; 11.18, S. 270. Feuer Pub. 113 (Nov. 2025) Nr. 7948, 7950, 7952, 7960. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Ratino: OSM-Position (Île Ratino) im Ortsregister ergänzt. Passage de la Piantarella ohne Position, nicht ermittelt; Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Punta di u Sperone (Pointe Sperone), 4,2 sm südwestlich der Punta di u Capicciolu, ist die Südostspitze Korsikas, eine schmale Landzunge mit senkrechten Seiten und einer Bake. 0,5 sm nordöstlich liegt die Île Piana mit einer auffälligen Bake. Die 19 m hohe Île Porraggia mit einer Steinpyramide liegt 2 sm südlich der Punta di u Capicciolu, 0,7 sm nordwestlich davon die bis 4 m hohen Felsen der Îles Gavitti auf einer Bank mit weniger als 5 m.

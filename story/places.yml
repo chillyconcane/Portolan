@@ -97,6 +97,13 @@ places:
   kind: Ort
   sections:
   - sec-03-02-reservat-und-ruhebereiche
+  position:
+    lat: 41.37563
+    lon: 9.246464
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-cap-de-feno
   name: Cap de Feno
   kind: Kap

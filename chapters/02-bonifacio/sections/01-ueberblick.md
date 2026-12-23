@@ -22,6 +22,8 @@ Fjordartige Bucht mit ausgezeichnetem Schutz unter der Altstadt auf weißen Kalk
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.17, S. 269; 11.19, S. 270–271. Feuer Pub. 113 (Nov. 2025) Nr. 7964, 7968, 7976. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Einfahrtsfeuer Madonetta, Arenella und Cacavento gegen Pub. 113 (Nov. 2025) Nr. 7964, 7968, 7976 geprüft: Kennung, Tragweite und Höhe stimmen mit dem Text überein. Leitmarken in keiner vorhandenen Quelle belegt, Befund b-002 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Bonifacio
