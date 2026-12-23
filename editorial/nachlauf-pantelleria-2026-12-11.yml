@@ -7,7 +7,7 @@ befunde:
   befund: 'Nachlauf 11.12.2026: Drei weitere Übersichtspunkte als Schätzung ergänzt (Sizilien, Marsala, Montagna
     Grande). Damit 15 von 24 Orten mit Position; 9 kleine Kaps, Buchten und Häfen bleiben ohne Position.'
   richtung: OSM-Korrekturlauf für die 9 offenen Orte und Prüfung der drei Schätzungen; Bestätigung nur durch Peter.
-  frage: 'Nicht ermittelt (23.12.2026): Stand laut story/places.yml: 24 Orte, 19 mit Position aus dem Text, 3 als Schätzung (Sizilien, Marsala, Montagna Grande), 2 ohne Position (Keith Reef, Porto Dietro Isola). OSM-Korrekturlauf nötig; Bestätigung nur durch Peter.'
+  frage: 'Browser-Nachlauf 23.12.2026: 1 geschätzte Positionen durch OpenStreetMap-Ortsmitten ersetzt (Marsala; Nominatim, ODbL, Abruf 23.12.2026, Genauigkeit 500 bis 1000 m). Nicht ersetzt: Sizilien, Montagna Grande (Inseln, Meerengen, Berge oder in OSM nicht eindeutig; bleiben Übersichtspunkte als Schätzung). Abgleich gegen die Seekarte steht aus; Bestätigung nur durch Peter.'
   status: offen
 - id: b-009
   abschnitt: book

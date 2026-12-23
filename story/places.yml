@@ -74,12 +74,12 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 37.8
-    lon: 12.44
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung aus der Lage auf Übersichtskarten.
+    lat: 37.79792
+    lon: 12.43421
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-talbot-shoal
   name: Talbot Shoal
   aliases: []
