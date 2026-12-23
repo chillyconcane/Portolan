@@ -22,6 +22,8 @@ Ansteuerung, Lotsen, Meldungen, Ankerplätze und Gefahren in Tartus sowie den Be
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.22, S. 64–65. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.23: Liegeplatztabelle aktualisiert, sonst keine yachtrelevante Abweichung. Betreiberwechsel nach DP World (`src-dpw-tartus-2025`), veröffentlicht 12.11.2025. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-003 weiter offen: tartousport.com am 23.12.2026 nicht erreichbar (HTTP 522); heutige Tiefen und Lotsenverfahren nach dem Betreiberwechsel nicht belegt, Text unverändert. Keine Freigabe.
+
 ## Manuskript
 
 ### Tartus
