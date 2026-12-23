@@ -714,3 +714,66 @@ belege:
   certainty: likely
   sections:
   - sec-06-02-naturreservate
+- id: bel-0074
+  src: src-norm-meteofrance-guide-marine-2026
+  claim: 'Wetterberichte: Küstenbulletin Korsika auf Kanal 79, Sendezeiten der sechs Sender, Sturmwarnung stündlich zur Minute 04, Monaco Radio Kanal 24'
+  locator: S. 6–7, Côte de Corse
+  certainty: confirmed
+  sections:
+  - sec-04-06-wetterberichte
+- id: bel-0075
+  src: src-norm-dirm-tableau-ap-mouillage-2026
+  claim: 'Ankern über Seegraswiesen: Korsika-Erlasse 095/2021 (geändert 131/2022), 319/2022, 168/2023, 156/2024 für Schiffe ab 24 m; Rahmen 157/2024 (geändert 177/2026) und 077/2025'
+  locator: Abschnitt Corse der Tabelle
+  certainty: confirmed
+  sections:
+  - sec-06-06-ankern-ueber-seegraswiesen
+- id: bel-0076
+  src: src-nga-pub131-2025
+  claim: 'Strom in der Straße von Bonifacio: Nordwestwind bis 2 kn nach Ost, Westwind bis 4 kn nach Ost, Ostwind bis 3 kn nach West; nach schweren Nordweststürmen bis 3 kn'
+  locator: Abschn. 11.16 und 11.1
+  certainty: confirmed
+  sections:
+  - sec-03-03-strom-in-der-strasse-von-bonifacio
+- id: bel-0077
+  src: src-web-maddalena-permit
+  claim: 'Nationalpark La Maddalena: Ticket für Fahren, Festmachen und Ankern innerhalb 300 m vor der Küste, Aufschlag 40 % ohne Ticket, Zahlung über PagoPA, 5 % Nachlass online, Segelyachten 40 % weniger'
+  locator: Seiten „Ticket di accesso/Autorizzazioni“ und „Permit to enter the park“
+  certainty: confirmed
+  sections:
+  - sec-06-04-nationalpark-la-maddalena
+- id: bel-0078
+  src: src-web-corsenetinfos-pmibb
+  claim: 'Nationalpark La Maddalena: Parc marin international des Bouches de Bonifacio seit 7.12.2012, Träger GECT'
+  locator: Artikel
+  certainty: likely
+  sections:
+  - sec-06-04-nationalpark-la-maddalena
+- id: bel-0079
+  src: src-web-ec-faq-private-boats
+  claim: 'Einreise und Papiere: vorübergehende Verwendung für Drittstaaten-Yachten, frei von Zoll und Mehrwertsteuer, EU-weit, 18 Monate, Verlängerung nur ausnahmsweise, neue Frist nach Ausreise ohne Mindestdauer'
+  locator: Abschnitte „What are the basics?“ bis „Can you have another period“
+  certainty: confirmed
+  sections:
+  - sec-05-03-einreise-und-papiere
+- id: bel-0080
+  src: src-web-figaronautisme-assurance-2022
+  claim: 'Einreise und Papiere: keine Versicherungspflicht für Sportboote in Frankreich'
+  locator: Vorspann
+  certainty: likely
+  sections:
+  - sec-05-03-einreise-und-papiere
+- id: bel-0081
+  src: src-web-mer-permis-plaisance
+  claim: 'Einreise und Papiere: Segelyachten auf See ohne Führerschein, Permis plaisance für Motorboote, kein internationaler Führerschein, ausländische Titel nach Arrêté vom 6.7.2011'
+  locator: Abschnitte „Rappels“ und „Naviguer à l'étranger“
+  certainty: confirmed
+  sections:
+  - sec-05-03-einreise-und-papiere
+- id: bel-0082
+  src: src-web-premar-saint-florent-2024
+  claim: 'Naturreservate: Golfe de Saint-Florent West, 20 kn jenseits 300 m bis etwa 1000 m, Arrêté 179/2024 vom 03.06.2024'
+  locator: Pressemitteilung
+  certainty: confirmed
+  sections:
+  - sec-06-02-naturreservate
