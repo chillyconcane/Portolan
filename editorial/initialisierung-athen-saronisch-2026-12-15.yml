@@ -22,6 +22,7 @@ befunde:
   befund: Häfen und Marinas am Küstenbogen Faliro bis Kap Kolias (Alimos, Flisvos, Zea, Mikrolimano, Voula) sind noch nicht
     beschrieben; die Feuer stehen in Pub. 113 Nr. 15536–15586.
   richtung: Im Nachlauf eigenen Ort oder Abschnitt vorschlagen.
+  frage: 'Nicht umgesetzt (23.12.2026): Pub. 132 (2026), Abschn. 13.13 nennt die Marinas am Küstenbogen nur zusammen („several small boat harbors and yacht marinas“); die Einzelhäfen bräuchten neuen Text, kein minimaler Eingriff. Feuer in Pub. 113 Nr. 15536 bis 15586.'
   status: offen
 - id: b-004
   abschnitt: sec-03-02-epidavros-und-die-gebirgige-westkueste
@@ -30,6 +31,7 @@ befunde:
   befund: Nea Epidavros (Feuer Nr. 15296) und der Zugang zum Kanal von Korinth (Pub. 132 Abschn. 13.10) haben im Band keinen
     Ort.
   richtung: Zuordnung zu diesem oder einem Nachbarband klären.
+  frage: 'Nicht umgesetzt (23.12.2026): Die Zuordnung zu diesem oder einem Nachbarband ist eine Strukturentscheidung. Belegt sind das Molenfeuer Ormos Neas Epidhavrou (Pub. 113 Nr. 15296, Fl R, 37°40,7′N 23°09,1′E) und der Kanalzugang in Pub. 132 (2026), Abschn. 13.10.'
   status: offen
 - id: b-005
   abschnitt: sec-01-02-dokos-und-die-suedwestlichen-passagen
@@ -38,6 +40,7 @@ befunde:
   befund: 18 Orte ohne Position, u. a. Alexandos, Kap Bisti, Skindos-Bucht, Ifalos Lonev, Platia, Petrokaravo, Bourtzi, Kira,
     Dorousa, Petronisi, Skrofes-Felsen, Arsida, Kap Kolias.
   richtung: Positionen aus Seekarte oder Feuerliste ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Für die Orte ohne Position nennen Pub. 132 (2026) und Pub. 113 keine eindeutigen Koordinaten; Treffer wie Nisis Platia (Pub. 132, 12.21) und Petrokaravo (Pub. 113 Nr. 15168) liegen im Argolischen Golf und sind nicht dieselben Orte. Seekarte oder OSM nötig. Kap Krasopilia ist neu mit Position eingetragen (siehe b-007).'
   status: offen
 - id: b-006
   abschnitt: sec-05-01-ueberblick
@@ -45,6 +48,7 @@ befunde:
   schweregrad: gering
   befund: 'Bild Piräus-Aufnahme aus der Quelle: Rechte ungeprüft.'
   richtung: Rechte klären oder Bild ersetzen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Rechte am Bild der Piräus-Aufnahme lassen sich aus den Projektquellen nicht klären; Rechteklärung oder Bildersatz liegt beim Autor.'
   status: offen
 - id: b-007
   abschnitt: sec-04-01-ueberblick
@@ -52,4 +56,4 @@ befunde:
   schweregrad: gering
   befund: Ortsüberschrift Kap Krasopilia ist im Register dem Eintrag Akra Tourlos zugeordnet.
   richtung: Eintrag umbenennen oder eigenen Ort für Kap Tourlos anlegen.
-  status: offen
+  status: erledigt

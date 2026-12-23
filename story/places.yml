@@ -389,8 +389,6 @@ places:
       23°32,3''E; Quellenabgleich 05.12.2026'
 - id: pl-akra-tourlos-aegina
   name: Akra Tourlos (Ägina)
-  aliases:
-  - Kap Krasopilia
   kind: Kap
   sections:
   - sec-04-01-ueberblick
@@ -402,6 +400,20 @@ places:
     source: text
     note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15268, S. 264, PDF-S. 297: Akra Tourlos 37°45,8''N, 23°33,9''E;
       Quellenabgleich 05.12.2026'
+- id: pl-kap-krasopilia
+  name: Kap Krasopilia
+  aliases:
+  - Akra Krasopilia
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.77167
+    lon: 23.565
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (2026) Abschn. 13.7: Akra Tourlos liegt 0,5 sm südlich von Akra Krasopilia; daraus 0,5 sm nördlich von Akra Tourlos (Pub. 113 Nr. 15268, 37°45,8''N 23°33,9''E) abgeleitet; nicht gegen Seekarte geprüft'
 - id: pl-angistri-insel
   name: Angistri
   kind: Insel
