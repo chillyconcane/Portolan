@@ -31,6 +31,6 @@ Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enro
 
 Beide Werke wenden sich an die Handelsschifffahrt. Viele Ankerbuchten des Archipels von La Maddalena oder der Costa Smeralda kommen darin nicht vor. Was darüber hinausgeht, beruht auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und ist mit Quelle und Abrufdatum belegt. Wo eine Angabe überholt sein kann oder fehlt, ist sie vor der Fahrt bei der zuständigen Stelle zu prüfen.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Redaktionsstand: Dezember 2026. Der Vermerk gilt für den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er bestätigt nicht alle Revierangaben neu.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

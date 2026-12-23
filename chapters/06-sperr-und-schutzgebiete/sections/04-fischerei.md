@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Fischerei.
+Der Abschnitt beschreibt die Thunfischfallen vor der Südwestküste.
 
 ## Kurzbeschreibung
 
-Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara, Capo Carbonara, Sinis, Capo Caccia, Asinara), militärische Übungsgebiete bei Capo Teulada und Capo Frasca.
+Tonnare bei Isola di San Pietro und Capo Altano, Fangzeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,4 +25,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Nördlich von Isola di San Pietro und westlich von Capo Altano können Thunfischnetze bis zu 3 sm in See reichen. Sie sind in der Regel bezeichnet. Zwei dieser Tonnare arbeiten weiter: Die Tonnara Isola Piana bei Carloforte und die Tonnara di Capo Altano bei Portoscuso sind für 2026 bei der Internationalen Kommission für den Schutz des Thunfischs (ICCAT) als Fanganlagen eingetragen. Die Anlagen Porto Paglia und Cala Vinagra stehen dort zuletzt für 2024 (ICCAT, Liste der Thunfischfallen). Gefangen wird im späten Frühjahr, der Juni gilt als ergiebigster Monat (Unione Sarda, 2026). Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
+Nördlich von Isola di San Pietro und westlich von Capo Altano können Thunfischnetze bis zu 3 sm in See reichen. Sie sind in der Regel bezeichnet. Von diesen Thunfischfallen (tonnare) arbeiten zwei weiter: Die Tonnara Isola Piana bei Carloforte und die Tonnara di Capo Altano bei Portoscuso sind für 2026 bei der Internationalen Kommission für die Erhaltung der Thunfischbestände im Atlantik (ICCAT) als Fanganlagen eingetragen. Die Anlagen Porto Paglia und Cala Vinagra stehen dort zuletzt für 2024 (ICCAT, Liste der Thunfischfallen). Gefangen wird im späten Frühjahr, der Juni gilt als ergiebigster Monat (Unione Sarda, 2026). Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.

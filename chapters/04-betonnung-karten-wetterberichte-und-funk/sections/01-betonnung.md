@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Der Abschnitt erklärt die Betonnung und die Sonderzeichen an Kabellandestellen, Großbojen und Badezonen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+IALA-Region A, befeuerte Baken an Untiefen, Kabellandestellen, Großbojen vor Capo di San Marco, Badezonen und Einfahrkorridore.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

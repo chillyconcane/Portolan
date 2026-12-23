@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Verkehrsregeln in der Straße von Bonifacio.
+Der Abschnitt erklärt das Meldesystem in der Straße von Bonifacio und wen es betrifft.
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+Bonifacio Traffic, Meldepflicht ab 300 BRZ, empfohlener Weg, weitere Verkehrstrennungsgebiete und VTS.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,9 +31,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-In der Meerenge besteht ein Verkehrstrennungsgebiet mit einem Meldesystem für die Berufsschifffahrt, Rufname Bonifacio Traffic. Es umfasst den Umkreis von 20 sm um Bonifacio. Meldungen nehmen die italienische Küstenwache in La Maddalena und der französische Marine-Signalposten Pertusato auf Korsika entgegen. Gemeldet wird auf UKW-Kanal 10, Anruf auch auf 16.
+In der Meerenge besteht ein Verkehrstrennungsgebiet mit einem Meldesystem für die Berufsschifffahrt, Rufname Bonifacio Traffic. Es umfasst den Umkreis von 20 sm um Bonifacio. Meldungen nehmen die italienische Küstenwache in La Maddalena und der französische Marine-Signalposten Pertusato auf Korsika entgegen. Gemeldet wird nach älteren Angaben auf UKW-Kanal 10, Anruf auch auf 16.
 
-Seit dem 1. Dezember 1998 gilt in der Meerenge ein von der IMO empfohlener Weg für Fahrzeuge über 20 m. Meldepflichtig bei Bonifacio Traffic sind Schiffe ab 300 BRZ, sobald sie in eines der Vorsichtsgebiete an den Enden der Straße einlaufen; sie halten danach ständige Hörbereitschaft. Für Yachten unter dieser Größe besteht keine Meldepflicht. Das Verbot für Tanker und Schiffe mit gefährlicher Ladung gilt seit 1993 nur für die italienische und die französische Flagge. Seit 2015 wird ein Lotsendienst angeboten, der aber nicht vorgeschrieben ist (Ricci, Revue Maritime 517, 2020). Eine aktuelle Bestätigung des Meldekanals 10 fand sich in dieser Quelle nicht. Wer die Straße quert, hört am besten Kanal 10 mit, um die Berufsschifffahrt zu verfolgen.
+Seit dem 1. Dezember 1998 gilt in der Meerenge ein von der IMO empfohlener Weg für Fahrzeuge über 20 m. Meldepflichtig bei Bonifacio Traffic sind Schiffe ab 300 BRZ, sobald sie in eines der Vorsichtsgebiete an den Enden der Straße einlaufen; sie halten danach ständige Hörbereitschaft. Für Yachten unter dieser Größe besteht keine Meldepflicht. Ein Durchfahrtsverbot für Tanker und Schiffe mit gefährlicher Ladung besteht seit 1993, gilt aber nur für Schiffe unter italienischer und französischer Flagge. Seit 2015 wird ein Lotsendienst angeboten, der aber nicht vorgeschrieben ist (Ricci, Revue Maritime 517, 2020). Wer die Straße quert, hört am besten Kanal 10 mit, um die Berufsschifffahrt zu verfolgen.
 
 Weitere Verkehrstrennungsgebiete liegen in der Ansteuerung von Olbia und Golfo Aranci, vor Cagliari und vor den Ölterminals von Sarroch.
 

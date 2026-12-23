@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten.
+Der Abschnitt nennt den Tidenhub rund um Sardinien und wie der Wind den Wasserstand verändert.
 
 ## Kurzbeschreibung
 
-Strömung in der Straße von Bonifacio und an der Westküste, Seegang bei Mistral an der West- und Nordküste.
+Tidenhub in Cagliari, Porto Torres, Sant'Antioco, Portovesme und Olbia, Windstau.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

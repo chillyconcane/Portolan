@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Maestrale.
+Der Abschnitt beschreibt den Maestrale als wichtigsten Wind Sardiniens: Entstehung, Stärke, Dauer und Vorzeichen.
 
 ## Kurzbeschreibung
 
-Mistral (Maestrale) und seine Düsenwirkung in der Straße von Bonifacio, Scirocco und Libeccio, Gewitter im Spätsommer.
+Maestrale (Mistral) an West- und Südküste, Wetterlage, Stärke und Seegang bei kräftigen Lagen, Vorzeichen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der wichtigste Wind Sardiniens ist der Nordwest, italienisch Maestrale, im Französischen Mistral. Im Winter herrscht er an der Westküste vor und weht dann zuweilen sehr heftig. In Portovesme erzeugt er im Hafen starken Sog; zum Seegang vor Porto Torres siehe 3.4. Auch in Cagliari ist NW die häufigste Windrichtung; dort hält er oft lange an.
+Der wichtigste Wind Sardiniens ist der Nordwest, italienisch Maestrale, französisch Mistral. Im Winter herrscht er an der Westküste vor und weht dann zuweilen sehr heftig. In Portovesme erzeugt er im Hafen starken Sog; zum Seegang vor Porto Torres siehe 3.4. Auch in Cagliari ist NW die häufigste Windrichtung; dort hält er oft lange an.
 
-Der Mistral entsteht, wenn kalte Luft von Norden durch das Rhônetal ins Mittelmeer strömt; meist folgt er auf eine Kaltfront, mit einem Hoch im Westen und einem Tief über dem Golf von Genua oder dem nördlichen Tyrrhenischen Meer. Er kann mehrere Tage durchhalten. Bei kräftigen Lagen erreicht er an der Westküste Sardiniens 7 bis 8 Bft und baut 5 bis 6 m hohe See auf; im Sommer weht er dagegen oft nur mäßig. Ein Druckunterschied von etwa 8 hPa zwischen Bastia und Cagliari genügt für Mistral über Sardinien. Als Vorzeichen eines neuen Mistrals gelten eine sehr lange Dünung aus West und auffallend klare Sicht.
+Der Maestrale entsteht, wenn kalte Luft von Norden durch das Rhônetal ins Mittelmeer strömt; meist folgt er auf eine Kaltfront, mit einem Hoch im Westen und einem Tief über dem Golf von Genua oder dem nördlichen Tyrrhenischen Meer. Er kann mehrere Tage anhalten. Bei kräftigen Lagen erreicht er an der Westküste Sardiniens 7 bis 8 Bft und baut 5 bis 6 m hohe See auf; im Sommer weht er dagegen oft nur mäßig. Ein Druckunterschied von etwa 8 hPa zwischen Bastia und Cagliari genügt für Maestrale über Sardinien. Als Vorzeichen eines neuen Maestrale gelten eine sehr lange Dünung aus West und auffallend klare Sicht.
 
-Wie viele Tage im Sommer Mistral weht, war für Sardinien nicht zu ermitteln; die oft genannte Zahl von rund 110 Tagen im Jahr gilt für Marseille, nicht für die Insel.
+Wie oft der Maestrale auf Sardinien weht, war nicht zu ermitteln; die oft genannte Zahl von rund 110 Tagen im Jahr gilt für Marseille, nicht für die Insel.

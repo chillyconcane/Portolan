@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara, Capo Carbonara, Sinis, Capo Caccia, Asinara), militärische Übungsgebiete bei Capo Teulada und Capo Frasca.
+Nationalpark La Maddalena, Meeresschutzgebiete (Tavolara, Capo Carbonara, Sinis, Capo Caccia, Asinara), militärische Übungsgebiete, Seekabel und Rohrleitungen, Thunfischfallen.
 
 ## Ziel des Kapitels
 
-Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Schutz- und Sperrgebiete so beschreiben, dass der Skipper weiß, wo Fahren, Ankern und Fischen eingeschränkt sind.
 
 ## Abschnitte
 

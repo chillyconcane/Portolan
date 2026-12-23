@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekabel und Rohrleitungen.
+Der Abschnitt nennt die Seekabel und Rohrleitungen mit Anker- und Fischverboten.
 
 ## Kurzbeschreibung
 
-Nationalpark La Maddalena mit Genehmigungspflicht, Meeresschutzgebiete (Tavolara, Capo Carbonara, Sinis, Capo Caccia, Asinara), militärische Übungsgebiete bei Capo Teulada und Capo Frasca.
+Kabel und Leitungen von der Straße von Bonifacio bis Porto Torres, Freileitung über dem Passaggio dei Fornelli.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Die Trassen der Seekabel und Rohrleitungen stehen in der Seekarte. In ihrer Nähe sind Ankern und Fischen in der Regel verboten; an Land bezeichnen gelbe Pfosten die Kabellandestellen (siehe 4.1).
 
-- **Straße von Bonifacio:** Mehrere Seekabel, teils Starkstrom; in ihrer Nähe ist Ankern und Fischen verboten.
+- **Straße von Bonifacio:** Mehrere Seekabel, teils Starkstrom; in ihrer Nähe sind Ankern und Fischen verboten.
 - **La Maddalena:** Am Westufer des Stagno Torto sind Seekabel angelandet.
 - **Golfo di Arzachena:** Von der Cala Battistone führt eine Rohrleitung 0,9 sm nach NNE.
 - **Golfo di Cugnana:** Ein Seekabel verläuft von der Küste südlich des Hafens Portisco zur Küste südlich der Punta Nuraghe.

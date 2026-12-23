@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+IALA-Region A, Landfallfeuer, Meldesystem in der Straße von Bonifacio, Seekarten des Istituto Idrografico della Marina, Meteomar, Navtex und französische Küstenberichte.
 
 ## Ziel des Kapitels
 
-Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Seezeichen, Meldesystem, Seekarten und Wetterberichte so beschreiben, dass der Skipper sie unterwegs findet und richtig nutzt.
 
 ## Abschnitte
 
