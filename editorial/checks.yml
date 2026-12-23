@@ -3156,3 +3156,298 @@ checks:
     sec-02-01-bora: sha256:e62cec13cabe1eeb
   report: editorial/abschnitt-1-1-sprachnachpruefung-2026-12-23.md
   notes: 0
+- id: pr-223
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: '21:28'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:e3a348b0cb7a26a1
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+    mat-vorwort: sha256:47bc541083afbea5
+  report: analysis/language/run-017.md
+  run: run-017
+- id: pr-224
+  kind: structure
+  scope:
+  - sec-03-01-kuestenstroeme
+  - sec-03-02-gezeiten-wind-und-einfahrten
+  - sec-04-01-seekarten-und-seefahrtsnachrichten
+  - sec-04-02-wetterdienste-und-vts
+  - sec-04-03-offline-und-online
+  date: '2026-12-22'
+  result: passed
+  time: '12:00'
+  commit: 8edce1a71
+  digests:
+    sec-03-01-kuestenstroeme: sha256:19a7465837fdddb6
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+  report: editorial/strukturlektorat-kapitel-2-5-2026-12-22.md
+  note: Nachgetragen am 23.12.2026; b-004 (3.2) bewusst belassen.
+  notes: 0
+- id: pr-225
+  kind: language
+  scope:
+  - sec-03-01-kuestenstroeme
+  - sec-03-02-gezeiten-wind-und-einfahrten
+  - sec-04-01-seekarten-und-seefahrtsnachrichten
+  - sec-04-02-wetterdienste-und-vts
+  - sec-04-03-offline-und-online
+  - sec-05-01-gefahren-und-aktuelle-warnungen
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-22'
+  result: passed
+  time: '13:00'
+  commit: 6d8393e5c
+  digests:
+    sec-03-01-kuestenstroeme: sha256:19a7465837fdddb6
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:e3a348b0cb7a26a1
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:4e09a7d6d33e79db
+  report: editorial/sprachlektorat-kapitel-2-4-2026-12-22.md
+  note: Nachgetragen am 23.12.2026; L-01 bis L-06 behoben, b-004 und b-007 vom 11.12. bewusst belassen.
+  notes: 0
+- id: pr-226
+  kind: proofreading
+  scope:
+  - sec-05-01-gefahren-und-aktuelle-warnungen
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-22'
+  result: passed
+  time: '14:00'
+  commit: 6d8393e5c
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:e3a348b0cb7a26a1
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:4e09a7d6d33e79db
+  report: editorial/schlusskorrektur-kapitel-4-2026-12-22.md
+  note: Nachgetragen am 23.12.2026.
+  notes: 0
+- id: pr-227
+  kind: language
+  scope:
+  - sec-03-01-kuestenstroeme
+  date: '2026-12-23'
+  result: passed
+  time: '21:29'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Otranto-Satz vom 23.12. gelesen.
+  notes: 0
+- id: pr-228
+  kind: proofreading
+  scope:
+  - sec-03-01-kuestenstroeme
+  date: '2026-12-23'
+  result: passed
+  time: '21:29'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Otranto-Satz vom 23.12. gelesen.
+  notes: 0
+- id: pr-229
+  kind: analysis:fact_check
+  scope:
+  - sec-03-01-kuestenstroeme
+  - sec-03-02-gezeiten-wind-und-einfahrten
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+  report: research/kapitel-2-faktenabgleich-2026-12-11.md
+  note: Manuskript gegen die Belegtabelle vom 11./14.12. abgeglichen, keine neue Quellenlesung; Otranto-Satz nach Pub. 140 S. 429 und 431.
+  notes: 0
+- id: pr-230
+  kind: structure
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  - sec-06-02-schiffsunterlagen-und-zoll
+  - sec-06-03-italien-und-slowenien
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: 'Teilung vom 23.12. gelesen: Gliederung, Querverweise, Umfang.'
+  notes: 0
+- id: pr-231
+  kind: language
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  - sec-06-02-schiffsunterlagen-und-zoll
+  - sec-06-03-italien-und-slowenien
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Hinweise zu Arbeitsvermerken in 5.3 im Bericht, kein Befund.
+- id: pr-232
+  kind: proofreading
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  - sec-06-02-schiffsunterlagen-und-zoll
+  - sec-06-03-italien-und-slowenien
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  notes: 0
+- id: pr-233
+  kind: story_memory
+  scope:
+  - ch-02-wind-und-wetter
+  - ch-03-stroemung-und-wasserstand
+  - ch-04-navigation-und-information
+  - ch-05-gefahren-und-schutzgebiete
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:e3a348b0cb7a26a1
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: 'Änderungsabgleich seit 07.12.: Querverweise, Begriffe, Zahlen; kein vollständiges Neulesen.'
+  notes: 0
+- id: pr-234
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  - ch-03-stroemung-und-wasserstand
+  - ch-04-navigation-und-information
+  - ch-05-gefahren-und-schutzgebiete
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:25a6b17da3754474
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:7077bfde0a17db50
+    sec-04-02-wetterdienste-und-vts: sha256:a683359ca52e4bfb
+    sec-04-03-offline-und-online: sha256:c0a899b3c5f98aa3
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:e3a348b0cb7a26a1
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+    sec-06-01-laenderbezogener-abgleich: sha256:1768731c02665121
+    sec-06-02-schiffsunterlagen-und-zoll: sha256:5b1a584cec837c34
+    sec-06-03-italien-und-slowenien: sha256:8f431f7fc5d14b1f
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Änderungsabgleich seit 07.12.; Hinweise im Bericht.
+  notes: 0
+- id: pr-235
+  kind: structure
+  scope:
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Tarent-Berichtigung vom 23.12. (H-01) gelesen.
+  notes: 0
+- id: pr-236
+  kind: language
+  scope:
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Tarent-Berichtigung vom 23.12. (H-01) gelesen.
+  notes: 0
+- id: pr-237
+  kind: proofreading
+  scope:
+  - sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:246d46a21faa1176
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Tarent-Berichtigung vom 23.12. (H-01) gelesen.
+  notes: 0
+- id: pr-238
+  kind: structure
+  scope:
+  - sec-03-01-kuestenstroeme
+  date: '2026-12-23'
+  result: passed
+  time: '21:30'
+  commit: 6e43de22053f60c693ff6a19605687603e0792a9
+  digests:
+    sec-03-01-kuestenstroeme: sha256:469de3114d9f554e
+  report: editorial/nachpruefung-band-1-2026-12-23.md
+  note: Otranto-Satz ändert die Gliederung nicht.
+  notes: 0

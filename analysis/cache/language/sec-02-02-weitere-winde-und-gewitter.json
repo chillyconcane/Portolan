@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "0dfc596b5e52336ea553b9481024cd9f1587c65177336d1b65f7f923d2f90a1d",
+ "fingerprint": "f4e8a493c6cf4322fa0df44b84de30ac89ac4e61df8d13be2a5d9d8fc465f2c8",
  "model": null,
  "items": [
   {
@@ -12,7 +12,13 @@
   {
    "kind": "repetition",
    "text": "„südlichen“ 3× innerhalb von 80 Wörtern",
-   "quote": "Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der",
+   "quote": "Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind entlang der Adria.",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Scirocco“ 3× innerhalb von 80 Wörtern",
+   "quote": "Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus",
    "where": "1.2"
   },
   {

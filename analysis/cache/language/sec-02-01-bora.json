@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "b1b2e3bcc88054408b224b760d3d975fdd8cf4195c2c55e06c3a70bb2b01d93f",
+ "fingerprint": "e57951c26603791299c10090df46f5fbcd9e115b289cf5947dde943038a18810",
  "model": null,
  "items": [
   {
@@ -11,26 +11,14 @@
   },
   {
    "kind": "repetition",
-   "text": "„besonders“ 3× innerhalb von 80 Wörtern",
-   "quote": "Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener und",
+   "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Wasserstrecke, über die der Wind Wellen aufbaut, heißt **Anlaufweg** (*Fetch*).",
    "where": "1.1"
   },
   {
    "kind": "repetition",
    "text": "„Adria“ 3× innerhalb von 80 Wörtern",
    "quote": "Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria aus",
-   "where": "1.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Radio“ 3× innerhalb von 80 Wörtern",
-   "quote": "Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig",
-   "where": "1.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
-   "quote": "Die Angaben erfolgen ohne Gewähr; Sendezeiten und Kanäle können sich ändern und sind vor",
    "where": "1.1"
   }
  ]

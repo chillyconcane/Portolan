@@ -1,48 +1,12 @@
 {
  "version": 2,
- "fingerprint": "aac30849308678c31b46472633f414c62b6d61114046bd73d5081d53fda852f6",
+ "fingerprint": "1eb8c598ad7dd26625d51c8fc748ff7b107d59a4d6fbdb2d4b779d4391468e74",
  "model": null,
  "items": [
   {
    "kind": "long_sentence",
    "text": "Satz mit 43 Wörtern",
    "quote": "| Personengruppe | Für die Törnvorbereitung zu prüfen | |---|---| | EU-Bürger | Gültiger",
-   "where": "5.1"
-  },
-  {
-   "kind": "long_sentence",
-   "text": "Satz mit 75 Wörtern",
-   "quote": "| Fahrt und Besatzung | Personen | Schiff | |---|---|---| | Italien–Slowenien–Kroatien ohne Drittlandsanlauf",
-   "where": "5.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Wohnsitz“ 3× innerhalb von 80 Wörtern",
-   "quote": "Wohnsitz",
-   "where": "5.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Kroatien“ 3× innerhalb von 80 Wörtern",
-   "quote": "Italien, Slowenien und Kroatien gehören zum Schengen-Raum.",
-   "where": "5.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
-   "quote": "prüfen",
-   "where": "5.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
-   "quote": "Verfahren",
-   "where": "5.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Nachweis“ 3× innerhalb von 80 Wörtern",
-   "quote": "Registrierung und Flagge allein sind daher kein ausreichender Nachweis, welches Zollverfahren für die Yacht",
    "where": "5.1"
   }
  ]

@@ -1,6 +1,19 @@
 {
  "version": 2,
- "fingerprint": "e34eebfee889e0bd8ef631c3cd53757f2a0d131cd5e30b4432ea51d408eba1b0",
+ "fingerprint": "cf30adca63c5c283630e7895846898dc9e149b8441fc891b0e8a0e7408239df6",
  "model": null,
- "items": []
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Gewitter“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gewitter können in der Adria rasch aufziehen und die Bedingungen grundlegend verändern.",
+   "where": "1.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schutzplatz“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schutzplatz oder Seeraum",
+   "where": "1.4"
+  }
+ ]
 }
