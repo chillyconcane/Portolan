@@ -5,3 +5,50 @@ ai:
     granted: true
     granted_at: '2026-12-17T01:22:50.583Z'
     granted_by: chillyconcane
+  accesses:
+    openhands:
+      enabled: true
+      model: ''
+      key_name: OPENHANDS_API_KEY
+      type: openhands
+      position: 1
+      limit_runs: null
+      limit_eur: 20
+      boss: true
+    anthropic:
+      enabled: false
+      model: ''
+      key_name: ANTHROPIC_API_KEY
+      type: anthropic
+      position: 2
+      limit_runs: null
+      limit_eur: null
+    google:
+      enabled: false
+      model: ''
+      key_name: GEMINI_API_KEY
+      type: google
+      position: 3
+      limit_runs: null
+      limit_eur: null
+    openai:
+      enabled: false
+      model: ''
+      key_name: OPENAI_API_KEY
+      type: openai
+      position: 4
+      limit_runs: null
+      limit_eur: null
+    local:
+      enabled: false
+      model: ''
+      key_name: LOCAL_API_KEY
+      type: openai_compatible
+      position: 5
+      limit_runs: null
+      limit_eur: null
+      base_url: http://127.0.0.1:3000/api
+      name: Eigener Server (OpenAI-kompatibel)
+  local_server:
+    url: http://127.0.0.1:3000/api
+    model: ''
