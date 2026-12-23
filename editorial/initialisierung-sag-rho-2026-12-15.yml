@@ -14,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: 'Lindos und Lardos: Liegeplätze und Ankergrund nicht belegt.'
   richtung: Ankerplatz Lindos und Hafen Lardos ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.8) nennt für Lindos nur die Landmarken (Turmruine auf Kap Lindos) und für Lardos keine Hafenangaben; Pub. 113 (2025) führt für Ormos Lardhos ein Feuer (Nr. 20436, Fl G 3s, 9 m, 3 sm). Ankergrund und Liegeplätze nicht belegt.'
   status: offen
 - id: b-003
   abschnitt: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
@@ -21,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: 'Ostküste: Hafen Kalithea nur aus dem Feuerverzeichnis, weitere Häfen der Ostküste (etwa Kolymbia) nicht beschrieben.'
   richtung: Häfen der Ostküste mit Zufahrt und Liegeplätzen ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Kalithea: Ormos Kalithion hat zwei Molenfeuer (Pub. 113, 2025, Nr. 20435.6 und 20435.7, Fl G 3s innen und Fl R 3s außen, je 8 m, 3 sm), also eine Hafenanlage. Kolymbia kommt in Pub. 132 (2026) und Pub. 113 (2025) nicht vor. Zufahrt und Liegeplätze der Ostküstenhäfen nicht belegt.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -29,6 +31,7 @@ befunde:
   befund: 'Westküste: Liegeplätze Langonia und Fanes nicht belegt; Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht
     gefunden.'
   richtung: Liegeplätze ergänzen, Feuer Tholos prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Langonia: Pub. 132 (2026) nennt eine Mole für Kleinfahrzeuge und Fähren und Ankerplatz für kleine Fahrzeuge mit Ortskenntnis; Fanes: kleiner Hafen zwischen zwei Molen mit Feuern (Pub. 113, Nr. 20398). Liegeplätze nicht belegt. Tholos: In den Rhodos-Einträgen von Pub. 113 (2025) findet sich kein Feuer für einen Wellenbrecher bei Tholos; das Feuer am L-förmigen Wellenbrecher bleibt ungeklärt.'
   status: offen
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -37,4 +40,5 @@ befunde:
   befund: Mehrere Positionen genähert (Mandraki, Emborikos, Pendanisos, Viglika, Ktenies, Langonia, Trianda, China-Inselchen,
     Reede, Lardos, Afandou, Kalithea, Kap Agios Minas, Kap Katavia).
   richtung: Positionen im Nachlauf an der Karte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: offen

@@ -22,6 +22,8 @@ Kap Milon niedrig und sandig mit Feuer, Aquarium und Signalstation, Brousali-Pie
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.8, S. 105 (Kap Milon, Aquarium, Signalstation, Brousali-Pier, Strom, Ankerverbot), 6.2/6.3, S. 103–104 (Strom, Wetter), 6.9, S. 105–107 (Tide, Reede, Heckleine, Vorsicht Südwind). Feuer Pub. 113 (Nov. 2025) Nr. 20408. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 6 Feuer, davon 4 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Milon

@@ -22,6 +22,8 @@ Naturhafen Lindos nördlich von Kap Soumani mit 5 bis 7,3 m nur für ortskundige
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.4, S. 104 (Paximada, Bucht Agios Nikolaos, Pendanisos, Untiefen, Lindos, Burg), 6.3, S. 103–104 (Kap Lindos, Lardos, Kap Gennadi, Kap Merminga). Feuer Pub. 113 (Nov. 2025) Nr. 20436, 20440. Liegeplätze in Lindos und Hafen Lardos nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.8) nennt für Lindos nur die Landmarken (Turmruine auf Kap Lindos) und für Lardos keine Hafenangaben; Pub. 113 (2025) führt für Ormos Lardhos ein Feuer (Nr. 20436, Fl G 3s, 9 m, 3 sm). Ankergrund und Liegeplätze nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Lindos

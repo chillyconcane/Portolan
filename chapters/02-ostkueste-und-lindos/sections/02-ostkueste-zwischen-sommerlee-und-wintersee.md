@@ -22,6 +22,8 @@ Ostküste im Sommer geschützt, im Winter bei Südost unzugänglich; Viglika als
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.2/6.3, S. 103–104 (Wetter Ostküste, Afandou, Ladiko, Kalithea, Kap Voudi, Koskinou, Kraftwerk), 6.4, S. 104 (Agios Aimilianos, Archangelos, Viglika, Malonas), 6.5, S. 104 (Kap Vagia, Tsambika, Funkmasten 1990). Hafen in der Bucht Kalithea nur aus dem Feuerverzeichnis. Feuer Pub. 113 (Nov. 2025) Nr. 20435.6, 20435.7. Häfen der Ostküste (Kalithea, Kolymbia) nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-003 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Kalithea: Ormos Kalithion hat zwei Molenfeuer (Pub. 113, 2025, Nr. 20435.6 und 20435.7, Fl G 3s innen und Fl R 3s außen, je 8 m, 3 sm), also eine Hafenanlage. Kolymbia kommt in Pub. 132 (2026) und Pub. 113 (2025) nicht vor. Zufahrt und Liegeplätze der Ostküstenhäfen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ostküste

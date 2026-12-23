@@ -22,6 +22,8 @@ Westküste im Sommer bei Westwind, im Winter bei Nordwest bis Südost unzugängl
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.2/6.3, S. 103–104 (Wetter Westküste), 6.6, S. 104 (Karavolas, Ktenies, Apolakkia, Fourni, Strongyli, Armenistis, Turm), 6.8, S. 105 (Kopria, Kastello, Langonia, Profitis Ilias, Agios Minas, Wrack, Kalavarda, Fanes, Tholos, Trianda, Filerimos). Langonia im Feuerverzeichnis als Skala Kamiros; Hafen Fanes nur aus dem Feuerverzeichnis. Feuer Pub. 113 (Nov. 2025) Nr. 20396, 20398, 20398.1. Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht gefunden. Liegeplätze Langonia und Fanes nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Langonia: Pub. 132 (2026) nennt eine Mole für Kleinfahrzeuge und Fähren und Ankerplatz für kleine Fahrzeuge mit Ortskenntnis; Fanes: kleiner Hafen zwischen zwei Molen mit Feuern (Pub. 113, Nr. 20398). Liegeplätze nicht belegt. Tholos: In den Rhodos-Einträgen von Pub. 113 (2025) findet sich kein Feuer für einen Wellenbrecher bei Tholos; das Feuer am L-förmigen Wellenbrecher bleibt ungeklärt. Keine Freigabe.
+
 ## Manuskript
 
 ### Westküste
