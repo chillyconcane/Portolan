@@ -17,9 +17,11 @@ Beschreibt den Stand von Seekarten und Vermessung.
 
 ## Kurzbeschreibung
 
-ENC statt DNC, lückenhafte Vermessung der marokkanischen Küste, magnetische Störungen.
+ENC statt DNC, lückenhafte Vermessung der marokkanischen Küste, Kartenherausgeber DHOC und Shom, magnetische Störungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+**Strecken 23.12.2026:** Kartenherausgeber und Bestand nach DHOC-Landesbericht an die EAtHC 2024 (iho.int); Missweisungsstörung Oran/Mers el-Kébir nach Pub. 140 (2025, Stand 24.9.2026), Algerien, gedr. S. 4. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Vermessungsstand gegen Pub. 131 (2025) Abschn. 5.1, S. 95 bestätigt; DNC-Angabe nach Pub. 131 (2025) Vorspann, PDF-S. 2 aktualisiert. Keine Freigabe.
 
@@ -31,6 +33,8 @@ Die NGA hat ihre elektronischen Karten (DNC) inzwischen vollständig in ENC umge
 
 Die marokkanische Mittelmeerküste ist nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Der übrigen Küste nähert man sich nur mit besonderer Vorsicht. Seither sind an dieser Küste Häfen neu gebaut und erweitert worden.
 
-In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet. Der Kompass kann dort abweichen; Kurse sollten mit GPS und Peilungen gegengeprüft werden.
+Die amtlichen Seekarten Marokkos gibt der hydrografische Dienst der Königlich Marokkanischen Marine heraus, die Division Hydrographie, Océanographie et Cartographie (DHOC). Er arbeitet dabei mit dem französischen Shom zusammen; die gemeinsam erstellten elektronischen Karten veröffentlicht der Shom, vertrieben werden sie über PRIMAR. Bis 2024 waren es 16 ENC-Zellen und neun internationale Papierkarten, alle an der Atlantikküste; für die Mittelmeerküste nennt der Landesbericht von 2024 weder neue Karten noch neue Vermessungen (DHOC, Bericht an die Ostatlantische Hydrografische Kommission, 2024).
 
-Welche amtlichen Papier- und elektronischen Seekarten für Marokko und Algerien derzeit erhältlich sind und ob Gebiete neu vermessen wurden, ist nicht ermittelt.
+In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet, eine weitere an der Küste der Bucht von Oran, besonders beim Ankerplatz von Mers el-Kébir (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Der Kompass kann dort abweichen; Kurse sollten mit GPS und Peilungen gegengeprüft werden.
+
+Welche Karten für die marokkanische Mittelmeerküste und für Algerien derzeit erhältlich sind und ob Gebiete neu vermessen wurden, ist nicht ermittelt.
