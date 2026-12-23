@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 10.35, S. 239–240; 10.36, S. 240; Feuer Pub. 113 (Nov. 2025) Nr. 8952, 8956, 8960, 8964. Nr. 8960 und 8964 stehen in Pub. 113 unter Porto Azzurro, liegen nach Position aber in Marina di Campo (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pub. 113 Nr. 8960 und 8964 liegen nach Position bei Marina di Campo (Zuordnung im Text stimmt); Nr. 8956 heißt im Verzeichnis „Marina di Campo, pier, root“, Höhe 112 ft = 34 m wie gedruckt. Gegenprobe in der Elenco Fari nicht ermittelt, Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta dei Ripalti und Capo della Calamita

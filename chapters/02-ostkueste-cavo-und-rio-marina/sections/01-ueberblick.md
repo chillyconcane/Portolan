@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 10.34, S. 239; 10.35, S. 239; Feuer Pub. 113 (Nov. 2025) Nr. 8928, 8932, 8935, 8936. Nr. 8935 steht in Pub. 113 unter Portoferraio, liegt nach Position aber in Rio Marina (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pub. 113 (Nov. 2025) Nr. 8935 (42°49,0′ N 10°25,8′ E) liegt neben Nr. 8936 „Rio Marina, breakwater, head“ (42°48,9′ N) und gehört nach Position zu Rio Marina, wie im Text; die Gruppierung unter Portoferraio im Verzeichnis ist unerheblich. Elenco Fari nicht herangezogen. Befund b-003 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Capo Vita
