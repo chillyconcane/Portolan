@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Fallböen an hohen Inseln und Halbinseln.
+Zeigen, wo Fallböen von hohem Land drohen.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten.
+Südostküste des Athos, Bucht von Tris Boukes auf Skyros, Bucht von Marathokampos und Straße von Samos, Golf von Kalloni.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

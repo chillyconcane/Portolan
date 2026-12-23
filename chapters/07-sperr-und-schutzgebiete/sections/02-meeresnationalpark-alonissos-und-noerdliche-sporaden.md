@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Meeresnationalpark Alonissos und Nördliche Sporaden.
+Die Regeln im Meeresnationalpark der Nördlichen Sporaden zusammenstellen.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Zonen, Regeln je Insel, Geschwindigkeitsgrenzen, Eintrittskarte für Zone A.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

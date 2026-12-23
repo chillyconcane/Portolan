@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Die Sperr- und Schutzgebiete des Reviers einordnen.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Meeresnationalpark, Athos, Sperrgebiete und Seegrenze, Stand 2024, Wrackschutz und Tauchverbote.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-In der Nordägäis liegen mit dem Meeresnationalpark der Nördlichen Sporaden und der Mönchsrepublik Athos zwei Gebiete, für die eigene Regeln gelten. Dazu kommen militärische Sperrgebiete und die Nähe zur türkischen Seegrenze. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete (Stand 2024). Ob alle in dieser Form fortbestehen, ist vor der Reise mit der aktuellen Seekarte und den Nachrichten für Seefahrer abzugleichen.
+In der Nordägäis liegen mit dem Meeresnationalpark der Nördlichen Sporaden und der Mönchsrepublik Athos zwei Gebiete, für die eigene Regeln gelten. Dazu kommen militärische Sperrgebiete und die Nähe zur türkischen Seegrenze. Die folgende Übersicht nennt die wichtigsten Gebiete (Stand 2024). Ob alle in dieser Form fortbestehen, ist vor der Reise mit der aktuellen Seekarte und den Nachrichten für Seefahrer abzugleichen.
 
-Überall in griechischen Gewässern sind historische Wracks im Umkreis von 300 m vor unerlaubten Eingriffen geschützt; Lage und Auflagen zeigt die Karte. In der ganzen Ägäis gibt es zahlreiche Gebiete, in denen Tauchen verboten ist. Fischfarmen sind vor allem um Samos und Chios verbreitet und oft schlecht bezeichnet.
+Überall in griechischen Gewässern sind historische Wracks im Umkreis von 300 m vor unerlaubten Eingriffen geschützt; Lage und Auflagen zeigt die Karte. In der ganzen Ägäis gibt es zahlreiche Gebiete, in denen Tauchen verboten ist.

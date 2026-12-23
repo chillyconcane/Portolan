@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gewitter.
+Gewitter im Revier einordnen.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Sommerliche Schauer und Gewitter über den Bergen, Gewitterwarnungen im Seewetterbericht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Die Winde außerhalb der Meltemi-Zeit einordnen.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Kalte Fallwinde vom Balkan, Tiefs mit Südwind, Sommergewitter über den Bergen, Vardaris.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

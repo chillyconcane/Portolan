@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kabel, Leitungen und Ankerverbote.
+Ankerverbote über Kabeln, Leitungen und Wracks nennen.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Thessaloniki mit Kabeln, Abwasserleitung und Flughafen, Skiathos-Kanal, Bucht von Provlakas, Straße von Thasos, Wrack vor Limnos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Seekabel und Rohrleitungen queren zahlreiche Golfe und Durchfahrten; über ihnen ist das Ankern verboten. Vor Thessaloniki reicht wegen Seekabeln eine Ankerverbotsfläche von der Westseite des Hafens 4 sm nach Süden; östlich des Wellenbrechers führt eine Abwasserleitung 0,3 sm nach Südwesten, bezeichnet durch eine Leuchttonne, über der Ankern und Fischen verboten sind. Vom Flughafen an der Südostseite der Bucht führen ein Seekabel und eine Pfahlreihe mit Anflugfeuern zu einer befeuerten Plattform 0,5 sm vor der Landebahn.
 
-Weitere Kabel liegen quer durch den Skiathos-Kanal, durch die Bucht von Provlakas nördlich von Ammouliani und in der Straße von Thasos. Von den Förderplattformen vor der Westküste von Thasos führt eine Rohrleitung zum Festland, in deren Nähe nicht geankert werden darf. Vor Limnos sind im Umkreis von 300 m um ein historisches Wrack bei 39° 49,4′ N, 25° 02,3′ E Ankern und Tauchen verboten.
+Weitere Kabel liegen quer durch den Skiathos-Kanal, durch die Bucht von Provlakas nördlich von Ammouliani und in der Straße von Thasos. Von den Förderplattformen vor der Westküste von Thasos führt eine Rohrleitung nach Nordnordost zum Festland, in deren Nähe nicht geankert werden darf. Vor Limnos sind im Umkreis von 300 m um ein historisches Wrack bei 39° 49,4′ N, 25° 02,3′ E Ankern und Tauchen verboten.

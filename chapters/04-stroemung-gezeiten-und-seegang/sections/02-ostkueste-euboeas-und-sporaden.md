@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ostküste Euböas und Sporaden.
+Die Strömung an der Ostküste Euböas und in den Sporaden beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Versatz an der Ostküste, Strom um Kap Kafireas, zwischen Skyros und Kafireas, bei Prasoudha, im Skiathos-Kanal, zwischen Skopelos und Alonissos und bei Gioura.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

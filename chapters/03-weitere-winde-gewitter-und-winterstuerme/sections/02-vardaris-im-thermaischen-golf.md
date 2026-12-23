@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Vardaris im Thermaischen Golf.
+Den Vardaris und seine Folgen für Thessaloniki beschreiben.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Nordwestwind durch das Axios-Tal, Dauer und Stärke, Reede von Thessaloniki.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Durch das Tal des Axios (Vardar) bricht vor allem im Winter ein kalter, trockener Nordwestwind in den Thermaischen Golf ein, der Vardaris. Er setzt meist plötzlich ein, hält einen bis fünf Tage an und erreicht gewöhnlich 6 bis 8 Bft. Auf der Reede vor Thessaloniki macht er die See schwierig.
 
-Die Reede hat guten Ankergrund, liegt aber nach Südwest offen. Anhaltender Nordwind senkt den Wasserstand im Hafen von Thessaloniki und seiner Zufahrt um bis zu 0,6 m.
+Die Reede hat guten Ankergrund, liegt aber nach Südwest offen. Zum Wasserstand bei Nordwind siehe 4.6.

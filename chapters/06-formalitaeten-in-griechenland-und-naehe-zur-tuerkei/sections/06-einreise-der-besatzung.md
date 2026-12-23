@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einreise der Besatzung.
+Die Einreise der Besatzung und die Grenzübergangsstellen im Revier beschreiben.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Schengen-Raum, Grenzübergangsstellen nach der EU-Liste vom Mai 2025, Ein- und Ausreisesystem EES.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

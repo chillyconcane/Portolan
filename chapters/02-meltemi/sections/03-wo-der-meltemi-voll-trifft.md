@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wo der Meltemi voll trifft.
+Die Stellen nennen, an denen der Meltemi ungebremst trifft.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten.
+Kafireas-Straße, Steilküste im Osten Euböas, Bucht von Skopelos, Durchfahrten bei Dasa, Bucht von Pteleos im Trikeri-Kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

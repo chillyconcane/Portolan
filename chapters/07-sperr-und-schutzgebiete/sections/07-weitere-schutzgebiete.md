@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Weitere Schutzgebiete.
+Weitere Schutzgebiete im Revier nennen.
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Empfindliches Meeresgebiet vor Kalochori, nicht ausgewertete Natura-2000-Gebiete, Hinweis auf Seekarte und Hafenpolizei.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

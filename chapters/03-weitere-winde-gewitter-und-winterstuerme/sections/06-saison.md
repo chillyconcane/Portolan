@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Saison.
+Die Länge der Segelsaison im Norden einordnen.
 
 ## Kurzbeschreibung
 
-Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Winterlagen.
+Kürzere Saison als in der Südägäis, Wind vor Limnos und Strom aus dem Thermaischen Golf im Frühjahr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Wer früh im Jahr losfährt, findet im März und April einen kräftigen Strom aus dem Thermaischen Golf, vermutlich von Schneeschmelze und Hochwasser der Flüsse; vor Limnos sind die Winde von April bis Juni wechselhaft. Übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst sind hier noch nicht beschrieben.
+Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Wer früh im Jahr losfährt, findet vor Limnos von April bis Juni wechselhafte Winde und im März und April einen kräftigen Strom aus dem Thermaischen Golf (siehe 4.3). Übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst sind hier noch nicht beschrieben.

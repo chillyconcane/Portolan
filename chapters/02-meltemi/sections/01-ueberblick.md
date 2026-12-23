@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Den Meltemi als bestimmenden Sommerwind des Reviers einordnen.
 
 ## Kurzbeschreibung
 
-Zeit, Stärke und Verlauf des Meltemi in der Nordägäis, Fallböen an hohen Inseln und Küsten.
+Bedeutung für die Sommerplanung, Unterschied zu den Kykladen, Fallböen an hohem Land, Name Etesien.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

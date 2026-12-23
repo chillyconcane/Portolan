@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Namen, Maße und Richtungen.
+Schreibweisen und Einheiten des Buchs erklären.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
+Umschrift griechischer Ortsnamen, Einheiten, Peilungen und Zeiten, Gezeitenhöhen über Kartennull, griechische Gattungsbegriffe in den Karten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

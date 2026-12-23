@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafenbehörden.
+Die Rolle der Hafenpolizei für Yachten erklären.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Hafenpolizei (Limenarchio), Kontrollen und Stempel, Auftreten in den großen Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

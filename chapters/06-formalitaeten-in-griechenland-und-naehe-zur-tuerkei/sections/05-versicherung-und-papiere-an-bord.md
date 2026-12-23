@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Versicherung und Papiere an Bord.
+Versicherung und Papiere an Bord zusammenstellen.
 
 ## Kurzbeschreibung
 
-Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+Haftpflicht mit Mindestsummen nach Gesetz 4926/2022, Bordpapiere, Befähigungsnachweis und Funkzeugnis.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

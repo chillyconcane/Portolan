@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Thermaischer Golf, Chalkidiki und Thasos.
+Die Strömung im Thermaischen Golf, an der Chalkidiki und bei Thasos beschreiben.
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
+Ausstrom aus dem Thermaischen Golf im Frühjahr, Südeinfahrt des Golfs von Kassandra, Kap Akrathos, Straße von Thasos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

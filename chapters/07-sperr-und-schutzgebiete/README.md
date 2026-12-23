@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Meeresnationalpark der Nördlichen Sporaden, Athos, militärische Sperr- und Übungsgebiete.
+Meeresnationalpark der Nördlichen Sporaden, Athos, Sperrgebiete, Grenzgewässer zur Türkei, Kabel und Leitungen, weitere Schutzgebiete.
 
 ## Ziel des Kapitels
 
