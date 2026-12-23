@@ -4643,7 +4643,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4023,
+        "words": 5744,
         "sections": {
           "total": 33,
           "open": 0,
@@ -4683,7 +4683,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 4023,
+            "words": 5744,
             "sections": {
               "total": 33,
               "open": 0,
@@ -4695,8 +4695,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T10:08:13+01:00",
-      "last_commit": "Merge pull request #2771 from chillyconcane/claude/w0-beschreibung-marokko",
+      "updated_at": "2026-12-23T10:19:07+01:00",
+      "last_commit": "Merge pull request #2772 from chillyconcane/claude/project-thread-t47y7t",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5269,7 +5269,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5611,
+        "words": 6795,
         "sections": {
           "total": 40,
           "open": 0,
@@ -5329,7 +5329,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5611,
+            "words": 6795,
             "sections": {
               "total": 40,
               "open": 0,
@@ -5341,8 +5341,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T10:05:17+01:00",
-      "last_commit": "Merge pull request #2769 from chillyconcane/claude/project-thread-k8hs1s",
+      "updated_at": "2026-12-23T09:17:57Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6703,7 +6703,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4461,
+        "words": 5350,
         "sections": {
           "total": 33,
           "open": 0,
@@ -6753,7 +6753,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 4461,
+            "words": 5350,
             "sections": {
               "total": 33,
               "open": 0,
@@ -6765,8 +6765,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T09:04:23Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-23T10:18:24+01:00",
+      "last_commit": "Merge pull request #2774: Rund um Athen Band 1 strecken",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
