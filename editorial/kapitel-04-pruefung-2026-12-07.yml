@@ -16,8 +16,10 @@ befunde:
   art: fakt
   schweregrad: blockierend
   befund: Aktueller vollständiger amtlicher Funk-/NAVTEX-/SAR-Betriebsplan nicht bestätigt.
-  richtung: Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle, Sendezeiten und
-    Zuständigkeiten beschaffen; Salvamento-Seite liefert503, AEMET-Guide2016 ist kein
-    Betriebsnachweis.
-  status: offen
+  richtung: 'Erledigt im Buchumfang (23.12.2026): NAVTEX-Tabelle (Tarifa G/T, Cabo la Nao X/M, Sendezeiten,
+    Wetterberichte) gegen die Salvamento-Seite NAVTEX und avisos a navegantes und die Ministeriumsseite
+    Horarios y Frecuencias de los Centros Navtex geprüft; UKW-Küstenfunkkanäle gegen die Ministeriumstabelle
+    Red nacional de estaciones costeras, Wetterzeiten gegen Salvamento El tiempo. Keine Abweichung. Kein
+    Live-Betriebsnachweis, SAR-Arbeitskanäle (CCS Tarifa) nicht neu abgeglichen.'
+  status: erledigt
   quelle: research/quellenabgleich-2026-12-07.md

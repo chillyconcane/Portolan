@@ -19,8 +19,11 @@ befunde:
     bestätigt.
   richtung: Aktuelle konsolidierte EU-Zollregeln und konkrete Anwendung nach Ansässigkeit,
     Registrierung, Nutzer und Fahrtverlauf bestätigen; alte Grundfassung ist kein
-    vollständiger heutiger Nachweis.
-  status: offen
+    vollständiger heutiger Nachweis. Erledigt im Grundlagenumfang (23.12.2026): UZK-DA-Fassung
+    vom 01.11.2026 und 18-Monats-Frist bereits unter restpunkte b-004 belegt; AEAT-FAQ Gibraltar
+    (Hafenanlauf als Verlassen des Zollgebiets in der Übergangsphase) und HFW-Hinweis
+    (kein automatischer neuer 18-Monats-Lauf) stimmen mit dem Text überein.
+  status: erledigt
   quelle: research/quellenabgleich-2026-12-07.md
 - id: b-003
   abschnitt: sec-05-02-gibraltar

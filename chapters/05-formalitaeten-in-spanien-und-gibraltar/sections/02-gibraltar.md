@@ -35,7 +35,7 @@ Nach den Port Rules (Fassung 6. August 2026) läuft die Yacht zunächst direkt e
 
 Die Behörden können Erklärungen vor Ort überprüfen. Eine übermittelte Anmeldung oder ein Liegeplatz ersetzt deshalb keine gegebenenfalls verlangte Kontrolle. Ladung und andere für Gibraltar bestimmte Waren sind bei Ankunft zu deklarieren. Für eingeführte Ausrüstung, dauerhafte Stationierung und Waren an Bord sind die jeweiligen Zollbedingungen gesondert zu klären.
 
-Das Abkommen zwischen EU und Vereinigtem Königreich zu Gibraltar wird seit dem 15. Juli 2026 vorläufig angewendet; am selben Tag begann das neue Zoll- und Steuerregime. Die vorläufige Anwendung ist amtlich mit Stand 1. Oktober 2026 bestätigt. Wie der Grenzablauf für Privatyachten heute im Einzelnen aussieht, ist damit nicht bestätigt.
+Das Abkommen zwischen EU und Vereinigtem Königreich zu Gibraltar wird seit dem 15. Juli 2026 vorläufig angewendet; am selben Tag begann das neue Zoll- und Steuerregime. Die vorläufige Anwendung ist amtlich mit Stand 1. Oktober 2026 bestätigt. Die Ratifikation ist nicht abgeschlossen: Das Europäische Parlament hat seine für den 16. Dezember 2026 geplante Zustimmung am 9. Dezember ohne neuen Termin vertagt; danach muss der Rat noch einstimmig beschließen. Wie der Grenzablauf für Privatyachten heute im Einzelnen aussieht, ist damit nicht bestätigt.
 
 Vorläufige Anwendung und endgültige Zollphase sind verschiedene Fragen. Die spanische Zollbehörde behandelt Gibraltar während der beschriebenen Übergangsphase weiter als Drittgebiet; der Übergang in die endgültige Phase setzt eine gesonderte Entscheidung und funktionsfähige Kontrollstellen voraus. Ein Abkommenstext allein bestätigt daher keinen bereits geltenden schrankenfreien Ablauf.
 
