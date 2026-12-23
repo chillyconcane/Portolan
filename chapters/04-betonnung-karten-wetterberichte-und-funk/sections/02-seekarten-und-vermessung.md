@@ -35,6 +35,6 @@ Die marokkanische Mittelmeerküste ist nur abschnittsweise vermessen: zwischen P
 
 Die amtlichen Seekarten Marokkos gibt der hydrografische Dienst der Königlich Marokkanischen Marine heraus, die Division Hydrographie, Océanographie et Cartographie (DHOC). Die DHOC arbeitet dabei mit dem französischen Shom zusammen; die gemeinsam erstellten elektronischen Karten veröffentlicht der Shom, vertrieben werden sie über PRIMAR. Bis 2024 waren es 16 ENC-Zellen und neun internationale Papierkarten, alle an der Atlantikküste; für die Mittelmeerküste nennt der Landesbericht von 2024 weder neue Karten noch neue Vermessungen (DHOC, Bericht an die Ostatlantische Hydrografische Kommission, 2024).
 
-In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet, eine weitere an der Küste des Golfe d'Oran, besonders beim Ankerplatz von Mers el-Kébir (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Der Kompass kann dort abweichen; Kurse deshalb mit GPS und Peilungen gegenprüfen.
+In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet, eine weitere an der Küste des Golfe d’Oran, besonders beim Ankerplatz von Mers el-Kébir (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Der Kompass kann dort abweichen; Kurse deshalb mit GPS und Peilungen gegenprüfen.
 
 Welche Karten für die marokkanische Mittelmeerküste und für Algerien derzeit erhältlich sind und ob Gebiete neu vermessen wurden, ist nicht ermittelt.

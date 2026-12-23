@@ -17,7 +17,7 @@ Nennt die belegten Seegangsgefahren des Reviers.
 
 ## Kurzbeschreibung
 
-Brechende See über den Bänken am Westeingang, Täuschung vor dem Golfe d'Arzew.
+Brechende See über den Bänken am Westeingang, Täuschung vor dem Golfe d’Arzew.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Über den Bänken am Westeingang der Meerenge, etwa dem Banco del Hoyo und dem Banco de Trafalgar, bricht die See bei schwerem Wetter; in Stromkabbelungen steht sie steil und kurz. Vor der flachen Küste im Golfe d'Arzew trügt bei Nacht und schlechtem Wetter der Eindruck: Das Land wirkt weiter entfernt, als es ist.
+Über den Bänken am Westeingang der Meerenge, etwa dem Banco del Hoyo und dem Banco de Trafalgar, bricht die See bei schwerem Wetter; in Stromkabbelungen steht sie steil und kurz. Vor der flachen Küste im Golfe d’Arzew trügt bei Nacht und schlechtem Wetter der Eindruck: Das Land wirkt weiter entfernt, als es ist.

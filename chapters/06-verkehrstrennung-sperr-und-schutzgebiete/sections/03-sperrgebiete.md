@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Algerien PDF-S. 18 (Aussetzung der Fahrt östlich von Algier, Korridore). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
-**Textvorschläge Q6 15.12.2026 (Issue #2308):** Querverweis auf Abschnitt 5.5 berichtigt (V1); Datum der Aussetzung östlich von Algier an Band 6 angeglichen (1996, bestätigt 2019), überholter Satz „Ob diese Sperrung heute noch gilt“ entfallen, da Pub. 140 (Stand 2026) sie als geltend führt (V2). Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
+**Textvorschläge Q6 15.12.2026 (Issue #2308):** Querverweis auf Abschnitt 5.5 berichtigt (V1); Datum der Aussetzung östlich von Algier an Band 6 angeglichen (1996, bestätigt 2019), überholter Satz „Ob diese Sperrung heute noch gilt“ entfallen, da Pub. 140 (18. Aufl. 2025, Stand 24.9.2026) sie als geltend führt (V2). Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
 ## Manuskript
 

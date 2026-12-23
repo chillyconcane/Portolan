@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung.
+Levante und Poniente in der Meerenge, Scirocco und Gewitter, jahreszeitliche Verteilung; ein Mistral vor Algerien ist nicht belegt.
 
 ## Ziel des Kapitels
 

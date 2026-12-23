@@ -17,7 +17,7 @@ Fasst die wenigen belegten Windangaben für die algerische Küste zusammen.
 
 ## Kurzbeschreibung
 
-Cap Bougaroun, Cap de Fer, Golfe d'Arzew, mittlere Windstärken, Seewind, Scirocco und Gewitter.
+Cap Bougaroun, Cap de Fer, Golfe d’Arzew, mittlere Windstärken, Seewind, Scirocco und Gewitter.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,11 +29,11 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golfe d'Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
+Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golfe d’Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
 
 Über dem Mittelmeer erreicht der Wind im Winter im Mittel 12 bis 17 kn, im Sommer 5 bis 9 kn. Zwischen der Straße von Gibraltar und Sardinien überwiegen das ganze Jahr Ost- und Westwinde. Von April bis Oktober stellt sich ein regelmäßiger Seewind ein: Er setzt gegen 7 oder 8 Uhr ein, ist zwischen 13 und 14 Uhr am stärksten und schläft gegen 18 bis 19 Uhr ein. Er erreicht meist 11 bis 16 kn und reicht 10 bis 20 sm auf See hinaus; der nächtliche Landwind bleibt mit 5 bis 9 kn schwächer.
 
-Der Scirocco weht aus Süd bis Südost vor einem Tief, das über das südliche Mittelmeer oder Nordafrika nach Osten zieht. An der nordafrikanischen Küste bringt er trockene, staubige Wüstenluft, Temperaturen über 40 °C bei sehr geringer Luftfeuchte und Windstärke 6 bis 8 Bft; Sandsturm kann die Sicht unter Nebelwerte drücken. Am heftigsten tritt er im späten Frühjahr und im Herbst auf, im April und Mai im Mittel ein- bis dreimal, und hält zwischen ein bis zwei Stunden und drei Tagen an. Nach dem Länderkapitel Algerien derselben Quelle tritt der heiße Staubwind dagegen vor allem im Sommer häufig auf.
+Der Scirocco weht aus Süd bis Südost vor einem Tief, das über das südliche Mittelmeer oder Nordafrika nach Osten zieht. An der nordafrikanischen Küste bringt er trockene, staubige Wüstenluft, Temperaturen über 40 °C bei sehr geringer Luftfeuchte und Windstärke 6 bis 8 Bft; Sandsturm kann die Sicht bis auf Nebelwerte mindern. Am heftigsten tritt er im späten Frühjahr und im Herbst auf, im April und Mai im Mittel ein- bis dreimal und hält zwischen ein bis zwei Stunden und drei Tagen an. Nach dem Länderkapitel Algerien von Pub. 140 tritt der heiße Staubwind dagegen vor allem im Sommer häufig auf.
 
 Gewitter sind an der nordafrikanischen Küste seltener als im nördlichen Mittelmeer. Im westlichen Becken fällt die Gewitterzeit auf Herbst und Winter; Tunis, die nächste Vergleichsstation östlich des Reviers, zählt im Oktober im Mittel vier Gewittertage (alle Angaben Pub. 140, 18. Aufl. 2025, Stand 24.9.2026).
 
