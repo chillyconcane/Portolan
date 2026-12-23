@@ -12,9 +12,9 @@ Formalitäten in Griechenland so beschreiben, dass der Skipper den Abschnitt der
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Überblick | `approved` |
 | 5.2 | Ankunft aus Albanien oder Italien | `revision` |
-| 5.3 | Hafenbehörden | `revision` |
+| 5.3 | Hafenbehörden | `approved` |
 | 5.4 | Kreuzfahrtsteuer (TEPAI) | `revision` |
 | 5.5 | Bootsdokumente: DEKPA und Transit Log | `revision` |
 | 5.6 | Versicherung und Papiere an Bord | `revision` |

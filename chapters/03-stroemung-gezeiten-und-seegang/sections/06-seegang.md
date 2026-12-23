@@ -2,11 +2,11 @@
 id: sec-03-06-seegang
 number: '3.6'
 title: Seegang
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.6 Seegang

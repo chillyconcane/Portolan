@@ -12,17 +12,17 @@ Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt d
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Allgemeine Strömung | `revision` |
-| 3.3 | Golf von Patras und die Meerenge von Rio | `revision` |
-| 3.4 | Kanal von Korinth | `revision` |
-| 3.5 | Preveza und der Lefkas-Kanal | `revision` |
-| 3.6 | Seegang | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Allgemeine Strömung | `approved` |
+| 3.3 | Golf von Patras und die Meerenge von Rio | `approved` |
+| 3.4 | Kanal von Korinth | `approved` |
+| 3.5 | Preveza und der Lefkas-Kanal | `approved` |
+| 3.6 | Seegang | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle sechs Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

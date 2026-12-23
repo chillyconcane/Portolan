@@ -2,11 +2,11 @@
 id: sec-03-03-golf-von-patras-und-die-meerenge-von-rio
 number: '3.3'
 title: Golf von Patras und die Meerenge von Rio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Golf von Patras und die Meerenge von Rio
