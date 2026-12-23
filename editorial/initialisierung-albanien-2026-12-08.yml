@@ -150,6 +150,7 @@ befunde:
   befund: 'Kep i Rodonit: Höhenangabe des Rückens (Pub. 132) und Feuerhöhe 44 m (Pub. 113, 2025; 2011: 40 m) passen nicht
     zusammen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.9) nennt den Rücken mit 30 m; Pub. 113 (Nov. 2025) Nr. 14296 gibt die Feuerhöhe mit 144 ft = 44 m an (2011: 40 m). Ob beide Angaben dieselbe Bezugshöhe haben, geht aus den Quellen nicht hervor; Seekarte oder Avvisi nötig.'
   status: offen
 - id: b-013
   abschnitt: sec-05-05-kep-i-lagit
@@ -166,6 +167,7 @@ befunde:
   befund: 'Sazan: Gipfelhöhe 331 m (Pub. 132) gegen 345 m (AKZM); Feuer Nordspitze 2025 auf Metallmast statt Turm (Text folgt
     2025).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 14328 bestätigt „Metal post“ an der Nordspitze (Text folgt 2025). Die Gipfelhöhe 331 m (Pub. 132) gegen 345 m (AKZM) ist nicht entscheidbar: die AKZM-Quelle liegt nicht vor.'
   status: offen
 - id: b-015
   abschnitt: sec-06-01-gjiri-i-vlores
@@ -174,6 +176,7 @@ befunde:
   befund: 'Nr. 14346/14347: Wellenbrecherfeuer an der Ostseite der Bucht ohne Hafennamen im Feuerverzeichnis; im Text ohne
     Zuordnung beschrieben.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 führt Nr. 14346/14347 (40°29,0′N und 40°28,9′N, 19°26,0′E) ohne Ortsnamen zwischen Kep i Treporteve (14344) und Vlorë Mole (14348); Pub. 132 (Abschn. 9.6) nennt dort keine Wellenbrecher. Zuordnung braucht die Seekarte.'
   status: offen
 - id: b-016
   abschnitt: sec-08-02-porto-palermo
@@ -181,6 +184,7 @@ befunde:
   schweregrad: gering
   befund: Nr. 14370 „Pier, head“ unter Port’ e Palermos geführt, Position etwa 5 sm SO; nicht Porto Palermo zugeordnet.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 14370 (Pier, 40°00,3′N, 19°53,4′E) folgt auf Kep i Palermos (14368, 40°02,9′N) ohne Ortsnamen; Pub. 132 nennt keinen Pier an dieser Stelle. Zuordnung braucht die Seekarte.'
   status: offen
 - id: b-017
   abschnitt: sec-09-03-gji-i-sarandes
@@ -196,6 +200,7 @@ befunde:
   schweregrad: gering
   befund: 'Inseln von Ksamil: Inselgruppe der Bucht 2 sm NO von Kep i Shkallës nur nach Lage den Inseln von Ksamil zugeordnet.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): In Pub. 113 und Pub. 132 (lokale Auszüge) gibt es keinen Namen für die Inselgruppe 2 sm NO von Kep i Shkallës; Zuordnung nur über Seekarte oder OSM.'
   status: offen
 - id: b-019
   abschnitt: book
@@ -232,6 +237,7 @@ befunde:
     Abgleich dort vorschlagen. Der Verweis in 7.2 auf Munitionsreste um Sazan stützt sich auf Grundlagenband 8.5 (Reporter.al,
     Mai 2026).'
   richtung: Zentrale Vormerkung über einen gesonderten Auftrag auf main anlegen.
+  frage: 'Nicht ermittelt (23.12.2026): Die zentrale Vormerkung liegt in research/nachpruefungen.yml auf main, also außerhalb dieses Bandbranches; sie wird nicht im Band angelegt.'
   status: offen
 - id: b-023
   abschnitt: sec-01-01-bojana
@@ -273,4 +279,5 @@ befunde:
     Pub. 132 nennt für Shëngjin nur Lotsen auf 16/71. Nordküste: Halte außerhalb Shëngjin und Durrës kaum geduldet (noforeignland,
     Vanabond Tales), in 1.1 als Bericht eingearbeitet.'
   richtung: Kanäle mit aktueller Funkliste (ALRS bzw. Grundlagenband) abgleichen.
+  frage: 'Nicht ermittelt (23.12.2026): Eine aktuelle Funkliste (ALRS) liegt nicht vor; Pub. 132 nennt für Shëngjin nur Lotsen auf Kanal 16/71, für Kanal 12 gibt es nur Seglerberichte.'
   status: offen
