@@ -22,6 +22,7 @@ befunde:
   befund: 'Karlovasi: Feuerliste führt Nord-, Ost- und Westwellenbrecher, das Seehandbuch einen Hafen mit zwei Wellenbrechern;
     Bezug, Bauarbeiten (Stand 2007) und aktuelle Tiefen offen.'
   richtung: Luftbild oder Hafenhandbuch.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) enthält zu Karlovasi keine Angaben zu Wellenbrechern, Bauarbeiten oder aktuellen Tiefen; Pub. 113 (Nov. 2025) führt nur den Nordwellenbrecher (Nr. 20019). Luftbild oder Hafenhandbuch liegen nicht vor.'
   status: offen
 - id: b-004
   abschnitt: sec-03-02-marathokampos-und-fallboeen
@@ -44,6 +45,7 @@ befunde:
   schweregrad: gering
   befund: Chrysomilia nur nach Feuerliste; Namensform Nordkap Fourni (Alonaki oder Malaki) offen.
   richtung: Seekarte, Hafenhandbuch.
+  frage: 'Nicht ermittelt (23.12.2026): Namensform geklärt: Pub. 113 (Nov. 2025, Nr. 20060) nennt das Nordkap „Akra Malaki“, Pub. 132 (2026) „Akra Alonaki“; beide Formen stehen jetzt im Text. Chrysomilia ist weiter nur durch die Molenfeuer (Pub. 113 Nr. 20058) belegt, Hafendaten fehlen in allen vorhandenen Quellen.'
   status: offen
 - id: b-007
   abschnitt: sec-04-02-agios-kirykos
@@ -51,4 +53,5 @@ befunde:
   schweregrad: gering
   befund: 'Agios Kirykos und Korseon: heutige Anlagen für Yachten (Bootshafen, Wellenbrecher, Liegeplätze) fehlen.'
   richtung: Hafenhandbuch oder Luftbild.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 18.26 und 18.27, S. 270/271) beschreibt Mole und Liegeplatz von Agios Kirykos (steht im Text) und die Bucht Korseon als Ankerplatz; Yachtanlagen und Wellenbrecher heute stehen in keiner vorhandenen Quelle.'
   status: offen
