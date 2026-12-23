@@ -147,3 +147,10 @@ entries:
   at: '2026-12-14T14:01:16Z'
   by: ploeffler
   commit: 9824e4a1f472f1ce91a254de5fc028e270e0c6ae
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:11.308937+00:00'
+  by: chillyconcane
+  commit: f2d96502d731cdeb4f8322ee2360188e04cba079
+  note: content_sha256=d763fa7742f56d21a49b0a06a9caa7d7dc8663e7257de2a40ccbfd1549d3779a
