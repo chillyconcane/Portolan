@@ -35,7 +35,7 @@ Vor den Küsten der Meerenge liegen in der Saison feste Thunfischfanganlagen, di
 | nordwestlich von Cabo Plata (Zahara de los Atunes) | 36°06,8′ N, 5°50,7′ W |
 | nordwestlich der Isla de Tarifa | 36°01,0′ N, 5°38,0′ W |
 
-Vor Barbate liegt das Netz nach Pub. 131 von April bis August 1 sm südlich der Hafeneinfahrt. Für die Saison nennt Pub. 140 an der Südküste Anfang Februar bis Ende September, in den nördlichen Zufahrten der Meerenge März bis September. Wer vom Atlantik kommt, soll in der Saison zwischen der Guadiana-Mündung und Cabo Trafalgar mindestens 8 sm Abstand von der Küste halten, außer beim Anlaufen der Häfen.
+Vor Barbate liegt das Netz nach Pub. 131 von April bis August 1 sm südlich der Hafeneinfahrt. Für die Saison nennt Pub. 140 an der Südküste Anfang Februar bis Ende September, in den nördlichen Zufahrten der Meerenge März bis September. Die Fangzeit richtet sich nach Wetter und Fangquote. Die Kampagne 2026 begann am 15. April mit der ersten Levantá bei Barbate. Betrieben werden die vier spanischen Anlagen bei Barbate, Zahara de los Atunes, Conil de la Frontera und Tarifa; einen festen öffentlichen Kalender gibt es nicht. Wer vom Atlantik kommt, soll in der Saison zwischen der Guadiana-Mündung und Cabo Trafalgar mindestens 8 sm Abstand von der Küste halten, außer beim Anlaufen der Häfen.
 
 Die Kennzeichnung beschreiben die Quellen unterschiedlich:
 

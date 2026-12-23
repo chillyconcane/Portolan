@@ -32,6 +32,7 @@ Ortsnamen stehen in der örtlichen Schreibweise mit Akzenten, etwa Málaga, Alme
 | Straße von Gibraltar | Estrecho de Gibraltar; Strait of Gibraltar |
 | Bucht von Gibraltar | Bahía de Algeciras (spanische Stellen, Hafenbehörde APBA); Bay of Gibraltar, Gibraltar Bay (Gibraltar, Pub. 131) |
 | Europa Point | Great Europa Point (Pub. 131) |
+| Cabo de la Nao | Cabo la Nao (Sendername im NAVTEX-Verzeichnis von Salvamento Marítimo) |
 | Felsen von Gibraltar | Peñón de Gibraltar; Rock of Gibraltar |
 | Alboránmeer | Mar de Alborán; Alboran Sea |
 | La Línea de la Concepción | La Linea de la Conception (Pub. 131) |
