@@ -5,6 +5,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Tiefenangaben Marina Veli Rat widersprüchlich (Betreiber vs. Verzeichnisse); im Nachlauf klären.
+  frage: 'Nicht ermittelt (23.12.2026): Tiefenangaben der Marina Veli Rat beim Betreiber nicht abgefragt; ohne Betreiberauskunft oder Seekarte nicht entscheidbar.'
   status: offen
   quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-01
 - id: b-002
@@ -12,6 +13,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Vorübergehende Schließung laut Betreiber (07.12.2026); vor Veröffentlichung neu prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Wiedereröffnung der Marina Žut ist aus den Quellen nicht belegt; Betreiberangabe vom 07.12.2026 bleibt der Stand.'
   status: offen
   quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-02
 - id: b-003
@@ -19,6 +21,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  frage: 'Nicht ermittelt (23.12.2026): Betreiberbestätigung der Platzzahlen liegt nicht vor; Verzeichnisangaben bleiben der Stand.'
   status: offen
   quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
 - id: b-004
@@ -26,6 +29,7 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  frage: 'Nicht ermittelt (23.12.2026): Betreiberbestätigung der Platzzahlen liegt nicht vor; Verzeichnisangaben bleiben der Stand.'
   status: offen
   quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
 - id: b-005
@@ -33,5 +37,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  frage: 'Nicht ermittelt (23.12.2026): Betreiberbestätigung der Platzzahlen liegt nicht vor; Verzeichnisangaben bleiben der Stand.'
   status: offen
   quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
