@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.23, 9.25, S. 169–170; 9.27, S. 171; 9.28, S. 178; Feuer Pub. 113 (Nov. 2025) Nr. 6678, 6680, 6684, 6688, 6692. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer Tiboulen de Maire = Pub. 113 (Nov. 2025) Nr. 6680 „Ile Tiboulen“, 43°12,8′N 5°19,6′E, Fl WG 4s, 58 m, weiß 11 sm, grün 8 sm, Sektoren grün 316°–327°, weiß 327°–142°, grün 142°–276° (Ausgabe 2011 gleich). Sektoren im Text ergänzt. Befund b-004 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe de Marseille
@@ -36,7 +38,7 @@ Das Kap ist die Spitze einer Halbinsel, die von der Montagne de Marseilleveyre n
 
 #### Feuer
 
-Tiboulen de Maire Fl WG 4s, Feuerhöhe 58 m, Tragweite weiß 11 sm, weiße Säule mit schwarzem Kopf (Stand 2025).
+Tiboulen de Maire Fl WG 4s, Feuerhöhe 58 m, Tragweite weiß 11 sm, grün 8 sm, weiße Säule mit schwarzem Kopf; Sektoren grün 316°–327°, weiß 327°–142°, grün 142°–276° (Stand 2025).
 
 ### La Madrague und Les Goudes
 
