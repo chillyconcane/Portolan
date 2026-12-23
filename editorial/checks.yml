@@ -17,6 +17,7 @@ checks:
     sec-04-01-ueberblick: sha256:7f2699b2dcade507
   report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-002
   kind: language
   scope:
@@ -33,6 +34,7 @@ checks:
     sec-04-01-ueberblick: sha256:7f2699b2dcade507
   report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-003
   kind: proofreading
   scope:
@@ -49,3 +51,4 @@ checks:
     sec-04-01-ueberblick: sha256:7f2699b2dcade507
   report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
