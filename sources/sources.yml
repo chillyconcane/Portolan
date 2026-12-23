@@ -1579,3 +1579,20 @@ references:
     license: Nur bibliografischer Verweis auf amtliches Original.
     attribution: Normattiva, D.Lgs. 171/2005, Art. 59
     version_date: '2018-02-13'
+- id: src-it-salute-lps-2023
+  type: speech
+  title: Libera pratica sanitaria, Stato dell'Arte e nuove prospettive (Ministero della Salute, 13.09.2023)
+  author:
+  - literal: Ministero della Salute, Direzione generale della prevenzione sanitaria
+  URL: https://www.guardiacostiera.gov.it/portale/documents/d/guest/08-ministero-della-salute-libera-pratica-sanitaria-emswe-13-sett-2023-dott-iodice
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Vortragsfolien auf guardiacostiera.gov.it; Frist 12 bis 4 Stunden vor ETA, Unterlagen, NSIS USMAF. Gilt für Schiffe, nicht ausdrücklich für Sportboote.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original.
+    attribution: Ministero della Salute, Libera pratica sanitaria, 2023
+    version_date: '2023-09-13'
