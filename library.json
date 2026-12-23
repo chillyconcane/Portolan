@@ -1342,7 +1342,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7852,
+        "words": 8016,
         "sections": {
           "total": 31,
           "open": 0,
@@ -1392,7 +1392,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 7852,
+            "words": 8016,
             "sections": {
               "total": 31,
               "open": 0,
@@ -1404,15 +1404,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T01:19:50+01:00",
-      "last_commit": "Merge pull request #2723 from chillyconcane/claude/project-thread-bfnv9z",
+      "updated_at": "2026-12-23T01:27:16+01:00",
+      "last_commit": "Merge pull request #2725 from chillyconcane/claude/project-thread-0ia0j8",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
