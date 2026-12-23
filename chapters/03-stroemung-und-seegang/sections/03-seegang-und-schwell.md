@@ -32,4 +32,4 @@ Viele Häfen der Côte d’Azur liegen zum Meer hin offen und reagieren auf Schw
 - Monaco: Starker Ost- bis Südostwind bringt schwere See in den Hafen.
 - Îles de Lérins: Auf einer 8,6-m-Stelle nordwestlich der Île Sainte-Marguerite bricht bei Südwind die See.
 
-Wellenhöhen bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat und bei Ostwetterlagen an der Côte d’Azur sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 1.4).
+Wellenhöhen bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat und bei Ostwetterlagen an der Côte d’Azur sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 4.5).

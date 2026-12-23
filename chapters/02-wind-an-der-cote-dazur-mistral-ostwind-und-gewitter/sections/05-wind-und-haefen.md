@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Einige Häfen sind bei bestimmten Windrichtungen unruhig oder schwer anzulaufen:
 
-- Saint-Raphaël: Bei Nordwest steht im Hafen kurze See, bei Südwind läuft Brandung hinein. Bei schwerem Wetter ist der Hafen zeitweise nicht anzulaufen.
-- Nizza: Schwell in der Einfahrt bei Süd- und Südwestwind.
-- Monaco: Schwere See im Hafen bei starkem Ost- bis Südostwind.
+- Saint-Raphaël: Bei Nordwest steht im Hafen kurze See.
+
+Schwell und Brandung bei Wind aus Süd und Ost in Saint-Raphaël, Nizza und Monaco: Abschnitt 3.3.

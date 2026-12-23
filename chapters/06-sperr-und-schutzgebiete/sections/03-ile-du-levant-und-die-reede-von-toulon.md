@@ -32,7 +32,7 @@ Um die Île du Levant übt die Marine; die NGA-Unterlagen nennt dort folgende Ei
 - Südwestlich der Pointe du Titan reichen Sperrgebiete bis 2 sm vor die Küste. Sie gelten nicht vom 1. Juli bis 31. August.
 - Rund um die Insel liegen Schieß- und Bombenabwurfgebiete; vor der Küste schwimmen Zielbojen.
 
-Weitere militärische Bereiche bei Toulon:
+Im Mittelmeer vor der französischen Küste üben Marineflugzeuge und Kriegsschiffe. Weitere militärische Bereiche bei Toulon:
 
 - Etwa 680 m südöstlich der Pointe de Marégau auf der Halbinsel Saint-Mandrier liegt eine Unterwasserboje, an der ein Übungsziel verankert wird.
 - 8 sm südlich des Cap Sicié liegt ein Gebiet mit versenkter Munition.

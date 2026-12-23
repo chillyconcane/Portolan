@@ -25,7 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Nach den NGA-Unterlagen meldet ein Schiff seine Ankunft 48 Stunden vorher beim Hafenmeister an und bestätigt sie 24 Stunden vorher. Zwischen den Häfen Cap-d’Ail und Fontvieille liegt vor dem Hubschrauberlandeplatz ein Sperrgebiet.
+Nach den NGA-Unterlagen meldet ein Schiff seine Ankunft 48 Stunden vorher beim Hafenmeister an und bestätigt sie 24 Stunden vorher.
 
 Heute gilt: Jede Yacht, die in Port Hercule, im Hafen Fontvieille oder in der Marina des Yacht Club de Monaco festmacht oder in monegassischen Gewässern ankert, erledigt die Formalitäten bei der Division de Police Maritime et Aéroportuaire am Quai Antoine Ier. Vorzulegen sind ein Formular der Polizei zum Schiff, Crew- und Passagierlisten, alle Pässe und eine Gesundheitserklärung; Bargeld über 10 000 Euro ist anzumelden.
 

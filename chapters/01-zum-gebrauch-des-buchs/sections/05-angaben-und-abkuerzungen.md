@@ -31,3 +31,5 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - Tiefen in Metern unter Kartennull, Höhen in Metern über der Bezugsfläche der Seekarte.
 - Positionen in Grad und Minuten.
 - Leuchtfeuerkennungen in der internationalen Kurzform, etwa Fl(4) W 15s für eine Gruppe aus vier weißen Blitzen, die sich alle 15 Sekunden wiederholt.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

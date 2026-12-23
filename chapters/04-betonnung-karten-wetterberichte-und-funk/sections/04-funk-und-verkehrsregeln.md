@@ -31,8 +31,7 @@ Die Funkangaben den NGA-Unterlagen gelten der Berufsschifffahrt. Für Yachten wi
 
 - **Rade de Cannes und Hafen Cannes:** Segelfahrzeuge haben gegenüber Maschinenfahrzeugen kein Vorfahrtsrecht. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Zwischen den Îles de Lérins sind höchstens 5 kn erlaubt.
 - **Rade de Villefranche:** Auch hier haben Segler keinen Vorrang vor Maschinenfahrzeugen. Bis 1 sm südlich des Buchtendes gelten 5 kn.
-- **Nizza:** Südlich der Hafeneinfahrt liegt ein Sperrgebiet, das bis 1 sm seewärts reicht. Segelfahrzeuge und Maschinenfahrzeuge unter 20 m Länge dürfen es nur durchfahren, um den Hafen anzulaufen oder zu verlassen oder einen Ankerplatz zu erreichen. Dabei weichen sie dem Kurs von Kriegsschiffen und von Maschinenfahrzeugen ab 50 m aus.
-- **Monaco:** Die NGA-Unterlagen verlangt, das Eintreffen 48 Stunden vorher beim Hafenmeister mit Name, Abmessungen, Tiefgang, Flagge und Aufenthaltsdauer anzumelden und 24 Stunden vorher zu bestätigen.
+- **Nizza:** Südlich der Hafeneinfahrt liegt ein Sperrgebiet, das bis 1 sm seewärts reicht.
 
 Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) gelten Regeln dieser Art für Segler und kleine Fahrzeuge in den Zufahrten und Ankerflächen von Toulon und Nizza: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und von Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese Schiffe nicht, und Sportboote fahren dort nur, um einen Hafen anzulaufen oder zu verlassen oder einen Ankerplatz einzunehmen oder zu verlassen. Schwimmen, Tauchen, Windsurfen und Strandgeräte sind in diesen Flächen verboten. Entlang der ganzen französischen Küste und um die Inseln gilt in einem 300 m breiten Streifen vor dem Ufer höchstens 5 kn, außer in diesen Hafenzufahrten.
 
