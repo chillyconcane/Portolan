@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Amtlicher Nachlauf am 13.12.2026: Zufahrts- und Ankerregeln am Cap Taillat abgeglichen. Belege @src-premar-ramatuelle-266-2025.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.46 geprüft: Baie de Briande zwischen Cap Lardier und Cap Taillat, Schutz vor Mistral, offen gegen alle Seewinde, Cap Taillat felsengesäumt am Ende einer Halbinsel mit niedrigem Isthmus; stimmt überein. Die Regeln der Seepräfektur 266/2025 (Nachlauf 13.12.2026) waren nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Baie de Briande zwischen Cap Lardier und Cap Taillat bietet ebenfalls Schutz vor Mistral, bleibt aber gegen alle Seewinde offen. Cap Taillat ist das felsengesäumte Ende einer Halbinsel mit niedrigem Isthmus. Die Küstenform schafft leeartige Räume, jedoch keinen allseitigen Wetterschutz. Die aktuelle Zulässigkeit des Ankerns ist unabhängig von dieser NGA-Wetterbeschreibung zu bestimmen.
