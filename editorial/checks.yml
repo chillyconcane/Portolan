@@ -18,6 +18,7 @@ checks:
     sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
   report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-002
   kind: language
   scope:
@@ -35,6 +36,7 @@ checks:
     sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
   report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-003
   kind: proofreading
   scope:
@@ -52,3 +54,4 @@ checks:
     sec-05-01-ueberblick: sha256:cedf2ab0c7623e25
   report: editorial/lektorat-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
