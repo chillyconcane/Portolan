@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.35, 3.36, S. 75–76, PDF-S. 85–86; Feuer Pub. 113 (Nov. 2025) Nr. 5900, 5912. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Sant Feliu de Guíxols nach Betreiberseite Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026): 847 Liegeplätze, Boote 6 bis 20 m, Einfahrtstiefe 13 m; im Text ergänzt. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Sant Feliu de Guíxols
 
-Der kleine Hafen liegt in einer Bucht 12,5 sm nordöstlich von Blanes. Die Bucht öffnet sich zwischen Punta de Garbí und der Illa de Llevant 0,5 sm nordöstlich davon; die Stadt liegt an ihrem Kopf. Die Insel ist durch eine Mole mit der Küste verbunden und liegt am Fuß eines 81 m hohen Hügels mit einer Mühlenruine. Ein Wellenbrecher reicht von der Küste dicht nordwestlich der Insel nach WSW. Der Muelle Norte ist 116 m lang mit 3,8 m, der Muelle Este 108 m mit 3 bis 4 m, der Handelskai 98 m mit 6,4 m; an der Innenseite des Wellenbrechers liegt ein 480 m langer Kai mit 6 bis 7 m. Der Hafen dient heute vor allem Yachten und ist für die Handelsschifffahrt geschlossen. Der Molenkopf zeigt Fl(3) G 9s, 10 m, 5 sm (Stand 2025).
+Der kleine Hafen liegt in einer Bucht 12,5 sm nordöstlich von Blanes. Die Bucht öffnet sich zwischen Punta de Garbí und der Illa de Llevant 0,5 sm nordöstlich davon; die Stadt liegt an ihrem Kopf. Die Insel ist durch eine Mole mit der Küste verbunden und liegt am Fuß eines 81 m hohen Hügels mit einer Mühlenruine. Ein Wellenbrecher reicht von der Küste dicht nordwestlich der Insel nach WSW. Der Muelle Norte ist 116 m lang mit 3,8 m, der Muelle Este 108 m mit 3 bis 4 m, der Handelskai 98 m mit 6,4 m; an der Innenseite des Wellenbrechers liegt ein 480 m langer Kai mit 6 bis 7 m. Der Hafen dient heute vor allem Yachten und ist für die Handelsschifffahrt geschlossen. Der Molenkopf zeigt Fl(3) G 9s, 10 m, 5 sm (Stand 2025). Der Hafen hat nach den Betreiberangaben 847 Liegeplätze für Boote von 6 bis 20 m Länge und 13 m Wassertiefe in der Einfahrt.
 
 #### Richtfeuer und Gefahren
 

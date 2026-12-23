@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.37, S. 76–77, PDF-S. 86–87; Feuer Pub. 113 (Nov. 2025) Nr. 5916, 5920, 5924, 5928. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Palamós nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026): Port de Palamós 808 Liegeplätze, Einfahrt 21 m; Marina Palamós 902 Liegeplätze, Einfahrt 10 m, UKW 9; im Text ergänzt. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Palamós
 
-Palamós liegt 6 sm nordöstlich von Sant Feliu de Guíxols. Der Hafen liegt im Nordostteil einer Bucht, die sich zwischen Punta de Torre Valentina, 2,3 sm nordöstlich von Punta Roja, und Punta del Molí 1,7 sm ostnordöstlich davon öffnet. Punta de Torre Valentina trägt einen Turm. Punta del Molí ist das Südende einer kleinen Halbinsel, auf der die Stadt steht; dicht südöstlich liegt die steile Insel La Galera.
+Palamós liegt 6 sm nordöstlich von Sant Feliu de Guíxols. Der Hafen liegt im Nordostteil einer Bucht, die sich zwischen Punta de Torre Valentina, 2,3 sm nordöstlich von Punta Roja, und Punta del Molí 1,7 sm ostnordöstlich davon öffnet. Punta de Torre Valentina trägt einen Turm. Punta del Molí ist das Südende einer kleinen Halbinsel, auf der die Stadt steht; dicht südöstlich liegt die steile Insel La Galera. Der Hafen Port de Palamós hat nach den Betreiberangaben 808 Liegeplätze für Boote von 6 bis 20 m Länge und 21 m Wassertiefe in der Einfahrt; die Marina Palamós hat 902 Liegeplätze für Boote von 7 bis 30 m Länge, 10 m in der Einfahrt, 3 bis 6 m im Hafen und UKW-Kanal 9.
 
 #### Untiefen
 

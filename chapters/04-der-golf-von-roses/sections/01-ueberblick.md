@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.39, S. 77, PDF-S. 87; Feuer Pub. 113 (Nov. 2025) Nr. 5956.5, 5960, 5960.5, 5964. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Empuriabrava und Santa Margarida nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026) im Text ergänzt. L’Escala, UKW-Kanal Santa Margarida und Roses unvollständig, Befund b-003 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf de Roses
@@ -40,4 +42,4 @@ Die Muga mündet in den Nordwestteil des Golfs, 8 sm nordnordwestlich von Punta 
 
 ### Empuriabrava
 
-Am Yachthafen Empuriabrava zeigt der Dique de Poniente Fl(3) G 7s, 8 m, 5 sm, der Westdamm Fl(3) R 7s, 8 m, 4 sm. Am Wellenbrecher des Yachthafens Santa Margarida weiter nordöstlich zeigt ein Feuer Q(2) G 4s, 8 m, 5 sm (Stand 2025).
+Am Yachthafen Empuriabrava zeigt der Dique de Poniente Fl(3) G 7s, 8 m, 5 sm, der Westdamm Fl(3) R 7s, 8 m, 4 sm. Am Wellenbrecher des Yachthafens Santa Margarida weiter nordöstlich zeigt ein Feuer Q(2) G 4s, 8 m, 5 sm (Stand 2025). Der Hafen Empuriabrava hat nach den Betreiberangaben rund 5.000 Liegeplätze für Boote von 4 bis 25 m Länge, 3,3 m Wassertiefe in der Einfahrt und 2,2 m im Hafen, UKW-Kanal 9. Die Marina dels Canals de Santa Margarida hat 1.598 Liegeplätze für Boote bis 20 m Länge, eine 59 m breite Einfahrt mit 3 m Tiefe und 2 bis 3 m im Hafen.

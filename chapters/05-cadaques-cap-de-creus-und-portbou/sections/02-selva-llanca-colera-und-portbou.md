@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.42, 3.43, S. 78–79, PDF-S. 88–89; Naturpark nach src-creus-west (Abruf 04.12.2026); Feuer Pub. 113 (Nov. 2025) Nr. 5992, 5996, 6000. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** El Port de la Selva und Llançà nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026): Selva 870 Liegeplätze, 6 bis 15 m, Einfahrt 7 bis 9 m; Llançà 550 Liegeplätze, 6 bis 12 m, Einfahrt 11 m; im Text ergänzt. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta dels Farallons
@@ -36,11 +38,11 @@ Die Bucht dicht westlich von Punta dels Farallons bietet Ankergrund mit Schutz v
 
 ### El Port de la Selva
 
-Punta de la Creu liegt 2,5 sm westnordwestlich von Punta dels Farallons, mit einer kleinen Insel davor und einem 119 m hohen Hügel dahinter. Die steile Punta Sernella liegt 0,7 sm westnordwestlich davon; dicht vor ihr liegt ein Fels mit 2,7 m. Auf ihr steht ein viereckiger Turm; das Feuer zeigt Fl W 5s, Feuerhöhe 22 m, Tragweite 13 sm (Stand 2025). Der Ort El Port de la Selva steht an der Ostseite der Bucht zwischen beiden Spitzen; vor ihm liegt ein kleiner Hafen für Yachten und Fischerboote. Große Fahrzeuge ankern gut in der Bucht, am besten vor dem Ort auf 10 bis 15 m über schlammigem Sand. Winterlicher Wind aus N und NW kann den Platz unhaltbar machen.
+Punta de la Creu liegt 2,5 sm westnordwestlich von Punta dels Farallons, mit einer kleinen Insel davor und einem 119 m hohen Hügel dahinter. Die steile Punta Sernella liegt 0,7 sm westnordwestlich davon; dicht vor ihr liegt ein Fels mit 2,7 m. Auf ihr steht ein viereckiger Turm; das Feuer zeigt Fl W 5s, Feuerhöhe 22 m, Tragweite 13 sm (Stand 2025). Der Ort El Port de la Selva steht an der Ostseite der Bucht zwischen beiden Spitzen; vor ihm liegt ein kleiner Hafen für Yachten und Fischerboote. Große Fahrzeuge ankern gut in der Bucht, am besten vor dem Ort auf 10 bis 15 m über schlammigem Sand. Winterlicher Wind aus N und NW kann den Platz unhaltbar machen. Der Hafen hat nach den Betreiberangaben 870 Liegeplätze für Boote von 6 bis 15 m Länge und 7 bis 9 m Wassertiefe in der Einfahrt.
 
 ### Llançà
 
-Die kleine Ensenada de Llançà öffnet sich 2 sm nordwestlich von Punta Sernella. Gegen Nordostwind bietet sie keinen Schutz und wird nur von kleinen Fahrzeugen besucht.
+Die kleine Ensenada de Llançà öffnet sich 2 sm nordwestlich von Punta Sernella. Gegen Nordostwind bietet sie keinen Schutz und wird nur von kleinen Fahrzeugen besucht. Der Hafen Llançà hat nach den Betreiberangaben 550 Liegeplätze für Boote von 6 bis 12 m Länge und 11 m Wassertiefe in der Einfahrt.
 
 ### Cala Garvet
 
