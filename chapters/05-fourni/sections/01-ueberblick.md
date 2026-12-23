@@ -22,6 +22,8 @@ Inselgruppe mit Schutz für kleine Fahrzeuge mit Ortskenntnis; Nordstrom und ver
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Namensformen der Quellen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.26, S. 270 bis 271. Feuer Pub. 113 (Nov. 2025) Nr. 20058, 20058.1, 20060, 20064; Pub. 113 nennt das Nordkap „Akra Malaki“, Pub. 132 „Akra Alonaki“ (#556). Hafen Chrysomilia nur nach Pub. 113 (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Nordkap von Fourni: Pub. 113 (Nov. 2025, Nr. 20060) führt das Feuer als „Akra Malaki“ auf 37°39,1′N 26°30,7′E, Pub. 132 (2026, 18.26) als „Akra Alonaki“; beide Namensformen stehen jetzt im Text. Der Befund b-006 (Bericht 15.12.) bleibt offen, weil für Chrysomilia keine Hafendaten vorliegen. Keine Freigabe.
+
 ## Manuskript
 
 ### Fourni-Inseln
@@ -38,7 +40,7 @@ Fourni, die größte Insel, besteht aus zwei Teilen, die eine schmale Landenge v
 
 ### Kap Alonaki
 
-Kap Alonaki, die Nordspitze von Fourni, zeigt Fl(2) W 12s, 40 m, 8 sm (Stand 2025).
+Kap Alonaki (im Feuerverzeichnis Akra Malaki), die Nordspitze von Fourni, zeigt Fl(2) W 12s, 40 m, 8 sm (Stand 2025).
 
 ### Chrysomilia
 
