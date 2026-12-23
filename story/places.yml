@@ -168,11 +168,25 @@ places:
   kind: See
   sections:
   - sec-01-02-terminal-und-kabelbereiche
+  position:
+    lat: 42.13514
+    lon: 9.540414
+    accuracy: 2000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-favone
   name: Favone
   kind: Bucht
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 41.77153
+    lon: 9.39708
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-golfe-de-porto-vecchio
   name: Golfe de Porto-Vecchio
   kind: Golf
@@ -191,3 +205,10 @@ places:
   kind: Kap
   sections:
   - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  position:
+    lat: 41.60475
+    lon: 9.318505
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'

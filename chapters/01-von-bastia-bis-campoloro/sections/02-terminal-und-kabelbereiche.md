@@ -22,6 +22,8 @@ Gasterminal Bastia-Sud und Ölterminal Lucciana mit Bojenliegeplätzen, Pflichtz
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.1, S. 263; 11.6, S. 265; 11.7, S. 265; 11.8, S. 265–266. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Étang de Diane, Favone und Punta di l'Arena: Positionen aus OpenStreetMap (Abruf 23.12.2026) im Ortsregister ergänzt, Seekartenabgleich offen. Befund b-005 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Étang de Biguglia
