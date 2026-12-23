@@ -12,11 +12,11 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Gezeiten | `revision` |
-| 3.2 | Marrobbio | `revision` |
-| 3.3 | Strom an den Küsten | `revision` |
+| 3.1 | Gezeiten | `approved` |
+| 3.2 | Marrobbio | `approved` |
+| 3.3 | Strom an den Küsten | `approved` |
 | 3.4 | Straße von Messina | `revision` |
-| 3.5 | Untiefen in der Straße von Sizilien | `revision` |
+| 3.5 | Untiefen in der Straße von Sizilien | `approved` |
 | 3.6 | Seegang | `revision` |
 
 ## Kapitelstatus

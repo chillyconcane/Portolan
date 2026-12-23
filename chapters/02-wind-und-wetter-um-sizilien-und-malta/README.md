@@ -13,9 +13,9 @@ Wind und Wetter um Sizilien und Malta so beschreiben, dass der Skipper den Absch
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Jahreszeiten an der Nordküste | `revision` |
-| 2.2 | Land- und Seewind | `revision` |
-| 2.3 | Straße von Messina | `revision` |
-| 2.4 | Ostküste und Ätna | `revision` |
+| 2.2 | Land- und Seewind | `approved` |
+| 2.3 | Straße von Messina | `approved` |
+| 2.4 | Ostküste und Ätna | `approved` |
 | 2.5 | Straße von Sizilien und Malta | `revision` |
 | 2.6 | Nebel und Sicht | `revision` |
 

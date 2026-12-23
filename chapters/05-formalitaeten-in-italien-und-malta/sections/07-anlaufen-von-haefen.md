@@ -2,11 +2,11 @@
 id: sec-05-07-anlaufen-von-haefen
 number: '5.7'
 title: Anlaufen von Häfen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.7 Anlaufen von Häfen

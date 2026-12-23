@@ -12,15 +12,15 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Einheiten und Schreibweisen | `revision` |
-| 1.4 | Was das Buch nicht leistet | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Einheiten und Schreibweisen | `approved` |
+| 1.4 | Was das Buch nicht leistet | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell zusammengeführt am 11.12.2026; Abschnitte noch nicht abschließend fachgeprüft.
+Redaktionell zusammengeführt am 11.12.2026; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
