@@ -22,6 +22,8 @@ Chalki gebirgig, Turm bei Kap Kefalos, Burg über dem Isthmus; Emborio mit Feuer
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.7, S. 104–105 (Chalki, Kap Mirtos, Gipfel, Kap Kefalos, Turm, Kap Trachra, Burg, Emborio, Alimia, Tragousa, Strongyli, Makri, Vorsicht). Feuer Pub. 113 (Nov. 2025) Nr. 20384, 20392, 20394. Liegeplätze im Hafen Emborio nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-007 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.7) beschreibt Ormos Emborio: Kleinfahrzeuge mit Ortskenntnis finden im Sommer am Scheitel Schutz, der Halt ist nicht gut; Liegeplätze nicht genannt. Der Hafenplan 375 „Harbours of Islands Symi – Nisyros – Chalki“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Chalki
