@@ -307,6 +307,13 @@ places:
   kind: Ort
   sections:
   - sec-02-05-kizkalesi-und-erdemli
+  position:
+    lat: 36.41935
+    lon: 34.08665
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ayaskahvesi
   name: Ayaskahvesi
   kind: Ort
