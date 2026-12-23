@@ -1,7 +1,7 @@
-Mallorca und Menorca bilden den Norden der Balearen. Ihre Küsten wechseln zwischen weiten Buchten, felsigen Kaps und geschützten Einschnitten.
+Dieser Grundlagenband behandelt Mallorca, Menorca, Ibiza, Formentera und Cabrera sowie die Überfahrt vom spanischen Festland.
 
-Ibiza und Formentera liegen weiter südwestlich. Kurze Wege zwischen diesen beiden Inseln stehen neben offenen Strecken zu den übrigen Balearen.
+Der Band erklärt Wind und Seegang, Strömung und Wasserstand. Die Rissaga von Ciutadella ist ein eigener Schwerpunkt. Seekarten, Funk und Seenotrettung ergänzen die Kapitel über spanische Formalitäten, Ankerregeln und Schutzgebiete.
 
-Die Küsten Mallorcas und Menorcas sowie Cabrera ergänzen die Inselgruppe. Häfen, Buchten und die Lage der Inseln geben dem Revier seine räumliche Gliederung.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.

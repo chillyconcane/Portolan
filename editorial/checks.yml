@@ -1742,3 +1742,27 @@ checks:
   report: editorial/balearen-fachabschluss-2026-12-07.md
   note: 'Gezielte Restpunktprüfung: Wetterfunk und vorübergehende Verwendung im dargestellten Grundlagenumfang erledigt. Ein fachlicher Blocker bleibt: örtlicher Seegrenz-Anmeldeweg. Keine neue Gesamtprüfung aller übrigen Fachkapitel.'
   notes: 1
+- id: pr-106
+  kind: language
+  scope:
+  - sec-02-03-oertliche-besonderheiten
+  date: '2026-12-23'
+  result: passed
+  time: '19:33'
+  commit: 442ddf19b67a981e931abd5f109b4b32740712c0
+  digests:
+    sec-02-03-oertliche-besonderheiten: sha256:4cc238b3c2182979
+  report: editorial/sprachnachpruefung-einstiegsband-2026-12-23.md
+  notes: 0
+- id: pr-107
+  kind: proofreading
+  scope:
+  - sec-02-03-oertliche-besonderheiten
+  date: '2026-12-23'
+  result: passed
+  time: '19:33'
+  commit: 442ddf19b67a981e931abd5f109b4b32740712c0
+  digests:
+    sec-02-03-oertliche-besonderheiten: sha256:4cc238b3c2182979
+  report: editorial/sprachnachpruefung-einstiegsband-2026-12-23.md
+  notes: 0
