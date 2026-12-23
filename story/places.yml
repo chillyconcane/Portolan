@@ -8,12 +8,12 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 36.74
-    lon: 15.12
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Ortsmitte; Schätzung.
+    lat: 36.74184
+    lon: 15.11765
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-vendicari
   name: Vendicari
   aliases:
@@ -38,12 +38,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 37.06
-    lon: 15.29
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 37.06461
+    lon: 15.29072
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-ortigia
   name: Ortigia
   aliases:
@@ -53,12 +53,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 37.06
-    lon: 15.29
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Altstadtmitte; Schätzung.
+    lat: 37.06064
+    lon: 15.29472
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-plemmirio
   name: Plemmirio
   aliases:
@@ -83,12 +83,12 @@ places:
   sections:
   - sec-03-01-ueberblick
   position:
-    lat: 37.23
-    lon: 15.22
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 37.23694
+    lon: 15.21966
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-catania
   name: Catania
   aliases:
@@ -98,12 +98,12 @@ places:
   sections:
   - sec-04-01-ueberblick
   position:
-    lat: 37.5
-    lon: 15.09
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 37.50236
+    lon: 15.08737
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-riposto
   name: Riposto
   aliases:
@@ -113,12 +113,12 @@ places:
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 37.73
-    lon: 15.2
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Ortsmitte; Schätzung.
+    lat: 37.73189
+    lon: 15.20422
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-giardini-naxos
   name: Giardini Naxos
   aliases:
@@ -128,12 +128,12 @@ places:
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 37.83
-    lon: 15.27
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Ortsmitte; Schätzung.
+    lat: 37.83544
+    lon: 15.27185
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-punta-calabernado
   name: Punta Calabernado
   kind: Kap
