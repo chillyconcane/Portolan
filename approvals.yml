@@ -195,3 +195,17 @@ entries:
   by: ploeffler
   commit: 27e831af52363f2aff32232aac12d2a1d410fd92
   note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.486140+00:00'
+  by: chillyconcane
+  commit: 442ddf19b67a981e931abd5f109b4b32740712c0
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.486140+00:00'
+  by: chillyconcane
+  commit: 442ddf19b67a981e931abd5f109b4b32740712c0
+  note: content_sha256=88571fbaaf73d8405c2b3a128b267a2c9764a0552dd9a46c89a44808ff0c7312

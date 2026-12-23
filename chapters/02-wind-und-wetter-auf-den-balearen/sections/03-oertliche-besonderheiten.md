@@ -29,6 +29,6 @@ An einem Kap können verschiedene Seiten der Küste gleichzeitig unterschiedlich
 
 Vor Palma kann im Winter auch S- und SW-Wind Seegang verursachen. Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt. Im geschützten Hafenbecken können ruhige Verhältnisse herrschen, während draußen bereits Dünung steht.
 
-Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden. Bei südöstlichen bis südwestlichen Winden kann die Sicht erheblich eingeschränkt sein. Dieselbe Einfahrt kann somit je nach Lage durch Seegang oder schlechte Sicht erschwert werden. Die von N- und NO-Wind erzeugte Querströmung wird in Abschnitt 3.1 behandelt.
+Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden. Bei südöstlichen bis südwestlichen Winden kann die Sicht erheblich eingeschränkt sein. Je nach Wetterlage erschweren Seegang oder schlechte Sicht die Zufahrt. Die von N- und NO-Wind erzeugte Querströmung wird in Abschnitt 3.1 behandelt.
 
 Für die Annäherung an einen Hafen sind die Bedingungen vor der Einfahrt gesondert zu beurteilen. Eine Beobachtung aus dem geschützten Innenbecken beschreibt nicht zwangsläufig die vorgelagerte See.
