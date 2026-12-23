@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Griechenland gehört zur IALA-Region A: Von See kommend liegen rote Lateralzeichen an Backbord, grüne an Steuerbord. Kardinal-, Einzelgefahren- und Fahrwassermitte-Zeichen folgen dem in Europa üblichen System. Außerhalb der Fährhäfen und Kanäle ist die Betonnung spärlich. Viele Riffe und Untiefen, etwa vor den Kaps von Kefalonia und Korfu, sind nur über Leuchtfeuer an Land oder gar nicht gekennzeichnet.
+Griechenland gehört zur IALA-Region A: Von See kommend liegen rote Lateralzeichen an Backbord, grüne an Steuerbord. Kardinal-, Einzelgefahren- und Fahrwassermitte-Zeichen folgen dem in Europa üblichen System. Außerhalb der Fährhäfen und Kanäle ist die Betonnung spärlich. Viele Riffe und Untiefen, etwa vor den Kaps von Kefalonia und Korfu, sind nur durch Leuchtfeuer an Land oder gar nicht gekennzeichnet.
 
 Gut betonnt sind die engen Fahrwasser: Der Lefkas-Kanal ist an seinen Rändern durch Pfähle mit dreieckigen Reflektoren, an den Einfahrten durch Feuer und Leuchttonnen markiert, die Zufahrt nach Igoumenitsa durch Tonnen in einer ausgebaggerten Rinne.

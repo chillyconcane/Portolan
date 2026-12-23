@@ -31,4 +31,4 @@ Ergänzung aus der 17. Aufl. 2026 am 15.12.2026 (Quellenabgleich Q6-ION-1, Issue
 
 An mehreren Orten sind Lande- und Startflächen für Wasserflugzeuge ausgewiesen, so vor der Hafeneinfahrt von Pylos, vor Zakynthos-Stadt, vor Paxos nahe Kap Strepounda und nordöstlich von Kap Kommeno auf Korfu. Welche dieser Flächen heute tatsächlich angeflogen werden, wurde nicht ermittelt. Auf diesen Flächen nicht ankern und bei Flugbetrieb Abstand halten.
 
-Die Ausgabe 2026 der Pub. 132 nennt zusätzlich Flächen für Wasserflugzeuge vor der Nord- und der Südostküste von Othonoi.
+Pub. 132 (2026) nennt zusätzlich Flächen für Wasserflugzeuge vor der Nord- und der Südostküste von Othonoi.

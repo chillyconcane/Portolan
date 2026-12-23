@@ -40,7 +40,7 @@ Für die beiden üblichen Anfahrten stellen sich zwei Fragen: Muss die Yacht vor
 | Albanien → Griechenland | Ja, nach Revierinformationen über einen Agenten im albanischen Abfertigungshafen; Einzelheiten im Band „Albanien“, Kapitel 9 „Sarandë“ | Ja, in einem Hafen mit Grenzübergangsstelle (Liste unten), Personenkontrolle nach 5.7 |
 | Italien → Griechenland | Nein, innerhalb des Schengen-Raums gibt es für Sportboote keine allgemeine Pflicht, einen Grenzhafen anzulaufen | Nein, keine Grenzkontrolle; im ersten griechischen Hafen gelten aber die Pflichten aus 5.4 und 5.5 (TEPAI, DEKPA oder Transit Log) |
 
-Kein Grenzhafen heißt nicht, dass keine Formalitäten anfallen. Zoll, Bootsdokumente und Steuer folgen eigenen Regeln.
+Auch ohne Grenzhafen fallen Formalitäten an: Zoll, Bootsdokumente und Steuer folgen eigenen Regeln.
 
 **Häfen mit Grenzübergangsstelle im Revier.** Griechenland hat der EU-Kommission 60 Seehäfen als Grenzübergangsstellen gemeldet (Amtsblatt der EU, C/2025/2756 vom 14. Mai 2025). Im Revier dieses Bandes sind es diese 17 Häfen, von Nord nach Süd und dann in den Golf von Korinth; keiner davon ist nur im Sommer geöffnet:
 

@@ -31,4 +31,4 @@ Amtlicher Nachlauf am 13.12.2026: Stromangaben von Preveza mit Pub. 132 von 2026
 
 In der Einfahrt zum Amvrakischen Golf bei Preveza sind die Ströme überwiegend gezeitenbedingt, aber unregelmäßig und kräftig. Läuft der Ebbstrom zusammen mit Nordwind, kann er 3,5 kn erreichen. In der Mitte folgt der Gezeitenstrom der Rinnenachse. Am Westende verläuft er ungefähr in Ost-West-Richtung, am Ostende in Nordost-Südwest-Richtung. Im Lefkas-Kanal setzt der Strom meist von Nord nach Süd mit 1 bis 2,5 kn. Nordwind senkt den Wasserstand im Kanal um etwa 0,3 m, Südwind hebt ihn um ungefähr denselben Betrag. Bei der knappen Tiefe des Kanals ist das für tiefgehende Yachten von Belang.
 
-Für den Lefkas-Kanal weist die Ausgabe 2026 der Sailing Directions zusätzlich auf Versandung an der Nordeinfahrt hin. Wasserstandsänderungen und Versandung können zusammen die verfügbare Tiefe weiter verringern.
+Für den Lefkas-Kanal weist Pub. 132 (2026) zusätzlich auf Versandung an der Nordeinfahrt hin. Wasserstandsänderungen und Versandung können zusammen die verfügbare Tiefe weiter verringern.
