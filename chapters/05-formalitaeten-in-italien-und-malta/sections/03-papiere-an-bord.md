@@ -17,13 +17,15 @@ Die Papiere nennen, die in Italien und Malta für Boot, Skipper, Funk und Versic
 
 ## Kurzbeschreibung
 
-Haftpflichtnachweis auf Italienisch mit Beiboot und Außenborder, Registrierung und Eigentumsnachweis, Befähigungsnachweis, Funkzeugnis; für Malta noch nicht im Einzelnen beschrieben.
+Haftpflichtnachweis auf Italienisch mit Beiboot und Außenborder, Registrierung und Eigentumsnachweis, Befähigungsnachweis, Funkzeugnis; in Malta bei Ankunft von außerhalb der EU Crewliste und Pässe, die übrigen Anforderungen noch nicht im Einzelnen beschrieben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen. Mindestdeckung: noonsite 5 Mio. Euro, ÖAMTC 6,45 Mio. Euro Personen- und 1,3 Mio. Euro Sachschäden (Widerspruch, Befund). Boot, Skipper, Funk: ÖAMTC, ohne Datum. Malta offen, Befund. Keine Freigabe.
+
+**Strecken 23.12.2026:** Malta: Crewliste und Pässe, Stempel auf der Crewliste, Zollformular und Erklärungen zu Vorräten und Crewgut: noonsite, Malta Formalities, Stand 2026 (Seglerquelle, nicht amtlich); pratique-Formulare beim Zoll: servizz.gov.mt, 11.6.2026. Amtliche Liste der Bordpapiere für Malta nicht gefunden (transport.gov.mt aus der Cloud gesperrt), Befund. Mindestdeckung Italien weiter widersprüchlich. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 ## Manuskript
 
@@ -35,4 +37,4 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 - **Funk:** Ist eine UKW-Anlage eingebaut, muss an Bord jemand ein passendes Funkzeugnis haben (SRC oder LRC), dazu die Genehmigung der Anlage aus dem Heimatland.
 - **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (Abschnitt 5.4).
 
-**Malta.** Welche Papiere Malta für Boot und Skipper verlangt, ist hier noch nicht im Einzelnen beschrieben; die italienischen Unterlagen mit Versicherungsnachweis, Registrierung und Befähigungsnachweis sind eine sinnvolle Grundlage.
+**Malta.** Bei der Ankunft von außerhalb der EU legt der Skipper dem Beamten eine Crewliste und alle Pässe vor; Malta stempelt die Crewliste, nicht die Pässe. Der Zoll kann ein Zollformular und Erklärungen über Schiffsvorräte und die persönliche Habe der Crew verlangen; die Formulare für die freie Verkehrserlaubnis gibt man beim Zoll im Seehafen ab (Stand 2026). Welche Papiere Malta darüber hinaus für Boot und Skipper verlangt, ist hier noch nicht im Einzelnen beschrieben; die italienischen Unterlagen mit Versicherungsnachweis, Registrierung und Befähigungsnachweis sind eine sinnvolle Grundlage.

@@ -17,7 +17,7 @@ Beschreiben, was beim Segeln zwischen Sizilien und Malta und beim Einlaufen in M
 
 ## Kurzbeschreibung
 
-Keine Schengen-Außengrenze; in Malta gelbe Flagge Q, Zoll nur bei Anmeldepflichtigem oder Ankunft von außerhalb der EU, Quittung über Liegegebühren zum Ausklarieren, Meldungen an die Verkehrsdienste.
+Keine Schengen-Außengrenze; in Malta gelbe Flagge Q, Zoll nur bei Anmeldepflichtigem oder Ankunft von außerhalb der EU, Grenzübergangsstellen unter anderem Msida und Mġarr, vorübergehende Verwendung nach EU-Recht, Quittung über Liegegebühren zum Ausklarieren, Meldungen an die Verkehrsdienste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,12 +29,16 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Strukturlektorat 23.12.2026:** Lücke „Hafengebühren“ gestrichen (Gebühren gehören zu 5.5). Keine Freigabe.
 
+**Strecken 23.12.2026:** Befund S8 für Malta teilweise behoben. Grenzübergangsstellen an der Seegrenze: EU-Liste, Amtsblatt C 355 (2010), Mitteilung 2010/C 355/09, Malta (Malta Freeport, Mġarr Yacht Marina, Msida Yacht Marina, weitere nicht eingesehen); aktuelle Fassung nicht ausgewertet. Behörden im Grand Harbour und auf Gozo rund um die Uhr, Zoll in Msida und Ta' Xbiex nur werktags zu Bürozeiten, Stempel auf der Crewliste: noonsite, Stand 2026 (nicht amtlich). Vorübergehende Verwendung bis 18 Monate, Sicherheitsleistung möglich: GVZH Advocates, „Temporary Admission of Yachts“ (Kanzlei, nicht amtlich). Erstkontakt mit Valletta Port Control: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Malta PDF-S. 437. Belege: `lektorat/sizilien-malta-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 Beide Länder gehören zur EU und zum Schengen-Raum. Wer von Sizilien nach Malta segelt oder zurück, überquert also keine Schengen-Außengrenze.
 
-Beim Einlaufen in Malta setzt man die gelbe Flagge Q und läuft vorher keinen anderen Ort an. Wer aus einem EU-Hafen kommt, muss den Zoll nur informieren, wenn er etwas zu verzollen hat; einzelne Marinas, etwa Msida, verlangen aber, dass der Skipper Crewliste und Pässe im Büro von Zoll und Einwanderung vorlegt. Wer von außerhalb der EU kommt, meldet sich sofort beim Zoll im ersten Hafen; im Grand Harbour ist er rund um die Uhr besetzt, die Abfertigung ist gebührenfrei. Zum Ausklarieren braucht man die Quittung über die Liegegebühren; die Abfertigung gilt 24 Stunden. Sportboote, die aus Häfen außerhalb der EU kommen oder dorthin fahren, reichen die Formulare für die freie Verkehrserlaubnis (pratique) persönlich oder per E-Mail beim Zoll im Seehafen ein (Stand Juni 2026). Dazu kommen die Meldungen an die Verkehrsdienste (Abschnitt 4.5).
+Jedes Fahrzeug, das Malta anläuft, nimmt so früh wie möglich Funkkontakt mit Valletta Port Control auf (Abschnitt 4.5). Beim Einlaufen in Malta setzt man die gelbe Flagge Q und läuft vorher keinen anderen Ort an. Wer aus einem EU-Hafen kommt, muss den Zoll nur informieren, wenn er etwas zu verzollen hat; einzelne Marinas, etwa Msida, verlangen aber, dass der Skipper Crewliste und Pässe im Büro von Zoll und Einwanderung vorlegt. Wer von außerhalb der EU kommt, meldet sich sofort beim Zoll im ersten Hafen; im Grand Harbour und auf Gozo sind die Behörden rund um die Uhr besetzt, in den Marinas Msida und Ta' Xbiex nur werktags zu Bürozeiten. Die Abfertigung ist gebührenfrei. Als Grenzübergangsstellen an der Seegrenze führte die EU-Liste von 2010 unter anderem Malta Freeport, die Mġarr Yacht Marina auf Gozo und die Msida Yacht Marina. Zum Ausklarieren braucht man die Quittung über die Liegegebühren; die Abfertigung gilt 24 Stunden. Sportboote, die aus Häfen außerhalb der EU kommen oder dorthin fahren, reichen die Formulare für die freie Verkehrserlaubnis (pratique) persönlich oder per E-Mail beim Zoll im Seehafen ein (Stand Juni 2026). Dazu kommen die Meldungen an die Verkehrsdienste (Abschnitt 4.5).
 
 Für die Berufsschifffahrt ist die Gesundheitsmeldung an die Malta Port Health Unit über Valletta Port Control 18 Stunden vor der Ankunft fällig (Stand 2025). Ob und wie das für eine Yacht aus einem Hafen außerhalb der EU gilt, ist vorher beim Zoll oder bei Transport Malta zu klären.
 
-Die Regeln für die vorübergehende Verwendung von Yachten aus Drittstaaten in Malta und Besonderheiten für Crew ohne Schengen-Visum sind hier noch nicht beschrieben.
+**Yachten aus Drittstaaten.** Für eine Yacht unter Nicht-EU-Flagge mit Eigner außerhalb der EU gilt in Malta die vorübergehende Verwendung nach EU-Recht wie in Italien (Abschnitt 5.1): private Nutzung, Wiederausfuhr, höchstens 18 Monate in den Gewässern der EU. Nach Angaben maltesischer Kanzleien kann der Zoll eine Sicherheit für Zoll und Mehrwertsteuer verlangen; die genauen Bedingungen nennt der Zoll im Seehafen.
+
+**Crew ohne EU-Pass.** Malta stempelt bei der Einreise die Crewliste, nicht die Pässe. Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews ist hier noch nicht beschrieben.
