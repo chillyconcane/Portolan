@@ -21,8 +21,14 @@ Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Regeln fü
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Strecken 23.12.2026:** Manuskript nach Strukturlektorat ausgebaut; Quellen: lamaddalenapark.it (Permit to enter the park, 23.12.2026); Unione Sarda 7.7.2026. Belege im Projektordner `lektorat/sardinien-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-sardinien-grundlagen.yml.
 
 ## Manuskript
 
-Wer die Gewässer des Nationalparks nutzt, braucht eine Genehmigung des Parks. Sie wird über die Plattform des Parks beantragt und über das staatliche Bezahlsystem PagoPA bezahlt; die Gebühr richtet sich nach Bootslänge und Dauer, Segelyachten zahlen weniger, und der Kauf im Internet ist etwas günstiger (my-sea, 2026). Nach einer Angabe von 2025 ist das Tagesticket vom 15. Mai bis 31. Oktober Pflicht und auch im Parkbüro in La Maddalena (Via Giulio Cesare 7) erhältlich (Filovent, 2025). Die Gebühren für 2026 waren nicht zu ermitteln. Die Regeln für das Fahren und Ankern im Park stehen in 6.1.
+Wer in den Gewässern des Nationalparks fährt, festmacht oder ankert, braucht eine Genehmigung des Parks (ticket). Sie wird über die Plattform des Parks oder im Parkbüro beantragt und nur über das staatliche Bezahlsystem PagoPA bezahlt. Die Gebühr richtet sich nach der Bootslänge; Segelyachten zahlen 40 % weniger, und im Internet ist das Ticket 5 % günstiger. Kajaks, Ruderboote, Tretboote und Surfbretter sind frei. Wer ohne Genehmigung angetroffen wird, zahlt ein Bußgeld und 40 % Zuschlag (Ente Parco La Maddalena, Permit to enter the park, abgerufen 23.12.2026). Nach einer Angabe von 2025 ist das Ticket vom 15. Mai bis 31. Oktober Pflicht und auch im Parkbüro in La Maddalena (Via Giulio Cesare 7) erhältlich (Filovent, 2025). Die Gebühren für 2026 waren nicht zu ermitteln.
+
+**Charter und Vermietung.** Gewerbliche Vermietung mit Skipper (noleggio) und ohne Skipper (locazione) ist in der allgemeinen Schutzzone MB des Parks nur mit einer eigenen Zulassung erlaubt, die der Park im Wettbewerb vergibt. Für 2026 waren es 450 Zulassungen für die Vermietung mit Skipper, davon 338 für Betriebe, die seit mindestens fünf Jahren in La Maddalena ansässig sind, und 530 für die Vermietung ohne Skipper, davon 449 für Boote bis 10 m und 81 für größere. Gemietete Boote nehmen höchstens 12 Fahrgäste auf, und in den Zufahrtskorridoren der Strände sind Verbrennungsmotoren verboten. Der Park lässt insgesamt höchstens 2500 Zugänge am Tag zu. Die Regeln gelten vorläufig, bis der Parkplan in Kraft ist (Unione Sarda, 7.7.2026). Die Listen der für 2026 zugelassenen Betriebe veröffentlicht der Park auf seiner Internetseite; wer eine Yacht chartert, fragt den Vercharterer, ob sein Boot darauf steht.
+
+Die Regeln für das Fahren und Ankern im Park stehen in 6.1.
