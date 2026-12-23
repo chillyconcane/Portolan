@@ -30,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: 'Marina Jounieh (ATCL): Tiefen, Liegeplätze, Funkkanal, Lotsenpflicht für Yachten nicht belegt.'
   richtung: Marina-Seite ATCL im Browser prüfen.
+  frage: 'Teilweise erledigt (23.12.2026): Funkkanal 73 ergänzt (Noonsite, atcl.org); Hafentiefen aus Pub. 132 (2026) Abschn. 3.17 stehen im Text. Nicht ermittelt: Lotsenpflicht für Yachten und Tiefen der Marinaliegeplätze; weder Pub. 132 noch Noonsite oder ATCL nennen sie.'
   status: offen
 - id: b-005
   abschnitt: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
@@ -37,4 +38,5 @@ befunde:
   schweregrad: gering
   befund: 'Alter Hafen Byblos: Tiefen und Liegeplätze nicht belegt; Positionen Litani/Ras Sarafand, Zouk, Reede Tripoli fehlen.'
   richtung: Hafenseite oder Seglerberichte prüfen; Positionen nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 3.17 und 3.18 beschreiben den alten Hafen von Byblos nicht, nennen keine Tiefen oder Liegeplätze. Positionen Zouk (nur ''1 sm S von Jounieh''), Litani (nur ''4,5 sm NNE von Sur'') und Reede Tripoli nennt keine Quelle als Koordinate; Seekarte oder OSM nötig.'
   status: offen
