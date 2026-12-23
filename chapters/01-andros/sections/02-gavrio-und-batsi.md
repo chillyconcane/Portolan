@@ -22,6 +22,8 @@ Kap Fassa mit starkem Feuer; Bucht Gavrio durch sechs Inselchen und Riff Vouvi g
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.26, S. 229–230 (Kap Fassa, Bucht Gavrio, Gavrionisia, Vouvi, Kap Kolona, Batsi, Fournos, Petros, Gavrio), 14.1, S. 219 (Schutz in Gavrio vor der Kafireas-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15656, 15659, 15660, 15664, 15672. Gastplätze Gavrio und Batsi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 11 Feuer, davon 2 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Fassa
