@@ -6375,6 +6375,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T14:55:46Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
