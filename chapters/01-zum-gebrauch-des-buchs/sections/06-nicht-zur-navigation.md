@@ -29,4 +29,4 @@ Dieses Buch ersetzt weder berichtigte Seekarten und Leuchtfeuerverzeichnisse noc
 
 Zum Wetterfenster gehören Wind, Böen, Seegang und Sicht über die ganze geplante Strecke. Eine ruhige Ausgangs-Marina bestätigt weder günstige Bedingungen vor Tarifa noch eine befahrbare Zieleinfahrt. Änderungen sind während des Törns weiterzuverfolgen.
 
-Alle Angaben ohne Gewähr. Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für Schiff und Besatzung bleibt beim Skipper.
+Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für Schiff und Besatzung bleibt beim Skipper.

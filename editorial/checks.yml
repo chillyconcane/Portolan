@@ -974,3 +974,27 @@ checks:
     sec-06-05-wracks-leitungen-und-kabel: sha256:a9d16bbbc90b2804
   report: editorial/sprachlektorat-2026-12-23.md
   notes: 2
+- id: pr-055
+  kind: language
+  scope:
+  - sec-01-06-nicht-zur-navigation
+  date: '2026-12-23'
+  result: passed
+  time: '19:33'
+  commit: fd7e266a492dff7533d5bb5843f45e276bd99fc5
+  digests:
+    sec-01-06-nicht-zur-navigation: sha256:78270c76f1b63a33
+  report: editorial/sprachnachpruefung-einstiegsband-2026-12-23.md
+  notes: 0
+- id: pr-056
+  kind: proofreading
+  scope:
+  - sec-01-06-nicht-zur-navigation
+  date: '2026-12-23'
+  result: passed
+  time: '19:33'
+  commit: fd7e266a492dff7533d5bb5843f45e276bd99fc5
+  digests:
+    sec-01-06-nicht-zur-navigation: sha256:78270c76f1b63a33
+  report: editorial/sprachnachpruefung-einstiegsband-2026-12-23.md
+  notes: 0
