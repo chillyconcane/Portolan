@@ -2,11 +2,11 @@
 id: sec-03-02-marrobbio
 number: '3.2'
 title: Marrobbio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Marrobbio

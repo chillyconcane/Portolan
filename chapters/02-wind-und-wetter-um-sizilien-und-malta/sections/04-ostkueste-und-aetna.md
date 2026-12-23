@@ -2,11 +2,11 @@
 id: sec-02-04-ostkueste-und-aetna
 number: '2.4'
 title: Ostküste und Ätna
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Ostküste und Ätna

@@ -2,11 +2,11 @@
 id: sec-01-03-einheiten-und-schreibweisen
 number: '1.3'
 title: Einheiten und Schreibweisen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Einheiten und Schreibweisen

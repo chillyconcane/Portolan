@@ -18,7 +18,7 @@ Formalitäten in Italien und Malta so beschreiben, dass der Skipper den Abschnit
 | 5.4 | Einreise nach Italien | `revision` |
 | 5.5 | Gebühren und Steuern | `revision` |
 | 5.6 | Zwischen Italien und Malta | `revision` |
-| 5.7 | Anlaufen von Häfen | `revision` |
+| 5.7 | Anlaufen von Häfen | `approved` |
 
 ## Kapitelstatus
 

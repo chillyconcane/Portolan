@@ -2,11 +2,11 @@
 id: sec-03-05-untiefen-in-der-strasse-von-sizilien
 number: '3.5'
 title: Untiefen in der Straße von Sizilien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.5 Untiefen in der Straße von Sizilien
