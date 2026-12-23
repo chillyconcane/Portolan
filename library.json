@@ -38,7 +38,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 8604,
+        "words": 8617,
         "sections": {
           "total": 16,
           "open": 0,
@@ -118,7 +118,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 8604,
+            "words": 8617,
             "sections": {
               "total": 16,
               "open": 0,
@@ -130,8 +130,15 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T08:31:53+01:00",
-      "last_commit": "Merge pull request #2734 from chillyconcane/claude/project-thread-n9fbb0",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-23T08:59:04+01:00",
+      "last_commit": "Merge pull request #2744 from chillyconcane/claude/project-thread-6t8dx0-beleg22",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -1752,7 +1759,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3913,
+        "words": 5470,
         "sections": {
           "total": 28,
           "open": 0,
@@ -1792,7 +1799,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 3913,
+            "words": 5470,
             "sections": {
               "total": 28,
               "open": 0,
@@ -1804,8 +1811,15 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T08:36:10+01:00",
-      "last_commit": "Merge pull request #2737 from chillyconcane/claude/project-thread-l4z4qt",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-23T09:02:37+01:00",
+      "last_commit": "Merge pull request #2745 from chillyconcane/claude/project-thread-ovy32l",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2008,7 +2022,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 4936,
+        "words": 6058,
         "sections": {
           "total": 33,
           "open": 0,
@@ -2088,7 +2102,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 4936,
+            "words": 6058,
             "sections": {
               "total": 33,
               "open": 0,
@@ -2100,8 +2114,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T08:38:08+01:00",
-      "last_commit": "Merge pull request #2739 from chillyconcane/claude/project-thread-nbmkl9",
+      "updated_at": "2026-12-23T09:08:23+01:00",
+      "last_commit": "Merge pull request #2748 from chillyconcane/claude/project-thread-g4qa89",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3111,7 +3125,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4256,
+        "words": 4921,
         "sections": {
           "total": 33,
           "open": 0,
@@ -3151,7 +3165,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 4256,
+            "words": 4921,
             "sections": {
               "total": 33,
               "open": 0,
@@ -3163,15 +3177,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T08:38:02+01:00",
-      "last_commit": "Merge pull request #2738 from chillyconcane/claude/project-thread-xta81i",
+      "updated_at": "2026-12-23T09:03:21+01:00",
+      "last_commit": "Merge pull request #2747 from chillyconcane/claude/project-thread-cc7js2",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
