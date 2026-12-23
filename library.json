@@ -11830,6 +11830,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-23T00:15:43+01:00",
       "last_commit": "Merge pull request #2582 from chillyconcane/claude/websichtbarkeit-test-golf-von-tarent",
       "editions": [],
