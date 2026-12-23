@@ -25,6 +25,8 @@ Papiere, Befähigungsnachweise, Steuern und Abgaben, Regeln für Ankern und Lieg
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
+**Geringe Befunde 23.12.2026:** Amtliche Liste der Seegrenzübergangsstellen (Schengen) für Spanien: nicht gefunden, Text unverändert. Befund b-007 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 Für Yachten unter der Flagge eines EU-Staats, die aus einem anderen Schengen-Staat kommen, gibt es keine Ein- oder Ausklarierung; das gilt auch für die Fahrt von Frankreich über Cap Cerbère nach Spanien. An Bord gehören die Schiffspapiere (Registrierung oder Flaggenzertifikat), der Nachweis der Haftpflichtversicherung, die Funklizenz und die Ausweise der Besatzung. Der Skipper braucht den Befähigungsnachweis, den der Flaggenstaat für Größe und Fahrtgebiet verlangt; unter Umständen ist es der Schein seines Wohnsitz- oder Heimatlands. Spanien hat die UNECE-Resolution 40 nicht übernommen, die britische RYA empfiehlt trotzdem, das Internationale Zertifikat (ICC) mitzuführen. Welche ausländischen Scheine für spanisch geflaggte Boote gelten, auch für Charteryachten ohne Skipper, regelt Anhang IX des Real Decreto 875/2014 in der Fassung von 2021. Die Behörden können die Scheine an Bord kontrollieren.
