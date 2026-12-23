@@ -17,7 +17,7 @@ Sagen, welche Wetterlagen im Revier schwere See aufbauen.
 
 ## Kurzbeschreibung
 
-Winterstürme aus Südwest an der Nordküste, Südost an der Südküste und im Golf von Catania, Gregale vor Malta, Kreuzsee bei Wind gegen Strom in der Straße von Messina.
+Winterstürme aus Südwest an der Nordküste, Südost an der Südküste und im Golf von Catania, Gregale vor Malta, Mistrallagen mit 5 bis 6 m hoher See an der Nordküste, Kreuzsee bei Wind gegen Strom in der Straße von Messina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Belege wie Abschnitte 2.1, 2.4, 2.5 und 3.4. Keine Freigabe.
 
+**Strukturlektorat 23.12.2026:** Mistrallagen und Wellenboje Mazara del Vallo (ISPRA, 2022) aus 2.5 hierher verschoben. Keine Freigabe.
+
 ## Manuskript
 
-Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südoststürme an der Südküste und im Golf von Catania sowie der Gregale vor Malta auf. In der Straße von Messina entsteht bei gegenläufigem Wind und Strom eine kurze, steile Kreuzsee.
+Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südoststürme an der Südküste und im Golf von Catania sowie der Gregale vor Malta auf. Starke Mistrallagen bauen an der Nordküste Siziliens 5 bis 6 m hohe See auf. Beim Sturm im November 2022 maß die Wellenboje vor Mazara del Vallo eine signifikante Wellenhöhe von 3,7 m aus Südwest. In der Straße von Messina entsteht bei gegenläufigem Wind und Strom eine kurze, steile Kreuzsee.

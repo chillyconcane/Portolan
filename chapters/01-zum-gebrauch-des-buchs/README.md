@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel im Uhrzeigersinn ab Messina, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aufbau der Serie im Uhrzeigersinn ab der Straße von Messina, die Grundlagen nach NGA Pub. 131 und Pub. 113 mit Stand 2025, Einheiten und Schreibweisen und was das Buch nicht ersetzt.
 
 ## Ziel des Kapitels
 

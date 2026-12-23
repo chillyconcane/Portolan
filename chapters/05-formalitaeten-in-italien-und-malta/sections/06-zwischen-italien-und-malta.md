@@ -27,6 +27,8 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen, Querverweis von Abschnitt 1.4 auf 4.5 berichtigt. Belege: servizz.gov.mt, 11.6.2026 (pratique); NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Malta PDF-S. 437 (Gesundheitsmeldung 18 Stunden vorher); Zollkaution nur aus einem Leserkommentar, nicht amtlich. Hafengebühren, vorübergehende Verwendung in Malta und Crew ohne Visum offen, Befund. Keine Freigabe.
 
+**Strukturlektorat 23.12.2026:** Lücke „Hafengebühren“ gestrichen (Gebühren gehören zu 5.5). Keine Freigabe.
+
 ## Manuskript
 
 Beide Länder gehören zur EU und zum Schengen-Raum. Wer von Sizilien nach Malta segelt oder zurück, überquert also keine Schengen-Außengrenze.
@@ -35,4 +37,4 @@ Beim Einlaufen in Malta setzt man die gelbe Flagge Q und läuft vorher keinen an
 
 Für die Berufsschifffahrt ist die Gesundheitsmeldung an die Malta Port Health Unit über Valletta Port Control 18 Stunden vor der Ankunft fällig (Stand 2025). Ob und wie das für eine Yacht aus einem Hafen außerhalb der EU gilt, ist vorher beim Zoll oder bei Transport Malta zu klären.
 
-Die Höhe der Hafengebühren, die Regeln für die vorübergehende Verwendung von Yachten aus Drittstaaten in Malta und Besonderheiten für Crew ohne Schengen-Visum sind hier noch nicht beschrieben.
+Die Regeln für die vorübergehende Verwendung von Yachten aus Drittstaaten in Malta und Besonderheiten für Crew ohne Schengen-Visum sind hier noch nicht beschrieben.

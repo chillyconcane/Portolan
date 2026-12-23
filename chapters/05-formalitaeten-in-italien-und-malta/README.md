@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Papiere für Boot und Skipper, Hafenbehörden (Capitaneria di Porto), Anmeldung bei der Ein- und Ausreise zwischen Italien und Malta, Regeln für Yachten aus Nicht-EU-Staaten.
+Grenzkontrolle, Zollstatus und Hafenformalitäten, Hafenbehörden (Capitaneria di Porto) und Badeverordnungen, Papiere für Boot und Skipper, Einreise nach Italien, Gebühren, die Abfertigung zwischen Italien und Malta und Ankergenehmigungen auf Reeden.
 
 ## Ziel des Kapitels
 
