@@ -36,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: '3 Orte ohne Position: Mavroli, Koma tou Yialou, Blue Lagoon.'
   richtung: Positionen aus Seekarte nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 4.14, 4.16, 4.21) gibt zu Mavroli und Koma tou Yialou nur Entfernungen zu Kaps (z. B. Mavroli 8,5 sm SW von Pomos Point), keine Koordinaten; Blue Lagoon kommt in Pub. 132 und Pub. 113 nicht vor. Seekarte nötig.'
   status: offen

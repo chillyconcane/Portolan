@@ -34,6 +34,7 @@ befunde:
   schweregrad: gering
   befund: "Die Blue Lagoon ist nicht beschrieben; Tiefen und Ankergrund fehlen."
   richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
+  frage: 'Nicht ermittelt (23.12.2026): Weder Pub. 132 (2026) noch Pub. 113 beschreiben die Blue Lagoon; Tiefen und Ankergrund sind in keiner vorhandenen Quelle belegt.'
   status: offen
 - id: b-006
   abschnitt: sec-03-04-karpaz-gate-und-esentepe
@@ -50,4 +51,5 @@ befunde:
     Ortsregister: Positionen der Orte fehlten; für 18 von 18 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
   richtung: >-
     Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Die OSM-Ortsmitten bleiben als genäherte Werte.'
   status: offen
