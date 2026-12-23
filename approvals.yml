@@ -132,3 +132,17 @@ entries:
   by: chat
   commit: bb5e18ff948c761d47d77495a69a9d1defe34896
   note: content_sha256=70d80998c9c07c2fdca6eea7b1540fcfd315f163fc59c7aed5d578d9ae1caa1c
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:18.637737+00:00'
+  by: chillyconcane
+  commit: a8ab09f703debfa406b745015a74dbdb1897ae09
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:18.637737+00:00'
+  by: chillyconcane
+  commit: a8ab09f703debfa406b745015a74dbdb1897ae09
+  note: content_sha256=55e436f2dda2c878bc0657ec30878261e9e5e44481de21b43f7b9629319dafc5
