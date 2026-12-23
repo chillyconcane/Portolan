@@ -13,6 +13,7 @@ befunde:
   schweregrad: gering
   befund: 'Souda: Liegeplätze für Yachten nicht belegt; Ablauf der Erlaubnis für das Fahrwasser für Yachten offen.'
   richtung: Liegemöglichkeiten für Yachten in Souda und Erlaubnisweg prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.31) beschreibt Souda als Marinestützpunkt mit Handelsanlagen und nennt als besten Ankerplatz 23 bis 30 m vor dem Stützpunkt, aber keine Yachtliegeplätze. Der Erlaubnisweg steht schon im Text: Antrag für Fahrzeuge unter fremder Flagge über das Hafenamt Chania (Pub. 140, 2025).'
   status: offen
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -27,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: 'Panormo und Bali: Liegeplätze und Tiefen nicht belegt.'
   richtung: Häfen Panormo und Bali ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Panormo: Pub. 132 (2026) nennt nur die kleine Bucht Ormiskos Panormou beim Feuer; Bali ist dort nicht beschrieben. Liegeplätze und Tiefen nicht belegt.'
   status: offen
 - id: b-005
   abschnitt: sec-03-01-ueberblick
@@ -49,6 +51,7 @@ befunde:
   schweregrad: gering
   befund: 'Spinalonga: Ankerplätze und Liegeplätze in der inneren Bucht (Elounda, Plaka) nicht beschrieben.'
   richtung: Innere Bucht Spinalonga ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Spinalonga: Pub. 132 (2026) beschreibt die Insel und die Landenge mit den Windmühlen, aber keine Ankerplätze oder Liegeplätze in der inneren Bucht bei Elounda und Plaka; zu Elounda gibt es keinen Treffer.'
   status: offen
 - id: b-008
   abschnitt: sec-05-01-ueberblick
@@ -56,6 +59,7 @@ befunde:
   schweregrad: gering
   befund: 'Sitia: Liegeplätze und Tiefen in der Marina nicht belegt.'
   richtung: Marina Sitia mit Datum ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Der Text nennt schon Pier 150 m mit 10 m und Anleger 50 m mit 3 bis 4 m (Pub. 132, 2026, Abschn. 6.41). Liegeplätze und Tiefen der Marina stehen weder dort noch in Pub. 113 (2025); der Hafenplan 444/1 „Agios Nikolaos Bay – Siteia Harbour“ des Hydrographischen Dienstes liegt hier nicht vor.'
   status: offen
 - id: b-009
   abschnitt: sec-01-01-ueberblick
@@ -64,4 +68,5 @@ befunde:
   befund: Mehrere Positionen genähert (Akrotiri, Kap Drapano, Almyros, Kaps der Nordküste, Chersonisos, Mirabello-Golf, Psira,
     Poros, Grandes-Bucht, Dionysaden); Altbestand mit falscher Lage bei Agios Nikolaos und Sitia korrigiert.
   richtung: Positionen im Nachlauf an der Karte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: offen

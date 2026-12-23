@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.37, S. 116 (Halbinsel Spinalonga, Windmühlen, Insel Spinalonga, Ankerplätze, Barre, Poros, Kap Vangi, Kap Pleora, Korallenbank, Tanks, Tonnen). Kein Feuer im Verzeichnis 2025 gefunden. Liegeplätze in Elounda und Plaka nicht beschrieben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-007 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Spinalonga: Pub. 132 (2026) beschreibt die Insel und die Landenge mit den Windmühlen, aber keine Ankerplätze oder Liegeplätze in der inneren Bucht bei Elounda und Plaka; zu Elounda gibt es keinen Treffer. Keine Freigabe.
+
 ## Manuskript
 
 ### Spinalonga

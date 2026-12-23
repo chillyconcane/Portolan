@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.39, S. 116–117 (Bucht Sitia, Kap Vamvakia, Kap Mavromouri, Modioros, Sitia, Hafen, Marina, Pier, Anleger, Versandung, Ankerplätze). Feuer Pub. 113 (Nov. 2025) Nr. 16140, 16143, 16145, 16146. Liegeplätze in der Marina Sitia nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-008 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Der Text nennt schon Pier 150 m mit 10 m und Anleger 50 m mit 3 bis 4 m (Pub. 132, 2026, Abschn. 6.41). Liegeplätze und Tiefen der Marina stehen weder dort noch in Pub. 113 (2025); der Hafenplan 444/1 „Agios Nikolaos Bay – Siteia Harbour“ des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Sitia

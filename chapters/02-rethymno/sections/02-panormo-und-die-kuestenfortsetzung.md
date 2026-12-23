@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.32, S. 114–115 (Chondros Kavos, Hotel, Panormo, Kap Stavros, Radarstation), 6.33, S. 115 (Kap Dia). Hafen Bali nur aus dem Feuerverzeichnis. LGD 89 wie im Quellenabgleich Q6. Feuer Pub. 113 (Nov. 2025) Nr. 16074, 16075, 16076, 16080. Liegeplätze Panormo und Bali nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Panormo: Pub. 132 (2026) nennt nur die kleine Bucht Ormiskos Panormou beim Feuer; Bali ist dort nicht beschrieben. Liegeplätze und Tiefen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Chondros Kavos
