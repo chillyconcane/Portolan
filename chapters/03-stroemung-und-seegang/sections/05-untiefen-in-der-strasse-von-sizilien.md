@@ -27,6 +27,6 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Auf der Skerki Bank, etwa 35 sm NNW von Cap Bon, sind die Ströme nach Richtung und Stärke unberechenbar. Die flachste Stelle, Keith Reef, hat nur 0,3 m Wasser. Die Bank ist weiträumig zu meiden. Östlich davon liegen die Adventure Bank und die Talbot Shoal, südwestlich vor Pantelleria die Pantelleria Shoal. Die Untiefen steigen teils steil aus größeren Tiefen auf; ein Echolot zeigt sie erst spät, und sie brechen nicht immer; bei ruhiger See fehlen oft die Brecher, an denen man sie erkennen könnte.
+Auf der Skerki Bank, etwa 35 sm NNW von Cap Bon, sind die Ströme nach Richtung und Stärke unberechenbar. Die flachste Stelle, Keith Reef, hat nur 0,3 m Wasser. Die Bank ist weiträumig zu meiden. Östlich davon liegen die Adventure Bank und die Talbot Shoal, südwestlich vor Pantelleria die Pantelleria Shoal. Die Untiefen steigen teils steil aus größeren Tiefen auf; ein Echolot zeigt sie erst spät, und bei ruhiger See fehlen oft die Brecher, an denen man sie erkennen könnte.
 
 Wer zwischen Sizilien und Tunesien oder Malta unterwegs ist, nutzt die Bänke nicht als Abkürzung, sondern folgt den Wegen, die die Seekarte zeigt. Bei Nacht, Nebel oder schwerer See ist der Abstand zu den flachen Stellen großzügig zu bemessen. Lage und Wassertiefen der Bänke stehen auf der Seekarte.

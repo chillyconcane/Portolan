@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-IALA-Region A, die großen Ansteuerungsfeuer mit Stand 2025, Seekarten des Istituto Idrografico della Marina, Meteomar, Navtex und Valletta VTS, Notruf und die Verkehrsdienste Messina Traffic und Malta VTS.
+IALA-Region A, die großen Ansteuerungsfeuer mit Stand 2025, Seekarten des Istituto Idrografico della Marina, Meteomar, Navtex und Valletta VTS, Notruf, die Verkehrsdienste Messina Traffic und Malta VTS und die Seenotrettung.
 
 ## Ziel des Kapitels
 
