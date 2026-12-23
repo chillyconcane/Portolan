@@ -2016,3 +2016,87 @@ checks:
     sec-09-04-ankern-und-sperrgebiete: sha256:a1b8eec861b7578f
   report: editorial/lektorat-restabschnitte-band-2-2026-12-16.md
   notes: 0
+- id: pr-182
+  kind: structure
+  scope:
+  - sec-07-01-limski-kanal
+  - sec-07-02-luka-rovinj
+  - sec-08-02-fazanski-kanal
+  - sec-09-03-hafen
+  - sec-09-04-ankern-und-sperrgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:38'
+  commit: 89e1badaa6a0265c70ecbbd3ddcc6446b4098759
+  digests:
+    sec-07-01-limski-kanal: sha256:b65bff734f0c6852
+    sec-07-02-luka-rovinj: sha256:dfcf1ecb740373f2
+    sec-08-02-fazanski-kanal: sha256:35c6583124fb47c0
+    sec-09-03-hafen: sha256:d5ee8ecde11a8c4b
+    sec-09-04-ankern-und-sperrgebiete: sha256:89efec2458a04ce9
+  report: editorial/lektorat-nach-faktenpunkten-band-2-2026-12-23.md
+  note: Nachgetragen am 23.12.2026 (Bericht lag ohne Eintrag vor); b-001 bis b-003 umgesetzt.
+  notes: 0
+- id: pr-183
+  kind: language
+  scope:
+  - sec-07-01-limski-kanal
+  - sec-07-02-luka-rovinj
+  - sec-08-02-fazanski-kanal
+  - sec-09-03-hafen
+  - sec-09-04-ankern-und-sperrgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:38'
+  commit: 89e1badaa6a0265c70ecbbd3ddcc6446b4098759
+  digests:
+    sec-07-01-limski-kanal: sha256:b65bff734f0c6852
+    sec-07-02-luka-rovinj: sha256:dfcf1ecb740373f2
+    sec-08-02-fazanski-kanal: sha256:35c6583124fb47c0
+    sec-09-03-hafen: sha256:d5ee8ecde11a8c4b
+    sec-09-04-ankern-und-sperrgebiete: sha256:89efec2458a04ce9
+  report: editorial/lektorat-nach-faktenpunkten-band-2-2026-12-23.md
+  note: Nachgetragen am 23.12.2026 (Bericht lag ohne Eintrag vor); b-001 bis b-003 umgesetzt.
+  notes: 0
+- id: pr-184
+  kind: proofreading
+  scope:
+  - sec-07-01-limski-kanal
+  - sec-07-02-luka-rovinj
+  - sec-08-02-fazanski-kanal
+  - sec-09-03-hafen
+  - sec-09-04-ankern-und-sperrgebiete
+  date: '2026-12-23'
+  result: passed
+  time: '21:38'
+  commit: 89e1badaa6a0265c70ecbbd3ddcc6446b4098759
+  digests:
+    sec-07-01-limski-kanal: sha256:b65bff734f0c6852
+    sec-07-02-luka-rovinj: sha256:dfcf1ecb740373f2
+    sec-08-02-fazanski-kanal: sha256:35c6583124fb47c0
+    sec-09-03-hafen: sha256:d5ee8ecde11a8c4b
+    sec-09-04-ankern-und-sperrgebiete: sha256:89efec2458a04ce9
+  report: editorial/lektorat-nach-faktenpunkten-band-2-2026-12-23.md
+  note: Nachgetragen am 23.12.2026 (Bericht lag ohne Eintrag vor); b-001 bis b-003 umgesetzt.
+  notes: 0
+- id: pr-185
+  kind: analysis:fact_check
+  scope:
+  - sec-07-01-limski-kanal
+  - sec-07-02-luka-rovinj
+  - sec-08-02-fazanski-kanal
+  - sec-09-03-hafen
+  - sec-09-04-ankern-und-sperrgebiete
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: '21:38'
+  commit: 89e1badaa6a0265c70ecbbd3ddcc6446b4098759
+  digests:
+    sec-07-01-limski-kanal: sha256:b65bff734f0c6852
+    sec-07-02-luka-rovinj: sha256:dfcf1ecb740373f2
+    sec-08-02-fazanski-kanal: sha256:35c6583124fb47c0
+    sec-09-03-hafen: sha256:d5ee8ecde11a8c4b
+    sec-09-04-ankern-und-sperrgebiete: sha256:89efec2458a04ce9
+  report: editorial/lektorat-nach-faktenpunkten-band-2-2026-12-23.md
+  note: 'Nachgetragen: 8.2 mit OSM geprüft, 7.1 (Schutzgebietsregel) und 7.2 (Lotsenfrist 72 h/24 h) bewusst offen.'
+  notes: 2
