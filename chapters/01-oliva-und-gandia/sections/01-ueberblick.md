@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.12, S. 54, PDF-S. 64; Feuer Pub. 113 (Nov. 2025) Nr. 5338, 5338.5. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Oliva: Betreiberseite des Club Náutico Oliva in diesem Lauf nicht abgerufen, keine belastbaren Angaben zu Plätzen, Tiefen und Funk. Befund b-001 (Bericht 16.12.) bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Oliva

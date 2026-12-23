@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.13, S. 54, PDF-S. 64; Feuer Pub. 113 (Nov. 2025) Nr. 5340, 5348. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 3.12, S. 57 (in der Ausgabe 2025 als 3.13 geführt), und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 5340, 5348 geprüft: Gandia an der Mündung des Río San Nicolás, 20 sm NW von Cap de Sant Antoni, zwei Wellenbrecher, Einfahrt etwa 100 m breit und 9 m tief, Yachthafen im Nordteil, Fahrzeuge bis 107 m Länge und 5,5 m Tiefgang, El Mitjanet mit 5,6 m, Lotsenpflicht über 500 BRZ mit Lotsenposition 39°00,4′N 0°06,9′W, Ankerplatz auf 20 m, Wrack 4,5 sm NNE, Feuer Nordmole (Fl G 5s, 15 m, 7 sm) und Südmole (Fl(2) R 7s, 5 m, 3 sm) stimmen überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Gandia

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.14, S. 55, PDF-S. 65; Feuer Pub. 113 (Nov. 2025) Nr. 5352, 5356, 5360. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Cullera: Pub. 131 (Abschn. 3.14) nennt einen kleinen Yachthafen 0,5 sm SW von Cabo Cullera (39°11′N 0°13′W); Pub. 113 Nr. 5352 und 5356 liegen bei 39°09,1′N 0°14,0′W, rund 1,5 sm südlich, nahe der Júcar-Mündung. Zuordnung nicht bestätigt, Text unverändert. Befund b-005 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### La Vinyeta
