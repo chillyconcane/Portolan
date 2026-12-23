@@ -15,6 +15,7 @@ befunde:
   befund: 'Meeresschutzgebiet Portovenere (Tino, Palmaria): Zonen und Regeln nicht ausgewertet; Meldepflicht bei der Signalstation
     Palmaria ohne Kanalangabe.'
   richtung: 'Nachlauf: Parco Naturale Regionale di Porto Venere, Capitaneria.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.22) verlangt Meldung per UKW bei der Signalstation auf Palmaria, nennt aber keinen Kanal; Zonen und Regeln des Parks Porto Venere stehen in den vorhandenen Quellen nicht.'
   status: offen
 - id: b-003
   abschnitt: sec-04-01-ueberblick
@@ -23,6 +24,7 @@ befunde:
   befund: 'Viareggio: Reedekoordinaten in Pub. 131 widersprüchlich; Marina-Liegeplätze und Einfahrtstiefe (Versandung) ohne
     Beleg.'
   richtung: 'Nachlauf: Capitaneria Viareggio, Marina.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.27) nennt Viareggio bei 43°52′ N 10°15′ E mit kleinem Hafen und Marina hinter Molen; Reedekoordinate, Marina-Liegeplätze und Einfahrtstiefe sind nicht belegt (Capitaneria, Marina nicht ausgewertet).'
   status: offen
 - id: b-004
   abschnitt: book
@@ -30,4 +32,5 @@ befunde:
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 2 Orte ohne Position (Golf von La Spezia, Magra-Mündung).
   richtung: 'Nachlauf: amtliche Zweitquellen.'
+  frage: 'Nicht ermittelt (23.12.2026): Golf von La Spezia mit der Position der Rada di La Spezia (Pub. 131, 2025, Abschn. 10.23) im Ortsregister ergänzt. Magra-Mündung: Pub. 131 (Abschn. 10.25) nennt sie nur relativ (1 sm NE von Capo Corvo), in OSM kein Punkt auffindbar. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
   status: offen
