@@ -27,14 +27,14 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Funkangaben den NGA-Unterlagen gelten der Berufsschifffahrt. Für Yachten wichtig sind einige Verkehrsregeln in den großen Reeden:
+Die Funkangaben der NGA-Unterlagen richten sich an die Berufsschifffahrt. Für Yachten wichtig sind einige Verkehrsregeln in den großen Reeden:
 
-- **Rade de Cannes und Hafen Cannes:** Segelfahrzeuge haben gegenüber Maschinenfahrzeugen kein Vorfahrtsrecht. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Zwischen den Îles de Lérins sind höchstens 5 kn erlaubt.
-- **Rade de Villefranche:** Auch hier haben Segler keinen Vorrang vor Maschinenfahrzeugen. Bis 1 sm südlich des Buchtendes gelten 5 kn.
+- **Rade de Cannes und Hafen Cannes:** Segelfahrzeuge haben gegenüber Maschinenfahrzeugen keinen Vorrang. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Zwischen den Îles de Lérins sind höchstens 5 kn erlaubt.
+- **Rade de Villefranche:** Auch hier haben Segler keinen Vorrang vor Maschinenfahrzeugen. Bis 1 sm südlich des inneren Buchtendes gelten höchstens 5 kn.
 - **Nizza:** Südlich der Hafeneinfahrt liegt ein Sperrgebiet, das bis 1 sm seewärts reicht.
 
 Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) gelten Regeln dieser Art für Segler und kleine Fahrzeuge in den Zufahrten und Ankerflächen von Toulon und Nizza: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und von Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese Schiffe nicht, und Sportboote fahren dort nur, um einen Hafen anzulaufen oder zu verlassen oder einen Ankerplatz einzunehmen oder zu verlassen. Schwimmen, Tauchen, Windsurfen und Strandgeräte sind in diesen Flächen verboten. Entlang der ganzen französischen Küste und um die Inseln gilt in einem 300 m breiten Streifen vor dem Ufer höchstens 5 kn, außer in diesen Hafenzufahrten.
 
-Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig, für die Küste wie für Korsika. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das Ministerium rät, UKW dem Telefon vorzuziehen (Stand März 2024). Die MMSI lautet nach Figaro Nautisme (Februar 2026) 002275400.
+Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig, für die Küste wie für Korsika. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das französische Meeresministerium rät, UKW dem Telefon vorzuziehen (Stand März 2024). Die MMSI lautet nach Figaro Nautisme (Februar 2026) 002275400.
 
-Für Monaco gilt heute: Port Hercule ist über UKW-Kanal 12 zu erreichen, der Hafen Fontvieille über Kanal 9. Nach noonsite (2022) ruft man vor dem Einlaufen die Hafenkontrolle auf Kanal 12 oder 16 an; der Liegeplatz muss dann bereits zugeteilt sein. Die Arbeitskanäle der übrigen Häfen sind nicht ermittelt; sie stehen in den Hafenkapiteln.
+Für Monaco gilt heute: Port Hercule ist über UKW-Kanal 12 zu erreichen, der Hafen Fontvieille über Kanal 9. Nach noonsite (2022) ruft man vor dem Einlaufen die Hafenkontrolle auf Kanal 12 oder 16 an; der Liegeplatz muss dann bereits zugeteilt sein. Die Arbeitskanäle der übrigen Häfen gehören in die Revierbände; für diesen Band sind sie nicht ermittelt.

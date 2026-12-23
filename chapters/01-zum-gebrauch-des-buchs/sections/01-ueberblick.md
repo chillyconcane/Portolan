@@ -29,7 +29,7 @@ Der Band beschreibt die französische Küste zwischen Toulon und der italienisch
 
 Kapitel 1 erklärt Quellen, Stand, Namen und Abkürzungen und sagt, was das Buch nicht ersetzt. Die Kapitel 2 und 3 behandeln Wind, Strom und Seegang, Kapitel 4 Betonnung, Leuchtfeuer, Seekarten, Funk und Wetterberichte. Kapitel 5 nennt die Formalitäten in Frankreich und Monaco, Kapitel 6 die Sperr- und Schutzgebiete.
 
-Häfen, Ankerplätze und Ansteuerungen beschreiben vier Revierbände, die der Küste von West nach Ost folgen:
+Häfen, Ankerplätze und Ansteuerungen stehen in vier Revierbänden, die der Küste von West nach Ost folgen:
 
 - Toulon und die Îles d’Hyères
 - Die Küste der Maures und der Golf von Saint-Tropez

@@ -25,4 +25,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Orte, Kaps und Inseln heißen wie in den französischen Seekarten, mit Akzenten, die in den NGA-Unterlagen fehlen. Wo es einen gebräuchlichen deutschen Namen gibt, steht er beim ersten Auftreten in Klammern, etwa Nice (Nizza). Für Monaco gelten die monegassischen Bezeichnungen.
+Orte, Kaps und Inseln heißen wie in den französischen Seekarten, mit Akzenten, die in den NGA-Unterlagen fehlen. Wo es einen gebräuchlichen deutschen Namen gibt, steht dieser, etwa Nizza für Nice oder Golf von Genua für Golfe de Gênes. Für Monaco gelten die monegassischen Bezeichnungen.

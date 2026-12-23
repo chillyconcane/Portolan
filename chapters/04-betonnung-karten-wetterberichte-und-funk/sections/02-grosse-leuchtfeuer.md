@@ -38,4 +38,4 @@ Die Ansteuerungsfeuer der Côte d’Azur nach dem Leuchtfeuerverzeichnis von 201
 | La Garoupe (Cap d’Antibes) | 43°33,9' N 7°08,0' E | Fl(2) W 10s | 104 m | 31 sm |
 | Cap Ferrat | 43°40,5' N 7°19,7' E | Fl W 3s | 69 m | 25 sm |
 
-Ein Abgleich mit dem Lighthouse Directory (überarbeitet im Juli 2026) ergab für alle Feuer der Tabelle dieselbe Kennung und Feuerhöhe wie 2011; für La Garoupe ist auch die Tragweite von 31 sm bestätigt. Die übrigen Tragweiten nennt die Quelle nicht, sie sind nicht nachgeprüft. Maßgeblich bleibt das amtliche Leuchtfeuerverzeichnis des SHOM („Feux et signaux de brume“).
+Ein Abgleich mit dem Lighthouse Directory (überarbeitet im Juli 2026) ergab für alle Feuer der Tabelle dieselbe Kennung und Feuerhöhe wie 2011; für La Garoupe ist auch die Tragweite von 31 sm bestätigt. Die übrigen Tragweiten nennt die Quelle nicht; sie sind nicht nachgeprüft. Maßgeblich bleibt das amtliche Leuchtfeuerverzeichnis des SHOM („Feux et signaux de brume“).

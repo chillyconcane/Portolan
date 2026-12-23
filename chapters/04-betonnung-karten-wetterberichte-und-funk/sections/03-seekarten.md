@@ -25,9 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die amtlichen Seekarten für diese Küste gibt der französische hydrographische Dienst SHOM heraus.
-
-Für die Küste von Toulon bis Menton gibt der SHOM nach seiner Kartenliste von 2021 diese Karten heraus:
+Die amtlichen Seekarten für diese Küste gibt der französische hydrographische Dienst SHOM heraus. Nach seiner Kartenliste von 2021 decken diese Karten die Küste von Toulon bis Menton ab:
 
 - 6951 (1:250 000): Fos-sur-Mer bis Capo Mele
 - 7406: Marseille bis Toulon

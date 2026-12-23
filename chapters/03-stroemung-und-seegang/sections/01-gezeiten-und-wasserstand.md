@@ -25,7 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Tidenhub ist an der ganzen Côte d’Azur gering. Die NGA-Unterlagen nennt für Toulon 0,2 m bei Springzeit, für Cannes weniger als 0,3 m und für Nizza etwa 0,3 m. In Antibes spielt die Gezeit keine Rolle.
+Der Tidenhub ist an der ganzen Côte d’Azur gering. Die NGA-Unterlagen nennen für Toulon 0,2 m bei Springzeit, für Cannes weniger als 0,3 m und für Nizza etwa 0,3 m. In Antibes spielt die Gezeit keine Rolle.
 
 Für Monaco gibt Pub. 131 (Ausgabe 2025) eine Tabelle der Gezeitenwasserstände über Kartennull: höchster astronomischer Wasserstand (HAT) 0,6 m, mittleres Springhochwasser 0,5 m, mittleres Nipphochwasser, mittleres Nippniedrigwasser und mittleres Springniedrigwasser je 0,4 m, mittlerer Wasserstand 0,43 m und niedrigster astronomischer Wasserstand (LAT) 0,3 m. Zwischen dem niedrigsten und dem höchsten Gezeitenwasserstand liegen dort 0,3 m.
 
