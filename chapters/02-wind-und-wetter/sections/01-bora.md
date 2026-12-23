@@ -35,7 +35,7 @@ Wie heftig die Bora werden kann, zeigen gemessene Böenspitzen: An der Wettersta
 
 Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten Einfahrt zu berücksichtigen.
 
-Die Wasserstrecke, über die der Wind Wellen aufbaut, heißt **Anlaufweg** (*Fetch*). Direkt unter Land bleibt der Anlaufweg kurz; dort kann die See vergleichsweise ruhig aussehen, obwohl heftige Böen über das Wasser fegen. Weiter draußen kann sich mit zunehmendem Anlaufweg mehr Seegang aufbauen. An der italienischen Küste kommt die Bora über das Meer an und ist häufig bereits abgeschwächt – dennoch können dort kräftiger Wind und Seegang die Ansteuerung erschweren.
+Die Wasserstrecke, über die der Wind Wellen aufbaut, heißt **Anlaufweg** (*Fetch*). Direkt unter Land bleibt der Anlaufweg kurz; dort kann die See vergleichsweise ruhig aussehen, obwohl heftige Böen über das Wasser fegen. Weiter draußen kann sich mit zunehmendem Anlaufweg mehr Seegang aufbauen. Auch an der italienischen Küste können kräftige Bora und Seegang die Ansteuerung erschweren.
 
 ### Weiße und schwarze Bora: die Wetterlage
 
@@ -43,7 +43,7 @@ Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem Mittelme
 
 Bei der **weißen Bora**, der antizyklonalen Bora, liegt typischerweise hoher Luftdruck über Mittel- oder Nordosteuropa. Trockene Luft strömt zur Adria; an der Nordadria kann dabei trotz klaren Wetters heftige Bora wehen. Bei der **schwarzen Bora**, der zyklonalen Bora, ist ein Tief über der Adria oder dem zentralen Mittelmeer an der Wetterlage beteiligt. Sie geht häufig mit Wolken und Niederschlag einher; im Winter kann auch Schnee fallen. Beide Formen können stark sein.
 
-Die Bora kann nachts zunehmen: Die Abkühlung über Land verändert die Schichtung der Luft und begünstigt mitunter die Fallströmung. Wie stark dieser Tagesgang ausfällt, hängt von der Wetterlage und den örtlichen Verhältnissen ab. Eine feste Ruhezeit ist daraus nicht abzuleiten.
+Die Bora kann nachts kräftiger sein als am Tag. Tagsüber können Erwärmung und stärkere Durchmischung der unteren Luftschichten den bodennahen Wind abschwächen. Wie stark dieser Tagesgang ausfällt, hängt von der Wetterlage und den örtlichen Verhältnissen ab. Eine feste Ruhezeit ist daraus nicht abzuleiten.
 
 ### Vom Jugo zur Bora
 

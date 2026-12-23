@@ -8,7 +8,7 @@ befunde:
     durch die ausgewerteten Stellen gedeckt.
   richtung: Häufigkeitsanspruch entfernen; Warnung vor kräftiger Bora und Seegang
     erhalten.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-01-bora
   art: fakt
@@ -17,4 +17,4 @@ befunde:
     Fallstudie binden.
   richtung: Nächtlichen/täglichen Gegensatz und tagsüber wirksame Durchmischung beschreiben;
     keine feste Tagesregel.
-  status: offen
+  status: erledigt
