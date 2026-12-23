@@ -904,3 +904,10 @@ entries:
   commit: 62a85ae67e4343d07a899e5f42d06bd6d2308913
   note: Ausdrücklicher Kapitelabschluss nach gezielter Prüfung der sprachlichen Änderung
     in Abschnitt 1.1. Zusammenhang und Querverweise der vier Abschnitte geprüft.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T17:23:12.237208+00:00'
+  by: chillyconcane
+  commit: 151b4e19d9637a8c4683928c1fa63f1c4a02325c
+  note: content_sha256=7df40e157ef8a9dcf8e8c5a30a170edc4ba03d6a3c6bfec2912b293aa964d442
