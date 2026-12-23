@@ -17,7 +17,7 @@ Der Abschnitt nennt die wichtigsten Landfallfeuer mit Kennung, Höhe und Tragwei
 
 ## Kurzbeschreibung
 
-Landfallfeuer Capo Testa, Capo Ferro, Capo Carbonara, Capo Bellavista, Capo Spartivento, Capo Sandalo und Capo Caccia nach Pub. 113.
+Landfallfeuer Capo Testa, Capo Ferro, Capo Carbonara, Capo Bellavista, Capo Spartivento, Capo Sandalo und Capo Caccia nach Pub. 113, Capo Sandalo nach der italienischen Angabe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -41,6 +41,6 @@ Die Feuer Sardiniens stehen in Sektion 6 des Leuchtfeuerverzeichnisses Pub. 113.
 | Capo Sandalo | Isola di San Pietro | Fl(4)W 20s (siehe unten) | 134 m | 24 sm |
 | Capo Caccia | Westküste bei Alghero | Fl W 5s | 186 m | 24 sm |
 
-Beim Feuer Capo Sandalo weichen die Quellen voneinander ab. Die italienischen Angaben (Marina Militare) nennen vier Blitze in 20 Sekunden, Fl(4)W 20s; sie gelten als maßgeblich, weil dieses Feuer auch heute noch mit vier Blitzen alle 20 Sekunden beschrieben wird. Die Pub. 113 führt es mit Fl W 6s. Höhe und Tragweite stimmen überein. Das Feuer ist nur zwischen 322° und 191° sowie zwischen 311° und 322° sichtbar (Marina Militare, Avvisi ai naviganti 12/2016). Nachts die Kennung am Feuer selbst zählen und mit der aktuellen Seekarte und dem italienischen Leuchtfeuerverzeichnis abgleichen.
+Beim Feuer Capo Sandalo weichen die Quellen voneinander ab. Die italienischen Angaben (Marina Militare) nennen vier Blitze in 20 Sekunden, Fl(4)W 20s, und so wird das Feuer auch heute noch beschrieben; die Tabelle folgt deshalb dieser Angabe. Die Pub. 113 führt es mit Fl W 6s. Höhe und Tragweite stimmen überein. Das Feuer ist nur zwischen 322° und 191° sowie zwischen 311° und 322° sichtbar (Marina Militare, Avvisi ai naviganti 12/2016). Nachts die Kennung am Feuer selbst zählen und mit der aktuellen Seekarte und dem italienischen Leuchtfeuerverzeichnis abgleichen.
 
 Vor dem Törn die Angaben mit dem aktuellen Leuchtfeuerverzeichnis abgleichen.

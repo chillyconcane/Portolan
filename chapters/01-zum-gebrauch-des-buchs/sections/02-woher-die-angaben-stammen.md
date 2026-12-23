@@ -17,7 +17,7 @@ Der Abschnitt nennt die amtlichen Grundlagen des Bandes mit Ausgabestand und sag
 
 ## Kurzbeschreibung
 
-Pub. 131 (2025), Pub. 113 (November 2025) und eigene Recherche mit Quellenangabe; Redaktionsstand und Bedeutung der Positionsangaben.
+Pub. 131 (2025), Pub. 113 (November 2025), Pub. 140 (2025) und eigene Recherche mit Quellenangabe; Redaktionsstand und Bedeutung der Positionsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten, Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Sektor 12 beschreibt Sardinien, Sektor 11 die korsische Seite der Straße von Bonifacio. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Western Mediterranean der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten, Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Sektor 12 beschreibt Sardinien, Sektor 11 die korsische Seite der Straße von Bonifacio. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025. Großräumige Angaben zu Wetter und Strömung sowie einzelne Vorschriften stammen aus dem Planungshandbuch der NGA, Pub. 140 (Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, 18. Auflage 2025, berichtigt bis 24. September 2026).
 
 Beide Werke wenden sich an die Handelsschifffahrt. Viele Ankerbuchten des Archipels von La Maddalena oder der Costa Smeralda kommen darin nicht vor. Was darüber hinausgeht, beruht auf amtlichen Stellen, Betreiberseiten und Revierveröffentlichungen und ist mit Quelle und Abrufdatum belegt. Wo eine Angabe überholt sein kann oder fehlt, ist sie vor der Fahrt bei der zuständigen Stelle zu prüfen.
 

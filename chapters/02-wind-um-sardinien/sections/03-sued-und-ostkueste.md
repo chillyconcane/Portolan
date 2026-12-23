@@ -37,4 +37,4 @@ Im Golfo di Cagliari wehen vor allem West und Ostnordost. Beide können plötzli
 
 **Libeccio.** So heißt der Südwestwind. Vor allem auf Korsika weht er das ganze Jahr über, im Winter oft stürmisch. An den Luvhängen bringt er Regen, im Sommer und Herbst mit Gewittern; hinter den Bergen kommt er warm und trocken, aber oft sehr böig an.
 
-**Gewitter.** Im westlichen und mittleren Mittelmeer sind Herbst und Winter die Hauptzeit der Gewitter, am häufigsten treten sie im Herbst auf. Solange das Meer im Herbst noch warm ist, ziehen Schauer und Gewitter oft mit Warmfronten durch. Auch ein Scirocco, der an den Bergen aufsteigt, kann Gewitter auslösen. Hagel ist im nördlichen Mittelmeer zu jeder Jahreszeit möglich, am häufigsten im Frühjahr und im Winter.
+**Gewitter.** Im westlichen und mittleren Mittelmeer sind Herbst und Winter die Hauptzeit der Gewitter; am häufigsten treten sie im Herbst auf. Solange das Meer im Herbst noch warm ist, ziehen Schauer und Gewitter oft mit Warmfronten durch. Auch ein Scirocco, der an den Bergen aufsteigt, kann Gewitter auslösen. Hagel ist im nördlichen Mittelmeer zu jeder Jahreszeit möglich, am häufigsten im Frühjahr und im Winter.

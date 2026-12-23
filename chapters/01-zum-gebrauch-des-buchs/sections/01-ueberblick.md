@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt zeigt, welche Küsten der Band in welcher Reihenfolge behandelt und wo die Nachbarbände anschließen.
+Der Abschnitt zeigt, welche Küsten die Serie in welcher Reihenfolge behandelt, was dieser Band enthält und wo der Band Korsika anschließt.
 
 ## Kurzbeschreibung
 
-Umrundung Sardiniens im Uhrzeigersinn ab der Straße von Bonifacio und Abgrenzung zum Band Korsika.
+Umrundung Sardiniens im Uhrzeigersinn ab der Straße von Bonifacio, Inhalt des Grundlagenbands und Abgrenzung zum Band Korsika.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
