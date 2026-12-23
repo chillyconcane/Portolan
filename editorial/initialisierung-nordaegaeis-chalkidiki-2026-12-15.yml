@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Kap Kassandra: Bauwerkshöhe 14 m in Pub. 132, 18,3 m (60 ft) in Pub. 113 Nov. 2025'
   richtung: Bauwerkshöhe vor Ort oder beim Hydrographischen Dienst klären, im Text bis dahin ohne Höhe
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 17.3, S. 251) nennt 14 m, Pub. 113 (Nov. 2025, Nr. 16640) 18,3 m (60 ft), Pub. 113 (2011) 14,3 m. Zwei aktuelle amtliche Quellen widersprechen sich; der Text nennt weiterhin keine Höhe.'
   status: offen
 - id: b-002
   abschnitt: sec-02-01-ueberblick
@@ -34,4 +35,5 @@ befunde:
   schweregrad: gering
   befund: 'Nea Moudania: UKW 12 und 19 nur nach Pub. 132; Sani Marina ohne Tiefen und Plätze'
   richtung: Funkkanäle und Marinaangaben amtlich bestätigen
+  frage: 'Nicht ermittelt (23.12.2026): Nea Moudania und Sani kommen in Pub. 131 und Pub. 132 (2026) nicht vor; UKW-Kanäle und Marinaangaben sind aus den vorhandenen amtlichen Quellen nicht belegbar.'
   status: offen
