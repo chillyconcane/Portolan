@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.39, S. 77, PDF-S. 87; Bojen nach src-medes-west (Abruf 04.12.2026); Feuer Pub. 113 (Nov. 2025) Nr. 5944. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Hafen L’Estartit nach Betreiberseite Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026): 918 Liegeplätze, Boote 6 bis 20 m, Einfahrtstiefe 6 m; im Text ergänzt. Regeln des Meeresschutzgebiets Illes Medes unverändert, keine neuere Fassung der Parkverwaltung abgerufen. Befund b-002 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### L’Estartit
 
-Punta Guixeras, das Südostende eines Vorgebirges, liegt 2 sm nordnordöstlich der Mündung des Ter. 0,5 sm nordwestlich der Spitze steht ein auffälliger, 297 m hoher Funkmast. Dicht westlich der Spitze liegt hinter Wellenbrechern der große Yachthafen L’Estartit.
+Punta Guixeras, das Südostende eines Vorgebirges, liegt 2 sm nordnordöstlich der Mündung des Ter. 0,5 sm nordwestlich der Spitze steht ein auffälliger, 297 m hoher Funkmast. Dicht westlich der Spitze liegt hinter Wellenbrechern der große Yachthafen L’Estartit. Der Hafen hat nach den Betreiberangaben 918 Liegeplätze für Boote von 6 bis 20 m Länge und 6 m Wassertiefe in der Einfahrt.
 
 ### Illes Medes
 

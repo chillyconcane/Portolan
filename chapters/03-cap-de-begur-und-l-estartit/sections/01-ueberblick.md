@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.38, S. 77, PDF-S. 87; Feuer Pub. 113 (Nov. 2025) Nr. 5932, 5936, 5940, 5942. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Llafranc nach Betreiberseite Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026): 140 Liegeplätze, Einfahrt 5 m, Hafen 2,65 m, UKW 9; im Text ergänzt. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Gros
@@ -40,7 +42,7 @@ Das auffällige, rötliche Kap mit Steilküste liegt 7 sm nordnordöstlich von L
 
 ### Llafranc
 
-Der kleine Yachthafen Llafranc liegt am Kopf einer Bucht dicht südwestlich von Cap de Sant Sebastià. Der Kopf seiner Schutzmole zeigt Fl(3) G 11s, 6 m, 5 sm (Stand 2025). 2 sm nördlich des Kaps liegt Punta del Banc; 0,7 sm nördlich davon liegen ein kleiner Yachthafen und ein auffälliges Hotel.
+Der kleine Yachthafen Llafranc liegt am Kopf einer Bucht dicht südwestlich von Cap de Sant Sebastià. Der Kopf seiner Schutzmole zeigt Fl(3) G 11s, 6 m, 5 sm (Stand 2025). 2 sm nördlich des Kaps liegt Punta del Banc; 0,7 sm nördlich davon liegen ein kleiner Yachthafen und ein auffälliges Hotel. Der Hafen hat nach den Betreiberangaben 140 Liegeplätze, 5 m Wassertiefe in der Einfahrt, 2,65 m im Hafen und UKW-Kanal 9.
 
 ### Cap de Begur
 

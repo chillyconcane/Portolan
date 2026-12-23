@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.34, S. 75, PDF-S. 85; Feuer Pub. 113 (Nov. 2025) Nr. 5895, 5896. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 3.34, S. 75, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 5895, 5896 geprüft: Lloret 3 sm NE von Blanes mit Ankern auf 7 m rund 0,2 sm vor der Stadt, Cap de Tossa mit Turm von 11 m, Bucht von Tossa mit gutem Schutz gegen SW bis N und Ankerplatz auf 15 m über Sand 250 m vor dem Ufer, Punta de Garbí 5,5 sm NE von Cap de Tossa, Feuer Canyelles (Fl(4) G 11s, 5 m, 5 sm) und Cap de Tossa (Fl(3+1) W 20s, 60 m, 21 sm) stimmen überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Lloret de Mar
