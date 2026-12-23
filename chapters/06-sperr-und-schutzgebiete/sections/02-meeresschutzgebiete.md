@@ -2,22 +2,22 @@
 id: sec-06-02-meeresschutzgebiete
 number: '6.2'
 title: Meeresschutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Meeresschutzgebiete
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Meeresschutzgebiete.
+Die Meeresschutzgebiete an der Côte Bleue und bei der Île de Riou so beschreiben, dass der Skipper weiß, wo er nicht ankern, tauchen oder fischen darf.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Île de Riou, Parc marin de la Côte Bleue mit den Schutzzonen vor Carry-le-Rouet und am Cap Couronne, Ankerverbote in Buchten und über Seegraswiesen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,9 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- **Cap Couronne und Carry-le-Rouet:** Vor beiden Orten an der Côte Bleue liegen Meeresschutzgebiete.
 - **Île de Riou:** Zwischen der Nordostseite der Insel und der Île de Calseraigne sind Ankern, Fischen und Baggern verboten; im Gebiet treiben unbeleuchtete Gegenstände, und es gibt einen Bohrlochkopf unter Wasser.
-
-Nach Pub. 131 (Stand 2026) ist das Ankern in den Meeresschutzgebieten vor Cap Couronne und Carry-le-Rouet eingeschränkt; Fischen und alles, was die Umwelt dort gefährdet, ist verboten.
+- **Cap Couronne und Carry-le-Rouet:** Vor beiden Orten an der Côte Bleue liegen Meeresschutzgebiete.
 
 Beide Zonen gehören zum Parc marin de la Côte Bleue, der seit 1983 zwischen Marseille und Fos-sur-Mer besteht. Nach den Seiten des Parks (Stand 2026) ist in den beiden Zonen mit verstärktem Schutz vor Carry-le-Rouet und am Cap Couronne das Ankern für alle Fahrzeuge verboten (Arrêté 235/2014 der Préfecture maritime), ebenso Gerätetauchen und jede Fischerei; Durchfahren und Treiben bleiben erlaubt. Für Fahrzeuge jeder Größe gilt das Ankerverbot außerdem in der Anse des Laurons, der Anse de la Couronne Vieille und der Anse des Tamaris. Seit Mai 2024 kommen vier Zonen über Seegraswiesen hinzu, heute nach dem Arrêté 45/2025: westlich der Anse des Tamaris (Martigues), vor den Stränden der Corniche in Sausset-les-Pins bis zur 300-m-Grenze, zwischen den Mornas-Inseln bei Carry-le-Rouet und an der Île de l’Erevine bei Ensuès-la-Redonne. Gleich daneben liegen Sandflächen, auf denen geankert werden darf.

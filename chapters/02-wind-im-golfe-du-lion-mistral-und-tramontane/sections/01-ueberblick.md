@@ -2,22 +2,22 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Überblick
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Das Windgeschehen im Golfe du Lion im Jahreslauf so einordnen, dass der Skipper Sturmhäufigkeit und Tagesgang abschätzen kann.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Ruf des Golfs, vorherrschende Winde, Sturmhäufigkeit im Winter, See- und Landwind im Sommer, Gewitter im Herbst.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

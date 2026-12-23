@@ -2,22 +2,22 @@
 id: sec-03-03-gezeiten-und-wasserstand
 number: '3.3'
 title: Gezeiten und Wasserstand
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Gezeiten und Wasserstand
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten und Wasserstand.
+Gezeit und Windstau so beschreiben, dass der Skipper die Wassertiefe in Häfen und Einfahrten einschätzen kann.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Schwache Gezeit, Wasserstände für Port-Vendres, Sète und Marseille, Senkung und Hebung durch Wind, Jahresgang im Étang de Berre.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Gezeit ist schwach. In Port-Vendres liegt das Hochwasser bei Springzeit im Mittel 0,4 m, bei Nippzeit 0,3 m über Kartennull; der Hub zwischen mittlerem Springhoch- und Springniedrigwasser beträgt nur 0,2 m. In Marseille ist der Hub zu vernachlässigen.
+Die Gezeit ist schwach. In Marseille ist der Hub zu vernachlässigen.
 
 Pub. 131 (Stand 2026) nennt für drei Häfen diese Wasserstände in Metern über Kartennull:
 
