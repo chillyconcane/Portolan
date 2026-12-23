@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Abgleichsfassung 2026 und Anordnung 005/2022 (src-decree-premar-005-2022) übernommen. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.3, S. 155; Abgleichsfassung Stand 27.08.2026, Abschn. 9.1, PDF-S. 167; Feuer Pub. 113 (Nov. 2025) Nr. 6012. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.3, S. 159, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6012 geprüft: Cap Dosne, Baie de Banyuls mit Île Grosse (7 m) und Île Petite (3 m), Anse de la Ville und Anse de Fontaulé, Ankern in der Anse de la Ville auf 5 bis 6 m über Seegras, 12 m nordöstlich von Cap Dosne, Schutzgebiet mit 5 kn innerhalb 300 m und 8 kn sonst sowie das Feuer Île Petite (Q R, 10 m, 6 sm) stimmen überein. Die Anordnung 005/2022 war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Dosne

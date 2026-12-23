@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.6, S. 156; Feuer Pub. 113 (Nov. 2025) Nr. 6084, 6088, 6092, 6096, 6097, 6098. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Wrack nördlich Le Barcarès: Das auf dem Strand liegende Schiff Lydia ist belegt (seit 1967 gestrandet, Gemeinde Le Barcarès, Besichtigung als Ausstellungsschiff, regionale Tourismusseiten, Abruf 23.12.2026), jedoch ohne Angabe einer Beleuchtung; Gleichsetzung mit dem Wrack aus Pub. 131 nicht belegt. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Port-Barcarès
