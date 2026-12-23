@@ -21,6 +21,8 @@ Kurze steile See in den Golfen, Südwind im Saronischen Golf, Schwell aus Südos
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** Ormos Fana Kopia so in Pub. 132 (2026) 12.10, S. 196 (einziger Ankerplatz zwischen Akra Koufoyialos und Akra Limniona, Kreuzsee durch zurückgeworfenen Schwell). Heutiger griechischer Name im Web nicht gefunden (offen, Seekarte im Browser). Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Strecken 23.12.2026:** Ergänzt: Winde aus Südost bis Südsüdost bei Ägina schwächer, aber mit hohen Wellen und Schwell (Remote Sensing 13, 2021, 4462, Abschn. 2.1, nach der Station Ägina des Nationalen Observatoriums Athen). Seegang bei Meltemi auf den offenen Strecken (Sounion, Kafireas- und Kea-Straße, Kythira–Antikythira): Pub. 132 (2011, 2020, 2026) Sektoren 12–15 ohne Angaben, nur Reiseseiten und Revierportale gefunden; nicht ergänzt, Abschnitt insoweit knapp. Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellennennung aus dem Text genommen; heutiger Name der Bucht Ormos Fana Kopia offen (Befund). Keine Freigabe.

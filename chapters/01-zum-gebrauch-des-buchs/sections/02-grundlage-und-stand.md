@@ -21,6 +21,8 @@ Pub. 132 (2020 und 2026) und Pub. 113 (2025) als Grundlage, Sektoren des Seehand
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** Faktenpunkt b-001: Sektoren 12 bis 15 der Pub. 132, Ausgabe 2020 gegen 2026 (17. Aufl., Stand 29.10.2026) per Skript satzweise verglichen; keine inhaltliche Änderung an buchrelevanten Aussagen, nur Layout und Absatznummern. Stichproben 2.3, 3.3, 3.5, 6.2, 6.4, 6.5 an 2026 bestätigt. Quellenangabe im Text trifft zu. Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Bearbeitungsvermerke, Redaktionsstand und Positionshinweis aus dem Manuskript genommen (Stand jetzt im Vorwort). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Sektoren 12 bis 15; Pub. 132 (2020); Pub. 113 (Nov. 2025). Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.

@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Rund um Athen bestimmen zwei Lagen das Segeln: im Sommer der beständige Nordwind über der Ägäis, im Winterhalbjahr die Tiefdrucklagen mit Süd- und Südwestwind (siehe 2.2 und 2.3). Dazu kommen ausgeprägte Land- und Seewinde in den geschlossenen Golfen und heftige Fallböen überall dort, wo hohes Land dicht an die Küste tritt (siehe 2.4 und 2.5).
+Rund um Athen bestimmen zwei Lagen das Segeln: im Sommer der beständige Nordwind über der Ägäis, im Winterhalbjahr die Tiefdrucklagen mit Süd- und Südwestwind (siehe 2.2 und 2.3). Dazu kommen Land- und Seewinde in geschlossenen Golfen wie dem Argolischen und heftige Fallböen überall dort, wo hohes Land dicht an die Küste tritt (siehe 2.4 und 2.5).

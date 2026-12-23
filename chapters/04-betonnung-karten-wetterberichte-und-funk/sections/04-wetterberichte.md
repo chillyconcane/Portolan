@@ -21,6 +21,8 @@ Seegebiete des Wetterdienstes, NAVTEX Iraklio und Limnos mit Sendezeiten, Olympi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** NAVTEX-Raster Iraklio [H] 0110–2110 und Limnos [L] 0150–2150 UTC alle vier Stunden im Landesbericht Griechenlands an die WMO (JCOMM-TR-38, ETMSS-II) gleichlautend; Kennbuchstaben H und L im IHO-Bericht NAVAREA III (2024). sailingissues.com führt nur die Wetterberichtszeiten (ohne 01.10/01.50, Limnos ohne 13.50). UKW 25 Parnitha und 85 (u. a. Kythira) bei sailingissues als vorbesprochene Wetterberichte von Olympia Radio; amtlich weiter unbestätigt (offen). Quellen: https://old.wmo.int/extranet/pages/prog/amp/mmop/documents/JCOMM-TR/J-TR-38-ETMSS-II_National_Reports/Greece.pdf (Suchauszug), https://sailingissues.com/forecasts.html. Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Lückenvermerk vereinheitlicht (Befund). Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.

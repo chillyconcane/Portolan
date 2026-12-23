@@ -21,6 +21,8 @@ Hafenpolizei (Limenarchio) mit Kontrolle von Schiffspapieren, Besatzungsliste un
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** Hinweis H-01 geklärt: Türkisches Ministerium für Kultur und Tourismus, „Entry and Exit of Foreign Flagged Yachts“ (https://www.ktb.gov.tr/EN-99341/entry-and-exit-of-foreign-flagged-yachts.html, abgerufen 23.12.2026, ohne Datum): „entering or leaving Türkiye must do so only at frontier ports“, Eintrag im Pass „cancelled by the customs authorities on departure for foreign ports“. Matrixzeile Türkei angepasst. Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Strecken 23.12.2026:** Ports of Entry und Zwei-Fragen-Matrix ergänzt (S10). Hafenliste: EU-Liste der Grenzübergangsstellen nach Art. 2 Nr. 8 und Art. 39 Schengener Grenzkodex, Griechenland, ABl. C/2025/2756 vom 14.05.2025 (ersetzt ABl. C 290 vom 18.08.2023), Seegrenzen; im Revier Piräus, Glyfada, Elefsina, Agioi Theodoroi, Lavrio, Nafplio, Gythio, Chalkida, Stylida, keiner davon nur saisonal. Rafina, Zea, Alimos, Vouliagmeni und Kythira stehen nicht auf der Liste. Verweise am Buchaufbau der Revierbände geprüft (23.12.2026); Glyfada im Band „Saronischer Golf“ Kap. 6 nicht beschrieben, Agioi Theodoroi in keinem Band. Matrix: Binnengrenze nach Anhang VI Nr. 3.2.4, Außengrenze nach Art. 5 Abs. 1 Schengener Grenzkodex; Ausklarieren in der Türkei nicht amtlich geprüft (noch zu prüfen). Kontakte der Hafenämter nicht ergänzt: hcg.gr gesperrt, Kontakte gehören in die Revierbände. Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-rund-um-athen-grundlagen.yml.
@@ -57,6 +59,6 @@ Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss vo
 |---|---|---|
 | Italien → Griechenland | Nein (Fahrt innerhalb des Schengen-Raums) | Nein |
 | Malta → Griechenland | Nein (Fahrt innerhalb des Schengen-Raums) | Nein |
-| Türkei → Griechenland | noch zu prüfen (türkische Vorschriften) | Ja, an einem Grenzübergang der Liste oben |
+| Türkei → Griechenland | Ja, an einem türkischen Grenzhafen | Ja, an einem Grenzübergang der Liste oben |
 
-Zwischen Schengen-Staaten müssen Sportboote keinen Grenzübergang anlaufen. Aus „Nein“ folgt aber nicht „keine Formalitäten“: Anmeldung bei der Hafenbehörde, Kreuzfahrtsteuer und Bootsdokumente bleiben (siehe 5.3 und 5.4), für Yachten unter einer Flagge außerhalb der EU auch das Transit Log beim Zoll. Wer aus der Türkei kommt, klariert in Griechenland bei Hafenpolizei, Grenzkontrolle und Zoll ein, unabhängig von Flagge und Staatsangehörigkeit der Besatzung.
+Zwischen Schengen-Staaten müssen Sportboote keinen Grenzübergang anlaufen. Aus „Nein“ folgt aber nicht „keine Formalitäten“: Anmeldung bei der Hafenbehörde, Kreuzfahrtsteuer und Bootsdokumente bleiben (siehe 5.3 und 5.4), für Yachten unter einer Flagge außerhalb der EU auch das Transit Log beim Zoll. Die Türkei lässt Yachten nur über ihre Grenzhäfen ein- und ausreisen; beim Ausklarieren löscht der Zoll dort den Eintrag der Yacht im Pass des Eigners oder Skippers (Stand 2026). Wer aus der Türkei kommt, klariert in Griechenland bei Hafenpolizei, Grenzkontrolle und Zoll ein, unabhängig von Flagge und Staatsangehörigkeit der Besatzung.

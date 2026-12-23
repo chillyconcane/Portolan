@@ -21,6 +21,8 @@ Seenot über JRCC Piräus, Notruf 108 und 112, Hafenpolizei und Küstenwache, Pi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** VTS Lavrion UKW 71 (Ausweich 74) und VTS Rafina UKW 11 (Ausweich 74), versuchsweise und freiwillig, in Pub. 132 (2026) 15.4 und 15.6 unverändert bestätigt; Gegenprobe bei der Küstenwache nicht möglich (hcg.gr gesperrt). Ergebnisse im Projektordner `lektorat/rund-um-athen-1/fakten-2026-12-23.md`. Keine Freigabe.
+
 **Strecken 23.12.2026:** Seenotrettung ergänzt (S11): JRCC Piräus, fünf RSC, Dauerwache der Küstenfunkstellen, Kontakt JRCC nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), Greece, Search and Rescue, S. 327 (PDF-S. 339); Rufnummer 108 der Küstenwache und 112 nach gov.gr (Liste der nationalen Notrufnummern). hcg.gr aus der Arbeitsumgebung gesperrt (Akamai 403). Belege im Einzelnen: Projektordner `lektorat/rund-um-athen-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Quellennennungen aus dem Text genommen. Beleg: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Sektoren 13 und 15. Keine Freigabe.
