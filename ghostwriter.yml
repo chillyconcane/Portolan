@@ -92,19 +92,19 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
-      public: false
+      public: true
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-schreibweisen
-      public: false
+      public: true
       title: Einheiten und Schreibweisen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-schreibweisen.md
     - id: sec-01-04-was-das-buch-nicht-leistet
-      public: false
+      public: true
       title: Was das Buch nicht leistet
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-was-das-buch-nicht-leistet.md
   - id: ch-02-wind-und-wetter-um-sizilien-und-malta
@@ -118,15 +118,15 @@ structure:
       title: Jahreszeiten an der Nordküste
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/01-jahreszeiten-an-der-nordkueste.md
     - id: sec-02-02-land-und-seewind
-      public: false
+      public: true
       title: Land- und Seewind
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/02-land-und-seewind.md
     - id: sec-02-03-strasse-von-messina
-      public: false
+      public: true
       title: Straße von Messina
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/03-strasse-von-messina.md
     - id: sec-02-04-ostkueste-und-aetna
-      public: false
+      public: true
       title: Ostküste und Ätna
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/04-ostkueste-und-aetna.md
     - id: sec-02-05-strasse-von-sizilien-und-malta
@@ -144,15 +144,15 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten
-      public: false
+      public: true
       title: Gezeiten
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten.md
     - id: sec-03-02-marrobbio
-      public: false
+      public: true
       title: Marrobbio
       path: chapters/03-stroemung-und-seegang/sections/02-marrobbio.md
     - id: sec-03-03-strom-an-den-kuesten
-      public: false
+      public: true
       title: Strom an den Küsten
       path: chapters/03-stroemung-und-seegang/sections/03-strom-an-den-kuesten.md
     - id: sec-03-04-strasse-von-messina
@@ -160,7 +160,7 @@ structure:
       title: Straße von Messina
       path: chapters/03-stroemung-und-seegang/sections/04-strasse-von-messina.md
     - id: sec-03-05-untiefen-in-der-strasse-von-sizilien
-      public: false
+      public: true
       title: Untiefen in der Straße von Sizilien
       path: chapters/03-stroemung-und-seegang/sections/05-untiefen-in-der-strasse-von-sizilien.md
     - id: sec-03-06-seegang
@@ -174,15 +174,15 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
-      public: false
+      public: true
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
-      public: false
+      public: true
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-seekarten
-      public: false
+      public: true
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-wetterberichte
@@ -190,7 +190,7 @@ structure:
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-04-05-funk
-      public: false
+      public: true
       title: Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md
   - id: ch-05-formalitaeten-in-italien-und-malta
@@ -224,7 +224,7 @@ structure:
       title: Zwischen Italien und Malta
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/06-zwischen-italien-und-malta.md
     - id: sec-05-07-anlaufen-von-haefen
-      public: false
+      public: true
       title: Anlaufen von Häfen
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/07-anlaufen-von-haefen.md
   - id: ch-06-sperr-und-schutzgebiete
