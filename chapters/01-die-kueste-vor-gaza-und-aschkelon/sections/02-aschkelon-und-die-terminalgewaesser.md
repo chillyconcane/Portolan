@@ -22,6 +22,8 @@ Aschkelon mit Ölterminal, Landmarken, Feuern und Marina sowie die Gasplattform 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Abschn. 3.3 nur in NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), PDF-S. 58–59; Mari-B nach derselben Ausgabe, Abschn. 3.4, und NGA Pub. 140, 18. Aufl. 2025, Israel, PDF-S. 374 und 377 (`src-nga-pub140-2025`). Feuer Pub. 113 (Nov. 2025) Nr. 21272, 21272.1, 21272.15, 21272.2, 21272.3, 21273 (im Verzeichnis teils unter der Gruppe JAFFA). Marina als Einklarierungshafen und Sicherheitszone der Gasplattform nach Noonsite (`src-web-noonsite-israel`), Stand 2017 bis 2022. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-003 weiter offen (Marina Aschkelon: nur nichtamtliche, widersprüchliche Angaben, nicht übernommen). Mari-B 31°44′N 34°18′E (Pub. 132 Abschn. 3.4, S. 50; Pub. 140) ins Ortsregister übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Aschkelon
