@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.15, 9.16, S. 163; Feuer Pub. 113 (Nov. 2025) Nr. 6344, 6348, 6352, 6356, 6393. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.15 und 9.16, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6344, 6348, 6352, 6356, 6393 geprüft: Küstenform, Ankerplatz auf 10 bis 12 m, Ankerverbotsgebiet, Wachstum der Pointe de Beauduc um etwa 15 m im Jahr, Wracks bis 2,5 sm vor der Küste, Strom bei Faraman, Rhône-Mündung mit etwa 50 m jährlichem Vorrücken der Bänke sowie alle Feuerangaben (Kennung, Feuerhöhe, Tragweite, Bauwerk) stimmen überein. Faraman: Pub. 131 nennt 43 m Bauhöhe, das Feuerverzeichnis 41 m Feuerhöhe; der Text nennt die Feuerhöhe nach Pub. 113. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe des Saintes-Maries
