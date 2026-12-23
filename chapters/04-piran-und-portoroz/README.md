@@ -6,14 +6,14 @@ Piranski zaliv mit Ansteuerung, offener Seite, umstrittener Grenze zwischen Slow
 
 ## Ziel des Kapitels
 
-Piranski zaliv mit Ansteuerung, offener Seite, umstrittener Grenze zwischen Slowenien und Kroatien, Ankerverbot und Schutzgebieten. Piran mit Hafeneinfahrt, Gefahren vor Rt Madona und Stadthafen. Portorož mit Kai, Steg und Marina.
+Der Leser läuft Piran und Portorož mit einer Yacht an: Er erkennt die Bucht und ihre offene Seite, kennt die umstrittene Grenze zwischen Slowenien und Kroatien sowie Ankerverbot und Schutzgebiete und weiß, wo er in Piran und Portorož liegen kann.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Piranski zaliv | `approved` |
-| 4.2 | Piran | `approved` |
+| 4.1 | Piranski zaliv | `revision` |
+| 4.2 | Piran | `revision` |
 | 4.3 | Portorož | `approved` |
 
 ## Kapitelstatus

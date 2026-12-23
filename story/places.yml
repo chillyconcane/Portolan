@@ -580,7 +580,7 @@ places:
     note: 'Im bestehenden Manuskript Abschnitt 4.1: Piranski zaliv (italienisch Baia
       di Pirano, 45°30''N, 13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
       keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
-  short: Im Band als Bucht im Abschnitt 3.4 behandelt.
+  short: Im Band als Bucht im Abschnitt 4.1 behandelt.
 - id: pl-piran
   name: Piran
   kind: Ort
@@ -599,13 +599,13 @@ places:
     note: 'Im bestehenden Manuskript Abschnitt 4.2: Piran (italienisch Pirano, 45°32''N,
       13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
       Positionsbestätigung und kein Ansteuerungswegpunkt.'
-  short: Im Band als Ort im Abschnitt 4.1 behandelt.
+  short: Im Band als Ort im Abschnitt 4.2 behandelt.
 - id: pl-stadthafen-piran
   name: Stadthafen Piran
   kind: Hafen
   sections:
-  - sec-04-03-portoroz
-  short: Im Band als Hafen im Abschnitt 4.3 behandelt.
+  - sec-04-02-piran
+  short: Im Band als Hafen im Abschnitt 4.2 behandelt.
   position:
     lat: 45.52582
     lon: 13.56649
@@ -1197,3 +1197,51 @@ places:
     accuracy_unit: sm
     source: estimate
     note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Ortspunkt Medulin. Herleitung: OSM place=village node/274887648 Medulin. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
+- id: pl-rt-madona
+  name: Rt Madona
+  kind: Kap
+  sections:
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  short: Im Band als nordöstliches Einfahrtskap des Piranski zaliv mit Feuer im Abschnitt 4.1 behandelt.
+  position:
+    lat: 45.53
+    lon: 13.56333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'Feuer Rt Madona nach NGA Pub. 113 (Nov. 2025) Nr. 11848: 45°31,8''N, 13°33,8''E; eingetragen 23.12.2026 (geringe Befunde). Kein Ansteuerungswegpunkt.'
+- id: pl-rt-bernardin
+  name: Rt Bernardin
+  kind: Kap
+  aliases:
+  - Rt Sveti Bernard
+  sections:
+  - sec-04-03-portoroz
+  short: Im Band als Kap im Westen des Portoroški zaliv mit Molenfeuer im Abschnitt 4.3 behandelt.
+  position:
+    lat: 45.51333
+    lon: 13.57333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'Molenkopf Rt Sveti Bernard nach NGA Pub. 113 (Nov. 2025) Nr. 11860: 45°30,8''N, 13°34,4''E; Gleichsetzung mit „Rt Bernardin“ im Text über das Molenfeuer Fl R 5s (4.3); eingetragen 23.12.2026 (geringe Befunde). Kein Ansteuerungswegpunkt.'
+- id: pl-portoroski-zaliv
+  name: Portoroški zaliv
+  kind: Bucht
+  sections:
+  - sec-04-03-portoroz
+  short: Im Band als Bucht von Portorož im Abschnitt 4.3 behandelt.
+- id: pl-muschelzucht-secovlje
+  name: Muschelzucht Sečovlje
+  kind: Schutz- und Nutzungsgebiet
+  sections:
+  - sec-04-01-piranski-zaliv
+  short: Im Band als Muschelzucht vor den Salinen von Sečovlje im Abschnitt 4.1 behandelt.
+  position:
+    lat: 45.49333
+    lon: 13.58667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'Eine der gelben Begrenzungstonnen (Fl Y 4s), im Mai 2026 vorübergehend entfernt, nach Manuskript 4.1: 45°29,6''N, 13°35,2''E; eingetragen 23.12.2026 (geringe Befunde). Keine Gebietsmitte, kein Wegpunkt.'

@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 16.12.2026 (INITIAL #1305, Teilaufträge N1, N1c, N1d):** Verordnung über den Landschaftspark Sečoveljske soline, Art. 4 (1) Nr. 13, im Wortlaut gelesen (Tax-Fin-Lex, Fassung seit 14.07.2018): Fahren, Anhalten und Ankern im ersten Schutzgebiet verboten. Art. 5 und 6 (zweites und drittes Gebiet) nicht lesbar, Lage der Zonen nicht geklärt. Ankerverbotszonen der Bucht (hidrografija.si „Območje Piranskega zaliva“) blieben unlesbar und stehen nicht im Text. Grenzübergänge Koper und Piran (ständig, Izola nicht) waren bereits in 4.2 und 3.4 belegt.
 
+**Geringe Befunde 23.12.2026:** „Überblicksband der Serie Adria“ wie in 3.4 angeglichen. Keine Freigabe.
+
 ## Manuskript
 
 ![](bild:img-piranski-zaliv-piran-portoroz-savudrija)
@@ -43,7 +45,7 @@ Maßgeblich ist die slowenische Seekarte Piranski zaliv 02 (3. Ausgabe 2018) mit
 
 ### Piranski zaliv – Wind und Seegang
 
-Die Bucht ist nach Nordwesten offen. Wie sich Bora, Jugo und Maestral in der Bucht auswirken, ist örtlich nicht beschrieben; die allgemeinen Windverhältnisse behandelt der Überblicksband der Serie. Einen bei allen Windrichtungen geschützten Ankerplatz gibt es in der Bucht nicht.
+Die Bucht ist nach Nordwesten offen. Wie sich Bora, Jugo und Maestral in der Bucht auswirken, ist örtlich nicht beschrieben; die allgemeinen Windverhältnisse behandelt der Überblicksband der Serie Adria. Einen bei allen Windrichtungen geschützten Ankerplatz gibt es in der Bucht nicht.
 
 ### Piranski zaliv – Grenze
 

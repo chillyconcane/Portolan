@@ -23,9 +23,11 @@ Hafenteile, Landmarken, Canale Nord und Canale Sud, Lotsen-, Operations- und VTS
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480. Zahlen, Wind- und Funkangaben: 10 von 15 in der Quelle bestätigt; 5 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480. Zahlen, Wind- und Funkangaben: 10 von 15 in der Quelle bestätigt; 5 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe. Überholt (23.12.2026): Der Text beruht seit der Initialisierung auf Pub. 131 (2025/2026) und Pub. 113 (Nov. 2025); die Angabe zur Ausgabe 2011 und der „Stand 2011“ dieses Vermerks beziehen sich auf die frühere Fassung und auf frühere Abschnittszuschnitte (Marinas jetzt in 2.2).
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Feuerkennungen nach Pub. 113 (Nov. 2025) Nr. 11676 (Faro della Vittoria, Turm 223 ft = 68 m bestätigt), 11680, 11688, 11696, 11700; Zuordnung Porto Doganale nur über Lage und Name, Bacino Sacchetta in Pub. 113 nicht geführt. Lage Marina San Giusto zur Sacchetta weiter offen. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
+
+**Geringe Befunde 23.12.2026:** Quellenabgleich-Vermerk vom 05.12.2026 als überholt gekennzeichnet; kein Eingriff in den Manuskripttext. Keine Freigabe.
 
 ## Manuskript
 
