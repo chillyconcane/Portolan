@@ -7,6 +7,7 @@ befunde:
   befund: Feuer der Häfen Peníscola und Benicarló in Pub. 113 unklar gruppiert (Nr. 5524–5541); nur Hauptfeuer und Südwellenbrecher
     Benicarló übernommen.
   richtung: Molenfeuer gegen Libro de Faros und Seekarte zuordnen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 5520 bis 5541 ist widersprüchlich gruppiert: Nr. 5532 („Benicarlo, on E. breakwater“) steht bei 40°21,2′N 0°24,1′E, der Lage von Peníscola, Nr. 5536, 5540 und 5541 bei 40°24,8′N 0°26,0′E, der Lage von Benicarló. Libro de Faros und Seekarte zur Zuordnung liegen nicht vor.'
   status: offen
 - id: b-002
   abschnitt: sec-03-01-ueberblick
@@ -21,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen Cambrils, Salou, l’Hospitalet, Calafat und l’Ametlla ohne Plätze, Tiefen und Funk.
   richtung: Nach Betreiberseiten ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Ergänzt aus den Betreiberseiten (Ports de la Generalitat): Liegeplätze und Einfahrtstiefen für l’Ametlla de Mar, Calafat, l’Hospitalet de l’Infant, Cambrils und Salou, UKW-Kanal 9 für Calafat, l’Hospitalet und Salou. UKW-Kanäle von Cambrils und l’Ametlla de Mar nicht ermittelt.'
   status: offen
 - id: b-004
   abschnitt: sec-03-02-la-rapita-und-die-aeussere-deltakueste

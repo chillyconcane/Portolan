@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.22, S. 62, PDF-S. 72; Feuer Pub. 113 (Nov. 2025) Nr. 5520, 5536. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pub. 113 (Nov. 2025) Nr. 5520 bis 5541: Nr. 5524 und 5528 (Peníscola) bei 40°21,3′N 0°24,2′E, Nr. 5532 („Benicarlo, on E. breakwater“) bei 40°21,2′N 0°24,1′E (Lage von Peníscola), Nr. 5536, 5540, 5541 bei 40°24,8′N 0°26,0′E (Lage von Benicarló). Die Gruppierung ist widersprüchlich, nicht übernommen. Befund b-001 (Bericht 16.12.) bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Peníscola

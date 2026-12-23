@@ -43,3 +43,15 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-ports-generalitat-2026
+  type: webpage
+  title: Ports de la Generalitat, Hafenseiten (Liegeplätze, Tiefen, UKW-Kanal)
+  author:
+  - literal: Ports de la Generalitat
+  URL: https://ports.gencat.cat/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Amtliche Betreiberseiten der katalanischen Häfen, Abruf 23.12.2026; Betriebsangaben vor der Anreise erneut prüfen.
