@@ -22,6 +22,8 @@ Gebirgige Insel mit Funktürmen auf dem Agios Ilias; Agios Nikolaos als bester S
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.9, S. 221–222 (Kea, Agios Nikolaos, Korissia, Ankerplatz, Ankerverbot Livadi, Kap Tamelos). Feuer Pub. 113 (Nov. 2025) Nr. 15624, 15628, 15632, 15636. Gastplätze und Betreiber in Korissia nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-006 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Kea

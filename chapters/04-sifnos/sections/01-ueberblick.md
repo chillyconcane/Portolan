@@ -22,6 +22,8 @@ Gebirgige Insel mit steilen Küsten; Vathi mit Ankerplatz 5 bis 8 m; Kamares mit
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.6, S. 221 (Sifnos, Vathi, Kamares, Riffe, Kap Filippos, Sifnos-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15772, 15776, 15784, 15788. Liegeplätze im Hafen Kamares nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Teilbefund erledigt: Das Feuer Kap Stavros steht im Feuerverzeichnis als „Akra Stavros“ (Pub. 113, Nov. 2025, Nr. 15792, 36°56,3′N 24°45,1′E, Fl W 1,5s, 26 m, 5 sm, weißes sechseckiges Gebäude); Feuerzeile im Abschnitt 4.2 ergänzt. Nicht ermittelt (23.12.2026): Liegeplätze Kamares: Pub. 132 (2026, Abschn. 14.7) nennt den Hafen zwischen zwei Molen (steht im Text). Revierportale nennen 3 bis 6, 6 bis 8 und 10 bis 15 Plätze für Gastyachten und widersprechen sich; der Hafenplan 415/1 „Kamares Bay and Harbour (Sifnos Island)“ des Hydrographischen Dienstes liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Sifnos

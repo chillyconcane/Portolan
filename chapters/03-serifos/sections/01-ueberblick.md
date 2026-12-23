@@ -22,6 +22,8 @@ Bergige, kahle Insel mit alten Bergwerken; Kap Kyklops und Kap Spathi mit Feuern
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.7, S. 221 (Serifos, Kap Kyklops, Koutalas, Kap Spathi, Livadi, Vous, Serifopoula, Piperi, Serifos-Straße). Feuer Pub. 113 (Nov. 2025) Nr. 15760, 15764, 15768, 15769. Liegeplätze im Hafen Livadi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-003 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 14.7) nennt für Livadi nur den kleinen Hafen für Kleinfahrzeuge und Ankern auf 15 bis 20 m (steht im Text); Liegeplätze und Tiefen nicht belegt. Der Hafenplan 415/2 „Livadi Bay and Harbour (Serifos Island)“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Serifos
