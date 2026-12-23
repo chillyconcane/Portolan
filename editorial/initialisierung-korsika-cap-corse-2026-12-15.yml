@@ -20,6 +20,7 @@ befunde:
   schweregrad: gering
   befund: 'Hafen Centuri: Tiefen und Gastplätze nicht belegt.'
   richtung: Gemeinde- oder Hafenseite prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 11.43) nennt für Centuri nur einen kleinen Hafen für Yachten und Fischerboote ohne Tiefen und Gastplätze; Gemeinde- oder Hafenseite nicht ausgewertet.'
   status: offen
 - id: b-004
   abschnitt: sec-02-02-schutzinseln-am-kap
@@ -27,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: Grenzen und aktueller Erlass des Reservats der Inseln des Cap Corse nur nach DREAL-Seite (Abruf 04.12.2026).
   richtung: Plan und Erlass des Reservats prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Grenzen und Erlass des Reservats stehen in keiner vorhandenen Quelle außer der DREAL-Seite (Abruf 04.12.2026); Plan und aktueller Erlass nicht ermittelt.'
   status: offen
 - id: b-005
   abschnitt: sec-02-01-ueberblick
@@ -34,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: Positionen Sainte-Marie und Hautfond de Centuri fehlen im Ortsregister.
   richtung: Aus Seekarte oder Quelle nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) führt zu Sainte-Marie und zum Hautfond de Centuri keine Koordinate (Abschn. 11.43: Hautfond mittig 3 sm NW der Ile de Centuri, die selbst keine Koordinate hat). Keine Position ableitbar; Seekarte nötig.'
   status: offen
