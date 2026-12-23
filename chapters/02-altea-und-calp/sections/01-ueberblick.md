@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.10, S. 52–53, PDF-S. 62–63; Feuer Pub. 113 (Nov. 2025) Nr. 4728, 4732, 4733, 4733.5, 4734. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Pub. 113 Nr. 4732.75 steht in der Gruppe Altea (nach 4728 und 4732), Lage 38°36,8′N 0°01,9′W; Pub. 131: kleiner Yachthafen 1 sm NE des Islote de Altea. Zuordnung ohne Seekarte nicht sicher, nicht übernommen. Befund b-003 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Altea

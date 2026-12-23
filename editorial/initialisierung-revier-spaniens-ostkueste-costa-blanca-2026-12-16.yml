@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: Für den Yachthafen Moraira enthält Pub. 113 (Nov. 2025) kein Molenfeuer.
   richtung: Feuer gegen das spanische Leuchtfeuerverzeichnis (Libro de Faros) und die Seekarte ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) enthält für Moraira kein Feuer (Suche nach Name und nach Lage 38°40′–42′N 0°06′–09′E ohne Treffer); Libro de Faros und Seekarte liegen nicht vor.'
   status: offen
 - id: b-002
   abschnitt: sec-01-02-insel-untiefe-und-serra-gelada
@@ -20,6 +21,7 @@ befunde:
   schweregrad: gering
   befund: Feuer Pub. 113 Nr. 4732.75 (Gegenwellenbrecher bei 38°36,8′ N 0°01,9′ W) keinem Hafen sicher zuzuordnen; nicht übernommen.
   richtung: Mit Seekarte klären, ob es zum Club Náutico Altea oder zu einem anderen Hafen gehört.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 führt Nr. 4732.75 („Contradique, head“, 38°36,8′N 0°01,9′W, Fl(4) R 11s, 7 m, 3 sm) in der Gruppe Altea nach 4728 und 4732; Pub. 131 nennt 1 sm NE des Islote de Altea einen kleinen Yachthafen. Eine sichere Zuordnung zu einem Hafen ist ohne Seekarte nicht möglich.'
   status: offen
 - id: b-004
   abschnitt: sec-01-01-ueberblick
@@ -27,6 +29,7 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen La Vila Joiosa, Benidorm, Altea, Calp, Moraira, Xàbia und Dénia ohne Angaben zu Plätzen, Tiefen und Funk.
   richtung: Nach Betreiberseiten ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Betreiberseiten der Häfen La Vila Joiosa, Benidorm, Altea, Calp, Moraira, Xàbia und Dénia wurden nicht abgerufen bzw. enthalten keine verlässlichen Angaben zu Plätzen, Tiefen und Funk; Drittquellen widersprechen sich.'
   status: offen
 - id: b-005
   abschnitt: sec-04-01-ueberblick
