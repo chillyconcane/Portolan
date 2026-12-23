@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 5.1 | Ermioni und Kapari | `revision` |
-| 5.2 | Baumeldung und östliche Küste | `revision` |
+| 5.2 | Ermioni bis Kap Metochi | `revision` |
 
 ## Kapitelstatus
 

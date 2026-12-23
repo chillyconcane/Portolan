@@ -139,7 +139,7 @@ structure:
       path: chapters/04-spetses/sections/01-ueberblick.md
     - id: sec-04-02-spetses-strasse-und-quellenwiderspruch
       public: false
-      title: Spetses-Straße und Quellenwiderspruch
+      title: Straße von Spetses
       path: chapters/04-spetses/sections/02-spetses-strasse-und-quellenwiderspruch.md
   - id: ch-05-ermioni
     public: true
@@ -153,7 +153,7 @@ structure:
       path: chapters/05-ermioni/sections/01-ueberblick.md
     - id: sec-05-02-baumeldung-und-oestliche-kueste
       public: false
-      title: Baumeldung und östliche Küste
+      title: Ermioni bis Kap Metochi
       path: chapters/05-ermioni/sections/02-baumeldung-und-oestliche-kueste.md
 public:
   show: false

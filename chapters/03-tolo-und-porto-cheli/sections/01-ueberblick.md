@@ -22,6 +22,8 @@ Insel Tolo steil, Feuer an West- und Südostende; Passage an der Nordseite mit m
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.21, S. 200. Feuer Pub. 113 (Nov. 2025) Nr. 15143, 15144, 15148, 15154, 15156; Navwarn 1783/2023 (Hafenfeuer Tolo außer Betrieb, Stand 05.12.2026). Zuordnung Nr. 15144 (Akra Skala) und 15152 (Limin Khaidhari) zu den Orten offen (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer ohne Ort geprüft nach Pub. 113 (Nov. 2025): Akra Skala Nr. 15144 (Fl(2) WR 10 s, 37°30,2′N 22°52,5′E) liegt bei Tolo; Limin Khaidhari Nr. 15152 (Fl(3) WR 15 s, 37°31,3′N 22°56,1′E) liegt nicht bei Drepano. Aufnahme in den Text steht aus, weil die Sektorgrenzen im Auszug unvollständig sind (Befund b-004). Keine Freigabe.
+
 ## Manuskript
 
 ### Insel Tolo

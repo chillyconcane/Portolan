@@ -92,7 +92,7 @@ belege:
   - sec-04-01-ueberblick
 - id: bel-0015
   src: src-nga-pub132-2026
-  claim: 'Spetses-Straße und Quellenwiderspruch: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Straße von Spetses: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-04-02-spetses-strasse-und-quellenwiderspruch
@@ -111,7 +111,7 @@ belege:
   - sec-05-01-ueberblick
 - id: bel-0018
   src: src-nga-pub132-2026
-  claim: 'Baumeldung und östliche Küste: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Ermioni bis Kap Metochi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-05-02-baumeldung-und-oestliche-kueste

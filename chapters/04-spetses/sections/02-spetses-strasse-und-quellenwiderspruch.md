@@ -1,14 +1,14 @@
 ---
 id: sec-04-02-spetses-strasse-und-quellenwiderspruch
 number: '4.2'
-title: Spetses-Straße und Quellenwiderspruch
+title: Straße von Spetses
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.2 Spetses-Straße und Quellenwiderspruch
+# 4.2 Straße von Spetses
 
 ## Ziel des Abschnitts
 
