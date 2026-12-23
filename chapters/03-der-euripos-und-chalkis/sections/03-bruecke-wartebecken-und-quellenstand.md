@@ -1,14 +1,14 @@
 ---
 id: sec-03-03-bruecke-wartebecken-und-quellenstand
 number: '3.3'
-title: Brücke, Wartebecken und Quellenstand
+title: Brücke von Chalkis
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.3 Brücke, Wartebecken und Quellenstand
+# 3.3 Brücke von Chalkis
 
 ## Ziel des Abschnitts
 
