@@ -87,27 +87,27 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
-      public: false
+      public: true
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-richtungen
-      public: false
+      public: true
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
     - id: sec-01-04-ortsnamen
-      public: false
+      public: true
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-nicht-beschreibt
-      public: false
+      public: true
       title: Was das Buch nicht beschreibt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
     - id: sec-01-06-nicht-zur-navigation
-      public: false
+      public: true
       title: Nicht zur Navigation
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb/sections/01-ueberblick.md
     - id: sec-02-02-strasse-von-gibraltar
@@ -125,7 +125,7 @@ structure:
       title: Straße von Gibraltar
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb/sections/02-strasse-von-gibraltar.md
     - id: sec-02-03-marokkanische-mittelmeerkueste
-      public: false
+      public: true
       title: Marokkanische Mittelmeerküste
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb/sections/03-marokkanische-mittelmeerkueste.md
     - id: sec-02-04-algerische-kueste
@@ -139,27 +139,27 @@ structure:
     status: approved
     sections:
     - id: sec-03-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/03-stroemung-und-seegang/sections/01-ueberblick.md
     - id: sec-03-02-gezeitenstroeme-in-der-meerenge
-      public: false
+      public: true
       title: Gezeitenströme in der Meerenge
       path: chapters/03-stroemung-und-seegang/sections/02-gezeitenstroeme-in-der-meerenge.md
     - id: sec-03-03-stromkabbelungen
-      public: false
+      public: true
       title: Stromkabbelungen
       path: chapters/03-stroemung-und-seegang/sections/03-stromkabbelungen.md
     - id: sec-03-04-gezeiten
-      public: false
+      public: true
       title: Gezeiten
       path: chapters/03-stroemung-und-seegang/sections/04-gezeiten.md
     - id: sec-03-05-kuestenstroeme
-      public: false
+      public: true
       title: Küstenströme
       path: chapters/03-stroemung-und-seegang/sections/05-kuestenstroeme.md
     - id: sec-03-06-seegang
-      public: false
+      public: true
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
@@ -195,7 +195,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven/sections/01-ueberblick.md
     - id: sec-05-02-drei-staaten-auf-einer-kueste
@@ -233,11 +233,11 @@ structure:
       title: Thunfischnetze
       path: chapters/06-verkehrstrennung-sperr-und-schutzgebiete/sections/02-thunfischnetze.md
     - id: sec-06-03-sperrgebiete
-      public: false
+      public: true
       title: Sperrgebiete
       path: chapters/06-verkehrstrennung-sperr-und-schutzgebiete/sections/03-sperrgebiete.md
     - id: sec-06-04-weitere-gefahren
-      public: false
+      public: true
       title: Weitere Gefahren
       path: chapters/06-verkehrstrennung-sperr-und-schutzgebiete/sections/04-weitere-gefahren.md
     - id: sec-06-05-sicherheit
