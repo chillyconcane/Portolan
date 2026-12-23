@@ -15,6 +15,7 @@ befunde:
   schweregrad: gering
   befund: Zeiten und Stärken des Meltem beruhen auf Revierportalen, nicht auf einer amtlichen Klimaquelle.
   richtung: Gegen Angaben des türkischen Wetterdienstes oder ein Seehandbuch prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Das Projekt hat keine Quelle des türkischen Wetterdienstes (MGM) oder ein Seehandbuch mit Meltem-Zeiten und -Stärken vorliegen; Pub. 132 (2026) nennt nur allgemeine Windangaben. Abruf bei MGM nötig.'
   status: offen
 - id: b-003
   abschnitt: sec-03-03-gezeiten-und-wasserstand
@@ -22,14 +23,14 @@ befunde:
   schweregrad: gering
   befund: Für den Tidenhub ist keine Zahl belegt.
   richtung: Tidenhub für einen Bezugsort (z. B. İzmir) aus amtlicher Quelle ergänzen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-04-01-betonnung
   art: fakt
   schweregrad: gering
   befund: Für das Feuer Mehmetçik Burnu nennt das Feuerverzeichnis keine Tragweite (bisher W 19, R 12 sm).
   richtung: Tragweite gegen aktuelle Seekarte oder türkisches Leuchtfeuerverzeichnis prüfen.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-04-03-seekarten
   art: fakt
@@ -59,6 +60,7 @@ befunde:
   schweregrad: gering
   befund: Ob die Genehmigungspflicht für Bozcaada und Gökçeada auch für Yachten in den Inselhäfen gilt, ist nicht belegt.
   richtung: Bei Hafenamt oder aktueller Revierquelle klären.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) und Pub. 140 (2025) enthalten keine Aussage zur Genehmigungspflicht für Yachten in den Inselhäfen von Bozcaada und Gökçeada; Klärung nur beim Hafenamt oder der Küstenwache.'
   status: offen
 - id: b-009
   abschnitt: sec-06-04-schutzgebiete
