@@ -12,7 +12,7 @@ Stellt die Einreise- und Abfertigungsregeln für Marokko, Algerien und die spani
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Überblick | `approved` |
 | 5.2 | Drei Staaten auf einer Küste | `revision` |
 | 5.3 | Marokko | `revision` |
 | 5.4 | Ceuta, Melilla und die spanischen Inseln | `revision` |

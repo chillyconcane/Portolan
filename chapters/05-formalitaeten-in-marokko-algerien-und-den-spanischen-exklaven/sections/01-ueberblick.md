@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.1 Überblick

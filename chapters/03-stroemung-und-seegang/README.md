@@ -12,17 +12,17 @@ Beschreibt Gezeitenströme, Küstenströme, Gezeiten und Seegang so, dass der Sk
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Gezeitenströme in der Meerenge | `revision` |
-| 3.3 | Stromkabbelungen | `revision` |
-| 3.4 | Gezeiten | `revision` |
-| 3.5 | Küstenströme | `revision` |
-| 3.6 | Seegang | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Gezeitenströme in der Meerenge | `approved` |
+| 3.3 | Stromkabbelungen | `approved` |
+| 3.4 | Gezeiten | `approved` |
+| 3.5 | Küstenströme | `approved` |
+| 3.6 | Seegang | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden, Faktenabgleich erledigt. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

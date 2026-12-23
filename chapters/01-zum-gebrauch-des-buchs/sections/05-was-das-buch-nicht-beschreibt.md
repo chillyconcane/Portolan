@@ -2,11 +2,11 @@
 id: sec-01-05-was-das-buch-nicht-beschreibt
 number: '1.5'
 title: Was das Buch nicht beschreibt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Was das Buch nicht beschreibt

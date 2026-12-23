@@ -14,8 +14,8 @@ Beschreibt Verkehrstrennung, Sperrgebiete, weitere Gefahren, Sicherheitslage und
 |---|---|---|
 | 6.1 | Verkehrstrennungsgebiet in der Straße von Gibraltar | `revision` |
 | 6.2 | Thunfischnetze | `revision` |
-| 6.3 | Sperrgebiete | `revision` |
-| 6.4 | Weitere Gefahren | `revision` |
+| 6.3 | Sperrgebiete | `approved` |
+| 6.4 | Weitere Gefahren | `approved` |
 | 6.5 | Sicherheit | `revision` |
 | 6.6 | Schutzgebiete | `revision` |
 

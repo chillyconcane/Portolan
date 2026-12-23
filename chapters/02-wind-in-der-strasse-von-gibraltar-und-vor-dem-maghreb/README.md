@@ -12,9 +12,9 @@ Beschreibt die Windverhältnisse von der Straße von Gibraltar bis zur algerisch
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Überblick | `approved` |
 | 2.2 | Straße von Gibraltar | `revision` |
-| 2.3 | Marokkanische Mittelmeerküste | `revision` |
+| 2.3 | Marokkanische Mittelmeerküste | `approved` |
 | 2.4 | Algerische Küste | `revision` |
 
 ## Kapitelstatus

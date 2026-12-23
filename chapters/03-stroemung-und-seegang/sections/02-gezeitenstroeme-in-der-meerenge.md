@@ -2,11 +2,11 @@
 id: sec-03-02-gezeitenstroeme-in-der-meerenge
 number: '3.2'
 title: Gezeitenströme in der Meerenge
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Gezeitenströme in der Meerenge

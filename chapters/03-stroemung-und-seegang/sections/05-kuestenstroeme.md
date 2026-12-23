@@ -2,11 +2,11 @@
 id: sec-03-05-kuestenstroeme
 number: '3.5'
 title: Küstenströme
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.5 Küstenströme
