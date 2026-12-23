@@ -465,3 +465,139 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-ec-guidance-pleasure-craft-2026
+  type: report
+  title: 'Guidance note for pleasure craft (TAXUD.A.1.003/EC)'
+  author:
+  - literal: Europäische Kommission, GD Steuern und Zollunion
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Stand 30.04.2026, Fragen 16 bis 21 (vorübergehende Verwendung, 18 Monate). Genutzt für Abschnitt 5.2.'
+  gw:
+    kind: web
+- id: src-web-ec-territorial-scope-vat
+  type: webpage
+  title: 'Territorial scope (VAT)'
+  author:
+  - literal: Europäische Kommission
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Abruf 13.12.2026 (Nachlauf INITIAL #1332). Genutzt für Abschnitte 5.1 und 5.3.'
+  gw:
+    kind: web
+- id: src-web-eurlex-com-2012-680
+  type: webpage
+  title: 'EU relations with the Principality of Andorra, the Principality of Monaco and the Republic of San Marino, COM(2012) 680'
+  author:
+  - literal: Europäische Kommission
+  issued:
+    date-parts:
+    - - 2012
+  URL: https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A52012DC0680R%2801%29
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Abruf 13.12.2026 (Nachlauf INITIAL #1332). Genutzt für Abschnitte 5.1 und 5.3.'
+  gw:
+    kind: web
+- id: src-web-dirm-balisage-300m-2022
+  type: report
+  title: 'Le balisage dans la bande littorale des 300 mètres (Faltblatt)'
+  author:
+  - literal: DIRM Méditerranée
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://www.dirm.mediterranee.developpement-durable.gouv.fr/IMG/pdf/20220301_plaquette_balisage_300_metres.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Stand März 2022, nach Arrêté du 27 mars 1991. Genutzt für Abschnitt 4.1.'
+  gw:
+    kind: web
+- id: src-web-jdm-am-2026-489
+  type: webpage
+  title: 'Arrêté Ministériel n° 2026-489 du 3 septembre 2026 instituant une zone interdite temporaire dans l’’espace maritime pour cause de travaux'
+  author:
+  - literal: Journal de Monaco
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8816/Arrete-Ministeriel-n-2026-489-du-3-septembre-2026-instituant-une-zone-interdite-temporaire-dans-l-espace-maritime-pour-cause-de-travaux
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Journal 8816 vom 11.09.2026; Erratum (nur Gesetzesverweis) in Journal 8818 vom 25.09.2026. Genutzt für Abschnitt 5.3.'
+  gw:
+    kind: web
+- id: src-web-jdm-am-2026-488
+  type: webpage
+  title: 'Arrêté Ministériel n° 2026-488 du 3 septembre 2026 autorisant les travaux pour l’’installation de coffres de mouillage dans la baie du Larvotto'
+  author:
+  - literal: Journal de Monaco
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8816/Arrete-Ministeriel-n-2026-488-du-3-septembre-2026-autorisant-les-travaux-pour-l-installation-de-coffres-de-mouillage-dans-la-baie-du-Larvotto
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Genutzt für Abschnitt 5.3.'
+  gw:
+    kind: web
+- id: src-web-legimonaco-rgp-2023-503
+  type: report
+  title: 'Règlement général des ports de Monaco (Annexe à l’’Arrêté Ministériel n° 2023-503)'
+  author:
+  - literal: Gouvernement Princier, Legimonaco
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://legimonaco.mc/tnc/arrete-ministeriel/2023/09-07-2023-503/res/ANNEXE_-_PORTS_DE_MONACO.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Annexe zum Journal de Monaco Nr. 8661 vom 22.09.2023, Art. 34 und 40.6. Genutzt für Abschnitt 5.3.'
+  gw:
+    kind: web
+- id: src-web-candhis-campagnes
+  type: webpage
+  title: 'CANDHIS – Liste des campagnes'
+  author:
+  - literal: Cerema
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://candhis.cerema.fr/_public_/campagne.php
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Echtzeitbojen 08302 Porquerolles, 08303 Cap Roux, 98000 Monaco; 00601 Nice ohne Echtzeit. Genutzt für Abschnitt 3.3.'
+  gw:
+    kind: web

@@ -32,4 +32,8 @@ Viele Häfen der Côte d’Azur liegen zum Meer hin offen und reagieren auf Schw
 - Monaco: Starker Ost- bis Südostwind bringt schwere See in den Hafen.
 - Îles de Lérins: Auf einer 8,6-m-Stelle nordwestlich der Île Sainte-Marguerite bricht bei Südwind die See.
 
+Météo-France gibt den Seegang in den Bulletins immer als „mer totale“ an, also Windsee und Dünung zusammen. Die Zahl ist die signifikante Wellenhöhe (H1/3), das Mittel aus dem höchsten Drittel der Wellen; einzelne Wellen sind höher. Herrscht Dünung vor, beschreibt das Bulletin sie eigens. Nach der Periode unterscheidet der Guide marine (Oktober 2022) kurze Dünung unter 8 s, mittlere von 8 bis 12 s und lange über 12 s.
+
+Gemessen wird der Seegang an der Küste des Reviers mit Messbojen des Netzes CANDHIS (Cerema). Die Bojen vor Porquerolles, am Cap Roux im Estérel und vor Monaco senden ihre Werte in Echtzeit (Stand Dezember 2026); für Nizza gibt es eine ältere Messreihe. Die Messwerte stehen auf candhis.cerema.fr.
+
 Wellenhöhen bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat und bei Ostwetterlagen an der Côte d’Azur sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 4.5).
