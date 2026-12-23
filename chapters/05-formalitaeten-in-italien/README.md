@@ -15,7 +15,7 @@ Formalitäten in Italien so beschreiben, dass der Skipper den Abschnitt der Rout
 | 5.1 | Überblick | `revision` |
 | 5.2 | Behörden auf Sardinien | `revision` |
 | 5.3 | Papiere | `revision` |
-| 5.4 | Von Korsika nach Sardinien | `revision` |
+| 5.4 | Einreise und Zoll | `revision` |
 | 5.5 | Nationalpark La Maddalena | `revision` |
 
 ## Kapitelstatus

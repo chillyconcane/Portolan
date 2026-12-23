@@ -1,7 +1,7 @@
 ---
 id: sec-05-04-von-korsika-nach-sardinien
 number: '5.4'
-title: Von Korsika nach Sardinien
+title: Einreise und Zoll
 status: revision
 fact_check: requested
 approvals:
@@ -9,11 +9,11 @@ approvals:
   section: false
 ---
 
-# 5.4 Von Korsika nach Sardinien
+# 5.4 Einreise und Zoll
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Von Korsika nach Sardinien.
+Der Abschnitt erklärt Einreise und Zoll für Yachten, die von Korsika oder von außerhalb der EU nach Sardinien kommen.
 
 ## Kurzbeschreibung
 
