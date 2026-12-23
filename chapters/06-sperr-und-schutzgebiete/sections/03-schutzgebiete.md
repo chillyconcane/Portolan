@@ -31,6 +31,8 @@ Fachabgleich gegen Hürriyet Daily News (22.2.2026), Yachting Magazine (16.2.202
 
 **Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
 
+**Fachabgleich 23.12.2026 (W1-D-F):** Satz zum Ankern auf Sand gestrichen: unbelegt und im Widerspruch zur Regel „außer im Notfall nicht ankern“; die Presseberichte zur Genelge 2026/10 (Antalya Körfez, Deniz Haber, 19./20.10.2026) nennen kein Sandankern. Rundschreiben nach diesen Berichten für gewerbliche Boote (Tages-, Tour- und Veranstaltungsboote); private Yachten werden nicht genannt, der Wortlaut der Genelge selbst liegt nicht vor. Göcek-Satz (Boote ohne Grau- und Schwarzwassertank): Noonsite (4.7.2022) nennt ein Einfahr- und Ankerverbot in allen Buchten für Boote ohne diese Tanks, wiedergegeben nach Angaben der Behörden; Satz bleibt, Beleg nicht amtlich und von 2022. Keine Freigabe.
+
 ## Manuskript
 
 An der lykischen Küste und auf Zypern gibt es Meeres- und Küstenschutzgebiete mit Regeln zum Ankern und Fischen, dazu Brutstrände von Meeresschildkröten.
@@ -41,7 +43,7 @@ Seit der Saison 2026 dürfen Yachten in den ausgewiesenen Buchten des Schutzgebi
 
 ### Kemer und Kaş-Kekova
 
-Kaş-Kekova ist seit 1990 Besonderes Umweltschutzgebiet (Özel Çevre Koruma Bölgesi); zuständig ist die Generaldirektion für den Schutz von Naturgütern (Tabiat Varlıklarını Koruma Genel Müdürlüğü) des Umweltministeriums. Ein Rundschreiben der Provinz Antalya vom 19. Oktober 2026 (Genelge 2026/10) verbietet Ausflugs- und Tourbooten um die Inseln Üçadalar vor Kemer das Ankern ganz; sie machen an den wenigen Bojen fest. In den empfindlichen Buchten von Kekova soll außer im Notfall nicht geankert werden, sondern an Bojen oder mit virtuellem Anker; geschützt werden die Seegraswiesen aus Posidonia. Das Rundschreiben richtet sich an die gewerblichen Boote; ob es auch private Yachten bindet, sagt es nicht. Wer den Anker auf Sand statt auf Seegras legt, muss die Frage nicht klären. Es kontrollieren Küstenwache und Hafenämter. Über den versunkenen Ruinen an Kekova Adası sind Halten, Ankern, Schwimmen und Tauchen verboten; die Ausflugsboote fahren dort langsam auf festgelegtem Weg vorbei.
+Kaş-Kekova ist seit 1990 Besonderes Umweltschutzgebiet (Özel Çevre Koruma Bölgesi); zuständig ist die Generaldirektion für den Schutz von Naturgütern (Tabiat Varlıklarını Koruma Genel Müdürlüğü) des Umweltministeriums. Ein Rundschreiben der Provinz Antalya vom 19. Oktober 2026 (Genelge 2026/10) verbietet Ausflugs- und Tourbooten um die Inseln Üçadalar vor Kemer das Ankern ganz; sie machen an den wenigen Bojen fest. In den empfindlichen Buchten von Kekova soll außer im Notfall nicht geankert werden, sondern an Bojen oder mit virtuellem Anker; geschützt werden die Seegraswiesen aus Posidonia. Das Rundschreiben richtet sich an die gewerblichen Boote; ob es auch private Yachten bindet, sagt es nicht. Es kontrollieren Küstenwache und Hafenämter. Über den versunkenen Ruinen an Kekova Adası sind Halten, Ankern, Schwimmen und Tauchen verboten; die Ausflugsboote fahren dort langsam auf festgelegtem Weg vorbei.
 
 ### Patara und Köyceğiz-Dalyan
 
