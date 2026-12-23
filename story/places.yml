@@ -446,17 +446,12 @@ places:
   sections:
   - sec-05-01-dugi-rat-und-omis
   position:
-    lat: 43.45
-    lon: 16.65
+    lat: 43.4474
+    lon: 16.6384
     accuracy: 1
     accuracy_unit: sm
-    source: derived
-    derived:
-      from: pl-omis
-      bearing: 270
-      distance: 2.3
-    note: Im Manuskript 43°27'N, 16°39'E, aus „2,3 sm W von Omiš“ berechnet (Prüfmarker in 5.1); keine
-      Quellposition. Übernommen bei der Untergliederung 08.12.2026.
+    source: estimate
+    note: 'OpenStreetMap (Nominatim), Ortsgrenze „Dugi Rat“, abgefragt 23.12.2026; ersetzt die abgeleitete Position (2,3 sm W von Omiš); die Positionsangabe der Quelle war fehlerhaft.'
 - id: pl-omis
   name: Omiš
   kind: Stadt und Reede
