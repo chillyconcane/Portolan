@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Wind aus Ost und Südost ist bei Toulon seltener als der Mistral und bringt meist Regenböen. Er erreicht dort nach den NGA-Unterlagen höchstens Stärke 9. Als Wetterzeichen gelten Wolken über dem Mont Coudon und dem Cap Sicié: Sie kündigen Regen an.
 
-Weiter östlich ist Ost- und Südostwind vor allem für die Häfen von Bedeutung: Er wirft schwere See in den Hafen von Monaco und hebt in Nizza den Wasserstand (Abschnitte 3.1 und 3.3).
+Weiter östlich ist Ost- und Südostwind vor allem für die Häfen von Bedeutung: Er wirft schwere See in den Hafen von Monaco und hebt in Nizza den Wasserstand (Abschnitte 3.3 und 3.1).
