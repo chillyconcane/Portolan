@@ -63,7 +63,7 @@ workflow:
 updates:
   auto: true
 changes:
-  auto_merge: false
+  auto_merge: true
 typesetting:
   page_size: a4
   font: serif
@@ -72,6 +72,10 @@ typesetting:
   imprint: true
   toc: true
   toc_depth: 1
+limits:
+  ai_budget_monthly: 2
+  actions_budget_monthly: 2
+
 structure:
   subsections: true
   retired:
@@ -195,7 +199,7 @@ sources:
   enabled: true
   bibliography:
     enabled: true
-    scope: all
+    scope: cited
     title: Für die Recherche verwendete Quellen
 style:
   perspective: keine Ich-Perspektive; eigenständige sachliche Herausgeberstimme
