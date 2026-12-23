@@ -1596,3 +1596,46 @@ references:
     license: Nur bibliografischer Verweis auf amtliches Original.
     attribution: Ministero della Salute, Libera pratica sanitaria, 2023
     version_date: '2023-09-13'
+- id: src-hr-safety-fee-116-2016
+  type: legislation
+  title: Pravilnik o naknadi za sigurnost plovidbe i zaštitu mora od onečišćenja, NN 116/2016 mit NN 14/2020
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_116_2570.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Art. 3, 4, 8 und Prilog 1 und 2 gelesen, Änderung NN 14/2020 (https://narodne-novine.nn.hr/clanci/sluzbeni/2020_02_14_254.html)
+    zu Fahrzeugen bis 12 m. Beträge in Kuna; Euro-Betrag im Portal nicht belegt.
+  issued:
+    date-parts:
+    - - 2016
+      - 12
+      - 14
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Pravilnik o naknadi za sigurnost plovidbe, NN 116/2016
+    version_date: '2020-02-06'
+- id: src-hr-customs-temporary-import-9-17
+  type: webpage
+  title: Uputa o provedbi postupka privremenog uvoza plovila u privatne svrhe, br. 9/17
+  author:
+  - literal: Carinska uprava Republike Hrvatske
+  URL: https://carina.gov.hr/UserDocsImages//5231//Uputa%20o%20provedbi%20postupka%20privremenog%20uvoza%20plovila%20u%20privatne%20svrhe.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  issued:
+    date-parts:
+    - - 2017
+      - 7
+      - 31
+  note: Scan ohne Textebene, als Bild gelesen. Mündliche Anmeldung, Frist 18 Monate, vorübergehendes
+    Verlassen des EU-Gebiets. Stand 2017; neuere Fassung nicht gefunden.
+  gw:
+    kind: web

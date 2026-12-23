@@ -819,3 +819,17 @@ entries:
   by: chat
   commit: d037b1c06f64b96bcc10637d1fbde5eb7869cc11
   note: content_sha256=6ea725f839fc695512ad3e231cf9a804e78ed38690d24774d8913f406de4ef8d
+- kind: section
+  id: sec-06-04-kroatien
+  action: revoked
+  at: '2026-12-23T08:55:00+00:00'
+  by: chat
+  commit: 372af477d8ae3ed81cf300509d484d474dbf9a54
+  note: 'Text nach dem Abschluss geändert (Drittlands-Erstanlauf mit Gebühren und Zoll, Q2, 23.12.2026); neu abschließen.'
+- kind: section
+  id: sec-06-04-kroatien
+  action: granted
+  at: '2026-12-23T08:55:00+00:00'
+  by: chat
+  commit: 372af477d8ae3ed81cf300509d484d474dbf9a54
+  note: content_sha256=380e997667a0ac5e5ce8ab91501d504d901dd7c7ad063c5603358261bd78ce99
