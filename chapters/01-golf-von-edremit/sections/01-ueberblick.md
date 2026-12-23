@@ -26,13 +26,15 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.15, S. 290–291 (Golf, Ufer, Kaz Dağı, Kız Adası, Alireis-Untiefe, Ankerplätze am Kopf); 19.27, S. 281–283 (İzmir VTS). Schießgebiete wie im Quellenabgleich Q6 (Issue #2308) nach NGA Pub. 140 (`src-nga-pub140-2025`). Sektorkanal wie im Quellenabgleich Q6 erst nach Prüfung am Original, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Sektorkanal Babakale nach NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.27, Tabelle „Izmir—Contact Information“, S. 293 (Markdown-Stück `seiten-0291-0295.md`): Babakale Kanal 10. Eine zweite amtliche Liste lag nicht vor. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Edremit
 
 Der Golf von Edremit (Edremit Körfezi, 39°27′N 26°40′E) ist ein großer Golf, der zwischen Maden Adası, dem Nordosteckpunkt der Straße von Mytilini, und Kadırga Burnu, 11 sm NW, eingefahren wird. Das Nordufer ist dicht von Bergland gesäumt; an den Hängen stehen mehrere auffällige Städte, Dörfer und Fabrikschlote. Der Kaz Dağı, 1.767 m hoch, ist ein auffälliger Gipfel 9 sm nördlich des Golfkopfs. Das Südufer ist hügelig mit Gebirgsketten im Hinterland. Der Kopf des Golfs ist flach, mehrere Flüsse münden dort; in jeder der Buchten am Kopf kann geankert werden.
 
-Der Golf liegt im Gebiet des Verkehrsdienstes İzmir VTS, das im Norden mit dem Sektor Babakale beginnt. In türkischen Hoheitsgewässern ist die Teilnahme Pflicht für Fahrzeuge ab 20 m Länge und für alle Fahrzeuge mit Gefahrgut; kleinere Fahrzeuge gelten als passive Teilnehmer. Der Arbeitskanal des Sektors ist hier noch nicht beschrieben.
+Der Golf liegt im Gebiet des Verkehrsdienstes İzmir VTS, das im Norden mit dem Sektor Babakale beginnt. In türkischen Hoheitsgewässern ist die Teilnahme Pflicht für Fahrzeuge ab 20 m Länge und für alle Fahrzeuge mit Gefahrgut; kleinere Fahrzeuge gelten als passive Teilnehmer. Arbeitskanal des Sektors Babakale: UKW-Kanal 10 (Stand 2026).
 
 **Vorsicht:** Westlich von Babakale liegen das Schieß- und Übungsgebiet Ezine der türkischen Marine und ein Luftschießgebiet (Stand 2026). Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet befährt, haftet selbst für Schäden. Die Grenzen zeigt die Seekarte.
 
