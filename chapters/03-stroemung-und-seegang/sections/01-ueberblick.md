@@ -25,4 +25,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Strom und Gezeit haben für die Planung an der Straße von Gibraltar eine im Mittelmeer besonders große Bedeutung. Nach Osten nimmt ihr Einfluss rasch ab. An der algerischen Küste ist die Gezeit praktisch nicht mehr spürbar.
+An der Straße von Gibraltar bestimmen Strom und Gezeit die Planung stärker als irgendwo sonst im Mittelmeer. Nach Osten nimmt ihr Einfluss rasch ab. An der algerischen Küste ist die Gezeit praktisch nicht mehr spürbar.

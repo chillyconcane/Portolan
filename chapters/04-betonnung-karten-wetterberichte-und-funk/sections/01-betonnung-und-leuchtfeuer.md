@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Marokko, Algerien und die spanischen Gebiete betonnen nach IALA-System A: von See kommend Grün an Steuerbord, Rot an Backbord. Das Leuchtfeuerverzeichnis der NGA erklärt das System und gibt die Feuer der Küste mit Kennung und Tragweite an. Eine Tonne kann vertrieben sein oder nicht leuchten (siehe Abschnitt 1.6).
 
-Ein aktueller Abgleich der Leuchtfeuer an der marokkanischen und algerischen Küste ist nicht ermittelt; maßgeblich sind die laufenden Nachrichten für Seefahrer und die neueste Ausgabe von Pub. 113.
+Ein aktueller Abgleich der Leuchtfeuer an der marokkanischen und algerischen Küste liegt nicht vor; maßgeblich sind die laufenden Nachrichten für Seefahrer und die neueste Ausgabe von Pub. 113.

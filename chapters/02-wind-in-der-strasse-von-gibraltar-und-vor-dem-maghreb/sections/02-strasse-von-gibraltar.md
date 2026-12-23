@@ -38,8 +38,8 @@ Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest
 | Herbst | N und NO |
 | Winter | NW und W |
 
-Wie hart es in der Meerenge zugehen kann, zeigen die Werte von der Nordseite: Am Felsen von Gibraltar sind bei Weststurm Böen über 70 kn gemessen worden, bei Oststurm 60 kn. Bei Westwind ziehen Kaltfronten mit heftigen Böen durch, danach bilden sich oft schwere Gewitterschauer. Bei kräftigem Westwind fallen östlich des Felsens heftige Fallböen.
+Wie hart es in der Meerenge zugehen kann, zeigen die Werte von der Nordseite: Am Felsen von Gibraltar sind bei Weststurm Böen über 70 kn gemessen worden, bei Oststurm 60 kn. Bei Westwind ziehen Kaltfronten mit heftigen Böen durch, danach bilden sich oft schwere Gewitterschauer. Bei kräftigem Westwind treten östlich des Felsens heftige Fallböen auf.
 
 Der Levante setzt ein, wenn über Mitteleuropa hoher Luftdruck liegt und über dem südwestlichen Mittelmeer ein Tief. Am häufigsten und am stärksten weht er von Oktober bis Dezember und von Februar bis Mai; eine Lage hält meist zwei bis drei Tage an. Der Vendaval ist ein stürmischer Südwest, der im Spätherbst, im Winter und im frühen Frühjahr mit einem Tief aus Westen kommt, oft mit Gewittern und heftigen Böen. Weil die Meerenge den Wind bündelt, sind Sturmlagen hier und im Alborán-Meer häufiger als im übrigen südlichen Mittelmeer. Mit den stärksten Winden ist von September bis März zu rechnen (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Kapitel Mittelmeer).
 
-Eine Auszählung der Levante- und Poniente-Tage je Monat für Tanger oder Ceuta ist nicht ermittelt.
+Eine Auszählung der Levante- und Poniente-Tage je Monat für Tanger oder Ceuta liegt nicht vor.

@@ -6,7 +6,7 @@ Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibralt
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Beschreibt Gezeitenströme, Küstenströme, Gezeiten und Seegang so, dass der Skipper die Passage der Meerenge und die Etappen entlang der Küste nach Strom und Seegang planen kann.
 
 ## Abschnitte
 

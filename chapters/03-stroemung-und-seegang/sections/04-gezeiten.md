@@ -34,6 +34,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 | Al Hoceïma | etwa 0,6 m | etwa 0,5 m |
 | Melilla | etwa 0,6 m | etwa 0,4 m |
 
-Tanger am Atlantikausgang der Meerenge hat also mehr als doppelt so viel Tidenhub wie Ceuta auf der Mittelmeerseite.
+Tanger am Atlantikausgang der Meerenge hat mehr als doppelt so viel Tidenhub wie Ceuta auf der Mittelmeerseite.
 
-In Algerien ist die Gezeit bedeutungslos. Den Wasserstand verändert dort der Wind: In Ghazaouet steigt er bei Westwind und fällt bei Ostwind, meist um weniger als 0,3 m. In Mers el-Kébir sind Unterschiede bis 0,7 m gemeldet, in Algier bis 0,9 m, in Béjaïa höchstens 0,5 m; dort hebt Südwind das Wasser, Nord- und Ostwind senken es.
+In Algerien ist die Gezeit bedeutungslos. Den Wasserstand verändert dort der Wind: In Ghazaouet steigt er bei Westwind und fällt bei Ostwind, meist um weniger als 0,3 m. In Mers el-Kébir sind Unterschiede bis 0,7 m gemeldet, in Algier bis 0,9 m, in Béjaïa höchstens 0,5 m. In Béjaïa hebt Südwind das Wasser, Nord- und Ostwind senken es.
