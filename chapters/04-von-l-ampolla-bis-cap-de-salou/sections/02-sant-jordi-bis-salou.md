@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.27, S. 64, PDF-S. 74; Feuer Pub. 113 (Nov. 2025) Nr. 5610, 5612, 5614, 5615, 5616, 5620, 5624, 5632. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Liegeplätze, Längen, Tiefen und UKW nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026) für l’Ametlla de Mar, Calafat, l’Hospitalet de l’Infant, Cambrils und Salou; im Text ergänzt. UKW-Kanäle von Cambrils und l’Ametlla de Mar nicht ermittelt, Befund b-003 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap de Sant Jordi
@@ -32,7 +34,7 @@ Cap de Sant Jordi, 8 sm nordöstlich von l’Ampolla, ist an der Fortruine auf s
 
 ### L’Ametlla de Mar
 
-Die kleine Bucht Cala de l’Ametlla, 2,5 sm südwestlich des Kaps, wird von Fischerbooten genutzt. Der Wellenbrecherkopf des Hafens l’Ametlla de Mar zeigt Fl(3) G 9s, 17 m, 5 sm; am Yachthafen Estany Gras südwestlich davon zeigt ein Feuer Fl(4) G 11s, 14 m, 5 sm. Dicht nordöstlich des Kaps liegt der Yachthafen Calafat; sein Molenkopf zeigt Fl G 5s, 9 m, 5 sm (Stand 2025).
+Die kleine Bucht Cala de l’Ametlla, 2,5 sm südwestlich des Kaps, wird von Fischerbooten genutzt. Der Wellenbrecherkopf des Hafens l’Ametlla de Mar zeigt Fl(3) G 9s, 17 m, 5 sm; am Yachthafen Estany Gras südwestlich davon zeigt ein Feuer Fl(4) G 11s, 14 m, 5 sm. Dicht nordöstlich des Kaps liegt der Yachthafen Calafat; sein Molenkopf zeigt Fl G 5s, 9 m, 5 sm (Stand 2025). Nach den Betreiberangaben hat der Hafen l’Ametlla de Mar 344 Liegeplätze und 6 m Wassertiefe in der Einfahrt; der Hafen Calafat hat 324 Liegeplätze für Boote von 6 bis 30 m Länge, 5,5 m in der Einfahrt, 3,75 m im Hafen und UKW-Kanal 9.
 
 #### Kernkraftwerke
 
@@ -40,15 +42,15 @@ Zwischen 1 und 1,5 sm nordöstlich von Cap de Sant Jordi stehen an der Küste di
 
 ### L’Hospitalet de l’Infant
 
-Punta de Riu Llastres liegt 6,5 sm nordöstlich von Cap de Sant Jordi; an ihrer Südseite liegt ein kleiner Yachthafen. Der Südostkopf seines Damms zeigt Fl(4) G 11s, 10 m, 5 sm (Stand 2025).
+Punta de Riu Llastres liegt 6,5 sm nordöstlich von Cap de Sant Jordi; an ihrer Südseite liegt ein kleiner Yachthafen. Der Südostkopf seines Damms zeigt Fl(4) G 11s, 10 m, 5 sm (Stand 2025). Der Hafen hat nach den Betreiberangaben 577 Liegeplätze für Boote von 6 bis 18 m Länge, 2 bis 2,5 m Wassertiefe im Hafen und UKW-Kanal 9.
 
 ### Cambrils
 
-Der kleine Yachthafen Cambrils liegt 5 sm westlich von Cap de Salou hinter Wellenbrechern. Die Westmole zeigt Fl(2) R 7s, 13 m, 3 sm, die Ostmole Fl(3) G 9s, 15 m, 5 sm (Stand 2025).
+Der kleine Yachthafen Cambrils liegt 5 sm westlich von Cap de Salou hinter Wellenbrechern. Die Westmole zeigt Fl(2) R 7s, 13 m, 3 sm, die Ostmole Fl(3) G 9s, 15 m, 5 sm (Stand 2025). Der Hafen hat nach den Betreiberangaben 517 Liegeplätze und 6,5 m Wassertiefe in der Einfahrt.
 
 ### Salou
 
-Der Ort Salou liegt 3,2 sm östlich von Cambrils; vor ihm liegt ein Hafen für kleine Fahrzeuge, sein Damm zeigt Fl(2) G 8s, 9 m, 5 sm. In der Nähe steht ein auffälliges Hochhaus.
+Der Ort Salou liegt 3,2 sm östlich von Cambrils; vor ihm liegt ein Hafen für kleine Fahrzeuge, sein Damm zeigt Fl(2) G 8s, 9 m, 5 sm. In der Nähe steht ein auffälliges Hochhaus. Der Port de Salou hat nach den Betreiberangaben 215 Liegeplätze für Boote von 4 bis 24 m Länge, 2,3 bis 2,5 m Wassertiefe in der Einfahrt, 2,8 m im Hafen und UKW-Kanal 9.
 
 #### Rada de Salou
 

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.22, S. 62, PDF-S. 72; Feuer Pub. 113 (Nov. 2025) Nr. 5514, 5516, 5518, 5519. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 3.22, S. 62–63, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 5514, 5516, 5518, 5519 geprüft: Torre de Benicàssim, Olla de Benicàssim mit 7 bis 11 m, Hindernisse 2 bis 3 sm vor der Küste, Cap d’Orpesa mit Turm von 13 m, Fischzuchtgebiete bis Peníscola sowie die Feuer Orpesa (Fl(2) G 7s, 8 m, 5 sm), Cabo de Oropesa (Fl(3) W 15s, 24 m, 21 sm), Cabo de Irta (Fl(4) W 18s, 33 m, 14 sm) und Les Fonts (Fl(4) G 4s, 6 m, 5 sm) stimmen überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Benicàssim
