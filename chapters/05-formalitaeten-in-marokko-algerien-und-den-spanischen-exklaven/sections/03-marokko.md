@@ -21,6 +21,8 @@ Einklarierungshäfen, Ablauf, Meldungen unterwegs, Pass und Visum, Drohnen und D
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Fakten 23.12.2026:** EES nach Verordnung (EU) 2017/2226 und Europäischer Kommission (voll in Betrieb seit 10.4.2026, z. B. https://www.gov.pl/web/israel/the-ees-is-fully-operational-since-10-april-2026); Einzelheiten in 5.4. Schweiz (EDA) und ADII-Leitfaden weiter nicht gefunden. Keine Freigabe.
+
 **Strecken 23.12.2026:** Aufenthaltsdauer der Yacht nach ADII-Leitfaden in der Wiedergabe von Le360 (8.8.2023) und Bladi (Rundschreiben 5574/313 vom 11.2.2016), Leitfaden selbst nicht eingesehen; Österreich nach BMEIA (Stand 23.12.2026); Schweiz (EDA) ohne Angabe gefunden. Keine Freigabe.
 
 **Initialisierung 15.12.2026:** Einklarierungshäfen gegen Pub. 131 (2025) Abschn. 5.3, S. 96 und 5.10, S. 98 bestätigt. Keine Freigabe.
@@ -29,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Marokko gehört nicht zum Schengen-Raum. Bei Marina Smir und Marina Kabila überwacht die Königlich Marokkanische Marine das Ein- und Auslaufen.
+Marokko gehört nicht zum Schengen-Raum; wer von dort nach Ceuta, Melilla oder Spanien fährt, überquert eine Schengen-Außengrenze (Abschnitt 5.4). Bei Marina Smir und Marina Kabila überwacht die Königlich Marokkanische Marine das Ein- und Auslaufen.
 
 **Einklarierungshäfen.** Das erste Anlaufen in Marokko muss in einem offiziellen Einklarierungshafen geschehen. An der Mittelmeerküste und in der Meerenge beschreibt noonsite das Verfahren für Marina Smir, Al Hoceïma und Saïdia (alle 2018) und Tanger (2025). Ob auch Kabila, M’diq oder Nador Yachten abfertigen, ist nicht bestätigt; eine amtliche Liste führt die Hafenbehörde Agence Nationale des Ports, sie lag für diesen Band nicht vor.
 
