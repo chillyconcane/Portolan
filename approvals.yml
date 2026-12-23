@@ -287,3 +287,17 @@ entries:
   note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
     auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
     Review 6218839276.'
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.482718+00:00'
+  by: chillyconcane
+  commit: 620e1e69ff3e7f5eb94a8a84b2361069dabf5043
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:02.482718+00:00'
+  by: chillyconcane
+  commit: 620e1e69ff3e7f5eb94a8a84b2361069dabf5043
+  note: content_sha256=888c78d795a65facae4ec55123146e34ff9b8912421662b4578626858d916bdb
