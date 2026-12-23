@@ -847,3 +847,17 @@ entries:
   by: chat
   commit: d070b20138adc7c8021bff3b5af7744c00e015f2
   note: content_sha256=6bb99efcbaf66d7899545fb34fcde4e07d7823704e238faad9ad53c322374375
+- kind: section
+  id: sec-06-03-italien-und-slowenien
+  action: revoked
+  at: '2026-12-23T10:40:00+00:00'
+  by: chat
+  commit: c00feb28c7fde52a88c7734fd9da8864e527fe00
+  note: Wiederöffnen zur Ergänzung Uredba Art. 5 (Slowenien, 23.12.2026); Peters Regel zum automatischen Schließen.
+- kind: section
+  id: sec-06-03-italien-und-slowenien
+  action: granted
+  at: '2026-12-23T10:40:00+00:00'
+  by: chat
+  commit: c00feb28c7fde52a88c7734fd9da8864e527fe00
+  note: content_sha256=8f431f7fc5d14b1fbbc3e856890bec5e4a088cc601efc27778b01218118d983b
