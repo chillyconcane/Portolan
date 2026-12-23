@@ -34,6 +34,7 @@ befunde:
   schweregrad: gering
   befund: "Gökkaya Limanı ist nur für flachgehende Fahrzeuge mit Ortskenntnis belegt; Ankergrund schlecht."
   richtung: "Seekarte und Lotung im Nachlauf prüfen."
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 5.24, S. 97) bestätigt Gökkaya Limanı nur für Fahrzeuge mit geringem Tiefgang und Ortskenntnis, Ankergrund schlecht; Lotung und Seekarte liegen nicht vor.'
   status: offen
 - id: b-006
   abschnitt: book
@@ -43,4 +44,5 @@ befunde:
     Ortsregister: Positionen der Orte fehlten; für 10 von 10 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
   richtung: >-
     Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Die OSM-Ortsmitten bleiben als genäherte Werte; İç Ada ist ohne Position.'
   status: offen
