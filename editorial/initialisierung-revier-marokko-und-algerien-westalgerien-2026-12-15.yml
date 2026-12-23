@@ -41,6 +41,7 @@ befunde:
   befund: Kelah als Erzverladehafen mit Verladeanlage (Pub. 131, 6.3) ist wahrscheinlich ein älterer Stand; heutiger Betrieb
     nicht belegt.
   richtung: Betriebsstand Kelah über Karten oder Hafenquellen prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.3, S. 109, beschreibt Kelah unverändert als Erzverladehafen (111 m Kai, 7 m, Schiffe bis 100 m und 6,5 m Tiefgang ''have been accommodated''); Pub. 113 und keine weitere vorhandene Quelle belegen den heutigen Betrieb.'
   status: offen
 - id: b-006
   abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
@@ -49,4 +50,5 @@ befunde:
   befund: Bauarbeiten im Vorhafen Oran mit Stand 2018 und nicht von der IMO angenommenes Verkehrstrennungsgebiet (Pub. 131,
     6.11) ohne neueren Beleg.
   richtung: Hafenseite Oran und aktuelle Karte auf Abschluss der Arbeiten und Lage des Verkehrstrennungsgebiets prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.11, S. 114-115, nennt unverändert ''Works are in progress (2018)'' im Außenhafen und das nicht von der IMO angenommene Verkehrstrennungsgebiet; neuere Angaben liegen nicht vor, Hafenseite Oran nicht geprüft.'
   status: offen

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.11, S. 109–111; 6.12, S. 111; Feuer Pub. 113 (Nov. 2025) Nr. 22580 bis 22644. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-006 bleibt offen: Pub. 131 (2026) Abschn. 6.11 nennt weiter Arbeiten im Außenhafen (2018) und das nicht IMO-angenommene Verkehrstrennungsgebiet; neuere Angaben nicht ermittelt. Keine Freigabe.
+
 ## Manuskript
 
 ### Oran
