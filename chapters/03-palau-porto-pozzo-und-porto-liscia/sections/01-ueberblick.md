@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.2, 12.3, S. 265–266, PDF-S. 272–273; Feuer Pub. 113 (Nov. 2025) Nr. 8748, 8832, 8833, 8834, 8835, 8835.5. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer Punta Sardegna: Pub. 113 (Nov. 2025) Nr. 8836 führt „Punta Coda Sardegna, island, N. coast“ auf 41°12,4′N 9°21,8′E; Pub. 131 (2025, 12.3, S. 273) setzt Punta Sardegna auf 41°12′N 9°22′E mit einem Feuer auf der Spitze. Zuordnung nach Name und Position, Kennung Fl W 5s, Feuerhöhe 38 m, Tragweite 11 sm in den Text übernommen. Ein Abgleich mit dem italienischen Elenco dei Fari blieb aus, weil er nicht vorliegt. Befund b-002 (Bericht 15.12.) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Porto Pozzo
@@ -42,7 +44,7 @@ Porto Puddu, auch Porto Pollo, öffnet sich dicht östlich der Penisola Cavalli.
 
 ### Punta Sardegna
 
-Punta Sardegna, hoch und felsig, liegt 7 sm südöstlich von Punta Falcone und trägt ein Feuer. Der 396 m hohe Monte Canu, 4 sm südlich, ist auffällig. Die Rada di Mezzo Schifo öffnet sich zwischen Punta Stropello, 0,5 sm südlich von Punta Sardegna, und der befeuerten Punta Palau, 1 sm südöstlich; das Ankergebiet ist in der Seekarte eingetragen.
+Punta Sardegna, hoch und felsig, liegt 7 sm südöstlich von Punta Falcone und trägt ein Feuer Fl W 5s, Feuerhöhe 38 m, Tragweite 11 sm (Stand 2025). Der 396 m hohe Monte Canu, 4 sm südlich, ist auffällig. Die Rada di Mezzo Schifo öffnet sich zwischen Punta Stropello, 0,5 sm südlich von Punta Sardegna, und der befeuerten Punta Palau, 1 sm südöstlich; das Ankergebiet ist in der Seekarte eingetragen.
 
 ### Palau
 
