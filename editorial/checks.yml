@@ -585,7 +585,7 @@ checks:
   digests:
     sec-04-02-zadar: sha256:83642467d0a48495
   report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
-  notes: 0
+  notes: 1
 - id: pr-016
   kind: structure
   scope:
