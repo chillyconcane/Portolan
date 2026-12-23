@@ -615,7 +615,123 @@ references:
   URL: https://msi.nga.mil/Publications
   note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
     Am 15.12.2026 genutzt für Abschnitt 4.1 (Wellen von Schnellfähren, PDF-S. 696; Verkehrstrennungsgebiete, PDF-S. 708). Planungsleitfaden für die Berufsschifffahrt,
-    kein Beleg für Yachtverfahren.'
+    kein Beleg für Yachtverfahren. Am 22.12.2026 zusätzlich genutzt für 2.1, 2.3, 2.4, 3.4, 4.3 und 6.4 (Mittelmeer: Klima, Winde, Strömung, Fishing Areas; Spanien: Firing Areas, Fishing Areas, Access to Spanish Ports; Gibraltar: Sturmsignale).'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-boe-orden-int-859-2023
+  type: legislation
+  title: Orden INT/859/2023, de 21 de julio – Anexo Puestos fronterizos (konsolidierte Fassung)
+  author:
+  - literal: Ministerio del Interior
+  URL: https://www.boe.es/buscar/act.php?id=BOE-A-2023-17072
+  note: 'Konsolidierte Fassung, letzte Aktualisierung 20. Dezember 2025 (BOE-Datenschnittstelle). Seegrenzstellen
+    im Revier: Almería, Bahía de Algeciras, Cartagena, La Línea de la Concepción, Málaga, Motril, Tarifa.
+    Ersetzt Orden INT/28/2013 (Anhang IV in der Fassung INT/558/2019).'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
+- id: src-inm-pedraza-1990
+  type: article
+  title: Características de los vientos en la zona del Estrecho de Gibraltar
+  author:
+  - family: García de Pedraza
+    given: Lorenzo
+  container-title: Calendario meteorológico 1991
+  publisher: Instituto Nacional de Meteorología
+  publisher-place: Madrid
+  issued:
+    date-parts:
+    - - 1990
+  page: 188-201
+  URL: http://hdl.handle.net/20.500.11765/855
+  note: 'Klimabeschreibung des damaligen INM (heute AEMET): Levante etwa 165 Tage/Jahr, Mai bis August am häufigsten,
+    mittlere Stärke um 25 kn, Lagen bis 7–10 Tage; Poniente etwa 60 Tage, Oktober bis April, 6 bis 36 Stunden;
+    Vergleich Tarifa/Cádiz 28.01.1984; Gegenüberstellung S. 197.'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
+- id: src-aemet-ortega-2024
+  type: paper-conference
+  title: Vientos de levante y poniente en el estrecho de Gibraltar a través del reanálisis de alta resolución
+    COSMO-REA6
+  author:
+  - family: Ortega
+    given: María
+  container-title: XXXVI Jornadas Científicas de la Asociación Meteorológica Española
+  URL: https://repositorio.aemet.es/handle/20.500.11765/16954
+  note: Reanalyse 2000–2018; Levante und Poniente an rund 30 % der Tage, Jahresgang mit Höchstwerten im Winter.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
+- id: src-lopez-izquierdo-nieblas-estrecho
+  type: paper-conference
+  title: Aproximación al pronóstico de nieblas en el Estrecho de Gibraltar
+  author:
+  - family: López Carmona
+    given: M. Patricio
+  - family: Izquierdo González
+    given: Alfredo
+  URL: https://www.divulgameteo.es/uploads/Nieblas-Estrecho.pdf
+  note: 'OMD Rota und Universidad de Cádiz. Sicht unter 10 km an etwa 160 Tagen/Jahr; Tarifa 14 Nebeltage/Jahr
+    (1961–1990), Maximum Juli/August; Sommernebel nachts bis vormittags; häufigste Lage Levante (40 % der
+    untersuchten Fälle 1999–2001).'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
+- id: src-ame-escudero-vinas-terral-2024
+  type: paper-conference
+  title: El terral de Málaga, mitos y realidades
+  author:
+  - family: Escudero Gallegos
+    given: José Luis
+  - family: Viñas Rubio
+    given: José Miguel
+  container-title: XXXVI Jornadas Científicas de la Asociación Meteorológica Española
+  URL: https://repositorio.aemet.es/handle/20.500.11765/16847
+  note: Terral als ablandiger Wind, Sommer- und Winterform, Temperatursprünge über 10 °C, Minigalerna im Hafen
+    Málaga 26.07.2021, Auftrieb und Taró.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
+- id: src-aemetblog-taro-2018
+  type: post-weblog
+  title: La niebla del Estrecho de Gibraltar, ¿de advección o irradiación?
+  author:
+  - family: Salado Luna
+    given: Juan Antonio
+  container-title: AEMETblog
+  issued:
+    date-parts:
+    - - 2018
+      - 6
+      - 18
+  URL: https://aemetblog.es/tag/irradiacion/
+  note: Taró als Sommernebel der Costa del Sol und der Meerenge.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 22
+  gw:
+    kind: web
