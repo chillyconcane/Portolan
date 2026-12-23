@@ -33,12 +33,12 @@ places:
   - sec-01-04-po-di-levante-bis-brenta
   - sec-04-01-laguna-veneta
   position:
-    lat: 45.2
-    lon: 12.33333
+    lat: 45.096
+    lon: 12.325
     accuracy: 1
     accuracy_unit: sm
-    source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.6, S. 454, PDF-S. 459: 45°12''N, 12°20''E; Quellenabgleich 05.12.2026'
+    source: estimate
+    note: 'OpenStreetMap (Nominatim), Marina „Porto Caleri“, Rosolina, abgefragt 23.12.2026; ersetzt 45°12′N, 12°20′E aus Pub. 131 (Abschn. 19.6, S. 454), das zur Lagebeschreibung (4,2 sm südlich der Etschmündung) nicht passt.'
 - id: pl-laguna-veneta
   name: Laguna Veneta
   kind: Lagune
