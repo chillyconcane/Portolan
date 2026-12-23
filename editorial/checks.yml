@@ -18,7 +18,7 @@ checks:
     sec-04-01-ueberblick: sha256:65273476998f1a9f
     sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
   report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
-  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-002
   kind: language
@@ -37,7 +37,7 @@ checks:
     sec-04-01-ueberblick: sha256:65273476998f1a9f
     sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
   report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
-  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-003
   kind: proofreading
@@ -56,5 +56,5 @@ checks:
     sec-04-01-ueberblick: sha256:65273476998f1a9f
     sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:13fb39d656553cff
   report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
-  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
