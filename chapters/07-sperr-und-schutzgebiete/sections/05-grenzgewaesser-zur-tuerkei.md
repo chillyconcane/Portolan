@@ -31,6 +31,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Seegrenze zur Türkei verläuft dicht vor Lesbos, Chios und Samos. Die Straße von Samos misst an der engsten Stelle 1,6 km; die Grenze verläuft dort nördlich des Inselchens Baytak Adası. Fahren in türkischen Gewässern ohne Einklarieren ist nicht erlaubt; wer entlang der Grenze segelt, bleibt mithilfe der Karte und des Kartenplotters auf der griechischen Seite. Den Verlauf der Seegrenze zeigt die Seekarte.
+Die Seegrenze zur Türkei verläuft dicht vor Lesbos, Chios und Samos. Die Straße von Samos misst an der engsten Stelle 1,6 km (rund 0,9 sm); die Grenze verläuft dort nördlich des Inselchens Baytak Adası. Fahren in türkischen Gewässern ohne Einklarieren ist nicht erlaubt; wer entlang der Grenze segelt, bleibt mithilfe der Karte und des Kartenplotters auf der griechischen Seite. Den Verlauf der Seegrenze zeigt die Seekarte.
 
 Griechenland und die Türkei beanspruchen in der Ägäis je ein Küstenmeer von 6 sm. Über See-, Luft- und Gebietsgrenzen in der Ägäis streiten beide Staaten seit langem. Wer sich ungeplant der türkischen Küste nähert, muss mit einer Kontrolle durch die türkische Küstenwache rechnen (Band „Türkische Ägäis – Reviergrundlagen“, Kapitel 5 „Formalitäten in der Türkei und Grenze zu Griechenland“). Wie die griechische Küstenwache heute mit Yachten in Grenznähe umgeht, ist nicht gesichert belegt.

@@ -31,7 +31,7 @@ Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechisc
 
 | Länge | Monatssatz |
 |---|---|
-| bis 8 m (ab mehr als 7 m) | 16 € |
+| mehr als 7 bis 8 m | 16 € |
 | mehr als 8 bis 10 m | 25 € |
 | mehr als 10 bis 12 m | 33 € |
 | mehr als 12 m | 8 € pro Meter Länge |

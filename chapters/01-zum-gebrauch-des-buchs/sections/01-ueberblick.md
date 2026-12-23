@@ -33,6 +33,6 @@ Dieser Band beschreibt die nördliche Ägäis von der Ostküste Euböas bis zur 
 
 Die Regionalbände der Reihe folgen einer Route im Uhrzeigersinn: zuerst die Ostküste Euböas mit Skyros, dann die Nördlichen Sporaden und der Pagasitische Golf, der Thermaische Golf mit Thessaloniki, die drei Finger der Chalkidiki, die thrakische Küste mit Thasos bis Alexandroupolis. Von dort geht es über Samothraki, Limnos und Agios Efstratios nach Süden zu den großen Inseln der Ostägäis: Lesbos, Chios mit Oinousses und Psara, schließlich Samos, Ikaria und Fourni.
 
-Zu den Nördlichen Sporaden nördlich von Euböa zählen als Hauptinseln Skyros, Skiathos, Skopelos und Alonissos; die ganze Gruppe liegt in einem Meeresschutzgebiet (siehe 7.2).
+Zu den Nördlichen Sporaden zählen als Hauptinseln Skyros, Skiathos, Skopelos und Alonissos; die ganze Gruppe liegt in einem Meeresschutzgebiet (siehe 7.2).
 
 Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Regionalband.
