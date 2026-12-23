@@ -6323,7 +6323,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5482,
+        "words": 5718,
         "sections": {
           "total": 31,
           "open": 0,
@@ -6363,7 +6363,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5482,
+            "words": 5718,
             "sections": {
               "total": 31,
               "open": 0,
@@ -6375,15 +6375,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-23T13:01:02Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
+      "updated_at": "2026-12-23T14:58:33+01:00",
+      "last_commit": "Provence 1: Browser-Nachlauf 23.12.2026 (Seegang Sète, Sendertabelle CROSS, Feuerabgleich, Formalitäten) (#2813)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7438,6 +7431,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-23T13:02:46Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
       "editions": [],
