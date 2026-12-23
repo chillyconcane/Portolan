@@ -51,6 +51,7 @@ befunde:
   schweregrad: gering
   befund: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
   richtung: Technische und visuelle Ausgabe vorbereiten; keine Freigabe behaupten.
+  frage: 'Nicht ermittelt (23.12.2026): Ausgabeschritte (OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung, PDF-Probedruck), keine belegbare Sachangabe; bleiben offen, bis sie gelaufen sind.'
   status: offen
 - id: b-008
   abschnitt: book
