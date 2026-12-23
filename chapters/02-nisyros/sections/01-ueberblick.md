@@ -22,6 +22,8 @@ Nisyros vulkanisch und terrassiert mit Gipfel Ilias 698 m; Mandraki gut erkennba
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.8, S. 265 (Nisyros, Ilias, Mandraki, Kap Palos, Paloi, Pachia, Pergousa), 18.9, S. 265 (Giali, Bucht, Bank, Feuer, Förderanlage, Liegeplatz, Lotse, Ankerplatz, Strongyli). Feuerinselchen vor Giali im Verzeichnis als Agios Antonios. Feuer Pub. 113 (Nov. 2025) Nr. 20272, 20276, 20280. Hafen Mandraki und Paloi ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-003 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Nisyros ohne Liegeplatzangaben für Mandraki und Paloi. Die Zahlen zu „Limenas Mandhraki“ in Abschn. 6.9 (720 m Kai, 3 bis 6 m) gehören zum Hafen von Rhodos, nicht zu Nisyros. Der Hafenplan 451/2 „Mandraki Harbour (Nissiros Island)“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Nisyros

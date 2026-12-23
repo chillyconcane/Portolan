@@ -22,6 +22,8 @@ Tilos zerklüftet und gebirgig, Ebene im Norden; Anditilos und Richtfunkstation 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.7, S. 265 (Tilos, Profitis, Anditilos, Richtfunkstation, Livadia, Kathedrale, Plagio, Agios Antonios, Windmühle, Ankerplätze, Gaidaros). Feuer Pub. 113 (Nov. 2025) Nr. 20284, 20285, 20285.1, 20288. Hafen Livadia und Hafen Agios Antonios ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt für Tilos nur das Ankern kleiner Fahrzeuge mit Ortskenntnis in Ormos Livadia. Pub. 113 (2025) führt in Livadia ein Feuer (Nr. 20285) und in Agios Antonios ein Molenfeuer (Nr. 20288); der Hafenfonds vergibt 2026 die Umweltstudie für „Hafen und Sportboothafen Livadia Tilos“ (Diavgeia, Nachrecherche vom 08.12.2026). Liegeplätze nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Tilos

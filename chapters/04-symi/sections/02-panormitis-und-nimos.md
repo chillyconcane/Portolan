@@ -22,6 +22,8 @@ Panormitis für ortskundige Kleinfahrzeuge mit Windmühle und Kloster; Nimos nö
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.10, S. 265–266 (Panormitis, Nimos, Durchfahrt, Chondros, Marmaras, Diavates, Kouloundros). Feuer Pub. 113 (Nov. 2025) Nr. 20464, 20466, 20480, 20484, 20488. Liegeplätze Panormitis nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-006 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Limin Panormitis als kleine Bucht mit Schutz für Kleinfahrzeuge mit Ortskenntnis; Liegeplätze und Tiefen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Panormitis

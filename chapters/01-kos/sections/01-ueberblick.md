@@ -22,6 +22,8 @@ Kos gebirgig und fruchtbar, teilt die Zufahrt zum Golf von Kerme in zwei Wege; K
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.13, S. 266 (Kos, Dikeo, zwei Wege, Agios Fokas, Funkmast, Louros, Ammoglossa, Bank, Hotel, Ankerplatz), 18.14, S. 266–267 (Kos-Stadt, Einfahrt, Kai, Wrack, Tragflügelbootpier, UKW, Marina, Landmarken, Mastichari, Flachbank). Länge von Mastichari im Seehandbuch als 26°58′E gedruckt, richtig etwa 27°05′E (Feuer Pub. 113: 27°04,6′E). Feuer Pub. 113 (Nov. 2025) Nr. 20244, 20255, 20256, 20257, 20258, 20258.5, 20260, 20264, 20270. Liegeplätze und Betreiber der Marina Kos nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-008 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Kos
