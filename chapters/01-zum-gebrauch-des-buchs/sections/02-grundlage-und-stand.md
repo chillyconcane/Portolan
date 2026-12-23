@@ -33,6 +33,6 @@ Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enro
 
 Das Seehandbuch beschreibt das Revier in mehreren Sektoren: die Süd- und Südostküste der Peloponnes von Kap Tenaro bis Kap Skillaion mit den Passagen in die Ägäis, den Saronischen Golf mit Piräus und dem Golf von Elefsina bis zum Kanal von Korinth und den inneren Seeweg zwischen Euböa und dem Festland. Die Kafireas- und die Kea-Straße stehen bei den Kykladen.
 
-Veränderliche Angaben wie Gebühren, Verfahren, Öffnungszeiten und Schutzgebietsgrenzen tragen im Text ihren Stand und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Wo eine Angabe noch nicht gegengeprüft ist, steht das beim jeweiligen Thema; die offenen Punkte führt der Band als Befunde.
+Veränderliche Angaben wie Gebühren, Verfahren, Öffnungszeiten und Schutzgebietsgrenzen tragen im Text ihren Stand und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Wo eine Angabe noch nicht gegengeprüft ist, steht das beim jeweiligen Thema.
 
 Das Buch ersetzt weder amtliche Seekarten noch die Nachrichten für Seefahrer. Für die Navigation gelten die aktuellen Karten und Bekanntmachungen des griechischen Hydrographischen Dienstes und die Weisungen der Hafenbehörden.
