@@ -29,6 +29,7 @@ befunde:
   schweregrad: gering
   befund: 'B5-04: Zuordnung der Molenfeuer Yalova (Samanlı) zur Setur Yalova Marina nicht geklärt.'
   richtung: Seekarte (Nachlauf).
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt Nr. 17240 „Yalova (Samanli), W. mole“ und 17244 „E. mole“ ohne Bezug zur Setur Yalova Marina; die Zuordnung zur Marina ist ohne Seekarte nicht belegt.'
   status: offen
 - id: b-005
   abschnitt: sec-06-03-trilye-und-zeytinbagi
@@ -36,6 +37,7 @@ befunde:
   schweregrad: gering
   befund: 'B5-05: Verhältnis Zeytinbağı – Trilye im Ortsregister nicht geklärt.'
   richtung: OSM bzw. Seekarte (Nachlauf).
+  frage: 'Nicht ermittelt (23.12.2026): Weder Pub. 113 noch die vorhandenen Revierquellen klären das Verhältnis von Zeytinbağı und Trilye; Seekarte oder OSM nötig.'
   status: offen
 - id: b-006
   abschnitt: sec-04-02-armutlu-und-fistikli
@@ -58,4 +60,4 @@ befunde:
   schweregrad: gering
   befund: Anleger Roda, Fl(3)Y 10s bei 40°24,8′ N 29°04,5′ E, steht nicht in Pub. 113 (November 2025).
   richtung: An der Seekarte bzw. bei der Kıyı Emniyeti prüfen (Nachlauf).
-  status: offen
+  status: erledigt
