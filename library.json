@@ -654,7 +654,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6917,
+        "words": 7009,
         "sections": {
           "total": 28,
           "open": 0,
@@ -704,7 +704,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 6917,
+            "words": 7009,
             "sections": {
               "total": 28,
               "open": 0,
@@ -716,8 +716,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T01:16:47+01:00",
-      "last_commit": "Merge pull request #2722 from chillyconcane/claude/project-thread-1i5xkt",
+      "updated_at": "2026-12-23T01:21:30+01:00",
+      "last_commit": "Merge pull request #2724 from chillyconcane/claude/project-thread-1px27r",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1342,7 +1342,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7856,
+        "words": 7852,
         "sections": {
           "total": 31,
           "open": 0,
@@ -1392,7 +1392,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 7856,
+            "words": 7852,
             "sections": {
               "total": 31,
               "open": 0,
@@ -1411,8 +1411,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-23T01:11:59+01:00",
-      "last_commit": "Merge pull request #2720 from chillyconcane/claude/project-thread-a5rchw",
+      "updated_at": "2026-12-23T01:19:50+01:00",
+      "last_commit": "Merge pull request #2723 from chillyconcane/claude/project-thread-bfnv9z",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
