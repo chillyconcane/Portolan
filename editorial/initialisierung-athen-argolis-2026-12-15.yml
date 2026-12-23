@@ -21,6 +21,7 @@ befunde:
   befund: 'Nea Kios: neu errichtete Feuer gemeldet, zugleich gilt die Meldung, das rote Molenfeuer sei außer Betrieb; Kennungen
     der neuen Feuer offen.'
   richtung: Navwarns bei der Durchsicht prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Navigationswarnungen (HNHS) liegen im Projekt nicht vor; Pub. 113 (Nov. 2025) führt unter Nea Kios weiter nur Nr. 15135 (Fl R, Molenkopf, 3 sm).'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -29,6 +30,7 @@ befunde:
   befund: Feuer Akra Skala (Nr. 15144) und Limin Khaidhari (Nr. 15152) keinem Ort zugeordnet; vermutlich Südostende Tolo und
     Drepano.
   richtung: An Seekarte prüfen und Kennungen beim Ort ergänzen.
+  frage: 'Teilweise (23.12.2026): Akra Skala (Nr. 15144, 37°30,2′N 22°52,5′E) liegt rund 1 sm ostsüdöstlich von Tolo (Register 37°30,9′N 22°51,5′E) und gehört zum Südostende des Tolo-Gebiets. Limin Khaidhari (Nr. 15152, 37°31,3′N 22°56,1′E) liegt rund 2 sm ostsüdöstlich von Drepano und nicht bei Drepano. Nicht ermittelt: Kennungen mit Sektoren beim Ort ergänzen, das braucht die Seekarte.'
   status: offen
 - id: b-005
   abschnitt: sec-04-02-spetses-strasse-und-quellenwiderspruch
@@ -36,11 +38,12 @@ befunde:
   schweregrad: gering
   befund: Abschnittstitel „Spetses-Straße und Quellenwiderspruch“ und „Baumeldung und östliche Küste“ (5.2) nennen Arbeitsthemen.
   richtung: Titel bei der Durchsicht ändern, etwa „Straße von Spetses“ und „Ermioni bis Kap Metochi“.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Nafplio: UKW-Kanal der Lotsen und des Hafenamts nicht belegt.'
   richtung: Hafenamt Nafplio.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 12.20 nennt nur, dass die Lotsen „über UKW“ erreichbar sind; einen Kanal nennt die Quelle nicht.'
   status: offen

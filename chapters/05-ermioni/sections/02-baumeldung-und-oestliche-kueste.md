@@ -1,14 +1,14 @@
 ---
 id: sec-05-02-baumeldung-und-oestliche-kueste
 number: '5.2'
-title: Baumeldung und östliche Küste
+title: Ermioni bis Kap Metochi
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 5.2 Baumeldung und östliche Küste
+# 5.2 Ermioni bis Kap Metochi
 
 ## Ziel des Abschnitts
 
