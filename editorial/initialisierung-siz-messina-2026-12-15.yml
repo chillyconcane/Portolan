@@ -27,6 +27,7 @@ befunde:
   schweregrad: gering
   befund: Kenterzeiten der Straße von Messina fehlen (siehe Grundlagenband, Befund dort).
   richtung: Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind.
+  frage: 'Nicht ermittelt (23.12.2026): Das Grundlagenband beschreibt die Kenterung (rund 50 min später je Tag) nach Treccani und nennt die IIM-Tafeln I.I. 3133; die Tafeln selbst sind nicht eingesehen, konkrete Kenterzeiten fehlen weiter.'
   status: offen
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -34,4 +35,5 @@ befunde:
   schweregrad: gering
   befund: Position Portorosa genähert, Ganzirri und Pace als Ankerplatz vor Ganzirri gesetzt.
   richtung: Positionen an der Seekarte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: offen
