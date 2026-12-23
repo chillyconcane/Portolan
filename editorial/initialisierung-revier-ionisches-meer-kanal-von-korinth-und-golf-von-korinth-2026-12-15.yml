@@ -23,13 +23,14 @@ befunde:
   befund: Feuer am Hafen Korinth in Pub. 113 nicht eindeutig zuzuordnen (Gruppe „Korinthos“ enthält Einträge von Lechena und
     Kyllini).
   richtung: 'Nachlauf: amtliche Feuerliste HNHS.'
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplätze Nafpaktos, Trizonia und Aigio ohne Beleg.
   richtung: 'Nachlauf: Hafenämter bzw. Hafenquellen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.21 und 7.22 nennen für Nafpaktos, Aigio und Trizonia keine Yachtliegeplätze.'
   status: offen
 - id: b-005
   abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
@@ -37,6 +38,7 @@ befunde:
   schweregrad: gering
   befund: 'Stadthafen Galaxidi und Hafen Antikyra: Liegeplätze und Tiefen ohne Beleg.'
   richtung: 'Nachlauf: Hafenquellen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.24 nennt für Antikyra Erzterminal, Ankertiefen und Offshore-Liegeplätze; Galaxidi kommt in Pub. 132 nicht vor. Liegeplätze und Tiefen der beiden Häfen sind nicht belegt.'
   status: offen
 - id: b-006
   abschnitt: book
@@ -45,4 +47,5 @@ befunde:
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) Abschn. 7.21–7.27 gelesen, inhaltlich gleich.
     3 Orte ohne Position (Golf von Itea, Alkyonischer Golf, Südosteinfahrt).
   richtung: 'Nachlauf: amtliche Zweitquellen.'
+  frage: 'Teilweise (23.12.2026): Südosteinfahrt des Kanals (Isthmia) mit Position aus Pub. 113 Nr. 15316 eingetragen (37°54,9′N 23°00,7′E). Nicht ermittelt: Golf von Itea und Alkyonischer Golf sind Gebiete; Pub. 132 (2026), Abschn. 7.23 und 7.25 nennen dafür keine Koordinate. Abgleich mit amtlicher Zweitquelle je Abschnitt lag nicht vor.'
   status: offen

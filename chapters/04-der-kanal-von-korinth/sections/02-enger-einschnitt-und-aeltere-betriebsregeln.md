@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel ohne Wertung. Belege: Pub. 132 (2020) Abschn. 7.28, S. 129; Feuer Pub. 113 (Nov. 2025) Nr. 14852, 14856. Tiefgangsstaffel, Lotsen- und Schlepperpflicht für die Berufsschifffahrt nicht übernommen. Alle Regeln Quellenstand 2024; heutige Regeln beim Betreiber prüfen, Nachlauf; dafür vorgemerkt: Betreiberseiten `src-web-corinthcanal-yachting` und `src-web-corinthcanal-tarif-2026` (Abruf 03.12.2026, im 1. Lauf nicht ausgewertet). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Ortsregister: Position der Südosteinfahrt (Isthmia) aus Pub. 113 (Nov. 2025) Nr. 15316 gesetzt, Lage vereinbar mit Pub. 132 (2026) Abschn. 7.27; nicht gegen die Seekarte geprüft. Golf von Itea und Alkyonischer Golf bleiben ohne Position (Befund b-006). Keine Freigabe.
+
 ## Manuskript
 
 ### Nordwesteinfahrt
