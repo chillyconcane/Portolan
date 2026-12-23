@@ -29,6 +29,6 @@ Der Strom an der Küste folgt dem Wind und ist meist schwach; Ausnahme ist die S
 
 Rund um Korsika gibt es keinen regelmäßigen Küstenstrom. Der Strom an der Küste folgt dem Wind und ist meist schwach. Die Ausnahme ist die Straße von Bonifacio (nächster Abschnitt).
 
-Weiter draußen läuft eine großräumige Strömung. Entlang der Westküste setzt das Oberflächenwasser nach Norden, und an der Ostküste läuft ein Strom gleicher Stärke ebenfalls nach Norden. Am Cap Corse vereinigen sich beide zum Ligurischen Strom, der nach Westen an der italienischen Riviera und der Côte d'Azur entlangzieht. Am stärksten ist er vor Nizza mit im Mittel 0,4 bis 0,6 kn; bei Korsika ist er schwächer.
+Weiter draußen läuft eine großräumige Strömung. Vor der West- wie vor der Ostküste setzt das Oberflächenwasser nach Norden, auf beiden Seiten etwa gleich stark. Am Cap Corse vereinigen sich beide zum Ligurischen Strom, der nach Westen an der italienischen Riviera und der Côte d'Azur entlangzieht. Am stärksten ist er vor Nizza mit im Mittel 0,4 bis 0,6 kn; bei Korsika ist er schwächer.
 
 Im Korsischen Kanal zwischen Korsika und den Inseln Capraia, Pianosa und Montecristo setzt der Strom im Mittel mit 0,5 kn nach NNW, bei Nordwind bis 1,8 kn. Dicht unter der korsischen Küste bildet sich ein schwacher Gegenstrom. Der Strom durch den Kanal ist im Winter und Frühjahr kräftiger als im Sommer; im Sommer und Frühherbst kehrt er sich zeitweise um.

@@ -27,4 +27,4 @@ West- bis Südwestwind, bei Bastia ganzjährig vorherrschend und dort als heiße
 
 Der Libeccio weht aus West bis Südwest. Bei Bastia ist er das ganze Jahr über der vorherrschende Wind und am häufigsten im Sommer; nachdem er die Berge überquert hat, fällt er dort als heißer Föhn und oft sehr heftig ein.
 
-Empfindlich reagieren die Balagne, das Cap Corse, die Westküste mit ihren offenen Golfen und die Straße von Bonifacio. An den Kaps fallen harte Böen ein. Im Herbst und Winter schiebt der Libeccio lange Dünung aus West an die West- und Nordküste, im Sommer ist er meist trocken und warm. Zahlen zu Häufigkeit und Stärke an der Westküste sind nicht ermittelt.
+Besonders ausgesetzt sind die Balagne, das Cap Corse, die Westküste mit ihren offenen Golfen und die Straße von Bonifacio. An den Kaps fallen harte Böen ein. Im Herbst und Winter schiebt der Libeccio lange Dünung aus West an die West- und Nordküste, im Sommer ist er meist trocken und warm. Zahlen zu Häufigkeit und Stärke an der Westküste sind nicht ermittelt.

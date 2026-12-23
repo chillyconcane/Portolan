@@ -17,7 +17,7 @@ Die Stellen nennen, an denen Seegang, Schwell und brechende Untiefen bei bestimm
 
 ## Kurzbeschreibung
 
-Schwell in Ajaccio und Propriano, schlechter Halt im Golf von Saint-Florent, Calvi bei Nord unruhig, brechende Untiefen vor Sainte-Marie und L'Île-Rousse.
+Schwell in Ajaccio und Propriano, schlechter Halt im Golfe de Saint-Florent, Calvi bei Nord unruhig, brechende Untiefen vor Sainte-Marie und L'Île-Rousse.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,9 +25,11 @@ Schwell in Ajaccio und Propriano, schlechter Halt im Golf von Saint-Florent, Cal
 
 ## Manuskript
 
-- In den Golf von Saint-Florent laufen schwere Dünungen, und der Ankergrund hält schlecht.
-- Der Golf von Calvi ist bei West und Südwest ein guter Ankerplatz, bei Nord und Nordost wird die See dort grob.
+Örtlich wird die See bei bestimmten Winden oder schwerem Wetter gefährlich:
+
+- In den Golfe de Saint-Florent läuft schwere Dünung, und der Ankergrund hält schlecht.
+- Der Golfe de Calvi ist bei West und Südwest ein guter Ankerplatz, bei Nord und Nordost wird die See dort grob.
 - Vor der Rade de Sainte-Marie an der Ostseite des Cap Corse brechen bei schwerem Wetter die Untiefen Danger de Sainte-Marie (5 m) und Banc de Sainte-Marie (9,3 m).
 - Über dem Haut-Fond de Naso vor L'Île-Rousse (13 m) bricht die See bei schlechtem Wetter.
 
-Zum Schwell im Golf von Ajaccio und im Hafen von Propriano siehe die Abschnitte 2.4 und 2.3. Typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France für Korsika und die Seegebiete Corse und Maddalena (Abschnitt 4.6).
+Zum Schwell im Hafen von Propriano und im Golfe d'Ajaccio siehe die Abschnitte 2.3 und 2.4. Typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France für Korsika und die Seegebiete Corse und Maddalena (Abschnitt 4.6).

@@ -33,4 +33,4 @@ In der Straße von Bonifacio ist der Gezeitenstrom schwach und unbeständig, der
 | West | Ost | 4 kn |
 | Ost | West | 3 kn |
 
-Meist setzt der Strom nach Osten; nach schweren Nordweststürmen erreicht er bis 3 kn. Bei Westwind laufen Wind und Strom gemeinsam nach Osten. Wer dann nach Westen will, hat Wind und Strom gegen sich und kommt über Grund nur langsam voran.
+Meist setzt der Strom nach Osten; nach schweren Nordweststürmen erreicht er bis 3 kn. Bei Westwind setzt er also in Windrichtung. Wer dann nach Westen will, hat Wind und Strom gegen sich und kommt über Grund nur langsam voran.

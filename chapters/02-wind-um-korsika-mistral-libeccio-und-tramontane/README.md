@@ -6,7 +6,7 @@ Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und
 
 ## Ziel des Kapitels
 
-Wind um Korsika: Mistral, Libeccio und Tramontane so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Winde um Korsika so beschreiben, dass der Skipper Wetterlage, Düsen- und Fallböeneffekte bei der Törnplanung einschätzen kann.
 
 ## Abschnitte
 

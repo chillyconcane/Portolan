@@ -29,4 +29,4 @@ Missweisung rund 3,5° Ost (Ende 2026), jährlich etwa 6′ mehr; Ablenkungen bi
 
 Die Missweisung beträgt um Korsika Ende 2026 rund 3,5° Ost, von etwa 3,4° bei Ajaccio bis 3,6° am Cap Corse, und nimmt jährlich um etwa 6′ zu. Die Kompassrosen älterer Seekarten geben einen kleineren Wert an, der mit der dort angegebenen jährlichen Änderung auf das laufende Jahr fortgeschrieben wird.
 
-An der Ostküste zwischen 42°17′N und 41°35′N sind wiederholt Ablenkungen des Kompasses bis zu 5° beobachtet worden. Innerhalb von 1 sm um die Stromkabel, die 2 sm südlich von Bastia an Land gehen, beträgt die Ablenkung bis zu 2,5°; auch über den Kabeln in der Straße von Bonifacio ist mit Störungen zu rechnen. Auf diesen Strecken wird der Kompasskurs mit GPS abgeglichen.
+An der Ostküste zwischen 42°17′N und 41°35′N sind wiederholt Ablenkungen des Kompasses bis zu 5° beobachtet worden. Innerhalb von 1 sm um die Stromkabel, die 2 sm südlich von Bastia an Land gehen, beträgt die Ablenkung bis zu 2,5°; auch über den Kabeln in der Straße von Bonifacio ist mit Störungen zu rechnen. Auf diesen Strecken den Kompasskurs mit GPS abgleichen.

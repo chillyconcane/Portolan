@@ -39,4 +39,4 @@ Amtliche Seekarten für die französischen Gewässer gibt der hydrographische Di
 - 6855: Phare d'Alistro bis Solenzara
 - 6822 und 6823: nördliche und südliche Zufahrten von Bastia
 
-Die Karten ab 6822 haben Maßstäbe um 1:50 000. Die Übersichtskarte 7204 ist im November 2026 berichtigt worden; ob alle übrigen Nummern 2026 noch gelten, ist nicht geprüft. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch gibt es die Karten als Rasterkarten und als Vektorkarten im Format S-57.
+Die Karten außer 7204 und 7025 haben Maßstäbe um 1:50 000. Die Übersichtskarte 7204 ist im November 2026 berichtigt worden; ob alle übrigen Nummern 2026 noch gelten, ist nicht geprüft. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch gibt es die Karten als Rasterkarten und als Vektorkarten im Format S-57.

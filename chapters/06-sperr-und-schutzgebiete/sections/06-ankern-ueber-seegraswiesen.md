@@ -33,7 +33,7 @@ Seegraswiesen (Posidonia) stehen in Frankreich seit 1988 unter Schutz. 2019 hat 
 
 Weitere korsische Zonen sind nicht ermittelt. Die Grenzen veröffentlicht die Préfecture maritime mit den Erlassen; sie stehen außerdem in den Karten des SHOM und in der App Donia. Kleineren Yachten bleiben die Sandflecken zwischen den Wiesen; in den Schutzgebieten gelten dazu deren eigene Regeln.
 
-Für die ganze französische Mittelmeerküste gilt außerdem: Yachten ab 80 m Länge und andere Fahrzeuge ab 45 m oder ab 300 UMS brauchen für Ankern und Stoppen eine Erlaubnis, die mindestens eine Stunde vorher beim CROSS MED beantragt wird. Für Fahrzeuge ab 24 m gibt es zahlreiche, zum Teil nicht in der Karte eingetragene Ankerverbotsgebiete. Kleinere Fahrzeuge dürfen bei guter Vorhersage bis zu 72 Stunden ankern; danach verlassen sie den Platz und ankern nicht sofort im Umkreis von 500 m wieder. Die Erlasse unterscheiden diese Zonen:
+Für die ganze französische Mittelmeerküste gilt außerdem: Yachten ab 80 m Länge und andere Fahrzeuge ab 45 m oder ab 300 BRZ (französisch UMS) brauchen für Ankern und Stoppen eine Erlaubnis, die mindestens eine Stunde vorher beim CROSS Méditerranée beantragt wird. Für Fahrzeuge ab 24 m gibt es zahlreiche, zum Teil nicht in der Karte eingetragene Ankerverbotsgebiete. Kleinere Fahrzeuge dürfen bei guter Vorhersage bis zu 72 Stunden ankern; danach verlassen sie den Platz und ankern nicht sofort im Umkreis von 500 m wieder. Die Erlasse unterscheiden diese Zonen:
 
 | Zone | Bedeutung |
 |---|---|

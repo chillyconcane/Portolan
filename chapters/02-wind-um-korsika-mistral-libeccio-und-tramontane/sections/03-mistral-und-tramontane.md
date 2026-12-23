@@ -31,9 +31,9 @@ Der Mistral entsteht, wenn Südostfrankreich am Rand eines atlantischen Hochs in
 
 Die Tramontane ist ein kalter Wind aus Nord bis Nordost. An Korsika trifft sie vor allem den Norden der Insel. Wie der Mistral setzt sie ein, wenn nach einem Tief über dem Mittelmeer ein Hoch von Westen nachrückt. Das Wetter ist dabei meist schön, mit vereinzelten Schauern. Wer französische Wetterberichte liest, stolpert leicht über den Namen: Im Languedoc und im Roussillon bezeichnet er einen Nordwestwind, nicht den Nordwind über Nordkorsika.
 
-An der Westküste wirkt sich Nordwestwind so aus:
+An der Westküste wirken sich West- und Nordwestwind so aus:
 
-- Der Golfe de Valinco schützt bei Ost- und Südwind, liegt aber offen für alle Winde zwischen West und Nord. Die Reede von Campo Moro an seiner Südseite ist bei Nordwest nicht zu halten.
+- Der Golfe de Valinco bietet Schutz bei Ost- und Südwind, liegt aber offen für alle Winde zwischen West und Nord. Die Reede von Campo Moro an seiner Südseite ist bei Nordwest nicht zu halten.
 - In den Hafen von Propriano läuft bei Nordwest Schwell.
 - Bei Westwind ist der Seeraum um den Haut-Fond de Latoniccia südlich des Capu di Zivia zu meiden; dort entsteht durch Wirbel eine grobe See.
 
