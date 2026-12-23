@@ -99,7 +99,7 @@ structure:
     public: true
     title: Wind und Wetter
     path: chapters/02-wind-und-wetter
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-02-01-bora
       public: false
@@ -167,7 +167,7 @@ structure:
     public: true
     title: Länder und Formalitäten
     path: chapters/06-laender-und-formalitaeten
-    status: approved
+    status: in_progress
     sections:
     - id: sec-06-01-laenderbezogener-abgleich
       public: false

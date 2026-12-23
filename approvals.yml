@@ -763,3 +763,31 @@ entries:
   by: chat
   commit: 08263308bc1edd691da8554041a20c10f2bc8434
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-23T07:28:46+00:00'
+  by: chat
+  commit: 56269f5aeaf4595fd80f4c894db8511ba4c88509
+  note: content_sha256=4c47b9d52f4242cedab420a0ae5c51cb05497ecd69ddc2937b2899f2b18c3e46
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-23T07:28:46+00:00'
+  by: chat
+  commit: 56269f5aeaf4595fd80f4c894db8511ba4c88509
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026; Befunde b-001 und b-002 auf Peters Entscheidung eingearbeitet.'
+- kind: section
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: revoked
+  at: '2026-12-23T07:28:46+00:00'
+  by: chat
+  commit: 56269f5aeaf4595fd80f4c894db8511ba4c88509
+  note: 'Text nach dem Schließen geändert (PR 2727, Hafenliste Montenegro): Lektorate für die neue Fassung stehen aus; Schließung zurückgenommen.'
+- kind: chapter
+  id: ch-06-laender-und-formalitaeten
+  action: revoked
+  at: '2026-12-23T07:28:46+00:00'
+  by: chat
+  commit: 56269f5aeaf4595fd80f4c894db8511ba4c88509
+  note: 'Text nach dem Schließen geändert (PR 2727, Hafenliste Montenegro): Lektorate für die neue Fassung stehen aus; Schließung zurückgenommen.'
