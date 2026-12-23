@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.10, S. 299; 13.11, S. 299; Feuer Pub. 113 (Nov. 2025) Nr. 9112, 9116, 9120, 9124, 9128. Cala Galera in Pub. 131 nicht beschrieben, nur in Pub. 113; Liegeplätze Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Torre Collelungo und Capo d'Uomo: OSM-Positionen im Ortsregister ergänzt. Übrige Orte ohne Position und Liegeplätze nicht ermittelt, Befund b-006 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Westküste Argentarios
