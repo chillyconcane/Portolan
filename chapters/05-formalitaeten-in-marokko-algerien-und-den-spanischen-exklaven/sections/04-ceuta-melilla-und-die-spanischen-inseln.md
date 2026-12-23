@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ceuta, Melilla und die spanischen Inseln.
+Beschreibt den Sonderstatus von Ceuta, Melilla und den spanischen Inseln.
 
 ## Kurzbeschreibung
 
-Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanisches Gebiet außerhalb der EU-Zollunion.
+Schengen ja, Zollgebiet nein, Einklarieren wie in Spanien, Peñones.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Ceuta und Melilla gehören zur EU, liegen aber außerhalb der Zollunion. Für den Grenzübertritt nach Marokko gelten die Regeln einer Außengrenze.
+Ceuta und Melilla liegen außerhalb des Zollgebiets der EU (Europäische Kommission) und außerhalb des Mehrwertsteuergebiets, gehören aber zum Schengen-Raum. Für den Grenzübertritt nach Marokko gelten die Regeln einer Außengrenze. Einklariert wird wie in Spanien; der Pass wird gestempelt, und damit beginnt bei Ankunft von außen ein neuer Schengen-Aufenthalt. Wie die Abfertigung bei Ankunft aus Marokko abläuft und ob es zollfreien Kraftstoff gibt, ist nicht ermittelt.
 
-Ceuta und Melilla liegen außerhalb des Zollgebiets der EU (Europäische Kommission) und außerhalb des Mehrwertsteuergebiets, gehören aber zum Schengen-Raum. Einklariert wird wie in Spanien; der Pass wird gestempelt, und damit beginnt bei Ankunft von außen ein neuer Schengen-Aufenthalt. Wie die Abfertigung bei Ankunft aus Marokko abläuft und ob es zollfreien Kraftstoff gibt, ist nicht ermittelt.
-
-Die Islas Chafarinas, etwa 27 sm östlich von Melilla, sind ein Schutzgebiet des Netzes Natura 2000 mit einem 500 m breiten Meeresstreifen. Genehmigungen zum Betreten gibt es nur für wissenschaftliche Aufenthalte, mit Zustimmung der spanischen Nationalparkverwaltung und des Verteidigungsministeriums (MITECO, ohne Datum). Für den Peñón de Vélez de la Gomera und den Peñón de Alhucemas sind Regeln für Besucher nicht ermittelt; Yachten halten Abstand.
+Für die Islas Chafarinas gelten die Regeln des Schutzgebiets (siehe Abschnitt 6.6). Für den Peñón de Vélez de la Gomera und den Peñón de Alhucemas sind Regeln für Besucher nicht ermittelt; Yachten halten Abstand.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was das Buch nicht beschreibt.
+Grenzt ab, was der Band bewusst nicht vollständig aufführt.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Leuchtfeuer nur zur Ansteuerung, keine Funknavigationshilfen, Gefahren in Häfen nur für Yachten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

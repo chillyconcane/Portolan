@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte und Küstenfunk.
+Nennt Navtex-Sender und UKW-Wetterberichte für das Revier.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spaniens und Algeriens, Navtex.
+Navtex Tarifa, Cabo de la Nao, Ain Taya, NAVAREA III, SASEMAR-Wetter auf UKW.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,8 +26,6 @@ IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spanie
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
 ## Manuskript
-
-Außer den Sendungen der beiden Verkehrszentralen sind keine Wetterberichte oder Küstenfunkstellen ermittelt.
 
 Für den Navtex-Empfang ist Tarifa der wichtigste Sender. Er deckt nach dem Leitfaden des spanischen Wetterdienstes AEMET auch die Vorhersagegebiete Alborán, Argelia und Casablanca ab. An der marokkanischen Mittelmeerküste gibt es keinen eigenen Sender (ITU 2021; IHO 2024).
 
@@ -47,4 +45,4 @@ Auf UKW senden die spanischen Küstenfunkstellen der Seenotrettung SASEMAR Wette
 | Almería | 10, 67, 73 | ungerade Stunden + 15 min |
 | Algeciras | 74 | 03:15, 05:15, 07:15, 11:15, 15:15, 19:15, 23:15 |
 
-Seewetterberichte und Küstenfunkstellen Marokkos und Algeriens sind nicht ermittelt.
+Wie die Wetterdienste Marokkos (DGM) und Algeriens (ONM) Seewetter für Yachten verbreiten und welche Küstenfunkstellen beider Länder Wetter senden, ist nicht ermittelt.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nicht zur Navigation.
+Stellt klar, dass das Buch amtliche Unterlagen nicht ersetzt.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Planungshilfe, amtliche Seekarten und Nachrichten für Seefahrer, schwimmende Seezeichen, Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Führt in die Windverhältnisse des Reviers ein.
 
 ## Kurzbeschreibung
 
-Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung.
+Levante und Poniente in der Meerenge, Übergang zu anderen Verhältnissen an Rifküste und Algerien.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

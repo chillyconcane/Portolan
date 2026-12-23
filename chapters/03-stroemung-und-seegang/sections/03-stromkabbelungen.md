@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Stromkabbelungen.
+Nennt die Stellen mit Stromkabbelungen in der Meerenge.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Kap Spartel, Pointe Malabata, Punta Cires, Nordseite der Meerenge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

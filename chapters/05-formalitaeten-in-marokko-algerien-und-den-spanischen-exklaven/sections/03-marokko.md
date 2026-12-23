@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Marokko.
+Beschreibt Einklarieren, Aufenthalt und Einfuhrregeln in Marokko.
 
 ## Kurzbeschreibung
 
-Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanisches Gebiet außerhalb der EU-Zollunion.
+Einklarierungshäfen, Ablauf, Meldungen unterwegs, Pass und Visum, Drohnen und Devisen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Marokko gehört nicht zum Schengen-Raum. Wer aus Spanien oder Gibraltar kommt, klariert in einem Einklarierungshafen ein. Marina Smir und Al Hoceïma sind Einklarierungshäfen. Bei Marina Smir und Marina Kabila überwacht die Königlich Marokkanische Marine das Ein- und Auslaufen.
+Marokko gehört nicht zum Schengen-Raum. Bei Marina Smir und Marina Kabila überwacht die Königlich Marokkanische Marine das Ein- und Auslaufen.
 
 **Einklarierungshäfen.** Das erste Anlaufen in Marokko muss in einem offiziellen Einklarierungshafen geschehen. An der Mittelmeerküste und in der Meerenge beschreibt noonsite das Verfahren für Marina Smir, Al Hoceïma und Saïdia (beide 2018) und Tanger (2025). Ob auch Kabila, M’diq oder Nador einklarieren, ist nicht bestätigt; eine amtliche Liste führt die Hafenbehörde Agence Nationale des Ports, sie ist nicht ermittelt.
 

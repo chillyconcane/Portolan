@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Drei Staaten auf einer Küste.
+Zeigt, wie oft auf der Strecke das Hoheitsgebiet wechselt.
 
 ## Kurzbeschreibung
 
-Einklarieren, Port of Entry, Visa und Bootspapiere; Ceuta und Melilla als spanisches Gebiet außerhalb der EU-Zollunion.
+Spanische Exklaven und Inseln, Marokko, Algerien, Aus- und Einklarieren an jeder Grenze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeitenströme in der Meerenge.
+Beschreibt die Gezeitenströme in der Straße von Gibraltar.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Kenterzeiten nach Hochwasser Gibraltar, Stromgeschwindigkeiten, Neerströme unter Land.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Weitere Gefahren.
+Nennt weitere Gefahren vor der Küste.
 
 ## Kurzbeschreibung
 
-Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, militärische Sperrgebiete, Grenzgewässer und Schutzgebiete.
+U-Boote, Seekabel und Fischfarmen, Îles Habibas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

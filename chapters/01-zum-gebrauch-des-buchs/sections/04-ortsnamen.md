@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ortsnamen.
+Erklärt, nach welcher Umschrift Ortsnamen geschrieben werden.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Französische Umschrift mit Akzenten, Nebenformen in Klammern, spanische Schreibweise für die Exklaven.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

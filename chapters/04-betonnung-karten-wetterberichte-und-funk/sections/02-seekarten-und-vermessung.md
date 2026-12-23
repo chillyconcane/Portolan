@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten und Vermessung.
+Beschreibt den Stand von Seekarten und Vermessung.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spaniens und Algeriens, Navtex.
+ENC statt DNC, lückenhafte Vermessung der marokkanischen Küste, magnetische Störungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

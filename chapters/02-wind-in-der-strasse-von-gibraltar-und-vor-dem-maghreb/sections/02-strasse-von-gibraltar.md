@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Straße von Gibraltar.
+Beschreibt die Windverhältnisse an der Südseite der Straße von Gibraltar.
 
 ## Kurzbeschreibung
 
-Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung.
+Jahresgang vor Tanger und Ceuta, Sturmböen am Felsen, Fallböen, fehlende Häufigkeitsstatistik.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -37,3 +37,5 @@ Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest
 | Winter | NW und W |
 
 Wie hart es in der Meerenge zugehen kann, zeigen die Werte von der Nordseite: Am Felsen von Gibraltar sind bei Weststurm Böen über 70 kn gemessen worden, bei Oststurm 60 kn. Bei Westwind ziehen Kaltfronten mit heftigen Böen durch, danach bilden sich oft schwere Gewitterschauer. Bei kräftigem Westwind fallen östlich des Felsens heftige Fallböen.
+
+Wie oft Levante und Poniente in den einzelnen Monaten wehen und wie lange eine Lage typischerweise anhält, ist aus einer aktuellen Quelle nicht ermittelt.
