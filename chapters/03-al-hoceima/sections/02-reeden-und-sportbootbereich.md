@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.10, S. 99; 5.11, S. 99; Agence Nationale des Ports, Pressemitteilung „Nouvelle zone de plaisance au port d’Al-Hoceima“ (`src-anp-hoceima-west`, ohne Datum, abgerufen 15.12.2026); Feuer Pub. 113 (Nov. 2025) Nr. 22784. Gastbedingungen, Tiefen und Funk der Sportbootzone nicht ermittelt; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-003 bleibt offen: Pub. 131 (2026) Abschn. 5.9 und 5.10 nennen keine Sportbootzone; ANP-Meldung weiter ohne Datum und Angaben zu Tiefen, Funk, Gästen. Nichts ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bucht von Al Hoceïma
