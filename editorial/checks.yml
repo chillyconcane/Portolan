@@ -1,0 +1,74 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-namen-masse-und-richtungen
+  - sec-02-01-ueberblick
+  - sec-02-03-golf-von-patras-und-golf-von-korinth
+  - sec-03-01-ueberblick
+  - sec-03-02-allgemeine-stroemung
+  - sec-03-03-golf-von-patras-und-die-meerenge-von-rio
+  - sec-03-05-preveza-und-der-lefkas-kanal
+  - sec-03-06-seegang
+  date: '2026-12-23'
+  result: passed_with_notes
+  commit: 0b5070d
+  report: editorial/lektorat-strukturlektorat-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/ionisches-meer-1/strukturlektorat-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-namen-masse-und-richtungen
+  - sec-02-01-ueberblick
+  - sec-02-03-golf-von-patras-und-golf-von-korinth
+  - sec-03-01-ueberblick
+  - sec-03-02-allgemeine-stroemung
+  - sec-03-03-golf-von-patras-und-die-meerenge-von-rio
+  - sec-03-04-kanal-von-korinth
+  - sec-03-05-preveza-und-der-lefkas-kanal
+  - sec-03-06-seegang
+  - sec-05-01-ueberblick
+  - sec-05-03-hafenbehoerden
+  date: '2026-12-23'
+  result: passed_with_notes
+  commit: d39866c
+  report: editorial/lektorat-sprachlektorat-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/ionisches-meer-1/sprachlektorat-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-namen-masse-und-richtungen
+  - sec-02-01-ueberblick
+  - sec-02-03-golf-von-patras-und-golf-von-korinth
+  - sec-03-01-ueberblick
+  - sec-03-02-allgemeine-stroemung
+  - sec-03-03-golf-von-patras-und-die-meerenge-von-rio
+  - sec-03-04-kanal-von-korinth
+  - sec-03-05-preveza-und-der-lefkas-kanal
+  - sec-03-06-seegang
+  - sec-05-01-ueberblick
+  - sec-05-03-hafenbehoerden
+  date: '2026-12-23'
+  result: passed_with_notes
+  commit: 5b04d73
+  report: editorial/lektorat-schlusskorrektur-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/ionisches-meer-1/schlusskorrektur-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-03-04-kanal-von-korinth
+  - sec-05-01-ueberblick
+  - sec-05-03-hafenbehoerden
+  date: '2026-12-23'
+  result: passed
+  commit: 7adb072
+  report: editorial/lektorat-struktur-nachpruefung-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/ionisches-meer-1/struktur-nachpruefung-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
