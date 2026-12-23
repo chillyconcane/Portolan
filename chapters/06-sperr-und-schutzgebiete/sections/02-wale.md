@@ -29,4 +29,4 @@ Die Meerenge ist Lebensraum und Durchzugsgebiet für Wale und andere Meeressäug
 
 Das aktive Annähern und Beobachten ist von einer unerwarteten Begegnung während der Passage zu unterscheiden. Für das kritische Gebiet Ensenada de Barbate, Conil und Banco Majuán ist Walbeobachtung vom 1. März bis 31. August untersagt; das betrifft gewerbliche, private und wissenschaftliche Beobachtung im geregelten Bereich. Diese zeitliche Regel ist keine Schließung der gesamten Meerenge.
 
-Geschwindigkeitsvorgaben sind nach ihrem jeweiligen Gebiet und Anwendungsbereich zu prüfen; der Schutz der Tiere bleibt zusätzlich zu beachten. Bei Orca-Interaktionen gelten zusätzlich die in Abschnitt 6.1 beschriebenen Hinweise.
+Geschwindigkeitsvorgaben sind nach ihrem jeweiligen Gebiet und Anwendungsbereich zu prüfen; der Schutz der Tiere gilt unabhängig davon. Bei Orca-Interaktionen gelten außerdem die in Abschnitt 6.1 beschriebenen Hinweise.

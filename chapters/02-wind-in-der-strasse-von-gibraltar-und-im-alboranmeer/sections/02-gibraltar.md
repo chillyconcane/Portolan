@@ -27,6 +27,6 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 Bei Westwind können Kaltfrontdurchgänge in Gibraltar heftige Böen bringen; anschließend sind starke Gewitterschauer möglich. Östlich des Felsens entstehen bei kräftiger westlicher Strömung starke Abwinde.
 
-Auf Windmill Hill sind bei Weststurm Böen über 70 kn beobachtet worden, bei Oststurm bis 60 kn. Diese älteren örtlichen Beobachtungen sind im nautischen Bearbeitungsstand Juli 2025 enthalten. Sie sind weder eine Obergrenze noch eine Vorhersage für eine Yacht unter Land.
+Auf Windmill Hill sind bei Weststurm Böen über 70 kn beobachtet worden, bei Oststurm bis 60 kn. Die Werte stammen aus älteren örtlichen Beobachtungen (nautischer Stand Juli 2025). Sie sind weder eine Obergrenze noch eine Vorhersage für eine Yacht unter Land.
 
 Für eine Fahrt um den Felsen sind Windabdeckung, mögliche Fallböen und der Seegang außerhalb des geschützten Hafens gesondert zu beurteilen. Eine Änderung der Windrichtung kann die geschützte Seite wechseln lassen; die Liegeplatzwahl muss zur Entwicklung während des gesamten Aufenthalts passen.

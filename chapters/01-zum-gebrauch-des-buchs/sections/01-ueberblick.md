@@ -25,7 +25,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Dieser Band behandelt die spanische Südküste von Cabo Trafalgar über die Nordseite der Straße von Gibraltar und die Costa del Sol bis Cabo de Palos. Zum Revier gehören Gibraltar, die Küste bei Málaga, die Costa Tropical, Almería und Cabo de Gata sowie Cartagena. Als vorgelagertes Gebiet wird die Isla de Alborán berücksichtigt.
+Dieser Band behandelt die spanische Südküste von Cabo Trafalgar über die Nordseite der Straße von Gibraltar und die Costa del Sol bis Cabo de Palos. Zum Revier gehören Gibraltar, die Küste bei Málaga, die Costa Tropical, Almería und Cabo de Gata sowie Cartagena. Vorgelagert gehört die Isla de Alborán dazu.
 
 Die sechs Sachkapitel behandeln Gebrauch und Abgrenzung, Wind, Strömung und Wasserstand, Verkehrsführung und nautische Informationen, Formalitäten sowie Sperr- und Schutzgebiete. Die örtlichen Hafen- und Küstenbeschreibungen stehen in den vier Regionalbänden dieser Serie: „Straße von Gibraltar – Nordseite“, „Costa del Sol“, „Costa Tropical und Almería“ und „Cabo de Gata bis Cabo de Palos“. Der Grundlagenband enthält keine geschlossene Folge von Hafenansteuerungen.
 

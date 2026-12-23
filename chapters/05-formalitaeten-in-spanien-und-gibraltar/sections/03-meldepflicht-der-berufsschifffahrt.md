@@ -42,6 +42,6 @@ Die Übersicht fasst die Meldungen dieses Bands zusammen. Einzelheiten, Stände 
 | Orca-Sichtung oder -Interaktion | nächste spanische Seenotrettungsleitstelle | UKW 16 (amtlicher Hinweisstand April 2026) | zu melden | 6.1 |
 | Seenot | Seenotrettung | UKW 16, DSC-Alarm auf Kanal 70 | – | 4.5 |
 
-Für jede einschlägige Meldung vor der Fahrt Empfänger, Frist, Kanal oder Portal und die verlangten Daten festhalten. Eine Eingangsbestätigung ist noch keine Genehmigung oder Einlaufanweisung; diese muss gesondert erkennbar sein.
+Vor der Fahrt sollte für jede einschlägige Meldung feststehen, an wen sie geht, bis wann, über welchen Kanal oder welches Portal und mit welchen Daten. Eine Eingangsbestätigung ist noch keine Genehmigung oder Einlaufanweisung; diese muss gesondert erkennbar sein.
 
 Mit Stand Dezember 2026 nicht bestätigt sind ein vollständiger Melde- und Hörwacheplan für Yachten bei Gibraltar VTS sowie der heutige Personen- und Zollablauf zwischen Gibraltar und Spanien (Abschnitte 4.2 und 5.5).

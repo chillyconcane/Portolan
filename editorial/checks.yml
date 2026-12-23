@@ -932,3 +932,45 @@ checks:
     sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
   report: editorial/strukturlektorat-2026-12-22.md
   notes: 12
+- id: pr-054
+  kind: language
+  scope:
+  - book
+  date: '2026-12-23'
+  result: passed_with_notes
+  time: 00:06
+  commit: 286eaa66f906e32c7b287fb7ffbee16535d7882d
+  digests:
+    sec-01-01-ueberblick: sha256:e8497a1f93097b54
+    sec-01-02-grundlage-und-stand: sha256:152de5d469ddf331
+    sec-01-03-einheiten-und-richtungen: sha256:9aa50e36d36d3386
+    sec-01-04-ortsnamen: sha256:88f1f731034d0ef9
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:43ab8e53ba1d67be
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+    sec-02-01-levante-und-poniente: sha256:1de8390a22e17595
+    sec-02-02-gibraltar: sha256:f754f79bd34fcb3e
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:dbbb968218ff5766
+    sec-02-04-sicht: sha256:92f16237b9665bba
+    sec-03-01-stroemung-in-der-meerenge: sha256:b4833bbd051076c1
+    sec-03-02-stromkabbelungen: sha256:82c976cd19d6a564
+    sec-03-03-gezeiten: sha256:c9e4d73713201069
+    sec-03-04-stroeme-vor-gibraltar: sha256:eb4262d8e4f37e42
+    sec-03-05-seegang: sha256:739f922db32be018
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:211ff50a5967ae0e
+    sec-04-02-gibraltar-vts: sha256:b1e45a6ced6b7946
+    sec-04-03-betonnung-und-thunfischnetze: sha256:f7df4c604bc28b46
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:417947e038a787b9
+    sec-05-01-spanien: sha256:50b8a97aea78f6c3
+    sec-05-02-spanien-befaehigung-und-schiffsunterlage: sha256:270dd38f92901532
+    sec-05-03-spanien-zoll-und-steuern: sha256:ff0ad9ae1d68937a
+    sec-05-04-spanien-hafenabgaben-und-abwasser: sha256:b93bbe7e052a3d47
+    sec-05-02-gibraltar: sha256:4ba3d47f1f4c0d4a
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:93c8ecf4be8d8ac7
+    sec-06-01-orcas-in-der-meerenge: sha256:30b706338634cd78
+    sec-06-02-wale: sha256:7ed27a0161d4c34d
+    sec-06-03-meeresschutzgebiete: sha256:6875c14d3536622c
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:32813078a0026c80
+    sec-06-05-wracks-leitungen-und-kabel: sha256:a9d16bbbc90b2804
+  report: editorial/sprachlektorat-2026-12-23.md
+  notes: 2
