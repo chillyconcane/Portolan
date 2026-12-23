@@ -25,7 +25,7 @@ Siehe research/zusammenfuehrung.md; Originalabgleich der Aussagen: research/kapi
 
 ## Manuskript
 
-Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der Ostseite nordwärts und an der italienischen Westseite südwärts. Die Strömungen sind im Allgemeinen schwach. Am stärksten sind sie in der Straße von Otranto, durch die das Wasser aus dem Ionischen Meer in die Adria eintritt.
+Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der Ostseite nordwärts und an der italienischen Westseite südwärts. Die Strömungen sind im Allgemeinen schwach. Am stärksten sind sie in der Straße von Otranto: Im Winter strömt dort Wasser aus dem Ionischen Meer in die Adria ein, im Sommer strömt es vor allem an der italienischen Küste wieder aus.
 
 ![](bild:img-die-stroemungen-der-adria-schematische-u)
 
