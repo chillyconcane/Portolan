@@ -25,6 +25,14 @@ Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwe
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Strecken 23.12.2026:** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Klimateil Mittelmeer. Nur belegbare Angaben; Belege: Projektordner `lektorat/provence-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 Der Golfe du Lion hat bei Seeleuten einen schlechten Ruf. Er ist bekannt für schlechtes Wetter und plötzliche Wetterumschwünge; Windstille ist selten. Vorherrschend ist Wind aus Nord und Nordwest, besonders im Winter. Im Sommer gibt es nur selten Sturm.
+
+Der Winter ist die stürmischste Jahreszeit. Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ist Sturm nirgends im Mittelmeer so häufig wie im Golfe du Lion: Im inneren Golf weht im Winter mehr als 20 Prozent der Zeit Sturm, auf offener See etwa 10 Prozent. Im Frühjahr und Herbst ist Sturm etwa halb so häufig wie im Winter.
+
+Im Sommer bestimmt oft der Wechsel von See- und Landwind den Tag. Für das Mittelmeer allgemein nennt Pub. 140: Von April bis Oktober setzt der Seewind gegen 7 oder 8 Uhr ein, erreicht gegen 13 oder 14 Uhr seine größte Stärke und hält bis etwa 18 oder 19 Uhr an; im Frühjahr und Herbst beginnt er später. Er weht meist mit 11 bis 16 kn, der nächtliche Landwind mit 5 bis 9 kn. Beide reichen etwa 10 bis 20 sm weit.
+
+Gewitter bringt vor allem der Herbst, solange das Meer noch warm ist (siehe Abschnitt 2.4).

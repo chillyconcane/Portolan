@@ -23,6 +23,8 @@ Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasse
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Strecken 23.12.2026:** Ergänzt nach Sturmberichte der DREAL Languedoc-Roussillon (heute Occitanie) mit Messungen der CANDHIS-Bojen Leucate und Sète. Nur belegbare Angaben; Belege: Projektordner `lektorat/provence-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 - Bei starkem Wind zwischen Nordost und Südost bricht die See vor der Einfahrt von Port-La-Nouvelle zeitweise und erschwert das Einlaufen.
@@ -30,5 +32,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - Der nach Süden offene Golfe de Fos hat bei starkem Südwest- und Südostwind schwere See.
 
 Für Mistral und Tramontane nennen die ausgewerteten Quellen keine Wellenhöhen, nur die kurze, steile See (siehe Abschnitte 2.2 und 2.3; Étang de Berre 2.6). Wie hoch die See bei Südost werden kann, zeigt ein Sturm im März 2025: Zwischen einem Tief über der Iberischen Halbinsel und einem Hoch über Italien erwartete man im Golfe du Lion Böen bis 60 kn, an der Küste mehr als 4 m und auf offener See 5 bis 6 m Wellenhöhe.
+
+Gemessen ist Ähnliches: Nach den Sturmberichten der Umweltbehörde DREAL zeichneten die Messbojen vor Leucate und Sète bei den Winterstürmen der Jahre 2003 bis 2008 signifikante Wellenhöhen von mehr als 4 m auf. Im November 2007 waren es 4,6 m vor Leucate und 4,4 m vor Sète, im Januar 2008 4,7 m vor Leucate und 5,1 m vor Sète; im Dezember 2003 maß die Boje vor Sète etwa 5,7 m. Die signifikante Wellenhöhe ist der Mittelwert des höchsten Drittels der Wellen; einzelne Wellen werden deutlich höher.
 
 Wie stark die Hafeneinfahrten an der Lagunenküste versanden und welche Tiefen dort heute gelten, ist nicht ermittelt; Auskunft geben die Hafenmeistereien und die aktuellen Seekarten.
