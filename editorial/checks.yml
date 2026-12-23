@@ -1,0 +1,99 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-05-was-das-buch-nicht-beschreibt
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-ueberblick
+  - sec-02-03-marokkanische-mittelmeerkueste
+  - sec-03-01-ueberblick
+  - sec-03-03-stromkabbelungen
+  - sec-03-04-gezeiten
+  - sec-03-05-kuestenstroeme
+  - sec-03-06-seegang
+  - sec-06-03-sperrgebiete
+  date: '2026-12-23'
+  result: passed_with_notes
+  commit: bcd9229
+  report: editorial/lektorat-strukturlektorat-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/marokko-algerien-1/strukturlektorat-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-05-was-das-buch-nicht-beschreibt
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-ueberblick
+  - sec-02-03-marokkanische-mittelmeerkueste
+  - sec-03-01-ueberblick
+  - sec-03-02-gezeitenstroeme-in-der-meerenge
+  - sec-03-03-stromkabbelungen
+  - sec-03-04-gezeiten
+  - sec-03-05-kuestenstroeme
+  - sec-03-06-seegang
+  - sec-05-01-ueberblick
+  - sec-06-03-sperrgebiete
+  - sec-06-04-weitere-gefahren
+  date: '2026-12-23'
+  result: passed
+  commit: b5117ef
+  report: editorial/lektorat-sprachlektorat-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/marokko-algerien-1/sprachlektorat-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-05-was-das-buch-nicht-beschreibt
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-ueberblick
+  - sec-02-03-marokkanische-mittelmeerkueste
+  - sec-03-01-ueberblick
+  - sec-03-02-gezeitenstroeme-in-der-meerenge
+  - sec-03-03-stromkabbelungen
+  - sec-03-04-gezeiten
+  - sec-03-05-kuestenstroeme
+  - sec-03-06-seegang
+  - sec-05-01-ueberblick
+  - sec-06-03-sperrgebiete
+  - sec-06-04-weitere-gefahren
+  date: '2026-12-23'
+  result: passed_with_notes
+  commit: fafda16
+  report: editorial/lektorat-schlusskorrektur-2026-12-23.md
+  note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/marokko-algerien-1/schlusskorrektur-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-03-02-gezeitenstroeme-in-der-meerenge
+  date: '2026-12-23'
+  result: unknown
+  report: editorial/lektorat-strukturlektorat-2026-12-23.md
+  note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 3.2 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-23'
+  result: unknown
+  report: editorial/lektorat-strukturlektorat-2026-12-23.md
+  note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 5.1 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-06-04-weitere-gefahren
+  date: '2026-12-23'
+  result: unknown
+  report: editorial/lektorat-strukturlektorat-2026-12-23.md
+  note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 6.4 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
