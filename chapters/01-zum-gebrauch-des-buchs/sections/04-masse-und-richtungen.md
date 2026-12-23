@@ -2,11 +2,11 @@
 id: sec-01-04-masse-und-richtungen
 number: '1.4'
 title: Maße und Richtungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Maße und Richtungen

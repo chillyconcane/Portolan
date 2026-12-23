@@ -2,11 +2,11 @@
 id: sec-02-06-nebel-als-vorbote
 number: '2.6'
 title: Nebel als Vorbote
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.6 Nebel als Vorbote

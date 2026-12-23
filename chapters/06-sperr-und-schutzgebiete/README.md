@@ -12,15 +12,15 @@ Sperr- und Schutzgebiete um Korsika so beschreiben, dass der Skipper Verbote bei
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
+| 6.1 | Überblick | `approved` |
 | 6.2 | Naturreservate | `revision` |
-| 6.3 | Straße von Bonifacio und Lavezzi | `revision` |
-| 6.4 | Nationalpark La Maddalena | `revision` |
-| 6.5 | Scandola und Girolata | `revision` |
-| 6.6 | Ankern über Seegraswiesen | `revision` |
-| 6.7 | Militärische Gebiete | `revision` |
-| 6.8 | Kabel, Leitungen und Wracks | `revision` |
-| 6.9 | Löschflugzeuge | `revision` |
+| 6.3 | Straße von Bonifacio und Lavezzi | `approved` |
+| 6.4 | Nationalpark La Maddalena | `approved` |
+| 6.5 | Scandola und Girolata | `approved` |
+| 6.6 | Ankern über Seegraswiesen | `approved` |
+| 6.7 | Militärische Gebiete | `approved` |
+| 6.8 | Kabel, Leitungen und Wracks | `approved` |
+| 6.9 | Löschflugzeuge | `approved` |
 
 ## Kapitelstatus
 

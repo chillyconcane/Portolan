@@ -12,10 +12,10 @@ Gezeiten, Strom und Seegang um Korsika so beschreiben, dass der Skipper sie bei 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Gezeiten und Wasserstand | `revision` |
+| 3.1 | Gezeiten und Wasserstand | `approved` |
 | 3.2 | Strom an den Küsten | `revision` |
-| 3.3 | Strom in der Straße von Bonifacio | `revision` |
-| 3.4 | Seegang | `revision` |
+| 3.3 | Strom in der Straße von Bonifacio | `approved` |
+| 3.4 | Seegang | `approved` |
 
 ## Kapitelstatus
 

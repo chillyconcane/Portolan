@@ -6,36 +6,38 @@ befunde:
   schweregrad: wesentlich
   befund: Weitere korsische Ankerverbotszonen über Seegras (Erlasse der Préfecture maritime) nicht ermittelt; bekannt sind
     nur 206/2020, 251/2023, 095/2021.
-  richtung: Erlassliste der Préfecture maritime de la Méditerranée und Donia im Browser prüfen.
-  status: offen
+  richtung: 'Erledigt 23.12.2026: Korsika-Erlasse nach DIRM-Tabelle 2026 eingearbeitet (PR #2751).'
+  status: erledigt
 - id: b-002
   abschnitt: sec-04-06-wetterberichte
   art: fakt
   schweregrad: wesentlich
   befund: Kanäle, Sender und Zeiten des Küstenbulletins Stand Guide marine Oktober 2022; Uhrzeiten nicht ermittelt.
-  richtung: Aktuellen Guide marine von Météo-France abrufen und Zeiten eintragen.
-  status: offen
+  richtung: 'Erledigt 23.12.2026: Sendezeiten und BMS H+04 nach Guide marine 2026 eingearbeitet (PR #2751).'
+  status: erledigt
 - id: b-003
   abschnitt: sec-04-02-grosse-leuchtfeuer
   art: fakt
   schweregrad: gering
   befund: Tragweiten der Sektorenfeuer Lavezzi, Razzoli, Senetosa nur aus Pub. 113 von 2011; im Auszug 2025 fehlen sie.
-  richtung: Gegen SHOM-Leuchtfeuerverzeichnis oder Pub. 113 (2025) im PDF prüfen.
-  status: offen
+  richtung: 'Erledigt 23.12.2026: Tragweiten gegen Pub. 113 (2025) bestätigt (PR #2751).'
+  status: erledigt
 - id: b-004
   abschnitt: sec-06-04-nationalpark-la-maddalena
   art: fakt
   schweregrad: gering
   befund: Ticketpreise La Maddalena und Regeln eines gemeinsamen Meeresparks der Straße von Bonifacio nicht ermittelt.
-  richtung: Parkseite lamaddalenapark.it im Browser prüfen.
-  status: offen
+  richtung: 'Erledigt 23.12.2026: Parkseiten geprüft, Beträge amtlich nicht veröffentlicht; 300 m, Aufschlag, PagoPA und GECT
+    eingearbeitet (PR #2751).'
+  status: erledigt
 - id: b-005
   abschnitt: sec-05-03-einreise-und-papiere
   art: fakt
   schweregrad: gering
   befund: Mehrwertsteuer und vorübergehende Verwendung für Drittstaaten-Yachten, Versicherungspflicht, Führerscheinanerkennung
     nicht ermittelt.
-  richtung: Seiten des französischen Zolls und der DGAMPA prüfen.
+  richtung: 'Teilweise 23.12.2026: vorübergehende Verwendung, Versicherung, Führerscheine unter französischer Flagge eingearbeitet
+    (PR #2751); offen: Führerscheine auf Yachten unter fremder Flagge.'
   status: offen
 - id: b-006
   abschnitt: book

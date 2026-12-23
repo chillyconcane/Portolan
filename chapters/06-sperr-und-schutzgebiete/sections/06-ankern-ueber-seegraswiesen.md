@@ -2,11 +2,11 @@
 id: sec-06-06-ankern-ueber-seegraswiesen
 number: '6.6'
 title: Ankern über Seegraswiesen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.6 Ankern über Seegraswiesen

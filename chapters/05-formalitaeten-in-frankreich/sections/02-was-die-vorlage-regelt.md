@@ -2,11 +2,11 @@
 id: sec-05-02-was-die-vorlage-regelt
 number: '5.2'
 title: Regeln für die Berufsschifffahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Regeln für die Berufsschifffahrt

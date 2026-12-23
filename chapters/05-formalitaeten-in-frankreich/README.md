@@ -12,8 +12,8 @@ Die Formalitäten in Frankreich so erklären, dass der Skipper Einreise, Papiere
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Regeln für die Berufsschifffahrt | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Regeln für die Berufsschifffahrt | `approved` |
 | 5.3 | Einreise und Papiere | `revision` |
 
 ## Kapitelstatus

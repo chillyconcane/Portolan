@@ -12,16 +12,16 @@ Aufbau, Grundlagen, Schreibweisen und Grenzen des Buchs so erklären, dass der S
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlagen und Stand | `revision` |
-| 1.3 | Schreibweisen | `revision` |
-| 1.4 | Maße und Richtungen | `revision` |
-| 1.5 | Grenzen des Buchs | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlagen und Stand | `approved` |
+| 1.3 | Schreibweisen | `approved` |
+| 1.4 | Maße und Richtungen | `approved` |
+| 1.5 | Grenzen des Buchs | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle fünf Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
