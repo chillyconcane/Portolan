@@ -22,6 +22,8 @@ Drei Becken hinter Wellenbrechern; Mandraki mit 720 m Kai und 3 bis 6 m für Kle
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen und Kontaktdaten aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.9, S. 105–107 (drei Becken, Mandraki, Akandia, Emborikos, Altstadt, Landmarken, Lotsen, UKW). Position des Hafens aus Abschn. 6.8, S. 105. Feuer Pub. 113 (Nov. 2025) Nr. 20416, 20428, 20432, 20434. Liegeplätze und Gebühren für Yachten in Mandraki und Lotsenpflicht für Yachten nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Hafen Rhodos
