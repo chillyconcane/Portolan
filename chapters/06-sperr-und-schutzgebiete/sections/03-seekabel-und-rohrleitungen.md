@@ -2,11 +2,11 @@
 id: sec-06-03-seekabel-und-rohrleitungen
 number: '6.3'
 title: Seekabel und Rohrleitungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Seekabel und Rohrleitungen

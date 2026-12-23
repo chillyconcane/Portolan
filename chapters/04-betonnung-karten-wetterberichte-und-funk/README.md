@@ -12,7 +12,7 @@ Seezeichen, Meldesystem, Seekarten und Wetterberichte so beschreiben, dass der S
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
+| 4.1 | Betonnung | `approved` |
 | 4.2 | Leuchtfeuer | `revision` |
 | 4.3 | Verkehrsregeln in der Straße von Bonifacio | `revision` |
 | 4.4 | Seekarten | `revision` |

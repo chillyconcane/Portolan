@@ -14,7 +14,7 @@ Schutz- und Sperrgebiete so beschreiben, dass der Skipper weiß, wo Fahren, Anke
 |---|---|---|
 | 6.1 | Schutzgebiete | `revision` |
 | 6.2 | Militärische Übungsgebiete | `revision` |
-| 6.3 | Seekabel und Rohrleitungen | `revision` |
+| 6.3 | Seekabel und Rohrleitungen | `approved` |
 | 6.4 | Fischerei | `revision` |
 
 ## Kapitelstatus
