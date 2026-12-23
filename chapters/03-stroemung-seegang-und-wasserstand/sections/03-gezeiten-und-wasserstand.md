@@ -23,9 +23,19 @@ Küstenstrom nach Westen, kurzer steiler Seegang bei ablandigem Starkwind, Wasse
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Strecken 23.12.2026:** Ergänzt nach NGA Pub. 131, 19. Aufl. 2025, Stand 27.08.2026, Tabellen „Tidal Ranges“ für Port-Vendres (9.5), Sète (9.10) und Marseille (9.27). Nur belegbare Angaben; Belege: Projektordner `lektorat/provence-1/belege-strecken-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 Die Gezeit ist schwach. In Port-Vendres steigt das Wasser bei Springzeit um etwa 0,4 m, bei Nippzeit um 0,3 m; in Marseille ist der Hub zu vernachlässigen.
+
+Pub. 131 (Stand 2026) nennt für drei Häfen diese Wasserstände in Metern über Kartennull:
+
+| Ort | Höchste Gezeit (HAT) | Mittl. Springhochwasser | Mittl. Nipphochwasser | Mittelwasser | Mittl. Nippniedrigwasser | Mittl. Springniedrigwasser | Niedrigste Gezeit (LAT) |
+|---|---|---|---|---|---|---|---|
+| Port-Vendres | 0,6 | 0,4 | 0,3 | 0,3 | 0,3 | 0,2 | 0,0 |
+| Sète | 0,6 | 0,5 | 0,4 | 0,4 | 0,4 | 0,3 | 0,1 |
+| Marseille | 0,5 | 0,4 | 0,4 | 0,3 | 0,3 | 0,2 | 0,1 |
 
 Der Wind verändert den Wasserstand stärker:
 
