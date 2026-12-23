@@ -1,16 +1,37 @@
-report: editorial/strukturlektorat-norddalmatien-2026-12-17.md
-date: '2026-12-17'
-kind: structure
-findings:
-- id: H-01
-  scope: sec-06-01-dugi-otok
-  severity: hinweis
-  text: Tiefenangaben Marina Veli Rat widersprüchlich (Betreiber vs. Verzeichnisse); im Nachlauf klären.
-- id: H-02
-  scope: sec-07-03-zut
-  severity: hinweis
-  text: Vorübergehende Schließung laut Betreiber (07.12.2026); vor Veröffentlichung neu prüfen.
-- id: H-03
-  scope: [sec-04-02-zadar, sec-08-03-pirovacki-zaljev, sec-09-03-sibenik]
-  severity: hinweis
-  text: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+bericht: editorial/strukturlektorat-norddalmatien-2026-12-17.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-01-dugi-otok
+  art: fakt
+  schweregrad: gering
+  befund: Tiefenangaben Marina Veli Rat widersprüchlich (Betreiber vs. Verzeichnisse); im Nachlauf klären.
+  status: offen
+  quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-01
+- id: b-002
+  abschnitt: sec-07-03-zut
+  art: fakt
+  schweregrad: gering
+  befund: Vorübergehende Schließung laut Betreiber (07.12.2026); vor Veröffentlichung neu prüfen.
+  status: offen
+  quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-02
+- id: b-003
+  abschnitt: sec-04-02-zadar
+  art: fakt
+  schweregrad: gering
+  befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  status: offen
+  quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
+- id: b-004
+  abschnitt: sec-08-03-pirovacki-zaljev
+  art: fakt
+  schweregrad: gering
+  befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  status: offen
+  quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
+- id: b-005
+  abschnitt: sec-09-03-sibenik
+  art: fakt
+  schweregrad: gering
+  befund: Platzzahlen einiger Marinas nur nach Verzeichnissen; Betreiberbestätigung im Nachlauf.
+  status: offen
+  quelle: editorial/strukturlektorat-norddalmatien-2026-12-17.md#H-03
