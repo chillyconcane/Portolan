@@ -7,6 +7,7 @@ befunde:
   befund: Marina Oristano (Torre Grande) und Yachtliegeplätze nicht beschrieben; Feuer der Torre Grande ohne eindeutige Zuordnung
     in Pub. 113; Ankertabelle Oristano in der Quelle zerstört.
   richtung: Hafen- und Feuerangaben mit italienischer Feuerliste und Hafenhandbuch ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Oristano nur Nr. 8344 (Fl R 5s, 39°51,9′N 8°32,6′E); ob dies das Feuer der Torre Grande ist, geht aus der Quelle nicht hervor. Marina und Ankertabelle liegen in keiner vorhandenen Quelle vor.'
   status: offen
 - id: b-002
   abschnitt: sec-04-01-ueberblick
@@ -14,6 +15,7 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen Alghero und Fertilia ohne Liegeplatz-, Tiefen- und Funkangaben.
   richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) enthält keine Liegeplatz-, Tiefen- und Funkangaben für die Yachthäfen Alghero und Fertilia; eine andere amtliche Quelle liegt nicht vor.'
   status: offen
 - id: b-003
   abschnitt: sec-05-01-ueberblick
