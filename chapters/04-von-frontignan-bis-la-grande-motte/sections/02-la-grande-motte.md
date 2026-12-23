@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.12, S. 162; Feuer Pub. 113 (Nov. 2025) Nr. 6272, 6276. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grau de Pérols = Port de Carnon: Pub. 131 (Abgleichsfassung 2026), Abschn. 9.12, beschreibt Grau de Pérols als kleinen Hafen 2 sm ENE von Palavas-les-Flots, mit Kirchturm von Mauguio 6 sm nordöstlich; Pub. 113 (Nov. 2025) Nr. 6272 nennt „Carnon, SW. jetty“ bei 43°32,4′N 3°58,6′E mit Fl(4) R 15s, Ostmole Fl G 4s, die Entfernung zu Palavas passt. Zuordnung bestätigt, Befund b-004 erledigt (Abgleich mit Pub. 131 und Pub. 113, nicht mit der Seekarte). Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe d'Aigues-Mortes

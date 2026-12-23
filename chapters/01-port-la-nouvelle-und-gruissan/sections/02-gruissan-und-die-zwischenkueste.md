@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Windprojekt nach 1.1 übernommen. Belege: Pub. 131 (2025) Abschn. 9.8, S. 157; Feuer Pub. 113 (Nov. 2025) Nr. 6106, 6106.5, 6107, 6120. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.8, S. 157, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6106, 6106.5, 6107, 6120 geprüft: Grau de la Vieille Nouvelle mit altem Turm, Hindernisfläche mit 8 m 0,6 sm südöstlich, Gruissan-Plage zwischen zwei Molen, Verbotsgebiet 1,5 sm südöstlich der Einfahrt, Rohrleitung 2 sm nach ESE, Untiefe Le Pech Rouge mit Leuchtbake sowie die vier Hafenfeuer (Kennung, Höhe, Tragweite) stimmen überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Grau de la Vieille Nouvelle
