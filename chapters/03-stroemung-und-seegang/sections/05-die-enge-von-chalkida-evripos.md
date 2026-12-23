@@ -2,11 +2,11 @@
 id: sec-03-05-die-enge-von-chalkida-evripos
 number: '3.5'
 title: Die Enge von Chalkida (Euripos)
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.5 Die Enge von Chalkida (Euripos)

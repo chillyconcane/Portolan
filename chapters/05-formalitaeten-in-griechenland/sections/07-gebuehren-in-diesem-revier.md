@@ -2,11 +2,11 @@
 id: sec-05-07-gebuehren-in-diesem-revier
 number: '5.7'
 title: Gebühren in diesem Revier
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.7 Gebühren in diesem Revier

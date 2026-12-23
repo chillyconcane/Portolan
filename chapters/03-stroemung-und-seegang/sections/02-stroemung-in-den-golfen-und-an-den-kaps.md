@@ -2,11 +2,11 @@
 id: sec-03-02-stroemung-in-den-golfen-und-an-den-kaps
 number: '3.2'
 title: Strömung in den Golfen und an den Kaps
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Strömung in den Golfen und an den Kaps

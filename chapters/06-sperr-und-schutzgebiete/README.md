@@ -12,11 +12,11 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
-| 6.2 | Verkehrstrennungsgebiet im Saronischen Golf | `revision` |
-| 6.3 | U-Boot-Übungsgebiete | `revision` |
-| 6.4 | Militärische Sperrgebiete | `revision` |
-| 6.5 | Kabel, Leitungen und Ankerverbote | `revision` |
+| 6.1 | Überblick | `approved` |
+| 6.2 | Verkehrstrennungsgebiet im Saronischen Golf | `approved` |
+| 6.3 | U-Boot-Übungsgebiete | `approved` |
+| 6.4 | Militärische Sperrgebiete | `approved` |
+| 6.5 | Kabel, Leitungen und Ankerverbote | `approved` |
 | 6.6 | Schutzgebiete | `revision` |
 
 ## Kapitelstatus
