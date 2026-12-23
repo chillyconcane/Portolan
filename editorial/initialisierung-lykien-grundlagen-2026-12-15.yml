@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Famagusta: Lotsenkanal in der Quelle widersprüchlich (Text UKW 6 oder 16, Kontakttabelle 2026 UKW 11 und 16).'
   richtung: Bei der Hafenbehörde Gazimağusa klären und vereinheitlichen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 4.12, S. 80) widerspricht sich weiter (Text Kanal 6 oder 16, Kontakttabelle Kanal 11 und 16); im Text als Widerspruch vermerkt. Klärung nur bei der Hafenbehörde Gazimağusa.'
   status: offen
 - id: b-002
   abschnitt: sec-04-04-wetterberichte
@@ -21,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: Formabschnitte 1.3 bis 1.6 sehr kurz (je um 40 Wörter); 1.2 und 1.6 wiederholen sich teilweise mit dem Vorwort.
   richtung: Zusammenlegen oder in das Vorwort überführen (Peter entscheidet).
+  frage: 'Nicht ermittelt (23.12.2026): Zusammenlegen oder Verschieben ins Vorwort ist eine Strukturentscheidung des Autors (Befund: „Peter entscheidet“), keine Quellenfrage; bleibt offen.'
   status: offen
 - id: b-004
   abschnitt: sec-05-05-britische-hoheitsgebiete

@@ -13,7 +13,7 @@ befunde:
   schweregrad: gering
   befund: Der Strom bei Aksaz mit etwa 0,5 kn nach SW steht nur in der älteren NGA-Fassung; die 16. Auflage 2020 führt ihn an dieser Stelle nicht.
   richtung: An einer neueren amtlichen oder ergänzenden Quelle bestätigen oder die Angabe mit Stand versehen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-04-01-betonnung
   art: fakt
@@ -27,7 +27,7 @@ befunde:
   schweregrad: gering
   befund: Amtliche Seekarten der Republik Zypern und ihre Bezugsquellen sind nicht ermittelt.
   richtung: Zuständige Stelle und Bezug klären.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-04-04-wetterberichte
   art: fakt
@@ -48,6 +48,7 @@ befunde:
   schweregrad: gering
   befund: Gebühren und aktuelle Details der digitalen Abwasseranwendung DAU sind offen.
   richtung: Betreiberseite der Anwendung prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Gebühren der DAU nennt keine amtliche Quelle im Projekt; Noonsite sagt nur, dass Pump-out-Stellen eine nach Region unterschiedliche Gebühr verlangen. Betreiberseite der Anwendung nötig.'
   status: offen
 - id: b-008
   abschnitt: sec-05-03-kastellorizo
@@ -90,4 +91,5 @@ befunde:
   schweregrad: gering
   befund: Die Web-Quellen stammen aus dem vorhandenen Recherchestand und wurden im 1. Lauf nicht erneut abgerufen.
   richtung: Im Nachlauf Abrufdatum und Inhalt erneut prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht erneut abgerufen (Stufe gering); die Web-Quellen mit Abrufdatum 03.12.2026 bleiben für den Browser-Nachlauf.'
   status: offen
