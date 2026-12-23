@@ -3028,3 +3028,107 @@ checks:
   report: editorial/abschnitt-5-5-neuabschluss-2026-12-23.md
   note: Fassung mit amtlicher Hafenliste Montenegro (ad8a09c).
   notes: 0
+- id: pr-213
+  kind: analysis:fact_check
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 08:55
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/abschnitt-5-5-neum-2026-12-23.md
+  note: Fassung mit Neum-Abfertigung (FENA/Bljesak 2025, ADAC Skipper).
+  notes: 0
+- id: pr-214
+  kind: structure
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 08:55
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/abschnitt-5-5-neum-2026-12-23.md
+  note: Fassung mit Neum-Abfertigung (FENA/Bljesak 2025, ADAC Skipper).
+  notes: 0
+- id: pr-215
+  kind: language
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 08:55
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/abschnitt-5-5-neum-2026-12-23.md
+  note: Fassung mit Neum-Abfertigung (FENA/Bljesak 2025, ADAC Skipper).
+  notes: 0
+- id: pr-216
+  kind: proofreading
+  scope:
+  - sec-06-05-montenegro-albanien-bosnien
+  date: '2026-12-23'
+  result: passed
+  time: 08:55
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-05-montenegro-albanien-bosnien: sha256:6bb99efcbaf66d78
+  report: editorial/abschnitt-5-5-neum-2026-12-23.md
+  note: Fassung mit Neum-Abfertigung (FENA/Bljesak 2025, ADAC Skipper).
+  notes: 0
+- id: pr-217
+  kind: analysis:fact_check
+  scope:
+  - sec-06-04-kroatien
+  date: '2026-12-23'
+  result: passed
+  time: 09:10
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+  report: editorial/abschnitt-5-4-lektorat-2026-12-23.md
+  note: Fassung mit Unterabschnitt Erstanlauf aus einem Drittland (PR 2761).
+  notes: 0
+- id: pr-218
+  kind: structure
+  scope:
+  - sec-06-04-kroatien
+  date: '2026-12-23'
+  result: passed
+  time: 09:10
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+  report: editorial/abschnitt-5-4-lektorat-2026-12-23.md
+  note: Fassung mit Unterabschnitt Erstanlauf aus einem Drittland (PR 2761).
+  notes: 0
+- id: pr-219
+  kind: language
+  scope:
+  - sec-06-04-kroatien
+  date: '2026-12-23'
+  result: passed
+  time: 09:10
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+  report: editorial/abschnitt-5-4-lektorat-2026-12-23.md
+  note: Fassung mit Unterabschnitt Erstanlauf aus einem Drittland (PR 2761).
+  notes: 0
+- id: pr-220
+  kind: proofreading
+  scope:
+  - sec-06-04-kroatien
+  date: '2026-12-23'
+  result: passed
+  time: 09:10
+  commit: d070b20138adc7c8021bff3b5af7744c00e015f2
+  digests:
+    sec-06-04-kroatien: sha256:380e997667a0ac5e
+  report: editorial/abschnitt-5-4-lektorat-2026-12-23.md
+  note: Fassung mit Unterabschnitt Erstanlauf aus einem Drittland (PR 2761).
+  notes: 0

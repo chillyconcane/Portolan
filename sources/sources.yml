@@ -1639,3 +1639,23 @@ references:
     Verlassen des EU-Gebiets. Stand 2017; neuere Fassung nicht gefunden.
   gw:
     kind: web
+- id: src-web-fena-neum-2025
+  type: webpage
+  title: BiH and U.S. sign donation agreement to strengthen blue border in Neum
+  author:
+  - literal: FENA
+  URL: https://www.fena.ba/article/1636455/bih-and-u-s-sign-donation-agreement-to-strengthen-blue-border-in-neum
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  issued:
+    date-parts:
+    - - 2025
+      - 7
+      - 25
+  note: 'Schiffsanleger in Neum „used as a temporary border crossing“ (Spendenvertrag Grenzpolizei BiH und
+    US-Justizministerium ICITAP, 24.07.2025). Nachrichtenmeldung, kein Rechtsakt; dazu bljesak.info vom 24.07.2025.'
+  gw:
+    kind: web
