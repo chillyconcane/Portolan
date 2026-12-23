@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechischen Hoheitsgewässern eine Steuer fällig, gleich unter welcher Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt, und zwar vor der Ankunft in griechischen Gewässern. Für private Boote gelten je angefangenem Monat diese Beträge:
+Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechischen Hoheitsgewässern die Kreuzfahrtsteuer TEPAI fällig, gleich unter welcher Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt. Für private Boote gelten je angefangenem Monat diese Beträge:
 
 | Gesamtlänge | Steuer je Monat |
 |---|---|

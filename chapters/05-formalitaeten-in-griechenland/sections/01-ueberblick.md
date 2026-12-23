@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Pub. 132 behandelt Formalitäten nur für die Berufsschifffahrt und verweist für Griechenland auf ein anderes Handbuch der Reihe. Die dort genannte Meldepflicht beim Anlaufen und Verlassen von EU-Häfen betrifft die Hafenstaatkontrolle von Handelsschiffen, nicht Sportboote. Die folgenden Angaben stammen aus neueren Quellen und ändern sich erfahrungsgemäß häufig; sie sind vor jeder Reise zu prüfen.
+Pub. 132 behandelt Formalitäten nur für die Berufsschifffahrt und verweist für Griechenland auf ein anderes Handbuch der Reihe. Die dort genannte Meldepflicht beim Anlaufen und Verlassen von EU-Häfen betrifft die Hafenstaatkontrolle von Handelsschiffen, nicht Sportboote. Die folgenden Angaben stammen aus neueren Quellen und ändern sich erfahrungsgemäß häufig.
 
 Die Angaben dieses Kapitels sind ohne Gewähr. Sie beruhen auf den genannten Quellen mit ihrem jeweiligen Stand und ersetzen keine Auskunft der Hafenpolizei, des Zolls oder der Grenzbehörden. Maßgeblich sind die zum Zeitpunkt der Reise geltenden Vorschriften.

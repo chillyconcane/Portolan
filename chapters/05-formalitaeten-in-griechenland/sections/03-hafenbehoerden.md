@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Zuständig für Yachten ist die Hafenpolizei (Limenarchio, englisch Port Police oder Coast Guard). Sie kontrolliert Schiffspapiere, Besatzungsliste und Versicherung und stempelt bei Bedarf die Bootsdokumente. Die Praxis unterscheidet sich von Hafen zu Hafen; Erfahrungsberichte schildern sie teils widersprüchlich.
 
-Die Küstenwache führt ihre Dienststellen in drei Stufen: Zentrale Hafenämter (Kentriko Limenarchio) mit regionaler Zuständigkeit, Hafenämter (Limenarchio) und kleinere Hafenabteilungen und Hafenstationen. Die wichtigsten Dienststellen des Reviers, von Nord nach Süd und dann in den Golf von Korinth, nach dem Verzeichnis der Küstenwache (hcg.gr, abgerufen am 23. Dezember 2026). Die UKW-Kanäle stammen aus Pub. 132 (2026), soweit das Handbuch sie nennt:
+Die Küstenwache führt ihre Dienststellen in drei Stufen: Zentrale Hafenämter (Kentriko Limenarchio) mit regionaler Zuständigkeit, Hafenämter (Limenarchio) und kleinere Hafenabteilungen und Hafenstationen. Die wichtigsten Dienststellen des Reviers stehen unten von Nord nach Süd und dann in den Golf von Korinth, nach dem Verzeichnis der Küstenwache (hcg.gr, abgerufen am 23. Dezember 2026). Die UKW-Kanäle stammen aus Pub. 132 (2026), soweit das Handbuch sie nennt:
 
 - **Kerkyra (Korfu), Zentrales Hafenamt:** Neuer Hafen, Telefon +30 2661 365200, kerkyra@hcg.gr
 - **Igoumenitsa, Zentrales Hafenamt:** Telefon +30 2665 099400, hgoumenitsa@hcg.gr
