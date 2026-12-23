@@ -1,14 +1,14 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: 'Porto Rafti: Inselgeschützte Teilräume'
+title: 'Porto Rafti'
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.1 Porto Rafti: Inselgeschützte Teilräume
+# 2.1 Porto Rafti
 
 ## Ziel des Abschnitts
 

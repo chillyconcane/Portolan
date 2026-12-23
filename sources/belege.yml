@@ -27,14 +27,14 @@ belege:
   - sec-01-02-warten-und-verkehrsdienst
 - id: bel-0005
   src: src-nga-pub113-2025-11
-  claim: 'Porto Rafti: Inselgeschützte Teilräume: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Porto Rafti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 16252
   certainty: confirmed
   sections:
   - sec-02-01-ueberblick
 - id: bel-0006
   src: src-nga-pub132-2026
-  claim: 'Porto Rafti: Inselgeschützte Teilräume: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Porto Rafti: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-02-01-ueberblick
@@ -53,14 +53,14 @@ belege:
   - sec-02-02-rafina-und-die-noerdliche-attikakueste
 - id: bel-0009
   src: src-nga-pub113-2025-11
-  claim: 'Karystos: Schutz mit Grenzen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Karystos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 16228, 16236, 16240
   certainty: confirmed
   sections:
   - sec-03-01-ueberblick
 - id: bel-0010
   src: src-nga-pub132-2026
-  claim: 'Karystos: Schutz mit Grenzen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Karystos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-03-01-ueberblick

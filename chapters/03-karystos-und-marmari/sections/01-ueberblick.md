@@ -1,14 +1,14 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: 'Karystos: Schutz mit Grenzen'
+title: 'Karystos'
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 3.1 Karystos: Schutz mit Grenzen
+# 3.1 Karystos
 
 ## Ziel des Abschnitts
 

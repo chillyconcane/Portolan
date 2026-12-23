@@ -107,7 +107,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Porto Rafti: Inselgeschützte Teilräume'
+      title: 'Porto Rafti'
       path: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
     - id: sec-02-02-rafina-und-die-noerdliche-attikakueste
       public: false
@@ -121,7 +121,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: 'Karystos: Schutz mit Grenzen'
+      title: 'Karystos'
       path: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
     - id: sec-03-02-marmari-und-die-xero-passage
       public: false
