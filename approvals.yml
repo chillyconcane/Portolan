@@ -896,3 +896,11 @@ entries:
   by: chillyconcane
   commit: 82f4f9724f9f16fbd5401ed87ec38eec62687912
   note: content_sha256=e62cec13cabe1eeb72170a8ddcceac276ee95c9b89e676d4ad6138967e845bac
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-23T17:06:52.090563+00:00'
+  by: chillyconcane
+  commit: 62a85ae67e4343d07a899e5f42d06bd6d2308913
+  note: Ausdrücklicher Kapitelabschluss nach gezielter Prüfung der sprachlichen Änderung
+    in Abschnitt 1.1. Zusammenhang und Querverweise der vier Abschnitte geprüft.

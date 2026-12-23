@@ -99,7 +99,7 @@ structure:
     public: true
     title: Wind und Wetter
     path: chapters/02-wind-und-wetter
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-bora
       public: false
