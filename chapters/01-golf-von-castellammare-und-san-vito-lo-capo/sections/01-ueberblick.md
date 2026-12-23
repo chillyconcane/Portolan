@@ -22,6 +22,8 @@ Golf zwischen Punta Raisi und Punta di Solanto mit Terrasini, Balestrate, Castel
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Die in Abschn. 15.5 gedruckte Breite des Golfs (35°05′N) ist ein Druckfehler; richtig 38°05′N. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.18, S. 376 (Capo San Vito, Ankerplatz, Brecher, Wrack), 15.2, S. 388–389 (San Vito Lo Capo), 15.5, S. 389–390 (Golf, Punta di Solanto, Scopello, Thunfischnetze, Wracks, Castellammare, Secca Cernia, Reedeplätze B1 bis B4, Fischzucht), 15.6, S. 390 (Balestrate, Trappeto), 15.7, S. 390–391 (Capo di Rama, Terrasini, Punta Molinazzo, Punta Raisi). Feuer Pub. 113 (Nov. 2025) Nr. 9968 Castellammare, 9972 Terrasini, 9984 Punta di Solanto, 9988 Capo San Vito. Yachtliegeplätze nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer Punta di Solanto: Tragweite und Rotsektor ergänzt nach Pub. 113, Nov. 2025, Nr. 9984 (Fl.W.R. 3s, 82 ft = 25 m, W 10 sm, R 8 sm, Rot 122°–144°). Liegeplätze in Terrasini, Castellammare del Golfo und San Vito Lo Capo bleiben ohne Beleg. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Castellammare
@@ -54,7 +56,7 @@ Torre Scopello (38°04′N 12°49′E), ein weißer Bau auf einer Felskuppe, hat
 
 San Vito Lo Capo liegt am Kopf einer kleinen Bucht mit Sandstrand an der Nordseite der Halbinsel zwischen Capo San Vito und Punta di Solanto, 1,7 sm ostsüdöstlich; vor dem Dorf steht ein festungsartiges Heiligtum mit Glockenturm. Dicht nordwestlich liegt ein Hafen hinter Wellenbrechern. Punta di Solanto (38°11′N 12°46′E) ist niedrig und flach, mit einem verfallenen Turm und 0,5 sm südlich einer alten Tonnara mit hohem Schornstein; dort liegen von März bis November Thunfischnetze aus. Um zwei historische Wracks auf 38°09,6′N 12°46,8′E und 38°05,1′N 12°49,1′E gelten Sperrkreise von 0,11 sm Radius. Liegeplätze für Yachten sind hier noch nicht beschrieben.
 
-Punta di Solanto Feuer: Fl WR 3s, 25 m (Stand 2025).
+Punta di Solanto Feuer: Fl WR 3s, 25 m, Tragweite weiß 10 sm, rot 8 sm, Rotsektor 122°–144° (Stand 2025).
 
 ### Capo San Vito
 
