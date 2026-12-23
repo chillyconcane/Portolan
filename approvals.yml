@@ -310,3 +310,10 @@ entries:
   by: chat
   commit: 957ccd36279c81042d5c3ca76a1d262e5f365406
   note: content_sha256=b792d5de0a8e97903195692ebbc65a8472b7a401c044cbd6cc4846f3822ad8e7
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:19.159880+00:00'
+  by: chillyconcane
+  commit: 252e64db87c0ea1b29307cb893aca1a6ab6b22a7
+  note: content_sha256=0772195c624e0ce3e712288273ba415f1d16a7bf35125bf6da971514cae06d4c
