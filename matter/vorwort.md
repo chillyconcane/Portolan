@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -16,12 +16,16 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 ## Manuskript
 
-### Gebrauch und Redaktionsstand
+### Gebrauch und Planungsstand
 
-Dieser Band fasst zusammen, was für die ganze Nordägäis gilt, von den Nördlichen Sporaden und dem Pagasitischen Golf über den Thermaischen Golf, Chalkidiki und Thasos bis Limnos, Lesbos, Chios und Samos: der Meltemi und seine Fallböen, Vardaris, Südwind, Gewitter und Winterlagen, Strömung, Gezeiten und Seegang, Betonnung, Leuchtfeuer, Seekarten, Wetterberichte und Funk, die Formalitäten in Griechenland mit TEPAI, Transit Log und Einreise der Besatzung, die Seegrenze zur Türkei sowie der Meeresnationalpark der Sporaden, Athos und die Sperrgebiete. Häfen, Ankerplätze und Ansteuerungen beschreiben die Revierbände der Serie. Vorschriften, Gebühren und Schutzzonen ändern sich; sie tragen ein Datum und sind vor der Fahrt zu prüfen.
+Dieser Band behandelt die Nordägäis von den Nördlichen Sporaden und dem Pagasitischen Golf bis zur östlichen Inselkette. Der Band erläutert den Meltemi, Vardaris und weitere Wetterlagen. Strömung, Gezeiten und Seegang stehen in einem eigenen Kapitel. Seekarten, Funk und Wetterberichte ergänzen die griechischen Formalitäten und die Hinweise zur Seegrenze und zu Schutzgebieten.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, und mit dessen Neuausgabe vom Oktober 2026; die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
+
+Planungsstand ist Dezember 2026. Das Quellenverzeichnis nennt die verwendeten Publikationen und ihre Stände. Bei veränderlichen örtlichen Angaben ist der jeweilige Prüfstand im Text maßgeblich.
 
 ### Positionsangaben
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Aus den Positionen allein lassen sich weder eine vollständige Ansteuerung noch sichere Passierpunkte ableiten.
+
+Für die Fahrt sind aktuelle amtliche Seekarten, nautische Berichtigungen, Wetterwarnungen und die Verhältnisse vor Ort maßgeblich. Örtliche Vorschriften sind vorab bei den zuständigen Stellen zu prüfen.

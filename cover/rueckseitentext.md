@@ -1,7 +1,7 @@
-Die Ostküste Euböas, Skyros und die Nördlichen Sporaden bilden den südwestlichen Teil des Reviers. Der Pagasitische Golf schließt an das griechische Festland an.
+Dieser Grundlagenband behandelt die Nordägäis von den Nördlichen Sporaden und dem Pagasitischen Golf bis zur östlichen Inselkette.
 
-Im Norden folgen der Thermaische Golf, Thessaloniki und Chalkidiki. Die thrakische Küste, Thasos und Samothraki gliedern den nördlichen Inselraum.
+Der Band erläutert den Meltemi, Vardaris und weitere Wetterlagen. Strömung, Gezeiten und Seegang stehen in einem eigenen Kapitel. Seekarten, Funk und Wetterberichte ergänzen die griechischen Formalitäten und die Hinweise zur Seegrenze und zu Schutzgebieten.
 
-Limnos, Lesbos und Chios führen nach Süden zu Samos, Ikaria und Fourni. Inselgruppen und Festlandsgolfen geben der Nordägäis ihre räumliche Struktur.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
