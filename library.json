@@ -6313,7 +6313,7 @@
       "chapters_total": 6,
       "chapters_approved": 1,
       "sections_total": 31,
-      "sections_approved": 13,
+      "sections_approved": 17,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -6323,12 +6323,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5718,
+        "words": 5660,
         "sections": {
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 13
+          "approved": 17
         },
         "history": [
           {
@@ -6363,26 +6363,19 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5718,
+            "words": 5660,
             "sections": {
               "total": 31,
               "open": 0,
               "written": 31,
-              "approved": 13
+              "approved": 17
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T14:55:46Z",
+      "updated_at": "2026-12-23T15:03:59Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
