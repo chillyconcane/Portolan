@@ -25,6 +25,15 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Band beschreibt die französische Küste zwischen Toulon und der italienischen Grenze bei Menton, von West nach Ost.
+Der Band beschreibt die französische Küste zwischen Toulon und der italienischen Grenze bei Menton, von West nach Ost. Er ist der Grundlagenband der Serie Côte d’Azur und behandelt, was für das ganze Revier gilt. Einzelne Häfen und Buchten nennt er nur, wo sie eine Regel oder eine Wetterlage zeigen.
+
+Kapitel 1 erklärt Quellen, Stand, Namen und Abkürzungen und sagt, was das Buch nicht ersetzt. Die Kapitel 2 und 3 behandeln Wind, Strom und Seegang, Kapitel 4 Betonnung, Leuchtfeuer, Seekarten, Funk und Wetterberichte. Kapitel 5 nennt die Formalitäten in Frankreich und Monaco, Kapitel 6 die Sperr- und Schutzgebiete.
+
+Häfen, Ankerplätze und Ansteuerungen beschreiben vier Revierbände, die der Küste von West nach Ost folgen:
+
+- Toulon und die Îles d’Hyères
+- Die Küste der Maures und der Golf von Saint-Tropez
+- Das Estérel und Cannes
+- Antibes, Nizza, Monaco und Menton
 
 Was westlich von Toulon liegt, vom Cap Sicié bis zur spanischen Grenze, steht im Band Provence und Golfe du Lion. Die Riviera östlich von Menton gehört zum Band Ligurien und Toskana der Serie Portolan Italien und Malta.

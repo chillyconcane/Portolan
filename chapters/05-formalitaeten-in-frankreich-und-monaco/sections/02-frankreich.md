@@ -31,6 +31,8 @@ Kommt eine Yacht aus einem Staat außerhalb des Schengen-Raums oder läuft sie d
 
 An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiffsführung; nach den Angaben der Revierportale kommen Kontrollen an Bord vor.
 
-Nicht ermittelt sind die Regeln zur Mehrwertsteuer und zur vorübergehenden Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische Yachten und die Anerkennung ausländischer Führerscheine.
+Yachten aus Staaten außerhalb der EU können ohne Zoll und Mehrwertsteuer in die EU kommen, wenn sie privat genutzt werden, außerhalb der EU registriert sind und einer Person gehören, die außerhalb der EU ansässig ist (vorübergehende Verwendung). Nach dem Leitfaden der EU-Kommission für Sportboote (April 2026) genügt dafür in der Regel das Überqueren der Zollgrenze. Der Zoll kann aber einen Weg vorschreiben, eine mündliche oder schriftliche Zollanmeldung oder eine Sicherheit verlangen. Die Yacht muss die EU innerhalb von 18 Monaten wieder verlassen; in Ausnahmefällen lässt sich die Frist auf begründeten Antrag angemessen verlängern. Eine Mindestzeit außerhalb der EU vor einer neuen Frist gibt es nicht, insgesamt darf ein Boot aber höchstens zehn Jahre in diesem Verfahren bleiben. Bleibt die Yacht in der EU, während der Eigner ausreist, raten die Zollbehörden meist, Rechte und Pflichten vorher mit Genehmigung des Zolls zu übertragen, etwa auf den Hafen.
+
+Nicht ermittelt sind eine Versicherungspflicht für ausländische Yachten und die Anerkennung ausländischer Führerscheine.
 
 Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die Häfen der Côte d’Azur und Angaben zur Reservierung in der Hauptsaison sind nicht ermittelt. Für Port-Cros und die Schutzgebiete siehe Kapitel 6.

@@ -25,4 +25,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für die französische Mittelmeerküste insgesamt nennt die NGA-Unterlagen Wind aus Nord und Nordwest als vorherrschend, vor allem in der stürmischen Jahreszeit im Winter. Stürme sind im Sommer selten. Innerhalb des Reviers ändert sich das Bild: Bei Toulon bestimmt der Mistral das Wetter, bei Cannes überwiegen im Sommer Ost- und Westwind.
+Für die französische Mittelmeerküste insgesamt nennt die NGA-Unterlagen Wind aus Nord und Nordwest als vorherrschend, vor allem in der stürmischen Jahreszeit im Winter. Stürme sind im Sommer selten. Innerhalb des Reviers ändert sich das Bild: Bei Toulon bestimmt der Mistral das Wetter (Abschnitt 2.2), weiter östlich gewinnen Ost- und Westwind an Gewicht (Abschnitte 2.3 und 2.4).
