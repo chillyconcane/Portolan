@@ -26,9 +26,9 @@
       "work_branch": "ghostwriter/buch/das-revier-im-ueberblick",
       "author": "Peter Löffler",
       "chapters_total": 5,
-      "chapters_approved": 4,
+      "chapters_approved": 5,
       "sections_total": 16,
-      "sections_approved": 15,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -38,12 +38,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 8614,
+        "words": 8604,
         "sections": {
           "total": 16,
           "open": 0,
           "written": 16,
-          "approved": 15
+          "approved": 16
         },
         "history": [
           {
@@ -118,20 +118,20 @@
           },
           {
             "date": "2026-12-23",
-            "words": 8614,
+            "words": 8604,
             "sections": {
               "total": 16,
               "open": 0,
               "written": 16,
-              "approved": 15
+              "approved": 16
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T02:22:50+01:00",
-      "last_commit": "Merge pull request #2729 from chillyconcane/ghostwriter/buch/das-revier-im-ueberblick",
+      "updated_at": "2026-12-23T08:31:53+01:00",
+      "last_commit": "Merge pull request #2734 from chillyconcane/claude/project-thread-n9fbb0",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -1752,7 +1752,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4162,
+        "words": 3913,
         "sections": {
           "total": 28,
           "open": 0,
@@ -1789,13 +1789,23 @@
               "written": 28,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 3913,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:11:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T08:36:10+01:00",
+      "last_commit": "Merge pull request #2737 from chillyconcane/claude/project-thread-l4z4qt",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1998,7 +2008,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 4995,
+        "words": 4936,
         "sections": {
           "total": 33,
           "open": 0,
@@ -2075,13 +2085,23 @@
               "written": 33,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4936,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:11:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T08:38:08+01:00",
+      "last_commit": "Merge pull request #2739 from chillyconcane/claude/project-thread-nbmkl9",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3091,7 +3111,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4284,
+        "words": 4256,
         "sections": {
           "total": 33,
           "open": 0,
@@ -3128,13 +3148,23 @@
               "written": 33,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4256,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:14:04Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T08:38:02+01:00",
+      "last_commit": "Merge pull request #2738 from chillyconcane/claude/project-thread-xta81i",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -4067,8 +4097,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T01:15:29+01:00",
-      "last_commit": "Merge pull request #2721 from chillyconcane/claude/project-thread-80niwz",
+      "updated_at": "2026-12-23T08:28:57+01:00",
+      "last_commit": "Merge pull request #2732 from chillyconcane/claude/project-thread-glgq1o-2",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
