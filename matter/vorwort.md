@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -16,12 +16,16 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 ## Manuskript
 
-### Gebrauch und Redaktionsstand
+### Gebrauch und Planungsstand
 
-Dieser Band fasst zusammen, was für die türkische Südküste von İskenderun bis Marmaris und für Zypern gilt: Wind, Sicht, Strom, Wasserstand und Seegang, Betonnung mit den großen Landfallfeuern, Seekarten, Funk und Wetterberichte, die Einreise mit der Yacht in die Türkei, nach Kastellorizo und in die beiden Teile Zyperns, die Abwasserregeln sowie Sperr-, Übungs- und Schutzgebiete. Häfen, Ankerplätze und Ansteuerungen beschreiben die Revierbände der Serie. Vorschriften, Verfahren und Schutzzonen ändern sich; sie tragen ein Datum und sind vor der Fahrt zu prüfen.
+Dieser Band behandelt die türkische Südküste von İskenderun bis Marmaris und die Gewässer um Zypern. Wind, Sicht, Strömung und Seegang sind die Grundlage für die Planung. Seezeichen, Karten und Funk helfen bei der Vorbereitung. Das Kapitel zu Formalitäten behandelt die Türkei, Zypern und Kastellorizo. Sperr- und Schutzgebiete stehen in einem eigenen Kapitel.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, und mit dessen Neuausgabe vom Oktober 2026; die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
+
+Planungsstand ist Dezember 2026. Das Quellenverzeichnis nennt die verwendeten Publikationen und ihre Stände. Bei veränderlichen örtlichen Angaben ist der jeweilige Prüfstand im Text maßgeblich.
 
 ### Positionsangaben
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Aus den Positionen allein lassen sich weder eine vollständige Ansteuerung noch sichere Passierpunkte ableiten.
+
+Für die Fahrt sind aktuelle amtliche Seekarten, nautische Berichtigungen, Wetterwarnungen und die Verhältnisse vor Ort maßgeblich. Örtliche Vorschriften sind vorab bei den zuständigen Stellen zu prüfen.

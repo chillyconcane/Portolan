@@ -1,7 +1,7 @@
-Lykien bildet einen Teil der türkischen Südküste. Die Übersicht ordnet die Küstenlandschaft zwischen dem südwestlichen Anatolien und dem östlichen Mittelmeer.
+Dieser Grundlagenband behandelt die türkische Südküste von İskenderun bis Marmaris und die Gewässer um Zypern.
 
-Die türkische Südküste setzt den Festlandsbogen nach Osten fort. Kaps, Buchten und größere Küstenorte dienen als räumliche Bezugspunkte.
+Wind, Sicht, Strömung und Seegang sind die Grundlage für die Planung. Seezeichen, Karten und Funk helfen bei der Vorbereitung. Das Kapitel zu Formalitäten behandelt die Türkei, Zypern und Kastellorizo. Sperr- und Schutzgebiete stehen in einem eigenen Kapitel.
 
-Zypern ergänzt den Band als eigenständige Insel im südlichen Teil des Reviers. Seine Lage macht den Abstand zwischen Insel und Festland deutlich.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
