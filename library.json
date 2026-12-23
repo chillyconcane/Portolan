@@ -4643,7 +4643,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5744,
+        "words": 5769,
         "sections": {
           "total": 33,
           "open": 0,
@@ -4683,7 +4683,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5744,
+            "words": 5769,
             "sections": {
               "total": 33,
               "open": 0,
@@ -4695,8 +4695,15 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T10:19:07+01:00",
-      "last_commit": "Merge pull request #2772 from chillyconcane/claude/project-thread-t47y7t",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-23T10:37:15+01:00",
+      "last_commit": "Merge pull request #2781 from chillyconcane/claude/project-thread-umrh8l",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5257,9 +5264,9 @@
       "work_branch": "ghostwriter/buch/revier-nordaegaeis-grundlagen",
       "author": "",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 40,
-      "sections_approved": 0,
+      "sections_approved": 26,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5269,12 +5276,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6795,
+        "words": 6790,
         "sections": {
           "total": 40,
           "open": 0,
           "written": 40,
-          "approved": 0
+          "approved": 26
         },
         "history": [
           {
@@ -5329,19 +5336,19 @@
           },
           {
             "date": "2026-12-23",
-            "words": 6795,
+            "words": 6790,
             "sections": {
               "total": 40,
               "open": 0,
               "written": 40,
-              "approved": 0
+              "approved": 26
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T09:17:57Z",
+      "updated_at": "2026-12-23T09:44:57Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6691,9 +6698,9 @@
       "work_branch": "ghostwriter/buch/revier-rund-um-athen-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 33,
-      "sections_approved": 0,
+      "sections_approved": 23,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -6703,12 +6710,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5350,
+        "words": 5424,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 0
+          "approved": 23
         },
         "history": [
           {
@@ -6753,20 +6760,20 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5350,
+            "words": 5424,
             "sections": {
               "total": 33,
               "open": 0,
               "written": 33,
-              "approved": 0
+              "approved": 23
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T10:18:24+01:00",
-      "last_commit": "Merge pull request #2774: Rund um Athen Band 1 strecken",
+      "updated_at": "2026-12-23T09:43:56Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
