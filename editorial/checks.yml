@@ -17,7 +17,7 @@ checks:
     sec-05-01-ueberblick: sha256:daa9acbd007f3977
     sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
   report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
-  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-002
   kind: language
@@ -35,7 +35,7 @@ checks:
     sec-05-01-ueberblick: sha256:daa9acbd007f3977
     sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
   report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
-  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-003
   kind: proofreading
@@ -53,5 +53,5 @@ checks:
     sec-05-01-ueberblick: sha256:daa9acbd007f3977
     sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:3b8a5556d0c01900
   report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
-  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
