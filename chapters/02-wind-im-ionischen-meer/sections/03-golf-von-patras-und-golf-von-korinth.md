@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Golf von Patras und Golf von Korinth.
+Die abweichenden Windverhältnisse in den beiden Golfen für die Ost-West-Passage beschreiben.
 
 ## Kurzbeschreibung
 
-Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps.
+Nordost im Golf von Patras, Winterwinde vor Patras, Nordwest und Nordost im Golf von Korinth, Folgen für die Fahrtrichtung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Im Golf von Patras überwiegt nach Pub. 132 an neun Monaten im Jahr Wind aus Nordost; im Sommer weht zeitweise ein frischer Nordwest oder Seewind hinein. Im Winter kommt der Wind vor Patras meist aus Nordost bis Südost und erreicht gelegentlich Sturmstärke.
 
-Im Golf von Korinth läuft der sommerliche Nordwest die ganze Länge des Golfs hinauf und baut im östlichen Teil eine beachtliche See auf; nachts ist es meist still. Im Westteil herrscht dagegen oft Nordost, der zur Meerenge von Rio-Antirrio hin zunimmt. In den Buchten von Itea und Antikyra kann es ruhig sein, während in der Mitte des Golfs ein frischer Wind steht. Wer von Westen kommt, rechnet also nachmittags mit Wind und Welle von achtern, wer nach Westen will, nutzt den Vormittag.
+Im Golf von Korinth läuft der sommerliche Nordwest die ganze Länge des Golfs hinauf (Seegang im Ostteil siehe 3.6); nachts ist es meist still. Im Westteil herrscht dagegen oft Nordost, der zur Meerenge von Rio-Antirrio hin zunimmt. In den Buchten von Itea und Antikyra kann es ruhig sein, während in der Mitte des Golfs ein frischer Wind steht. Wer von Westen kommt, rechnet also nachmittags mit Wind und Welle von achtern, wer nach Westen will, nutzt den Vormittag.

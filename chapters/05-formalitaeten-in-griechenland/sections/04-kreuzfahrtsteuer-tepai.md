@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kreuzfahrtsteuer (TEPAI).
+Pflicht, Höhe und Zahlung der Kreuzfahrtsteuer TEPAI darstellen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Steuer für Boote über 7 m, eTEPAI vor der Ankunft, Monatsbeträge nach Länge, Fälligkeit, Nachlässe und Befreiung an Land.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

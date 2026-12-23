@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Militärische Sperr- und Übungsgebiete.
+Die militärischen Sperr- und Übungsgebiete des Reviers von Nord nach Süd benennen.
 
 ## Kurzbeschreibung
 
-Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+Sperrgebiete an Korfu und der Festlandküste, Übungsgebiete für Minenkriegführung, Sperrgebiet bei Kap Araxos, Bekanntmachung der Übungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,11 +30,11 @@ Ergänzung aus den neuen NGA-Ausgaben am 15.12.2026 (Quellenabgleich Q6-ION-1, I
 ## Manuskript
 
 - **Nordostküste Korfus:** Zwischen der Bucht von Ipsos und Kap Agia Ekaterini an der Nordspitze der Insel liegt ein Gebiet, das ohne Erlaubnis der Marine nicht befahren werden darf.
-- **Festlandküste gegenüber Korfu:** Auch vor der Küste zwischen der Insel Prasoudi nördlich von Syvota und der Bucht von Ftelia an der albanischen Grenze ist die Fahrt ohne Erlaubnis der Marine verboten. In diesem Abschnitt liegt die Grenze zu Albanien; wer nach Sarandë will, quert die Straße von Korfu und meldet sich bei Kerkira Traffic (siehe den entsprechenden Abschnitt).
+- **Festlandküste gegenüber Korfu:** Auch vor der Küste zwischen der Insel Prasoudi nördlich von Syvota und der Bucht von Ftelia an der albanischen Grenze ist die Fahrt ohne Erlaubnis der Marine verboten. In diesem Abschnitt liegt die Grenze zu Albanien; wer nach Sarandë will, quert die Straße von Korfu und meldet sich bei Kerkira Traffic (siehe 4.5).
+- **Südlich von Korfu:** Pub. 140 (Stand 2026) nennt ein weiteres Übungsgebiet für Minenkriegführung vor der Südküste Korfus westlich von Kap Asprokavos.
 - **Südküste Kefalonias:** Rund 4 sm südlich von Kap Liakas liegt ein Übungsgebiet für Minenkriegführung.
 - **Kap Araxos:** Vor der Küste beim Kap, an der Einfahrt zum Golf von Patras, liegt bis 1,5 sm vom Ufer ein Sperrgebiet.
-- **Südlich von Korfu:** Pub. 140 (Stand 2026) nennt ein weiteres Übungsgebiet für Minenkriegführung vor der Südküste Korfus westlich von Kap Asprokavos.
-- **Golf von Patras:** Dasselbe Handbuch führt zwei Übungsgebiete für Minenkriegführung, eines vor der Nordküste östlich von Mesolongi und eines vor der Südküste westlich von Patras. Außerdem ist nach dem Handbuch die Fahrt in einem 450 m breiten Streifen vor der Küste östlich von Kap Araxos ohne Erlaubnis der Marine verboten. Ob er mit dem Sperrgebiet beim Kap zusammenfällt, zeigt die aktuelle Seekarte.
+- **Golf von Patras:** Pub. 140 führt zwei Übungsgebiete für Minenkriegführung, eines vor der Nordküste östlich von Mesolongi und eines vor der Südküste westlich von Patras. Außerdem ist nach dem Handbuch die Fahrt in einem 450 m breiten Streifen vor der Küste östlich von Kap Araxos ohne Erlaubnis der Marine verboten. Ob er mit dem Sperrgebiet beim Kap zusammenfällt, zeigt die aktuelle Seekarte.
 - **Katakolo:** Ein weiteres Übungsgebiet für Minenkriegführung liegt an der Küste südöstlich von Katakolo.
 
 Die Übungsgebiete für Minenkriegführung werden nach Pub. 140 nur zeitweise genutzt und 48 Stunden vor Beginn der Übungen bekanntgemacht. Pub. 140 ist ein Planungshandbuch für die Berufsschifffahrt; die Grenzen stehen in der aktuellen Seekarte.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Namen, Maße und Richtungen.
+Schreibweise der Ortsnamen und die verwendeten Einheiten eindeutig festlegen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Umschrift griechischer Namen mit älteren Formen in Klammern, Einheiten für Position, Entfernung, Tiefe, Wind und Strom, Zeitangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gebühren in diesem Revier.
+Die revierbezogenen Gebühren mit Stand nennen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Gebühren für den Kanal von Korinth nach Preisliste 2026, Zahlung, Wiedereröffnung, Dienstagssperre.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

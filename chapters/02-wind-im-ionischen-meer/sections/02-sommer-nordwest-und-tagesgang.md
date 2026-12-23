@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sommer: Nordwest und Tagesgang.
+Den sommerlichen Nordwest und den Tagesgang so beschreiben, dass Tagesetappen danach geplant werden können.
 
 ## Kurzbeschreibung
 
-Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps.
+Maistro von Mai bis September, Stärkeangaben, Umlenkung im Binnenmeer, Land- und Seewind, seltene Stürme und Nebel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

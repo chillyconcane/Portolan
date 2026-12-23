@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Einreise der Besatzung.
+Die Einreise der Besatzung von der des Schiffs getrennt beschreiben.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Schengener Grenzkodex, Einreise von Drittstaatsangehörigen, Ein- und Ausreisesystem EES seit April 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum. Seit dem 10. April 2026 ist das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum vollständig in Betrieb. Wer einen Pass aus einem Drittstaat hat, wird an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch registriert; Stempel gibt es nicht mehr. Eine Anmeldung vorab oder eine Gebühr ist nicht vorgesehen, wer die Erfassung verweigert, kann abgewiesen werden. Für Besatzungen, die aus Albanien kommen, betrifft das die Einreise in Korfu. Wie die Erfassung in den Häfen für Yachtbesatzungen organisiert ist, wurde nicht ermittelt.
+Für die Personengrenzkontrolle gilt der Schengener Grenzkodex. Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum. Seit dem 10. April 2026 ist das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum vollständig in Betrieb. Wer einen Pass aus einem Drittstaat hat, wird an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch registriert; Stempel gibt es nicht mehr. Eine Anmeldung vorab oder eine Gebühr ist nicht vorgesehen, wer die Erfassung verweigert, kann abgewiesen werden. Für Besatzungen, die aus Albanien kommen, betrifft das die Einreise in Korfu. Wie die Erfassung in den Häfen für Yachtbesatzungen organisiert ist, wurde nicht ermittelt.

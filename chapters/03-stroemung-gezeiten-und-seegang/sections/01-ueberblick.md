@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Einordnen, welche Rolle Gezeiten und Strömung im Revier spielen.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen.
+Geringe Bedeutung der Gezeiten, spürbare Strömung in Engen und bei anhaltendem Wind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

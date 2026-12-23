@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wasserflugzeuge.
+Die Lande- und Startflächen für Wasserflugzeuge und das Verhalten dort benennen.
 
 ## Kurzbeschreibung
 
-Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+Flächen bei Pylos, Zakynthos, Paxos, Korfu und Othonoi, Ankerverbot und Abstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

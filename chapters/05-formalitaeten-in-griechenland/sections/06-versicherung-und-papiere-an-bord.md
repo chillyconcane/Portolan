@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Versicherung und Papiere an Bord.
+Versicherungspflicht und die an Bord mitzuführenden Papiere zusammenstellen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Haftpflicht mit Mindestsummen nach Gesetz 4926/2022, Bestätigung auf Griechisch oder Englisch, Schiffspapiere, Befähigungs- und Funknachweise.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

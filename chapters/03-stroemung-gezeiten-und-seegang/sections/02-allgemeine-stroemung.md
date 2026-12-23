@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Allgemeine Strömung.
+Den allgemeinen Küstenstrom und seine Verstärkung durch Wind beschreiben.
 
 ## Kurzbeschreibung
 
-Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und in Meerengen.
+Nordsetzender Strom vor der Westküste, Stärke bei gutem Wetter und bei Wind, Strom vor der Peloponnes, Kap Tenaro und im Messenischen Golf.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

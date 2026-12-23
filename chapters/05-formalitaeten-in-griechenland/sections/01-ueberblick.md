@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Einordnen, worauf die Angaben zu den Formalitäten beruhen und wie verlässlich sie sind.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Pub. 132 nur für Berufsschifffahrt, neuere Quellen, häufige Änderungen, Prüfung vor der Reise.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

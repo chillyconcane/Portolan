@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafenbehörden.
+Die für Yachten zuständige Behörde benennen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+Hafenpolizei (Limenarchio) als Ansprechpartner, Kontrolle der Papiere, unterschiedliche Praxis je Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

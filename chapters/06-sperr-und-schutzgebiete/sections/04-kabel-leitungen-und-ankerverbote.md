@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kabel, Leitungen und Ankerverbote.
+Ankerverbote über Kabeln und in Fahrwassern sowie die Gefahr durch Paarfischer beschreiben.
 
 ## Kurzbeschreibung
 
-Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+Kabelstrecken zwischen Korfu und Festland, im Binnenmeer und bei Preveza, Ankerverbot im Lefkas-Kanal und bei Rio, Paarfischerei im Golf von Patras.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

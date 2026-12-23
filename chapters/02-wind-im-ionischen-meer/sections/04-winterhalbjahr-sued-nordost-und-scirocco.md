@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Winterhalbjahr: Süd, Nordost und Scirocco.
+Die Wetterlagen von Herbst bis Frühjahr für Vor- und Nachsaison beschreiben.
 
 ## Kurzbeschreibung
 
-Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an Inseln und Kaps.
+Sturmzeit November bis März, Wechsel von Süd und Nordost mit Böen und Gewitter, Nordost aus dem Messenischen Golf, Scirocco, Regenzeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
