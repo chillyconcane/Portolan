@@ -50,4 +50,5 @@ befunde:
     Ortsregister: Positionen der Orte fehlten; für 11 von 11 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
   richtung: >-
     Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Die OSM-Ortsmitten bleiben als genäherte Werte.'
   status: offen
