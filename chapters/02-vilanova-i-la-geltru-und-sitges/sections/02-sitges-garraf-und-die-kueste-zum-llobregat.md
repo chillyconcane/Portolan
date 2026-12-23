@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.29, S. 68, PDF-S. 78; Feuer Pub. 113 (Nov. 2025) Nr. 5736, 5740, 5744, 5752. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Vallbona: Feuer nach Pub. 113 (Nov. 2025) Nr. 5745 bis 5747 („Puerto deportivo de Vallbona“); Aiguadolc (Sitges) und Port Ginesta nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026); im Text ergänzt. Für Sitges und Ginesta steht kein Feuer in Pub. 113, Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Sitges
 
-Der kleine Ort Sitges liegt 3,7 sm ostnordöstlich von Vilanova i la Geltrú. Vor ihm steht auf einem Felsvorsprung eine auffällige Kirche; 0,7 sm östlich davon liegt ein Yachthafen. An der Küste stehen mehrere Hochhäuser und Hotels. Geschützt vor Nordwest ankert man vor dem Ort auf 10 bis 12 m über Sand.
+Der kleine Ort Sitges liegt 3,7 sm ostnordöstlich von Vilanova i la Geltrú. Vor ihm steht auf einem Felsvorsprung eine auffällige Kirche; 0,7 sm östlich davon liegt ein Yachthafen. An der Küste stehen mehrere Hochhäuser und Hotels. Geschützt vor Nordwest ankert man vor dem Ort auf 10 bis 12 m über Sand. Der Yachthafen Aiguadolc hat nach den Betreiberangaben 642 Liegeplätze für Boote von 6 bis 32 m Länge, 3 m Wassertiefe in der Einfahrt und UKW-Kanal 6.
 
 ### Vallcarca
 
@@ -36,7 +38,7 @@ Der kleine private Hafen Vallcarca liegt 2,5 sm östlich von Sitges hinter einem
 
 ### Garraf
 
-Der Hafen für kleine Fahrzeuge Port de Garraf liegt 2 sm ostnordöstlich von Vallcarca hinter Wellenbrechern; er versandet. Die Ostmole zeigt Fl(3) G 9s, 7 m, 5 sm, die Westmole Fl(3) R 9s, 4 m, 3 sm (Stand 2025). 1 sm und 3 sm ostnordöstlich liegen die Yachthäfen von Vallbona und Ginesta.
+Der Hafen für kleine Fahrzeuge Port de Garraf liegt 2 sm ostnordöstlich von Vallcarca hinter Wellenbrechern; er versandet. Die Ostmole zeigt Fl(3) G 9s, 7 m, 5 sm, die Westmole Fl(3) R 9s, 4 m, 3 sm (Stand 2025). 1 sm und 3 sm ostnordöstlich liegen die Yachthäfen von Vallbona und Ginesta. Am Yachthafen Vallbona zeigen der Kopf des Schutzdamms Fl(2) G 10s, 8 m, 5 sm, der Kopf des Gegendamms Fl(2) R 10s, 5 m, 3 sm und der Kopf der Ostmole Q(6)+LFl W 15s, 5 m, 3 sm (Stand 2025). Port Ginesta hat nach den Betreiberangaben 1.189 Liegeplätze für Boote von 8 bis 30 m Länge, 4,5 m Wassertiefe in der Einfahrt und UKW-Kanal 9.
 
 ### Playa de Vallbona
 
