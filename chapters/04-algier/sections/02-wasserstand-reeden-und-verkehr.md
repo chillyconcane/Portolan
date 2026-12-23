@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.26, S. 120–123; 7.3, S. 125–126; Pub. 140 (2025, berichtigt bis 24.09.2026), Algerien; Feuer Pub. 113 (Nov. 2025) Nr. 22368. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 bleibt offen: Pub. 131 (2026) Abschn. 6.26 hat die Angaben von 2021 (Arbeiten) und 2001 (Ankergebiet Nr. 3) nicht aktualisiert; ohne neueren Beleg unverändert. Keine Freigabe.
+
 ## Manuskript
 
 ### Algier
