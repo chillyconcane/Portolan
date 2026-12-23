@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.61–13.66, S. 330–332, PDF-S. 337–339; Feuer Pub. 113 (Nov. 2025) Nr. 9676, 9680. Hafenübersicht der Region Kalabrien (src-regione-calabria-porti) für die Ergänzung der Häfen vorgemerkt. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Schreibung Acquappesa bestätigt: amtlicher Gemeindename, ISTAT-Code 078002 (tuttitalia.it, it.wikipedia.org); Pub. 131 schreibt Aquapessa. Cipollina bleibt ohne amtliche Schreibung. Keine Freigabe.
+
 ## Manuskript
 
 ### Praia a Mare
