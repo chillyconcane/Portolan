@@ -22,6 +22,8 @@ Arginonta mit Kalavros und 7-m-Stelle, Ankerplatz 18 bis 27 m nur bei gutem Wett
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.21, S. 268–269 (Arginonta, Kalavros, Untiefe, Ankerplatz, Nera, Safonidi, Telendos, Apano, Agia Kyriaki, Kalolimnos, Pitta, Glaronisia), 18.15, S. 267 (Kapari-Durchfahrt, Pserimos, Kap Roussa, Wrack, Plati, Nekrothikes). Nera im Seehandbuch mit 58 m und 180 m angegeben, Höhe offen. Das Feuer Kap Roussa führt das Verzeichnis als Ostspitze der Insel. Feuer Pub. 113 (Nov. 2025) Nr. 20148, 20180, 20192, 20196, 20200. Telendos und Hafen Pserimos ohne Liegeplatzangaben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-007 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Telendos und Pserimos: Pub. 132 (2026, Abschn. 18.21 und 18.15) nennt keine Liegeplätze. Nera: Derselbe Absatz gibt 58 m und 180 m an, ebenso die Ausgaben 2011 und 2020; eine zweite Quelle liegt nicht vor, und Pub. 113 führt für Nera kein Feuer. Keine Freigabe.
+
 ## Manuskript
 
 ### Arginonta

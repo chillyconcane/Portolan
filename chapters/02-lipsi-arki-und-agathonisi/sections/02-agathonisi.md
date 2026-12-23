@@ -22,6 +22,8 @@ Kleine Insel, 201 m hoch, 9 sm westlich der türkischen Küste, von Inselchen un
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.31, S. 272 (Agathonisi/Gaidaros, Feuer, Kouneli). Feuer Pub. 113 (Nov. 2025) Nr. 20084. Hafen und Ankerbuchten nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-003 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 18.31) nennt Agathonisi nur als Insel mit Feuer an der Südwestseite; Hafen Agios Georgios und Ankerbuchten sind dort nicht beschrieben. Der Hafenplan 422/5 „Agios Georgios and Poros Bay (Agathonisi Island)“ des Hydrographischen Dienstes besteht, liegt hier aber nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Agathonisi

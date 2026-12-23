@@ -22,6 +22,8 @@ Kap Geranos mit Feuer; Felsinsel Chelia mit Riff im S und Felsen im N; Anydros m
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Titel geändert (bisher „Außengefahren und Quellenfehler“). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.25, S. 270 (Kap Geranos, Chelia), 18.24, S. 270 (Anydros, Petrokaravo, Fournoi-Riff). Die Länge von Kap Geranos ist im Seehandbuch weiterhin als 26°45′E gedruckt, richtig 26°37′E (Feuer Pub. 113: 37°20,4′N 26°36,8′E). Feuer Pub. 113 (Nov. 2025) Nr. 20104, 20108. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 13 Feuer, davon 9 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Geranos

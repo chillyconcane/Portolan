@@ -22,6 +22,8 @@ Partheni gegen alle Winde geschützt, bester Ankerplatz für große Fahrzeuge, Z
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.22, S. 269 (Partheni, Schornstein, Farios, Archangelos, Tripiti, Alinda, Agia Marina, Agia Kyriaki, Peganousi). Feuer Pub. 113 (Nov. 2025) Nr. 20132, 20152. Liegeplätze im Hafen Agia Marina nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026) enthält keine Hafenangaben zu Agia Marina auf Leros; Liegeplätze nicht belegt. Als Einklarierungshafen steht der Ort im Grundlagenband (Abschn. 6.7). Keine Freigabe.
+
 ## Manuskript
 
 ### Partheni
