@@ -23,6 +23,8 @@ Nord-Süd gerichtete Oberflächenströmung, Gegenströmung und Windeinfluss.
 
 VTS-Leitfaden 2020, Abschnitte 7.4 und 7.7; Durchführungsanweisung 2025, Artikel 14. Siehe `research/marmarameer-fachabgleich-2026-12-13.md`, Abschnitt B3.
 
+**Geringe Befunde 23.12.2026:** Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Sektor 20) enthält für den Bosporus keine Wasserstandsreihe; der Text beschränkt sich nach der Richtung des Befunds auf Strömung, Wind und die Hinweise der Verkehrszentrale. Befund b-007 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Im Bosporus ist die Strömung das bestimmende Element der Durchfahrt. Die vorherrschende Richtung verläuft von Norden nach Süden, also vom Schwarzen Meer in das Marmarameer. Die Verkehrszentrale misst die Strömung und gibt sie an die Fahrzeuge weiter. Bei einer Strömung von mehr als 4 Knoten warten große, tiefgehende und gefährliche Ladung führende Fahrzeuge mit einer Manövriergeschwindigkeit von 10 Knoten oder weniger auf günstigere Bedingungen. Zwischen 6 und 7 Knoten wird der Verkehr auf eine Richtung beschränkt; ab 7 Knoten wird er in beide Richtungen ausgesetzt.

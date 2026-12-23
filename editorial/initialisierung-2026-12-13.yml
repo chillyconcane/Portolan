@@ -55,7 +55,7 @@ befunde:
   befund: Wasserstandsreihen für den Bosporus wurden nicht ausgewertet.
   richtung: Für den Grundlagenband genügt der Hinweis auf Strömung und Wind; belastbare Reihen nur aufnehmen, wenn sie tatsächlich
     vorliegen.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: book
   schweregrad: gering
@@ -71,6 +71,7 @@ befunde:
   befund: Die neuen Quellen sind im Buchregister sources/sources.yml erfasst; die Ergänzung des zentralen Registers auf main
     steht aus.
   richtung: Nach der Übernahme die serienübergreifend nutzbaren Quellen im zentralen Register ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Ergänzung betrifft das zentrale Quellenregister auf dem Standard-Branch der Bibliothek, nicht den Bandbranch; das Buchregister `sources/sources.yml` ist vollständig. Muss auf `main` erfolgen.'
   status: offen
 - id: b-010
   abschnitt: book
