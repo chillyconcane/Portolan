@@ -585,3 +585,17 @@ references:
   note: Präsidialdekret für den Meeresnationalpark Ionisches Meer noch nicht beim Staatsrat; Vorlage bis 15. Januar 2027 erwartet. Presse, kein amtlicher Stand.
   gw:
     kind: web
+- id: src-hcg-limenikes-arxes-20261223
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Λιμενικό Σώμα – Ελληνική Ακτοφυλακή
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Amtliches Verzeichnis aller Dienststellen mit Art, Anschrift, Telefon und E-Mail; genutzt für die Hafenämter des Reviers in 5.3.
+  gw:
+    kind: web
