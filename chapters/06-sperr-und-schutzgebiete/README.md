@@ -13,9 +13,9 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 6.1 | Überblick | `revision` |
-| 6.2 | Militärische Sperr- und Übungsgebiete | `revision` |
+| 6.2 | Militärische Sperr- und Übungsgebiete | `approved` |
 | 6.3 | Wasserflugzeuge | `revision` |
-| 6.4 | Kabel, Leitungen und Ankerverbote | `revision` |
+| 6.4 | Kabel, Leitungen und Ankerverbote | `approved` |
 | 6.5 | Meeresnationalpark Zakynthos | `revision` |
 | 6.6 | Weitere Schutzgebiete | `revision` |
 

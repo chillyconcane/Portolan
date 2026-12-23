@@ -212,3 +212,73 @@ entries:
   by: chat
   commit: d126fa2e89661dc30adee6a3f1c78aabb01e8585
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: writing
+  id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: content_sha256=0355f3df28a562bdf528f2253e661dbc6b2b54b467f7a0f57e8cf4b03a458c7e
+- kind: writing
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: content_sha256=0397c6b519e97a5bb71f9cac1b3dc1525893e3e30cb20bb8dfea5134e89ba6b7
+- kind: writing
+  id: sec-05-04-kreuzfahrtsteuer-tepai
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-05-04-kreuzfahrtsteuer-tepai
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: content_sha256=f5dc71a6e674d7a4e47ca827a9590466522997a8e17d2415b85229d2828b56c0
+- kind: writing
+  id: sec-06-02-militaerische-sperr-und-uebungsgebiete
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-02-militaerische-sperr-und-uebungsgebiete
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: content_sha256=0b6cfd86036131979fb04f940f39649f67573b50cd8328e898ad06dc48098ba4
+- kind: writing
+  id: sec-06-04-kabel-leitungen-und-ankerverbote
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-04-kabel-leitungen-und-ankerverbote
+  action: granted
+  at: '2026-12-23T15:10:29+00:00'
+  by: chat
+  commit: 9e8b22dfec68a87d01676611ebd8257539dfd230
+  note: content_sha256=1047af07756ca11155f15fde29da129d7815c3a2b65f5c6ce2cc68758240cd98

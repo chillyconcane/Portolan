@@ -2,11 +2,11 @@
 id: sec-05-04-kreuzfahrtsteuer-tepai
 number: '5.4'
 title: Kreuzfahrtsteuer (TEPAI)
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Kreuzfahrtsteuer (TEPAI)
@@ -36,4 +36,4 @@ Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechisc
 | mehr als 10 bis 12 m | 33 € |
 | mehr als 12 m | 8 € je Meter |
 
-Ein kürzerer Aufenthalt kostet trotzdem einen ganzen Monat. Fällig ist die Steuer spätestens am Tag, an dem das Boot griechische Gewässer erreicht; wer länger bleibt, zahlt vor Beginn jedes weiteren Monats. Verlässt das Boot Griechenland binnen drei Tagen nach Ende eines bezahlten Monats, entfällt der Folgemonat. Wer im Dezember oder Januar für das ganze Jahr zahlt, erhält 10 Prozent Nachlass, Boote über 12 m mit festem Jahresliegeplatz in Griechenland gegen Bescheinigung der Hafenbehörde weitere 20 Prozent. Solange ein Boot an Land steht, ist es befreit. Bei früherer Abreise wird nichts erstattet.
+Ein kürzerer Aufenthalt kostet trotzdem einen ganzen Monat. Fällig ist die Steuer spätestens am Tag, an dem das Boot griechische Gewässer erreicht; wer länger bleibt, zahlt vor Beginn jedes weiteren Monats. Verlässt das Boot Griechenland binnen drei Tagen nach Ende eines bezahlten Monats, entfällt der Folgemonat. Wer im Dezember oder Januar für das ganze Jahr zahlt, erhält 10 Prozent Nachlass, Boote über 12 m mit festem Jahresliegeplatz in Griechenland gegen Bescheinigung der Hafenbehörde weitere 20 Prozent. Steht das Boot an Land, wird die Steuer nicht erhoben, weil sie nur in griechischen Gewässern anfällt. Bei früherer Abreise wird nichts erstattet.
