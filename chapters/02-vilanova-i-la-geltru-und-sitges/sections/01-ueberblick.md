@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.29, S. 67–68, PDF-S. 77–78; Feuer Pub. 113 (Nov. 2025) Nr. 5691.5, 5691.6, 5708, 5712. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Feuer Roda de Berà, Segur de Calafell und Cunit nach Pub. 113 (Nov. 2025) Nr. 5707, 5705, 5706; Liegeplätze, Längen, Einfahrtstiefen und UKW nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026) für Torredembarra, Roda de Berà und Segur de Calafell; im Text ergänzt. Cunit: Tiefen und Funk nicht ermittelt, Befund b-001 (Bericht 16.12.) bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta de la Mora
@@ -32,11 +34,11 @@ Zwischen Tarragona und Cap Gros ist die Küste hügelig, mit Sandstränden zwisc
 
 ### Cap Gros
 
-Cap Gros liegt 7 sm ostnordöstlich von Tarragona. Südlich des Ortes Torredembarra steht auf dem Kap das Feuer Torredembarra, ein weißer, achteckiger Turm mit kupferfarbener Kuppel: Fl(5) W 30s, Feuerhöhe 58 m, Tragweite 17 sm (Stand 2025). Der Wellenbrecherkopf des Hafens am Kap zeigt Fl(4) G 11s, 10 m, 5 sm.
+Cap Gros liegt 7 sm ostnordöstlich von Tarragona. Südlich des Ortes Torredembarra steht auf dem Kap das Feuer Torredembarra, ein weißer, achteckiger Turm mit kupferfarbener Kuppel: Fl(5) W 30s, Feuerhöhe 58 m, Tragweite 17 sm (Stand 2025). Der Wellenbrecherkopf des Hafens am Kap zeigt Fl(4) G 11s, 10 m, 5 sm. Der Hafen Torredembarra hat nach den Betreiberangaben 752 Liegeplätze für Boote von 6 bis 28 m Länge und UKW-Kanal 9.
 
 #### Küste bis Vilanova
 
-Von Cap Gros zieht ein Sandstrand 16 sm ostnordöstlich bis Vilanova i la Geltrú. Bei starkem auflandigem Wind bricht die See schon ein Stück vor der Küste über dem felsigen Grund. Entlang dieser Küste liegen zahlreiche kleine Fischerorte und Yachthäfen; im Hinterland stehen mehrere hohe Berge. 3,7 sm westlich von Vilanova steht ein auffälliges Kraftwerk mit hohem Schornstein.
+Von Cap Gros zieht ein Sandstrand 16 sm ostnordöstlich bis Vilanova i la Geltrú. Bei starkem auflandigem Wind bricht die See schon ein Stück vor der Küste über dem felsigen Grund. Entlang dieser Küste liegen zahlreiche kleine Fischerorte und Yachthäfen; im Hinterland stehen mehrere hohe Berge. 3,7 sm westlich von Vilanova steht ein auffälliges Kraftwerk mit hohem Schornstein. Zu den Häfen dieser Küste gehören Roda de Berà (Wellenbrecherkopf Fl(3) G 9s, 8 m, 5 sm; nach den Betreiberangaben 640 Liegeplätze für Boote von 8 bis 45 m Länge, 5 m Wassertiefe in der Einfahrt, UKW-Kanal 9), Segur de Calafell (Fl(4) G 12s, 8 m, 5 sm; 525 Liegeplätze für Boote von 7 bis 24 m, 6 m in der Einfahrt, UKW-Kanal 9) und Cunit (Südkardinalfeuer Q(6)+LFl W 15s, 5 m, 5 sm; Stand 2025).
 
 ### Vilanova i la Geltrú
 

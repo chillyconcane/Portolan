@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.30, S. 68–73, PDF-S. 78–83. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Lotsenübernahme Nordeinfahrt Barcelona: Pub. 131 Ausgabe 2025 nennt 41°20,7′N 2°12,0′E, die berichtigte Abgleichsfassung (Stand 27.08.2026, Abschn. 3.30) 41°20,8′N 2°12,0′E; im Text die jüngere Angabe. Eine amtliche Bekanntmachung der Lotsen Barcelona nicht gefunden, Befund b-003 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Reede von Barcelona
@@ -40,7 +42,7 @@ Auflandiger Wind hebt den Wasserstand um bis zu 0,9 m, ablandiger senkt ihn um 0
 
 #### Lotsen und Funk
 
-Das Lotsen ist für die Berufsschifffahrt Pflicht. Lotsenpflichtige Fahrzeuge nähern sich der Einfahrt erst auf weniger als 1 sm, wenn die Lotsenstation es freigibt. Die Lotsen steigen für die Nordeinfahrt bei 41°20,7′ N 2°12,0′ E und für die Südeinfahrt bei 41°17,7′ N 2°10,8′ E über. Einlaufende Schiffe melden sich beim Barcelona Traffic Coordinator auf UKW-Kanal 10 und bei Barcelona Pilots auf UKW-Kanal 14.
+Das Lotsen ist für die Berufsschifffahrt Pflicht. Lotsenpflichtige Fahrzeuge nähern sich der Einfahrt erst auf weniger als 1 sm, wenn die Lotsenstation es freigibt. Die Lotsen steigen für die Nordeinfahrt bei 41°20,8′ N 2°12,0′ E und für die Südeinfahrt bei 41°17,7′ N 2°10,8′ E über. Einlaufende Schiffe melden sich beim Barcelona Traffic Coordinator auf UKW-Kanal 10 und bei Barcelona Pilots auf UKW-Kanal 14.
 
 #### Reeden
 

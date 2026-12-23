@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.28, S. 66–67, PDF-S. 76–77. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 3.28, S. 66–67 geprüft: Ankerplätze östlich des Wellenbrechers, starke Wirbel an den Molenköpfen, Einlaufen bei schwerer See unterlassen, Ankerverbotsgebiete wegen Rohrleitungen, Rohrleitung 25 sm nach Süden zum Ölfeld, Wracks mit 25,5 m und 30,5 m bei 41°06,0′N 1°15,5′E und 41°05,5′N 1°15,5′E, neues Passagierterminal am Muelle de Lérida; stimmt überein. Die Abstimmung des Ankerplatzes mit der Lotsenstation ist nicht Teil von Pub. 131 und war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Reede von Tarragona
