@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 132 (2020) Abschn. 8.3, S. 133–134; Feuer Pub. 113 (Nov. 2025) Nr. 14712. Kontakt Hafenamt (UKW 12, kefalonia@hcg.gr) Stand 2020/2024; amtlich prüfen, Nachlauf. Marina Argostoli ohne Beleg. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Kontakt des Hafenamts (UKW 12, kefalonia@hcg.gr) steht auch in Pub. 132, 17. Aufl. 2026, Abschn. 8.3 (Tabelle „Argostolion—Contact Information“): Stand 2026 bestätigt. Yachtliegeplätze weiter nicht belegt (Befund b-005). Keine Freigabe.
+
 ## Manuskript
 
 ### Argostoli
