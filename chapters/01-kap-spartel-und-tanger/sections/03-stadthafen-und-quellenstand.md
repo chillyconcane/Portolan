@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.17, S. 17–18; Pub. 140 (Stand 2026) zu Schnellfähren; Hafenkarte Tanger City Port (`src-tanger-chart-west`, Planstand 2025); Feuer Pub. 113 (Nov. 2025) Nr. 22880, 22884, 22885, 22886, 22888, 22892. Länge der Reede Nr. 2 in Pub. 131 fehlerhaft (5°47’85”W), im Text ohne Position (Befund). Liegeplätze und Gastbedingungen der Tanja Marina Bay nicht ermittelt; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 131 (Stand 27.8.2026) gibt die Länge von Reede Nr. 2 weiter als 5°47′85″W an, ungültig; keine Position erfunden. Keine Freigabe.
+
 ## Manuskript
 
 ### Tanger

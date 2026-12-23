@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 1.18, S. 19; Feuer Pub. 113 (Nov. 2025) Nr. 22868. Ein Absatz der Quelle zu einer Spitze mit Gebäuden und Bucht (10 m, Schutz bei West) ohne eindeutigen Ortsbezug nicht übernommen (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-003 bleibt offen: Der unvollständige Absatz zur namenlosen Landspitze mit Gebäuden steht in Pub. 131 (2026) unverändert (Abschn. 1.17, S. 21); nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta Altares und Punta Alboassa

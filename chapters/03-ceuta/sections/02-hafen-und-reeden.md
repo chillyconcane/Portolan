@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.23, S. 22–24; Feuer Pub. 113 (Nov. 2025) Nr. 22840, 22844, 22848, 22852, 22856, 22858, 22860, 22862. Liegeplätze für Yachten (Puerto Deportivo Ceuta) nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 bleibt offen: Ein Yachthafen Ceuta (Puerto Deportivo) kommt in Pub. 131 (2026) nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Ceuta
