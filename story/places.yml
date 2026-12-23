@@ -296,3 +296,10 @@ places:
   kind: Einfahrt
   sections:
   - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  position:
+    lat: 37.915
+    lon: 23.01167
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'List of Lights Pub. 113 (Nov. 2025) Nr. 15316, Wellenbrecher Nordseite, NE-Kopf, 37°54,9′N 23°00,7′E; Pub. 132 (2026) Abschn. 7.27: Südosteinfahrt zwischen gekrümmtem Nordwellenbrecher und Ufer bei Isthmia; nicht gegen Seekarte geprüft'
