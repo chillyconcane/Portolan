@@ -2,22 +2,22 @@
 id: sec-01-06-was-das-buch-nicht-leistet
 number: '1.6'
 title: Was das Buch nicht leistet
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.6 Was das Buch nicht leistet
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was das Buch nicht leistet.
+Die Grenzen des Bandes gegenüber amtlichen Unterlagen klarstellen.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Fehlende Sektorengrenzen und Betonnungseinzelheiten, Vorrang der amtlichen Seekarten, Feuerverzeichnisse und Bekanntmachungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

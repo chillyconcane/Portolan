@@ -2,22 +2,22 @@
 id: sec-02-06-etang-de-berre
 number: '2.6'
 title: Étang de Berre
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.6 Étang de Berre
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Étang de Berre.
+Den eigenen Wind über dem Étang de Berre beschreiben.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Südwind im Sommer, Drehung auf Nord bis Nordost bei Nordweststurm an der Küste, kurze, steile See, West- und Nordwestwind im Frühjahr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

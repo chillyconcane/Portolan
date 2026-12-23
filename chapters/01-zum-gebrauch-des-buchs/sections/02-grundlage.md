@@ -2,22 +2,22 @@
 id: sec-01-02-grundlage
 number: '1.2'
 title: Grundlage
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Grundlage
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage.
+Offenlegen, auf welchen Werken die nautischen Angaben beruhen.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Pub. 131, Pub. 113 und Pub. 140 mit Auflage und Stand, ergänzende amtliche Stellen und Revierquellen mit Abrufdatum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

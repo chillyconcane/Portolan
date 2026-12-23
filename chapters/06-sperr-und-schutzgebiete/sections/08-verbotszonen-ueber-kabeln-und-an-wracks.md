@@ -2,22 +2,22 @@
 id: sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks
 number: '6.8'
 title: Verbotszonen über Kabeln und an Wracks
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.8 Verbotszonen über Kabeln und an Wracks
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Verbotszonen über Kabeln und an Wracks.
+Die Anker- und Fischereiverbote über Kabeln, Leitungen und Wracks von West nach Ost aufführen.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Cap Béar, Cap Oullestrell, Canet-en-Roussillon, Cap d’Agde, Pointe de Beauduc, Cap Couronne, Marseille, Port-Miou.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

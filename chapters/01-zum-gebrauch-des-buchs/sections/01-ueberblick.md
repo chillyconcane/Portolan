@@ -2,22 +2,22 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.1 Überblick
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Zeigen, welches Küstenstück der Band abdeckt und welche Nachbarbände anschließen.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Revier vom Cap Cerbère bis zum Cap Sicié, die fünf Hafenbände der Serie, Anschluss an die Bände „Côte d’Azur und Monaco“ und „Spaniens Ostküste“.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

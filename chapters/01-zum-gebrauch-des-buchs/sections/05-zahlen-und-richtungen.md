@@ -2,22 +2,22 @@
 id: sec-01-05-zahlen-und-richtungen
 number: '1.5'
 title: Zahlen und Richtungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Zahlen und Richtungen
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Zahlen und Richtungen.
+Erklären, wie Kurse, Maße, Positionen und Feuerkennungen zu lesen sind.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Rechtweisende Kurse, Wind- und Stromrichtung, Seemeilen und Meter, Bezugsflächen, Positionsformat, Feuerkennungen, Genauigkeit der Positionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

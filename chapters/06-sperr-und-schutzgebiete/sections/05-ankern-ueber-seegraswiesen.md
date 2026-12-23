@@ -2,22 +2,22 @@
 id: sec-06-05-ankern-ueber-seegraswiesen
 number: '6.5'
 title: Ankern über Seegraswiesen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.5 Ankern über Seegraswiesen
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ankern über Seegraswiesen.
+Erklären, wo und für wen das Ankern über Seegras eingeschränkt ist.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Schutz der Posidonia, Rahmenerlass 123/2019, Zonen nach Schiffslänge, Calanques und Reserve Cerbère–Banyuls, Ankerregeln nach Pub. 140.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
