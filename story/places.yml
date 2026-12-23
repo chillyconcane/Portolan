@@ -17,6 +17,13 @@ places:
   kind: Ort
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 31.5
+    lon: 34.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Ortsindex, S. 316: 31°30''N., 34°28''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-aschdod
   name: Aschdod
   kind: Ort
@@ -97,16 +104,37 @@ places:
   sections:
   - sec-04-01-ueberblick
   - sec-04-02-akko-und-rosch-hanikra
+  position:
+    lat: 33.1
+    lon: 35.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Abschn. 3.11, S. 56: 33°06''N., 35°06''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-kap-karmel
   name: Kap Karmel
   kind: Kap
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 32.83333
+    lon: 34.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub132-2026 Ortsindex, S. 315: 32°50''N., 34°58''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Übernommen am 2026-12-23.'
 - id: pl-mari-b
   name: Mari-B
   kind: Ort
   sections:
   - sec-01-02-aschkelon-und-die-terminalgewaesser
+  position:
+    lat: 31.73333
+    lon: 34.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub140-2025 und Pub. 132 (2026) Abschn. 3.4, S. 50: 31°44''N, 34°18''E. Punktzweck: Übersichtspunkt (Plattform); keine Ansteuerungsposition. Übernommen am 2026-12-23.'
 - id: pl-marina-aschdod
   name: Marina Aschdod
   kind: Marina

@@ -22,6 +22,8 @@ Dünenküste mit Kliffen und den Orten Khan Yunis und Gaza; die Seezone vor Gaza
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.2, S. 47; 3.1, S. 47. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.1 und 3.2: keine Abweichung. Blockade und Sicherheitsgebiete L und M nach NGA Pub. 140, 18. Aufl. 2025, Israel, PDF-S. 372 und 375 (`src-nga-pub140-2025`). Reisewarnung FCDO (`src-fcdo-israel-regional-2026`), Abruf 04.12.2026. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Positionen von Gaza (31°30′N 34°28′E), Kap Karmel (32°50′N 34°58′E) und Rosch haNikra (33°06′N 35°06′E) aus Pub. 132 (2026) ins Ortsregister übernommen; b-005 bleibt für Marina Aschdod und Nahariyya offen. Keine Freigabe.
+
 ## Manuskript
 
 Vor der ganzen Küste Israels und Gazas liegen Schieß-, Sicherheits- und Sperrgebiete, deren Regeln die Fahrt teilweise oder ganz beschränken; ihre Grenzen zeigt die Seekarte. Wer sich einem solchen Gebiet nähert, ruft die israelische Marine auf UKW-Kanal 16 und folgt ihren Anweisungen.
