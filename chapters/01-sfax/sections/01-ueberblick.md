@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.28, S. 148, PDF-S. 157; Hafendaten OMMP (src-ommp-sfax-west), abgerufen 04.12.2026; Feuer Pub. 113 (Nov. 2025) Nr. 21845, 21846, 21847, 21848. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-002 bleibt offen: Pub. 131 (2026) nennt für Sfax keine Yachtliegeplätze oder Einklarierung; nichts ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Sfax

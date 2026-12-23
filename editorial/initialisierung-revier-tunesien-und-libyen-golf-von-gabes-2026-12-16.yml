@@ -13,6 +13,7 @@ befunde:
   schweregrad: gering
   befund: Yachtliegeplätze in Sfax (Gastplätze, Einklarierung) fehlen.
   richtung: OMMP Sfax und Revierquellen prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) S. 152-154 nennt für Sfax keine Yachtliegeplätze, Gastplätze oder Einklarierung; keine weitere vorhandene Quelle, OMMP-Seite nicht geprüft.'
   status: offen
 - id: b-003
   abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
@@ -34,6 +35,7 @@ befunde:
   schweregrad: gering
   befund: 'Houmt Souk: Yachtnutzung, Gastplätze und Zustand des 2024 gelöschten Feuers offen.'
   richtung: Hafenbehörde Djerba und aktuelle Nachrichten für Seefahrer prüfen.
+  frage: 'Teilweise erledigt (23.12.2026): Feuerstand Hawmat as Sug nach Pub. 113 (Nov. 2025) Nr. 21776: weiter ''Temporarily Extinguished (2024)''; Text angepasst. Nicht ermittelt: Yachtnutzung und Gastplätze; Pub. 131 (2026) Abschn. 8.35 nennt nur kleine Küstenschiffe.'
   status: offen
 - id: b-006
   abschnitt: sec-05-01-ueberblick
@@ -41,4 +43,5 @@ befunde:
   schweregrad: gering
   befund: 'Zarzis: Yachthafen bzw. Gastplätze und Einklarierung für Yachten fehlen.'
   richtung: OMMP Zarzis und Revierquellen prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.37, S. 156, beschreibt Zarzis nur als Handels-, Tanker- und Fischereihafen (Lotsenpflicht, UKW 16); Yachthafen, Gastplätze oder Einklarierung für Yachten belegt keine vorhandene Quelle. OMMP-Seite nicht geprüft.'
   status: offen

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.33, 8.34, 8.35, S. 151, 152, PDF-S. 160, 161; Feuer Pub. 113 (Nov. 2025) Nr. 21760, 21764, 21776, 21780. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005: Zustand des Feuers Hawmat as Sug (Nr. 21776): Pub. 113 (Nov. 2025) führt es weiter „Temporarily Extinguished (2024)“; Satz im Text entsprechend präzisiert. Nicht ermittelt: Yachtnutzung und Gastplätze in Houmt Souk; Pub. 131 (2026) Abschn. 8.35, S. 155, nennt nur Küstenschiffe. Befund bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Djerba
@@ -36,7 +38,7 @@ Bordj Djellidj (Burj Jillij; 33°53' N, 10°45' O) ist die südliche Eingangsspi
 
 ### Houmt Souk
 
-Der kleine Hafen (33°53' N, 10°51' O) liegt 5,5 sm östlich von Bordj Djellidj und wird von kleinen Küstenschiffen genutzt. Das Becken hat 1,5 bis 4,5 m; seine Wellenbrecher reichen 0,2 sm nach N und werden bei Hochwasser überspült. Das Feuer dicht südwestlich des Hafens auf einem 8 m hohen Bauwerk zeigt Oc(2) W 7s, 9 m, 14 sm; 2024 war es vorübergehend gelöscht.
+Der kleine Hafen (33°53' N, 10°51' O) liegt 5,5 sm östlich von Bordj Djellidj und wird von kleinen Küstenschiffen genutzt. Das Becken hat 1,5 bis 4,5 m; seine Wellenbrecher reichen 0,2 sm nach N und werden bei Hochwasser überspült. Das Feuer dicht südwestlich des Hafens auf einem 8 m hohen Bauwerk zeigt Oc(2) W 7s, 9 m, 14 sm; nach dem Feuerverzeichnis (Nov. 2025) ist es seit 2024 vorübergehend gelöscht.
 
 #### Zufahrten
 
