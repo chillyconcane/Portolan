@@ -26,6 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.31, S. 112–114 (Souda, Winde, Fahrwasser, Wasserstand, Landmarken, Palaiosouda, Souda-Insel, Kap Drapano, Lotsen, Ankerplatz, Vorsicht, Almyros, Georgioupoli). Sperrgebiete beiderseits des Fahrwassers und Erlaubnispflicht wie im Quellenabgleich Q6. Feuer Pub. 113 (Nov. 2025) Nr. 16036, 16040, 16041, 16056, 16060. Liegeplätze für Yachten in Souda nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 3 Feuer, davon 2 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.31) beschreibt Souda als Marinestützpunkt mit Handelsanlagen und nennt als besten Ankerplatz 23 bis 30 m vor dem Stützpunkt, aber keine Yachtliegeplätze. Der Erlaubnisweg steht schon im Text: Antrag für Fahrzeuge unter fremder Flagge über das Hafenamt Chania (Pub. 140, 2025). Keine Freigabe.
+
 ## Manuskript
 
 ### Souda
