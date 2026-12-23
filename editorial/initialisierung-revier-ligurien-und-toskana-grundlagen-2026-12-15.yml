@@ -30,6 +30,7 @@ befunde:
   befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Navtex-Zeiten aus IIM Radioservizi (Nachtrag 13/2026) nicht gegen
     Pub. 117 oder ALRS geprüft.
   richtung: 'Nachlauf: amtliche Funkdienstliste prüfen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und ALRS liegen im Projekt nicht vor; Meteomar (UKW 68) und Navtex-Zeiten konnten nicht gegen eine amtliche Funkdienstliste geprüft werden.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -39,6 +40,7 @@ befunde:
     in sources/sources.yml; 15 Ausführlichkeitshinweise (kurze Abschnitte gemessen am Bandauszug). Recherchevermerke nennen
     noch Pub. 113 (2011).
   richtung: 'Nacharbeit: Quellen ins Verzeichnis übernehmen, kurze Abschnitte im Lektorat prüfen.'
+  frage: 'Nicht ermittelt (23.12.2026): Das Quellenverzeichnis (sources/sources.yml) und die Ausführlichkeit der kurzen Abschnitte sind Nacharbeit im Lektorat, kein Einzelbeleg; unverändert offen.'
   status: offen
 - id: b-006
   abschnitt: sec-05-04-von-frankreich-nach-italien
@@ -46,4 +48,5 @@ befunde:
   schweregrad: gering
   befund: Zollregeln nach ADM-Rundschreiben 11/2026 und Libera pratica für Sportboote nicht gegen die Primärquelle geprüft.
   richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen.'
+  frage: 'Nicht ermittelt (23.12.2026): ADM-Rundschreiben 11/2026 und die USMAF-Seite sind in den vorhandenen Projektquellen nicht enthalten; Zollregeln und Libera pratica nicht gegen die Primärquelle geprüft.'
   status: offen
