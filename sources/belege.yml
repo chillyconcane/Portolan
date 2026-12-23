@@ -14,14 +14,14 @@ belege:
   - sec-01-01-ueberblick
 - id: bel-0003
   src: src-nga-pub113-2025-11
-  claim: 'Reede, Fallböen und Schwemmland: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Mani-Buchten und Ostseite des Golfs: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 15016, 15020, 15024
   certainty: confirmed
   sections:
   - sec-01-02-reede-fallboeen-und-schwemmland
 - id: bel-0004
   src: src-nga-pub132-2026
-  claim: 'Reede, Fallböen und Schwemmland: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Mani-Buchten und Ostseite des Golfs: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-01-02-reede-fallboeen-und-schwemmland

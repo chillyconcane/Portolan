@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Gythio und der Lakonische Golf | `revision` |
-| 1.2 | Reede, Fallböen und Schwemmland | `revision` |
+| 1.2 | Mani-Buchten und Ostseite des Golfs | `revision` |
 
 ## Kapitelstatus
 
