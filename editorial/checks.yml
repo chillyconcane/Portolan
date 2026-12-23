@@ -257,7 +257,7 @@ checks:
     sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
     sec-10-04-rt-marlera: sha256:ef607be13a6a832a
   report: editorial/initialisierung-istrien-2026-12-07.md
-  note: '38 vollständige Abschnitte: Gliederung, Verweise, Orts-/Bildzuordnung; keine fachliche Abschlussfreigabe.'
+  note: '38 vollständige Abschnitte: Gliederung, Verweise, Orts-/Bildzuordnung; keine fachliche Abschlussfreigabe. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 0
 - id: pr-013
   kind: language
@@ -307,7 +307,7 @@ checks:
     sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
     sec-10-04-rt-marlera: sha256:ef607be13a6a832a
   report: editorial/initialisierung-istrien-2026-12-07.md
-  note: Herausgeberstimme und vollständiger Lesetext geprüft; fachliche Lücken getrennt dokumentiert.
+  note: Herausgeberstimme und vollständiger Lesetext geprüft; fachliche Lücken getrennt dokumentiert. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
   notes: 0
 - id: pr-014
   kind: proofreading
@@ -357,7 +357,7 @@ checks:
     sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
     sec-10-04-rt-marlera: sha256:ef607be13a6a832a
   report: editorial/initialisierung-istrien-2026-12-07.md
-  note: Schlusskorrektur des Lesetexts; kein endgültiger Drucksatzabzug.
+  note: Schlusskorrektur des Lesetexts; kein endgültiger Drucksatzabzug. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
   notes: 0
 - id: pr-015
   kind: story_memory
