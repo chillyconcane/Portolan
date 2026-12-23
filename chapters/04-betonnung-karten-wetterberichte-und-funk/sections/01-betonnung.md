@@ -27,6 +27,8 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1 und 5.1 (Fischfarmen);
 
 **Sprachlektorat 22.12.2026 (W1-D-L):** Sprachliche Korrekturen ohne Bedeutungsänderung (Bezüge, Fachbegriffe, Satzbau, Register). Keine neuen Fakten. Befunde und Rückfragen: Projektordner `lektorat/lykien-zypern-band1/sprachlektorat-2026-12-22.md`. Keine Freigabe.
 
+**Schlusskorrektur 23.12.2026 (W1-D-K):** Feuerkennungen der Tabelle in die Zielform nach #1102 gebracht (`Fl.W 10 s`, `Fl(2)W 5 s`); Gelidonya wie in Abschnitt 2.1 benannt. Keine neuen Fakten. Befunde: Projektordner `lektorat/lykien-zypern-band1/schlusskorrektur-2026-12-23.md`. Keine Freigabe.
+
 ## Manuskript
 
 Die Türkei und Zypern liegen in der IALA-Region A: von See kommend an Steuerbord grün, an Backbord rot. Die großen Kaps tragen weit reichende Feuer.
@@ -37,11 +39,11 @@ Die Übersicht nennt einige markante Landfallfeuer (Stand 2025). Sie dient der T
 
 | Feuer | Lage | Kennung | Höhe | Tragweite |
 |---|---|---|---|---|
-| Fener Burnu (Karataş) | Westeinfahrt Golf von İskenderun, 36°32,4′N 35°20,4′E | Fl W 10s | 38 m | 20 sm |
-| Anamur Burnu | Südspitze Anatoliens, 36°01,2′N 32°48,1′E | Fl(2) W 5s | 68 m | 20 sm |
-| Gelidonya Burnu | Westseite Golf von Antalya, 36°12,6′N 30°26,3′E | Fl(3) W 10s | 227 m | 15 sm |
-| Kap Greco | Südostspitze Zyperns, 34°57,2′N 34°05,0′E | Fl W 15s | 16 m | 12 sm |
-| Klidhes-Inseln | vor Kap Andreas, Nordostspitze Zyperns, 35°42,5′N 34°36,4′E | Fl(4) W 20s | 20 m | 14 sm |
+| Fener Burnu (Karataş) | Westeinfahrt Golf von İskenderun, 36°32,4′N 35°20,4′E | Fl.W 10 s | 38 m | 20 sm |
+| Anamur Burnu | Südspitze Anatoliens, 36°01,2′N 32°48,1′E | Fl(2)W 5 s | 68 m | 20 sm |
+| Kap Gelidonya (Taşlık Burnu) | Westseite Golf von Antalya, 36°12,6′N 30°26,3′E | Fl(3)W 10 s | 227 m | 15 sm |
+| Kap Greco | Südostspitze Zyperns, 34°57,2′N 34°05,0′E | Fl.W 15 s | 16 m | 12 sm |
+| Klidhes-Inseln | vor Kap Andreas, Nordostspitze Zyperns, 35°42,5′N 34°36,4′E | Fl(4)W 20 s | 20 m | 14 sm |
 
 ### Fischfarmen
 
