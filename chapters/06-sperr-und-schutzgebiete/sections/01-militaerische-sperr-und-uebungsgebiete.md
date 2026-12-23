@@ -46,5 +46,5 @@ Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (S
 
 - **Rund um die Insel:** U-Boote üben häufig in den Gewässern um Zypern, unter anderem etwa 23 sm nordnordwestlich von Kap Kormakiti. Nördlich der Insel liegt das türkische Übungsgebiet A-69.
 - **Bucht von Episkopi:** Häufig Schießgebiet; in der Bucht können Zielscheiben verankert sein.
-- **Kap Andreas:** Rund um das Kap und die Klidhes-Inseln liegt ein Sperrgebiet (Abschnitt 3.2).
+- **Kap Andreas:** Rund um das Kap und das Klidhes-Eiland liegt ein Sperrgebiet (Abschnitt 3.2).
 - **Britische Hoheitsgebiete:** Akrotiri, Episkopi und Dhekelia, siehe Abschnitt 5.5.
