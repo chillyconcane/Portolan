@@ -493,3 +493,95 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Mediterranean Sea)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Novemberausgabe 2025, Stand 15. November 2025. Abgleichsausgabe für Leuchtfeuer; Angaben aus der Ausgabe 2011 tragen „Stand 2011“, bis sie abgeglichen sind.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-eu-bcp-greece-c2025-2756
+  type: webpage
+  title: Aktualisierung der Liste der Grenzübergangsstellen nach Artikel 2 Nummer 8 der Verordnung (EU) 2016/399 (Schengener Grenzkodex), Griechenland, ABl. C/2025/2756 vom 14.5.2025
+  author:
+  - literal: Europäische Kommission
+  URL: https://publications.europa.eu/resource/oj/C_202502756
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Seegrenzen Griechenlands, 60 Häfen; im Revier Igoumenitsa, Lefkada, Preveza, Patra, Kerkira, Argostoli, Korinthos, Kalamata, Ithaki, Pilos, Sami, Katakolo, Itea, Zakinthos, Paxi, Aigio, Astakos; keiner davon nur im Sommer. Ersetzt ABl. C 290 vom 18.8.2023. Liste der Personengrenzübergänge, keine Aussage zur Yachtabfertigung.'
+  gw:
+    kind: web
+- id: src-gov-gr-108
+  type: webpage
+  title: 108 – Hellenic Coast Guard Number
+  author:
+  - literal: Hellenische Republik, gov.gr
+  URL: https://www.gov.gr/en/sdg/healthcare/national-emergency-numbers/general/108
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Notrufnummer der Küstenwache 108; 112 leitet an die Küstenwache weiter (gov.gr, Nationale Notrufnummern; hcg.gr Kontaktseite).
+  gw:
+    kind: web
+- id: src-sci-mazarakis-2008
+  type: article-journal
+  title: Storms and Lightning Activity in Greece during the Warm Periods of 2003–06
+  author:
+  - family: Mazarakis
+    given: N.
+  - family: Kotroni
+    given: V.
+  - family: Lagouvardos
+    given: K.
+  - family: Argiriou
+    given: A. A.
+  container-title: Journal of Applied Meteorology and Climatology
+  volume: '47'
+  issue: '12'
+  issued:
+    date-parts:
+    - - 2008
+  note: 'Blitzdaten Mai–September 2003–2006: höchste relative Blitzdichte über Nord- und Westgriechenland sowie mittlerer und westlicher Peloponnes, Zunahme mit der Geländehöhe; aktive Tage mit 500-hPa-Trog über dem Ionischen Meer, inaktive mit Nordwestströmung (Zusammenfassung gelesen, Volltext nicht).'
+  gw:
+    kind: article
+- id: src-web-ot-epm-ionio-20261027
+  type: webpage
+  title: 'Παπασταύρου: Προχωράμε για το Εθνικό Θαλάσσιο Πάρκο Ιονίου (27.10.2026)'
+  author:
+  - literal: Οικονομικός Ταχυδρόμος
+  URL: https://www.ot.gr/2026/10/27/green/papastayrou-proxorame-gia-to-ethniko-thalassio-parko-ioniou
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Genehmigung der Umweltstudie ΕΠΜ 5Α (Natura-2000-Gebiete der Ionischen Inseln), nächster Schritt Entwurf des Präsidialdekrets. Presse, gibt Ministererklärung wieder.
+  gw:
+    kind: web
+- id: src-web-tanea-thalassia-parka-20261221
+  type: webpage
+  title: 'Θαλάσσια πάρκα με φόντο τις κάλπες (21.12.2026)'
+  author:
+  - literal: Τα Νέα
+  URL: https://www.tanea.gr/print/2026/12/21/greece/thalassia-parka-me-fonto-tis-kalpes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Präsidialdekret für den Meeresnationalpark Ionisches Meer noch nicht beim Staatsrat; Vorlage bis 15. Januar 2027 erwartet. Presse, kein amtlicher Stand.
+  gw:
+    kind: web
