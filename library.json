@@ -38,7 +38,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 9312,
+        "words": 9320,
         "sections": {
           "total": 16,
           "open": 0,
@@ -118,7 +118,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 9312,
+            "words": 9320,
             "sections": {
               "total": 16,
               "open": 0,
@@ -130,15 +130,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T09:41:12+01:00",
-      "last_commit": "Merge pull request #2763 from chillyconcane/claude/project-thread-ujb8h0",
+      "updated_at": "2026-12-23T11:15:07+01:00",
+      "last_commit": "Merge pull request #2790 from chillyconcane/claude/browser-nachlauf-adria-1-2026-12-23",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -1811,6 +1804,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T08:36:46Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4702,6 +4702,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T09:55:14Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
