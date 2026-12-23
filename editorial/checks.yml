@@ -16,7 +16,7 @@ checks:
     sec-03-01-ueberblick: sha256:945d34684997992f
     sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
   report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
-  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-002
   kind: language
@@ -33,7 +33,7 @@ checks:
     sec-03-01-ueberblick: sha256:945d34684997992f
     sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
   report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
-  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-003
   kind: proofreading
@@ -50,5 +50,5 @@ checks:
     sec-03-01-ueberblick: sha256:945d34684997992f
     sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:46a4034f0d300a1c
   report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
-  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
