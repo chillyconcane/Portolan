@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.1, 6.3, 6.4, S. 105–107; Feuer Pub. 113 (Nov. 2025) Nr. 22700, 22704, 22708, 22712, 22716. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005 bleibt offen: Kelah steht in Pub. 131 (2026) Abschn. 6.3 unverändert als Erzverladehafen; heutiger Betrieb nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Westalgerische Küste
