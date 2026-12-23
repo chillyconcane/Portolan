@@ -33,4 +33,4 @@ Gezeiten spielen im Revier kaum eine Rolle. Am Pegel Piräus bleibt die astronom
 
 Der Grund des Golfs von Elefsina ist auffallend eben, und die Ufer sind meist von flachen Bänken gesäumt. Anhaltender Nordwind kann den Wasserspiegel dort um bis zu 0,6 m absenken. Das ist bei geringen Tiefen am Liegeplatz zu bedenken.
 
-An den Felsküsten von Antikythira und der benachbarten Felsen Pori und Poreti verläuft etwa 2 m über dem Wasser eine waagrechte, rund 5 cm tief ausgewaschene Linie. Sie sieht aus wie eine Hochwassermarke, ist aber keine: Auch im Winter, wenn der Wasserstand höher liegt, erreicht das Wasser sie nicht.
+An den Felsküsten von Antikythira und den benachbarten Felsen Pori und Poreti verläuft etwa 2 m über dem Wasser eine waagrechte, rund 5 cm tief ausgewaschene Linie. Sie sieht aus wie eine Hochwassermarke, ist aber keine: Auch im Winter, wenn der Wasserstand höher liegt, erreicht das Wasser sie nicht.

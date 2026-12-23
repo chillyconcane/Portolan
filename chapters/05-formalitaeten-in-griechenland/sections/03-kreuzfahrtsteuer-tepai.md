@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in griechischen Hoheitsgewässern eine Steuer fällig, unabhängig von der Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt. Die Monatsbeträge für private Boote:
+Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in griechischen Hoheitsgewässern unabhängig von der Flagge eine Steuer fällig, die TEPAI. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt. Die Monatsbeträge für private Boote:
 
 | Länge | Betrag je Monat |
 |---|---|
@@ -36,4 +36,4 @@ Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in
 | über 10 bis 12 m | 33 € |
 | über 12 m | 8 € je Meter Gesamtlänge |
 
-Berechnet wird mindestens ein voller Monat, auch bei kurzem Aufenthalt. Bezahlt wird spätestens am Tag der Einfahrt in griechische Gewässer, bei längerem Aufenthalt jeweils vor Beginn des nächsten Monats. Wer die Gewässer innerhalb von drei Tagen nach Ablauf eines bezahlten Monats verlässt, zahlt für den neuen Monat nichts. Bei Zahlung für das ganze Jahr im Dezember oder Januar gibt es 10 Prozent Nachlass; Boote über 12 m mit ganzjährigem Liegeplatz in Griechenland erhalten mit Bescheinigung der Hafenbehörde weitere 20 Prozent. Boote an Land sind befreit, solange sie nicht im Wasser liegen. Eine Erstattung bei vorzeitiger Abreise gibt es nicht.
+Berechnet wird mindestens ein voller Monat, auch bei kurzem Aufenthalt. Bezahlt wird spätestens am Tag der Einfahrt in griechische Gewässer, bei längerem Aufenthalt jeweils vor Beginn des nächsten Monats. Wer die Gewässer innerhalb von drei Tagen nach Ablauf eines bezahlten Monats verlässt, zahlt für den neuen Monat nichts. Bei Zahlung für das ganze Jahr im Dezember oder Januar gibt es 10 Prozent Nachlass; Boote über 12 m mit ganzjährigem Liegeplatz in Griechenland erhalten mit Bescheinigung der Hafenbehörde weitere 20 Prozent. Für die Zeit an Land ist ein Boot befreit. Eine Erstattung bei vorzeitiger Abreise gibt es nicht.

@@ -38,7 +38,7 @@ Wer aus einem Staat außerhalb des Schengen-Raums kommt, muss die Außengrenze a
 | Hafen | Funktion | Ausführlich im Band |
 |---|---|---|
 | Piräus | Ein- und Ausreise | „Saronischer Golf“, Kapitel 5 „Piräus“ |
-| Glyfada | Ein- und Ausreise | „Saronischer Golf“, Kapitel 6 „Die Küste von Athen bis Kap Sounion“; Hafen dort noch nicht beschrieben |
+| Glyfada | Ein- und Ausreise | „Saronischer Golf“, Kapitel 6 „Die Küste von Athen bis Kap Sounion“ (ohne eigene Hafenbeschreibung) |
 | Elefsina | Ein- und Ausreise | „Saronischer Golf“, Kapitel 7 „Salamis und der Golf von Elefsina“ |
 | Agioi Theodoroi | Ein- und Ausreise | in keinem Revierband beschrieben |
 | Lavrio | Ein- und Ausreise | „Attika und der Petalische Golf“, Kapitel 1 „Lavrio“ |
@@ -51,7 +51,7 @@ Rafina, die Marinas Zea, Alimos und Vouliagmeni sowie Kythira stehen nicht auf d
 
 ### Muss ein Grenzübergang angelaufen werden?
 
-Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss vor der Ausreise ein Port of Entry zum Ausklarieren angelaufen werden, und muss bei der Ankunft ein Port of Entry zum Einklarieren angelaufen werden?
+Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss vor der Ausreise ein Grenzübergang zum Ausklarieren angelaufen werden, und muss bei der Ankunft einer zum Einklarieren angelaufen werden?
 
 | Fahrt | Ausklarieren vor der Ausreise | Einklarieren in Griechenland |
 |---|---|---|
@@ -59,4 +59,4 @@ Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss vo
 | Malta → Griechenland | Nein (Fahrt innerhalb des Schengen-Raums) | Nein |
 | Türkei → Griechenland | noch zu prüfen (türkische Vorschriften) | Ja, an einem Grenzübergang der Liste oben |
 
-Zwischen Schengen-Staaten müssen Sportboote keinen Grenzübergang anlaufen. Aus „Nein“ folgt aber nicht „keine Formalitäten“: Anmeldung bei der Hafenbehörde, Kreuzfahrtsteuer und Bootsdokumente bleiben (siehe 5.3 und 5.4), für Yachten unter einer Flagge außerhalb der EU auch das Transit Log beim Zoll. Wer aus der Türkei kommt, fertigt in Griechenland bei Hafenpolizei, Grenzkontrolle und Zoll ab, unabhängig von Flagge und Staatsangehörigkeit der Besatzung.
+Zwischen Schengen-Staaten müssen Sportboote keinen Grenzübergang anlaufen. Aus „Nein“ folgt aber nicht „keine Formalitäten“: Anmeldung bei der Hafenbehörde, Kreuzfahrtsteuer und Bootsdokumente bleiben (siehe 5.3 und 5.4), für Yachten unter einer Flagge außerhalb der EU auch das Transit Log beim Zoll. Wer aus der Türkei kommt, klariert in Griechenland bei Hafenpolizei, Grenzkontrolle und Zoll ein, unabhängig von Flagge und Staatsangehörigkeit der Besatzung.
