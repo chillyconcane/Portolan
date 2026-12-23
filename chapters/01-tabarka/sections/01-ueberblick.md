@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.25, 7.26, S. 137; Feuer Pub. 113 (Nov. 2025) Nr. 22148, 22152, 22156. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-001 bleibt offen: Tiefen 2,5 bis 4,2 m und Nutzung stehen nach Pub. 131 (2026) Abschn. 7.26 im Text; Gastplätze, Kontakt und Einklarierung nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Tabarqah
