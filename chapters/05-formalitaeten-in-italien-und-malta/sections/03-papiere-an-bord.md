@@ -33,7 +33,7 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 - **Versicherung:** Eine Haftpflichtversicherung ist vorgeschrieben. An Bord gehört eine Bestätigung auf Italienisch, in der Beiboot und Außenborder mit ihren Seriennummern stehen. Für die Mindestdeckung werden unterschiedliche Beträge genannt, von 5 Mio. Euro insgesamt bis 6,45 Mio. Euro für Personen- und 1,3 Mio. Euro für Sachschäden. Am besten lässt man die Bestätigung ausdrücklich für Italien ausstellen.
 - **Boot:** Registrierung oder Internationaler Bootsschein, dazu ein Eigentumsnachweis oder eine Vollmacht des Eigners. Ein Nachweis über die in der EU bezahlte Mehrwertsteuer kann verlangt werden.
-- **Skipper:** Ein Befähigungsnachweis wird verlangt, aber selten kontrolliert; der internationale Bootsführerschein (ICC) wird anerkannt. Vorgeschrieben ist ein Führerschein für Boote unter 24 m, die sich mehr als 6 sm von der Küste entfernen oder bestimmte Motorleistungen überschreiten.
+- **Skipper:** Ein Befähigungsnachweis wird verlangt, aber selten kontrolliert; der internationale Bootsführerschein (ICC) wird anerkannt. Vorgeschrieben ist er für Boote unter 24 m, die sich mehr als 6 sm von der Küste entfernen oder bestimmte Motorleistungen überschreiten.
 - **Funk:** Ist eine UKW-Anlage eingebaut, muss an Bord jemand ein passendes Funkzeugnis haben (SRC oder LRC), dazu die Genehmigung der Anlage aus dem Heimatland.
 - **Charter:** Die Unterlagen stellt der Vercharterer. Für gewerbliche Yachten aus Drittstaaten gelten seit 2026 eigene Zollvorschriften (Abschnitt 5.4).
 

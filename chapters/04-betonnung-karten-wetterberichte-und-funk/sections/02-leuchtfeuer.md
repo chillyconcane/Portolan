@@ -33,23 +33,23 @@ Für die Ansteuerung wichtig sind unter anderem diese Feuer, im Uhrzeigersinn vo
 
 | Feuer | Kennung | Feuerhöhe | Tragweite |
 |---|---|--:|--:|
-| Capo Peloro (Nordeinfahrt Straße von Messina) | Fl(2) G 10s | 37 m | 19 sm |
-| Capo di Milazzo | LFl W 6s | 90 m | 16 sm |
-| Capo d'Orlando | LFl(2) W 12s | 27 m | 16 sm |
-| Capo Zafferano (östlich Palermo) | Fl(3) WR 10s | 34 m | W 16, R 12 sm |
-| Capo Gallo (westlich Palermo) | LFl(2) W 15s | 40 m | 16 sm |
-| Punta Omo Morto (Ustica) | Fl(3) W 15s | 100 m | 25 sm |
-| Capo San Vito | Fl W 5s | 45 m | 25 sm |
-| Punta Sottile (Favignana) | Fl W 8s | 43 m | 25 sm |
-| Capo Granitola (Südwestküste) | LFl W 10s | 37 m | 18 sm |
-| Punta Spadillo (Pantelleria) | Fl(2) W 10s | 50 m | 24 sm |
-| Capo Grecale (Lampedusa) | Fl W 5s | 82 m | 22 sm |
-| Scaramia (Südostküste) | Fl(2) W 8s | 37 m | 16 sm |
-| Capo Passero (Südostspitze) | Fl(2) W 10s | 39 m | 9 sm |
-| Capo Murro di Porco (Siracusa) | Fl W 5s | 34 m | 17 sm |
-| Capo Santa Croce (Augusta) | LFl(2) W 12s | 39 m | 16 sm |
-| Capo Molini (nördlich Catania) | Fl(3) W 15s | 42 m | 22 sm |
-| Ġordan (Gozo) | Fl W 7,5s | 180 m | 20 sm |
-| Delimara Point (Malta, Marsaxlokk) | Fl(2) W 12s | 35 m | 15 sm |
+| Capo Peloro (Nordeinfahrt Straße von Messina) | Fl(2)G 10 s | 37 m | 19 sm |
+| Capo di Milazzo | LFl.W 6 s | 90 m | 16 sm |
+| Capo d'Orlando | LFl(2)W 12 s | 27 m | 16 sm |
+| Capo Zafferano (östlich Palermo) | Fl(3)WR 10 s | 34 m | W 16, R 12 sm |
+| Capo Gallo (westlich Palermo) | LFl(2)W 15 s | 40 m | 16 sm |
+| Punta Omo Morto (Ustica) | Fl(3)W 15 s | 100 m | 25 sm |
+| Capo San Vito | Fl.W 5 s | 45 m | 25 sm |
+| Punta Sottile (Favignana) | Fl.W 8 s | 43 m | 25 sm |
+| Capo Granitola (Südwestküste) | LFl.W 10 s | 37 m | 18 sm |
+| Punta Spadillo (Pantelleria) | Fl(2)W 10 s | 50 m | 24 sm |
+| Capo Grecale (Lampedusa) | Fl.W 5 s | 82 m | 22 sm |
+| Scaramia (Südostküste) | Fl(2)W 8 s | 37 m | 16 sm |
+| Capo Passero (Südostspitze) | Fl(2)W 10 s | 39 m | 9 sm |
+| Capo Murro di Porco (Siracusa) | Fl.W 5 s | 34 m | 17 sm |
+| Capo Santa Croce (Augusta) | LFl(2)W 12 s | 39 m | 16 sm |
+| Capo Mulini (nördlich Catania) | Fl(3)W 15 s | 42 m | 22 sm |
+| Ġordan (Gozo) | Fl.W 7,5 s | 180 m | 20 sm |
+| Delimara Point (Malta, Marsaxlokk) | Fl(2)W 12 s | 35 m | 15 sm |
 
 Dass das große Feuer auf Capo Peloro grün brennt, ist ungewöhnlich und hilft bei der Unterscheidung von der Küstenbeleuchtung. Capo Zafferano zeigt einen roten Sektor. Capo Passero an der Südostspitze reicht nur 9 sm weit. Kennungen und Tragweiten vor dem Törn im aktuellen Leuchtfeuerverzeichnis prüfen.

@@ -57,6 +57,6 @@ Für die übrigen Küsten und Inseln nennt eine Liste des IIM von 2019 unter and
 | 253 | Pantelleria | 1:30 000 |
 | 260 | Trapani bis Marsala und Ägadische Inseln | 1:50 000 |
 
-Dazu kommen Hafenpläne, etwa Palermo (255), Trapani (257), Siracusa (269), Augusta (271) und Catania (272). Die Nummern sind vor dem Kauf im Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC. Malta liegt teilweise auf einer italienischen Übersichtskarte von Capo Rossello bis Augusta mit den Maltesischen Inseln.
+Dazu kommen Hafenpläne, etwa Palermo (255), Trapani (257), Siracusa (269), Augusta (271) und Catania (272). Die Nummern sind vor dem Kauf im Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; die elektronischen Seekarten (ENC) des IIM, rund 250 Zellen, vertreibt amtlich IC-ENC über zugelassene Händler. Malta liegt teilweise auf einer italienischen Übersichtskarte von Capo Rossello bis Augusta mit den Maltesischen Inseln.
 
 Die maltesischen Bekanntmachungen für Seefahrer beziehen sich auf die britischen Admiralty-Karten BA 194 (Ansteuerung von Malta und Gozo), BA 2537 (Gozo, Comino und Nordteil Maltas), BA 2538 (Malta) und BA 211. Für die Straße von Sizilien nennen sie BA 2123 (Capo Granitola bis Capo Passero) und BA 2124 (Lampedusa bis Capo Passero) (Stand 2026).

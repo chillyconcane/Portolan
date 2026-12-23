@@ -27,4 +27,4 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Im Winter herrschen in der Meerenge Winde aus N und NE vor; liegt auf den Bergen Kalabriens Schnee, werden sie besonders heftig. Stürme aus S und SE treffen dort auf diese Nordlagen und werfen eine hohe, unregelmäßige Kreuzsee auf. Im März kommen starke Winde aus W bis WSW häufig mit schweren Böen auf, im Juni ringen Ost- und Südwestwind miteinander. Zu jeder Jahreszeit fallen Böen aus den Tälern zu beiden Seiten der Straße.
+Im Winter herrschen in der Meerenge Winde aus N und NE vor; liegt auf den Bergen Kalabriens Schnee, werden sie besonders heftig. Stürme aus S und SE treffen dort auf diese Nordlagen und werfen eine hohe, unregelmäßige Kreuzsee auf. Im März kommen starke Winde aus W bis WSW häufig mit schweren Böen auf, im Juni treffen mitunter Ost- und Südwestwind aufeinander. Zu jeder Jahreszeit fallen Böen aus den Tälern zu beiden Seiten der Straße.
