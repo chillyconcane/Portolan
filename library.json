@@ -7359,7 +7359,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5816,
+        "words": 5919,
         "sections": {
           "total": 25,
           "open": 0,
@@ -7419,7 +7419,7 @@
           },
           {
             "date": "2026-12-23",
-            "words": 5816,
+            "words": 5919,
             "sections": {
               "total": 25,
               "open": 0,
@@ -7431,15 +7431,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-23T13:02:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
+      "updated_at": "2026-12-23T15:45:08+01:00",
+      "last_commit": "Merge pull request #2815 from chillyconcane/ghostwriter/buch/revier-sardinien-grundlagen-nachlauf-1223",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
