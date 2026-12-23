@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.70, 13.71, S. 333, 334, PDF-S. 340, 341; Feuer Pub. 113 (Nov. 2025) Nr. 9700, 9704. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Schreibung Briatico bestätigt: amtlicher Gemeindename, ISTAT-Code 102003 (tuttitalia.it, it.wikipedia.org); Pub. 131 schreibt Briatco. Hafenangaben Tropea bleiben ohne Beleg. Keine Freigabe.
+
 ## Manuskript
 
 ### Briatico
