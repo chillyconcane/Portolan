@@ -31,3 +31,5 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - Tiefen sind auf Kartennull bezogen, Höhen auf die Bezugsfläche der Seekarte, jeweils in Metern.
 - Positionen sind in Grad und Minuten angegeben.
 - Leuchtfeuer werden in internationaler Schreibweise abgekürzt, zum Beispiel Fl(3) W 15s für drei weiße Blitze in einer Wiederkehr von 15 Sekunden.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
