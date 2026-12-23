@@ -1,6 +1,9 @@
 type: analysis
-requested_at: "2026-12-23T16:07:01+01:00"
+requested_at: '2026-12-23T16:07:01+01:00'
 requested_by: web-app
 analysis:
   kind: summaries
-  scope: "book"
+  scope: book
+error: 'Kein Schlüssel für die Analyse: Secret ANTHROPIC_API_KEY, OPENAI_API_KEY hinterlegen
+  (docs/DIENSTE-NUTZEN.md, „API-Schlüssel als GitHub-Secret“)'
+failed_at: '2026-12-23T21:31:17+00:00'
