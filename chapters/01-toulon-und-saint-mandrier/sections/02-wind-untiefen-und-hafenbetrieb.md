@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280–281 (Sonderregeln für Segler in der Hafenzufahrt, Ankererlaubnis Grande Rade). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.37, 9.38 und 9.41 geprüft: Mistral und Westwind vorherrschend, Banc de l’Âne mit weniger als 11 m vor der Petite Rade, Kabel und Leitungen kreuzen die Einfahrt, Wasserflugzeuge entnehmen Löschwasser in der Grande Rade und die Schifffahrt ist dann verboten; stimmt überein. Die Regeln aus Pub. 140 (Q6 15.12.2026) waren nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Mistral und Westwind überwiegen und erreichen nach NGA sehr große Stärke. Der Strom ist schwach, unregelmäßig und meist windabhängig. Banc de l’Ane begrenzt den östlichen Südteil der Petite Rade mit weniger als 11 m; Kabel und Leitungen kreuzen die Einfahrt. Anker- und Fischereiverbote, Abstände zu Militäranlagen und Bojen sowie der geregelte Zugangskanal bestimmen die Nutzung. Wasserflugzeuge können die Grande Rade für Löschwasseraufnahme beanspruchen; während solcher Einsätze beschreibt die NGA ein Navigationsverbot.
