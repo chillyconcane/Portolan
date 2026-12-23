@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Gezeitenströme in der Straße von Messina, Oberflächenströme in der Straße von Sizilien und an der Ostküste, Seegang bei Scirocco und Mistral.
+Geringer Tidenhub, der Marrobbio, die Küstenströme um Sizilien und Malta, die Gezeitenströme der Straße von Messina, die Bänke in der Straße von Sizilien und die Wetterlagen mit schwerer See.
 
 ## Ziel des Kapitels
 

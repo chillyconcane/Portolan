@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Meeresschutzgebiete (Isole Egadi, Ustica, Isole Pelagie, Isole Ciclopi, Plemmirio), Sperrgebiete vor Militärhäfen und Ölterminals, Schutzgebiete um Malta.
+Meeresschutzgebiete (Isole Egadi, Isole Pelagie, Isole Ciclopi, Ustica, Capo Milazzo, Plemmirio), Sperr-, Schieß- und Schwimmbereiche um Malta, Übungsgebiete, Warngebiete und Seekabel um Sizilien, Thunfisch- und Stellnetze.
 
 ## Ziel des Kapitels
 

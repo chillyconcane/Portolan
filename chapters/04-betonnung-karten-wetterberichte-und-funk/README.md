@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+IALA-Region A, die großen Ansteuerungsfeuer mit Stand 2025, Seekarten des Istituto Idrografico della Marina, Meteomar, Navtex und Valletta VTS, Notruf und die Verkehrsdienste Messina Traffic und Malta VTS.
 
 ## Ziel des Kapitels
 

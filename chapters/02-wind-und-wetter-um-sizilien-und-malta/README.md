@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Südwestwinde im Winter an der Nordküste, Scirocco, Mistral-Ausläufer in der Straße von Sizilien, Gewitter im Spätsommer und der Marrobbio, die plötzlichen Wasserstandsschwankungen an der Südwestküste.
+Die Winde an der Nordküste im Jahreslauf, Land- und Seewind, die Winde der Straße von Messina, Fallböen an der Ostküste unter dem Ätna, der Gregale vor Malta, Südoststurm vor Marsala und Catania sowie Dunst und Nebel.
 
 ## Ziel des Kapitels
 
