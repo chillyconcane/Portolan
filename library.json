@@ -11748,7 +11748,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3753,
+        "words": 4279,
         "sections": {
           "total": 8,
           "open": 0,
@@ -11825,20 +11825,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4279,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-23T00:15:43+01:00",
-      "last_commit": "Merge pull request #2582 from chillyconcane/claude/websichtbarkeit-test-golf-von-tarent",
+      "updated_at": "2026-12-23T06:24:44+01:00",
+      "last_commit": "Merge PR #2731: Ankerregeln in 1.6 und 1.7 nach amtlichem Wortlaut",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
