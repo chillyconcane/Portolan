@@ -22,6 +22,8 @@ Großer Hafen am Kopf der Bucht von Mersin; VTS-Pflicht und Meldung 24 Stunden v
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.11, S. 100; Abschn. 5.12, S. 101. Feuer Pub. 113 (Nov. 2025) Nr. 20712, 20720, 20744, 20748, 20752. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Ortspositionen für Deli Burnu (Pub. 113, Nov. 2025, `src-nga-pub113-2025-11`, Nr. 20752, Feuerposition) und Karaduvar (Nr. 20744, Kopf der Hauptmole) in das Ortsregister eingetragen; für Ovacık, die Göksu-Mündung, Susanoğlu und den Ölterminal Yumurtalık nennen Pub. 132 (2026) und Pub. 113 keine Koordinaten (nur Entfernungen zu anderen Orten). Befund b-005 bleibt für diese vier offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Mersin
