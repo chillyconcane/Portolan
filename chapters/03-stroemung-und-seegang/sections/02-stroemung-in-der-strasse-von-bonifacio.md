@@ -2,11 +2,11 @@
 id: sec-03-02-stroemung-in-der-strasse-von-bonifacio
 number: '3.2'
 title: Strömung in der Straße von Bonifacio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Strömung in der Straße von Bonifacio

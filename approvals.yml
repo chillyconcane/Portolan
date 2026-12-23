@@ -1,1 +1,106 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=80974c7e5da3470ea7f2d4547517190face2b65ba1ad0202492f395074ff231a
+- kind: writing
+  id: sec-01-02-woher-die-angaben-stammen
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-01-02-woher-die-angaben-stammen
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=cb688f20efbca0adb9f9e79cc2b1405117c5cdca09eb940bc92259366d2a3641
+- kind: writing
+  id: sec-01-03-masse-und-namen
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-01-03-masse-und-namen
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=6dd98c480ee5c4fbbee5bfefa72c0db7767c0b50fe125cf9632aabb7b5596b12
+- kind: writing
+  id: sec-01-04-wofuer-das-buch-nicht-reicht
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-01-04-wofuer-das-buch-nicht-reicht
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=739bbfbcf902d963743957b465e643d47afda4033c56aa50a63f73fbfed18d79
+- kind: writing
+  id: sec-02-02-strasse-von-bonifacio
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-02-strasse-von-bonifacio
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=831f59fe7e1a27dc11396a0a312263cd2f6975124ab9dd4d746cec317ceb3749
+- kind: writing
+  id: sec-03-01-gezeiten
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-03-01-gezeiten
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=83ce2d9d0fb23918d1f1c2251fbdb6d97b87db2015fdbcfb209dbdbd6007552d
+- kind: writing
+  id: sec-03-02-stroemung-in-der-strasse-von-bonifacio
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-03-02-stroemung-in-der-strasse-von-bonifacio
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: content_sha256=f6f769a82c66e78b7b261bfb7c9096a391594344930eddebf375db4871737cd8
+- kind: chapter
+  id: ch-01-zum-gebrauch-des-buchs
+  action: granted
+  at: '2026-12-23T11:25:58+00:00'
+  by: chat
+  commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

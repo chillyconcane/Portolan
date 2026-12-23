@@ -13,7 +13,7 @@ Die Winde um Sardinien so beschreiben, dass der Skipper Wetterlagen erkennt und 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Maestrale | `revision` |
-| 2.2 | Straße von Bonifacio | `revision` |
+| 2.2 | Straße von Bonifacio | `approved` |
 | 2.3 | Süd- und Ostküste | `revision` |
 
 ## Kapitelstatus
