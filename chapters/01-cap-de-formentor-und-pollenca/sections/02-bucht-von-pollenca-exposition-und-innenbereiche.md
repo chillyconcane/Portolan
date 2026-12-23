@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Amtlicher Nachlauf am 13.12.2026: Bojenfeld bei Formentor in der Bucht von Pollença belegt. Belege @src-portsib-campos-boyas.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 4.23, S. 89–90 geprüft: Bucht nach Osten offen, Stürme aus dem Golfe du Lion, plötzliche Böen unter dem hohen Nordufer, Punta de la Avanzada mit Batterie und kleinem Kastell, Ankern südlich und südöstlich davon bei gutem Wetter, Bauverdichtung erschwert Landmarken; stimmt überein. Das Bojenfeld Formentor (Nachlauf 13.12.2026) war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Die Bucht liegt zwischen Formentor und Cap des Pinar und ist nach Osten offen. Die NGA warnt vor den häufigen, aus dem Golfe du Lion kommenden Stürmen und vor plötzlich einfallenden Böen unter dem hohen Nordufer. Punta de l’Avançada teilt den inneren Raum; an ihr stehen Batterie und kleines Kastell. Nordwestlich folgen Hafenanlagen. Die NGA nennt Ankerplätze südlich und südöstlich der Landspitze ausdrücklich für gutes Wetter. Bauverdichtung kann die Identifizierung alter kartierter Landmarken erschweren.
