@@ -167,8 +167,24 @@ structure:
     sections:
     - id: sec-06-01-laenderbezogener-abgleich
       public: false
-      title: Einreise, Dokumente und örtliche Regeln
+      title: Schengen-Raum und Crew
       path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+    - id: sec-06-02-schiffsunterlagen-und-zoll
+      public: false
+      title: Schiffsunterlagen und Zoll
+      path: chapters/06-laender-und-formalitaeten/sections/02-schiffsunterlagen-und-zoll.md
+    - id: sec-06-03-italien-und-slowenien
+      public: false
+      title: Italien und Slowenien
+      path: chapters/06-laender-und-formalitaeten/sections/03-italien-und-slowenien.md
+    - id: sec-06-04-kroatien
+      public: false
+      title: Kroatien
+      path: chapters/06-laender-und-formalitaeten/sections/04-kroatien.md
+    - id: sec-06-05-montenegro-albanien-bosnien
+      public: false
+      title: Montenegro, Albanien, Bosnien und Herzegowina
+      path: chapters/06-laender-und-formalitaeten/sections/05-montenegro-albanien-bosnien.md
 public:
   show: true
   site: true

@@ -658,3 +658,31 @@ entries:
   by: chat
   commit: 481f066773e45fcb870bf59b8418ddfda2705e16
   note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: writing
+  id: sec-06-02-schiffsunterlagen-und-zoll
+  action: granted
+  at: '2026-12-23T01:10:00+00:00'
+  by: chat
+  commit: 9ec61a1d94648aa799bf6f947b0b5e2639321a20
+  note: Teilung von 5.1 nach Strukturlektorat S-03 auf Auftrag des Koordinators (Auflagenreife Welle 1, 23.12.2026); keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-03-italien-und-slowenien
+  action: granted
+  at: '2026-12-23T01:10:00+00:00'
+  by: chat
+  commit: 9ec61a1d94648aa799bf6f947b0b5e2639321a20
+  note: Teilung von 5.1 nach Strukturlektorat S-03 auf Auftrag des Koordinators (Auflagenreife Welle 1, 23.12.2026); keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-04-kroatien
+  action: granted
+  at: '2026-12-23T01:10:00+00:00'
+  by: chat
+  commit: 9ec61a1d94648aa799bf6f947b0b5e2639321a20
+  note: Teilung von 5.1 nach Strukturlektorat S-03 auf Auftrag des Koordinators (Auflagenreife Welle 1, 23.12.2026); keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-05-montenegro-albanien-bosnien
+  action: granted
+  at: '2026-12-23T01:10:00+00:00'
+  by: chat
+  commit: 9ec61a1d94648aa799bf6f947b0b5e2639321a20
+  note: Teilung von 5.1 nach Strukturlektorat S-03 auf Auftrag des Koordinators (Auflagenreife Welle 1, 23.12.2026); keine Abschlussfreigabe.
