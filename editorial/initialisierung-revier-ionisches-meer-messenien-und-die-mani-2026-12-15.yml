@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Pylos: Yachtliegeplätze, Versorgung und Hafenamt ohne aktuellen Beleg (Pub. 132 nennt 600 m für kleine Fahrzeuge).'
   richtung: 'Nachlauf: Hafenamt Pylos.'
+  frage: 'Teilweise (23.12.2026): Hafenamt belegt, Pub. 132 (2026), Tabelle „Ormos Navarinou—Contact Information“: UKW-Kanäle 12, 16, 18 und 68; im Text bereits so angegeben. Nicht ermittelt: Yachtliegeplätze und Versorgung; Pub. 132 nennt nur 600 m Liegeraum für kleine Fahrzeuge (Abschn. 7.8).'
   status: offen
 - id: b-002
   abschnitt: sec-04-01-ueberblick
@@ -13,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: Marina Kalamata nur über Feuer belegt; Liegeplätze, Tiefen, Versorgung fehlen.
   richtung: 'Nachlauf: Betreiber Marina Kalamata.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.5 beschreibt nur den Handelshafen (1.200 m Kaie, 7 bis 10 m); eine Marina erwähnt die Quelle nicht.'
   status: offen
 - id: b-003
   abschnitt: sec-04-02-ankern-und-versandung
@@ -20,6 +22,7 @@ befunde:
   schweregrad: gering
   befund: 'Versandung Kalamata: aktuelle Tiefen nur beim Hafenamt.'
   richtung: 'Nachlauf: Hafenamt Kalamata, Stand der Tiefen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.5 nennt 7,0 bis 10 m an den Handelskaien ohne Datum; aktuelle Tiefen der Einfahrt gibt nur das Hafenamt.'
   status: offen
 - id: b-004
   abschnitt: sec-05-02-suedliche-mani-bis-tenaro
@@ -27,6 +30,7 @@ befunde:
   schweregrad: gering
   befund: Kleine Buchten der südlichen Mani (Mezapos, Gerolimenas u. a.) nur über Feuer; keine Hafenbeschreibung.
   richtung: 'Nachlauf: amtliche bzw. Hafenquellen, falls ausreichend.'
+  frage: 'Nicht ermittelt (23.12.2026): Mezapos und Gerolimenas kommen in Pub. 132 (2026) nicht vor; es bleiben die Feuer in Pub. 113.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -34,4 +38,5 @@ befunde:
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen.
   richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) für Abschn. 7.5 bis 7.10 gelesen; amtliche Zweitquellen (Hafenämter, HNHS) liegen im Projekt nicht vor.'
   status: offen
