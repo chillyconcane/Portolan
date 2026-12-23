@@ -35,10 +35,10 @@ Kabeltrassen, Sperrflächen, Fischfarmen, historische Wracks und Ankerverbote si
 
 Aus dem Katalog des griechischen Hydrographischen Dienstes betreffen unter anderem diese Blätter das Revier:
 
-- **Übersegler:** 31 Nördlicher Euböischer Golf bis Golf von Kavala (1: 250.000).
-- **Thessaloniki bis Thasos:** 3111 Ansteuerung von Thessaloniki (1: 50.000); 3211 Strymonischer Golf und Golf von Ierissos bis Thasos sowie 3212 Kap Vrasidas bis Kap Fanari mit Thasos (je 1: 75.000); 321 Strymonischer Golf bis Limnos (1: 150.000).
-- **Sporaden und Pagasitischer Golf:** 312 Kap Platamon bis Skyros mit dem Pagasitischen Golf und 331 Nördliche Sporaden bis Agios Efstratios (je 1: 150.000); 3312 Alonissos bis Psathoura (1: 50.000).
-- **Ostägäis (je 1: 150.000):** 323 Limnos und Agios Efstratios, 332 Lesbos, 333 Kafireas-Straße bis Chios, 334 Chios und Psara bis Samos, jeweils mit der gegenüberliegenden kleinasiatischen Küste.
+- **Übersegler:** 31 Nördlicher Euböischer Golf bis Golf von Kavala (1:250.000).
+- **Thessaloniki bis Thasos:** 3111 Ansteuerung von Thessaloniki (1:50.000); 3211 Strymonischer Golf und Golf von Ierissos bis Thasos sowie 3212 Kap Vrasidas bis Kap Fanari mit Thasos (je 1:75.000); 321 Strymonischer Golf bis Limnos (1:150.000).
+- **Sporaden und Pagasitischer Golf:** 312 Kap Platamon bis Skyros mit dem Pagasitischen Golf und 331 Nördliche Sporaden bis Agios Efstratios (je 1:150.000); 3312 Alonissos bis Psathoura (1:50.000).
+- **Ostägäis (je 1:150.000):** 323 Limnos und Agios Efstratios, 332 Lesbos, 333 Kafireas-Straße bis Chios, 334 Chios und Psara bis Samos, jeweils mit der gegenüberliegenden kleinasiatischen Küste.
 
 Die meisten Blätter beruhen auf ED50, die Karte 321 auf WGS 84. Den Ausgabestand der griechischen Blätter nennt der jeweils aktuelle Katalog des Hydrographischen Dienstes.
 

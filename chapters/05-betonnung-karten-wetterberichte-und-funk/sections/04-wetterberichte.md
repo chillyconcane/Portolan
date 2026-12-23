@@ -35,8 +35,8 @@ In der Liste der Internationalen Fernmeldeunion sind die beiden Stationen so ver
 
 | Station | Kennbuchstabe | Sendezeiten (UTC) |
 |---|---|---|
-| Limnos | L | 01.50, 05.50, 09.50, 13.50, 17.50, 21.50 |
-| Iraklio | H | 01.10, 05.10, 09.10, 13.10, 17.10, 21.10 |
+| Limnos | L | 01:50, 05:50, 09:50, 13:50, 17:50, 21:50 |
+| Iraklio | H | 01:10, 05:10, 09:10, 13:10, 17:10, 21:10 |
 
 Die internationalen NAVTEX-Stationen Griechenlands sind Limnos, Iraklio und Kerkyra.
 
