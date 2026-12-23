@@ -6,7 +6,7 @@ Ligurischer Strom, Seegang bei Mistral um die Îles d’Hyères, Schwell in den 
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Gezeiten, Windstau, Strom und Seegang an der Côte d’Azur so beschreiben, dass der Skipper ihre Wirkung auf Törn und Hafen einschätzen kann.
 
 ## Abschnitte
 
