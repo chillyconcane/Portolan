@@ -27,6 +27,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 08.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 16.8–16.9, S. 407 (PDF 413); Feuer Pub. 113 (Nov. 2025) Nr. 10630, 10631, 10632. Nr. 10636 (Q G, gleiche Position wie Sibari) steht in der Liste unter der Gruppe CROTONE; Zuordnung zur Nordmole Sibari unsicher, daher nicht im Text. Sichtbare Quellenmarker entfernt; die Belege stehen hier. Feuerkennungen mit „Stand 2025“ aus der List of Lights. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Nordmolenfeuer Sibari: Pub. 113 (Nov. 2025) Nr. 10636 (39°44,0′N, 16°31,0′E, F G, grüner Pfosten, privat) hat dieselbe Minutenposition wie Sibari in Pub. 131, Abschn. 16.8; in der Liste steht es unter der Gruppe CROTONE. Zuordnung nach Position und Farbe (Südmole Q R). Befund b-006 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Capo Trionto und der Mündung des Fiume Saraceno ist der Strand wellig und aus dem Geröll zahlreicher Sturzbäche aufgebaut. Nordöstlich des Saraceno rücken die Hügel näher an den Strand. Das trockene Flussbett des Saraceno ist von See aus weit zu sehen.
@@ -37,7 +39,7 @@ Punta Coscio ist eine flache, dicht bewaldete Spitze, durch die der Fiume Crati 
 
 ### Sibari
 
-Die ausgedehnte Yachtanlage von Sibari liegt dicht nördlich der Crati-Mündung, 5 sm nordnordwestlich von Schiavonea. Man erreicht sie durch einen Kanal mit 4 m Wassertiefe, den zwei Molen schützen. Ein Richtfeuer bezeichnet die Zufahrt; das Unterfeuer zeigt Iso W 2s, der Kopf der Südmole Q R (Stand 2025). An dieser Schwemmlandküste versanden Kanäle leicht, deshalb ist die angegebene Tiefe vor dem Einlaufen beim Betreiber zu erfragen.
+Die ausgedehnte Yachtanlage von Sibari liegt dicht nördlich der Crati-Mündung, 5 sm nordnordwestlich von Schiavonea. Man erreicht sie durch einen Kanal mit 4 m Wassertiefe, den zwei Molen schützen. Ein Richtfeuer bezeichnet die Zufahrt; das Unterfeuer zeigt Iso W 2s, der Kopf der Südmole Q R; auf dem Kopf der Nordmole steht ein privates grünes Festfeuer (Zuordnung nach Position und Farbe, Stand 2025). An dieser Schwemmlandküste versanden Kanäle leicht, deshalb ist die angegebene Tiefe vor dem Einlaufen beim Betreiber zu erfragen.
 
 ### Trebisacce
 

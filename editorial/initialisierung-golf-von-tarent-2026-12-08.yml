@@ -42,6 +42,7 @@ befunde:
   befund: Auf den zugeordneten Quellseiten liegen 19 Bildobjekte (14 Skizzen, 5 Fotos, Typ geschätzt); Abgleich mit Bildqueue (Issue 265)
     und byte-gleiche Sicherung stehen aus.
   richtung: Bildthread; Liste im Projektordner bandauszuege/golf-von-tarent/bilder.yml.
+  frage: 'Nicht ermittelt (23.12.2026): Bildarbeit (Bildqueue Issue 265) gehört in den Bildthread; keine Quelle zu prüfen.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -49,6 +50,7 @@ befunde:
   schweregrad: gering
   befund: 22 von 39 Orten ohne Position (u. a. Tarent, Mare Grande, Gallipoli, Leuca). OSM-Abgleich erst im Korrekturlauf.
   richtung: Korrekturlauf mit OSM.
+  frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 22 Orte übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
   status: offen
 - id: b-006
   abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
@@ -57,12 +59,14 @@ befunde:
   befund: List of Lights Nr. 10636 (Q G, gleiche Position wie der Hafen Sibari) steht unter der Gruppe CROTONE; Zuordnung zur
     Nordmole Sibari unsicher, daher nicht im Text.
   richtung: Am Original der Liste prüfen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 10636 „N. mole, head“ (39°44,0′N, 16°31,0′E, F G, grüner Pfosten, privat) hat dieselbe Minutenposition wie Sibari in Pub. 131 (Abschn. 16.8: 39°44′N, 16°31′E); Grün an der Nordmole passt zum roten Südmolenfeuer Q R beim Einlaufen. Die Gruppenzuordnung „CROTONE“ ist die Listenordnung. In 1.3 ergänzt.'
+  status: erledigt
 - id: b-007
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
+  frage: 'Nicht ermittelt (23.12.2026): Die EU-Zoll- und Schengen-Grundlagen werden zentral in banduebergreifende-nachpruefungen.yml geführt; in den Bandquellen gibt es dafür keinen weiteren Beleg.'
   status: offen
 - id: b-008
   abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
@@ -73,6 +77,7 @@ befunde:
     Verfahren, verweist für die Pflicht aber auf das Ministerialdekret vom 12.12.1996, das nicht eingesehen wurde.'
   richtung: Ministerialdekret vom 12.12.1996 (obbligatorietà del servizio di pilotaggio, porto di Taranto) beschaffen und
     die Grenzen in 1.6 gegenprüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Das Ministerialdekret vom 12.12.1996 war in den lokalen Quellen nicht auffindbar; die Grenzen in 1.6 bleiben nach Pub. 131.'
   status: offen
 - id: b-009
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
@@ -82,4 +87,5 @@ befunde:
     war am 23.12.2026 im amtlichen Verzeichnis der Capitaneria di porto di Gallipoli nicht veröffentlicht. Die Genehmigungen
     der Fassung 2025 liefen am 31.12.2025 ab.'
   richtung: Vor dem nächsten Lektoratslauf die dann geltende Jahresfassung prüfen und 1.7 angleichen.
+  frage: 'Nicht ermittelt (23.12.2026): Am 23.12.2026 liegt keine Jahresfassung 2026 des Disciplinare provvisorio vor (Prüfung der Capitaneria Gallipoli); Nachprüfung vor dem nächsten Lektoratslauf bleibt.'
   status: offen
