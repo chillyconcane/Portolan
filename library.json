@@ -3163,6 +3163,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-23T08:38:02+01:00",
       "last_commit": "Merge pull request #2738 from chillyconcane/claude/project-thread-xta81i",
       "editions": [],
