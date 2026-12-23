@@ -63,6 +63,7 @@ befunde:
     luke Dubrovnik do rta Sustjepan“, Fahrverbot 200 m um die Boje. Lage des genannten Inselchens nicht zugeordnet; nicht
     in den Text übernommen. Seekarte/HHI prüfen und gegebenenfalls in 1.1 oder 2.3 ergänzen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Ein „otočić Sv. Andrija“ ist in Pub. 132 und Pub. 113 (lokale Auszüge) nicht verzeichnet; die Lage der Wellenmessboje ist ohne HHI-Karte nicht zuzuordnen.'
   status: offen
 - id: b-007
   abschnitt: sec-03-01-boka-kotorska
@@ -124,6 +125,7 @@ befunde:
   befund: Liegeplätze für Yachten in Perast und Risan nicht belegt (alter Prüfmarker). Perast selbst nicht beschrieben, obwohl
     Pub. 113 Nr. 14196 ein Feuer am Kai führt; Aufnahme prüfen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.21) nennt für Risan Hafen 2,7 bis 5,2 m und Ankern 13 bis 16 m 0,5 sm SSW, aber keine Yachtliegeplätze und kein Perast; Pub. 113 Nr. 14196 „Perast, on quay“ (42°29,2′N, 18°41,9′E, Fl(3)R 7s) ist nur das Feuer. Liegeplätze nicht belegt.'
   status: offen
 - id: b-013
   abschnitt: sec-04-04-verige
@@ -132,7 +134,8 @@ befunde:
   befund: Fähre Kamenari–Lepetane quert die Verige; im Text nicht beschrieben (Pub. 113 Nr. 14172 Feuer Kamenari). Aufnahme
     als Verkehrshinweis prüfen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): Fährverkehr Kamenari–Lepetane in 4.4 als Verkehrshinweis ergänzt. Belege: Pub. 113 Nr. 14172 „Kamenari, mole, head“ (F R); Reisebericht-Quellen nennen den Fährbetrieb ohne amtlichen Fahrplan, daher ohne Frequenzangabe.'
+  status: erledigt
 - id: b-014
   abschnitt: sec-03-02-einfahrt
   art: fakt
@@ -140,6 +143,7 @@ befunde:
   befund: 'Mamula: Pub. 132 nennt die Lage „1 mile NE of Rt Mirište“, die Feuerposition (Pub. 113 Nr. 14104, 42°23,8''N, 18°33,5''E)
     passt dazu nicht genau; Lage von Rt Mirište nach Seekarte/OSM klären, Text verwendet nur die Feuerposition.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.17/9.20): Rt Miriste liegt 1,5 sm E von Rt Ostra (42°24′N, 18°32′E), Mamula 1 sm NE von Rt Miriste; Pub. 113 Nr. 14104 gibt 42°23,8′N, 18°33,5′E. Die Seemeilenangaben sind gerundet, die Lage von Rt Miriste hat keine eigene Koordinate. Seekarte nötig.'
   status: offen
 - id: b-015
   abschnitt: sec-01-02-einfahrt
@@ -148,6 +152,7 @@ befunde:
   befund: 'Rt Kantafig: Pub. 113 (2025) Nr. 14052 Fl.W 2 s, 7 m, 5 sm, weißer Turm 5 m; ACI-Seite nennt ein rot-grünes Feuer
     (Fl R G 2 s 8 m 4 M). Im Text Pub. 113 gefolgt; Abweichung klären.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 14052 bestätigt Fl W 2s, 7 m (23 ft), 5 sm, weißer Turm; das rot-grüne Feuer der ACI-Seite ist in keiner amtlichen Liste belegt. Text folgt weiter Pub. 113; HHI-Feuerverzeichnis nicht eingesehen.'
   status: offen
 - id: b-016
   abschnitt: sec-06-06-petrovac
@@ -156,6 +161,7 @@ befunde:
   befund: Feuer Katići (Pub. 113 Nr. 14251) seit 2013 vorübergehend gelöscht; Text sagt das. Aktuellen Stand prüfen. Ankerregeln
     vor Sveti Stefan (alter Prüfmarker) offen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 14251 Katići führt weiter „Temporarily extinguished (2013)“; ein neuerer Stand liegt nicht vor. Ankerregeln vor Sveti Stefan nicht belegt.'
   status: offen
 - id: b-017
   abschnitt: sec-07-04-ulcinj
@@ -165,6 +171,7 @@ befunde:
     aus Pub. 132 übernehmen (Mündungsposition identisch mit Kep i Rodonit, Hinweis Band „Albanien“, PR #1275, b-010); Seegrenzübergang
     Bojana für Sportboote offen (dort ebenfalls Befund).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.12) nennt für Ulcinj Hafen mit bis zu 4 m, Kleinfahrzeuge, Fähren, Küstenschiffe und Lotsenpflicht, aber weder Ein-/Ausklarierung noch Yachtliegeplätze. Bojana-Hinweis unverändert.'
   status: offen
 - id: b-018
   abschnitt: sec-01-01-ansteuerung-von-dubrovnik
@@ -173,6 +180,7 @@ befunde:
   befund: 'Ortsregister: 40 von 76 Orten ohne Position (Lücken mit Grund in research/ortsverknuepfungen-2026-12-08.yml); OSM-Abgleich
     im Korrekturlauf. Hridi Grebeni berichtigt (vorher 42°35''N, 18°13''E aus Tippfehler in Pub. 132, Abschn. 9.28).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 40 Orte übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
   status: offen
 - id: b-019
   abschnitt: sec-01-04-stara-luka
@@ -182,6 +190,7 @@ befunde:
     2.2, 6.4 und 7.2 verschoben, Übersicht bleibt in 1.1. Neue Quellbilder Pub. 132, PDF-S. 157: „Dubrovnik (Old City) from
     SE“ und „Brdo Srd from SE“ zu 1.4. Alle Bilder Entwurf, keine Freigabe.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  frage: 'Nicht ermittelt (23.12.2026): Betrifft die Bildqueue (Issue 265) und neue Quellbilder; Bildarbeit gehört in den Bildthread, keine Quelle zu prüfen.'
   status: offen
 - id: b-020
   abschnitt: sec-01-02-einfahrt
@@ -190,7 +199,8 @@ befunde:
   befund: 'Sperren nur aus Pub. 132 (bandübergreifend, Register research/nachpruefungen.yml auf main): Mala vrata 1.4.–1.10.
     (1.2), Ankerverbot östlich Volujica–Rotac (7.2), Tivatski zaliv (4.2). Eintrag ergänzen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  frage: 'Erledigt (23.12.2026): Die drei Sperren stehen im Text: Mala vrata in 1.2 (nach NN 52/2025, Art. 56: Verbot nur für Fahrzeuge über 20 m, Sommersperre ohne Rechtsgrundlage), Ankerverbot östlich Rt Volujica–Rt Rotac in 7.2 (Pub. 132, Abschn. 9.13) und die Sperrgebiete des Tivatski zaliv in 4.2 (Pub. 132, Abschn. 9.19/9.20). Der Registereintrag auf main liegt außerhalb des Bandbranches.'
+  status: erledigt
 - id: b-021
   abschnitt: sec-01-04-stara-luka
   art: fakt
@@ -202,4 +212,5 @@ befunde:
     zu bestätigen“. Abgetrennt von b-005 (Lokrum erledigt).'
   richtung: Satz bei der zuständigen Hafenbehörde oder dem Konzessionär erfragen und mit Datum belegen; bis dahin als
     unbestätigte Revierangabe kennzeichnen.
+  frage: 'Nicht ermittelt (23.12.2026): Die Gebühr von 4 € je Meter stammt weiter nur aus Revierportalen; die Suche vom 21.12.2026 auf portdubrovnik.hr und ludnz.hr blieb ohne veröffentlichten Satz. Anfrage bei der Hafenbehörde nötig.'
   status: offen
