@@ -2,11 +2,11 @@
 id: sec-06-05-scandola-und-girolata
 number: '6.5'
 title: Scandola und Girolata
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.5 Scandola und Girolata

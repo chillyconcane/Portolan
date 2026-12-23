@@ -2,11 +2,11 @@
 id: sec-01-02-vorlagen-und-ihr-alter
 number: '1.2'
 title: Grundlagen und Stand
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Grundlagen und Stand

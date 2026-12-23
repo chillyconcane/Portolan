@@ -2,11 +2,11 @@
 id: sec-03-03-strom-in-der-strasse-von-bonifacio
 number: '3.3'
 title: Strom in der Straße von Bonifacio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Strom in der Straße von Bonifacio

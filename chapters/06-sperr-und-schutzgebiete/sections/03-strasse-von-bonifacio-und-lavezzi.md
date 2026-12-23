@@ -2,11 +2,11 @@
 id: sec-06-03-strasse-von-bonifacio-und-lavezzi
 number: '6.3'
 title: Straße von Bonifacio und Lavezzi
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Straße von Bonifacio und Lavezzi

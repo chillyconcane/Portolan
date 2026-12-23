@@ -12,12 +12,12 @@ Betonnung, Leuchtfeuer, Missweisung, Seekarten, Funk und Wetterberichte so zusam
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
-| 4.2 | Große Leuchtfeuer | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Große Leuchtfeuer | `approved` |
 | 4.3 | Missweisung und magnetische Störungen | `revision` |
-| 4.4 | Seekarten | `revision` |
-| 4.5 | Funk | `revision` |
-| 4.6 | Wetterberichte | `revision` |
+| 4.4 | Seekarten | `approved` |
+| 4.5 | Funk | `approved` |
+| 4.6 | Wetterberichte | `approved` |
 
 ## Kapitelstatus
 

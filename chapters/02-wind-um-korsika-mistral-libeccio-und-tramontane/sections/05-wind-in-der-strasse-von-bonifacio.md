@@ -2,11 +2,11 @@
 id: sec-02-05-wind-in-der-strasse-von-bonifacio
 number: '2.5'
 title: Wind in der Straße von Bonifacio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Wind in der Straße von Bonifacio
