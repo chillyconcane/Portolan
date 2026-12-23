@@ -6311,9 +6311,9 @@
       "work_branch": "ghostwriter/buch/revier-provence-und-golfe-du-lion-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 31,
-      "sections_approved": 0,
+      "sections_approved": 13,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -6328,7 +6328,7 @@
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 0
+          "approved": 13
         },
         "history": [
           {
@@ -6368,15 +6368,15 @@
               "total": 31,
               "open": 0,
               "written": 31,
-              "approved": 0
+              "approved": 13
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T14:58:33+01:00",
-      "last_commit": "Provence 1: Browser-Nachlauf 23.12.2026 (Seegang Sète, Sendertabelle CROSS, Feuerabgleich, Formalitäten) (#2813)",
+      "updated_at": "2026-12-23T14:55:46Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7349,7 +7349,7 @@
       "chapters_total": 6,
       "chapters_approved": 1,
       "sections_total": 25,
-      "sections_approved": 7,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -7364,7 +7364,7 @@
           "total": 25,
           "open": 0,
           "written": 25,
-          "approved": 7
+          "approved": 9
         },
         "history": [
           {
@@ -7424,15 +7424,15 @@
               "total": 25,
               "open": 0,
               "written": 25,
-              "approved": 7
+              "approved": 9
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T15:45:08+01:00",
-      "last_commit": "Merge pull request #2815 from chillyconcane/ghostwriter/buch/revier-sardinien-grundlagen-nachlauf-1223",
+      "updated_at": "2026-12-23T14:52:53Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -7759,7 +7759,7 @@
       "chapters_total": 6,
       "chapters_approved": 1,
       "sections_total": 32,
-      "sections_approved": 15,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -7774,7 +7774,7 @@
           "total": 32,
           "open": 0,
           "written": 32,
-          "approved": 15
+          "approved": 16
         },
         "history": [
           {
@@ -7844,15 +7844,15 @@
               "total": 32,
               "open": 0,
               "written": 32,
-              "approved": 15
+              "approved": 16
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T15:09:13+01:00",
-      "last_commit": "Merge pull request #2816 from chillyconcane/ghostwriter/buch/revier-sizilien-und-malta-grundlagen-browser-nachlauf",
+      "updated_at": "2026-12-23T14:52:27Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
