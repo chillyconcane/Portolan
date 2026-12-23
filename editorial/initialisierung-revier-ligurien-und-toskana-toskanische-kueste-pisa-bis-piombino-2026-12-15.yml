@@ -14,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: 'Marina di Pisa: Bootshafen und Tiefen der Arnomündung ohne Beleg; Abschnitt kurz.'
   richtung: 'Nachlauf: Porto di Pisa, Capitaneria.'
+  frage: 'Nicht ermittelt (23.12.2026): Bootshafen und Tiefen der Arnomündung sind in den vorhandenen Quellen nicht belegt; Porto di Pisa und Capitaneria nicht ausgewertet.'
   status: offen
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -22,6 +23,7 @@ befunde:
   befund: Kleinhäfen Castiglioncello, Vada, Cecina ohne Liegeplatzangaben; Vada-Feuer in Pub. 113 unter „Isola d’Elba“ gruppiert
     (nach Position zugeordnet).
   richtung: 'Nachlauf: Hafenbetreiber, amtliche Feuerliste.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8980 (Secche di Vada, 43°19,2′ N 10°21,9′ E) liegt nach Position vor Vada; die Zuordnung im Text ist damit plausibel. Liegeplätze Castiglioncello, Vada, Cecina nicht belegt; Hafenbetreiber und italienische Feuerliste nicht ausgewertet.'
   status: offen
 - id: b-004
   abschnitt: sec-05-01-ueberblick
@@ -30,6 +32,7 @@ befunde:
   befund: 'Piombino: Yachtliegeplätze ohne Beleg; Feuer La Rocchetta in Pub. 113 unter „Isola d’Elba“ gruppiert (nach Position
     zugeordnet).'
   richtung: 'Nachlauf: Hafenbehörde, amtliche Feuerliste.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8996 „Rocchetta“ (42°55,2′ N 10°31,5′ E) liegt nach Position bei Piombino; Zuordnung bestätigt. Yachtliegeplätze Piombino nicht belegt; Hafenbehörde nicht ausgewertet.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -38,4 +41,5 @@ befunde:
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 5 Orte ohne Position (Reede Livorno, Rosignano Solvay, Bibbona, Castagneto,
     Vorgebirge von Piombino).
   richtung: 'Nachlauf: amtliche Zweitquellen.'
+  frage: 'Nicht ermittelt (23.12.2026): Rosignano Solvay, Bibbona und Castagneto (Castagneto Carducci) mit OSM-Position im Ortsregister ergänzt. Reede von Livorno und Vorgebirge von Piombino sind in OSM nicht als Punkt auffindbar; Pub. 131 gibt keine Koordinaten. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
   status: offen
