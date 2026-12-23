@@ -13,7 +13,7 @@ name: GhostWriter
 
 # Programmversion. Wird beim Merge eines Versionsschritts nach main erhöht.
 # Ein Buch wird nie auf eine ältere Version zurückgesetzt.
-version: 1.9.26
+version: 1.9.29
 
 upstream:
   repo: ploeffler/GhostWriter
@@ -22,6 +22,7 @@ upstream:
 # Programmdateien: beim Update vom Upstream übernommen (Ordner mit /)
 managed:
   - START.md                # zentrale Quelle; Update erzeugt daraus den kurzen Instanz-Einstieg
+  - .claude/settings.json   # Standabgleich beim Sitzungsstart (#1820); eigenes gehört in .claude/settings.local.json
   - BUCHSTATUS.md             # verbindliche Orientierung zu Buch- und Arbeits-Branches
   - README.md
   - README.en.md
