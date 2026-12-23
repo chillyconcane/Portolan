@@ -105,7 +105,7 @@ structure:
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md
   - id: ch-02-wind-im-saronischen-und-argolischen-golf
     public: true
-    title: Wind im Saronischen und Argolischen Golf
+    title: Wind rund um Athen
     path: chapters/02-wind-im-saronischen-und-argolischen-golf
     status: in_progress
     sections:

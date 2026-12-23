@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Hafensignale in Piräus.
+Die Hafensignale von Piräus erklären.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+Signale am Silo für geschlossenen Hafen, Einlauf- und Auslaufverbot; Yachten liegen in den Marinas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Vom Signalmast auf dem Silo im Hafen von Piräus zeigen Tagsignale und Lichter an, ob Ein- und Auslaufen erlaubt ist. Drei rote Lichter senkrecht übereinander (bei Tag drei Bälle) bedeuten, dass der Hafen geschlossen ist. Ein weißes Licht zwischen zwei roten (bei Tag ein Kegel, Spitze oben, zwischen zwei Bällen) verbietet das Einlaufen; grün, weiß und rot übereinander verbietet Ein- und Auslaufen, grün, weiß und grün das Auslaufen. Ohne Signal dürfen Fahrzeuge frei ein- und auslaufen. Die Liegeplätze für Yachten liegen ohnehin nicht im Haupthafen, sondern in den Marinas an der Küste zwischen Piräus und Vouliagmeni (Band „Saronischer Golf“, Kapitel 6).
+Vom Signalmast auf dem Silo im Hafen von Piräus zeigen Tagsignale und Lichter an, ob Ein- und Auslaufen erlaubt ist. Drei rote Lichter senkrecht übereinander (bei Tag drei Bälle) bedeuten, dass der Hafen geschlossen ist. Ein weißes Licht zwischen zwei roten (bei Tag ein Kegel, Spitze oben, zwischen zwei Bällen) verbietet das Einlaufen; grün, weiß und rot übereinander verbietet Ein- und Auslaufen, grün, weiß und grün das Auslaufen. Ohne Signal dürfen Fahrzeuge frei ein- und auslaufen. Die Liegeplätze für Yachten liegen ohnehin nicht im Haupthafen, sondern in den Marinas an der Küste zwischen Piräus und Vouliagmeni (Band „Saronischer Golf“, Kapitel 6 „Die Küste von Athen bis Kap Sounion“).

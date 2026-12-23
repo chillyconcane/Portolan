@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Funk.
+Die UKW-Kanäle von Hafenbehörden, Verkehrsdiensten und Lotsen im Revier nennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+Hafenpolizei und Küstenwache, Piraeus Traffic, Lavrio und Rafina Traffic, Kanal von Korinth, Lotsen, Brücke von Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,4 +34,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - **Lavrio und Rafina:** Für die Gewässer um Kap Sounion, die Kea-Straße und die Makronisos-Straße hört man Kanal 16 ständig und den Verkehrsdienst Lavrio Traffic auf Kanal 71 (Ausweichkanal 74) mitzuhören. Für die Kafireas-Straße, den Südlichen Euböischen Golf und den Petalischen Golf gilt dasselbe für Rafina Traffic auf Kanal 11 (Ausweichkanal 74). Beide Dienste laufen versuchsweise, die Teilnahme ist freiwillig.
 - **Kanal von Korinth:** Der Hafen Isthmia an der Südosteinfahrt hört die Kanäle 12, 19 und 21; die Lotsen sind auf Kanal 11 erreichbar.
 - **Lotsen:** Die Lotsen von Piräus und Chalkida sind über UKW-Kanal 12 zu erreichen.
-- **Brücke von Chalkida:** Wer durch den Evripos will, hält sich ab 21 Uhr auf UKW-Kanal 12 bereit und erhält dort die Anweisungen des Hafens. Einzelheiten im Band „Südlicher Euböischer Golf und Euripos“, Kapitel 3.
+- **Brücke von Chalkida:** Wer durch den Evripos will, hält sich ab 21 Uhr auf UKW-Kanal 12 bereit und erhält dort die Anweisungen des Hafens. Einzelheiten im Band „Südlicher Euböischer Golf und Euripos“, Kapitel 3 „Der Euripos und Chalkis“.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Offenlegen, auf welchen Quellen und welchem Stand die Angaben beruhen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Pub. 132 (2020 und 2026) und Pub. 113 (2025) als Grundlage, Sektoren des Seehandbuchs, Stand veränderlicher Angaben, Vorrang der amtlichen Karten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

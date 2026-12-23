@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Hafenbehörden, Kreuzfahrtsteuer TEPAI, DEKPA und Transit Log, Versicherung und Befähigung, Einreise der Besatzung, Gebühr der Brücke von Chalkida.
 
 ## Ziel des Kapitels
 

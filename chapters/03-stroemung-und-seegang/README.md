@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Schwache Gezeiten, windabhängige Ströme, Kafireas- und Kea-Straße, Wasserstand, Gezeitenstrom im Evripos bei Chalkida, Seegang und Schwell.
 
 ## Ziel des Kapitels
 

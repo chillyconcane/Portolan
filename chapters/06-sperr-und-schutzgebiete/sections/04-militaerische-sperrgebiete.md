@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Militärische Sperrgebiete.
+Die militärischen Sperrgebiete von Dokos bis Attika nennen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Sperrgebiete und Annäherungsverbote bei Dokos, Poros, Ägina, Salamis, im Golf von Elefsina, bei Revithoussa, Vouliagmeni und Agia Marina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,9 +30,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 ## Manuskript
 
 - **Dokos:** Die Bucht Skindos an der Nordseite von Dokos ist kein Sperrgebiet mehr; sie ist ein sicherer Ankerplatz auf 13 bis 40 m.
-- **Ägina:** An der Nord- und Ostküste von Ägina dürfen sich Fahrzeuge auf einer Strecke von 2 sm westlich und südlich von Kap Krasopilia der Küste nicht auf weniger als 50 m nähern.
 - **Poros:** Ein 50 m breiter Streifen vor dem Ufer der Bucht von Poros darf ohne Erlaubnis der Marine nicht befahren werden.
-- **Vouliagmeni:** In der Bucht von Vouliagmeni ist das Ankern ohne Erlaubnis der Behörden allen Fahrzeugen außer der Marine untersagt.
-- **Salamis und Golf von Elefsina:** Um den Marinestützpunkt an der Meerenge von Salamis, wo die Marine allen Verkehr regelt, und am Ostufer bei Elefsina liegen Gebiete, die nur mit Erlaubnis der Marine befahren werden dürfen. In der Salamis-Straße liegen an beiden Ufern Sperrflächen; auf dem Inselchen Agios Georgios darf nicht angelandet werden. Ein weiteres Sperrgebiet liegt vor dem kleinen Marinehafen an der Westseite der Bucht Palaska im Golf von Elefsina, ein Einfahrverbot ohne Erlaubnis gilt für die Bucht Kanellopoulou vor der Marineschule an der Westseite der Halbinsel von Piräus.
+- **Ägina:** An der Nord- und Ostküste von Ägina dürfen sich Fahrzeuge auf einer Strecke von 2 sm westlich und südlich von Kap Krasopilia der Küste nicht auf weniger als 50 m nähern.
+- **Salamis und Golf von Elefsina:** Um den Marinestützpunkt an der Meerenge von Salamis, wo die Marine allen Verkehr regelt, und am Ostufer bei Elefsina liegen Gebiete, die nur mit Erlaubnis der Marine befahren werden dürfen. An der Westseite von Salamis ist das Gebiet vor dem Treibstofflager der Marine östlich von Kap Petritis gesperrt; gelbe Kegeltonnen markieren es und die Grenze des Flachwassers am Steg. In der Salamis-Straße liegen an beiden Ufern Sperrflächen; auf dem Inselchen Agios Georgios darf nicht angelandet werden. Ein weiteres Sperrgebiet liegt vor dem kleinen Marinehafen an der Westseite der Bucht Palaska im Golf von Elefsina, ein Einfahrverbot ohne Erlaubnis gilt für die Bucht Kanellopoulou vor der Marineschule an der Westseite der Halbinsel von Piräus.
 - **Revithoussa:** Das LNG-Terminal an der Südküste der Insel Revithoussa im Westzugang zum Golf von Elefsina liegt in einem Sperrgebiet, das nur Fahrzeuge für das Terminal befahren dürfen.
+- **Vouliagmeni:** In der Bucht von Vouliagmeni ist das Ankern ohne Erlaubnis der Behörden allen Fahrzeugen außer der Marine untersagt.
 - **Ostküste Attikas:** Vor dem Nordufer der Bucht von Agia Marina liegt am Rand einer Marineanlage ein Sperrgebiet, das nur mit Erlaubnis befahren werden darf.

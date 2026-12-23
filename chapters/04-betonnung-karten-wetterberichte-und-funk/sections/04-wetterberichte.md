@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Zeigen, wo und wann es Seewetterberichte gibt.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+Seegebiete des Wetterdienstes, NAVTEX Iraklio und Limnos mit Sendezeiten, Olympia Radio und Relaisstationen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

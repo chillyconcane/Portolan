@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Kafireas-Straße und Kea-Straße.
+Strom und Wind in den beiden offenen Straßen beschreiben und Ausweichwege nennen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Südsetzender Strom mit 2 bis 3 kn, bei Nordwind bis 7 kn, Ausweichrouten, Schutzbuchten und Warten in der Bucht von Legrena.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Leuchtfeuer.
+Die wichtigsten Ansteuerungsfeuer des Reviers nennen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Hafenbehörden auf UKW.
+Tabelle der großen Feuer von Kap Tenaro bis Mandili mit Kennung (Stand 2025), Hinweis auf Ausfälle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

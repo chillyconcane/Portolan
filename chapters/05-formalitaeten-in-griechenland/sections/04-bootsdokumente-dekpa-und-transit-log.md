@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Bootsdokumente: DEKPA und Transit Log.
+Die Bootsdokumente für EU- und Nicht-EU-Yachten erklären.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+DEKPA für EU-Yachten, elektronisches Transit Log über myAADE, Gültigkeit, Stempelpflicht und Bußgelder.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Winterhalbjahr: Süd- und Südwestwind.
+Die Winterlagen beschreiben, die das Einlaufen in den Saronischen Golf erschweren.
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Tiefs von November bis März, Süd- und Südwestwind im Saronischen Golf, Drehen auf West und Nordwest nach Regen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen. Nach Süden offene Buchten werden in solchen Lagen unhaltbar, etwa die Bucht von Kapsali auf Kythira bei Wind zwischen Südost und Südwest. Die Bucht von Agios Nikolaos vor Avlemonas an der Ostküste der Insel steht bei Süd- und Südostwind unter schwerem Schwell.
+Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen. Zu Seegang und Schwell in den nach Süden offenen Buchten siehe 3.6.

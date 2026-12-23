@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Die Reihe und ihre Route vorstellen und sagen, was dieser Band und was die Revierbände enthalten.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Reihe von Kap Tenaro bis zum Oreoi-Kanal, Route gegen den Uhrzeigersinn, Inhalt dieses Bandes und die sechs Revierbände.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

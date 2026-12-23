@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Verkehrstrennungsgebiet im Saronischen Golf.
+Das Verhalten am Verkehrstrennungsgebiet vor Piräus beschreiben.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+Verkehrstrennungsgebiet zwischen Ägina und Fleves, Queren nach Regel 10, dichter Verkehr vor Piräus, 5 kn im Hafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

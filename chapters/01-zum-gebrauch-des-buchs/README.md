@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Reihe und Route, Quellen und Stand der Angaben, Schreibweisen und Einheiten.
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zeigen, wie Reihe und Band aufgebaut sind und worauf die Angaben beruhen.
 
 ## Abschnitte
 

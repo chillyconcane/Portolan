@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wasserstand.
+Windbedingte Änderungen des Wasserstands nennen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Absenkung um bis zu 0,6 m im Golf von Elefsina bei anhaltendem Nordwind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

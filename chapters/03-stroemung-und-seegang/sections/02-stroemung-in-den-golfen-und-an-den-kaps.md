@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strömung in den Golfen und an den Kaps.
+Die Strömung in den Golfen und an den Kaps für die Passageplanung beschreiben.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Windabhängiger Strom und Wirbel um Spetses und Hydra, Strom um Kap Maleas, bei Antikythira und zwischen den Petalii-Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Zwischen den Inseln und dem Festland des Argolischen und Saronischen Golfs richtet sich der Strom nach dem Wind. Im Sommer bringen Land- und Seewind zusätzlich Unruhe hinein: Der nächtliche Landwind aus beiden Golfen erzeugt Wirbel um Spetses und Hydra, innen wie außen. Wo zwei solche Ströme aufeinandertreffen, etwa auf halbem Weg zwischen dem Ostende von Hydra und der Insel Stavronisi, entsteht eine Kräuselung, die schon für eine Untiefe gehalten worden ist. Im Golf von Hydra und in der Petasi-Straße zwischen Hydra und Dokos setzt der Strom meist nach Osten, selbst bei frischem Nordost..
+Zwischen den Inseln und dem Festland des Argolischen und Saronischen Golfs richtet sich der Strom nach dem Wind. Im Sommer bringen Land- und Seewind zusätzlich Unruhe hinein: Der nächtliche Landwind aus beiden Golfen erzeugt Wirbel um Spetses und Hydra, innen wie außen. Wo zwei solche Ströme aufeinandertreffen, etwa auf halbem Weg zwischen dem Ostende von Hydra und der Insel Stavronisi, entsteht eine Kräuselung, die schon für eine Untiefe gehalten worden ist. Im Golf von Hydra und in der Petasi-Straße zwischen Hydra und Dokos setzt der Strom meist nach Osten, selbst bei frischem Nordost.
 
 Um Kap Maleas läuft meist ein westwärts setzender Strom von etwa 1 kn, dessen Stärke und Richtung mit dem Wind wechseln. In der Passage zwischen Antikythira und Kreta ist bei Nord- und Nordostwind ein kräftiger Strom nach Westen beobachtet worden.
 

@@ -1,12 +1,12 @@
-# Kapitel 2 – Wind im Saronischen und Argolischen Golf
+# Kapitel 2 – Wind rund um Athen
 
 ## Kurzbeschreibung
 
-Meltemi-Ausläufer, Süd- und Südweststürme von November bis März, örtliche Land- und Seewinde.
+Meltemi im Sommer, Süd- und Südwestwind von November bis März, Land- und Seewind, Fallböen und Düsen.
 
 ## Ziel des Kapitels
 
-Wind im Saronischen und Argolischen Golf so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Windlagen des Reviers so beschreiben, dass der Skipper Passagen und Liegeplätze danach planen kann.
 
 ## Abschnitte
 

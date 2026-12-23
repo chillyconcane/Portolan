@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Namen, Maße und Richtungen.
+Schreibweisen und Einheiten des Bandes erklären.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Umschrift griechischer Namen, eingeführte deutsche Namen, Einheiten für Position, Entfernung, Tiefe, Wind, Strom und Zeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

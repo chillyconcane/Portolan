@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gebühren in diesem Revier.
+Die besonderen Gebühren im Revier nennen.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Durchfahrtsgebühr und Öffnungstage der Brücke von Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

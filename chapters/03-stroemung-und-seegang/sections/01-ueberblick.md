@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Auf das Kapitel einstimmen: schwache Gezeiten, windabhängige Strömung, die Ausnahme Evripos.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Schwache Gezeiten, windabhängiger Strom, Gezeitenstrom bis 7 kn in der Enge von Chalkida.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

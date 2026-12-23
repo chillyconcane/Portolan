@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seegang.
+Sagen, wo und bei welchem Wind Seegang und Schwell Buchten und Kaps unsicher machen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstrom im Euripos bei Chalkis.
+Kurze steile See in den Golfen, Südwind im Saronischen Golf, Schwell bei Neapoli, Kapsali, Avlemonas und vor Kap Kapello, Kreuzsee an Steilküsten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher. Bei Nord- und Nordostwind steht vor Kap Kapello, der Südostspitze von Kythira, schwerer Schwell; das Kap ist weiträumig zu runden. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht Ormos Fana Kopia an der Westküste von Kythira.
+Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher, und die Bucht von Agios Nikolaos vor Avlemonas an der Ostküste der Insel steht bei Süd- und Südostwind unter schwerem Schwell. Bei Nord- und Nordostwind steht vor Kap Kapello, der Südostspitze von Kythira, schwerer Schwell; das Kap ist weiträumig zu runden. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht Ormos Fana Kopia an der Westküste von Kythira.

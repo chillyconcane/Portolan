@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Versicherung und Führerschein.
+Die Versicherungspflicht und die nötigen Befähigungsnachweise nennen.
 
 ## Kurzbeschreibung
 
-Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+Haftpflicht nach Gesetz 4926/2022 mit Mindestsummen, Befähigungsnachweis, Funkzeugnis und Funkgenehmigung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
