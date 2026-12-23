@@ -25,7 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Um die Île du Levant übt die Marine; die NGA-Unterlagen nennt dort folgende Einschränkungen:
+Um die Île du Levant übt die Marine; die NGA-Unterlagen nennen dort folgende Einschränkungen:
 
 - Der Küste darf sich ein Schiff nur am Westende auf weniger als 200 m nähern.
 - Ankern und Fischen sind bis 11 sm südlich und bis 2 sm nördlich der Insel verboten.

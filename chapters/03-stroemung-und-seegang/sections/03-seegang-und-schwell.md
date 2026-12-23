@@ -36,4 +36,4 @@ Météo-France gibt den Seegang in den Bulletins immer als „mer totale“ an, 
 
 Gemessen wird der Seegang an der Küste des Reviers mit Messbojen des Netzes CANDHIS (Cerema). Die Bojen vor Porquerolles, am Cap Roux im Estérel und vor Monaco senden ihre Werte in Echtzeit (Stand Dezember 2026); für Nizza gibt es eine ältere Messreihe. Die Messwerte stehen auf candhis.cerema.fr.
 
-Wellenhöhen bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat und bei Ostwetterlagen an der Côte d’Azur sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 4.5).
+Nicht ermittelt sind die Wellenhöhen bei Mistral um die Îles d’Hyères und vor dem Cap Camarat sowie bei Ostwetterlagen an der Côte d’Azur. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 4.5).

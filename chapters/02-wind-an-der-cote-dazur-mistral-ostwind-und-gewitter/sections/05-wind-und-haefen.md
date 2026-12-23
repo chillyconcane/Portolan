@@ -25,13 +25,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Einige Häfen sind bei bestimmten Windrichtungen unruhig oder schwer anzulaufen:
+Saint-Raphaël ist bei Nordwestwind unruhig: Im Hafen steht dann kurze See. Schwell und Brandung bei Wind aus Süd und Ost in Saint-Raphaël, Nizza und Monaco beschreibt Abschnitt 3.3.
 
-- Saint-Raphaël: Bei Nordwest steht im Hafen kurze See.
-
-Schwell und Brandung bei Wind aus Süd und Ost in Saint-Raphaël, Nizza und Monaco: Abschnitt 3.3.
-
-Bei Mistral finden Yachten östlich von Toulon an mehreren Stellen Schutz. Die meisten dieser Buchten liegen nach See hin offen; dreht der Wind auf Ost oder Süd, werden sie unruhig. Pub. 131 (Ausgabe 2025) nennt:
+Bei Mistral finden Yachten östlich von Toulon an mehreren Stellen Schutz. Die meisten dieser Buchten liegen nach See hin offen; dreht der Wind auf Ost oder Süd, werden sie unruhig. Nach Pub. 131 (Ausgabe 2025) sind dies:
 
 - Baie de Cavalaire: Schutz vor dem Mistral, bei Wind aus Ost über Süd bis Südwest unhaltbar. Der Grund aus Schlick und Seegras hält gut, solange man nicht zu tief ankert; am steilen Hang kann der Anker slippen.
 - Baie de Briande zwischen Cap Lardier und Cap Taillat: Schutz vor dem Mistral, aber allen Winden von See offen.

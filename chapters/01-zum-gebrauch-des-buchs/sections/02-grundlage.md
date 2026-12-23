@@ -32,9 +32,6 @@ Die Gliederung und viele Einzelangaben stützen sich auf zwei Werke der US-ameri
 - Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage, Sektor 9, der die französische Küste vom Cap Cerbère bis zum Ruisseau Saint-Louis an der italienischen Grenze behandelt;
 - Pub. 113, *List of Lights, Radio Aids and Fog Signals*, für Leuchtfeuer und Funkhilfen.
 
-Beide Werke schreiben für Handelsschiffe. Die vielen Yachthäfen der Côte d’Azur erwähnen sie oft nur mit einem Satz.
+Beide Werke richten sich an die Handelsschifffahrt. Die vielen Yachthäfen der Côte d’Azur erwähnen sie oft nur mit einem Satz.
 
-Für Toulon, die Riviera und Monaco steht Pub. 131 in einer neueren Ausgabe zum Abgleich bereit.
-
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025.
+Für Toulon, die Riviera und Monaco liegt Pub. 131 in einer neueren Ausgabe zum Abgleich vor: *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025.
