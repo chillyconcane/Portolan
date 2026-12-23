@@ -102,6 +102,13 @@ places:
   kind: Golf
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 44.1
+    lon: 9.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.23, S. 232: Rada di La Spezia 44°06''N., 9°50''E. Punktzweck: Übersichtspunkt (Golf von La Spezia); kein Einfahrts-/Ankerwegpunkt.'
 - id: pl-capo-corvo
   name: Capo Corvo
   kind: Kap
