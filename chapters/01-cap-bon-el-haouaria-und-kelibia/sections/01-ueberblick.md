@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.12, 8.13, 8.14, S. 144, PDF-S. 153; Feuer Pub. 113 (Nov. 2025) Nr. 21984, 21988, 21989, 21990, 21991. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 131 (2026) Abschn. 8.13 nennt den Yachthafen an der Südseite von Île Zembra, die Nutzbarkeit für Gastyachten ist trotz Militärgebiet und Landeverbot nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Pointe Er Reis
