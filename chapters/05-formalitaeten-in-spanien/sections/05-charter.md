@@ -27,10 +27,10 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 5.5, und den Prüfbe
 
 ## Manuskript
 
-Die gewerbliche Vermietung einer Yacht unterliegt auf den Balearen dem Dekret 44/2025. Es ersetzt das Dekret 21/2017 und unterscheidet weiterhin Vermietung mit und ohne Besatzung. Vor Tätigkeitsbeginn ist für jedes Fahrzeug eine elektronische declaración responsable einzureichen, die Erklärung über die Erfüllung der Voraussetzungen, zusammen mit dem Gebührennachweis.
+Die gewerbliche Vermietung einer Yacht unterliegt auf den Balearen dem Dekret 44/2025. Es ersetzt das Dekret 21/2017 und unterscheidet weiterhin Vermietung mit und ohne Besatzung. Vor Tätigkeitsbeginn ist für jedes Fahrzeug eine elektronische *declaración responsable* (Erklärung über die Erfüllung der Voraussetzungen) zusammen mit dem Gebührennachweis einzureichen.
 
 Die Erklärung gilt ein Jahr ab Einreichung. Sie ersetzt weder erforderliche Liegeplatz-, Bojen- oder Ein- und Ausschiffungsberechtigungen noch sonstige vorgeschriebene Genehmigungen. Änderungen der erklärten Daten und der Voraussetzungen sind mitzuteilen. Die Berechtigung einer anderen autonomen Gemeinschaft erlaubt keinen örtlichen Charterbetrieb auf den Balearen; eine von dort ausgehende Reise mit Rückkehr dorthin ist gesondert geregelt.
 
 Ohne Besatzung muss der Charterer seine ausreichende nautische Befähigung nachweisen; andernfalls darf der Vermieter den Vertrag nicht schließen. Bei Charter mit Besatzung gelten die einschlägigen beruflichen Befähigungsanforderungen. Der Vermieter muss außerdem die Zulässigkeit des Fahrzeugs und die vorgeschriebenen Unterlagen sicherstellen.
 
-Boot, Flagge, erlaubte Nutzungsart, Versicherung, Steuern und Befähigung sind vor Vertragsabschluss getrennt abzugleichen. Die gewerbliche Anmeldung begründet keine automatische Steuerbefreiung. Maßgeblicher abgeglichener Regelungsstand: Dekret vom 1. August 2025 und amtliches Verfahrensportal, gelesen am 7. Dezember 2026.
+Boot, Flagge, erlaubte Nutzungsart, Versicherung, Steuern und Befähigung sind vor Vertragsabschluss getrennt abzugleichen. Die gewerbliche Anmeldung begründet keine automatische Steuerbefreiung. Regelungsstand: Dekret vom 1. August 2025 und amtliches Verfahrensportal, abgerufen am 7. Dezember 2026.

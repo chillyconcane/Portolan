@@ -27,7 +27,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.1, und den Prüfbe
 
 Das balearische Dekret 25/2018 verbietet grundsätzlich das Ankern auf *Posidonia oceanica*. Liegen Bestände in der Nähe, dürfen auch Kette und andere Teile des Ankergeschirrs sie nicht beeinträchtigen. Ein Anker auf einer kleinen Sandstelle genügt daher nicht, wenn die Kette beim Schwojen durch Seegras gezogen wird.
 
-Die Vorschrift erlaubt entsprechend genehmigte Systeme mit geringer Bodenwirkung. Sie sieht außerdem projektseitig bestimmte Sandbereiche innerhalb regulierter Felder vor. Daraus folgt weder ein freies Recht zum Auslegen einer eigenen Boje noch die allgemeine Erlaubnis, zwischen vorhandenen Bojen zu ankern. Strengere Regeln des jeweiligen Gebiets bleiben maßgeblich.
+Die Vorschrift erlaubt genehmigte Verankerungssysteme mit geringer Bodenwirkung. Sie sieht außerdem Sandbereiche innerhalb regulierter Felder vor, die im Projekt des jeweiligen Felds festgelegt sind. Daraus folgt weder ein freies Recht zum Auslegen einer eigenen Boje noch die allgemeine Erlaubnis, zwischen vorhandenen Bojen zu ankern. Strengere Regeln des jeweiligen Gebiets bleiben maßgeblich.
 
 Karten und digitale Hilfen erleichtern die räumliche Orientierung über Posidonia-Bestände. Solche Darstellungen müssen mit der tatsächlichen Lage des Boots, der Kettenlänge und seinem möglichen Schwojkreis zusammengebracht werden. Ein heller Fleck im Wasser ist keine sichere Bestimmung der Bodenart; eine Karten-App erteilt keine Einzelfallgenehmigung.
 

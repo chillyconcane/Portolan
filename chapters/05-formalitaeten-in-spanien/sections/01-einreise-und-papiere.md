@@ -38,7 +38,7 @@ Für Sportboote zwischen Häfen im Schengen-Gebiet und bei Ankunft aus einem Dri
 
 Die Sonderregel für einen anderen Hafen erfordert die Benachrichtigung der Hafenbehörde und die Einlaufgestattung. Die Hafenbehörde verständigt die nächstgelegene Grenzübergangsstelle. Die Personenliste muss den Grenzschutzbeamten spätestens bei Ankunft vorliegen. Bei der Kontrolle sind die technischen Merkmale des Schiffs und die Namen aller Personen an Bord vorzulegen; Kopien gehen an die Behörden des Ein- und Ausreisehafens, eine weitere bleibt bei den Schiffspapieren während des Aufenthalts in den Hoheitsgewässern. Höhere Gewalt ist gesondert geregelt und begründet keine allgemeine freie Hafenwahl.
 
-Der rechtliche Ablauf ist damit beschrieben. Ein aktueller örtlicher Einreichungskanal, die Abfertigungsstelle und ihre Verkehrsstunden für Privatyachten in Palma, Eivissa und Maó sind noch nicht vollständig bestätigt. Für den konkreten Außengrenzanlauf ist deshalb vorab eine behördliche Anweisung erforderlich.
+Ein aktueller örtlicher Einreichungskanal, die Abfertigungsstelle und ihre Verkehrsstunden für Privatyachten in Palma, Eivissa und Maó sind noch nicht vollständig bestätigt. Für den konkreten Außengrenzanlauf ist deshalb vorab eine behördliche Anweisung erforderlich.
 
 Zu den Reiseunterlagen gehören gültige Personaldokumente, Schiffspapiere, Versicherungsnachweis und die für die Funkausrüstung erforderlichen Dokumente. Bei fremdem Eigentum muss die Nutzungsberechtigung nachvollziehbar sein. Steuer- und Zollnachweise sind gesondert vorzubereiten.
 

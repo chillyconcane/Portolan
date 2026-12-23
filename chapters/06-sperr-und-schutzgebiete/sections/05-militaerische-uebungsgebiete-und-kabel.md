@@ -27,15 +27,15 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.5, und den Prüfbe
 
 In der Umgebung der Balearen verlaufen zahlreiche Seekabel; außerdem finden häufig U-Boot-Übungen statt. Kabeltrassen sind in den nautischen Karten verzeichnet. Aktuelle Übungszeiten und Sperrgebietsgrenzen sind anhand der laufenden Warnnachrichten zu prüfen.
 
-Eine kartierte Leitung und ein ausdrücklich ausgewiesenes Anker- oder Fischereiverbotsgebiet sind unterschiedliche Informationen. Wo die Karte nur eine Trasse zeigt, folgt daraus allein noch kein Ankerverbot; das Ankergeschirr darf die Leitung trotzdem nicht gefährden. Wo die Karte ein Verbotsgebiet einzeichnet, gilt das Verbot innerhalb seiner Grenzen. Die Pub. 131 nennt solche Gebiete an mehreren Stellen:
+Eine kartierte Leitung und ein ausdrücklich ausgewiesenes Anker- oder Fischereiverbotsgebiet sind unterschiedliche Informationen. Wo die Karte nur eine Trasse zeigt, folgt daraus allein noch kein Ankerverbot; das Ankergeschirr darf die Leitung trotzdem nicht gefährden. Wo die Karte ein Verbotsgebiet einzeichnet, gilt das Verbot innerhalb seiner Grenzen. Solche Gebiete liegen unter anderem an diesen Stellen:
 
 - Zwischen Eivissa und Formentera liegt wegen Seekabeln ein Gebiet mit Anker- und Fischereiverbot. Seine Grenzen stehen in der Karte; daneben liegen in den Freus Meeresschutzgebiete (Abschnitt 6.4).
 - In der Bucht von Palma liegen wegen Seekabeln mehrere Anker- und Fischereiverbotsgebiete, ebenfalls mit Grenzen in der Karte. Vor den Ufern der Bucht kommen künstliche Riffe aus verankerten Hindernissen hinzu.
 - In der Ensenada de Santa Ponça liegt ein aufgegebenes Seekabel; zahlreiche Stromkabel führen von der Bucht nach SW. Auch hier und vor dem Cap de Malgrats liegen künstliche Riffe.
-- In der Bucht von Alcúdia und ihren Zufahrten üben U-Boote häufig. Am Südwestufer liegen zwei befeuert betonnte Ansaugleitungen und ein Sperrgebiet mit unreinem Grund und Hindernissen.
+- In der Bucht von Alcúdia und ihren Zufahrten üben U-Boote häufig. Am Südwestufer liegen zwei mit Leuchttonnen bezeichnete Ansaugleitungen und ein Sperrgebiet mit unreinem Grund und Hindernissen.
 - Im Hafen von Maó ist die Bucht zwischen der Illa del Llatzeret und La Mola militärischem Gebrauch vorbehalten. Die Einfahrt ist außer im Notfall verboten.
 
-Die Liste ist eine Auswahl aus einer Quelle und ersetzt nicht die Karte. Bei einer Ankerwahl in diesen Buchten sind die eingezeichneten Grenzen der Verbotsgebiete maßgeblich, nicht die Lage des nächsten Ankerliegers. Dass dort schon drei Yachten ankern, sagt über die Grenze nichts; es sagt nur, dass sich noch niemand beschwert hat.
+Die Liste ist eine Auswahl und ersetzt die Karte nicht. Bei einer Ankerwahl in diesen Buchten sind die eingezeichneten Grenzen der Verbotsgebiete maßgeblich, nicht die Lage des nächsten Ankerliegers. Dass dort schon drei Yachten ankern, sagt über die Grenze nichts; es sagt nur, dass sich noch niemand beschwert hat.
 
 Für Übungen und kurzfristige Sperren sind die laufenden nautischen Warnnachrichten maßgeblich. Eine ältere Karte oder eine frühere ungehinderte Passage beweist nicht, dass die Strecke am geplanten Tag freigegeben ist. Umgekehrt definiert die allgemeine Aussage „U-Boot-Übungsgebiet“ keinen beliebigen Abstand, außerhalb dessen jede Fahrt als sicher gelten könnte.
 
