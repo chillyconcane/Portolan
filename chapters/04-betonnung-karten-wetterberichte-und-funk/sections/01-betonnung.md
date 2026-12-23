@@ -25,4 +25,4 @@ IALA-Region A mit Rot an Backbord; Tonnen können vertreiben oder erlöschen, ei
 
 ## Manuskript
 
-Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Tonnen können vertreiben, sinken oder erlöschen. Ein Standort lässt sich deshalb nie allein an einer Tonne festmachen, sondern nur zusammen mit Peilungen auf feste Objekte an Land oder mit GPS.
+Frankreich gehört zur IALA-Region A: Von See kommend liegt Rot an Backbord, Grün an Steuerbord. Kardinal-, Einzelgefahren- und Sonderzeichen folgen dem einheitlichen System. Tonnen können vertreiben, sinken oder erlöschen. Den Schiffsort deshalb nie allein nach einer Tonne bestimmen, sondern nur zusammen mit Peilungen fester Objekte an Land oder mit GPS.

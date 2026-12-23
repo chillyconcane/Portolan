@@ -6,7 +6,7 @@ Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebüh
 
 ## Ziel des Kapitels
 
-Formalitäten in Frankreich so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die Formalitäten in Frankreich so erklären, dass der Skipper Einreise, Papiere und die Regeln für die Berufsschifffahrt vor dem Törn klärt.
 
 ## Abschnitte
 

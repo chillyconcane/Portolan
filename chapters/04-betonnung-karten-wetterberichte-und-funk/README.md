@@ -6,7 +6,7 @@ IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS
 
 ## Ziel des Kapitels
 
-Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Betonnung, Leuchtfeuer, Missweisung, Seekarten, Funk und Wetterberichte so zusammenfassen, dass der Skipper die nötigen Unterlagen und Dienste kennt.
 
 ## Abschnitte
 

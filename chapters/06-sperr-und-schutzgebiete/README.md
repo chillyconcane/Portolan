@@ -6,7 +6,7 @@ Naturreservat der Bouches de Bonifacio, Scandola, Ankerverbote über Seegras, mi
 
 ## Ziel des Kapitels
 
-Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Sperr- und Schutzgebiete um Korsika so beschreiben, dass der Skipper Verbote beim Fahren, Ankern und Fischen kennt und einhält.
 
 ## Abschnitte
 

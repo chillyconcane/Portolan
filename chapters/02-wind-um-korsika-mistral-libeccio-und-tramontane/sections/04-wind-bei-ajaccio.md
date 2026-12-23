@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Den vorherrschenden Wind im Golf von Ajaccio und den Winterwind aus Südwest beschreiben.
+Den vorherrschenden Wind im Golfe d'Ajaccio und den Winterwind aus Südwest beschreiben.
 
 ## Kurzbeschreibung
 
@@ -25,4 +25,4 @@ Meist Nordost und mildes Wetter, im Winter kräftiger Südwest mit See und Schwe
 
 ## Manuskript
 
-Im Golf von Ajaccio weht meist Wind aus Nordost, und das Wetter ist das ganze Jahr über mild. Im Winter kommt kräftiger Südwestwind vor; er schickt See und Schwell bis in den Hafen.
+Im Golfe d'Ajaccio weht meist Wind aus Nordost, und das Wetter ist das ganze Jahr über mild. Im Winter kommt kräftiger Südwestwind vor; er schickt See und Schwell bis in den Hafen.

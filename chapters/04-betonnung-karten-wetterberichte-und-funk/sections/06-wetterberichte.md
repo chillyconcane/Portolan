@@ -36,6 +36,6 @@ Die Küstenbulletins von Météo-France gliedern sich so:
 | Côte d'Azur | Saint-Raphaël bis Menton |
 | Korsika | Korsika |
 
-Für die offene See heißen die Gebiete Lion, Provence, Ligure, Corse, Maddalena, Elbe und Sardaigne. Ein Sonderbulletin (bulletin météo spécial, BMS) warnt an der Küste ab Windstärke 7, auf offener See ab Stärke 8. La Garde sendet über Navtex englische Meldungen auf 518 kHz mit der Kennung W; der nationale Dienst auf 490 kHz war zeitweise ausgesetzt. Bulletins und Warnungen stehen unter „Météo marine“ auf meteofrance.com. Kanäle und Zeiten haben den Stand Oktober 2022.
+Für die offene See heißen die Gebiete Lion, Provence, Ligure, Corse, Maddalena, Elbe und Sardaigne. Ein Sonderbulletin (bulletin météo spécial, BMS) warnt an der Küste ab Windstärke 7, auf offener See ab Stärke 8. La Garde sendet über Navtex englische Meldungen auf 518 kHz mit der Kennung W; der nationale Dienst auf 490 kHz war zeitweise ausgesetzt. Bulletins und Warnungen stehen unter „Météo marine“ auf meteofrance.com. Kanäle, Sender und Seegebiete von Météo-France haben den Stand Oktober 2022.
 
 Für die Straße von Bonifacio sind auch die italienischen Navtex-Stationen Cagliari (Kennung T) und Rom (Kennung R) auf 518 kHz zu empfangen, Cagliari unter anderem für das Seegebiet um Korsika und Sardinien. In italienischen Gewässern sendet UKW-Kanal 68 laufend eine computergesprochene Vorhersage auf Italienisch und Englisch.

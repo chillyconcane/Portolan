@@ -6,7 +6,7 @@ Aufbau, Fahrtrichtung im Uhrzeigersinn ab Cap Corse, Quellen und Stand der Angab
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Aufbau, Grundlagen, Schreibweisen und Grenzen des Buchs so erklären, dass der Skipper die Angaben der Bände richtig liest und einordnet.
 
 ## Abschnitte
 

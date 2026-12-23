@@ -6,7 +6,7 @@ Strömung in der Straße von Bonifacio und um Cap Corse, Seegang bei Mistral an 
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Gezeiten, Strom und Seegang um Korsika so beschreiben, dass der Skipper sie bei Kurs, Zeitplanung und Wahl des Ankerplatzes berücksichtigen kann.
 
 ## Abschnitte
 
