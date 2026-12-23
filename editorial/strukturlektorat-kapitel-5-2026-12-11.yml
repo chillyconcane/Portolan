@@ -13,6 +13,7 @@ befunde:
   schweregrad: gering
   befund: 'Befähigungsregeln für Italien und Kroatien stehen vor den Länderabschnitten; Kroatien erscheint an zwei Stellen.'
   richtung: Mit der Teilung nach b-001 auflösen.
+  frage: 'Nicht ermittelt (23.12.2026): Hängt an der Teilung nach b-001 (wesentlich, offen); ohne diese Entscheidung wird die Reihenfolge der Länderabschnitte nicht geändert.'
   status: offen
 - id: b-003
   abschnitt: sec-06-01-laenderbezogener-abgleich
