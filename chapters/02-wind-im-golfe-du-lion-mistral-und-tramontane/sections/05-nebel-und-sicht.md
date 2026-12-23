@@ -2,11 +2,11 @@
 id: sec-02-05-nebel-und-sicht
 number: '2.5'
 title: Nebel und Sicht
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Nebel und Sicht

@@ -188,3 +188,59 @@ entries:
   by: chat
   commit: 7fa858e33301b22c85593230c62aa7f015d6d6de
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, keine offenen Faktenpunkte oder Rückfragen.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: content_sha256=59fe7743c34a04a14c4b3982734ad06c5c8d90028cfbf7d2e965203ef961e559
+- kind: writing
+  id: sec-02-05-nebel-und-sicht
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-05-nebel-und-sicht
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: content_sha256=94c32c2be2b4f4df96f4858940b8f82db4c1ef3c8be80793f41fca5b375a9e52
+- kind: writing
+  id: sec-03-03-gezeiten-und-wasserstand
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-03-03-gezeiten-und-wasserstand
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: content_sha256=56ab015a07ba6d620b80e3e9209ba513ee01c4878f938fc8f43b452af8eabebd
+- kind: writing
+  id: sec-06-02-meeresschutzgebiete
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-06-02-meeresschutzgebiete
+  action: granted
+  at: '2026-12-23T16:30:00+00:00'
+  by: chat
+  commit: 93c2b9674a7400d731cfb72af79bcbc66f08cc4b
+  note: content_sha256=6008f72cbc97bb243da87f573d39a0b8100f0d03d8c4bf4b3045bcbd43d8f4d1
