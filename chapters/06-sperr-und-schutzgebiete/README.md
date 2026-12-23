@@ -13,7 +13,7 @@ Sperr- und Schutzgebiete um Korsika so beschreiben, dass der Skipper Verbote bei
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 6.1 | Überblick | `approved` |
-| 6.2 | Naturreservate | `revision` |
+| 6.2 | Naturreservate | `approved` |
 | 6.3 | Straße von Bonifacio und Lavezzi | `approved` |
 | 6.4 | Nationalpark La Maddalena | `approved` |
 | 6.5 | Scandola und Girolata | `approved` |
@@ -24,8 +24,8 @@ Sperr- und Schutzgebiete um Korsika so beschreiben, dass der Skipper Verbote bei
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.

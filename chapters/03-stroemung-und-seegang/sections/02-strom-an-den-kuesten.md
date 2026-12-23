@@ -2,11 +2,11 @@
 id: sec-03-02-strom-an-den-kuesten
 number: '3.2'
 title: Strom an den Küsten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Strom an den Küsten

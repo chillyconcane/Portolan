@@ -12,17 +12,17 @@ Die Winde um Korsika so beschreiben, dass der Skipper Wetterlage, Düsen- und Fa
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Überblick | `approved` |
 | 2.2 | Libeccio | `approved` |
-| 2.3 | Mistral und Tramontane | `revision` |
+| 2.3 | Mistral und Tramontane | `approved` |
 | 2.4 | Wind bei Ajaccio | `approved` |
 | 2.5 | Wind in der Straße von Bonifacio | `approved` |
 | 2.6 | Nebel als Vorbote | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
