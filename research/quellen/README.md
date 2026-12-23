@@ -38,7 +38,7 @@ Pub. 140 ergänzt die Enroute-Bände mit allgemeinen und länderbezogenen Planun
 | National- und Naturparks | 9 | Telašćica, Brijuni, Mljet, Kornati, Krka, Tremiti |
 | Tourismusverbände | 9 | Istrien, HTZ, Turismo FVG, Dubrovnik |
 | Revierportale, Wikis, Seglerdienste | 18 | CruisersWiki, noonsite, ADAC Skipper-Portal, PredictWind, SeaHelp |
-| Foren und Community-Plattformen | 5 | Cruisers Forum, YBW Forum, Cruiser Log, Trans-Ocean, Segeln-Forum (dazu noonsite, noforeignland und Navily) |
+| Foren und Community-Plattformen | 7 | Cruisers Forum, YBW Forum, Cruiser Log, Trans-Ocean, Segeln-Forum, Gezenbilir, Gezgin Korsan (dazu noonsite, noforeignland und Navily) |
 | Marinas, Charter, Yachtagenturen | 19 | Marina Punat, Marina Frapa, Croatia Yachting Charter |
 | Fachzeitschriften und Presse | 16 | Yacht, Yachtrevue, Dockwalk, Total Croatia News |
 | Reiseportale und Reiseblogs | 9 | secret-adriatic, croatiatraveller |
