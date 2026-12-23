@@ -22,6 +22,10 @@ Folegandros als kahle, hohe Insel aus zwei Teilen; Vathi als Zuflucht bei Nord- 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 14.13, S. 223–224 (Folegandros, Agios Eleftherios, Vathi, Feuer Südküste, Karavostasi, Ankerplatz). Feuer Pub. 113 (Nov. 2025) Nr. 15932, 15936, 15937. Liegeplätze im Hafen Karavostasi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 14.14) nennt für Karavostasi nur einen kleinen Hafen für Kleinfahrzeuge; Liegeplätze und Tiefen stehen dort nicht. Der Hafenplan 423/7 „Bays and Harbours of Folegandros – Sikinos – Ios and Anafi Islands“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-006 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Folegandros

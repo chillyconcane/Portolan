@@ -6,6 +6,7 @@ befunde:
   schweregrad: gering
   befund: 'Karavostasi: Liegeplätze und Tiefen im Hafen nicht belegt.'
   richtung: Yachtplätze im Hafen Karavostasi mit Datum ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 14.14) nennt für Karavostasi nur einen kleinen Hafen für Kleinfahrzeuge; Liegeplätze und Tiefen stehen dort nicht. Der Hafenplan 423/7 „Bays and Harbours of Folegandros – Sikinos – Ios and Anafi Islands“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor.'
   status: offen
 - id: b-002
   abschnitt: sec-01-02-sikinos-und-zwischeninseln
@@ -13,6 +14,7 @@ befunde:
   schweregrad: gering
   befund: 'Skala (Sikinos): Liegeplätze im Hafen nicht belegt.'
   richtung: Liegeplätze im Hafen Skala ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Skala (Sikinos): Pub. 132 (2026, Abschn. 14.14) nennt den kleinen Hafen für Kleinfahrzeuge und Ankern auf 6 m in der Buchtmitte (steht im Text); Liegeplätze nicht belegt. Der Hafenplan 423/7 des Hydrographischen Dienstes liegt hier nicht vor.'
   status: offen
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -35,6 +37,7 @@ befunde:
   schweregrad: gering
   befund: 'Anafi: Liegeplätze im Hafen nicht belegt.'
   richtung: Liegeplätze im Hafen Anafi ergänzen.
+  frage: 'Nicht ermittelt (23.12.2026): Anafi: Pub. 132 (2026, Abschn. 14.12) nennt nur den kleinen Hafen für Kleinfahrzeuge (Wellenbrecher, Anleger, Ankern auf 3 m stehen im Text); Liegeplätze nicht belegt. Der Hafenplan 423/7 des Hydrographischen Dienstes liegt hier nicht vor.'
   status: offen
 - id: b-006
   abschnitt: sec-01-01-ueberblick
@@ -43,4 +46,5 @@ befunde:
   befund: Mehrere Positionen genähert (Vathi, Passage und Kardiotissa, Skala, Buchten auf Ios, Kraterbecken, Exomitis, Ftena
     und Flini, Christiani-Inseln, Altbestand).
   richtung: Positionen im Nachlauf an der Karte prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: offen
