@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.21, S. 109 (Megalonisi, Papadoplaka, Kap Agios Pavlos, Insel Agios Pavlos, Vorsicht Felsen); 6.22, S. 109–110 (Kaloi Limenes, Bunkerstation, Piers, Lotsen, Ankerverbot, Trafos, Mavronisi, Ankerplatz, Wind). Betreiber der Bunkerstation aus dem Text genommen. Feuer Pub. 113 (Nov. 2025) Nr. 16196. Liegeplätze oder Anlegen für Yachten nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-007 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Kaloi Limenes: Pub. 132 (2026) enthält keinen Treffer zu dieser Bucht; der Hafenplan 443/2 „Ierapetra – Kaloi Limenes Bays“ des Hydrographischen Dienstes liegt hier nicht vor. Eine aktuelle Quelle zum Betrieb der Bunkerstation gibt es im Bestand nicht. Keine Freigabe.
+
 ## Manuskript
 
 ### Megalonisi
