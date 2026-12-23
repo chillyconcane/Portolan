@@ -4,6 +4,8 @@ Dieses Repository ist ein GhostWriter-Repository: ein einzelnes Buch, eine **Bib
 
 ## Immer
 
+**Erster Schritt: Stand abgleichen (#1820).** Vor der ersten Antwort prüfen, ob der Arbeitsordner auf dem Stand des entfernten Branches ist, und nur vorspulen: `python3 scripts/ordner_abgleich.py . --branch <Branch>`. Das Ergebnis nennen („Stand aktuell (a9434f5)“); bei nicht gespeicherten Änderungen, auseinandergelaufenem Branch oder laufendem Auftrag im Ordner anhalten, es sagen und nichts überschreiben. Kein `reset --hard`, kein Force, kein Push.
+
 1. **Zuerst `START.md`:** Vor der ersten Antwort `START.md` lesen und Abschnitt 0 (Wiedereinstieg) befolgen. Ausnahme: Programmarbeit im Hauptrepository; dort Buch-Einstieg, Wiedereinstieg, Widgets und Buchprofil überspringen.
 2. **Darstellungsmodus vor der ersten Ansicht:** Bediensprache nach `START.md` bestimmen. Bei Englisch standardmäßig Text oder tatsächlich unterstützte native Chat-Elemente verwenden; die grafischen Vorlagen sind übersetzt (UI 0.67.0) und lassen sich mit `--ui-ref` ausdrücklich zeigen. Bei Deutsch: Claude zeigt das GhostWriter-Widget gemäß `templates/ui/BEFUELLUNG.md`; ChatGPT verwendet unterstützte native Chat-Ausgaben. Keine Claude-Widgets oder HTML als ChatGPT-Widget voraussetzen. Bei anderen oder unklaren Clients auf Text zurückfallen. Die Umschaltung „Darstellung: einfach/übersichtlich/erweitert“ und „Nur Text“ beachten.
 3. **Repository-Name:** `render_view.py` immer mit `--repo <owner>/<repo>` dieses Repositorys aufrufen.
@@ -45,11 +47,3 @@ Prüfen, Bauen, Hochladen, Mergen und Veröffentlichen bleiben getrennt. Ein Upl
 ---
 
 <p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>
-
-<!-- ghostwriter-plugins: Anfang (erzeugt mit python scripts/plugins.py wrappers, nicht von Hand ändern) -->
-## Eingeschaltete Plugins
-
-Vor einer Aufgabe, die zu einem dieser Plugins passt, dessen Hülle vollständig lesen. Plugins lockern keine Kernregeln: Freigaben nur mit ausdrücklicher Bestätigung, Prüfung und Qualitätssicherung wie im Kern, kein ganzes Buch im Chat, Budget und Kosten bleiben beim Kern. Im Zweifel gilt `START.md`.
-
-- **Erinnerung** 0.2.0: `.claude/skills/plugin-erinnerung/SKILL.md`; Befehle: Anekdote erfassen (AN), Anekdoten (AN), Material einbringen (ME)
-<!-- ghostwriter-plugins: Ende -->
