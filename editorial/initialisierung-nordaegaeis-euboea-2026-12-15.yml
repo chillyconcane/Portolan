@@ -20,6 +20,7 @@ befunde:
   schweregrad: gering
   befund: Natura-2000-Gebiet GR2420009 ohne Angaben zu Regeln für Sportboote.
   richtung: Bei der zuständigen Stelle (NECCA) Regeln für Ankern und Fahrt prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Regeln für Sportboote im Natura-2000-Gebiet GR2420009 stehen in keiner vorhandenen Quelle; die zuständige Stelle (NECCA) müsste befragt werden.'
   status: offen
 - id: b-004
   abschnitt: sec-02-02-prasouda-und-die-kuestenfortsetzung
@@ -27,6 +28,7 @@ befunde:
   schweregrad: gering
   befund: '6 Orte ohne Position: Gamila, Akra Kymi, Bucht von Mandoudi, Mirmingonisia, Bucht Aragma, Plati (Skyros).'
   richtung: Positionen aus Seekarte nachtragen.
+  frage: 'Nicht ermittelt (23.12.2026): Positionen der sechs Orte stehen in keiner vorhandenen Quelle; Seekarte oder OSM nötig.'
   status: offen
 - id: b-005
   abschnitt: sec-02-01-ueberblick
@@ -34,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: Fährverbindungen und Betreiberangaben Kymi (Stand 2025) aus Web-Quellen; Saison 2027 offen.
   richtung: Vor Veröffentlichung Fahrplan und Betreiber prüfen.
+  frage: 'Nicht ermittelt (23.12.2026): Fahrplan und Betreiber für die Saison 2027 sind vor der Saison nicht ermittelbar; Stand 2025 bleibt im Text gekennzeichnet.'
   status: offen
