@@ -22,6 +22,8 @@ approvals:
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.7, S. 205–206. Feuer Pub. 113 (Nov. 2025) Nr. 15252–15270; Hafen Ägina an der Wurzel jetzt F R und an der Südostmole F G statt Blitzfeuer, Agia Marina Fl R statt Fl G, Leonti neu aufgenommen. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Ortsregister: Kap Krasopilia und Akra Tourlos waren in einem Eintrag zusammengelegt; getrennt. Nach Pub. 132 (2026), Abschn. 13.7 liegt Akra Tourlos (Feuer, Pub. 113 Nr. 15268) 0,5 sm südlich von Akra Krasopilia; die Position von Kap Krasopilia ist daraus abgeleitet und nicht gegen die Seekarte geprüft. Befund b-007 (Bericht 15.12.) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ägina
