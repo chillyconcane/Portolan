@@ -21,6 +21,7 @@ befunde:
   schweregrad: gering
   befund: Häufigkeit des Ghibli nach Monaten und libysche Sand- und Sturmwarnungen für die Schifffahrt fehlen.
   richtung: Quelle zu Häufigkeit und Warnwegen suchen.
+  frage: 'Teilweise erledigt (23.12.2026): Pub. 132 (2026) Abschn. 1.14, 1.34 und 1.36 geben Jahreszeit (Frühjahr und Herbst), Dauer (Stunden bis Tage) und bis 50 kn an; das steht im Text. Nicht ermittelt: Häufigkeit nach Monaten und Warnwege für libysche Sand- und Sturmwarnungen; keine vorhandene Quelle nennt sie.'
   status: offen
 - id: b-004
   abschnitt: sec-03-03-gezeiten-in-tunesien
@@ -43,6 +44,7 @@ befunde:
   schweregrad: gering
   befund: UKW-Arbeitskanäle der tunesischen Marinas fehlen; Meldeweg Tripolis stammt von 2010.
   richtung: Marina-Seiten und OMMP auswerten.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) nennt je Hafen nur UKW 16 (z. B. Zarzis, Abschn. 8.37) und Kontaktdaten der OMMP; Arbeitskanäle der Marinas stehen in keiner vorhandenen Quelle. Meldeweg Tripolis weiter nur nach der Ausgabe 2010; Marina-Seiten nicht geprüft.'
   status: offen
 - id: b-007
   abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
@@ -50,6 +52,7 @@ befunde:
   schweregrad: gering
   befund: Küstenfunkstellen mit Wetterberichten auf UKW für Tunesien und Libyen fehlen.
   richtung: ITU-Liste und Pub. 117 bzw. ALRS auswerten.
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und die ITU-Liste liegen nicht vor; Pub. 131 und 132 (2026) nennen keine UKW-Küstenfunkstellen mit Wetterberichten für Tunesien und Libyen.'
   status: offen
 - id: b-008
   abschnitt: sec-04-06-seenotrettung
@@ -101,4 +104,4 @@ befunde:
   schweregrad: gering
   befund: Lage der Verkehrstrennungsgebiete stammt aus der Ausgabe 2011.
   richtung: Gegen Pub. 131 (2025) und IMO-Routeing prüfen.
-  status: offen
+  status: erledigt

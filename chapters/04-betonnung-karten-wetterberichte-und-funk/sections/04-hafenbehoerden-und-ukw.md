@@ -25,6 +25,8 @@ Hafenbehörde OMMP in Tunesien; Höchstgeschwindigkeiten bei Bizerte und La Goul
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
+**Geringe Befunde 23.12.2026:** b-006 bleibt offen: Marina-Arbeitskanäle nennt keine vorhandene Quelle (Pub. 131, 2026: nur UKW 16 und OMMP-Kontakte); Meldeweg Tripolis weiter nur nach 2010. Keine Freigabe.
+
 ## Manuskript
 
 Die tunesischen Handelshäfen Bizerte, Sousse, Sfax und Gabès unterstehen der Hafenbehörde OMMP (Office de la Marine Marchande et des Ports). In den Kanälen von Bizerte und Tunis gelten Höchstgeschwindigkeiten (Goulet du Lac 8 kn, Hafen La Goulette 5 kn), im Kanal nach Tunis wird UKW-Kanal 10 gehört.

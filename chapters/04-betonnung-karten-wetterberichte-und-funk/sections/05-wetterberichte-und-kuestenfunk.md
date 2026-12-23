@@ -25,6 +25,8 @@ Navtex lückenhaft: Kélibia außer Betrieb, Malta vertritt; Surt im Bau; Ain Ta
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
+**Geringe Befunde 23.12.2026:** b-007 bleibt offen: Pub. 117 und ITU-Liste liegen nicht vor; Pub. 131 und 132 (2026) nennen keine UKW-Wetterberichte der Küstenfunkstellen. Keine Freigabe.
+
 ## Manuskript
 
 An der nordafrikanischen Küste ist das Navtex-Netz lückenhaft. Der tunesische Sender Kélibia (Kennung T, 518 kHz) ist vorübergehend außer Betrieb; seine Kennung nutzt übergangsweise Malta. Der libysche Sender Surt (S) ist geplant und nach dem Bericht der IHO von 2024 noch im Bau. Die IHO nennt die Lage in Nordafrika selbst dringend verbesserungsbedürftig (ITU 2021; IHO 2024).
