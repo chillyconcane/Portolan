@@ -26,6 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.27 bis 6.29, S. 111–112 (Kap Tigani, Kap Vouxa, Wrack, Gramvousa, Agria Gramvousa, Meeressäuger, Pondikonisi, Golf von Kissamos, Kap Spatha, Höhle, Kissamos, Kavonisi, Wasserflugzeuge). LGD 88 wie im Quellenabgleich Q6. Feuer Pub. 113 (Nov. 2025) Nr. 16008, 16010, 16010.5; für Agria Gramvousa keine Tragweite angegeben, Befund. Liegeplätze für Yachten in Kavonisi nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-002 (Bericht 15.12.): Agria Gramvousa = Pub. 113 (Nov. 2025) Nr. 16008, 35°38,9′N 23°34,7′E, Fl WR 10s, 108 m, Tragweite weiß 17 sm und rot 13 sm; Sektoren weiß 330° bis 239°, rot 239° bis 255°, weiß 255° bis 319°, verdeckt 319° bis 330°. Tragweite und Sektoren im Text ergänzt. Keine Freigabe.
+
+**Geringe Befunde 23.12.2026:** Befund b-011 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml). Keine Freigabe.
+
 ## Manuskript
 
 ### Gramvousa
@@ -36,7 +40,7 @@ Die kahle Insel Agria Gramvousa (35°39′N 23°35′E), 103 m hoch, liegt mit i
 
 **Vorsicht:** Südlich der Landspitze an der Südküste der Insel Gramvousa liegt ein gefährliches Wrack. Vor der Küste halten sich häufig Meeressäuger auf; man fährt mit aufmerksamem Ausguck.
 
-Agria Gramvousa Feuer: Fl WR 10s, 108 m (Stand 2025).
+Agria Gramvousa Feuer: Fl WR 10s, 108 m, weiß 17 sm, rot 13 sm; Sektoren nach dem Feuerverzeichnis: weiß 330° bis 239°, rot 239° bis 255°, weiß 255° bis 319°, verdeckt 319° bis 330° (Stand 2025).
 
 ### Kissamos
 
