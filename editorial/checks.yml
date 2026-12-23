@@ -21,7 +21,7 @@ checks:
     sec-06-01-ueberblick: sha256:a4a455701ff36a07
     sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
   report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
-  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Strukturlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-002
   kind: language
@@ -43,7 +43,7 @@ checks:
     sec-06-01-ueberblick: sha256:a4a455701ff36a07
     sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
   report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
-  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Sprachlektorat 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
 - id: pr-003
   kind: proofreading
@@ -65,5 +65,5 @@ checks:
     sec-06-01-ueberblick: sha256:a4a455701ff36a07
     sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:347edaac545fdbd0
   report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
-  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen.'
+  note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
