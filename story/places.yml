@@ -162,6 +162,13 @@ places:
   kind: Küstenabschnitt
   sections:
   - sec-02-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 42.6394
+    lon: 11.06886
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-cala-di-forno
   name: Cala di Forno
   kind: Bucht
@@ -172,6 +179,13 @@ places:
   kind: Kap
   sections:
   - sec-02-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 42.39376
+    lon: 11.10015
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-punta-lividonia
   name: Punta Lividonia
   kind: Kap
