@@ -40,3 +40,70 @@ belege:
   certainty: confirmed
   sections:
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
+
+- id: bel-tarent-ord-28-2026-sicherheitsgrenzen
+  src: src-cp-taranto-ord-28-2026-hafensicherheit
+  claim: Sicherheitsgrenzen 200 m vor dem 1. bis 4. Sporgente, 300 m vor Darsena Servizi und Pontile ENI, 300 m vor der
+    Fläche für gefährliche Güter im Containerterminal (5. Sporgente, Calata 5); dort Verbot von Durchfahrt, Aufstoppen
+    und Ankern für alle Fahrzeuge einschließlich Sportbooten und Fischern, mit Ausnahmen für Behörden-, Dienst- und
+    Rettungsfahrzeuge.
+  locator: 'RENDE NOTO 1–3 mit Tavole 1–3; Art. 1 und Art. 2; unterzeichnet 23.01.2026'
+  certainty: confirmed
+  sections:
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+- id: bel-tarent-ord-140-2026-badezonen
+  src: src-cp-taranto-ord-140-2026-balneare
+  claim: Badezonen bis 200 m vor flacher und 100 m vor hoher Küste vom 1.5. bis 30.9.; dort Verbot von Fahrt, Festmachen,
+    Sosta und Ankern außer in den Startkorridoren, auch dort kein Ankern und Aufstoppen; höchstens 10 kn bis 1000 m vor
+    Küste, Wellenbrechern und Hafeneinfahrten.
+  locator: Art. 2 Abs. 1 und 2, Art. 5, Art. 7 Abs. 6
+  certainty: confirmed
+  sections:
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+- id: bel-tarent-ord-356-2026-verkehrstrennung
+  src: src-cp-taranto-ord-356-2026-verkehrstrennung
+  claim: 'Ab 08.03.2027 gelten zwei Verkehrstrennungsgebiete (Rada Mar Grande und Porto Esterno): Einlaufen über den Canale
+    Est, Auslaufen über den Canale Ovest; im Trennungsgebiet Verbot von Sosta, Ankern, Fischerei und jeder anderen Nutzung;
+    Ankerplätze Z1 und Y8 nur mit Erlaubnis 48 Stunden vor Ankunft; Anmeldung beim VTS auf Kanal 13, Freigabe vor dem
+    Auslaufen; Nebenausfahrt Punta Rondinella nur für kleineren Verkehr.'
+  locator: Art. 1 (Änderungen an Art. 2 Buchst. a bis, Art. 3 und Art. 5 des Hafenreglements) und Art. 2 (Inkrafttreten
+    08.03.2027, 00:01)
+  certainty: confirmed
+  sections:
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+- id: bel-tarent-ord-141-2025-diporto-anbindung
+  src: src-cp-taranto-ord-141-2025-diporto
+  claim: Das Diporto-Reglement gilt von Nova Siri (einschließlich) bis vor Punta Prosciutto und lässt Verordnungen zu
+    Ankern, Hafenein- und -ausfahrt sowie Navigation in den Häfen ausdrücklich unberührt; eine eigene Ankerregel enthält
+    es damit nicht.
+  locator: Art. 1 Abs. 1 und 2
+  certainty: confirmed
+  sections:
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+- id: bel-porto-cesareo-dm-1997-zonen
+  src: src-gu-dm-1997-12-12-amp-porto-cesareo
+  claim: Schutzgebiet mit Perimeter A–T; Zone A als zwei etwa 500 m breite Streifen, Zone B als zwei Flächen, Zone C als
+    Restfläche; Ankern in Zone B und Zone C verboten, in Zone C nur geregeltes Festmachen an den Anlagen des Verwalters;
+    in Zone A keine Fahrt und kein Aufenthalt.
+  locator: Art. 2 (Perimeter) und Art. 4 (Zonen A, B und C)
+  certainty: confirmed
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: bel-porto-cesareo-ord-120-2025-ankern
+  src: src-cp-gallipoli-ord-120-2025-disciplinare-amp-porto-cesareo
+  claim: Kein Ankern und kein Festmachen in den Zonen A und B; in Zone C Ankern nur auf sandigen, vom Verwalter bezeichneten
+    Gründen zwischen 10-m-Linie und der 200-m-Badegrenze; ganze Ankerverbotsflächen für Lebensräume und Archäologie;
+    ganzjährig kein Ankern und Festmachen innerhalb 200 m um die Inseln außer einem Teil der Isola dei Conigli; kein Tauchen
+    in den Ankerflächen, Motor aus bei Ruhe, Anlaufen mit 3 kn quer zur Küste.
+  locator: Art. 8 Abs. 1–4 und Art. 9 Abs. 1–6
+  certainty: confirmed
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: bel-porto-cesareo-ord-13-2013-500-gt
+  src: src-cp-gallipoli-ord-13-2013-500-gt
+  claim: Für Schiffe über 500 GT ist in einer rund 2 sm breiten Fläche vor der Grenze des Schutzgebiets Fahrt, Ankern,
+    Sosta und jede andere Tätigkeit verboten; Durchfahrt nur im Notfall mit Erlaubnis des Hafenamts über UKW.
+  locator: Art. 2 und Art. 3 (Koordinaten im Datum Roma 1940)
+  certainty: confirmed
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli

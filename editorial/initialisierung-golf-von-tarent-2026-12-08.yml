@@ -7,10 +7,13 @@ befunde:
   befund: 'Saisonales Halte- und Ankerverbot im Seebezirk Tarent (1.5.–1.10.) nur nach Pub. 131. Nachrecherche 08.12.2026 über
     den Browser: Ord. 28/2026 (Hafensicherheit) und Ord. 140/2026 (Baden) der Capitaneria Taranto gefunden; beide nur als
     Bildscan ohne Textebene, Wortlaut nicht gelesen. Die von Ord. 140/2026 genannten Verordnungen zum Diporto nautico und
-    zur Navigation in Küstennähe nicht gefunden.'
+    zur Navigation in Küstennähe nicht gefunden. Erledigt 23.12.2026: Ord. 28/2026, Ord. 140/2026 und Ord. 356/2026 mit
+    Texterkennung gelesen, Diporto-Verordnung gefunden (Ord. 141/2025, verweist das Ankern an eigene Verordnungen). Ein
+    Saisonverbot für den ganzen Seebezirk steht in keiner der 2026 gelesenen Verordnungen; 1.6 nennt das Ergebnis und die
+    räumlich begrenzten Verbote.'
   richtung: Die beiden Scans am Gerät lesen oder mit Texterkennung auswerten; Diporto-Verordnung über die Ordinanze-Liste
     der Guardia Costiera (Ufficio Taranto) suchen; danach Reichweite des Saisonverbots in 1.6 festlegen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
   art: fakt
@@ -18,10 +21,12 @@ befunde:
   befund: 'Nachrecherche 08.12.2026: Regolamento DM 09.12.2009 seit Consiglio di Stato 2291/2017 aufgehoben; geltendes Disciplinare
     provvisorio (Ord. 68/2017 Capitaneria Gallipoli) gelesen und Navigation und Festmachen in 1.7 eingearbeitet. Offen: geltende
     Ankerregel (im lesbaren Text des Disciplinare keine eigene Regel, DM 12.12.1997 nicht eingesehen) und Zonengrenzen im
-    Wortlaut.'
+    Wortlaut. Erledigt 23.12.2026: DM 12.12.1997 im Wortlaut gelesen (GU n. 45 vom 24.02.1998, S. 29–31), Zonen A, B
+    und C mit ihren Regimen; geltende Fassung des Disciplinare ist Ord. 120/2025 (Art. 8 Festmachen, Art. 9 Ankern).
+    Ankerregel und Zonenbeschreibung stehen in 1.7.'
   richtung: DM 12.12.1997 (Gazzetta Ufficiale n. 45 vom 24.02.1998) und Zonenkarte der Schutzgebietsverwaltung einsehen;
     Ankerregel in 1.7 festlegen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: book
   art: fakt
@@ -58,4 +63,23 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
+  status: offen
+- id: b-008
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  art: fakt
+  schweregrad: gering
+  befund: 'Lotsenpflichtgrenzen (Handelsschiffe über 500 BRZ, Mare Piccolo, Befreiung bis 500 BRZ) stehen nur nach Pub.
+    131 im Text. Das 2026 in Kraft gesetzte Reglement für den Lotsendienst (Ord. 233/2026 vom 08.09.2026) regelt das
+    Verfahren, verweist für die Pflicht aber auf das Ministerialdekret vom 12.12.1996, das nicht eingesehen wurde.'
+  richtung: Ministerialdekret vom 12.12.1996 (obbligatorietà del servizio di pilotaggio, porto di Taranto) beschaffen und
+    die Grenzen in 1.6 gegenprüfen.
+  status: offen
+- id: b-009
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  art: fakt
+  schweregrad: gering
+  befund: 'Das Disciplinare provvisorio der AMP Porto Cesareo liegt für 2025 vor (Ord. 120/2025); eine Jahresfassung 2026
+    war am 23.12.2026 im amtlichen Verzeichnis der Capitaneria di porto di Gallipoli nicht veröffentlicht. Die Genehmigungen
+    der Fassung 2025 liefen am 31.12.2025 ab.'
+  richtung: Vor dem nächsten Lektoratslauf die dann geltende Jahresfassung prüfen und 1.7 angleichen.
   status: offen
