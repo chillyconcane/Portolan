@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.5, S. 49–50, PDF-S. 59–60; Feuer Pub. 113 (Nov. 2025) Nr. 4640, 4644, 4645, 4646. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Yachthäfen Torrevieja: Betreiberseiten ohne Angaben zu Plätzen, Tiefen und Funk bzw. nicht abrufbar, Drittquellen widersprüchlich. Befund b-004 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Torrevieja
