@@ -33,30 +33,30 @@ Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tr
 
 | Feuer | Lage | Kennung | Tragweite |
 |---|---|---|---|
-| Kap Lithari, Skyros | 38° 46,6′ N, 24° 40,9′ E | Fl(3) W 30 s | 16 sm |
-| Kap Gourouni, Skopelos | 39° 12,3′ N, 23° 35,5′ E | Fl(3) W 30 s | 20 sm |
-| Psathoura, Sporaden | 39° 30,2′ N, 24° 11,1′ E | Fl W 10 s | 17 sm |
-| Kap Kavoulia, Trikeri-Kanal | 39° 05,7′ N, 23° 03,1′ E | LFl(3) W 20 s | 20 sm |
-| Kap Kassandra, Chalkidiki | 39° 57,5′ N, 23° 21,7′ E | Fl(2) W 15 s | 24 sm |
-| Kap Megalo Emvolo, Thessaloniki | 40° 30,1′ N, 22° 49,0′ E | Fl W 10 s | 15 sm |
-| Alexandroupolis | 40° 50,6′ N, 25° 52,5′ E | Fl(3) W 15 s | 24 sm |
-| Kap Plaka, Ostspitze Limnos | 40° 02,1′ N, 25° 26,7′ E | Fl(3) W 30 s | 22 sm |
-| Kap Mourtzeflos, Westspitze Limnos | 39° 59,1′ N, 25° 02,0′ E | Fl(2) W 14 s | 13 sm |
-| Sigri, Westküste Lesbos | 39° 12,7′ N, 25° 49,8′ E | Fl(2) W 15 s | 21 sm |
-| Kap Papas, Westspitze Ikaria | 37° 30,7′ N, 25° 58,7′ E | Fl W 20 s | 25 sm |
+| Kap Lithari, Skyros | 38° 46,6′ N, 24° 40,9′ E | Fl(3)W 30 s | 16 sm |
+| Kap Gourouni, Skopelos | 39° 12,3′ N, 23° 35,5′ E | Fl(3)W 30 s | 20 sm |
+| Psathoura, Sporaden | 39° 30,2′ N, 24° 11,1′ E | Fl.W 10 s | 17 sm |
+| Kap Kavoulia, Trikeri-Kanal | 39° 05,7′ N, 23° 03,1′ E | LFl(3)W 20 s | 20 sm |
+| Kap Kassandra, Chalkidiki | 39° 57,5′ N, 23° 21,7′ E | Fl(2)W 15 s | 24 sm |
+| Kap Megalo Emvolo, Thessaloniki | 40° 30,1′ N, 22° 49,0′ E | Fl.W 10 s | 15 sm |
+| Alexandroupolis | 40° 50,6′ N, 25° 52,5′ E | Fl(3)W 15 s | 24 sm |
+| Kap Plaka, Ostspitze Limnos | 40° 02,1′ N, 25° 26,7′ E | Fl(3)W 30 s | 22 sm |
+| Kap Mourtzeflos, Westspitze Limnos | 39° 59,1′ N, 25° 02,0′ E | Fl(2)W 14 s | 13 sm |
+| Sigri, Westküste Lesbos | 39° 12,7′ N, 25° 49,8′ E | Fl(2)W 15 s | 21 sm |
+| Kap Papas, Westspitze Ikaria | 37° 30,7′ N, 25° 58,7′ E | Fl.W 20 s | 25 sm |
 
 Ergänzend für Thasos, Samothraki, Chios und Samos (Stand 2025):
 
 | Feuer | Lage | Kennung | Tragweite |
 |---|---|---|---|
-| Thasos, Kopf des Westwellenbrechers | 40° 46,9′ N, 24° 42,7′ E | Fl G 2 s | 4 sm |
-| Kamariotissa, Samothraki, Wellenbrecher | 40° 28,4′ N, 25° 28,1′ E | Fl R 3 s | 3 sm |
-| Venetiko, Südküste Chios | 38° 07,6′ N, 26° 00,8′ E | Fl(2) W 15 s | 12 sm |
-| Strovilo, nördlich der Stadt Chios | 38° 33,1′ N, 26° 09,8′ E | Fl W 5 s | 10 sm |
-| Pasas, Oinousses | 38° 30,1′ N, 26° 17,5′ E | Fl(2) W 15 s | 11 sm |
-| Vathy, Samos, Molenkopf | 37° 45,3′ N, 26° 58,2′ E | Fl R 3 s | 4 sm |
+| Thasos, Kopf des Westwellenbrechers | 40° 46,9′ N, 24° 42,7′ E | Fl.G 2 s | 4 sm |
+| Kamariotissa, Samothraki, Wellenbrecher | 40° 28,4′ N, 25° 28,1′ E | Fl.R 3 s | 3 sm |
+| Venetiko, Südküste Chios | 38° 07,6′ N, 26° 00,8′ E | Fl(2)W 15 s | 12 sm |
+| Strovilo, nördlich der Stadt Chios | 38° 33,1′ N, 26° 09,8′ E | Fl.W 5 s | 10 sm |
+| Pasas, Oinousses | 38° 30,1′ N, 26° 17,5′ E | Fl(2)W 15 s | 11 sm |
+| Vathy, Samos, Molenkopf | 37° 45,3′ N, 26° 58,2′ E | Fl.R 3 s | 4 sm |
 
-Pasas zeigt Fl(2) W 15s; ältere Listen führen noch Fl(2) W 20s. Maßgeblich ist das gültige Leuchtfeuerverzeichnis.
+Pasas zeigt Fl(2)W 15 s; ältere Listen führen noch Fl(2)W 20 s. Maßgeblich ist das gültige Leuchtfeuerverzeichnis.
 
 Kleine Feuer an Hafeneinfahrten und auf Inselchen fallen gelegentlich aus oder werden verändert. Bei Nacht ist deshalb mehr als ein Feuer zur Standortbestimmung heranzuziehen.
 

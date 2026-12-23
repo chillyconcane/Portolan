@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Außerhalb der Meltemi-Zeit ist die Nordägäis ein rauheres Revier als der Süden. Kalte Fallwinde vom Balkan, Tiefs mit Südwind und kurze Wintertage machen die Saison kürzer; im Hochsommer bringen Gewitter über den Bergen gelegentlich unangenehme Überraschungen. Der bekannteste dieser Winde ist der Vardaris, der im Winter durch das Axios-Tal in den Thermaischen Golf fällt (siehe 3.2).
+Außerhalb der Meltemi-Zeit ist die Nordägäis ein raueres Revier als der Süden. Kalte Fallwinde vom Balkan, Tiefs mit Südwind und kurze Wintertage machen die Saison kürzer; im Hochsommer gibt es über den Bergen gelegentlich Gewitter (siehe 3.5). Der bekannteste dieser Winde ist der Vardaris, der im Winter durch das Axios-Tal in den Thermaischen Golf fällt (siehe 3.2).

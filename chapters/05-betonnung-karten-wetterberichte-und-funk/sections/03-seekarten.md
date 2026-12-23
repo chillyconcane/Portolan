@@ -47,4 +47,4 @@ Von den privaten Kartenwerken deckt die G-Reihe von Imray das Revier mit diesen 
 - **G2 Ägäis Nord:** Übersegler mit Plänen der Dardanellen, der Zufahrt nach Istanbul und des Golfs von İzmit.
 - **G22 Nordostägäis.**
 - **G27 Lesbos und türkische Küste:** Pläne unter anderem von Mytilini, Sigri, dem Golf von Kalloni, dem Golf von Gera und Ayvalık.
-- **G28 Chios und türkische Küste:** Chios und Psara, die Südspitze von Lesbos und die türkische Küste bis Izmir.
+- **G28 Chios und türkische Küste:** Chios und Psara, die Südspitze von Lesbos und die türkische Küste bis İzmir.

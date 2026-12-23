@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Griechenland gehört zum Schengen-Raum. Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum. Seit dem 10. April 2026 läuft das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum im Vollbetrieb. Inhaber von Pässen aus Drittstaaten werden an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch erfasst; gestempelt wird nicht mehr. Eine vorherige Registrierung oder Gebühr gibt es nicht, und wer die Erfassung verweigert, kann zurückgewiesen werden. Im Revier betrifft das vor allem Fahrten zwischen den Inseln der Ostägäis und der türkischen Küste. Wie die Erfassung für Yachtbesatzungen in den Einreisehäfen abläuft, ist hier noch nicht beschrieben.
+Griechenland gehört zum Schengen-Raum. Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum. Seit dem 10. April 2026 läuft das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum im Vollbetrieb. Inhaber von Pässen aus Drittstaaten werden an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch erfasst; gestempelt wird nicht mehr. Eine vorherige Registrierung oder Gebühr gibt es nicht, und wer die Erfassung verweigert, kann zurückgewiesen werden. Im Revier betrifft das vor allem Fahrten zwischen den Inseln der Ostägäis und der türkischen Küste. Wie die Erfassung für Yachtbesatzungen in den Einreisehäfen abläuft, ist nicht gesichert belegt.
 
 ### Häfen mit Grenzkontrollstelle
 
@@ -42,9 +42,9 @@ Die amtliche Liste der Grenzübergangsstellen der EU vom Mai 2025 führt im Revi
 | Thessaloniki | – | Band „Thermaischer Golf und Thessaloniki“, Kapitel 2 „Thessaloniki“ |
 | Nea Moudania | – | Band „Thermaischer Golf und Thessaloniki“, Kapitel 3 „Epanomi bis Nea Moudania“ |
 | Dafni (Athos) | Zugang zum Athos siehe 7.3 | Band „Chalkidiki“, Kapitel 5 „Athos: Dafni und Ammouliani“ |
-| Ivira (Athos) | Zugang zum Athos siehe 7.3 | in den Regionalbänden noch nicht beschrieben |
+| Ivira (Athos) | Zugang zum Athos siehe 7.3 | ohne eigene Hafenbeschreibung |
 | Kavala | – | Band „Thrakische Küste und Thasos“, Kapitel 2 „Kavala“ |
-| Alexandroupoli | – | Band „Thrakische Küste und Thasos“, Kapitel 6 „Alexandroupolis“ |
+| Alexandroupolis | – | Band „Thrakische Küste und Thasos“, Kapitel 6 „Alexandroupolis“ |
 | Volos | – | Band „Pagasitischer Golf“, Kapitel 4 „Volos und Agria“ |
 | Myrina (Limnos) | – | Band „Samothraki, Limnos und Agios Efstratios“, Kapitel 2 „Limnos: Myrina“ |
 | Mytilini (Lesbos) | – | Band „Lesbos“, Kapitel 1 „Mytilini“ |
@@ -59,12 +59,12 @@ Die türkischen Grenzhäfen gegenüber nennt der Band „Türkische Ägäis – 
 
 ### Wann ein Port of Entry nötig ist
 
-Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss die Yacht vor der Ausreise in einem Port of Entry ausklarieren, und muss sie bei der Einreise in einem Port of Entry einklarieren?
+Für jede direkte Fahrt zwischen zwei Ländern stellen sich zwei Fragen: Muss die Yacht vor der Ausreise in einem Port of Entry (Hafen mit Grenzkontrollstelle) ausklarieren, und muss sie bei der Einreise in einem Port of Entry einklarieren?
 
 | Fahrt | Ausklarieren vor der Ausreise | Einklarieren bei der Einreise |
 |---|---|---|
-| Türkei → Griechenland | Ja, in einem türkischen Grenzhafen; das Transitlog wird dort abgegeben (Band „Türkische Ägäis – Reviergrundlagen“, Kapitel 5) | Ja, in einem griechischen Hafen mit Grenzkontrollstelle (Tabelle oben, 6.7) |
+| Türkei → Griechenland | Ja, in einem türkischen Grenzhafen; das türkische Transit Log wird dort abgegeben (Band „Türkische Ägäis – Reviergrundlagen“, Kapitel 5) | Ja, in einem griechischen Hafen mit Grenzkontrollstelle (Tabelle oben, 6.7) |
 | Griechenland → Türkei | Ja, in einem griechischen Hafen mit Grenzkontrollstelle: Zoll, Passkontrolle, dann Hafenpolizei (6.7) | Ja, in einem türkischen Grenzhafen (Band „Türkische Ägäis – Reviergrundlagen“, Kapitel 5) |
-| Bulgarien → Griechenland | Nein, beide Länder gehören zum Schengen-Raum; Bedingung: kein Anlauf eines türkischen Hafens unterwegs. Ob die Durchfahrt durch die türkischen Meerengen eigene Formalitäten verlangt, ist noch zu prüfen. | Nein; TEPAI vor der Ankunft und DEKPA oder Transit Log beim ersten Hafenamt bleiben Pflicht (6.3, 6.4) |
+| Bulgarien → Griechenland | Nein, beide Länder gehören zum Schengen-Raum; Bedingung: kein Anlauf eines türkischen Hafens unterwegs. Ob die Durchfahrt durch die türkischen Meerengen eigene Formalitäten verlangt, ist nicht gesichert belegt. | Nein; bezahlte TEPAI (spätestens bei der Ankunft) und DEKPA oder Transit Log beim ersten Hafenamt bleiben Pflicht (6.3, 6.4) |
 
 Auch wo kein Port of Entry nötig ist, bleiben Melde-, Zoll- und Hafenpflichten bestehen.

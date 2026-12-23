@@ -37,4 +37,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 - **Samos:** In der Bucht von Marathokampos an der Südküste fallen bei Nordwind gefährliche Böen von den Bergen; dort ankert man nicht. In der Straße von Samos sind die Böen bei Nordwind schwächer als vor dem Westende der Insel.
 - **Lesbos:** Der Golf von Kalloni bietet guten Schutz, ist aber heftigen Böen vom hohen Land ausgesetzt.
 
-Unter all diesen Küsten gilt: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind im Lee einer Insel stärker und unberechenbarer ist als auf freiem Wasser.
+Im Lee dieser Inseln und Halbinseln ist der Wind stärker und unberechenbarer als auf freiem Wasser; früh reffen und Abstand vom Ufer halten.

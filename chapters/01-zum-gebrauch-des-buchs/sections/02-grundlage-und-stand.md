@@ -29,8 +29,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Eastern Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 132, 16. Auflage 2020, berichtigt bis April 2024, abgeglichen mit der 17. Auflage 2026, berichtigt bis Oktober 2026. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025. Beide Werke sind für die Berufsschifffahrt gedacht; Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und sind aus amtlichen Stellen, Betreiberseiten und Revierbeschreibungen ergänzt.
+Die nautischen Grundlagen dieses Bandes stammen aus den Sailing Directions (Enroute) Eastern Mediterranean der National Geospatial-Intelligence Agency (NGA), Pub. 132, 16. Auflage 2020, berichtigt bis April 2024, abgeglichen mit der 17. Auflage 2026, berichtigt bis Oktober 2026. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025. Beide Werke sind für die Berufsschifffahrt gedacht; Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und sind nach Angaben amtlicher Stellen, Betreiberseiten und Revierbeschreibungen ergänzt.
 
 Das Seehandbuch beschreibt das Revier in mehreren Sektoren: die Nordostküste Euböas, Skyros, die übrigen Nördlichen Sporaden, den Pagasitischen Golf und Volos; die Nordküste der Ägäis vom Thermaischen Golf bis Alexandroupolis; die türkische Küste von der Straße von Samos bis İzmir und von İzmir bis zu den Dardanellen mit den vorgelagerten griechischen Inseln. Ikaria und Fourni stehen beim Dodekanes.
 
-Veränderliche Angaben wie Gebühren, Verfahren, Öffnungszeiten und Schutzgebietsgrenzen tragen im Text ihren Stand und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Wo eine Angabe noch nicht gegengeprüft ist, steht das beim jeweiligen Ort oder Thema; die offenen Punkte führt der Band als Befunde.
+Veränderliche Angaben wie Gebühren, Verfahren, Öffnungszeiten und Schutzgebietsgrenzen tragen im Text ihren Stand und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Wo eine Angabe noch nicht gegengeprüft ist, steht das beim jeweiligen Ort oder Thema.
