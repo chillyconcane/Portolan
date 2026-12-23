@@ -2005,7 +2005,7 @@
       "chapters_total": 6,
       "chapters_approved": 2,
       "sections_total": 33,
-      "sections_approved": 13,
+      "sections_approved": 18,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2015,12 +2015,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 6098,
+        "words": 6120,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 13
+          "approved": 18
         },
         "history": [
           {
@@ -2095,27 +2095,20 @@
           },
           {
             "date": "2026-12-23",
-            "words": 6098,
+            "words": 6120,
             "sections": {
               "total": 33,
               "open": 0,
               "written": 33,
-              "approved": 13
+              "approved": 18
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T12:53:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.26 (f7b5285)",
+      "updated_at": "2026-12-23T15:16:06Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
