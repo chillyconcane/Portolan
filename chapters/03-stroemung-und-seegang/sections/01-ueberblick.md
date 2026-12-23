@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Führt in Strom, Gezeit und Seegang des Reviers ein.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Große Bedeutung in der Meerenge, rasche Abnahme nach Osten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

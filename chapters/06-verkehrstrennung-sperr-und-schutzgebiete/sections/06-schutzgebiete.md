@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Schutzgebiete.
+Nennt die Schutzgebiete des Reviers.
 
 ## Kurzbeschreibung
 
-Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, militärische Sperrgebiete, Grenzgewässer und Schutzgebiete.
+Islas Chafarinas, Nationalparks Al Hoceïma und El Kala, Îles Habibas.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die spanischen Islas Chafarinas sind ein Schutzgebiet des Netzes Natura 2000 mit einem 500 m breiten Meeresstreifen; betreten werden dürfen sie nur zu wissenschaftlichen Zwecken mit Genehmigung (MITECO, siehe Abschnitt 1.5). Für den Nationalpark Al Hoceïma, die Îles Habibas und den Nationalpark El Kala sind Regeln für Yachten nicht ermittelt.
+Die spanischen Islas Chafarinas, etwa 27 sm östlich von Melilla, sind ein Schutzgebiet des Netzes Natura 2000 mit einem 500 m breiten Meeresstreifen. Genehmigungen zum Betreten gibt es nur für wissenschaftliche Aufenthalte, mit Zustimmung der spanischen Nationalparkverwaltung und des Verteidigungsministeriums (MITECO, ohne Datum). Für den Nationalpark Al Hoceïma, die Îles Habibas und den Nationalpark El Kala sind Regeln für Yachten nicht ermittelt.

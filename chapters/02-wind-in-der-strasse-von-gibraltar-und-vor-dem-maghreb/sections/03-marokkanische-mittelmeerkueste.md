@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Marokkanische Mittelmeerküste.
+Beschreibt die Windverhältnisse an der marokkanischen Mittelmeerküste.
 
 ## Kurzbeschreibung
 
-Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung.
+Jahresgang an der Rifküste, Stürme, Al Hoceïma und Melilla, Wetterregel am Monte Gurugú.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

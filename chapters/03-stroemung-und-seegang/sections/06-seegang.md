@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seegang.
+Nennt die belegten Seegangsgefahren des Reviers.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Brechende See über den Bänken am Westeingang, Täuschung vor dem Golf von Arzew.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

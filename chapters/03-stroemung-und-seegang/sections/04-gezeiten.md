@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten.
+Gibt Tidenhübe des Reviers und windbedingte Wasserstandsänderungen in Algerien an.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Spring- und Nipphub von Tanger bis Melilla, Windstau in algerischen Häfen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

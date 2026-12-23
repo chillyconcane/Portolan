@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage und Stand.
+Nennt die Quellen des Bandes mit Ausgabe und Stand und sagt, wie weit der Redaktionsstand reicht.
 
 ## Kurzbeschreibung
 
-Wie das Buch aufgebaut ist, woher die Angaben stammen, wie Stand und Quellen gekennzeichnet sind und welche amtlichen Unterlagen es nicht ersetzt.
+Pub. 131 (2025) und Pub. 113 (Nov. 2025), ergänzende Quellen für Sportboote, Redaktionsstand, Positionsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

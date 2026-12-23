@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Thunfischnetze.
+Beschreibt Thunfischnetze und ihre Kennzeichnung.
 
 ## Kurzbeschreibung
 
-Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, militärische Sperrgebiete, Grenzgewässer und Schutzgebiete.
+Netze bis 7 sm vor der Küste, Tages- und Nachtbezeichnung unter spanischer Aufsicht.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

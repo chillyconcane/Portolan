@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seenotrettung.
+Beschreibt die Zuständigkeiten für Seenotrettung.
 
 ## Kurzbeschreibung
 
-IALA-Region A, Seekarten, Wetterberichte und Küstenfunkstellen Marokkos, Spaniens und Algeriens, Navtex.
+MRCC Tarifa, CSTM Tanger, MRCC Rabat, CNOSS, Notruf auf Kanal 16 und DSC.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Küstenströme.
+Beschreibt die Küstenströme vor Marokko und Algerien.
 
 ## Kurzbeschreibung
 
-Der einsetzende Atlantikstrom und die Gezeitenströme in der Straße von Gibraltar, der Algerische Strom, Seegang an der offenen Küste.
+Gegenstrom an der Rifküste, Algerischer Strom nach Osten, örtliche Ströme bis Cap de Fer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

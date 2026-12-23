@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Algerische Küste.
+Fasst die wenigen belegten Windangaben für die algerische Küste zusammen.
 
 ## Kurzbeschreibung
 
-Levante und Poniente in der Meerenge, Mistral-Ausläufer vor Algerien, Scirocco, Gewitter, jahreszeitliche Verteilung.
+Cap Bougaroun, Cap de Fer, Golf von Arzew, fehlende Monatsstatistik.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golf von Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
 
-Eine Windstatistik nach Monaten für Algier und Oran ist nicht ermittelt, ebenso, wie die Wetterdienste Algeriens (ONM) und Marokkos (DGM) Seewetter für Yachten verbreiten.
-
-Wie oft Levante und Poniente in den einzelnen Monaten wehen und wie lange eine Lage typischerweise anhält, ist aus einer aktuellen Quelle nicht ermittelt. Die laufende Vorhersage für die Meerenge, für Melilla und für Alborán gibt der spanische Wetterdienst AEMET heraus; sie wird über UKW gesendet (siehe Abschnitt 1.4).
+Eine Windstatistik nach Monaten für Algier und Oran ist nicht ermittelt. Wetterberichte für das Revier stehen in Abschnitt 4.4.

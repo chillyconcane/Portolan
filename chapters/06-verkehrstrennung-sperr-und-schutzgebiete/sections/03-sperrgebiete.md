@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Sperrgebiete.
+Nennt die Sperrgebiete und Verkehrsregelungen vor der Küste.
 
 ## Kurzbeschreibung
 
-Das Verkehrstrennungsgebiet in der Straße von Gibraltar, Meldepflichten, militärische Sperrgebiete, Grenzgewässer und Schutzgebiete.
+Aussetzung östlich von Algier mit Korridoren, Mers el-Kébir, Oran, Tanger Med.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,9 +31,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- **Östlich von Algier:** Algerien hat die Fahrt in seinen Hoheitsgewässern bis 10 sm vor der Küste zwischen 3°15′ E und 4°10′ E vorübergehend ausgesetzt (seit 1996, zuletzt Dezember 2019 bestätigt). Schiffe von und nach Zemmouri und Dellys müssen festgelegte Nord-Süd-Korridore benutzen.
-- **Mers el-Kébir:** Der Marinehafen westlich von Oran samt Zufahrt ist für zivile Fahrzeuge gesperrt (siehe Abschnitt 5.5).
+- **Östlich von Algier:** Algerien hat die Fahrt in seinen Hoheitsgewässern bis 10 sm vor der Küste zwischen 3°15′ E und 4°10′ E vorübergehend ausgesetzt (seit 1996, zuletzt Dezember 2019 bestätigt). Schiffe von und nach Zemmouri, Dellys und Tigzirt müssen festgelegte Nord-Süd-Korridore benutzen; ihre Grenzen zeigt die Seekarte.
+- **Mers el-Kébir:** Der Marinehafen westlich von Oran samt Zufahrt ist für Handels-, Fischerei- und Sportboote gesperrt; Zufahrt und Einfahrt sind nur mit Erlaubnis der Marine in Oran möglich.
 - **Oran:** In der Zufahrt gilt ein nicht von der IMO angenommenes Verkehrstrennungsgebiet, dessen Benutzung für Schiffe nach Oran Pflicht ist; vor der Hafeneinfahrt liegt ein Ankerverbotsgebiet.
-- **Tanger Med:** Um den Großhafen liegen Reeden und Zufahrten der Berufsschifffahrt. Wer den Hafen anläuft, meldet sich vorher bei der Verkehrszentrale auf UKW-Kanal 14.
+- **Tanger Med:** Um den Großhafen liegen Reeden und Zufahrten der Berufsschifffahrt. Wer den Hafen anläuft, meldet sich vorher bei der Verkehrszentrale (Kanal siehe Abschnitt 4.3).
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt die Aussetzung östlich von Algier weiterhin als geltend, ohne Datum. Es nennt Nord-Süd-Korridore für Zemmouri, Dellys und zusätzlich für Tigzirt; ihre Grenzen gibt es in Längengraden an, die Seekarte zeigt sie.
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt die Aussetzung östlich von Algier weiterhin als geltend, ohne Datum, und gibt die Grenzen der Korridore in Längengraden an.
