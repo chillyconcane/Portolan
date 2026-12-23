@@ -651,3 +651,66 @@ belege:
   certainty: likely
   sections:
   - sec-06-09-loeschflugzeuge
+- id: bel-0065
+  src: src-nga-pub140-2025
+  claim: 'Überblick Wind: Seewind und Landwind im Mittelmeer (Zeiten, Stärken, Reichweite), Gewitter im Herbst, Libeccio mit Gewittern an Luvhängen'
+  locator: Mediterranean Sea, Winds, Regional winds Nr. 20, Precipitation; PDF-S. 451–455
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0066
+  src: src-web-corsenetinfos-orages-2024
+  claim: 'Überblick Wind: Sommergewitter über dem Gebirge ab frühem Nachmittag mit Übergreifen auf die Küste, Warnung von Météo-France'
+  locator: Artikel vom 27.08.2024
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0067
+  src: src-nga-pub140-2025
+  claim: 'Tramontane: kalter Wind aus NE bis N, besonders im Norden Korsikas, mit Hoch von Westen nach Tief, schönes Wetter mit vereinzelten Schauern'
+  locator: Mediterranean Sea, Regional winds Nr. 38; PDF-S. 454
+  certainty: likely
+  sections:
+  - sec-02-03-mistral-und-tramontane
+- id: bel-0068
+  src: src-web-oqlf-tramontane
+  claim: 'Tramontane: im Bas-Languedoc und Roussillon ein Nordwestwind'
+  locator: Fiche 17569100
+  certainty: likely
+  sections:
+  - sec-02-03-mistral-und-tramontane
+- id: bel-0069
+  src: src-nga-pub140-2025
+  claim: 'Strom an den Küsten: Nordströme an West- und Ostküste, Ligurischer Strom ab Cap Corse, 0,4–0,6 kn vor Nizza; Korsischer Kanal 0,5 kn NNW, bei Nordwind bis 1,8 kn, Gegenstrom unter der korsischen Küste'
+  locator: Mediterranean Sea, Currents; PDF-S. 456 und 458
+  certainty: likely
+  sections:
+  - sec-03-02-strom-an-den-kuesten
+- id: bel-0070
+  src: src-paper-sciascia-corsica-channel
+  claim: 'Strom an den Küsten: Strom im Korsischen Kanal im Winter und Frühjahr stärker, im Sommer und Frühherbst zeitweise umgekehrt'
+  locator: Einleitung und Abschn. 3
+  certainty: likely
+  sections:
+  - sec-03-02-strom-an-den-kuesten
+- id: bel-0071
+  src: src-web-noaa-wmm-2025
+  claim: 'Missweisung um Korsika am 23.12.2026: 3,44° bis 3,62° Ost, jährliche Änderung 6,0′ bis 6,3′ nach Ost'
+  locator: WMM-2025, fünf Punkte (siehe Recherche-Notiz im Abschnitt)
+  certainty: confirmed
+  sections:
+  - sec-04-03-missweisung-und-magnetische-stoerungen
+- id: bel-0072
+  src: src-legal-decret-2017-426-rn-iles-cap-corse
+  claim: 'Naturreservate: Reserve der Inseln am Cap Corse (Finocchiarola, Giraglia, Capense), Betretungsverbot, 10-m-Annäherungsverbot, Ankerverbote, Fischen bis 10 m verboten, Überflug unter 300 m verboten'
+  locator: Art. 1, 10, 14, 15, 16
+  certainty: confirmed
+  sections:
+  - sec-06-02-naturreservate
+- id: bel-0073
+  src: src-web-ofb-pnm-cap-corse-agriate
+  claim: 'Naturreservate: Meeresnaturpark Cap Corse et Agriate seit 15.07.2016, 6.830 km², nördlich Bastia bis Belgodère, bis an italienische Gewässer, Verwaltungsrat, Ankerordnung an drei Stellen im Sommer'
+  locator: Seite des OFB
+  certainty: likely
+  sections:
+  - sec-06-02-naturreservate
