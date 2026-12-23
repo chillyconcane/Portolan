@@ -24,11 +24,15 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst, nach Orten gegliedert und bis Bonassola ergänzt; Titel nach den Orten. Belege: Pub. 131 (2025) Abschn. 10.19, S. 221; 10.20, S. 221–222; Feuer Pub. 113 (Nov. 2025) Nr. 7676, 7692. Hafenfeuer Chiavari in Pub. 113 unter „Portofino“ gruppiert, nicht übernommen; Nachlauf. Liegeplätze ohne Beleg. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Hafenfeuer Chiavari nach Pub. 113 (Nov. 2025) Nr. 7664, 7668, 7672 nach Position zugeordnet und im Text ergänzt. Liegeplätze nicht ermittelt, Befund b-002 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Chiavari
 
 Die Industrie- und Badestadt liegt an der Nordwestseite der Mündung des Torrente Entella. Vor ihr liegt ein von Molen umschlossener Kleinhafen. In der Stadtmitte steht eine alte Festung, dicht östlich des Hafens ein Kloster mit schwarzer Kuppel. Nahe der Küste steht die rot-weiß waagerecht gestreifte Colonia Marina di Chiavari.
+
+Feuer Chiavari (im Feuerverzeichnis privat; Stand 2025): Außenmole Fl G 3s, Feuerhöhe 8 m, Tragweite 8 sm; Mole F G, Feuerhöhe 4 m, Tragweite 3 sm; Molo sottoflutto F R, Feuerhöhe 4 m, Tragweite 3 sm.
 
 ### Lavagna
 

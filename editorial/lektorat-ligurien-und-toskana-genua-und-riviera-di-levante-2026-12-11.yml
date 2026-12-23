@@ -28,6 +28,7 @@ befunde:
   befund: 'Ausführlichkeit: 1 Hinweise der Vorprüfung. Die Abschnitte sind nutzbar, einzelne Orts- und Sachdarstellungen
     können mit weiteren belegbaren Angaben gestreckt werden.'
   richtung: Belegbare Angaben ergänzen, keinen Fülltext.
+  frage: 'Nicht ermittelt (23.12.2026): Zusätzliche belegbare Angaben liegen in den vorhandenen Quellen nur vereinzelt vor (ergänzt: Hafenfeuer Chiavari, Abschnitt 4.1); der Rest ist gezielte Quellenarbeit je Ort.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -35,4 +36,5 @@ befunde:
   schweregrad: gering
   befund: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
   richtung: Technische und visuelle Ausgabe vorbereiten; keine Freigabe behaupten.
+  frage: 'Nicht ermittelt (23.12.2026): OSM-Korrekturlauf, Bildrechte, Forenprüfung und PDF-Probedruck sind technische und visuelle Schritte, keine Quellenfrage; unverändert offen.'
   status: offen

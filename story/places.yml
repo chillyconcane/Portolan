@@ -189,6 +189,13 @@ places:
   kind: Bucht
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 44.3164
+    lon: 9.175079
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-punta-di-portofino
   name: Punta di Portofino
   kind: Kap
@@ -238,11 +245,25 @@ places:
   kind: Ort
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 44.33676
+    lon: 9.266955
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-punta-manara
   name: Punta Manara
   kind: Kap
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 44.25239
+    lon: 9.4049
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-moneglia
   name: Moneglia
   kind: Ort
@@ -261,6 +282,13 @@ places:
   kind: Bucht
   sections:
   - sec-04-01-ueberblick
+  position:
+    lat: 44.18354
+    lon: 9.582525
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-punta-del-mesco
   name: Punta del Mesco
   kind: Kap
@@ -279,16 +307,37 @@ places:
   kind: Ort
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 44.14652
+    lon: 9.655558
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-vernazza
   name: Vernazza
   kind: Ort
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 44.13494
+    lon: 9.682775
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-corniglia
   name: Corniglia
   kind: Ort
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 44.11996
+    lon: 9.708687
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-capo-di-monte-negro
   name: Capo di Monte Negro
   kind: Kap

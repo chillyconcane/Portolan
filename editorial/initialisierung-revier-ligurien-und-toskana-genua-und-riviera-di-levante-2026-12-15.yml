@@ -15,6 +15,7 @@ befunde:
   befund: Hafenfeuer Chiavari in Pub. 113 unter „Portofino“ gruppiert, nicht übernommen; Liegeplätze Chiavari, Lavagna, Sestri
     Levante ohne Beleg.
   richtung: 'Nachlauf: amtliche Feuerliste, Hafenbetreiber.'
+  frage: 'Nicht ermittelt (23.12.2026): Hafenfeuer Chiavari aus Pub. 113 (Nov. 2025) Nr. 7664, 7668, 7672 (Position 44°18,7′–44°18,8′ N 9°19,0′–9°19,3′ E, im Verzeichnis als privat geführt) im Text ergänzt. Liegeplätze Chiavari, Lavagna, Sestri Levante: in den vorhandenen Quellen nicht belegt, Hafenbetreiberseiten nicht ausgewertet.'
   status: offen
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -22,6 +23,7 @@ befunde:
   schweregrad: gering
   befund: 'Yachtbecken Rapallo und Hafen Santa Margherita: Liegeplätze und Tiefen ohne aktuellen Beleg.'
   richtung: 'Nachlauf: Hafenbetreiber.'
+  frage: 'Nicht ermittelt (23.12.2026): Liegeplätze und Tiefen von Rapallo und Santa Margherita sind in den vorhandenen Quellen nicht belegt; Hafenbetreiberseiten nicht ausgewertet.'
   status: offen
 - id: b-004
   abschnitt: sec-05-01-ueberblick
@@ -29,6 +31,7 @@ befunde:
   schweregrad: gering
   befund: Levanto Kleinhafen und Boothäfen der Cinque Terre ohne Liegeplatzangaben; Zonen des Schutzgebiets nicht im Einzelnen.
   richtung: 'Nachlauf: Reglement 2026, Gemeinde Levanto.'
+  frage: 'Nicht ermittelt (23.12.2026): Liegeplätze Levanto und der Cinque-Terre-Boothäfen sowie die Schutzgebietszonen (Reglement 2026) sind in den vorhandenen Quellen nicht belegt; Gemeinde Levanto und Reglement nicht ausgewertet.'
   status: offen
 - id: b-005
   abschnitt: book
@@ -37,4 +40,5 @@ befunde:
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 9 Orte ohne Position (San Fruttuoso, Schutzgebiet Portofino, Zoagli, Punta
     Manara, Bonassola, Monterosso, Vernazza, Corniglia, Capo di Monte Negro).
   richtung: 'Nachlauf: amtliche Zweitquellen, Positionen.'
+  frage: 'Nicht ermittelt (23.12.2026): Sieben Orte (San Fruttuoso, Zoagli, Punta Manara, Bonassola, Monterosso al Mare, Vernazza, Corniglia) mit OSM-Position im Ortsregister ergänzt. Meeresschutzgebiet Portofino (Fläche) und Capo di Monte Negro sind in OSM nicht als Punkt auffindbar. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
   status: offen
