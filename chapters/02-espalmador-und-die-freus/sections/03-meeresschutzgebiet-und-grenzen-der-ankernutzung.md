@@ -24,6 +24,8 @@ Consell Insular de Formentera, Reserva Marina des Freus, abgerufen am 04.12.2026
 
 **Initialisierung 12.12.2026:** Abschnitt nach Schutzgebiet, Kernzone und Freu Grande gegliedert. Die Anker- und Tauchverbote sind aus der amtlichen Inselinformation übernommen; die Grenzen bleiben dem Plan vorbehalten. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Strömungen im Freu Grande: Pub. 131 (Abgleichsfassung Stand 27.08.2026, Abschn. 4.13) nennt starke, unregelmäßige Strömungen bei Sturm, die häufig gegen den Wind setzen; Tiefen 4,5 m und 6,1 m stimmen. Eine aktuelle amtliche Bekanntmachung nicht gefunden, Befund b-008 bleibt offen. Keine Freigabe.
+
 ## Manuskript
 
 ### Reserva Marina des Freus
