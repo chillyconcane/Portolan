@@ -4643,7 +4643,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4198,
+        "words": 4023,
         "sections": {
           "total": 33,
           "open": 0,
@@ -4680,13 +4680,23 @@
               "written": 33,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4023,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:17:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T10:08:13+01:00",
+      "last_commit": "Merge pull request #2771 from chillyconcane/claude/w0-beschreibung-marokko",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5259,7 +5269,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5807,
+        "words": 5611,
         "sections": {
           "total": 40,
           "open": 0,
@@ -5316,13 +5326,23 @@
               "written": 40,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 5611,
+            "sections": {
+              "total": 40,
+              "open": 0,
+              "written": 40,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:18:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T10:05:17+01:00",
+      "last_commit": "Merge pull request #2769 from chillyconcane/claude/project-thread-k8hs1s",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6683,7 +6703,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4466,
+        "words": 4461,
         "sections": {
           "total": 33,
           "open": 0,
@@ -6730,13 +6750,23 @@
               "written": 33,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-23",
+            "words": 4461,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-22T13:21:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.25 (035b089)",
+      "updated_at": "2026-12-23T09:04:23Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -11890,7 +11920,7 @@
       "chapters_total": 10,
       "chapters_approved": 6,
       "sections_total": 38,
-      "sections_approved": 10,
+      "sections_approved": 12,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11900,12 +11930,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 11747,
+        "words": 11865,
         "sections": {
           "total": 38,
           "open": 0,
           "written": 38,
-          "approved": 10
+          "approved": 12
         },
         "history": [
           {
@@ -12020,12 +12050,12 @@
           },
           {
             "date": "2026-12-23",
-            "words": 11747,
+            "words": 11865,
             "sections": {
               "total": 38,
               "open": 0,
               "written": 38,
-              "approved": 10
+              "approved": 12
             }
           }
         ],
@@ -12033,13 +12063,13 @@
       },
       "pending": 0,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-23T08:42:27Z",
+      "updated_at": "2026-12-23T09:02:00Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
