@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst, Quellennennungen und Prüfvermerke aus dem Text genommen. Grundlage: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Vorgänger 2020 (`src-nga-pub132-2020-stand2024`), Pub. 113 (Nov. 2025). Alte Ausgaben 2011 nicht mehr zitiert. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-001 (Bericht 12.12.): Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe. Teilnachweis: Der Feuerabgleich vom 16.12.2026 gegen Pub. 113 (Nov. 2025) prüfte 27 Feuer, davon 2 mit übereinstimmender Kennung; die Neufassung vom 16.12.2026 stützt jeden Abschnitt auf Pub. 132 (2026). Eine vollständige Prüfung aller Grundlagenangaben gegen amtliche Quellen liegt nicht vor; Einzelpunkte stehen in den Befunden vom 15.12.2026. Keine Freigabe.
+
 ## Manuskript
 
 Die Küsten- und Hafenbeschreibungen der Serie sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, und mit dessen Neuausgabe vom Oktober 2026; die Feuer mit dem Feuerverzeichnis von November 2025. Angaben für Yachten zu Marinas, Gebühren, Formalitäten und Schutzgebieten kommen aus Veröffentlichungen griechischer Behörden und aus weiteren Unterlagen; sie ändern sich oft.

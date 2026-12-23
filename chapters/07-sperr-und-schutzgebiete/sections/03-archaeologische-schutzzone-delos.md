@@ -27,6 +27,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Quellennennungen aus dem Text genommen. Amtlicher Wortlaut der Hafenvorschrift Mykonos zu Delos nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-008 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Der amtliche Wortlaut der Hafenvorschrift Mykonos zur 500-m-Zone um Delos liegt nicht vor. Die gelesenen Seiten des Hafenfonds Mykonos (mykonosports.gr, Yachten; abgerufen 23.12.2026) regeln den neuen Hafen Tourlos und den Alten Hafen, enthalten aber keine Delos-Vorschrift. Keine Freigabe.
+
 ## Manuskript
 
 Vor der Insel Delos sind die Fahrt innerhalb von 0,2 sm vor der Küste und das Anlanden ohne Erlaubnis der örtlichen Behörden verboten. Besucher kommen mit den Ausflugsbooten von Mykonos. Nach der Hafenvorschrift von Mykonos nähern sich Fahrzeuge Delos nicht auf weniger als 500 m und fahren, liegen oder ankern dort nicht; im Hafen von Delos ankern sie nur während der Öffnungszeiten der Ausgrabungsstätte. Der amtliche Wortlaut dieser Vorschrift ist hier noch nicht beschrieben. Die Nachbarinsel Rinia darf nur nach Absprache mit der Antikenbehörde der Kykladen betreten werden.
