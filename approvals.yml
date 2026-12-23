@@ -231,3 +231,17 @@ entries:
   commit: bce329cccc72f358e890f67643bc306de482487f
   note: 'Ausdrückliche Schreibfreigabe im Chat für alle Abschnitte der Serie. Bevollmächtigung:
     GitHub PR #1284, Review 6239742263.'
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:11.059483+00:00'
+  by: chillyconcane
+  commit: c8d371d3c80358a3e84951df58ba99cb19fe347f
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:11.059483+00:00'
+  by: chillyconcane
+  commit: c8d371d3c80358a3e84951df58ba99cb19fe347f
+  note: content_sha256=80e97de58be7e17364c222b93f4568b73db83dddda31398eab6dc548f70b27f9
