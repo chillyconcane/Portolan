@@ -98,6 +98,13 @@ places:
   kind: Kap
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 42.61937
+    lon: 10.07957
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
 - id: pl-cala-san-giovanni
   name: Cala San Giovanni
   kind: Bucht
