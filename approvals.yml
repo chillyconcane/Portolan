@@ -376,3 +376,12 @@ entries:
   by: chat
   commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
   note: content_sha256=9eed009155c64d2146ea6fce5bd0fbce53a78eb2ba9134b74f5522da87ca9cfc
+- kind: chapter
+  id: ch-04-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-23T10:30:00+00:00'
+  by: chat
+  commit: 66732d1e3aa38116c77141372cc5f98cdb92a506
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: alle Abschnitte
+    geschlossen, Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden,
+    Faktenpunkte erledigt, keine offene Rückfrage.'
