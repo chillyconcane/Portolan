@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Zwischen Port-Vendres und dem Cap Leucate tritt bei Ostwind häufig Nebel auf. Bei schlechtem Wetter bleibt man dort in Wassertiefen von mehr als 25 m. Bei Marseille ist die Sicht bei Ostwind nur mäßig, oft regnet es. An ruhigen Sommertagen steht dort morgens manchmal Nebel bis 2 sm vor der Küste, der sich bis Mittag auflöst.
+Zwischen Port-Vendres und dem Cap Leucate tritt bei Ostwind häufig Nebel auf. Bei schlechtem Wetter bleibt man dort in Wassertiefen von mehr als 25 m. Vor Marseille ist die Sicht bei Ostwind nur mäßig, oft regnet es. An ruhigen Sommertagen steht dort morgens manchmal Nebel bis 2 sm vor der Küste, der sich bis Mittag auflöst.
 
 Nebel und schlechte Sicht sind nach Pub. 140 (Stand 2026) im Winter weit häufiger als in den übrigen Jahreszeiten. Dichter Seenebel entsteht im Mittelmeer vor allem, wenn feuchte Luft mit südlichen Winden über das kühlere Wasser zieht; der Golfe du Lion gehört zu den Gebieten, in denen dieser Nebel dick werden kann. Bei Schwachwind bildet sich an der Küste frühmorgens manchmal Strahlungsnebel, der sich bald nach Sonnenaufgang auflöst. Im Sommer ist die Sicht meist ausgezeichnet, außer am Morgen in der Nähe großer Städte. Mit südlichen Winden kann Staub aus Nordafrika die Sicht ebenso plötzlich verringern wie Nebel; an einem Ort hält das selten länger als 12 Stunden.

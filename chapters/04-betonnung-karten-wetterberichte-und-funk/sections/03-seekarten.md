@@ -25,9 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Amtliche Seekarten für diese Küste erscheinen beim französischen hydrographischen Dienst SHOM.
-
-Für die Küste vom Cap Cerbère bis zum Cap Sicié gibt der SHOM nach seiner Kartenliste von 2021 diese Karten heraus:
+Die amtlichen Seekarten gibt der französische hydrographische Dienst SHOM heraus. Für die Küste vom Cap Cerbère bis zum Cap Sicié nennt seine Kartenliste von 2021 diese Karten:
 
 - 7008 (1:250 000): Cabo de San Sebastián bis Fos-sur-Mer
 - 6843: Cabo de Creus bis Port-Barcarès
@@ -38,4 +36,4 @@ Für die Küste vom Cap Cerbère bis zum Cap Sicié gibt der SHOM nach seiner Ka
 - 6767: Fos-sur-Mer bis Marseille
 - 7406: Marseille bis Toulon
 
-Die Karten ab 6843 haben Maßstäbe um 1:50 000. Ob alle Nummern 2026 noch gelten, ist nicht geprüft. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch vertreibt der SHOM seine Karten als Rasterkarten und als Vektorkarten im Format S-57. Eigene Karten für den Étang de Thau und den Canal du Rhône à Sète sind nicht ermittelt.
+Die Karten ab 6843 haben Maßstäbe um 1:50 000. Ob alle Nummern 2026 noch gelten, ist nicht ermittelt. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch vertreibt der SHOM seine Karten als Rasterkarten und als Vektorkarten im Format S-57. Eigene Karten für den Étang de Thau und den Canal du Rhône à Sète sind nicht ermittelt.

@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Häfen werden ausgebaut, Fahrwasser verlegt und Schutzgebiete neu ausgewiesen. Veränderliche Angaben wie Gebühren, Verfahren und Schutzgebietsgrenzen tragen im Text ihren Stand oder ihr Abrufdatum und sind vor der Fahrt bei der zuständigen Stelle zu prüfen. Was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Redaktionsstand: Dezember 2026. Er gilt für die in diesem Band abgeglichenen Grundlagenangaben und bestätigt nicht alle Revierangaben neu.

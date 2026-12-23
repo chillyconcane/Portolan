@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Golfe du Lion hat bei Seeleuten einen schlechten Ruf. Er ist bekannt für schlechtes Wetter und plötzliche Wetterumschwünge; Windstille ist selten. Vorherrschend ist Wind aus Nord und Nordwest, besonders im Winter. Im Sommer gibt es nur selten Sturm.
+Der Golfe du Lion hat bei Seeleuten einen schlechten Ruf. Er ist bekannt für raues Wetter und plötzliche Umschwünge; Windstille ist selten. Vorherrschend ist Wind aus Nord und Nordwest, besonders im Winter. Im Sommer gibt es nur selten Sturm.
 
 Der Winter ist die stürmischste Jahreszeit. Nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ist Sturm nirgends im Mittelmeer so häufig wie im Golfe du Lion: Im inneren Golf weht im Winter mehr als 20 Prozent der Zeit Sturm, auf offener See etwa 10 Prozent. Im Frühjahr und Herbst ist Sturm etwa halb so häufig wie im Winter.
 
