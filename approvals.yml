@@ -31,3 +31,17 @@ entries:
   commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
   note: 'Im Chat ausdrücklich bestätigt: Schreiben für diese vier Abschnitte erlauben. Keine Abschnitts-
     oder Veröffentlichungsfreigabe.'
+- kind: writing
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:19.948382+00:00'
+  by: chillyconcane
+  commit: c76bd292210c521cfaaaeb91bacf7e533898c1f9
+  note: Auftrag zur redaktionellen Bearbeitung der Einstiegsbände.
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-23T18:34:19.948382+00:00'
+  by: chillyconcane
+  commit: c76bd292210c521cfaaaeb91bacf7e533898c1f9
+  note: content_sha256=d1c83d5a501da5b463c7a7130b510671e93cf5237bd9bb6e7610adb7fcfe6f3c
