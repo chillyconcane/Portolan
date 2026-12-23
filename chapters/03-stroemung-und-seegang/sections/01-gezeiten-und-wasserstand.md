@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Gezeiten und Wasserstand.
+Erklärt, wie gering die Gezeiten sind und wie stark der Wind den Wasserstand verändert.
 
 ## Kurzbeschreibung
 
-Ligurischer Strom, Seegang bei Mistral um die Îles d’Hyères, Schwell in den Häfen.
+Tidenhub in Toulon, Cannes, Nizza und Antibes, Gezeitenwasserstände in Monaco, Windstau in Nizza und Toulon.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

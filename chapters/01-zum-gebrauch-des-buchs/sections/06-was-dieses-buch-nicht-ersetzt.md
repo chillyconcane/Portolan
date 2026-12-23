@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was dieses Buch nicht ersetzt.
+Grenzt ab, wofür der Band nicht gedacht ist und welche amtlichen Unterlagen an Bord gehören.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+Keine Feuersektoren und Betonnungsdetails, amtliche Seekarten, Leuchtfeuerverzeichnis, Nachrichten für Seefahrer, Verordnungen, Verantwortung des Skippers.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

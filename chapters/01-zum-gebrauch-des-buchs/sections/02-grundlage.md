@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Grundlage.
+Nennt die Werke, auf denen Gliederung und Einzelangaben des Bands beruhen.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+NGA-Werke Pub. 131 und Pub. 113 von 2011, ihre Ausrichtung auf die Handelsschifffahrt, Pub. 131 in der Ausgabe 2025 als Abgleich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

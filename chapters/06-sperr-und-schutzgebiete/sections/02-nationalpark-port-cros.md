@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nationalpark Port-Cros.
+Erklärt die Regeln für Fahrt, Ankern und Festmachen im Nationalpark Port-Cros und bei Porquerolles.
 
 ## Kurzbeschreibung
 
-Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerverbote über Seegras.
+Geschwindigkeitsgrenzen, Ankerverbote nach Schiffslänge, Fäkalientank, Bojenfeld Port-Cros, Regeln für Porquerolles, Sperrungen in der Brutzeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

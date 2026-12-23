@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Erklärt die Betonnung nach IALA A und die gelben Tonnen der 300-m-Uferzone.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+IALA A, schwimmende Seezeichen als Ortungshilfe, 5 kn im 300-m-Streifen, Bade- und Wassersportzonen, Zufahrtskanäle, Zuständigkeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Zeigt, welches Gebiet der Band abdeckt, wie er aufgebaut ist und welche Bände der Serie die Häfen beschreiben.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+Fahrtgebiet von Toulon bis Menton, Inhalt der Kapitel 1 bis 6, die vier Revierbände von West nach Ost, Nachbarbände im Westen und Osten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

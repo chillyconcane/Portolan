@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Angaben und Abkürzungen.
+Erklärt die Einheiten, Richtungen und Kurzformen, die der Band verwendet, und wie genau Positionsangaben zu verstehen sind.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+Rechtweisende Richtungen, Wind- und Stromrichtung, Seemeilen und Meter, Tiefen und Höhen, Feuerkennungen, Genauigkeit der Positionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

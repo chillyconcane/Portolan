@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Mistral.
+Erklärt, wie der Mistral entsteht, wie stark er wird und wie weit er nach Osten reicht.
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Wetterlage, Jahreszeit und Dauer, Drehung von Nord auf West, Mittelwind und Böen, Föhn im Lee der Maures, Schutzbuchten in 2.5.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ost- und Südostwind.
+Beschreibt Ost- und Südostwind und seine Folgen für die Häfen.
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Häufigkeit und Stärke bei Toulon, Regenböen, Wolken über Mont Coudon und Cap Sicié, schwere See in Monaco, Wasserstand in Nizza.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

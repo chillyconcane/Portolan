@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Große Leuchtfeuer.
+Nennt die großen Ansteuerungsfeuer zwischen Cap Sicié und Cap Ferrat.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+Tabelle mit Position, Kennung, Höhe und Tragweite von acht Feuern, Abgleich mit dem Lighthouse Directory 2026, amtliches Verzeichnis des SHOM.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Gibt einen Überblick, welche Winde an der Côte d’Azur vorherrschen und wie sich das Bild von West nach Ost ändert.
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Vorherrschender Nord- und Nordwestwind, stürmischer Winter, Mistral bei Toulon, Ost- und Westwind weiter östlich.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

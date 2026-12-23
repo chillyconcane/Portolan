@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Namen.
+Legt fest, wie Orte, Kaps und Inseln im Band geschrieben werden.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+Namen nach den französischen Seekarten mit Akzenten, gebräuchliche deutsche Namen wie Nizza, monegassische Bezeichnungen für Monaco.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

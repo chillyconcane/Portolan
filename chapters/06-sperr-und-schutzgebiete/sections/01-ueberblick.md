@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Gibt einen Überblick über die Sperr- und Schutzgebiete zwischen Toulon und Menton und ihre Quellen.
 
 ## Kurzbeschreibung
 
-Marinegebiete um Toulon und die Île du Levant, Nationalpark Port-Cros, Ankerverbote über Seegras.
+Arten der Einschränkungen, Inhalt der Abschnitte 6.2 bis 6.6, Quellen und Gültigkeit der Erlasse.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

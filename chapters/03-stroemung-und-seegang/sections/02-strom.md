@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strom.
+Beschreibt den Strom vor der Küste und den Liguro-Provenzalischen Strom.
 
 ## Kurzbeschreibung
 
-Ligurischer Strom, Seegang bei Mistral um die Îles d’Hyères, Schwell in den Häfen.
+Allgemeine Stromrichtung, windgetriebener Oberflächenstrom, Meldung bei Cannes, Nordstrom: Stärke, Breite, Abstand zur Küste, Jahresgang.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

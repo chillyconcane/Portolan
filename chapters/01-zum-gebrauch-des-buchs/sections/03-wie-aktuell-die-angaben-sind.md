@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wie aktuell die Angaben sind.
+Erklärt, welchen Stand die Angaben haben und woran der Leser ihn im Text erkennt.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+Stand 2011 der NGA-Werke, Kennzeichnung „nach den NGA-Unterlagen“, neuere Recherche vom Dezember 2026, „nicht ermittelt“, Bearbeitungs- und Redaktionsstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
