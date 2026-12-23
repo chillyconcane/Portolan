@@ -33,18 +33,18 @@ Die großen Kaps tragen weit reichende Leuchtfeuer. Für die Ansteuerung des Rev
 
 | Feuer | Lage | Kennung (Stand 2025) |
 |---|---|---|
-| Kap Tenaro | 36°23,1′N 22°28,9′E | Fl(2) W 20s, 41 m, 22 sm |
-| Kap Maleas | 36°27,1′N 23°12,0′E | Fl W 10s, 40 m, 17 sm |
-| Kap Spathi (Moudari), Nordspitze Kythira | 36°22,8′N 22°56,8′E | Fl(3) W 30s, 114 m, 20 sm |
-| Kapsali, Südküste Kythira | 36°08,5′N 23°00,1′E | Fl W 3s, 24 m, 10 sm |
-| Insel Velopoula, Argolischer Golf | 36°55,7′N 23°27,2′E | Fl(2) W 20s, 112 m, 18 sm |
-| Kap Zourva, Ostspitze Hydra | 37°21,9′N 23°34,8′E | Fl(3) W 20s, 36 m, 17 sm |
-| Agios Georgios, Einfahrt Saronischer Golf | 37°27,8′N 23°56,2′E | Fl(2) W 15s, 145 m, 17 sm |
-| Psyttalia vor Piräus | 37°56,6′N 23°35,7′E | Fl(2) W 15s, 47 m, 21 sm |
-| Fleves vor Vouliagmeni | 37°45,9′N 23°45,5′E | Fl(3) W 10s, 41 m, 8 sm |
-| Vrisaki bei Lavrio | 37°44,6′N 24°04,8′E | Fl W 5s, 21 m, 16 sm |
-| Raftis, Petalischer Golf | 37°52,9′N 24°02,6′E | Fl W 2s, 95 m, 9 sm |
-| Mandili, Kafireas-Straße | 37°55,8′N 24°31,7′E | Fl(3) W 20s, 83 m, 15 sm |
+| Kap Tenaro | 36°23,1′N 22°28,9′E | Fl(2)W 20 s, 41 m, 22 sm |
+| Kap Maleas | 36°27,1′N 23°12,0′E | Fl.W 10 s, 40 m, 17 sm |
+| Kap Spathi (Moudari), Nordspitze Kythira | 36°22,8′N 22°56,8′E | Fl(3)W 30 s, 114 m, 20 sm |
+| Kapsali, Südküste Kythira | 36°08,5′N 23°00,1′E | Fl.W 3 s, 24 m, 10 sm |
+| Insel Velopoula, Argolischer Golf | 36°55,7′N 23°27,2′E | Fl(2)W 20 s, 112 m, 18 sm |
+| Kap Zourva, Ostspitze Hydra | 37°21,9′N 23°34,8′E | Fl(3)W 20 s, 36 m, 17 sm |
+| Agios Georgios, Einfahrt Saronischer Golf | 37°27,8′N 23°56,2′E | Fl(2)W 15 s, 145 m, 17 sm |
+| Psyttalia vor Piräus | 37°56,6′N 23°35,7′E | Fl(2)W 15 s, 47 m, 21 sm |
+| Fleves vor Vouliagmeni | 37°45,9′N 23°45,5′E | Fl(3)W 10 s, 41 m, 8 sm |
+| Vrisaki bei Lavrio | 37°44,6′N 24°04,8′E | Fl.W 5 s, 21 m, 16 sm |
+| Raftis, Petalischer Golf | 37°52,9′N 24°02,6′E | Fl.W 2 s, 95 m, 9 sm |
+| Mandili, Kafireas-Straße | 37°55,8′N 24°31,7′E | Fl(3)W 20 s, 83 m, 15 sm |
 
 Kap Sounion trägt kein eigenes großes Leuchtfeuer; das nächste ist Vrisaki bei Lavrio. Die Feuer der Petalii-Inseln und der Euböa-Golfe stehen in den Revierbänden bei den jeweiligen Orten.
 

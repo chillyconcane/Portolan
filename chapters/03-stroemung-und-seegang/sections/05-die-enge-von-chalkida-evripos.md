@@ -1,7 +1,7 @@
 ---
 id: sec-03-05-die-enge-von-chalkida-evripos
 number: '3.5'
-title: Die Enge von Chalkida (Evripos)
+title: Die Enge von Chalkida (Euripos)
 status: revision
 fact_check: requested
 approvals:
@@ -9,11 +9,11 @@ approvals:
   section: false
 ---
 
-# 3.5 Die Enge von Chalkida (Evripos)
+# 3.5 Die Enge von Chalkida (Euripos)
 
 ## Ziel des Abschnitts
 
-Gezeitenstrom und Stauwasser im Evripos so erklären, dass die Durchfahrt planbar wird.
+Gezeitenstrom und Stauwasser im Euripos so erklären, dass die Durchfahrt planbar wird.
 
 ## Kurzbeschreibung
 
@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-An der engsten Stelle zwischen Euböa und dem Festland, unter der alten Schiebebrücke von Chalkida, steigt und fällt das Wasser bei Springzeit um etwa 0,8 m, bei Nippzeit um etwa 0,5 m. Im südlich anschließenden Becken ist der Tidenhub dagegen klein, und das Hochwasser tritt im Evripos rund eine Stunde und zwölf Minuten später ein. Aus diesem Gefälle entsteht ein Gezeitenstrom, der bei Springzeit bis zu 7 kn erreicht. Im südlich davor gelegenen Avlida-Kanal erreicht er gelegentlich 2 kn, meist bleibt er deutlich schwächer.
+An der engsten Stelle zwischen Euböa und dem Festland, unter der alten Schiebebrücke von Chalkida, steigt und fällt das Wasser bei Springzeit um etwa 0,8 m, bei Nippzeit um etwa 0,5 m. Im südlich anschließenden Becken ist der Tidenhub dagegen klein, und das Hochwasser tritt im Euripos rund eine Stunde und zwölf Minuten später ein. Aus diesem Gefälle entsteht ein Gezeitenstrom, der bei Springzeit bis zu 7 kn erreicht. Im südlich davor gelegenen Avlida-Kanal erreicht er gelegentlich 2 kn, meist bleibt er deutlich schwächer.
 
 Der Strom kentert mehrmals am Tag. Zusätzlich pendelt das Wasser in beiden Becken in kleinen Eigenschwingungen (Seiches). Rund um die Springzeit, bis etwa vier Tage davor und danach, spielen sie keine Rolle. In der übrigen Zeit können sie die Stromrichtung bei schwachem Strom unter 1 kn häufig und unregelmäßig umkehren. Das Stauwasser dauert oft nur etwa zehn Minuten und kann bis zu einer Viertelstunde früher oder später eintreten als berechnet.
 

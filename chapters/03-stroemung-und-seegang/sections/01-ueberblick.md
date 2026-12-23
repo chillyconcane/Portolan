@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Auf das Kapitel einstimmen: schwache Gezeiten, windabhängige Strömung, die Ausnahme Evripos.
+Auf das Kapitel einstimmen: schwache Gezeiten, windabhängige Strömung, die Ausnahme Euripos.
 
 ## Kurzbeschreibung
 
