@@ -22,13 +22,15 @@ Von Riffen fast ganz geschützte Einbuchtung mit Stadt am Südufer und Hafen im 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 2.5, S. 28; 2.6, S. 28. In NGA Pub. 132, 17. Aufl. 2026, steht Marsa Matruh unter Abschn. 2.6 (`src-book-nga-pub132-2026`); Inhalt unverändert. Feuer Pub. 113 (Nov. 2025) Nr. 21420, 21422, 21422.1. Feuer Ras Alam ar Rum (Nr. 21420) steht im Feuerverzeichnis bei 27°20,4′E, im Seehandbuch liegt die Spitze bei 27°14′E: Lage offen (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-002: Pub. 113 Nov. 2025 Nr. 21420 liegt bei 31°21,8′N 27°20,5′E (Ausgabe 2011: 31°21,6′N 27°20,4′E). Pub. 132 (2026) Abschn. 2.6 nennt 27°14′E, dieselbe Länge wie Mersa Matruh (2.5), nennt aber Ras Alam ar Rum 76 sm ESE von Ras Hulaymah (31°38′N 25°55′E); das ergibt rechnerisch rund 27°21′E und stützt die Lage des Feuerverzeichnisses. Das Feuer liegt damit rund 6 sm östlich der Einfahrt von Marsa Matruh; „westlich der Einfahrt“ im Text korrigiert. Keine Freigabe.
+
 ## Manuskript
 
 Marsa Matruh ist die einzige größere Einbuchtung der Küste mit Hafen und Stadt zwischen Sollum und Alexandria. Sie öffnet sich zwischen Point Labeit im Westen und Matruh Point, 0,8 sm östlich. Riffe und Felsen, die von beiden Einfahrtsspitzen ausgehen, schirmen sie fast vollständig gegen die offene See ab. Die Stadt nimmt das Südufer ein, eine Kette von 6 bis 9 m hohen Sandhügeln mit Buschwerk und einigen Palmen. Das Westufer ist bis auf die felsige Einfahrtsspitze sandig und wird überflutet; dasselbe gilt für das flache Ostufer des Hafens.
 
 ### Ras Alam ar Rum
 
-Ras Alam ar Rum, westlich der Einfahrt, ist das Ende eines 41 m hohen Ausläufers zwischen zwei Hügelketten. Das Feuer zeigt Fl W 5s, Feuerhöhe 48 m, Tragweite 12 sm (Stand 2025), mit Racon. Die Lageangabe des Feuers im Feuerverzeichnis weicht um rund 5 sm nach Osten von der Lage der Spitze ab; maßgeblich ist die Seekarte.
+Ras Alam ar Rum, rund 6 sm östlich der Einfahrt von Marsa Matruh, ist das Ende eines 41 m hohen Ausläufers zwischen zwei Hügelketten. Das Feuer zeigt Fl W 5s, Feuerhöhe 48 m, Tragweite 12 sm (Stand 2025), mit Racon. Das Feuerverzeichnis setzt das Feuer auf 31°21,8′N 27°20,5′E; die Längenangabe 27°14′E im Seehandbuch ist dieselbe wie für Marsa Matruh und passt nicht zu dessen Entfernungsangaben. Maßgeblich ist die Seekarte.
 
 ### Marsa Matruh
 
