@@ -37,5 +37,5 @@ befunde:
   befund: Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan fehlen; Positionen Kaunos, Kurşunlu, Skopea
     Limanı, Akça Burun, Kurdoğlu Burnu fehlen.
   richtung: Schutzgebietsverwaltung und Seekarte auswerten.
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 5.27 bis 5.29) nennt Akça Burun und Skopea Limanı nur mit Entfernungen zu Kurdoğlu Burnu, keine Koordinaten; zu Fahrrinne in den Dalyan und Schutzgebietsregeln Köyceğiz-Dalyan liegt keine amtliche Quelle vor (Schutzgebietsverwaltung nötig).'
+  frage: 'Browser-Nachlauf 23.12.2026: Position Kaunos ergänzt (OpenStreetMap, Nominatim, ODbL, Abruf 23.12.2026; archäologische Stätte, 500 m, nicht gegen Seekarte geprüft). Nicht ermittelt: Kurşunlu, Skopea Limanı, Akça Burun und Kurdoğlu Burnu (in OSM unter diesen Namen nicht gefunden), Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan (Suche nach amtlicher Quelle ohne Treffer).'
   status: offen

@@ -233,6 +233,13 @@ places:
   kind: Ort
   sections:
   - sec-02-03-dalyan-delta
+  position:
+    lat: 36.82452
+    lon: 28.62425
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-akca-burun
   name: Akça Burun
   kind: Kap
