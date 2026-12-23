@@ -1,0 +1,55 @@
+{
+ "version": 2,
+ "fingerprint": "b75b7c499d01cec20eedc281769ca9f1ec70c1b0a2ae5c22e4616a2245d6f5cb",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Läuft die Yacht auf dem Seeweg aus einem Staat außerhalb von EU und Schengen-Raum",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Für fremd beflaggte Yachten über 12 m berechnet sich die Gebühr aus der Länge",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Nachweis“ 3× innerhalb von 80 Wörtern",
+   "quote": "Nicht die Staatsangehörigkeit der Crew allein, sondern der konkrete Nachweis, die Flagge und der",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„kroatischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Verlangt das Recht des Flaggenstaats keinen solchen Nachweis, ist nach der kroatischen Vorgabe ein",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grenzkontrolle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Grenzkontrolle",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nennt“ 3× innerhalb von 80 Wörtern",
+   "quote": "nennt",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Yacht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Maßgeblich für den Erstanlauf ist daher auch, ob die Yacht unmittelbar aus einem Schengen-Staat",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grenzübergänge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Grenzkontrolle setzt einen Grenzübergang voraus; welche zur Verfügung stehen, steht im Abschnitt „Grenzübergänge“.",
+   "where": "5.4"
+  }
+ ]
+}

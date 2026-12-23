@@ -1,0 +1,55 @@
+{
+ "version": 2,
+ "fingerprint": "7c72f1ace301e89f90a41616927dc50f85c09d0b9024b7e28fc1cdbee42b633c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Dezember 2026 von Norden nach Süden Trieste, Muggia, Duino Aurisina, Ronchi dei Legionari–Monfalcone, Grado,",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Das italienische Gesundheitsministerium nennt dieselbe Frist für Schiffe allgemein (Vortrag der Abteilung Hafengesundheit, September",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Italien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Italien, Slowenien und Kroatien bilden die in Abschnitt 5.1 beschriebenen Schengen-Regeln die gemeinsame",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„porto“ 3× innerhalb von 80 Wörtern",
+   "quote": "porto",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nennt“ 3× innerhalb von 80 Wörtern",
+   "quote": "39 des Schengener Grenzkodexes und nennt keine Öffnungszeiten.",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sportboote“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Sportboote nennt die Quelle keine eigene Regel; die Sonderregelung für Sportboote aus der",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ansässige“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für ausländische Staatsangehörige und im Ausland ansässige Italiener richtet sich die Führerscheinpflicht beim Führen",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Slowenien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Italien, Slowenien und Kroatien bilden die in Abschnitt 5.1 beschriebenen Schengen-Regeln die gemeinsame",
+   "where": "5.3"
+  }
+ ]
+}

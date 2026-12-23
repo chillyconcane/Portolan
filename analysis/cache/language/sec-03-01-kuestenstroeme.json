@@ -1,12 +1,36 @@
 {
  "version": 2,
- "fingerprint": "91ad0a3caa88ce30fd67d55b3b94264e90c9e105e99bc497225cef10c3991ffd",
+ "fingerprint": "aac8058a237796dfb8e03d6dfbe825c0a82d270cd00acdb7f9a6934ca574b2d2",
  "model": null,
  "items": [
   {
    "kind": "repetition",
-   "text": "„Stärke“ 3× innerhalb von 80 Wörtern",
-   "quote": "Das ist eine Übersicht; Wind, Zuflüsse und örtliche Bedingungen verändern Stärke und Richtung.",
+   "text": "„Adria“ 3× innerhalb von 80 Wörtern",
+   "quote": "Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der Ostseite",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Winter“ 3× innerhalb von 80 Wörtern",
+   "quote": "Am stärksten sind sie in der Straße von Otranto: Im Winter strömt dort Wasser",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sommer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sommer",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Küste",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„setzt“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der albanischen Küste setzt ein Küstenstrom nordwestwärts; bei Kep i Gjuhëzës dreht er",
    "where": "2.1"
   }
  ]

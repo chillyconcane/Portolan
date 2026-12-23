@@ -1,18 +1,18 @@
 {
  "version": 2,
- "fingerprint": "99e19f7efa9df5b12e630046472d645d5e3c8e45b681a5d04fe78052b0a44c4f",
+ "fingerprint": "69d7219797cf1ae30182bc5229c74928a998c1e94e48de5a4f27a023f783d468",
  "model": null,
  "items": [
   {
-   "kind": "repetition",
-   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
-   "quote": "Karten und Berichtigungsstand",
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe.",
    "where": "3.1"
   },
   {
    "kind": "repetition",
-   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
-   "quote": "Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
    "where": "3.1"
   }
  ]

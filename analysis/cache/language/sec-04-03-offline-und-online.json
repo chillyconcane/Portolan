@@ -1,13 +1,6 @@
 {
  "version": 2,
- "fingerprint": "9a04220559f4b7c00eddde16956d7f3b2b1c9d5db4cf57dbd25b5d43bb5f5cf8",
+ "fingerprint": "485dab0c5259475a325c86c37997d98425af1419558d01bcf5a8292e049a0b64",
  "model": null,
- "items": [
-  {
-   "kind": "repetition",
-   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
-   "quote": "In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW;",
-   "where": "3.3"
-  }
- ]
+ "items": []
 }

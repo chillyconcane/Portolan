@@ -1,12 +1,36 @@
 {
  "version": 2,
- "fingerprint": "1d45600ee46ec8a0b16adc688d148605c5803d0459edabbc03dab63c03aa0296",
+ "fingerprint": "fc9db6377ef71da56fcc0da5dd874cda2ff17235a3bb12bba34093bd4181b102",
  "model": null,
  "items": [
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort",
+   "where": "3.2"
+  },
   {
    "kind": "repetition",
    "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
    "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Plovput verbreitet über die Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** auf UKW",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kanäle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die folgenden Sendezeiten der Wetterberichte wurden am 10.",
    "where": "3.2"
   },
   {

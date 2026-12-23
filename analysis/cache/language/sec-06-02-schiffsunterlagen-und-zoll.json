@@ -1,0 +1,55 @@
+{
+ "version": 2,
+ "fingerprint": "8c75140508b42503b1dc3c02dc8ca2f3565d0b5fdc1f1515704749ce635cc4b5",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "| Fahrt und Besatzung | Personen | Schiff | |---|---|---| | Italien–Slowenien–Kroatien ohne Drittlandsanlauf",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„vorübergehende“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verwendung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„außerhalb“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die vollständige Einfuhrabgabenbefreiung setzt im Regelfall voraus, dass das Fahrzeug außerhalb des EU-Zollgebiets auf",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Person“ 3× innerhalb von 80 Wörtern",
+   "quote": "Person",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Italien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese unionsrechtliche Grundlage gilt in Italien, Slowenien und Kroatien gleichermaßen; örtliche Hafen- und Grenzverfahren",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kroatien“ 4× innerhalb von 80 Wörtern",
+   "quote": "Diese unionsrechtliche Grundlage gilt in Italien, Slowenien und Kroatien gleichermaßen; örtliche Hafen- und Grenzverfahren",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
+   "quote": "prüfen",
+   "where": "5.2"
+  }
+ ]
+}

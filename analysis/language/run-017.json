@@ -1,0 +1,381 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-017",
+ "created_at": "2026-12-23T21:28:38+00:00",
+ "result_digest": "0bad312e69063c3a4bc388dc0689310e17cb8ea7b855e1b358d2e3db7767dea4",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der Küste von Triest kommt sie häufig aus Ostnordost.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Wasserstrecke, über die der Wind Wellen aufbaut, heißt **Anlaufweg** (*Fetch*).",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria aus",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 4× innerhalb von 80 Wörtern",
+   "quote": "Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„südlichen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind entlang der Adria.",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Scirocco“ 3× innerhalb von 80 Wörtern",
+   "quote": "Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seegang“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Strömung“ 4× innerhalb von 80 Wörtern",
+   "quote": "Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der Adria.",
+   "where": "1.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seegang“ 3× innerhalb von 80 Wörtern",
+   "quote": "Seegang",
+   "where": "1.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gewitter“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gewitter können in der Adria rasch aufziehen und die Bedingungen grundlegend verändern.",
+   "where": "1.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schutzplatz“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schutzplatz oder Seeraum",
+   "where": "1.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 3× innerhalb von 80 Wörtern",
+   "quote": "Der großräumige Wasseraustausch in der Adria verläuft überwiegend gegen den Uhrzeigersinn: an der Ostseite",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Winter“ 3× innerhalb von 80 Wörtern",
+   "quote": "Am stärksten sind sie in der Straße von Otranto: Im Winter strömt dort Wasser",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sommer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sommer",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Küste",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„setzt“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der albanischen Küste setzt ein Küstenstrom nordwestwärts; bei Kep i Gjuhëzës dreht er",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pegelstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pegelstand und Wassertiefe",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Zufahrten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zufahrten",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Webinformationen haben keinen amtlichen Status; davon zu unterscheiden ist die amtliche Papierausgabe.",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
+   "where": "3.1"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Plovput verbreitet über die Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** auf UKW",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kanäle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die folgenden Sendezeiten der Wetterberichte wurden am 10.",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
+   "quote": "Verpflichtend ist die Teilnahme für Schiffe ab 300 BRZ (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dezember 2026 geprüft wurden: Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "möglichst",
+   "where": "4.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "| Personengruppe | Für die Törnvorbereitung zu prüfen | |---|---| | EU-Bürger | Gültiger",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "| Fahrt und Besatzung | Personen | Schiff | |---|---|---| | Italien–Slowenien–Kroatien ohne Drittlandsanlauf",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„vorübergehende“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verwendung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„außerhalb“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die vollständige Einfuhrabgabenbefreiung setzt im Regelfall voraus, dass das Fahrzeug außerhalb des EU-Zollgebiets auf",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Person“ 3× innerhalb von 80 Wörtern",
+   "quote": "Person",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Italien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese unionsrechtliche Grundlage gilt in Italien, Slowenien und Kroatien gleichermaßen; örtliche Hafen- und Grenzverfahren",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kroatien“ 4× innerhalb von 80 Wörtern",
+   "quote": "Diese unionsrechtliche Grundlage gilt in Italien, Slowenien und Kroatien gleichermaßen; örtliche Hafen- und Grenzverfahren",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
+   "quote": "prüfen",
+   "where": "5.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Dezember 2026 von Norden nach Süden Trieste, Muggia, Duino Aurisina, Ronchi dei Legionari–Monfalcone, Grado,",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Das italienische Gesundheitsministerium nennt dieselbe Frist für Schiffe allgemein (Vortrag der Abteilung Hafengesundheit, September",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Italien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Italien, Slowenien und Kroatien bilden die in Abschnitt 5.1 beschriebenen Schengen-Regeln die gemeinsame",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„porto“ 3× innerhalb von 80 Wörtern",
+   "quote": "porto",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nennt“ 3× innerhalb von 80 Wörtern",
+   "quote": "39 des Schengener Grenzkodexes und nennt keine Öffnungszeiten.",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sportboote“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Sportboote nennt die Quelle keine eigene Regel; die Sonderregelung für Sportboote aus der",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ansässige“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für ausländische Staatsangehörige und im Ausland ansässige Italiener richtet sich die Führerscheinpflicht beim Führen",
+   "where": "5.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Slowenien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Italien, Slowenien und Kroatien bilden die in Abschnitt 5.1 beschriebenen Schengen-Regeln die gemeinsame",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Läuft die Yacht auf dem Seeweg aus einem Staat außerhalb von EU und Schengen-Raum",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Für fremd beflaggte Yachten über 12 m berechnet sich die Gebühr aus der Länge",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Nachweis“ 3× innerhalb von 80 Wörtern",
+   "quote": "Nicht die Staatsangehörigkeit der Crew allein, sondern der konkrete Nachweis, die Flagge und der",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„kroatischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Verlangt das Recht des Flaggenstaats keinen solchen Nachweis, ist nach der kroatischen Vorgabe ein",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grenzkontrolle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Grenzkontrolle",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nennt“ 3× innerhalb von 80 Wörtern",
+   "quote": "nennt",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Yacht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Maßgeblich für den Erstanlauf ist daher auch, ob die Yacht unmittelbar aus einem Schengen-Staat",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grenzübergänge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Grenzkontrolle setzt einen Grenzübergang voraus; welche zur Verfügung stehen, steht im Abschnitt „Grenzübergänge“.",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Nach dem kroatischen Seerecht ist die friedliche Durchfahrt durch das kroatische Küstenmeer auf dem",
+   "where": "5.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Offen bleiben der vollständige kroatische Drittlands-Erstanlauf samt fallbezogener Gebührenanwendung, italienische örtliche Hafenverfahren, slowenische Hafenformalitäten",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Montenegro“ 3× innerhalb von 80 Wörtern",
+   "quote": "Montenegro",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Personen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Personen",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vignette“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Vignette wird seit März 2025 über das Portal der Hafenbehörden (is.luckekapetanije.me) beantragt und",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ansässige“ 4× innerhalb von 80 Wörtern",
+   "quote": "ansässige",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Person“ 3× innerhalb von 80 Wörtern",
+   "quote": "Person",
+   "where": "5.5"
+  }
+ ]
+}

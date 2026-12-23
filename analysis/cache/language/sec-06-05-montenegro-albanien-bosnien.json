@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "fingerprint": "5e03adf7258114dbbcbfe3b516e91aa35f420237b285f8c6e735af8f0144a1d1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Nach dem kroatischen Seerecht ist die friedliche Durchfahrt durch das kroatische Küstenmeer auf dem",
+   "where": "5.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Offen bleiben der vollständige kroatische Drittlands-Erstanlauf samt fallbezogener Gebührenanwendung, italienische örtliche Hafenverfahren, slowenische Hafenformalitäten",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Montenegro“ 3× innerhalb von 80 Wörtern",
+   "quote": "Montenegro",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Personen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Personen",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vignette“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Vignette wird seit März 2025 über das Portal der Hafenbehörden (is.luckekapetanije.me) beantragt und",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ansässige“ 4× innerhalb von 80 Wörtern",
+   "quote": "ansässige",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Person“ 3× innerhalb von 80 Wörtern",
+   "quote": "Person",
+   "where": "5.5"
+  }
+ ]
+}
