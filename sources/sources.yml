@@ -599,3 +599,17 @@ references:
   note: Amtliches Verzeichnis aller Dienststellen mit Art, Anschrift, Telefon und E-Mail; genutzt für die Hafenämter des Reviers in 5.3.
   gw:
     kind: web
+- id: src-emy-klima-griechenland
+  type: webpage
+  title: Το κλίμα της Ελλάδας
+  author:
+  - literal: Εθνική Μετεωρολογική Υπηρεσία (ΕΜΥ)
+  URL: https://www.emy.gr/the-climate-of-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: 'Warme, trockene Jahreszeit April bis Oktober; Regen nur in seltenen Unterbrechungen mit heftigen Schauern oder Gewittern von kurzer Dauer. Keine Angabe zur Tageszeit. Abgerufen über das Chrome-Plugin.'
+  gw:
+    kind: web
