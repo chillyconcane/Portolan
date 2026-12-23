@@ -29,8 +29,8 @@ Seit 2020 kommt es vor der Iberischen Halbinsel zu Interaktionen zwischen Orcas 
 
 Für den Golf von Cádiz und die Straße von Gibraltar sind die amtlich kartierten Hochrisikobereiche bei der Routenwahl zu meiden. Mit Informationsstand vom 1. April 2026 gilt besondere Vorsicht von April bis Oktober; die Empfehlungen sind grundsätzlich ganzjährig zu beachten. Ein Rückgang der gemeldeten Kontakte im Vorjahr ist keine Entwarnung für den eigenen Törn.
 
-**Bei einer Interaktion nicht anhalten, sondern in Richtung Küste oder flacheren Wassers weiterfahren, soweit dies sicher möglich ist.** Bankgebiete, Brandung, Netze, Verkehr und Tiefgang begrenzen die nutzbare Strecke. Die Empfehlung ist kein Auftrag, in jede beliebige flache Zone auszuweichen.
+Bei einer Interaktion nicht anhalten, sondern in Richtung Küste oder flacheren Wassers weiterfahren, soweit dies sicher möglich ist. Bankgebiete, Brandung, Netze, Verkehr und Tiefgang begrenzen die nutzbare Strecke. Die Empfehlung ist kein Auftrag, in jede beliebige flache Zone auszuweichen.
 
 Die Besatzung hält sich von den Bordseiten fern und bleibt möglichst geschützt vor plötzlichen Bewegungen und losen Teilen. Abschreckungsmittel, die die Tiere verletzen, stören oder belästigen, sind verboten. Sichtungen und Interaktionen sind der nächsten Seenotrettungsleitstelle über UKW-Kanal 16 zu melden. Dabei sind Position, Zeitpunkt, Schiffsdaten, Verlauf und mögliche Schäden wesentlich. Fotos dürfen nur aufgenommen werden, wenn dies kein zusätzliches Risiko schafft.
 
-Eine empfohlene Risikovermeidung ist von einem behördlichen Fahrverbot zu unterscheiden. Karten und mögliche zeitweilige Anordnungen sind vor der Passage neu zu prüfen. Das saisonale Verbot der Walbeobachtung in bestimmten kritischen Gebieten wird in Abschnitt 6.2 behandelt.
+Eine empfohlene Risikovermeidung ist von einem behördlichen Fahrverbot zu unterscheiden. Karten und mögliche zeitweilige Anordnungen sind vor der Passage erneut einzusehen. Das saisonale Verbot der Walbeobachtung in bestimmten kritischen Gebieten wird in Abschnitt 6.2 behandelt.

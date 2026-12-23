@@ -29,7 +29,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Das spanische Instituto Hidrográfico de la Marina gibt amtliche Karten und Avisos a los Navegantes heraus. Für Gibraltar kommen geeignete britische nautische Unterlagen hinzu. Für die Route werden Übersichtskarten und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze benötigt. Ausgabe, Berichtigungsstand und tatsächlich verfügbare elektronische Daten sind vorab zu prüfen.
+Das spanische Instituto Hidrográfico de la Marina gibt amtliche Karten und Avisos a los Navegantes heraus. Für Gibraltar kommen geeignete britische nautische Unterlagen hinzu. Für die Route werden Übersichtskarten und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze benötigt. Ausgabe, Berichtigungsstand und tatsächlich verfügbare elektronische Daten sind vorab zu klären.
 
 AEMET stellt Küsten- und Hochseeprodukte bereit. Die Vorhersagegebiete für die Meerenge und das Alboránmeer sind passend zur Route auszuwählen. Ausgabezeit, Gültigkeit, Böen, Seegang und Sicht gehören zum Abgleich. Ein Küstenbericht für den Ausgangshafen deckt nicht automatisch die gesamte Überfahrt ab.
 
