@@ -14,25 +14,29 @@ befunde:
   schweregrad: gering
   befund: '"über 500 BRZ" gegenüber "ab 500 BRZ" (Pub. 131 Abschn. 20.14)'
   frage: 'gegen Pub. 131 prüfen (Faktenpunkt #1305)'
-  status: offen
+  quelle: 'Pub. 131 Abschn. 20.14: „over 500 gt“; Text steht bereits auf „über 500 BRZ“ (Einarbeitung 22.12.2026). Geprüft 23.12.2026.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-07-02-luka-rovinj
   art: fakt
   schweregrad: gering
   befund: 'Lotsenfrist 72 Stunden (7.2) gegenüber 24 Stunden (5.2, 6.2)'
   frage: 'Abschn. 20.14 gegen 20.15 abgleichen (Faktenpunkt #1305)'
-  status: offen
+  quelle: 'Pub. 131 Abschn. 20.14: Rovinj 72 Stunden, Poreč 24 Stunden, Pula 24 Stunden (Abschn. 20.10); jeder Text gilt für seinen Hafen, kein Widerspruch. Geprüft 23.12.2026.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-07-02-luka-rovinj
   art: fakt
   schweregrad: gering
   befund: '"Rovinj ist Einklarierungshafen", 2023 gestrichen'
   frage: 'in #1305 geführt, Text nicht geändert'
-  status: offen
+  quelle: 'Der Satz „Rovinj ist Einklarierungshafen“ steht nicht mehr im Text (seit 15.12.2026); Port-of-Entry-Übersicht: 2023 gestrichen. Geprüft 23.12.2026.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-07-02-luka-rovinj
   art: fakt
   schweregrad: gering
   befund: 'Platzzahl und Lage der ACI Marina, Geltungsbereich des Ankerverbots'
   frage: 'in #1305 (b-006) geführt'
-  status: offen
+  quelle: 'In 7.2 stehen 195 Liegeplätze der ACI Marina Rovinj und der Geltungsbereich des Ankerverbots samt Ankerplätzen nach der Hafenordnung Rovinj (Prüfung 23.12.2026). Geprüft 23.12.2026, Text unverändert.'
+  status: erledigt

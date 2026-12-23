@@ -35,20 +35,21 @@ befunde:
   art: sprache
   befund: Bild img-02-03-koper-marina sagt „Stadthafen“, „Wellenbrecher“, „Molenkopf“; der Text „alter Hafen“, „Nordmole“, „Südmole“.
   richtung: Bildunterschrift und Alternativtext mit #1801 angleichen; Kennungen nach dem Faktenpunkt Feuer Koper.
+  frage: 'Nicht umgesetzt (23.12.2026): Das Bild img-02-03-koper-marina ist freigegeben; Bildunterschrift und Alternativtext ändern sich erst nach Wiederöffnen der Bildfreigabe.'
   status: offen
 - id: b-006
   abschnitt: sec-03-01-koperski-zaliv
   schweregrad: gering
   art: fakt
   befund: „Rt Ronco“ (Mischform, slowenisch vermutlich Rt Ronek), „Rt Debeli“ (slowenisch Debeli rtič); Kaps ohne italienischen Namen beim ersten Auftreten.
-  frage: Welche Namensformen nennt die amtliche slowenische Karte 01?
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 Abschn. 20.18 führt „Rt Ronco“ und „Rt Debeli“, Abschn. 20.19 „Debeli Rtic“; „Debeli rtič“ ist in 3.1 als slowenische Form ergänzt. Die amtliche slowenische Form von Rt Ronco (vermutlich Rt Ronek) belegt keine vorhandene Quelle; die slowenische Seekarte 01 liegt nicht vor. Bisherige Frage: Welche Namensformen nennt die amtliche slowenische Karte 01?'
   status: offen
 - id: b-007
   abschnitt: sec-03-03-izola
   schweregrad: gering
   art: sprache
   befund: „starkem Nordost“ und „starkem Nordwind“ in 3.3, im Band sonst Bora, Jugo, Maestral.
-  frage: Ist an beiden Stellen die Bora gemeint?
+  frage: 'Nicht ermittelt (23.12.2026): „Starkem Nordost“ ist seit dem Nachlauf 22.12.2026 gestrichen; „bei starkem Nordwind steht Schwell an den äußeren Plätzen“ (Marina Izola, Stand vor 2026) belegt keine vorhandene Quelle, ob die Bora gemeint ist. Bisherige Frage: Ist an beiden Stellen die Bora gemeint?'
   status: offen
 - id: b-008
   abschnitt: sec-03-04-anlaufen-sloweniens
@@ -65,6 +66,7 @@ befunde:
   art: buchweit
   befund: Richtungen nach Entfernungen mal abgekürzt (0,3 sm W, 0,2 sm NO), mal ausgeschrieben (5 sm nordöstlich), auch bandweit.
   richtung: Bandweite Regel festlegen und in einem Durchgang angleichen.
+  frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Richtungsangaben) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
   status: offen
 - id: b-010
   abschnitt: book
@@ -72,4 +74,5 @@ befunde:
   art: aufbau
   befund: README-Kurzbeschreibung unvollständig für 3.4; Absatz „Kapitelzusammenführung“ veraltet.
   richtung: Kurzbeschreibung ergänzen, Absatz auf den Stand nach den Lektoraten bringen.
-  status: offen
+  quelle: 'README Kapitel 3: Kurzbeschreibung um Registrierung und Verfahren der Berufsschifffahrt ergänzt (Ziel von 3.4), Abschnittsstatus und Absatz „Kapitelzusammenführung“ auf den Stand 23.12.2026 gebracht.'
+  status: erledigt

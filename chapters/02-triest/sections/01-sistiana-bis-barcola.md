@@ -13,19 +13,21 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die steile Nordostküste von Sistiana bis Barcola für die Ansteuerung von Triest einordnen: kleine Häfen, Landmarken, Wrack, Unterwasserleitung, Wasserungs- und Schutzgebiete. Der Lageplan gibt die Übersicht über das ganze Kapitel.
+Die steile Nordostküste von Sistiana bis Barcola für die Ansteuerung von Triest einordnen: kleine Häfen, Landmarken, Wrack, Wasserleitung, Wasserungs- und Schutzgebiete. Der Lageplan gibt die Übersicht über das ganze Kapitel.
 
 ## Kurzbeschreibung
 
-Lageplan Sistiana bis Punta Sottile. Sistiana, die Küste bis Miramare, Valle Grignano und Barcola; Wrack vor Sistiana. Unterwasserleitung Duino–Triest, Wasserungsgebiete für Löschflugzeuge und Meeresschutzgebiete.
+Lageplan Sistiana bis Punta Sottile. Sistiana, die Küste bis Miramare, Valle Grignano und Barcola; Wrack vor Sistiana. Wasserleitung Duino–Triest, Wasserungsgebiete für Löschflugzeuge und Meeresschutzgebiete.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.7, S. 468. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.7, S. 468. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe. Überholt (23.12.2026): Der Text beruht seit der Initialisierung auf Pub. 131 (2025/2026) und Pub. 113 (Nov. 2025); die Zahlen und der „Stand 2011“ dieses Vermerks beziehen sich auf die frühere Fassung und auf frühere Abschnittszuschnitte (Marinas jetzt in 2.2).
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Meeresschutzgebiete nach Pub. 131 Abschn. 20.21: Verbot nur für Schiffe über 500 BRZ, für Yachten keine Aussage; Prüfhinweis bleibt. Liegemöglichkeiten Sistiana bis Barcola weiter offen. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
+
+**Geringe Befunde 23.12.2026:** Bezeichnung der Leitung Duino–Triest in Ziel und Kurzbeschreibung auf „Wasserleitung“ angeglichen; Pub. 131 Abschn. 20.6: „submarine water pipeline“, 2 m über Grund. Quellenabgleich-Vermerk als überholt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 

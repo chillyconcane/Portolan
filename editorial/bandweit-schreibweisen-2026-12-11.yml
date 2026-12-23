@@ -6,7 +6,7 @@ befunde:
   art: buchweit
   befund: 'Kennungen stehen in zwei Schreibweisen: Kapitel 1, 5, 7, 8 als „Fl.W 4 s“, Kapitel 3, 4, 9, 10 als „Fl R 3s“.'
   richtung: Angleichung auf „Fl.X N s“ in 3.1, 4.1, 4.2, 9.2 und 9.3 am 11.12.2026 umgesetzt und wieder zurückgenommen, weil 3.2, 3.3, 4.3 und 10.2 ohne neue Freigabe nicht geändert werden dürfen.
-  frage: Sollen 2.2, 3.2, 3.3, 4.3 und 10.2 später doch neu abgeschlossen werden? Dann ist die Angleichung in rund zehn Zeilen erledigt.
+  frage: 'Nicht umgesetzt (23.12.2026): Die Angleichung betrifft auch abgeschlossene Abschnitte (4.3, 5.1, 6.2, 7.2, 8.2, 10.1 bis 10.3). Eine Teilumstellung würde die Schreibweisen mischen; offen bis zur Entscheidung über das Wiederöffnen. Bisherige Frage: Sollen 2.2, 3.2, 3.3, 4.3 und 10.2 später doch neu abgeschlossen werden? Dann ist die Angleichung in rund zehn Zeilen erledigt.'
   status: offen
 - id: b-002
   abschnitt: book
@@ -21,7 +21,7 @@ befunde:
   art: aufbau
   befund: 2.2 führt vier `####`-Ebenen unter `### Triest`; alle übrigen Abschnitte stehen auf `### Ort – Thema`.
   richtung: 'Hebung vorbereitet, aber nicht umgesetzt: 2.2 ist freigegeben und wird nicht neu abgeschlossen.'
-  frage: Bleibt es bei `####` in 2.2?
+  frage: 'Nicht umgesetzt (23.12.2026): Stilentscheidung, kein Quellenbefund. 2.2 bleibt bei den `####`-Ebenen, bis entschieden ist. Bisherige Frage: Bleibt es bei `####` in 2.2?'
   status: offen
 - id: b-004
   abschnitt: sec-03-03-izola
@@ -29,4 +29,5 @@ befunde:
   art: sprache
   befund: „Rt Petelin trägt Fl 5 s, 7 m, 6 sm“ nennt keine Farbe; alle übrigen Kennungen im Band tragen eine.
   frage: Ist das Feuer weiß (Fl.W 5 s), oder bleibt die Farbe offen?
-  status: offen
+  quelle: 'Farbe ergänzt (Fl W 5s): Pub. 113 (Nov. 2025) Nr. 11836 nennt Rt Petelin als Fl.W., 5 s, 7 m, 6 sm; Text in 3.3 geändert (23.12.2026).'
+  status: erledigt

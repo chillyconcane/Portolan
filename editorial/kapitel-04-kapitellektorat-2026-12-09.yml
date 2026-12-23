@@ -16,6 +16,7 @@ befunde:
   schweregrad: gering
   befund: Kennungen mit und ohne Leerzeichen vor „s“; dasselbe Feuer Rt Savudrija in 4.1 „Fl(3)W 15s“, in 5.1 „Fl(3)W 15 s“. Kapitel 3, 4, 9 ohne, übrige überwiegend mit Leerzeichen. (K-02)
   richtung: Bandweit eine Schreibweise festlegen und in einem Durchgang angleichen; Vorschlag mit Leerzeichen.
+  frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Leerzeichen vor „s“) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
   status: offen
 - id: b-003
   abschnitt: sec-04-02-piran
@@ -57,6 +58,7 @@ befunde:
   richtung: In 4.3 wie in 4.2 die slowenische Polizei nennen; inhaltlich hängt der Satz an b-005 in #1305.
   alt: klärt vor dem Anlaufen, ob in Portorož eine Grenzabfertigung möglich ist
   neu: klärt vor dem Anlaufen mit der slowenischen Polizei, ob in Portorož eine Grenzabfertigung möglich ist
+  frage: 'Nicht umgesetzt (23.12.2026): Abschnitt 4.3 ist abgeschlossen; die Ergänzung „mit der slowenischen Polizei“ braucht erst das Wiederöffnen.'
   status: offen
 - id: b-008
   abschnitt: sec-04-01-piranski-zaliv
@@ -66,7 +68,8 @@ befunde:
   richtung: Angleichen.
   alt: behandelt der Überblicksband der Serie.
   neu: behandelt der Überblicksband der Serie Adria.
-  status: offen
+  quelle: '„Überblicksband der Serie Adria“ in 4.1 angeglichen (23.12.2026).'
+  status: erledigt
 - id: b-009
   abschnitt: sec-04-02-piran
   art: aufbau
@@ -81,11 +84,13 @@ befunde:
   schweregrad: gering
   befund: Kapitel-README Kapitel 4, Ziel und Kurzbeschreibung wortgleich; Kapitel 3 und 5 nennen ein Leserziel. (K-10)
   richtung: Ziel als Leserziel fassen; ohne Öffnen der Abschnitte.
-  status: offen
+  quelle: 'README Kapitel 4: Ziel als Leserziel gefasst, Abschnittsstatus 4.1 und 4.2 nachgezogen (23.12.2026); Abschnitte nicht geöffnet.'
+  status: erledigt
 - id: b-011
   abschnitt: book
   art: kontinuitaet
   schweregrad: gering
   befund: story/places.yml nach Umgliederung veraltet (Stadthafen Piran auf 4.3, short-Texte 3.4/4.1/4.3); Rt Madona, Rt Bernardin, Portoroški zaliv, Sečovlje ohne Eintrag. (K-11)
   richtung: Einträge nachziehen, neue Positionen nur aus Quelle.
+  frage: 'Teilweise erledigt (23.12.2026): story/places.yml nachgezogen (Stadthafen Piran auf 4.2, short-Texte 3.4/4.1/4.3; neu Rt Madona nach Pub. 113 Nr. 11848, Rt Bernardin nach Nr. 11860, Muschelzucht Sečovlje, Portoroški zaliv ohne Position). Nicht ermittelt: Position von Portoroški zaliv, Sečovlje-Ort und Rt Bernardin gegen Seekarte.'
   status: offen

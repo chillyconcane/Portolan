@@ -35,6 +35,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 16.12.2026 (INITIAL #1305, Teilaufträge N3, N3b):** Marina Nautica, Tiefe: Betreiberseite weiter nicht belegt (marinanovigrad.com und nautica-novigrad.com nicht ladbar, nautica.hr falsche Firma). Dritte nennen größten Tiefgang 4 m (ADAC, Portbooker, CruisersWiki), eine Quelle 5 m (unbestätigt), PredictWind „3 m+ bei MLW“; Plätze 225 (ältere Angaben) gegen 365 Wasser- und 50 Landplätze, die der Betreiber Marina 21 bestätigt. Betreiber laut Suche: Nautica Hotels & Resorts, UKW 17. Text bezeichnet die 4 m als Höchsttiefgang aus Drittquellen.
 
+**Geringe Befunde 23.12.2026:** Angabe „Strom und Wasser an allen Plätzen“ gestrichen: Auf marina21.com (Startseite und Seite Marina Nautica, abgerufen 23.12.2026) steht dazu nichts, andere Quellen liegen nicht vor. Keine Freigabe.
+
 ## Manuskript
 
 ### Luka Novigrad
@@ -45,7 +47,7 @@ Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der 
 
 ### Marina Nautica
 
-Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Hafenführer und Buchungsportale nennen für die Marina einen größten Tiefgang von etwa 4 m. Das ist eine Angabe Dritter und keine des Betreibers, und sie sagt nichts über die Wassertiefe an den einzelnen Liegeplätzen; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze. Die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
+Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Hafenführer und Buchungsportale nennen für die Marina einen größten Tiefgang von etwa 4 m. Das ist eine Angabe Dritter und keine des Betreibers, und sie sagt nichts über die Wassertiefe an den einzelnen Liegeplätzen; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze. Die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
 
 ### Luka Novigrad – Feuer
 

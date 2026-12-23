@@ -26,4 +26,5 @@ befunde:
   befund: Beide Molenfeuer von Izola sind rot (Nordmole Fl R 3s, Südmole Fl(2)R 10s). Ein Molenpaar zeigt sonst rot und grün; zudem entspricht Fl(2)R 10s der Kennung der Nordmole in Koper (3.2). Verdacht auf Übertragungsfehler, Schlusskorrektur kann das ohne Quelle nicht entscheiden.
   richtung: Im Faktenabgleich gegen Pub. 113 (Nov. 2025) Nr. 11840 und 11844 prüfen; Text erst danach ändern.
   frage: Zeigt die Südmole von Izola wirklich Fl(2)R 10s, oder ist es Fl G mit anderer Kennung?
-  status: offen
+  quelle: 'Pub. 113 (Nov. 2025) Nr. 11840 Fl.R 3 s und Nr. 11844 Fl.(2)R 10 s, beide roter Metallturm: kein Übertragungsfehler, Text stimmt. Geprüft 23.12.2026, Text unverändert.'
+  status: erledigt

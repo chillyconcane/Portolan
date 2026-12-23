@@ -41,7 +41,8 @@ befunde:
   thema: bezuege-begriffe
   befund: „Diga Luigi Rizzo“ in 2.3 nicht eingeführt; 2.2 nennt nur „vorgelagerte Wellenbrecher“ und den „nördlichen Wellenbrecher“.
   richtung: Wellenbrecher in 2.2 benennen oder Lage in 2.3 angeben; Lage nach Pub. 131 prüfen.
-  status: offen
+  quelle: 'Diga Luigi Rizzo ist in 2.3 als südlicher abgesetzter Wellenbrecher eingeführt (Pub. 131 Abschn. 20.20, Nachlauf 22.12.2026). Geprüft 23.12.2026, Text unverändert.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-03-baia-di-muggia
   schweregrad: gering
@@ -50,7 +51,8 @@ befunde:
   befund: Wasserungsgebiet bei Punta Sottile ohne „(Stand 2025)“, die beiden in 2.1 mit.
   alt: Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile.
   neu: Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile (Stand 2025).
-  status: offen
+  quelle: '„(Stand 2025)“ in 2.3 ergänzt (23.12.2026); Lage 1 sm W der Punta Sottile nach Nachlauf 22.12.2026 bestätigt.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-01-sistiana-bis-barcola
   schweregrad: gering
@@ -58,7 +60,8 @@ befunde:
   thema: bezuege-begriffe
   befund: Leitung Duino–Triest als „Unterwasserleitung“ (README, Ziel/Kurzbeschreibung 2.1, context), „Wasserleitung am Grund“ (Lesetext) und „Leitung“ (1.6).
   richtung: README, Ziel und Kurzbeschreibung 2.1 und context/ch-02-triest.md auf „Wasserleitung Duino–Triest“ angleichen; Lesetext und 1.6 bleiben.
-  status: offen
+  quelle: 'Pub. 131 Abschn. 20.6: „submarine water pipeline“. README stand schon auf „Wasserleitung“; Ziel und Kurzbeschreibung 2.1 und context/ch-02-triest.md angeglichen (23.12.2026).'
+  status: erledigt
 - id: b-006
   abschnitt: sec-02-01-sistiana-bis-barcola
   schweregrad: mittel
@@ -82,11 +85,13 @@ befunde:
   thema: metadaten
   befund: Quellenabgleich-Vermerke vom 05.12.2026 in 2.1 bis 2.3 überholt („Stand 2011 der Vorlage“, in 2.3 Zahlen der nach 2.2 verschobenen Marinas).
   richtung: Vermerke beim nächsten Öffnen mit Datumssatz nachziehen.
-  status: offen
+  quelle: 'Quellenabgleich-Vermerke in 2.1, 2.2 und 2.3 mit Datumssatz als überholt gekennzeichnet (23.12.2026).'
+  status: erledigt
 - id: b-009
   abschnitt: sec-02-02-porto-di-trieste
   schweregrad: gering
   art: buchweit
   befund: Funkkanäle bandweit in zwei Formen („UKW-Kanal 14“/„Kanal 16“ in 2.2 und 1.3, „UKW 17“ in Datenzeilen und in 1.6, 3.2, 3.3); in Kapitel 2 nach Textsorte getrennt.
   richtung: Bandweit eine Form festlegen (Vorschlag „UKW 14“) und bei einer bandweiten Schlusskorrektur angleichen.
+  frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Funkkanäle) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
   status: offen
