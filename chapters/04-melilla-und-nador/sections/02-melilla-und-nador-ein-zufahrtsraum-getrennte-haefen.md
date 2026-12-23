@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.13, S. 100–101; 5.14, S. 101–102; Feuer Pub. 113 (Nov. 2025) Nr. 22736, 22740, 22742, 22744, 22748, 22749, 22752, 22754, 22756, 22760. Yachthafen Melilla (Puerto Noray) nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-004 bleibt offen: Pub. 131 (2026) Abschn. 5.13 und 5.14 beschreibt nur Port Nador ohne Yachtangaben; Puerto Noray und Nador-Sportboothafen sind in keiner vorhandenen Quelle belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Melilla

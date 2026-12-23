@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.2, S. 95–96; 5.15, S. 102; Feuer Pub. 113 (Nov. 2025) Nr. 22721, 22722, 22724, 22728, 22732. Nr. 22722 steht in Pub. 113 unter Ghazaouet, liegt nach Position in Ras Kebdana (Befund). Liegeplätze Ras Kebdana nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 113 führt Nr. 22722 mit der fehlerhaften Breite „0°00,0′N“ (Länge 2°25,2′W wie Nr. 22721, Ras Kebdana); Martil und Cala Iris fehlen im Verzeichnis. Eine amtliche Liste liegt nicht vor. Text unverändert. Keine Freigabe.
+
 ## Manuskript
 
 ### Restinga de Tofino und Punta Quiviana

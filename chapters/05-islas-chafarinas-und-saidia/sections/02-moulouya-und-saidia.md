@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.15, S. 102–103. Marina Saïdia in Pub. 131 nicht beschrieben; Nachlauf. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-006 bleibt offen: Saïdia-Marina und Yachtliegeplätze Ras Kebdana nicht in Pub. 131 (2026); sieben Orte ohne Koordinate, die Quelle gibt nur Entfernungen. Nichts erfunden. Keine Freigabe.
+
 ## Manuskript
 
 ### Oued Moulouya
