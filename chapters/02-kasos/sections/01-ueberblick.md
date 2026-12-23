@@ -22,6 +22,8 @@ Kasos aus Kalkstein, Gipfel Priona 590 m; Kasos-Straße tief und frei mit Bank 6
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.10, S. 107 (Kasos-Straße, Banken, Strom), 6.14, S. 107–108 (Kasos, Priona, Avlaki, Plati, Kap Aktis, Strongyli, Kolofonos, Fri, Hafen, Ankerplatz), 6.15, S. 108 (Kasonisia, Armathia, Makronisi, Kaso Rock, Ankerplatz). Feuer Kap Avlaki im Verzeichnis 2025 nicht gefunden. Feuer Pub. 113 (Nov. 2025) Nr. 20344, 20348, 20352, 20356, 20364. Liegeplätze im Hafen Fri nicht belegt, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-003 (Bericht 15.12.): Teilbefund erledigt: Das Feuer Kap Avlaki steht im Feuerverzeichnis als „Akra Aviaki“ (Pub. 113, Nov. 2025, Nr. 20360, 35°20,9′N 26°50,9′E, Fl W 4s, 10 m, 6 sm); Feuerzeile im Text ergänzt. Nicht ermittelt (23.12.2026): Liegeplätze in Fri und Emborios: Pub. 132 (2026) nennt nur den kleinen flachen Hafen hinter einem Wellenbrecher und den Ankerplatz auf 6 m (steht im Text). Keine Freigabe.
+
 ## Manuskript
 
 ### Kasos
@@ -36,7 +38,7 @@ Die Kasos-Straße führt zwischen Kasos im E und Kreta im W nach N in die Ägäi
 
 Kap Avlaki, die Südwestspitze von Kasos, trägt ein Feuer. Das Inselchen Plati, 1,5 sm NW des Kaps, ist das äußerste mehrerer Inselchen und Felsen vor dem Südwestende der Insel; an seinem Westende steht ein Feuer.
 
-Plati Feuer: Fl(2) W 16s, 36 m, 18 sm (Stand 2025).
+Kap Avlaki Feuer (im Feuerverzeichnis „Akra Aviaki“): Fl W 4s, 10 m, 6 sm. Plati Feuer: Fl(2) W 16s, 36 m, 18 sm (Stand 2025).
 
 ### Kap Aktis
 

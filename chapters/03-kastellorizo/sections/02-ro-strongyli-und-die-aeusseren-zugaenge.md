@@ -22,6 +22,8 @@ Golf zwischen Ulu Burnu, der Vathi-Halbinsel und Kastellorizo, beste Zufahrt dur
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.25, S. 98 (Kastellorizo-Golf, Vathi-Kanal, Ankerbuchten, Strongyli, Port Vathi), 5.26, S. 98 (Ro, Kormenli Adası). Strongyli im Verzeichnis als Ipsili. Feuer Pub. 113 (Nov. 2025) Nr. 20584. Einklarierung und Grenzlage zur Türkei nicht beschrieben, Befund. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Befund b-005 (Bericht 15.12.): Port Vathi liegt auf türkischer Seite; der Text verweist jetzt auf Aus- und Einklarieren nach den Grundlagen (Abschn. 6.7 und 7.4 des Bandes „Südägäis: Grundlagen“). Quelle der Regel ist der Text dieser Abschnitte; eine zusätzliche amtliche Quelle wurde nicht gelesen. Keine Freigabe.
+
 ## Manuskript
 
 ### Kastellorizo-Golf
@@ -36,7 +38,7 @@ Strongyli Feuer: Fl W 5s, 107 m, 17 sm (Stand 2025).
 
 ### Port Vathi
 
-Port Vathi (36°12′N 29°40′E), ein Einschnitt auf türkischer Seite, liegt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach WSW bis Ada Burnu erstreckt. Er bildet einen geschützten Hafen, ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Fahrzeuge mit Ortskenntnis ankern am Scheitel auf 12 m; der Platz ist geschützt, zeitweise fallen aber sehr starke Nordostwinde von den Bergen.
+Port Vathi (36°12′N 29°40′E), ein Einschnitt auf türkischer Seite, liegt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach WSW bis Ada Burnu erstreckt. Er bildet einen geschützten Hafen, ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Fahrzeuge mit Ortskenntnis ankern am Scheitel auf 12 m; der Platz ist geschützt, zeitweise fallen aber sehr starke Nordostwinde von den Bergen. Wer Port Vathi anläuft, verlässt den Schengen-Raum: Ausklariert wird vorher in Griechenland, einklariert in der Türkei; ein Zwischenstopp in türkischen Buchten ohne Einklarieren ist nicht erlaubt (siehe im Grundlagenband 6.7 und 7.4).
 
 ### Ro
 
