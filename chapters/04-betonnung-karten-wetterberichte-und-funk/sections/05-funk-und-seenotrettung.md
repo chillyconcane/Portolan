@@ -29,7 +29,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.5, und den Prüfbe
 
 ## Manuskript
 
-Salvamento Marítimo ist die spanische staatliche Seenotrettung. Der am 7. Dezember 2026 gelesene amtlich bereitgestellte Sicherheitsleitfaden nennt 900 202 202 und 112 sowie UKW-Kanal 16 für Notrufe. Er führt das Rettungszentrum CCS Palma mit den Kanälen 16 und 10 sowie MMSI 002241005 auf. Kanal 10 ist ein dort genannter Arbeitskanal, kein Ersatz für den ersten Notruf. Die Küstenfunk-Wetterkanäle und NAVTEX-Termine stehen getrennt in Abschnitt 4.4. Der Ablagepfad des Leitfadens von 2025 belegt kein einheitliches fachliches Aktualisierungsdatum.
+Salvamento Marítimo ist die spanische staatliche Seenotrettung. Notrufe gehen über die Telefonnummern 900 202 202 und 112 sowie über UKW-Kanal 16. Das Rettungszentrum CCS Palma ist mit den Kanälen 16 und 10 sowie der MMSI 002241005 verzeichnet (amtlicher Sicherheitsleitfaden, Ausgabe 2025 ohne fachliches Aktualisierungsdatum, abgerufen am 7. Dezember 2026). Kanal 10 ist ein Arbeitskanal, kein Ersatz für den ersten Notruf. Die Küstenfunk-Wetterkanäle und NAVTEX-Termine stehen in Abschnitt 4.4.
 
 Für den Not- und Anrufsprechfunk dient UKW-Kanal 16. DSC-Kanal 70 ist der digitale Alarmkanal und kein Sprechfunkkanal. Ein nachfolgender Arbeitskanal wird nach Anweisung benutzt. Weitere in einem örtlichen Plan genannte Kanäle sind daher nicht als beliebige Alternativen für den ersten Notruf zu lesen.
 

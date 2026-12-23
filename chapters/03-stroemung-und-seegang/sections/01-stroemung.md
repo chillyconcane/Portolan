@@ -25,11 +25,11 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.1, und den Prüfbe
 
 ## Manuskript
 
-Die Strömung im westlichen Mittelmeer lässt sich für eine Yacht nicht allein aus einer großräumigen Umlaufrichtung berechnen. An der spanischen Festlandküste verzweigt sich der Strom zwischen Cabo de Palos und Cabo de San Antonio. Daraus lässt sich kein fester Stromvektor für eine beliebige Querung zu den Balearen ableiten.
+Die Strömung im westlichen Mittelmeer lässt sich für eine Yacht nicht allein aus einer großräumigen Umlaufrichtung berechnen. An der spanischen Festlandküste verzweigt sich der Strom zwischen Cabo de Palos und Cap de Sant Antoni. Daraus lässt sich kein fester Stromvektor für eine beliebige Querung zu den Balearen ableiten.
 
-Örtliche Stromgeschwindigkeiten an Festlandabschnitten sind an ihre Windlage und Lage gebunden; sie lassen sich nicht auf alle Inselkanäle übertragen. Für eine allgemeine Vorausberechnung der Passage werden hier keine einheitlichen Werte angegeben. Ein beobachteter Versatz muss unterwegs mit der Entwicklung von Wind und Seegang verglichen werden.
+Örtliche Stromgeschwindigkeiten an Festlandabschnitten gelten nur für die jeweilige Stelle und Windlage; sie lassen sich nicht auf alle Inselkanäle übertragen. Für eine allgemeine Vorausberechnung der Passage werden hier keine einheitlichen Werte angegeben. Ein beobachteter Versatz muss unterwegs mit der Entwicklung von Wind und Seegang verglichen werden.
 
-In den Durchfahrten zwischen den Inseln hängt der Strom vor allem vom Wind ab. Die Pub. 131 nennt dafür vier Stellen:
+In den Durchfahrten zwischen den Inseln hängt der Strom vor allem vom Wind ab, besonders an vier Stellen:
 
 - Im Freu Gran zwischen Eivissa und Formentera ist der Strom bei Sturm stark und unregelmäßig. Er setzt häufig gegen den Wind und erzeugt dann schwere See.
 - Im 0,4 sm breiten Freu de Dragonera zwischen der Illa Dragonera und Mallorcas Westspitze wird unregelmäßiger Strom gemeldet.

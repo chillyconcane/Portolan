@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.4, und den Prüfbe
 
 ## Manuskript
 
-Katalanisch und Spanisch sind auf den Balearen Amtssprachen. Katalanisch ist die eigene Sprache der Inseln; beide Sprachen haben amtlichen Status.
+Katalanisch und Spanisch sind auf den Balearen Amtssprachen; Katalanisch ist die eigene Sprache der Inseln.
 
 Das Buch verwendet nach Möglichkeit die örtliche katalanische Namensform. Beim ersten Auftreten steht eine gebräuchliche spanische oder deutsche Bezeichnung in Klammern, etwa Eivissa (Ibiza) und Maó (Mahón). Abweichende Namensformen wie „Puerto de Mahon“ und „Cabo Dartuch“ sind nach Lage und Küstenabschnitt Maó beziehungsweise dem Cap d’Artrutx zuzuordnen.
 

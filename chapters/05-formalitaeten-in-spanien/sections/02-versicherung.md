@@ -27,7 +27,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 5.2, und den Prüfbe
 
 Das spanische RD 607/1999 erfasst Sport- und Freizeitboote mit Motor, einschließlich Wassermotorrädern, sowie motorlose Boote mit mehr als 6 m Länge. Für ausländische Boote verlangt es entsprechenden Haftpflichtschutz beim Befahren spanischer Hoheits- und innerer Meeresgewässer in Verbindung mit der Ein- oder Ausfahrt eines spanischen Hafens. Es genügt nicht, allein aus der ausländischen Flagge auf eine Befreiung zu schließen.
 
-Für Schäden gegenüber Dritten gelten folgende Mindestbeträge. Die gesetzlich in Peseten formulierten Grenzen entsprechen zum amtlichen festen Euro-Umrechnungskurs:
+Für Schäden gegenüber Dritten gelten folgende Mindestbeträge. Das Gesetz nennt sie in Peseten; die Eurobeträge ergeben sich aus dem amtlichen festen Umrechnungskurs:
 
 | Schadensart | Gesetzlicher Betrag | Umgerechnet in Euro |
 |---|---:|---:|
