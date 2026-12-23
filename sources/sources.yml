@@ -1562,3 +1562,20 @@ references:
     license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
     attribution: Republika Hrvatska, Narodne novine, Pomorski zakonik, NN181/2004
     version_date: '2004-12-21'
+- id: src-it-dlgs-171-2005-art59
+  type: legislation
+  title: Codice della nautica da diporto, D.Lgs. 18 luglio 2005, n. 171, Art. 59 (Formalitäten bei Ankunft und Abfahrt)
+  author:
+  - literal: Repubblica Italiana, Normattiva
+  URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-18;171~art59
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 23
+  note: Art. 59 am 23.12.2026 auf Normattiva gelesen (Fassung in Kraft seit 13.02.2018).
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original.
+    attribution: Normattiva, D.Lgs. 171/2005, Art. 59
+    version_date: '2018-02-13'
