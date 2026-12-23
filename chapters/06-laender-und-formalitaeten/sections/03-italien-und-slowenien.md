@@ -21,7 +21,7 @@ Grenzübergangsstellen an der italienischen Adriaküste, libera pratica sanitari
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Abschnitt am 23.12.2026 aus dem früheren Sammelabschnitt 5.1 „Einreise, Dokumente und örtliche Regeln“ ausgegliedert (Strukturlektorat `editorial/strukturlektorat-kapitel-2-5-2026-12-22.md`, S-03); Text unverändert übernommen. Ergänzt um die Grenzübergangsstellen nach der EU-Liste (src-eu-bcp-italien-2026-6541) und der slowenischen Polizei (src-si-policija-pomorski-prehodi). Libera pratica nach Pub. 140 (src-nga-pub140-2025). Grenzübergänge am 23.12.2026 an amtlichen Quellen nachgeprüft; Quellenangaben in sources/sources.yml.
+Abschnitt am 23.12.2026 aus dem früheren Sammelabschnitt 5.1 „Einreise, Dokumente und örtliche Regeln“ ausgegliedert (Strukturlektorat `editorial/strukturlektorat-kapitel-2-5-2026-12-22.md`, S-03); Text unverändert übernommen. Ergänzt um die Grenzübergangsstellen nach der EU-Liste (src-eu-bcp-italien-2026-6541) und der slowenischen Polizei (src-si-policija-pomorski-prehodi); Koper und Piran, ununterbrochen, am 23.12.2026 im Volltext der Uredba (src-si-uredba-mejni-prehodi, Art. 5) gelesen. Libera pratica nach Pub. 140 (src-nga-pub140-2025). Grenzübergänge am 23.12.2026 an amtlichen Quellen nachgeprüft; Quellenangaben in sources/sources.yml.
 
 ## Manuskript
 
@@ -47,7 +47,7 @@ Für ausländische Staatsangehörige und im Ausland ansässige Italiener richtet
 
 ### Slowenien
 
-Slowenien hat für den internationalen Seeverkehr zwei Grenzübergänge, Koper und Piran. Beide sind nach Angabe der slowenischen Polizei das ganze Jahr rund um die Uhr besetzt; die Grenzkontrolle führt die Station der Seepolizei Koper durch. Piran ist der kleinere Übergang, an dem Fahrzeuge bis 3 m Tiefgang anlegen können; dort laufen vor allem Sportboote ein. Diese Übergänge sind anzulaufen, wenn eine Yacht aus einem Drittstaat nach Slowenien kommt; für Fahrten zwischen Häfen der Schengen-Staaten gilt die Regel aus Abschnitt 5.1.
+Slowenien hat für den internationalen Seeverkehr zwei Grenzübergänge, Koper und Piran. Beide sind nach der Verordnung über die Grenzübergänge (Artikel 5) und der slowenischen Polizei das ganze Jahr rund um die Uhr in Betrieb; die Grenzkontrolle führt die Station der Seepolizei Koper durch. Piran ist der kleinere Übergang, an dem Fahrzeuge bis 3 m Tiefgang anlegen können; dort laufen vor allem Sportboote ein. Diese Übergänge sind anzulaufen, wenn eine Yacht aus einem Drittstaat nach Slowenien kommt; für Fahrten zwischen Häfen der Schengen-Staaten gilt die Regel aus Abschnitt 5.1.
 
 Verkehrs- und Meldeverfahren im Koper-VTS-Gebiet sind von der Personeneinreise getrennt. Für die VTS-Teilnahme gelten die in Abschnitt 3.2 beschriebenen Größen- und Fahrzeuggrenzen. Die Ausnahme kleinerer Sportfahrzeuge bestätigt auch das amtliche Benutzerhandbuch; sie betrifft die Pflichtteilnahme am Verkehrsdienst und ersetzt keine Prüfung sonstiger Ankunftsmeldungen.
 
