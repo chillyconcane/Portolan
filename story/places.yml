@@ -200,12 +200,12 @@ places:
   sections:
   - sec-05-02-astakos-mytikas-und-palairos
   position:
-    lat: 38.7889
-    lon: 20.9347
-    accuracy: 1000
+    lat: 38.78167
+    lon: 20.87667
+    accuracy: 500
     accuracy_unit: m
     source: text
-    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+    note: 'List of Lights Pub. 113 (Nov. 2025) Nr. 14592, Molenkopf Palairos (Zaverdha), 38°46,9′N 20°52,6′E; passt zu Pub. 132 (2026) 38°46′N 20°51′E; ersetzt den OSM-Wert 38°47,3′N 20°56,1′E; nicht gegen Seekarte geprüft, nicht bestätigt'
 - id: pl-lefkas-kanal-nordeinfahrt
   name: Lefkas-Kanal, Nordeinfahrt
   kind: Einfahrt

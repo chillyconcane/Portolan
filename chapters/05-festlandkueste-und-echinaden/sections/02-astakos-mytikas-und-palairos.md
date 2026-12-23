@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.12, S. 136; 8.13, S. 136; 8.14, S. 137; Feuer Pub. 113 (Nov. 2025) Nr. 14620, 14624, 14625, 14626, 14596, 14600, 14592. Ortsregister Palairos (38°47,3′N 20°56,1′E) weicht von Pub. 132 (38°46′N 20°51′E) und dem Molenfeuer (20°52,8′E) ab; prüfen. Vourkos nach Pub. 132: 38°40′N 20°58′E. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Ortsregister Palairos: Position auf das Molenfeuer Nr. 14592 (Pub. 113, Nov. 2025: 38°46,9′N 20°52,6′E) gesetzt; der bisherige OSM-Wert 38°47,3′N 20°56,1′E lag rund 3 sm östlich und wich von Pub. 132 (2026: 38°46′N 20°51′E) ab. Nicht gegen die Seekarte geprüft, nicht bestätigt (Bestätigung nur durch Peter). Befund b-006 (Bericht 15.12.) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Platygiali
