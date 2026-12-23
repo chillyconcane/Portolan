@@ -31,4 +31,4 @@ Stand Juli 2025: Für Fahrzeuge über 8 m Länge sind die Teilnahme an Gibraltar
 
 Einlaufen, Erklärungen und Abfertigung einer Yacht nach den Port Rules stehen in Abschnitt 5.5; eine Übersicht aller Meldungen gibt Abschnitt 5.6. Örtliche Verkehrsanordnungen gelten auch auf dem Weg in die Marina.
 
-Für den abgegrenzten inneren Hafen und weitere ausdrücklich bezeichnete Bereiche gelten 5 kn. Die Grenzen sind anhand der Hafenregeln und der Karte zu prüfen; daraus folgt keine pauschale 5-kn-Zone für sämtliche Gewässer der Bucht. Militärisch genutzte Hafenbereiche sind keine frei anlaufbaren Ausweichplätze. Funkkanal und Einlaufanweisung der gewählten Marina sind gesondert zu bestätigen.
+Für den abgegrenzten inneren Hafen und weitere ausdrücklich bezeichnete Bereiche gelten 5 kn. Die Grenzen ergeben sich aus den Hafenregeln und der Karte; daraus folgt keine pauschale 5-kn-Zone für sämtliche Gewässer der Bucht. Militärisch genutzte Hafenbereiche sind keine frei anlaufbaren Ausweichplätze. Funkkanal und Einlaufanweisung sind bei der gewählten Marina gesondert zu erfragen.

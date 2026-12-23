@@ -29,7 +29,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-**Stand: 7. Dezember 2026. Angaben ohne Gewähr.** Einreise-, Schiffs-, Hafen- und Zollanforderungen sind für Crew, Schiff und Route getrennt bei den zuständigen Stellen zu prüfen.
+Stand: 7. Dezember 2026. Einreise-, Schiffs-, Hafen- und Zollanforderungen sind für Crew, Schiff und Route getrennt bei den zuständigen Stellen zu prüfen.
 
 Für die Menschen an Bord sind Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente maßgeblich; die Yachtflagge überträgt keine Einreiserechte. Bei gemischter Besatzung ist jede Person einzeln zu betrachten. Spanien gehört zum Schengen-Raum. Die besonderen Regeln für private Sportbootfahrten zwischen Schengen-Häfen sind von der Ankunft über eine Außengrenze und von Hafen- oder Zollmeldungen zu unterscheiden. Eine EU-Flagge befreit nicht allgemein von Ankunfts- und Abfahrtsverfahren.
 
