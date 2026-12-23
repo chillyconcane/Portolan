@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.19, 1.20, S. 14, 15, 16, PDF-S. 25, 26, 27; Feuer Pub. 113 (Nov. 2025) Nr. 21562, 21564. Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** b-005: Kennungen der Richtfeuer aus Pub. 113 (Nov. 2025) Nr. 21556 bis 21608 ergänzt: gemeinsame Richtfeuerlinie Nr. 21568 Oc R, Hafenzufahrt Nr. 21604/21608 F Y; Nr. 21556/21560 (Ost-Richtfeuer) als 1990 zeitweise gelöscht, Nr. 21584 (Liegeplatz 1, hinten) als 2006 zeitweise gelöscht; alle Feuer in Al Burayqah „liable to change“. Seekarte weiter maßgeblich. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras al Ali
@@ -56,7 +58,7 @@ Von einst sechs Offshore-Liegeplätzen sind die Plätze 1, 3 und 4 außer Betrie
 
 #### Landmarken und Feuer
 
-Abfackeltürme an der Raffinerie im SW des Hafens sind bis 25 sm weit zu sehen. Nahe der Wurzel des Westwellenbrechers steht ein befeuerter Radarturm, 0,6 sm südwestlich davon ein roter Wasserturm mit einer Fortruine dicht nordwestlich. Eine Ansteuerungstonne rund 2,7 sm nordnordwestlich der Einfahrt bezeichnet den Beginn der Zufahrt; das Fahrwasser ist mit Leuchttonnen bezeichnet und durch eine Richtfeuerlinie angegeben. Weitere Richtfeuer führen zu den Offshore-Liegeplätzen. Der Ostwellenbrecher zeigt Q R, Feuerhöhe 12 m, Tragweite 15 sm; der Westwellenbrecher Fl G 3s, Feuerhöhe 12 m, Tragweite 15 sm (Stand 2025).
+Abfackeltürme an der Raffinerie im SW des Hafens sind bis 25 sm weit zu sehen. Nahe der Wurzel des Westwellenbrechers steht ein befeuerter Radarturm, 0,6 sm südwestlich davon ein roter Wasserturm mit einer Fortruine dicht nordwestlich. Eine Ansteuerungstonne rund 2,7 sm nordnordwestlich der Einfahrt bezeichnet den Beginn der Zufahrt; das Fahrwasser ist mit Leuchttonnen bezeichnet und durch eine Richtfeuerlinie angegeben. Weitere Richtfeuer führen zu den Offshore-Liegeplätzen. Der Ostwellenbrecher zeigt Q R, Feuerhöhe 12 m, Tragweite 15 sm; der Westwellenbrecher Fl G 3s, Feuerhöhe 12 m, Tragweite 15 sm (Stand 2025). Die gemeinsame Richtfeuerlinie zeigt Oc R, die Richtfeuer der Hafenzufahrt F Y; die Ost-Richtfeuer der Zufahrt (Q R und Fl R) gelten seit 1990 und das hintere Richtfeuer des Liegeplatzes 1 seit 2006 als zeitweise gelöscht. Alle Feuer von Al Burayqah können sich ändern (Pub. 113, Nr. 21556 bis 21608).
 
 #### Lotsen und Meldungen
 
