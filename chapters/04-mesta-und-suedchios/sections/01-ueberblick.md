@@ -22,6 +22,8 @@ Kap Mesta mit Inselchen, Nordstrom an der Westseite; Bucht 4 sm nordöstlich, Ei
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.10, S. 277. Feuer Pub. 113 (Nov. 2025) Nr. 19916, 19918, 19918.1. Pub. 132 druckt für Ormos Mesta auch 2026 die Länge 26°56′E, die östlich der Insel liegt; verwendet ist die Feuerposition Kap Oura 38°18,0′N 25°55,4′E (Befund). Keine Freigabe.
 
+**Geringe Befunde 23.12.2026:** Position von Ormos Mesta: Pub. 113 (Nov. 2025, Nr. 19916) setzt das Feuer auf Akra Oura auf 38°18,0′N 25°55,4′E (Ausgabe 2011: 38°18,0′N 25°55,0′E); das entspricht der im Text verwendeten Position. Pub. 132 (2026, 19.10) druckt weiter 26°56′E; diese Länge wird nicht übernommen. Befund b-005 (Bericht 15.12.) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Mesta
