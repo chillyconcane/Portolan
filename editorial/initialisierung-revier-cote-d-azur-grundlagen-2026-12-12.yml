@@ -7,7 +7,7 @@ befunde:
   befund: Nicht ermittelt sind die Regeln zur Mehrwertsteuer und zur vorübergehenden
     Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische
     Yachten und die Anerkennung ausländischer Führerscheine.
-  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  richtung: 'Teilweise 23.12.2026: vorübergehende Verwendung und 18-Monats-Frist nach Leitfaden der EU-Kommission (April 2026) im Text; offen sind eine französische Primärquelle sowie Versicherungspflicht und Anerkennung ausländischer Führerscheine.'
   status: offen
 - id: b-002
   abschnitt: sec-05-03-monaco
@@ -15,5 +15,5 @@ befunde:
   schweregrad: mittel
   befund: Nicht ermittelt sind auch die rechtliche Stellung Monacos zu EU, Schengen-Raum
     und französischem Zollgebiet und die Ankerregeln vor der Küste.
-  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
+  richtung: 'Teilweise 23.12.2026: Stellung zu EU, Zollgebiet und Schengen-Raum belegt (EU-Kommission, Schengen-Beschluss 1998) und eingearbeitet (PR #2760); offen sind die allgemeinen Ankerregeln vor der Küste außerhalb der Häfen (Direction des Affaires Maritimes).'
   status: offen

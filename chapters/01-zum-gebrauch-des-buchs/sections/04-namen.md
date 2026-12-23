@@ -2,11 +2,11 @@
 id: sec-01-04-namen
 number: '1.4'
 title: Namen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Namen

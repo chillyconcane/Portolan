@@ -2,11 +2,11 @@
 id: sec-01-06-was-dieses-buch-nicht-ersetzt
 number: '1.6'
 title: Was dieses Buch nicht ersetzt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.6 Was dieses Buch nicht ersetzt

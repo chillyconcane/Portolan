@@ -2,11 +2,11 @@
 id: sec-04-02-grosse-leuchtfeuer
 number: '4.2'
 title: Große Leuchtfeuer
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Große Leuchtfeuer

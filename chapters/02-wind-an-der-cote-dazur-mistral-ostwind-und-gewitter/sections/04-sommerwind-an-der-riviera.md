@@ -2,11 +2,11 @@
 id: sec-02-04-sommerwind-an-der-riviera
 number: '2.4'
 title: Sommerwind an der Riviera
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Sommerwind an der Riviera

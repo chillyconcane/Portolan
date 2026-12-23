@@ -2,11 +2,11 @@
 id: sec-04-04-funk-und-verkehrsregeln
 number: '4.4'
 title: Funk und Verkehrsregeln
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Funk und Verkehrsregeln

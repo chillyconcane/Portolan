@@ -84,7 +84,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: 'Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter'
     path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
       public: false

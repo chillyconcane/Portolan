@@ -2,11 +2,11 @@
 id: sec-01-03-wie-aktuell-die-angaben-sind
 number: '1.3'
 title: Wie aktuell die Angaben sind
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.3 Wie aktuell die Angaben sind

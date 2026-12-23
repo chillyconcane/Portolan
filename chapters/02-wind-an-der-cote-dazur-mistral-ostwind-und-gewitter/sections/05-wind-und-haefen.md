@@ -2,11 +2,11 @@
 id: sec-02-05-wind-und-haefen
 number: '2.5'
 title: Wind und Häfen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Wind und Häfen
