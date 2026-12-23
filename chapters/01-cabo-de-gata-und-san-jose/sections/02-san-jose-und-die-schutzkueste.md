@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Amtlicher Nachlauf am 13.12.2026: Schutz- und Ankerregeln vor San José abgeglichen. Belege @src-boe-cabo-gata-reserva, @src-mapa-cabo-gata-zonas.
 
+**Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 2.22–2.24, S. 41 geprüft: Monte del Fortín trennt Puerto Genovés und Ensenada de San José, Yachthafen am Nordende der Bucht, Ensenada de los Escullos, Punta de la Polacra, Meeresreservat zwischen Cabo de Gata und Punta de los Muertos; stimmt überein. Los Frailes, die Verordnung ARM/1744/2011 und die Zonierung (Nachlauf 13.12.2026) waren nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 Monte del Fortín trennt Genoveses von San José. Am Nordende der Bucht liegt ein durch Wellenbrecher geschützter Yachthafen. Weiter nordöstlich folgen los Escullos, Los Frailes und Punta de la Polacra. Die NGA weist ein Meeresschutzgebiet bis Punta de los Muertos aus; nautisch beschriebener Schutz in einer Bucht ist daher von der rechtlich zulässigen Nutzung zu trennen. Die andalusische Hafenübersicht führt San José im Abrufstand 04.12.2026 als Sportboothafen.
