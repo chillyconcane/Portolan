@@ -1,7 +1,7 @@
-Die Straße von Bonifacio und La Maddalena markieren Sardiniens Norden. Gallura und die Costa Smeralda führen weiter an die Ostseite.
+Dieser Grundlagenband behandelt die Küste Sardiniens und die Gewässer um La Maddalena sowie die Straße von Bonifacio.
 
-Die Ostküste reicht vom Golf von Orosei bis zum Capo Carbonara. Im Süden schließen der Golf von Cagliari sowie Sant’Antioco und San Pietro an.
+Maestrale, Scirocco und Libeccio prägen die Wetterkapitel. Die Strömung und der Verkehr in der Straße von Bonifacio werden eigens behandelt. Seekarten, Funk und Wetterberichte ergänzen die italienischen Formalitäten sowie die Regeln der Sperr- und Schutzgebiete.
 
-Die Westküste führt über Oristano zum Capo Caccia. Asinara und die Nordküste vervollständigen den räumlichen Überblick um die Insel.
+Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
