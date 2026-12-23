@@ -31,7 +31,7 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende
 
 ## Manuskript
 
-Für die Berufsschifffahrt ist vieles genau geregelt: Lotsenpflicht in der Straße von Messina ab 15.000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten gibt es weniger zentrale Vorschriften; die folgenden Angaben haben den Stand Dezember 2026.
+Für die Berufsschifffahrt ist vieles genau geregelt: Lotsenpflicht in der Straße von Messina ab 15 000 tdw, Meldefristen für Tanker, Hafenstaatkontrolle. Für Yachten gibt es weniger zentrale Vorschriften; die folgenden Angaben haben den Stand Dezember 2026.
 
 Drei Dinge sind auseinanderzuhalten: die Personengrenzkontrolle nach dem Schengener Grenzkodex, der Zollstatus des Schiffs nach dem Unionszollkodex und die örtlichen Hafenformalitäten. Italien und Malta gehören zur EU und zum Schengen-Raum; daraus folgt weder, dass jede Yacht Unionsware ist, noch, dass bei der Ankunft aus einem Drittstaat die Kontrollen entfallen.
 

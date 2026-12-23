@@ -17,7 +17,7 @@ Die zuständigen Behörden in Italien und Malta nennen und die Badeverordnungen 
 
 ## Kurzbeschreibung
 
-Capitanerie di Porto mit Guardia Costiera unter den Direzioni marittime Palermo und Catania, eigene Verordnungen je Bezirk, in Messina die Autorità marittima dello Stretto; in Malta Transport Malta; Ankerabstände von 200 m vor Badestränden und 100 m vor der übrigen Küste, örtlich abweichend.
+Capitanerie di porto mit Guardia Costiera unter den Direzioni marittime Palermo und Catania, eigene Verordnungen je Bezirk, in Messina die Autorità marittima dello Stretto; in Malta Transport Malta; Ankerabstände von 200 m vor Badestränden und 100 m vor der übrigen Küste, örtlich abweichend.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
