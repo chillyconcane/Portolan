@@ -2,22 +2,22 @@
 id: sec-01-03-stand-der-angaben
 number: '1.3'
 title: Stand der Angaben
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.3 Stand der Angaben
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Stand der Angaben.
+Erklären, wie aktuell die Angaben sind und wie Unbelegtes gekennzeichnet ist.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Veränderliche Angaben mit Stand oder Abrufdatum, Kennzeichnung „nicht ermittelt“, Redaktionsstand Dezember 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

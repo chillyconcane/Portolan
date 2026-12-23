@@ -2,22 +2,22 @@
 id: sec-06-03-nationalpark-der-calanques
 number: '6.3'
 title: Nationalpark der Calanques
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Nationalpark der Calanques
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Nationalpark der Calanques.
+Die Regeln des Nationalparks der Calanques für Yachten zusammenfassen.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Geschwindigkeit, Einlaufverbote nach Länge, Ankerverbote und Ankerzonen, Einleitungsverbot, Meldepflicht für Angler.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

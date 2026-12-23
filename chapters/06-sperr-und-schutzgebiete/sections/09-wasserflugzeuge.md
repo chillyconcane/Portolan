@@ -2,22 +2,22 @@
 id: sec-06-09-wasserflugzeuge
 number: '6.9'
 title: Wasserflugzeuge
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.9 Wasserflugzeuge
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wasserflugzeuge.
+Zeigen, wo Lösch- und Wasserflugzeuge Wasser aufnehmen und wie Yachten ausweichen.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Fos und Rade de Marseille, Wasseraufnahme in Buchten im Sommer, Pflicht zum Räumen der Achse, Aufnahmeflächen an dieser Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

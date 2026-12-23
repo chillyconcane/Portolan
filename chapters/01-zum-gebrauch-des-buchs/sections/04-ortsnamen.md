@@ -2,22 +2,22 @@
 id: sec-01-04-ortsnamen
 number: '1.4'
 title: Ortsnamen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Ortsnamen
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ortsnamen.
+Festlegen, in welcher Schreibweise Orte genannt werden.
 
 ## Kurzbeschreibung
 
-Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+Schreibweise der französischen Seekarten, deutsche Namen in Klammern, katalanische und okzitanische Namen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -2,22 +2,22 @@
 id: sec-02-02-mistral
 number: '2.2'
 title: Mistral
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Mistral
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Mistral.
+Den Mistral so beschreiben, dass der Skipper seine Entstehung erkennt und die Folgen auf See einschätzt.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Häufigkeit und Dauer, Wetterlage nach Météo-France, Böen im Rhônetal, kurze, steile See im Golfe du Lion, Sturmwarnung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

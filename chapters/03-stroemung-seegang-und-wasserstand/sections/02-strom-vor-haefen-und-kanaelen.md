@@ -2,22 +2,22 @@
 id: sec-03-02-strom-vor-haefen-und-kanaelen
 number: '3.2'
 title: Strom vor Häfen und Kanälen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Strom vor Häfen und Kanälen
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Strom vor Häfen und Kanälen.
+Die Stellen nennen, an denen der Strom vor Häfen und in Kanälen das Ansteuern erschwert.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Strom vor Port-Vendres nach Nordwind, Ein- und Ausstrom in Sète und im Étang de Thau, Canal de Caronte bei Port-de-Bouc.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

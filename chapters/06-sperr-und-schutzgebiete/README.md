@@ -14,13 +14,13 @@ Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Rout
 |---|---|---|
 | 6.1 | Überblick | `revision` |
 | 6.2 | Meeresschutzgebiete | `revision` |
-| 6.3 | Nationalpark der Calanques | `revision` |
+| 6.3 | Nationalpark der Calanques | `approved` |
 | 6.4 | Meeresnaturpark Golfe du Lion und Reserve Cerbère–Banyuls | `revision` |
-| 6.5 | Ankern über Seegraswiesen | `revision` |
+| 6.5 | Ankern über Seegraswiesen | `approved` |
 | 6.6 | Künstliche Riffe und Fischgründe | `revision` |
 | 6.7 | Militärische Gebiete | `revision` |
-| 6.8 | Verbotszonen über Kabeln und an Wracks | `revision` |
-| 6.9 | Wasserflugzeuge | `revision` |
+| 6.8 | Verbotszonen über Kabeln und an Wracks | `approved` |
+| 6.9 | Wasserflugzeuge | `approved` |
 
 ## Kapitelstatus
 

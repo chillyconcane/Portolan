@@ -6,23 +6,23 @@ Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen 
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zeigen, welches Küstenstück der Band abdeckt, worauf seine Angaben beruhen und wie Namen, Zahlen und Richtungen zu lesen sind.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage | `revision` |
-| 1.3 | Stand der Angaben | `revision` |
-| 1.4 | Ortsnamen | `revision` |
-| 1.5 | Zahlen und Richtungen | `revision` |
-| 1.6 | Was das Buch nicht leistet | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage | `approved` |
+| 1.3 | Stand der Angaben | `approved` |
+| 1.4 | Ortsnamen | `approved` |
+| 1.5 | Zahlen und Richtungen | `approved` |
+| 1.6 | Was das Buch nicht leistet | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle sechs Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
