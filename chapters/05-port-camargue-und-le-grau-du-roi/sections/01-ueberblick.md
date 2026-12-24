@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.12, S. 162; Feuer Pub. 113 (Nov. 2025) Nr. 6284, 6288, 6292, 6296, 6300, 6304, 6308. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port-Camargue nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Le Grau-du-Roi
@@ -41,3 +43,9 @@ Der große Yachthafen liegt 1 sm südsüdwestlich von Le Grau-du-Roi zwischen zw
 #### Feuer
 
 Feuer (alle Stand 2025): Westmole, Kopf Fl G 4s, Feuerhöhe 9 m, Tragweite 9 sm; Ostmole, Kopf Fl R 4s, Feuerhöhe 8 m, Tragweite 6 sm; Digue d'arrêt, Kopf VQ(9) W 10s, West-Kardinalbake; Kanaleinfahrt Westkopf Oc G 4s, Ostkopf Oc R 4s, je Feuerhöhe 7 m, Tragweite 4 sm.
+
+#### Hafen Port-Camargue (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Port-Camargue hat reichlich Platz. Zur Ansteuerung hält man sich genau an die Betonnung; wer von Südwesten kommt, bleibt mindestens 500 m von der Südmole entfernt (Sandbank). Die Strömung an der Einfahrt ist ausnahmsweise spürbar; die Capitainerie hilft auf Anfrage beim Anlegen. Der Hafen liegt geschützt gegen Wind und Seegang.

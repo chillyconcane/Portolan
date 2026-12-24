@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.11, S. 162; Feuer Pub. 113 (Nov. 2025) Nr. 6221, 6222, 6260, 6264, 6268, 6269, 6270. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Palavas-les-Flots nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Frontignan nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Frontignan-Le Peyrade
@@ -53,3 +55,11 @@ Der kleine Hafen (Grau de Palavas) 2,3 sm nordöstlich von Maguelone liegt hinte
 #### Feuer
 
 Feuer (alle Stand 2025): Ostmole Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 6 sm; Westmole Fl(2) R 6s, Feuerhöhe 13 m, Tragweite 6 sm, beide synchron; Le Lez Fl R 2.5s, Feuerhöhe 6 m, Tragweite 4 sm; Wellenbrecher, Kopf Fl G 2.5s, Feuerhöhe 8 m, Tragweite 4 sm; Flughafen Montpellier-Fréjorgues Mo(Y) W 12.5s, zeitweise.
+
+#### Häfen und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+**Palavas-les-Flots:** Der Hafen liegt an der Mündung des Lez und besteht aus einem Vorhafen am Meer und dem Becken Paul Riquet am Fluss. Bei schwerem Wetter aus Süd oder Ost ist die Einfahrt schwierig; man hält sich eng am roten Feuer. Das Becken Paul Riquet erreicht man über den Lez bei 2 m Wassertiefe.
+
+**Frontignan:** Liegeplätze, Tiefen und Kontakt sind nicht belegt (Stand 12/2026).

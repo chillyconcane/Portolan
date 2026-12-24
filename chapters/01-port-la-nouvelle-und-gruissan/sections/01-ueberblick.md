@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.7, S. 156–157; Abgleichsfassung Stand 27.08.2026, Abschn. 9.7, PDF-S. 170; Pub. 140 (2025, Stand 24.09.2026) Frankreich PDF-S. 280; Feuer Pub. 113 (Nov. 2025) Nr. 6100, 6100.1, 6104. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Betriebsstand EOLMED nach Projektseite BW Ideol (Netzanschluss 04/2026, Betrieb seit 05/2026); Kennzeichnung und Sperrkreis nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Port-la-Nouvelle
@@ -59,3 +61,8 @@ In der Zufahrt und den Ankerflächen gelten Sonderregeln der Préfecture maritim
 #### Feuer
 
 Feuer (alle Stand 2025): Südmole, Kopf, Richtfeuer Unterfeuer Q W, Feuerhöhe 23 m, Tragweite 14 sm, weißer Turm mit rotem Kopf; Oberfeuer 3500 m dahinter in 292,4° Q W, Feuerhöhe 53 m, Tragweite 17 sm; Nordmole, Kopf Iso G 4s, Feuerhöhe 15 m, Tragweite 6 sm.
+
+#### EOLMED: Betriebsstand (Stand 12/2026)
+
+Der Windpark EOLMED, 15 km vor Gruissan, besteht aus drei schwimmenden Turbinen mit je 10 MW. Er wurde im April 2026 an das Netz angeschlossen und ist seit Mai 2026 in Betrieb. Wie die Anlage nach der Inbetriebnahme gekennzeichnet ist und ob der Sperrkreis von 2 sm unverändert gilt, belegen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026); maßgeblich sind die aktuellen Avurnav der Préfecture maritime de la Méditerranée.
+(BW Ideol, Projektseite EolMed, Abruf 24.12.2026.)

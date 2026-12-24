@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.9, S. 158; Feuer Pub. 113 (Nov. 2025) Nr. 6124, 6128, 6132, 6136, 6140, 6144, 6148, 6152. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port Ambonne nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); übrige Becken nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap d'Agde
@@ -69,3 +71,9 @@ Der kleine Yachthafen 1,2 sm nordnordöstlich von Cap d'Agde liegt zwischen zwei
 #### Feuer
 
 Feuer (alle Stand 2025): Nordostmole, Kopf Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 4 sm; Südwestmole, Kopf Fl(2) R 6s, Feuerhöhe 9 m, Tragweite 6 sm, beide synchron.
+
+#### Häfen und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+**Cap d'Agde:** Der Hafen Port Ambonne hat 300 Liegeplätze für Boote unter 11 m, davon 27 für Gäste, und nimmt keine Mehrrumpfboote auf. Capitainerie: Tel. +33 4 67 26 00 23, UKW 9, täglich 8 bis 12 und 14 bis 18 Uhr; Betreiber ist die Régie des Ports d'Agde (Tel. +33 4 67 94 41 83). Zahlen und Kontakt der übrigen Becken von Cap d'Agde sind nicht belegt (Stand 12/2026).
