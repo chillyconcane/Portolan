@@ -741,3 +741,38 @@ entries:
   by: chillyconcane
   commit: 0edbdc56f0e6dca704c5604ae49c2b501f373b18
   note: 'content_sha256=ee02131b90cc05159fcb74df9387e4a2302f8d9d99c33ef64a02f6063cb7939b'
+- kind: chapter
+  id: ch-01-das-po-delta
+  action: granted
+  at: '2026-12-24T21:06:51+00:00'
+  by: chillyconcane
+  commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
+  note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'
+- kind: chapter
+  id: ch-02-chioggia
+  action: granted
+  at: '2026-12-24T21:06:51+00:00'
+  by: chillyconcane
+  commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
+  note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'
+- kind: chapter
+  id: ch-03-venedig
+  action: granted
+  at: '2026-12-24T21:06:51+00:00'
+  by: chillyconcane
+  commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
+  note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'
+- kind: chapter
+  id: ch-04-die-lagune-von-venedig
+  action: granted
+  at: '2026-12-24T21:06:51+00:00'
+  by: chillyconcane
+  commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
+  note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'
+- kind: chapter
+  id: ch-05-caorle-und-lignano
+  action: granted
+  at: '2026-12-24T21:06:51+00:00'
+  by: chillyconcane
+  commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
+  note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'

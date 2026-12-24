@@ -20,7 +20,7 @@ Die Küste von Piave Vecchia bis Lignano mit ihren Häfen und Marinas bis zum Go
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

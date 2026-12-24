@@ -17,7 +17,7 @@ Chioggia als südliches Tor der Lagune und die Zufahrten aus See beschreiben.
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

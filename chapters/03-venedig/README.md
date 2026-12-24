@@ -18,7 +18,7 @@ Venedig für Sportboote erschließen: Einfahrt, Weg in die Stadt, Liegen und Ank
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

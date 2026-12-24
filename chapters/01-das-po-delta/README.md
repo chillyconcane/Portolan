@@ -19,7 +19,7 @@ Die flache Deltaküste zwischen Volano und Brenta mit Landmarken, Gefahren und L
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

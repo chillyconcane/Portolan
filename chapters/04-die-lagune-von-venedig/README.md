@@ -18,7 +18,7 @@ Die Lagune, die Einfahrt Malamocco und das Fahren mit Sportbooten in der Lagune 
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
