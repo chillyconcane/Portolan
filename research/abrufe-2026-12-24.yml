@@ -1,0 +1,36 @@
+datum: '2026-12-24'
+weg: Tavily-Suche und -Abruf aus der Cloud-Umgebung (Thread „Ergänze Gargano bis Po-Delta Band 11“, Stufe gering); Seiten als Text gelesen.
+hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand; alle Seiten sind undatiert. Telefonnummern nicht in den Lesetext übernommen.
+abrufe:
+- url: https://www.quigargano.it/altre-strutture/porti-del-gargano.html
+  quelle: src-web-quigargano-porti
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe (Ortsportal, keine Betreiberangabe), undatiert: Peschici 50 Plätze, bis 8 m, Position 41°56,92''N 16°00,50''E; Rodi Garganico 310 Plätze, bis 45 m.'
+- url: https://www.marinarodigarganico.it/offerte-posto-barca-puglia
+  quelle: src-web-marina-rodi
+  ergebnis: gelesen
+  inhalt: 'Betreiberseite, undatiert: UKW-Kanal 9, Liegeplätze 16 bis 45 m; keine Tiefen.'
+- url: https://circolonauticovasto.it/base-nautica-punta-penna
+  quelle: src-web-cn-vasto
+  ergebnis: gelesen
+  inhalt: 'Betreiberseite, undatiert: Schwimmstege im Porto di Punta Penna, Aufnahme von Yachten auf der Durchreise, Position 42°10''12"N 14°42''54"E; keine Platzzahl, keine Tiefen.'
+- url: https://www.feelsenigallia.it/en/sea-and-beach/porto-della-rovere
+  quelle: src-web-senigallia-porto
+  ergebnis: gelesen
+  inhalt: 'Amtliches Tourismusportal, undatiert: Festmachhilfe Gestiport UKW 11; Schwimmsteg im Vorhafen für Yachten bis 24 m und 2,70 m Tiefgang.'
+- url: https://www.comune.pesaro.pu.it/turismo/mare-e-spiagge/porto/raggiungere-il-porto-via-mare
+  quelle: src-web-pesaro-porto
+  ergebnis: gelesen
+  inhalt: 'Amtliche Seite, undatiert: rund 400 Plätze, Zugang 24 Stunden, Transit nur mit Erlaubnis der Capitaneria über UKW 16, mittlerer Tiefgang 3,5 m, Nuova Darsena etwa 1,5 m, Einfahrt bei Wind aus dem ersten Quadranten schwierig.'
+- url: https://www.yachtdigest.com/porti-emilia-romagna/porto-di-riccione
+  quelle: src-web-yachtdigest-riccione
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe (Hafenverzeichnis), undatiert: 500 Plätze, bis 12 m, Tiefgang 1,2 bis 1,5 m, über 1,5 m abgeraten (Versandung der Einfahrt), Schutz III. Quadrant, offen nach E, UKW 16.'
+- url: https://www.yachtdigest.com/porti-emilia-romagna/porto-di-bellaria
+  quelle: src-web-yachtdigest-bellaria
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe (Hafenverzeichnis), undatiert: Einfahrt etwa 30 m, bei grober See praktisch nicht befahrbar, Versandung, Ausbaggern im Winter, 35 bis 40 Plätze, davon 5 bis 6 Transit, bis 12 m; küstenparallele Wellenbrecher vor Igea Marina.'
+- url: https://www.navily.com/it/port/circolo-nautico-bellaria/4958
+  quelle: —
+  ergebnis: Seite ohne Daten (App-Inhalt); Suchausschnitt 2 m, 8,5 m nicht übernommen
+  inhalt: —

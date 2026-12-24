@@ -2,11 +2,11 @@
 id: sec-08-05-bellaria-und-cesenatico
 number: '8.5'
 title: Bellaria und Cesenatico
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.5 Bellaria und Cesenatico
@@ -29,11 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
 
+**Nachrecherche 24.12.2026 (Ausführlichkeit, NACHARBEIT #1638):** Liegeplatz- und Tiefenangaben ergänzt aus Yacht Digest, Porto di Bellaria (35 bis 40 Plätze, 5 bis 6 Transit, bis 12 m, Einfahrt 30 m, Versandung); Seiten gelesen am 24.12.2026, siehe research/abrufe-2026-12-24.yml. Nicht Belegtes steht im Text als „nicht belegt“. Befund b-002 erledigt.
+
 ## Manuskript
 
 ### Bellaria
 
 Bellaria (44°09'N, 12°28'E), ein großer Badeort an der Mündung des Uso, hat einen kleinen, flachen Hafen zwischen zwei kurzen Molen für kleine Fahrzeuge und Yachten. Auffällig sind ein großer zylindrischer Tank von 47 m in der Ortsmitte und ein weißes Hochhaus von 124 m 0,5 sm südlich der Einfahrt. Ein Feuer steht nach dem Seehandbuch auf einem 17 m hohen Bauwerk 0,2 sm SW des Molenkopfs; im Leuchtfeuerverzeichnis 2025 ist es nicht aufgeführt.
+
+Nach dem Hafenverzeichnis Yacht Digest ist die Einfahrt etwa 30 m breit und bei grober See praktisch nicht zu nehmen; der Hafen versandet und wird im Winter regelmäßig ausgebaggert. Er hat höchstens 35 bis 40 Liegeplätze, davon 5 bis 6 für Durchreisende, für Boote bis 12 m Länge (Verzeichnisangabe, undatiert, gelesen am 24.12.2026). Vor Igea Marina liegen Wellenbrecher parallel zur Küste. Tiefen sind nicht belegt.
 
 ### Cesenatico
 
@@ -45,4 +49,4 @@ In der Einfahrt steht ein Hochwassersperrwerk, die Porte Vinciane. Die Durchfahr
 
 ### Liegeplätze und Ankern
 
-ADAC Skipper nennt für den Porto Turistico Cesenatico 280 Liegeplätze für Yachten bis 22 m und höchstens 2 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse nennen für die Onda Marina UKW-Kanal 11; eine Betreiberangabe war im Dezember 2026 nicht belegt. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund.
+ADAC Skipper nennt für den Porto Turistico Cesenatico 280 Liegeplätze für Yachten bis 22 m und höchstens 2 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse nennen für die Onda Marina UKW-Kanal 11; eine Betreiberangabe dazu ist nicht belegt. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund.

@@ -2,11 +2,11 @@
 id: sec-07-02-esino-bis-senigallia
 number: '7.2'
 title: Esino bis Senigallia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Esino bis Senigallia
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (dritter Durchgang):** ADAC Skipper geprüft (Verzeichnisseite und Umgebungsliste der Nachbarhäfen): kein Eintrag für diesen Hafen. Liegeplätze für Gastyachten bleiben offen (b-002).
 
+**Nachrecherche 24.12.2026 (Ausführlichkeit, NACHARBEIT #1638):** Liegeplatz- und Tiefenangaben ergänzt aus Tourismusportal der Stadt Senigallia, Porto della Rovere (Schwimmsteg im Vorhafen bis 24 m und 2,70 m Tiefgang, Gestiport UKW 11); Seiten gelesen am 24.12.2026, siehe research/abrufe-2026-12-24.yml. Nicht Belegtes steht im Text als „nicht belegt“. Befund b-002 erledigt.
+
 ## Manuskript
 
 ### Esino-Mündung
@@ -37,7 +39,9 @@ Der Esino (43°39'N, 13°22'E) mündet durch ein Tal unter einer großen Brücke
 
 ### Senigallia
 
-Senigallia (43°43'N, 13°13'E), ein Badeort an der Mündung des Misa, ist an einem großen, hellen Badepavillon dicht SO der Stadt und am roten Glockenturm des Rathauses zu erkennen, der sich durch viereckige Form, Kuppel, große Fenster und Balustraden aus weißem Marmor von den anderen Türmen abhebt. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen, 3 m tief, für Fischer, Yachten und kleine Fahrzeuge; dicht NW stehen zwei hohe Schornsteine. Der Hafen ist plötzlichen Hochwassern des Flusses ausgesetzt. Das Feuer Senigallia steht auf einem weißen Turm mit schwarzem Band an der Ostmole: L.Fl.(2)W 15 s, 17 m, 15 sm, mit AIS; am Kopf der Ostmole Fl.Y 3 s, 9 m, 8 sm. Der Hafen hört UKW-Kanal 11 und 16. Liegeplätze für Gastyachten sind nicht belegt.
+Senigallia (43°43'N, 13°13'E), ein Badeort an der Mündung des Misa, ist an einem großen, hellen Badepavillon dicht SO der Stadt und am roten Glockenturm des Rathauses zu erkennen, der sich durch viereckige Form, Kuppel, große Fenster und Balustraden aus weißem Marmor von den anderen Türmen abhebt. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen, 3 m tief, für Fischer, Yachten und kleine Fahrzeuge; dicht NW stehen zwei hohe Schornsteine. Der Hafen ist plötzlichen Hochwassern des Flusses ausgesetzt. Das Feuer Senigallia steht auf einem weißen Turm mit schwarzem Band an der Ostmole: L.Fl.(2)W 15 s, 17 m, 15 sm, mit AIS; am Kopf der Ostmole Fl.Y 3 s, 9 m, 8 sm. Der Hafen hört UKW-Kanal 11 und 16.
+
+Nach dem Tourismusportal der Stadt liegt im Vorhafen des Porto della Rovere ein Schwimmsteg für Yachten bis 24 m Länge und 2,70 m Tiefgang; Festmachhilfe gibt der Hafenbetreiber Gestiport über UKW-Kanal 11 (undatiert, gelesen am 24.12.2026). Die Zahl der Gastplätze ist nicht belegt.
 
 Ankern NO der Molenköpfe auf 9 m, Sand; bei NO-Wind gefährlich. Etwa 1 sm vor der Küste, 1,4 sm NNW von Senigallia, liegt ein Sperrgebiet.
 

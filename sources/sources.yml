@@ -482,3 +482,101 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-quigargano-porti
+  type: webpage
+  title: 'Porti del Gargano'
+  author:
+  - literal: 'QuiGargano'
+  URL: https://www.quigargano.it/altre-strutture/porti-del-gargano.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Verzeichnisangabe (Ortsportal, keine Betreiberangabe), undatiert: Peschici 50 Plätze, bis 8 m, Position 41°56,92''N 16°00,50''E; Rodi Garganico 310 Plätze, bis 45 m.'
+  gw:
+    kind: web
+- id: src-web-marina-rodi
+  type: webpage
+  title: 'Porto Turistico di Rodi Garganico'
+  author:
+  - literal: 'Porto Turistico di Rodi Garganico'
+  URL: https://www.marinarodigarganico.it/offerte-posto-barca-puglia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Betreiberseite, undatiert: UKW-Kanal 9, Liegeplätze 16 bis 45 m; keine Tiefen.'
+  gw:
+    kind: web
+- id: src-web-cn-vasto
+  type: webpage
+  title: 'Base Nautica Punta Penna'
+  author:
+  - literal: 'Circolo Nautico Vasto'
+  URL: https://circolonauticovasto.it/base-nautica-punta-penna
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Betreiberseite, undatiert: Schwimmstege im Porto di Punta Penna, Aufnahme von Yachten auf der Durchreise, Position 42°10''12"N 14°42''54"E; keine Platzzahl, keine Tiefen.'
+  gw:
+    kind: web
+- id: src-web-senigallia-porto
+  type: webpage
+  title: 'Porto della Rovere'
+  author:
+  - literal: 'Feel Senigallia (Tourismusportal der Stadt Senigallia)'
+  URL: https://www.feelsenigallia.it/en/sea-and-beach/porto-della-rovere
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Amtliches Tourismusportal, undatiert: Festmachhilfe Gestiport UKW 11; Schwimmsteg im Vorhafen für Yachten bis 24 m und 2,70 m Tiefgang.'
+  gw:
+    kind: web
+- id: src-web-pesaro-porto
+  type: webpage
+  title: 'Raggiungere il porto via mare'
+  author:
+  - literal: 'Comune di Pesaro (Text der Capitaneria di porto Pesaro)'
+  URL: https://www.comune.pesaro.pu.it/turismo/mare-e-spiagge/porto/raggiungere-il-porto-via-mare
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Amtliche Seite, undatiert: rund 400 Plätze, Zugang 24 Stunden, Transit nur mit Erlaubnis der Capitaneria über UKW 16, mittlerer Tiefgang 3,5 m, Nuova Darsena etwa 1,5 m, Einfahrt bei Wind aus dem ersten Quadranten schwierig.'
+  gw:
+    kind: web
+- id: src-web-yachtdigest-riccione
+  type: webpage
+  title: 'Porto di Riccione'
+  author:
+  - literal: 'Yacht Digest'
+  URL: https://www.yachtdigest.com/porti-emilia-romagna/porto-di-riccione
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Verzeichnisangabe (Hafenverzeichnis), undatiert: 500 Plätze, bis 12 m, Tiefgang 1,2 bis 1,5 m, über 1,5 m abgeraten (Versandung der Einfahrt), Schutz III. Quadrant, offen nach E, UKW 16.'
+  gw:
+    kind: web
+- id: src-web-yachtdigest-bellaria
+  type: webpage
+  title: 'Porto di Bellaria'
+  author:
+  - literal: 'Yacht Digest'
+  URL: https://www.yachtdigest.com/porti-emilia-romagna/porto-di-bellaria
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Verzeichnisangabe (Hafenverzeichnis), undatiert: Einfahrt etwa 30 m, bei grober See praktisch nicht befahrbar, Versandung, Ausbaggern im Winter, 35 bis 40 Plätze, davon 5 bis 6 Transit, bis 12 m; küstenparallele Wellenbrecher vor Igea Marina.'
+  gw:
+    kind: web
