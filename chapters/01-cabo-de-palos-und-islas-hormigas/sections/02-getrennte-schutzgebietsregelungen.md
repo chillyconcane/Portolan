@@ -47,3 +47,7 @@ Weite Teile dieser Küste sind bebaut; viele Orte sind Ferienorte mit großen, a
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+
+### Grenzen und Vollreserve
+
+Die Reserva Marina Cabo de Palos – Islas Hormigas wird nach der Orden APM/660/2017 von einem Viereck begrenzt: 37°38,726' N 0°41,822' W, 37°40,826' N 0°37,672' W, 37°39,626' N 0°36,722' W und 37°37,476' N 0°40,872' W (WGS 84). Die Vollreserve um die Isla Hormiga ist ein Kreis von 0,5 sm Radius; dort sind nur genehmigte wissenschaftliche Arbeiten erlaubt. Die Region Murcia hat 2026 eine Erweiterung um eine Zone mit geregelter Nutzung zwischen dem Südwestende der Reserve und der Küste zwischen der Playa de las Amoladeras und dem Hafen von Cabo de Palos beschlossen; nach Presseberichten darf in der Reserve nur noch auf Sandgrund geankert werden, nicht auf Seegras oder Fels. Den Wortlaut der Erweiterung hat das Buch nicht ausgewertet.

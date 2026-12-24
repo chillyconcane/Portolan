@@ -7,6 +7,7 @@ befunde:
   befund: Zufahrt in den Mar Menor (Canal del Estacio, Brücke, Tiefen) und die Yachthäfen in der Lagune sind nicht beschrieben.
   richtung: Mit Hafenbetreiber, Seekarte und Revierführer ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -21,7 +22,8 @@ befunde:
   schweregrad: wesentlich
   befund: Zonen, Ankerverbote und Genehmigungsweg im Schutzgebiet Cabo de Palos – Islas Hormigas nur grob beschrieben.
   richtung: Aktuelle Regeln der Region Murcia und des Ministeriums (Reservas marinas) einarbeiten.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Grenzen und Vollreserve nach Orden APM/660/2017 (BOE-A-2017-8146, Art. 1 und 2): Viereck 37°38,726''N 0°41,822''W, 37°40,826''N 0°37,672''W, 37°39,626''N 0°36,722''W, 37°37,476''N 0°40,872''W; Reserva Integral Kreis 0,5 sm um Isla Hormiga. Erweiterung 2026 (Region Murcia, Pressebericht La Opinión de Murcia 14.05.2026 und Fremdenverkehrsseite): Ankern nur auf Sand. Wortlaut der Änderung 2026 nicht gelesen.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
