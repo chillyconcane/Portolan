@@ -26,7 +26,23 @@ references:
     - - 2020
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben. Vorgängerausgabe; Angaben auf die Ausgabe 2026 (src-nga-pub132-2026) umgestellt (24.12.2026).
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Ersetzt als Grundlage die Ausgabe 2020; mit dieser abgeglichen (Peter, 24.12.2026).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-tm-notices-2026
   type: webpage
   title: Local waters – Official Notices
