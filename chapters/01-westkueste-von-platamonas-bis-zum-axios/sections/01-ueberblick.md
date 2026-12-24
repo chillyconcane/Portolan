@@ -30,7 +30,7 @@ Der Thermaische Golf öffnet sich zwischen Kap Sipias am Nordwesteingang der Ski
 
 ### Kap Dermatas
 
-Kap Dermatas ist ein hohes, befeuertes Vorgebirge und die letzte markante Landmarke vor der Flachküste. Bis 6 sm nordwestlich davon bleibt die Küste hoch und felsig und bricht dann in einem Steilabfall ab, dahinter weichen die Berge zurück. Das Feuer zeigt Fl(2) W 10s, 75 m, 11 sm (Stand 2025). Karitsa an den Nordosthängen des Ossa ist von See aus gut auszumachen.
+Kap Dermatas ist ein hohes, befeuertes Vorgebirge und die letzte markante Landmarke vor der Flachküste. Bis 6 sm nordwestlich davon bleibt die Küste hoch und felsig und bricht dann in einem Steilabfall ab, dahinter weichen die Berge zurück. Das Feuer zeigt Fl(2)W 10 s, 75 m, 11 sm (Stand 2025). Karitsa an den Nordosthängen des Ossa ist von See aus gut auszumachen.
 
 ### Platamon
 
@@ -38,7 +38,7 @@ Kap Platamon, 4,7 sm nordnordwestlich von Stomio, ist eine niedrige, von Untiefe
 
 ### Kap Atherida
 
-Kap Atherida ist niedrig und von Untiefen gesäumt. Das Feuer zeigt Fl W 5s, 12 m, 10 sm (Stand 2025).
+Kap Atherida ist niedrig und von Untiefen gesäumt. Das Feuer zeigt Fl.W 5 s, 12 m, 10 sm (Stand 2025).
 
 ### Kap Vardaris
 
@@ -46,7 +46,7 @@ Kap Vardaris, das Südostende einer niedrigen Nehrung, liegt 9,8 sm nordnordöst
 
 ### Kavoura
 
-0,3 sm südlich von Kap Vardaris liegt auf der Küstenbank die kleine Insel Kavoura, durch einen Damm mit dem Ufer verbunden. An ihrem Westende steht ein Feuer mit Fl(2) W 15s, 8 m, 16 sm und Racon X (Stand 2025). Eine Leuchttonne etwa 0,7 sm südöstlich bezeichnet den Rand der Küstenbank.
+0,3 sm südlich von Kap Vardaris liegt auf der Küstenbank die kleine Insel Kavoura, durch einen Damm mit dem Ufer verbunden. An ihrem Westende steht ein Feuer mit Fl(2)W 15 s, 8 m, 16 sm und Racon X (Stand 2025). Eine Leuchttonne etwa 0,7 sm südöstlich bezeichnet den Rand der Küstenbank.
 
 ### Axios
 

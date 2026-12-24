@@ -26,8 +26,8 @@ Ankerplätze vor Stomio auf 12 und 18 m bei gutem Wetter; Ankerstellen vor der P
 
 ### Stomio
 
-Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter ankern kleinere Fahrzeuge auf 12 m etwa 0,5 sm vor dem Dorf, größere auf 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Ein Feuer auf dem Riff Tsayezi zeigt Fl W 3s, 8 m, 5 sm (Stand 2025). Der kleine Hafen hat Molenfeuer: Südmole Fl G 2s, Nordmole Fl R 2s, je 3 sm (Stand 2025). Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
+Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter ankern kleinere Fahrzeuge auf 12 m etwa 0,5 sm vor dem Dorf, größere auf 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Ein Feuer auf dem Riff Tsayezi zeigt Fl.W 3 s, 8 m, 5 sm (Stand 2025). Der kleine Hafen hat Molenfeuer: Südmole Fl.G 2 s, Nordmole Fl.R 2 s, je 3 sm (Stand 2025). Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 ### Pinios
 
-Vor der Pinios-Mündung, 2 sm nordnordwestlich von Stomio, liegen Ankerstellen auf 16 bis 18 m Schlick; die Mündung versandet zeitweise. Im März und April setzt ein starker Ausstrom aus dem Golf, gespeist von Schmelzwasser und hohen Flussabflüssen. Die Tiefen in solchen Mündungsräumen ändern sich.
+Vor der Pinios-Mündung, 2 sm nordnordwestlich von Stomio, liegen Ankerstellen auf 16 bis 18 m Schlick; die Mündung versandet zeitweise. Im März und April setzt ein starker Ausstrom aus dem Golf, gespeist von Schmelzwasser und hohen Flussabflüssen.

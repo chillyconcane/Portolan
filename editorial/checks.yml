@@ -1,0 +1,72 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+  - sec-02-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-nea-moudania-und-potidea
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:47'
+  commit: a7859b08b12afada1a9a18a1e77e70068067072a
+  digests:
+    sec-01-01-ueberblick: sha256:6e303ea81ecba8e5
+    sec-01-02-flussmuendungen-und-ankerangaben: sha256:f957bb03867ab1c7
+    sec-02-01-ueberblick: sha256:d72ee182353e5d5a
+    sec-02-02-vardaris-wasserstand-und-reede: sha256:f0a711171c5b26f5
+    sec-03-01-ueberblick: sha256:85bff030614c7d96
+    sec-03-02-nea-moudania-und-potidea: sha256:fa8f07a70082672d
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+  - sec-02-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-nea-moudania-und-potidea
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: a7859b08b12afada1a9a18a1e77e70068067072a
+  digests:
+    sec-01-01-ueberblick: sha256:6e303ea81ecba8e5
+    sec-01-02-flussmuendungen-und-ankerangaben: sha256:f957bb03867ab1c7
+    sec-02-01-ueberblick: sha256:d72ee182353e5d5a
+    sec-02-02-vardaris-wasserstand-und-reede: sha256:f0a711171c5b26f5
+    sec-03-01-ueberblick: sha256:85bff030614c7d96
+    sec-03-02-nea-moudania-und-potidea: sha256:fa8f07a70082672d
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+  - sec-02-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-nea-moudania-und-potidea
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: a7859b08b12afada1a9a18a1e77e70068067072a
+  digests:
+    sec-01-01-ueberblick: sha256:6e303ea81ecba8e5
+    sec-01-02-flussmuendungen-und-ankerangaben: sha256:f957bb03867ab1c7
+    sec-02-01-ueberblick: sha256:d72ee182353e5d5a
+    sec-02-02-vardaris-wasserstand-und-reede: sha256:f0a711171c5b26f5
+    sec-03-01-ueberblick: sha256:85bff030614c7d96
+    sec-03-02-nea-moudania-und-potidea: sha256:fa8f07a70082672d
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
