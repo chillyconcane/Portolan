@@ -6,16 +6,16 @@ befunde:
   schweregrad: wesentlich
   befund: 'Pythagorio: Ankerhinweis in den Buchten östlich und westlich des Hafens; ein Ankerverbot dicht vor dem Hafen ist
     gemeldet, amtlich offen.'
-  richtung: Hafenamt Pythagorio oder Hafenordnung prüfen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Ankerverbot vor Pythagorio ist nur gemeldet und amtlich nicht bestätigt; im Text so gekennzeichnet (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Samos Marina: Liegeplätze, Kanal und Betrieb fehlen; nur die Molenfeuer sind belegt.'
-  richtung: Betreiber oder Hafenhandbuch.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q7.2): Samos Marina nach Betreiber (samosmarina.gr) und Marinaverzeichnis allovergreece.com: 280 Liegeplätze, Yachten bis 50 m, Tiefgang bis 6 m, UKW 9 (Stand 2026) in 2.1 eingearbeitet.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -32,16 +32,16 @@ befunde:
   schweregrad: wesentlich
   befund: 'Marathokampos: Tiefen und Liegeplätze des Hafens fehlen; Feuerhöhe der Hafenfeuer nicht lesbar; Stand des Sprenggebiets
     offen.'
-  richtung: Hafenhandbuch, Seekarte, Hydrographischer Dienst.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Marathokampos: Tiefen und Liegeplätze nicht belegt (Stand 12/2026); Feuerhöhe nicht lesbar, Sprenggebiet nach Seekarte; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Evdilos: Tiefen und Liegeplätze fehlen; Hafenfeuer laut Navwarn 1489/2026 erloschen (vorübergehend).'
-  richtung: Hafenhandbuch; Navwarn bei der Durchsicht prüfen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Evdilos: Tiefen und Liegeplätze nicht belegt (Stand 12/2026); vorübergehend erloschenes Hafenfeuer (Nachricht für Seefahrer 1489/2026) im Text ergänzt; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-006
   abschnitt: sec-05-01-ueberblick

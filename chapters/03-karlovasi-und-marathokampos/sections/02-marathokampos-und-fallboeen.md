@@ -42,4 +42,4 @@ Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und ze
 
 ### Marathokampos
 
-Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen. Die Nordmole zeigt Fl G 5s, die Südmole Fl R 5s, je 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen. Die Nordmole zeigt Fl G 5s, die Südmole Fl R 5s, je 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).

@@ -44,7 +44,7 @@ Kap Alonaki (im Feuerverzeichnis Akra Malaki), die Nordspitze von Fourni, zeigt 
 
 ### Chrysomilia
 
-Die Molenköpfe von Chrysomilia zeigen Fl G 3s und Fl R 3s, je 7 m, 3 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Die Molenköpfe von Chrysomilia zeigen Fl G 3s und Fl R 3s, je 7 m, 3 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Thymaina
 

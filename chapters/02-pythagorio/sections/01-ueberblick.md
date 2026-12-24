@@ -40,7 +40,7 @@ Kap Fonias liegt 5,7 sm westsüdwestlich von Kap Gatos und zeigt Fl W 4s, 15 m, 
 
 Pythagorio, früher Tigani, liegt dicht westlich von Kap Fonias und ist von Südwesten durch einen Wellenbrecher geschützt. Ein auffälliges befestigtes Kloster und eine Kirche stehen nahe dem Ufer dicht westlich seiner Wurzel. Die Nordseite des Wellenbrechers ist als Kai ausgebaut und hat 5 bis 8 m; der Hafen nimmt kleine Fahrzeuge und Küstenschiffe bis 500 tdw auf. Der Kopf des Südwellenbrechers zeigt Fl R 2s, 7 m, der Molenkopf des Innenhafens Fl G 2s, 6 m, je 3 sm (Stand 2025). Bei Nordwind bieten die Buchten östlich und westlich des Hafens Ankerraum.
 
-Östlich des Außenhafens liegt die Samos Marina; der Kopf ihrer Nordmole zeigt Fl G 3s, 8 m, der Südmole Fl R 3s, 6 m, je 3 sm (Stand 2025). Liegeplätze und Betrieb sind hier noch nicht beschrieben.
+Östlich des Außenhafens liegt die Samos Marina; der Kopf ihrer Nordmole zeigt Fl G 3s, 8 m, der Südmole Fl R 3s, 6 m, je 3 sm (Stand 2025). Nach Angaben des Betreibers hat die Marina 280 Liegeplätze für Yachten bis 50 m Länge und 6 m Tiefgang und hört auf UKW 9 (Stand 2026). Ein Ankerverbot dicht vor dem Hafen ist gemeldet, amtlich aber nicht bestätigt (Stand 12/2026).
 
 Zuständig ist das Hafenamt Pythagorio. Pythagorio ist Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, klariert hier ein.
 

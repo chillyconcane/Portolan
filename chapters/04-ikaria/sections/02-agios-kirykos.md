@@ -28,6 +28,6 @@ Bucht 6 sm südwestlich von Kap Drapano; Kirche mit blauer Kuppel als Landmarke;
 
 Die Bucht von Agios Kirykos (37°37′N 26°18′E) schneidet 6 sm südwestlich von Kap Drapano in die Südseite Ikarias ein. Am Ufer steht das Dorf mit einer auffälligen, blau gekuppelten Kirche, die als Landmarke dient.
 
-Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6 bis 7 m und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7 bis 9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist. Der Molenkopf zeigt Fl R 3s, 9 m, 4 sm (Stand 2025). Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Den Hafen bildet eine 300 m lange Mole mit Kai, die vom Ostufer der Bucht nach Osten reicht. Der Liegeplatz an ihrer Nordseite hat 6 bis 7 m und dient den Fähren. Kleine Fahrzeuge können im Nordteil des Hafens auf 7 bis 9 m ankern, liegen dort aber schlecht geschützt, weil der Hafen zwischen Nordost und Südost offen ist. Der Molenkopf zeigt Fl R 3s, 9 m, 4 sm (Stand 2025). Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Zuständig ist die Hafenstation Agios Kirykos.
