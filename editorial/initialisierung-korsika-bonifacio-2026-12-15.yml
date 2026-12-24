@@ -30,9 +30,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Passage de la Piantarella und Ratino ohne Position in den Orten.
-  richtung: Positionen aus Seekarte oder Quelle ergänzen.
+  richtung: 'Positionen aus Seekarte oder Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Ratino mit OSM-Position eingetragen (Île Ratino, 41,3756° N 9,2465° E). Die Passage de la Piantarella ist in OSM und in Pub. 131 (2025, Abschn. 11.19) kein Punktobjekt; keine Position ableitbar, Seekarte nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: buchweit
