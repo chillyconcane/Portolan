@@ -464,3 +464,153 @@ references:
     - - 2026
       - 12
       - 13
+- id: src-nga-pub113-2025
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Nr. 6984 bis 7028 (Cavalaire bis Sainte-Maxime).
+  gw:
+    kind: book
+    license: gemeinfrei (Werk der US-Regierung)
+- id: src-premar-lacroixvalmer-070-2024
+  type: webpage
+  title: "Arrêté préfectoral nº 070/2024: navigation, mouillage et plongée dans la bande des 300 mètres de La Croix-Valmer"
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  issued:
+    date-parts:
+    - - 2024
+      - 4
+      - 3
+  URL: https://www.premar-mediterranee.gouv.fr/uploads/mediterranee/arretes/b52fee11aed1f4e3a67a2d4cc185d5aa.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-premar-cadre-mouillage-123-2019
+  type: webpage
+  title: Réglementation du mouillage (arrêté préfectoral nº 123/2019, cadre général)
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  URL: https://www.premar-mediterranee.gouv.fr/page/ouverture-de-la-consultation-au-public-reglementation-du-mouillage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-inpn-znieff-cavalaire
+  type: webpage
+  title: ZNIEFF marine 93M000087, herbier de posidonies de la baie de Cavalaire
+  author:
+  - literal: Inventaire National du Patrimoine Naturel (MNHN)
+  URL: https://inpn.mnhn.fr/docs/ZNIEFF/znieffpdf/93M000087.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-cavalaire-port-2026
+  type: webpage
+  title: Port Héracléa und Guide nautique, Ville de Cavalaire-sur-Mer
+  author:
+  - literal: Ville de Cavalaire-sur-Mer
+  URL: https://www.cavalaire.fr/port-heraclea
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-cavalaire-2026
+  type: webpage
+  title: 'Port Cavalaire-sur-Mer: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/49-informations-port-cavalaire-sur-mer
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-saint-tropez-2026
+  type: webpage
+  title: 'Port Saint-Tropez: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/47-informations-port-saint-tropez
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-sainte-maxime-2026
+  type: webpage
+  title: 'Port Sainte-Maxime: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/44-informations-port-sainte-maxime
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-port-grimaud-2026
+  type: webpage
+  title: 'Port Port-Grimaud: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/45-informations-port-port-grimaud
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-marines-de-cogolin-2026
+  type: webpage
+  title: 'Port Marines de Cogolin: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/4396-informations-port-marines-de-cogolin
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+- id: src-web-figaronautisme-port-cogolin-2026
+  type: webpage
+  title: 'Port Port Cogolin: informations sur le port (Bloc Marine)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/46-informations-port-port-cogolin
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web

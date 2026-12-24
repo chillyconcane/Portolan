@@ -217,3 +217,219 @@ checks:
     sec-03-02-sainte-maxime-und-sardinaux: sha256:a5657e0c8d3ed73a
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 23
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-020
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-023
+  kind: language
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-024
+  kind: proofreading
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-025
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-026
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-027
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-028
+  kind: structure
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:14dd9dfa4efa2918
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-029
+  kind: language
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:14dd9dfa4efa2918
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-030
+  kind: proofreading
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:14dd9dfa4efa2918
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-031
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-032
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-033
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:3f74fdf869f83df7
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: passed
+  time: '22:12'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:3f74fdf869f83df7
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: passed
+  time: '22:12'
+  commit: 8b0e97c417405f799bb8ce6ec7e7752263085567
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:3f74fdf869f83df7
+  report: editorial/lektorat-nachpruefung-2026-12-24.md
+  notes: 0

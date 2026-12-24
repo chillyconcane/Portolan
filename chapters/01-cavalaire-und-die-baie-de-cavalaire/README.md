@@ -1,4 +1,4 @@
-# Kapitel 1 – Cavalaire und die Baie de Cavalaire
+# Kapitel 1 – Cavalaire, Cap Lardier und Briande
 
 ## Abschnitte
 
