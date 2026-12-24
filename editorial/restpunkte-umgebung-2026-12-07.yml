@@ -11,7 +11,7 @@ befunde:
   richtung: Amtlichen aktuellen Höhen-/Fensterbeleg und konkrete Fahrzeug-/Passageregel nachziehen; bereits belegte
     Sektorzuordnung nicht wieder öffnen.
   status: offen
-  quelle: research/restpunkte-umgebung-2026-12-07.md
+  quelle: "research/restpunkte-umgebung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: amtlicher Höhen- und Wasserstandsbezug der Krk-Brücke und örtliche Tihi-Genehmigung nicht gefunden; Sekundärangabe 67 m lichte Höhe am höchsten Punkt (Wikipedia nach structurae) ist kein Durchfahrtsmaß am Kanalrand. Text bleibt bei „nicht abschließend gesichert“."
 - id: b-002
   abschnitt: sec-07-03-losinjski-kanal-und-osor
   art: fakt
@@ -33,6 +33,7 @@ befunde:
   richtung: Konkrete örtliche Primärbelege und geeignete ergänzende Gegenquellen nachziehen; keine Bestandszahl
     als freie Gastplätze ausgeben.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung von Tiefen, Maximallängen, Gastplätzen und Funk der kleinen Häfen; Betreiberseiten liefern ohne Browser-Nachlauf nichts Belastbares, Supetarska (274/344) und Losinia (150/160) bleiben interne Widersprüche."
 - id: b-004
   abschnitt: sec-01-03-raski-zaljev
   art: fakt
@@ -44,6 +45,7 @@ befunde:
   richtung: Flächen und Nutzungsart je konkreter Bucht amtlich kartieren und ergänzend gegenprüfen; Schutzbeschreibung
     ersetzt keine Ankererlaubnis.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ankerverbote, Konzessionen und Schutzgebietsgrenzen je Bucht (Raša, Bakar, Unijski kanal, Velebit) nicht amtlich kartierbar ohne Hafenkapitanat-Auskunft; pauschale Freigaben bleiben im Text entfernt."
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -68,6 +70,7 @@ befunde:
     fachliche Prüfung der Karteninhalte und vollständige Druckkontrolle sind damit nicht nachgewiesen.'
   richtung: Vorhandene Bildfreigaben erhalten; fachliche Bildprüfung und Druckkontrolle getrennt nachweisen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Bildprüfung und Druckkontrolle gehören zu E5/E6 (Bildthread, Probedruck)."
 - id: b-007
   abschnitt: book
   art: buchweit
@@ -77,7 +80,7 @@ befunde:
   richtung: Druckexport am fachlich fertigen Stand ausführen und jede Seite optisch prüfen; vorhandenes Programm
     ist kein Layout-Prüfnachweis.
   status: offen
-  quelle: research/restpunkte-umgebung-2026-12-07.md
+  quelle: "research/restpunkte-umgebung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: Satz und Druckexport gehören zu E5 (Probedruck je Serie)."
 - id: b-008
   abschnitt: book
   art: fakt
@@ -112,6 +115,7 @@ befunde:
   richtung: Ursprüngliche ergänzende Quelle und konkrete Fundstelle nachziehen, mit zuständiger Hydrographie/Behörde
     und geeigneter Ergänzungsquelle abgleichen; keine bloße Wiederholung aus Navily als Tiefenbestätigung.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: ursprüngliche Quelle der Ankertiefe 8 bis 12 m und der Windschutzangaben für Rabac nicht auffindbar; in NGA Pub. 131 (Abschn. 11.38/11.45 der Zuordnung) und Hafenordnung nicht belegt."
 - id: b-011
   abschnitt: book
   art: fakt
@@ -135,4 +139,4 @@ befunde:
   richtung: Aktuellen Brückenstatus bei zuständiger Stelle belegen; Sperrung weder fortschreiben noch ohne Erledigungsbeleg
     aufheben.
   status: offen
-  quelle: research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
+  quelle: "research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; Q7/E12 24.12.2026: Nicht ermittelt: Wiederbeginn der Osor-Öffnungen nach der für 02.10.2026 angekündigten Reparatur nicht belegt. Stand: Novi list (2026) meldet Ausfall durch zwei defekte Getriebe, Hrvatske ceste planen einen Neubau (Beschaffungsplan 2027), die Hafenverwaltung Mali Lošinj führt weiter die Regelzeiten 9:00/17:00 (20 t Grenze); Privlaka fiel im Juni 2026 kurz aus. Text bleibt bei Regelzeiten ohne Betriebsfreigabe."

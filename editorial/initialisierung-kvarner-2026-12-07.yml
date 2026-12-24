@@ -11,6 +11,7 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: amtlicher Höhen- und Wasserstandsbezug der Krk-Brücke und örtliche Tihi-Genehmigung nicht gefunden; Sekundärangabe 67 m lichte Höhe am höchsten Punkt (Wikipedia nach structurae) ist kein Durchfahrtsmaß am Kanalrand. Text bleibt bei „nicht abschließend gesichert“."
 - id: b-002
   abschnitt: sec-07-03-losinjski-kanal-und-osor
   art: fakt
@@ -35,6 +36,7 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung von Tiefen, Maximallängen, Gastplätzen und Funk der kleinen Häfen; Betreiberseiten liefern ohne Browser-Nachlauf nichts Belastbares, Supetarska (274/344) und Losinia (150/160) bleiben interne Widersprüche."
 - id: b-004
   abschnitt: sec-01-03-raski-zaljev
   art: fakt
@@ -47,6 +49,7 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ankerverbote, Konzessionen und Schutzgebietsgrenzen je Bucht (Raša, Bakar, Unijski kanal, Velebit) nicht amtlich kartierbar ohne Hafenkapitanat-Auskunft; pauschale Freigaben bleiben im Text entfernt."
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -59,6 +62,7 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Primärbelege zu Ankunftspflichten und Grenzabfertigungsstellen im Kvarner: allgemeine EU-Seite über E1 (np-20261207-eu-grundlagen) abgedeckt, kroatische Einzelregelung für Yachten nicht gesondert belegt."
 - id: b-006
   abschnitt: book
   art: buchweit
@@ -71,6 +75,7 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Bildfreigaben sind kein Fachbefund, gehören zu E6 (Bildthread)."
 - id: b-007
   abschnitt: book
   art: buchweit
@@ -82,3 +87,4 @@ befunde:
   richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
     und Bericht nachführen; keine Freigabe erfinden.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Satz und Druckexport gehören zu E5 (Probedruck je Serie)."
