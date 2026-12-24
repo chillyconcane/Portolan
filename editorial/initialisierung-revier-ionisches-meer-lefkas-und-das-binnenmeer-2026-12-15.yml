@@ -7,8 +7,8 @@ befunde:
   befund: Öffnungsplan der Schwimmbrücke ohne amtliche Quelle; Sekundärhinweise (Forum, noonsite) auf Änderungen und Betriebsunterbrechung
     seit 2024, aus der Cloud nicht abrufbar.
   richtung: 'Nachlauf: Hafenamt Lefkada bzw. hcg.gr, aktueller Öffnungsplan und UKW-Kanal; dann im Text ergänzen.'
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Der Öffnungsplan der Brücke Agia Mavra wechselt 2026 mehrfach nach Mitteilungen des Hafenamts Lefkada (April: 8 bis 4 Öffnungen täglich; ab 29.06.2026 Sommerplan 08:00, 10:00, 14:00, 17:00, 19:00, 21:00, 22:00 bis 15.09.). Nur über Fremdseiten (lefkadamarine.com, Paleros Yacht Services) gelesen, Mitteilung des Hafenamts selbst nicht abgerufen. Nicht ermittelt: gültiger Winterplan und UKW-Kanal amtlich; im Text keine festen Zeiten nennen, auf aktuelle Mitteilung des Hafenamts verweisen."
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Amtlicher Öffnungsplan und UKW-Kanal nicht erreichbar; Text 1.2 kennzeichnet nicht belegt (Stand 12/2026), keine festen Zeiten (E11)."
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -23,7 +23,8 @@ befunde:
   schweregrad: wesentlich
   befund: Nidri und Syvota ohne Hafenbeschreibung; Pub. 132 beschreibt beide nicht.
   richtung: 'Nachlauf: amtliche bzw. Betreiber- und Hafenquellen für Kai, Tiefen, Liegeplätze.'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine Hafenquelle für Nidri und Syvota erreichbar; Text 2.2 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
