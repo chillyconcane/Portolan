@@ -38,7 +38,7 @@ Auf der Ostseite der Bucht liegt das 26 m hohe, steile Kap Mikro Emvolo; nördli
 
 ### Kalamaria
 
-Dicht südöstlich von Kap Mikro Emvolo liegt in Kalamaria ein kleiner Hafen mit zwei Wellenbrechern; ihre Köpfe zeigen Fl G 2s, 8 m, 5 sm im Westen und Fl R 2s, 9 m, 5 sm im Osten (Stand 2025). Tiefen, Liegeplätze und Funkkanal der Marina sind hier noch nicht beschrieben.
+Dicht südöstlich von Kap Mikro Emvolo liegt in Kalamaria ein kleiner Hafen mit zwei Wellenbrechern; ihre Köpfe zeigen Fl G 2s, 8 m, 5 sm im Westen und Fl R 2s, 9 m, 5 sm im Osten (Stand 2025). Tiefen, Liegeplätze und Funkkanal der Marina sind nicht belegt (Stand 12/2026).
 
 ### Thessaloniki
 

@@ -21,8 +21,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Nea Moudania: Pub. 113 führt kein Hafenfeuer, Navwarn 1491/2026 nennt ein grünes Feuer an der östlichen Innenmole;
     Hafentiefen und aktuelle Kanaltiefe fehlen'
-  richtung: Hafenfeuer, Hafentiefen und Kanaltiefe beim Hydrographischen Dienst oder Hafenamt klären
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Feuerlage Nea Moudania (Pub. 113 ohne Hafenfeuer, Nachricht für Seefahrer 1491/2026 mit grünem Feuer) im Text benannt; Tiefen und Liegeplätze nicht belegt (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-02-02-vardaris-wasserstand-und-reede

@@ -44,4 +44,4 @@ Angelohori liegt 1 sm südöstlich von Megalo Emvolo und ist von See aus gut zu 
 
 ### Nea Michaniona
 
-Nea Michaniona, 3 sm südöstlich von Megalo Emvolo, ist an einer Kirche mit zwei roten Glockentürmen zu erkennen. Am Pierkopf steht ein Feuer mit F G, 6 m, 3 sm (Stand 2025). Der Fischereihafen zeigt an den Molenköpfen Fl R 3s und Fl G 3s, an den Wellenbrecherköpfen Fl G 2s und Fl R 2s, jeweils 3 sm (Stand 2025). Tiefen und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Nea Michaniona, 3 sm südöstlich von Megalo Emvolo, ist an einer Kirche mit zwei roten Glockentürmen zu erkennen. Am Pierkopf steht ein Feuer mit F G, 6 m, 3 sm (Stand 2025). Der Fischereihafen zeigt an den Molenköpfen Fl R 3s und Fl G 3s, an den Wellenbrecherköpfen Fl G 2s und Fl R 2s, jeweils 3 sm (Stand 2025). Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
