@@ -19,22 +19,22 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Strymonmündung: letzter Stand 1986; Häfen Asprovalta, Karyani und Stavros ohne Tiefen'
-  richtung: Aktuellen Zustand aus Warnnachrichten oder Revierführer ergänzen
+  richtung: 'Aktuellen Zustand aus Warnnachrichten oder Revierführer ergänzen Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt zur Strymonmündung keinen neueren Stand als 1986; Tiefen der Häfen Asprovalta, Karyani und Stavros stehen in keiner vorhandenen Quelle.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-02-nestos-und-kuestenbaenke
   art: fakt
   schweregrad: gering
   befund: 'Nestosdelta: Fahr- und Ankerregeln für Sportboote nicht ermittelt'
-  richtung: Bei NECCA Nestos–Vistonida nachfragen
+  richtung: 'Bei NECCA Nestos–Vistonida nachfragen Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Fahr- und Ankerregeln für Sportboote im Nestosdelta stehen in keiner vorhandenen Quelle; NECCA Nestos–Vistonida müsste befragt werden.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Häfen Fanari, Imeros, Agios Charalambos und Makri: nur Feuer belegt, Tiefen und Liegeplätze fehlen'
-  richtung: Hafenangaben aus Revierführer oder Hafenamt ergänzen
+  richtung: 'Hafenangaben aus Revierführer oder Hafenamt ergänzen Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für Fanari, Imeros, Agios Charalambos und Makri liegen nur die Feuer (Pub. 113) vor; Tiefen und Liegeplätze stehen in keiner vorhandenen Quelle.'
-  status: offen
+  status: entschieden
