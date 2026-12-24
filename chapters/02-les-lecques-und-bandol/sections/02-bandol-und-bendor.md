@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.32, 9.33, S. 179; Feuer Pub. 113 (Nov. 2025) Nr. 6744, 6748, 6752, 6756. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Bandol nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Bendor und Kontakte nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Baie de Bandol
@@ -51,3 +53,8 @@ Der kleine Hafen an der Westseite der Bucht liegt hinter einem Wellenbrecher und
 #### Feuer
 
 Feuer (alle Stand 2025): Port Bandol Q R, Feuerhöhe 9 m, Tragweite 11 sm, weißer Mast mit rotem Kopf; Jetée Est, Kopf Q G, Feuerhöhe 2 m, Tragweite 4 sm.
+
+#### Hafen Bandol (Stand 12/2026)
+
+Die Einfahrt in den Hafen ist 40 m breit und etwa 5 m tief; man fährt langsam und hält Abstand zu den Molenköpfen, besonders bei frischem Nordwest-, Ost- und Südostwind. Nachts verschmilzt die Kardinalmarke mit dem Licht der Stadt. Im Hafen sind höchstens 3 kn erlaubt. Gastplätze und Kontakt sowie die Verhältnisse auf Bendor sind nicht belegt (Stand 12/2026).
+(Hafenführer Figaro Nautisme, Abruf 24.12.2026.)
