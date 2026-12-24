@@ -26,11 +26,11 @@ Geschützte vulkanische Küste mit geregeltem Fahren, Ankern und Annähern; Verb
 
 ### Scandola
 
-Die vulkanische Küste von Scandola ist geschützt. Fahren, Ankern und die Annäherung an die Kliffs sind dort geregelt; besonders empfindlich sind die Brutplätze der Seevögel. Welche Zonen und Zeiten gelten, legen Erlasse der Präfektur fest (Stand Dezember 2026). Die Ankertiefen von Girolata und Elbo erlauben daher kein beliebiges Ankern im Reservat. Von dicht südlich des Cap Rosso bis zur Pointe Stollo (42°25,2′N 8°37,5′E) gilt zudem ein Sperrgebiet: Schiffe über 500 BRZ (Bruttoraumzahl) dürfen dort weder fahren noch ankern oder anhalten.
+Die vulkanische Küste von Scandola ist geschützt. Fahren, Ankern und die Annäherung an die Kliffs sind dort geregelt; besonders empfindlich sind die Brutplätze der Seevögel. Welche Zonen und Zeiten gelten, legen Erlasse der Präfektur fest (Stand 12/2026). Die Ankertiefen von Girolata und Elbo erlauben daher kein beliebiges Ankern im Reservat. Von dicht südlich des Cap Rosso bis zur Pointe Stollo (42°25,2′N 8°37,5′E) gilt zudem ein Sperrgebiet: Schiffe über 500 BRZ (Bruttoraumzahl) dürfen dort weder fahren noch ankern oder anhalten.
 
 ### Gargalu
 
-Die Île de Gargalo (Île de Gargalu, 42°22′N 8°33′E) liegt 0,5 sm südsüdwestlich der Pointe Palazzo, vom Festland nur durch eine sehr schmale Durchfahrt getrennt. Ihr 127 m hoher Gipfel trägt einen Turm, dicht nordwestlich steht auf einem kleinen Plateau der helmförmige Felsen Le Casque. Am Nordwestende der Insel zeigt eine 6 m hohe schwarz-weiße Säule Fl WR 4s, 37 m, 8/6 sm (Stand 2025). Dicht vor der Südspitze liegt das Inselchen Garganello.
+Die Île de Gargalo (Île de Gargalu, 42°22′N 8°33′E) liegt 0,5 sm südsüdwestlich der Pointe Palazzo, vom Festland nur durch eine sehr schmale Durchfahrt getrennt. Ihr 127 m hoher Gipfel trägt einen Turm, dicht nordwestlich steht auf einem kleinen Plateau der helmförmige Felsen Le Casque. Am Nordwestende der Insel zeigt eine 6 m hohe schwarz-weiße Säule Fl.WR 4 s, 37 m, 8/5 sm (Stand 2025). Dicht vor der Südspitze liegt das Inselchen Garganello.
 
 ### Elbo
 

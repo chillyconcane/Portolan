@@ -36,4 +36,4 @@ Die Anse de Peraiola öffnet sich 2,7 sm nordöstlich der Pointe de Lozari; auf 
 
 ### Punta Mortella
 
-Die Punta Mortella (42°43′N 9°16′E) liegt 2 sm südöstlich der Punta di Curza. Ein 12 m hoher, viereckiger weißer Turm mit grünem Kopf und Wohnhaus zeigt Oc G 4s, 43 m, 8 sm (Stand 2025); dicht südwestlich steht eine auffällige, aufgegebene Signalstation.
+Die Punta Mortella (42°43′N 9°16′E) liegt 2 sm südöstlich der Punta di Curza. Ein 12 m hoher, viereckiger weißer Turm mit grünem Kopf und Wohnhaus zeigt Oc.G 4 s, 43 m, 8 sm (Stand 2025); dicht südwestlich steht eine auffällige, aufgegebene Signalstation.

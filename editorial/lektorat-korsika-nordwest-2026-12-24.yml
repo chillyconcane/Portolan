@@ -1,0 +1,44 @@
+bericht: editorial/lektorat-korsika-nordwest-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Porto nur mit einem Satz zum Kai, Girolata nur mit der Ankertiefe; Wetterschutz, Ankergrund, Versorgung und Zugänglichkeit fehlen.'
+  richtung: 'Q2.4 (Opus): aus Reservats-, Gemeinde- oder Betreiberquellen nur belegbare Angaben ergänzen, sonst „nicht belegt (Stand 12/2026)“; nie Fülltext.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
+  art: aufbau
+  schweregrad: mittel
+  befund: '„Die Ankertiefen von Girolata und Elbo erlauben daher kein beliebiges Ankern im Reservat“ folgt nicht aus dem Vorsatz; die Lage von Girolata zur Reservatsgrenze ist nicht belegt; der erste Absatz verweist auf Erlasse, die erst im letzten Unterabschnitt stehen.'
+  richtung: 'Q2.4: Satz streichen oder durch die belegte Lage ersetzen (Verordnung 017/2000, Anlage); Regeln beim Unterabschnitt Scandola zusammenführen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer Gargalu (List of Lights 8040): Tragweite Rot 5 sm, Text nannte 6 sm.'
+  richtung: 'Auf „8/5 sm“ geändert.'
+  status: erledigt
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: kontinuitaet
+  schweregrad: gering
+  befund: '„Der Hafen ist außen 3,5 m, innen 1,8 m tief“ widerspricht den Kais mit 4,6 und 7,2 m; gemeint ist der Yachthafen. „wie in Calvi“ ohne Fundstelle.'
+  richtung: '„Der Yachthafen“ und Verweis „(Abschnitt 2.2)“.'
+  status: erledigt
+- id: b-005
+  abschnitt: sec-04-02-saint-florent-und-innere-liegeflaechen
+  art: sprache
+  schweregrad: gering
+  befund: 'Écueil de Tegnosa heißt in der Feuerliste Nr. 8088 „Tourelle Tignoso“; „Stand Dezember 2026“ neben „Stand 12/2026“ (auch 1.2); „Golfo de Chioni“ in 1.1.'
+  richtung: 'Klammer zur Feuerliste ergänzt, Schreibweisen vereinheitlicht.'
+  status: erledigt
+- id: b-006
+  abschnitt: sec-04-01-ueberblick
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Feuerkennungen weichen von der Zielform ab (#1102), in 1.2, 2.1, 2.2, 3.1, 3.2, 4.1 und 4.2 zusammen 17 Stellen.'
+  richtung: 'Auf Zielform gebracht (Punkt, Leerzeichen vor „s“, keine Leerzeichen in Gruppen).'
+  status: erledigt
