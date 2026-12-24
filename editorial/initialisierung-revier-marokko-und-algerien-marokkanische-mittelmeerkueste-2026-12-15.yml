@@ -7,9 +7,9 @@ befunde:
   befund: 'Pub. 113 (Nov. 2025): Nr. 22722 unter Ghazaouet, nach Position Ras Kebdana; Nr. 22820 als Jebha, nach Position
     Pointe des Pêcheurs. Feuer Martil und Hafen Cala Iris (in Pub. 131 genannt) fehlen in Pub. 113. Werkzeug-Feuerabgleich
     ohne Treffer (0 geprüft), Feuer von Hand übernommen.'
-  richtung: Feuer gegen amtliche marokkanische und spanische Liste prüfen.
+  richtung: 'Feuer gegen amtliche marokkanische und spanische Liste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine amtliche marokkanische oder spanische Feuerliste liegt nicht vor. Pub. 113 (Nov. 2025) führt Nr. 22722 mit der Breite ''0° 00.0´ N'' (offensichtlich fehlerhaft, Länge 2°25,2´W passt zu Nr. 22721 Ras Kebdana); Martil und Cala Iris fehlen weiter. Zuordnung der Feuer im Text bleibt wie belegt.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -23,17 +23,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Sportbootzone Al Hoceïma: Pressemitteilung der ANP ohne Datum; Tiefen, Funk und Gastbedingungen fehlen.'
-  richtung: 'Nachlauf: ANP- oder Hafenseite lesen.'
+  richtung: 'Nachlauf: ANP- oder Hafenseite lesen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 5.9/5.10 nennt für Al Hoceima keine Sportbootzone, Tiefen, Funk oder Gastbedingungen; die ANP-Pressemitteilung wurde nicht erneut abgerufen, ein Datum ist nicht ermittelt.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
   art: fakt
   schweregrad: gering
   befund: Yachthafen Melilla (Puerto Noray) und Sportbootliegeplätze Nador nicht in Pub. 131.
-  richtung: 'Nachlauf: Hafenseiten lesen.'
+  richtung: 'Nachlauf: Hafenseiten lesen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 5.13/5.14 beschreibt nur Port Nador (Handels- und Fischereihafen, Nähe Melilla) ohne Yachtangaben; Puerto Noray (Melilla) und Nador-Sportbootliegeplätze kommen in keiner vorhandenen Quelle vor.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -47,6 +47,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Marina Saïdia und Ras Kebdana für Yachten nicht in Pub. 131 beschrieben; 7 Orte ohne Position.
-  richtung: 'Nachlauf: Marinaseiten lesen; Positionen ergänzen.'
+  richtung: 'Nachlauf: Marinaseiten lesen; Positionen ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) nennt weder Saïdia-Marina noch Yachtliegeplätze in Ras Kebdana; Koordinaten fehlen in Pub. 131 und Pub. 113 für Banco Cotelle, Moulouya, Ensenada de Tamerabel, Punta Jagerschmidt, Pointe Khalou/Boussikour und Punta Betoya/Punta Negri (nur Entfernungsangaben). Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
