@@ -7,7 +7,8 @@ befunde:
   befund: Grundlage für Häfen, Terminals, Reeden und Tiefen der ganzen Syrte ist Pub. 132 (2020, Stand 2024); Betreiber- und
     Hafenangaben können sich seither geändert haben.
   richtung: Im Nachlauf gegen aktuelle Hafen- und Betreiberseiten sowie Nachrichten für Seefahrer abgleichen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Die Ausgabe 2020 (Stand 2024) ist mit Pub. 132, 17. Aufl. 2026, abgeglichen; Verweise im Band und im Quellenverzeichnis auf Stand 2026 umgestellt. Betreiber- und Hafenangaben bleiben veränderlich und sind im Text so gekennzeichnet.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-04-laenderhinweis-vom-04-12-2026
   art: fakt
