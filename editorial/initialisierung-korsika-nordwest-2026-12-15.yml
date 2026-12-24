@@ -26,9 +26,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Elbo, Capo al Cavallo, Algajola ohne Position; Porto und Girolata nur mit OSM-Position.
-  richtung: Positionen aus Seekarte oder Quelle ergänzen bzw. prüfen.
+  richtung: 'Positionen aus Seekarte oder Quelle ergänzen bzw. prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Algajola mit OSM-Position eingetragen. Elbo und Capo al Cavallo sind in OSM nicht auffindbar, Pub. 131 (2025, Abschn. 11.33, 11.34) nennt keine Koordinate. Porto und Girolata: Pub. 131 führt keine Koordinate, die OSM-Position bleibt ungeprüft; Seekarte nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: buchweit
