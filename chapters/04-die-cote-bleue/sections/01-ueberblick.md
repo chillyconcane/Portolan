@@ -20,7 +20,7 @@ Cap Couronne mit Feuer und Leuchttonnen, Anse de Laurons, Carro für Ortskundige
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–164; 9.23, 9.24, S. 169; Feuer Pub. 113 (Nov. 2025) Nr. 6540, 6544, 6548, 6548.5, 6549, 6550, 6551, 6552, 6556. Keine Freigabe.
 
@@ -34,7 +34,7 @@ Das Kap ist die östliche Einfahrtsspitze des Golfe de Fos. Das Feuer steht auf 
 
 #### Feuer
 
-Cap Couronne Fl R 5s, Feuerhöhe 34 m, Tragweite 20 sm, weißer Turm mit rotem Kopf (Stand 2025).
+Cap Couronne Fl.R 5 s, Feuerhöhe 34 m, Tragweite 20 sm, weißer Turm mit rotem Kopf (Stand 2025).
 
 ### Anse de Laurons
 
@@ -46,7 +46,7 @@ Der kleine Hafen 2 sm südsüdöstlich der Anse de Laurons und 0,5 sm westnordwe
 
 #### Feuer
 
-Mole, Kopf Q WR, Feuerhöhe 8 m, Tragweite weiß 9 sm, rot 6 sm, weiß 322°–355° (Stand 2025).
+Mole, Kopf Q.WR, Feuerhöhe 8 m, Tragweite weiß 9 sm, rot 6 sm, weiß 322°–355° (Stand 2025).
 
 ### Îlot d'Aragnon
 
@@ -58,7 +58,7 @@ Der kleine Fischereihafen liegt in einer Bucht 2,3 sm östlich von Cap Couronne.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südwestmole Fl(3) R 12s, Feuerhöhe 10 m, Tragweite 5 sm; Ostmole Fl(3) G 12s, Feuerhöhe 10 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Südwestmole Fl(3)R 12 s, Feuerhöhe 10 m, Tragweite 5 sm; Ostmole Fl(3)G 12 s, Feuerhöhe 10 m, Tragweite 2 sm.
 
 ### Carry-le-Rouet
 
@@ -66,7 +66,7 @@ Der kleine Hafen liegt in einer Bucht 2 sm östlich von Sausset-les-Pins. Dicht 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole, Kopf VQ G, Feuerhöhe 9 m, Tragweite 5 sm; Pain de Sucre Fl R 2.5s, Feuerhöhe 7 m, Tragweite 5 sm; Esteo Fl G 2.5s, Steuerbord-Bake.
+Feuer (alle Stand 2025): Ostmole, Kopf VQ.G, Feuerhöhe 9 m, Tragweite 5 sm; Pain de Sucre Fl.R 2,5 s, Feuerhöhe 7 m, Tragweite 5 sm; Esteo Fl.G 2,5 s, Steuerbord-Bake.
 
 ### Cap Méjean
 
@@ -78,7 +78,7 @@ Die 23 m hohe Insel liegt dicht vor der Küste, 0,7 sm östlich von Port de Méj
 
 #### Feuer
 
-Île de l'Erevine Q(6)+LFl W 15s, Feuerhöhe 27 m, Tragweite 10 sm, Süd-Kardinalturm (Stand 2025).
+Île de l'Erevine Q(6)+LFl.W 15 s, Feuerhöhe 27 m, Tragweite 10 sm, Süd-Kardinalturm (Stand 2025).
 
 ### Pointe Esquilladou
 
@@ -86,7 +86,7 @@ Die Spitze liegt 2,3 sm nordöstlich der Île de l'Erevine. 3 sm nordöstlich da
 
 #### Feuer
 
-Pointe Esquilladou Fl(4) WR 15s, Feuerhöhe 44 m, Tragweite weiß 10 sm, rot 7 sm, Rotsektor 233°–263° (Stand 2025).
+Pointe Esquilladou Fl(4)WR 15 s, Feuerhöhe 44 m, Tragweite weiß 10 sm, rot 7 sm, Rotsektor 233°–263° (Stand 2025).
 
 #### Häfen an der Côte Bleue und im Golf von Fos (Stand 12/2026)
 

@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:09'
+  commit: 85c1e29e67b75fffbda65433958f1f225b012884
+  digests:
+    sec-01-01-ueberblick: sha256:7e660856e6b981f8
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:48ba4b96dca8d1ab
+    sec-02-01-ueberblick: sha256:f1772e931c2f1e58
+    sec-02-02-schleuse-und-aussenbereich: sha256:60d1df446bc81245
+    sec-03-01-ueberblick: sha256:cceec1d02aceb609
+    sec-03-02-port-de-bouc-und-caronte: sha256:41bcb322b3575fdb
+    sec-04-01-ueberblick: sha256:61b33c7c7bf9a5cc
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:daa61588eec57940
+  report: editorial/lektorat-struktur-2026-12-24.md
+  note: Q4.3, mit Ausführlichkeit
+  notes: 13
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:09'
+  commit: 85c1e29e67b75fffbda65433958f1f225b012884
+  digests:
+    sec-01-01-ueberblick: sha256:7e660856e6b981f8
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:48ba4b96dca8d1ab
+    sec-02-01-ueberblick: sha256:f1772e931c2f1e58
+    sec-02-02-schleuse-und-aussenbereich: sha256:60d1df446bc81245
+    sec-03-01-ueberblick: sha256:cceec1d02aceb609
+    sec-03-02-port-de-bouc-und-caronte: sha256:41bcb322b3575fdb
+    sec-04-01-ueberblick: sha256:61b33c7c7bf9a5cc
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:daa61588eec57940
+  report: editorial/lektorat-sprache-2026-12-24.md
+  note: Q4.3
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:09'
+  commit: 85c1e29e67b75fffbda65433958f1f225b012884
+  digests:
+    sec-01-01-ueberblick: sha256:7e660856e6b981f8
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:48ba4b96dca8d1ab
+    sec-02-01-ueberblick: sha256:f1772e931c2f1e58
+    sec-02-02-schleuse-und-aussenbereich: sha256:60d1df446bc81245
+    sec-03-01-ueberblick: sha256:cceec1d02aceb609
+    sec-03-02-port-de-bouc-und-caronte: sha256:41bcb322b3575fdb
+    sec-04-01-ueberblick: sha256:61b33c7c7bf9a5cc
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:daa61588eec57940
+  report: editorial/lektorat-schlusskorrektur-2026-12-24.md
+  note: Q4.3
+  notes: 0

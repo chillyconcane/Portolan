@@ -1,0 +1,49 @@
+bericht: editorial/lektorat-schlusskorrektur-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: rechtschreibung
+  schweregrad: gering
+  befund: Doppelter Punkt „Hafenregeln..“ im Recherche-Block aller acht Abschnitte.
+  richtung: Ein Punkt.
+  status: erledigt
+  alt: Hafenregeln.. Ergänzende
+  neu: Hafenregeln. Ergänzende
+- id: b-002
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nicht in der Zielform (#1102): „Fl R 4s“, „Fl(2) R 10s“, „Q R“, „Iso W 4s“, „Dir Q W“
+    u. a.; in allen Abschnitten mit Feuerangaben.'
+  richtung: Zielform „Fl.R 4 s“, „Fl(2)R 10 s“, „Q.R“, „Iso.W 4 s“, „Dir Q.W“; Farbe ist überall vorhanden, nichts
+    geraten. Abschnitte sind nicht freigegeben, daher gleich angeglichen.
+  status: erledigt
+  alt: Fl R 4s
+  neu: Fl.R 4 s
+- id: b-003
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: Dezimalpunkt in Feuerkennungen (2.5s) gegen Dezimalkomma im Text.
+  richtung: „2,5 s“.
+  status: erledigt
+  alt: Fl R 2.5s
+  neu: Fl.R 2,5 s
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Cap Couronne bis Cap Méjean „7,6 sm“ (4.1) gegen „7,5 sm“ (4.2). Pub. 131 selbst nennt 7,6 (9.22) und
+    7,5 (9.16).
+  richtung: Quelle gibt beides; beide Zahlen belassen, bewusste Abweichung der Vorlage.
+  status: entschieden
+  quelle: Pub. 131 (18. Aufl. 2022), 9.16 und 9.22
+- id: b-005
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  art: fakt
+  schweregrad: gering
+  befund: Ankerverbotsgebiet „bis 26 sm seewärts“ von Cap Couronne wirkt auffällig groß.
+  richtung: 'Gegen Pub. 131, 9.16 geprüft: „extends up to 26 miles seaward from Cap Couronne“; Angabe stimmt mit
+    der Quelle.'
+  status: erledigt
+  quelle: Pub. 131 (18. Aufl. 2022), 9.16

@@ -1,0 +1,107 @@
+bericht: editorial/lektorat-sprache-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Schreibweise Port Gardian uneinheitlich: Überschrift und Satz „Hafen Port-Gardian“ / „Port-Gardian liegt“
+    gegen „Port Gardian“ sonst im Abschnitt.'
+  richtung: Einheitlich „Port Gardian“.
+  status: erledigt
+  alt: Port-Gardian liegt
+  neu: Port Gardian liegt
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: grammatik
+  schweregrad: gering
+  befund: Artikel „die Petit Rhône“ dreimal, einmal „des Petit Rhône“.
+  richtung: 'Einheitlich weiblich: „der Petit Rhône“.'
+  status: erledigt
+  alt: an der Mündung des Petit Rhône
+  neu: an der Mündung der Petit Rhône
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: grammatik
+  schweregrad: gering
+  befund: „vom Rhône“ gegen „Rhône“ weiblich im übrigen Band (Grand Rhône, die Rhône-Mündung).
+  richtung: „von der Rhône“.
+  status: erledigt
+  alt: Wer vom Rhône einfährt
+  neu: Wer von der Rhône einfährt
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: „mit dem Zufahrtsfahrwasser auf 7,9 m gebaggert“ lässt offen, ob das Fahrwasser gemeint ist oder der Kanal
+    samt Fahrwasser.
+  richtung: „samt Zufahrtsfahrwasser“.
+  status: erledigt
+  alt: mit dem Zufahrtsfahrwasser auf 7,9 m gebaggert
+  neu: samt Zufahrtsfahrwasser auf 7,9 m gebaggert
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: Windpark-Entfernung nur in km, im Buch sonst in sm.
+  richtung: Seemeilen ergänzen (17 km sind etwa 9 sm).
+  status: erledigt
+  alt: rund 17 km vor
+  neu: rund 17 km (etwa 9 sm) vor
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: wiederholung
+  schweregrad: gering
+  befund: Löschflugzeuge im Absatz „Ankern“ und ein zweites Mal bei Saint-Gervais mit derselben Aussage.
+  richtung: Zweiten Satz streichen.
+  status: erledigt
+  alt: In der Ansteuerung von Fos landen Löschflugzeuge.
+  neu: ''
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: Fachwort „Avurnav“ ohne Erklärung.
+  richtung: Beim ersten Vorkommen auflösen.
+  status: erledigt
+  alt: die Avurnav der Préfecture
+  neu: die Avurnav (Avis urgents aux navigateurs) der Préfecture
+- id: b-008
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  art: satzbau
+  schweregrad: gering
+  befund: „gut etwa 0,7 sm westlich“ ist missverständlich (guter Ankerplatz?).
+  richtung: Satz teilen.
+  status: erledigt
+  alt: geankert werden, gut etwa 0,7 sm westlich
+  neu: geankert werden; ein guter Platz liegt etwa 0,7 sm westlich
+- id: b-009
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  art: satzbau
+  schweregrad: gering
+  befund: „unter 8 m droht Kraut“ ist mehrdeutig (Wassertiefe oder Mastmaß).
+  richtung: Klarer formulieren.
+  status: erledigt
+  alt: unter 8 m droht Kraut
+  neu: wo es weniger als 8 m tief ist, droht Kraut
+- id: b-010
+  abschnitt: sec-03-02-port-de-bouc-und-caronte
+  art: satzbau
+  schweregrad: gering
+  befund: Der Absatz „Martigues“ hat neun Sätze zu Häfen, Funk, Brücken und Bauarbeiten.
+  richtung: Brückenabsatz abtrennen.
+  status: erledigt
+- id: b-011
+  abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
+  art: sprache
+  schweregrad: gering
+  befund: „Anse des Laurons“ gegen „Anse de Laurons“ und „Érévine“ gegen „Erevine“ im Band.
+  richtung: Bandweit „Anse de Laurons“ und „Erevine“.
+  status: erledigt
+- id: b-012
+  abschnitt: sec-02-02-schleuse-und-aussenbereich
+  art: wiederholung
+  schweregrad: gering
+  befund: Das Vorrücken der Rhône-Barre um etwa 50 m im Jahr steht in 1.2 (Grand-Rhône-Mündung) und 2.2 (Théy de
+    la Gracieuse).
+  richtung: 'Belassen: beide Abschnitte sind einzeln lesbar; kein Befund.'
+  status: entschieden

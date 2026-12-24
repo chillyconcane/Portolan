@@ -20,7 +20,7 @@ Niedrige, schwer erkennbare Küste, Saintes-Maries-de-la-Mer mit Kirche als Land
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.14, S. 163; Feuer Pub. 113 (Nov. 2025) Nr. 6330, 6331, 6340. Keine Freigabe.
 
@@ -34,7 +34,7 @@ Der kleine Ort liegt 13,5 sm östlich der Pointe de l'Espiguette. Die Küste daz
 
 #### Feuer
 
-Ansteuerungstonne Saintes-Maries-de-la-Mer Iso W 4s, Mitte-Fahrwasser-Tonne mit Radarreflektor (Stand 2025).
+Ansteuerungstonne Saintes-Maries-de-la-Mer Iso.W 4 s, Mitte-Fahrwasser-Tonne mit Radarreflektor (Stand 2025).
 
 ### Petit-Rhône-Mündung
 
@@ -46,10 +46,10 @@ Der kleine Yachthafen 1 sm östlich der Flussmündung liegt zwischen zwei Wellen
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westdeich, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 7 sm, sichtbar 117°–075°; Ostdeich, Kopf Fl G 2.5s, Feuerhöhe 7 m, Tragweite 2 sm, sichtbar 140°–326°.
+Feuer (alle Stand 2025): Westdeich, Kopf Fl.R 4 s, Feuerhöhe 9 m, Tragweite 7 sm, sichtbar 117°–075°; Ostdeich, Kopf Fl.G 2,5 s, Feuerhöhe 7 m, Tragweite 2 sm, sichtbar 140°–326°.
 
-#### Hafen Port-Gardian (Stand 12/2026)
+#### Hafen Port Gardian (Stand 12/2026)
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
-Port-Gardian liegt im Ort Saintes-Maries-de-la-Mer. Die Zufahrt führt durch eine enge Passe, das Becken ist klein. Der Hafen hat 375 Liegeplätze, davon 34 für Gäste, bei 2,5 m Wassertiefe. Bei starkem Südostwind ist die Zufahrt schwierig; vor dem Hafen liegt an der Mündung des Petit Rhône (Grau d'Orgon) eine Sandbank auf 400 m Länge. Reservierung: Tel. +33 4 90 97 85 87.
+Port Gardian liegt im Ort Saintes-Maries-de-la-Mer. Die Zufahrt führt durch eine enge Passe, das Becken ist klein. Der Hafen hat 375 Liegeplätze, davon 34 für Gäste, bei 2,5 m Wassertiefe. Bei starkem Südostwind ist die Zufahrt schwierig; vor dem Hafen liegt an der Mündung der Petit Rhône (Grau d'Orgon) eine Sandbank auf 400 m Länge. Reservierung: Tel. +33 4 90 97 85 87.
