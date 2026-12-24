@@ -2,11 +2,11 @@
 id: sec-06-06-petrovac
 number: '6.6'
 title: Petrovac und Rt Crvena Stijena
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.6 Petrovac und Rt Crvena Stijena

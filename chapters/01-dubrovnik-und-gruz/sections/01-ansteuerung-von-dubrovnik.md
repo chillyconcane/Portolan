@@ -2,11 +2,11 @@
 id: sec-01-01-ansteuerung-von-dubrovnik
 number: '1.1'
 title: Gebrauch und Ansteuerung von Dubrovnik
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.1 Gebrauch und Ansteuerung von Dubrovnik

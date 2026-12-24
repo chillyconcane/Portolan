@@ -2,11 +2,11 @@
 id: sec-03-02-einfahrt
 number: '3.2'
 title: Einfahrt in die Boka Kotorska
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Einfahrt in die Boka Kotorska

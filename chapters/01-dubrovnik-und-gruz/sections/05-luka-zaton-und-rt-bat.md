@@ -2,11 +2,11 @@
 id: sec-01-05-luka-zaton-und-rt-bat
 number: '1.5'
 title: Rt Bat und Luka Zaton
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.5 Rt Bat und Luka Zaton
