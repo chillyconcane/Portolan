@@ -39,4 +39,4 @@ An der Westküste wirken sich West- und Nordwestwind so aus:
 - In den Hafen von Propriano läuft bei Nordwest Schwell.
 - Bei Westwind ist der Seeraum um den Haut-Fond de Latoniccia südlich des Capu di Zivia zu meiden; dort entsteht durch Wirbel eine grobe See.
 
-Zahlen zur Stärke des Mistral an der Westküste, zur Tramontane am Cap Corse und in der Straße von Bonifacio und zu den Fallböen an der West- und Nordwestküste sind nicht belegt (Stand 12/2026); eine amtliche Statistik liegt nicht vor, die Angaben oben beruhen auf Erfahrungswerten.
+Zahlen zur Stärke des Mistral an der Westküste, zur Tramontane am Cap Corse und in der Straße von Bonifacio und zu den Fallböen an der West- und Nordwestküste sind nicht belegt (Stand 12/2026); eine amtliche Statistik wurde nicht gefunden, die Angaben oben beruhen auf Erfahrungswerten.
