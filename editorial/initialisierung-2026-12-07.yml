@@ -89,8 +89,8 @@ befunde:
     ohne hinreichenden heutigen Abfertigungs-/Saisonnachweis.'
   richtung: Grenzübergangsstatus, Ein-/Ausreise, Yachtzuständigkeit und tatsächliche Abfertigungsstelle prüfen; mit zentraler
     Matrix/Port-of-Entry-Liste verknüpfen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-002.
-  status: offen
-  quelle: editorial/initialisierung-2026-12-07.md
+  status: erledigt
+  quelle: editorial/initialisierung-2026-12-07.md; Ergebnis E1 24.12.2026: editorial/banduebergreifende-nachpruefungen.md#e1--eu-zoll--und-schengen-grundlagen-ergebnis-24122026
 - id: b-011
   abschnitt: sec-06-04-telascica
   art: fakt
