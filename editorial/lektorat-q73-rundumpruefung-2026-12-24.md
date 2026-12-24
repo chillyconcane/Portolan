@@ -35,6 +35,6 @@ Kein Abschnitt hat den Befund „strecken“.
 - Strukturlektorat mit Ausführlichkeit: Kapitel 1 bestanden mit Hinweisen (b-001), Kapitel 2 und 3 bestanden.
 - Sprachlektorat: alle drei Kapitel bestanden (Stimme einheitlich, keine KI-Muster, keine Dreierreihen, keine Moral am Absatzende).
 - Schlusskorrektur: alle drei Kapitel bestanden nach den Korrekturen oben.
-- Bandbeschreibung (`project.description` 439 Zeichen, `description_short`): ohne interne Hinweise und Platzhalter, Orte, Zufahrt, Luftspiegelung, Leitfeuer, 10 kn, Vardaris und Potidea-Kanal stimmen mit dem Buch überein; „vom Olymp-Ufer“ und „zweitgrößte Stadt Griechenlands“ stehen nicht im Buchtext, sind aber sachlich richtig. Geprüft ohne Befund.
+- Bandbeschreibung (`project.description` 404 Zeichen, `description_short`): ohne interne Hinweise und Platzhalter, Orte, Zufahrt, Luftspiegelung, Leitfeuer, 10 kn, Vardaris und Potidea-Kanal stimmen mit dem Buch überein; „vom Olymp-Ufer“ und „zweitgrößte Stadt Griechenlands“ stehen nicht im Buchtext, sind aber sachlich richtig. Geprüft ohne Befund.
 
 Nicht getan: Abschlüsse (Q7.5). Alle Abschnitte bleiben offen (Status revision), weil Hinweise offen sind und die Faktenpunkte aus Q7.2 noch nicht abgeschlossen sind.
