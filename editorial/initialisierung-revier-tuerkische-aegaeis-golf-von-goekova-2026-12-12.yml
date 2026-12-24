@@ -48,7 +48,6 @@ befunde:
   schweregrad: gering
   befund: >-
     Ortsregister: Positionen der Orte fehlten; für 6 von 12 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 6 Orte bleiben ohne Position (Söğüt Limanı, Değirmen Bükü, Yedi Adalar, Mersincik, Kargıcık, Alakışla).
-  richtung: >-
-    Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
+  richtung: 'Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für Söğüt Limanı, Değirmen Bükü, Yedi Adalar, Mersincik, Kargıcık und Alakışla liefern Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine Koordinaten; OSM-Abgleich oder Seekarte nötig, keine Position erfinden.'
-  status: offen
+  status: entschieden
