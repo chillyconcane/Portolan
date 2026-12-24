@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Cap Couronne mit Feuer und Signalstation, die Anse de L
 
 ## Kurzbeschreibung
 
-Cap Couronne mit Feuer und Leuchttonnen, Anse de Laurons, Carro für Ortskundige, Îlot d'Aragnon ohne Durchfahrt, Sausset-les-Pins mit Schlossturm, Carry-le-Rouet bis 3 m Tiefgang mit Verbotsgebiet, Cap Méjean mit rötlicher Kuppe, Port de Méjean mit Viadukt, Île de l'Erevine, Pointe Esquilladou, Feuer.
+Cap Couronne mit Feuer und Leuchttonnen, Anse de Laurons, Carro für Ortskundige, Îlot d'Aragnon ohne Durchfahrt, Sausset-les-Pins mit Schlossturm, Carry-le-Rouet bis 3 m Tiefgang mit Verbotsgebiet, Cap Méjean mit rötlicher Kuppe, Port de Méjean mit Viadukt, Île de l'Erevine, Pointe Esquilladou, Feuer; Hafenangaben bei Carro, Sausset-les-Pins und Carry-le-Rouet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–164; 9.23, 9.24, S. 169; Feuer Pub. 113 (Nov. 2025) Nr. 6540, 6544, 6548, 6548.5, 6549, 6550, 6551, 6552, 6556. Keine Freigabe.
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Sausset, Carry und Saint-Gervais nach Metropole Aix-Marseille-Provence, Hafenführern und Hafenverzeichnissen. Keine Freigabe.
+
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Hafenblöcke bei den Orten geführt (Sausset-les-Pins, Carry-le-Rouet, Carro aus 3.2; Saint-Gervais nach 3.1, b-007, b-009, b-010); Anse de Laurons, Îlot d’Aragnon, Carro knapp, Quellen ausgeschöpft. Keine Freigabe.
 
 ## Manuskript
 
@@ -44,6 +46,13 @@ Die Bucht öffnet sich 2,5 sm südsüdöstlich von Port-de-Bouc. Von ihrer nörd
 
 Der kleine Hafen 2 sm südsüdöstlich der Anse de Laurons und 0,5 sm westnordwestlich von Cap Couronne wird von kleinen, ortskundigen Fahrzeugen genutzt.
 
+#### Hafen Carro (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Capitainerie Tel. +33 4 42 80 71 28, UKW 9. Die Angaben zur Wassertiefe an den Pontons schwanken zwischen 1,8 und 2,5 m; die Tiefe vor dem Anlaufen erfragen. Liegeplatz- und Gastplatzzahlen sind nicht belegt (Stand 12/2026).
+(Hafenführer Figaro Nautisme, Seanaut, Abruf 24.12.2026.)
+
 #### Feuer
 
 Mole, Kopf Q.WR, Feuerhöhe 8 m, Tragweite weiß 9 sm, rot 6 sm, weiß 322°–355° (Stand 2025).
@@ -56,13 +65,27 @@ Die niedrige, dunkle Insel 1,2 sm östlich von Cap Couronne ist von unreinem Gru
 
 Der kleine Fischereihafen liegt in einer Bucht 2,3 sm östlich von Cap Couronne. Dicht westlich steht ein Schloss mit auffälligem Turm.
 
+#### Hafen Sausset-les-Pins (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Der Hafen hat 523 Liegeplätze, davon 39 Gastplätze für Boote unter 16 m; Tel. +33 4 95 09 57 90, UKW 9. Die Quellen geben 1,8 m (Hafenführer) und 3 m (Metropole Aix-Marseille-Provence) als Tiefgang an; die Tiefe ist vor Ort zu erfragen.
+(Hafenführer Figaro Nautisme und Betreiberseiten, Abruf 24.12.2026.)
+
 #### Feuer
 
 Feuer (alle Stand 2025): Südwestmole Fl(3)R 12 s, Feuerhöhe 10 m, Tragweite 5 sm; Ostmole Fl(3)G 12 s, Feuerhöhe 10 m, Tragweite 2 sm.
 
 ### Carry-le-Rouet
 
-Der kleine Hafen liegt in einer Bucht 2 sm östlich von Sausset-les-Pins. Dicht landeinwärts am Ende der Bucht steht ein auffälliges Gebäude mit rotem Dach. Ortskundige Fahrzeuge bis 30 m Länge und 3 m Tiefgang können einlaufen. Dicht östlich der Bucht liegt ein Verbotsgebiet, das bis 0,7 sm seewärts reicht.
+Der kleine Hafen liegt in einer Bucht 2 sm östlich von Sausset-les-Pins. Dicht landeinwärts am Ende der Bucht steht ein auffälliges Gebäude mit rotem Dach. Ortskundige Fahrzeuge bis 30 m Länge und 3 m Tiefgang können einlaufen. Dicht östlich der Bucht liegt ein Verbotsgebiet, das bis 0,7 sm seewärts reicht (siehe Abschnitt 4.2).
+
+#### Hafen Carry-le-Rouet (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Der Hafen hat 559 Liegeplätze, davon 30 bis 48 für Gäste (bis 15 m). Die Capitainerie liegt am Quai Vayssière (Tel. +33 4 95 09 50 64, UKW 9); Gäste legen an der Empfangspanne vor der Capitainerie an. Der Hafen schützt gegen Seegang, ist aber bei starkem Mistral ungeschützt.
+(Hafenführer Figaro Nautisme und Betreiberseiten, Abruf 24.12.2026.)
 
 #### Feuer
 
@@ -87,13 +110,3 @@ Die Spitze liegt 2,3 sm nordöstlich der Île de l'Erevine. 3 sm nordöstlich da
 #### Feuer
 
 Pointe Esquilladou Fl(4)WR 15 s, Feuerhöhe 44 m, Tragweite weiß 10 sm, rot 7 sm, Rotsektor 233°–263° (Stand 2025).
-
-#### Häfen an der Côte Bleue und im Golf von Fos (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
-
-**Sausset-les-Pins:** 523 Liegeplätze, 39 Gastplätze für Boote unter 16 m; Tel. +33 4 95 09 57 90, UKW 9; die Quellen geben 1,8 m (Hafenführer) und 3 m (Metropole Aix-Marseille-Provence) als Tiefgang an, die Tiefe ist vor Ort zu erfragen.
-
-**Carry-le-Rouet:** 559 Liegeplätze, davon 30 bis 48 für Gäste (bis 15 m); Capitainerie am Quai Vayssière (Tel. +33 4 95 09 50 64, UKW 9). Gäste legen an der Empfangspanne vor der Capitainerie an. Der Hafen schützt gegen Seegang, ist aber bei starkem Mistral ungeschützt.
-
-**Saint-Gervais (Fos-sur-Mer):** 840 Liegeplätze, 35 Gastplätze am Quai der Capitainerie; Boote bis 15 m und 2,8 m Tiefgang; Tel. +33 4 42 47 70 57, UKW 9. Die Wassertiefen betragen an der Außenmole 3,5 m, im Vorhafen 3 m und im Becken 2,5 bis 2,8 m.

@@ -16,7 +16,7 @@ Der Abschnitt beschreibt die niedrige Küste östlich der Pointe de l'Espiguette
 
 ## Kurzbeschreibung
 
-Niedrige, schwer erkennbare Küste, Saintes-Maries-de-la-Mer mit Kirche als Landmarke auf 7 bis 8 sm, Ansteuerungstonne, Mündung der Petit Rhône mit 1,6 m und Versandung, Port Gardian zwischen zwei Wellenbrechern mit Feuern.
+Niedrige, schwer erkennbare Küste, Saintes-Maries-de-la-Mer mit Kirche als Landmarke auf 7 bis 8 sm, Ansteuerungstonne, Mündung der Petit Rhône mit 1,6 m und Versandung, Port Gardian zwischen zwei Wellenbrechern mit Feuern, Gastplätzen, Versorgung und Bürozeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.14, S. 163; Feuer Pub. 113 (Nov. 2025) Nr. 6330, 6331, 6340. Keine Freigabe.
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port-Gardian nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Port Gardian um Gastpontons, Versorgung und Bürozeiten ergänzt (Hafenverzeichnis bord-de-mer.com, Abruf 24.12.2026); Ankern vor dem Ort und Petit-Rhône-Mündung knapp, Quellen ausgeschöpft. Keine Freigabe.
 
 ## Manuskript
 
@@ -52,4 +54,7 @@ Feuer (alle Stand 2025): Westdeich, Kopf Fl.R 4 s, Feuerhöhe 9 m, Tragweite 7 s
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
-Port Gardian liegt im Ort Saintes-Maries-de-la-Mer. Die Zufahrt führt durch eine enge Passe, das Becken ist klein. Der Hafen hat 375 Liegeplätze, davon 34 für Gäste, bei 2,5 m Wassertiefe. Bei starkem Südostwind ist die Zufahrt schwierig; vor dem Hafen liegt an der Mündung der Petit Rhône (Grau d'Orgon) eine Sandbank auf 400 m Länge. Reservierung: Tel. +33 4 90 97 85 87.
+Port Gardian liegt im Ort Saintes-Maries-de-la-Mer. Die Zufahrt führt durch eine enge Passe, das Becken ist klein. Der Hafen hat rund 375 Liegeplätze, davon 34 bis 35 für Gäste, bei 2,5 m Wassertiefe; Boote bis 25 m Länge und 2,5 m Tiefgang finden Platz. Gäste legen an den Pontons O und P an. Bei starkem Südostwind ist die Zufahrt schwierig; vor dem Hafen liegt an der Mündung der Petit Rhône (Grau d'Orgon) eine Sandbank auf 400 m Länge.
+
+Wasser und Strom (16 A) gibt es an den Pontons, Benzin und Diesel über die Capitainerie täglich rund um die Uhr. Sanitäranlagen mit Duschen und eine Wäscherei sind vorhanden. Die Capitainerie ist im Sommer von 8 bis 20 Uhr besetzt, im Winter von 8 bis 12 und von 14 bis 17 Uhr; Reservierung unter Tel. +33 4 90 97 85 87. Einen Ankerplatz vor dem Ort nennen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026).
+(Hafenführer Figaro Nautisme; Hafenverzeichnis bord-de-mer.com, Abruf 24.12.2026.)

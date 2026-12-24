@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Port-de-Bouc mit Strom, Einfahrt, Regeln, Ankerplatz un
 
 ## Kurzbeschreibung
 
-Port-de-Bouc mit Fischereihafen und Marina, Strom im Kanal bis 4 kn, Begegnungsverbot im Einfahrtskanal, Ankerplatz, Rohrleitung, Südwestsee, Feuer und Richtfeuer; Canal de Caronte mit Hafen Martigues, Eisenbahnviadukt mit Drehbrücke, Straßenbrücke, Freileitung, Klappbrücke, Signale; Étang de Berre mit Kraut, Wind, Wasserstand, Rohrleitungen und Flughafen.
+Port-de-Bouc mit Fischereihafen und Marina, Strom im Kanal bis 4 kn, Begegnungsverbot im Einfahrtskanal, Ankerplatz, Rohrleitung, Südwestsee, Feuer und Richtfeuer; Canal de Caronte mit Hafen Martigues, Eisenbahnviadukt mit Drehbrücke, Straßenbrücke, Freileitung, Klappbrücke (Pont Levant) mit Öffnungszeiten, Signale, Häfen in Martigues; Étang de Berre mit Kraut, Wind, Wasserstand, Rohrleitungen und Flughafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 164; 9.20, S. 167–168; 9.21, 9.22, S. 168–169; Feuer Pub. 113 (Nov. 2025) Nr. 6465, 6468, 6472, 6480, 6486, 6488, 6492, 6518.1, 6518.2. Keine Freigabe.
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Brücken und Häfen Port-de-Bouc, Martigues, Carro nach Tourismusamt Martigues, GPMM, Hafenbetreibern und Hafenführern; Freileitungshöhe und Zeiten der Dreh- und Klappbrücke nicht belegt. Keine Freigabe.
+
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Pont Levant als Klappbrücke an der Osteinfahrt zugeordnet (Lage Quai Kléber zwischen Île und Jonquières, Öffnung in der Mitte, Provence-Alpes-Côte d’Azur Tourisme, Abruf 24.12.2026; b-008), Öffnungszeiten dorthin; Hafenblöcke je Ort (Port-de-Bouc, Martigues; Carro nach 4.1, b-009). Keine Freigabe.
 
 ## Manuskript
 
@@ -40,6 +42,13 @@ Im Kanal ist der Strom meist gezeitenbedingt und setzt mit 2 bis 3 kn nach Ost o
 
 Im Einfahrtskanal ist Überholen und Begegnen verboten; das auslaufende Fahrzeug hat Vorrang. Vor der Hafeneinfahrt kann geankert werden; ein guter Platz liegt etwa 0,7 sm westlich der nördlichen Einfahrtsspitze auf 14 m. Etwa 0,6 sm südöstlich der Einfahrt reicht eine Rohrleitung 0,5 sm nach Südwest; um sie liegt ein Anker- und Fischereiverbotsgebiet. Ein weiteres Ankerverbotsgebiet reicht etwa 1,3 sm von der Einfahrt nach Südwest. Südwestwind bringt meist schwere See in der Einfahrt und kann das Einlaufen erschweren.
 
+#### Hafen Port-de-Bouc (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Das Hafenbecken hat 500 bis 530 Liegeplätze für Boote von 5 bis 22 m (die Betreiberseite nennt bis 35 m); die Capitainerie ist täglich besetzt und hält Wache auf UKW 9, ein Gastponton ist vorhanden.
+(Hafenführer Figaro Nautisme, Sodeports Port-de-Bouc, Stadt Port-de-Bouc, Abruf 24.12.2026.)
+
 #### Feuer
 
 Feuer (alle Stand 2025): Turm des Fort de Bouc Oc(2)WRG 6 s, Feuerhöhe 30 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm; Saint-Antoine VQ(2)G 1 s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole, Kopf Fl(2)R 6 s, Feuerhöhe 14 m, Tragweite 6 sm, beide synchron; Marina, Ostmole, Kopf Iso.G 4 s, Feuerhöhe 5 m, Tragweite 5 sm; Richtfeuer Q.R, Feuerhöhe 11 und 16 m, Richtlinie 036,7°; Lavéra VQ(9)W 10 s, West-Kardinalbake.
@@ -50,9 +59,21 @@ Der Kanal führt vom Golfe de Fos zum Étang de Berre. An seiner Nordseite nahe 
 
 #### Brücken
 
-1,2 sm östlich der Westeinfahrt quert ein Eisenbahnviadukt den Kanal. Sein Nordteil ist eine Drehbrücke, die auf Anforderung geöffnet wird. Der feste Teil hat 23 m Durchfahrtshöhe; Fahrzeuge mit mehr als 21 m Masthöhe fahren nicht darunter durch. 0,7 sm westlich der Osteinfahrt quert eine feste Straßenbrücke mit 44,6 m Durchfahrtshöhe, 1 sm westlich der Osteinfahrt eine Freileitung. An der Osteinfahrt liegt eine Klappbrücke, die geschlossen in der Mitte nur 5,5 m Durchfahrtshöhe hat und auf Anforderung öffnet.
+1,2 sm östlich der Westeinfahrt quert ein Eisenbahnviadukt den Kanal. Sein Nordteil ist eine Drehbrücke, die auf Anforderung geöffnet wird. Der feste Teil hat 23 m Durchfahrtshöhe; Fahrzeuge mit mehr als 21 m Masthöhe fahren nicht darunter durch. Beim Öffnen gibt die Drehbrücke eine 43 m breite Durchfahrt frei. 0,7 sm westlich der Osteinfahrt quert eine feste Straßenbrücke mit 44,6 m Durchfahrtshöhe, 1 sm westlich der Osteinfahrt eine Freileitung, deren Durchfahrtshöhe nicht belegt ist (Stand 12/2026). An der Osteinfahrt, mitten in Martigues am Quai Kléber zwischen den Vierteln Île und Jonquières, liegt die Klappbrücke (Pont Levant). Sie öffnet in der Mitte in zwei Hälften von je 28,5 m und hat geschlossen in der Mitte nur 5,5 m Durchfahrtshöhe.
 
 Die Brückenwärter sind über UKW erreichbar. Wer die Öffnung braucht, setzt bei Tag einen schwarzen Ball oder zeigt nachts ein grünes Licht und gibt einen langen und einen kurzen Ton. An der Klappbrücke bedeutet grünes Blinklicht freie Durchfahrt, rotes Licht Durchfahrt verboten und festes gelbes Licht, dass die Brücke sich bewegt. Starker Wind kann das Öffnen verhindern. Im Kanal ankert man nur nach Anweisung des Lotsen, weil dort zahlreiche Verbotsflächen liegen.
+
+#### Öffnungszeiten (Stand 12/2026)
+
+Der Pont Levant öffnet ganzjährig um 9.05, 14.05 und 19.05 Uhr, vom 15. Juni bis 15. September zusätzlich um 6.05, 10.55 und 21.00 Uhr; für große Schiffe kann er auch außerhalb dieser Zeiten ohne Ankündigung öffnen. Die Zeiten sind für den einzelnen Tag nicht garantiert; Auskunft gibt die Capitainerie in Port-de-Bouc (Tel. +33 4 42 40 60 60). Bei Bauarbeiten an der Brücke gibt die Capitainerie des Grand Port Maritime de Marseille wöchentlich einen Hinweis zur Durchfahrt heraus. Die Drehbrücke des Eisenbahnviadukts öffnet auf Anforderung; feste Zeiten sind für sie nicht belegt (Stand 12/2026). Im Kanal gilt nach Revierberichten UKW 12 (Fos Port-Contrôle) für Bewegungen und Anfragen; amtlich bestätigt ist das nicht.
+(Provence-Alpes-Côte d’Azur Tourisme, „Pont Levant“; Marseille-Fos Port; Tourismusamt Martigues, Abruf 24.12.2026.)
+
+#### Häfen in Martigues (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Die Stadt hat mehrere Häfen. Ferrières im Zentrum hat etwa zehn Gastplätze für Boote bis 15 m, in Jonquières am Étang de Berre liegt der Gastponton am Rathaus; die zentrale Capitainerie ist unter Tel. +33 4 42 07 00 00 erreichbar.
+(Tourismusamt Martigues, Hafenführer Figaro Nautisme, Abruf 24.12.2026.)
 
 #### Feuer
 
@@ -65,16 +86,3 @@ Die Lagune zwischen Fos und Marseille ist ein Zentrum der Erdölverarbeitung mit
 Im Sommer weht meist Süd oder Südwest, Südwest mit Regen. Im Winter dreht Nordweststurm der benachbarten Küsten über der Lagune auf Nord oder Nordost und baut eine kurze, steile See auf; im Frühjahr herrschen West und Nordwest mit Böen. Von Oktober bis Dezember steht das Wasser 0,2 bis 0,4 m über dem Mittel, im Februar etwa ebenso viel darunter.
 
 Der Grund aus Schlamm und dichtem Kraut hält gut. Mehrere Öl- und Gasleitungen queren die Lagune, ihre Landungspunkte sind durch Baken bezeichnet; dazu kommen zahlreiche Verbots- und Ankerverbotsflächen. Im Südostteil ragt die Startbahn des Flughafens Marseille-Marignane 0,3 sm nach Nordwest ins Wasser.
-
-#### Häfen und Brücken (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
-
-**Port-de-Bouc:** Das Hafenbecken hat 500 bis 530 Liegeplätze für Boote von 5 bis 22 m (die Betreiberseite nennt bis 35 m), Capitainerie täglich besetzt, Wache auf UKW 9, Gastponton vorhanden.
-
-**Martigues:** Die Stadt hat mehrere Häfen. Ferrières im Zentrum hat etwa zehn Gastplätze für Boote bis 15 m, in Jonquières am Étang de Berre liegt der Gastponton am Rathaus; die zentrale Capitainerie ist unter Tel. +33 4 42 07 00 00 erreichbar. Im Kanal gilt nach Revierberichten UKW 12 (Fos Port-Contrôle) für Bewegungen und Anfragen; die Angaben dazu sind nicht amtlich bestätigt.
-
-Der Pont Levant in der Stadt (Quai Kléber) öffnet ganzjährig um 9.05, 14.05 und 19.05 Uhr, vom 15. Juni bis 15. September zusätzlich um 6.05, 10.55 und 21.00 Uhr; für große Schiffe kann er auch ohne Ankündigung außerhalb dieser Zeiten öffnen. Bei Bauarbeiten am Pont Levant gibt die Capitainerie des Grand Port Maritime de Marseille wöchentlich einen Hinweis zur Durchfahrt heraus. Die Drehbrücke des Eisenbahnviadukts von Caronte gibt beim Öffnen eine 43 m breite Durchfahrt frei. Die Durchfahrtshöhe der Freileitung im Kanal und die Öffnungszeiten der Drehbrücke und der Klappbrücke an der Osteinfahrt sind nicht belegt (Stand 12/2026).
-
-**Carro:** Capitainerie Tel. +33 4 42 80 71 28, UKW 9. Die Angaben zur Wassertiefe an den Pontons schwanken zwischen 1,8 und 2,5 m; die Tiefe vor dem Anlaufen erfragen.
-(Hafenführer Figaro Nautisme, Sodeports Port-de-Bouc, Stadt Port-de-Bouc, Tourismusamt Martigues, Marseille-Fos Port, Seanaut, Abruf 24.12.2026.)
