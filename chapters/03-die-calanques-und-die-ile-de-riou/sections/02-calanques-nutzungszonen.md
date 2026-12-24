@@ -37,3 +37,7 @@ Der Bec de Sormiou, 4 sm östlich von Cap Croisette, ist eine niedrige, kahle, h
 ### Nationalpark der Calanques
 
 Im 300-m-Streifen vor der Küste gilt höchstens 5 kn. Ankern auf Posidonia-Wiesen und auf Korallenriffen ist verboten. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten; Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Vor Riou benutzen Fahrzeuge unter 24 m die für sie ausgewiesene Ankerzone. Die gelben Tonnen bezeichnen Zonen und sind keine Festmachertonnen (Abrufstand 04.12.2026).
+
+### Pflichtzonen für Fahrzeuge unter 24 m
+
+Für Fahrzeuge unter 24 m ist das Ankern bei der Insel Riou und in der Bucht von Cassis nur innerhalb der Zone erlaubt, die Bojen mit blauem Ankersymbol abgrenzen. Pflichtzonen gibt es auch in den Buchten von La Ciotat und Saint-Cyr; dort ist eine Voranmeldung beim Sémaphore du Bec de l'Aigle vorgeschrieben. Das Festmachen an gelben Bojen ist verboten. Zonen, in denen das Ankern ganz untersagt ist, markieren gelbe Bojen mit einem durchgestrichenen Anker. Koordinaten der Zonen und die Regeln für Fahrzeuge ab 24 m hat das Buch nicht ausgewertet.
