@@ -17,6 +17,7 @@ befunde:
     Regeln.
   richtung: Aktuellen Zonenplan und Reglement der Schutzgebietsverwaltung auswerten und je Zone kurz darstellen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Zonen nach mase.gov.it (DM 27.12.2007, Regolamento DM 30.07.2009) und ischia.campania.it ergänzt (Zone A: Westküste von Vivara und Secca della Catena; Zone B n.t. nur zum Tauchen; Zone B; Zone C mit Zugang und Festmachen in ökologisch geeigneten Bereichen). Nicht ermittelt: Verfahren der Berechtigung für Ankern, Grenzen in Koordinaten.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -33,6 +34,7 @@ befunde:
     in den Text übernommen.
   richtung: Aktuellen Zustand über Avvisi ai Naviganti prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -41,6 +43,7 @@ befunde:
     und Marinas fehlen.
   richtung: Aus aktueller Quelle (Hafenbehörde, Marinas) ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-006
   abschnitt: sec-05-02-sorrent-und-seine-offene-reede
   art: fakt
