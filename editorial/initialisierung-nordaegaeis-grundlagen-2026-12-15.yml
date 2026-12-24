@@ -16,6 +16,7 @@ befunde:
   befund: UKW-Kanäle der Hafenpolizei und Sprechkanäle der Küstenfunkstellen nicht amtlich bestätigt.
   richtung: Kanäle mit amtlicher Liste der griechischen Küstenwache oder Olympia Radio abgleichen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
   art: fakt
@@ -24,13 +25,15 @@ befunde:
     Segelportalen.
   richtung: Mit Hafenpolizei oder amtlicher Stelle (AADE, Küstenwache) bestätigen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
   art: fakt
   schweregrad: wesentlich
   befund: Gebühr je Fahrzeug und Tag im Nationalpark nicht amtlich bestätigt; Zonenregeln seit 2021 nicht amtlich nachgeprüft.
   richtung: Mit der Schutzgebietsverwaltung und dem Ticketportal abgleichen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Ticketpflicht für Zone A amtlich bestätigt (Gemeinde Alonissos, alonissos.gr/en/marine-park/overview.html; Ticketportal alonissos-tickets.necca.gr); Beträge 5,50 € je Person und 33,50 € je Fahrzeug und Tag stimmen mit zwei Seglerführern überein (sailgreeceguide.com, sailingissues.com); Portal selbst nicht ausgelesen. Text unverändert.'
 - id: b-005
   abschnitt: sec-05-02-leuchtfeuer
   art: fakt
