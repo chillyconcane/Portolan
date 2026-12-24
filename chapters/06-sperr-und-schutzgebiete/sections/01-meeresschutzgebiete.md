@@ -41,4 +41,4 @@ Für Columbretes und die Illes Medes gelten heute eigene Regeln mit Bojen und Ge
 
 **Illes Medes** regelt der Nutzungsplan (PRUG) von 2008 in der Fassung von 2017. Danach wird an den Bojen des Plans festgemacht; zum Schutz des Grundes ist Ankern ein schwerer Verstoß. Für Boote unter 9 m liegen 75 rote oder orange Bojen aus, für größere 15 weiße. In der Regel liegt ein Boot an einer Boje, im Juli und August dürfen es zwei sein. Im Reservat und im Randbereich bis 200 m vor der Küste gilt höchstens 3 kn. Für Gerätetauchen ist eine Lizenz nötig, die Zahl der Tauchgänge ist begrenzt; Speerfischen ist verboten.
 
-**Cap de Creus** ist als Naturpark mit Meeresteil geschützt. Ein neuer Nutzungsplan war 2022 in der öffentlichen Beteiligung.
+**Cap de Creus** ist als Naturpark mit Meeresteil geschützt. Der neue Nutzungs- und Verwaltungsplan (PRUG) ist seit dem 30. Juli 2025 veröffentlicht. Er erlaubt freies Ankern außerhalb der Bojenfelder, der Sperrsektoren und der Reserven; Einzelheiten stehen im Band Costa Brava. Auch der Naturpark Serra Gelada bei Benidorm hat einen geschützten Meeresteil; seine Regeln stehen im Band Costa Blanca.

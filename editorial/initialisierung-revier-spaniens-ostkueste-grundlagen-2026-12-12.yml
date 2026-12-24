@@ -15,6 +15,7 @@ befunde:
     Zahlen.
   richtung: AEMET-Klimadaten oder Puertos del Estado (Bojen) auswerten und Zahlen mit Quelle ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-003
   abschnitt: sec-02-04-wetterumschwuenge-und-unwetter
   art: fakt
@@ -22,6 +23,7 @@ befunde:
   befund: Häufigkeit der DANA-Lagen und Warnstufen der AEMET für die See fehlen.
   richtung: AEMET Meteoalerta (Seegebiete) prüfen und kurz ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-004
   abschnitt: sec-03-01-stroemung
   art: fakt
@@ -29,6 +31,7 @@ befunde:
   befund: Strom nördlich des Ebrodeltas nur nach ozeanographischen Darstellungen beschrieben.
   richtung: Amtliche Angabe (Puertos del Estado, IHM Derrotero) zu Richtung und Stärke suchen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-005
   abschnitt: sec-04-01-betonnung
   art: fakt
@@ -45,6 +48,7 @@ befunde:
   befund: Seenotleitstelle Castellón in älteren Unterlagen genannt, in aktuellen Quellen nicht bestätigt; Satz entfernt.
   richtung: Liste der Centros de Coordinación von Salvamento Marítimo prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-007
   abschnitt: sec-05-01-einreise-und-papiere
   art: fakt
@@ -59,7 +63,8 @@ befunde:
   schweregrad: wesentlich
   befund: Gesetzliche Mindestdeckung der Haftpflichtversicherung für Sportboote fehlt.
   richtung: Real Decreto 607/1999 und Nachfolgeregelung prüfen und Deckungssummen ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Mindestdeckung nach Real Decreto 607/1999 (BOE-A-1999-9655, Reglamento): Personenschäden 20 Mio. Peseten je Opfer (120.202,42 €), höchstens 40 Mio. Peseten je Schadenfall (240.404,84 €), Sachschäden und Vermögensschäden 16 Mio. Peseten je Schadenfall (96.161,94 €); Pflicht auch für ausländische Boote mit Ein- oder Auslaufen in einem spanischen Hafen. Eurobeträge umgerechnet; spätere Anpassung des Reglements nicht festgestellt.'
 - id: b-009
   abschnitt: sec-05-04-haefen-und-liegeplaetze
   art: fakt
@@ -67,6 +72,7 @@ befunde:
   befund: Buchungswege der regionalen Hafenbetreiber (Ports de la Generalitat, Generalitat Valenciana, Murcia) fehlen.
   richtung: Offizielle Buchungsportale ermitteln und ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-010
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
@@ -75,7 +81,8 @@ befunde:
     Gelada (Benidorm) fehlt in der Aufzählung.
   richtung: Generalitat de Catalunya (Parc Natural de Cap de Creus) und Pub. 131 (2025) 3.9 prüfen; Regeln und Sierra Gelada
     ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Stand des Nutzungsplans: PRUG Cap de Creus im DOGC am 30.07.2025 veröffentlicht (parcsnaturals.gencat.cat); Regeln im Band Costa Brava, Abschnitt 5.2 (Q7 E12). Serra Gelada in die Aufzählung aufgenommen (Naturpark mit Meeresteil, Regeln im Band Costa Blanca, Abschnitt 1.2).'
 - id: b-011
   abschnitt: sec-06-02-seegras
   art: fakt
@@ -92,3 +99,4 @@ befunde:
     mehr; Plattform Casablanca: Stilllegungsstand offen.'
   richtung: Gegen aktuelle Seekarte und Avisos prüfen; Punkt streichen oder bestätigen; Stand Casablanca ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
