@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt sprachlich geglättet; Titel angepasst. Beleg: Sperrmitteilung des Betreibers vom 03.11.2026 (`src-aedik-sperre-20261103`), Abruf 04.12.2026. Erneuter Abruf am 15.12.2026 scheiterte (HTTP 503); Nachlauf. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Betreiberseite corinthcanal.com am 24.12.2026: Sperrmitteilung vom 03.11.2026 (06:00) weiter sichtbar, weder dort noch unter den Ankündigungen bis 24.12.2026 ein Wiedereröffnungstermin. Befund b-001 entschieden, Wiedereröffnung als nicht belegt gekennzeichnet.
+
 ## Manuskript
 
-Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die abschließenden Arbeiten zur Sicherung der Böschungen auszuführen. Den Termin der Wiedereröffnung will er gesondert bekanntgeben. Beim Abruf am 04.12.2026 und erneut am 24.12.2026 auf der Betreiberseite war der Kanal gesperrt; ein Wiedereröffnungstermin ist dort nicht genannt. Die Durchfahrt nach Abschnitt 4.2 ist damit bis auf Weiteres nicht möglich.
+Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die abschließenden Arbeiten zur Sicherung der Böschungen auszuführen. Den Termin der Wiedereröffnung will er gesondert bekanntgeben. Beim Abruf am 04.12.2026 und erneut am 24.12.2026 auf der Betreiberseite war der Kanal gesperrt; ein Wiedereröffnungstermin ist dort nicht genannt und damit nicht belegt (Stand 12/2026). Die Durchfahrt nach Abschnitt 4.2 ist damit bis auf Weiteres nicht möglich.
