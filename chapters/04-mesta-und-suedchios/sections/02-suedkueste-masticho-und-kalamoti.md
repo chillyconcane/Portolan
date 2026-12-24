@@ -46,7 +46,7 @@ Kap Nenita liegt 6,2 sm südsüdwestlich von Kap Agia Eleni. Es besteht aus stei
 
 Nördlich von Kap Nenita öffnet sich die große Bucht Megalos Limnionas. Kleinen Fahrzeugen, die bei starkem Nordwind nicht durch die Chios-Straße kommen, dient sie als Ankerplatz; im Nordteil sind es 15 bis 18 m, Sand und Bewuchs.
 
-An der Südostküste zeigen die Molen von Vokaria Fl G 3s, 9 m, von Kataraktis Fl R 3s, 11 m, und von Agia Ermioni Fl G 3s, 8 m, und Fl R 3s, 9 m, alle 3 sm (Stand 2025). Tiefen und Liegeplätze dieser Häfen sind hier noch nicht beschrieben.
+An der Südostküste zeigen die Molen von Vokaria Fl G 3s, 9 m, von Kataraktis Fl R 3s, 11 m, und von Agia Ermioni Fl G 3s, 8 m, und Fl R 3s, 9 m, alle 3 sm (Stand 2025). Tiefen und Liegeplätze dieser Häfen sind nicht belegt (Stand 12/2026).
 
 ### Fener Adasi
 

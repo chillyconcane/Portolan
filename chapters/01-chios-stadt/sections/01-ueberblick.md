@@ -56,13 +56,13 @@ Der Hafen Chios (38°22′N 26°08′E) liegt in der Mitte der Ostküste vor der
 
 Kirchen und hohe Gebäude der Stadt fallen von See her auf. Nördlich des Hafens steht die Zitadelle, der ummauerte alte Stadtteil. Dicht westlich der Wurzel des Nordwellenbrechers steht ein auffälliger grauer Turm, an der Südwestseite des Hafens der Turm der Kathedrale. In der Umgebung der Stadt liegen mehrere Steinbrüche für roten Feuerstein. Die Köpfe der Wellenbrecher zeigen Fl G 3s (Nord) und Fl R 3s (Süd), je 10 m, 12 sm (Stand 2025).
 
-Für alle ausländischen Fahrzeuge besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar. Ob die Pflicht auch Sportboote trifft, ist hier noch nicht beschrieben.
+Für alle ausländischen Fahrzeuge besteht Lotsenpflicht; die Lotsen sind nach nicht amtlichen Angaben auf UKW-Kanal 12 erreichbar (amtlich nicht bestätigt, Stand 12/2026). Ob die Pflicht auch Sportboote trifft, ist nicht belegt (Stand 12/2026).
 
 Ankern kann man vor dem Hafen bis 0,5 sm südlich und bis 2 sm nördlich der Einfahrt, doch die Tiefen fallen vom Ufer steil ab. Große Fahrzeuge ankern auf 22 bis 33 m Schlick, etwa 0,7 sm nordöstlich der Zitadelle. Näher am Hafen besteht der Grund aus weichem Schlick und hält schlecht.
 
 ### Marina Chios
 
-Gut 1 sm nördlich des Hafens liegt die Marina Chios; der Kopf ihrer Ostmole zeigt Fl G 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Betrieb sind hier noch nicht beschrieben.
+Gut 1 sm nördlich des Hafens liegt die Marina Chios; der Kopf ihrer Ostmole zeigt Fl G 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Betrieb sind nicht belegt (Stand 12/2026).
 
 ### Kap Agia Eleni
 
