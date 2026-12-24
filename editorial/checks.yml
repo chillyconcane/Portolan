@@ -1,0 +1,71 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-vathi-und-frikes
+  - sec-02-01-ueberblick
+  - sec-02-02-assos-und-die-offene-westseite
+  - sec-03-01-ueberblick
+  - sec-03-02-poros-und-die-suedostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+  - sec-04-03-vardiani-und-suedliche-anfahrt
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:55'
+  commit: 93688a9b3bce6bfda0c8e569999f1d53689ce63c
+  digests:
+    sec-01-01-ueberblick: sha256:122f168bca84a9ee
+    sec-01-02-vathi-und-frikes: sha256:02740cb661596130
+    sec-02-01-ueberblick: sha256:43922586b99d7efa
+    sec-02-02-assos-und-die-offene-westseite: sha256:b636763a4be93b71
+    sec-03-01-ueberblick: sha256:a48cb08e573fd115
+    sec-03-02-poros-und-die-suedostkueste: sha256:30bc6bd0066c2952
+    sec-04-01-ueberblick: sha256:996bc963981a5ca3
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:695f30546db32530
+    sec-04-03-vardiani-und-suedliche-anfahrt: sha256:1f0a256c29a9db4e
+  report: editorial/lektorat-revier-ionisches-meer-kefalonia-und-ithaka-2026-12-24.md
+  notes: 6
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:55'
+  commit: 93688a9b3bce6bfda0c8e569999f1d53689ce63c
+  digests:
+    sec-01-01-ueberblick: sha256:122f168bca84a9ee
+    sec-01-02-vathi-und-frikes: sha256:02740cb661596130
+    sec-02-01-ueberblick: sha256:43922586b99d7efa
+    sec-02-02-assos-und-die-offene-westseite: sha256:b636763a4be93b71
+    sec-03-01-ueberblick: sha256:a48cb08e573fd115
+    sec-03-02-poros-und-die-suedostkueste: sha256:30bc6bd0066c2952
+    sec-04-01-ueberblick: sha256:996bc963981a5ca3
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:695f30546db32530
+    sec-04-03-vardiani-und-suedliche-anfahrt: sha256:1f0a256c29a9db4e
+  report: editorial/lektorat-revier-ionisches-meer-kefalonia-und-ithaka-2026-12-24.md
+  notes: 6
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:55'
+  commit: 93688a9b3bce6bfda0c8e569999f1d53689ce63c
+  digests:
+    sec-01-01-ueberblick: sha256:122f168bca84a9ee
+    sec-01-02-vathi-und-frikes: sha256:02740cb661596130
+    sec-02-01-ueberblick: sha256:43922586b99d7efa
+    sec-02-02-assos-und-die-offene-westseite: sha256:b636763a4be93b71
+    sec-03-01-ueberblick: sha256:a48cb08e573fd115
+    sec-03-02-poros-und-die-suedostkueste: sha256:30bc6bd0066c2952
+    sec-04-01-ueberblick: sha256:996bc963981a5ca3
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:695f30546db32530
+    sec-04-03-vardiani-und-suedliche-anfahrt: sha256:1f0a256c29a9db4e
+  report: editorial/lektorat-revier-ionisches-meer-kefalonia-und-ithaka-2026-12-24.md
+  notes: 6

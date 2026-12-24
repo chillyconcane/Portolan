@@ -30,19 +30,19 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Vathi
 
-Vathi, der Hauptort von Ithaka, liegt am Ende der Bucht von Vathi, die an der Südostseite des Golfs von Molos abzweigt. Für kleine Fahrzeuge gibt es nur wenig Liegeplatz; der Handelskai ist 50 m lang mit 7 m Wassertiefe und wird von Fähren und kleinen Fahrgastschiffen genutzt. An der Westseite der Bucht, 0,3 sm vor ihrem Ende, liegt eine kleine Insel mit dem auffälligen Gebäude eines früheren Gefängnisses.
+Vathi, der Hauptort von Ithaka, liegt am Ende der Bucht von Vathi, die an der Südostseite des Golfs von Molos abzweigt. Für kleine Fahrzeuge gibt es nur begrenzte Liegemöglichkeiten; der Handelskai ist 50 m lang mit 7 m Wassertiefe und wird von Fähren und kleinen Fahrgastschiffen genutzt. An der Westseite der Bucht, 0,3 sm vor ihrem Ende, liegt eine kleine Insel mit dem auffälligen Gebäude eines früheren Gefängnisses.
 
 Der beste Ankerplatz liegt zwischen dieser Insel und dem Westufer auf 14 m Schlick und Sand; östlich der Insel ankert man auf 16 bis 18 m. Im Winter fallen in Vathi häufig kräftige Böen aus West und Nordwest ein.
 
-Feuer (alle Stand 2025): Limin Vathi Fl W 3s, Feuerhöhe 20 m, Tragweite 5 sm; Skartsoumbonisi Fl G 4s, Feuerhöhe 8 m, Tragweite 3 sm, sichtbar von 018° bis 322°; Nisis Loimokathartirion Q G, Feuerhöhe 8 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Limin Vathi Fl.W 3 s, Feuerhöhe 20 m, Tragweite 5 sm; Skartsoumbonisi Fl.G 4 s, Feuerhöhe 8 m, Tragweite 3 sm, sichtbar von 018° bis 322°; Nisis Loimokathartirion Q.G, Feuerhöhe 8 m, Tragweite 2 sm.
 
 ### Frikes
 
-Die kleine, offene Bucht Frikes liegt 2,2 sm nordwestlich von Kap Agios Ilias. Man ankert auf 3 bis 6 m. Am Buchtende liegt vor dem Dorf ein kleiner Hafen hinter einem Wellenbrecher; der Kopf der Südmole zeigt Fl R 2s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). In der südöstlichen Anfahrt, etwa 0,4 sm südöstlich der südlichen Einfahrtsspitze, liegt eine einzelne Untiefe mit 9,1 m.
+Die kleine, offene Bucht Frikes liegt 2,2 sm nordwestlich von Kap Agios Ilias. Man ankert auf 3 bis 6 m. Am Buchtende liegt vor dem Dorf ein kleiner Hafen hinter einem Wellenbrecher; der Kopf der Südmole zeigt Fl.R 2 s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). In der südöstlichen Anfahrt, etwa 0,4 sm südöstlich der südlichen Einfahrtsspitze, liegt eine einzelne Untiefe mit 9,1 m.
 
 ### Kioni
 
-Südöstlich von Frikes liegt die Bucht von Kioni. Ihr Molenkopf zeigt F G, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025). Tiefen und Liegeplätze sind noch nicht belegt.
+Südöstlich von Frikes liegt die Bucht von Kioni. Ihr Molenkopf zeigt F.G, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Golf von Afales
 

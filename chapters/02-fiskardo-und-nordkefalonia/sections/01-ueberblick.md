@@ -32,7 +32,7 @@ Kefalonia ist die größte der Ionischen Inseln. Sie ist gebirgig und unregelmä
 
 ### Fiskardo
 
-Kap Fiskardo an der Nordostseite von Kefalonia, 11,7 sm nordnordwestlich von Kap Dikhalia, trägt einen runden Turm und zwei verfallene viereckige Türme. Das Feuer steht auf einem viereckigen gemauerten Turm: Fl W 3s, Feuerhöhe 28 m, Tragweite 7 sm (Stand 2025). Dicht südlich des Kaps öffnet sich die kleine Bucht von Fiskardo. Das Dorf, ein Ferienort, liegt an ihrem Westufer hinter einem kleinen Hafen, den ein Wellenbrecher schützt. Am Buchtende ankert man auf 14 m bei gutem Halt. Liegeplätze und Versorgung im Hafen sind noch nicht belegt.
+Kap Fiskardo an der Nordostseite von Kefalonia, 11,7 sm nordnordwestlich von Kap Dikhalia, trägt einen runden Turm und zwei verfallene viereckige Türme. Das Feuer steht auf einem viereckigen gemauerten Turm: Fl.W 3 s, Feuerhöhe 28 m, Tragweite 7 sm (Stand 2025). Dicht südlich des Kaps öffnet sich die kleine Bucht von Fiskardo. Das Dorf, ein Ferienort, liegt an ihrem Westufer hinter einem kleinen Hafen, den ein Wellenbrecher schützt. Am Buchtende ankert man auf 14 m bei gutem Halt. Liegeplätze und Versorgung im Hafen sind nicht belegt (Stand 12/2026).
 
 ### Kap Dafnoudi
 

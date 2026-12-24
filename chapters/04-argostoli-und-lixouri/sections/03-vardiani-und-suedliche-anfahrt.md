@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Insel Vardiani vor dem Golf von Argostoli und die Anfahrt von Süden.
+Der Abschnitt beschreibt die Insel Vardiani vor dem Golf von Argostoli und die Anfahrt entlang der Südküste.
 
 ## Kurzbeschreibung
 
@@ -30,8 +30,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Vardiani
 
-Die niedrige, schmale Insel liegt etwa 1,5 sm vor der Küste, 2,8 sm südwestlich von Kap Agios Nikolaos und vor der Einfahrt in den Golf von Argostoli. Ein Riff mit weniger als 9 m umgibt sie und reicht 0,3 sm nach Süden und 0,5 sm nach Westen. Auf der Südostseite steht ein runder Steinturm von 8 m mit dem Feuer Fl WR 7,5s, Feuerhöhe 11 m, Tragweite weiß 6 sm (Stand 2025); die Sektoren stehen in der Seekarte. Die Passage zwischen Vardiani und der Küste im Norden ist größtenteils unrein und bleibt kleinen Fahrzeugen mit Ortskenntnis vorbehalten.
+Die niedrige, schmale Insel liegt etwa 1,5 sm vor der Küste, 2,8 sm südwestlich von Kap Agios Nikolaos und vor der Einfahrt in den Golf von Argostoli. Ein Riff mit weniger als 9 m umgibt sie und reicht 0,3 sm nach Süden und 0,5 sm nach Westen. Auf der Südostseite steht ein runder Steinturm von 8 m mit dem Feuer Fl.WR 7,5 s, Feuerhöhe 11 m, Tragweite weiß 6 sm (Stand 2025); die Sektoren stehen in der Seekarte. Die Passage zwischen Vardiani und der Küste im Norden ist größtenteils unrein und bleibt kleinen Fahrzeugen mit Ortskenntnis vorbehalten.
 
-#### Anfahrt von Süden
+#### Anfahrt entlang der Südküste
 
 Wer von Osten kommt, rundet zuerst Kap Mounda mit seinem 1,7 sm weit reichenden Riff (Abschnitt 3.2) und folgt dann der Südküste über Kap Liakas und Kap Agios Nikolaos (Abschnitt 4.1). Vardiani passiert man südlich oder westlich mit Abstand zum Riff und läuft dann zwischen Kap Agios Georgios und Kap Lardhigos in den Golf ein.

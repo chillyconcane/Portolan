@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Ithaka ist hoch, gebirgig und fällt fast überall steil ins Wasser ab. Der Golf von Molos schneidet von Osten so tief ein, dass er die Insel beinahe in zwei Teile trennt. Die Ostküste ist deutlich stärker gegliedert als die Westküste; ihre kleinen Buchten und Einschnitte bieten Fahrzeugen mit Ortskenntnis Schutz. Zwischen Ithaka und Kefalonia liegt die tiefe Meerenge von Ithaka.
 
-Das Südostkap Agios Ioannis ist von unreinem Grund gesäumt, dicht dahinter steigt ein hoher Gipfel auf; sein Feuer zeigt Fl W 10s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025). Die Südspitze der Insel, Kap Agios Andreas, liegt 11,7 sm südöstlich des Nordwestkaps Exogi. An der Westseite zur Meerenge steht das Feuer Kap Pisaetos, Fl W 5s, Feuerhöhe 19 m, Tragweite 6 sm; im Norden das Feuer Kap Agios Nikolaos, Fl(3) W 15s, Feuerhöhe 15 m, Tragweite 7 sm, sichtbar von 147° bis 335° (beide Stand 2025).
+Das Südostkap Agios Ioannis ist von unreinem Grund gesäumt, dicht dahinter steigt ein hoher Gipfel auf; das Feuer des Kaps zeigt Fl.W 10 s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025). Die Südspitze der Insel, Kap Agios Andreas, liegt 11,7 sm südöstlich des Nordwestkaps Exogi. An der Westseite zur Meerenge steht das Feuer von Kap Pisaetos, Fl.W 5 s, Feuerhöhe 19 m, Tragweite 6 sm; im Norden das Feuer von Kap Agios Nikolaos, Fl(3)W 15 s, Feuerhöhe 15 m, Tragweite 7 sm, sichtbar von 147° bis 335° (beide Stand 2025).
 
 ### Golf von Molos
 
@@ -38,4 +38,4 @@ Der Golf öffnet sich zwischen Kap Schoinos im Süden und Kap Agios Ilias, 2,5 s
 
 ### Atokos und Arkoudi
 
-Arkoudi, eine hohe, felsige Insel, liegt 4 sm nordöstlich der Nordspitze von Ithaka. Atokos, 7,5 sm östlich davon, ist felsig und weithin zu sehen; nahe dem Südende stehen drei fast gleich hohe Gipfel, der höchste 334 m. Das Feuer an der Südwestspitze von Atokos zeigt Fl W 6s, Feuerhöhe 25 m, Tragweite 10 sm (Stand 2025).
+Arkoudi, eine hohe, felsige Insel, liegt 4 sm nordöstlich der Nordspitze von Ithaka. Atokos, 7,5 sm östlich der Nordspitze von Ithaka, ist felsig und weithin zu sehen; nahe dem Südende stehen drei fast gleich hohe Gipfel, der höchste 334 m. Das Feuer an der Südwestspitze von Atokos zeigt Fl.W 6 s, Feuerhöhe 25 m, Tragweite 10 sm (Stand 2025).

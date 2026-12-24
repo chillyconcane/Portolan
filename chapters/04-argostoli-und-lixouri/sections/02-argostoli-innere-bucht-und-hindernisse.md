@@ -34,10 +34,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Argostoli
 
-Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem Festland der Insel im Osten. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m; eine Anfahrt mit 6,1 bis 7 m führt dorthin. Für ausländische Handelsschiffe besteht Lotsenpflicht, die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Stand 2024). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026); der Kontakt stammt von 2024 und ist nicht neu bestätigt.
+Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem östlichen Ufer. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m Wassertiefe; eine Zufahrt mit 6,1 bis 7 m führt dorthin. Für ausländische Handelsschiffe besteht Lotsenpflicht, die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Pub. 132, Ausgabe 2026). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Gut zu erkennen sind ein Gefängnisbau am Nordende der Stadt, eine Gruppe Windmühlen und eine Friedhofskapelle an der Südostseite der Bucht sowie ein Obelisk mitten auf dem Damm am Südende. Am Ostkopf einer Untiefe steht ein Feuer Fl G 3s, Feuerhöhe 4 m, Tragweite 3 sm (Stand 2025).
+Gut zu erkennen sind ein Gefängnisbau am Nordende der Stadt, eine Gruppe Windmühlen und eine Friedhofskapelle an der Südostseite der Bucht sowie ein Obelisk mitten auf dem Damm am Südende. Am Ostkopf einer Untiefe steht ein Feuer Fl.G 3 s, Feuerhöhe 4 m, Tragweite 3 sm (Stand 2025).
 
 #### Erdbeben und Rohrleitungen
 
-Erdbeben haben Tiefen und Uferverlauf im Golf verändert; beim Einlaufen ist besondere Vorsicht geboten, die Karte kann hier älter sein als der Grund. Von einem Kraftwerk an der Bucht reichen zwei Unterwasser-Rohrleitungen bis 240 m ins Wasser; Leuchttonnen bezeichnen sie.
+Erdbeben haben Tiefen und Uferverlauf im Golf verändert; beim Einlaufen ist äußerste Vorsicht geboten. Von einem Kraftwerk an der Bucht reichen zwei Unterwasser-Rohrleitungen bis 240 m ins Wasser; Leuchttonnen bezeichnen sie.
