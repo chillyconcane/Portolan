@@ -31,7 +31,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Meeresparks gibt es in diesem Revier nicht. Zwei Punkte sind zu beachten: Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m gegen unbefugte Eingriffe geschützt; Lage, Grenzen und Auflagen zeigt die Karte. Und dicht vor Kap Tenaro halten sich häufig Meeressäuger auf; dort hält man besonders aufmerksam Ausguck und weicht den Tieren aus. Griechenland hat 2025 zwei nationale Meeresparks angekündigt, im Ionischen Meer und in der südlichen Ägäis. Der Entwurf für den Park in den südlichen Kykladen liegt seit Oktober 2026 beim Staatsrat zur Prüfung; er sieht unter anderem schrittweise Beschränkungen für das Ankern auf Seegraswiesen vor. Beide Parks liegen außerhalb dieses Reviers. Ein landesweites Ankerverbot auf Seegraswiesen (Posidonia) besteht nicht (Stand 2026).
+Meeresparks gibt es in diesem Revier nicht. Griechenland hat 2025 zwei nationale Meeresparks angekündigt, im Ionischen Meer und in der südlichen Ägäis. Der Entwurf für den Park in den südlichen Kykladen liegt seit Oktober 2026 beim Staatsrat zur Prüfung; er sieht unter anderem schrittweise Beschränkungen für das Ankern auf Seegraswiesen vor. Beide Parks liegen außerhalb dieses Reviers. Ein landesweites Ankerverbot auf Seegraswiesen (Posidonia) besteht nicht (Stand 2026).
+
+Zu beachten sind außerdem zwei Punkte: Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m gegen unbefugte Eingriffe geschützt; Lage, Grenzen und Auflagen zeigt die Karte. Und dicht vor Kap Tenaro halten sich häufig Meeressäuger auf; dort hält man besonders aufmerksam Ausguck und weicht den Tieren aus.
 
 Natura-2000-Gebiete reichen im Revier auch auf die See hinaus. Als Vogelschutzgebiete mit Meeresteil sind unter anderem das Seegebiet um Kythira, Antikythira mit den Inselchen Prasonisi, Lagouvardos, Plakoulithra und Thymonies sowie das Seegebiet des Südlichen Euböischen Golfs ausgewiesen. In Griechenland gelten solche Gebiete rechtlich als Schutzgebiete. Ob dort für Yachten besondere Auflagen beschlossen sind, ist vor dem Besuch bei der Hafenbehörde zu erfragen.
 
