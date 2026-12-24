@@ -26,7 +26,7 @@ Gebirgige Insel mit niedrigem Tal in der Mitte; Skyropoula als äußerste Gefahr
 
 Skyros (38°53′N 24°30′E) ist die südöstlichste und größte Insel der Nördlichen Sporaden. Sie ist gebirgig; ein niedriges Tal quert die Inselmitte. Höchster Punkt ist der 792 m hohe Kochylas im Südteil. Die Berge im Südosten sind von tiefen Schluchten zerschnitten und bis auf die bewaldeten Gipfel schroff, der Nordwesten ist ebenfalls gebirgig, aber bewaldet und bebaut. Vor den Ufern liegen vielerorts Inselchen, Felsen und Untiefen.
 
-Die Inselchen um Skyros und das umgebende Meer sind als Natura-2000-Vogelschutzgebiet GR2420009 ausgewiesen; es umfasst 490 km², fast ganz Meeresfläche. Besondere Fahr- oder Ankerregeln für Sportboote sind hier noch nicht beschrieben.
+Die Inselchen um Skyros und das umgebende Meer sind als Natura-2000-Vogelschutzgebiet GR2420009 ausgewiesen; es umfasst 490 km², fast ganz Meeresfläche. Besondere Fahr- oder Ankerregeln für Sportboote sind nicht belegt (Stand 12/2026).
 
 ### Skyropoula
 
@@ -46,4 +46,4 @@ An der Nordseite der Bucht Kalamitsa liegen zwei geschützte Einschnitte, Aragma
 
 ### Linaria
 
-Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Hafen für kleine Fahrzeuge und Fähren. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Das Sektorenfeuer der Bucht zeigt Fl WRG 2,5s, 7 m, 6/4 sm (Stand 2025). Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Hafen für kleine Fahrzeuge und Fähren. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Das Sektorenfeuer der Bucht zeigt Fl WRG 2,5s, 7 m, 6/4 sm (Stand 2025). Nach dem Hafenverzeichnis hat der Hafen 17 Liegeplätze für Yachten bis 25 m Länge und 3,5 m Tiefgang und hört auf UKW 9 (Stand 2026).

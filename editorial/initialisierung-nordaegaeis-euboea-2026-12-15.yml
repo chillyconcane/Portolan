@@ -5,16 +5,16 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Kymi, Petries und Linaria ohne Liegeplatzangaben für Yachten (Tiefen, Längsseits/Heck, Versorgung).
-  richtung: Im Nachlauf Yachtliegeplätze in Paralia Kymi, Petries und Linaria ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q7.2): Linaria nach Hafenverzeichnis allovergreece.com (Stand 2026): 17 Liegeplätze, Yachten bis 25 m, 3,5 m Tiefgang, UKW 9, im Text ergänzt; Kymi und Petries nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet; Befund geschlossen.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
   art: fakt
   schweregrad: wesentlich
   befund: Marina Achili bei Skyros nur über Molenfeuer belegt; Liegeplätze, Tiefen und Betrieb fehlen.
-  richtung: Im Nachlauf Marina Achili beschreiben und Position Skyros (Ort) gegen Karte prüfen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick

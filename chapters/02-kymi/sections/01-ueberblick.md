@@ -32,7 +32,7 @@ Die Bucht von Kymi (Ormos Kimis, 38°37′N 24°09′E) öffnet sich zwischen Ak
 
 An der Nordwestseite der Bucht liegt Paralia Kymi mit einem kleinen Hafen, dessen Kais durch Wellenbrecher geschützt sind; der Ort Kymi steht 1 sm nordwestlich. Die Kais haben bis 4,5 m Wasser und dienen kleinen Fahrzeugen und Fähren. Der Südwellenbrecher zeigt Fl R 1,5s, 8 m, 3 sm, der Südkopf Fl G 3s, 8 m, 6 sm und der Ostmolenkopf Fl G 1,5s, 5 m, 2 sm (Stand 2025).
 
-Den Hafen betreibt die Hafengesellschaft Euböa (OLNE) mit einer Zweigstelle in Kymi. Fähren verbinden Kymi ganzjährig täglich mit Skyros, im Sommer auch mit Skopelos und Alonnisos (Stand 2025). Die Küstenwache hat im Ort eine Hafenstation. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Den Hafen betreibt die Hafengesellschaft Euböa (OLNE) mit einer Zweigstelle in Kymi. Fähren verbinden Kymi ganzjährig täglich mit Skyros, im Sommer auch mit Skopelos und Alonnisos (Stand 2025). Die Küstenwache hat im Ort eine Hafenstation. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Akra Kymi
 

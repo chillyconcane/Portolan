@@ -652,3 +652,20 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-allovergreece-linaria-skyros
+  type: webpage
+  title: 'Linaria Marina Skyros'
+  author:
+  - literal: Marinas in Greece (allovergreece.com)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.allovergreece.com/en/greek-marinas/linaria-marina-skyros
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'

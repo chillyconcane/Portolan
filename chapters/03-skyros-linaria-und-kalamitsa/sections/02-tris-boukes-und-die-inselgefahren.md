@@ -42,7 +42,7 @@ Akra Pouria (38°55′N 24°35′E) ist eine niedrige, bebaute Spitze mit zwei W
 
 ### Skyros (Ort)
 
-Der Ort Skyros steht an der Nordostseite der Insel, 1,4 sm südsüdwestlich von Akra Pouria. Südöstlich davon ankert man auf 22 m. Südlich des Ortes liegt die Marina Achili; der Kopf ihrer Südmole zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben. Der Flughafen der Insel wird zugleich von der Luftwaffe genutzt.
+Der Ort Skyros steht an der Nordostseite der Insel, 1,4 sm südsüdwestlich von Akra Pouria. Südöstlich davon ankert man auf 22 m. Südlich des Ortes liegt die Marina Achili; der Kopf ihrer Südmole zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Tiefen der Marina sind nicht belegt (Stand 12/2026). Der Flughafen der Insel wird zugleich von der Luftwaffe genutzt.
 
 ### Akra Kartsino
 
