@@ -26,7 +26,7 @@ Inselchen Petra mit Felsen 3,5 m; Gavathas mit Feuer und Flachwasser; Kap Fourni
 
 ### Petra
 
-Das Inselchen Petra liegt etwa 0,5 sm vor der Küste, 2,5 sm südwestlich von Kap Molyvos. Rund 0,2 sm nördlich seiner Nordspitze liegt ein Felsen mit mindestens 3,5 m Wasser darüber. Hafen, Tiefen und Liegeplätze des Orts Petra sind hier noch nicht beschrieben.
+Das Inselchen Petra liegt etwa 0,5 sm vor der Küste, 2,5 sm südwestlich von Kap Molyvos. Rund 0,2 sm nördlich seiner Nordspitze liegt ein Felsen mit mindestens 3,5 m Wasser darüber. Hafen, Tiefen und Liegeplätze des Orts Petra sind nicht belegt (Stand 12/2026).
 
 ### Gavathas
 
