@@ -1,0 +1,107 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 7e7ee9b6d391a77e94f10b8866a2b667d53b95c5
+  digests:
+    sec-01-01-ueberblick: sha256:e62203aaa033ea01
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:209baca3e31c039a
+    sec-03-02-porto-cheli-und-koilada: sha256:ba40627663eb7db2
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:f8b7c1ccbb54e2e1
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-q63-rundumpruefung-2026-12-24.md
+  note: Q6.3 Strukturlektorat mit Ausführlichkeit
+  notes: 6
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  time: '22:41'
+  commit: 7e7ee9b6d391a77e94f10b8866a2b667d53b95c5
+  digests:
+    sec-02-01-ueberblick: sha256:1b5916c577b2feb8
+  report: editorial/lektorat-q63-rundumpruefung-2026-12-24.md
+  note: Q6.3 Ausführlichkeit strecken (b-001)
+  notes: 6
+- id: pr-003
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 7e7ee9b6d391a77e94f10b8866a2b667d53b95c5
+  digests:
+    sec-01-01-ueberblick: sha256:e62203aaa033ea01
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-01-ueberblick: sha256:1b5916c577b2feb8
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:209baca3e31c039a
+    sec-03-02-porto-cheli-und-koilada: sha256:ba40627663eb7db2
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:f8b7c1ccbb54e2e1
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-q63-rundumpruefung-2026-12-24.md
+  note: Q6.3 Sprachlektorat
+  notes: 6
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 7e7ee9b6d391a77e94f10b8866a2b667d53b95c5
+  digests:
+    sec-01-01-ueberblick: sha256:e62203aaa033ea01
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-01-ueberblick: sha256:1b5916c577b2feb8
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:209baca3e31c039a
+    sec-03-02-porto-cheli-und-koilada: sha256:ba40627663eb7db2
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:f8b7c1ccbb54e2e1
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-q63-rundumpruefung-2026-12-24.md
+  note: Q6.3 Schlusskorrektur
+  notes: 6

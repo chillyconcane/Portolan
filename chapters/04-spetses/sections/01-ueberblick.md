@@ -16,7 +16,7 @@ Die Insel Spetses mit Petrokaravo, den Ort und Hafen Dapia, Kap Fanari mit Balti
 
 ## Kurzbeschreibung
 
-Felsige Insel, Gipfel 248 m; Petrokaravo befeuert; Hafen Dapia mit bis 6 m, Ankerplatz vor dem Ort auf 22 bis 27 m; Ostpierfeuer außer Betrieb; Hauptfeuer bei Kap Fanari, Baltiza für kleine Fahrzeuge; Durchfahrt Spetsopoula mindestens 12,8 m, Ankerverbot wegen Kabeln.
+Felsige Insel, Gipfel 248 m; Petrokaravo befeuert; Hafen Dapia mit Tiefen bis 6 m, Ankerplatz vor dem Ort auf 22 bis 27 m; Ostpierfeuer außer Betrieb; Hauptfeuer bei Kap Fanari, Baltiza für kleine Fahrzeuge; Durchfahrt Spetsopoula mindestens 12,8 m, Ankerverbot wegen Kabeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,19 +30,19 @@ Spetses (37°16′N 23°08′E) ist überwiegend felsig. Der 248 m hohe Gipfel m
 
 ### Petrokaravo
 
-Die 22 m hohe Felsinsel Petrokaravo liegt auf einer felsigen Bank 0,7 sm nordwestlich der Nordwestspitze von Spetses; ihr Nordende zeigt Fl(2) W 9s, 22 m, 7 sm (Stand 2025).
+Die 22 m hohe Felsinsel Petrokaravo liegt auf einer felsigen Bank 0,7 sm nordwestlich der Nordwestspitze von Spetses; ihr Nordende zeigt Fl(2)W 9 s, 22 m, 7 sm (Stand 2025).
 
 ### Dapia
 
-Der Ort Spetses zieht sich rund 1 sm am Nordostufer entlang, meist kleine Häuser und enge Gassen, an der Uferfront einige größere Bauten; am Westende steht ein großes gelbes Hotel mit auffälliger Kuppel zwischen zwei Türmen. Vor dem Ort liegt der von Wellenbrechern geschützte kleine Hafen Dapia mit bis 6 m, überwiegend für kleine Fahrzeuge und Yachten; Liegeplätze und Hafenmeister-Angaben sind nicht belegt (Stand 12/2026). Der Kopf der Ostpier zeigt F R, 6 m, 3 sm, ist aber seit dem 16.10.2026 außer Betrieb (Stand Dezember 2026). Vor dem Ort ankert man auf 22 bis 27 m in Schlick, Sand und kleinen Korallenresten.
+Der Ort Spetses zieht sich rund 1 sm am Nordostufer entlang, meist kleine Häuser und enge Gassen, an der Uferfront einige größere Bauten; am Westende steht ein großes gelbes Hotel mit auffälliger Kuppel zwischen zwei Türmen. Vor dem Ort liegt der von Wellenbrechern geschützte kleine Hafen Dapia mit Tiefen bis 6 m, überwiegend für kleine Fahrzeuge und Yachten; Liegeplätze und Hafenmeister-Angaben sind nicht belegt (Stand 12/2026). Der Kopf der Ostpier zeigt F.R, 6 m, 3 sm, ist aber seit dem 16.10.2026 außer Betrieb (Stand Dezember 2026). Vor dem Ort ankert man auf 22 bis 27 m in Schlick, Sand und kleinen Korallenresten.
 
 ### Kap Fanari
 
-Kap Fanari ist das Ende einer kleinen Landzunge, die von der Südostseite der Insel nach Norden reicht. Hier steht das Hauptfeuer der Insel, ein weißer runder Turm mit Wohnhaus und Fl WR 5s, 27 m, 18/14 sm (Stand 2025). Südlich davon zeigt Kap Mavrokavos ein Sektorenfeuer Fl WR 2s, 7 m, 5/3 sm (Stand 2025).
+Kap Fanari ist das Ende einer kleinen Landzunge, die von der Südostseite der Insel nach Norden reicht. Hier steht das Hauptfeuer der Insel, ein weißer runder Turm mit Wohnhaus und Fl.WR 5 s, 27 m, 18/14 sm (Stand 2025). Südlich davon zeigt Kap Mavrokavos ein Sektorenfeuer Fl.WR 2 s, 7 m, 5/3 sm (Stand 2025).
 
 ### Baltiza
 
-Dicht westlich von Kap Fanari öffnet sich Baltiza, eine kleine Bucht für kleine Fahrzeuge mit Ortskenntnis; ihr äußerer Teil ist 250 m breit und 5 bis 7 m tief. Der Ostrand der Einfahrt zeigt Q R, 5 m, 3 sm (Stand 2025).
+Dicht westlich von Kap Fanari öffnet sich Baltiza, eine kleine Bucht für kleine Fahrzeuge mit Ortskenntnis; ihr äußerer Teil ist 250 m breit und 5 bis 7 m tief. Der Ostrand der Einfahrt zeigt Q.R, 5 m, 3 sm (Stand 2025).
 
 ### Spetsopoula
 

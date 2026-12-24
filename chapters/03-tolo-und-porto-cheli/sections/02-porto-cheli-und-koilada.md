@@ -28,13 +28,13 @@ Koilada hinter der Insel Koiladi, zwei Fahrwasser je 0,2 sm breit, das nordöstl
 
 ### Koilada
 
-Koilada (37°25′N 23°07′E) liegt an der Südwestseite der natürlichen Bucht Ormos Koiladia. Die Einfahrt öffnet sich zwischen Kap Kokkinos, das Fl W 3s, 6 m, 4 sm zeigt (Stand 2025), und einem auffälligen Vorgebirge 0,9 sm östlich. Mitten in der Einfahrt liegt die 24 m hohe Insel Koiladi, an Südwest- und Südostseite von Felsen gesäumt; sie schützt gegen Nordwest. Beide Fahrwasser beiderseits der Insel sind 0,2 sm breit: Das südwestliche, gewöhnlich benutzte, verflacht von 9 auf 5 m, das nordöstliche von 11 auf 5 m. Das nordöstliche ist übersichtlicher und leichter zu befahren, aber nicht bei Nacht.
+Koilada (37°25′N 23°07′E) liegt an der Südwestseite der natürlichen Bucht Ormos Koiladia. Die Einfahrt öffnet sich zwischen Kap Kokkinos, das Fl.W 3 s, 6 m, 4 sm zeigt (Stand 2025), und einem auffälligen Vorgebirge 0,9 sm östlich. Mitten in der Einfahrt liegt die 24 m hohe Insel Koiladi, an Südwest- und Südostseite von Felsen gesäumt; sie schützt gegen Nordwest. Beide Fahrwasser beiderseits der Insel sind 0,2 sm breit: Das südwestliche, gewöhnlich benutzte, verflacht von 9 auf 5 m, das nordöstliche von 11 auf 5 m. Das nordöstliche ist übersichtlicher und leichter zu befahren, aber nicht bei Nacht.
 
-Vor dem Ort liegt ein Kleinfahrzeughafen; der Pierkopf zeigt 2 F G übereinander, 8 m, 3 sm (Stand 2025). Man ankert auf 5 bis 10 m Schlick etwa 0,3 sm südlich der Ostspitze der Insel; dicht nordwestlich des Orts steht ein auffälliges Kloster. In der Bucht liegen mehrere Unterseekabel, die die Seekarte zeigt.
+Vor dem Ort liegt ein Kleinfahrzeughafen; der Pierkopf zeigt 2 F.G übereinander, 8 m, 3 sm (Stand 2025). Man ankert auf 5 bis 10 m Schlick etwa 0,3 sm südlich der Ostspitze der Insel; dicht nordwestlich des Orts steht ein auffälliges Kloster. In der Bucht liegen mehrere Unterseekabel, die die Seekarte zeigt.
 
 ### Kap Korakas
 
-Kap Korakas (37°21′N 23°04′E) ist von Felsen gesäumt und zeigt Fl W 7s, 12 m, 11 sm (Stand 2025).
+Kap Korakas (37°21′N 23°04′E) ist von Felsen gesäumt und zeigt Fl.W 7 s, 12 m, 11 sm (Stand 2025).
 
 ### Ververoudha
 
@@ -42,9 +42,9 @@ Zwischen Kap Korakas und Kap Ververoudha, 2,5 sm ostsüdöstlich, liegt die Buch
 
 ### Porto Cheli
 
-Porto Cheli (37°19′N 23°09′E) öffnet sich 1,6 sm südöstlich von Kap Ververoudha als Naturhafen. Ein 0,2 sm breiter Zugang führt nach Nordosten in die Bucht mit 6 bis 10 m. Der Ort steht auf einer Landzunge an der Westseite, vor ihm ein Kleinfahrzeughafen, den vor allem örtliche Fähren und Yachten nutzen; Liegeplätze und Tiefen am Kai sind nicht belegt (Stand 12/2026). Die Ankertiefen von 6 bis 10 m bestätigen Revierführer. Kleine Fahrzeuge ankern im mittleren Teil der Bucht auf 6 bis 10 m Schlick mit gutem Halt. Rundum stehen Villen und Hotels.
+Porto Cheli (37°19′N 23°09′E) öffnet sich 1,6 sm südöstlich von Kap Ververoudha als Naturhafen. Ein 0,2 sm breiter Zugang führt nach Nordosten in die Bucht mit 6 bis 10 m. Der Ort steht auf einer Landzunge an der Westseite, vor ihm ein Kleinfahrzeughafen, den vor allem örtliche Fähren und Yachten nutzen; Liegeplätze und Tiefen am Kai sind nicht belegt (Stand 12/2026). Kleine Fahrzeuge ankern im mittleren Teil der Bucht auf 6 bis 10 m Schlick mit gutem Halt; Revierführer bestätigen diese Tiefen. Rundum stehen Villen und Hotels.
 
-Die Nordseite der Einfahrt zeigt Fl W 1,5s, 22 m, 5 sm; 0,4 sm nordnordöstlich davon steht ein auffälliges Gebäude. Das Feuer an der Südostseite, Fl G 3s, 8 m, 3 sm, ist außer Betrieb (Stand Dezember 2026). Zuständig ist das Hafenamt Porto Cheli.
+Die Nordseite der Einfahrt zeigt Fl.W 1,5 s, 22 m, 5 sm; 0,4 sm nordnordöstlich davon steht ein auffälliges Gebäude. Das Feuer an der Südostseite, Fl.G 3 s, 8 m, 3 sm, ist außer Betrieb (Stand Dezember 2026). Zuständig ist das Hafenamt Porto Cheli.
 
 ### Chinitsa
 
@@ -52,4 +52,4 @@ Die 10 m hohe Insel Chinitsa mit zwei auffälligen Kuppen liegt 0,4 sm südlich 
 
 ### Kap Aimilianos
 
-Kap Aimilianos (37°17′N 23°12′E) ist eine steile, weiße Spitze mit auffälliger Kapelle. Das Felsriff Kounoupia reicht etwa 0,3 sm nach Süden; an seinem Südrand steht ein Sektorenfeuer Fl WR 10s, 7 m, 8/6 sm (Stand 2025).
+Kap Aimilianos (37°17′N 23°12′E) ist eine steile, weiße Spitze mit auffälliger Kapelle. Das Felsriff Kounoupia reicht etwa 0,3 sm nach Süden; an seinem Südrand steht ein Sektorenfeuer Fl.WR 10 s, 7 m, 8/6 sm (Stand 2025).

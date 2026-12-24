@@ -44,4 +44,4 @@ Die kleine Bucht Zaritsi, 2,7 sm nordwestlich von Kap Tyros, bietet kleinen Fahr
 
 ### Paralion Astros
 
-Paralion Astros (37°25′N 22°46′E) liegt 10 sm nordwestlich von Kap Trikeri am Nordufer der Bucht von Astros, an der Südseite einer kleinen Halbinsel. Zwei Molen schützen den kleinen Hafen mit 2 bis 4 m für kleine Fahrzeuge. An der Südostspitze der Halbinsel steht ein Feuer Fl W 5s, 77 m, 7 sm (Stand 2025). Man ankert auf 12 bis 18 m, Schlick und Sand, etwa 250 m südlich oder südöstlich des Hafens. Zuständig ist das Hafenamt Paralion Astros.
+Paralion Astros (37°25′N 22°46′E) liegt 10 sm nordwestlich von Kap Trikeri am Nordufer der Bucht von Astros, an der Südseite einer kleinen Halbinsel. Zwei Molen schützen den kleinen Hafen mit 2 bis 4 m für kleine Fahrzeuge. An der Südostspitze der Halbinsel steht ein Feuer Fl.W 5 s, 77 m, 7 sm (Stand 2025). Man ankert auf 12 bis 18 m, Schlick und Sand, etwa 250 m südlich oder südöstlich des Hafens. Zuständig ist das Hafenamt Paralion Astros.

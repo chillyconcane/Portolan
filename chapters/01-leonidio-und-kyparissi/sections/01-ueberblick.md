@@ -26,18 +26,18 @@ Kyparissi in kleiner Bucht mit Feuern an beiden Kaps, Ankerplatz auf 11 bis 25 m
 
 ### Kyparissi
 
-Kyparissi liegt in der kleinen Bucht Ormos Kiparissiou zwischen Kap Nisaki (36°58′N 23°00′E) im Süden und Kap Kortia 0,8 sm nördlich davon. Beide Kaps tragen ein Feuer; vor der Ostseite von Kap Nisaki stehen Felsen. Der Ort liegt nahe der Südwestecke der Bucht. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht auf 11 bis 25 m. Die Südseite der Einfahrt zeigt Fl R 1,5s, 8 m, 3 sm, Kap Aspro Chorti weiter nördlich Fl W 4s, 42 m, 7 sm (Stand 2025).
+Kyparissi liegt in der kleinen Bucht Ormos Kiparissiou zwischen Kap Nisaki (36°58′N 23°00′E) im Süden und Kap Kortia 0,8 sm nördlich davon. Beide Kaps tragen ein Feuer; vor der Ostseite von Kap Nisaki stehen Felsen. Der Ort liegt nahe der Südwestecke der Bucht. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht auf 11 bis 25 m. Die Südseite der Einfahrt zeigt Fl.R 1,5 s, 8 m, 3 sm, Kap Aspro Chorti weiter nördlich Fl.W 4 s, 42 m, 7 sm (Stand 2025).
 
 ### Kap Sambateki
 
-Kap Sambateki (37°11′N 22°55′E), 14 sm nordnordwestlich von Kap Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs. Es ist von Felsen gesäumt und zeigt LFl W 7,5s, 22 m, 6 sm (Stand 2025). Rund 16 sm südöstlich davon liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte.
+Kap Sambateki (37°11′N 22°55′E), 14 sm nordnordwestlich von Kap Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs. Es ist von Felsen gesäumt und zeigt LFl.W 7,5 s, 22 m, 6 sm (Stand 2025). Rund 16 sm südöstlich davon liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte.
 
 Im Golf selbst liegt ein weiteres Übungsgebiet für U-Boot-Waffen (Argolikos, etwa 37°09′ bis 37°21′N, 22°52′ bis 23°06′E), südlich von Spetses und Hydra das Schießgebiet LGD 84 (37°00′ bis 37°10′N, 23°00′ bis 23°36′E). Übungen werden mindestens 48 Stunden vorher als griechische Navigationswarnung über die Küstenfunkstellen angekündigt.
 
 ### Plaka
 
-Plaka (Skala Leonidiou), der Hafen von Leonidio, liegt an der Nordwestseite der Poulithra-Bucht, 3 sm südsüdwestlich von Kap Sambateki. Eine Mole schützt die Kais mit bis 6 m; Fahrzeuge bis 4,5 m Tiefgang können anlegen. Die Westseite der Einfahrt zeigt Fl G 1,5s, 7 m, 3 sm (Stand 2025). In der Poulithra-Bucht ankert man auf 9 bis 27 m. Ein weißer Sandstrand zieht sich 1,3 sm nach Norden, im Ort steht eine auffällige weiße Kirche. Zuständig ist das Hafenamt Leonidio.
+Plaka (Skala Leonidiou), der Hafen von Leonidio, liegt an der Nordwestseite der Poulithra-Bucht, 3 sm südsüdwestlich von Kap Sambateki. Eine Mole schützt die Kais mit Tiefen bis 6 m; Fahrzeuge bis 4,5 m Tiefgang können anlegen. Die Westseite der Einfahrt zeigt Fl.G 1,5 s, 7 m, 3 sm (Stand 2025). In der Poulithra-Bucht ankert man auf 9 bis 27 m. Ein weißer Sandstrand zieht sich 1,3 sm nach Norden, im Ort steht eine auffällige weiße Kirche. Zuständig ist das Hafenamt Leonidio.
 
 ### Poulithra
 
-Am Südrand der Bucht steht an der Mole von Poulithra ein Feuer F R, 8 m, 3 sm; es ist außer Betrieb (Stand Dezember 2026).
+Am Südrand der Bucht steht an der Mole von Poulithra ein Feuer F.R, 8 m, 3 sm; es ist außer Betrieb (Stand Dezember 2026).

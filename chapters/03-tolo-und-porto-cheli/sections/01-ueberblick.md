@@ -30,7 +30,7 @@ Insel Tolo steil, Feuer an West- und Südostende; Passage an der Nordseite mit m
 
 ### Insel Tolo
 
-Die Insel Tolo (Romvi, 37°30′N 22°52′E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch. Kap Megali am Westende zeigt Fl W 2s, 25 m, 3 sm (Stand 2025); auch am Südostende steht ein Feuer. Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. Etwa 0,8 sm südöstlich des Südostendes der Insel liegt das Tolo-Riff mit 3,6 m.
+Die Insel Tolo (Romvi, 37°30′N 22°52′E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch. Kap Megali am Westende zeigt Fl.W 2 s, 25 m, 3 sm (Stand 2025); auch am Südostende steht ein Feuer. Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. Etwa 0,8 sm südöstlich des Südostendes der Insel liegt das Tolo-Riff mit 3,6 m.
 
 ### Daskalia
 
@@ -38,7 +38,7 @@ Die 52 m hohe Daskalia mit Festungsruine und Kirche liegt in der Einfahrt einer 
 
 ### Tolo
 
-Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Der Pierkopf zeigt 2 F R übereinander, 6 m, 3 sm (Stand 2025); das rote Feuer am Kopf des Hafenwellenbrechers ist außer Betrieb (Stand Dezember 2026). Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Das Feuer Akra Skala (Nr. 15144) liegt rund 1 sm ostsüdöstlich von Tolo am Südostende des Tolo-Gebiets; seine Kennung ist nicht belegt (Stand 12/2026).
+Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Der Pierkopf zeigt 2 F.R übereinander, 6 m, 3 sm (Stand 2025); das rote Feuer am Kopf des Hafenwellenbrechers ist außer Betrieb (Stand Dezember 2026). Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Das Feuer Akra Skala (Nr. 15144) liegt rund 1 sm ostsüdöstlich von Tolo am Südostende des Tolo-Gebiets; seine Kennung ist nicht belegt (Stand 12/2026).
 
 ### Drepano
 
@@ -50,8 +50,8 @@ Die unbewohnte, zerklüftete Insel Platia (37°30′N 22°55′E), 82 m hoch, li
 
 ### Kap Iria
 
-Kap Iria (37°28′N 23°00′E), 70 m hoch, schließt eine niedrige Küstenstrecke nach Süden ab. Ein gefährliches Riff mit 5,4 m liegt 0,4 sm vor der Küste, etwa 1,2 sm nordwestlich des Kaps. Am Fischerhafen Iria zeigt der Kopf der Südmole F G, 6 m, 3 sm (Stand 2025).
+Kap Iria (37°28′N 23°00′E), 70 m hoch, schließt eine niedrige Küstenstrecke nach Süden ab. Ein gefährliches Riff mit 5,4 m liegt 0,4 sm vor der Küste, etwa 1,2 sm nordwestlich des Kaps. Am Fischerhafen Iria zeigt der Kopf der Südmole F.G, 6 m, 3 sm (Stand 2025).
 
 ### Ipsili
 
-Die 243 m hohe Insel Ipsili, 1,8 sm südwestlich von Kap Iria, fällt mit steilen Klippen nach Süden ab; ihr Südwestende zeigt Fl W 5s, 16 m, 9 sm (Stand 2025).
+Die 243 m hohe Insel Ipsili, 1,8 sm südwestlich von Kap Iria, fällt mit steilen Klippen nach Süden ab; ihr Südwestende zeigt Fl.W 5 s, 16 m, 9 sm (Stand 2025).
