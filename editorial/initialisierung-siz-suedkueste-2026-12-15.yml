@@ -7,6 +7,7 @@ befunde:
   befund: Liegeplätze für Yachten in Mazara del Vallo nicht belegt.
   richtung: Gastliegeplätze, Tiefen und Betreiber vor Ort oder bei der Hafenbehörde ermitteln und eintragen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Yachtliegeplätze Sciacca und Marinella di Selinunte nicht belegt.
   richtung: Stege, Tiefen und Gastplätze beider Häfen ermitteln und mit Datum eintragen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -21,6 +23,7 @@ befunde:
   befund: Liegeplätze für Yachten in Porto Empedocle nicht belegt.
   richtung: Bei der Hafenbehörde Westsizilien oder vor Ort ermitteln, ob und wo Yachten liegen können.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -28,6 +31,7 @@ befunde:
   befund: Yachthafen Licata (Liegeplätze, Tiefen, Gastplätze) nicht belegt.
   richtung: Angaben des Yachthafens Licata mit Datum ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -43,6 +47,7 @@ befunde:
   befund: 'Marina di Ragusa und Pozzallo: Liegeplätze und Tiefen nicht belegt.'
   richtung: Angaben des Yachthafens Marina di Ragusa und zu Yachtplätzen in Pozzallo mit Datum ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-007
   abschnitt: sec-07-01-ueberblick
   art: fakt
@@ -50,6 +55,7 @@ befunde:
   befund: Liegeplätze Portopalo und Marzamemi nicht belegt.
   richtung: Gastplätze und Tiefen in Portopalo und Marzamemi ermitteln und eintragen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-008
   abschnitt: sec-01-01-ueberblick
   art: fakt
