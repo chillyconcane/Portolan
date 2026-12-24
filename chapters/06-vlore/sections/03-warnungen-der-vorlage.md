@@ -2,11 +2,11 @@
 id: sec-06-03-warnungen-der-vorlage
 number: '6.3'
 title: Orikum, Pasha Liman und Gjiri i Dukatit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Orikum, Pasha Liman und Gjiri i Dukatit

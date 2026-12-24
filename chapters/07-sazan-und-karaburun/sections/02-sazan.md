@@ -2,11 +2,11 @@
 id: sec-07-02-sazan
 number: '7.2'
 title: Sazan
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Sazan

@@ -2,11 +2,11 @@
 id: sec-09-01-ueberblick
 number: '9.1'
 title: Straße von Korfu und Ansteuerung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.1 Straße von Korfu und Ansteuerung

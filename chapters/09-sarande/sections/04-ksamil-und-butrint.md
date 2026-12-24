@@ -2,11 +2,11 @@
 id: sec-09-04-ksamil-und-butrint
 number: '9.4'
 title: Ksamil und Butrint
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.4 Ksamil und Butrint

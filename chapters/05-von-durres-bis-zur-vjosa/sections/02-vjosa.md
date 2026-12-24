@@ -2,11 +2,11 @@
 id: sec-05-02-vjosa
 number: '5.2'
 title: Vjosa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Vjosa

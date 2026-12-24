@@ -12,15 +12,15 @@ Die Küste zwischen Shëngjin und Durrës beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Kep i Rodonit | `revision` |
-| 3.2 | Gji i Lalzit | `revision` |
-| 3.3 | Kep i Palit | `revision` |
-| 3.4 | Kep i Palit bis Durrës | `revision` |
+| 3.1 | Kep i Rodonit | `approved` |
+| 3.2 | Gji i Lalzit | `approved` |
+| 3.3 | Kep i Palit | `approved` |
+| 3.4 | Kep i Palit bis Durrës | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat automatisch geschlossen (editorial/lektorat-albanien-2026-12-24.md).

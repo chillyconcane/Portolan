@@ -2,11 +2,11 @@
 id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
 number: '1.2'
 title: Hrid Deran und die Ansteuerung von Norden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Hrid Deran und die Ansteuerung von Norden

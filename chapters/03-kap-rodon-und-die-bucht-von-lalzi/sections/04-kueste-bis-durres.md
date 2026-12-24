@@ -2,11 +2,11 @@
 id: sec-03-04-kueste-bis-durres
 number: '3.4'
 title: Kep i Palit bis Durrës
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Kep i Palit bis Durrës

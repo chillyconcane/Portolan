@@ -2,11 +2,11 @@
 id: sec-08-05-strom
 number: '8.5'
 title: Strom
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.5 Strom

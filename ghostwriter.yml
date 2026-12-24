@@ -103,7 +103,7 @@ structure:
     public: true
     title: Shëngjin und die Drin-Bucht
     path: chapters/02-shengjin-und-die-drin-bucht
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-drin-bucht
       public: false
@@ -121,7 +121,7 @@ structure:
     public: true
     title: Kap Rodon und die Bucht von Lalzi
     path: chapters/03-kap-rodon-und-die-bucht-von-lalzi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-kep-i-rodonit
       public: false
@@ -187,7 +187,7 @@ structure:
     public: true
     title: Vlorë
     path: chapters/06-vlore
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-gjiri-i-vlores
       public: false
