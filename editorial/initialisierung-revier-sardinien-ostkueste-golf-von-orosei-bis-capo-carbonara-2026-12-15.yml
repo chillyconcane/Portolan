@@ -12,9 +12,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Marina Villasimius in den Quellstellen nicht beschrieben; Ortseintrag ohne Text entfernt.
-  richtung: Hafen Villasimius aus Hafenhandbuch oder Betreiberseite ergänzen.
+  richtung: 'Hafen Villasimius aus Hafenhandbuch oder Betreiberseite ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) beschreibt keine Marina Villasimius; Hafendaten liegen in keiner vorhandenen amtlichen Quelle vor.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
