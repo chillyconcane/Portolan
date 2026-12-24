@@ -28,8 +28,8 @@ befunde:
     Daten: Marina di Pescara (keine Tiefe), Marina dei Cesari Fano und Marina di Rimini (Daten jetzt aus ADAC Skipper ergänzt).'
   richtung: Für Vasto, Senigallia, Pesaro, Riccione und Peschici Navily oder Betreiber und Hafenamt fragen, oder die Lücke
     stehen lassen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Liegeplatzangaben für Vasto, Senigallia, Pesaro, Riccione und Peschici: weder ADAC Skipper noch Betreiber- oder Hafenamtsquellen ohne Browser-Nachlauf; Lücke bleibt im Text ausgewiesen."
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Liegeplatzangaben für Vasto, Senigallia, Pesaro, Riccione und Peschici: weder ADAC Skipper noch Betreiber- oder Hafenamtsquellen ohne Browser-Nachlauf; Lücke bleibt im Text ausgewiesen. Erledigt 24.12.2026 (NACHARBEIT #1638, Ergänzung Ausführlichkeit): Liegeplatz- und Tiefenangaben nachgetragen. Peschici: QuiGargano 50 Plätze bis 8 m; Vasto: Circolo Nautico Vasto mit Schwimmstegen für Durchreisende; Senigallia: Schwimmsteg im Vorhafen bis 24 m, 2,70 m Tiefgang (Tourismusportal der Stadt); Pesaro: rund 400 Plätze, Tiefgang 3,5 m Einfahrt, 1,5 m Nuova Darsena (Stadt Pesaro, Text der Capitaneria); Riccione: Yacht Digest 500 Plätze bis 12 m, 1,2 bis 1,5 m; Bellaria: Yacht Digest 35 bis 40 Plätze, 5 bis 6 Transit, bis 12 m. Was keine Quelle nennt (Tiefen Peschici, Vasto-Stege und Bellaria, Gastplatzzahlen), steht im Text als nicht belegt. Quellen in sources/sources.yml, Abrufe in research/abrufe-2026-12-24.yml."
 - id: b-003
   abschnitt: sec-01-04-peschici-und-rodi-garganico
   art: fakt

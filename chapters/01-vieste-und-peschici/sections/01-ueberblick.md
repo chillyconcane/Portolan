@@ -47,7 +47,7 @@ Feuer sind nach dem Leuchtfeuerverzeichnis der NGA (Pub. 113, Ausgabe November 2
 
 ### Steilküste des Gargano
 
-Die Küsten des Gargano und der Tremiti bestehen aus senkrecht aus dem Meer steigenden Felsabschnitten mit Höhlen und Grotten, stellenweise von Felsen umgeben. Wegen Steinschlag und Felsstürzen sind vor gefährdeten Abschnitten Fahrt und Halten verboten. Die Capitaneria di porto Manfredonia regelt das durch Ordinanzen für einzelne Küstenabschnitte. Für die Steilküsten zwischen Chiusa dei Monaci und Gravaglione an der Südostseite des Gargano, im Band Apulien beschrieben, gilt ein Verbot von Fahrt, Halten und Ankern, Fischen, Baden und Tauchen bis zu einem Abstand vom Klippenfuß, der der doppelten Klippenhöhe entspricht (Ord. 12/2014, geändert durch Ord. 15/2014). Für die Abschnitte dieses Bands die geltenden Ordinanzen beim Hafenamt erfragen. Ein Abstand von mindestens 1 sm zur Steilküste ist eine bewährte Faustregel, aber keine amtliche Grenze.
+Die Küsten des Gargano und der Tremiti bestehen aus senkrecht aus dem Meer steigenden Felsabschnitten mit Höhlen und Grotten, stellenweise von Felsen umgeben. Wegen Steinschlag und Felsstürzen sind vor gefährdeten Abschnitten Fahrt und Halten verboten. Die Capitaneria di porto Manfredonia regelt das durch Ordinanzen für einzelne Küstenabschnitte. Für die Steilküsten zwischen Chiusa dei Monaci und Gravaglione an der Südostseite des Gargano, im Band Apulien beschrieben, gilt ein Verbot von Fahrt, Halten und Ankern, Fischen, Baden und Tauchen bis zu einem Abstand vom Klippenfuß, der der doppelten Klippenhöhe entspricht (Ord. 12/2014, geändert durch Ord. 15/2014). Für die Abschnitte dieses Bands die geltenden Ordinanzen beim Hafenamt erfragen.
 
 ### Meeresschutzgebiet Gargano
 

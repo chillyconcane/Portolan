@@ -47,7 +47,7 @@ Im Hafen liegt die Marina di San Pietro, im Becken südwestlich von Fähr- und I
 
 ### Gefahren
 
-270 m östlich des Kopfs der Südmole liegt ein Unterwasserfelsen mit 3,4 m. 12 sm NNW liegt das Ölfeld Rospo Mare mit Plattformen und Sperrgebiet.
+270 m östlich des Kopfs der Südmole liegt ein Unterwasserfelsen mit 3,4 m Wassertiefe. 12 sm NNW liegt das Ölfeld Rospo Mare mit Plattformen und Sperrgebiet.
 
 ### Ankern
 

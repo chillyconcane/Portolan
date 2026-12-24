@@ -49,7 +49,7 @@ Il Cretaccio, gelblich und sehr unregelmäßig, liegt auf einem Riff 0,7 sm NO d
 
 ### Caprara
 
-Caprara, die nordöstliche Insel, ist von San Nicola durch eine enge Durchfahrt mit mindestens 8,2 m getrennt. Die Küsten sind recht steil, alle Gefahren liegen dicht unter Land. Auf der schmalen Halbinsel im Nordosten steht ein Feuer Fl.W 5 s, 22 m, 6 sm.
+Caprara, die nordöstliche Insel, ist von San Nicola durch eine enge Durchfahrt mit mindestens 8,2 m Tiefe getrennt. Die Küsten sind recht steil, alle Gefahren liegen dicht unter Land. Auf der schmalen Halbinsel im Nordosten steht ein Feuer Fl.W 5 s, 22 m, 6 sm.
 
 ### Durchfahrten und Meeresschutzgebiet
 
