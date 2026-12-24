@@ -25,4 +25,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Landgrenze zwischen Marokko und Algerien ist seit 1994 geschlossen; nach dem Auswärtigen Amt sind Ein- und Ausreisen zwischen Algerien und Marokko derzeit nicht möglich, und von Reisen in die Grenzregion wird abgeraten (AA Algerien, Stand 2.12.2026; AA Marokko, Stand 3.12.2026). Ob eine Yacht direkt von Saïdia nach Ghazaouet fahren darf, ist nicht ermittelt und vor dem Törn zu klären. Wer an Algerien vorbeifährt, ohne einzulaufen, bleibt nach den Angaben der Revierportale außerhalb der 12-Seemeilen-Zone.
+Die Landgrenze zwischen Marokko und Algerien ist seit 1994 geschlossen; nach dem Auswärtigen Amt sind Ein- und Ausreisen zwischen Algerien und Marokko derzeit nicht möglich, und von Reisen in die Grenzregion wird abgeraten (AA Algerien, Stand 2.12.2026; AA Marokko, Stand 3.12.2026). Ob eine Yacht direkt von Saïdia nach Ghazaouet fahren darf, ist nicht ermittelt und vor dem Törn zu klären. Wer an Algerien vorbeifährt, ohne einzulaufen, soll nach den Angaben der Revierportale außerhalb der 12-Seemeilen-Zone bleiben.
