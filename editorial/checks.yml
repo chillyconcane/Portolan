@@ -91,3 +91,93 @@ checks:
     sec-05-02-le-lavandou: sha256:6e0216b4e81d1e81
   report: editorial/lektorat-revier-cote-d-azur-toulon-und-die-iles-dhyeres-2026-12-24.md
   notes: 16
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-untiefen-und-hafenbetrieb
+  - sec-02-01-ueberblick
+  - sec-02-02-hyeres-und-die-noerdlichen-haefen
+  - sec-03-01-ueberblick
+  - sec-03-02-zonierung-der-meeresnutzung
+  - sec-04-01-ueberblick
+  - sec-04-02-ile-du-levant-und-militaerische-nutzung
+  - sec-05-01-ueberblick
+  - sec-05-02-le-lavandou
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: f70a5533b92a5fcebc501998efd3d83925068b04
+  digests:
+    sec-01-01-ueberblick: sha256:e815b829dc05328d
+    sec-01-02-wind-untiefen-und-hafenbetrieb: sha256:a9ba44d92087480c
+    sec-02-01-ueberblick: sha256:5be06b4c60c62d5c
+    sec-02-02-hyeres-und-die-noerdlichen-haefen: sha256:0b9bed97a50e1764
+    sec-03-01-ueberblick: sha256:955c1739ed340fd4
+    sec-03-02-zonierung-der-meeresnutzung: sha256:8945adb622d380ed
+    sec-04-01-ueberblick: sha256:2037ca723ecfc3a4
+    sec-04-02-ile-du-levant-und-militaerische-nutzung: sha256:d7f38af184bd91d3
+    sec-05-01-ueberblick: sha256:ae83d2497af9d323
+    sec-05-02-le-lavandou: sha256:76b5fe64a56b5c60
+  report: editorial/lektorat-revier-cote-d-azur-toulon-und-die-iles-dhyeres-2026-12-24-q14.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-untiefen-und-hafenbetrieb
+  - sec-02-01-ueberblick
+  - sec-02-02-hyeres-und-die-noerdlichen-haefen
+  - sec-03-01-ueberblick
+  - sec-03-02-zonierung-der-meeresnutzung
+  - sec-04-01-ueberblick
+  - sec-04-02-ile-du-levant-und-militaerische-nutzung
+  - sec-05-01-ueberblick
+  - sec-05-02-le-lavandou
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: f70a5533b92a5fcebc501998efd3d83925068b04
+  digests:
+    sec-01-01-ueberblick: sha256:e815b829dc05328d
+    sec-01-02-wind-untiefen-und-hafenbetrieb: sha256:a9ba44d92087480c
+    sec-02-01-ueberblick: sha256:5be06b4c60c62d5c
+    sec-02-02-hyeres-und-die-noerdlichen-haefen: sha256:0b9bed97a50e1764
+    sec-03-01-ueberblick: sha256:955c1739ed340fd4
+    sec-03-02-zonierung-der-meeresnutzung: sha256:8945adb622d380ed
+    sec-04-01-ueberblick: sha256:2037ca723ecfc3a4
+    sec-04-02-ile-du-levant-und-militaerische-nutzung: sha256:d7f38af184bd91d3
+    sec-05-01-ueberblick: sha256:ae83d2497af9d323
+    sec-05-02-le-lavandou: sha256:76b5fe64a56b5c60
+  report: editorial/lektorat-revier-cote-d-azur-toulon-und-die-iles-dhyeres-2026-12-24-q14.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-untiefen-und-hafenbetrieb
+  - sec-02-01-ueberblick
+  - sec-02-02-hyeres-und-die-noerdlichen-haefen
+  - sec-03-01-ueberblick
+  - sec-03-02-zonierung-der-meeresnutzung
+  - sec-04-01-ueberblick
+  - sec-04-02-ile-du-levant-und-militaerische-nutzung
+  - sec-05-01-ueberblick
+  - sec-05-02-le-lavandou
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: f70a5533b92a5fcebc501998efd3d83925068b04
+  digests:
+    sec-01-01-ueberblick: sha256:e815b829dc05328d
+    sec-01-02-wind-untiefen-und-hafenbetrieb: sha256:a9ba44d92087480c
+    sec-02-01-ueberblick: sha256:5be06b4c60c62d5c
+    sec-02-02-hyeres-und-die-noerdlichen-haefen: sha256:0b9bed97a50e1764
+    sec-03-01-ueberblick: sha256:955c1739ed340fd4
+    sec-03-02-zonierung-der-meeresnutzung: sha256:8945adb622d380ed
+    sec-04-01-ueberblick: sha256:2037ca723ecfc3a4
+    sec-04-02-ile-du-levant-und-militaerische-nutzung: sha256:d7f38af184bd91d3
+    sec-05-01-ueberblick: sha256:ae83d2497af9d323
+    sec-05-02-le-lavandou: sha256:76b5fe64a56b5c60
+  report: editorial/lektorat-revier-cote-d-azur-toulon-und-die-iles-dhyeres-2026-12-24-q14.md
+  notes: 0
