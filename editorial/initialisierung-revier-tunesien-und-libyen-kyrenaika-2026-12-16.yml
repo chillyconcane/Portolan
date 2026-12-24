@@ -39,15 +39,15 @@ befunde:
   schweregrad: gering
   befund: 'Tobruk: Hauptfeuer, Feuer Punta Tobruk und die Feuer am Hariga-Steg sind als zeitweise gelöscht geführt; Richtfeuer
     nur bei Bedarf.'
-  richtung: Feuerstand vor Veröffentlichung prüfen.
+  richtung: 'Feuerstand vor Veröffentlichung prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt die Feuer am Hariga-Steg (Nr. 21450 bis 21464) weiter mit dem Vermerk ''(1996)'' bzw. ''Temporarily Extinguished (1996)''; Pub. 132 (2026) nennt für Punta Tobruk nur ein 5 m hohes Feuer. Einen neueren Feuerstand nennt keine vorhandene Quelle.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Golf von Bomba: Pub. 132 gibt für den Golf dieselbe Position wie für Ras at Tin (32°38'' N, 23°07'' O); Orte im
     Golf ohne Koordinaten (Umm al Qarami, Melelao Bay, Inseln).'
-  richtung: Positionen aus Seekarte oder OSM ergänzen.
+  richtung: 'Positionen aus Seekarte oder OSM ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 1.31 bis 1.32, S. 21, gibt für den Golf von Bumbah weiterhin 32°38''N 23°07''E wie für Ras at Tin; Koordinaten für Umm al Qarami, Melelao Bay und die Inseln nennt keine vorhandene Quelle. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
