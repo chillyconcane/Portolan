@@ -2,11 +2,11 @@
 id: sec-05-03-einreise-und-papiere
 number: '5.3'
 title: Einreise und Papiere
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.3 Einreise und Papiere
@@ -40,3 +40,7 @@ Eine Versicherungspflicht für Sportboote besteht in Frankreich nicht. Für Sege
 Da auch Italien zum Schengen-Raum gehört, verlangt die Fahrt nach Sardinien keine besonderen Formalitäten. Wer in den Gewässern des Nationalparks La Maddalena fahren, festmachen oder ankern will, braucht ein Ticket des Parks (Abschnitt 6.4).
 
 Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht ermittelt.
+
+### Vorübergehende Verwendung ausländischer Yachten
+
+Eine Yacht unter der Flagge eines Drittstaats, deren Eigner außerhalb der EU wohnt, darf bis zu 18 Monate lang zu privaten Zwecken in der EU genutzt werden, ohne dass Einfuhrabgaben und Mehrwertsteuer anfallen. Das Fahrzeug bleibt dabei im Zollverfahren der vorübergehenden Verwendung; vermieten darf man es in dieser Zeit nicht. Wird die Frist überschritten oder wohnt ein Nutzer in der EU, wird die Mehrwertsteuer fällig, in Frankreich 20 % des Werts. Ob eine Versicherungspflicht für ausländische Yachten besteht und ob ausländische Führerscheine anerkannt werden, hat das Buch nicht ermittelt.
