@@ -32,4 +32,4 @@ Der Golfe de Pinarellu öffnet sich zwischen einer Spitze 1,2 sm südlich der Pu
 
 ### San Ciprianu
 
-Die Baie de San Ciprianu öffnet sich zwischen der Punta d'Arasu und der Punta San Ciprianu, 1,2 sm südsüdwestlich. Vor der Punta d'Arasu liegen die rötliche, spitze Île de Cornuta und die 24 m hohe, runde Île San Ciprianu. Auf der Punta San Ciprianu zeigt ein 11 m hoher Turm Fl WG 4s, 26 m (Stand 2025). Kleine Fahrzeuge ankern in der Bucht auf 6 m, geschützt von West über Nord bis Nordost; der Grund hält nicht gut.
+Die Baie de San Ciprianu öffnet sich zwischen der Punta d'Arasu und der Punta San Ciprianu, 1,2 sm südsüdwestlich. Vor der Punta d'Arasu liegen die rötliche, spitze Île de Cornuta und die 24 m hohe, runde Île San Ciprianu. Auf der Punta San Ciprianu zeigt ein 11 m hoher Turm Fl.WG 4 s, 26 m (Stand 2025). Kleine Fahrzeuge ankern in der Bucht auf 6 m, geschützt von West über Nord bis Nordost; der Grund hält nicht gut.

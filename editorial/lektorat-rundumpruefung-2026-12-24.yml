@@ -1,0 +1,207 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Étang de Diane, Aleria und Calsarello (Pub. 131 11.8) beschreiben die Küste von Alistro bis Solenzara
+    und gehören nicht zu „Terminal- und Kabelbereiche“. 1.1 endet mit „bietet keinen geschützten Ankerplatz“,
+    1.2 setzt die Küstenbeschreibung nach den Terminals fort; die Reihenfolge Nord nach Süd ist gebrochen.'
+  richtung: 'Q2.4: den Ort „Étang de Diane“ samt Aleria und Calsarello als Küstenstück Alistro bis Solenzara
+    nach 1.1 verschieben oder 1.2 umbenennen; Ortsregister und story/places.yml nachziehen, danach Struktur
+    erneut prüfen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  absatz: 5
+  art: aufbau
+  schweregrad: gering
+  befund: 'Die Turmruine Tour Bravone dient als Bezugspunkt („3,5 sm südlich der Turmruine Tour Bravone“), wird
+    aber nirgends eingeführt. Nach Pub. 131 11.8 steht sie auf einem 48 m hohen Küstenhügel, 3,5 sm südlich
+    der Tour d''Alistro.'
+  richtung: 'Q2.4: zusammen mit b-001 die Lage der Tour Bravone nennen (Bezug Tour d''Alistro).'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  absatz: 1
+  art: aufbau
+  schweregrad: gering
+  befund: 'Der Absatz zur Punta de Fautea steht ohne Überschrift vor „Pinarellu“; die Kurzbeschreibung kündigt
+    die Tour de Fautea an. Ort ohne eigene Überschrift und ohne Eintrag im Ortsregister.'
+  richtung: 'Q2.4: Überschrift „Fautea“ setzen und den Ort im Ortsregister anlegen.'
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Unter „### Favone“ stehen auch die Küste von Solenzara bis San Ciprianu und die Anse de Cannella;
+    die Überschrift deckt nur einen Teil ab.'
+  richtung: 'Q2.4: Überschrift „Cannella und Favone“ (oder Teilung) und Ortsregister anpassen (pl-favone ohne Position).'
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: aufbau
+  schweregrad: gering
+  befund: 'Tankerfahrwasser und Lotsenpflicht stehen vor den Angaben für Yachten; Liegeplätze und Anmeldung des
+    Yachthafens kommen erst im letzten Absatz.'
+  richtung: 'Q2.4: Reihenfolge Hafenbild, Yachthafen mit Anmeldung, dann Feuer, Pflichtfahrwasser und Lotsen.'
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-ueberblick
+  absatz: 2
+  art: sprache
+  schweregrad: wesentlich
+  befund: 'Pub. 131 11.7 sagt „sand and weed“; „Seegras“ ist eine Deutung. Seegraswiesen dürfen nicht beankert
+    werden (Grundlagen 6.6); die Angabe könnte zum Ankern auf Posidonia verleiten.'
+  alt: 'Sand und Seegras'
+  neu: 'Sand und Kraut'
+  frage: 'Ist „Kraut“ (Pflanzenbewuchs, Pub. 131: weed) gewollt, oder wurde Seegras anderweitig belegt?'
+  richtung: 'Q2.4: einheitlich „Kraut“ oder „Bewuchs“ und Verweis auf Grundlagen 6.6.'
+  status: offen
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: wesentlich
+  befund: 'Pub. 131 11.11 sagt „mud and weed“; „Seegras“ ist eine Deutung (siehe b-006).'
+  alt: '10 bis 20 m Schlick und Seegras'
+  neu: '10 bis 20 m Schlick und Kraut'
+  frage: 'Wie b-006.'
+  richtung: 'Q2.4: wie b-006.'
+  status: offen
+- id: b-008
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: sprache
+  schweregrad: wesentlich
+  befund: 'Pub. 131 11.11 sagt „mud and weed“; „Seegras“ ist eine Deutung (siehe b-006).'
+  alt: 'auf 6 m Schlick und Seegras'
+  neu: 'auf 6 m Schlick und Kraut'
+  frage: 'Wie b-006.'
+  richtung: 'Q2.4: wie b-006.'
+  status: offen
+- id: b-009
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pub. 131 11.12: „250m of total berthing space with a depth of 5.5m alongside“ gilt für den Hafen
+    insgesamt, Tiefgang bis 5,2 m. Der Text ordnet 250 m und 5,5 m dem Handelskai zu und lässt den
+    Tiefgang aus.'
+  alt: 'der Handelskai hat 250 m Länge und 5,5 m Wassertiefe'
+  neu: 'der Hafen bietet insgesamt 250 m Liegelänge bei 5,5 m Wassertiefe am Kai, Schiffe bis 5,2 m Tiefgang'
+  frage: 'Gilt die Angabe für den Handelskai allein oder für beide Hafenteile? Die Quelle sagt „total“.'
+  richtung: 'Q2.4: auf den Wortlaut der Quelle zurückführen oder mit Betreiberquelle belegen.'
+  status: offen
+- id: b-010
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: fakt
+  schweregrad: gering
+  befund: 'Zahlen im Yachthafen sind nicht zusammenzubringen: 550 Liegeplätze, „für 2026 kamen 200 neue Plätze
+    hinzu“, Erweiterung „bis 2027“; die Einfahrt „misst 30 m und soll nach dem Umbau 45 m breit sein“. Unklar,
+    ob die 200 in den 550 stecken und ob der Umbau noch aussteht.'
+  frage: 'Sind die 200 neuen Plätze in den 550 enthalten? Ist der Umbau der Einfahrt abgeschlossen?'
+  richtung: 'Q2.4: Zählung und Zeitform nach der Betreiberquelle (Figaro Nautisme, Interview 20.05.2026) klären.'
+  status: offen
+- id: b-011
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: fakt
+  schweregrad: gering
+  befund: 'Der Text nennt nur das Hafenbüro auf UKW 9. Pub. 131 11.12 führt die Hafenkapitänerie auf UKW 12,
+    den Semaphor La Chiappa auf UKW 12 und 16 und die Lotsen auf UKW 12; ETA mindestens 24 Stunden vorher.
+    Für den Yachthafen fehlt der Hinweis, wen man bei Einlaufen im Golf anruft.'
+  richtung: 'Q2.4: Kontakte der Hafenkapitänerie und des Semaphors ergänzen (Pub. 131, Stand 2025).'
+  status: offen
+- id: b-012
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  absatz: 3
+  art: sprache
+  schweregrad: gering
+  befund: 'Der Satz ist schwer zu lesen: Unklar ist, ob „ab 50 m Länge“ nur die Maschinenfahrzeuge oder auch die
+    Kriegsschiffe meint, und wen die „Motorboote unter 20 m“ nicht behindern sollen.'
+  alt: 'halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht'
+  frage: 'Wie lautet die Regel in Pub. 140 (France, 2025) genau? Der Text lässt sich ohne Quelle nicht sicher umstellen.'
+  richtung: 'Q2.4: mit Pub. 140 abgleichen und in zwei Sätzen neu fassen.'
+  status: offen
+- id: b-013
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Bandbeschreibung (`ghostwriter.yml`): „die Buchten von Favone, Pinarellu und San Ciprianu bieten
+    Ankerplätze mit wechselndem Halt“, aber zu Favone steht im Buch nur die Erkennung (Kapelle), kein Ankerplatz.
+    „Südlich folgen die geschützten Cerbicale-Inseln“ lässt offen, ob Wetterschutz oder Naturschutz gemeint ist.
+    Länge 586 Zeichen, keine internen Hinweise.'
+  richtung: 'Q2.4: „Favone“ aus der Ankeraussage nehmen (oder belegen), „geschützten“ durch „unter Naturschutz
+    stehenden“ ersetzen.'
+  status: offen
+- id: b-014
+  abschnitt: sec-01-01-ueberblick
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nach #1102 angeglichen: Fl R 4s → Fl.R 4 s; Fl(2) W 10s → Fl(2)W 10 s.'
+  status: erledigt
+- id: b-015
+  abschnitt: sec-02-01-ueberblick
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nach #1102 angeglichen: Iso G 4s → Iso.G 4 s; Oc(2) R 6s → Oc(2)R 6 s.'
+  status: erledigt
+- id: b-016
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennung nach #1102 angeglichen: Fl WG 4s → Fl.WG 4 s.'
+  status: erledigt
+- id: b-017
+  abschnitt: sec-03-01-ueberblick
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nach #1102 angeglichen: Fl(3+1) W 15s → Fl(3+1)W 15 s; Fl(3) G 12s → Fl(3)G 12 s.'
+  status: erledigt
+- id: b-018
+  abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nach #1102 angeglichen: Dir Oc WRG 4s → Dir Oc.WRG 4 s; Dir Iso WRG 4s → Dir Iso.WRG 4 s;
+    Fl(4) R 15s → Fl(4)R 15 s; Fl(4) G 15s → Fl(4)G 15 s.'
+  status: erledigt
+- id: b-019
+  abschnitt: sec-04-01-ueberblick
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennung nach #1102 angeglichen: Q(2) W 10s → Q(2)W 10 s.'
+  status: erledigt
+- id: b-020
+  abschnitt: sec-01-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: 'Satzbau bei Marine de Padulella: „mit mehreren auffälligen, darunter einem sehr weißen Haus“ → „mit mehreren
+    auffälligen Häusern, darunter einem sehr weißen“.'
+  status: erledigt
+- id: b-021
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  art: sprache
+  schweregrad: gering
+  befund: 'Bezug „sie“ unklar: „Im Winter ist sie mit Booten befahrbar“ → „… ist die Lagune …“.'
+  status: erledigt
+- id: b-022
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  art: sprache
+  schweregrad: gering
+  befund: 'Bezug „deren“ unklar: „an deren Südseite“ → „an der Südseite der Mündung“ (Pub. 131 11.8: S side of the mouth).'
+  status: erledigt
+- id: b-023
+  abschnitt: sec-01-02-terminal-und-kabelbereiche
+  art: sprache
+  schweregrad: gering
+  befund: 'Bezugspunkt fehlte: „5 sm südwestlich steht am Fium d''Orbo“ → „5 sm südwestlich von Padulone steht …“ (Pub. 131 11.8).'
+  status: erledigt
+- id: b-024
+  abschnitt: sec-02-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Bezugspunkt fehlte: „4 sm westlich, sieht aus“ → „4 sm westlich des Dorfes, sieht aus“ (Pub. 131 11.10).'
+  status: erledigt
+- id: b-025
+  abschnitt: sec-04-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Bezug „davon“ unklar: „Etwa 0,7 sm südöstlich davon“ → „… dieses Felsens“ (Pub. 131 11.13: Rocher de la Vacca).'
+  status: erledigt

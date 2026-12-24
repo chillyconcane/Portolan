@@ -1,0 +1,291 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-01-ueberblick: sha256:c9dc2d058cbac8fc
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-002
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-01-ueberblick: sha256:c9dc2d058cbac8fc
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-01-ueberblick: sha256:c9dc2d058cbac8fc
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-01-ueberblick: sha256:c8aae15c892310a0
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-005
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-01-ueberblick: sha256:c8aae15c892310a0
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-01-ueberblick: sha256:c8aae15c892310a0
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-01-ueberblick: sha256:646ba1cf7d534a08
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-008
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-01-ueberblick: sha256:646ba1cf7d534a08
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-01-ueberblick: sha256:646ba1cf7d534a08
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-04-02-rondinara-und-santa-manza
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-02-rondinara-und-santa-manza: sha256:0a70ea33d34129a4
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-011
+  kind: language
+  scope:
+  - sec-04-02-rondinara-und-santa-manza
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-02-rondinara-und-santa-manza: sha256:0a70ea33d34129a4
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-04-02-rondinara-und-santa-manza
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-04-02-rondinara-und-santa-manza: sha256:0a70ea33d34129a4
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:10'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-01-ueberblick: sha256:a2343d143a2da006
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-014
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-01-ueberblick: sha256:a2343d143a2da006
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-01-ueberblick: sha256:a2343d143a2da006
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:37e00d5da54d68aa
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-017
+  kind: language
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:37e00d5da54d68aa
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:37e00d5da54d68aa
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:be16a36af6f8a61c
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-020
+  kind: language
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:be16a36af6f8a61c
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:be16a36af6f8a61c
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:7258a21591067003
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-023
+  kind: language
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:7258a21591067003
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
+- id: pr-024
+  kind: proofreading
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed
+  time: '22:11'
+  commit: 48cd49af2d5e339e3ec67c12dd469e2dad4f4758
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:7258a21591067003
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 13
