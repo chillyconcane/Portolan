@@ -173,8 +173,8 @@ befunde:
   befund: Fahrwassertiefe Porto Corsini 10,1 m nach Pub. 131 (2025) mit Stand 2021; die Meldung größerer Änderungen von 2008
     aus der alten Fassung ist entfallen. Weitere Yachthäfen in Marina di Ravenna nicht beschrieben.
   richtung: Hafenbehörde Ravenna (AdSP) und Avvisi prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Meldungen der Hafenbehörde Ravenna und Avvisi lagen nicht vor; die Tiefe 10,1 m bleibt nach Pub. 131 (2025) mit Stand 2021.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Meldungen der Hafenbehörde Ravenna und Avvisi lagen nicht vor; die Tiefe 10,1 m bleibt nach Pub. 131 (2025) mit Stand 2021. Entschieden 24.12.2026 (Peter, Variante A): Der Text nennt Stand und Quelle der Fahrwassertiefe (2021 mit 10,1 m gemeldet, Seehandbuch Pub. 131, Berichtigungsstand 2026); keine Verweise auf alte Ausgaben. Hafenbehörde Ravenna und Avvisi bleiben ungeprüft.'
+  status: erledigt
 - id: b-019
   abschnitt: sec-01-03-vieste
   art: ton
