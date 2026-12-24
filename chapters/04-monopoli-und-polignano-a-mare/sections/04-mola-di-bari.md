@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt neu gefasst. Feuer nach Pub. 113 (Nov. 2025) Nr. 10876 (Wellenbrecher, Fl.G. 3s, 14 m, 7 sm), 10880 (Ostmole, Fl.R. 3s, 14 m, 8 sm; in der Liste unter BRINDISI geführt), 10884 und 10886 (Cala Portecchia, F.R. und F.G., 8 m, 7 sm). Belege: Pub. 131 (2025) 17.11, S. 426–427 (Hafen, Landmarken, 50 m und 3,5 m, UKW 16, Ankerplatz, Fischzucht); 17.10, S. 426 (Küste bis Bari, Motel). Der Auszug ordnete 17.11 dem Abschnitt 5.1 zu. QUELLE-PRÜFEN-Vermerk, Marker und Abschnittsquellenliste entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Molen, Stege, Einlaufen, 150 Plätze, 18 m, 4,6 m, Versorgung, Ufficio Locale Marittimo. Quelle src-aismart-mola-di-bari, Beleg bel-0055. Offen: eine Betreiber- oder Behördenbestätigung der Zahlen. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Mola di Bari
@@ -39,6 +41,10 @@ Von Ost nach West fallen ein Fabrikschornstein am Strand, drei Glockentürme und
 
 Bei gutem Wetter ankert man etwa 1 sm vor dem Hafen auf 10 m über festem Schlick. 1,3 sm östlich von Mola liegt eine Fischzucht, mit befeuerten und unbefeuerten Tonnen bezeichnet; im Umkreis von 0,3 sm sind Ankern, Fischen und Anhalten verboten.
 
-Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Hafen und Liegeplätze
+
+Den Hafen schützen im Norden ein dreiarmiger Außenwellenbrecher und im Osten die neue, rund 700 m lange zweiarmige Ostmole, deren Ostarm das alte Hafenbecken umschließt. Im Becken liegen Schwimmstege. Zum Einlaufen fährt man am Außenwellenbrecher entlang, um die Untiefen zu meiden. Nach der Hafendatenbank der Region Apulien hat Mola 150 Liegeplätze für Boote bis 18 m Länge, die größte Liegeplatztiefe beträgt 4,6 m.
+
+In Hafennähe gibt es eine Bootswerft, Elektro- und Elektronikreparaturen und eine Tankstelle. Zuständig ist das Ufficio Locale Marittimo Mola di Bari, Telefon 080 4741573 (Stand 2026).
 
 Zwischen Mola di Bari und Bari, 11 sm WNW, stehen viele Türme und Häuser an der Küste. Ein einzeln stehendes siebenstöckiges Motel 3 sm WNW von Mola ist sehr auffällig.

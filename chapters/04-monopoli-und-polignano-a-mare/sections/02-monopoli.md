@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Feuer nach Pub. 113 (Nov. 2025) Nr. 10868 (Molo Margherita, Fl.R. 3s, 15 m, 8 sm) und 10872 (Nordmole, Fl.G. 3s, 13 m, 8 sm; in der Liste unter der Gruppe BRINDISI geführt). Belege: Pub. 131 (2025) 17.9, S. 426 (Lage, Tiefen, Diga di Tramontana, Ölsteg 50 m, Strom, Landmarken, Lotsenpflicht ab 500 BRZ, Ankergebiete mit Erlaubnis über UKW 16, Seekabel, Verbotsgebiet). Die Position des Verbotsgebiets (40°55,2'N, 18°19,7'E) liegt rund 47 sm östlich des Hafens; im Lesetext als ungeklärt ausgewiesen, Befund für die Seekarte. QUELLE-PRÜFEN-Vermerk und Marker entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Molen, Felsböschung an der Diga di Tramontana, Einlaufen, Höchstlänge 110 m, Ausstattung, Circomare. Quelle src-aismart-monopoli, Beleg bel-0053. Offen: Zahl der Gastliegeplätze für Yachten. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Monopoli
@@ -53,4 +55,10 @@ Vor dem Hafen liegen zwei Ankergebiete mit je 0,4 sm Radius, ihre Mitten 1,25 sm
 
 Die Molenköpfe weiträumig runden. Zwischen den Wellenbrechern quert ein Seekabel die Einfahrt. Für ein Anker- und Fischereiverbotsgebiet mit 2 sm Radius nennt das Seehandbuch den Mittelpunkt 40°55,2'N, 18°19,7'E; diese Position liegt rund 47 sm östlich des Hafens auf offener See und ist vermutlich ein Druckfehler für 17°19,7'E (rund 2 sm südsüdöstlich des Hafens). Gesichert ist die Regel des Italienischen Hydrographischen Instituts (Avviso ai naviganti 22.30/2022): Die Annäherungszone zum Hafen (Karte Nr. 196) ist dauernd für jede Fischerei und jedes Stoppen oder Verweilen gesperrt, nur Durchfahrt ist erlaubt; geankert wird ausschließlich in den beiden Ankergebieten mit 0,4 sm Radius um 40°58,4'N, 17°18,5'E und 40°56,9'N, 17°20,4'E. Die genaue Grenze der Zone ist der Seekarte zu entnehmen.
 
-Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Hafen und Versorgung
+
+Monopoli ist ein Handelshafen, geschützt vom Molo Margherita und von der abgeknickten Diga di Tramontana. An die Diga di Tramontana kann man wegen einer Felsböschung unter Wasser nicht heran; beim Einlaufen hält man mindestens 25 bis 30 m Abstand von ihr. Bei Levante und Scirocco ist das Einlaufen schwierig. Die Hafendatenbank der Region Apulien nennt für Liegeplätze eine Höchstlänge von 110 m, aber keine Zahl der Plätze für Yachten.
+
+Im Hafen gibt es eine Slipanlage, einen mobilen Kran, Sanitärräume mit Duschen, einen Taucherdienst sowie Motor- und Elektroreparaturen; Abfälle, Altöl und Batterien werden angenommen. In Hafennähe liegen eine Bootswerft und eine Tankstelle. Zuständig ist das Ufficio Circondariale Marittimo Monopoli, Telefon 080 9303105, mit Hörwache rund um die Uhr auf UKW (Stand 2026).
+
+Für Gastliegeplätze von Yachten und deren Zahl liegen für diesen Stand keine belegten Angaben vor.

@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt neu gefasst. Belege: Pub. 131 (2025) 17.12, S. 427 (Lage, zwei Häfen, Stadt). Die Namenstreffer 10.15 (Genua) und 17.11 (Mola di Bari) aus dem früheren Quellenabgleich gehören nicht hierher; 17.11 ist jetzt in 4.4 verwendet. Quellenmarker entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Porto Vecchio (Einfahrt, Wellenbrecher, 250 Plätze, 12 m, 2,5 m, Ausstattung), Porto Nuovo (120 Plätze, 100 m, 12 m), Capitaneria. Quelle src-aismart-bari, Beleg bel-0056. Offen: Einklarieren und Gastliegeplätze der Sportboothäfen und Vereine. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Porto di Bari
@@ -35,4 +37,12 @@ Der Hafen von Bari (41°08'N, 16°52'E) liegt 11 sm WNW von Mola di Bari und ist
 
 Bari ist der größte Hafen dieses Bandes, mit Fähr-, Kreuzfahrt- und Frachtverkehr. Zu Ansteuerung, Wind und Strom, Verkehrsregeln, Ankergebieten und Gefahren siehe 5.2 bis 5.5.
 
-Für Liegeplätze von Yachten im Porto Vecchio und in den Sportboothäfen der Stadt, für Versorgung und Einklarieren liegen für diesen Stand keine belegten Angaben vor.
+### Porto Vecchio
+
+Der Porto Vecchio liegt zwischen dem Molo Sant'Antonio und dem Molo San Nicola. Er versandet und wird regelmäßig ausgebaggert. Vor dem Lungomare Nazario Sauro liegen etwa 200 m vor dem Ufer sieben je 110 m lange Wellenbrecher aus Steinschüttung, auf 1.200 m Länge nach ESE. Ein weiterer, 180 m langer Wellenbrecher schützt den Porto Vecchio und verengt die Einfahrt auf 84 m; an seinem Nordende steht ein Feuer auf rotem Pfahl. Beim Einlaufen hält man sich an Steuerbord und lässt dieses rote Feuer an Backbord.
+
+Nach der Hafendatenbank der Region Apulien hat der Porto Vecchio 250 Liegeplätze für Boote bis 12 m Länge; die größte Liegeplatztiefe beträgt 2,5 m. Es gibt Trinkwasser und Treibstoff, eine Slipanlage, einen mobilen Kran, Sanitärräume mit Duschen, einen Taucherdienst, einen Wetterdienst und eine Bewachung; Abfälle, Altöl und Batterien werden angenommen. In Hafennähe arbeiten Bootswerften und Segelmacher.
+
+Für den Porto Nuovo nennt dieselbe Datenbank 120 Liegeplätze bis 100 m Länge und 12 m größte Tiefe; welche davon Yachten offenstehen, ist nicht belegt.
+
+Zuständig ist die Capitaneria di Porto di Bari, Telefon 080 5281511 (Stand 2026). Für Einklarieren und Gastliegeplätze in den Sportboothäfen der Stadt liegen für diesen Stand keine belegten Angaben vor.

@@ -27,13 +27,21 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Orten gegliedert und neu gefasst. Feuer nach Pub. 113 (Nov. 2025) Nr. 10856 (Torre Canne, Fl.(2)W. 10s, Feuerhöhe 35 m, 16 sm, Bauwerk 31,7 m). Belege: Pub. 131 (2025) 17.9, S. 426 (Torre Canne, Hochhaus, Villanova); 17.8, S. 422 (Küste nördlich von Capo Gallo, Carovigno, Ostuni). Quellenmarker entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Molen, Stege, 250 Plätze, 18 m, 2 m, Ausstattung, Lega Navale Ostuni. Quelle src-aismart-villanova, Beleg bel-0052. Offen: eine Betreiber- oder Behördenbestätigung der Zahlen. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 Nördlich von Capo Gallo bei Brindisi ist die Küste niedrig und flach, mit Türmen und Dörfern. Landeinwärts fallen Carovigno und Ostuni auf, beide etwa 4 sm hinter der Küste.
 
 ### Villanova
 
-In Villanova liegt ein kleiner Bootshafen unter einer auffälligen Burg, 5,5 sm SE des Leuchtfeuers Torre Canne. Für Liegeplätze und Versorgung liegen für diesen Stand keine belegten Angaben vor.
+In Villanova liegt ein kleiner Bootshafen unter einer auffälligen Burg, 5,5 sm SE des Leuchtfeuers Torre Canne (siehe unten).
+
+#### Hafen und Liegeplätze
+
+Den Hafen schützen eine 70 m lange Ostmole mit Kaje und Pollern und eine 280 m lange Westmole; im Becken liegen Stege für Sportboote. Nach der Hafendatenbank der Region Apulien hat er 250 Liegeplätze für Boote bis 18 m Länge, die größte Liegeplatztiefe beträgt nur 2 m.
+
+Es gibt Trinkwasser, Sanitärräume mit Duschen, einen Wetterdienst, eine Slipanlage, einen mobilen Kran sowie Motor- und Elektroreparaturen. In der Nähe arbeiten Bootswerften und Segelmacher, eine Tankstelle liegt in Hafennähe. Ansprechpartner ist die Lega Navale Italiana, Sektion Ostuni, Telefon 0831 359277 (Stand 2026).
 
 ### Torre Canne
 

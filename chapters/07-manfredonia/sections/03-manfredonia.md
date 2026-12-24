@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Der Verweis „siehe 1.2“ für die Bora zielte auf den Quellband; gestrichen. Nach Pub. 131 (2025) 17.20, S. 433–434 ergänzt: Industriehafen (1.765 m Kais, 10 m), Lotsenpflicht ab 500 BRZ mit Lotsenpunkt, Ankergebiete A1 bis A7, Schutzzone. Erlaubnis zum Ankern über UKW 16 in der Ausgabe 2025 bestätigt, „Stand 2011“ entfällt. Feuer nach Pub. 113 (Nov. 2025) Nr. 11012 (Manfredonia, Fl.W. 5s, Feuerhöhe 20 m, 23 sm), 11016 (Molo di Levante, Fl.G. 3s, 14 m, 7 sm), 11020 (Molo di Mezzogiorno, Fl.R. 3s, 11 m, 7 sm), 11024 und 11028 (Industriehafen, Oc.G. 3s und Oc.R. 3s, 10 m, 7 sm). Liegeplätze als Befund (Nachlauf). Quellenmarker entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Marina del Gargano nach dem Betreiber (700 Plätze, 50 m, 1,5 bis 6 m, UKW 74, Travelift 130 t, Einreisehafen), alter Hafen nach der Hafendatenbank (Molen, Cala Spuntone, Ausstattung, Capitaneria). Die Datenbank führt zusätzlich eine „Marina Cala delle Sirene“ mit 200 Plätzen, 24 m und 3 m; ihr Verhältnis zur Marina del Gargano ist nicht geklärt, die Angaben sind nicht übernommen. Quellen src-marina-del-gargano und src-aismart-manfredonia, Belege bel-0064 und bel-0062. Offen: das Verhältnis Marina del Gargano und Cala delle Sirene sowie eine amtliche Bestätigung der Betreiberzahlen. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Manfredonia
@@ -53,4 +55,14 @@ Für Fahrzeuge über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. Der Hafen l
 
 In den Zufahrten liegen die Ankergebiete A1 bis A5 für Frachtschiffe und A6 und A7 für Fahrzeuge mit gefährlicher Ladung; ihre Lage zeigt die Seekarte. Für jedes Ankern ist eine Erlaubnis des Hafenamts über UKW-Kanal 16 nötig.
 
-Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Marina del Gargano
+
+Der Sportboothafen Marina del Gargano (41°37,3'N, 15°54,6'E) liegt nahe der Altstadt. Nach den Angaben des Betreibers hat er 700 Liegeplätze für Boote bis 50 m Länge bei Tiefgängen von 1,5 bis 6 m; der Grund ist Fels und Sand. Er ist über UKW-Kanal 74 und Telefon 0884 542500 zu erreichen.
+
+An den Kajen gibt es Treibstoff, Wasser und Strom, Duschen, eine Slipanlage und einen Kran. Die Werft hat einen Travelift für 130 t. Die Tankstelle ist ein Selbstbedienungsautomat für Kartenzahlung. Die Marina ist Einreisehafen; die Abfertigung läuft über eine Schiffsagentur.
+
+#### Alter Hafen
+
+Der alte Hafen besteht aus zwei langen, abgeknickten Molen, der 900 m langen Westmole und der 925 m langen Ostmole, und der Banchina di Tramontana. An der Wurzel der Westmole liegt das Becken Cala Spuntone. Ankunft und Abfahrt meldet man nach Empfehlung der Behörde dem Hafenamt. Es gibt Trinkwasser und Treibstoff, Eis, eine Slipanlage, einen mobilen Kran, einen Taucherdienst, eine offene Abstellfläche an Land und eine Bewachung; Abfälle, Altöl und Batterien werden angenommen.
+
+Zuständig ist die Capitaneria di Porto di Manfredonia, Telefon 0884 583871, mit Hörwache rund um die Uhr auf UKW (Stand 2026).

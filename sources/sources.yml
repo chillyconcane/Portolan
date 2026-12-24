@@ -138,3 +138,240 @@ references:
     kind: web
     license: Amtliche Bekanntmachung; keine Lizenz angegeben
     snapshot: sha256:d06989aa36c421a4496bcb08f827a67981057b7cf3281ed1d12f7adc62caa19b
+- id: src-aismart-brindisi
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Brindisi: Porto Interno, Marina di Brindisi, Lega Navale'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/porto-interno-di-brindisi-porti-1
+  authority: Regione Puglia
+  note: 'Datensätze „Brindisi - Porto Interno“ (638 Plätze, 40 m, 8 m), „Porto interno di Brindisi“ (Ansteuerung, Behörde UKW 16, Lotsen UKW 12, Ausstattung), „Marina di Brindisi“ (Lage, Werft, UKW 8) und „Lega Navale Italiana di Brindisi“ (Stege, Transit). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/marina-di-brindisi-porti-1, https://interregaismart.regione.puglia.it/en/-/lega-navale-italiana-di-brindisi-approdi-e-punti-di-ormeggio-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:804c3ce9298ca9003cad3d05c453a035d8f932d596258bc989f6f280c3fa41c9
+- id: src-aismart-villanova
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Villanova di Ostuni'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/villanova-di-ostuni
+  authority: Regione Puglia
+  note: 'Datensätze „Villanova di Ostuni“ (250 Plätze, 18 m, 2 m) und „Porto di Villanova di Ostuni“ (Molen, Stege, Ausstattung, Lega Navale Ostuni). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-villanova-di-ostuni-approdi-e-punti-di-ormeggio-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:4a3c4fb47dfd6515eff7d8b0e33afbbb1fe453538b3c95b94af39a5010020031
+- id: src-aismart-monopoli
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Monopoli'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/porto-di-monopoli-approdi-e-punti-di-ormeggio-1
+  authority: Regione Puglia
+  note: 'Datensätze „Porto di Monopoli – Approdi e punti di ormeggio“ (Molen, Felsböschung, Abstand 25 bis 30 m, Levante und Scirocco, Ausstattung, Circomare) und „Monopoli“ (Höchstlänge 110 m). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/monopoli.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:fc7ff5813269f3906487a37caeb2c6785ecc8df9a8ab4506cce1c637ac773c6f
+- id: src-aismart-cala-ponte
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Polignano a Mare: Cala Ponte'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/polignano-a-mare-cala-ponte
+  authority: Regione Puglia
+  note: 'Datensätze „Polignano a Mare - Cala Ponte“ (313 Plätze, 40 m, 4,5 m) und „Cala Ponte“ (Lage 2 km nördlich, Molen, Stege, Feuer, Ausstattung). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/cala-ponte-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:b553435902327003b99f7a422a168e2e299bc12046aaaf7f02a9db86142bea53
+- id: src-aismart-mola-di-bari
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Mola di Bari'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/mola-di-bari
+  authority: Regione Puglia
+  note: 'Datensätze „Mola di Bari“ (150 Plätze, 18 m, 4,6 m) und „Porto di Mola di Bari“ (Molen, Stege, Einlaufen, Ufficio Locale Marittimo). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-mola-di-bari-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:61467858c1a6efe74280b02dc3951faef88fee3021bab66ed6bb533ccda67333
+- id: src-aismart-bari
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Bari: Porto Vecchio und Porto Nuovo'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/porto-vecchio-di-bari-porti-1
+  authority: Regione Puglia
+  note: 'Datensätze „Porto Vecchio di Bari“ (Molen, Versandung, Wellenbrecher vor dem Lungomare, Einfahrt 84 m, Ausstattung, Capitaneria), „Bari - Porto Vecchio“ (250 Plätze, 12 m, 2,5 m) und „Bari - Porto Nuovo“ (120 Plätze, 100 m, 12 m). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/bari-porto-vecchio, https://interregaismart.regione.puglia.it/en/-/bari-porto-nuovo.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:476c18ea20347a48f5bbec71579c9464be29888734ff25924785c9aef1a7663a
+- id: src-aismart-santo-spirito-giovinazzo
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Santo Spirito und Porto di Giovinazzo'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/santo-spirito
+  authority: Regione Puglia
+  note: 'Datensätze „Santo Spirito“ (230 Plätze, 15 m, 4 m) und „Porto di Giovinazzo“ (Molen, Ausstattung, Ufficio Locale Marittimo). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-giovinazzo-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:07c2c7ec297fd63474ea47a385aee123d4b5672bb8f41423d23bff3b3e7216ac
+- id: src-aismart-molfetta
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Molfetta'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/molfetta
+  authority: Regione Puglia
+  note: 'Datensätze „Molfetta“ (200 Plätze, 12 m, 7,4 m) und „Porto di Molfetta“ (Molen, Bauarbeiten an der Diga Achille Salvucci mit zwei gelben Tonnen, Ausstattung, Behörde). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-molfetta-approdi-e-punti-di-ormeggio-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:4c4e9cca0c884362a68e1d99e48121d124dbab8ffc08d5732c35f5ceeb7d6cb5
+- id: src-aismart-bisceglie
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Bisceglie'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/bisceglie
+  authority: Regione Puglia
+  note: 'Datensätze „Bisceglie“ (530 Plätze, 30 m, 5 m) und „Porto di Bisceglie“ (Bucht, Molen, Lega Navale, Bisceglie Approdi, Grecale und Tramontana, Ausstattung, Behörde). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-bisceglie-approdi-e-punti-di-ormeggio-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:01e7f8464f8b3d3dd170a98ddc3587986fc48fbcb6b3fa8d8413fec33792a588
+- id: src-aismart-trani
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Trani'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/trani
+  authority: Regione Puglia
+  note: 'Datensätze „Trani“ (550 Plätze, 30 m, 4 m) und „Porto di Trani“ (Kajen, Stege von Gemeinde und Lega Navale, Abstand 40 m vom grünen Feuer, Ausstattung, Ufficio Locale Marittimo). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-trani-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:9432006ce8f7c12a72b674c9d2fec12bf634829c2780c51e2825194ce9e4b6b4
+- id: src-aismart-barletta
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Barletta'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/barletta
+  authority: Regione Puglia
+  note: 'Datensätze „Barletta“ (230 Plätze, 7,2 m) und „Porto di Barletta“ (Versandung, Molen, Becken, 230-m-Steg, 3 kn, Ausstattung, Circomare). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-barletta-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:011a302818fe507501305b51b81f1504df6ad38316f18f2d2c036da6b8b193d0
+- id: src-aismart-manfredonia
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto Vecchio di Manfredonia'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/porto-vecchio-di-manfredonia-porti-1
+  authority: Regione Puglia
+  note: 'Datensatz „Porto Vecchio di Manfredonia“ (Molen 900 und 925 m, Banchina di Tramontana, Cala Spuntone, Meldung an das Hafenamt, Ausstattung, Capitaneria). Datensätze ohne Datum; am 24.12.2026 abgerufen.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:3d1ee0a356c4b0e3adc106ef37c88bd2f3002496c052c7f6002edef6fa143917
+- id: src-aismart-mattinata
+  type: webpage
+  title: 'AI Smart, Hafendatenbank der Region Apulien: Porto di Mattinata'
+  author:
+  - literal: Regione Puglia – Dipartimento Mobilità (Projekt AI Smart, Interreg V-A Griechenland–Italien 2014–2020)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://interregaismart.regione.puglia.it/en/-/mattinata
+  authority: Regione Puglia
+  note: 'Datensätze „Mattinata“ (220 Plätze, 15 m, 5 m) und „Porto di Mattinata“ (Lage 2 km vom Ort, Mole, Uferkaje 80 m, Stege, Ausstattung, Behörde). Datensätze ohne Datum; am 24.12.2026 abgerufen. Weitere Seiten: https://interregaismart.regione.puglia.it/en/-/porto-di-mattinata-porti-1.'
+  gw:
+    kind: web
+    license: Regionales Informationsportal; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:586890ea51b656e9f823816bf9716191fda3ab9da73408b3992e8d2888ebb29e
+- id: src-marina-del-gargano
+  type: webpage
+  title: 'Marina del Gargano: Marina, Caratteristiche, Rifornimento, Porto di ingresso'
+  author:
+  - literal: Marina del Gargano
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://www.marinadelgargano.it/marina-del-gargano-resort/
+  note: 'Betreiberseite mit Stammdaten (41°37,3''N, 15°54,6''E, 700 Plätze, bis 50 m, Tiefgang 1,5 bis 6 m, Grund Fels und Sand, UKW 74, Telefon 0884 542500), Leistungen an der Kaje (Treibstoff, Wasser, Strom, Travelift 130 t, Slip, Kran, Duschen), Selbstbedienungstankstelle und Einreisehafen über eine Schiffsagentur; am 24.12.2026 abgerufen. Betreiberangabe, keine amtliche Bestätigung.'
+  gw:
+    kind: web
+    license: Betreiberseite; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:4caa33ee0db83630740918f52139376c19991f1d66145ce1ebad532acf7a1f15

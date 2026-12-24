@@ -407,3 +407,171 @@ belege:
     status: ok
     ref: https://comune.otranto.le.it/wp-content/uploads/2025/01/Avviso-pubblico.pdf
     note: amtliche Bekanntmachung, Zahlen übernommen
+- id: bel-0051
+  src: src-aismart-brindisi
+  claim: 'Brindisi: Liegeplätze, Höchstlänge und Tiefe im Porto Interno, Ansteuerung von Süden, Lage und Ausstattung der Marina di Brindisi mit UKW 8, Stege der Lega Navale, Versorgung im Porto Interno, Capitaneria mit UKW 16 und Lotsen UKW 12'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-03-03-porto-di-brindisi
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/porto-interno-di-brindisi-porti-1
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0052
+  src: src-aismart-villanova
+  claim: 'Villanova: Molen, Stege, Liegeplätze, Höchstlänge, Tiefe, Ausstattung und Ansprechpartner'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-04-01-torre-canne-und-villanova
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/villanova-di-ostuni
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0053
+  src: src-aismart-monopoli
+  claim: 'Monopoli: Molen, Felsböschung an der Diga di Tramontana mit Mindestabstand, schwieriges Einlaufen bei Levante und Scirocco, Höchstlänge, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-04-02-monopoli
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/porto-di-monopoli-approdi-e-punti-di-ormeggio-1
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0054
+  src: src-aismart-cala-ponte
+  claim: 'Cala Ponte: Lage, Molen, Stege, Liegeplätze, Höchstlänge, Tiefe, Molenfeuer und Ausstattung'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-04-03-polignano-a-mare
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/polignano-a-mare-cala-ponte
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0055
+  src: src-aismart-mola-di-bari
+  claim: 'Mola di Bari: Molen, Stege, Einlaufen am Außenwellenbrecher, Liegeplätze, Höchstlänge, Tiefe, Versorgung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-04-04-mola-di-bari
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/mola-di-bari
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0056
+  src: src-aismart-bari
+  claim: 'Bari: Lage, Versandung, Wellenbrecher und Einfahrt des Porto Vecchio, Liegeplätze, Höchstlänge, Tiefe und Ausstattung, Angaben zum Porto Nuovo, Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/porto-vecchio-di-bari-porti-1
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0057
+  src: src-aismart-santo-spirito-giovinazzo
+  claim: 'Santo Spirito: Liegeplätze, Höchstlänge, Tiefe; Giovinazzo: Molen, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-06-01-santo-spirito-und-giovinazzo
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/santo-spirito
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0058
+  src: src-aismart-molfetta
+  claim: 'Molfetta: Liegeplätze, Höchstlänge, Tiefe, Bauarbeiten am Wellenbrecher mit Bezeichnung, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-06-02-molfetta
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/molfetta
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0059
+  src: src-aismart-bisceglie
+  claim: 'Bisceglie: Hafenform, Lega Navale und Bisceglie Approdi, Liegeplätze, Höchstlänge, Tiefe, Gefahr bei Grecale und Tramontana, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-06-03-bisceglie
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/bisceglie
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0060
+  src: src-aismart-trani
+  claim: 'Trani: Kajen und Stege, Mindestabstand beim Einlaufen, Liegeplätze, Höchstlänge, Tiefe, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-06-04-trani
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/trani
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0061
+  src: src-aismart-barletta
+  claim: 'Barletta: Versandung, Molen und Becken, Höchstgeschwindigkeit beim Einlaufen, Liegeplätze, Tiefe, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-06-05-barletta
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/barletta
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0062
+  src: src-aismart-manfredonia
+  claim: 'Manfredonia, alter Hafen: Molen, Becken Cala Spuntone, Meldung von Ankunft und Abfahrt, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-07-03-manfredonia
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/porto-vecchio-di-manfredonia-porti-1
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0063
+  src: src-aismart-mattinata
+  claim: 'Mattinata: Lage, Mole, Stege, Liegeplätze, Höchstlänge, Tiefe, Ausstattung und Behörde'
+  locator: Datensätze der Hafendatenbank, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://interregaismart.regione.puglia.it/en/-/mattinata
+    note: amtliches Regionalportal, Faktenangaben übernommen, kein Wortlaut
+- id: bel-0064
+  src: src-marina-del-gargano
+  claim: 'Manfredonia, Marina del Gargano: Lage, Liegeplätze, Höchstlänge, Tiefgang, Grund, UKW-Kanal und Telefon, Leistungen an der Kaje, Travelift, Selbstbedienungstankstelle und Abfertigung als Einreisehafen über eine Schiffsagentur'
+  locator: Seite „Marina“, Abschnitte „Caratteristiche“, „Rifornimento“ und „Porto di ingresso“, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-07-03-manfredonia
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://www.marinadelgargano.it/marina-del-gargano-resort/
+    note: Betreiberangaben als Fakten übernommen, kein Wortlaut

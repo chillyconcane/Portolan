@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Nach Pub. 131 (2025) 17.17, S. 432–433 ergänzt: Kais 8 bis 8,5 m, Lotsenpflicht ab 500 BRZ, Ankergebiete A und B für die Handelsschifffahrt; Abwasserleitung berichtigt (sie beginnt 1,5 sm W des Hafens an der Küste). Feuer nach Pub. 113 (Nov. 2025) Nr. 10984 (Molo di Tramontana, L.Fl.(2)W. 12s, Feuerhöhe 36 m, 17 sm), 10988 (Fl.G. 4s, 12 m, 8 sm), 10996 (Diga di Levante, Fl.R. 4s, 12 m, 8 sm). QUELLE-PRÜFEN-Vermerk, Marker und Abschnittsquellenliste entfernt; Liegeplätze als Befund (Nachlauf). Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Versandung, Molen, Becken, 230-m-Steg, 3 kn, 230 Plätze, 7,2 m, Ausstattung, Circomare. Quelle src-aismart-barletta, Beleg bel-0061. Offen: Höchstlänge der Liegeplätze. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Porto di Barletta
@@ -55,4 +57,8 @@ Bis 1,5 sm nördlich der Einfahrt sind Ankern, Anhalten und Fischen verboten. Vo
 
 Tiefen und Küstenverlauf können hier erheblich von der Seekarte abweichen. Felsen und Untiefen sind möglicherweise nicht oder ungenau eingetragen.
 
-Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Liegeplätze und Versorgung
+
+Der Hafen versandet. Er besteht aus einer mehrarmigen Westmole mit Kajen und einer Ostmole; an der Wurzel der Westmole bildet ein Sporn ein kleines Becken. Im Südwesten des Hafens liegt ein weiteres Becken, das ein 230 m langer Steg schützt. Beim Einlaufen sind höchstens 3 kn erlaubt. Nach der Hafendatenbank der Region Apulien hat Barletta 230 Liegeplätze, die größte Liegeplatztiefe beträgt 7,2 m.
+
+Es gibt Trinkwasser, Sanitärräume mit Duschen, einen mobilen Kran, eine Bewachung sowie Motor- und Elektroreparaturen; eine Tankstelle liegt in Hafennähe. Zuständig ist das Ufficio Circondariale Marittimo Barletta, Telefon 0883 531020 (Stand 2026).
