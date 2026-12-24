@@ -25,7 +25,7 @@ zuordnungen:
 - orts_id: pl-haltegrund
   abschnitt: sec-01-02-reede-und-haltegrund
   pfad: chapters/01-la-ciotat/sections/02-reede-und-haltegrund.md
-  ueberschrift: Rade de Ceyreste
+  ueberschrift: Baie de la Ciotat und Rade de Ceyreste
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-les-lecques
