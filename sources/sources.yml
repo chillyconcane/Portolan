@@ -472,3 +472,33 @@ references:
   gw:
     kind: web
     version_date: '2026-12-24'
+- id: src-port-girolata
+  type: webpage
+  title: 'Port de plaisance de Girolata / Ghjirulatu; Réserve naturelle de Scandola'
+  author:
+  - literal: Capitainerie du port de Girolata, Commune d'Osani
+  URL: https://port-girolata.com/reserve-naturelle-de-scandola
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Betreiberseite des Hafens; Öffnungszeiten der Hafenmeisterei auf https://port-girolata.com. Keine amtliche Grenzbeschreibung des Reservats.
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-bloc-marine-porto-girolata
+  type: webpage
+  title: 'Bloc Marine, Fiches port Porto-Ota (9417) und Girolata (9416)'
+  author:
+  - literal: Figaro Nautisme / Météo Consult
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/fiche-port/9417-informations-port-porto-ota
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Hafenführer; Fiche Porto-Ota „Mise à jour 2026“; Girolata: https://figaronautisme.meteoconsult.fr/bloc-marine/fiche-port/informations-port-girolata-9416.php'
+  gw:
+    kind: web
+    version_date: '2026-12-24'

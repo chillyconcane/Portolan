@@ -128,3 +128,18 @@ belege:
   certainty: likely
   sections:
   - sec-04-02-saint-florent-und-innere-liegeflaechen
+- id: bel-0020
+  src: src-bloc-marine-porto-girolata
+  claim: 'Porto und Girolata: Hafen Porto (Plätze, Grenzen, Einfahrt, Versorgung) und Bojenhafen Girolata (Plätze, Tiefen, Einlaufen, Schutz, Untiefen)'
+  locator: Fiche 9417 Porto-Ota (Mise à jour 2026); Fiche 9416 Girolata
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0021
+  src: src-port-girolata
+  claim: 'Girolata: Betrieb durch die Gemeinde Osani, Besetzung der Hafenmeisterei, Zugang nur zu Fuß oder per Boot; Ausdehnung des Reservats und Ankerregeln nach Zonen'
+  locator: Startseite; Seite „Réserve naturelle de Scandola“
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen

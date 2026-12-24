@@ -6,14 +6,16 @@ befunde:
   schweregrad: mittel
   befund: 'Ausführlichkeit: strecken. Porto nur mit einem Satz zum Kai, Girolata nur mit der Ankertiefe; Wetterschutz, Ankergrund, Versorgung und Zugänglichkeit fehlen.'
   richtung: 'Q2.4 (Opus): aus Reservats-, Gemeinde- oder Betreiberquellen nur belegbare Angaben ergänzen, sonst „nicht belegt (Stand 12/2026)“; nie Fülltext.'
-  status: offen
+  status: erledigt
+  erledigung: 'Q2.4 (24.12.2026): Hafen Porto (Plätze, Grenzen, Einfahrt, Versorgung) und Bojenhafen Girolata (Plätze, Einlaufen, Schutz, Zugang, Lage zum Reservat) nach Bloc Marine und Hafen Girolata ergänzt; Ankergrund, Trinkwasser Girolata und Einkauf „nicht belegt (Stand 12/2026)“. Nachlektorat bestanden.'
 - id: b-002
   abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
   art: aufbau
   schweregrad: mittel
   befund: '„Die Ankertiefen von Girolata und Elbo erlauben daher kein beliebiges Ankern im Reservat“ folgt nicht aus dem Vorsatz; die Lage von Girolata zur Reservatsgrenze ist nicht belegt; der erste Absatz verweist auf Erlasse, die erst im letzten Unterabschnitt stehen.'
   richtung: 'Q2.4: Satz streichen oder durch die belegte Lage ersetzen (Verordnung 017/2000, Anlage); Regeln beim Unterabschnitt Scandola zusammenführen.'
-  status: offen
+  status: erledigt
+  erledigung: 'Q2.4 (24.12.2026): Satz gestrichen, Unterabschnitt „Ankerverbote und Zeitregeln“ in „Scandola“ zusammengeführt; Ausdehnung nach Hafen Girolata (Nordufer Golfe de Girolata bis Marine d’Elbo), Girolata außerhalb am Südrand; genauer Grenzverlauf im Golf „nicht belegt (Stand 12/2026)“. Nachlektorat bestanden.'
 - id: b-003
   abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
   art: fakt

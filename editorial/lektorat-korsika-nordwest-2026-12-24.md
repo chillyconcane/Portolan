@@ -47,3 +47,8 @@ Feuerwerte gegen List of Lights Nov. 2025 gestimmt (Kennung, Takt, Höhe, Tragwe
 
 ## Ergebnis mit Grenzen
 Struktur: 6 von 8 Abschnitten bestanden, 1.1 und 1.2 bestanden mit Hinweisen. Sprache und Schlusskorrektur: alle 8 bestanden. Ausgeführt wurden nur die oben genannten kleinen Korrekturen. Kein Faktencheck über die Feuerwerte hinaus; keine Seitenumbrüche oder Layout geprüft. Keine Freigabe, kein Schließen (kommt in Q2.5).
+
+## Nachtrag Q2.4 (24.12.2026, Stufe gering)
+b-001 und b-002 umgesetzt. 1.1: Porto um den kleinen Motorboothafen (rund 150 Plätze, bis 7 m und 1,7 m Tiefgang, keine Segelyachten, Einfahrt 7 m, bei Westsee gefährlich, Strom, Wasser, Tankstelle, UKW 9) und Girolata um den Bojenhafen der Gemeinde Osani (85 Plätze, 1,4 bis 7 m, Einlaufen nach Freigabe auf UKW 9, Hafenmeisterei 1.5. bis 30.9., sicher außer Schwell bei Libeccio, Untiefen, Zugang nur zu Fuß oder per Boot, Strandbar und Restaurants) ergänzt. Quellen: Bloc Marine (Figaro Nautisme), Fiches 9417 und 9416; Hafen Girolata (`src-port-girolata`). Ankergrund, Trinkwasser in Girolata und Einkauf „nicht belegt (Stand 12/2026)“.
+1.2: widersprüchlichen Satz gestrichen, Regeln aus „Ankerverbote und Zeitregeln“ unter „Scandola“ zusammengeführt, Ausdehnung des Reservats (Nordufer Golfe de Girolata bis Marine d'Elbo) und Lage von Girolata außerhalb am Südrand ergänzt; Vollreserve Gargalu bis Pointe Palazzo, tagsüber Ankern außerhalb der Vollreserve erlaubt. Den genauen Grenzverlauf im Golf belegt nur der Plan zum Dekret; nicht geprüft, daher „nicht belegt (Stand 12/2026)“.
+Nachlektorat 1.1 und 1.2 (Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur): **bestanden**, 1.1 jetzt ausreichend. Bandbeschreibung gegengelesen: weiter bestanden. Keine Freigabe, kein Schließen (Q2.5).
