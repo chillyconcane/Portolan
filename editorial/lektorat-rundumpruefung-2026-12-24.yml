@@ -3,28 +3,28 @@ befunde:
 - id: b-001
   abschnitt: sec-05-02-frankreich
   art: aufbau
-  schweregrad: niedrig
+  schweregrad: gering
   befund: In 5.2 steht der Zollquellen-Hinweis im Versicherungsabsatz.
   richtung: In den Absatz zur vorübergehenden Verwendung verschieben.
   status: erledigt
 - id: b-002
   abschnitt: sec-05-02-frankreich
   art: aufbau
-  schweregrad: niedrig
+  schweregrad: gering
   befund: In 5.2 steht der Satz zur Haftpflichtpflicht in Italien ohne Beleg im Frankreich-Abschnitt.
   richtung: Streichen oder mit Quelle in einen Italien-Band verlagern.
   status: offen
 - id: b-003
   abschnitt: sec-05-03-monaco
   art: aufbau
-  schweregrad: niedrig
+  schweregrad: gering
   befund: In 5.3 stand der NGA-Satz zur 48/24-Stunden-Anmeldung vor 'Heute gilt:' und las sich überholt.
   richtung: Hinter die aktuellen Formalitäten, Stand 2011 nennen.
   status: erledigt
 - id: b-004
   abschnitt: sec-05-03-monaco
   art: fakt
-  schweregrad: niedrig
+  schweregrad: gering
   befund: Die Sperrzone vor dem Larvotto gilt nur bis 31.03.2027.
   richtung: Nach Ablauf prüfen und streichen oder Nachfolgeerlass nennen.
   status: offen
@@ -39,14 +39,14 @@ befunde:
 - id: b-006
   abschnitt: sec-05-02-frankreich
   art: sprache
-  schweregrad: niedrig
+  schweregrad: gering
   befund: In 5.2 häufen sich Quellenverweise im Fließtext.
   richtung: Je Absatz höchstens ein Verweis.
   status: offen
 - id: b-007
   abschnitt: sec-06-05-ankern-ueber-seegraswiesen
   art: sprache
-  schweregrad: niedrig
+  schweregrad: gering
   befund: In 6.5 stehen die Zonenkürzel ZOM, ZIEM, ZIM, ZMA, ZMEL, ZMFR ohne Langform.
   richtung: Langform nur mit Quelle ergänzen.
   status: offen
