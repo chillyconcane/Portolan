@@ -35,4 +35,4 @@ Der Morinjski zaliv teilt sich in zwei kleine Buchten. An ihren Ufern liegen meh
 
 ### Risan
 
-Risan (42°31'N, 18°42'E) liegt am Nordwestende des Morinjski zaliv. Ein Wellenbrecher schützt den kleinen Hafen mit 2,7 bis 5,2 m Tiefe; er dient kleinen Fahrzeugen und Küstenschiffen. Der Molenkopf trägt ein grünes Feuer. Die Stadt dicht östlich ist an einem großen Krankenhaus im Norden und an einer Kirche mit auffälligem Glockenturm in der Mitte zu erkennen. Etwa 0,5 sm SSW der Hafeneinfahrt ankert man auf 13 bis 16 m, Schlick. Böen können mit Stärke in die Bucht einfallen.
+Risan (42°31'N, 18°42'E) liegt am Nordwestende des Morinjski zaliv. Ein Wellenbrecher schützt den kleinen Hafen mit 2,7 bis 5,2 m Tiefe; er dient kleinen Fahrzeugen und Küstenschiffen. Der Molenkopf trägt ein grünes Feuer. Die Stadt dicht östlich ist an einem großen Krankenhaus im Norden und an einer Kirche mit auffälligem Glockenturm in der Mitte zu erkennen. Etwa 0,5 sm SSW der Hafeneinfahrt ankert man auf 13 bis 16 m, Schlick. Böen können heftig in die Bucht einfallen.

@@ -2,11 +2,11 @@
 id: sec-07-04-ulcinj
 number: '7.4'
 title: Ulcinj und die Grenze zu Albanien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.4 Ulcinj und die Grenze zu Albanien

@@ -2,11 +2,11 @@
 id: sec-04-04-verige
 number: '4.4'
 title: Verige
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.4 Verige
@@ -31,6 +31,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Verige, eine enge, tiefe und steile Durchfahrt, führen 1,3 sm nach NNE. Sie verbinden den Tivatski zaliv mit dem Kotorski zaliv im SO und dem Morinjski zaliv im NW. Unter normalen Bedingungen wechselt der Strom dort die Richtung und erreicht nie mehr als 0,5 kn. Beim Verlassen der Enge ist Vorsicht geboten: Wo die Ströme aus dem Kotorski und dem Morinjski zaliv zusammentreffen, entsteht zeitweise eine Stromkabbelung.
+Die Verige, eine enge, tiefe Durchfahrt zwischen steilen Hängen, führen 1,3 sm nach NNE. Sie verbinden den Tivatski zaliv mit dem Kotorski zaliv im SO und dem Morinjski zaliv im NW. Unter normalen Bedingungen wechselt der Strom dort die Richtung und erreicht nie mehr als 0,5 kn. Beim Verlassen der Enge ist Vorsicht geboten: Wo die Ströme aus dem Kotorski und dem Morinjski zaliv zusammentreffen, entsteht zeitweise eine Stromkabbelung.
 
-Die Südeinfahrt ist an beiden Seiten mit einem roten und einem grünen Feuer bezeichnet; am Nordausgang steht auf Rt Turski ein weißes Feuer. Die Verige queren Autofähren zwischen Kamenari und Lepetane; auf Fährverkehr ist besonders bei der Durchfahrt zu achten. Einen amtlichen Fahrplan gibt es in den Quellen nicht, die Taktangaben der Reiseberichte weichen voneinander ab. Am Molenkopf von Kamenari steht ein rotes Festfeuer (Stand 2025).
+Die Südeinfahrt ist an beiden Seiten mit einem roten und einem grünen Feuer bezeichnet; am Nordausgang steht auf Rt Turski ein weißes Feuer. Die Verige queren Autofähren zwischen Kamenari und Lepetane; auf Fährverkehr ist besonders bei der Durchfahrt zu achten. Ein amtlicher Fahrplan liegt hier nicht vor; die Taktangaben der Reiseberichte weichen voneinander ab. Am Molenkopf von Kamenari steht ein rotes Festfeuer (Stand 2025).

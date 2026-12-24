@@ -2,11 +2,11 @@
 id: sec-03-02-einfahrt
 number: '3.2'
 title: Einfahrt in die Boka Kotorska
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Einfahrt in die Boka Kotorska
@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rt Oštro
 
-Rt Oštro (42°24'N, 18°32'E), das Westkap der Einfahrt, ist 62 m hoch und steil. Es bildet das Südostende einer schmalen, felsigen Halbinsel, die 1,5 sm nach SO vorspringt. Auf dem Kap stehen eine auffällige Festung und eine Signalstation. Das Leuchtfeuer zeigt sich von einem roten Turm auf einem Haus und sendet auch eine AIS-Kennung.
+Rt Oštro (42°24'N, 18°32'E), das Westkap der Einfahrt, ist 62 m hoch und steil. Es bildet das Südostende einer schmalen, felsigen Halbinsel, die 1,5 sm nach SO vorspringt. Auf dem Kap stehen eine auffällige Festung und eine Signalstation. Das Leuchtfeuer steht auf einem roten Turm auf einem Haus und sendet auch eine AIS-Kennung.
 
 Die Halbinsel von Rt Oštro ist Prevlaka und gehört zu Kroatien. Entlang ihres Ufers besteht nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ein 300 m breiter Sperrgürtel. Ob und in welcher Abgrenzung er heute gilt, ist hier nicht bestätigt; die aktuelle Seekarte zeigt die Lage.
 
@@ -45,10 +45,10 @@ Rt Mirište, das Ostkap, liegt 1,5 sm östlich von Rt Oštro und trägt den Turm
 
 Für Schiffe über 500 BRZ besteht Lotsenpflicht. Die Lotsen sind auf UKW 16 erreichbar und kommen etwa 1 sm SE von Rt Oštro an Bord.
 
-#### Strom
+### Strom
 
 In der Einfahrt setzt der Strom an der Ostseite nach NW und an der Westseite nach SO, oft mit 2,5 kn. Im Nordteil des Einfahrtskanals treffen beide Ströme beim Gezeitenwechsel aufeinander. Zusammen mit Südwind kann dort eine schwere, gefährliche See entstehen. Vor der Einfahrt lenkt bei Südostwind das ausströmende Wasser den Küstenstrom ab, drückt das Wasser zum Ufer und erzeugt Wirbel.
 
-#### Wind
+### Wind
 
 Bora und Scirocco treten in der Boka Kotorska vor allem im Winter auf. Sie können gefährlich plötzlich einsetzen und fallen mit großer Gewalt die Hänge und Schluchten der umgebenden Berge herab. Die Bora kann Nebel, Schnee und plötzliche Temperaturstürze bringen, der warme Scirocco meist Nebel und Regen.

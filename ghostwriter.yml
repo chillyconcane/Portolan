@@ -8,10 +8,11 @@ project:
   language: de
   translations_planned: []
   description_short: 'Revierband der Serie Adria: Dubrovnik und Montenegro.'
-  description: Dubrovnik mit Gruž, Rijeka dubrovačka und Zaton, Cavtat und Molunat, die Boka Kotorska mit Herceg
-    Novi, Tivat, Kotor und Risan und die montenegrinische Küste über Budva und Bar bis Ulcinj. Eigenständige
-    Revierbeschreibung mit Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche Verfahren und
-    variable Angaben mit ausgewiesenen Prüfgrenzen.
+  description: 'Der Band beschreibt die Küste von Dubrovnik bis zur albanischen Grenze: Dubrovnik mit Gruž, der
+    Rijeka dubrovačka und Zaton, Cavtat und Molunat, die Boka Kotorska mit Herceg Novi, Tivat, Kotor und Risan
+    sowie die montenegrinische Küste über Budva und Bar bis Ulcinj. Häfen, Marinas, Ankerplätze und Durchfahrten
+    sind nach Orten gegliedert und mit Skizzen versehen; veränderliche Angaben wie Formalitäten, Gebühren und
+    Liegeplatzzahlen tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: draft

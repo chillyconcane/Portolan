@@ -2,11 +2,11 @@
 id: sec-06-04-budva
 number: '6.4'
 title: Budva
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Budva
