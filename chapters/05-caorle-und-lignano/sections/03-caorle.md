@@ -29,16 +29,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+Porto Santa Margherita di Caorle (45°35'N, 12°52'E) liegt an der Mündung der Livenza zwischen zwei Molen. Zugang haben nur kleine Boote mit weniger als 2 m Tiefgang. Die Molenköpfe zeigen Fl.R 3 s (West) und Fl.G 3 s (Ost), Stand 2025.
+
+Die kleine Stadt Caorle, 1 sm nordöstlich der Mündung, ist auffällig und durch eine Steinmauer gegen die See geschützt. In der Stadt steht ein markanter Campanile. Dicht nordöstlich davon steht auf einer Landspitze die Kirche Madonna dell'Angelo mit einem weiteren Campanile; von ihr zeigt ein Feuer Fl(2)W 6 s, Feuerhöhe 12 m, Tragweite 14 sm (Stand 2025).
 
 ![](bild:img-05-03-caorle-ansicht)
-Porto Santa Margherita di Caorle (45°35'N, 12°52'E) liegt an der Mündung der Livenza zwischen zwei Molen. Zugang haben nur kleine Boote mit weniger als 2 m Tiefgang. Die Molenköpfe zeigen Fl R 3s (West) und Fl G 3s (Ost), Stand 2025.
-
-Die kleine Stadt Caorle, 1 sm nordöstlich der Mündung, ist auffällig und durch eine Steinmauer gegen die See geschützt. In der Stadt steht ein markanter Campanile. Dicht nordöstlich davon steht auf einer Landspitze die Kirche Madonna dell'Angelo mit einem weiteren Campanile; von ihr zeigt ein Feuer Fl(2) W 6s, Feuerhöhe 12 m, Tragweite 14 sm (Stand 2025).
-
-![Caorle von See, Standort 1,6 sm S des Campanile, Peilung 005° (Skizze, nicht zur Navigation)](images/sec-05-03-caorle/img-05-03-caorle-ansicht.png)
-
-*Abb. 5.3: Caorle von See, Standort 1,6 sm südlich des Campanile, Peilung 005°. Skizze, nicht zur Navigation.*
 
 Von einem Punkt 0,2 sm nördlich des Kirchenfeuers reicht eine Unterwassermole 0,3 sm nach Südost; ihr Ende bezeichnet eine rote Fasstonne. Um ein historisches Wrack bei 45°35,6'N, 12°52,9'E sind im Umkreis von 0,2 sm Ankern, Anhalten, Fischen und jede Tätigkeit unter Wasser verboten.
 
-Vor der Küste zwischen dem Piave und Caorle ankert man etwa 2 sm vom Ufer auf 12 m, Schlick und Sand. Für Marinas, Liegeplätze und Versorgung in Caorle liegen für diesen Stand keine belegten Angaben vor.
+Zum Ankern vor der Küste siehe Abschnitt 5.2. Für Marinas, Liegeplätze und Versorgung in Caorle liegen für diesen Stand keine belegten Angaben vor.

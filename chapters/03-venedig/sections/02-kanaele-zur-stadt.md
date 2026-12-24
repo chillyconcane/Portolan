@@ -29,24 +29,24 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Vom Lido führen die Kanäle zur Stadt und weiter durch die Lagune. Für Sportboote gelten in diesen Kanälen eigene Fahr- und Geschwindigkeitsregeln; sie liegen für diesen Stand nicht belegt vor.
+Vom Lido führen die Kanäle zur Stadt und weiter durch die Lagune. Für Sportboote gelten in diesen Kanälen eigene Fahr- und Geschwindigkeitsregeln; belegte Angaben dazu liegen für diesen Stand nicht vor.
 
 ### Canale di San Nicolò
 
-
 ![](bild:img-bacino-de-marittima-aufnahme-aus-der-que)
+
 Der Canale di San Nicolò führt von der Einfahrt nach Südwest bis Sant'Elena, dem östlichen Stadtteil. An seiner Südostseite liegt San Nicolò di Lido, an der Nordwestseite Le Vignole, eine Gruppe von drei Inseln. Das Forte Sant'Andrea an ihrem Südostende ist sehr auffällig.
 
 ### Canale delle Navi
 
-
 ![](bild:img-canal-vitoria-emanuale-aufnahme-aus-der)
-Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm nach Nordwest zum Arsenale, einer Marineanlage. An seiner Westseite wurde gebaut.
+
+Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm nach Nordwest zum Arsenale, einer Marineanlage.
 
 ### Canale di San Marco und Canale della Giudecca
 
-
 ![](bild:img-piazza-san-marco-aufnahme-aus-der-quelle)
+
 Der Canale di San Marco zweigt am Westende des Canale di San Nicolò südlich von Sant'Elena ab. Er führt an der Südseite der Stadt nach Nordwest und West und trifft bei der Punta della Salute auf den Canale della Giudecca. Bis zur Piazza San Marco am Eingang des Canal Grande ist er mit Kais eingefasst; dicht südöstlich der Piazza liegen zwei Festmachetonnen für große Schiffe.
 
 Der Canale della Giudecca führt nach Westen zur Stazione Marittima, dem Handelshafen an der Westseite der Stadt, mit einem Wendebecken von 10,4 m Tiefe. Im Kanalnetz liegen zahlreiche kleine Häfen und Marinas.

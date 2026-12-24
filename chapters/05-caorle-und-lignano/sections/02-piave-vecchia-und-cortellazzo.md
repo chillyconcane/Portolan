@@ -33,13 +33,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Porto di Piave Vecchia (45°29'N, 12°35'E) liegt an der Mündung des Sile, 7,3 sm ostnordöstlich der Einfahrt zum Lido. Der kleine Bootshafen öffnet sich zwischen Steinschüttungsdämmen und ist durch Untiefen versperrt.
 
-Nahe der Mündung steht ein weißer runder Turm mit schwarzen Bändern, 48 m hoch. Sein Feuer zeigt Fl(4) W 24s, Feuerhöhe 45 m, Tragweite 18 sm; an der Mündung des Sile steht ein grünes Feuer Fl(2) G 6s (Stand 2025). 2,5 sm westlich fällt ein Wasserturm auf.
+Nahe der Mündung steht ein weißer runder Turm mit schwarzen Bändern, 48 m hoch. Sein Feuer zeigt Fl(4)W 24 s, Feuerhöhe 45 m, Tragweite 18 sm; an der Mündung des Sile steht ein grünes Feuer Fl(2)G 6 s (Stand 2025). 2,5 sm westlich fällt ein Wasserturm auf.
 
 Etwa 1,7 sm südlich liegt eine Fischzucht, deren Grenzen die Seekarte zeigt. Rund 0,7 sm südlich liegt ein gestrandetes Wrack, 1 sm südöstlich ein gefährliches Wrack.
 
 ### Porto di Cortellazzo
 
-Porto di Cortellazzo an der Mündung des Piave liegt 7 sm ostnordöstlich von Piave Vecchia. Der Fluss ist nur für kleine Fahrzeuge mit weniger als 2,5 m Tiefgang befahrbar. Das Dorf an der Mündung ist zwischen hohen Bäumen zu sehen; an der Westseite der Mündung steht ein Feuer Fl R 3s (Stand 2025).
+Porto di Cortellazzo an der Mündung des Piave liegt 7 sm ostnordöstlich von Piave Vecchia. Der Fluss ist nur für kleine Fahrzeuge mit weniger als 2,5 m Tiefgang befahrbar. Das Dorf an der Mündung ist zwischen hohen Bäumen zu sehen; an der Westseite der Mündung steht ein Feuer Fl.R 3 s (Stand 2025).
 
 600 m südlich der Mündung liegen drei Betonsäulen unter Wasser, etwa 50 m voneinander entfernt. Der Fluss trägt zeitweise eine sehr weiße, milchige Trübung ins Meer, die von weitem wie ein heller Sandstrand aussieht.
 

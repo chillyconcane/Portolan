@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Punta del Tagliamento
 
-Punta del Tagliamento (45°38'N, 13°06'E) liegt 5 sm östlich von Baseleghe. Die flache Landspitze bildet die Südseite der Mündung des Tagliamento, die Untiefen versperren. Auf der Spitze steht ein weißer runder Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. Das Feuer zeigt Fl(3) W 10s, Feuerhöhe 22 m, Tragweite 15 sm (Stand 2025).
+Punta del Tagliamento (45°38'N, 13°06'E) liegt 5 sm östlich von Baseleghe. Die flache Landspitze bildet die Südseite der Mündung des Tagliamento, die Untiefen versperren. Auf der Spitze steht ein weißer runder Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. Das Feuer zeigt Fl(3)W 10 s, Feuerhöhe 22 m, Tragweite 15 sm (Stand 2025).
 
 ![Leuchtfeuer Punta del Tagliamento, schematische Zeichnung](images/sec-05-05-lignano/zeichnung-punta-del-tagliamento-light.png)
 
@@ -45,7 +45,7 @@ Etwa 5 sm ostsüdöstlich von Punta del Tagliamento liegt ein weites Gebiet mit 
 
 Porto Lignano (45°42'N, 13°09'E) ist ein kleiner Hafen: ein 1 sm langer Kanal, der nach Norden in die Laguna di Marano führt. Vor ihm liegt eine Sandbarre. Er dient vor allem Fahrzeugen mit wenig Tiefgang, kleinen Booten und Yachten.
 
-In der Ansteuerung steht ein Feuer Fl W 2s, am Molenkopf Fl R 2s; an der Hafeneinfahrt von Lignano Sabbiadoro zeigen die Seiten Fl(2) R 8s und Fl(2) G 8s (Stand 2025). Ein Hindernisfeuer kennzeichnet ein 60 m hohes Gebäude 1,5 sm südwestlich des Hafens. Etwa 2 sm südöstlich der Einfahrt ankert man auf 10 m, Schlick.
+In der Ansteuerung steht ein Feuer Fl.W 2 s, am Molenkopf Fl.R 2 s; an der Hafeneinfahrt von Lignano Sabbiadoro zeigen die Seiten Fl(2)R 8 s und Fl(2)G 8 s (Stand 2025). Ein Hindernisfeuer kennzeichnet ein 60 m hohes Gebäude 1,5 sm südwestlich des Hafens. Etwa 2 sm südöstlich der Einfahrt ankert man auf 10 m, Schlick.
 
 - Von einem Punkt 1,8 sm südwestlich der Einfahrt führt eine Abwasserleitung 4 sm nach Südost; in ihrer Nähe sind Ankern und Fischen verboten.
 - Von der Südküste der Isola di Sant'Andrea führt eine weitere Leitung 3,6 sm nach Südsüdost. Ihr Ende bezeichnet eine Leuchttonne; auch hier sind Ankern und Fischen verboten.

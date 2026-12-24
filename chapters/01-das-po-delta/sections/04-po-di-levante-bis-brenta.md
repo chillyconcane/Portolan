@@ -37,7 +37,7 @@ Zwischen Punta della Maestra und Porto Caleri hat die Küste kaum Landmarken. No
 
 Der Po di Levante (45°03'N, 12°22'E) mündet 9 sm nordwestlich von Punta della Maestra durch eine enge Öffnung und ist nur für kleine Fahrzeuge befahrbar. Tonnen bezeichnen die Einfahrt; sie werden verlegt, wenn sich das Fahrwasser ändert. Der kleine Ort Porto Levante mit niedrigen, verwitterten Häusern und Campanile liegt neben einem Sumpf 1 sm südlich der Mündung. Der Hafen hört UKW-Kanal 14 ab (Stand 2025).
 
-Das Feuer steht 0,7 sm westlich der Mündung auf der Isola Albarella, auf einem auffälligen Wasserturm von 52 m mit zwei runden Plattformen: L Fl W 6s, Feuerhöhe 55 m, Tragweite 15 sm (Stand 2025).
+Das Feuer steht 0,7 sm westlich der Mündung auf der Isola Albarella, auf einem auffälligen Wasserturm von 52 m mit zwei runden Plattformen: L.Fl.W 6 s, Feuerhöhe 55 m, Tragweite 15 sm (Stand 2025).
 
 Rund 2,3 sm östlich der Einfahrt liegt auf 11 m eine Umschlagreede, auf der Frachter in Leichter löschen; sie untersteht dem Hafenamt Chioggia. Von einem Punkt 0,5 sm südöstlich der Einfahrt führt eine Unterwasserleitung 1 sm nach Nordost; ihr seeseitiges Ende trägt eine befeuerte Bake. Etwa 5 sm nordöstlich der Einfahrt liegt ein Sperrgebiet, das eine Leuchttonne bezeichnet; seine Grenzen zeigt die Seekarte.
 
@@ -51,7 +51,7 @@ Um das Terminal liegt ein Gebiet mit 1,5 sm Radius, das zu meiden ist und in dem
 
 ### Porto Caleri
 
-Porto Caleri liegt 1,5 sm nordwestlich von Porto Levante an einer kleinen Lagunenöffnung. Ein auffälliges Wäldchen dicht nordwestlich davon kennzeichnet die Stelle; 2,5 sm nördlich steht ein gut sichtbarer Tank. Die genaue Position von Porto Caleri ist für diesen Stand nicht geklärt.
+Porto Caleri liegt 1,5 sm nordwestlich von Porto Levante an einer kleinen Lagunenöffnung. Ein auffälliges Wäldchen dicht nordwestlich davon kennzeichnet die Stelle; 2,5 sm nördlich steht ein gut sichtbarer Tank. Seine Position (rund 45°06'N, 12°19,5'E) ist eine Näherung auf etwa 1 sm.
 
 ### Adige und Brenta
 
