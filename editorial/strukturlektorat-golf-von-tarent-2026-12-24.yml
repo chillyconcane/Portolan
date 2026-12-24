@@ -8,7 +8,7 @@ befunde:
   richtung: 'Schreibauftrag mit Recherche (Betreiberseiten, Hafenamt), gebündelt mit dem Band-Befund b-003 aus der Initialisierung (Entscheidung E12, Serienwelle Adria). Belegbare Angaben ergänzen, kein Fülltext.'
   frage: Nicht in diesem Lauf (Stufe gering, nur Lesen).
   status: erledigt
-  erledigung: 'erledigt 24.12.2026: Yachtinformationen Sibari und Trebisacce ergänzt (Betreiberseite), siehe editorial/ergaenzung-yachtinfo-golf-von-tarent-2026-12-24.md'
+  neu: 'erledigt 24.12.2026: Yachtinformationen Sibari und Trebisacce ergänzt (Betreiberseite), siehe editorial/ergaenzung-yachtinfo-golf-von-tarent-2026-12-24.md'
 - id: b-002
   abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
   art: aufbau
@@ -17,7 +17,7 @@ befunde:
   richtung: 'Schreibauftrag mit Recherche, gebündelt mit b-003 der Initialisierung (E12): Betreiber- und Hafenamtsangaben, danach Ortsunterabschnitt „Yachtliegeplätze“.'
   frage: Nicht in diesem Lauf (Stufe gering, nur Lesen).
   status: erledigt
-  erledigung: 'erledigt 24.12.2026: Ortsunterabschnitt „Yachtliegeplätze“ (Molo Sant''Eligio, Lega Navale) und Einreisehinweis ergänzt'
+  neu: 'erledigt 24.12.2026: Ortsunterabschnitt „Yachtliegeplätze“ (Molo Sant''Eligio, Lega Navale) und Einreisehinweis ergänzt'
 - id: b-003
   abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
   art: fakt
@@ -26,7 +26,7 @@ befunde:
   richtung: 'Pub. 131, Abschn. 16 (Tarent) auf Sommerwinde und Seegang prüfen. Gibt es Angaben, ergänzen; sonst als „Quellen ausgeschöpft“ vermerken und Befund schließen.'
   frage: 'Nicht ermittelt (24.12.2026): Quelle in diesem Lauf nicht gelesen.'
   status: erledigt
-  erledigung: 'erledigt 24.12.2026: Pub. 131 (Aug. 2026) 16.11 geprüft, Mai/Juni ergänzt, sonst Quelle ausgeschöpft'
+  neu: 'erledigt 24.12.2026: Pub. 131 (Aug. 2026) 16.11 geprüft, Mai/Juni ergänzt, sonst Quelle ausgeschöpft'
 - id: b-004
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
   art: aufbau
@@ -35,7 +35,7 @@ befunde:
   richtung: 'Schreibauftrag mit Recherche, gebündelt mit b-003 der Initialisierung (E12).'
   frage: Nicht in diesem Lauf (Stufe gering, nur Lesen).
   status: erledigt
-  erledigung: 'erledigt 24.12.2026: Hafenreglement Porto Cesareo und Marina Bleu Salento ergänzt; Gastplätze Porto Cesareo und Canneto nicht belegt (knapp, Quellen ausgeschöpft)'
+  neu: 'erledigt 24.12.2026: Hafenreglement Porto Cesareo und Marina Bleu Salento ergänzt; Gastplätze Porto Cesareo und Canneto nicht belegt (knapp, Quellen ausgeschöpft)'
 - id: b-005
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
   art: aufbau
@@ -52,4 +52,4 @@ befunde:
   richtung: 'Schreibauftrag mit Recherche, gebündelt mit b-003 der Initialisierung (E12).'
   frage: Nicht in diesem Lauf (Stufe gering, nur Lesen).
   status: erledigt
-  erledigung: 'erledigt 24.12.2026: Ortsunterabschnitt „Porto turistico di Leuca“ nach Betreiberseite ergänzt'
+  neu: 'erledigt 24.12.2026: Ortsunterabschnitt „Porto turistico di Leuca“ nach Betreiberseite ergänzt'
