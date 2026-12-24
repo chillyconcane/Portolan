@@ -7,6 +7,7 @@ befunde:
   befund: 'Yachthafen Calvi: Liegeplätze, Tiefen und Anmeldung fehlen; nur UKW 9 aus der Quelle.'
   richtung: Hafenseite Calvi prüfen und Marina-Angaben mit Stand ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-04-02-saint-florent-und-innere-liegeflaechen
   art: fakt
@@ -14,13 +15,15 @@ befunde:
   befund: Yachthäfen Saint-Florent und L'Île-Rousse (3.1) ohne Liegeplatzzahl, Tiefen, Funk und Anmeldung; Sant'Ambrogio ebenso.
   richtung: Hafenseiten auswerten und Angaben mit Stand ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
   art: fakt
   schweregrad: wesentlich
   befund: 'Reservat Scandola: Zonen, Ankerverbote, Zeitregeln und Erlassnummern nicht konkret benannt.'
   richtung: Aktuelle Präfekturerlasse und Zonenplan (PNRC, Préfecture maritime) auswerten und mit Stand eintragen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Arrêté préfectoral maritime 017/2000 (premar-mediterranee.gouv.fr, ersetzt 15/99): Ankern im ganzen Meeresteil zwischen Sonnenuntergang und Sonnenaufgang verboten, in der Vollreserve und im Goulet de Gargalu Tag und Nacht; Fahrverbot 250 m um Fischadlerhorste vom 01.05. bis 31.07. (Parc naturel régional de Corse, Hinweis zur Saison). Koordinaten der Sperrfläche in der Anlage des Arrêté nicht übernommen.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
