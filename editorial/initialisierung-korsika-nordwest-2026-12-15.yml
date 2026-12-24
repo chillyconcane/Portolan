@@ -5,16 +5,16 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Yachthafen Calvi: Liegeplätze, Tiefen und Anmeldung fehlen; nur UKW 9 aus der Quelle.'
-  richtung: Hafenseite Calvi prüfen und Marina-Angaben mit Stand ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Calvi: Liegeplätze, Tiefen, UKW 9, Büro und Mooringfeld in Abschnitt 2.2 eingearbeitet (Stand 12/2026).'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-04-02-saint-florent-und-innere-liegeflaechen
   art: fakt
   schweregrad: wesentlich
   befund: Yachthäfen Saint-Florent und L'Île-Rousse (3.1) ohne Liegeplatzzahl, Tiefen, Funk und Anmeldung; Sant'Ambrogio ebenso.
-  richtung: Hafenseiten auswerten und Angaben mit Stand ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Saint-Florent (Abschnitt 4.2), LÎle-Rousse (3.1) und SantAmbrogio (3.2) mit Liegeplätzen, Tiefen und UKW 9 ergänzt (Stand 12/2026); Wassertiefen in SantAmbrogio nicht belegt (Stand 12/2026).'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-02-scandola-und-die-reservatsgrenzen
@@ -38,6 +38,6 @@ befunde:
   schweregrad: gering
   befund: Golfe de Peru, Chioni und Arone (zwischen Cargèse und Cap Rosso) stehen in diesem Band im Überblick, nicht im Band
     Südwestküste, und haben keinen eigenen Ort.
-  richtung: Zuordnung zwischen Band 5 und 6 bestätigen; ggf. eigenen Ort Arone anlegen.
   frage: 'Nicht umgesetzt (23.12.2026): Zuordnung zwischen Band 5 und 6 ist eine Gliederungsentscheidung, keine Quellenfrage. Bleibt offen.'
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Entschieden: Golfe de Peru, Chioni und Arone bleiben im Überblick dieses Bandes (Band 6) und bekommen keinen eigenen Ort; die Zuordnung zu Band 6 ist bestätigt.'
+  status: erledigt

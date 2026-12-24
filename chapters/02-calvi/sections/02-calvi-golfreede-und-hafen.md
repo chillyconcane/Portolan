@@ -22,6 +22,8 @@ Golf zwischen Punta San Francesco und Pointe Caldano mit Mont Grosso und Montema
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.35, S. 277; 11.36, S. 277–278. Feuer Pub. 113 (Nov. 2025) Nr. 8052, 8056, 8060. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
+**Fakten Q2.2 24.12.2026:** Calvi nach Figaro Nautisme Bloc Marine (`src-web-figaronautisme-info-port-calvi`): Liegeplätze, Tiefen, UKW 9, Büro, Mooringfeld.
+
 ## Manuskript
 
 ### Calvi
@@ -35,3 +37,5 @@ Für Schiffe ab 60 m Länge besteht Lotsenpflicht; die Lotsen kommen von der Sta
 Bei West- und Südwestwind ankert man im Golf ausgezeichnet, Nord- und Nordostwind dagegen bringen raue See. Östlich des Hafens liegen Gebiete mit Ankerbeschränkung, dazu zwei ausgewiesene Ankerkreise: 100 m Radius um 42°33,9′N 8°46,4′E und 150 m Radius um 42°34,3′N 8°46,0′E. Bei der Punta San Francesco landen mehrere Seekabel an; im Umkreis von 0,6 sm nordnordöstlich der Spitze sind Ankern, Schleppnetzfischerei und Baggern verboten. Nordöstlich von Calvi liegt ein geregeltes Gebiet nach Seekarte. Im Sommer können Löschflugzeuge im Golf Wasser aufnehmen.
 
 Für Zufahrt und Ankerflächen von Calvi gelten besondere Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese nicht, und Sportboote fahren dort nur, um ein- und auszulaufen oder einen Ankerplatz zu erreichen. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; ihre Grenzen zeigt die Seekarte.
+
+Der Yachthafen hat 500 Liegeplätze am Kai, davon 150 für Gäste; am Quai d'Honneur liegen Boote bis 150 m, wenn der Tiefgang unter 5,5 m bleibt. Der Vorhafen ist an zwei Plätzen weniger als 6,5 m tief, die Becken 1,5 bis 3 m. Man liegt an Betonstegen mit Kette und Nylonleine. Das Hafenbüro hört auf UKW 9 und ist unter 04 95 65 10 60 zu erreichen; es ist von Mai bis Mitte Oktober täglich besetzt, im Juli und August von 7.30 bis 21 Uhr. Südlich des Handelshafens liegt ein geregeltes, kostenpflichtiges Mooringfeld mit 232 Plätzen auf Festmachertonnen, vom 15. April bis 15. Oktober (UKW 8; Stand 12/2026).
