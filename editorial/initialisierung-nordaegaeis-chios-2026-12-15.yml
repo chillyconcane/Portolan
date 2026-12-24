@@ -7,6 +7,7 @@ befunde:
   befund: 'Hafen Chios: Lotsenkanal UKW 12 amtlich nicht bestätigt; offen, ob die Lotsenpflicht Sportboote trifft (#556).'
   richtung: Hafenamt Chios oder Hafenordnung prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: 'Marina Chios: Liegeplätze und Betrieb fehlen; nur das Molenfeuer ist belegt.'
   richtung: Betreiber oder Hafenhandbuch.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -21,6 +23,7 @@ befunde:
   befund: 'Hafen Oinousses: Tiefen und Liegeplätze fehlen.'
   richtung: Hafenhandbuch oder Dienststelle Oinousses.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
   art: fakt
@@ -28,6 +31,7 @@ befunde:
   befund: 'Häfen Vokaria, Kataraktis und Agia Ermioni: nur Molenfeuer, keine Tiefen und Liegeplätze.'
   richtung: Hafenhandbuch oder Luftbild.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
