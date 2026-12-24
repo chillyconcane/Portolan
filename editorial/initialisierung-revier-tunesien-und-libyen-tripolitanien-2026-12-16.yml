@@ -26,9 +26,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplatz in Tripolis (Hafen bzw. Marina) fehlt.
-  richtung: Hafenbehörde Tripolis und Revierquellen prüfen.
+  richtung: 'Hafenbehörde Tripolis und Revierquellen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 1.2 bis 1.8 (Tripolis, S. 3-7) nennt weder Marina noch Yachtliegeplatz; keine vorhandene Quelle belegt ihn, Hafenbehörde Tripolis nicht geprüft.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-03-01-ueberblick
   art: fakt
