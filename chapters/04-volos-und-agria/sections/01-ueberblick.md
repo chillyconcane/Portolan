@@ -40,4 +40,4 @@ Der Hafen von Volos (39°22′N 22°57′E) liegt am Kopf eines Einschnitts an d
 
 Hinter der Nordostseite des Hafens steht das Geschäftsviertel. Ein auffälliges Krankenhaus mit rotem Dach steht im Südostteil der Stadt, ein Silo an der Nordseite des Hafens. Nahe der Wurzel des Wellenbrechers steht ein Turm, 0,2 sm nordnordwestlich davon ein Glockenturm.
 
-Volos ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren (Stand 2025). Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Volos ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, kann hier einklarieren (Stand 2025). Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).

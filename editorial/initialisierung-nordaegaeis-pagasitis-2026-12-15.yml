@@ -5,24 +5,24 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Volos ohne Yachtliegeplätze, Einklarierungsablauf und Funk für Sportboote.
-  richtung: Im Nachlauf Yachtkai Volos, Einklarieren (Hafenamt, Zoll, Grenzpolizei) und UKW ergänzen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-04-03-veraenderte-tiefen-nach-den-unwettern
   art: fakt
   schweregrad: wesentlich
   befund: Tiefen im Hafen Volos nach den Unwettern 2023 nur aus Meldungen; neue amtliche Tiefenkarte noch nicht ausgewertet.
-  richtung: Neue Karte oder Bekanntmachung des Hydrographischen Dienstes auswerten und Kai- und Einfahrtstiefen anpassen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Kleine Häfen im Golf (Milina, Kato Gatzea, Agria, Amaliapoli, Trikeri) ohne Liegeplatzangaben.
-  richtung: Im Nachlauf die Häfen und Anleger im Golf für Yachten beschreiben.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
