@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kerkyra erstreckt sich westlich von Agios Nikolaos. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist ein markantes Ansteuerungsmerkmal. Nördlich des Hafens liegt die bewaldete Insel Vido; weiter westnordwestlich liegt das von einem Riff eingefasste Lazaretto. Im Quellenstand liegen östlich und südöstlich Vidos über 35 m, auf der Reede nördlich des Hafens 18–30 m. Die NGA beschreibt Handelskais mit 3,6–8,8 m und nennt Fähr-, Ro-Ro-, Stückgut- und Massengutverkehr. Diese Angaben bezeichnen die damalige Hafenstruktur.
+Kerkyra erstreckt sich westlich von Agios Nikolaos. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist ein markantes Ansteuerungsmerkmal. Nördlich des Hafens liegt die bewaldete Insel Vido; weiter westnordwestlich liegt das von einem Riff eingefasste Lazaretto. Im Quellenstand beträgt die Wassertiefe östlich und südöstlich Vidos über 35 m, auf der Reede nördlich des Hafens 18–30 m. Die NGA beschreibt Handelskais mit 3,6–8,8 m und nennt Fähr-, Ro-Ro-, Stückgut- und Massengutverkehr. Diese Angaben bezeichnen die damalige Hafenstruktur.

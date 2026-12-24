@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Parga liegt an zwei Einschnitten, die ein hoher kegelförmiger Vorsprung mit Festungsruine trennt. Eine Kette kleiner Inseln und Felsen begrenzt den östlichen Einschnitt nach Südosten und reicht etwa 0,3 sm südsüdwestlich von der Küste. Der Ort zieht von der Festung entlang des Nordufers ostwärts; am östlichen Ortsende liegt ein kleiner Pier. Die NGA-Unterlagen beschränkt das Ankern in den inneren Buchten auf Küstenfahrzeuge mit Ortskenntnis.
+Parga liegt an zwei Einschnitten, die ein hoher kegelförmiger Vorsprung mit Festungsruine trennt. Eine Kette kleiner Inseln und Felsen begrenzt den östlichen Einschnitt nach Südosten und reicht etwa 0,3 sm südsüdwestlich von der Küste. Der Ort zieht von der Festung entlang des Nordufers ostwärts; am östlichen Ortsende liegt ein kleiner Pier. Die NGA-Unterlagen beschränken das Ankern in den inneren Buchten auf Küstenfahrzeuge mit Ortskenntnis.
