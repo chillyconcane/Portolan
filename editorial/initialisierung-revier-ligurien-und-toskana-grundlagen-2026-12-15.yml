@@ -29,9 +29,9 @@ befunde:
   schweregrad: gering
   befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Navtex-Zeiten aus IIM Radioservizi (Nachtrag 13/2026) nicht gegen
     Pub. 117 oder ALRS geprüft.
-  richtung: 'Nachlauf: amtliche Funkdienstliste prüfen.'
+  richtung: 'Nachlauf: amtliche Funkdienstliste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und ALRS liegen im Projekt nicht vor; Meteomar (UKW 68) und Navtex-Zeiten konnten nicht gegen eine amtliche Funkdienstliste geprüft werden.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: fakt
@@ -47,6 +47,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Zollregeln nach ADM-Rundschreiben 11/2026 und Libera pratica für Sportboote nicht gegen die Primärquelle geprüft.
-  richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen.'
+  richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): ADM-Rundschreiben 11/2026 und die USMAF-Seite sind in den vorhandenen Projektquellen nicht enthalten; Zollregeln und Libera pratica nicht gegen die Primärquelle geprüft.'
-  status: offen
+  status: entschieden
