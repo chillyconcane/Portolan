@@ -44,7 +44,8 @@ befunde:
   befund: Faktenabgleich gegen NGA Pub. 131 (2025) für die in Band 1 genannten Angaben durchgeführt. Offen bleiben
     Leuchtfeuer Pub. 113 (2011), einzelne nicht bestätigte Details und die aktuellen Hafen- und Schutzgebietsverordnungen.
   richtung: Leuchtfeuer und nicht bestätigte Details gegen die amtlichen Veröffentlichungen prüfen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Leuchtfeuer stehen im Text auf Pub. 113 (Nov. 2025) und Pub. 131 (2025) (Initialisierung 16.12.2026, Bezug auf 2011 entfernt); Verweise auf Pub. 113 (2011) in den Recherchevermerken gibt es nicht mehr. Hafen- und Schutzgebietsverordnungen bleiben Nachlauf-Prüfung.'
+  status: erledigt
 - id: b-007
   abschnitt: book
   art: buchweit
