@@ -28,9 +28,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Gestrandetes Wrack nördlich Barcarès: ob es heute noch liegt und beleuchtet ist, nicht bestätigt.'
-  richtung: Im Nachlauf Gemeinde- oder Hafenseite Le Barcarès prüfen.
+  richtung: 'Im Nachlauf Gemeinde- oder Hafenseite Le Barcarès prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Der Lydia, das auf dem Strand von Le Barcarès liegende Schiff, ist belegt (Gemeinde, seit 1967 gestrandet, heute Ausstellungsschiff); ob es das in Pub. 131 genannte Wrack ist und ob es beleuchtet ist, belegt keine gefundene Quelle. Gemeinde- oder Hafenseite von Le Barcarès nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-02-wetter-und-quellenumfang
   art: fakt
