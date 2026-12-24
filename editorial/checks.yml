@@ -1,0 +1,183 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 0
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-02-01-ueberblick: sha256:9b79200e32a4a2bd
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:33bee31d07e833a0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 2
+- id: pr-003
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-04-01-ueberblick: sha256:513e37a11cef39e2
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:946116697f58ef98
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-02-01-ueberblick: sha256:9b79200e32a4a2bd
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:33bee31d07e833a0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 2
+- id: pr-007
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-008
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-04-01-ueberblick: sha256:513e37a11cef39e2
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:946116697f58ef98
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 0
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-02-01-ueberblick: sha256:9b79200e32a4a2bd
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:33bee31d07e833a0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 2
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-24'
+  result: passed
+  time: '22:50'
+  commit: fc56c11895b6de74460139b4a4b7290a7981b084
+  digests:
+    sec-04-01-ueberblick: sha256:513e37a11cef39e2
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:946116697f58ef98
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 1

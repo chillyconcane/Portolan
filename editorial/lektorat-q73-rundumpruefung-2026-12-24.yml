@@ -1,0 +1,33 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Milina, Alatas und Vathoudi“ nennt nicht die Bucht von Trikeri, Prasouda und Kato Gatzea, die der Text ebenfalls behandelt.
+  richtung: Titel um „Trikeri“ erweitern oder den Abschnitt teilen.
+  frage: Titel erweitern oder Abschnitt teilen?
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Landeflächen für Wasserflugzeuge stehen in 4.1 (nach Kap Sesklo) und in 4.2 (nach Wellenbrecher); ob dieselben Flächen gemeint sind, ist nicht belegt.
+  richtung: In 4.1 streichen oder auf 4.2 verweisen, sobald die Seekarte geprüft ist.
+  frage: Sind es dieselben Flächen?
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  art: fakt
+  schweregrad: gering
+  befund: „wird westlich der Halbinsel angelaufen“ lässt offen, welche Halbinsel gemeint ist.
+  richtung: Gegen Pub. 132 Abschn. 16.13 klären und die Halbinsel nennen.
+  frage: Welche Halbinsel ist gemeint?
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
+  art: fakt
+  schweregrad: gering
+  befund: Das Feuer von Mamidhakis (2 F.R senkrecht) ist in Pub. 113 Nr. 16532 als privat vermerkt; der Text sagt es nicht.
+  richtung: „privat“ ergänzen.
+  status: offen
