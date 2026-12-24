@@ -30,10 +30,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Strofaden
 
-Die Strofaden liegen 28 sm nordwestlich von Proti, weit vor der Küste. Zwei niedrige Inseln sind durch einen Rücken aus Unterwasserfelsen verbunden. Die südliche, größere Insel ist felsig mit Kliffs bis 11 m. Nahe ihrem Nordufer steht ein steinernes Kloster, 26 m hoch. Das Feuer auf der Nordwestspitze (Stamfani) zeigt Fl(2) W 15s, Feuerhöhe 39 m, Tragweite 17 sm (Stand 2025). Einen geschützten Ankerplatz beschreibt die Quelle nicht.
+Die Strofaden liegen 28 sm nordwestlich von Proti, weit vor der Küste. Zwei niedrige Inseln sind durch einen Rücken aus Unterwasserfelsen verbunden. Die südliche, größere Insel ist felsig mit Kliffs bis 11 m. Nahe ihrem Nordufer steht ein steinernes Kloster, 26 m hoch. Das Feuer auf der Nordwestspitze (Stamfani) zeigt Fl(2)W 15 s, Feuerhöhe 39 m, Tragweite 17 sm (Stand 2025). Einen geschützten Ankerplatz beschreibt die Quelle nicht.
 
 ### Proti und Kap Marathos
 
-Kap Marathos ist eine niedrige Landspitze mit einem Dorf, dahinter eine bebaute Ebene. Die bewaldete Insel Proti liegt 0,5 sm westlich und steigt im Norden auf 184 m. Das Feuer an ihrer Südspitze zeigt Fl W 1,5s, Feuerhöhe 13 m, Tragweite 6 sm (Stand 2025). Die Durchfahrt zwischen Proti und dem Festland ist flach und nur für kleine Fahrzeuge geeignet.
+Kap Marathos ist eine niedrige Landspitze mit einem Dorf, dahinter eine bebaute Ebene. Die bewaldete Insel Proti liegt 0,5 sm westlich und steigt im Norden auf 184 m. Das Feuer an ihrer Südspitze zeigt Fl.W 1,5 s, Feuerhöhe 13 m, Tragweite 6 sm (Stand 2025). Die Durchfahrt zwischen Proti und dem Festland ist flach und nur für kleine Fahrzeuge geeignet.
 
 Etwa 0,4 sm südwestlich von Kap Marathos ankert man auf 13 m Sand und Fels. Nach einer Meldung von 1981 finden auch größere Schiffe je nach Wetter guten Ankergrund etwa 0,5 sm westlich oder nördlich von Proti.
