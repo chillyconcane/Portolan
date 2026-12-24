@@ -8,12 +8,12 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 38.03
-    lon: 12.88
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.01885
+    lon: 12.88584
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-san-vito-lo-capo
   name: San Vito Lo Capo
   aliases:
@@ -23,12 +23,12 @@ places:
   sections:
   - sec-01-01-ueberblick
   position:
-    lat: 38.17
-    lon: 12.74
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.17235
+    lon: 12.73493
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-trapani
   name: Trapani
   aliases:
@@ -38,12 +38,12 @@ places:
   sections:
   - sec-02-01-ueberblick
   position:
-    lat: 38.02
-    lon: 12.52
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 38.0174
+    lon: 12.51602
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-favignana
   name: Favignana
   aliases:
@@ -98,12 +98,12 @@ places:
   sections:
   - sec-05-01-ueberblick
   position:
-    lat: 37.8
-    lon: 12.44
-    accuracy: 2
-    accuracy_unit: sm
-    source: estimate
-    note: Stadtmitte; Schätzung.
+    lat: 37.79792
+    lon: 12.43421
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-golf-von-castellammare
   name: Golf von Castellammare
   kind: Bucht
