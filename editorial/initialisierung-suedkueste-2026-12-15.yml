@@ -53,22 +53,22 @@ befunde:
   schweregrad: gering
   befund: 'B2-07: Der Fischerhafen Karşıyaka (40°26,4′ N 28°00,1′ E) ist in der Revierzusammenstellung mit Çayağzı verbunden;
     die Positionen liegen 3 sm auseinander.'
-  richtung: Zuordnung an Seekarte oder OSM klären (Nachlauf).
+  richtung: 'Zuordnung an Seekarte oder OSM klären (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) hat keinen Eintrag für den Fischerhafen Karşıyaka bei Çakıl (40°26,4′ N 28°00,1′ E); die ältere Hafenbeschreibung ist nicht gegen Çayağzı abzugleichen. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'B2-08: Avşa (4.1 bis 4.3): Lage des Hauptorts und eine Westbucht nicht belegt; Fährzeiten nur aus Wikipedia.'
-  richtung: Betreiber und Fährgesellschaft (Nachlauf).
+  richtung: 'Betreiber und Fährgesellschaft (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Lage des Hauptorts von Avşa und eine Westbucht sind in Pub. 113 (Nov. 2025, nur Feuer Nr. 17160, 17161) nicht belegt; Pub. 132 (2026) behandelt das Marmarameer nicht. Fährzeiten nur beim Betreiber (Fährgesellschaft) zu klären.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: book
   art: fakt
   schweregrad: mittel
   befund: 'B2-09: Positionen der Häfen und Ankerplätze sind geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate);
     11 von 37 Orten ohne Position.'
-  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
-  status: offen
+  richtung: 'Positionsprüfung im Nachlauf (research/positionsluecken.yml). Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
