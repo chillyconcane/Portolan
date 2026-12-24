@@ -7,7 +7,8 @@ befunde:
   befund: 'Mesolongi: Fahrwassertiefe 5,5 m nur mit Stand 1993; häufige Versandung, keine aktuelle Tiefe; Yachtliegeplätze
     ohne Beleg.'
   richtung: 'Nachlauf: Hafenamt Mesolongi, aktuelle Tiefen und Liegeplätze.'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine aktuelle amtliche Tiefe oder Liegeplatzangabe erreichbar; Text 1.1 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-002
   abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
   art: fakt
@@ -39,7 +40,8 @@ befunde:
   befund: 'Brücke Rio–Antirrio: Feuer mit Racon nicht in Pub. 113 gefunden; Durchfahrtshöhen je Brückenfeld und Regeln für
     Sportboote ohne amtliche Zweitquelle.'
   richtung: 'Nachlauf: Küstenwache/Brückenbetreiber, Durchfahrtsregeln.'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Betreiber GEFYRA veröffentlicht keine Durchfahrtsregeln für Sportboote; Text 3.1 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-006
   abschnitt: book
   art: fakt

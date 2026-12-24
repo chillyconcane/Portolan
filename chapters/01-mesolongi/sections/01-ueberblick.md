@@ -28,6 +28,8 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.15, S. 124; 7.19, S. 126; 7.20, S. 126; Feuer Pub. 113 (Nov. 2025) Nr. 14640. Übungsgebiet nach Pub. 140 (18. Aufl. 2025, Stand 24.09.2026), PDF-S. 331, wie im Altstand. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Hafenamt Mesolongi: keine erreichbare amtliche oder Betreiberquelle mit aktueller Tiefe oder Liegeplätzen gefunden; im Text als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-001 (12-15) entschieden.
+
 ## Manuskript
 
 Der Golf von Patras trennt die Peloponnes vom Festland im Norden. Die Einfahrt liegt zwischen Kap Araxos im Süden und Nisida Oxia, 13 sm westnordwestlich davon. In der Mitte des Fahrwassers gibt es keine freiliegenden Gefahren. Die Ufer sind überwiegend niedrig, dahinter steigt hohes Land an.
@@ -48,6 +50,6 @@ Vor der Küste östlich von Mesolongi liegt ein Übungsgebiet der Marine für Mi
 
 ### Mesolongi
 
-Der kleine Hafen liegt innerhalb der Lagune und ist über ein schmales Fahrwasser mit Feuerbaken erreichbar. Für das Fahrwasser sind 40 m Breite und 5,5 m Baggertiefe angegeben, Stand 1993; Fahrzeuge bis 5,4 m Tiefgang werden abgefertigt. Fahrwasser und Hafen versanden häufig. Die aktuelle Tiefe erfragt man vor dem Einlaufen über UKW beim Hafen.
+Der kleine Hafen liegt innerhalb der Lagune und ist über ein schmales Fahrwasser mit Feuerbaken erreichbar. Für das Fahrwasser sind 40 m Breite und 5,5 m Baggertiefe angegeben, Stand 1993; Fahrzeuge bis 5,4 m Tiefgang werden abgefertigt. Fahrwasser und Hafen versanden häufig. Die aktuelle Tiefe erfragt man vor dem Einlaufen über UKW beim Hafen. Eine aktuelle Tiefenangabe und Yachtliegeplätze sind nicht belegt (Stand 12/2026).
 
 Eine Lotsenpflicht besteht nicht. Ortskundige Lotsen ohne Lizenz stehen zur Verfügung und werden ohne eigene Ortskenntnis empfohlen.
