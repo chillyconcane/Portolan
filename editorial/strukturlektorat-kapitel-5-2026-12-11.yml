@@ -6,7 +6,8 @@ befunde:
   schweregrad: mittel
   befund: 'Rund 1.900 Wörter, 4,5-fach über dem Bandmedian; ein Abschnitt trägt EU-Recht, fünf Länder und die Schiffsformalitäten.'
   richtung: Autorenentscheidung über eine Teilung in Schengen/Crew, Schiff/Zoll und Länderverfahren.
-  status: offen
+  quelle: 'Q8a 24.12.2026: Teilung bereits umgesetzt (6.1 Schengen/Crew 617 Wörter, 6.2 Schiff/Zoll, 6.3 bis 6.5 Länder); Abschnitt nicht mehr 4,5-fach über dem Median.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-06-01-laenderbezogener-abgleich
   art: aufbau
