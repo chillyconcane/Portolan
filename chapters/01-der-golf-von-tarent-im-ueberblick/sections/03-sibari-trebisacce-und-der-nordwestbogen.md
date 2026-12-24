@@ -2,11 +2,11 @@
 id: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
 number: '1.3'
 title: Sibari, Trebisacce und der Nordwestbogen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Sibari, Trebisacce und der Nordwestbogen

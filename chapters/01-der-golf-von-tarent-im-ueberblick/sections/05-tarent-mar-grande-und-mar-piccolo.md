@@ -2,11 +2,11 @@
 id: sec-01-05-tarent-mar-grande-und-mar-piccolo
 number: '1.5'
 title: 'Tarent: Mare Grande und Mare Piccolo'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.5 Tarent: Mare Grande und Mare Piccolo
