@@ -12,14 +12,14 @@ Split als Drehscheibe des Reviers beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Splitski kanal und Plić Mačina | `revision` |
-| 2.2 | Split | `revision` |
-| 2.3 | Kaštelanski zaljev | `revision` |
+| 2.1 | Splitski kanal und Plić Mačina | `approved` |
+| 2.2 | Split | `approved` |
+| 2.3 | Kaštelanski zaljev | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat auf Peters Entscheidung geschlossen (editorial/lektorat-mitteldalmatien-2026-12-24.md, Nachtrag editorial/lektorat-mitteldalmatien-nachtrag-2026-12-24.md).

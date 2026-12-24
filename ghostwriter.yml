@@ -85,7 +85,7 @@ structure:
     public: true
     title: Trogir und Čiovo
     path: chapters/01-trogir-und-ciovo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-rt-ploca-bis-stari-trogir
       public: false
@@ -111,7 +111,7 @@ structure:
     public: true
     title: Kaštela und Split
     path: chapters/02-kastela-und-split
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-splitski-kanal-und-plic-macina
       public: false
@@ -129,7 +129,7 @@ structure:
     public: true
     title: Šolta
     path: chapters/03-solta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -147,7 +147,7 @@ structure:
     public: true
     title: Brač
     path: chapters/04-brac
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -177,7 +177,7 @@ structure:
     public: true
     title: Omiš und die Makarska-Riviera
     path: chapters/05-omis-und-die-makarska-riviera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-dugi-rat-und-omis
       public: false
@@ -199,7 +199,7 @@ structure:
     public: true
     title: Hvar-Stadt und Pakleni otoci
     path: chapters/06-hvar-stadt-und-pakleni-otoci
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-hvar
       public: false
@@ -221,7 +221,7 @@ structure:
     public: true
     title: Stari Grad und Jelsa
     path: chapters/07-stari-grad-und-jelsa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-starigradski-zaljev
       public: false
@@ -243,7 +243,7 @@ structure:
     public: true
     title: Vis und Komiža
     path: chapters/08-vis-und-komiza
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-ueberblick
       public: false
@@ -265,7 +265,7 @@ structure:
     public: true
     title: Biševo und die Außeninseln
     path: chapters/09-bisevo-und-die-ausseninseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-09-01-bisevo
       public: false

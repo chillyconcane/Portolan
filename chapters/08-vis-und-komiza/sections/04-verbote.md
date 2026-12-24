@@ -2,11 +2,11 @@
 id: sec-08-04-verbote
 number: '8.4'
 title: Südküste und Verbote
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.4 Südküste und Verbote

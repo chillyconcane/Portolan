@@ -12,16 +12,16 @@ Trogir und den Trogirski kanal beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Rt Ploča bis Stari Trogir | `revision` |
-| 1.2 | Drvenik und Drvenički kanal | `revision` |
-| 1.3 | Trogirski zaljev | `revision` |
-| 1.4 | Trogir und Trogirski kanal | `revision` |
-| 1.5 | Čiovo | `revision` |
+| 1.1 | Rt Ploča bis Stari Trogir | `approved` |
+| 1.2 | Drvenik und Drvenički kanal | `approved` |
+| 1.3 | Trogirski zaljev | `approved` |
+| 1.4 | Trogir und Trogirski kanal | `approved` |
+| 1.5 | Čiovo | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat auf Peters Entscheidung geschlossen (editorial/lektorat-mitteldalmatien-2026-12-24.md, Nachtrag editorial/lektorat-mitteldalmatien-nachtrag-2026-12-24.md).

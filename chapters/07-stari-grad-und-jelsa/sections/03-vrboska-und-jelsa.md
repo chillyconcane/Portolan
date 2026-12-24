@@ -2,11 +2,11 @@
 id: sec-07-03-vrboska-und-jelsa
 number: "7.3"
 title: Vrboska und Jelsa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.3 Vrboska und Jelsa

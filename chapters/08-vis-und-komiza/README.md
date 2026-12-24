@@ -12,15 +12,15 @@ Die Insel Vis beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `revision` |
-| 8.2 | Komiža | `revision` |
-| 8.3 | Viška luka | `revision` |
-| 8.4 | Südküste und Verbote | `revision` |
+| 8.1 | Überblick | `approved` |
+| 8.2 | Komiža | `approved` |
+| 8.3 | Viška luka | `approved` |
+| 8.4 | Südküste und Verbote | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat auf Peters Entscheidung geschlossen (editorial/lektorat-mitteldalmatien-2026-12-24.md, Nachtrag editorial/lektorat-mitteldalmatien-nachtrag-2026-12-24.md).

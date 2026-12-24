@@ -2,11 +2,11 @@
 id: sec-08-02-komiza
 number: '8.2'
 title: Komiža
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.2 Komiža

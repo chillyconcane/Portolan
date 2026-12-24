@@ -2,11 +2,11 @@
 id: sec-08-01-ueberblick
 number: '8.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.1 Überblick

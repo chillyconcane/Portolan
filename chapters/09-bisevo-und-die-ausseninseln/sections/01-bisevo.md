@@ -2,11 +2,11 @@
 id: sec-09-01-bisevo
 number: '9.1'
 title: Biševo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.1 Biševo

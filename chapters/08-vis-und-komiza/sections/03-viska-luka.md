@@ -2,11 +2,11 @@
 id: sec-08-03-viska-luka
 number: '8.3'
 title: Viška luka
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.3 Viška luka
