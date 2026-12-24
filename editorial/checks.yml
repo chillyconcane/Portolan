@@ -1,0 +1,78 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-01-ueberblick
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:09'
+  commit: bc27922a6483c241289117a622d0399fb4e2ab6e
+  digests:
+    sec-01-01-ueberblick: sha256:8d435b14bab9b70c
+    sec-01-02-propriano: sha256:b04b326cf9a147c0
+    sec-02-01-ueberblick: sha256:2539b80d27135cf1
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f0aa9caf1d88c247
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:06da096948f4466c
+    sec-03-01-ueberblick: sha256:d26f384050399027
+    sec-03-02-lava-und-sagone: sha256:d917ebef2eeccc67
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q2.3 Vollbehandlung 24.12.2026
+  notes: 13
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-01-ueberblick
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:09'
+  commit: bc27922a6483c241289117a622d0399fb4e2ab6e
+  digests:
+    sec-01-01-ueberblick: sha256:8d435b14bab9b70c
+    sec-01-02-propriano: sha256:b04b326cf9a147c0
+    sec-02-01-ueberblick: sha256:2539b80d27135cf1
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f0aa9caf1d88c247
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:06da096948f4466c
+    sec-03-01-ueberblick: sha256:d26f384050399027
+    sec-03-02-lava-und-sagone: sha256:d917ebef2eeccc67
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q2.3 Vollbehandlung 24.12.2026
+  notes: 13
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-01-ueberblick
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed
+  time: '22:09'
+  commit: bc27922a6483c241289117a622d0399fb4e2ab6e
+  digests:
+    sec-01-01-ueberblick: sha256:8d435b14bab9b70c
+    sec-01-02-propriano: sha256:b04b326cf9a147c0
+    sec-02-01-ueberblick: sha256:2539b80d27135cf1
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f0aa9caf1d88c247
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:06da096948f4466c
+    sec-03-01-ueberblick: sha256:d26f384050399027
+    sec-03-02-lava-und-sagone: sha256:d917ebef2eeccc67
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q2.3 Vollbehandlung 24.12.2026
+  notes: 13

@@ -8,7 +8,7 @@ Umfang: 7 Abschnitte, zusammen rund 3 300 Wörter (je Abschnitt etwa 330 bis 650
 
 - Der Band ist als eigene Revierbeschreibung gefasst (Orte als Unterabschnitte, kein Quellenreferat). Pub. 131 11.21 bis 11.31 ist für den Zuschnitt des Bandes vollständig verwertet; keine Ortsangabe, Entfernung oder Höhe weicht ab (stichprobenfrei gegengelesen).
 - Ausführlichkeit: 6 ausreichend (1.1, 1.2, 2.1, 2.2, 2.3, 3.1), 1 strecken (3.2, Hafen Cargèse nur über Feuer). Kein Abschnitt „knapp, Quellen ausgeschöpft“.
-- Sieben kleine Korrekturen sind im PR umgesetzt (Tabelle unten): Feuerkennungen bandweit nach #1102, eine Farbangabe nach der List of Lights, drei Formulierungen, ein Verweis.
+- Sechs kleine Korrekturen sind im PR umgesetzt (Tabelle unten): Feuerkennungen bandweit nach #1102, eine Farbangabe nach der List of Lights, drei Formulierungen, ein Verweis.
 - 13 Hinweise offen (siehe `lektorat-rundumpruefung-2026-12-24.yml`), keiner blockierend, 3 mittel (b-008, b-010, b-012).
 - Ergebnis: Struktur **bestanden mit Hinweisen**, Sprache **bestanden mit Hinweisen**, Schlusskorrektur **bestanden** (Fassung nach den Korrekturen). Haken im NACHARBEIT-Issue #1671: Schlusskorrektur 7 von 7; Sprachlektorat 6 von 7 (nicht 1.1); Strukturlektorat nur 3.1. Keine Abschlüsse, keine Freigabe.
 
