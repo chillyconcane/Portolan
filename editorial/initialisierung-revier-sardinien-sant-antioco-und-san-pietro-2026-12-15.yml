@@ -6,18 +6,18 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen in Sant'Antioco und Calasetta ohne Liegeplatz- und Tiefenangaben; Angabe zum Wellenbrecherbau Calasetta
     (2008) nicht übernommen.
-  richtung: Hafenangaben Sant'Antioco und Calasetta aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  richtung: 'Hafenangaben Sant''Antioco und Calasetta aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37) enthält keine Liegeplatz- und Tiefenangaben für die Yachthäfen von Sant''Antioco und Calasetta; eine andere amtliche Quelle liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Marinas in Carloforte und Gastplätze fehlen; Zuordnung der beiden Richtfeuerlinien zu Nord- und Südkanal nicht aus
     der Quelle belegt.
-  richtung: Hafen- und Kanalangaben gegen Seekarte und Hafenhandbuch prüfen.
+  richtung: 'Hafen- und Kanalangaben gegen Seekarte und Hafenhandbuch prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37 und 12.38) nennt für Carloforte nur Ankerplatz, Wellenbrecher und Kanal; Marinas, Gastplätze und die Zuordnung der Richtfeuerlinien stehen in keiner vorhandenen Quelle, die Seekarte fehlt.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
