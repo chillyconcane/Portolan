@@ -71,6 +71,7 @@ Die Marina Borik liegt 1 sm NW des Stadthafens im Hotel- und Badeviertel Borik; 
 - Wasser und Strom gibt es rund um die Uhr an den Plätzen.
 - An Land stehen ein Konsolenkran für 5 t und Landplätze für Boote; kleinere Arbeiten an Motor und Elektrik werden erledigt.
 - Ob an der Marina selbst getankt werden kann, nennen die Quellen unterschiedlich; sicher ist die Tankstelle im Stadthafen Zadar, rund 1 sm entfernt.
+
 ### Marina Dalmacija
 
 Die Marina Dalmacija in Sukošan, etwa 6 sm SO der Stadt, ist mit rund 1.200 Plätzen eine der größten Marinas der Adria. Tiefen bis 7 m, UKW-Kanal 17, Tel. +385 23 200 300; an der Einfahrt liegt eine Tankstelle. Rt Podvara bei Sukošan trägt ein Feuer mit Rotsektor (Fl.WR 5 s, rot 207° bis 318°, Stand 2025).

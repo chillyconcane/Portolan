@@ -683,3 +683,55 @@ checks:
   report: editorial/inhaltliche-pruefung-paski-zaljev-2026-12-18.md
   note: Nachgetragen am 23.12.2026; zwei unbelegte Sätze entfernt.
   notes: 0
+- id: pr-024
+  kind: language
+  scope:
+  - sec-04-02-zadar
+  - sec-05-01-ueberblick
+  - sec-06-01-dugi-otok
+  - sec-07-02-kornat-und-prolaz-proversa
+  - sec-07-03-zut
+  - sec-07-04-piskera
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-03-sibenik
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '15:03'
+  commit: eefbe9002377cf2428abdac07ade59fc70820523
+  digests:
+    sec-04-02-zadar: sha256:fb37cc170be38794
+    sec-05-01-ueberblick: sha256:bb51d81a7508fa17
+    sec-06-01-dugi-otok: sha256:745eab9f3979fe26
+    sec-07-02-kornat-und-prolaz-proversa: sha256:7175e5439769f858
+    sec-07-03-zut: sha256:6131266b44d87769
+    sec-07-04-piskera: sha256:c3f8d8de9720fe1a
+    sec-08-03-pirovacki-zaljev: sha256:fa9b30eda2c6be38
+    sec-09-03-sibenik: sha256:6df9977f552628ab
+  report: editorial/sprachlektorat-schlusskorrektur-norddalmatien-2026-12-24.md
+  notes: 10
+- id: pr-025
+  kind: proofreading
+  scope:
+  - sec-04-02-zadar
+  - sec-05-01-ueberblick
+  - sec-06-01-dugi-otok
+  - sec-07-02-kornat-und-prolaz-proversa
+  - sec-07-03-zut
+  - sec-07-04-piskera
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-03-sibenik
+  date: '2026-12-24'
+  result: passed
+  time: '15:03'
+  commit: eefbe9002377cf2428abdac07ade59fc70820523
+  digests:
+    sec-04-02-zadar: sha256:fb37cc170be38794
+    sec-05-01-ueberblick: sha256:bb51d81a7508fa17
+    sec-06-01-dugi-otok: sha256:745eab9f3979fe26
+    sec-07-02-kornat-und-prolaz-proversa: sha256:7175e5439769f858
+    sec-07-03-zut: sha256:6131266b44d87769
+    sec-07-04-piskera: sha256:c3f8d8de9720fe1a
+    sec-08-03-pirovacki-zaljev: sha256:fa9b30eda2c6be38
+    sec-09-03-sibenik: sha256:6df9977f552628ab
+  report: editorial/sprachlektorat-schlusskorrektur-norddalmatien-2026-12-24.md
+  notes: 0
