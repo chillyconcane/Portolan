@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.16, S. 16–17; 1.17, S. 18; Feuer Pub. 113 (Nov. 2025) Nr. 22872. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Bandweit (b-006): Die Feuerangaben des Bandes bleiben nach Pub. 113 (Nov. 2025); eine zweite amtliche Feuerliste war nicht erreichbar, daher keine Stichprobe möglich; Positionen von Cala Grande, Almansa und Isla Perejil nicht belegt (Stand 12/2026), keine Textänderung.
+
 ## Manuskript
 
 ### Bucht von Tanger
