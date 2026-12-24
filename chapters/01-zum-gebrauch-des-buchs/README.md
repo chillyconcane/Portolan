@@ -15,13 +15,13 @@ Zeigen, welches Küstenstück der Band abdeckt, worauf seine Angaben beruhen und
 | 1.1 | Überblick | `approved` |
 | 1.2 | Grundlage | `approved` |
 | 1.3 | Stand der Angaben | `approved` |
-| 1.4 | Ortsnamen | `approved` |
-| 1.5 | Zahlen und Richtungen | `approved` |
+| 1.4 | Ortsnamen | `revision` |
+| 1.5 | Zahlen und Richtungen | `revision` |
 | 1.6 | Was das Buch nicht leistet | `approved` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 

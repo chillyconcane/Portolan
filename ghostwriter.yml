@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: approved
+    status: in_progress
     sections:
     - id: sec-01-01-ueberblick
       public: true
@@ -201,7 +201,7 @@ structure:
     sections:
     - id: sec-05-01-was-die-vorlage-regelt
       public: false
-      title: Was die Vorlage regelt
+      title: Einreise, Zoll und Papiere
       path: chapters/05-formalitaeten-in-frankreich/sections/01-was-die-vorlage-regelt.md
   - id: ch-06-sperr-und-schutzgebiete
     public: true

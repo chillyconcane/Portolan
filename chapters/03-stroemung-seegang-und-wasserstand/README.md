@@ -13,7 +13,7 @@ Strömung, Seegang und Wasserstand so beschreiben, dass der Skipper den Abschnit
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Küstenstrom | `revision` |
-| 3.2 | Strom vor Häfen und Kanälen | `approved` |
+| 3.2 | Strom vor Häfen und Kanälen | `revision` |
 | 3.3 | Gezeiten und Wasserstand | `approved` |
 | 3.4 | Seegang | `revision` |
 

@@ -12,7 +12,7 @@ Formalitäten in Frankreich so beschreiben, dass der Skipper den Abschnitt der R
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Was die Vorlage regelt | `revision` |
+| 5.1 | Einreise, Zoll und Papiere | `revision` |
 
 ## Kapitelstatus
 
