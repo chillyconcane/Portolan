@@ -7,9 +7,9 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Die Küste der Maures und der Golf von Saint-Tropez: Kapitel 1 – Cavalaire und die Baie de Cavalaire; Kapitel 2 – Cap Camarat und Saint-Tropez; Kapitel 3 – Port Grimaud und Sainte-Maxime. Der Band.'
-  description: 'Die Küste der Maures und der Golf von Saint-Tropez: Kapitel 1 – Cavalaire und die Baie de Cavalaire; Kapitel 2 – Cap Camarat und Saint-Tropez; Kapitel 3 – Port Grimaud und Sainte-Maxime. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
-  target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  description_short: 'Revierführer für die Küste der Maures von Cavalaire bis Sainte-Maxime: Baie de Cavalaire und Baie de Briande, Cap Camarat und Pampelonne, Saint-Tropez und die Häfen im Golf von Saint-Tropez mit Ansteuerung, Feuern, Liegeplätzen, Ankerplätzen und den örtlichen Anker- und Strandregeln.'
+  description: 'Der Band beschreibt die Küste der Maures zwischen Cap de Cavalaire und Cap Sardinaux. Kapitel 1 führt durch die Baie de Cavalaire mit Port de Cavalaire und die Baie de Briande bis Cap Taillat, Kapitel 2 um Cap Camarat mit seinem großen Feuer in die Anse de Pampelonne und um das Cap de Saint-Tropez mit seinen Untiefen nach Saint-Tropez, Kapitel 3 in den Golf mit den Marines de Cogolin, Port Grimaud und Sainte-Maxime. Die Abschnitte nennen Ansteuerung, Feuer nach dem Leuchtfeuerverzeichnis, Tiefen, Liegeplätze, Funk und Reservierung sowie Ankerplätze mit Wind und Grund. Breiten Raum nehmen die Regeln der Seepräfektur ein: Sperrzonen vor den Stränden, Uferzufahrten, Bojenfelder, das Ankerverbot für Fahrzeuge ab 24 m und der Schutz des Seegrases. Die meisten Buchten schützen gegen Mistral, kaum gegen Ost- und Südostwind; der Band nennt den Schutz je Ort. Tiefen, Seezeichen und Regeln sind mit Stand versehen und vor der Fahrt zu prüfen.'
+  target_audience: 'Skipper, die einen Törn an der Küste zwischen Cavalaire und Sainte-Maxime mit dem Golf von Saint-Tropez selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
   current_edition: 0
@@ -82,7 +82,7 @@ structure:
   chapters:
   - id: ch-01-cavalaire-und-die-baie-de-cavalaire
     public: true
-    title: Cavalaire und die Baie de Cavalaire
+    title: Cavalaire, Cap Lardier und Briande
     path: chapters/01-cavalaire-und-die-baie-de-cavalaire
     status: in_progress
     sections:

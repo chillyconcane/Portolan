@@ -10,7 +10,7 @@ befunde:
     fassen“).'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-02-briande-und-taillat
   art: aufbau
@@ -22,7 +22,7 @@ befunde:
     23.12.2026“, Verweis @src-premar-ramatuelle-266-2025) im Abschnitt.'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: aufbau
@@ -33,7 +33,7 @@ befunde:
     fassen“).'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
   art: aufbau
@@ -44,7 +44,7 @@ befunde:
     fassen“).'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-03-01-ueberblick
   art: aufbau
@@ -55,7 +55,7 @@ befunde:
     fassen“).'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-03-02-sainte-maxime-und-sardinaux
   art: aufbau
@@ -66,7 +66,7 @@ befunde:
     fassen“).'
   richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
     neu fassen, danach Struktur erneut prüfen.'
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-01-01-ueberblick
   art: aufbau
@@ -77,7 +77,7 @@ befunde:
     sind ohne Ort genannt.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-01-02-briande-und-taillat
   art: aufbau
@@ -87,7 +87,7 @@ befunde:
     Tiefen, Platz und Zugang zu Land für Briande und Taillat; Hinweise zu Wind und Schwell bleiben allgemein.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-02-01-ueberblick
   art: aufbau
@@ -97,7 +97,7 @@ befunde:
     Bojen- und Badezonen sowie die Abwasserleitung mit Lage.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
   art: aufbau
@@ -107,7 +107,7 @@ befunde:
     Ankerplätze im Golf, Versorgung, Formalitäten und die Verbotsflächen mit Ort.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-011
   abschnitt: sec-03-01-ueberblick
   art: aufbau
@@ -117,7 +117,7 @@ befunde:
     Anmeldeverfahren, Versorgung sowie Wind- und Seegangslagen im Golf.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-012
   abschnitt: sec-03-02-sainte-maxime-und-sardinaux
   art: aufbau
@@ -127,7 +127,7 @@ befunde:
     Versorgung und Formalitäten.'
   richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
     ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
-  status: offen
+  status: erledigt
 - id: b-013
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -139,7 +139,7 @@ befunde:
   alt: Schlamm und Seegras halten gut, solange nicht auf der steilen Bodenböschung zu tief geankert wird.
   frage: Gibt die NGA hier wörtlich Seegras als guten Ankergrund an, und gilt in der Bucht ein Ankerverbot
     auf Seegras?
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -147,7 +147,7 @@ befunde:
   befund: 'Namensform schwankt: erster Satz „Cap de Cavalaire“, zweiter „Pointe de Cavalaire“. Der Hafen
     ist namenlos („Der Hafen“).'
   richtung: Eine Form aus der Seekarte wählen, Hafennamen nennen.
-  status: offen
+  status: erledigt
 - id: b-015
   abschnitt: sec-01-02-briande-und-taillat
   art: aufbau
@@ -156,7 +156,7 @@ befunde:
     im Fließtext. Sie sind Hinweis- und Bandvorspanntext, brechen die Fachbuchstimme, und der Abschnitt
     nennt keine Positionen, auf die sie sich beziehen.
   richtung: In den Bandvorspann bzw. das Ortsregister verlegen, aus dem Abschnitt entfernen.
-  status: offen
+  status: erledigt
 - id: b-016
   abschnitt: sec-01-02-briande-und-taillat
   art: fakt
@@ -166,7 +166,7 @@ befunde:
     vom 13.12.2026.'
   richtung: Anordnung der Seepräfektur für die Baie de Briande belegen oder als „nicht belegt (Stand 12/2026)“
     kennzeichnen (E11).
-  status: offen
+  status: erledigt
 - id: b-017
   abschnitt: sec-01-02-briande-und-taillat
   art: aufbau
@@ -176,7 +176,7 @@ befunde:
   richtung: Kapitel 1 umbenennen (etwa „Cavalaire, Cap Lardier und Briande“) oder 1.2 in Kapitel 2 verschieben.
     Entscheidung beim Umsetzen.
   frage: Kapitel 1 umbenennen oder 1.2 verschieben?
-  status: offen
+  status: erledigt
 - id: b-018
   abschnitt: sec-03-02-sainte-maxime-und-sardinaux
   art: aufbau
@@ -184,7 +184,7 @@ befunde:
   befund: Der Satz zu Anker- und Fischereiverboten und Muschelkulturen „im ganzen Golf“ gehört in 3.1
     (Golf), nicht in 3.2 (Sainte-Maxime und Sardinaux).
   richtung: Satz nach 3.1 verschieben und in 3.2 auf Sainte-Maxime bezogene Verbote nennen.
-  status: offen
+  status: erledigt
 - id: b-019
   abschnitt: sec-03-02-sainte-maxime-und-sardinaux
   art: sprache
@@ -193,7 +193,7 @@ befunde:
   richtung: Auf „Reedenangaben“ umstellen oder die Reeden im Abschnitt nennen.
   alt: Die Reedenlisten
   neu: Die Reedenangaben
-  status: offen
+  status: erledigt
 - id: b-020
   abschnitt: sec-03-02-sainte-maxime-und-sardinaux
   art: sprache
@@ -203,7 +203,7 @@ befunde:
   richtung: Bezug klären und neu fassen.
   alt: Les Sardinaux und Sèche à l’Huile begrenzen ihre äußeren Enden.
   frage: Welche Bank oder welchen Bereich begrenzen die beiden Punkte an ihrem äußeren Ende?
-  status: offen
+  status: erledigt
 - id: b-021
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -211,7 +211,7 @@ befunde:
   befund: '„Das Feuer steht etwas westlich der Spitze“: Das Feuer ist weder benannt noch mit Kennung,
     Höhe und Tragweite angegeben.'
   richtung: Feuer mit Kennung nach List of Lights in der Schreibweise `Fl.W 4 s, 9 m, 5 sm` eintragen.
-  status: offen
+  status: erledigt
 - id: b-022
   abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
   art: aufbau
@@ -220,7 +220,7 @@ befunde:
     Der Hafen ist trotz Titel nur ein Nebensatz im Gefahrenabsatz.
   richtung: 'Orte als eigene Unterabschnitte gliedern (Ortsgliederung, INITIAL offen): Gefahren vor dem
     Golf, Reede, Hafen.'
-  status: offen
+  status: erledigt
 - id: b-023
   abschnitt: book
   art: aufbau
@@ -231,7 +231,7 @@ befunde:
     `target_audience` nennt Îles d’Hyères und Monaco, die nicht zu Band 3 gehören.'
   richtung: Bandbeschreibung in Q1.4 abschlussfertig neu fassen (mind. 300 Zeichen, Revierfakten wie im
     Buch).
-  status: offen
+  status: erledigt
 - id: b-024
   abschnitt: book
   art: rechtschreibung
