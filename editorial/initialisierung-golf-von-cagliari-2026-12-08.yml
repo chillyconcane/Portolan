@@ -12,6 +12,7 @@ befunde:
     eingearbeitet (Zonenregeln, Ankerflächen Campulongu und Porto Giunco, Bojenfelder, Spiaggia del Riso). Offen: Lage des Ankerplatzes
     vor der Fortezza Vecchia gegenüber der Ankerfläche Campulongu (Zonenkarte ist eine Grafik, vor Ort prüfen); Dekret 2012 ist ein Scan.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Regeln des AMP Capo Carbonara nach Reglement (Zonen A bis D) bestätigt über Wiedergaben des Reglements (mabymare.com, pickandboat.com): Zone A keine Fahrt, kein Ankern; B, C, D Ankern nur auf sandigem Grund ohne Posidonia, ohne Badezonen nach Bestimmung RAS 817 vom 10.05.2013; 5 kn bis 300 m, 10 kn bis 600 m. Text 1.1 folgt dem Disciplinare 2026 mit den Ankerflächen in Zone C und ist enger gefasst als das allgemeine Reglement; Widerspruch nicht festgestellt. Zone des Ankerplatzes vor der Fortezza Vecchia: Zonenkarte nicht gelesen.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -24,6 +25,7 @@ befunde:
     eingearbeitet: Meldung bei der Einsatzzentrale nur für Sportboote ohne Yachthafenziel, 6 kn, Precautionary Area. Offen: Gastplätze, Tiefen,
     Funk der Yachthäfen; Ord. 23/2026 und 24/2026 (Festmacherdienst) und 125/2026 nicht ausgewertet.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Marina di Sant''Elmo rund 300 Liegeplätze (marinasantelmo.it); Marina del Sole am Molo Sant''Elmo UKW 13, Tiefen 5 bis 8 m (Charterbasis csailcharter.it). Nicht ermittelt: Su Siccu, Marina Piccola, Gastplätze, Preise, Meldepflicht an den VTS-Punkten P und Y.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -48,6 +50,7 @@ befunde:
     Ankerfähigkeit von Cala Brigantina, Porto Scudo und Porto di Teulada nicht belegt. Die Ordinanza Canale Porto Pino vom 21.04.2026
     (Kanal bei Sant''Anna Arresi gesperrt, Ende offen) gehört in den Band Sant''Antioco.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: book
   art: fakt

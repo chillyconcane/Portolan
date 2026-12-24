@@ -83,3 +83,7 @@ Für die Berufsschifffahrt sind mehrere Reedegebiete ausgewiesen. Bravo, rund 1,
 In der Ansteuerung liegen mehrere Seekabel; ihre Lage zeigt die Seekarte. Der Fährverkehr im Hafen ist dicht.
 
 Auf der Westseite des Golfs, zwischen Punta Zavorra und Capo Sant’Elia, verzeichnet das Seehandbuch ein Naturschutzgebiet mit eingeschränkter Fischerei, dessen Grenzen in der Seekarte stehen. Art, Zuständigkeit und geltende Regeln dieses Gebiets sind für diesen Stand nicht amtlich bestätigt. Am Capo Sant’Elia liegt das Natura-2000-Gebiet „Monte Sant’Elia, Cala Mosca e Cala Fighera“ (rund 27 ha, überwiegend Land; Managementplan der Gemeinde Cagliari von 2023), und die Küste gehört zum größeren Natura-2000-Gebiet „Costa di Cagliari“. Ob und wie weit sie ins Wasser reichen, ist nicht geklärt. Ein Ankerverbot im Meer ist dafür nicht belegt; für Wasser und Ankern ist die Capitaneria di Porto Cagliari zuständig.
+
+### Liegeplätze Sant'Elmo
+
+Die Marina di Sant'Elmo am Molo Sant'Elmo bietet nach Betreiberangaben rund 300 Liegeplätze an fünf Schwimmstegen und einer Pier. Die Marina del Sole am selben Molo meldet sich auf UKW-Kanal 13 und gibt Tiefen von 5 bis 8 m an. Zu Su Siccu, Marina Piccola, Gastplätzen und der Meldepflicht an den VTS-Punkten P und Y hat das Buch nichts ermittelt.
