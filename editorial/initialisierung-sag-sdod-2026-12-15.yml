@@ -12,25 +12,25 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Kefalos und Kardamena: Liegeplätze und Tiefen in den Häfen nicht belegt.'
-  richtung: Liegeplätze Kefalos (Kamari) und Kardamena ergänzen.
+  richtung: 'Liegeplätze Kefalos (Kamari) und Kardamena ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Kefalos: Pub. 132 (2026) nennt einen kleinen Hafen hinter einer Mole an der Südwestseite der Bucht und Ankerplatz auf 40 m; Kardamena ist dort nur als auffälliger Ferienort beschrieben. Liegeplätze und Tiefen nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Nisyros: Häfen Mandraki und Paloi ohne Liegeplatzangaben.'
-  richtung: Liegeplätze Mandraki und Paloi ergänzen.
+  richtung: 'Liegeplätze Mandraki und Paloi ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Nisyros ohne Liegeplatzangaben für Mandraki und Paloi. Die Zahlen zu „Limenas Mandhraki“ in Abschn. 6.9 (720 m Kai, 3 bis 6 m) gehören zum Hafen von Rhodos, nicht zu Nisyros. Der Hafenplan 451/2 „Mandraki Harbour (Nissiros Island)“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Tilos: Häfen Livadia und Agios Antonios ohne Liegeplatzangaben.'
-  richtung: Liegeplätze in Livadia und Agios Antonios ergänzen.
+  richtung: 'Liegeplätze in Livadia und Agios Antonios ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt für Tilos nur das Ankern kleiner Fahrzeuge mit Ortskenntnis in Ormos Livadia. Pub. 113 (2025) führt in Livadia ein Feuer (Nr. 20285) und in Agios Antonios ein Molenfeuer (Nr. 20288); der Hafenfonds vergibt 2026 die Umweltstudie für „Hafen und Sportboothafen Livadia Tilos“ (Diavgeia, Nachrecherche vom 08.12.2026). Liegeplätze nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -43,23 +43,23 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Panormitis: Liegeplätze und Tiefen nicht belegt.'
-  richtung: Liegeplätze in Panormitis ergänzen.
+  richtung: 'Liegeplätze in Panormitis ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Limin Panormitis als kleine Bucht mit Schutz für Kleinfahrzeuge mit Ortskenntnis; Liegeplätze und Tiefen nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Chalki: Liegeplätze im Hafen Emborio nicht belegt.'
-  richtung: Liegeplätze Emborio ergänzen.
+  richtung: 'Liegeplätze Emborio ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 6.7) beschreibt Ormos Emborio: Kleinfahrzeuge mit Ortskenntnis finden im Sommer am Scheitel Schutz, der Halt ist nicht gut; Liegeplätze nicht genannt. Der Hafenplan 375 „Harbours of Islands Symi – Nisyros – Chalki“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Mehrere Positionen genähert (Kaps Louros und Ammoglossa, Kos-Kanal, Reede, Giali, Pachia und Pergousa, Strongyli,
     Tilos-Häfen, Symi, Nimos, Marmaras, Chalki-Gruppe, Altbestand mit falscher Lage bei Agios Antonios und Panormitis korrigiert).
-  richtung: Positionen im Nachlauf an der Karte prüfen.
+  richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
-  status: offen
+  status: entschieden
