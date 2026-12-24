@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Strom und Hafen.
+Der Abschnitt beschreibt den Strom in der Straße von Preveza und den Hafen von Preveza: Stromrichtungen, Kais, Ankergrund und Kabelquerungen.
 
 ## Kurzbeschreibung
 
-Strom und Hafen.
+Strom in der Straße von Preveza, Kais und Ankergrund vor dem Ort.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Strom ist trotz überwiegenden Gezeiteneinflusses unregelmäßig. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf des Kanals. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; Aktion steht auf der gegenüberliegenden Seite. Die Handelskais besitzen im Quellenstand 4–13 m; vor dem Ort nennt die NGA-Unterlagen 12 m Schlick als Ankergrund. Kabel und Leitungen queren die Straße, in deren Nähe Ankern untersagt ist.
+Der Strom in der Straße von Preveza ist trotz überwiegenden Gezeiteneinflusses unregelmäßig und stark. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf der Fahrrinne. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; das weiße Fort Aktion steht auf der Ostseite der Fahrrinne. Vor den Handelskais nennt der Quellenstand Wassertiefen von 4 bis 13 m. Im Hafen, rund 0,2 sm vor der Ortsmitte, nennt die NGA einen Ankergrund auf 12 m Schlick. Kabel und Leitungen queren die Straße; in der Nähe der Kabel und Leitungen ist Ankern untersagt.

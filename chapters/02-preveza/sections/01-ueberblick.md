@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Die Barre vor Preveza.
+Der Abschnitt erklärt den Zugang zum Amvrakischen Golf: die Straße von Preveza, die Barre davor, das ausgebaggerte Fahrwasser und das Wrack vor der Einfahrt.
 
 ## Kurzbeschreibung
 
-Die Barre vor Preveza.
+Straße von Preveza, Barre und ausgebaggertes Fahrwasser.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die gewundene Straße von Preveza führt vom Ionischen Meer in den Amvrakischen Golf. Vor ihr liegt eine aus grobem Sand, Kies und Bewuchs bestehende Barre. Durch diese führt das ausgebaggerte Fahrwasser Alexandrou Chrisanthi, das die NGA mit 60 m Breite und 8,8 m Baggertiefe beschreibt. Feuer, Richtlinie und Leuchttonnen kennzeichnen es im Quellenstand. Etwa 1 sm westlich des mittleren Eingangsbereichs verzeichnet die Quelle ein gefährliches Wrack. Die alten Fahrwassertiefen werden nicht als heutige Freigabe übernommen.
+Die gewundene Straße von Preveza führt vom Ionischen Meer in den Amvrakischen Golf. Vor ihr liegt eine aus grobem Sand, Kies und Bewuchs bestehende Barre. Durch diese führt das ausgebaggerte Fahrwasser Alexandrou Chrisanthi, das die NGA mit 60 m Breite und 8,8 m Baggertiefe beschreibt. Ein Richtfeuer und Leuchttonnen kennzeichnen es im Quellenstand. Etwa 1 sm westlich der Mitte der Einfahrt verzeichnet die Quelle ein gefährliches Wrack. Die alten Fahrwassertiefen werden nicht als heutige Freigabe übernommen.

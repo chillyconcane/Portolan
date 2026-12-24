@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Paxos: Küstenbild und Gefahren.
+Der Abschnitt zeigt, wie sich Paxos von See aus darstellt: Lage vor dem Festland, Küstenform, auffällige Landmarken, das Feuer am Nordkap und das vorgelagerte Riff Panagia.
 
 ## Kurzbeschreibung
 
-Paxos: Küstenbild und Gefahren.
+Lage, Küste, Landmarken und Gefahren von Paxos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist eine eigenständige Gefahr im sonst tieferen äußeren Inselraum.
+Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Rund 2,5 sm nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist die einzige abgesetzte Gefahr dieser Umgebung.

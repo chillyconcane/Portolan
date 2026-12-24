@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Salaora und die Nordseite.
+Der Abschnitt beschreibt die Nordseite des Golfs: Bucht von Salaora, Untiefen vor dem Nordufer, die Ankerplätze bei Salaora und Kopraina und die angrenzenden Lagunen.
 
 ## Kurzbeschreibung
 
-Salaora und die Nordseite.
+Bucht von Salaora, Nordufer, Kopraina und Lagunen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Südlich des Kaps Salaora nennt die NGA 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen.
+In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Rund 0,7 sm südlich des Kaps Salaora nennt die NGA einen Ankerplatz auf 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen.

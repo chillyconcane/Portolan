@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Vonitsa, Loutraki und Amfilochia.
+Der Abschnitt beschreibt die Buchten der Süd- und Südwestseite des Golfs: Vonitsa, Loutraki mit Palaiomilos und Amfilochia, jeweils mit Ankertiefen und Landmarken.
 
 ## Kurzbeschreibung
 
-Vonitsa, Loutraki und Amfilochia.
+Die Buchten von Vonitsa, Loutraki und Amfilochia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt 10–14 m nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt mit 4–6 m vor dem Dorf; an der Westseite liegt Palaiomilos mit 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die NGA-Unterlagen 15–20 m.
+Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt einen Ankerplatz auf 10–14 m, rund 0,2 sm nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt, in dem kleine Fahrzeuge vor dem Dorf auf 4–6 m ankern. An der Westseite liegt Palaiomilos mit Ankergrund auf 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die NGA einen Ankerplatz auf 15–20 m.
