@@ -26,9 +26,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Sperrkreis 250 m um eine ozeanographische Tonne bei 45°20,0'N, 12°31,0'E aus dem früheren Text gestrichen, weil in Pub. 131 (2025) nicht belegt.
-  richtung: Gegen Seekarte oder Ordinanz der Capitaneria Venezia prüfen; bei Bestätigung in 2.2 oder 4.2 wieder aufnehmen.
+  richtung: 'Gegen Seekarte oder Ordinanz der Capitaneria Venezia prüfen; bei Bestätigung in 2.2 oder 4.2 wieder aufnehmen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In Pub. 131 (2025) nicht belegt; Seekarte oder Ordinanza der Capitaneria Venezia lagen nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-04-po-di-levante-bis-brenta
   art: fakt
@@ -42,9 +42,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Feuer bei Volano und Goro nicht sicher zuzuordnen (Pub. 113 Nr. 11420 und 11424 unter der Gruppe PORTO GARIBALDI); Feuer am Po di Goro (Bauwerk 24 m) in der Liste nicht gefunden.
-  richtung: Am Original der Liste prüfen.
+  richtung: 'Am Original der Liste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 11420 (Entrance E side, 44°50,4′N, 12°17,4′E, Fl G, privat) und Nr. 11424 (W side, 44°47,0′N, 12°14,0′E, Fl R, privat) stehen unter Porto Garibaldi; ob sie Volano und Goro sind, ist nur über die Lage zu vermuten. Ein Feuer am Po di Goro mit 24 m Bauwerk ist in der Liste nicht zu finden.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: buchweit
@@ -58,16 +58,17 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: 8 von 18 Orten ohne Position (Adige und Brenta, vier Kanäle in Venedig, Cortellazzo, Falconera, Baseleghe); die Position von Porto Caleri ist fraglich (b-005). OSM-Abgleich erst im Korrekturlauf.
-  richtung: Korrekturlauf mit OSM.
+  richtung: 'Korrekturlauf mit OSM. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Vier Venediger Kanäle und die Flussmündungen haben keine eindeutigen Punktpositionen; OSM-Abgleich im Korrekturlauf (Porto Caleri ist mit b-005 berichtigt).'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
   frage: 'Nicht ermittelt (23.12.2026): Die EU-Zoll- und Schengen-Grundlagen werden zentral in banduebergreifende-nachpruefungen.yml geführt; in den Bandquellen gibt es dafür keinen weiteren Beleg.'
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  status: entschieden
 - id: b-010
   abschnitt: book
   art: buchweit
