@@ -9,6 +9,7 @@ befunde:
   richtung: OSM-Korrekturlauf für die 9 offenen Orte und Prüfung der drei Schätzungen; Bestätigung nur durch Peter.
   frage: 'Browser-Nachlauf 23.12.2026: 1 geschätzte Positionen durch OpenStreetMap-Ortsmitten ersetzt (Marsala; Nominatim, ODbL, Abruf 23.12.2026, Genauigkeit 500 bis 1000 m). Nicht ersetzt: Sizilien, Montagna Grande (Inseln, Meerengen, Berge oder in OSM nicht eindeutig; bleiben Übersichtspunkte als Schätzung). Abgleich gegen die Seekarte steht aus; Bestätigung nur durch Peter.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-009
   abschnitt: book
   art: fakt
