@@ -9,7 +9,8 @@ befunde:
     (26 Wörter) nennt nur 1,6 m und Versandung.'
   richtung: Belegbare Hafenführer- und Pub.-131-Angaben ergänzen (Versorgung, Ankern vor Saintes-Maries, Zufahrtstiefe
     der Mündung); sonst als „knapp, Quellen ausgeschöpft“ vermerken. Kein Fülltext.
-  status: offen
+  status: erledigt
+  neu: 'Port Gardian um Gastpontons O/P, Versorgung, Bürozeiten ergänzt; Ankern vor dem Ort und Petit-Rhône-Mündung knapp, Quellen ausgeschöpft (Q4.4).'
   quelle: Abschnitt 1.1, Port Gardian, Petit-Rhône-Mündung
 - id: b-002
   abschnitt: sec-01-02-beauduc-faraman-und-grand-rhone
@@ -18,7 +19,8 @@ befunde:
   befund: Die beiden Schlussabsätze „Redaktionsstand“ und „Positionsangaben“ sind Bandhinweise, stehen aber am Ende
     von Abschnitt 1.2.
   richtung: In den Bandvorspann oder Nachspann verlegen oder streichen; Entscheidung bei .4.
-  status: offen
+  status: erledigt
+  neu: 'Bandhinweise am Ende von 1.2 gestrichen (Q4.4).'
   quelle: Abschnitt 1.2, letzte beide Absätze
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -30,7 +32,8 @@ befunde:
     Port de Carteau. Port-Saint-Louis selbst hat damit keine Hafendaten.
   richtung: Zuordnung gegen Hafenführer und Betreiberseite klären; Block unter einer eigenen Überschrift „Yachthafen
     Port-Saint-Louis“ führen, für Carteau getrennte Angaben oder „nicht belegt (Stand 12/2026)“.
-  status: offen
+  status: erledigt
+  neu: 'Hafenbüro, Ponton A, Betreiber gehören zum Yachthafen Port-Saint-Louis (bord-de-mer.com, Figaro Nautisme); eigener Block, Carteau als Fischereihafen, Yachtangaben nicht belegt (Q4.4).'
   frage: Gehören Hafenbüro, Ponton A und 6 bis 7 m Wassertiefe zu Port-Saint-Louis oder zu Port de Carteau?
   quelle: Abschnitt 2.1, „Hafenbüro und Liegeplätze“
 - id: b-004
@@ -40,7 +43,8 @@ befunde:
   befund: 'Ausführlichkeit: strecken (nach Klärung von b-003). Liegeplatzzahl, Versorgung und Wetterschutz des Yachthafens
     Port-Saint-Louis fehlen; Port de Carteau nur mit Lage und Richtfeuer.'
   richtung: Nach b-003 belegbare Hafenangaben ergänzen oder „nicht belegt (Stand 12/2026)“ setzen.
-  status: offen
+  status: erledigt
+  neu: 'Liegeplätze, Gastplätze, Versorgung, Bürozeiten ergänzt; Carteau knapp, Quellen ausgeschöpft (Q4.4).'
   quelle: Abschnitt 2.1
 - id: b-005
   abschnitt: sec-02-02-schleuse-und-aussenbereich
@@ -50,7 +54,8 @@ befunde:
     aber den „Avis à la batellerie“ (Schifffahrtsmitteilung der Wasserstraßenverwaltung). Betreiber und Quelle stimmen
     nicht überein.
   richtung: Herausgeber des Fahrplans klären und Text oder Quellenzeile angleichen.
-  status: offen
+  status: erledigt
+  neu: 'Text an Quellenzeile angeglichen: Avis à la batellerie (2016) (Q4.4).'
   frage: 'Wer hat den Fahrplan von 2016 veröffentlicht: Hafenbetreiber oder Wasserstraßenverwaltung (Avis à la batellerie)?'
   quelle: Abschnitt 2.2, „Betrieb der Schleuse“
 - id: b-006
@@ -60,7 +65,8 @@ befunde:
   befund: Das Feuer Annibal Est ist mit „Q(2) W 10 s“ angegeben, als Ost-Kardinalzeichen wäre Q(3) 10 s zu erwarten
     (Roustan Est in 1.2 steht richtig mit Q(3)). Das Feuerverzeichnis ist nicht in den Abgleich vom 15.12.2026 aufgenommen.
   richtung: Gegen Pub. 113 (Feuerverzeichnis) prüfen und Kennung berichtigen oder bestätigen.
-  status: offen
+  status: erledigt
+  neu: 'Pub. 113 (Nov. 2025) Nr. 6395 nennt Q(2)W 10 s bei E. Cardinal; Kennung beibehalten, Widerspruch im Text als nicht belegt vermerkt (Q4.4).'
   alt: Annibal Est Q(2)W 10 s
   frage: Q(2) oder Q(3) für Annibal Est laut Feuerverzeichnis?
   quelle: Abschnitt 2.2, Feuer
@@ -71,7 +77,8 @@ befunde:
   befund: Die Hafendaten von Saint-Gervais stehen im Block „Häfen an der Côte Bleue und im Golf von Fos“ in Abschnitt
     4.1, der Ort selbst wird in 3.1 beschrieben (Fos, 38 Wörter, und Saint-Gervais ohne Liegeplatz-, Gast- und Tiefenangaben).
   richtung: Saint-Gervais-Block nach 3.1 unter „Saint-Gervais“ verschieben; Abschnitte danach erneut prüfen.
-  status: offen
+  status: erledigt
+  neu: 'Saint-Gervais-Block nach 3.1 verschoben (Q4.4).'
   quelle: Abschnitte 3.1 und 4.1
 - id: b-008
   abschnitt: sec-03-02-port-de-bouc-und-caronte
@@ -83,7 +90,8 @@ befunde:
     Klappbrücke an der Osteinfahrt ist, bleibt offen.'
   richtung: Brücken benennen und einander zuordnen (Pont Levant = Klappbrücke an der Osteinfahrt?); Zeiten dann
     dort einsetzen oder Widerspruch auflösen.
-  status: offen
+  status: erledigt
+  neu: 'Pont Levant = Klappbrücke an der Osteinfahrt (Quai Kléber zwischen Île und Jonquières, öffnet in der Mitte; PACA Tourisme); Zeiten dort eingesetzt (Q4.4).'
   frage: Ist der Pont Levant die Klappbrücke an der Osteinfahrt des Canal de Caronte?
   quelle: Abschnitt 3.2, „Brücken“ und „Häfen und Brücken“
 - id: b-009
@@ -93,7 +101,8 @@ befunde:
   befund: Die Hafendaten für Carro stehen in 3.2, der Hafen wird in 4.1 beschrieben; die Daten für Port-de-Bouc
     stehen im Block des Étang de Berre statt unter Port-de-Bouc.
   richtung: Hafenblöcke je Ort bei der Ortsbeschreibung führen (Carro nach 4.1, Port-de-Bouc nach „Port-de-Bouc“).
-  status: offen
+  status: erledigt
+  neu: 'Carro nach 4.1, Port-de-Bouc unter Port-de-Bouc, Martigues unter Canal de Caronte (Q4.4).'
   quelle: Abschnitt 3.2, Block „Häfen und Brücken“
 - id: b-010
   abschnitt: sec-04-01-ueberblick
@@ -103,7 +112,8 @@ befunde:
     statt bei Sausset-les-Pins, Carry-le-Rouet und (siehe b-007) Saint-Gervais. Ausführlichkeit: Anse de Laurons,
     Îlot d’Aragnon, Carro knapp, Quellen ausgeschöpft (Pub. 131 nennt je einen Satz).'
   richtung: Hafenangaben bei den Orten führen; Kurzstellen als „knapp, Quellen ausgeschöpft“ vermerken.
-  status: offen
+  status: erledigt
+  neu: 'Hafenangaben bei den Orten; Kurzstellen knapp, Quellen ausgeschöpft (Q4.4).'
   quelle: Abschnitt 4.1
 - id: b-011
   abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
@@ -114,7 +124,8 @@ befunde:
     östlich von Carry-le-Rouet steht auch in 4.1. Leser müssen drei Stellen vergleichen.
   richtung: „Schutzzonen“ und „Anordnungen“ zu einem Abschnitt mit den amtlichen Angaben zusammenführen; Doppelungen
     streichen.
-  status: offen
+  status: erledigt
+  neu: 'Zu einem Block „Schutzzonen und Ankerverbote“ zusammengeführt (Q4.4).'
   quelle: Abschnitt 4.2
 - id: b-012
   abschnitt: book
@@ -134,5 +145,6 @@ befunde:
     die Côte Bleue nur „bis Cap Méjean“, der Text reicht bis Pointe Esquilladou (Île de l’Erevine fehlt); kein weiterer
     Widerspruch.'
   richtung: In .4 Île de l’Erevine und Pointe Esquilladou in die Beschreibung aufnehmen; sonst unverändert.
-  status: offen
+  status: erledigt
+  neu: 'Île de l’Erevine, Pointe Esquilladou, Hafenangaben, Pont Levant ergänzt (790 Zeichen) (Q4.4).'
   quelle: ghostwriter.yml
