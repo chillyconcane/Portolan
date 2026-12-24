@@ -63,3 +63,7 @@ Im Meeresschutzgebiet Tavolara Punta Coda Cavallo gelten zonenabhängige Regeln.
 #### Feuer
 
 Feuer (Stand 2025): Isola Tavolara, Punta Timone LFl(2) W 10s, Feuerhöhe 72 m, Tragweite 15 sm.
+
+### Ankern im Meeresschutzgebiet
+
+Nach dem Reglement von 2014 darf in den Zonen B und C nur auf Sand oder Kies und in den eigens ausgewiesenen und ausgerüsteten Bereichen geankert werden. Auf Seegras und Korallengrund ist das Ankern überall im Schutzgebiet verboten, in Zone A auch die Fahrt. Wasserfahrzeuge mit Schleppgeräten und Wassermotorräder sind nicht zugelassen. Ob ein Ankerplatz dieses Abschnitts erlaubt ist, hängt von seiner Zone ab und lässt sich nur mit der Zonenkarte der Verwaltung klären.
