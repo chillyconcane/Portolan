@@ -30,7 +30,7 @@ Zwischen Ochthonia und der Mitte der Bucht läuft der Strom mit 1,2 kn nach Süd
 
 ### Akra Kafireas
 
-Akra Kafireas (38°10′N 24°35′E) ist die Südostspitze Euböas. Das Feuer steht vor dem Kap auf Nisis Arapis und zeigt Fl(2) W 15s, 34 m, 10 sm (Stand 2025).
+Akra Kafireas (38°10′N 24°35′E) ist die Südostspitze Euböas. Das Feuer steht vor dem Kap auf Nisis Arapis und zeigt Fl(2)W 15 s, 34 m, 10 sm (Stand 2025).
 
 ### Akra Ochthonia
 
