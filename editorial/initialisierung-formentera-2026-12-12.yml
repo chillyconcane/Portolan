@@ -26,9 +26,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 18 von 32 Orten haben eine geschätzte oder aus Pub. 131 abgeleitete Position; 14 Positionen stammen direkt aus der Quelle. Ein OSM- oder Kartenabgleich und die Autorenprüfung stehen aus.
-  richtung: Korrekturlauf mit Seekarte und OSM; bestätigte Positionen nur durch den Autor.
+  richtung: 'Korrekturlauf mit Seekarte und OSM; bestätigte Positionen nur durch den Autor. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte oder OSM braucht eine Quelle, die im Projekt nicht vorliegt; Positionen werden nur durch den Autor bestätigt.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: buchweit
@@ -55,6 +55,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Die Angaben zu Strömungen im Freu Grande stammen aus Pub. 131 und sind nicht durch aktuelle amtliche Quellen bestätigt.
-  richtung: Aktuelle Bekanntmachungen und Revierinformationen prüfen; als Erfahrungswert kennzeichnen, falls keine amtliche Bestätigung vorliegt.
+  richtung: 'Aktuelle Bekanntmachungen und Revierinformationen prüfen; als Erfahrungswert kennzeichnen, falls keine amtliche Bestätigung vorliegt. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Abgleichsfassung Stand 27.08.2026, Abschn. 4.13) bestätigt die Strömungsangabe unverändert; eine aktuelle amtliche Bekanntmachung zu den Strömungen im Freu Grande wurde nicht gefunden.'
-  status: offen
+  status: entschieden
