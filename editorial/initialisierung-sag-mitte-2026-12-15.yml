@@ -12,9 +12,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Naoussa: Liegeplätze für Yachten nicht belegt.'
-  richtung: Yachtplätze im Hafen Naoussa mit Datum ergänzen.
+  richtung: 'Yachtplätze im Hafen Naoussa mit Datum ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Ormos Naousis als großen, sicheren Naturhafen, der mehrere Schiffe aufnehmen kann, nennt aber keine Yachtliegeplätze; der Text enthält diese Angaben bereits.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -27,31 +27,31 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Koufonisia: Hafen Pargianos ohne Liegeplätze und Tiefen.'
-  richtung: Liegeplätze und Tiefen im Hafen Koufonisia ergänzen.
+  richtung: 'Liegeplätze und Tiefen im Hafen Koufonisia ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt Koufonisia nur mit dem Feuer an der Westseite von Ano Koufonisos, ohne Angaben zum Hafen Pargianos. Der Hafenplan 34 „Bays and Harbours of Islands Paros – Schoinoussa – Donoussa – Irakleia and Koufonissos“ des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-03-02-schinoussa-iraklia-und-donoussa
   art: fakt
   schweregrad: gering
   befund: 'Schinoussa, Iraklia und Donoussa: Häfen und Liegeplätze nicht belegt.'
-  richtung: Häfen der drei Inseln mit Liegeplätzen ergänzen.
+  richtung: 'Häfen der drei Inseln mit Liegeplätzen ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt Schinoussa und Iraklia als Inseln mit Felsen und Untiefen, zu Donoussa findet sich kein Treffer; Häfen und Liegeplätze nicht belegt. Der Hafenplan 34 des Hydrographischen Dienstes (hnhs.gr) liegt hier nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Katapola und Aigiali: Liegeplätze für Yachten nicht belegt.'
-  richtung: Yachtplätze in Katapola und Aigiali mit Datum ergänzen.
+  richtung: 'Yachtplätze in Katapola und Aigiali mit Datum ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Katapola und Aigiali: Pub. 132 (2026, Abschn. 14.16 und 14.18) nennt für Katapola den 60 m langen Hauptkai und für Aigiali einen 95 m langen Liegeplatz mit bis 6 m (beides im Text); Yachtplätze stehen dort nicht. Der Hafenplan 423/4 „Katapola Bay and Harbour (Amorgos Island)“ des Hydrographischen Dienstes liegt hier nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Mehrere Positionen genähert (Parikia, Marmara, Paros-Naxos-Straße, Naxos-Stadt, Buchten im Süden von Naxos, Kleine
     Kykladen, Antikeri, Gramvousa, Kalotiri, Liadi).
-  richtung: Positionen im Nachlauf an der Karte prüfen.
+  richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
-  status: offen
+  status: entschieden
