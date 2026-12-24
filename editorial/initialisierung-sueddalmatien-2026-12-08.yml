@@ -93,7 +93,8 @@ befunde:
   befund: Liegeplätze auf Koločep und Ankerbucht Saplunara (Mljet) nicht beschrieben; bei Bedarf ergänzen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   frage: 'Nicht ermittelt (23.12.2026): Die Quellen nennen keine Liegeplätze auf Koločep und keine Ankerbucht Saplunara; ohne Beleg wird nichts ergänzt.'
-  status: offen
+  quelle: 'Q8a 24.12.2026: Quellen nennen keine Liegeplätze auf Koločep und keine Ankerbucht Saplunara; der Text sagt das („Liegeplätze auf Koločep sind in diesem Band nicht beschrieben“). Nichts ohne Beleg ergänzt.'
+  status: entschieden
 - id: b-010
   abschnitt: sec-05-03-gefahren-um-lastovo
   art: fakt
