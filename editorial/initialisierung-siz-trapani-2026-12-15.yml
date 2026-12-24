@@ -21,30 +21,30 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo fehlen; Reichweite des Feuers Punta di Solanto
     fehlt.
-  richtung: Marinaangaben und Feuerverzeichnis nachschlagen.
+  richtung: 'Marinaangaben und Feuerverzeichnis nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Reichweite des Feuers Punta di Solanto im Text ergänzt (Pub. 113, Nov. 2025, Nr. 9984). Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo: keine Quelle im Projekt, Hafenquelle nötig.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Tiefen für Yachten in Marsala fehlen.
-  richtung: Marinaangaben nachschlagen.
+  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Bojenfelder Marettimo fehlen; Sperrgebiet 37°46,5′N 11°58,5′E nur als Meldung von 1998.
-  richtung: Verordnung des Schutzgebiets und Seekarte prüfen.
+  richtung: 'Verordnung des Schutzgebiets und Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.25, nennt weiter nur die Meldung von 1998 und die Meeresschutzzone ohne Einzelheiten; Bojenfelder und aktuelle Verordnung sind nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Position der Stadtorte (Castellammare, San Vito, Trapani, Marsala) als Schätzung, Punta Pizzolungo genähert.
-  richtung: Positionen an der Seekarte prüfen.
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
-  status: offen
+  status: entschieden
