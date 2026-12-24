@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.3, S. 453. Das Feuer am Po di Goro (24 m) ist in der Liste Pub. 113 (Nov. 2025) nicht eindeutig gefunden, deshalb ohne Kennung. Sichtbarer Quellenmarker entfernt. Keine Freigabe.
 
+**Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-001: Lücke Goro gekennzeichnet. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+
 ## Manuskript
 
 Die Sacca di Goro (44°50'N, 12°18'E) ist eine flache Lagunenbucht nördlich von Porto di Volano. Untiefen verlegen sie weitgehend; sie eignet sich nur für kleine Fahrzeuge. In ihrer Einfahrt, etwa 4 sm südöstlich von Porto di Volano, findet man 8 m Wassertiefe zum Ankern.
@@ -35,4 +37,4 @@ Der Ort Goro liegt 1 sm landeinwärts vom Kopf der Bucht, Gorino 1 sm landeinwä
 
 Dicht östlich der Bucht mündet der Po di Goro. Auf der Südwestseite seiner Mündung steht ein Feuer auf einem 24 m hohen Bauwerk. Unmittelbar nordöstlich davon mündet der Po della Gnocca, auch Donzella genannt, mit zwei Armen.
 
-Die Rada di Goro südlich der Sacca schützt bei allen Winden außer aus Süd bis Ost; bei diesen Winden wird die Reede gefährlich. Der beste Ankerplatz liegt auf 8 m etwa 3,5 sm südwestlich des Feuers am Po di Goro, auf Schlick und Ton mit überall gutem Halt. Das Fahren im Hafen von Goro und in den vorgelagerten Untiefen gilt allgemein auch für kleine Fahrzeuge als unsicher.
+Die Rada di Goro südlich der Sacca schützt bei allen Winden außer aus Süd bis Ost; bei diesen Winden wird die Reede gefährlich. Der beste Ankerplatz liegt auf 8 m etwa 3,5 sm südwestlich des Feuers am Po di Goro, auf Schlick und Ton mit überall gutem Halt. Das Fahren im Hafen von Goro und in den vorgelagerten Untiefen gilt allgemein auch für kleine Fahrzeuge als unsicher. Für Liegeplätze für Yachten und Versorgung in Goro liegen für diesen Stand keine belegten Angaben vor.
