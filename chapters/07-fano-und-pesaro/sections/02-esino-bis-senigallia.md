@@ -37,7 +37,7 @@ Der Esino (43°39'N, 13°22'E) mündet durch ein Tal unter einer großen Brücke
 
 ### Senigallia
 
-Senigallia (43°43'N, 13°13'E), ein Badeort an der Mündung des Misa, ist an einem großen, hellen Badepavillon dicht SO der Stadt und am roten Glockenturm des Rathauses zu erkennen, der sich durch viereckige Form, Kuppel, große Fenster und Balustraden aus weißem Marmor von den anderen Türmen abhebt. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen, 3 m tief, für Fischer, Yachten und kleine Fahrzeuge; dicht NW stehen zwei hohe Schornsteine. Der Hafen ist plötzlichen Hochwassern des Flusses ausgesetzt. Das Feuer Senigallia steht auf einem weißen Turm mit schwarzem Band an der Ostmole: L.Fl.(2)W 15s, 17 m, 15 sm, mit AIS; am Kopf der Ostmole Fl.Y 3s, 9 m, 8 sm. Der Hafen hört UKW-Kanal 11 und 16. Liegeplätze für Gastyachten sind nicht belegt.
+Senigallia (43°43'N, 13°13'E), ein Badeort an der Mündung des Misa, ist an einem großen, hellen Badepavillon dicht SO der Stadt und am roten Glockenturm des Rathauses zu erkennen, der sich durch viereckige Form, Kuppel, große Fenster und Balustraden aus weißem Marmor von den anderen Türmen abhebt. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen, 3 m tief, für Fischer, Yachten und kleine Fahrzeuge; dicht NW stehen zwei hohe Schornsteine. Der Hafen ist plötzlichen Hochwassern des Flusses ausgesetzt. Das Feuer Senigallia steht auf einem weißen Turm mit schwarzem Band an der Ostmole: L.Fl.(2)W 15 s, 17 m, 15 sm, mit AIS; am Kopf der Ostmole Fl.Y 3 s, 9 m, 8 sm. Der Hafen hört UKW-Kanal 11 und 16. Liegeplätze für Gastyachten sind nicht belegt.
 
 Ankern NO der Molenköpfe auf 9 m, Sand; bei NO-Wind gefährlich. Etwa 1 sm vor der Küste, 1,4 sm NNW von Senigallia, liegt ein Sperrgebiet.
 

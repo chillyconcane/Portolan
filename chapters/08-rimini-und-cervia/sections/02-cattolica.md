@@ -37,8 +37,8 @@ Cattolica (43°58'N, 12°45'E) hat einen kleinen, flachen, von zwei Molen gesch�
 
 ### Feuer
 
-Das Feuer Cattolica steht auf einem weißen, schwarz gebänderten viereckigen Bauwerk von 17 m an der Wurzel der Ostmole: Mo.(O)W 14s, 17 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 3s, 10 m, 8 sm und Fl.G 3s, 10 m, 8 sm.
+Das Feuer Cattolica steht auf einem weißen, schwarz gebänderten viereckigen Bauwerk von 17 m an der Wurzel der Ostmole: Mo.(O)W 14 s, 17 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 3 s, 10 m, 8 sm und Fl.G 3 s, 10 m, 8 sm.
 
 ### Porto Verde
 
-Etwa 1 sm WNW liegt der kleine Hafen Porto Verde mit den Feuern Iso.R 2s und Iso.G 2s, je 3 sm. ADAC Skipper nennt für Portoverde 350 Liegeplätze für Yachten bis 20 m, höchstens 3,5 m Tiefgang und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft westlich der Conca-Mündung durch einen befeuerten Kanal in das alte Becken ein oder zweigt nach Backbord in das neue ab.
+Etwa 1 sm WNW liegt der kleine Hafen Porto Verde mit den Feuern Iso.R 2 s und Iso.G 2 s, je 3 sm. ADAC Skipper nennt für Portoverde 350 Liegeplätze für Yachten bis 20 m, höchstens 3,5 m Tiefgang und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft westlich der Conca-Mündung durch einen befeuerten Kanal in das alte Becken ein oder zweigt nach Backbord in das neue ab.

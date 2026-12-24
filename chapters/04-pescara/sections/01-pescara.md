@@ -39,7 +39,7 @@ Pescara-Porto Nuova mit Fabriken und weißen Gebäuden liegt am Südostufer, Pes
 
 ### Feuer
 
-Das Hauptfeuer Pescara, Fl.(3)W 20s, 12 m, 17 sm, steht an der Wurzel der Nordmole. Das Seehandbuch nennt als Träger einen der 30 m hohen Silos, das Leuchtfeuerverzeichnis ein weißes zweistöckiges Gebäude. Vor der Einfahrt liegt ein abgesetzter Wellenbrecher; sein Feuer am Westende (Fl.R) war 2018 vorübergehend gelöscht, das Feuer Fl.(2)G 10s, 10 m, 7 sm ist in Betrieb. Die Molen der Marina tragen Fl.G 5s, 9 m, 4 sm sowie die Feuer Scirocco Fl.R 4s, 11 m, 1 sm und Maestro Fl.G 4s.
+Das Hauptfeuer Pescara, Fl.(3)W 20 s, 12 m, 17 sm, steht an der Wurzel der Nordmole. Das Seehandbuch nennt als Träger einen der 30 m hohen Silos, das Leuchtfeuerverzeichnis ein weißes zweistöckiges Gebäude. Vor der Einfahrt liegt ein abgesetzter Wellenbrecher; sein Feuer am Westende (Fl.R) war 2018 vorübergehend gelöscht, das Feuer Fl.(2)G 10 s, 10 m, 7 sm ist in Betrieb. Die Molen der Marina tragen Fl.G 5 s, 9 m, 4 sm sowie die Feuer Scirocco Fl.R 4 s, 11 m, 1 sm und Maestro Fl.G 4 s.
 
 ### Marina di Pescara
 

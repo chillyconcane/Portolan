@@ -33,15 +33,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ![](bild:img-11-02-isole-tremiti-lageplan)
 
-Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Domino, San Nicola, Caprara und Il Cretaccio. Alle sind im Vergleich zum Festland niedrig. Die Inseln liegen im Meeresschutzgebiet Isole Tremiti, das zum Nationalpark Gargano gehört.
+Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Domino, San Nicola, Caprara und Il Cretaccio. Alle sind im Vergleich zum Festland niedrig. Die Inseln liegen im Meeresschutzgebiet Isole Tremiti im Nationalpark Gargano.
 
 ### San Domino
 
-San Domino ist die größte und südlichste Insel, am fruchtbarsten und bebaut, mit felsigen, zerrissenen Küsten und mehreren Grotten. Das Ostende bildet eine kurze gelbliche Halbinsel mit Strand, die Westspitze Punta Secca eine flache, schwärzliche, schmale Halbinsel. Am Südende steht ein 116 m hoher Hügel. Auf der Südwestspitze, Punta del Diavolo, steht ein Feuer auf einem 16 m hohen Turm: Fl.(3)W 10s, 48 m, 11 sm, sichtbar von 300° bis 175°.
+San Domino ist die größte und südlichste Insel, am fruchtbarsten und bebaut, mit felsigen, zerrissenen Küsten und mehreren Grotten. Das Ostende bildet eine kurze gelbliche Halbinsel mit Strand, die Westspitze Punta Secca eine flache, schwärzliche, schmale Halbinsel. Am Südende steht ein 116 m hoher Hügel. Auf der Südwestspitze, Punta del Diavolo, steht ein Feuer auf einem 16 m hohen Turm: Fl.(3)W 10 s, 48 m, 11 sm, sichtbar von 300° bis 175°.
 
 ### San Nicola
 
-San Nicola ist mit dem Ostende von San Domino durch ein Riff unter 5 m verbunden. Am Südwestende liegt das Dorf Tremiti mit Kirche und Signalstation und einem kleinen Bootshafen; am Molenkopf steht ein Feuer Fl.G 3s, 9 m, 3 sm. Nahe dem Nordende steht das Feuer San Nicola, Fl.(4)W 15s, 87 m, 12 sm. Etwa 250 m nördlich der Südwestspitze liegt ein gefährliches Unterwasserhindernis, durch eine Tonne bezeichnet.
+San Nicola ist mit dem Ostende von San Domino durch ein Riff unter 5 m verbunden. Am Südwestende liegt das Dorf Tremiti mit Kirche und Signalstation und einem kleinen Bootshafen; am Molenkopf steht ein Feuer Fl.G 3 s, 9 m, 3 sm. Nahe dem Nordende steht das Feuer San Nicola, Fl.(4)W 15 s, 87 m, 12 sm. Etwa 250 m nördlich der Südwestspitze liegt ein gefährliches Unterwasserhindernis, durch eine Tonne bezeichnet.
 
 ### Il Cretaccio
 
@@ -49,11 +49,11 @@ Il Cretaccio, gelblich und sehr unregelmäßig, liegt auf einem Riff 0,7 sm NO d
 
 ### Caprara
 
-Caprara, die nordöstliche Insel, ist von San Nicola durch eine enge Durchfahrt mit mindestens 8,2 m getrennt. Die Küsten sind recht steil, alle Gefahren liegen dicht unter Land. Auf der schmalen Halbinsel im Nordosten steht ein Feuer Fl.W 5s, 22 m, 6 sm.
+Caprara, die nordöstliche Insel, ist von San Nicola durch eine enge Durchfahrt mit mindestens 8,2 m getrennt. Die Küsten sind recht steil, alle Gefahren liegen dicht unter Land. Auf der schmalen Halbinsel im Nordosten steht ein Feuer Fl.W 5 s, 22 m, 6 sm.
 
 ### Durchfahrten und Meeresschutzgebiet
 
-**Die Durchfahrt zwischen den drei Inseln San Domino, San Nicola und Caprara ist nach dem Seehandbuch (NGA Pub. 131, Ausgabe 2025) verboten**; die Grenzen stehen in der Seekarte. Die Regelung des Parks für 2026 legt dagegen Muringbojen in den Kanal zwischen San Nicola und Il Cretaccio und zählt ihn zur Zone C, in der die Fahrt frei ist. Die beiden Quellen widersprechen sich, und keine nimmt auf die andere Bezug. Welche Durchfahrten tatsächlich befahren werden dürfen, vor dem Besuch beim Hafenamt Manfredonia erfragen. Die Inseln liegen im Meeresschutzgebiet Isole Tremiti, das die Ente Parco Nazionale del Gargano verwaltet. Die vorläufige Regelung für 2026 teilt es in die Zonen A, B und C:
+**Die Durchfahrt zwischen den drei Inseln San Domino, San Nicola und Caprara ist nach dem Seehandbuch (NGA Pub. 131, Ausgabe 2025) verboten**; die Grenzen stehen in der Seekarte. Die Regelung des Parks für 2026 legt dagegen Muringbojen in den Kanal zwischen San Nicola und Il Cretaccio und zählt ihn zur Zone C, in der die Fahrt frei ist. Die beiden Quellen widersprechen sich, und keine nimmt auf die andere Bezug. Welche Durchfahrten tatsächlich befahren werden dürfen, vor dem Besuch beim Hafenamt Manfredonia erfragen. Das Schutzgebiet verwaltet die Ente Parco Nazionale del Gargano. Die vorläufige Regelung für 2026 teilt es in die Zonen A, B und C:
 
 - In Zone A sind Fahrt, Festmachen und Ankern verboten.
 - In Zone B ist die Fahrt mit Motor nur mit Genehmigung des Parks erlaubt, unter Segel, mit Rudern oder Elektroantrieb frei. Höchstgeschwindigkeit 5 kn in Verdrängerfahrt.

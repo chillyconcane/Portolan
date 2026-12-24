@@ -37,7 +37,7 @@ Der kleine Hafen Porto Garibaldi (44°41'N, 12°15'E), 11,4 sm nördlich von Por
 
 ### Feuer und Landmarken
 
-Das Feuer Porto Garibaldi steht auf einem weißen runden Turm auf einem zweistöckigen Gebäude, zusammen 12 m, nahe der Wurzel der Nordmole: Fl.(4)W 15s, 14 m, 15 sm, mit AIS. Nahe dem Kopf der Nordmole steht Fl.G 5s, 9 m, 8 sm, am Kopf der Südmole Fl.R 5s, 9 m, 8 sm. Comacchio liegt 3 sm WNW am Kanal zwischen Salzwiesen, mit zwei auffälligen Glockentürmen und zwei Türmen. Der einzeln stehende Campanile von Pomposa am Po di Volano, 5 sm NW, ist eine gute Landmarke.
+Das Feuer Porto Garibaldi steht auf einem weißen runden Turm auf einem zweistöckigen Gebäude, zusammen 12 m, nahe der Wurzel der Nordmole: Fl.(4)W 15 s, 14 m, 15 sm, mit AIS. Nahe dem Kopf der Nordmole steht Fl.G 5 s, 9 m, 8 sm, am Kopf der Südmole Fl.R 5 s, 9 m, 8 sm. Comacchio liegt 3 sm WNW am Kanal zwischen Salzwiesen, mit zwei auffälligen Glockentürmen und zwei Türmen. Der einzeln stehende Campanile von Pomposa am Po di Volano, 5 sm NW, ist eine gute Landmarke.
 
 ### Liegeplätze
 

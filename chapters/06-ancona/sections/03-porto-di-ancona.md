@@ -33,13 +33,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Hafen und Landmarken
 
-Ancona (43°37'N, 13°30'E) ist ein wichtiger Marine-, Handels-, Industrie-, Fischerei- und Fährhafen, ausgebaggert, von Wellenbrechern geschützt, mit vielen Kais und einer Werft im Nordteil. Das Promontorio di Ancona (43°38'N, 13°31'E), 4 sm NW des Nordeinfahrtskaps von Porto Nuovo, springt nach Norden vor.
+Ancona (43°37'N, 13°30'E) ist ein wichtiger Marine-, Handels-, Industrie-, Fischerei- und Fährhafen, ausgebaggert, von Wellenbrechern geschützt, mit vielen Kais und einer Werft im Nordteil. Das Promontorio di Ancona (43°38'N, 13°31'E), 4 sm NW des nordwestlichen Einfahrtskaps von Porto Nuovo, springt nach Norden vor.
 
 Die Stadt liegt wie ein Amphitheater unter drei Hügeln: dem Monte Guasco mit Domkirche und freistehendem Campanile, dem Colle dei Cappuccini mit stillgelegter Signalstation und dem Leuchtturm, und dem Monte Astagno mit großer Zitadelle. Die Lichter der Küstenstraße nach Falconara sind sehr auffällig, ebenso Silos auf dem Südwellenbrecher und ein Kran der Werft.
 
 ### Feuer
 
-Das Hauptfeuer Ancona steht auf dem Colle dei Cappuccini, ein grauer Turm mit weißem Band von 15 m: Fl.(4)W 30s, 118 m, 25 sm. Am Kopf des Molo Foraneo Nord steht Fl.R 4s, 11 m, 5 sm mit Racon (A), an der Nordwestverlängerung des Molo Foraneo Sud Fl.G 4s, 11 m, 5 sm. Der abgesetzte Wellenbrecher trägt Feuer mit der Kennung Fl.(2)R 6s und Fl.(2)G 6s.
+Das Hauptfeuer Ancona steht auf dem Colle dei Cappuccini, ein grauer Turm mit weißem Band von 15 m: Fl.(4)W 30 s, 118 m, 25 sm. Am Kopf des Molo Foraneo Nord steht Fl.R 4 s, 11 m, 5 sm mit Racon (A), an der Nordwestverlängerung des Molo Foraneo Sud Fl.G 4 s, 11 m, 5 sm. Der abgesetzte Wellenbrecher trägt Feuer mit der Kennung Fl.(2)R 6 s und Fl.(2)G 6 s.
 
 ### Wasserstand
 
@@ -47,7 +47,7 @@ Der Tidenhub beträgt nur etwa 0,5 m bei Springzeit; die Bora kann den Wassersta
 
 ### Verkehrstrennung und Verkehrsdienst
 
-In den Zufahrten nach Ancona und Falconara liegt ein nicht von der IMO angenommenes, aber verbindliches Verkehrstrennungsgebiet (Regel 10). Vom 1. Mai bis 30. September gilt in den Verkehrswegen höchstens 12 kn. Wo die 1,5 sm breite Küstenverkehrszone das Gebiet kreuzt, ist äußerste Vorsicht geboten. Im Bereich des Verkehrsdienstes gelten für einlaufende Schiffe höchstens 15 kn, für auslaufende 18 kn. Die ausgewiesenen Ankergebiete sind für die Berufsschifffahrt Pflicht.
+In den Zufahrten nach Ancona und Falconara liegt ein nicht von der IMO angenommenes, aber verbindliches Verkehrstrennungsgebiet (Regel 10 der Kollisionsverhütungsregeln). Vom 1. Mai bis 30. September gilt in den Verkehrswegen höchstens 12 kn. Wo die 1,5 sm breite Küstenverkehrszone das Gebiet kreuzt, ist äußerste Vorsicht geboten. Im Bereich des Verkehrsdienstes gelten für einlaufende Schiffe höchstens 15 kn, für auslaufende 18 kn. Die ausgewiesenen Ankergebiete sind für die Berufsschifffahrt Pflicht.
 
 ### Sperrgebiete und Wracks
 

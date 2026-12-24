@@ -41,11 +41,11 @@ Vasto (42°07'N, 14°43'E) liegt auf einem Hügel, Vasto Marina an der Küste mi
 
 ### Punta della Penna
 
-Punta della Penna (42°10'N, 14°43'E) ist 23 m hoch, dunkel, flach und felsig. Das Feuer steht auf einem auffälligen achteckigen Turm: Fl.W 5s, 84 m, 25 sm, mit AIS.
+Punta della Penna (42°10'N, 14°43'E) ist 23 m hoch, dunkel, flach und felsig. Das Feuer steht auf einem auffälligen achteckigen Turm: Fl.W 5 s, 84 m, 25 sm, mit AIS.
 
 ### Porto di Vasto
 
-Der kleine Porto di Vasto (Porto di Punta Penna) dicht westlich der Spitze ist von zwei Molen umschlossen, mit 720 m Kai bis 7 m Tiefe; er dient vor allem Fracht und Fischerei. An den Molenköpfen stehen Feuer Fl.R 3s, 10 m, 4 sm (Levante) und Fl.G 3s, 10 m, 7 sm (Ponente). Vor dem Einlaufen meldet man sich über UKW-Kanal 16 beim Hafenamt. Ankern im Radius von 0,5 sm um 42°10,5'N, 14°45,5'E, frei vom Wrack 2,3 sm OSO von Punta Penna; bei Ostwind nicht zu empfehlen. Liegeplätze für Gastyachten sind nicht belegt.
+Der kleine Porto di Vasto (Porto di Punta Penna) dicht westlich der Spitze ist von zwei Molen umschlossen, mit 720 m Kai bis 7 m Tiefe; er dient vor allem Fracht und Fischerei. An den Molenköpfen stehen Feuer Fl.R 3 s, 10 m, 4 sm (Levante) und Fl.G 3 s, 10 m, 7 sm (Ponente). Vor dem Einlaufen meldet man sich über UKW-Kanal 16 beim Hafenamt. Ankern im Radius von 0,5 sm um 42°10,5'N, 14°45,5'E, frei vom Wrack 2,3 sm OSO von Punta Penna; bei Ostwind nicht zu empfehlen. Liegeplätze für Gastyachten sind nicht belegt.
 
 ### Plattformen bis Punta di Cavalluccio
 

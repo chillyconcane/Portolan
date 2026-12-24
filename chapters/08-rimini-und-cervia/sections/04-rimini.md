@@ -39,7 +39,7 @@ Der kleine Porto di Rimini (44°04'N, 12°35'E) besteht aus den befestigten Ufer
 
 ### Feuer und Landmarken
 
-Das Feuer Rimini steht auf einem 25 m hohen weißen Turm an der Ostseite: Fl.(3)W 12s, 27 m, 15 sm, sichtbar von 160° bis 280°. Tagsüber ist der Turm schwer zu erkennen; ein Hochhaus 0,5 sm südlich ist eine gute Landmarke. Am Kopf der Ostmole steht Fl.(2)Y 6s, 8 m, 3 sm, am Kopf der Westmole Fl.G 3s, 7 m, 8 sm. Landmarken im Hinterland sind die Monti di Carpegna, 1.415 m, mit flachem Gipfel, 20 sm SW, und San Marino, 741 m, mit drei Türmen, 9 sm SW.
+Das Feuer Rimini steht auf einem 25 m hohen weißen Turm an der Ostseite: Fl.(3)W 12 s, 27 m, 15 sm, sichtbar von 160° bis 280°. Tagsüber ist der Turm schwer zu erkennen; ein Hochhaus 0,5 sm südlich ist eine gute Landmarke. Am Kopf der Ostmole steht Fl.(2)Y 6 s, 8 m, 3 sm, am Kopf der Westmole Fl.G 3 s, 7 m, 8 sm. Landmarken im Hinterland sind die Monti di Carpegna, 1.415 m, mit flachem Gipfel, 20 sm SW, und San Marino, 741 m, mit drei Türmen, 9 sm SW.
 
 ### Marina di Rimini
 

@@ -39,7 +39,7 @@ Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona,
 
 ### Hafen Ortona
 
-Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. Landmarken sind eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon und eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW. Das Feuer Ortona steht auf einem 24 m hohen Turm an der Wurzel der Nordmole: Fl.(2)W 6s, 23 m, 15 sm, mit AIS; am Kopf der Südmole Fl.R 3s, 9 m, 5 sm. Port Control hört UKW-Kanal 12 und 16.
+Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. Landmarken sind eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon und eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW. Das Feuer Ortona steht auf einem 24 m hohen Turm an der Wurzel der Nordmole: Fl.(2)W 6 s, 23 m, 15 sm, mit AIS; am Kopf der Südmole Fl.R 3 s, 9 m, 5 sm. Port Control hört UKW-Kanal 12 und 16.
 
 **Sportboote halten 0,3 sm Abstand von Schiffen, die manövrieren oder vor Anker liegen.** Im Ankergebiet sind Fischen und andere Tätigkeiten verboten.
 

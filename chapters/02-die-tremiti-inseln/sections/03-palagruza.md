@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Palagruža
 
-Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und steigt nahe dem Westende auf 103 m. Bis 0,2 sm westlich liegen teils spitze Überwasserfelsen. Das Hauptfeuer steht auf einem 22 m hohen Turm: Fl.W 17,5s, 110 m, 26 sm. Ein weiteres Feuer, Iso.R 2s, 96 m, 5 sm, ist von 264° bis 304° sichtbar. Mala Palagruža, 51 m hoch, ist mit dem Südostende durch flachen Grund verbunden.
+Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und steigt nahe dem Westende auf 103 m. Bis 0,2 sm westlich liegen teils spitze Überwasserfelsen. Das Hauptfeuer steht auf einem 22 m hohen Turm: Fl.W 17,5 s, 110 m, 26 sm. Ein weiteres Feuer, Iso.R 2 s, 96 m, 5 sm, ist von 264° bis 304° sichtbar. Mala Palagruža, 51 m hoch, ist mit dem Südostende durch flachen Grund verbunden.
 
 ### Galijula
 

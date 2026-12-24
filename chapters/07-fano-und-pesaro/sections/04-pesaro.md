@@ -41,7 +41,7 @@ Felsen mit weniger als 1,8 m liegen auf Untiefen bis etwa 400 m vor der Einfahrt
 
 ### Feuer und Landmarken
 
-Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand. Das Feuer Pesaro steht auf einem weißen Turm auf einem zweistöckigen Gebäude am Monte San Bartolo 1 sm NW: Fl.(2)W 15s, 175 m, 25 sm. Nahe den Molenköpfen stehen Fl.R 5s, 10 m, 8 sm und Fl.G 5s, 10 m, 8 sm.
+Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand. Das Feuer Pesaro steht auf einem weißen Turm auf einem zweistöckigen Gebäude am Monte San Bartolo 1 sm NW: Fl.(2)W 15 s, 175 m, 25 sm. Nahe den Molenköpfen stehen Fl.R 5 s, 10 m, 8 sm und Fl.G 5 s, 10 m, 8 sm.
 
 ### Ankern
 
