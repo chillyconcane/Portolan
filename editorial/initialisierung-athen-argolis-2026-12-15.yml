@@ -20,9 +20,9 @@ befunde:
   schweregrad: gering
   befund: 'Nea Kios: neu errichtete Feuer gemeldet, zugleich gilt die Meldung, das rote Molenfeuer sei außer Betrieb; Kennungen
     der neuen Feuer offen.'
-  richtung: Navwarns bei der Durchsicht prüfen.
+  richtung: 'Navwarns bei der Durchsicht prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Navigationswarnungen (HNHS) liegen im Projekt nicht vor; Pub. 113 (Nov. 2025) führt unter Nea Kios weiter nur Nr. 15135 (Fl R, Molenkopf, 3 sm).'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -44,6 +44,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Nafplio: UKW-Kanal der Lotsen und des Hafenamts nicht belegt.'
-  richtung: Hafenamt Nafplio.
+  richtung: 'Hafenamt Nafplio. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 12.20 nennt nur, dass die Lotsen „über UKW“ erreichbar sind; einen Kanal nennt die Quelle nicht.'
-  status: offen
+  status: entschieden
