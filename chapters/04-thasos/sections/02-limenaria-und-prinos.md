@@ -38,11 +38,11 @@ Kap Atspas liegt 7,3 sm nordwestlich von Kap Salonikios und zeigt Fl(2) W 10s, 1
 
 ### Limenaria
 
-Die Bucht Limenaria öffnet sich 3 sm südöstlich von Kap Atspas. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer. Mit Ortskenntnis ankert man auf 11 bis 16 m rund 100 m südöstlich des Hafens. Die Einfahrt ist durch Anschwemmungen verflacht: Eine Warnung von 2026 nennt zwei Flachstellen bei 40°37,48′N 24°34,37′E und 40°37,42′N 24°34,45′E, eine dritte vor Potamia an der Ostküste bei 40°42,58′N 24°45,68′E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest.
+Die Bucht Limenaria öffnet sich 3 sm südöstlich von Kap Atspas. Der Ferienort Limenaria steht an ihrem Nordufer neben einer steilen, klippigen Spitze. Den kleinen, durch eine Mole geschützten Hafen nutzen Fischer. Mit Ortskenntnis ankert man auf 11 bis 16 m rund 100 m südöstlich des Hafens. Die Einfahrt ist durch Anschwemmungen verflacht: Eine Warnung von 2026 nennt zwei Flachstellen bei 40°37,48′N 24°34,37′E und 40°37,42′N 24°34,45′E, eine dritte vor Potamia an der Ostküste bei 40°42,58′N 24°45,68′E. Wer dort einläuft, fragt die Hafenbehörde Thasos auf UKW-Kanal 12. 2022 saß in der Einfahrt von Limenaria eine Segelyacht fest. Ein Hafenfeuer ist in der Liste der Feuer (Pub. 113, Nov. 2025) nicht verzeichnet; Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Westküste von Thasos
 
-An der Westküste liegen kleine Molenhäfen: Rachoni mit Fl G 3s an der Mole und Fl R 3s am Pier, Sotiras und Kallirachi mit Fl G 3s an der Süd- und Fl R 3s an der Nordmole, jeweils 7 bis 8 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+An der Westküste liegen kleine Molenhäfen: Rachoni mit Fl G 3s an der Mole und Fl R 3s am Pier, Sotiras und Kallirachi mit Fl G 3s an der Süd- und Fl R 3s an der Nordmole, jeweils 7 bis 8 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kap Prinos
 

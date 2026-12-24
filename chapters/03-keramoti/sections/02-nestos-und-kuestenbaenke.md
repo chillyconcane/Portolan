@@ -34,4 +34,4 @@ Kap Nestos (40°51′N 24°48′E), der nordöstliche Eingangspunkt der Straße,
 
 ### Nestosdelta
 
-Das Nestosdelta mit den Lagunen bei Keramoti steht unter Natura-2000-Schutz, in zwei Gebieten: GR1150010 mit dem weiteren Umland und dem Küstenstreifen und GR1150001, das auch das Inselchen Thasopoula umfasst. Zuständig ist die Schutzgebietsverwaltung Nestos–Vistonida und Rhodopen der Naturschutzbehörde NECCA mit Sitz in Porto Lagos. Besondere Fahr- oder Ankerregeln für Sportboote vor dem Delta sind hier noch nicht beschrieben.
+Das Nestosdelta mit den Lagunen bei Keramoti steht unter Natura-2000-Schutz, in zwei Gebieten: GR1150010 mit dem weiteren Umland und dem Küstenstreifen und GR1150001, das auch das Inselchen Thasopoula umfasst. Zuständig ist die Schutzgebietsverwaltung Nestos–Vistonida und Rhodopen der Naturschutzbehörde NECCA mit Sitz in Porto Lagos. Besondere Fahr- oder Ankerregeln für Sportboote vor dem Delta sind nicht belegt (Stand 12/2026).

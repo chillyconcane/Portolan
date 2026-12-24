@@ -44,4 +44,4 @@ Die Bucht Eleftheron (40°50′N 24°19′E) zwischen Kap Vrasidas und Kap Irakl
 
 ### Nea Iraklitsa
 
-Nea Iraklitsa nördlich der Bucht hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Nea Iraklitsa nördlich der Bucht hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
