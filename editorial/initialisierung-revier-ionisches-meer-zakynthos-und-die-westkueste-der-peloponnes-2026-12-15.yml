@@ -7,15 +7,16 @@ befunde:
   befund: Zonierung und Ankerregeln im Meeresnationalpark Zakynthos (Laganas) ohne amtliche Karte; nur Verwaltungszuständigkeit
     belegt.
   richtung: 'Nachlauf: NECCA bzw. Parkverwaltung Zakynthos, Zonenkarte und Regeln für Yachten.'
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Zonen der Laganas-Bucht nach übereinstimmenden Fremdquellen (energyia.com, sailgreeceguide.com, grecorama.com): Zone A kein Einlaufen; Zone B 6 kn, Ankern und Festmachen verboten; Zone C 6 kn, Ankern erlaubt. Amtliche Zonenkarte (NECCA, Ministerialbeschluss 1988/1994) nicht gefunden. Nicht ermittelt: amtlicher Wortlaut und Karte; Text mit Kennzeichnung „nach Revierangaben“."
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Amtliche Zonenkarte nicht erreichbar (nmp-zak.org gesperrt); Zonen nach Revierangaben im Text 2.2 gekennzeichnet, Wortlaut nicht belegt (Stand 12/2026) (E11)."
 - id: b-002
   abschnitt: sec-05-02-kyparissia-quellenluecke
   art: fakt
   schweregrad: wesentlich
   befund: Kyparissia ohne Hafenbeschreibung; Pub. 132 beschreibt den Hafen nicht.
   richtung: 'Nachlauf: amtliche bzw. Hafenquelle (Einfahrt, Tiefen, Liegeplätze).'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine Hafenquelle für Kyparissia erreichbar; Text 5.2 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -48,4 +49,5 @@ befunde:
     Korinthos einsortiert.
   richtung: Nachlauf und Abgleich Pub. 132 (2026).
   frage: 'Teilweise (23.12.2026): Feuer Nr. 14879 gehört zu Kyllini (Nordmole, Fl G 3 s, 37°56,2′N 21°09,0′E, neben 14878 Südmole 37°56,1′N 21°09,0′E), nicht zum Golf von Korinth; der Auszug des Verzeichnisses führt es unter der Gruppe Korinthiakos Kolpos. Nicht ermittelt: Abgleich mit Pub. 132 (2026) und amtliche Zweitquelle je Abschnitt.'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine amtliche Zweitquelle je Abschnitt erreichbar; Pub. 132 (2026) und Pub. 113 (2025) bleiben maßgeblich, Zweitquellenlücke nicht belegt (Stand 12/2026) (E11). Feuer 14879: Zuordnung in Pub. 113 unter Korinthos unverändert."
