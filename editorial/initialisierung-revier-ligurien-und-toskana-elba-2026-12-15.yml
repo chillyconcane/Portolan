@@ -9,6 +9,7 @@ befunde:
     westlichen Kap zugeordnet.
   richtung: Lage und Geltung des Sperrkreises in amtlicher Karte bzw. Ordinanza der Capitaneria Portoferraio prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -43,6 +44,7 @@ befunde:
     um 42°45,1'' N, 10°02,2'' E; Radius ungewöhnlich groß.'
   richtung: Radius und Geltung in amtlicher Karte oder Ordinanza prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-006
   abschnitt: book
   art: fakt
