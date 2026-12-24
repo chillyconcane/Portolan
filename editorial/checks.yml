@@ -1,0 +1,72 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-haltegrund
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:07'
+  commit: 54c503bd5f9f65ec07de176a3ab5d9626d0df6cf
+  digests:
+    sec-01-01-ueberblick: sha256:7cbdcc42f5c8bf32
+    sec-01-02-reede-und-haltegrund: sha256:831197804cee51cc
+    sec-02-01-ueberblick: sha256:79dee93a62680a17
+    sec-02-02-bandol-und-bendor: sha256:8e4daeee34a568c3
+    sec-03-01-ueberblick: sha256:1e8120755a07b1f5
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:eb2b516cd3d8168e
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q4.3 Vollbehandlung 24.12.2026
+  notes: 10
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-haltegrund
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:07'
+  commit: 54c503bd5f9f65ec07de176a3ab5d9626d0df6cf
+  digests:
+    sec-01-01-ueberblick: sha256:7cbdcc42f5c8bf32
+    sec-01-02-reede-und-haltegrund: sha256:831197804cee51cc
+    sec-02-01-ueberblick: sha256:79dee93a62680a17
+    sec-02-02-bandol-und-bendor: sha256:8e4daeee34a568c3
+    sec-03-01-ueberblick: sha256:1e8120755a07b1f5
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:eb2b516cd3d8168e
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q4.3 Vollbehandlung 24.12.2026
+  notes: 10
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-haltegrund
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  date: '2026-12-24'
+  result: passed
+  time: '22:07'
+  commit: 54c503bd5f9f65ec07de176a3ab5d9626d0df6cf
+  digests:
+    sec-01-01-ueberblick: sha256:7cbdcc42f5c8bf32
+    sec-01-02-reede-und-haltegrund: sha256:831197804cee51cc
+    sec-02-01-ueberblick: sha256:79dee93a62680a17
+    sec-02-02-bandol-und-bendor: sha256:8e4daeee34a568c3
+    sec-03-01-ueberblick: sha256:1e8120755a07b1f5
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:eb2b516cd3d8168e
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: Q4.3 Vollbehandlung 24.12.2026
+  notes: 10
