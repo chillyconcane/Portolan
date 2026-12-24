@@ -597,3 +597,37 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-samosmarina
+  type: webpage
+  title: 'Samos Marina'
+  author:
+  - literal: Samos Marina (Betreiber)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://samosmarina.gr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-allovergreece-samos-marina
+  type: webpage
+  title: 'Samos Marina'
+  author:
+  - literal: Marinas in Greece (allovergreece.com)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.allovergreece.com/Marina/Descr/9/en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
