@@ -37,6 +37,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Alter Hafen Byblos: Tiefen und Liegeplätze nicht belegt; Positionen Litani/Ras Sarafand, Zouk, Reede Tripoli fehlen.'
-  richtung: Hafenseite oder Seglerberichte prüfen; Positionen nachtragen.
+  richtung: 'Hafenseite oder Seglerberichte prüfen; Positionen nachtragen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 3.17 und 3.18 beschreiben den alten Hafen von Byblos nicht, nennen keine Tiefen oder Liegeplätze. Positionen Zouk (nur ''1 sm S von Jounieh''), Litani (nur ''4,5 sm NNE von Sur'') und Reede Tripoli nennt keine Quelle als Koordinate; Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
