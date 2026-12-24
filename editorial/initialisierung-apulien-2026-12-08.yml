@@ -9,8 +9,8 @@ befunde:
     Mattinata) nur als Lücke im Lesetext; Betreiberangaben fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht
     durchgegangen.
   richtung: 'Nachlauf mit Browser: Betreiberseiten und Capitanerie (Gallipoli, Otranto, Brindisi, Monopoli, Bari, Molfetta,
-    Barletta, Manfredonia); guardiacostiera.gov.it aus der Cloud gesperrt.'
-  status: offen
+    Barletta, Manfredonia); guardiacostiera.gov.it aus der Cloud gesperrt. Entschieden 24.12.2026 (Peter, alle Empfehlungen übernommen, Regel E11): Unbelegtes bleibt im Text als „nicht belegt“ stehen; Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Capitaneria-Seiten für die 19 Häfen nicht auswertbar (guardiacostiera.gov.it und Betreiberseiten liefern per Suche nur Verordnungen, keine Liegeplatzdaten); Lückensätze im Text bleiben. Nur im Browser-Nachlauf je Hafen lösbar. 24.12.2026 (b-001, zweiter Lauf): Brindisi, Villanova, Monopoli, Cala Ponte (Polignano), Mola di Bari, Bari, Santo Spirito, Giovinazzo, Molfetta, Bisceglie, Trani, Barletta, Manfredonia und Mattinata aus der Hafendatenbank AI Smart der Region Apulien ergänzt, Manfredonia zusätzlich von der Betreiberseite der Marina del Gargano (Belege bel-0051 bis bel-0064, Bericht editorial/haefen-b-001-teil-2-2026-12-24.md). Offen: zweite Quelle je Hafen (Betreiber oder Capitaneria), Arbeitskanäle, Tricase, Castro und San Cataldo (b-203, b-204)."
 - id: b-002
   abschnitt: sec-03-03-porto-di-brindisi
@@ -19,8 +19,8 @@ befunde:
   befund: Regeln für Sportboote im Marinehafen Brindisi (Ordinanze der Capitaneria), Arbeitskanal des Hafenamts (früher UKW
     12 tagsüber und 16, in Pub. 131 2025 nicht mehr) und Einklarieren an der Schengen-Außengrenze (Fähren nach Griechenland
     und Albanien) nicht belegt.
-  richtung: 'Nachlauf: Capitaneria di porto Brindisi, Autorità di Sistema Portuale (adspmam.it); EU-Grundlagen np-20261207-eu-grundlagen.'
-  status: offen
+  richtung: 'Nachlauf: Capitaneria di porto Brindisi, Autorità di Sistema Portuale (adspmam.it); EU-Grundlagen np-20261207-eu-grundlagen. Entschieden 24.12.2026 (Peter, alle Empfehlungen übernommen, Regel E11): Unbelegtes bleibt im Text als „nicht belegt“ stehen; Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ordinanze für Sportboote im Marinehafen und Arbeitskanal des Hafenamts Brindisi in diesem Lauf nicht gefunden; Einklarieren an der Schengen-Außengrenze bleibt über die EU-Grundlage np-20261207-eu-grundlagen (E1) abgedeckt."
 - id: b-003
   abschnitt: sec-05-04-verkehrsregeln-stand-2011
@@ -36,8 +36,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: Arbeitskanal des Hafenamts Otranto (früher UKW 11 oder 16, Stand 2011) in Pub. 131 (2025) nicht mehr genannt; gestrichen.
-  richtung: 'Nachlauf: Ufficio circondariale marittimo Otranto.'
-  status: offen
+  richtung: 'Nachlauf: Ufficio circondariale marittimo Otranto. Entschieden 24.12.2026 (Peter, alle Empfehlungen übernommen, Regel E11): Unbelegtes bleibt im Text als „nicht belegt“ stehen; Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Arbeitskanal des Hafenamts Otranto weder in Pub. 131 (2025) noch in einer frei zugänglichen Quelle bestätigt; Streichung im Text bleibt richtig."
 - id: b-005
   abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
@@ -73,8 +73,8 @@ befunde:
   befund: 'Meeresschutzgebiete und Naturparks an der Küste nicht belegt: Area Marina Protetta Torre Guaceto (bei der Sperrzone
     vor Brindisi, 3.1), Küste Otranto–Leuca, Gargano (7.4). Der frühere Satz, die Gargano-Küste in mindestens 1 sm Abstand
     zu runden, verwies auf den Quellband und ist gestrichen.'
-  richtung: 'Nachlauf: Ministero dell''Ambiente (mase.gov.it, aus der Cloud gesperrt), Betreiber der Schutzgebiete.'
-  status: offen
+  richtung: 'Nachlauf: Ministero dell''Ambiente (mase.gov.it, aus der Cloud gesperrt), Betreiber der Schutzgebiete. Entschieden 24.12.2026 (Peter, alle Empfehlungen übernommen, Regel E11): Unbelegtes bleibt im Text als „nicht belegt“ stehen; Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Torre Guaceto: Zonenordnung belegt (Zone A: Fahren, Zugang, Anlanden und Verweilen verboten; Zone C: Fahren erlaubt; Quelle Giornale dei Marinai, torre-guaceto.com); Ankerregeln in Zone B/C, Küste Otranto-Leuca und Gargano nicht ermittelt, Ministerium (mase.gov.it) aus der Cloud gesperrt. Text unverändert.; Nachtrag Q7/E12 24.12.2026: Torre Guaceto: Verwaltung (riservaditorreguaceto.it, Disziplin Ankern/Festmachen): im ganzen Schutzgebiet kein Ankern, Festmachen nur an Bojen (Zone B zu Führungen und Segelschule, Zone C Sportbojenfeld). Absatz zum Schutzgebiet in 3.1 ergänzt; Otranto-Leuca und Gargano nicht ermittelt."
 - id: b-009
   abschnitt: sec-06-02-molfetta
