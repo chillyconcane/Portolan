@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Diaporos mit den Buchten Mesopanagia und Dimitri, die Häfen Panagia und Pyrgadikia sowie Kap Arkouda am Kopf des Singitischen Golfs beschreiben.
+Diaporos mit den Buchten Mesopanagia und Dimitri, den Hafen Panagia, die Bucht von Pyrgadikia sowie Kap Arkouda am Kopf des Singitischen Golfs beschreiben.
 
 ## Kurzbeschreibung
 
-Bewaldete Insel Diaporos mit Inselchen und Felsen; Mesopanagia mit 7 bis 16 m für ortskundige Fahrzeuge; Dimitri zwischen zwei Inselchen mit Feuer; Molenfeuer Panagia und Pyrgadikia; Kap Arkouda 180 m.
+Bewaldete Insel Diaporos mit Inselchen und Felsen; Mesopanagia mit 7 bis 16 m für ortskundige Fahrzeuge; Dimitri zwischen zwei Inselchen mit Feuer; Molenfeuer Panagia, Feuer in der Bucht von Pyrgadikia; Kap Arkouda 180 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,15 +34,15 @@ Die kleine Bucht Mesopanagia öffnet sich dicht südöstlich der Spitze von Diap
 
 ### Dimitri
 
-Die kleine Bucht Dimitri nordwestlich von Diaporos wird zwischen zwei Inselchen angelaufen und gibt kleinen Fahrzeugen mit Ortskenntnis Schutz. Ein Feuer dort zeigt Fl G 1,5s, 10 m, 3 sm (Stand 2025).
+Die kleine Bucht Dimitri nordwestlich von Diaporos wird zwischen zwei Inselchen angelaufen und gibt kleinen Fahrzeugen mit Ortskenntnis Schutz. Ein Feuer dort zeigt Fl.G 1,5 s, 10 m, 3 sm (Stand 2025).
 
 ### Panagia
 
-Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein Molenfeuer mit Fl G 3s, 6 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein Molenfeuer mit Fl.G 3 s, 6 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Pyrgadikia
 
-In der Bucht von Pyrgadikia weiter nördlich steht ein Feuer mit Q R, 6 m, 3 sm (Stand 2025).
+In der Bucht von Pyrgadikia weiter nördlich steht ein Feuer mit Q.R, 6 m, 3 sm (Stand 2025).
 
 ### Arkouda
 

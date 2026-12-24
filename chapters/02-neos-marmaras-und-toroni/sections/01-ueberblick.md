@@ -12,7 +12,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Neos Marmaras, Porto Carras und die Inselchen Kelifos und Spalathronisia an der Westseite Sithonias beschreiben.
+Neos Marmaras, Porto Carras, Nikiti und die Insel Kelifos an der Westseite Sithonias beschreiben.
 
 ## Kurzbeschreibung
 
@@ -26,7 +26,7 @@ Neos Marmaras mit kleinem Pier, Schulgebäude, Molenfeuer und Ankerreede; Porto 
 
 ### Neos Marmaras
 
-Neos Marmaras liegt an der Westseite Sithonias, 5,2 sm nordnordwestlich von Kap Papadia. Vor dem Ort steht ein kleiner Pier, nahe seinem Südende ein auffälliges Schulgebäude; das Hafenfeuer zeigt Fl R 1,5s, 11 m, 3 sm (Stand 2025). Südwestlich des Orts liegt eine Ankerreede.
+Neos Marmaras liegt an der Westseite Sithonias, 5,2 sm nordnordwestlich von Kap Papadia. Vor dem Ort steht ein kleiner Pier, nahe seinem Südende ein auffälliges Schulgebäude; das Hafenfeuer zeigt Fl.R 1,5 s, 11 m, 3 sm (Stand 2025). Südwestlich des Orts liegt eine Ankerreede.
 
 ### Porto Carras
 
@@ -34,7 +34,7 @@ Porto Carras, 1 sm südlich von Neos Marmaras, ist ein Yachtbecken; an der Nords
 
 ### Nikiti
 
-Am Kopf des Golfs liegt Nikiti mit einem kleinen Hafen; der Kopf der Außenmole zeigt Fl G 3s, der Kopf der Innenmole Fl R 3s, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+An der Westseite Sithonias liegt Nikiti mit einem kleinen Hafen; der Kopf der Außenmole zeigt Fl.G 3 s, der Kopf der Innenmole Fl.R 3 s, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kelifos
 

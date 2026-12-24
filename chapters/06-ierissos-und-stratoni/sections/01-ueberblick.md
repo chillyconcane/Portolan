@@ -34,12 +34,12 @@ Kap Elefthera (40°32′N 23°55′E) ist ein steiler, zerklüfteter Vorsprung v
 
 ### Plati
 
-Die kleine Bucht Plati öffnet sich dicht innerhalb des südöstlichen Golfeingangs. Sie hat 5 bis 16 m und gilt als sichere Zuflucht, doch der Grund aus Schlick, Sand, Muscheln und Steinen hält schlecht. Ein Feuer an ihrem Nordwestpunkt zeigt Q W, 22 m, 4 sm (Stand 2025).
+Die kleine Bucht Plati öffnet sich dicht innerhalb des südöstlichen Golfeingangs. Sie hat 5 bis 16 m und gilt als sichere Zuflucht, doch der Grund aus Schlick, Sand, Muscheln und Steinen hält schlecht. Ein Feuer an ihrem Nordwestpunkt zeigt Q.W, 22 m, 4 sm (Stand 2025).
 
 ### Nea Rodha
 
-Nea Rodha im Südteil des Golfs hat einen Bootshafen; sein Feuer zeigt Fl R 2s, 9 m, 3 sm (Stand 2025).
+Nea Rodha im Südteil des Golfs hat einen Bootshafen; sein Feuer zeigt Fl.R 2 s, 9 m, 3 sm (Stand 2025).
 
 ### Ierissos
 
-Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
+Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl.R 3 s im Osten und Fl.G 3 s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
