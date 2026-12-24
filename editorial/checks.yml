@@ -1,0 +1,219 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  time: '21:55'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-01-ueberblick: sha256:e91dc3e0f75d9735
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-01-ueberblick: sha256:e91dc3e0f75d9735
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-01-ueberblick: sha256:e91dc3e0f75d9735
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: failed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-02-briande-und-taillat: sha256:97918fe42b124435
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-02-briande-und-taillat: sha256:97918fe42b124435
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-briande-und-taillat
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-01-02-briande-und-taillat: sha256:97918fe42b124435
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-01-ueberblick: sha256:f81ab390382dcfac
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-008
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-01-ueberblick: sha256:f81ab390382dcfac
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-01-ueberblick: sha256:f81ab390382dcfac
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: failed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:8bbfd6c447980866
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-011
+  kind: language
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:8bbfd6c447980866
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:8bbfd6c447980866
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-01-ueberblick: sha256:633c818e23b8e389
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-014
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-01-ueberblick: sha256:633c818e23b8e389
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-01-ueberblick: sha256:633c818e23b8e389
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: failed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:a5657e0c8d3ed73a
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-017
+  kind: language
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:a5657e0c8d3ed73a
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-24'
+  result: passed
+  time: '21:56'
+  commit: 236abb39feed8170d33c942589069683195320df
+  digests:
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:a5657e0c8d3ed73a
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 23

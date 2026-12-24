@@ -1,0 +1,265 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“).'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-briande-und-taillat
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“). Zusätzlich stehen interne Vermerke („Amtlicher Nachlauf am 13.12.2026“, „Geringe Befunde
+    23.12.2026“, Verweis @src-premar-ramatuelle-266-2025) im Abschnitt.'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“).'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“).'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“).'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-006
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Vorlagenrahmen steht noch im Manuskript: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen
+    nur den Titel, „Recherche- und Brainstorming-Ergebnisse“ ist ein Quellen- und Arbeitsvermerk. Der
+    Abschnitt ist nicht eigenständig neu gefasst (INITIAL #1334, Punkt „Alle Abschnitte eigenständig neu
+    fassen“).'
+  richtung: 'Beim Umsetzen (Q1.4): Rahmen entfernen, Quellen ins Quellenverzeichnis, Fließtext eigenständig
+    neu fassen, danach Struktur erneut prüfen.'
+  status: offen
+- id: b-007
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Etwa 80 Wörter Manuskripttext für Cavalaire und Cap Lardier. Es
+    fehlen Ansteuerung und Feuer, Liegeplätze und Ankerplätze im Einzelnen (Hafen nur „4 bis 8 m“, ohne
+    Namen), Versorgung, Formalitäten und örtliche Regeln. „Rohrleitung, Verbotszone und Wasserflugzeugbetrieb“
+    sind ohne Ort genannt.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-008
+  abschnitt: sec-01-02-briande-und-taillat
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken (Teilbefund). Der Abschnitt ist mit rund 200 Wörtern der längste
+    des Bandes, besteht aber zu einem Drittel aus Zufahrtsregeln und Meta-Absätzen. Es fehlen Ankergrund,
+    Tiefen, Platz und Zugang zu Land für Briande und Taillat; Hinweise zu Wind und Schwell bleiben allgemein.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-009
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Etwa 70 Wörter für Cap Camarat und die Bucht von Pampelonne. Es
+    fehlen Feuerkennung, Ansteuerung, Ankerregeln (die „beschränkt nutzbaren Teilflächen“ bleiben unbenannt),
+    Bojen- und Badezonen sowie die Abwasserleitung mit Lage.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-010
+  abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Etwa 80 Wörter für Saint-Tropez, den meistbesuchten Ort des Bandes.
+    Hafen und Reede kommen in einem Satz vor; es fehlen Ansteuerung, Liegeplatzvergabe (Capitainerie),
+    Ankerplätze im Golf, Versorgung, Formalitäten und die Verbotsflächen mit Ort.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-011
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Etwa 60 Wörter für den ganzen Golf mit Cogolin und Port Grimaud.
+    Es fehlen Zufahrt zu den Kanälen, Brücken- und Tiefenangaben im Einzelnen, Liegeplätze, Gäste- und
+    Anmeldeverfahren, Versorgung sowie Wind- und Seegangslagen im Golf.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-012
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Etwa 80 Wörter für Sainte-Maxime und Sardinaux. Es fehlen Ansteuerung
+    des Hafens, Liegeplätze, Anker- und Verbotsflächen mit Ort, Fähr- und Bootsverkehr nach Saint-Tropez,
+    Versorgung und Formalitäten.'
+  richtung: Belegbare Angaben aus Pub. 131 (Abschn. 9.46–9.51), List of Lights, Hafen- und Behördenseiten
+    ergänzen, nie Fülltext (Q1.4, Opus). Stand der Quellen im Text nennen.
+  status: offen
+- id: b-013
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: '„Schlamm und Seegras halten gut“: Seegras (Posidonia) ist als Ankergrund fragwürdig und im
+    französischen Revier geschützt. Der Satz steht unkommentiert neben den Ankerverboten.'
+  richtung: Gegen NGA-Wortlaut und Ankerregeln der Seepräfektur prüfen; Satz einordnen oder auf Schlamm
+    beschränken.
+  alt: Schlamm und Seegras halten gut, solange nicht auf der steilen Bodenböschung zu tief geankert wird.
+  frage: Gibt die NGA hier wörtlich Seegras als guten Ankergrund an, und gilt in der Bucht ein Ankerverbot
+    auf Seegras?
+  status: offen
+- id: b-014
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Namensform schwankt: erster Satz „Cap de Cavalaire“, zweiter „Pointe de Cavalaire“. Der Hafen
+    ist namenlos („Der Hafen“).'
+  richtung: Eine Form aus der Seekarte wählen, Hafennamen nennen.
+  status: offen
+- id: b-015
+  abschnitt: sec-01-02-briande-und-taillat
+  art: aufbau
+  schweregrad: mittel
+  befund: Die Absätze „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“ stehen
+    im Fließtext. Sie sind Hinweis- und Bandvorspanntext, brechen die Fachbuchstimme, und der Abschnitt
+    nennt keine Positionen, auf die sie sich beziehen.
+  richtung: In den Bandvorspann bzw. das Ortsregister verlegen, aus dem Abschnitt entfernen.
+  status: offen
+- id: b-016
+  abschnitt: sec-01-02-briande-und-taillat
+  art: fakt
+  schweregrad: mittel
+  befund: '„Für die Baie de Briande … sind die dortigen Anordnungen gesondert zu prüfen“: offene Verweisung,
+    der Leser erfährt nicht, ob dort geankert werden darf. Entspricht dem offenen Hinweis im INITIAL-Nachlauf
+    vom 13.12.2026.'
+  richtung: Anordnung der Seepräfektur für die Baie de Briande belegen oder als „nicht belegt (Stand 12/2026)“
+    kennzeichnen (E11).
+  status: offen
+- id: b-017
+  abschnitt: sec-01-02-briande-und-taillat
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kapitelzuordnung: Briande und Taillat liegen östlich von Cap Lardier und nicht in der Baie
+    de Cavalaire, die Kapitel 1 im Titel trägt.'
+  richtung: Kapitel 1 umbenennen (etwa „Cavalaire, Cap Lardier und Briande“) oder 1.2 in Kapitel 2 verschieben.
+    Entscheidung beim Umsetzen.
+  frage: Kapitel 1 umbenennen oder 1.2 verschieben?
+  status: offen
+- id: b-018
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: aufbau
+  schweregrad: mittel
+  befund: Der Satz zu Anker- und Fischereiverboten und Muschelkulturen „im ganzen Golf“ gehört in 3.1
+    (Golf), nicht in 3.2 (Sainte-Maxime und Sardinaux).
+  richtung: Satz nach 3.1 verschieben und in 3.2 auf Sainte-Maxime bezogene Verbote nennen.
+  status: offen
+- id: b-019
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: sprache
+  schweregrad: mittel
+  befund: '„Die Reedenlisten“ hat keinen Bezug: im Abschnitt steht keine Liste von Reeden.'
+  richtung: Auf „Reedenangaben“ umstellen oder die Reeden im Abschnitt nennen.
+  alt: Die Reedenlisten
+  neu: Die Reedenangaben
+  status: offen
+- id: b-020
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: sprache
+  schweregrad: mittel
+  befund: '„Les Sardinaux und Sèche à l’Huile begrenzen ihre äußeren Enden“: Bezug von „ihre“ unklar (Felsbank?
+    Sardinaux?), und der Satz erklärt nicht, was begrenzt wird.'
+  richtung: Bezug klären und neu fassen.
+  alt: Les Sardinaux und Sèche à l’Huile begrenzen ihre äußeren Enden.
+  frage: Welche Bank oder welchen Bereich begrenzen die beiden Punkte an ihrem äußeren Ende?
+  status: offen
+- id: b-021
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: '„Das Feuer steht etwas westlich der Spitze“: Das Feuer ist weder benannt noch mit Kennung,
+    Höhe und Tragweite angegeben.'
+  richtung: Feuer mit Kennung nach List of Lights in der Schreibweise `Fl.W 4 s, 9 m, 5 sm` eintragen.
+  status: offen
+- id: b-022
+  abschnitt: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  art: aufbau
+  schweregrad: mittel
+  befund: Der Abschnitt vermischt äußere Gefahren des Cap de Saint-Tropez und den Hafen von Saint-Tropez.
+    Der Hafen ist trotz Titel nur ein Nebensatz im Gefahrenabsatz.
+  richtung: 'Orte als eigene Unterabschnitte gliedern (Ortsgliederung, INITIAL offen): Gefahren vor dem
+    Golf, Reede, Hafen.'
+  status: offen
+- id: b-023
+  abschnitt: book
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Bandbeschreibung (`ghostwriter.yml`): `description_short` endet mit dem abgebrochenen Satz
+    „Der Band.“. `description` (537 Zeichen, ohne interne Hinweise) listet nur die Kapitel und enthält
+    Standardsätze ohne Bezug zum Revier (kein Wort zu Mistral, Pampelonne, Saint-Tropez, Port Grimaud);
+    `target_audience` nennt Îles d’Hyères und Monaco, die nicht zu Band 3 gehören.'
+  richtung: Bandbeschreibung in Q1.4 abschlussfertig neu fassen (mind. 300 Zeichen, Revierfakten wie im
+    Buch).
+  status: offen
+- id: b-024
+  abschnitt: book
+  art: rechtschreibung
+  schweregrad: gering
+  befund: Doppelter Punkt „Hafenregeln.. Ergänzende“ im Recherchevermerk aller sechs Abschnitte; auf einen
+    Punkt gekürzt.
+  status: erledigt
+- id: b-025
+  abschnitt: sec-01-02-briande-und-taillat
+  art: grammatik
+  schweregrad: gering
+  befund: 'Fehlender Artikel: „Baie de Briande zwischen … bietet“ → „Die Baie de Briande zwischen … bietet“.'
+  status: erledigt
+- id: b-026
+  abschnitt: sec-01-02-briande-und-taillat
+  art: sprache
+  schweregrad: gering
+  befund: Wortneubildung „leeartige Räume“ → „Räume im Lee“.
+  status: erledigt
+- id: b-027
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: „im Quellenstand“ → „(Stand Juli 2025)“; Stand wie im Recherchevermerk der Quelle.
+  status: erledigt
+- id: b-028
+  abschnitt: sec-03-02-sainte-maxime-und-sardinaux
+  art: sprache
+  schweregrad: gering
+  befund: „Südmolenansatz“ → „Ansatz der Südmole“.
+  status: erledigt

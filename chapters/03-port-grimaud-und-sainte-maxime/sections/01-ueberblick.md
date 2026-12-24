@@ -20,8 +20,8 @@ Golf und getrennte Hafenräume.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.46–9.51, gedruckte S. 185–187, PDF-S. 194–196. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.46–9.51, gedruckte S. 185–187, PDF-S. 194–196. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Der Golf öffnet sich zwischen Rabiou und Sardinaux und zieht west-südwestlich ein. Die Giscle mündet am Scheitel; südlich liegt Marines de Cogolin, nördlich Port Grimaud mit einem verzweigten Kanalnetz. Die NGA nennt im Quellenstand Tiefgänge bis 4 m für Cogolin und bis 3,5 m für Grimaud. Die Reede nördlich der Einfahrt Grimauds besitzt harten Schlamm, bleibt aber gegen Ostwind ausgesetzt.
+Der Golf öffnet sich zwischen Rabiou und Sardinaux und zieht west-südwestlich ein. Die Giscle mündet am Scheitel; südlich liegt Marines de Cogolin, nördlich Port Grimaud mit einem verzweigten Kanalnetz. Die NGA nennt (Stand Juli 2025) Tiefgänge bis 4 m für Cogolin und bis 3,5 m für Grimaud. Die Reede nördlich der Einfahrt Grimauds besitzt harten Schlamm, bleibt aber gegen Ostwind ausgesetzt.
