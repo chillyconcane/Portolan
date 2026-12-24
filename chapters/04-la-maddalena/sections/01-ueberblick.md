@@ -65,3 +65,7 @@ Die Reede zwischen der Ostseite von Santo Stefano und dem Südteil der Westseite
 #### Feuer
 
 Feuer (alle Stand 2025): Richtfeuer Guardia Vecchia, Unterfeuer Iso G 2s, Feuerhöhe 50 m, Tragweite 8 sm, Oberfeuer 869 m in 014° Oc G 4s, Feuerhöhe 150 m, Tragweite 8 sm; Secca di Mezzo Passo Fl(2) W 6s, Feuerhöhe 7 m, Tragweite 5 sm; Secca del Palau VQ(6)+LFl W 10s, Feuerhöhe 8 m, Tragweite 5 sm, Ostgrenze Fl Y 5s, Feuerhöhe 6 m, Tragweite 4 sm; Punta Tegge Fl R 4s, Feuerhöhe 4 m, Tragweite 3 sm; Punta Villamarina auf Santo Stefano Fl G 4s, Feuerhöhe 14 m, Tragweite 4 sm; Einfahrt Cala Gavetta Fl G 3s, Feuerhöhe 7 m, Tragweite 3 sm; Mole, neuer Kopf Fl R 3s, Feuerhöhe 6 m, Tragweite 3 sm.
+
+### Zeitraum der Geschwindigkeitsgrenzen
+
+Die Sailing Directions (Pub. 131, Ausgabe 2025) nennen für den ganzen Seebezirk einen Zeitraum von Mai bis Oktober. Maßgeblich ist die neuere Verordnung 33/2026, die für den Park und die angrenzenden Gewässer vom 1. Juni bis 30. September gilt.
