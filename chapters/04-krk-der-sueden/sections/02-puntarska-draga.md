@@ -27,8 +27,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandiges Becken. Der Zugang ist eng und flach, mit Tonnen und befeuerten Baken bezeichnet, und nur für kleine Fahrzeuge geeignet.
+Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandiges Becken. Der Zugang ist eng und flach, mit Tonnen und befeuerten Baken bezeichnet. Die ältere Küstenbeschreibung hält ihn nur für kleine Fahrzeuge geeignet (Stand April 2024); die Marina nennt dagegen Fahrzeuge bis 40 m (siehe unten).
 
 ### Marina Punat
 
-Die Marina Punat bietet Liegeplätze in der Bucht. Der Betreiber ist unter Tel. +385 51 654 111 erreichbar und nennt als Übersichtslage 45°01,3'N, 14°37,6'E (Abruf Dezember 2026). Die aktuelle Betreiberbeschreibung nennt Fahrzeuge bis 40 m Länge und Festmachhilfe rund um die Uhr. Ältere Angaben zu 800 Plätzen, 45 m Maximallänge und 3 m Tiefgang werden nicht als aktuelle Grenzen übernommen. Vor der Einfahrt sind verfügbare Tiefe, Bootsmaße und Platzzuweisung zu klären. Vor dem Einlaufen ist eine Anmeldung auf UKW 17 oder telefonisch erforderlich; den Transitplatz weist der Mariner zu. UKW 17 dient der Ankunft und Einweisung; Strom und Wasser sowie Festmachhilfe sind für Transitplätze angegeben (Betreiberabruf Dezember 2026). Die geschlossene Bucht ist keine Garantie gegen Windfolgen. Mitten in der Bucht liegt Košljun mit einem Franziskanerkloster aus dem 12. Jahrhundert, nur mit dem Boot erreichbar.
+Die Marina Punat bietet Liegeplätze in der Bucht. Der Betreiber ist unter Tel. +385 51 654 111 erreichbar und nennt als Übersichtslage 45°01,3'N, 14°37,6'E (Abruf Dezember 2026). Nach der aktuellen Betreiberbeschreibung nimmt die Marina Fahrzeuge bis 40 m Länge auf und bietet Festmachhilfe rund um die Uhr; für Transitplätze sind außerdem Strom und Wasser angegeben. Vor dem Einlaufen ist eine Anmeldung auf UKW 17 oder telefonisch erforderlich, den Transitplatz weist die Marina zu. Ältere Angaben zu 800 Plätzen, 45 m Maximallänge und 3 m Tiefgang werden nicht als aktuelle Grenzen übernommen; vor der Einfahrt sind verfügbare Tiefe, Bootsmaße und Platzzuweisung zu klären. Die geschlossene Bucht ist keine Garantie gegen Windfolgen.
+
+Mitten in der Bucht liegt die Klosterinsel Košljun, nur mit dem Boot erreichbar. Das Franziskanerkloster besteht seit dem 15. Jahrhundert und geht auf eine mittelalterliche Benediktinerabtei zurück.

@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Zaglav, 2 sm südlich der Einfahrt in den Omišaljski zaljev, bildet das südliche Einfahrtskap der Uvala Sapan (Uvala Sepen). Die ältere Küstenbeschreibung nennt dort Port Dina und einen Mehrzweckkai von 90 m Länge bei 6 m Tiefe (Stand April 2024); diese Werte sind keine aktuelle Anlauf- oder Liegeplatzzusage. Etwa 2,5 sm WSW von Rt Zaglav liegt ein Ankergebiet für Gastanker.
+Rt Zaglav, 2 sm südlich der Einfahrt in den Omišaljski zaljev, bildet das südliche Einfahrtskap der Uvala Sapan (Uvala Sepen). Dort liegt Port Dina, ein Petrochemie- und Gasterminal. Die ältere Küstenbeschreibung nennt einen Mehrzweckkai von 90 m Länge bei 6 m Tiefe (Stand April 2024); diese Werte sind keine aktuelle Anlauf- oder Liegeplatzzusage. Etwa 2,5 sm WSW von Rt Zaglav liegt ein Ankergebiet für Gastanker.
 
-Für den chemischen Terminalbereich ist bereits 2023 eine dauerhaft liegende schwimmende Speicher- und Wiederverdampfungsanlage beschrieben. Daraus lässt sich keine aktuelle Nutzung oder Freigabe für Sportboote ableiten; eine vollständige Betriebs- und Sicherheitszonenbestätigung liegt nicht vor.
+Am Chemiekai des Terminals ist bereits 2023 eine dauerhaft liegende schwimmende Speicher- und Wiederverdampfungsanlage beschrieben. Daraus lässt sich keine aktuelle Nutzung oder Freigabe für Sportboote ableiten; eine vollständige Betriebs- und Sicherheitszonenbestätigung liegt nicht vor.

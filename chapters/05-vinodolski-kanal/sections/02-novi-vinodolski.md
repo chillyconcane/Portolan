@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Novi Vinodolski (45°08'N, 14°47'E), ein kleiner Badeort 9 sm NNW von Senj, liegt auf einer Anhöhe mit hohem, auffälligem Glockenturm. Vor dem Ort liegt ein kleiner, von Wellenbrechern umschlossener Hafen mit 2 bis 5 m Tiefe an den Kais. 0,6 sm ONO des Hafens steht ein auffälliger Wasserturm. Der Hafen hört UKW-Kanal 10 und 16 ab (Beschreibungsstand April 2024).
+Novi Vinodolski (45°08'N, 14°47'E), ein kleiner Badeort 9 sm NNW von Senj, liegt auf einer Anhöhe mit hohem, auffälligem Glockenturm. Vor dem Ort liegt ein kleiner, von Wellenbrechern umschlossener Hafen mit 2 bis 5 m Tiefe an den Kais. 0,6 sm ONO des Hafens steht ein auffälliger Wasserturm. Der Hafen hört UKW-Kanal 10 und 16 ab (Beschreibungsstand April 2024). Die Marina Novi und die Mitan Marina sind in Abschnitt 5.3 beschrieben.
 
 ![](bild:img-03-05-novi-vinodolski-abschnittsuebersicht)

@@ -32,6 +32,7 @@ Der Vinodolski kanal (45°11'N, 14°40'E) setzt den Velebitski kanal nach Norden
 ### Rt Šilo
 
 Rt Šilo (45°09'N, 14°40'E) an der Westseite trägt ein Leuchtfeuer und ist von Untiefen gesäumt. Er ist das Ende einer schmalen, flachen Landzunge, die von der Ostseite von Krk vorspringt. Etwa 0,5 sm SO davon liegt Plić Konjska mit 4,4 m.
+
 ### Zaliv Soline
 
 Zaliv Soline, eine fast geschlossene kleine Bucht 1,5 sm WNW von Rt Šilo, hat in der engen Einfahrt auf 100 m Breite 10 bis 12 m, im Inneren aber nur 2 bis 4 m Tiefe; sie wird vor allem von kleinen Fahrzeugen genutzt.

@@ -29,7 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Malinska
 
-Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: Die ältere Angabe von rund 150 Plätzen bis 25 m ist nicht als heutiges Gastangebot bestätigt. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.
+Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: Die ältere Angabe von rund 150 Plätzen bis 25 m ist nicht als heutiges Gastangebot bestätigt. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen. Malinska liegt zudem im Manövriersektor Rijeka (2.3).
+
 ### Njivice
 
 Njivice (45°09,9'N, 14°32,4'E) hat einen Hafen unter der Hafenverwaltung auf Krk.
@@ -40,4 +41,6 @@ Omišalj (45°12,6'N, 14°33,0'E) hat ebenfalls einen solchen Hafen; eine pausch
 
 ![](bild:img-03-03-omisalj-abschnittsuebersicht)
 
-Die Hafenordnung trennt kommunale Dauerliegeplätze, nautische Plätze und operative Kais. Am operativen Kai hat der öffentliche Linienverkehr Vorrang; ein kommunaler Platz ist kein Gastplatz. Malinska liegt zudem im Manövriersektor Rijeka (2.3). Ob und wo eine Yacht in Malinska, Njivice oder Omišalj anlegen darf, ist bei der jeweiligen Hafenverwaltung zu bestätigen. Eine Ansteuerungstonne oder ein freier Kai belegt keinen verfügbaren Gastplatz.
+Die Hafenordnung trennt kommunale Dauerliegeplätze, nautische Plätze und operative Kais. Am operativen Kai hat der öffentliche Linienverkehr Vorrang; ein kommunaler Platz ist kein Gastplatz.
+
+Für alle drei Orte gilt: Ob und wo eine Yacht in Malinska, Njivice oder Omišalj anlegen darf, ist bei der jeweiligen Hafenverwaltung zu bestätigen. Eine Ansteuerungstonne oder ein freier Kai belegt keinen verfügbaren Gastplatz.

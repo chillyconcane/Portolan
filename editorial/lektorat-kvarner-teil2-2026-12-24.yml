@@ -1,0 +1,30 @@
+bericht: editorial/lektorat-kvarner-teil2-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-05-malinska-njivice-und-omisalj
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit „strecken“: Njivice hat nur einen Satz, Malinska und Omišalj nennen weder Ansteuerung noch Versorgung. Pub. 132 enthält keinen der drei Orte.'
+  richtung: 'Belegbare Hafenangaben der Hafenverwaltung Krk ergänzen (Schreibauftrag Q3.4); kein Fülltext. Falls nichts Belegbares: „knapp, Quellen ausgeschöpft“ vermerken.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-krk-stadt-und-krcki-zaljev
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit „strecken“: Der Abschnitt gibt nur Pub. 132 (11.31) wieder; Liegeplätze, Versorgung und Marina der Stadt Krk fehlen.'
+  richtung: 'Betreiber- und Hafenquellen auf belegbare Angaben prüfen und ergänzen (Q3.4).'
+  status: offen
+- id: b-003
+  abschnitt: sec-04-03-baska
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit „strecken“: Der Abschnitt gibt nur Pub. 132 (11.31) wieder; Hafen- und Marinaangaben von Baška fehlen.'
+  richtung: 'Betreiber- und Hafenquellen auf belegbare Angaben prüfen und ergänzen (Q3.4).'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-04-srednja-vrata-und-plavnik
+  art: fakt
+  schweregrad: gering
+  befund: 'Pub. 132 (11.30, Caution): Beladene Tanker über 500 BRZ dürfen Kanal Krušija nicht befahren. Im Text nicht erwähnt.'
+  richtung: 'Optional als Satz im Abschnitt Kanal Krušija ergänzen; für Yachten ohne Belang.'
+  status: offen
