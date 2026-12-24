@@ -20,25 +20,25 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Zakynthos-Stadt: Yachtliegeplätze und Versorgung ohne Beleg.'
-  richtung: 'Nachlauf: Hafenamt Zakynthos.'
+  richtung: 'Nachlauf: Hafenamt Zakynthos. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.12 nennt Handelskai (500 m, 5 bis 6,7 m) und Hafentiefen von 2 bis 4 m; Yachtliegeplätze und Versorgung stehen nicht darin.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Kyllini: Hafentiefen, Liegeplätze und Fährbetrieb ohne Beleg.'
-  richtung: 'Nachlauf: Hafenamt Kyllini.'
+  richtung: 'Nachlauf: Hafenamt Kyllini. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.13 beschreibt Limin Killinis nur als Kleinfahrzeughafen mit Wellenbrecher und Ankerplatz auf 9 bis 11 m; Hafentiefen, Liegeplätze und Fährbetrieb fehlen.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Katakolo: Yachtliegeplätze ohne Beleg.'
-  richtung: 'Nachlauf: Hafenquelle.'
+  richtung: 'Nachlauf: Hafenquelle. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.10 nennt für Katakolo 600 m Handelsliegeplatz mit 3 bis 8 m; Yachtliegeplätze fehlen.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: book
   art: fakt
