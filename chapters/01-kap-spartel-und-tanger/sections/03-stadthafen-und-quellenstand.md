@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 131 (Stand 27.8.2026) gibt die Länge von Reede Nr. 2 weiter als 5°47′85″W an, ungültig; keine Position erfunden. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Tanja Marina Bay: Becken, Plätze und Längen nach tangerport.com (Marina interactive map) und Dockwalk; Kanal 11 und Telefon nach Dockwalk; Tiefenangaben der Hafenführer widersprechen sich (6 bis 11 m für Superyachtkai gegen 9 m Tiefgang max.) und sind nicht belegt; Einklarierung und Seezeichenwarnung 1993 nach E11 als nicht belegt gekennzeichnet.
+
 ## Manuskript
 
 ### Tanger
@@ -50,7 +52,11 @@ Die Bucht ist der einzige bedeutende Ankerplatz an der Südseite der Straße fü
 
 #### Gefahren und Verkehr
 
-Buoree Rock mit 0,9 m geringster Tiefe liegt etwa 1 sm östlich des Wellenbrecherkopfs, ein gefährliches Wrack etwa 0,5 sm ostnordöstlich; beide sind mit Leuchttonnen bezeichnet. In der Ansteuerung herrscht dichter Fischerei- und Fährverkehr, dazu Schnellfähren nach Tarifa und zu den spanischen Häfen. Manche Schnellfähren erzeugen hohe Wellen, die kleine Fahrzeuge, Boote an ufernahen Liegeplätzen und Fahrzeuge über flachen Bänken gefährden können. 1993 wurden die Seezeichen in Ansteuerung und Hafen als unzuverlässig gemeldet: Sie können fehlen, unbeleuchtet sein oder nicht kartengerecht liegen.
+Buoree Rock mit 0,9 m geringster Tiefe liegt etwa 1 sm östlich des Wellenbrecherkopfs, ein gefährliches Wrack etwa 0,5 sm ostnordöstlich; beide sind mit Leuchttonnen bezeichnet. In der Ansteuerung herrscht dichter Fischerei- und Fährverkehr, dazu Schnellfähren nach Tarifa und zu den spanischen Häfen. Manche Schnellfähren erzeugen hohe Wellen, die kleine Fahrzeuge, Boote an ufernahen Liegeplätzen und Fahrzeuge über flachen Bänken gefährden können. 1993 wurden die Seezeichen in Ansteuerung und Hafen als unzuverlässig gemeldet: Sie können fehlen, unbeleuchtet sein oder nicht kartengerecht liegen. Ob die Warnung heute noch gilt, ist nicht belegt (Stand 12/2026).
+
+#### Tanja Marina Bay
+
+Die Marina besteht aus zwei Becken mit zusammen mehr als 1.400 Liegeplätzen: einem neuen Becken mit etwa 800 Plätzen für Boote von 7 bis 90 m und dem umgebauten ehemaligen Fischereihafen am Fuß der Medina mit etwa 600 Plätzen für Boote von 7 bis 30 m (Tanger City Port, Marina-Karte; Hafenführer, nicht amtlich). Die Marina führt UKW-Kanal 11, Telefon +212 539 33 17 17 (Dockwalk-Hafenverzeichnis, nicht amtlich). Zu Tiefen am Liegeplatz, Gastliegeplatzpreisen und dem Ablauf der Einklarierung für Yachten gehen die Quellen auseinander oder schweigen; sie sind nicht belegt (Stand 12/2026). Vor dem Einlaufen die Marina anfunken oder anrufen.
 
 #### Feuer
 
