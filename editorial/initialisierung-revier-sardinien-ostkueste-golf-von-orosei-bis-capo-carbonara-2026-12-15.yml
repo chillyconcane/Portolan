@@ -23,6 +23,7 @@ befunde:
     Verbotszonen liegen.
   richtung: Zonenkarte und Reglement des AMP Capo Carbonara einarbeiten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Regeln bestätigt (Reglement Capo Carbonara: Ankern in B, C und D nur auf Sand ohne Posidonia, Zone A ohne Fahrt), im Text bereits beschrieben und in 1.1 des Bandes Golf von Cagliari mit Koordinaten der Ankerflächen. Nicht ermittelt: Zonenzuordnung der Ankerplätze Porto Giunco und Molentis (Zonenkarte nicht lesbar).'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -30,6 +31,7 @@ befunde:
   befund: Hafen Cala Gonone nur über Feuer und Landmarke; Tiefen und Plätze fehlen.
   richtung: Hafenangaben Cala Gonone ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: book
   art: fakt
@@ -37,3 +39,4 @@ befunde:
   befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
   richtung: Verwendung klären oder Quelle entfernen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie nicht.'
