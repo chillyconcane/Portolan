@@ -10,6 +10,7 @@ befunde:
   richtung: 'Nachlauf mit sichtbarem Browserfenster: Zonenkarte ansehen, Zonen in 3.1 beschreiben; Cala Pulcino bei der Verwaltung
     klären.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -20,6 +21,7 @@ befunde:
   richtung: 'Nachlauf: Hafenordnung des Ufficio Circondariale Marittimo Lampedusa (guardiacostiera.gov.it) und Betreiberangaben;
     in 3.1 einarbeiten.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -37,6 +39,7 @@ befunde:
     di Pantelleria und Scauri.'
   richtung: Nachlauf mit sichtbarem Browserfenster (Bildscans lesen) und Betreiberangaben.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-02-01-ueberblick
   art: fakt
