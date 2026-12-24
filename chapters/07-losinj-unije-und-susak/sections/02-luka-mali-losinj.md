@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Luka Mali Lošinj, drei Marinas, Stadtliegeplätze und die Brückendurchfahrt Privlaka.
+Luka Mali Lošinj, Marinas, Stadtliegeplätze und die Brückendurchfahrt Privlaka.
 
 ## Kurzbeschreibung
 
-Luka Mali Lošinj, drei Marinas, Stadtliegeplätze und die Brückendurchfahrt Privlaka.
+Luka Mali Lošinj, Marinas, Stadtliegeplätze und die Brückendurchfahrt Privlaka.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
