@@ -20,7 +20,7 @@ Port-Barcarès, gestrandetes weißes Wrack als Landmarke, Grau Saint-Ange mit Mo
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.6, S. 156; Feuer Pub. 113 (Nov. 2025) Nr. 6084, 6088, 6092, 6096, 6097, 6098. Keine Freigabe.
 
@@ -44,7 +44,7 @@ Der Fischerei- und Yachthafen liegt 0,5 sm nördlich von Barcarès.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südmole, Kopf Fl(2) R 6s, Feuerhöhe 10 m, Tragweite 6 sm; Nordmole Fl G 2.5s.
+Feuer (alle Stand 2025): Südmole, Kopf Fl(2)R 6 s, Feuerhöhe 10 m, Tragweite 6 sm; Nordmole Fl.G 2.5 s.
 
 ### Port Leucate
 
@@ -52,7 +52,7 @@ Der Fischerei- und Yachthafen liegt 23 sm nördlich der Presqu'île Saint-Vincen
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole Fl R 4s, Feuerhöhe 8 m, Tragweite 6 sm; Westmole, Kopf Fl G 4s, Feuerhöhe 8 m, Tragweite 6 sm; Einfahrt Yachthafen, Südseite Fl R 2.5s, Feuerhöhe 3 m, Tragweite 2 sm; Nordseite Fl G 2.5s, Feuerhöhe 3 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Ostmole Fl.R 4 s, Feuerhöhe 8 m, Tragweite 6 sm; Westmole, Kopf Fl.G 4 s, Feuerhöhe 8 m, Tragweite 6 sm; Einfahrt Yachthafen, Südseite Fl.R 2.5 s, Feuerhöhe 3 m, Tragweite 2 sm; Nordseite Fl.G 2.5 s, Feuerhöhe 3 m, Tragweite 2 sm.
 
 ### Cap Leucate
 
@@ -60,11 +60,11 @@ Cap Leucate ist ein auffälliges, weißliches Kap mit flacher Oberseite, das ste
 
 #### Feuer
 
-Cap Leucate Fl(2) W 10s, Feuerhöhe 66 m, Tragweite 20 sm, weißer pyramidenförmiger Turm mit rotem Kopf und grauen Kanten (Stand 2025).
+Cap Leucate Fl(2)W 10 s, Feuerhöhe 66 m, Tragweite 20 sm, weißer pyramidenförmiger Turm mit rotem Kopf und grauen Kanten (Stand 2025).
 
 #### Häfen und Liegeplätze (Stand 12/2026)
 
-Die Angaben stammen aus Hafenführern, nicht aus amtlichen Veröffentlichungen; Tiefen und Gastplätze meldet bei der Ankunft die Capitainerie auf UKW-Kanal 9.
+Die Angaben stammen aus Hafenführern, nicht aus amtlichen Veröffentlichungen; Tiefen und Gastplätze nennt die Capitainerie bei der Ankunft auf UKW-Kanal 9.
 
 **Sainte-Marie-la-Mer:** Der Hafen hat 479 Liegeplätze, davon 10 für Gäste. Die Einfahrt zwischen zwei Molen ist 28 m breit; die Wassertiefe beträgt 1,5 bis 2 m. Die Zufahrt versandet im Winter, der zulässige Tiefgang liegt dann unter 1,5 m, in der Saison bei 2 m. Bei Ost-, Nordost- und Südostwind ist die Einfahrt ungeschützt. Reservierung: Tel. +33 4 68 80 51 02.
 

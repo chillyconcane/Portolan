@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die vorherrschenden Winde, den Mistral und die raschen Wetterwechsel im Golfe du Lion, den Ostwindnebel zwischen Port-Vendres und Cap Leucate, die Küstenströme sowie Schutzgebiete und Marineübungen vor der Küste.
+Der Abschnitt beschreibt die vorherrschenden Winde, die Tramontane und die raschen Wetterwechsel im Golfe du Lion, den Ostwindnebel zwischen Port-Vendres und Cap Leucate, die Küstenströme sowie Schutzgebiete und Marineübungen vor der Küste.
 
 ## Kurzbeschreibung
 
-Vorherrschend Nord und Nordwest, Stürme im Winter, im Sommer selten; Mistral bis zu einer Woche, im Winter bis zu einem Monat; Nebel bei Ostwind; schwacher West- und Südweststrom, vom Wind überlagert; Meeresschutzgebiete und Fischereiriffe; Übungen der französischen Marine.
+Vorherrschend Nord und Nordwest, Stürme im Winter, im Sommer selten; Tramontane bis zu einer Woche, im Winter bis zu einem Monat; Nebel bei Ostwind; schwacher West- und Südweststrom, vom Wind überlagert; Meeresschutzgebiete und Fischereiriffe; Übungen der französischen Marine.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Quellenreferat entfernt. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.5, S. 155. Keine Freigabe.
 
@@ -44,5 +44,6 @@ Meeresschutzgebiete reichen von der Küste seewärts, im Roussillon vor Banyuls-
 
 #### Wetterberichte (Stand 12/2026)
 
-Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind über Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach Ankündigung auf Kanal 16 auf französisch und englisch sendet, zunächst sofort und dann stündlich ab Minute 03. Für das offene Meer dient NAVTEX auf 518 kHz (international) und 490 kHz (national).
+Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind über Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach der Ankündigung auf Kanal 16 sofort und danach stündlich ab Minute 03 auf Französisch und Englisch sendet. Für das offene Meer dient NAVTEX auf 518 kHz (international) und 490 kHz (national).
+
 (Direction interrégionale de la mer Méditerranée, „Diffusion de la météo et des avis urgents aux navigateurs“, Abruf 24.12.2026.)

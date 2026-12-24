@@ -1,0 +1,77 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-04-02-wetter-und-quellenumfang
+  date: '2026-12-24'
+  result: passed
+  time: '22:06'
+  commit: a086cbccf9d2cd47c8deacd3867a60052aecdf53
+  digests:
+    sec-01-01-ueberblick: sha256:ebda14a6b482dabd
+    sec-02-01-ueberblick: sha256:a4e98aed2c32dd14
+    sec-04-02-wetter-und-quellenumfang: sha256:82a31f59871b9d7f
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24.md
+  notes: 9
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  - sec-02-02-collioure-und-paulilles
+  - sec-03-01-ueberblick
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  time: '22:06'
+  commit: a086cbccf9d2cd47c8deacd3867a60052aecdf53
+  digests:
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:0896ecc694d09c4f
+    sec-02-02-collioure-und-paulilles: sha256:54426004080b24fe
+    sec-03-01-ueberblick: sha256:088dcd9e168d1555
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:554707d9277f3b42
+    sec-04-01-ueberblick: sha256:a4b911a46fe00c04
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24.md
+  notes: 9
+- id: pr-003
+  kind: language
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:06'
+  commit: a086cbccf9d2cd47c8deacd3867a60052aecdf53
+  digests:
+    sec-01-01-ueberblick: sha256:ebda14a6b482dabd
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:0896ecc694d09c4f
+    sec-02-01-ueberblick: sha256:a4e98aed2c32dd14
+    sec-02-02-collioure-und-paulilles: sha256:54426004080b24fe
+    sec-03-01-ueberblick: sha256:088dcd9e168d1555
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:554707d9277f3b42
+    sec-04-01-ueberblick: sha256:a4b911a46fe00c04
+    sec-04-02-wetter-und-quellenumfang: sha256:82a31f59871b9d7f
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24.md
+  notes: 9
+- id: pr-004
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:06'
+  commit: a086cbccf9d2cd47c8deacd3867a60052aecdf53
+  digests:
+    sec-01-01-ueberblick: sha256:ebda14a6b482dabd
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:0896ecc694d09c4f
+    sec-02-01-ueberblick: sha256:a4e98aed2c32dd14
+    sec-02-02-collioure-und-paulilles: sha256:54426004080b24fe
+    sec-03-01-ueberblick: sha256:088dcd9e168d1555
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:554707d9277f3b42
+    sec-04-01-ueberblick: sha256:a4b911a46fe00c04
+    sec-04-02-wetter-und-quellenumfang: sha256:82a31f59871b9d7f
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24.md
+  notes: 9
