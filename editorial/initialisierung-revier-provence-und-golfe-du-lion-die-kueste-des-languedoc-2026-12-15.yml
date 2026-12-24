@@ -6,25 +6,35 @@ befunde:
   schweregrad: wesentlich
   befund: Yachthäfen (Gruissan, Narbonne-Plage, Cap d'Agde, Sète, Frontignan, Palavas, La Grande-Motte, Port-Camargue) ohne
     Einfahrtstiefen, Gastplätze, Versorgung und Kontakt; die Quelle nennt nur Lage und Schutz.
-  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseiten der Betreiber lesen. Entschieden 24.12.2026 (Q4.2, E11): Hafendaten Gruissan, Narbonne-Plage,
+    Port Ambonne, Sète, Palavas, La Grande-Motte, Port-Camargue aus Hafenführern ergänzt (nicht amtlich); Frontignan und die
+    übrigen Becken von Cap d’Agde als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Windpark EOLMED: Betriebsstand und Kennzeichnung nach Inbetriebnahme nicht bestätigt.'
-  richtung: Im Nachlauf Préfecture maritime (Avurnav) prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  richtung: 'Im Nachlauf Préfecture maritime (Avurnav) prüfen. Entschieden 24.12.2026 (Q4.2): Betriebsstand EOLMED (seit Mai
+    2026 in Betrieb) ergänzt; Kennzeichnung und Sperrkreis als „nicht belegt (Stand 12/2026)“ mit Verweis auf Avurnav gekennzeichnet;
+    Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext
+    ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan
+    und Reglement.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Sète: Yachthafen und Gastliegeplätze im Text nicht beschrieben; Brückenöffnungen im Canal Maritime fehlen.'
-  richtung: Im Nachlauf Hafenseite Sète und Brückenzeiten prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseite Sète und Brückenzeiten prüfen. Entschieden 24.12.2026 (Q4.2): Yachthafen Môle Saint-Louis,
+    Brückenarten, Bestellweg und zuletzt gemeldete Zeiten (Stand 05/2024, Aktualität nicht bestätigt) im Text ergänzt; Befund
+    geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-02-la-grande-motte
   art: fakt

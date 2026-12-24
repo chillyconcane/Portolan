@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.8, S. 157–158; Feuer Pub. 113 (Nov. 2025) Nr. 6108, 6112, 6113, 6115, 6122, 6122.5, 6123. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Narbonne-Plage nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Narbonne-Plage
@@ -57,3 +59,9 @@ Feuer (alle Stand 2025): Südwestmole, Kopf Fl(4) W 15s, Feuerhöhe 9 m, Tragwei
 ### Vias
 
 Der Ort liegt 1,5 sm landeinwärts, 6,2 sm nordöstlich von Valras-Plage. Ein schwarzer, spitzer Kirchturm mit einem Wasserturm dicht nördlich und ein großes weißes Herrenhaus sind von See aus auffällig.
+
+#### Häfen und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+**Narbonne-Plage:** Der Hafen an der Mündung der Aude hat 600 Liegeplätze und 1,2 bis 1,8 m Wassertiefe; eine Reservierung ist nicht möglich. Die Einfahrt ist 60 m breit. Bei starkem Wind aus Südost bis Nordost (Stärke 7 bis 8) ist sie schwierig, der Seegang kann dort 1 bis 1,2 m erreichen.
