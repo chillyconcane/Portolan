@@ -30,14 +30,14 @@ befunde:
   schweregrad: gering
   befund: Drei Ortspositionen im Register lagen falsch (Limni auf Kreta, Atalanti bei Piräus, Gardiki in Attika); im Lauf
     neu gesetzt, Gardiki und Lichaden nur genähert.
-  richtung: Positionen im Nachlauf an der Seekarte prüfen.
+  richtung: 'Positionen im Nachlauf an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Prüfung der genäherten Positionen von Gardiki und Lichaden braucht die Seekarte; eine solche Quelle liegt im Projekt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: buchweit
   schweregrad: gering
   befund: '6 Orte ohne Position: Kap Gaidharos, Gaidharos, Research Rock, Bucht Achinos, Erzterminal Stylida, Agios Nikolaos.'
-  richtung: Positionen aus Seekarte ergänzen.
+  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für die sechs Orte nennen Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine eigenen Koordinaten (Namenssuche ohne passenden Treffer). Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
