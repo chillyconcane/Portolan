@@ -335,3 +335,10 @@ entries:
   by: chillyconcane
   commit: 364b16a9dcbc61e0e35ee178bcc25314df2fe6d1
   note: content_sha256=512351a32b796b6b0c7b05a78e0507cd610a26689750fe15326fa0602ff9af54
+- kind: section
+  id: sec-06-01-ueberblick
+  action: revoked
+  at: '2026-12-24T22:50:00Z'
+  by: claude
+  commit: dfae0eb7843d6036b7dca3a463fa0dcc8b1b9aec
+  note: 'Q6.2 Rund um Athen: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
