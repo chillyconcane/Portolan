@@ -34,12 +34,12 @@ Die große Bucht von Sami öffnet sich an der Ostküste von Kefalonia gegenüber
 
 ### Kap Dikhalia
 
-Das kräftige, felsige Kap bildet die Ostseite der Bucht; dicht südwestlich dahinter steigt ein hoher, auffälliger Gipfel auf. Sein Feuer zeigt Fl(2) R 8s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025).
+Das kräftige, felsige Kap bildet die Ostseite der Bucht; dicht südwestlich dahinter steigt ein hoher, auffälliger Gipfel auf. Sein Feuer zeigt Fl(2)R 8 s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025).
 
 ### Sami
 
-Das Dorf Sami liegt am Südufer des inneren Buchtteils. Zwei Molen schützen einen kleinen Hafen mit 5 bis 7 m, den Küstenschiffe und Fähren nutzen. Vor dem Ort ankert man auf etwa 7 m. Der Molenkopf zeigt Fl R 2s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025).
+Das Dorf Sami liegt am Südufer des inneren Buchtteils. Zwei Molen schützen einen kleinen Hafen mit 5 bis 7 m Wassertiefe, den Küstenschiffe und Fähren nutzen. Vor dem Ort ankert man auf etwa 7 m. Der Molenkopf zeigt Fl.R 2 s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025).
 
 ### Agia Efimia
 
-Die kleine Bucht im Nordwestteil der großen Bucht hat am Ende ein Dorf mit einem Anleger. Kleine Fahrzeuge ankern vor dem Anleger auf 4 bis 14 m bei gutem Halt. Der Molenkopf zeigt Q G, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025).
+Die kleine Bucht im Nordwestteil der großen Bucht hat am Ende ein Dorf mit einem Anleger. Kleine Fahrzeuge ankern vor dem Anleger auf 4 bis 14 m bei gutem Halt. Der Molenkopf zeigt Q.G, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025).

@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Westküste von Kefalonia ist hoch, steil und dem offenen Meer ausgesetzt. Schutz gibt es hier kaum; was die Ostbuchten an Ruhe bieten, fehlt auf dieser Seite.
+Die Westküste von Kefalonia ist hoch, steil und dem offenen Meer ausgesetzt. Schutz gibt es hier kaum.
 
 ### Assos
 
@@ -44,4 +44,4 @@ Das schroffe Kap ist an mehreren steilen, weißen Kliffs an seiner Westseite gut
 
 ### Kap Gerogombos
 
-Das felsige Kap bildet die Südwestspitze von Kefalonia. Das Feuer steht auf einem runden gemauerten Turm: LFl(2) W 15s, Feuerhöhe 58 m, Tragweite 24 sm (Stand 2025); der Turm ist vor dem Hintergrund schlecht auszumachen. Ein auffälliges Kloster steht 1,2 sm nördlich des Kaps dicht am Ufer.
+Das felsige Kap bildet die Südwestspitze von Kefalonia. Das Feuer steht auf einem runden gemauerten Turm: LFl(2)W 15 s, Feuerhöhe 58 m, Tragweite 24 sm (Stand 2025); der Turm ist vor dem Hintergrund schlecht auszumachen. Ein auffälliges Kloster steht 1,2 sm nördlich des Kaps dicht am Ufer.
