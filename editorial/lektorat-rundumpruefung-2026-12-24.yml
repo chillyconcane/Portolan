@@ -9,7 +9,7 @@ befunde:
   status: erledigt
 - id: b-102
   abschnitt: book
-  art: feuerkennung
+  art: sprache
   schweregrad: gering
   befund: '28 Feuerkennungen in den Abschnitten 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1 und 4.2 in alter Form (Fl W 5s, Fl(3) W 15s, F R, Q W).'
   richtung: 'Zielform nach templates/qa/feuerkennungen.yml (Fl.W 5 s, Fl(3)W 15 s, F.R, Q.W). Umgesetzt (Q5.3).'
@@ -67,7 +67,7 @@ befunde:
   status: erledigt
 - id: b-110
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
-  art: ausdruck
+  art: ton
   schweregrad: gering
   befund: '„… dazu fand die Suche am 24.12.2026 nicht“ erzählt den Rechercheweg im Buchtext.'
   richtung: '„… ist nicht bekannt“, Stand-Vermerk bleibt. Umgesetzt (Q5.3).'
