@@ -9,7 +9,7 @@ Grundlage: `docs/LEKTORAT.md`, `templates/qa/ki-muster.yml`, `templates/qa/feuer
 - **Schlusskorrektur:** 8 von 8 bestanden mit Hinweisen.
 - **Fachliche Gegenprobe (Pauschalbefund E4, INITIAL b-001):** Alle Angaben der Abschnitte 1.1 bis 3.3 stimmen mit Pub. 132 überein, die beiden offenen Skriptpunkte in 1.2 (1 sm Durchfahrt, 118 m) sind belegt (Abschn. 8.23, S. 139). Fünf Angaben waren ungenau oder irreführend formuliert und sind korrigiert (K2, K5 bis K8). 3.4 (Nationalpark) beruht auf dem amtlichen Nachlauf vom 13.12.2026 und ist hier nicht neu belegt. Der Befund b-001 ist damit erledigt; die Aktualität der Angaben nach 2020/2024 bleibt in den Ausführlichkeitsbefunden (b-004, b-005, b-012).
 - Ziel und Kurzbeschreibung waren in allen 8 Abschnitten Platzhalter („Der Abschnitt beschreibt …“, Titel als Kurzbeschreibung); ausformuliert (K1).
-- Bandbeschreibung (`ghostwriter.yml`) geprüft: ausformuliert, rund 600 Zeichen, keine internen Hinweise, Aussagen decken sich mit den Kapiteln. Ein Satz („Tiefen, Seezeichen und Regeln sind mit Stand versehen“) gilt erst, wenn die Abschnitte gestreckt sind; nach Q8.4 erneut ansehen.
+- Bandbeschreibung (`ghostwriter.yml`) geprüft: ausformuliert, 479 Zeichen, keine internen Hinweise, Aussagen decken sich mit den Kapiteln. Ein Satz („Tiefen, Seezeichen und Regeln sind mit Stand versehen“) gilt erst, wenn die Abschnitte gestreckt sind; nach Q8.4 erneut ansehen.
 - Keine KI-typischen Muster gefunden außer dem Schlusssatz von 3.2 (b-013).
 
 ## Korrekturen (behoben)
