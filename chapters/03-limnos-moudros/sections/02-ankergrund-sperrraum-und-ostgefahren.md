@@ -26,7 +26,7 @@ Inneres Becken mit 11 bis 18 m Sand und Schlick, Sperrgebiet im Norden nach Hafe
 
 ### Limenas Moudrou
 
-Im inneren Becken, Limenas Moudrou, ankert man fast überall auf 11 bis 18 m Sand und Schlick, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht: Nach der besonderen Hafenordnung des Hafenamts Myrina für die Bucht von Moudros (Nr. 20/2015) ist Ankern im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen sind hier noch nicht beschrieben; vor dem Ankern im Nordteil fragt man beim Hafenamt nach. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
+Im inneren Becken, Limenas Moudrou, ankert man fast überall auf 11 bis 18 m Sand und Schlick, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht: Nach der besonderen Hafenordnung des Hafenamts Myrina für die Bucht von Moudros (Nr. 20/2015) ist Ankern im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen sind nicht belegt (Stand 12/2026); vor dem Ankern im Nordteil fragt man beim Hafenamt nach. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
 
 Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er.
 
