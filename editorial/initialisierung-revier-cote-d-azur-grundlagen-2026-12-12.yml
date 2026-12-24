@@ -8,8 +8,8 @@ befunde:
     Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische
     Yachten und die Anerkennung ausländischer Führerscheine.
   richtung: 'Teilweise 23.12.2026: vorübergehende Verwendung und 18-Monats-Frist nach Leitfaden der EU-Kommission (April 2026) im Text; offen sind eine französische Primärquelle sowie Versicherungspflicht und Anerkennung ausländischer Führerscheine.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt.'
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt. Q1.2 24.12.2026 nach E11 entschieden: Versicherung freiwillig (DGCCRF) belegt; französische Zollquelle für Sportboote aus Drittstaaten (douane.gouv.fr: allgemein 24 Monate, kein Bootstext) und Anerkennung ausländischer Führerscheine im Text als nicht belegt (Stand 12/2026) gekennzeichnet.'
 - id: b-002
   abschnitt: sec-05-03-monaco
   art: fakt
@@ -17,5 +17,5 @@ befunde:
   befund: Nicht ermittelt sind auch die rechtliche Stellung Monacos zu EU, Schengen-Raum
     und französischem Zollgebiet und die Ankerregeln vor der Küste.
   richtung: 'Teilweise 23.12.2026: Stellung zu EU, Zollgebiet und Schengen-Raum belegt (EU-Kommission, Schengen-Beschluss 1998) und eingearbeitet (PR #2760); offen sind die allgemeinen Ankerregeln vor der Küste außerhalb der Häfen (Direction des Affaires Maritimes).'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt.'
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt. Q1.2 24.12.2026 nach E11 entschieden: Larvotto-Sperre und Abfallverbot vor Anker aus dem DAM-Merkblatt (Monaco Yacht Show 2025) eingearbeitet; weitere allgemeine Ankerregeln im Text als nicht belegt (Stand 12/2026) gekennzeichnet.'
