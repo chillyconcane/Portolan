@@ -24,6 +24,7 @@ befunde:
   befund: Zonen, Bojenfelder und Zugangsregeln des Nationalparks Asinara nur allgemein beschrieben.
   richtung: Zonenkarte und aktuelle Regeln des Parco Nazionale dell'Asinara einarbeiten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Ergänzt: Bojenfelder nach Parkseite asinaramarina.com (Fornelli, Cala Reale–Lazzaretto, Punta Trabuccato–Cala delle Barche Napoletane, Cala del Bianco–Ponte Bianco, Cala d''Oliva) und Disciplinare 2026 (parcoasinara.org, Beschluss Nr. 4 vom 19.02.2026, Nulla osta MASE vom 09.03.2026: Zugang zur Insel nur an den Molen Fornelli, Cala Reale und Cala d''Oliva). Nicht ermittelt: Zonengrenzen in Koordinaten (Zonenkarte nicht im Volltext).'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -39,3 +40,4 @@ befunde:
   befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
   richtung: Verwendung klären oder Quelle entfernen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie nicht.'
