@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Cres (44°52'N, 14°21'E) ist 35 sm lang; eine Bergkette zieht sich über die ganze Insel. Die Ostküste, im Süden stark gegliedert, bildet die Westseite des Kvarnerić, die Westküste die Ostseite des Kvarner. An der Westküste liegen im Norden mehrere Dörfer, das Land dahinter trägt Oliven und Wein. Die höchsten Gipfel stehen im Norden; der höchste, 604 m, liegt 6 sm südlich von Rt Jablanac, der Nordspitze. Der mittlere Teil ist niedriger und hat einen Binnensee, steigt aber an der Westseite auf 482 m an. Der Süden ist bewaldet, mit Gipfeln von 60 bis 154 m.
+Cres (44°52'N, 14°21'E) ist 35 sm lang; eine Bergkette zieht sich über die ganze Insel. Die Ostküste, im Süden stark gegliedert, bildet die Westseite des Kvarnerić, die Westküste die Ostseite des Kvarner. An der Westküste liegen im Norden mehrere Dörfer, das Land dahinter trägt Oliven und Wein. Die höchsten Gipfel stehen im Norden; Pub. 132 nennt als höchsten 604 m, 6 sm südlich von Rt Jablanac, der Nordspitze der Insel (nicht der Festlandsort Jablanac, 9.2). Kroatische Nachschlagewerke geben für den Norden höhere Gipfel an, Gorice mit 648 m und Sis mit 638 m (Istrapedia); die Zuordnung der 604 m ist nicht geklärt. Der mittlere Teil ist niedriger und hat einen Binnensee, steigt aber an der Westseite auf 482 m an. Der Süden ist bewaldet, mit Gipfeln von 60 bis 154 m.
 
 ### Abschnittsübersicht Cres: Stadt Cres bis Zeča
 

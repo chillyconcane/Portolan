@@ -29,7 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Susak
 
-Susak (44°31'N, 14°18'E) ist die südliche, äußere Insel vor dem Kvarner, hoch aufragend und überwiegend flach; ihre Enden sind von flachen Bänken gesäumt. Auf dem Gipfel in der Inselmitte steht ein Leuchtfeuer auf einem 12 m hohen Turm. Das Dorf Susak mit auffälligem Glockenturm liegt in einer Bucht an der Nordostseite.
+Susak (44°31'N, 14°18'E) ist die südliche, äußere Insel vor dem Kvarner. Sie ist ein überwiegend flaches Plateau aus Sand und Löss mit meist steil abfallenden Rändern; der höchste Punkt, Garba, erreicht 98 m. Die Enden der Insel sind von flachen Bänken gesäumt. Auf dem Gipfel in der Inselmitte steht ein Leuchtfeuer auf einem 12 m hohen Turm. Das Dorf Susak mit auffälligem Glockenturm liegt in einer Bucht an der Nordostseite.
+
 ### Hrid Galiola
 
 Hrid Galiola (44°44'N, 14°11'E), ein flacher Felsen auf einem Riff 5 sm WNW der Nordspitze von Unije, trägt an der Ostseite der Einfahrt in den Kvarner ein Leuchtfeuer Fl.W 5 s mit 12 sm Nenntragweite; Feuerhöhe 21 m, Bauwerkshöhe rund 18 m, Racon K (Feuerverzeichnis November 2025). Die frühere 19-m-Bauwerksangabe ist damit ersetzt; Feuer- und Bauwerkshöhe sind nicht gleichzusetzen.
