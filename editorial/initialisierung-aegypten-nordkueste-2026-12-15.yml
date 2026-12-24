@@ -42,6 +42,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 12 von 21 Orten ohne Position (u. a. Marsa Baqqush, El Dabaa, Eastern Harbour).
-  richtung: Positionen im Korrekturlauf aus Seekarte bzw. OSM ergänzen.
+  richtung: 'Positionen im Korrekturlauf aus Seekarte bzw. OSM ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Teilweise erledigt (23.12.2026): 3 Positionen aus Pub. 132 (2026) ergänzt (Khalij Abu Hasha''ifah, Khalij al Hikmah, El Dabaa). Nicht ermittelt: Marsa Baqqush, Marsa Umm ar Rakham, Marsa Al Fallih, Ras Abu Hasha''ifah, Ras al Hikmah, Gezirat Ishaila, El Hamra, Ad Dukhaylah, Eastern Harbour; die Quellen nennen dazu keine Koordinate, Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
