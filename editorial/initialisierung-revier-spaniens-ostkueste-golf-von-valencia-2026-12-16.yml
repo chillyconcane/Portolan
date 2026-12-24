@@ -5,9 +5,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Oliva nur knapp beschrieben; Club Náutico Oliva ohne Plätze, Tiefen und Funk.
-  richtung: Nach Betreiberseite und Seekarte ergänzen.
+  richtung: 'Nach Betreiberseite und Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine belastbare Betreiberangabe des Club Náutico Oliva zu Plätzen, Tiefen und Funk wurde in diesem Lauf nicht gefunden (Betreiberseite nicht abgerufen); Seekarte liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -36,6 +36,6 @@ befunde:
   schweregrad: gering
   befund: Feuer Pub. 113 Nr. 5352/5356 (Cullera, Molen bei 39°09′ N) der Júcar-Mündung zugeordnet; Lage des Yachthafens Cullera
     0,5 sm SW des Kaps nicht abgeglichen.
-  richtung: Mit Seekarte prüfen, ob Hafen Cullera und Júcar-Mündung dieselbe Anlage sind.
+  richtung: 'Mit Seekarte prüfen, ob Hafen Cullera und Júcar-Mündung dieselbe Anlage sind. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Abgleichsfassung 2026, Abschn. 3.14) setzt einen kleinen Yachthafen 0,5 sm SW von Cabo Cullera (39°11′N 0°13′W) und nennt zwei Molen 0,2 sm vor der Mündung des Río Júcar; Pub. 113 Nr. 5352 und 5356 („Cullera“, Molenköpfe) liegen bei 39°09,1′N 0°14,0′W, rund 1,5 sm südlich davon. Ob Yachthafen und Flussmündung dieselbe Anlage sind, ist ohne Seekarte nicht zu entscheiden.'
-  status: offen
+  status: entschieden
