@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Otočić Stipanska nach NGA Pub. 113, November 2025, Nr. 13509: 43°24,4'N, 16°10,1'E, Fl.(2)G. 5 s.
 
+**Ergänzung 24.12.2026 (Ausführlichkeit, Befund L-02, #1632):** Rogač und Nečujam ergänzt. Rogač: Gäste am Nordkai mit Bug voraus auf etwa 3 m, Südkai für Charterflotten (secret-adriatic.com, Šolta Sailing Guide, gelesen 24.12.2026); rund 20 Plätze mit Wasser und Strom, Tiefgang bis 3 m (barbera-yachting.de, yacht-rent.com; nextcharter.com nennt etwa 25), Tankstelle, Schutz außer bei Bora (sailcity.com). Untiefe vor Rt Bad, Ankerplatz 12 bis 16 m im Westteil, Nečujam: Ankerplatz 25 bis 40 m, Steg in der Uvala Supetar 4 m, Abwasserleitung 750 m in 156° (älterer Hafenführer croatiacharter.com, Datenstand um 1991/1995). Arme der Bucht, Mauerreste in der Piskera, Tiefen 2 bis 6 m und 5 bis 6 m (blog.ultra-sailing.hr, Šolta, gelesen 24.12.2026). Wrack in der Mala Maslinica 2025 entfernt (secret-adriatic.com). Grund Sand und Schlick (my-sea.com). Keine Freigabe.
+
 ## Manuskript
 
 Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab; die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für Kleinfahrzeuge und Fähren.
@@ -41,11 +43,22 @@ Maslinica im Westen liegt in einer V-förmigen Bucht hinter einem langen Wellenb
 
 ### Rogač
 
-Rogač ist der Fährhafen der Insel; Wasser gibt es am Nord- und am Südkai.
+Rogač ist der Fährhafen der Insel und liegt in einer Bucht an der Nordküste, 2 km unterhalb des Hauptorts Grohote. Vor Rt Bad an der Ostseite der Einfahrt, der ein rotes Feuer trägt, reicht eine Untiefe mit 4 bis 5 m in die Zufahrt; diese Seite frei halten. Die Bucht schützt bei allen Winden außer aus Nord; bei Bora wird sie unruhig.
+
+Gäste legen am Nordkai mit dem Bug voraus an, Wassertiefe etwa 3 m; der Südkai ist überwiegend von Charterflotten belegt. Rund 20 Plätze haben Wasser- und Stromanschluss, Tiefgang bis 3 m. Wasser gibt es am Nord- und am Südkai, dazu eine Tankstelle, Läden und Restaurants. Größere Yachten ankern im Westteil der Bucht auf 12 bis 16 m.
 
 ### Nečujam
 
-Nečujam ist die größte und meistbesuchte Ankerbucht, mit fünf Armen. Größere Yachten ankern in der Mitte.
+Nečujam, 0,5 sm östlich von Rogač, ist die größte und meistbesuchte Ankerbucht der Insel. Angesteuert wird sie wie Rogač. Die Bucht ist nach Norden offen; bei Bora und Nordwind ist sie kein sicherer Nachtplatz. Der Grund ist Sand und Schlick, stellenweise Seegras. Größere Yachten ankern in der Mitte auf 25 bis 40 m.
+
+Die Bucht teilt sich in fünf Arme:
+
+- **Uvala Supetar** an der Ostseite, unter einer auffälligen Ferienanlage: Ein Restaurant legt hier einige Bojen aus; am Steg liegen etwa 4 m.
+- **Piskera** in der Südostecke: 2 bis 6 m. Am Grund liegen Reste einer römischen Mauer; vorsichtig ankern.
+- **Mala Maslinica** in der Südwestecke: Die beiden Stege sind meist von Booten der Anwohner belegt. Ein Wrack, das hier das Ankern einschränkte, wurde 2025 gehoben.
+- **Podkamenica** und **Šumpjevina** an der Westseite: in der Mitte auf 5 bis 6 m ankern.
+
+Kleinere Yachten in den Armen bringen am besten Leinen zum Ufer aus. Von der Uvala Gaj südöstlich von Rt Rat führt eine Abwasserleitung 750 m weit in 156° hinaus; dort nicht ankern. Vormittags kommen viele Ausflugsboote aus Split. Restaurants in der Bucht überlassen ihre Bojen Gästen, die dort essen, meist ohne Gebühr. Lebensmittel und Wasser gibt es in der Feriensiedlung.
 
 ### Stomorska
 

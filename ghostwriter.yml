@@ -259,7 +259,7 @@ structure:
       path: chapters/08-vis-und-komiza/sections/03-viska-luka.md
     - id: sec-08-04-verbote
       public: false
-      title: Verbote
+      title: Südküste und Verbote
       path: chapters/08-vis-und-komiza/sections/04-verbote.md
   - id: ch-09-bisevo-und-die-ausseninseln
     public: true

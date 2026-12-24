@@ -346,3 +346,82 @@ references:
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
     attribution: Narodne novine 1/2023
     version_date: '2023-01-02'
+- id: src-web-croatiacharter-hafenfuehrer
+  type: webpage
+  title: Ports and small yacht harbours (Hafenbeschreibungen Mitteldalmatien)
+  author:
+  - literal: CroatiaCharter
+  URL: https://www.croatiacharter.com/nautical_tourism6.asp
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Älterer englischsprachiger Hafenführer (Einwohnerzahlen von 1991, Datenstand vermutlich 1990er Jahre), Seiten
+    nautical_tourism6.asp und nautical_tourism7.asp. Am 24.12.2026 für 1.5, 3.1, 4.4, 5.4, 6.2, 7.3 und 7.4 genutzt
+    (Schutz, Tiefen, Landmarken, Liegemöglichkeiten). Veraltete Platzzahlen im Text als ältere Angaben gekennzeichnet.
+    Nicht amtlich; nicht zur Navigation.'
+  gw:
+    kind: web
+- id: src-web-ultra-sailing-blog
+  type: webpage
+  title: Ultra Sailing Blog – Segeln um Šolta, Brač, Hvar und Vis
+  author:
+  - literal: Ultra Sailing
+  URL: https://blog.ultra-sailing.hr/en/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Revierbeiträge eines Charterunternehmens zu Šolta, Brač, Hvar und Vis. Am 24.12.2026 für 3.1, 4.2, 4.4, 7.3,
+    7.4 und 8.4 genutzt (Gastplätze, Buchtenarme, Bojen). Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-tz-jelsa
+  type: webpage
+  title: Services for Sailors / Port of Jelsa
+  author:
+  - literal: Turistička zajednica Jelsa
+  URL: https://tzjelsa.hr/en/7432/services-for-sailors
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Tourismusverband Jelsa (auch visitjelsa.hr/en/25576/port-of-jelsa). Am 24.12.2026 für 7.3 genutzt (Wellenbrecher,
+    54 Liegeplätze, Tiefe, Ausstattung, Kailänge).
+  gw:
+    kind: web
+- id: src-web-hhi-peljar1-ispravke
+  type: webpage
+  title: Peljar I. Jadransko more – istočna obala, Ispravke
+  author:
+  - literal: Hrvatski hidrografski institut
+  URL: https://www.hhi.hr/Portals/0/adam/HHI/SH1FEi0Ae0arKEofemqOgg/Notes/_Peljar_I._-_ispravke.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Berichtigungen zum amtlichen kroatischen Seehandbuch (HHI). Am 24.12.2026 für 6.2 genutzt (Unterwasser-Kulturgut
+    Pakleni otoci, 300 m um 43°10'26"N, 016°19'52"E) und für 8.4 geprüft (Zonen um Vis betreffen den Unterwasserschutz).
+  gw:
+    kind: web
+- id: src-web-revierfuehrer-2026-12-24
+  type: webpage
+  title: Revier- und Charterportale, Recherche 24.12.2026
+  author:
+  - literal: verschiedene
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: 'Sammelbeleg für die Ergänzungen vom 24.12.2026: secret-adriatic.com (Šolta), barbera-yachting.de, yacht-rent.com,
+    nextcharter.com, sailcity.com (Rogač), my-sea.com (Nečujam), boattheglobe.com (Bol, Supetar), yachtscroatia.com
+    (Brač, Vis), euro-agent.com (Toče, Okrug Gornji), splendid.hr (Čiovo), moorings.com, boat4you.com, boataround.com,
+    croatia-spirit.com, croatia-yachting.com (Pakleni otoci), safetyanchoralarm.com, catamaran-croatia-charter.com (Vis). Einzelzuordnung in den
+    Recherchenotizen der Abschnitte. Ergänzende, nicht amtliche Quellen; nicht zur Navigation.'
+  gw:
+    kind: web

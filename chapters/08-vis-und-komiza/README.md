@@ -15,7 +15,7 @@ Die Insel Vis beschreiben.
 | 8.1 | Überblick | `revision` |
 | 8.2 | Komiža | `revision` |
 | 8.3 | Viška luka | `revision` |
-| 8.4 | Verbote | `revision` |
+| 8.4 | Südküste und Verbote | `revision` |
 
 ## Kapitelstatus
 
