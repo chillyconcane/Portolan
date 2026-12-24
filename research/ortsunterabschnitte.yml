@@ -35,9 +35,9 @@ zuordnungen:
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-etang-de-diane
-  abschnitt: sec-01-02-terminal-und-kabelbereiche
-  pfad: chapters/01-von-bastia-bis-campoloro/sections/02-terminal-und-kabelbereiche.md
-  ueberschrift: Étang de Diane
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-von-bastia-bis-campoloro/sections/01-ueberblick.md
+  ueberschrift: Étang de Diane und Aleria
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-solenzara
@@ -49,7 +49,13 @@ zuordnungen:
 - orts_id: pl-favone
   abschnitt: sec-02-01-ueberblick
   pfad: chapters/02-solenzara/sections/01-ueberblick.md
-  ueberschrift: Favone
+  ueberschrift: Cannella und Favone
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fautea
+  abschnitt: sec-02-02-pinarellu-und-san-ciprianu
+  pfad: chapters/02-solenzara/sections/02-pinarellu-und-san-ciprianu.md
+  ueberschrift: Fautea
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-pinarellu

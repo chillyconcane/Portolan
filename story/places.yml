@@ -167,7 +167,7 @@ places:
   name: Étang de Diane
   kind: See
   sections:
-  - sec-01-02-terminal-und-kabelbereiche
+  - sec-01-01-ueberblick
   position:
     lat: 42.13514
     lon: 9.540414
@@ -187,6 +187,19 @@ places:
     accuracy_unit: m
     source: text
     note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-fautea
+  name: Fautea
+  kind: Kap
+  sections:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  position:
+    lat: 41.71667
+    lon: 9.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.10, PDF-S. 266: 41°43''N., 9°25''E. (Punta de Fautea). Punktzweck: Übersichtspunkt;
+      kein Einfahrts-/Ankerwegpunkt. Ergänzt in Q2.4 am 2026-12-24.'
 - id: pl-golfe-de-porto-vecchio
   name: Golfe de Porto-Vecchio
   kind: Golf
