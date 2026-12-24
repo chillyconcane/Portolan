@@ -13435,7 +13435,7 @@
       "chapters_total": 5,
       "chapters_approved": 0,
       "sections_total": 17,
-      "sections_approved": 0,
+      "sections_approved": 17,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13450,7 +13450,7 @@
           "total": 17,
           "open": 0,
           "written": 17,
-          "approved": 0
+          "approved": 17
         },
         "history": [
           {
@@ -13510,15 +13510,15 @@
               "total": 17,
               "open": 0,
               "written": 17,
-              "approved": 0
+              "approved": 17
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T19:48:08+01:00",
-      "last_commit": "Merge pull request #3461 from chillyconcane/claude/project-thread-d2x87c",
+      "updated_at": "2026-12-24T20:33:52Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13647,9 +13647,9 @@
       "work_branch": "ghostwriter/buch/test-mitteldalmatien",
       "author": "Peter Löffler",
       "chapters_total": 9,
-      "chapters_approved": 0,
+      "chapters_approved": 9,
       "sections_total": 36,
-      "sections_approved": 0,
+      "sections_approved": 36,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13664,7 +13664,7 @@
           "total": 36,
           "open": 0,
           "written": 36,
-          "approved": 0
+          "approved": 36
         },
         "history": [
           {
@@ -13734,15 +13734,15 @@
               "total": 36,
               "open": 0,
               "written": 36,
-              "approved": 0
+              "approved": 36
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T20:01:12+01:00",
-      "last_commit": "Merge pull request #3465 from chillyconcane/claude/project-thread-l7bzks",
+      "updated_at": "2026-12-24T21:35:04+01:00",
+      "last_commit": "Merge pull request #3467 from chillyconcane/claude/project-thread-l7bzks",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
