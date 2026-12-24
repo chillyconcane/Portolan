@@ -211,3 +211,73 @@ checks:
     sec-06-05-ankern-ueber-seegraswiesen: sha256:7871fd3334461413
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-05-02-frankreich
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed
+  time: '22:04'
+  commit: 82c8870a3
+  digests:
+    sec-05-02-frankreich: sha256:6e73c331ad6b2a57
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:56deb1e799f5c54f
+  report: editorial/lektorat-umsetzung-q1-4-2026-12-24.md
+  notes: 0
+- id: pr-017
+  kind: language
+  scope:
+  - sec-05-02-frankreich
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed
+  time: '22:04'
+  commit: 82c8870a3
+  digests:
+    sec-05-02-frankreich: sha256:6e73c331ad6b2a57
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:56deb1e799f5c54f
+  report: editorial/lektorat-umsetzung-q1-4-2026-12-24.md
+  notes: 0
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-05-02-frankreich
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed
+  time: '22:04'
+  commit: 82c8870a3
+  digests:
+    sec-05-02-frankreich: sha256:6e73c331ad6b2a57
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:56deb1e799f5c54f
+  report: editorial/lektorat-umsetzung-q1-4-2026-12-24.md
+  notes: 0
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-02-mistral
+  - sec-02-04-sommerwind-an-der-riviera
+  - sec-02-05-wind-und-haefen
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-03-seegang-und-schwell
+  - sec-04-01-betonnung
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:04'
+  commit: 82c8870a3
+  digests:
+    sec-01-01-ueberblick: sha256:3049d66c1524ca47
+    sec-02-02-mistral: sha256:8228856c041ab612
+    sec-02-04-sommerwind-an-der-riviera: sha256:af119f4e7f3cb60d
+    sec-02-05-wind-und-haefen: sha256:80a51bce63fec683
+    sec-03-01-gezeiten-und-wasserstand: sha256:bf4192510be38490
+    sec-03-03-seegang-und-schwell: sha256:7409343552303b47
+    sec-04-01-betonnung: sha256:af23e2000690ac6a
+    sec-05-01-ueberblick: sha256:b66b8310b00baa2d
+    sec-06-01-ueberblick: sha256:81e9800e65e2993b
+  report: editorial/lektorat-umsetzung-q1-4-2026-12-24.md
+  notes: 0
