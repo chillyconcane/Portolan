@@ -28,3 +28,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 ## Manuskript
 
 In Spanien ist eine Haftpflichtversicherung für Sportboote vorgeschrieben. Die RYA rät, den Nachweis mit spanischer Übersetzung mitzuführen.
+
+### Mindestdeckung
+
+Die gesetzliche Mindestdeckung steht im Real Decreto 607/1999. Sie beträgt bei Personenschäden 120.202,42 € je Opfer und höchstens 240.404,84 € je Schadenfall, bei Sach- und Vermögensschäden 96.161,94 € je Schadenfall. Das Reglement nennt die Beträge in Peseten (20, 40 und 16 Millionen); die Eurowerte sind umgerechnet. Die Pflicht gilt auch für ausländische Sportboote, die einen spanischen Hafen anlaufen oder verlassen. Spätere Änderungen der Beträge wurden nicht festgestellt.
