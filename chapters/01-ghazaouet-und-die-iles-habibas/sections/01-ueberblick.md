@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-005 bleibt offen: Kelah steht in Pub. 131 (2026) Abschn. 6.3 unverändert als Erzverladehafen; heutiger Betrieb nicht belegt. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Sicherheit: Auswärtiges Amt, Algerien Reise- und Sicherheitshinweise (Teilreisewarnung), Abruf 24.12.2026; Grenzregion zu Marokko nach AA-Zusammenfassung (travelriskmap.de). Häfen: keine Betreiber- oder Behördenseite für Sportboote in Ghazaouet, Oran, Arzew, Mostaganem gefunden (Guide Algérie, algeriayachtclearance.com); nach E11 als nicht belegt gekennzeichnet.
+
 ## Manuskript
 
 ### Westalgerische Küste
@@ -38,7 +40,7 @@ Thunfischnetze können entlang dieser Küste bis 7 sm seewärts reichen. Fischfa
 
 #### Sicherheit
 
-Ein Hinweis von 1999 rät der Handelsschifffahrt in algerischen Gewässern zu äußerster Vorsicht und angemessenen Sicherheitsvorkehrungen.
+Ein Hinweis von 1999 rät der Handelsschifffahrt in algerischen Gewässern zu äußerster Vorsicht und angemessenen Sicherheitsvorkehrungen. Aktuell gilt für Algerien eine Teilreisewarnung des Auswärtigen Amts; sie nennt erhöhte Alarmbereitschaft der Armee in den Grenzregionen und rät von Reisen in die unmittelbare Grenzregion zu Marokko ab, das reicht bis an die Küste bei Marsa Ben M’hidi und Ghazaouet (Abruf 24.12.2026). Einreise, Visa und Einklarierung beschreibt der Grundlagenband in Abschnitt 5.5, die Sicherheitslage in 6.5.
 
 ### Le Kiss
 
@@ -79,3 +81,7 @@ Nördlich des Wellenbrechers liegt eine offene Reede auf 18 bis 22 m über Feins
 #### Feuer
 
 Feuer (alle Stand 2025): Hauptfeuer Fl(3) W 15s, Feuerhöhe 93 m, Tragweite 23 sm, runder Turm, sichtbar 058°–248°, von Osten kommend über 237° durch das Plateau de Touent verdeckt; Les Deux Frères Fl(2) G 6s, Feuerhöhe 28 m, Tragweite 14 sm, von See nicht als Turm erkennbar; Jetée Nord, Kopf Oc R 4s, Feuerhöhe 12 m, Tragweite 13 sm; Sporn 0,4 km ostsüdöstlich des Nordwellenbrecherkopfs Fl R 3,5s, Feuerhöhe 8 m, Tragweite 9 sm; Mole E F G, Feuerhöhe 8 m, Tragweite 5 sm.
+
+### Sportboote und Gastliegeplätze im Band
+
+Für Ghazaouet, Beni Saf, Oran, Arzew und Mostaganem sind Gastliegeplätze, Tiefen am Liegeplatz und Versorgung für Sportboote nicht belegt (Stand 12/2026). Das Becken Vieux Port in Oran dient nach Pub. 131 auch Sportbooten; ein Reiseführer (Guide Algérie, nicht amtlich) zählt Oran zu den Yachthäfen des Landes. Gäste melden sich vor dem Einlaufen bei Hafenmeister und Küstenwache an und lassen sich den Liegeplatz zuweisen.

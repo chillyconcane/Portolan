@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.2, S. 105; 6.8, S. 108; Feuer Pub. 113 (Nov. 2025) Nr. 22672, 22676, 22684. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Turmfarbe Habibas: drei Quellen, drei Farben (Pub. 131 braun, Pub. 113 rot, Wikipedia/Wikidata-Leuchtturmverzeichnis weiß); keine amtliche ONSM-Seite erreicht; nach E11 gekennzeichnet.
+
 ## Manuskript
 
 ### Cap Figalo
@@ -38,7 +40,7 @@ Die Inselgruppe liegt 9,2 sm nordnordöstlich von Cap Figalo und besteht aus zwe
 
 Im Kanal zwischen der Gruppe und dem Festland ist mindestens 1 sm Abstand zu den Inseln zu halten. Die Ströme um die Inseln sind stark und unregelmäßig.
 
-Feuer (Stand 2025): Îles Habibas Fl W 5s, Feuerhöhe 112 m, Tragweite 23 sm, quadratischer Turm auf einem Gebäude.
+Feuer (Stand 2025): Îles Habibas Fl W 5s, Feuerhöhe 112 m, Tragweite 23 sm, quadratischer Turm auf einem Gebäude. Die Farbe des Turms ist nicht geklärt: Pub. 131 nennt ein braunes, Pub. 113 ein rotes Bauwerk, ein Leuchtturmverzeichnis (nicht amtlich) einen weißen Turm; belegt (Stand 12/2026) ist keine der drei Angaben.
 
 ### Cap Sigale und Les Moules
 
