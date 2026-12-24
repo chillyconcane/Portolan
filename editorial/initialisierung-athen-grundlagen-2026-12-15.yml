@@ -12,9 +12,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Meltemi in den Golfen: Stärke und Häufigkeit im Saronischen und Argolischen Golf und in den Euböa-Golfen fehlen.'
-  richtung: Klimadaten des griechischen Wetterdienstes oder Revierhandbuch.
+  richtung: 'Klimadaten des griechischen Wetterdienstes oder Revierhandbuch. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Sektoren 12 bis 15, und Pub. 140 (2025) enthalten keine Angaben zu Stärke und Häufigkeit des Meltemi in den genannten Golfen; Klimadaten des griechischen Wetterdienstes liegen nicht vor (siehe auch Notiz „Strecken 23.12.2026“ in 3.6).'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-05-04-bootsdokumente-dekpa-und-transit-log
   art: fakt
@@ -29,14 +29,14 @@ befunde:
   schweregrad: gering
   befund: 'Schutzgebiete: Natura-2000-Gebiete an den Küsten und archäologische Zonen (Antikythira, Franchthi, Pavlopetri,
     Südeuböa) mit möglichen Auflagen fehlen.'
-  richtung: Natura-2000-Datenbögen, Ephorie für Unterwasseraltertümer.
+  richtung: 'Natura-2000-Datenbögen, Ephorie für Unterwasseraltertümer. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Natura-2000-Datenbögen und Angaben der Ephorie für Unterwasseraltertümer liegen im Projekt nicht vor; Pub. 132 (2026) und Pub. 140 (2025) nennen die Gebiete nicht.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-04-wetterberichte
   art: fakt
   schweregrad: gering
   befund: 'Wetterberichte: Liste der Sender und Zeiten Stand 2011; Bucht Ormos Fana Kopia (3.6) ohne heutigen Namen.'
-  richtung: Aktuelle Liste des Hydrographischen Dienstes und der Küstenwache; Seekarte Kythira.
+  richtung: 'Aktuelle Liste des Hydrographischen Dienstes und der Küstenwache; Seekarte Kythira. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine aktuelle Liste der Wetterberichte (Hydrographischer Dienst, Küstenwache) liegt nicht vor; Pub. 132 (2026) und Pub. 140 (2025) enthalten keine. Ormos Fana Kopia: heutiger Name weiter offen (Notiz „Fakten 23.12.2026“ in 3.6).'
-  status: offen
+  status: entschieden
