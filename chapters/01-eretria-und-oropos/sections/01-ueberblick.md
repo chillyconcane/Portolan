@@ -45,3 +45,5 @@ Eretria (Nea Psara, 38°23′N 23°48′E) ist ein kleiner Ferienort an der Nord
 ### Lefkandi
 
 Die kleine Bucht Lefkandi (Ormos Levkandi, 38°25′N 23°40′E) liegt in der Nordwestecke des Golfs. Von der Nordwestseite des Buchtkopfs reicht eine Pier einer Ziegelei hinaus, mit einem 60 m langen Liegeplatz und 7 m Tiefe. Man ankert auf 15 m rund 100 m südöstlich des Pierkopfs. Die Bucht liegt im Lotsenbezirk Chalkis; für Berufsschiffe besteht Lotsenpflicht.
+
+Die Feuer von Amarynthos und Agioi Apostoloi (Nr. 16295, 16294) sowie von Almyropotamos und Boufalo (Nr. 16286, 16287) verzeichnet Pub. 113 (Nov. 2025); eigene Ortsbeschreibungen dazu gibt es in diesem Band nicht, sie gehören zur Küste des Petalischen Golfs.

@@ -421,3 +421,37 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-olne-evripos-bridge
+  type: webpage
+  title: 'Evripos Bridge – news and port information'
+  author:
+  - literal: OLNE S.A.
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://olne.gr/en/commercial-ports/chalkida-port/122-emporika-limania/emporiko-limani-chalkidas/380-port-security
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-grecosailor-chalkida
+  type: webpage
+  title: 'Chalkida Port Guide'
+  author:
+  - literal: GrecoSailor
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://grecosailor.com/chalkida-port-guide
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
