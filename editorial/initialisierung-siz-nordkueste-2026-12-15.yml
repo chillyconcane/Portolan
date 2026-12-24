@@ -13,17 +13,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Liegeplätze Cefalù und Häfen östlich davon (Sant'Agata, Santo Stefano) fehlen.
-  richtung: Marinaangaben nachschlagen.
+  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze Termini Imerese, San Nicola l'Arena und Porticello fehlen.
-  richtung: Marinaangaben nachschlagen.
+  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -37,6 +37,6 @@ befunde:
   schweregrad: gering
   befund: Sieben Positionen genähert (u. a. Capo Plaia, Porto di Spagna, Aspra, Mondello, Isola delle Femmine, Cala Santa
     Maria).
-  richtung: Positionen an der Seekarte prüfen.
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
-  status: offen
+  status: entschieden
