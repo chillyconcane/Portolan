@@ -26,13 +26,13 @@ Hafen an der Nordseite der Akronafplia-Halbinsel, Mole und 0,5 sm langer Wellenb
 
 ### Nafplio
 
-Nafplio (37°34′N 22°48′E) liegt an der Ostseite der Bucht von Nafplio vor der Nordseite der flachen Halbinsel Akronafplia. Eine Mole schützt den Hafen von Südwesten, ein 0,5 sm langer Steinwellenbrecher von Norden; sein Kopf zeigt Fl G 3s, 10 m, 3 sm (Stand 2025). Das Einfahrtsfahrwasser hat 5,5 bis 7 m. An drei Piers stehen 1.100 m Kai mit 2 bis 6,4 m zur Verfügung; der Hafen nimmt Schiffe bis 6.300 tdw und 5,5 m Tiefgang auf, größere löschen auf der Reede über Leichter.
+Nafplio (37°34′N 22°48′E) liegt an der Ostseite der Bucht von Nafplio vor der Nordseite der flachen Halbinsel Akronafplia. Eine Mole schützt den Hafen von Südwesten, ein 0,5 sm langer Steinwellenbrecher von Norden; sein Kopf zeigt Fl.G 3 s, 10 m, 3 sm (Stand 2025). Das Einfahrtsfahrwasser hat 5,5 bis 7 m. An drei Piers stehen 1.100 m Kai mit 2 bis 6,4 m zur Verfügung; der Hafen nimmt Schiffe bis 6.300 tdw und 5,5 m Tiefgang auf, größere löschen auf der Reede über Leichter.
 
-Die Stadt liegt auf der Halbinsel, der neuere Teil zieht sich nach Osten. Eine Lotsenpflicht besteht nicht; wer den Hafen zum ersten Mal anläuft, nimmt besser einen Lotsen. Die örtlichen Lotsen sind über UKW erreichbar; der Kanal ist hier noch nicht beschrieben. Zuständig ist das Hafenamt Nafplio.
+Die Stadt liegt auf der Halbinsel, der neuere Teil zieht sich nach Osten. Eine Lotsenpflicht besteht nicht; wer den Hafen zum ersten Mal anläuft, nimmt besser einen Lotsen. Die örtlichen Lotsen sind über UKW erreichbar; der UKW-Kanal ist nicht belegt (Stand 12/2026). Zuständig ist das Hafenamt Nafplio.
 
 ### Kap Panagitsa
 
-An der Südwestspitze der Halbinsel, Kap Panagitsa, steht ein Feuer Fl W 1,5s, 11 m, 5 sm (Stand 2025), dicht nordöstlich davon ein auffälliges Gefängnisgebäude.
+An der Südwestspitze der Halbinsel, Kap Panagitsa, steht ein Feuer Fl.W 1,5 s, 11 m, 5 sm (Stand 2025), dicht nordöstlich davon ein auffälliges Gefängnisgebäude.
 
 ### Bourtzi
 

@@ -28,11 +28,11 @@ Bucht zwischen Kap Kiveri und Kap Chondros, Ankern nach Tiefe, Hindernisse nach 
 
 Die Bucht von Nafplio (37°33′N 22°46′E) bildet den Nordteil des Golfs und öffnet sich zwischen Kap Kiveri und dem 4 sm östlich gelegenen Kap Chondros. Geankert werden kann überall, wo die Tiefe es zulässt; in der Bucht liegen jedoch mehrere Hindernisse und unreine Flächen, die nur die Seekarte zeigt. Die Seiten begleiten hohe Berge, der Kopf der Bucht ist niedrig und sumpfig, dahinter liegt eine bebaute Ebene.
 
-Weithin sichtbar steht die Akropolis Larissa mit einer Bake auf einem 285 m hohen Hügel dicht westlich von Argos. Vor Nafplio ankert man auf 10 bis 14 m etwa 0,6 sm westnordwestlich von Kap Panagitsa. Ein Unterseekabel und eine Rohrleitung führen von Bourtzi nach Süden und begrenzen den nutzbaren Grund. Der Pierkopf in der Bucht zeigt Fl R 3s, 8 m, 4 sm (Stand 2025).
+Weithin sichtbar steht die Akropolis Larissa mit einer Bake auf einem 285 m hohen Hügel dicht westlich von Argos. Vor Nafplio ankert man auf 10 bis 14 m etwa 0,6 sm westnordwestlich von Kap Panagitsa. Ein Unterseekabel und eine Rohrleitung führen von Bourtzi nach Süden und begrenzen den nutzbaren Grund. Der Pierkopf in der Bucht zeigt Fl.R 3 s, 8 m, 4 sm (Stand 2025).
 
 ### Kiveri
 
-Das Dorf Kiveri liegt 0,5 sm nordwestlich von Kap Kiveri bei der auffälligen Ruine einer mittelalterlichen Burg; davor ankert man vorübergehend auf 11 bis 15 m, Sand. Der Kopf des Nordwellenbrechers zeigt Fl Y 1,5s, 7 m, die Südmole F R, 6 m, je 3 sm (Stand 2025).
+Das Dorf Kiveri liegt 0,5 sm nordwestlich von Kap Kiveri bei der auffälligen Ruine einer mittelalterlichen Burg; davor ankert man vorübergehend auf 11 bis 15 m, Sand. Der Kopf des Nordwellenbrechers zeigt Fl.Y 1,5 s, 7 m, die Südmole F.R, 6 m, je 3 sm (Stand 2025).
 
 ### Miloi
 
@@ -40,7 +40,7 @@ Etwa 1 sm östlich des Dorfs Miloi, 1,8 sm nordnordwestlich von Kiveri, liegt ei
 
 ### Nea Kios
 
-Ein auffälliger Schornstein steht 2,7 sm nordöstlich von Miloi dicht östlich von Nea Kios. Am Hafen zeigt ein Feuer Fl R 2s, 9 m, 3 sm (Stand 2025). Neu errichtete grüne und rote Feuer sind gemeldet, das rote Molenfeuer zugleich als außer Betrieb (Stand Dezember 2026).
+Ein auffälliger Schornstein steht 2,7 sm nordöstlich von Miloi dicht östlich von Nea Kios. Am Hafen zeigt ein Feuer Fl.R 2 s, 9 m, 3 sm (Stand 2025). Neu errichtete grüne und rote Feuer sind gemeldet, das rote Molenfeuer zugleich als außer Betrieb (Stand Dezember 2026).
 
 ### Kap Chondros
 
