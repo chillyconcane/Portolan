@@ -35,13 +35,13 @@ Punta Grugno (41°42'N, 16°04'E), 7,5 sm NE von Manfredonia, fällt steil zum M
 
 ### Mattinata
 
-1 sm NNE der Punta Grugno liegt vor der Küste der kleine Fischer- und Sportboothafen Mattinata. Dicht nordöstlich des Hafens stehen auf der Punta Agnuli ein stillgelegter Leuchtturm und ein einzelnes Gebäude; dort zeigt ein Feuer F G, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
+1 sm NNE der Punta Grugno liegt vor der Küste der kleine Fischer- und Sportboothafen Mattinata. Dicht nordöstlich des Hafens stehen auf der Punta Agnuli ein stillgelegter Leuchtturm und ein einzelnes Gebäude; dort zeigt ein Feuer F.G, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
 
 Für Liegeplätze und Versorgung in Mattinata liegen für diesen Stand keine belegten Angaben vor.
 
 ### Torre Proposti
 
-Torre Proposti (41°47'N, 16°12'E), 7,8 sm NE der Punta Grugno, steht auf einem steilen Vorgebirge: ein weißes Gebäude mit gedrungenem Eckturm auf massivem rötlichem Sockel, 22 m hoch. Das Feuer auf dem Turm zeigt Fl W 5s, Feuerhöhe 62 m, Tragweite 15 sm (Stand 2025). Etwa 3 sm SW des Turms soll eine auffällige Hotelanlage stehen.
+Torre Proposti (41°47'N, 16°12'E), 7,8 sm NE der Punta Grugno, steht auf einem steilen Vorgebirge: ein weißes Gebäude mit gedrungenem Eckturm auf massivem rötlichem Sockel, 22 m hoch. Das Feuer auf dem Turm zeigt Fl.W 5 s, Feuerhöhe 62 m, Tragweite 15 sm (Stand 2025). Etwa 3 sm SW des Turms soll eine auffällige Hotelanlage stehen.
 
 Zwischen Torre Proposti und der Testa del Gargano, 2,5 sm nördlich, ist die Küste von vielen kleinen Buchten mit Unterwasserfelsen und dicht vorgelagerten Inselchen zerschnitten.
 

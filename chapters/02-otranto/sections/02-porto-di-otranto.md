@@ -39,7 +39,7 @@ Der kleine Hafen Otranto (40°09'N, 18°30'E) liegt in einer Bucht zwischen Punt
 
 #### Landmarken und Feuer
 
-Die Stadt steht auf einem hohen, gelblichen Felssockel. Im Südosten fällt die Burg auf, dazu der Glockenturm der Kathedrale; 0,3 sm westlich der Stadt steht ein 24 m hohes Kriegerdenkmal. Richtbaken bezeichnen das Fahrwasser; ihre Lage zeigt die Seekarte. Der Kopf des Molo San Nicola zeigt Fl R 3s, Feuerhöhe 11 m, Tragweite 8 sm, die Punta Craul Fl(3) WR 10s, Feuerhöhe 12 m (Stand 2025).
+Die Stadt steht auf einem hohen, gelblichen Felssockel. Im Südosten fällt die Burg auf, dazu der Glockenturm der Kathedrale; 0,3 sm westlich der Stadt steht ein 24 m hohes Kriegerdenkmal. Richtbaken bezeichnen das Fahrwasser; ihre Lage zeigt die Seekarte. Der Kopf des Molo San Nicola zeigt Fl.R 3 s, Feuerhöhe 11 m, Tragweite 8 sm, die Punta Craul Fl(3)WR 10 s, Feuerhöhe 12 m (Stand 2025).
 
 #### Untiefen
 
@@ -47,13 +47,13 @@ Die Secca delle Casse liegt vor dem Wellenbrecher und reicht ostsüdöstlich bis
 
 #### Wind und Strom
 
-Der Hafen ist gegen alle Winde außer aus Nord geschützt. Die Bora weht in den Zufahrten vor allem im Winter heftig und hält meist einige Tage an. Der Strom folgt der Küste nach Süden, auch bei Südostwind, und erreicht im Sommer zeitweise 1,5 kn.
+Der Hafen ist gegen alle Winde außer aus Nord und Nordost geschützt. Die Bora weht in den Zufahrten vor allem im Winter heftig und hält meist einige Tage an. Der Strom folgt der Küste nach Süden, auch bei Südostwind, und erreicht im Sommer zeitweise 1,5 kn.
 
 #### Einlaufen und Regeln
 
 In den Zufahrten liegt ein Verkehrstrennungsgebiet, das nicht von der IMO angenommen ist. Es gilt Regel 10 der Kollisionsverhütungsregeln, die Höchstgeschwindigkeit beträgt 10 kn, verpflichtend ist es für Fahrzeuge ab 100 BRZ (Bruttoraumzahl). Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht.
 
-Wer in den Innenhafen will, hält sich möglichst dicht am Nordwestufer, um genug Raum zum Eindrehen in die Richtlinie zu haben. Nordöstlich der Punta Craul gilt wegen Seekabeln ein Anker- und Fischereiverbot.
+Wer in den Innenhafen will, hält sich möglichst dicht am Nordwestufer, um genug Raum zum Eindrehen in die Richtbakenlinie zu haben. Nordöstlich der Punta Craul gilt wegen Seekabeln ein Anker- und Fischereiverbot.
 
 #### Ankern und Liegen
 

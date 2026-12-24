@@ -35,7 +35,7 @@ Torre Calderino (41°14'N, 16°33'E), 2 sm WNW von Molfetta, ist auffällig. 1 s
 
 ### Bisceglie
 
-Die Stadt Bisceglie (41°15'N, 16°31'E) liegt um eine kleine Bucht, die Wellenbrecher zu einem kleinen Hafen machen. Er dient vor allem Fischern, im Sommer liegen dort auch viele Yachten. Die große weißliche Kuppel der Kathedrale in der Stadtmitte fällt auf. Der Kopf der Westmole zeigt Fl R 3s, Feuerhöhe 10 m, Tragweite 8 sm (Stand 2025). Kleine Fahrzeuge mit Ortskenntnis ankern vor der Bucht.
+Die Stadt Bisceglie (41°15'N, 16°31'E) liegt um eine kleine Bucht, die Wellenbrecher zu einem kleinen Hafen machen. Er dient vor allem Fischern, im Sommer liegen dort auch viele Yachten. Die große weißliche Kuppel der Kathedrale in der Stadtmitte fällt auf. Der Kopf der Westmole zeigt Fl.R 3 s, Feuerhöhe 10 m, Tragweite 8 sm (Stand 2025). Kleine Fahrzeuge mit Ortskenntnis ankern vor der Bucht.
 
 Für Liegeplätze und Versorgung liegen für diesen Stand keine belegten Angaben vor.
 

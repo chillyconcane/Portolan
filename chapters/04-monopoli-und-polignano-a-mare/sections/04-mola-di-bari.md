@@ -33,9 +33,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Mola di Bari
 
-Der kleine Hafen Mola di Bari (41°03'N, 17°06'E) liegt 11 sm ESE von Bari und ist durch Molen geschützt. Er ist für kleine Fahrzeuge bis 50 m Länge und 3,5 m Tiefgang zugänglich und hört UKW-Kanal 16.
+Der kleine Hafen Mola di Bari (41°03'N, 17°06'E) liegt 11 sm ESE von Bari und ist durch Molen geschützt. Er ist für kleine Fahrzeuge bis 50 m Länge und 3,5 m Tiefgang zugänglich und ist über UKW-Kanal 16 zu erreichen.
 
-Von Ost nach West fallen ein Fabrikschornstein am Strand, drei Glockentürme und die Kuppel der Kathedrale auf. Der Kopf des Wellenbrechers zeigt Fl G 3s, Feuerhöhe 14 m, Tragweite 7 sm, der Kopf der Ostmole Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm (Stand 2025). Dicht westlich liegt der kleine Hafen Cala Portecchia; seine Molenköpfe zeigen F R und F G, Feuerhöhe 8 m (Stand 2025).
+Von Ost nach West fallen ein Fabrikschornstein am Strand, drei Glockentürme und die Kuppel der Kathedrale auf. Der Kopf des Wellenbrechers zeigt Fl.G 3 s, Feuerhöhe 14 m, Tragweite 7 sm, der Kopf der Ostmole Fl.R 3 s, Feuerhöhe 14 m, Tragweite 8 sm (Stand 2025). Dicht westlich liegt der kleine Hafen Cala Portecchia; seine Molenköpfe zeigen F.R und F.G, Feuerhöhe 8 m (Stand 2025).
 
 Bei gutem Wetter ankert man etwa 1 sm vor dem Hafen auf 10 m über festem Schlick. 1,3 sm östlich von Mola liegt eine Fischzucht, mit befeuerten und unbefeuerten Tonnen bezeichnet; im Umkreis von 0,3 sm sind Ankern, Fischen und Anhalten verboten.
 

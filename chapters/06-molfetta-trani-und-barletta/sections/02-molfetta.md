@@ -35,7 +35,7 @@ Der kleine Hafen Molfetta (41°12'N, 16°36'E), 4 sm WNW von Giovinazzo, wird vo
 
 #### Landmarken und Feuer
 
-Von weitem wirkt die Stadt stattlich. 0,6 sm westlich steht einzeln eine auffällige Kirche mit Glockenturm am Ufer; nahe der Wurzel der Ostmole fallen die Doppeltürme des Priesterseminars auf. Dort steht auch das Leuchtfeuer auf einem weißen, achteckigen, 18 m hohen Turm mit Iso W 6s, Feuerhöhe 22 m, Tragweite 16 sm. Der Kopf des Molo Foraneo zeigt Fl R 5s, der Kopf des abgesetzten Wellenbrechers Fl G 5s, Tragweite jeweils 7 sm, der Molo Pennello F G (alle Stand 2025).
+Von weitem wirkt die Stadt stattlich. 0,6 sm westlich steht einzeln eine auffällige Kirche mit Glockenturm am Ufer; nahe der Wurzel der Ostmole fallen die Doppeltürme des Priesterseminars auf. Dort steht auch das Leuchtfeuer auf einem weißen, achteckigen, 18 m hohen Turm mit Iso.W 6 s, Feuerhöhe 22 m, Tragweite 16 sm. Der Kopf des Molo Foraneo zeigt Fl.R 5 s, der Kopf des abgesetzten Wellenbrechers Fl.G 5 s, Tragweite jeweils 7 sm, der Molo Pennello F.G (alle Stand 2025).
 
 #### Tiefen und Regeln
 

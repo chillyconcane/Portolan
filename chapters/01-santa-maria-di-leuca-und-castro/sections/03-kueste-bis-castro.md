@@ -35,11 +35,11 @@ Zwischen Capo Santa Maria di Leuca und Capo d'Otranto fällt eine bebaute, felsi
 
 ### Porto di Tricase
 
-Porto di Tricase (39°56'N, 18°24'E) ist eine kleine Bucht, in der ein Wellenbrecher einen Hafen für kleine Fahrzeuge bildet. In der Umgebung stehen Häuser, Villen und ein auffälliger Steinviadukt mit Bögen. Der Kopf der Außenmole zeigt Iso G 2s, Feuerhöhe 10 m, Tragweite 4 sm (Stand 2025). Der Hafen hört UKW-Kanal 16.
+Porto di Tricase (39°56'N, 18°24'E) ist eine kleine Bucht, in der ein Wellenbrecher einen Hafen für kleine Fahrzeuge bildet. In der Umgebung stehen Häuser, Villen und ein auffälliger Steinviadukt mit Bögen. Der Kopf der Außenmole zeigt Iso.G 2 s, Feuerhöhe 10 m, Tragweite 4 sm (Stand 2025). Er ist über UKW-Kanal 16 zu erreichen.
 
 ### Porto di Castro
 
-Porto di Castro (40°00'N, 18°26'E), 4 sm NNE von Tricase, ist eine kleine Bucht unter dem Dorf Castro, das auf einem 99 m hohen Hügel steht und von einer Burg überragt wird. Am Nordostende der Bucht liegt ein kleiner Hafen, der nur für kleine Boote geeignet ist; der Kopf der Außenmole zeigt Fl R 3s, Feuerhöhe 6 m, Tragweite 7 sm (Stand 2025). Ankern kann man etwa 700 m SW der Punta Mocarone, des nordöstlichen Einfahrtskaps, auf 13 m über Schlick.
+Porto di Castro (40°00'N, 18°26'E), 4 sm NNE von Tricase, ist eine kleine Bucht unter dem Dorf Castro, das auf einem 99 m hohen Hügel steht und von einer Burg überragt wird. Am Nordostende der Bucht liegt ein kleiner Hafen, der nur für kleine Boote geeignet ist; der Kopf der Außenmole zeigt Fl.R 3 s, Feuerhöhe 6 m, Tragweite 7 sm (Stand 2025). Ankern kann man etwa 700 m SW der Punta Mocarone, des nordöstlichen Einfahrtskaps, auf 13 m über Schlick.
 
 Für Liegeplätze und Versorgung in Tricase und Castro liegen für diesen Stand keine belegten Angaben vor.
 
@@ -51,7 +51,7 @@ Von Castro bis Porto Miggiano, 2 sm NNE, ist die Küste hoch und von Spalten und
 
 Der Kurort Santa Cesarea Terme, 1 sm NE davon, steht auf einem hohen, felsigen Küstenstück und hat mehrere auffällige, reich verzierte Gebäude; südlich davon liegen Steinbrüche an der Küste.
 
-Etwa 3,5 sm OSO von Castro wird ein Wrack bei 39°58,9'N, 18°30,3'E gemeldet. Näher als 0,5 sm darf man sich ihm nicht nähern.
+Etwa 3,5 sm ESE von Castro wird ein Wrack bei 39°58,9'N, 18°30,3'E gemeldet. Man hält mindestens 0,5 sm Abstand.
 
 ### Porto Badisco
 

@@ -1,0 +1,82 @@
+# Lektorat Apulien (Band 10) – Struktur, Sprache, Schlusskorrektur
+
+- **Buch:** Apulien, Buchbranch `buch/test-apulien` (Serie Adria, Band 10)
+- **Datum:** 24.12.2026
+- **Auftrag:** NACHARBEIT #1637, Lektorat je Abschnitt
+- **Prüfarten:** Strukturlektorat (mit Ausführlichkeit), Sprachlektorat, Schlusskorrektur
+- **Umfang:** alle 27 Abschnitte der Kapitel 1 bis 7, jeweils der vollständige Manuskriptteil (ohne Arbeitsvermerke im Kopf der Dateien); Kapitelzusammenhang je Kapitel
+- **Gelesene Referenzen:** `docs/LEKTORAT.md`, `templates/qa/feuerkennungen.yml`, `templates/qa/ki-muster.yml`-Regeln (Kurzprüfung), Stilvorgaben aus `assistant.yml` (sachlich, Präsens, keine Ich-Form), Bericht `editorial/haefen-b-001-2026-12-24.md`
+- **Nicht geprüft:** Faktenabgleich (gehört in INITIAL #1313), Layout, Seitenumbrüche, Bilder. Die Ausführlichkeit wurde am Bestand und an den Berichten im Repository gemessen; es wurde keine neue Quellenrecherche gefahren.
+- **Stufe:** gering (Sonnet)
+
+## Gesamteinschätzung
+
+Der Band ist sachlich, nach Orten gegliedert und in der Stimme einheitlich. KI-Muster nach der Liste kommen nicht vor (keine Moral am Absatzende, keine Floskeln, keine Dreierreihen). Quellenreferate im Lesetext stehen nur noch dort, wo sie einen Widerspruch sichtbar machen (4.2 Position des Verbotsgebiets, 5.4 Arbeitskanal Bari VTS).
+
+Der Hauptbefund ist die Ausführlichkeit: In 13 Abschnitten fehlen Liegeplätze, Versorgung oder Formalitäten. Der Text sagt das offen („liegen für diesen Stand keine belegten Angaben vor“). Die Hafenrecherche b-001 ist für Leuca und Otranto erledigt, für die übrigen fünfzehn Orte offen. Diese Abschnitte bestehen das Strukturlektorat nicht („strecken“); das Ergänzen ist ein eigener Schreibauftrag mit Recherche (b-001, b-002). Sprache und Schlusskorrektur gelten für die jetzige Fassung und müssen nach dem Ergänzen für die neuen Absätze wiederholt werden.
+
+## Ausgeführte Korrekturen
+
+Bandweit:
+- Feuerkennungen nach `templates/qa/feuerkennungen.yml` angeglichen (18 Abschnitte): `Fl R 3s` → `Fl.R 3 s`, `Fl(2) W 10s` → `Fl(2)W 10 s`, `Iso W 6s` → `Iso.W 6 s`, `Oc G 3s` → `Oc.G 3 s`, `Q(3) W 10s` → `Q(3)W 10 s`, `L Fl W 5s` → `LFl.W 5 s`, `Al Fl WG 17s` → `Al.Fl.WG 17 s`, `F G` → `F.G`, `2 F R` → `2 F.R`.
+- Richtungsangabe „OSO“ (2 Stellen: 1.3, 2.3) auf die im Band übliche englische Form „ESE“ gebracht.
+- „Der Hafen hört UKW-Kanal 16“ (1.3, 4.4) → „… ist über UKW-Kanal 16 zu erreichen“; ein Hafen hört nicht.
+
+Einzeln:
+- 1.1: Quellenreferat „Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) verzeichnet …“ und „Regeln … nennt das Handbuch nicht“ ohne Quellenbezug gefasst („Vor dieser Küste liegen … (Stand 2026)“, „Besondere Regeln … sind nicht bekannt“).
+- 1.3: „Näher als 0,5 sm darf man sich ihm nicht nähern“ (Wortdopplung, unklar) → „Man hält mindestens 0,5 sm Abstand.“
+- 2.2: „Richtlinie“ → „Richtbakenlinie“ (im Abschnitt sind Richtbaken eingeführt). Widerspruch im Abschnitt behoben: „gegen alle Winde außer aus Nord geschützt“ stand gegen „offen zu Tramontana und Grecale“ (Liegeplätze); jetzt „außer aus Nord und Nordost“.
+- 5.1: ankündigender Satz „… folgen in den nächsten Abschnitten“ → Verweis „siehe 5.2 bis 5.5“.
+- 6.1: Giovinazzo, Satz ohne Prädikat („… eine flache Untiefe.“) → „… liegt.“
+- 6.4: Satz „Von Trani bis Barletta ist die Küste niedrig und sandig.“ hing unter „Castel del Monte“ und las sich wie dessen Beschreibung; eigener Unterabschnitt „Küste von Trani bis Barletta“.
+
+## Hinweise (keine Blockade, Entscheidung beim Autor oder im INITIAL-Issue)
+
+- **S-01 (Lotsenpflicht):** „ab 500 BRZ“ (2.2, 5.2, 6.2) und „über 500 BRZ“ (3.3, 6.5, 7.3) stehen nebeneinander. Maßgeblich ist die jeweilige Ordinanza; im Faktenabgleich klären und einheitlich fassen.
+- **S-02 (2.2):** „verpflichtend ist es für Fahrzeuge ab 100 BRZ“: Bezug von „es“ (Verkehrstrennungsgebiet oder Höchstgeschwindigkeit) offen; mit der Quelle klären.
+- **S-03 (4.1):** Villanova steht vor Torre Canne und verweist auf dessen Leuchtfeuer; die Reihenfolge Süd nach Nord ist sinnvoll, der Vorgriff liest sich aber holprig. Außerdem unklar, ob der „32 m hohe Turm“ und der „weiße, achteckige Turm“ des Feuers derselbe sind.
+- **S-04 (4.2):** Der Absatz „Gefahren“ ist lang und mischt die Vermutung eines Druckfehlers in der Seehandbuch-Position mit der gesicherten Regel. Nach b-006 (Lage des Gebiets an der Seekarte) kürzen.
+- **S-05 (5.4):** „Ausgabe 001, ohne Datum der Revision“ ist Prozesssprache; nach der Klärung des Arbeitskanals (b-003) verschlanken.
+- **S-06 (1.2):** „dazu kommt ein Nebenfeuer“ ohne Kennung; ergänzen, sobald die List of Lights den Eintrag liefert.
+- **S-07 (7.2):** „Die ganze Küste erkennt man an den Masten einer Seilbahn“: „ganze“ überzeichnet; „Die Küste erkennt man …“.
+
+## Ausführlichkeit und Ergebnis je Abschnitt
+
+S = Strukturlektorat mit Ausführlichkeit, L = Sprachlektorat, K = Schlusskorrektur. „bestanden“ gilt für die Fassung nach den Korrekturen oben.
+
+| Abschnitt | S | Ausführlichkeit | L | K |
+|---|---|---|---|---|
+| 1.1 Überblick | bestanden | ausreichend | bestanden | bestanden |
+| 1.2 Capo Santa Maria di Leuca | bestanden | ausreichend (Hafen belegt, Ansteuerungstiefe offen) | bestanden (S-06) | bestanden |
+| 1.3 Küste bis Castro | bestanden | knapp, Quellen ausgeschöpft (b-001: keine Betreiber- oder Behördenquelle für Tricase und Castro) | bestanden | bestanden |
+| 2.1 Capo d'Otranto | bestanden | ausreichend | bestanden | bestanden |
+| 2.2 Porto di Otranto | bestanden | ausreichend (Arbeitskanal b-004 offen) | bestanden (S-02) | bestanden |
+| 2.3 Baia di Alimini bis Punta San Cataldo | bestanden | knapp, Quellen ausgeschöpft (b-001: keine Angaben zum Hafen San Cataldo) | bestanden | bestanden |
+| 3.1 Küste vor Brindisi | bestanden | ausreichend | bestanden | bestanden |
+| 3.2 Capo Cavallo | bestanden | ausreichend | bestanden | bestanden |
+| 3.3 Porto di Brindisi | **nicht bestanden** | **strecken** (L-01: Liegeplätze, Versorgung, Einklarieren; b-001, b-002) | bestanden | bestanden |
+| 4.1 Torre Canne und Villanova | **nicht bestanden** | **strecken** (L-02: Hafen Villanova; b-001) | bestanden (S-03) | bestanden |
+| 4.2 Monopoli | **nicht bestanden** | **strecken** (L-02: Liegeplätze, Versorgung; b-001, b-006) | bestanden (S-04) | bestanden |
+| 4.3 Polignano a Mare | **nicht bestanden** | **strecken** (L-02: Hafen und Liegeplätze, Abschnitt sehr kurz; b-001) | bestanden | bestanden |
+| 4.4 Mola di Bari | **nicht bestanden** | **strecken** (L-02: Liegeplätze, Versorgung; b-001) | bestanden | bestanden |
+| 5.1 Überblick | **nicht bestanden** | **strecken** (L-03: Porto Vecchio und Sportboothäfen, Versorgung, Einklarieren; b-001) | bestanden | bestanden |
+| 5.2 Ansteuerung | bestanden | ausreichend | bestanden | bestanden |
+| 5.3 Wind und Strom | bestanden | knapp, Quellen ausgeschöpft (nach Pub. 131 Abschn. 17.12) | bestanden | bestanden |
+| 5.4 Verkehrsregeln | bestanden | ausreichend (Arbeitskanal b-003 offen) | bestanden (S-05) | bestanden |
+| 5.5 Ankern und Gefahren | bestanden | ausreichend | bestanden | bestanden |
+| 6.1 Santo Spirito und Giovinazzo | **nicht bestanden** | **strecken** (L-04: Liegeplätze; b-001) | bestanden | bestanden |
+| 6.2 Molfetta | **nicht bestanden** | **strecken** (L-04: Liegeplätze, Versorgung; b-001, b-009) | bestanden | bestanden |
+| 6.3 Bisceglie | **nicht bestanden** | **strecken** (L-04: Hafen mit „vielen Yachten“, Liegeplätze; b-001) | bestanden | bestanden |
+| 6.4 Trani | **nicht bestanden** | **strecken** (L-04: Liegeplätze, Versorgung; b-001) | bestanden | bestanden |
+| 6.5 Barletta | **nicht bestanden** | **strecken** (L-04: Liegeplätze, Versorgung; b-001) | bestanden | bestanden |
+| 7.1 Golfo di Manfredonia | bestanden | ausreichend | bestanden | bestanden |
+| 7.2 Margherita di Savoia bis Zapponeta | bestanden | ausreichend für den Gegenstand (Kanal für kleine Fahrzeuge) | bestanden (S-07) | bestanden |
+| 7.3 Manfredonia | **nicht bestanden** | **strecken** (L-05: Liegeplätze, Versorgung; b-001) | bestanden | bestanden |
+| 7.4 Manfredonia bis Testa del Gargano | **nicht bestanden** | **strecken** (L-05: Hafen Mattinata; b-001) | bestanden | bestanden |
+
+Strukturlektorat bestanden: 14 von 27. Sprachlektorat und Schlusskorrektur bestanden: 27 von 27 (für die Fassung vom 24.12.2026).
+
+## Offene Befunde (verhindern das Schließen)
+
+- L-01 bis L-05: Ausführlichkeit „strecken“ in 13 Abschnitten (Tabelle), eigener Schreibauftrag mit Recherche (Nachlauf b-001, b-002).
+- Faktenpunkte im INITIAL-Issue #1313 sind offen (Nachlauf b-001 bis b-012, Fachabgleich mit Behörden- und Betreiberseiten). Solange sie offen sind, wird kein Abschnitt abgeschlossen; alle 27 Abschnitte sind offen, ein Eintrag in `approvals.yml` ist nicht nötig.

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Margherita di Savoia
 
-Die Kleinstadt Margherita di Savoia (41°23'N, 16°08'E) erscheint von See als Reihe heller Gebäude. Zwei kurze Molen reichen vom Ufer nach Norden und schützen die Einfahrt in einen Kanal für kleine Fahrzeuge; drei auffällige Stahlbrücken überspannen ihn. Die Außenmole zeigt Fl R 5s, die Innenmole Fl G 5s, Feuerhöhe jeweils 8 m, Tragweite 4 sm (Stand 2025). Die Hafenbehörde hört UKW-Kanal 16.
+Die Kleinstadt Margherita di Savoia (41°23'N, 16°08'E) erscheint von See als Reihe heller Gebäude. Zwei kurze Molen reichen vom Ufer nach Norden und schützen die Einfahrt in einen Kanal für kleine Fahrzeuge; drei auffällige Stahlbrücken überspannen ihn. Die Außenmole zeigt Fl.R 5 s, die Innenmole Fl.G 5 s, Feuerhöhe jeweils 8 m, Tragweite 4 sm (Stand 2025). Die Hafenbehörde hört UKW-Kanal 16.
 
 Bei gutem Wetter ankert man etwa 1 sm vor der Kanaleinfahrt auf 11 bis 13 m über Schlick. 2,5 sm NE des Ortes liegt eine Fischzucht mit befeuerten und unbefeuerten Tonnen; etwa 3 sm NE der Kanaleinfahrt wird ein gefährliches Wrack gemeldet.
 

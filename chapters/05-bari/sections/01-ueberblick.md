@@ -33,6 +33,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Hafen von Bari (41°08'N, 16°52'E) liegt 11 sm WNW von Mola di Bari und ist durch Wellenbrecher geschützt. Er besteht aus zwei Teilen: dem großen Handelshafen Bacino Grande an der Nordwestseite der Altstadt und dem kleinen Fischerei- und Sportboothafen Porto Vecchio an ihrer Südostseite. Die Stadt zieht sich in weitem Bogen südlich des Hafens hin.
 
-Bari ist der größte Hafen dieses Bandes, mit Fähr-, Kreuzfahrt- und Frachtverkehr. Ansteuerung, Wind und Strom, Verkehrsregeln sowie Ankergebiete und Gefahren folgen in den nächsten Abschnitten.
+Bari ist der größte Hafen dieses Bandes, mit Fähr-, Kreuzfahrt- und Frachtverkehr. Zu Ansteuerung, Wind und Strom, Verkehrsregeln, Ankergebieten und Gefahren siehe 5.2 bis 5.5.
 
 Für Liegeplätze von Yachten im Porto Vecchio und in den Sportboothäfen der Stadt, für Versorgung und Einklarieren liegen für diesen Stand keine belegten Angaben vor.
