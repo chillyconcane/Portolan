@@ -20,7 +20,7 @@ Tanger Med mit Becken 1 und 2 und Fähr- und Ro-Ro-Hafen, Ras Cires mit scharfem
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 1.19, S. 19; 1.20, S. 21–22; Feuer Pub. 113 (Nov. 2025) Nr. 22864. Feuer von Tanger Med nicht in Pub. 113 gefunden; Liegeplätze für Yachten nicht beschrieben; Nachlauf. Keine Freigabe.
 
@@ -36,7 +36,7 @@ Der Großhafen liegt südwestlich von Punta Cires an der Mündung des Oued Remel
 
 Die Spitze liegt 5,2 sm nordöstlich von Punta de Alcazar und steigt steil zum Monte Cires an, einem auffällig scharfen Felsgrat, der 0,6 sm nach Süd reicht, 230 m hoch ist und von manchen Positionen dem Felsen von Gibraltar ähnelt. Auf der Spitze steht das Feuer auf einem 8 m hohen Turm. 0,2 sm nördlich liegen die Islotes Cires, zwei Felsen über Wasser mit unreinem Grund davor. Dicht östlich öffnet sich die kleine Bucht Ensenada de Cires mit Sandstrand; kleine Fahrzeuge mit Ortskenntnis finden dort auf 26 m einen vorübergehenden Ankerplatz. 3,5 sm südsüdöstlich steht der 476 m hohe Montaña Haffa de Benatz, ein zerklüfteter Berg mit rundem Gipfel, aus allen Teilen der Straße zu sehen.
 
-Feuer (Stand 2025): Punta Cires Fl(3) W 12s, Feuerhöhe 44 m, Tragweite 18 sm, sichtbar 060°–330°.
+Feuer (Stand 2025): Ras Cires (Punta Cires) Fl(3)W 12 s, Feuerhöhe 44 m, Tragweite 18 sm, sichtbar 060°–330°.
 
 ### Almansa
 

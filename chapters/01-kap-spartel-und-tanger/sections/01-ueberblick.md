@@ -20,7 +20,7 @@ Cap Spartel als Nordwestspitze Afrikas, Jebel Quebir, Feuer, Wrack, Verwechslung
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Marokko PDF-S. 484 (Wellen von Schnellfähren). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
@@ -36,7 +36,7 @@ Eine Landsenke südlich des Kaps kann nachts, wenn das niedrige Land nicht zu se
 
 Die Lajas de Spartel, zwei Felsen 0,5 sm westlich und 0,7 sm westsüdwestlich des Kaps, brechen häufig. 7,5 sm nordnordwestlich liegt die ausgedehnte Bank Banco Majuan mit 50 m geringster Tiefe.
 
-Feuer (Stand 2025): Cap Spartel Fl(4) W 20s, Feuerhöhe 92 m, Tragweite 30 sm.
+Feuer (Stand 2025): Cap Spartel Fl(4)W 20 s, Feuerhöhe 92 m, Tragweite 30 sm.
 
 ### Ras Bousaboun
 

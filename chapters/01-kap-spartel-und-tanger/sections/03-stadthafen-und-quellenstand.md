@@ -20,7 +20,7 @@ Hafen hinter Außenwellenbrecher und Mole, Innen- und Außenhafen, Yachtbecken, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.17, S. 17–18; Pub. 140 (Stand 2026) zu Schnellfähren; Hafenkarte Tanger City Port (`src-tanger-chart-west`, Planstand 2025); Feuer Pub. 113 (Nov. 2025) Nr. 22880, 22884, 22885, 22886, 22888, 22892. Länge der Reede Nr. 2 in Pub. 131 fehlerhaft (5°47’85”W), im Text ohne Position (Befund). Liegeplätze und Gastbedingungen der Tanja Marina Bay nicht ermittelt; Nachlauf. Keine Freigabe.
 
@@ -44,11 +44,11 @@ Die Westseite der Bucht prägen Hafen und Stadt. Auffällig sind ein Wasserturm 
 
 #### Lotsen und Meldungen
 
-Für alle Fahrzeuge über 100 BRZ und für Segelschiffe über 50 BRZ ist das Lotsen beim Ein- und Auslaufen auf Reede und Hafen Pflicht. Die Lotsen sind auf UKW-Kanal 11 oder 16 erreichbar und kommen auf 35°48,9' N, 5°47,4' W an Bord. Die Ankunftszeit ist mindestens 6 Stunden vorher zu melden und 1 Stunde vorher zu bestätigen; vor Verholen oder Auslaufen meldet man sich mindestens 1 Stunde vorher bei den Lotsen.
+Für alle Fahrzeuge über 100 BRZ und für Segelschiffe über 50 BRZ besteht beim Ein- und Auslaufen auf Reede und im Hafen Lotsenpflicht. Die Lotsen sind auf UKW-Kanal 11 oder 16 erreichbar und kommen auf 35°48,9' N, 5°47,4' W an Bord. Die Ankunftszeit ist mindestens 6 Stunden vorher zu melden und 1 Stunde vorher zu bestätigen; vor Verholen oder Auslaufen meldet man sich mindestens 1 Stunde vorher bei den Lotsen.
 
 #### Reeden
 
-Die Bucht ist der einzige bedeutende Ankerplatz an der Südseite der Straße für Schiffe jeder Größe. Sie ist nach Nord und Nordost offen und schützt gegen alle übrigen Richtungen. Drei Reeden sind festgelegt: Nr. 1 um 35°48'25,8" N, 5°49'21,0" W auf 12 bis 45 m, Nr. 2 auf 30 bis 41 m, auf derselben Breite östlich von Nr. 1 (Lage nach Karte) und Nr. 3 um 35°47'06,6" N, 5°47'13,2" W auf 10 bis 14 m. Zwischen Nr. 1 und Nr. 2 ist ein 0,2 sm breiter Streifen über einer Leitung, deren Ende eine Leuchttonne bezeichnet, für das Ankern gesperrt. Am Südwestrand von Nr. 3 liegt ein Hindernis mit 9,3 m. Auch nahe den Seekabeln in der Bucht ist Ankern verboten.
+Die Bucht ist der einzige bedeutende Ankerplatz an der Südseite der Straße für Schiffe jeder Größe. Sie ist nach Nord und Nordost offen und schützt gegen alle übrigen Richtungen. Drei Reeden sind festgelegt: Nr. 1 um 35°48'25,8" N, 5°49'21,0" W auf 12 bis 45 m, Nr. 2 auf 30 bis 41 m, etwa auf der Breite von Nr. 1 östlich davon (Lage nach Karte) und Nr. 3 um 35°47'06,6" N, 5°47'13,2" W auf 10 bis 14 m. Zwischen Nr. 1 und Nr. 2 ist ein 0,2 sm breiter Streifen über einer Leitung, deren Ende eine Leuchttonne bezeichnet, für das Ankern gesperrt. Am Südwestrand von Nr. 3 liegt ein Hindernis mit 9,3 m. Auch nahe den Seekabeln in der Bucht ist Ankern verboten.
 
 #### Gefahren und Verkehr
 
@@ -60,4 +60,4 @@ Die Marina besteht aus zwei Becken mit zusammen mehr als 1.400 Liegeplätzen: ei
 
 #### Feuer
 
-Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Fl(3) G 12s, Feuerhöhe 20 m, Tragweite 12 sm; Le Charf, Richtfeuer Oc(3) WRG 12s, Feuerhöhe 88 m, Tragweite weiß 16 sm, rot 12 sm, grün 11 sm, grün 140°–174,5°, weiß 174,5°–200°, rot 200°–225°; Südmole (Kai 2) Fl(3) R 12s, Feuerhöhe 12 m, Tragweite 6 sm; Yachtkai Iso G 4s, Feuerhöhe 6 m, Tragweite 6 sm; Innenhafen, Nordmole Fl(2) G 5s, Feuerhöhe 9 m, Tragweite 6 sm; Innenhafen, Südmole Fl(2) R 5s, Feuerhöhe 9 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Fl(3)G 12 s, Feuerhöhe 20 m, Tragweite 12 sm; Le Charf, Richtfeuer Oc(3)WRG 12 s, Feuerhöhe 88 m, Tragweite weiß 16 sm, rot 12 sm, grün 11 sm, grün 140°–174,5°, weiß 174,5°–200°, rot 200°–225°; Südmole (Kai 2) Fl(3)R 12 s, Feuerhöhe 12 m, Tragweite 6 sm; Yachtkai Iso.G 4 s, Feuerhöhe 6 m, Tragweite 6 sm; Innenhafen, Nordmole Fl(2)G 5 s, Feuerhöhe 9 m, Tragweite 6 sm; Innenhafen, Südmole Fl(2)R 5 s, Feuerhöhe 9 m, Tragweite 6 sm.
