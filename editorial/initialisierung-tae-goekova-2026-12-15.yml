@@ -50,13 +50,13 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Vier Orte ohne Position (Söğüt Limanı, Değirmen Bükü, Kargıcık, Alakışla); vier Positionen genähert.
-  richtung: Positionen aus Seekarte ergänzen und prüfen.
-  status: offen
+  richtung: 'Positionen aus Seekarte ergänzen und prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-008
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Schutzgebiet Golf von Gökova (Ankerregeln, Abwasser, Fischerei) ist nicht beschrieben.
-  richtung: Aktuelle Regeln des Schutzgebiets aus amtlicher Quelle ergänzen.
+  richtung: 'Aktuelle Regeln des Schutzgebiets aus amtlicher Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine amtliche Fassung der Regeln des Sondergebiets Gökova (Ankern, Abwasser, Fischerei) liegt nicht vor; gefunden wurden nur Charter- und Magazinseiten (Fischereiverbotszonen seit 2010, Einleiteverbot). Amtliche Quelle (Umweltministerium) nötig. Browser-Nachlauf 23.12.2026: Die Suche nach der amtlichen Fassung (Umweltministerium, Resmi Gazete) fand nur die Verordnung zu Fischereiverbotszonen (Resmi Gazete 22.08.2020, Nr. 31221) und einen Hinweis auf die Ausweisung als Sondergebiet 1988; Ankerregeln und Abwasserbestimmungen für Gökova nicht gefunden (Treffer betrafen nur Göcek).'
-  status: offen
+  status: entschieden
