@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Regeln des Nationalparks (src-calanques-west, Abrufstand 04.12.2026) beibehalten. Belege: Pub. 131 (2025) Abschn. 9.29, S. 178. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Regeln für Fahrzeuge ab 24 m nach Anordnung 099/2021 (PREMAR, konsolidierte Fassung) und Verweis auf 100/2021, 101/2021, 245/2020 (DIRM); Zonenkoordinaten nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Plateau des Chèvres und Four-à-Chaux
@@ -40,4 +42,9 @@ Im 300-m-Streifen vor der Küste gilt höchstens 5 kn. Ankern auf Posidonia-Wies
 
 ### Pflichtzonen für Fahrzeuge unter 24 m
 
-Für Fahrzeuge unter 24 m ist das Ankern bei der Insel Riou und in der Bucht von Cassis nur innerhalb der Zone erlaubt, die Bojen mit blauem Ankersymbol abgrenzen. Pflichtzonen gibt es auch in den Buchten von La Ciotat und Saint-Cyr; dort ist eine Voranmeldung beim Sémaphore du Bec de l'Aigle vorgeschrieben. Das Festmachen an gelben Bojen ist verboten. Zonen, in denen das Ankern ganz untersagt ist, markieren gelbe Bojen mit einem durchgestrichenen Anker. Koordinaten der Zonen und die Regeln für Fahrzeuge ab 24 m hat das Buch nicht ausgewertet.
+Für Fahrzeuge unter 24 m ist das Ankern bei der Insel Riou und in der Bucht von Cassis nur innerhalb der Zone erlaubt, die Bojen mit blauem Ankersymbol abgrenzen. Pflichtzonen gibt es auch in den Buchten von La Ciotat und Saint-Cyr; dort ist eine Voranmeldung beim Sémaphore du Bec de l'Aigle vorgeschrieben. Das Festmachen an gelben Bojen ist verboten. Zonen, in denen das Ankern ganz untersagt ist, markieren gelbe Bojen mit einem durchgestrichenen Anker. Koordinaten der Zonen stehen in den Anlagen der Anordnungen und sind in diesem Buch nicht ausgewertet (nicht belegt, Stand 12/2026).
+
+#### Fahrzeuge ab 24 m und Anordnungen (Stand 12/2026)
+
+Für Fahrzeuge ab 24 m Länge im Parc national des Calanques (Kerngebiet und angrenzendes Meeresgebiet, Bouches-du-Rhône und Var) gilt die Anordnung n° 099/2021 vom 20. Mai 2021 in der Fassung vom 3. August 2023. Ankern ist nur seewärts einer Grenzlinie erlaubt, die die Anhänge I und II der Anordnung festlegen; Fahrzeuge von 24 bis 30 m dürfen abweichend in einer festgelegten Zone in der Anse des Lecques ankern. Das Halten mit dynamischer Positionierung ist näher als 500 m vor der Küste verboten und im übrigen Küstenmeer auf zwei Stunden begrenzt. Für den Küstenstreifen von Marseille und von Cassis gelten zusätzlich die Anordnungen 100/2021 und 101/2021 über Fahrt, Ankern und Tauchen; für den Var die Anordnung 245/2020 (Pointe Fauconnière bis Cap Cépet).
+(Préfecture maritime de la Méditerranée, Anordnung 099/2021, Art. 1 bis 3; DIRM Méditerranée, Zone 11 „Périmètre du parc national des Calanques“, Abruf 24.12.2026.)

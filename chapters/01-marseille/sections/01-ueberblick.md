@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.24, S. 169; 9.27, S. 170–178; Pub. 140 (2025, Stand 24.09.2026) Frankreich PDF-S. 280; Feuer Pub. 113 (Nov. 2025) Nr. 6572, 6624, 6628, 6636, 6644. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Vieux-Port nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Kontaktliste des Parc national des Calanques. Keine Freigabe.
+
 ## Manuskript
 
 ### Marseille
@@ -67,3 +69,9 @@ Im Nordteil des Golfs liegen Port de la Corbière, Port de la Lave, Port Abri un
 #### Feuer
 
 Feuer (alle Stand 2025): Port de la Lave, Außenmole, Kopf Fl R 4s, Feuerhöhe 11 m, Tragweite 4 sm; Passe de l'Estaque Q R, Feuerhöhe 11 m, Tragweite 3 sm; Digue de Saumaty, Kopf Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 8 sm.
+
+#### Vieux-Port: Capitainerie und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+Die Capitainerie des Vieux-Port liegt am Quai Marcel Pagnol (Tel. +33 4 91 99 75 60, UKW 9). Der Hafen hat rund 3 200 Liegeplätze an Kaimauern und Pontons und im Durchschnitt etwa 20 Gastplätze, im Sommer bis zu 50, für Boote unter 13 m, dazu zwei Plätze bis 40 m. Gäste legen nach dem Palais du Pharo an Steuerbord an der schwimmenden Panne vor der Capitainerie an (15 Plätze). Die Wassertiefe beträgt 4 bis 6 m, die Einfahrt ist 50 m breit, im Hafen sind höchstens 4 kn erlaubt und das Ankern ist verboten. Der Hafen ist dem Mistral ausgesetzt, das Auslaufen ist bei starkem Mistral schwierig.
