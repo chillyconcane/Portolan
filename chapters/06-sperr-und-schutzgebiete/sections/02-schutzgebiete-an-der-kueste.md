@@ -23,7 +23,7 @@ Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor
 
 **Initialisierung 15.12.2026:** Ungeprüfte Auswertung aus dem Text genommen; Fahr- und Ankerregeln Meloria im Dekret vom 18.4.2014 nachlesen (Befund). Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395 (Grenzen des Schutzgebiets für Meeressäuger). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 

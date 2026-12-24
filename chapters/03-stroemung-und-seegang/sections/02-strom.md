@@ -23,7 +23,7 @@ Der Abschnitt erklärt die Strömung im Revier und die daraus folgenden Bedingun
 
 **Initialisierung 15.12.2026:** Fehlende Stromangabe Kanal von Piombino aus der Quelle ergänzt. Beleg: Pub. 131 (2025) Abschn. 13.2, S. 295. Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Amtliche Seekarten der italienischen Gewässer gibt das Istituto Idrografico del
 
 **Initialisierung 15.12.2026:** Arbeitsvermerk aus dem Text entfernt; Kartennummern weiter ungeprüft (Befund). Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

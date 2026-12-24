@@ -23,7 +23,7 @@ Die 19. Auflage 2025 von Pub. 131 ist die Textgrundlage; die 15. Auflage 2011 di
 
 **Initialisierung 15.12.2026:** Bearbeitungsvermerk zu den Ausgaben 2011 entfernt; Vorlagen auf Pub. 131 (2025) und Pub. 113 (Nov. 2025) umgestellt. Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
