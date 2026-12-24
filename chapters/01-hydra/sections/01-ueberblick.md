@@ -26,7 +26,7 @@ Hydra mit 60 m breiter Einfahrt, 8 m im Zugang, an den Kais bis 4,5 m und Ankern
 
 ### Hydra
 
-Der Hafen von Hydra (37°21′N 23°28′E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den Hügeln ringsum an. Die Einfahrt ist 60 m breit und hat 8 m. Im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen sich den engen Raum. Bei gutem Wetter kann man in der Bucht und dicht vor dem Hafen vorübergehend auf 30 bis 60 m ankern; Ankergeschirr und Schwojraum müssen dafür ausgelegt sein.
+Der Hafen von Hydra (37°21′N 23°28′E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den Hügeln ringsum an. Die Einfahrt ist 60 m breit und hat 8 m. Im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen sich den engen Raum; Liegeplätze für Yachten, Hafenmeister und UKW-Kanal sind nicht belegt (Stand 12/2026). Bei gutem Wetter kann man in der Bucht und dicht vor dem Hafen vorübergehend auf 30 bis 60 m ankern; Ankergeschirr und Schwojraum müssen dafür ausgelegt sein.
 
 An der Ostmole zeigt die Einfahrt Fl R 1,5s, 10 m, 3 sm, am Kopf der Westmole F G, 5 m, 2 sm und am Kopf des östlichen Wellenbrechers F R, 6 m, 2 sm (Stand 2025).
 

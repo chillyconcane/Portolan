@@ -34,7 +34,7 @@ Die östliche Bucht Ormos Porou bietet guten Ankergrund auf 27 bis 34 m Sand; an
 
 ### Stadt Poros
 
-Die Stadt Poros (37°30′N 23°27′E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor.
+Die Stadt Poros (37°30′N 23°27′E) zieht sich an der Westseite der Halbinsel am Ostende von Pogonos entlang. Die Stadtkais nutzen Fähren, Kleinfahrzeuge und Yachten bis 3,5 m Tiefgang. Liegeplätze für Yachten, Hafenmeister und UKW-Kanal der Stadt Poros sind nicht belegt (Stand 12/2026). Uhrturm und schwarze Marmorsäule kennzeichnen die Südwestspitze der Halbinsel. 0,3 sm nordnordöstlich davon steht auf einem kleinen Vorsprung die Marineschule mit mehreren Festmachertonnen davor.
 
 **Ein 50 m breiter Uferstreifen an der Bucht Ormos Porou und an der Halbinsel ist für die Schifffahrt gesperrt; einfahren darf man nur mit Erlaubnis der Marinebehörden. Am Westende des südlichen Kanals ist Ankern wegen Kabeln und Leitungen verboten.**
 

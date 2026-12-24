@@ -5,6 +5,8 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
-  richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund des 1. Laufs; die Einzelpunkte stehen im Bericht vom 15.12.2026. Eine Gesamtprüfung der Grundlagenangaben gegen amtliche Quellen gehört nicht zu den geringen Befunden und lief nicht.'
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Sammelbefund ohne einzelne Angabe; nach E11 als entschieden geschlossen, der Text
+    bleibt unverändert.'
+  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund des 1. Laufs; die Einzelpunkte stehen im Bericht vom 15.12.2026. Eine
+    Gesamtprüfung der Grundlagenangaben gegen amtliche Quellen gehört nicht zu den geringen Befunden und lief nicht.'
+  status: erledigt

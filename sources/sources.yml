@@ -496,3 +496,37 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-cosmatos-port-information
+  type: webpage
+  title: 'Port Information (Strait of Salamis, Eleusis)'
+  author:
+  - literal: Cosmatos Group of Companies
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.cosmatosgroup.com/cosmatos/en/port-information
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-predictwind-attica-marinas
+  type: webpage
+  title: 'Marinas in Attica'
+  author:
+  - literal: PredictWind
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://explore.predictwind.com/fr/marinas/greece/attica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'

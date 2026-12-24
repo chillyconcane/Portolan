@@ -22,6 +22,8 @@ Methana gebirgig mit erloschenem Vulkan 743 m; Hafen mit Kais bis 6 m und Becken
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.4 und 13.5, S. 205. Feuer Pub. 113 (Nov. 2025) Nr. 15240, 15244, 15276; die Marinafeuer Q G und Q R der Ausgabe 2011 stehen nicht mehr in der Liste und sind nicht übernommen. Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Methana und Ägina: Marina- und Kaiangaben nach der PredictWind-Marinaliste (übernimmt Betreiber- und Revierführertexte, Fremdangabe). Hydra und Poros: Liegeplätze, Hafenmeister, UKW nicht belegt (Stand 12/2026); Angaben aus Revierportalen widersprechen sich.
+
 ## Manuskript
 
 ### Methana
@@ -30,7 +32,7 @@ Methana (Khersonisos Methanon, 37°36′N 23°22′E) ist eine gebirgige Halbins
 
 ### Hafen Methana
 
-Der Ort Methana an der Südostseite liegt hinter einem kleinen Hafen; die Kais haben bis 6 m und dienen örtlichen Fähren und kleinen Küstenschiffen. Daneben gibt es ein Becken für Kleinfahrzeuge und Yachten. Die Südspitze bei Methana zeigt Fl G 3s, 7 m, 3 sm, der Kopf der Pier ebenfalls Fl G 3s, 7 m, 3 sm (Stand 2025).
+Der Ort Methana an der Südostseite liegt hinter einem kleinen Hafen; die Kais haben bis 6 m und dienen örtlichen Fähren und kleinen Küstenschiffen. Daneben gibt es ein Becken für Kleinfahrzeuge und Yachten, die Marina Methana mit 70 Liegeplätzen für Boote bis 25 m und bis zu 3 m Wassertiefe (Betreiberbeschreibung nach `src-web-predictwind-attica-marinas`); Hafenmeister und UKW-Kanal sind nicht belegt (Stand 12/2026). Die Südspitze bei Methana zeigt Fl G 3s, 7 m, 3 sm, der Kopf der Pier ebenfalls Fl G 3s, 7 m, 3 sm (Stand 2025).
 
 ### Vathi
 
