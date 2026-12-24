@@ -41,18 +41,18 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Versorgung für Yachten in Agia Galini sowie der Hafen Kokkinos Pyrgos sind nicht belegt.
-  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  richtung: 'Hafenangaben aus aktueller Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Agia Galini: Der Text nennt schon Hafen mit 1 bis 6 m und Schutz für Kleinfahrzeuge und Yachten gegen SW, W und N (Pub. 132, 2026, Abschn. 6.21); Liegeplätze und Versorgung nicht belegt. Kokkinos Pyrgos: Pub. 113 (2025) führt nur das Hafenfeuer; Pub. 132 beschreibt den Hafen nicht.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-03-02-kaloi-limenes-und-die-bunkerstation
   art: fakt
   schweregrad: gering
   befund: Anlegemöglichkeiten für Yachten in Kaloi Limenes sind nicht belegt; Betrieb der Bunkerstation nicht gegen aktuelle
     Quelle geprüft.
-  richtung: Aktuellen Stand prüfen und Yachtangaben ergänzen.
+  richtung: 'Aktuellen Stand prüfen und Yachtangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Kaloi Limenes: Pub. 132 (2026) enthält keinen Treffer zu dieser Bucht; der Hafenplan 443/2 „Ierapetra – Kaloi Limenes Bays“ des Hydrographischen Dienstes liegt hier nicht vor. Eine aktuelle Quelle zum Betrieb der Bunkerstation gibt es im Bestand nicht.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -81,6 +81,6 @@ befunde:
   schweregrad: gering
   befund: Alle 22 Ortspositionen des Bandes sind aus Grundlage und Feuerverzeichnis genähert und nicht gegen die Seekarte
     geprüft.
-  richtung: Positionen stichprobenweise gegen aktuelle Seekarte prüfen.
+  richtung: 'Positionen stichprobenweise gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
-  status: offen
+  status: entschieden
