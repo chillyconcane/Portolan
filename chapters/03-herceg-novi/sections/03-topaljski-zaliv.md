@@ -39,7 +39,7 @@ Herceg Novi (42°27'N, 18°32'E) ist ein kleiner Hafen mit einem Wellenbrecher a
 
 ### Meljine
 
-Meljine (42°27'N, 18°34'E) ist ein kleiner Hafen am Ende einer Bucht, aus zwei Stegen hinter einem kurzen Wellenbrecher, 1 bis 4 m tief, für kleine Fahrzeuge. Nahe dem Westkap der Bucht stehen ein auffälliges Marinekrankenhaus und ein Kloster, am Nordostufer ein großes Hotel und 0,5 sm ONO davon auf einem Hügel eine Kirche. Der Felsen Greben Savina liegt dicht vor dem Ufer südlich des Krankenhauses. In Meljine liegt die Lazure Marina (42°27,2'N, 18°33,6'E). Sie hat 156 Plätze für Yachten bis 24 m; längsseits liegen im Transit Yachten bis 35 m. Die Marina hört UKW 87 und ist unter +382 69 347 994 erreichbar (Betreiberangabe, Stand Dezember 2026). Zoll und Grenzpolizei sind im Einreisehafen Zelenika, 0,5 sm entfernt.
+Meljine (42°27'N, 18°34'E) ist ein kleiner Hafen am Ende einer Bucht. Er besteht aus zwei Stegen hinter einem kurzen Wellenbrecher, ist 1 bis 4 m tief und für kleine Fahrzeuge bestimmt. Nahe dem Westkap der Bucht stehen ein auffälliges Marinekrankenhaus und ein Kloster, am Nordostufer ein großes Hotel und 0,5 sm ONO davon auf einem Hügel eine Kirche. Der Felsen Greben Savina liegt dicht vor dem Ufer südlich des Krankenhauses. In Meljine liegt die Lazure Marina (42°27,2'N, 18°33,6'E). Sie hat 156 Plätze für Yachten bis 24 m; längsseits liegen im Transit Yachten bis 35 m. Die Marina hört UKW 87 und ist unter +382 69 347 994 erreichbar (Betreiberangabe, Stand Dezember 2026). Zoll und Grenzpolizei sind im Einreisehafen Zelenika, 0,5 sm entfernt.
 
 ### Zelenika
 

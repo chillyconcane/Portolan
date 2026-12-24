@@ -39,7 +39,7 @@ Cavtat ist ein ständiger Grenzübergang für den internationalen Personenverkeh
 
 ### Liegen in Cavtat
 
-Gäste liegen mit dem Heck am Kai, an den Stegen in der Uvala Tiha oder vor Anker in der Cavtatska luka und der Uvala Tiha.
+Gäste liegen mit dem Heck am Kai oder an den Stegen in der Uvala Tiha; geankert wird in der Cavtatska luka und in der Uvala Tiha.
 
 ![](bild:img-07-02-cavtat-hafenplan)
 

@@ -31,4 +31,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Im Kotorski zaliv wehen Bora und Scirocco mit beträchtlicher Stärke, besonders am Nordufer; der Hafen von Kotor selbst liegt geschützt. Etwa in der Mitte des Nordufers liegt Dražin Rt mit mehreren auffälligen Gebäuden. Sveti Stasije am Ostufer, 2,7 sm NNW von Kotor, hat ein Leuchtfeuer und eine auffällige Kirche. Die Ost- und Südwestufer säumen kleine Dörfer, einige mit Stegen für kleine Fahrzeuge oder Küstenschiffe.
 
-Im ganzen Kotorski zaliv dürfen Fahrzeuge nach dem Seehandbuch nicht schneller als 12 kn fahren (Berichtigungsstand 2024). Die Regel schützt Boote an den Kais und kleine Fahrzeuge in Fahrt.
+Im ganzen Kotorski zaliv dürfen Fahrzeuge nach dem Seehandbuch nicht schneller als 12 kn fahren (Berichtigungsstand 2024).

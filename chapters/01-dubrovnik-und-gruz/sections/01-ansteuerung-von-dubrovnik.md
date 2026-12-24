@@ -47,7 +47,7 @@ Lokrum (42°38'N, 18°07'E) liegt vor der Altstadt von Dubrovnik, 3 sm WNW von R
 
 Zwischen der Nordseite von Lokrum und dem Festland liegen mehrere Seekabel und eine Rohrleitung; dort nicht ankern, die Lage zeigt die Seekarte. Über Kabeln, Rohrleitungen und Einleitungen ist das Ankern verboten, ebenso das Festmachen dort, wo sie ins Meer münden (Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025, Art. 53). Leinen dürfen die Ufervegetation nicht schädigen.
 
-An Land darf man erst nach der Ankunft des ersten Bootes und nur bis zur Abfahrt des letzten. Im Sommer fährt das erste Boot um 9.00 Uhr ab, im Winter um 10.00 Uhr. Außerhalb der Saison ist die Insel geschlossen; nach der Betreiberseite bleibt sie bis zum 3. Februar 2027 zu.
+An Land darf man erst nach der Ankunft des ersten Bootes und nur bis zur Abfahrt des letzten. Im Sommer fährt das erste Boot um 9.00 Uhr ab, im Winter um 10.00 Uhr. Außerhalb der Saison ist die Insel geschlossen; nach Angabe des Betreibers bleibt sie bis zum 3. Februar 2027 geschlossen.
 
 Die im Januar 2025 bekannt gegebene Meldung zu Rohrleitungsarbeiten im Nordteil des Lokrumski prolaz, etwa bei 42°38,4'N, 18°07,3'E, ist im Oglas za pomorce 11/2026 nicht mehr enthalten. Ob die Arbeiten abgeschlossen sind, ist nicht belegt; vor Ort und nach aktueller Berichtigung prüfen.
 
