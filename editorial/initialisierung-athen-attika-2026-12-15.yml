@@ -19,9 +19,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Karystos: Bauarbeiten am Westwellenbrecher nur mit Stand 2007; Marmari ohne Feuer in Pub. 113 (Nov. 2025).'
-  richtung: Aktuellen Stand des Hafens Karystos und Befeuerung Marmari prüfen.
+  richtung: 'Aktuellen Stand des Hafens Karystos und Befeuerung Marmari prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.7 meldet die Arbeiten am Westwellenbrecher von Karystos weiter mit „(2007)“; ein neuerer Stand liegt nicht vor. Für Marmari führt Pub. 113 (Nov. 2025) kein Feuer.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-02-marmari-und-die-xero-passage
   art: aufbau
@@ -36,9 +36,9 @@ befunde:
   schweregrad: gering
   befund: '10 Orte ohne Position: Ifalos Tripiti, Ifalos Makri, Ifalos Passa, Perati, Pounda, Agios Ioannis, Xero-Passage,
     Megalo Petali, Akio, Trokhalos.'
-  richtung: Positionen aus Seekarte ergänzen.
+  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.6 bis 15.8 beschreibt die Orte nur mit Lagen zu anderen Punkten; für die zehn Orte nennt keine vorhandene Quelle Koordinaten. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-01-ueberblick
   art: aufbau
