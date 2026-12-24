@@ -40,9 +40,11 @@ Rt Sveti Andrija (45°04'N, 14°10'E) mit Leuchtfeuer liegt 7 sm nördlich von R
 ### Rabac – Liegen und Ankern
 
 Für Rabac sind Ankerlagen am Buchtende auf 8 bis 12 m, Schlick, und vor dem Strand etwa 0,5 sm westlich überliefert. Im Hafengebiet liegen getrennte kommunale und nautische Ankerbereiche. Ihre Nutzung bedarf der Genehmigung der Hafenverwaltung; freie Flächen neben den Bojen begründen keine Erlaubnis. Im Fahrwasser sind Ankern und Aufenthalt untersagt. Im Hafengebiet gilt eine Geschwindigkeit unter 3 kn; Schwellschäden sind zu vermeiden. Die Bucht schützt gegen W und NW; bei starkem Südwind steht schwerer Schwell herein, die Bora fällt in Böen ein. Am Kai gibt es Wasser und Strom. Eine erforderliche Grenzabfertigung darf nicht aus der Nutzbarkeit des Hafens abgeleitet werden.
+
 ### Plomin Luka
 
 Plomin Luka, 3 sm NO von Rabac, ist eine schmale, etwa 1 sm tiefe Bucht mit großem Kraftwerk am Ende und einem Kai an der Nordseite. Die 146 m lange Betriebskaje ist als Anlandestelle für Fischereifahrzeuge bestimmt. Andere Fahrzeuge dürfen sie nur bei entsprechenden betrieblichen Voraussetzungen und mit Erlaubnis der Hafenverwaltung nutzen. Zwei Versorgungssäulen bieten Strom und Trinkwasser; daraus folgt keine Liegeplatzzusage für Yachten.
+
 ### Trget
 
 Trget im Raški zaljev hat kommunale Stege und einen nautischen Liegebereich an der Südseite des äußeren, 130 m langen Pontonstegs. Im Ankerbereich sind die nummerierten Festmacheinrichtungen 1–40 kommunalen Fahrzeugen, 41–50 nautischen Yachten und Booten zugeordnet. Ihre Nutzung bedarf der Genehmigung der Hafenverwaltung. Die Zahl aktuell verfügbarer Gastplätze und die zulässigen Bootsmaße sind hier nicht bestätigt. Für die Zuweisung ist die Hafenverwaltung Rabac zuständig. Uvala Tunarica, Sebešnica und Teplica sind weitere Buchten des Raški zaljev; ihre heutige Nutzbarkeit ist gesondert zu prüfen. Aus der Raša setzt ein Strom nach Süden; Stärke und örtliche Wirkung sind nicht aktuell bestätigt.

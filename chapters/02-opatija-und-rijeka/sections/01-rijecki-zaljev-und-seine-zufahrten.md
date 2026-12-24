@@ -32,9 +32,11 @@ Der Riječki zaljev (45°15'N, 14°25'E) ist ein weites Becken mit mehreren Häf
 ### Kvarner
 
 Kvarner (44°50'N, 14°10'E), der westliche und breiteste, mündet durch die Vela Vrata in das Becken.
+
 ### Kvarnerić
 
 Kvarnerić (44°49'N, 14°33'E), der mittlere, führt durch die Srednja vrata zwischen Cres und Krk hinein.
+
 ### Velebitski kanal
 
 Velebitski kanal (45°00'N, 14°50'E), der östliche, schmal und dicht unter dem Festland, erreicht das Becken über den Vinodolski kanal und den Tihi kanal (Kapitel 5 und 9).
