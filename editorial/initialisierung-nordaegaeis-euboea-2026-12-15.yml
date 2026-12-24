@@ -7,6 +7,7 @@ befunde:
   befund: Kymi, Petries und Linaria ohne Liegeplatzangaben für Yachten (Tiefen, Längsseits/Heck, Versorgung).
   richtung: Im Nachlauf Yachtliegeplätze in Paralia Kymi, Petries und Linaria ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Marina Achili bei Skyros nur über Molenfeuer belegt; Liegeplätze, Tiefen und Betrieb fehlen.
   richtung: Im Nachlauf Marina Achili beschreiben und Position Skyros (Ort) gegen Karte prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
