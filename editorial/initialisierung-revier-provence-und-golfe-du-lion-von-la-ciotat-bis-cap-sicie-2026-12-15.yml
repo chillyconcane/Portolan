@@ -8,6 +8,7 @@ befunde:
     Tiefen und Kontakt.
   richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
   art: fakt
@@ -24,3 +25,4 @@ befunde:
     trägt noch den alten Namen.
   richtung: Im Nachlauf Anordnung der Préfecture maritime lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
