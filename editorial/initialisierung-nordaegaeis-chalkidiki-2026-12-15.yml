@@ -15,6 +15,7 @@ befunde:
   befund: 'Porto Carras und Nikiti: Funkkanal, Hafenfeuer, Tiefen und Liegeplätze fehlen; Marinaangaben nur vom Betreiber'
   richtung: Marinaangaben amtlich oder beim Betreiber aktuell prüfen
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -22,6 +23,7 @@ befunde:
   befund: 'Porto Koufo: Ankertiefen, Liegeplätze und innere Hindernisse nicht beschrieben'
   richtung: Tiefen und Ankerplätze aus Seekarte oder Revierführer ergänzen
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-05-02-ammouliani-und-provlakas
   art: fakt
@@ -29,6 +31,7 @@ befunde:
   befund: 'Ammouliani und Ouranoupoli: Tiefen und Liegeplätze für Yachten fehlen'
   richtung: Hafenangaben beim Hafenamt Ouranoupoli oder aus Revierführer ergänzen
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
