@@ -527,3 +527,84 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://msi.nga.mil/Publications/NGALOL
+  publisher: National Geospatial-Intelligence Agency
+  note: Novemberausgabe 2025 (Stand 15.11.2025); Feuer Nr. 6792 bis 6976 für Band 2 ausgewertet (Q1.4, 24.12.2026).
+  gw:
+    kind: book
+    license: US-Regierungswerk, gemeinfrei
+- id: src-web-hyeres-guide-ports-2022
+  type: pamphlet
+  title: Guide des ports 2022
+  author:
+  - literal: Ville d’Hyères
+  issued:
+    date-parts:
+    - - 2022
+  publisher: Ville d’Hyères
+  URL: https://www.hyeres.fr/sites/default/files/atoms/files/guide_des_ports_2022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Amtlicher Hafenführer der Stadt; Port d’Hyères (Saint-Pierre), La Capte, L’Ayguade, Port Auguier, Port du Niel. Stand 2022.
+- id: src-web-pnpc-port-cros-port-2025
+  type: pamphlet
+  title: 'Port-Cros : réglementation marine 2025 (Plan du port, Fonctionnement du port)'
+  author:
+  - literal: Parc national de Port-Cros
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://portcros-parcnational.fr/sites/portcros-parcnational.fr/files/2025-05/2025_DEPLIANT%20PORT-CROS_REGLEMENTATION%20MARINE_FRANCAIS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Hafenteil des Faltblatts 2025 (Längen, Steinkai, Bojen, Versorgung, Öffnungszeiten, Windgrenzen), gelesen am 24.12.2026.
+- id: src-web-provencemed-port-porquerolles
+  type: webpage
+  title: Port of Porquerolles
+  author:
+  - literal: Office de Tourisme Provence Méditerranée
+  URL: https://www.provencemed.com/en/activities/port-of-porquerolles/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Undatierte Seite des Tourismusbüros der Métropole TPM; Liegeplätze, Höchstlänge, UKW, Versorgung.
+- id: src-web-ot-lavandou-capitainerie
+  type: webpage
+  title: Capitainerie
+  author:
+  - literal: Office de Tourisme du Lavandou
+  URL: https://www.ot-lelavandou.fr/commerces-et-services-lelavandou/capitainerie
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Undatierte Seite; Liegeplätze, Tankstelle, Öffnung.
+- id: src-web-portdebormes
+  type: webpage
+  title: Port de Bormes-les-Mimosas
+  author:
+  - literal: Yacht Club International de Bormes-les-Mimosas
+  URL: https://www.portdebormes.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Betreiberseite; Zahl der Boote, Betreiber, Carénage-Fläche.
