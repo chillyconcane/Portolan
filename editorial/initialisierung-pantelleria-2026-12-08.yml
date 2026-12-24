@@ -42,9 +42,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Lagertanker Tazerka bei 36°36'N 11°41'E nur nach Pub. 131 (Stand 2025); ob er noch liegt, nicht geprüft.
-  richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III.'
+  richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026), Abschn. 14.3, führt den Lagertanker unverändert bei 36°36′N 11°41′E; ob er heute dort liegt, belegen nur Avvisi ai Naviganti oder NAVAREA III, die nicht ausgewertet sind.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: book
   art: fakt
@@ -59,6 +59,6 @@ befunde:
   schweregrad: gering
   befund: 'Zweitquellen je Abschnitt (amtlich, ergänzend) nur für 3.1 (Regolamento); 1.1 ohne amtliche Zweitquelle; Forenbereiche
     nicht in #1083 vorgemerkt; EU-Grundlagen np-20261207-eu-grundlagen nicht abgeglichen.'
-  richtung: 'Nachlauf und Queue #1083.'
+  richtung: 'Nachlauf und Queue #1083. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Amtliche Zweitquellen für 1.1 und die EU-Grundlagen (np-20261207-eu-grundlagen) sind nicht ausgewertet; das ist ein Auftrag für die Queue, kein geringer Einzelbefund.'
-  status: offen
+  status: entschieden
