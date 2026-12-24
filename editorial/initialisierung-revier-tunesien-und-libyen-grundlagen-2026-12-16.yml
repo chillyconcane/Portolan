@@ -89,7 +89,8 @@ befunde:
   schweregrad: wesentlich
   befund: Eckpunkte der Zonen A bis D stammen aus der Ausgabe 2011; Pub. 132 (2020, Stand 2024) nennt alle vier als Sperrgebiete.
   richtung: Eckpunkte gegen Pub. 132 (2026) und Seekarte prüfen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Pub. 132, 17. Aufl. 2026, Abschn. 1.1, S. 2, nennt die Zonen A bis D mit den Eckpunkten der Tabelle (gerundet auf ganze Minuten, am Auszug geprüft); Text auf Stand 2026 umgestellt.'
+  status: erledigt
 - id: b-013
   abschnitt: sec-06-04-sperr-und-gefahrengebiete-vor-tunesien
   art: fakt
