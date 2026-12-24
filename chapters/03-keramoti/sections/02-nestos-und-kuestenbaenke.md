@@ -26,7 +26,7 @@ Kap Ammodis niedrig mit Feuer, unreiner Grund und Felsen 0,8 sm SSW; Kap Nestos 
 
 ### Kap Ammodis
 
-Kap Ammodis (40°51′N 24°38′E), der nordwestliche Eingangspunkt der Thasos-Straße, ist niedrig und trägt ein Feuer mit Fl(2) W 10s, 9 m, 7 sm (Stand 2025). Vor dem Kap liegt unreiner Grund; ein flacher Felsen rund 0,8 sm südsüdwestlich des Feuers ist die äußerste bekannte Gefahr.
+Kap Ammodis (40°51′N 24°38′E), der nordwestliche Eingangspunkt der Thasos-Straße, ist niedrig und trägt ein Feuer mit Fl(2)W 10 s, 9 m, 7 sm (Stand 2025). Vor dem Kap liegt unreiner Grund; ein flacher Felsen rund 0,8 sm südsüdwestlich des Feuers ist die äußerste bekannte Gefahr.
 
 ### Kap Nestos
 

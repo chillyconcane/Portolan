@@ -26,7 +26,7 @@ Kap Boumboras mit Feuer, Gramvousa und Koinira; Kap Salonikios mit Inselchen Pan
 
 ### Kap Boumboras
 
-Kap Boumboras (Stavros, 40°37′N 24°47′E), das Südostende der Insel, ist von Felsen umgeben und zeigt Fl W 3s, 35 m, 7 sm (Stand 2025). 6 sm nördlich liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche, 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer das 141 m hohe Koinira.
+Kap Boumboras (Stavros, 40°37′N 24°47′E), das Südostende der Insel, ist von Felsen umgeben und zeigt Fl.W 3 s, 35 m, 7 sm (Stand 2025). 6 sm nördlich des Kaps liegt dicht vor einer Spitze das 26 m hohe Inselchen Gramvousa mit einer kleinen, gut sichtbaren Kirche; 3,2 sm nördlich des Kaps und 0,6 sm vor dem Ufer liegt das 141 m hohe Koinira.
 
 ### Kap Salonikios
 
@@ -34,7 +34,7 @@ Kap Salonikios, das Südende der Insel, liegt 6,4 sm südwestlich von Kap Boumbo
 
 ### Kap Atspas
 
-Kap Atspas liegt 7,3 sm nordwestlich von Kap Salonikios und zeigt Fl(2) W 10s, 14 m, 7 sm (Stand 2025).
+Kap Atspas liegt 7,3 sm nordwestlich von Kap Salonikios und zeigt Fl(2)W 10 s, 14 m, 7 sm (Stand 2025).
 
 ### Limenaria
 
@@ -42,12 +42,12 @@ Die Bucht Limenaria öffnet sich 3 sm südöstlich von Kap Atspas. Der Ferienort
 
 ### Westküste von Thasos
 
-An der Westküste liegen kleine Molenhäfen: Rachoni mit Fl G 3s an der Mole und Fl R 3s am Pier, Sotiras und Kallirachi mit Fl G 3s an der Süd- und Fl R 3s an der Nordmole, jeweils 7 bis 8 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+An der Westküste liegen kleine Molenhäfen: Rachoni mit Fl.G 3 s an der Mole und Fl.R 3 s am Pier, Sotiras und Kallirachi mit Fl.G 3 s an der Süd- und Fl.R 3 s an der Nordmole, jeweils 7 bis 8 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kap Prinos
 
-Kap Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Kap Atspas und zeigt Fl W 5s, 5 m, 7 sm (Stand 2025). Mit Ortskenntnis ankert man auf 35 bis 40 m in einer Bucht an der Nordostseite der Spitze.
+Kap Prinos, das Nordwestende der Insel, liegt 7,8 sm nordnordöstlich von Kap Atspas und zeigt Fl.W 5 s, 5 m, 7 sm (Stand 2025). Mit Ortskenntnis ankert man auf 35 bis 40 m in einer Bucht an der Nordostseite der Spitze.
 
 ### Ölfeld Prinos
 
-Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Kap Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland; in ihrer Nähe ist Ankern verboten. Die Plattformen im Feld Prinos und die Plattform Notia Kavala zeigen Mo(U) W 15s, 18 m, 10 sm und geben ein Nebelsignal (Stand 2025). Die Förderung, 2025 unterbrochen, läuft wieder (Stand März 2026); Anfang 2026 erhielt die Betreibertochter EnEarth eine Genehmigung, im Feld 25 Jahre lang CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4′N und 40°48,3′N sowie 24°28,9′E und 24°30,7′E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand.
+Vor der Westküste stehen Förderplattformen, 6,8 sm südwestlich und 3,5 sm nordwestlich von Kap Prinos. Von ihnen führt eine Unterwasserleitung nach Nordnordost zum Festland; in ihrer Nähe ist Ankern verboten. Die Plattformen im Feld Prinos und die Plattform Notia Kavala zeigen Mo(U)W 15 s, 18 m, 10 sm und geben ein Nebelsignal (Stand 2025). Die Förderung, 2025 unterbrochen, läuft wieder (Stand März 2026); Anfang 2026 erhielt die Betreibertochter EnEarth eine Genehmigung, im Feld 25 Jahre lang CO₂ einzulagern. Vom 21.11.2026 bis 10.01.2027 wird eine weitere Plattform aufgestellt, im Rechteck zwischen 40°46,4′N und 40°48,3′N sowie 24°28,9′E und 24°30,7′E. Die Arbeitsfahrzeuge hören UKW-Kanal 12 und 16 ab und verlangen Sicherheitsabstand.

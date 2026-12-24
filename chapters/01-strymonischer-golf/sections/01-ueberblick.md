@@ -38,4 +38,4 @@ Kap Marmari, ein vorspringender Punkt 2,4 sm nordwestlich von Kap Elefthera, dec
 
 ### Olympiada
 
-Olympiada liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Das Hafenfeuer zeigt Fl R 3s, 8 m, 3 sm (Stand 2025).
+Olympiada liegt am Kopf einer kleinen Bucht, deren Einfahrt 4,5 sm nordwestlich der Bucht Marmari liegt. Ihr Südufer bildet zwei Buchten, die kleinen Fahrzeugen Schutz bieten. Das Hafenfeuer zeigt Fl.R 3 s, 8 m, 3 sm (Stand 2025).

@@ -1,0 +1,31 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-kavanas-stavros-und-strymon
+  art: aufbau
+  schweregrad: gering
+  befund: 'Inselname uneinheitlich: Titel „Kavanas“ (Pub. 132), Text „Kavkanas“ (Feuerliste).'
+  richtung: Eine Form wählen, die andere einmal als Nebenform nennen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Keramoti: Hafen „bis 7 m“ (Pub. 132) und weiter unten „bis 7,5 m Wassertiefe“ (Hafengesellschaft).'
+  richtung: Quelle je Zahl kenntlich machen oder vereinheitlichen.
+  frage: Welche Tiefe soll gelten?
+  status: offen
+- id: b-003
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Porto Lagos und Fanari“ nennt nur die Bucht Vistonia; der Abschnitt reicht bis Kap Makri.
+  richtung: Titel um „und Küste bis Makri“ erweitern.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-02-reede-und-unsichere-wetterlagen
+  art: aufbau
+  schweregrad: gering
+  befund: Letzter Absatz (neue Leuchttonnen und Bake, Juli 2026) betrifft die Ansteuerung, nicht die Reede.
+  richtung: Nach 6.1 verlegen oder den Titel anpassen.
+  status: offen
