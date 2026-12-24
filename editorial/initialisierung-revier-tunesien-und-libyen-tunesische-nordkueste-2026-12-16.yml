@@ -28,17 +28,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Yachthafen Ghar el Melh: Einfahrts- und Liegeplatztiefen sowie Versandung fehlen.'
-  richtung: Hafenbehörde bzw. Betreiber und aktuelle Seekarte prüfen.
+  richtung: 'Hafenbehörde bzw. Betreiber und aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.8, S. 146, nennt nur ''a yacht harbor close NE of the entrance'' ohne Tiefen oder Versandung; keine weitere vorhandene Quelle.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Hafen Sidi Bou Saïd: Tiefen, Gastplätze und Kontakt fehlen.'
-  richtung: Port de plaisance Sidi Bou Saïd prüfen und ergänzen.
+  richtung: 'Port de plaisance Sidi Bou Saïd prüfen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.9, S. 146, nennt nur einen kleinen Hafen hinter Wellenbrechern für Fischer und Yachten und das Feuer Sidi Bou Said; Tiefen, Gastplätze und Kontakt stehen dort nicht.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
   art: fakt
