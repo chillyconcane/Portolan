@@ -22,14 +22,14 @@ befunde:
   schweregrad: gering
   befund: 'Tartus nach Betreiberwechsel (DP World, 2025): heutige Tiefen, Lotsenverfahren, Hafenseite tartousport.com nicht
     geprüft.'
-  richtung: Hafenseiten DP World und tartousport.com im Browser prüfen.
+  richtung: 'Hafenseiten DP World und tartousport.com im Browser prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): tartousport.com war nicht erreichbar (HTTP 522); eine DP-World-Seite wurde nicht geprüft. Vorhandene Quelle bleibt Pub. 132 (2026) Abschn. 3.22/3.23, S. 66-67 (Tiefen 4 bis 14 m, Lotsenmeldung 72 h und 24 h); heutige Tiefen und Lotsenverfahren nach dem Betreiberwechsel sind nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-02-jableh-und-ras-ziyarah
   art: fakt
   schweregrad: gering
   befund: 'Kleinfahrzeughafen Jableh: Tiefen und Liegeplätze nicht belegt.'
-  richtung: Seglerberichte oder Hafeninformation suchen.
+  richtung: 'Seglerberichte oder Hafeninformation suchen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt den Kleinfahrzeughafen Jableh nur durch Wellenbrecherfeuer, keine Tiefen oder Liegeplätze; keine weitere vorhandene Quelle.'
-  status: offen
+  status: entschieden
