@@ -20,9 +20,8 @@ befunde:
     Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise fehlen beziehungsweise veraltet
     sind; nur die für das Revier zuständigen Stationen übernehmen. Prüfkandidat; Betroffenheit und Änderungsbedarf
     sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-spanien-wetterfunk laden; Ergebnis je Band mit geprüftem Commit,
-    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
-  status: offen
+  richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Stationen, Kennungen, Frequenzen und Zeiten gegen den Plan von Salvamento Marítimo (NAVTEX-Seite, Abruf 24.12.2026) abgeglichen: stimmen überein.'
+  status: erledigt
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
 - id: b-003
   abschnitt: book
@@ -32,7 +31,6 @@ befunde:
     tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als geprüft – nicht
     betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen. Prüfkandidat; Betroffenheit
     und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-gibraltar-phasen laden; Ergebnis je Band mit geprüftem Commit,
-    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
-  status: offen
+  richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Geprüft, nicht betroffen: keine Aussage zu Gibraltar-Zoll, Abkommens- oder Grenzphasen im Band (Nennungen nur geografisch). Verweis: Band Costa del Sol, Grundlagen, Abschnitt 5.5 Gibraltar.'
+  status: erledigt
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
