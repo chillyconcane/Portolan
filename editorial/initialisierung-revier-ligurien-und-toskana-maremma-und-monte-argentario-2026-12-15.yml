@@ -35,6 +35,7 @@ befunde:
     nur den Landzugang.
   richtung: 'Nachlauf: Parkregeln oder Ordinanza der Capitaneria zu Befahren, Ankern und Anlanden prüfen.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
