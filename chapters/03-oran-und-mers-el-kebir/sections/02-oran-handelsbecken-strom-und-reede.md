@@ -20,7 +20,7 @@ Großer Handelshafen, Wasserstand bis 0,7 m windabhängig, Südstrom bei Weststu
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.11, S. 109–111; 6.12, S. 111; Feuer Pub. 113 (Nov. 2025) Nr. 22580 bis 22644. Keine Freigabe.
 
@@ -56,7 +56,7 @@ Geankert wird auf der Reede und im Hafen. Der beste Ankerplatz liegt vor der Ein
 
 #### Feuer
 
-Feuer (alle Stand 2025): Jetée du Large Fl(2+1) W 15s, Feuerhöhe 21 m, Tragweite 22 sm, weißes Gittergerüst, sichtbar 062°–332°, Nebelhorn; Épi du Large Iso G 4s, Feuerhöhe 8 m, Tragweite 7 sm; Traverse du Large Iso R 4s, Feuerhöhe 9 m, Tragweite 8 sm; Sporn nördlich Môle du Ravin Blanc Oc(2+1) G 12s, Feuerhöhe 9 m, Tragweite 6 sm; Sporn gegenüber Môle Millerand Oc(3) G 12s, Feuerhöhe 9 m, Tragweite 6 sm. Die Molen im Hafen tragen weitere Feuer (Pub. 113 Nr. 22604 bis 22644), darunter Vieux Port, Ostmole F R, Feuerhöhe 6 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Jetée du Large Fl(2+1)W 15 s, Feuerhöhe 21 m, Tragweite 22 sm, weißes Gittergerüst, sichtbar 062°–332°, Nebelhorn; Épi du Large Iso.G 4 s, Feuerhöhe 8 m, Tragweite 7 sm; Traverse du Large Iso.R 4 s, Feuerhöhe 9 m, Tragweite 8 sm; Sporn nördlich Môle du Ravin Blanc Oc(2+1)G 12 s, Feuerhöhe 9 m, Tragweite 6 sm; Sporn gegenüber Môle Millerand Oc(3)G 12 s, Feuerhöhe 9 m, Tragweite 6 sm. Die Molen im Hafen tragen weitere Feuer (Pub. 113 Nr. 22604 bis 22644), darunter Vieux Port, Ostmole F.R, Feuerhöhe 6 m, Tragweite 7 sm.
 
 ### Pointe Canastel
 
@@ -66,7 +66,7 @@ Pointe Canastel (Kef el Menzah), 5 sm nordöstlich der Hafeneinfahrt, ist von Fe
 
 Cap de l'Aiguille, 5,7 sm nordnordöstlich von Pointe Canastel, ist ein felsiger Vorsprung unter einem 225 m hohen Hügel. Auf dem Djebel Kristel (510 m), 2 sm südöstlich, steht ein stillgelegter Signalturm; der Djebel Orousse (631 m) liegt 1,5 sm ostnordöstlich davon. Der 48 m hohe, kegelförmige Rocher de l'Aiguille liegt 1 sm nordöstlich des Kaps und ist durch ein Riff mit der Küste verbunden.
 
-Feuer (Stand 2025): Cap de l'Aiguille Fl(2) W 10s, Feuerhöhe 62 m, Tragweite 26 sm, weißer Turm mit Wohnhaus, zwischen 000° und 010° teilweise verdeckt.
+Feuer (Stand 2025): Cap de l'Aiguille Fl(2)W 10 s, Feuerhöhe 62 m, Tragweite 26 sm, weißer Turm mit Wohnhaus, zwischen 000° und 010° teilweise verdeckt.
 
 ### Cap Ferrat und Cap Carbon
 

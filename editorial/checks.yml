@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:39'
+  commit: 091cb9b0fd21939697183057b88b0f10769f7ee6
+  digests:
+    sec-01-01-ueberblick: sha256:16eca8b64a279c53
+    sec-01-02-habibas-und-die-inselgefahren: sha256:4bf222be850dd744
+    sec-02-01-ueberblick: sha256:e86217d19059676d
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:a03bea0d0b65f03b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:4e642dd8b3c2beab
+    sec-04-01-ueberblick: sha256:4d9c26983cf6189d
+    sec-04-02-mostaganem: sha256:df3656a27a39c393
+  report: editorial/lektorat-struktur-2026-12-24.md
+  note: Q5.3, mit Ausführlichkeit
+  notes: 12
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-24'
+  result: passed
+  time: '22:39'
+  commit: 091cb9b0fd21939697183057b88b0f10769f7ee6
+  digests:
+    sec-01-01-ueberblick: sha256:16eca8b64a279c53
+    sec-01-02-habibas-und-die-inselgefahren: sha256:4bf222be850dd744
+    sec-02-01-ueberblick: sha256:e86217d19059676d
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:a03bea0d0b65f03b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:4e642dd8b3c2beab
+    sec-04-01-ueberblick: sha256:4d9c26983cf6189d
+    sec-04-02-mostaganem: sha256:df3656a27a39c393
+  report: editorial/lektorat-sprache-2026-12-24.md
+  note: Q5.3
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-24'
+  result: passed
+  time: '22:39'
+  commit: 091cb9b0fd21939697183057b88b0f10769f7ee6
+  digests:
+    sec-01-01-ueberblick: sha256:16eca8b64a279c53
+    sec-01-02-habibas-und-die-inselgefahren: sha256:4bf222be850dd744
+    sec-02-01-ueberblick: sha256:e86217d19059676d
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:a03bea0d0b65f03b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:4e642dd8b3c2beab
+    sec-04-01-ueberblick: sha256:4d9c26983cf6189d
+    sec-04-02-mostaganem: sha256:df3656a27a39c393
+  report: editorial/lektorat-schlusskorrektur-2026-12-24.md
+  note: 'Q5.3, Feuerkennungen #1102'
+  notes: 0

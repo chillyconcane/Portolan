@@ -20,7 +20,7 @@ Künstlicher Fischereihafen, früher Erzausfuhr, Ostströmung vor der Einfahrt, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.6, 6.7, S. 108; Feuer Pub. 113 (Nov. 2025) Nr. 22688, 22692. Keine Freigabe.
 
@@ -48,7 +48,7 @@ Vom Wellenbrecherkopf zieht eine Sandbank etwa 320 m nach Nordosten. Bei schwere
 
 #### Feuer
 
-Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Iso G 4s, Feuerhöhe 11 m, Tragweite 9 sm, sichtbar 072°–342°; Ostwellenbrecher, Kopf Oc(2) R 6s, Feuerhöhe 9 m, Tragweite 9 sm.
+Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Iso.G 4 s, Feuerhöhe 11 m, Tragweite 9 sm, sichtbar 072°–342°; Ostwellenbrecher, Kopf Oc(2)R 6 s, Feuerhöhe 9 m, Tragweite 9 sm.
 
 ### Küste bis Cap Oulassa
 

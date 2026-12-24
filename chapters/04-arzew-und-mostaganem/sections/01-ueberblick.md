@@ -20,7 +20,7 @@ Golf zwischen Cap Carbon und Cap Ivi, Seegang bei Nord und Nordwest, Weststrom, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.13, S. 111–112; 6.14, S. 112–115; 6.15, S. 115; Feuer Pub. 113 (Nov. 2025) Nr. 22540, 22548, 22552, 22556, 22560, 22572, 22576, 22577, 22578. Keine Freigabe.
 
@@ -42,7 +42,7 @@ Die Ufer sind meist niedrig, die Hügel dahinter liegen weit landeinwärts. Nach
 
 Die Île d'Arzew ist das südöstlichste Inselchen einer Gruppe 0,2 sm vor der Küste, 3 sm südöstlich von Cap Carbon. Die ganze Gruppe ist von Felsen und Untiefen gesäumt. Etwa 1 sm südsüdöstlich der Insel liegt die Banc de Madrague mit mindestens 9,3 m Wassertiefe, bezeichnet durch eine Leuchttonne. Die Banc des Trois Doigts mit mindestens 4,3 m reicht 0,6 sm südlich der Insel bis etwa 0,2 sm vor die Küste. Von Juli bis Dezember können in einem in der Karte begrenzten Gebiet 0,3 sm südöstlich der Insel Thunfischnetze stehen.
 
-Feuer (Stand 2025): Îlot d'Arzew Fl R 5s, Feuerhöhe 19 m, Tragweite 13 sm, weißer Turm, durch Cap Carbon verdeckt.
+Feuer (Stand 2025): Îlot d'Arzew Fl.R 5 s, Feuerhöhe 19 m, Tragweite 13 sm, weißer Turm, durch Cap Carbon verdeckt.
 
 ### Arzew
 
@@ -66,7 +66,7 @@ Die Reede ist gegen Wind aus Nord bis Nordnordost geschützt, doch steht zuweile
 
 #### Feuer
 
-Feuer (alle Stand 2025): Jetée du Large, Kopf Fl(2+1) W 10s, Feuerhöhe 16 m, Tragweite 12 sm, weißer Turm mit schwarzer Spitze; Jetée Abri, Kopf Fl(2) G 4s, Feuerhöhe 10 m, Tragweite 9 sm; Jetée Sud, Kopf Iso R 2s, Feuerhöhe 4 m, Tragweite 2 sm; Jetée Secondaire, Dalben 30 m östlich des Kopfs Fl R 4s, Feuerhöhe 6 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Jetée du Large, Kopf Fl(2+1)W 10 s, Feuerhöhe 16 m, Tragweite 12 sm, weißer Turm mit schwarzer Spitze; Jetée Abri, Kopf Fl(2)G 4 s, Feuerhöhe 10 m, Tragweite 9 sm; Jetée Sud, Kopf Iso.R 2 s, Feuerhöhe 4 m, Tragweite 2 sm; Jetée Secondaire, Dalben 30 m östlich des Kopfs Fl.R 4 s, Feuerhöhe 6 m, Tragweite 2 sm.
 
 ### Bethioua
 
@@ -82,4 +82,4 @@ Ankern nordöstlich des Sperrgebiets um Bethioua ist nur im Notfall oder für be
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westwellenbrecher, Kopf Fl G 2s; Ostwellenbrecher, Kopf Fl R 2s; Port de Servitude, Ostwellenbrecher Iso R 3s, Feuerhöhe 6 m, Tragweite 4 sm; Westwellenbrecher Fl(2) G 6s; Feuerhöhe und Tragweite nicht angegeben.
+Feuer (alle Stand 2025): Westwellenbrecher, Kopf Fl.G 2 s; Ostwellenbrecher, Kopf Fl.R 2 s; Port de Servitude, Ostwellenbrecher Iso.R 3 s, Feuerhöhe 6 m, Tragweite 4 sm; Westwellenbrecher Fl(2)G 6 s; Feuerhöhe und Tragweite nicht angegeben.

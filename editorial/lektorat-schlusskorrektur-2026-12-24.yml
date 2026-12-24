@@ -1,0 +1,30 @@
+bericht: editorial/lektorat-schlusskorrektur-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen nicht in der Zielform (#1102): „Fl W 5s“, „Fl(3) W 15s“, „Oc R 4s“, „F G“, „Q W“ u. a. in allen
+    Abschnitten mit Feuerangaben.'
+  richtung: Zielform „Fl.W 5 s“, „Fl(3)W 15 s“, „Oc.R 4 s“, „F.G“, „Q.W“; Farbe überall vorhanden, nichts geraten.
+  status: erledigt
+  alt: Fl(3) W 15s
+  neu: Fl(3)W 15 s
+- id: b-002
+  abschnitt: book
+  art: rechtschreibung
+  schweregrad: gering
+  befund: Doppelter Punkt „Hafenregeln..“ im Recherche-Block aller acht Abschnitte.
+  richtung: Ein Punkt.
+  status: erledigt
+  alt: Hafenregeln.. Ergänzende
+  neu: Hafenregeln. Ergänzende
+- id: b-003
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  art: rechtschreibung
+  schweregrad: gering
+  befund: „Ile“/„Ilot“ ohne Î in 2.2.
+  richtung: Einheitlich „Île“/„Îlot“.
+  status: erledigt
+  alt: Ile Nigria
+  neu: Île Nigria
