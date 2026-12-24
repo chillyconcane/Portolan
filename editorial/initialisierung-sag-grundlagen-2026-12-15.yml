@@ -47,6 +47,7 @@ befunde:
   befund: Kosten und Ausstellung des DEKPA nicht belegt; Bußgeldangaben zum Transit Log nur aus Berichten.
   richtung: Amtliche Angaben der Zollverwaltung zu DEKPA und Transit Log mit Datum einarbeiten.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: AADE-Broschüre eTEPAI (aade.gr): Bußgeld bei Nichtzahlung der TEPAI 190 € (7 bis 8 m), 300 € (8 bis 10 m), 400 € (10 bis 12 m), 1.100 € (über 12 m); DEKPA und Transit Log setzen die Zahlung der TEPAI voraus. Nicht ermittelt: amtliche DEKPA-Gebühr und Bußgelder zum Transit Log."
 - id: b-007
   abschnitt: sec-06-07-wechsel-zwischen-griechenland-und-der-tuerkei
   art: fakt
@@ -70,3 +71,4 @@ befunde:
   befund: Auflagen für Yachten im Meeresschutzgebiet Gyaros und Stand des Meeresnationalparks Südägäis nicht belegt.
   richtung: Dekret Gyaros und Stand des Nationalparks prüfen, Zonen und Ankerregeln eintragen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Gyaros (Projektseite gyaros-story.gr zum Präsidialdekret, eKathimerini): strenge Schutzzone bis 0,25 sm vom Ufer, Durchfahrt von Sportbooten nicht erlaubt; Zone bis 3 sm: Fischen verboten, Durchfahrt motorisierter Fahrzeuge erlaubt, Ankern nur an Ökomooringen. Dekrettext (FEK) nicht gelesen. Nicht ermittelt: Stand des Meeresnationalparks Südägäis."
