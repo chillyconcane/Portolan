@@ -5,9 +5,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Regeln des Naturschutzgebiets Vendicari und Liegeplätze Marzamemi, Avola, Calabernado nicht belegt.
-  richtung: Anker- und Landungsregeln der Riserva Vendicari und Gastplätze der kleinen Häfen ermitteln.
+  richtung: 'Anker- und Landungsregeln der Riserva Vendicari und Gastplätze der kleinen Häfen ermitteln. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Vendicari: Regeln aus dem Reglement der Reserve ergänzt (D.A. Nr. 821 vom 30.5.1987, geändert 1999). Liegeplätze in Marzamemi, Avola und Calabernado: keine Quelle im Projekt, Hafenquelle nötig.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -27,9 +27,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Augusta und Brucoli: Yachtliegeplätze nicht belegt.'
-  richtung: Prüfen, ob in Augusta (Darsena, Porticciolo) und Brucoli Gastplätze bestehen, und eintragen.
+  richtung: 'Prüfen, ob in Augusta (Darsena, Porticciolo) und Brucoli Gastplätze bestehen, und eintragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -51,6 +51,6 @@ befunde:
   schweregrad: gering
   befund: Mehrere Positionen genähert (Avola, Porto Ulisse, Santa Maria la Scala, Rada di Taormina, Capo Sant'Alessio, vorhandene
     Orte).
-  richtung: Positionen im Nachlauf an der Karte prüfen.
+  richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
-  status: offen
+  status: entschieden
