@@ -16,7 +16,7 @@ befunde:
     Anmeldung17. Übrige Anlagen, konkrete verfügbare Tiefen/Plätze und relevante Zufahrten weiter offen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
-  quelle: research/restpunkte-umgebung-2026-12-07.md
+  quelle: "research/restpunkte-umgebung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: aktuelle Platzzahlen, Tiefen und Kanäle der übrigen Marinas (Monfalcone, Triest, Koper, Izola, Umag, Poreč, Rovinj, Pula, Medulin) beim Betreiber; Betreiberseiten liefern ohne Browser-Nachlauf keine belastbaren Zahlen, Text führt die Angaben mit Stand."
 - id: b-003
   abschnitt: sec-02-02-porto-di-trieste
   art: fakt
@@ -25,6 +25,7 @@ befunde:
     räumliche Schutzgebietsregeln zwischen Sistiana, Miramare und Triest anhand zuständiger Anordnungen bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Anordnungen der Capitaneria Trieste zur Kanalquerung und zu den Schutzgebieten Miramare und Sistiana nicht gefunden (guardiacostiera.gov.it aus der Cloud gesperrt)."
 - id: b-004
   abschnitt: sec-03-04-anlaufen-sloweniens
   art: fakt
@@ -34,6 +35,7 @@ befunde:
     Koper-VTS-Regeln dagegen erledigt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Voranmeldung und Anerkennung ausländischer Registrierungsnachweise für Sportboote in Slowenien nicht amtlich gefunden. Belegt bleibt: Koper und Piran sind Seegrenzübergänge (Uredba o določitvi mejnih prehodov, URED6875)."
 - id: b-005
   abschnitt: sec-04-01-piranski-zaliv
   art: fakt
@@ -45,6 +47,7 @@ befunde:
   richtung: 'Nachlauf im Browser: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva), uradni-list.si (Verordnung
     über Grenzübergänge), portoroz.si/kpss.si, slowenische Karte 02 bzw. ENC SI5PI002; Ergebnisse in 4.1 bis 4.3 einarbeiten.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Grenzen von Ankerverbot, Schutzgebiet und Fischereischutzgebiet im Piranski zaliv: nur die Fischereigrenze (Monfort bis Kanegra) und die Karte SI-02 (3. Ausgabe 2018, Berichtigung 2-01/2026) bestätigt; Karteninhalt nicht auswertbar, Nachlauf im Browser auf hidrografija.si offen."
 - id: b-006
   abschnitt: sec-07-01-limski-kanal
   art: fakt
@@ -80,6 +83,7 @@ befunde:
     sowie belastbare Zufahrts- und Tiefenangaben im inneren Medulinski zaljev bestätigen; Porto Volme nicht mit Pomer verwechseln.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Anker- und Bojenregeln im Medulinski zaljev: JU Kamenjak führt die Verordnung über Schutzmaßnahmen für den Landschaftsraum Donji Kamenjak und Medulin-Archipel noch als in Ausarbeitung (Jahresprogramm); Zufahrts- und Tiefenangaben im inneren Zaljev nicht belegt."
 - id: b-010
   abschnitt: book
   art: buchweit
@@ -88,7 +92,7 @@ befunde:
     Drucklayoutprüfung bleiben offen.
   richtung: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger Layoutkontrolle ausführen.
   status: offen
-  quelle: research/restpunkte-umgebung-2026-12-07.md
+  quelle: "research/restpunkte-umgebung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: Satz- und Drucklayout ist kein Fachbefund, geht in E5 (Probedruck) auf."
 - id: b-011
   abschnitt: book
   art: fakt
