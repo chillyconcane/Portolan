@@ -8,7 +8,8 @@ befunde:
     von 1988, Liegeplatzangaben Bengasi aus Tabellen. Welche Liegeplätze genau geschlossen sind, ist aus der Tabelle 2026
     nicht sicher zuzuordnen.
   richtung: Liegeplatzstand Bengasi bei der Hafenbehörde (LPC) prüfen und konkret benennen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Verweise auf Pub. 132 (2020, Stand 2024) auf die 17. Aufl. 2026 umgestellt. Welche Liegeplätze in Bengasi geschlossen sind, bleibt unbestätigt; der Text nennt sie nur als gemeldet geschlossen (Stand 2026).'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
   art: fakt

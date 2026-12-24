@@ -28,6 +28,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.24, S. 17, 18, PDF-S. 28, 29; geschlossene Liegeplätze nach Pub. 132 (2026, src-nga-pub132-2026) Abschn. 1.24, PDF-S. 27–29; Feuer Pub. 113 (Nov. 2025) Nr. 21508. Keine Freigabe.
 
+**Pub.-Verweise 24.12.2026:** Verweise auf Pub. 132 (2020, Stand 2024) im Recherchevermerk gelten für die 17. Aufl. 2026 (Peters Entscheidung, Befund b-001); der Text nennt keine Ausgabe 2020. Keine Freigabe.
+
 ## Manuskript
 
 ### Bengasi
