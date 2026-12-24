@@ -8,6 +8,7 @@ befunde:
     Liegeplätze Favignana fehlen.'
   richtung: Seekarte, Verordnung und Genehmigungsseite des Schutzgebiets abgleichen; mit Grundlagenband 6.1 einheitlich fassen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -15,6 +16,7 @@ befunde:
   befund: Liegeplätze, Tiefen und Kanäle der Yachthäfen in Trapani fehlen.
   richtung: Hafenbehörde und Marinabetreiber nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
