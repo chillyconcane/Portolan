@@ -1,0 +1,73 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-antipsara-lageangabe-der-quelle
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Titel „Antipsara: Lageangabe der Quelle“ nennt die Quelle und ist nicht druckreif.'
+  richtung: Titel „Antipsara und Schutzgebiet“; Abschnitts-ID, Dateiname, Index, places.yml, ortsunterabschnitte.yml, belege.yml
+    und Cover-Spezifikation mitführen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-02-antipsara-lageangabe-der-quelle
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: 78 Wörter im Manuskript, 33 % des Bandmedians.'
+  richtung: Knapp, Quellen ausgeschöpft; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Der Absatz zu den Natura-2000-Gebieten steht unter „Gertis“.
+  richtung: Eigene Überschrift „Schutzgebiete im Norden“ mit Ortsregistereintrag.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  art: aufbau
+  schweregrad: gering
+  befund: Der Absatz zu den Molen von Vokaria, Kataraktis und Agia Ermioni steht unter „Megalos Limnionas“.
+  richtung: Eigene Überschrift „Häfen der Südostküste“ mit Ortsregistereintrag.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Egri-Liman-Kanal: 23 Wörter, keine Position im Register.'
+  richtung: Position 38°31′N 26°20′E aus dem Bandauszug gegen Pub. 132 (17. Aufl. 2026) prüfen und ergänzen.
+  status: offen
+- id: b-006
+  abschnitt: sec-05-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Strom an der Westküste: „nach Süden“ und „häufig nach Norden“ lesen sich als Widerspruch.'
+  richtung: Pub. 132, 19.15, gegenlesen und den Wortlaut klären.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Mesta und die südliche Inselküste“ verspricht mehr als der Abschnitt bietet.
+  richtung: Titel „Kap Mesta und Ormos Mesta“; ID, Index und Register mitführen.
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: Wiederholung „kleine Fahrzeuge mit Ortskenntnis“ und „(Stand 2025)“.
+  richtung: Quellen- und Standkonvention des Bandes; so belassen.
+  status: entschieden
+- id: b-009
+  abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
+  art: rechtschreibung
+  schweregrad: gering
+  befund: Titel und Ziel schreiben „Kalamoti“, die Überschrift „Ormos Kalamotis“.
+  richtung: Schreibweise festlegen; Bucht- und Ortsnamen unterscheiden.
+  status: offen
+- id: b-010
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: „Der Pier von Kardamyla“ steht vor der Einführung des Orts.
+  richtung: Lage von Kardamyla bei der ersten Nennung des Piers angeben.
+  status: offen

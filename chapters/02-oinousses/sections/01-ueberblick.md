@@ -32,17 +32,17 @@ Die Hellenische Küstenwache unterhält auf Oinousses eine eigene Dienststelle. 
 
 ### Pasas
 
-Pasas, die östliche Insel, trägt an ihrem Südostende ein Feuer auf einem runden Turm mit Wohnhaus, Fl(2) W 15s, 69 m, 11 sm (Stand 2025). Dicht südlich ihres Südendes liegt das 43 m hohe Inselchen Vatos, das südlichste der Gruppe.
+Pasas, die östliche Insel, trägt an ihrem Südostende ein Feuer auf einem runden Turm mit Wohnhaus, Fl(2)W 15 s, 69 m, 11 sm (Stand 2025). Dicht südlich ihres Südendes liegt das 43 m hohe Inselchen Vatos, das südlichste der Gruppe.
 
 ### Hafen Oinousses
 
 Der Ort Oinousses steht am Südufer der Hauptinsel am Kopf der kleinen Bucht Limin Oinousson; davor liegt ein Kleinfahrzeughafen, den die örtlichen Fähren anlaufen. Drei Inselchen und zwei Wellenbrecher schützen die Bucht von Süden. Sie bietet guten Schutz, und kleine Fahrzeuge mit Ortskenntnis ankern dort gut. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Bei Mandraki steht ein Feuer Fl W 2s, 19 m, 4 sm. Der Kopf des Wellenbrechers zeigt Q G, 7 m, 3 sm, die Südmole Q R, 8 m, 3 sm, die Innenmole F G, 5 m, 3 sm (alle Stand 2025).
+Bei Mandraki steht ein Feuer Fl.W 2 s, 19 m, 4 sm. Der Kopf des Wellenbrechers zeigt Q.G, 7 m, 3 sm, die Südmole Q.R, 8 m, 3 sm, die Innenmole F.G, 5 m, 3 sm (alle Stand 2025).
 
 ### Prasso
 
-Auf dem Gipfel des Inselchens Prasso weiter westlich steht ein Sektorenfeuer Fl(2) WR 10s, 17 m, 6/4 sm, rot von 301° bis 323° (Stand 2025).
+Auf dem Gipfel des Inselchens Prasso weiter westlich steht ein Sektorenfeuer Fl(2)WR 10 s, 17 m, 6/4 sm, rot von 301° bis 323° (Stand 2025).
 
 ### Dhiavlos Spalmatori
 

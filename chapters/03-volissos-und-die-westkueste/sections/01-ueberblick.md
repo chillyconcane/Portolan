@@ -28,7 +28,7 @@ Kleiner flacher Hafen mit Wellenbrecher und drei Molenfeuern, Außenmolenfeuer v
 
 Ormos Volissos (38°28′N 25°55′E), ein kleiner, flacher Hafen, liegt 10 sm nördlich von Ormos Mesta. Ein Wellenbrecher schützt ihn; genutzt wird er von Kleinfahrzeugen und Fischern. Der Ort mit einer auffälligen Burg steht 1 sm nördlich des Hafens auf einem Hügel. Ankern kann man etwa 0,5 sm südlich der Burg; Tiefen und Grund sind nicht belegt (Stand 12/2026).
 
-Am Kopf der Außenmole steht ein Feuer Fl R 3s, das seit 2023 vorübergehend gelöscht ist. Die Innenmole zeigt Fl R 1,5s, die Ostmole Fl G 3s, je 7 m, 3 sm (Stand 2025).
+Am Kopf der Außenmole steht ein Feuer Fl.R 3 s, das seit 2023 vorübergehend gelöscht ist. Die Innenmole zeigt Fl.R 1,5 s, die Ostmole Fl.G 3 s, je 7 m, 3 sm (Stand 2025).
 
 ### Kap Melanios
 
@@ -40,6 +40,6 @@ Kap Anapomera, die Nordspitze der Insel, bildet das Ende eines Ausläufers, der 
 
 ### Gertis
 
-1 sm östlich von Kap Anapomera liegt 0,4 sm vor der Küste das kleine felsige Inselchen Gertis (Gevtis) mit Fl(3) W 12s, 33 m, 11 sm (Stand 2025).
+1 sm östlich von Kap Anapomera liegt 0,4 sm vor der Küste das kleine felsige Inselchen Gertis (Gevtis) mit Fl(3)W 12 s, 33 m, 11 sm (Stand 2025).
 
 Der gebirgige Norden von Chios bildet das Natura-2000-Gebiet GR4130003, rund 32.600 ha Land, wichtig vor allem für Brutvögel; mit dem Küstenmeer und Oinousses gehört er außerdem zu GR4130001. Als Gefährdung gilt der Vogelfang mit Leimruten, der hier eine alte Gewohnheit ist.

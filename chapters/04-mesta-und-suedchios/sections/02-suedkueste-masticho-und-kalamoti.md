@@ -30,27 +30,27 @@ Kap Masticho, die Südspitze von Chios, ist eine hohe, steile Landspitze, die si
 
 ### Venetiko
 
-Venetiko (38°07,6′N 26°00,8′E), ein auffälliges kegelförmiges Inselchen, liegt 1,2 sm südlich der Spitze und trägt Fl(2) W 15s, 78 m, 12 sm (Stand 2025); zwischen 132° und 217° verdeckt das Hochland von Chios das Feuer.
+Venetiko (38°07,6′N 26°00,8′E), ein auffälliges kegelförmiges Inselchen, liegt 1,2 sm südlich der Spitze und trägt Fl(2)W 15 s, 78 m, 12 sm (Stand 2025); zwischen 132° und 217° verdeckt das Hochland von Chios das Feuer.
 
 Venetiko ist als eigenes Natura-2000-Gebiet GR4130004 geschützt. Auf dem Felsen brüten Eleonorenfalken in der höchsten Dichte, die aus Griechenland bekannt ist, dazu Krähenscharben und Korallenmöwen. Das Meer um die Insel ist ein beliebter Angelplatz; Besucher, zumal mit Haustieren, stören die Brutkolonien.
-
-### Ormos Kalamotis
-
-Ormos Kalamotis liegt 4 sm südwestlich von Kap Nenita. Ankern kann man in seinem nördlichen Teil auf 26 bis 29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Kap Masticho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine.
 
 ### Kap Nenita
 
 Kap Nenita liegt 6,2 sm südsüdwestlich von Kap Agia Eleni. Es besteht aus steilen weißen Klippen mit flachen Kuppen und trägt an der Südseite eine Turmruine.
 
+### Ormos Kalamotis
+
+Ormos Kalamotis liegt 4 sm südwestlich von Kap Nenita. Ankern kann man in seinem nördlichen Teil auf 26 bis 29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Kap Masticho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine.
+
 ### Megalos Limnionas
 
 Nördlich von Kap Nenita öffnet sich die große Bucht Megalos Limnionas. Kleinen Fahrzeugen, die bei starkem Nordwind nicht durch die Chios-Straße kommen, dient sie als Ankerplatz; im Nordteil sind es 15 bis 18 m, Sand und Bewuchs.
 
-An der Südostküste zeigen die Molen von Vokaria Fl G 3s, 9 m, von Kataraktis Fl R 3s, 11 m, und von Agia Ermioni Fl G 3s, 8 m, und Fl R 3s, 9 m, alle 3 sm (Stand 2025). Tiefen und Liegeplätze dieser Häfen sind nicht belegt (Stand 12/2026).
+An der Südostküste zeigen die Molen von Vokaria Fl.G 3 s, 9 m, von Kataraktis Fl.R 3 s, 11 m, und von Agia Ermioni Fl.G 3 s, 8 m, und Fl.R 3 s, 9 m, alle 3 sm (Stand 2025). Tiefen und Liegeplätze dieser Häfen sind nicht belegt (Stand 12/2026).
 
 ### Fener Adasi
 
-Auf der türkischen Seite des Südteils der Straße liegt Fener Adasi, 2,4 sm nordwestlich von Ak Burun, mit einem Feuer auf einem auffälligen 8 m hohen Gittermast, Fl WR 5s, 42 m, 10/6 sm (Stand 2025). Etwa 0,5 sm westsüdwestlich und 0,4 sm nordöstlich des Feuers liegen abgesetzte Untiefen mit 10 m und 9,1 m. 0,7 sm östlich liegt Bogaz Adasi; die Fahrwasser östlich und westlich der beiden Inselchen sind frei von Gefahren.
+Auf der türkischen Seite des Südteils der Straße liegt Fener Adasi, 2,4 sm nordwestlich von Ak Burun, mit einem Feuer auf einem auffälligen 8 m hohen Gittermast, Fl.WR 5 s, 42 m, 10/6 sm (Stand 2025). Etwa 0,5 sm westsüdwestlich und 0,4 sm nordöstlich des Feuers liegen abgesetzte Untiefen mit 10 m und 9,1 m. 0,7 sm östlich liegt Bogaz Adasi; die Fahrwasser östlich und westlich der beiden Inselchen sind frei von Gefahren.
 
 ### Ak Burun
 

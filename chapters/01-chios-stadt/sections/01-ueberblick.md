@@ -44,17 +44,17 @@ Kap Vamvakas an der Nordostküste liegt 5,3 sm ostsüdöstlich von Gertis. 0,5 s
 
 ### Ormos Marmaro
 
-Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Kap Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit bis 4 m. Ankern ist auf 13 m möglich, doch die Bucht meidet man außer im Notfall: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, Fl W 3s, 31 m, 5 sm (Stand 2025). Der Pier von Kardamyla zeigt Fl G 2s, 7 m, 3 sm (Stand 2025).
+Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Kap Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit Tiefen bis 4 m. Ankern ist auf 13 m möglich, doch die Bucht meidet man außer im Notfall: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, Fl.W 3 s, 31 m, 5 sm (Stand 2025). Der Pier von Kardamyla zeigt Fl.G 2 s, 7 m, 3 sm (Stand 2025).
 
 ### Strovilo
 
-Strovilo, ein auffälliges kegelförmiges Inselchen, liegt dicht vor Kap Agia Paraskevi, der Nordostspitze der Insel, und trägt Fl W 5s, 73 m, 10 sm (Stand 2025). 5 sm weiter südlich liegt das niedrige Inselchen Agios Stefanos vor zwei Einbuchtungen der Ostküste, in denen kleine Fahrzeuge mit Ortskenntnis Schutz finden. Dazwischen steht an einer Spitze der Bucht Kolokithia bei Langada ein Feuer Fl G 3s, 7 m, 3 sm (Stand 2025).
+Strovilo, ein auffälliges kegelförmiges Inselchen, liegt dicht vor Kap Agia Paraskevi, der Nordostspitze der Insel, und trägt Fl.W 5 s, 73 m, 10 sm (Stand 2025). 5 sm weiter südlich liegt das niedrige Inselchen Agios Stefanos vor zwei Einbuchtungen der Ostküste, in denen kleine Fahrzeuge mit Ortskenntnis Schutz finden. Dazwischen steht an einer Spitze der Bucht Kolokithia bei Langada ein Feuer Fl.G 3 s, 7 m, 3 sm (Stand 2025).
 
 ### Hafen Chios
 
-Der Hafen Chios (38°22′N 26°08′E) liegt in der Mitte der Ostküste vor der Stadt und ist durch Wellenbrecher geschützt. Zwei Stege bieten zusammen 1.400 m Kai mit bis 7,5 m. Kleine Frachter und Fähren bis 6,1 m Tiefgang laufen ihn an.
+Der Hafen Chios (38°22′N 26°08′E) liegt in der Mitte der Ostküste vor der Stadt und ist durch Wellenbrecher geschützt. Zwei Stege bieten zusammen 1.400 m Kai mit Tiefen bis 7,5 m. Kleine Frachter und Fähren bis 6,1 m Tiefgang laufen ihn an.
 
-Kirchen und hohe Gebäude der Stadt fallen von See her auf. Nördlich des Hafens steht die Zitadelle, der ummauerte alte Stadtteil. Dicht westlich der Wurzel des Nordwellenbrechers steht ein auffälliger grauer Turm, an der Südwestseite des Hafens der Turm der Kathedrale. In der Umgebung der Stadt liegen mehrere Steinbrüche für roten Feuerstein. Die Köpfe der Wellenbrecher zeigen Fl G 3s (Nord) und Fl R 3s (Süd), je 10 m, 12 sm (Stand 2025).
+Kirchen und hohe Gebäude der Stadt fallen von See her auf. Nördlich des Hafens steht die Zitadelle, der ummauerte alte Stadtteil. Dicht westlich der Wurzel des Nordwellenbrechers steht ein auffälliger grauer Turm, an der Südwestseite des Hafens der Turm der Kathedrale. In der Umgebung der Stadt liegen mehrere Steinbrüche für roten Feuerstein. Die Köpfe der Wellenbrecher zeigen Fl.G 3 s (Nord) und Fl.R 3 s (Süd), je 10 m, 12 sm (Stand 2025).
 
 Für alle ausländischen Fahrzeuge besteht Lotsenpflicht; die Lotsen sind nach nicht amtlichen Angaben auf UKW-Kanal 12 erreichbar (amtlich nicht bestätigt, Stand 12/2026). Ob die Pflicht auch Sportboote trifft, ist nicht belegt (Stand 12/2026).
 
@@ -62,8 +62,8 @@ Ankern kann man vor dem Hafen bis 0,5 sm südlich und bis 2 sm nördlich der Ein
 
 ### Marina Chios
 
-Gut 1 sm nördlich des Hafens liegt die Marina Chios; der Kopf ihrer Ostmole zeigt Fl G 3s, 7 m, 3 sm (Stand 2025). Liegeplätze und Betrieb sind nicht belegt (Stand 12/2026).
+Gut 1 sm nördlich des Hafens liegt die Marina Chios; der Kopf ihrer Ostmole zeigt Fl.G 3 s, 7 m, 3 sm (Stand 2025). Liegeplätze und Betrieb sind nicht belegt (Stand 12/2026).
 
 ### Kap Agia Eleni
 
-Kap Agia Eleni liegt 2,5 sm südsüdöstlich von Chios. Die Küste dazwischen säumt eine Flachbank, die stellenweise bis 0,5 sm hinausreicht. Die Spitze ist niedrig und zerklüftet und steigt zu einem runden Hügel mit einem alten Turm an. 0,5 sm westlich steht ein auffälliges Kraftwerk, 0,3 sm nordwestlich eine Gruppe Öltanks; davor liegen dicht unter Land mehrere Festmachertonnen für Tanker. Die Mole bei Kap Agia Eleni zeigt Fl R 3s, 7 m, 3 sm (Stand 2025).
+Kap Agia Eleni liegt 2,5 sm südsüdöstlich des Hafens Chios. Die Küste dazwischen säumt eine Flachbank, die stellenweise bis 0,5 sm hinausreicht. Die Spitze ist niedrig und zerklüftet und steigt zu einem runden Hügel mit einem alten Turm an. 0,5 sm westlich steht ein auffälliges Kraftwerk, 0,3 sm nordwestlich eine Gruppe Öltanks; davor liegen dicht unter Land mehrere Festmachertonnen für Tanker. Die Mole bei Kap Agia Eleni zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025).

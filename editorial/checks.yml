@@ -1,0 +1,89 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:44'
+  commit: 2a07457ee169344427805522657d553338d9ecc1
+  digests:
+    sec-01-01-ueberblick: sha256:1cb8c4c8d2e1023e
+    sec-02-01-ueberblick: sha256:e061a16c8b876558
+    sec-03-01-ueberblick: sha256:c90451b83e539835
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:82cbcd74d6678b66
+    sec-05-01-ueberblick: sha256:7ab3e0f5e33e3c39
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Struktur mit Ausführlichkeit, Q7.3
+  notes: 8
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-24'
+  result: failed
+  time: '22:44'
+  commit: 2a07457ee169344427805522657d553338d9ecc1
+  digests:
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Titel mit Quellenhinweis (b-001), Q7.3
+  notes: 8
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 2a07457ee169344427805522657d553338d9ecc1
+  digests:
+    sec-01-01-ueberblick: sha256:1cb8c4c8d2e1023e
+    sec-02-01-ueberblick: sha256:e061a16c8b876558
+    sec-03-01-ueberblick: sha256:c90451b83e539835
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:82cbcd74d6678b66
+    sec-05-01-ueberblick: sha256:7ab3e0f5e33e3c39
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3
+  notes: 8
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 2a07457ee169344427805522657d553338d9ecc1
+  digests:
+    sec-01-01-ueberblick: sha256:1cb8c4c8d2e1023e
+    sec-02-01-ueberblick: sha256:e061a16c8b876558
+    sec-03-01-ueberblick: sha256:c90451b83e539835
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:82cbcd74d6678b66
+    sec-05-01-ueberblick: sha256:7ab3e0f5e33e3c39
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3, Feuerkennungen angeglichen
+  notes: 8
