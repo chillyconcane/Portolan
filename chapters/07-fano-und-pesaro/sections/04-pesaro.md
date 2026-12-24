@@ -2,11 +2,11 @@
 id: sec-07-04-pesaro
 number: '7.4'
 title: Pesaro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.4 Pesaro

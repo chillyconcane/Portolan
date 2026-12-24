@@ -31,3 +31,20 @@ Knapp ohne Befund: 1.2, 1.5, 2.2, 2.3, 3.1, 4.4, 5.1, 5.5, 6.2, 6.4, 7.1, 8.1, 9
 ## Abschlüsse in `approvals.yml`
 
 Neu abgeschlossen (nur Feuerform geändert, alle Prüfungen bestanden, kein offener INITIAL-Punkt): 2.1, 2.2, 3.2, 5.2, 5.4, 6.2, 6.3, 6.4, 7.3, 8.2, 8.4, 8.6, 9.3. Die Einträge schrieb der Claude-Thread auf Peters Auftrag; das steht im Vermerk. Offen bleiben die Abschnitte mit offenem INITIAL-Punkt (1.1, 1.3, 1.4, 1.5, 2.3, 3.3, 3.4, 4.1, 4.2, 4.3, 5.3, 6.1, 7.2, 7.4, 8.3, 8.5, 9.2).
+
+## Nachtrag 24.12.2026: Ergänzung der Abschnitte „strecken“ (Stufe gering)
+
+Liegeplatz- und Tiefenangaben nachgetragen, nur mit Quelle (sources.yml, Abrufe in `research/abrufe-2026-12-24.yml`); was keine Quelle nennt, steht im Text als „nicht belegt“:
+
+- 1.4 Peschici: 50 Plätze bis 8 m, Hafenposition (QuiGargano); Tiefen nicht belegt. Rodi: Betreiberseite bestätigt UKW 9 und Plätze bis 45 m (Arbeitsstand-Satz ersetzt).
+- 3.3 Vasto: Circolo Nautico Vasto mit Schwimmstegen für Durchreisende (Betreiberseite); Platzzahl und Tiefe an den Stegen nicht belegt.
+- 7.2 Senigallia: Schwimmsteg im Vorhafen bis 24 m und 2,70 m Tiefgang, Gestiport UKW 11 (Tourismusportal der Stadt).
+- 7.4 Pesaro: rund 400 Plätze, Tiefgang 3,5 m Einfahrt, 1,5 m Nuova Darsena, Transit nur mit Erlaubnis über UKW 16 (Stadt Pesaro, Text der Capitaneria).
+- 8.3 Riccione: 500 Plätze bis 12 m, 1,2 bis 1,5 m Tiefgang, Versandung (Yacht Digest).
+- 8.5 Bellaria: höchstens 35 bis 40 Plätze, 5 bis 6 Transit, bis 12 m, Einfahrt 30 m, Versandung (Yacht Digest); Arbeitsstand-Satz bei Cesenatico ersetzt.
+
+Hinweise: 1.1 Satz „bewährte Faustregel“ gestrichen (nicht belegt). 2.1 „mindestens 8,2 m Tiefe“, 3.2 „3,4 m Wassertiefe“ ergänzt. 1.3 Telefonnummer bleibt (Entscheidung E47/b-019: Stilregel bandweit, abgeschlossene Abschnitte erst im Auflagenlauf).
+
+Prüfung danach: Strukturlektorat mit Ausführlichkeit für 1.4, 3.3, 7.2, 7.4, 8.3, 8.5 bestanden (ausreichend; Reste „knapp, Quellen ausgeschöpft“). Sprachlektorat und Schlusskorrektur der geänderten Abschnitte (einschließlich 1.1, 2.1, 3.2) bestanden. Befund b-002 erledigt; die übrigen INITIAL-Punkte der sechs Abschnitte sind entschieden (b-003, b-011) oder ohne Einzelbefund.
+
+Abschlüsse in `approvals.yml` nach der Regel „Automatisches Schließen“ (Peter, 23.12.2026), eingetragen vom Claude-Thread, nicht von Peter: neu 1.4, 3.3, 7.2, 7.4, 8.3, 8.5; nach Wortergänzung erneut 2.1, 3.2. Offen bleiben 1.1 (b-020), 1.3 (b-019), 1.5, 2.3, 3.4, 4.1, 4.2, 4.3, 5.3, 6.1, 9.2.
