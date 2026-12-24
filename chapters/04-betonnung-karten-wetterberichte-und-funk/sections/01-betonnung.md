@@ -21,7 +21,7 @@ IALA-Region A mit grünen Zeichen an Steuerbord beim Einlaufen; Kardinal-, Einze
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Keine Freigabe.
 

@@ -21,7 +21,7 @@ Italien: Meteomar im Internet und auf UKW, Navtex aus Sellia Marina und La Madda
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennungen aus dem Text genommen. Belege: Meteomar auf UKW-Kanal 68 nach Round Robin, 2026, und iz0kba, 2026 (Seglerquellen, amtlich nicht bestätigt, Befund); Navtex: IIM, Radioservizi per la navigazione, Teil II, Stand 2026 (Augusta dort nicht mehr geführt); Valletta VTS Kanal 11: Transport Malta, Bekanntmachung 05/2026, und NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.7, S. 364 (Sendezeiten in UTC, Winter 07:03, 11:03, 17:03, 22:03, Sommer eine Stunde früher, entspricht 08:03, 12:03, 18:03, 23:03 Ortszeit). Keine Freigabe.
 

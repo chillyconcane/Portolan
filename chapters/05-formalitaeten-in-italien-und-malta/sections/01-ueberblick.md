@@ -21,7 +21,7 @@ Für Yachten ist wenig zentral geregelt; Personengrenzkontrolle, Zollstatus des 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Satz über die Herkunft der Angaben umformuliert. Lotsenpflicht ab 15.000 tdw: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 13.77, S. 353–356; Tankermeldung und Hafenstaatkontrolle: Abschn. 15.1, S. 388. Keine Freigabe.
 

@@ -21,7 +21,7 @@ Tidenhub um 0,3 m in Valletta und Marsaxlokk, 0,3 bis 0,5 m in Mazara del Vallo,
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Marsaxlokk ergänzt; „Niedrigwasser und auflandiger Wind“ in „ablandiger Wind und hoher Luftdruck“ berichtigt (auflandiger Wind hebt den Wasserstand). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.13, S. 367 (Valletta 0,3 m), 14.15, S. 374 (Marsaxlokk 0,3 m), 14.19, S. 376 (Trapani), 14.23, S. 379 (Mazara 0,3 bis 0,5 m). Keine Freigabe.
 
