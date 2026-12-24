@@ -78,7 +78,7 @@ structure:
     public: true
     title: Das Po-Delta
     path: chapters/01-das-po-delta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-porto-di-volano
       public: false
@@ -100,7 +100,7 @@ structure:
     public: true
     title: Chioggia
     path: chapters/02-chioggia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-porto-di-chioggia
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Venedig
     path: chapters/03-venedig
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-porto-di-lido
       public: false
@@ -132,7 +132,7 @@ structure:
     public: true
     title: Die Lagune von Venedig
     path: chapters/04-die-lagune-von-venedig
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-laguna-veneta
       public: false
@@ -150,7 +150,7 @@ structure:
     public: true
     title: Caorle und Lignano
     path: chapters/05-caorle-und-lignano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

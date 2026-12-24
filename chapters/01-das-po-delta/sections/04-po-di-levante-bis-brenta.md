@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Küste vom Po di Levante bis zur Brenta mit ihren Liegeplätzen beschreiben.
 
 ## Kurzbeschreibung
 
-Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri.
+Po di Levante mit Albarella und zwei Marinas, LNG-Terminal mit Sperrgebieten, Porto Caleri, Etsch und Brenta.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

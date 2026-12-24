@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Porto di Lido als Einfahrt nach Venedig beschreiben.
 
 ## Kurzbeschreibung
 
-Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze und Regeln in der Stadt.
+Einfahrt Lido, Ansteuerung, Strom und Hochwasser, Einlaufregeln und Funk, Wracks, MOSE.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Einen Überblick über die Küste von Caorle und Lignano geben.
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Flachküste vom Lido bis Punta del Tagliamento, Häfen an Fluss- und Lagunenmündungen, Feuer der Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

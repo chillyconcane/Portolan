@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Regeln für das Fahren mit Sportbooten in der Lagune zusammenstellen.
 
 ## Kurzbeschreibung
 
-Kanäle und Briccole, Geschwindigkeitsgrenzen, Tiefgang, Inseln der Lagune.
+Schifffahrtskanäle, Briccole, Geschwindigkeitsgrenzen, Gleit- und Wellenverbot, Zonen mit beschränktem Wasserverkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

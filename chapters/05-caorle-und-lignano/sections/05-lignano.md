@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Lignano und seine Marinas am Tagliamento und in der Laguna di Marano beschreiben.
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Punta del Tagliamento mit Feuer und Marinas am Fluss, Porto Lignano, Darsena Porto Vecchio, Punta Faro, Aprilia Marittima, Leitungen und Verbote.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

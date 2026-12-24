@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Den Weg vom Lido in die Stadt und die Liegeplätze für Yachten beschreiben.
 
 ## Kurzbeschreibung
 
-Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze und Regeln in der Stadt.
+Canale di San Nicolò, Canale delle Navi, San Marco und Giudecca, Canale Orfano, Geschwindigkeiten, Marinas Certosa, Santelena und Diporto Velico Veneziano.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

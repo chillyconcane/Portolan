@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Sacca di Goro und den Ankerplatz davor beschreiben.
 
 ## Kurzbeschreibung
 
-Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri.
+Lagunenbucht Sacca di Goro, Goro und Gorino, Po di Goro, Ankerplatz auf der Rada di Goro.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

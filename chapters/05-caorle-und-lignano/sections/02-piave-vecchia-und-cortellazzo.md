@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Mündungen von Sile und Piave und das Ankern davor beschreiben.
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Porto di Piave Vecchia mit Feuer, Porto di Cortellazzo, Ankern vor der Küste bis Caorle.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

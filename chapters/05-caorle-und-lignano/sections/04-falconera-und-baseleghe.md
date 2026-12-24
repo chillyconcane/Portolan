@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die beiden Lagunenöffnungen zwischen Caorle und Lignano beschreiben.
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Porto di Falconera und Porto di Baseleghe, Einlässe für kleine Fahrzeuge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

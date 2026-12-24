@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Einen Überblick über die Lagune und ihre Hauptkanäle geben.
 
 ## Kurzbeschreibung
 
-Kanäle und Briccole, Geschwindigkeitsgrenzen, Tiefgang, Inseln der Lagune.
+Ausdehnung der Laguna Veneta, Hauptkanäle von See, veränderliche Tiefen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
