@@ -16,7 +16,7 @@ Der Abschnitt beschreibt das Nordostende des Golfs von Korinth mit Kap Melagkavi
 
 ## Kurzbeschreibung
 
-Kap Melagkavi mit Feuer, Alkyonischer Golf mit Inseln und zu großen Ankertiefen, Loutraki mit Ankerplatz und Pierfeuer, Ankerverbot wegen Unterseekabeln.
+Kap Melagkavi mit Feuer, Alkyonischer Golf mit Inseln und zu großen Ankertiefen, Loutraki mit Ankerplatz, Ankerverbot wegen Unterseekabeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -32,7 +32,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Das Kap liegt 13,5 sm südsüdöstlich von Kap Velanidia und bildet die Nordseite der Einfahrt in die Bucht von Korinth.
 
-Feuer Kap Melagkavi: Fl W 10s, Feuerhöhe 60 m, Tragweite 19 sm, gemauerter Vierkantturm mit Wohnhaus (Stand 2025).
+Feuer Kap Melagkavi: Fl.W 10 s, Feuerhöhe 60 m, Tragweite 19 sm, gemauerter Vierkantturm mit Wohnhaus (Stand 2025).
 
 ### Alkyonischer Golf
 
@@ -40,5 +40,5 @@ Der große Golf am Nordostende des Golfs von Korinth öffnet sich zwischen Kap V
 
 ### Loutraki
 
-Der Ort liegt am Nordostkopf der Bucht von Korinth, 3 sm nordnordöstlich von Korinth. Etwa 0,3 sm vor dem Ort kann man auf 16 bis 33 m ankern. 1,5 sm südsüdwestlich von Loutraki besteht wegen Unterseekabeln ein Ankerverbot; es ist in der Seekarte eingetragen.
+Der Ort liegt am Nordostkopf der Bucht von Korinth, 3 sm nordnordöstlich von Korinth. Etwa 0,3 sm vor dem Ort kann man auf 16 bis 33 m ankern. 1,5 sm südsüdwestlich von Loutraki besteht wegen Unterseekabeln ein Ankerverbot; es ist in der Seekarte eingetragen. Hafen und Liegeplätze von Loutraki sind nicht belegt (Stand 12/2026).
 

@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Lage, Maße, Brücken, Wind, Strom und Wasserstände de
 
 ## Kurzbeschreibung
 
-Kanal durch den Isthmus, 3 sm lang, Tiefe 8 m, Sohlenbreite 21 m, Brücken mindestens 52 m, Nordwestwind, Strom mit 2,5 kn, Wasserstände, Wegersparnis, Hangrutschungen.
+Kanal durch den Isthmus, 3 sm lang, Tiefe 8 m, Sohlenbreite 21 m, Brücken mindestens 52 m, Nordwestwind, Strom mit 2,5 kn, Wasserstände, Wegersparnis, Hangrutschungen, Hinweis auf die Sperrung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,14 +30,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Kanal von Korinth
 
+Hinweis: Der Kanal ist seit dem 03.11.2026 gesperrt; ein Wiedereröffnungstermin ist nicht belegt (Stand 12/2026, Abschnitt 4.3). Die folgenden Angaben beschreiben den Kanal im Normalbetrieb.
+
 Der 3 sm lange Kanal durchschneidet den Isthmus an seiner schmalsten Stelle und verbindet den Golf von Korinth mit dem Saronischen Golf. An beiden Enden bilden die abfallenden Hänge die Kanalseiten, im mittleren Teil führt er durch einen tiefen Einschnitt. Wer von der Adria oder aus Italien in die Ägäis will, spart viel Weg; von Brindisi nach Piräus sind es 130 sm weniger als um Kap Tenaro.
 
-Der Kanal wird auf 8 m Tiefe bei 21 m Sohlenbreite gehalten. Mehrere Brücken überspannen ihn mit mindestens 52 m lichter Höhe (Stand 2024).
+Der Kanal wird auf 8 m Tiefe bei 21 m Sohlenbreite gehalten. Mehrere Brücken überspannen ihn mit mindestens 52 m lichter Höhe (Stand 2026).
 
 #### Wind und Strom
 
-Im Kanal weht vorherrschend Nordwest, gelegentlich Ost oder Nord. Der Strom wechselt etwa alle sechs Stunden die Richtung und erreicht etwa 2,5 kn; der Wind beeinflusst ihn stark. Die Wasserstände reichen von 0,0 m (niedrigstes Gezeitenniedrigwasser) bis 0,9 m (höchstes Gezeitenhochwasser) über Kartennull.
+Im Kanal weht vorherrschend Nordwest, gelegentlich Ost oder Nord. Der Strom wechselt etwa alle sechs Stunden die Richtung und erreicht etwa 2,5 kn; der Wind beeinflusst ihn stark. Die Wasserstände reichen von 0,0 m (niedrigster astronomischer Wasserstand, LAT) bis 0,9 m (höchster astronomischer Wasserstand, HAT) über Kartennull.
 
 #### Hangrutschungen
 
-Erdbeben können die steilen Wände aus Sand- und Kalkstein zum Einsturz bringen; Rutschungen sperren den Kanal immer wieder.
+Erdbeben können die steilen Wände aus Sand- und Kalkstein zum Einsturz bringen; Rutschungen sperren den Kanal immer wieder; die aktuelle Sperrung steht in Abschnitt 4.3.

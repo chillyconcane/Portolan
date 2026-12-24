@@ -30,9 +30,9 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Galaxidi
 
-Die Bucht von Galaxidi liegt an der Westseite des Golfs von Itea. Eine Kette von Inselchen und Riffen zieht quer über ihre Einfahrt nach Nordost und schützt sie. In der Bucht kann man auf 22 bis 26 m ankern. Für Liegeplätze im kleinen Stadthafen gibt es keinen Beleg.
+Die Bucht von Galaxidi liegt an der Westseite des Golfs von Itea. Eine Kette von Inselchen und Riffen zieht quer über ihre Einfahrt nach Nordost und schützt sie. In der Bucht kann man auf 22 bis 26 m ankern. Liegeplätze im kleinen Stadthafen sind nicht belegt (Stand 12/2026).
 
-Feuer (Stand 2025): Insel Apsifia Fl W 7s, Feuerhöhe 13 m, Tragweite 5 sm; Bucht von Galaxidi Fl RG 1,5s, Feuerhöhe 11 m, Tragweite 3 sm.
+Feuer (Stand 2025): Insel Apsifia Fl.W 7 s, Feuerhöhe 13 m, Tragweite 5 sm; Bucht von Galaxidi Fl.RG 1,5 s, Feuerhöhe 11 m, Tragweite 3 sm.
 
 ### Golf von Antikyra
 
@@ -44,4 +44,4 @@ Am Kopf des Golfs liegt die Bauxitverladung Aspra Spitia, ein 70 m langer Anlege
 
 Das Städtchen liegt am Kopf des Golfs. Kleine Fahrzeuge ankern etwa 0,2 sm vor dem Ort auf 18 bis 37 m.
 
-Feuer (Stand 2025): Westseite der Einfahrt zur Bucht von Antikyra Fl W 3s, Feuerhöhe 19 m, Tragweite 4 sm; Hafen Antikyra, Molenkopf Fl G 4s, Feuerhöhe 10 m, Tragweite 7 sm.
+Feuer (Stand 2025): Westseite der Einfahrt zur Bucht von Antikyra Fl.W 3 s, Feuerhöhe 19 m, Tragweite 4 sm; Hafen Antikyra, Molenkopf Fl.G 4 s, Feuerhöhe 10 m, Tragweite 7 sm.

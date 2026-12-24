@@ -16,7 +16,7 @@ Der Abschnitt beschreibt die beiden Kanaleinfahrten und die Durchfahrtsregeln na
 
 ## Kurzbeschreibung
 
-Nordwesteinfahrt bei Posidonia mit Feuern, Südosteinfahrt bei Isthmia, Nordwind, Fallwinde, Geschwindigkeit, UKW 11, Anmeldung, Wartungssperre dienstags.
+Nordwesteinfahrt bei Posidonia mit Feuern, Südosteinfahrt bei Isthmia, Nordwind, Fallwinde, Geschwindigkeit, Wartungstag, Schleppen, Gebühren und Anmeldung, UKW 11 (nicht belegt), Hinweis auf die Sperrung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -32,11 +32,13 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
+Hinweis: Der Kanal ist seit dem 03.11.2026 gesperrt; ein Wiedereröffnungstermin ist nicht belegt (Stand 12/2026, Abschnitt 4.3). Die Regeln gelten für den Betrieb nach einer Wiedereröffnung.
+
 ### Nordwesteinfahrt
 
 Die Nordwesteinfahrt liegt zwischen zwei gebogenen Wellenbrechern bei Posidonia, 1,5 sm nordöstlich von Korinth. Bei Nordwind ist hier besondere Vorsicht geboten.
 
-Feuer (Stand 2025): Nordseite Iso R 2s, Südseite Iso G 2s, beide Feuerhöhe 10 m, Tragweite 10 sm.
+Feuer (Stand 2025): Nordseite Iso.R 2 s, Südseite Iso.G 2 s, beide Feuerhöhe 10 m, Tragweite 10 sm.
 
 ### Südosteinfahrt
 
@@ -44,6 +46,20 @@ Die Südosteinfahrt liegt bei Isthmia, zwischen einem gebogenen Nordwellenbreche
 
 ### Durchfahrt
 
-An beiden Enden ist der Kanal an der Oberfläche viel breiter als am Grund; man hält sich im tiefsten Teil. Durch den Kanal fahren starke Winde, die an den steilen Wänden wie in einem Windkanal gebündelt werden. Am günstigsten fährt man gegen den Strom.
+An beiden Enden ist der Kanal an der Oberfläche viel breiter als am Grund; man hält sich im tiefsten Teil. Im Kanal wehen häufig starke Winde, die an den steilen Wänden wie in einem Windkanal gebündelt werden. Am günstigsten fährt man gegen den Strom.
 
-Die Kanalordnung des Betreibers (Abruf 24.12.2026) legt fest: Im Kanal fährt man höchstens 6 kn, beim Ein- und Auslaufen so langsam wie möglich, damit die in Isthmia und Posidonia liegenden Fahrzeuge keinen Schaden nehmen. Der Wert von 3 kn beim Einlaufen aus Pub. 132 steht dort nicht. Einen Tag je Woche ist der Kanal von 06:00 bis 20:00 Uhr für Wartungsarbeiten gesperrt; den Wochentag bestimmt der Betreiber (Pub. 132 nannte den Dienstag und 18:00 Uhr als Ende). Segelboote ohne Maschine oder mit zu schwacher Maschine müssen sich schleppen lassen; auf Wunsch stellt der Betreiber auch kleinen Fahrzeugen einen Schlepper. Die Durchfahrt dauert etwa 40 Minuten. Für Gebühren und Voranmeldung verweist der Betreiber auf seine Online-Dienste (Gebührenrechner, Ankunftsmeldung); der Gebührentarif gilt seit 04.07.2026 neu. UKW-Kanal 11 und die Anmeldung mit Schiffsdaten stammen nur aus Pub. 132 und sind beim Betreiber nicht belegt (Stand 12/2026). Ob der Kanal gerade befahrbar ist, steht in Abschnitt 4.3.
+#### Geschwindigkeit
+
+Die Kanalordnung des Betreibers (Abruf 24.12.2026) legt fest: Im Kanal fährt man höchstens 6 kn, beim Ein- und Auslaufen so langsam wie möglich, damit die in Isthmia und Posidonia liegenden Fahrzeuge keinen Schaden nehmen. Der Wert von 3 kn beim Einlaufen aus Pub. 132 steht dort nicht.
+
+#### Wartungstag
+
+Einen Tag je Woche ist der Kanal von 06:00 bis 20:00 Uhr für Wartungsarbeiten gesperrt; den Wochentag bestimmt der Betreiber (Pub. 132 nannte den Dienstag und 18:00 Uhr als Ende).
+
+#### Schleppen und Dauer
+
+Segelboote ohne Maschine oder mit zu schwacher Maschine müssen sich schleppen lassen; auf Wunsch stellt der Betreiber auch kleinen Fahrzeugen einen Schlepper. Die Durchfahrt dauert etwa 40 Minuten.
+
+#### Gebühren und Anmeldung
+
+Für Gebühren und Voranmeldung verweist der Betreiber auf seine Online-Dienste (Gebührenrechner, Ankunftsmeldung); der Gebührentarif gilt seit 04.07.2026 neu. UKW-Kanal 11 und die Anmeldung mit Schiffsdaten stammen nur aus Pub. 132 und sind beim Betreiber nicht belegt (Stand 12/2026). Ob der Kanal gerade befahrbar ist, steht in Abschnitt 4.3.
