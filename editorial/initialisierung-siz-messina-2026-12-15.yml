@@ -7,6 +7,7 @@ befunde:
   befund: Liegeplätze für Yachten in Messina (Marinas, Tiefen, Kanäle) fehlen.
   richtung: Hafenbehörde und Marinabetreiber nachschlagen und Liegeplätze ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Yachtliegeplätze in Milazzo und Regeln des Schutzgebiets Capo Milazzo für Yachten fehlen.
   richtung: Verordnung des Schutzgebiets und Marinas in Milazzo nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -21,6 +23,7 @@ befunde:
   befund: Portorosa, Patti und Capo d'Orlando ohne Liegeplätze, Tiefen und Kanäle.
   richtung: Marinaangaben nachschlagen und je Ort ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
