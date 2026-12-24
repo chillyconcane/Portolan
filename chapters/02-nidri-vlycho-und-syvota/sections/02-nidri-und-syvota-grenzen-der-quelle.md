@@ -32,7 +32,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Nidri
 
-Nidri liegt an der Ostküste von Lefkas gegenüber Madouri und Skorpios, am Südende der in Abschnitt 2.1 beschriebenen Gewässer. Anfahrt und Gefahren sind dort beschrieben. Für Kai, Liegeplätze und Versorgung sind keine geprüften Angaben belegt (Stand 12/2026).
+Nidri liegt an der Ostküste von Lefkas gegenüber Madouri und Skorpios, nahe den in Abschnitt 2.1 beschriebenen Gewässern. Die Gefahren der Inselpassagen stehen dort. Für Kai, Liegeplätze und Versorgung sind keine geprüften Angaben belegt (Stand 12/2026).
 
 ### Syvota
 
@@ -40,6 +40,6 @@ Syvota liegt an der Südostseite von Lefkas. Den gebirgigen Rücken, der in der 
 
 ### Vasiliki
 
-Die weite, tiefe Bucht von Vasiliki öffnet sich östlich des Kaps Dhoukaton (Lefkatas), der Südwestspitze von Lefkas. Am Buchtende ankert man auf 22 bis 28 m Sand bei ausgezeichnetem Schutz; guter Ankergrund liegt auch auf 18 m etwa 0,5 sm westlich des Dorfes Vasiliki an der Ostseite der Bucht. Der Pierkopf trägt ein Feuer F G, Feuerhöhe 5 m, Tragweite 3 sm, sichtbar von 037° bis 314° (Stand 2025).
+Die weite, tiefe Bucht von Vasiliki öffnet sich östlich des Kaps Dhoukaton (Lefkatas), der Südwestspitze von Lefkas. Am Buchtende ankert man auf 22 bis 28 m Sand bei ausgezeichnetem Schutz; guter Ankergrund liegt auch auf 18 m etwa 0,5 sm westlich des Dorfes Vasiliki an der Ostseite der Bucht. Der Pierkopf trägt ein Feuer F.G, Feuerhöhe 5 m, Tragweite 3 sm, sichtbar von 037° bis 314° (Stand 2025).
 
-Das Kap Dhoukaton trägt ein Feuer auf einem runden Turm auf einem Haus: Fl W 10s, Feuerhöhe 70 m, Tragweite 20 sm (Stand 2025). Vor der Westküste liegt die Insel Sesoula mit Fl W 4,5s, Feuerhöhe 37 m, Tragweite 8 sm (Stand 2025).
+Das Kap Dhoukaton trägt ein Feuer auf einem runden Turm auf einem Haus: Fl.W 10 s, Feuerhöhe 70 m, Tragweite 20 sm (Stand 2025). Vor der Westküste liegt die Insel Sesoula mit Fl.W 4,5 s, Feuerhöhe 37 m, Tragweite 8 sm (Stand 2025).

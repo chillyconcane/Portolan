@@ -30,11 +30,11 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Wasserstand im Kanal hängt am Wind. Nordwind senkt ihn um etwa 0,3 m, Südwind hebt ihn um ungefähr denselben Betrag. Wer mit knappem Tiefgang bei frischem Nord in die versandete Nordeinfahrt läuft, hat damit 30 cm weniger, als die Karte verspricht. Auch der Strom folgt dem Wind; meist setzt er von Nord nach Süd mit 1 bis 2,5 kn.
+Der Wasserstand im Kanal hängt am Wind. Nordwind senkt ihn um etwa 0,3 m, Südwind hebt ihn um ungefähr denselben Betrag. Wer bei frischem Nordwind in die versandete Nordeinfahrt läuft, hat etwa 0,3 m weniger Wasser, als die Karte angibt. Auch der Strom folgt dem Wind; meist setzt er von Nord nach Süd mit 1 bis 2,5 kn.
 
 ### Schwimmbrücke
 
-Die schwimmende Drehbrücke an der Nordeinfahrt öffnet auf Anforderung; die Durchfahrt ist 30 m breit. Der Öffnungsplan wechselt nach Mitteilungen des Hafenamts Lefkada mehrfach im Jahr; ein gültiger Plan und der UKW-Kanal sind amtlich nicht belegt (Stand 12/2026). Den gültigen Öffnungsplan erfragt man vor der Ankunft beim Hafenamt Lefkada. Wer erst vor der geschlossenen Brücke nachfragt, wartet auf der Reede, die bei Nordwind wenig Freude macht (Abschnitt 1.3).
+Die schwimmende Drehbrücke an der Nordeinfahrt öffnet auf Anforderung; die Durchfahrt ist 30 m breit. Der Öffnungsplan wechselt nach Mitteilungen des Hafenamts Lefkada mehrfach im Jahr; ein gültiger Plan und der UKW-Kanal sind amtlich nicht belegt (Stand 12/2026). Den gültigen Öffnungsplan erfragt man vor der Ankunft beim Hafenamt Lefkada. Wer erst vor der geschlossenen Brücke nachfragt, wartet auf der Reede, die nach Nord und Nordwest offen liegt (Abschnitt 1.3).
 
 Über dem Kanal hängen Freileitungen mit 40 m lichter Höhe. Lefkas-Stadt mit ihrem Hafen liegt westlich des Kanals, unmittelbar südlich der Brücke.
 

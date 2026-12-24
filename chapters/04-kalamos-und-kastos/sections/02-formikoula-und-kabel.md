@@ -32,6 +32,6 @@ Unterwasserkabel verlaufen zwischen dem Festland und der Nordküste von Kalamos 
 
 ### Formikoula
 
-Formikoula liegt 1,2 sm südwestlich der Südwestspitze von Kalamos. Das 14 m hohe Inselchen hat eine flache Kuppe und ist von Felsen über Wasser umgeben. Die flachen Stellen der Ifaloi Formikoula reichen bis etwa 0,8 sm nach Nordnordwest und Nordwest. Das Feuer zeigt Fl WR 3s, Feuerhöhe 17 m (Stand 2025).
+Formikoula liegt 1,2 sm südwestlich der Südwestspitze von Kalamos. Das 14 m hohe Inselchen hat eine flache Kuppe und ist von Felsen über Wasser umgeben. Die flachen Stellen der Ifaloi Formikoula reichen bis etwa 0,8 sm nach Nordnordwest und Nordwest. Das Feuer zeigt Fl.WR 3 s, Feuerhöhe 17 m (Stand 2025).
 
-Auf dem direkten Weg vom Golf von Patras oder von der südlichen Peloponnes zum Lefkas-Kanal sind Formikoula und seine Untiefen die einzigen Gefahren. Sie liegen damit genau auf der Kurslinie, die man am bequemsten absetzt.
+Auf dem direkten Weg vom Golf von Patras oder von der südlichen Peloponnes zum Lefkas-Kanal sind Formikoula und seine Untiefen die einzigen Gefahren. Wer die gerade Linie zum Kanal absetzt, prüft sie deshalb vorher auf der Karte.

@@ -32,7 +32,7 @@ Wer auf die Brücke wartet oder spät am Tag ankommt, hat an beiden Enden des Ka
 
 ### Reede vor der Nordeinfahrt
 
-Bei ruhigem Sommerwetter ankert man etwa 0,5 sm nordöstlich der Zitadelle auf rund 10 m; größere Fahrzeuge liegen weiter draußen auf 16 bis 18 m. Die Reede ist nach Nord und Nordwest offen. Wind aus diesen Richtungen baut hier schnell schwere See auf, und dann ist die Wartezeit vor der Brücke keine Erholung.
+Bei ruhigem Sommerwetter ankert man etwa 0,5 sm nordöstlich der Zitadelle auf rund 10 m; größere Fahrzeuge liegen weiter draußen auf 16 bis 18 m. Die Reede ist nach Nord und Nordwest offen. Wind aus diesen Richtungen baut hier meist schwere See auf.
 
 ### Bucht von Drepanou
 
@@ -40,4 +40,4 @@ Die Bucht führt zur Südeinfahrt des Kanals und öffnet sich zwischen Kap Kefal
 
 ### Kap Kefali und Riff Miaouli
 
-Kap Kefali, die südöstliche Einfahrtsspitze der Bucht, ist ein steiles, 11 m hohes Kap mit vorgelagerten Felsen. Sein Feuer steht auf einer Säule auf rundem Häuschen: Fl W 4s, Feuerhöhe 11 m, Tragweite 5 sm (Stand 2025). Rund 0,5 sm südöstlich des Kaps liegt das Riff Miaouli mit 2,7 m geringster Tiefe. Wer von Palairos oder Kalamos kommend die Ecke abkürzt, sollte es auf der Karte gefunden haben, bevor der Kiel es findet. Die Insel Volios mit ihrem Feuer bezeichnet die Ostseite der Kanaleinfahrt (Abschnitt 1.1).
+Kap Kefali, die südöstliche Einfahrtsspitze der Bucht, ist ein steiles, 11 m hohes Kap mit vorgelagerten Felsen. Sein Feuer steht auf einer Gitterkonstruktion aus Metall: Fl.W 4 s, Feuerhöhe 11 m, Tragweite 5 sm (Stand 2025). Rund 0,5 sm südöstlich des Kaps liegt das Riff Miaouli mit 2,7 m geringster Tiefe. Wer von Palairos oder Kalamos kommend die Ecke abschneidet, hält Abstand zum Riff. Die Insel Volios mit ihrem Feuer bezeichnet die Ostseite der Kanaleinfahrt (Abschnitt 1.1).

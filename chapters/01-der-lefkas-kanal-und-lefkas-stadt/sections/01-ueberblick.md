@@ -28,11 +28,11 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Lefkas-Kanal trennt die Nordostspitze von Lefkas vom akarnanischen Festland. Er ist rund 3,5 sm lang, knapp 30 m breit und hat eine geringste Tiefe von 4,3 m; eine andere Meldung nennt 4,9 m. Wer von der Westseite der Peloponnes nach Preveza will, spart durch den Kanal etwa 12 sm und bleibt bei schlechtem Wetter im Schutz der Insel. Die Seitengrenzen des Fahrwassers sind mit Pfählen mit dreieckigen Reflektoren bezeichnet, die Einfahrten mit Feuern und Leuchttonnen. Für die Berufsschifffahrt galt eine Grenze von 4 m Tiefgang und Durchfahrt nur bei Tag; für Handelsschiffe besteht Lotsenpflicht. Ankern im Fahrwasser ist verboten.
+Der Lefkas-Kanal trennt die Nordostspitze von Lefkas vom akarnanischen Festland. Er ist rund 3,5 sm lang, knapp 30 m breit und hat eine geringste Tiefe von 4,3 m; eine andere Meldung nennt 4,9 m. Wer von der Westseite der Peloponnes nach Preveza will, spart durch den Kanal etwa 12 sm und bleibt bei schlechtem Wetter im Schutz der Insel. Die Seitengrenzen des Fahrwassers sind mit Pfählen mit dreieckigen Reflektoren bezeichnet, die Einfahrten mit Feuern und Leuchttonnen. Fahrzeuge bis 4 m Tiefgang können den Kanal nur bei Tageslicht durchfahren (Pub. 132); für Handelsschiffe besteht Lotsenpflicht. Ankern im Fahrwasser ist verboten.
 
 ### Nordeinfahrt und Zitadelle
 
-An der Ostseite der Nordeinfahrt steht die Zitadelle Santa Maura, von See aus gut auszumachen. Ihr Feuer steht auf einem weißen, viereckigen Turm: Fl(2) WR 12s, Feuerhöhe 17 m, Tragweite weiß 8 sm, rot 5 sm, roter Sektor 075° bis 120° (Stand 2025). Dicht westlich der Zitadelle quert eine schwimmende Drehbrücke den Kanal; ihre Hauptöffnung ist 30 m breit. Freileitungen spannen sich mit 40 m lichter Höhe über den Kanal. Die Nordeinfahrt versandet; die Tiefe hier ist kein fester Wert, sondern der Stand der letzten Baggerung.
+An der Ostseite der Nordeinfahrt steht die Zitadelle Santa Maura, von See aus gut auszumachen. Ihr Feuer steht auf einem viereckigen Turm: Fl(2)WR 12 s, Feuerhöhe 17 m, Tragweite weiß 8 sm, rot 5 sm, roter Sektor 075° bis 120° (Stand 2025). Dicht westlich der Zitadelle quert eine schwimmende Drehbrücke den Kanal; ihre Hauptöffnung ist 30 m breit. Freileitungen spannen sich mit 40 m lichter Höhe über den Kanal. Die Nordeinfahrt versandet; die Tiefe hier ist kein fester Wert.
 
 ### Lefkas-Stadt
 
@@ -40,8 +40,8 @@ Die kleine Stadt liegt an der Westseite des Kanals, kurz südlich der Nordeinfah
 
 ### Südeinfahrt
 
-Die Südeinfahrt öffnet sich zur Bucht von Drepanou. An ihrer Ostseite liegt die 5 m hohe Insel Volios mit einem Feuer auf einem Haus: Fl WR 1,5s, Feuerhöhe 10 m, Tragweite weiß 5 sm, rot 3 sm (Stand 2025). Eine auffällige Festung steht 0,3 sm östlich davon auf einem Hügel. Die Ansteuerung von Süden mit Kap Kefali und dem Riff Miaouli beschreibt Abschnitt 1.3.
+Die Südeinfahrt öffnet sich zur Bucht von Drepanou. An ihrer Ostseite liegt die 5 m hohe Insel Volios mit einem Feuer auf einem Gebäude: Fl.WR 1,5 s, Feuerhöhe 10 m, Tragweite weiß 5 sm, rot 3 sm, roter Sektor 293° bis 335° (Stand 2025). Eine auffällige Festung steht 0,3 sm östlich davon auf einem Hügel. Die Ansteuerung von Süden mit Kap Kefali und dem Riff Miaouli beschreibt Abschnitt 1.3.
 
 ### Meerenge von Preveza
 
-Nördlich des Kanals führt der Weg über offenes Wasser zur Meerenge von Preveza. In der Enge laufen die Gezeitenströme unregelmäßig und kräftig; bei Ebbstrom und Nordwind wurden 3,5 kn gemessen. Ein Richtfeuerpaar bei Fort Aktion führt in das gebaggerte Fahrwasser (Unterfeuer Q Y, Feuerhöhe 5 m; Oberfeuer LFl Y 6s, Feuerhöhe 9 m, rund 740 m in 066°; Stand 2025). Das Hafenamt Preveza ist vor dem Ein- und Auslaufen durch die Meerenge zu verständigen, erreichbar auf UKW-Kanal 12 oder 18. Unterwasserkabel und Rohrleitungen queren die Enge, in ihrer Nähe ist Ankern verboten, und Fähren kreuzen häufig. Preveza selbst und der Amvrakische Golf stehen im Band „Paxos, Preveza und der Amvrakische Golf“.
+Nördlich des Kanals führt der Weg über offenes Wasser zur Meerenge von Preveza. In der Enge laufen die Gezeitenströme unregelmäßig und kräftig; bei Ebbstrom und Nordwind wurden 3,5 kn gemessen. Ein Richtfeuerpaar bei Fort Aktion führt in das gebaggerte Fahrwasser (Unterfeuer Q.Y, Feuerhöhe 5 m; Oberfeuer LFl.Y 6 s, Feuerhöhe 9 m, rund 740 m in 066°; Stand 2025). Das Hafenamt Preveza ist vor dem Ein- und Auslaufen durch die Meerenge zu verständigen, erreichbar auf UKW-Kanal 12 oder 18. Unterwasserkabel und Rohrleitungen queren die Enge, in ihrer Nähe ist Ankern verboten, und Fähren kreuzen häufig. Preveza selbst und der Amvrakische Golf stehen im Band „Paxos, Preveza und der Amvrakische Golf“.
