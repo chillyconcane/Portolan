@@ -8,6 +8,7 @@ befunde:
     gemeldet, amtlich offen.'
   richtung: Hafenamt Pythagorio oder Hafenordnung prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -15,6 +16,7 @@ befunde:
   befund: 'Samos Marina: Liegeplätze, Kanal und Betrieb fehlen; nur die Molenfeuer sind belegt.'
   richtung: Betreiber oder Hafenhandbuch.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -32,6 +34,7 @@ befunde:
     offen.'
   richtung: Hafenhandbuch, Seekarte, Hydrographischer Dienst.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -39,6 +42,7 @@ befunde:
   befund: 'Evdilos: Tiefen und Liegeplätze fehlen; Hafenfeuer laut Navwarn 1489/2026 erloschen (vorübergehend).'
   richtung: Hafenhandbuch; Navwarn bei der Durchsicht prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
