@@ -14,9 +14,9 @@ befunde:
   schweregrad: gering
   befund: Ortsregister mit 7 Orten angelegt; 7 mit geschätztem Übersichtspunkt, 0 ohne Position. Die Schätzungen
     sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
-  richtung: OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter.
+  richtung: 'OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Stand laut story/places.yml: 25 Orte, davon 18 mit Position aus dem Text, 7 als Schätzung aus der Kartenlage, 0 ohne Position. Die Schätzungen bleiben bis zum OSM-Korrekturlauf; Bestätigung nur durch Peter.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: book
   art: fakt
