@@ -20,8 +20,7 @@ befunde:
     Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise fehlen beziehungsweise veraltet
     sind; nur die für das Revier zuständigen Stationen übernehmen. Prüfkandidat; Betroffenheit und Änderungsbedarf
     sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-spanien-wetterfunk laden; Ergebnis je Band mit geprüftem Commit,
-    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Kennungen, Frequenzen und Terminzuordnung (Cabo la Nao X 518 kHz, M 490 kHz) stimmen mit dem Plan von Salvamento Marítimo überein. Offen: Angabe „Reichweite etwa 400 sm“ ist amtlich nicht bestätigt (Verzeichnisse nennen kleinere Reichweiten); Angabe belegen oder streichen.'
   status: offen
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
 - id: b-003
@@ -32,7 +31,6 @@ befunde:
     tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als geprüft – nicht
     betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen. Prüfkandidat; Betroffenheit
     und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-gibraltar-phasen laden; Ergebnis je Band mit geprüftem Commit,
-    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
-  status: offen
+  richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Der Band enthält nur eine beiläufige Gibraltar-Aussage ohne Aussage zu Abkommens- oder Zollphase; kein Widerspruch zum zentralen Stand. Verweis: Band Costa del Sol, Grundlagen, Abschnitt 5.5 Gibraltar. Offene Phasenfrage dort geführt.'
+  status: erledigt
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
