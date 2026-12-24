@@ -13,9 +13,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Marina Lefkas (Liegeplätze, Tiefen, Versorgung, Preise) ohne Beleg nicht beschrieben.
-  richtung: 'Nachlauf: Betreiberseite der Marina abrufen.'
+  richtung: 'Nachlauf: Betreiberseite der Marina abrufen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 8.7 bis 8.9 nennt keine Marina Lefkas mit Liegeplätzen, Tiefen oder Preisen; Betreiberangaben liegen nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
   art: fakt
@@ -28,17 +28,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Spilia und Vathi (Meganisi): Liegeplätze und Versorgung ohne Beleg; Lage von Kap Eliar nur über Feuerposition.'
-  richtung: 'Nachlauf: Hafenquellen Meganisi.'
+  richtung: 'Nachlauf: Hafenquellen Meganisi. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 8.10 nennt Limin Spilia und Ormos Vathi nur als Zuflucht für kleine Fahrzeuge mit Ortskenntnis; Liegeplätze und Versorgung fehlen. Kap Eliar bleibt nur über die Feuerposition belegt.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Häfen Kalamos, Episkopi und Kastos: Liegeplätze und Versorgung ohne Beleg.'
-  richtung: 'Nachlauf: Hafen- bzw. Gemeindequellen.'
+  richtung: 'Nachlauf: Hafen- bzw. Gemeindequellen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 8.13 nennt für Kalamos den Kleinfahrzeughafen mit Winkelwellenbrecher und Ankerplatz auf 14 bis 16 m; Liegeplätze und Versorgung der drei Häfen stehen in keiner vorhandenen Quelle.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-02-astakos-mytikas-und-palairos
   art: fakt
@@ -53,6 +53,6 @@ befunde:
   schweregrad: gering
   befund: Je Abschnitt fehlt neben Pub. 132/113 eine amtliche Zweitquelle (HNHS, Hafenamt); Pub. 132 Ausgabe 2026 nur für
     8.15 verglichen.
-  richtung: Nachlauf und Abgleich mit Pub. 132 (17. Aufl. 2026).
+  richtung: 'Nachlauf und Abgleich mit Pub. 132 (17. Aufl. 2026). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) ist für Abschn. 8.7 bis 8.13 gelesen; amtliche Zweitquellen (HNHS, Hafenamt) liegen im Projekt nicht vor.'
-  status: offen
+  status: entschieden
