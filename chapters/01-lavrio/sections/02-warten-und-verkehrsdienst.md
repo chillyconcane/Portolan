@@ -32,11 +32,11 @@ Um Lavrio arbeitet der Verkehrsdienst Lavrio Traffic auf UKW-Kanal 71, Ausweichk
 
 ### Thoriko
 
-Die kleine Bucht Thoriko (Ormos Thorikou) öffnet sich 1 sm nördlich von Kap Ergastiria und bietet guten, geschützten Ankergrund. Der beste Platz liegt in der Buchtmitte auf 18 m Schlick und Bewuchs mit gutem Halt. Am Nordwestufer stehen Fabriken und Gebäude mit kleinen Piers davor. Die Einfahrt zeigt an der Südseite F R, an der Nordseite F G, je 6 m, 3 sm (Stand 2025).
+Die kleine Bucht Thoriko (Ormos Thorikou) öffnet sich 1 sm nördlich von Kap Ergastiria und bietet guten, geschützten Ankergrund. Der beste Platz liegt in der Buchtmitte auf 18 m Schlick und Bewuchs mit gutem Halt. Am Nordwestufer stehen Fabriken und Gebäude mit kleinen Piers davor. Die Einfahrt zeigt an der Südseite F.R, an der Nordseite F.G, je 6 m, 3 sm (Stand 2025).
 
 ### Agios Nikolaos
 
-Die kleine Bucht Agios Nikolaos (Ormos Ayiou Nikolaou, 37°45′N 24°04′E) öffnet sich 0,7 sm nordöstlich von Thoriko und ist gegen Nordwind geschützt. Kap Vrisaki, die nördliche Einfahrtsspitze, zeigt Fl W 5s, 21 m, 16 sm (Stand 2025). An der Nordwestseite reicht eine 70 m lange Erzverladebrücke mit 5 m am Kopf hinaus, davor liegen zwei Festmachertonnen; an der Nordseite des Buchtkopfs steht eine Chemiepier mit 6 m. Ein Kraftwerk mit mehreren Fabriken liegt 0,5 sm westlich von Kap Vrisaki; seine Pier reicht 150 m nach Südost und hat am Kopf 14 m. **Zwischen der Bucht und dem Nordwestende der Insel Agios Georgios liegt ein Seekabel, das in der Seekarte eingetragen ist.**
+Die kleine Bucht Agios Nikolaos (Ormos Ayiou Nikolaou, 37°45′N 24°04′E) öffnet sich 0,7 sm nordöstlich von Thoriko und ist gegen Nordwind geschützt. Kap Vrisaki, die nördliche Einfahrtsspitze, zeigt Fl.W 5 s, 21 m, 16 sm (Stand 2025). An der Nordwestseite reicht eine 70 m lange Erzverladebrücke mit 5 m am Kopf hinaus, davor liegen zwei Festmachertonnen; an der Nordseite des Buchtkopfs steht eine Chemiepier mit 6 m. Ein Kraftwerk mit mehreren Fabriken liegt 0,5 sm westlich von Kap Vrisaki; seine Pier reicht 150 m nach Südost und hat am Kopf 14 m. **Zwischen der Bucht und dem Nordwestende der Insel Agios Georgios liegt ein Seekabel, das in der Seekarte eingetragen ist.**
 
 ### Avlaki
 

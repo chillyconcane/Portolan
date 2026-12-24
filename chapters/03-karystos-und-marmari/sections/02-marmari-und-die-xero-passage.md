@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Xero-Passage zwischen den Petalii-Inseln und Euböa mit den Untiefen im Südzugang und den Hafen Marmari beschreiben.
+Die Xero-Passage zwischen den Petalii-Inseln und Euböa mit den Untiefen im Südzugang, den Hafen Marmari sowie Nea Stira und Rozani beschreiben.
 
 ## Kurzbeschreibung
 
-Xero-Passage zwischen den beiden großen Petalii-Inseln und Euböa, im Norden durch Bänke verengt, mindestens 11 m; zwei Untiefen bis 1,2 sm vor der Küste im Südzugang; Marmari mit Kleinfahrzeughafen für Yachten, Fähren und Fischer, Ankerplatz auf 22 bis 31 m Schlick.
+Xero-Passage zwischen den beiden großen Petalii-Inseln und Euböa, im Norden durch Bänke verengt, mindestens 11 m; zwei Untiefen bis 1,2 sm vor der Küste im Südzugang; Marmari mit Kleinfahrzeughafen für Yachten, Fähren und Fischer, Ankerplatz auf 22 bis 31 m Schlick; Nea Stira und Rozani nur mit Molenfeuern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -36,4 +36,4 @@ Marmari (38°03′N 24°19′E) liegt an der Ostseite einer kleinen Bucht vor ni
 
 ### Nea Stira und Rozani
 
-An der Euböa-Küste nordwestlich von Marmari liegen Nea Stira (38°10,8'N, 24°12,3'E) und Rozani (38°10,5'N, 24°12,4'E). Das Feuerverzeichnis führt am Molenkopf von Nea Stira Fl.G 3 s, 7 m, 3 sm und am Molenkopf von Rozani Fl.G 3 s, 7 m, 3 sm (Pub. 113, November 2025, Nr. 16269 und 16270). Liegeplätze, Tiefen und Ankergrund beider Orte beschreiben die Seehandbücher nicht; Styra ist dort nicht erwähnt. Vor dem Anlaufen die Seekarte und örtliche Auskünfte heranziehen.
+An der Euböa-Küste nordwestlich von Marmari liegen Nea Stira (38°10,8′N 24°12,3′E) und Rozani (38°10,5′N 24°12,4′E). Das Feuerverzeichnis führt am Molenkopf von Nea Stira Fl.G 3 s, 7 m, 3 sm und am Molenkopf von Rozani Fl.G 3 s, 7 m, 3 sm (Pub. 113, November 2025, Nr. 16269 und 16270). Liegeplätze, Tiefen und Ankergrund beider Orte beschreiben die Seehandbücher nicht; Styra ist dort nicht erwähnt. Vor dem Anlaufen die Seekarte und örtliche Auskünfte heranziehen.

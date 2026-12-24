@@ -1,0 +1,198 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: 'Bezugssatz „… einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet“: „die“ bezieht sich auf Kap Fonias statt auf die Bucht.'
+  richtung: Relativsatz direkt hinter „Bucht“.
+  alt: einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet
+  neu: einer kleinen Bucht, die einen Naturhafen bildet, 1,3 sm nördlich von Kap Fonias
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: „hat 5,3 m“ ohne Größe (Länge und Tiefe in einem Satz).
+  richtung: „Wassertiefe“ ergänzt.
+  alt: hat 5,3 m, die L-förmige
+  neu: hat 5,3 m Wassertiefe, die L-förmige
+  status: erledigt
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„öffnet sich zwischen Kap Sounion und Kap Mandili 29 sm nordöstlich“: Bezug der 29 sm unklar (Pub. 132 15.6: Kap Mandili liegt 29 sm NE von Kap Sounion); im selben Absatz steht 29 sm nördlich für die Nordgrenze.'
+  richtung: Relativsatz „das 29 sm nordöstlich liegt“.
+  alt: Kap Mandili 29 sm nordöstlich.
+  neu: Kap Mandili, das 29 sm nordöstlich liegt.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: grammatik
+  schweregrad: gering
+  befund: „Die Ufer sind Ferienort mit zahlreichen Hotels und Villen.“ – Prädikat passt nicht zum Subjekt.
+  richtung: Satz umgebaut.
+  alt: Die Ufer sind Ferienort mit
+  neu: An den Ufern liegt ein Ferienort mit
+  status: erledigt
+- id: b-005
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  art: wiederholung
+  schweregrad: gering
+  befund: '„Die Reede ist allerdings schlecht: Der Grund hält schlecht“ – „schlecht“ doppelt.'
+  richtung: Erstes „schlecht“ durch „wenig empfehlenswert“ ersetzt.
+  alt: 'Die Reede ist allerdings schlecht:'
+  neu: 'Die Reede ist allerdings wenig empfehlenswert:'
+  status: erledigt
+- id: b-006
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  art: aufbau
+  schweregrad: gering
+  befund: Der Satz „Liegeplätze … nicht belegt (Stand 12/2026)“ unterbricht die Beschreibung des Hafens und der Küste, die Feuer folgen erst danach.
+  richtung: Satz hinter die Küstenbeschreibung gestellt, Feuer zuletzt (Inhalt unverändert).
+  status: erledigt
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: '„Am Westwellenbrecher wird gebaut (Stand 2007)“: Gegenwartsform bei einem 19 Jahre alten Stand wirkt wie eine aktuelle Angabe.'
+  richtung: 'Auf „wurde 2007 noch gebaut; ob die Arbeiten abgeschlossen sind, ist nicht belegt (Stand 12/2026)“ gestellt (Pub. 132 15.7: „reported (2007)“).'
+  alt: Am Westwellenbrecher wird gebaut (Stand 2007).
+  neu: Am Westwellenbrecher wurde 2007 noch gebaut; ob die Arbeiten abgeschlossen sind, ist nicht belegt (Stand 12/2026).
+  status: erledigt
+- id: b-008
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  art: zeichensetzung
+  schweregrad: gering
+  befund: Koordinaten von Nea Stira und Rozani mit geradem Apostroph und Komma zwischen Breite und Länge; im Band sonst ′ und ohne Komma.
+  richtung: Auf 38°10,8′N 24°12,3′E und 38°10,5′N 24°12,4′E angeglichen.
+  alt: 38°10,8'N, 24°12,3'E
+  neu: 38°10,8′N 24°12,3′E
+  status: erledigt
+- id: b-009
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  art: sprache
+  schweregrad: gering
+  befund: „Ziel des Abschnitts“ und „Kurzbeschreibung“ nennen Nea Stira und Rozani nicht, obwohl der Abschnitt sie seit Q8a beschreibt.
+  richtung: Beide Felder ergänzt.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  art: zeichensetzung
+  schweregrad: gering
+  befund: '„Vor dem Nordufer der Bucht liegt an der Südseite einer Marineeinrichtung ein Sperrgebiet“: Einschub ohne Kommas, schwer lesbar (Sicherheitssatz).'
+  richtung: Kommas um den Einschub gesetzt, Wortlaut unverändert.
+  alt: liegt an der Südseite einer Marineeinrichtung ein Sperrgebiet
+  neu: liegt, an der Südseite einer Marineeinrichtung, ein Sperrgebiet
+  status: erledigt
+- id: b-011
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  art: sprache
+  schweregrad: gering
+  befund: 'Recherche-Block: „Nea Stira und Rozani … im Band noch nicht beschrieben“ ist seit Q8a überholt (Textrest).'
+  richtung: Verweis auf Abschnitt 3.2.
+  status: erledigt
+- id: b-012
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: Feuerkennungen nicht in Zielform (`Fl W 2,5s`, `Fl(2) W 14s`, `F R`, `2 F R senkrecht`, `Fl WR 1,5s`).
+  richtung: Alle 24 Stellen in 1.1, 1.2, 2.1, 2.2, 3.1, 4.1 und 4.2 auf Zielform nach templates/qa/feuerkennungen.yml gebracht; Höhe und Tragweite unverändert; Farbe stand überall in der Vorlage (Pub. 113 abgeglichen).
+  status: erledigt
+- id: b-013
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Der Lavrio-Absatz mischt Landmarken, Kais, Feuer, Yachtplätze (Hafenbehörde, Olympic Marine) und Quellenvorbehalt in einem Block von rund 250 Wörtern; „Tiefen (3 m und mehr)“ im Schlusssatz kommt im Text nicht vor.
+  richtung: In zwei Absätze gliedern (Hafen und Ansteuerung / Yachtliegeplätze mit Quellenvorbehalt) und den Tiefenbezug streichen oder die Angabe nennen (Q6.4).
+  frage: Welche Tiefenangabe (3 m und mehr) ist gemeint, und aus welcher Quelle?
+  status: offen
+- id: b-014
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Titel „Warten und Verkehrsdienst“ passt nicht: „Warten“ hat im Text keine Entsprechung; beschrieben sind Hafenamt und Verkehrsdienst Lavrio sowie die Buchten Thoriko, Agios Nikolaos und Avlaki.'
+  richtung: 'Titel ändern, z. B. „Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten“, und im NACHARBEIT-Issue nachziehen (Q6.4).'
+  status: offen
+- id: b-015
+  abschnitt: sec-01-02-warten-und-verkehrsdienst
+  art: kontinuitaet
+  schweregrad: gering
+  befund: Die Insel Agios Georgios (Seekabel in Agios Nikolaos) wird nicht verortet; der Leser kann das Kabel nicht zuordnen.
+  richtung: Lage der Insel nach Pub. 132 15.4/15.5 oder Seekarte ergänzen, sonst Satz auf die Bucht beziehen.
+  frage: Wo liegt Agios Georgios (Lage zur Bucht)?
+  status: offen
+- id: b-016
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Wiederkehrende Sätze: „Zwischen den Inseln läuft die Strömung kräftig und richtet sich nach dem vorherrschenden Wind“ in 2.1, 3.2 und 4.1; „Wer dort fährt, hört UKW-Kanal 16 ständig ab und verfolgt den Verkehrsdienst“ in 1.2 und 2.2.'
+  richtung: Strömungssatz einmal (4.1) mit Verweis aus 3.2; Funkhinweis zum Verkehrsdienst in einem Band-Vorspann bündeln.
+  status: offen
+- id: b-017
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Porto Rafti“ deckt den Golfüberblick am Anfang nicht ab; im NACHARBEIT-Issue steht noch der alte Titel „Inselgeschützte Teilräume“ (Stand 08.12.).
+  richtung: Titel „Petalischer Golf und Porto Rafti“ oder Überblick ins Kapitelvorwort; Issue-Titel nachziehen (Q6.4).
+  status: offen
+- id: b-018
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: knapp, Quellen ausgeschöpft. Porto Rafti, Perati und Pounda haben je 1 bis 3 Sätze; Hafen- und Liegedaten sind nach Q6.2 „nicht belegt (Stand 12/2026)“, der Vermerk steht aber nur in 2.2.'
+  richtung: Vermerk „Liegeplätze und Tiefen nicht belegt (Stand 12/2026)“ bei Porto Rafti ergänzen.
+  status: offen
+- id: b-019
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  art: fakt
+  schweregrad: mittel
+  befund: 'Verkehrsdienst Rafina: Pub. 132 15.6 führt ihn als „trial basis, voluntary participation“; der Text sagt „Wer dort fährt, … verfolgt den Verkehrsdienst“ ohne Hinweis auf Freiwilligkeit. Pub. 140 (2025) führt Rafina als VTS-Zentrale, Verzeichnis der Küstenwache (04.12.2026) UKW 11/74.'
+  richtung: Teilnahmestatus nach amtlicher Quelle klären und einen Satz ergänzen (gilt auch für Lavrio Traffic in 1.2).
+  frage: Ist die Teilnahme am Verkehrsdienst Rafina und Lavrio freiwillig (Stand 12/2026)?
+  status: offen
+- id: b-020
+  abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  art: fakt
+  schweregrad: gering
+  befund: 'Quellenangabe: Text nennt „den Verband der griechischen Häfen“ (src-web-elime-rafina), der Recherche-Block „Organismos Limenos Rafinas (elime.gr)“.'
+  richtung: Eine Bezeichnung festlegen und in beiden Stellen gleich schreiben.
+  frage: Ist elime.gr der Hafenverband oder die Hafenbehörde Rafina?
+  status: offen
+- id: b-021
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Der Hafen Karystos hat 5 Sätze: Wellenbrecher, Tiefen, Fähren. Liegeplätze für Yachten, Versorgung, Wetterschutz bei Süd- und Ostwind, Hafenamt fehlen.'
+  richtung: Nach Q6.2-Muster mit Hafenbehörde oder Betreiber belegen und ergänzen, sonst „nicht belegt (Stand 12/2026)“ (Q6.4).
+  status: offen
+- id: b-022
+  abschnitt: sec-03-02-marmari-und-die-xero-passage
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Marmari hat 3 Sätze (Hafen, Ankerplatz); Yachtplätze, Versorgung, Fährverbindung und Schutz bei Wind fehlen. Nea Stira und Rozani nach Pub. 113 nur Feuer.'
+  richtung: Marmari nach Q6.2-Muster belegen, sonst „nicht belegt (Stand 12/2026)“; Nea Stira/Rozani bleiben knapp (Quellen ausgeschöpft) (Q6.4).
+  status: offen
+- id: b-023
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: knapp, Quellen ausgeschöpft. Megalo Petali, Akio und Elafi haben je 1 bis 2 Sätze; Pub. 132 15.6 gibt nur Lage, Höhe und Passierbarkeit.'
+  richtung: Keine Änderung, hindert das Bestehen nicht.
+  status: entschieden
+- id: b-024
+  abschnitt: sec-04-02-verdougi-und-agia-marina
+  art: aufbau
+  schweregrad: gering
+  befund: 'Das Feuer der Verdougi-Inseln „verdeckt durch das Inselchen Parthenopi“: Parthenopi wird nicht eingeführt.'
+  richtung: Lage von Parthenopi in einem Halbsatz nennen (Pub. 132 15.8 / Seekarte).
+  frage: Wo liegt Parthenopi zu den Verdougi-Inseln?
+  status: offen
+- id: b-025
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: 'Bandbeschreibung (`ghostwriter.yml`): über 300 Zeichen, keine internen Hinweise, Orte stimmen mit den Kapiteln, aber Nea Stira und Rozani sowie die Hafendaten aus Q6.2 (Lavrio, Rafina) fehlen.'
+  richtung: Beschreibung um einen Satz zu Hafendaten und den Euböa-Orten ergänzen (Q6.4).
+  status: offen

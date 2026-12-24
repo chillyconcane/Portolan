@@ -36,7 +36,7 @@ Makronisos (37°42′N 24°08′E) ist hügelig und zerklüftet, mit steilen Kü
 
 ### Kap Angalistros
 
-Kap Angalistros (37°39′N 24°06′E), eine steile Spitze, bildet das Südende von Makronisos und zeigt Fl(2) W 14s, 32 m, 12 sm, sichtbar von 207° bis 168° (Stand 2025).
+Kap Angalistros (37°39′N 24°06′E), eine steile Spitze, bildet das Südende von Makronisos und zeigt Fl(2)W 14 s, 32 m, 12 sm, sichtbar von 207° bis 168° (Stand 2025).
 
 ### Ifalos Tripiti
 
@@ -48,7 +48,7 @@ Kap Angalistros (37°39′N 24°06′E), eine steile Spitze, bildet das Südende
 
 ### Kap Fonias
 
-Kap Fonias (37°41′N 24°04′E) liegt 3 sm nordöstlich von Kap Sounion. Das Feuer an der Südseite des auffälligen Kaps zeigt Fl W 2,5s, 13 m, 6 sm (Stand 2025).
+Kap Fonias (37°41′N 24°04′E) liegt 3 sm nordöstlich von Kap Sounion. Das Feuer an der Südseite des auffälligen Kaps zeigt Fl.W 2,5 s, 13 m, 6 sm (Stand 2025).
 
 ### Ifalos Passa
 
@@ -56,12 +56,12 @@ Kap Fonias (37°41′N 24°04′E) liegt 3 sm nordöstlich von Kap Sounion. Das 
 
 ### Gaidhouromandra
 
-Die kleine Bucht Gaidhouromandra öffnet sich zwischen Kap Fonias und Kap Perdhika 0,8 sm nordnordwestlich. Kleine Fahrzeuge finden Schutz in zwei Buchten beiderseits einer Landzunge im Nordwestteil; mit Ortskenntnis ankern sie auf 5 m Schlick mit gutem Halt. Das Feuer der Bucht zeigt Fl R 3s, 8 m, 12 sm (Stand 2025).
+Die kleine Bucht Gaidhouromandra öffnet sich zwischen Kap Fonias und Kap Perdhika 0,8 sm nordnordwestlich. Kleine Fahrzeuge finden Schutz in zwei Buchten beiderseits einer Landzunge im Nordwestteil; mit Ortskenntnis ankern sie auf 5 m Schlick mit gutem Halt. Das Feuer der Bucht zeigt Fl.R 3 s, 8 m, 12 sm (Stand 2025).
 
 ### Lavrio
 
-Lavrio (Lavrion, 37°43′N 24°04′E) steht an der West- und Nordwestseite einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet. Eine große Halde aus Erzabraum auf der südlichen Einfahrtsspitze und vier große Schornsteine auf den steilen Hängen hinter der Stadt sind auffällig. Mehrere Kais und Piers dienen Erzfrachtern, Autofähren, Fischern und Kleinfahrzeugen. Der Zentralkai ist 100 m lang und hat 5,3 m, die L-förmige Passagierpier einen 130 m langen Liegeplatz mit 5 bis 7 m. Der Kopf der Nordmole zeigt Fl G 3s, 8 m, 9 sm (Stand 2025). Für Yachten bietet der Hafen nach der Beschreibung der Hafenbehörde Lavrio rund 200 Liegeplätze mit Wasser und Strom (Telefon 22920 22089, UKW 8); 1 sm südlich liegt die Olympic Marine mit 680 Liegeplätzen für Yachten bis etwa 40 bis 70 m, Werft und Kran (`src-web-predictwind-lavrion`, `src-web-ultimateglyfada-olympic-marine`). Die Angaben zu Tiefen (3 m und mehr) und Plätzen sind Fremdangaben; die Plätze für Besucher sind nicht belegt (Stand 12/2026).
+Lavrio (Lavrion, 37°43′N 24°04′E) steht an der West- und Nordwestseite einer kleinen Bucht, die einen Naturhafen bildet, 1,3 sm nördlich von Kap Fonias. Eine große Halde aus Erzabraum auf der südlichen Einfahrtsspitze und vier große Schornsteine auf den steilen Hängen hinter der Stadt sind auffällig. Mehrere Kais und Piers dienen Erzfrachtern, Autofähren, Fischern und Kleinfahrzeugen. Der Zentralkai ist 100 m lang und hat 5,3 m Wassertiefe, die L-förmige Passagierpier einen 130 m langen Liegeplatz mit 5 bis 7 m. Der Kopf der Nordmole zeigt Fl.G 3 s, 8 m, 9 sm (Stand 2025). Für Yachten bietet der Hafen nach der Beschreibung der Hafenbehörde Lavrio rund 200 Liegeplätze mit Wasser und Strom (Telefon 22920 22089, UKW 8); 1 sm südlich liegt die Olympic Marine mit 680 Liegeplätzen für Yachten bis etwa 40 bis 70 m, Werft und Kran (`src-web-predictwind-lavrion`, `src-web-ultimateglyfada-olympic-marine`). Die Angaben zu Tiefen (3 m und mehr) und Plätzen sind Fremdangaben; die Plätze für Besucher sind nicht belegt (Stand 12/2026).
 
 ### Kap Ergastiria
 
-Kap Ergastiria, das Ostende einer kleinen, hügeligen Halbinsel, bildet die nördliche Einfahrtsspitze der Bucht von Lavrio und zeigt Fl W 1,5s, 8 m, 4 sm (Stand 2025). **Rund 250 m südöstlich davon liegt ein Riff mit 5 m, durch eine Tonne bezeichnet.**
+Kap Ergastiria, das Ostende einer kleinen, hügeligen Halbinsel, bildet die nördliche Einfahrtsspitze der Bucht von Lavrio und zeigt Fl.W 1,5 s, 8 m, 4 sm (Stand 2025). **Rund 250 m südöstlich davon liegt ein Riff mit 5 m, durch eine Tonne bezeichnet.**

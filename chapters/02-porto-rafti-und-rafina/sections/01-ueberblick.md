@@ -26,11 +26,11 @@ Petalischer Golf zwischen Kap Sounion und Kap Mandili bis Kap Marathonas; Porto 
 
 ### Petalischer Golf
 
-Der Petalische Golf (Kolpos Petalion, 37°50′N 24°15′E) öffnet sich zwischen Kap Sounion und Kap Mandili 29 sm nordöstlich. Er liegt zwischen dem Festland und der Südwestseite des Südostendes von Euböa; seine Nordgrenze liegt bei Kap Marathonas, 29 sm nördlich von Kap Sounion. Die Strömung zwischen den Inseln des Golfs hängt stark vom vorherrschenden Wind ab.
+Der Petalische Golf (Kolpos Petalion, 37°50′N 24°15′E) öffnet sich zwischen Kap Sounion und Kap Mandili, das 29 sm nordöstlich liegt. Er liegt zwischen dem Festland und der Südwestseite des Südostendes von Euböa; seine Nordgrenze liegt bei Kap Marathonas, 29 sm nördlich von Kap Sounion. Die Strömung zwischen den Inseln des Golfs hängt stark vom vorherrschenden Wind ab.
 
 ### Porto Rafti
 
-Porto Rafti (Ormos Raftis, auch Ormos Markopoulou, 37°53′N 24°02′E) liegt an der Westseite des Golfs, 5,6 sm nordnordwestlich von Kap Mavrovouni, und ist nach Osten offen. Hinter der nördlichen Einfahrtsspitze erhebt sich der markante, 306 m hohe Berg Oros Perati; westlich des Buchtkopfs steigt das Land zu scharfen, felsigen Hügeln an. Die Ufer sind Ferienort mit zahlreichen Hotels und Villen.
+Porto Rafti (Ormos Raftis, auch Ormos Markopoulou, 37°53′N 24°02′E) liegt an der Westseite des Golfs, 5,6 sm nordnordwestlich von Kap Mavrovouni, und ist nach Osten offen. Hinter der nördlichen Einfahrtsspitze erhebt sich der markante, 306 m hohe Berg Oros Perati; westlich des Buchtkopfs steigt das Land zu scharfen, felsigen Hügeln an. An den Ufern liegt ein Ferienort mit zahlreichen Hotels und Villen.
 
 Die Bucht bietet viel Ankerraum, ist aber stellenweise recht tief, und der Halt ist schlechter als in Thoriko. Die besten Plätze liegen auf 15 m rund 0,5 sm südwestlich oder rund 0,2 sm nordöstlich von Kap Pounda.
 
@@ -40,7 +40,7 @@ Kap Koroni, die südliche Einfahrtsspitze, ist das Ende eines auffälligen, 131 
 
 ### Raftis
 
-Die 93 m hohe Insel Raftis liegt in der Einfahrt, 0,3 sm nordnordöstlich von Kap Koroni. Auf dem Gipfel steht eine große weiße Statue; das Feuer zeigt Fl W 2s, 95 m, 9 sm (Stand 2025). Das kleine, 16 m hohe Inselchen Raftopoula liegt 0,4 sm westnordwestlich davon. Beide Inseln kann man auf beiden Seiten passieren.
+Die 93 m hohe Insel Raftis liegt in der Einfahrt, 0,3 sm nordnordöstlich von Kap Koroni. Auf dem Gipfel steht eine große weiße Statue; das Feuer zeigt Fl.W 2 s, 95 m, 9 sm (Stand 2025). Das kleine, 16 m hohe Inselchen Raftopoula liegt 0,4 sm westnordwestlich davon. Beide Inseln kann man auf beiden Seiten passieren.
 
 ### Perati
 

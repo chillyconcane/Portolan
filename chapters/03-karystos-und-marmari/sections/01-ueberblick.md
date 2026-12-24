@@ -26,7 +26,7 @@ Kap Mandili als südöstliche Einfahrtsspitze, Insel Mandili mit hohem Feuer, Pa
 
 ### Kap Mandili
 
-Kap Mandili (37°57′N 24°31′E) ist die südöstliche Einfahrtsspitze des Petalischen Golfs. Die 87 m hohe Insel Mandili liegt 0,5 sm südsüdöstlich davon. Nahe ihrem Südostende steht auf einem auffälligen, 8 m hohen Bauwerk ein Feuer: Fl(3) W 20s, 83 m, 15 sm (Stand 2025). Die Passage zwischen Insel und Küste ist tief.
+Kap Mandili (37°57′N 24°31′E) ist die südöstliche Einfahrtsspitze des Petalischen Golfs. Die 87 m hohe Insel Mandili liegt 0,5 sm südsüdöstlich davon. Nahe ihrem Südostende steht auf einem auffälligen, 8 m hohen Bauwerk ein Feuer: Fl(3)W 20 s, 83 m, 15 sm (Stand 2025). Die Passage zwischen Insel und Küste ist tief.
 
 ### Bucht von Karystos
 
@@ -34,8 +34,8 @@ Die große Bucht von Karystos (Ormos Karistou, 37°59′N 24°26′E) liegt an d
 
 ### Paximadhi
 
-Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi und zeigt Fl W 5s, 27 m, 4 sm (Stand 2025).
+Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi und zeigt Fl.W 5 s, 27 m, 4 sm (Stand 2025).
 
 ### Karystos
 
-Die Stadt Karystos steht am Kopf der Bucht; in ihrer Mitte steht eine auffällige weiße Kirche. Der kleine Hafen mit Kais wird von zwei Wellenbrechern gebildet, hat 2,6 bis 5 m und dient Kleinfahrzeugen und örtlichen Fähren. Am Westwellenbrecher wird gebaut (Stand 2007). Der Kopf der Innenpier zeigt 2 F R senkrecht, 8 m, 3 sm (Stand 2025).
+Die Stadt Karystos steht am Kopf der Bucht; in ihrer Mitte steht eine auffällige weiße Kirche. Der kleine Hafen mit Kais wird von zwei Wellenbrechern gebildet, hat 2,6 bis 5 m und dient Kleinfahrzeugen und örtlichen Fähren. Am Westwellenbrecher wurde 2007 noch gebaut; ob die Arbeiten abgeschlossen sind, ist nicht belegt (Stand 12/2026). Der Kopf der Innenpier zeigt 2 F.R senkrecht, 8 m, 3 sm (Stand 2025).

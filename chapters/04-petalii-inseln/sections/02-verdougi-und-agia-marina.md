@@ -20,7 +20,7 @@ Nordteil zwischen Kap Marathonas und Kap Strongilo durch Inselchen und Felsen ei
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.8, S. 234–235. Feuer Pub. 113 (Nov. 2025) Nr. 16272, 16276, 16280, 16284, 16285; Kouneli nach Position den Stouronisia zugeordnet. Nea Stira und Rozani (Nr. 16269, 16270) im Band noch nicht beschrieben. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.8, S. 234–235. Feuer Pub. 113 (Nov. 2025) Nr. 16272, 16276, 16280, 16284, 16285; Kouneli nach Position den Stouronisia zugeordnet. Nea Stira und Rozani (Nr. 16269, 16270) stehen in Abschnitt 3.2. Keine Freigabe.
 
 ## Manuskript
 
@@ -38,16 +38,16 @@ Trokhalos, ein Kleinfahrzeughafen hinter zwei Wellenbrechern, liegt 3,2 sm nord�
 
 ### Kap Agia Marina
 
-Kap Agia Marina (38°12′N 24°05′E), 4,7 sm nordnordöstlich von Kap Marathonas, ist ein steiles, 217 m hohes Vorgebirge und zeigt Fl(3) W 15s, 17 m, 7 sm (Stand 2025).
+Kap Agia Marina (38°12′N 24°05′E), 4,7 sm nordnordöstlich von Kap Marathonas, ist ein steiles, 217 m hohes Vorgebirge und zeigt Fl(3)W 15 s, 17 m, 7 sm (Stand 2025).
 
 ### Verdougi-Inseln
 
-Die Verdougi-Inseln (Nisidhes Verdhouyi), eine Gruppe von vier Inselchen, liegen 1,6 sm ostsüdöstlich von Kap Agia Marina. Das nordwestliche Inselchen zeigt Fl W 3s, 17 m, 6 sm, verdeckt durch das Inselchen Parthenopi, das südöstliche Fl(2) W 16s, 10 m, 6 sm (Stand 2025). Das Fahrwasser westlich der Gruppe hat mindestens 11 m, das östliche ist tief und frei.
+Die Verdougi-Inseln (Nisidhes Verdhouyi), eine Gruppe von vier Inselchen, liegen 1,6 sm ostsüdöstlich von Kap Agia Marina. Das nordwestliche Inselchen zeigt Fl.W 3 s, 17 m, 6 sm, verdeckt durch das Inselchen Parthenopi, das südöstliche Fl(2)W 16 s, 10 m, 6 sm (Stand 2025). Das Fahrwasser westlich der Gruppe hat mindestens 11 m, das östliche ist tief und frei.
 
 ### Stouronisia
 
-Petousi, 2 sm nordnordwestlich von Kap Strongilo, ist das südwestliche Inselchen der Stouronisia, einer Gruppe von Inselchen und Felsen an der Ostseite des Hauptfahrwassers. Fonias, 3,5 sm ostsüdöstlich von Kap Agia Marina, ist ihr nordwestliches Inselchen. **Rund 0,8 sm nordwestlich von Fonias liegt eine Untiefe mit 3,7 m.** Das Inselchen Kouneli in derselben Gruppe zeigt Fl WR 1,5s, 10 m, 5/3 sm (Stand 2025).
+Petousi, 2 sm nordnordwestlich von Kap Strongilo, ist das südwestliche Inselchen der Stouronisia, einer Gruppe von Inselchen und Felsen an der Ostseite des Hauptfahrwassers. Fonias, 3,5 sm ostsüdöstlich von Kap Agia Marina, ist ihr nordwestliches Inselchen. **Rund 0,8 sm nordwestlich von Fonias liegt eine Untiefe mit 3,7 m.** Das Inselchen Kouneli in derselben Gruppe zeigt Fl.WR 1,5 s, 10 m, 5/3 sm (Stand 2025).
 
 ### Agia Marina
 
-Die Bucht Agia Marina (Ormos Ayias Marinas) öffnet sich dicht südlich von Kap Agia Marina und bietet kleinen Fahrzeugen in ihrem Nordwest- und Südwestwinkel guten Ankergrund. Bei Nordwind fallen gelegentlich heftige Böen ein. Der Kopf der Pier zeigt Fl G 3s, 8 m, 4 sm (Stand 2025). **Vor dem Nordufer der Bucht liegt an der Südseite einer Marineeinrichtung ein Sperrgebiet, dessen Grenzen in der Seekarte stehen; einfahren darf man nur mit Erlaubnis.**
+Die Bucht Agia Marina (Ormos Ayias Marinas) öffnet sich dicht südlich von Kap Agia Marina und bietet kleinen Fahrzeugen in ihrem Nordwest- und Südwestwinkel guten Ankergrund. Bei Nordwind fallen gelegentlich heftige Böen ein. Der Kopf der Pier zeigt Fl.G 3 s, 8 m, 4 sm (Stand 2025). **Vor dem Nordufer der Bucht liegt, an der Südseite einer Marineeinrichtung, ein Sperrgebiet, dessen Grenzen in der Seekarte stehen; einfahren darf man nur mit Erlaubnis.**
