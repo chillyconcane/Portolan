@@ -34,3 +34,5 @@ Für Jounieh und weitere mögliche Abfertigungsorte sind Zuständigkeiten, Öffn
 **Syrien, Stand 7. Dezember 2026.** Für deutsche Staatsangehörige besteht Visumpflicht. Eine Visumerteilung ist nicht an jedem Grenzübergang gesichert. Daraus folgt keine gesicherte Einreisemöglichkeit über Al-Lādhiqīya. Yachtzulassung und Bearbeitungsdauer müssen vor jeder Planung verbindlich geklärt sein. Es gilt eine deutsche Reisewarnung; konsularische Hilfe ist nur äußerst eingeschränkt möglich.
 
 Für beide Länder kann ohne ausdrückliche Bestätigung keine praktisch nutzbare Yachtabfertigung eingeplant werden. Die Sicherheitsbewertung in den Abschnitten 6.4 und 6.5 steht jeder Etappenplanung voran.
+
+Amtlich nicht bestätigt, Stand 12/2026: für den Libanon das Verfahren der Einreise und Yachtabfertigung über See samt Seegrenzhafen, für Syrien die praktisch nutzbare Yachtzulassung. Die Reisewarnung für Syrien bleibt davon unberührt.

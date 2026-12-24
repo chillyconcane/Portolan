@@ -32,3 +32,5 @@ Besonders kritisch sind Verbindungen zwischen Israel einerseits und dem Libanon 
 Vor dem Auslaufen müssen Ausklarierung, nächster zugelassener Einreisehafen und die dort verlangten Vorabmeldungen zusammenpassen. Eine verspätete Ankunft kann andere Auswirkungen haben als eine geänderte Route; beides ist mit der jeweils zuständigen Stelle zu klären. Falls das nächste Ziel nicht mehr anlaufbar ist, muss ein rechtlich und nautisch erreichbarer Ausweichhafen bestehen.
 
 Für eine belastbare Vorbereitung sind Antworten zu Datum, Schiff und Crew schriftlich festzuhalten. Die Bestätigung einer Marina reicht nur für deren eigenen Zuständigkeitsbereich. Widersprechen sich Hafen, Agent und Grenzbehörde, darf daraus nicht durch Auswahl der bequemsten Auskunft eine vermeintliche Freigabe entstehen.
+
+Amtlich nicht bestätigt, Stand 12/2026: ob und unter welchen Bedingungen Hafenfolgen zwischen Israel, Libanon und Syrien zulässig sind. Ein Zwischenstopp in Zypern ist weder Genehmigung noch Umgehung.

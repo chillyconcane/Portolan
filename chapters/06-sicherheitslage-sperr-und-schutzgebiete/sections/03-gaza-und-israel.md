@@ -38,3 +38,5 @@ Das Wrack des U-Boots *Scirè* vor Ḥefa ist ein Kriegsgrab und kein frei nutzb
 Ausländischen Schiffen ist die Einfahrt in das Sicherheitsgebiet vor Gaza nach Pub. 140 (Stand 2026) verboten; die israelische Marine setzt dort eine Seeblockade durch, überwacht Fahrzeuge in der Annäherung über UKW-Kanal 16 und kann sie kontrollieren. In ein südwestlich anschließendes Gebiet darf kein Fahrzeug einfahren, dort kann scharfe Munition am Grund liegen. Vor der israelischen Küste liegen außerdem Schieß- und Bombenübungsgebiete, die meisten mit dauerhaftem Einfahrverbot. Übungen kündigt Haifa Radio in der Regel mindestens 24 Stunden vorher an, sie können aber auch kurzfristig stattfinden.
 
 Um die Gasförderanlagen Mari-B vor Aschdod und Karish vor der Nordküste gilt nach Pub. 132 (2026) jeweils im Umkreis von 5 sm eine Meldepflicht: Wer einfährt, nennt über UKW-Kanal 16 der Anlage, dem Seenotleitzentrum Haifa oder der Marine den Namen seines Fahrzeugs.
+
+Amtlich nicht bestätigt, Stand 12/2026: die heutigen Sperr- und Sicherheitszonen vor Gaza und Israel einschließlich der Zonen um Offshore-Plattformen. Aus älteren Angaben lässt sich keine sichere Grenze ableiten.

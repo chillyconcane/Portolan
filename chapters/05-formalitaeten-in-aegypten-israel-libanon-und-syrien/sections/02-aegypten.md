@@ -34,3 +34,5 @@ Deutsche Staatsangehörige benötigen ein Visum, Stand 7. Dezember 2026. Die fü
 Yachtzulassung, erlaubte Küstenfahrt und Gebühren sind vor dem Anlauf verbindlich zu klären. Für Būr Saʿīd sind deshalb weder Gebührenfreiheit noch ein fester Gesamtbetrag bestätigt. Ein bestätigter Kostenplan muss Hafen, Agent, Zoll und weitere Leistungen auseinanderhalten.
 
 Die Suezpassage benötigt ein eigenes Verfahren bei der Kanalbehörde, einschließlich der Bestätigung von Fahrtvorgaben, Lotsen, Dauer und Kosten. Der Kanal liegt außerhalb des in Abschnitt 1.3 abgegrenzten Reviers.
+
+Amtlich nicht bestätigt, Stand 12/2026: die aktuelle Yachtabfertigung, die Küstenfahrerlaubnis und die Gebühren. Die Angaben zum Stand 2024 sind kein Ersatz für eine Bestätigung der zuständigen Behörde vor dem Anlauf.

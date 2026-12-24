@@ -38,3 +38,5 @@ Die israelische Mitteilung 037/2026 vom 28. Februar 2026 verlangt vor dem Kurs a
 Die Originalmeldung ist am 7. Dezember 2026 nachgelesen; eine vollständige Prüfung aller späteren Änderungen steht aus. Vor der Abfahrt müssen deshalb erreichbare Meldestelle, aktuelle Kontaktdaten und heutige Anlaufmöglichkeit bestätigt werden. Weder ETA-IL noch Liegeplatzzusage erledigen die nautische Sicherheitsabfertigung.
 
 Für die spätere Ausreise sind Anmeldung, Ausklarierung und nächster zulässiger Hafen ebenfalls vorab zu klären.
+
+Amtlich nicht bestätigt, Stand 12/2026: die heutige Gültigkeit der Yachtmeldung nach Mitteilung 037/2026, mögliche Folgeregeln und die zugelassenen Ein- und Ausreisehäfen. Meldestelle, Vorlauf und Häfen sind vor der Reise bei der zuständigen Stelle zu erfragen.

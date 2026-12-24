@@ -38,3 +38,5 @@ Für die Empfangsplanung im Bereich Zypern, Haifa, Alexandria und Al-Lādhiqīya
 Ein amtlicher Internetzugang ist das Vorhersageportal des zyprischen Wetterdienstes. Es nennt für sein NAVTEX-Wetterprodukt die Ausgabezeiten 05:00 und 16:00 UTC. Das sind Veröffentlichungszeiten des Produkts, keine bestätigten Funksendeplätze. Das WMO-IMO-Portal WWMIWS führt unter METAREA III Vorhersagen und Warnungen für das östliche Mittelmeer sowie das zyprische NAVTEX-Produkt. Die dortige Bereitstellung kann verzögert oder unterbrochen sein; maßgeblich bleibt der nationale Dienst.
 
 Bei jeder Meldung sind Ausgabezeit, Gültigkeitszeitraum und Zeitzone zu beachten. Die erreichbaren Internetprodukte ersetzen weder einen vollständigen aktuellen Funkbetriebsplan noch den Empfangstest an Bord.
+
+Amtlich nicht bestätigt, Stand 12/2026: die aktuellen NAVTEX-Stationen und Funkbetriebsdaten sowie die amtlichen Warngebiete für diese Route. Ein Sendeplan aus älteren Veröffentlichungen gilt nicht als aktuell.

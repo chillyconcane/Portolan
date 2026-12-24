@@ -32,3 +32,5 @@ Im Libanon sind die **Palm Islands Nature Reserve** vor Ṭarābulus und **Tyre 
 Im Golf von Sallūm und bei Rosh HaNiqra sind Schutzgebietsgrenzen und Nutzungsregeln vor einer Annäherung amtlich festzustellen. Ohne diese Bestätigung lässt sich weder ein bestimmter Bereich noch eine Tätigkeit als zulässig einplanen. Bei Sallūm ist zusätzlich die Schließung der Bucht zu beachten; ein Naturschutzstatus hebt diese Beschränkung nicht auf.
 
 Vor einer Annäherung sind der genaue Gebietsplan, die zuständige Verwaltung und die Regeln für die beabsichtigte Tätigkeit erforderlich. Wo ein Ankern untersagt oder die Grenze ungeklärt ist, darf eine vermeintlich freie Sandfläche nicht als Erlaubnis ausgelegt werden. Eine belegte Erlaubnis zum Befahren sagt wiederum nichts über Landgang oder Fischerei aus.
+
+Amtlich nicht bestätigt, Stand 12/2026: die aktuellen Gebietsgrenzen und Nutzungsregeln für Sallūm und Rosh HaNiqra sowie die Befahrens-, Anker- und Landgangsregeln für Palm Islands und Tyre Beach.
