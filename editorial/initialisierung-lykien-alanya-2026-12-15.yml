@@ -33,6 +33,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: '6 Orte ohne Position: Ovacık, Göksu-Mündung, Susanoğlu, Karaduvar, Deli Burnu, Ölterminal Yumurtalık.'
-  richtung: Positionen aus Seekarte oder Feuerverzeichnis nachtragen.
+  richtung: 'Positionen aus Seekarte oder Feuerverzeichnis nachtragen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Browser-Nachlauf 23.12.2026: Susanoğlu ergänzt (OpenStreetMap, Nominatim, ODbL, Abruf 23.12.2026; Ortsmitte, 1000 m, nicht gegen Seekarte geprüft). Nicht ermittelt: Ovacık (die gefundene Ortschaft Ovacık bei Silifke liegt im Binnenland, Zuordnung zum Hafenort nicht belegt), Göksu-Mündung (OSM nennt nur das Deltaschutzgebiet, keine Mündungsposition), Ölterminal Yumurtalık (kein OSM-Treffer); Seekarte nötig. Deli Burnu und Karaduvar schon früher aus Pub. 113 ergänzt.'
-  status: offen
+  status: entschieden
