@@ -56,9 +56,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Die Kıyı İstanbul Marina nennt auf der Betreiberseite keine Liegeplatzanzahl.
-  richtung: Betreiber im Nachlauf fragen.
+  richtung: 'Betreiber im Nachlauf fragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Betreiberseite nennt weiter keine Liegeplatzzahl; Drittseiten widersprechen sich (550 bis 720 Liegeplätze, 539 im Wasser laut Marinaverzeichnissen). Ohne Betreiberangabe keine Zahl in den Text.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: book
   art: fakt
@@ -73,9 +73,9 @@ befunde:
   schweregrad: gering
   befund: Die Positionen aus dem Leuchtfeuerverzeichnis sind Feuerpositionen, keine Hafenpositionen; OSM-Koordinaten wurden
     nicht als Buchposition übernommen.
-  richtung: Hafenpositionen nur mit belegter Quelle ergänzen.
+  richtung: 'Hafenpositionen nur mit belegter Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für Hafenpositionen liegt außer der Feuerposition keine belegte Quelle vor (Pub. 113, Nov. 2025); OSM-Koordinaten wurden bewusst nicht übernommen.'
-  status: offen
+  status: entschieden
 - id: b-011
   abschnitt: book
   art: fakt
@@ -120,6 +120,6 @@ befunde:
   schweregrad: gering
   befund: 'Büyükçekmece: grünes und rotes Feuer bei 40°57,7′ N 28°39,5′/28°39,6′ E stehen nicht in Pub. 113 (November 2025);
     nächste Einträge Soyak 17093/17093.1.'
-  richtung: Zuordnung an der Seekarte prüfen (Nachlauf).
+  richtung: 'Zuordnung an der Seekarte prüfen (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt bei Büyükçekmece nur Nr. 17092 (Değirmen Burnu, 40°57,6′ N 28°37,3′ E) und Soyak Nr. 17093/17093.1 (40°57,5′/57,8′ N 28°40,3′/41,1′ E); die Feuer bei 28°39,5′/39,6′ E sind darin nicht enthalten. Zuordnung nur an der Seekarte.'
-  status: offen
+  status: entschieden
