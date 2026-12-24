@@ -38,7 +38,7 @@ Die Lichaden (Nisoi Likhadhes), eine Gruppe niedriger Inselchen und Felsen, lieg
 
 ### Strongyli
 
-Strongyli (Nisis Strongili), das südliche Inselchen der Lichaden, ist niedrig und liegt 1,1 sm südsüdwestlich von Kap Lithada. Nahe seiner Nordspitze steht ein auffälliger Schrein; das Feuer auf dem Gipfel zeigt Fl(2) WR 10s, 41 m, 12/9 sm (Stand 2025). Die Strongyli-Passage (Dhiavlos Strongilis) nördlich der Insel hat in der Mitte mindestens 12 m, ihr Fahrwasser ist aber sehr eng; besonders nachts wird sie nicht empfohlen.
+Strongyli (Nisis Strongili), das südliche Inselchen der Lichaden, ist niedrig und liegt 1,1 sm südsüdwestlich von Kap Lithada. Nahe seiner Nordspitze steht ein auffälliger Schrein; das Feuer auf dem Gipfel zeigt Fl(2)WR 10 s, 41 m, 12/9 sm (Stand 2025). Die Strongyli-Passage (Dhiavlos Strongilis) nördlich der Insel hat in der Mitte mindestens 12 m, ihr Fahrwasser ist aber sehr eng; besonders nachts wird sie nicht empfohlen.
 
 ### Research Rock
 
@@ -46,23 +46,23 @@ Strongyli (Nisis Strongili), das südliche Inselchen der Lichaden, ist niedrig u
 
 ### Kap Knimis
 
-Kap Knimis, eine niedrige, vorspringende Spitze, liegt 1 sm südlich von Strongyli und zeigt Fl WR 2s, 6 m, 6/3 sm (Stand 2025). Die Hauptdurchfahrt führt zwischen Kap Knimis und Strongyli hindurch und ist bis auf Research Rock tief und frei.
+Kap Knimis, eine niedrige, vorspringende Spitze, liegt 1 sm südlich von Strongyli und zeigt Fl.WR 2 s, 6 m, 6/3 sm (Stand 2025). Die Hauptdurchfahrt führt zwischen Kap Knimis und Strongyli hindurch und ist bis auf Research Rock tief und frei.
 
 ### Kammena Vourla
 
-Im Dorf Kammena Vourla, 2 sm westsüdwestlich des Feuers Kap Knimis, steht ein auffälliges Hotel. Die Marina (Liegeplätze und Tiefen nicht belegt, Stand 12/2026) zeigt am Kopf der Nordostmole Fl R 4s, 7 m, 6 sm, am Kopf der Südwestmole Fl G 4s, 8 m, 6 sm (Stand 2025).
+Im Dorf Kammena Vourla, 2 sm westsüdwestlich des Feuers Kap Knimis, steht ein auffälliges Hotel. Die Marina (Liegeplätze und Tiefen nicht belegt, Stand 12/2026) zeigt am Kopf der Nordostmole Fl.R 4 s, 7 m, 6 sm, am Kopf der Südwestmole Fl.G 4 s, 8 m, 6 sm (Stand 2025).
 
 ### Malischer Golf
 
-Der Malische Golf (Maliakos Kolpos, 38°52′N 22°38′E) schneidet in das griechische Festland ein; seine Grenzen sind nicht klar festgelegt. Im weitesten Sinn reicht er im Südosten bis Kap Knimis und im Nordosten bis Kap Drepano. Als eigentlicher Golf gilt der innere Teil zwischen Kap Chiliomili und Kap Karavofanaro 1,6 sm nördlich. **Der Südteil des Golfs ist flach und darf ohne Ortskenntnis nicht angesteuert werden.** Im Westteil ankert man nach Belieben auf 18 bis 27 m. Der Fischerhafen Agios Serafeim zeigt am Südostende Fl G 3s, am Nordwestende Q G, je 8 m, 3 sm (Stand 2025).
+Der Malische Golf (Maliakos Kolpos, 38°52′N 22°38′E) schneidet in das griechische Festland ein; seine Grenzen sind nicht klar festgelegt. Im weitesten Sinn reicht er im Südosten bis Kap Knimis und im Nordosten bis Kap Drepano. Als eigentlicher Golf gilt der innere Teil zwischen Kap Chiliomili und Kap Karavofanaro 1,6 sm nördlich. **Der Südteil des Golfs ist flach und darf ohne Ortskenntnis nicht angesteuert werden.** Im Westteil ankert man nach Belieben auf 18 bis 27 m. Der Fischerhafen Agios Serafeim zeigt am Südostende Fl.G 3 s, am Nordwestende Q.G, je 8 m, 3 sm (Stand 2025).
 
 ### Kap Drepano
 
-Kap Drepano, eine niedrige, sandige Spitze 5,5 sm nordnordwestlich von Kap Knimis, zeigt Fl W 6s, 7 m, 5 sm (Stand 2025).
+Kap Drepano, eine niedrige, sandige Spitze 5,5 sm nordnordwestlich von Kap Knimis, zeigt Fl.W 6 s, 7 m, 5 sm (Stand 2025).
 
 ### Kap Chiliomili
 
-Kap Chiliomili, eine niedrige Spitze 7 sm nordwestlich von Kap Knimis, ist von einer Untiefe gesäumt. Das Feuer auf einem auffälligen, 8 m hohen Turm zeigt Fl(3) W 15s, 10 m, 10 sm (Stand 2025).
+Kap Chiliomili, eine niedrige Spitze 7 sm nordwestlich von Kap Knimis, ist von einer Untiefe gesäumt. Das Feuer auf einem auffälligen, 8 m hohen Turm zeigt Fl(3)W 15 s, 10 m, 10 sm (Stand 2025).
 
 ### Bucht Achinos
 

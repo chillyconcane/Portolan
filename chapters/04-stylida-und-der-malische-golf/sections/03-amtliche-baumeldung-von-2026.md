@@ -28,4 +28,4 @@ Im Kanal von Stylida laufen Vertiefungsarbeiten; Durchfahrt, Ankern und weitere 
 
 ### Kanal von Stylida
 
-**Im Kanal von Stylida wird vertieft. Durchfahrt, Ankern und weitere Tätigkeiten sind für Schiffe und Sportboote verboten (Stand Dezember 2026).** Die gebaggerte Tiefe der Zufahrt kann sich mit den Arbeiten ändern; vor einer Anfahrt fragt man beim Hafenamt nach dem aktuellen Stand. Ob die Sperrung (HNHS NAVWARN 1146/2026) aufgehoben ist und was die Warnung im Einzelnen vorschreibt, ist nicht belegt (Stand 12/2026); im Januar 2026 lief in der Hafenrinne bereits ein Frachter auf Grund (`src-web-hnhs-navwarns`).
+**Im Kanal von Stylida wird vertieft. Durchfahrt, Ankern und weitere Tätigkeiten sind für Schiffe und Sportboote verboten (Stand Dezember 2026).** Die gebaggerte Tiefe der Zufahrt kann sich mit den Arbeiten ändern; vor einer Anfahrt fragt man beim Hafenamt nach dem aktuellen Stand. Ob die Sperrung (HNHS NAVWARN 1146/2026) aufgehoben ist und was die Warnung im Einzelnen vorschreibt, ist nicht belegt (Stand 12/2026); im Januar 2026 lief in der Hafenrinne bereits ein Frachter auf Grund.
