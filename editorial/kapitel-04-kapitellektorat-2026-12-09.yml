@@ -25,7 +25,8 @@ befunde:
   schweregrad: mittel
   befund: Molenfeuer Piran ohne Höhe und Tragweite, alle anderen Feuer im Kapitel und in 3.3 mit. (K-03)
   richtung: Aus Pub. 113 Nr. 11852 und 11856 ergänzen; Faktenpunkt #1305.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Bereits im Text (Nachlauf 22.12.2026): Molenfeuer Nr. 11852 (Fl G 3s, 7 m, 4 sm) und 11856 (Fl R 3s, 7 m, 4 sm) nach Pub. 113 (Nov. 2025), am 24.12.2026 gegen Feuerverzeichnis-Auszug geprüft; Befund nur nicht nachgeführt."
 - id: b-004
   abschnitt: sec-04-02-piran
   art: fakt
@@ -33,7 +34,8 @@ befunde:
   befund: „Nordspitze der Halbinsel“ für Rt Madona; nach Karte West- bzw. Nordwestspitze. Zusammen mit F-2 kein stimmiges Lagebild. (K-04)
   richtung: Gegen Seekarte 02 und Pub. 131 Abschn. 20.18 prüfen, mit F-2 korrigieren; Faktenpunkt #1305.
   frage: Ist Rt Madona die Nord- oder die Westspitze der Halbinsel?
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Bereits im Text (Nachlauf 22.12.2026): Feuer Rt Madona (Nr. 11848, 45°31,8'N 13°33,8'E) steht an der West- bis Nordwestspitze, Hafeneinfahrt rund 0,3 sm südsüdöstlich; Pub. 131 (2026) 20.18 stützt die Lage der Stadt auf der Halbinsel. Befund nur nicht nachgeführt."
 - id: b-005
   abschnitt: sec-04-03-portoroz
   absatz: 1
