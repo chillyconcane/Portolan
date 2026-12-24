@@ -16,7 +16,7 @@ Der Abschnitt beschreibt den Golfe de Fos mit Seegang, Strom, Landmarken, der Ve
 
 ## Kurzbeschreibung
 
-Golf zwischen Rhône-Mündung und Cap Couronne, nach Süden offen, schwere See bei Südwest und Südost, schwacher Windstrom, Landmarken an West-, Nord- und Ostufer, Verkehrsüberwachung auf UKW 12, Vorrang tiefgehender Schiffe, Ankern außerhalb der Verbotsflächen, Ankergebiete Ost, West und Nord, Löschflugzeuge, Industriehafen Fos mit Richtfeuern, Yachthafen Saint-Gervais.
+Golf zwischen Rhône-Mündung und Cap Couronne, nach Süden offen, schwere See bei Südwest und Südost, schwacher Windstrom, Landmarken an West-, Nord- und Ostufer, Verkehrsüberwachung auf UKW 12, Vorrang tiefgehender Schiffe, Ankern außerhalb der Verbotsflächen, Ankergebiete Ost, West und Nord, Löschflugzeuge, Industriehafen Fos mit Richtfeuern, Yachthafen Saint-Gervais mit Liegeplätzen und Tiefen, Windpark Provence Grand Large.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–166; 9.19, S. 167; Feuer Pub. 113 (Nov. 2025) Nr. 6396, 6400, 6456, 6460, 6464. Keine Freigabe.
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Windpark Provence Grand Large (Betrieb seit 2025) als Hinweis ergänzt; Kennzeichnung nicht belegt. Keine Freigabe.
+
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Hafenblock Saint-Gervais aus 4.1 hierher verschoben (b-007); Fos knapp, Quellen ausgeschöpft (Industriehafen ohne Yachtplätze). Keine Freigabe.
 
 ## Manuskript
 
@@ -57,6 +59,13 @@ Der Industriehafen an der Nordseite des Golfs hat große Becken für Erz, Öl, F
 ### Saint-Gervais
 
 Ein großer, durch einen Wellenbrecher geschützter Yachthafen liegt an der Ostseite der Pointe de Saint-Gervais, 2 sm ostnordöstlich des Bassin Nr. 4. Nahe dem Hafen steht das 45 m hohe Feuer Saint-Gervais.
+
+#### Hafen Saint-Gervais (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Der Hafen von Fos-sur-Mer hat 840 Liegeplätze und 35 Gastplätze am Quai der Capitainerie, für Boote bis 15 m und 2,8 m Tiefgang; Tel. +33 4 42 47 70 57, UKW 9. Die Wassertiefen betragen an der Außenmole 3,5 m, im Vorhafen 3 m und im Becken 2,5 bis 2,8 m.
+(Hafenführer Figaro Nautisme und Betreiberseiten, Abruf 24.12.2026.)
 
 #### Feuer
 

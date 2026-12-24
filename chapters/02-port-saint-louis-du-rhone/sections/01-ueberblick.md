@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Port-Saint-Louis-du-Rhône am Canal Saint-Louis mit Was
 
 ## Kurzbeschreibung
 
-Hafen an der Westseite des Golfe de Fos, Kanal mit Schleuse zur Grand Rhône als üblicher Zugang statt der Flussbarre, Wasserstand bei Nord und Südost, Zufahrt über das Hauptfahrwasser und ein 180 m breites Fahrwasser, Kanal mit 7,9 m, Mole, Muschelzuchtflächen, Ankerplatz, Port de Carteau mit Richtfeuer.
+Hafen an der Westseite des Golfe de Fos, Kanal mit Schleuse zur Grand Rhône als üblicher Zugang statt der Flussbarre, Wasserstand bei Nord und Südost, Zufahrt über das Hauptfahrwasser und ein 180 m breites Fahrwasser, Kanal mit 7,9 m, Mole, Muschelzuchtflächen, Ankerplatz, Yachthafen im Bassin Saint-Louis mit Gastplätzen am Ponton A und Versorgung, Fischereihafen Port de Carteau mit Richtfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–164; 9.18, S. 166; Feuer Pub. 113 (Nov. 2025) Nr. 6404, 6408. Keine Freigabe.
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port-Saint-Louis nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Hafenblock dem Yachthafen Port-Saint-Louis zugeordnet (Hafenbüro Quai des Commandants Favier, Betreiber, Ponton A gehören dorthin, b-003) und um Liegeplätze, Versorgung und Bürozeiten ergänzt (bord-de-mer.com, Abruf 24.12.2026); Port de Carteau als Fischereihafen mit Slipanlage, Yachtangaben nicht belegt. Keine Freigabe.
 
 ## Manuskript
 
@@ -44,16 +46,17 @@ Man kommt über das Hauptfahrwasser des Golfs, das auf 24 m gebaggert ist und na
 
 Etwa 1 sm südöstlich des Molenkopfes kann auf 7 bis 10 m geankert werden.
 
+#### Yachthafen Port-Saint-Louis (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Der Yachthafen liegt im Bassin Saint-Louis am Westende des Kanals und ist bei jedem Wasserstand von See her erreichbar. Er hat rund 338 Liegeplätze für Dauerlieger und 33 Gastplätze; die Gäste liegen am Ponton A. Die Hafenführer geben die Wassertiefe mit 6 bis 7 m an. Wasser und Strom (16 A) gibt es an den Pontons, dazu eine Selbstbedienungstankstelle. Betreiber ist die Société publique locale Nautisme Mer et Développement Port Saint-Louis Provence. Das Hafenbüro liegt am Quai des Commandants Favier (Tel. +33 4 42 86 39 11, UKW 9) und ist im Sommer von 8 bis 13 und von 13.30 bis 18 Uhr besetzt. Beim Öffnen der Schleuse kann im Hafen starker Strom stehen. Wer von der Rhône kommt, meldet sich zuerst bei der Schleuse (siehe Abschnitt 2.2).
+(Hafenführer Figaro Nautisme; Hafenverzeichnis bord-de-mer.com, Abruf 24.12.2026.)
+
 #### Feuer
 
 Feuer (alle Stand 2025): Canal Saint-Louis, Südmole Q.WR, Feuerhöhe 14 m, Tragweite weiß 10 sm, rot 8 sm, weiß 072°–267,5°, weißer Turm mit rotem Kopf; Port-Saint-Louis-du-Rhône Dir Q.W, Feuerhöhe 15 m, Tragweite 10 sm, verstärkt 262°–265°.
 
 ### Port de Carteau
 
-Der kleine Hafen an der Südwestseite des Golfs, 0,5 sm südlich der Einfahrt in den Canal Saint-Louis, dient vor allem der Fischerei. Ein Richtfeuer zeigt die Einfahrt an.
-
-#### Hafenbüro und Liegeplätze (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
-
-Das Hafenbüro liegt am Quai des Commandants Favier (Tel. +33 4 42 86 39 11, UKW 9, Bürozeiten saisonabhängig). Der Hafen ist geschützt gegen Wind und Seegang; die Wassertiefe beträgt 6 bis 7 m, die Gastplätze liegen am Ponton A. Betreiber ist die Société publique locale Nautisme Mer et Développement Port Saint-Louis Provence. Wer von der Rhône einfährt, meldet sich zuerst bei der Schleuse (siehe Abschnitt 2.2).
+Der kleine Hafen an der Südwestseite des Golfs, 0,5 sm südlich der Einfahrt in den Canal Saint-Louis, dient vor allem der Fischerei. Ein Richtfeuer zeigt die Einfahrt an. Am Fischereihafen liegt eine Slipanlage. Gastplätze, Wassertiefen und Versorgung für Yachten sind für Carteau nicht belegt (Stand 12/2026); Yachten laufen den Yachthafen Port-Saint-Louis an.

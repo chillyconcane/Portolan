@@ -82,3 +82,84 @@ checks:
   report: editorial/lektorat-schlusskorrektur-2026-12-24.md
   note: Q4.3
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 89af7ad61bae42e05d15cc4a0b6be5f9929678f9
+  digests:
+    sec-01-01-ueberblick: sha256:7510b91beb4bd150
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:662e9bdf74eba6f4
+    sec-02-01-ueberblick: sha256:2da4d49177daa202
+    sec-02-02-schleuse-und-aussenbereich: sha256:993eb0f8fe0ce4d7
+    sec-03-01-ueberblick: sha256:695643e8ee5cdfff
+    sec-03-02-port-de-bouc-und-caronte: sha256:87fc4271deed9642
+    sec-04-01-ueberblick: sha256:d0be33e04e1de3c7
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:ed5cece4ee814203
+  report: editorial/lektorat-nachpruefung-q44-2026-12-24.md
+  note: Q4.4, Nachprüfung nach Umsetzung
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 89af7ad61bae42e05d15cc4a0b6be5f9929678f9
+  digests:
+    sec-01-01-ueberblick: sha256:7510b91beb4bd150
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:662e9bdf74eba6f4
+    sec-02-01-ueberblick: sha256:2da4d49177daa202
+    sec-02-02-schleuse-und-aussenbereich: sha256:993eb0f8fe0ce4d7
+    sec-03-01-ueberblick: sha256:695643e8ee5cdfff
+    sec-03-02-port-de-bouc-und-caronte: sha256:87fc4271deed9642
+    sec-04-01-ueberblick: sha256:d0be33e04e1de3c7
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:ed5cece4ee814203
+  report: editorial/lektorat-nachpruefung-q44-2026-12-24.md
+  note: Q4.4, Nachprüfung nach Umsetzung
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-beauduc-faraman-und-grand-rhone
+  - sec-02-01-ueberblick
+  - sec-02-02-schleuse-und-aussenbereich
+  - sec-03-01-ueberblick
+  - sec-03-02-port-de-bouc-und-caronte
+  - sec-04-01-ueberblick
+  - sec-04-02-ankerverbote-und-schutzflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 89af7ad61bae42e05d15cc4a0b6be5f9929678f9
+  digests:
+    sec-01-01-ueberblick: sha256:7510b91beb4bd150
+    sec-01-02-beauduc-faraman-und-grand-rhone: sha256:662e9bdf74eba6f4
+    sec-02-01-ueberblick: sha256:2da4d49177daa202
+    sec-02-02-schleuse-und-aussenbereich: sha256:993eb0f8fe0ce4d7
+    sec-03-01-ueberblick: sha256:695643e8ee5cdfff
+    sec-03-02-port-de-bouc-und-caronte: sha256:87fc4271deed9642
+    sec-04-01-ueberblick: sha256:d0be33e04e1de3c7
+    sec-04-02-ankerverbote-und-schutzflaechen: sha256:ed5cece4ee814203
+  report: editorial/lektorat-nachpruefung-q44-2026-12-24.md
+  note: Q4.4, Nachprüfung nach Umsetzung
+  notes: 0

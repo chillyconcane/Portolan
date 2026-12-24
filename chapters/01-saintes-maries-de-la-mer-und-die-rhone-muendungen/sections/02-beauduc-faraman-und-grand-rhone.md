@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.15 und 9.16, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6344, 6348, 6352, 6356, 6393 geprüft: Küstenform, Ankerplatz auf 10 bis 12 m, Ankerverbotsgebiet, Wachstum der Pointe de Beauduc um etwa 15 m im Jahr, Wracks bis 2,5 sm vor der Küste, Strom bei Faraman, Rhône-Mündung mit etwa 50 m jährlichem Vorrücken der Bänke sowie alle Feuerangaben (Kennung, Feuerhöhe, Tragweite, Bauwerk) stimmen überein. Faraman: Pub. 131 nennt 43 m Bauhöhe, das Feuerverzeichnis 41 m Feuerhöhe; der Text nennt die Feuerhöhe nach Pub. 113. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Bandhinweise „Redaktionsstand“ und „Positionsangaben“ am Abschnittsende gestrichen; sie gehören nicht zu Beauduc, Faraman und Grand Rhône (b-002). Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe des Saintes-Maries
@@ -63,7 +65,3 @@ Durch den Grau de Roustan, 7 sm östlich von Faraman, mündet der Hauptarm der R
 #### Feuer
 
 Roustan Est Q(3)W 10 s, Feuerhöhe 8 m, Ost-Kardinalbake (Stand 2025).
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
