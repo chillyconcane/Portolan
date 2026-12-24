@@ -21,7 +21,7 @@ Innerhalb Schengens kein Einklarieren; aus Drittstaaten gelbe Flagge Q und einer
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 395–396 (Gesundheitszulassung, libera pratica sanitaria). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Formulierung nach `quellen-abgleich/q6-adria-standards.md`. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 

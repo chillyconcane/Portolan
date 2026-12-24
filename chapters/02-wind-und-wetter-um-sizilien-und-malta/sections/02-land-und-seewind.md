@@ -21,7 +21,7 @@ Der Seewind, Imbattu genannt, setzt nach 10 Uhr ein, erreicht um 14 Uhr sein Max
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, doppelte Angabe zum Einsetzen des Seewinds gestrichen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388. Keine Freigabe.
 

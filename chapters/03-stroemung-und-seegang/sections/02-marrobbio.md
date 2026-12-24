@@ -21,7 +21,7 @@ Plötzliches Steigen oder Fallen des Wassers um bis zu 1 m bei ruhigem Wetter, a
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text unverändert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388; 14.13, S. 367 (Valletta 0,3 m); 14.19, S. 376 (Trapani 0,6 bis 0,9 m); 14.21, S. 378 (Marsala). Keine Freigabe.
 

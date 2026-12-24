@@ -21,7 +21,7 @@ Amtliche Seehandbücher und Leuchtfeuerverzeichnis der NGA, ergänzt durch itali
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst; Verweise auf die Ausgaben von Pub. 131 und Pub. 113 aus dem Jahr 2011 entfernt, Absätze zu Redaktionsstand und Positionsangaben entfallen (stehen im Vorwort). Grundlagen: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`), Sektoren 14 und 15; List of Lights Pub. 113, Stand November 2025 (`src-nga-pub113-2025-11`); NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`). Keine Freigabe.
 

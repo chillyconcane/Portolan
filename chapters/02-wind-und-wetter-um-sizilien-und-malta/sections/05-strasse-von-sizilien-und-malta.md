@@ -21,7 +21,7 @@ Der Gregale baut vor dem Grand Harbour grobe See auf, Valletta zeigt dafür eige
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Quellennennung aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.13, S. 367 (Gregale Valletta), Abschn. 14.21, S. 378–379 (Marsala, SE-Sturm), Abschn. 15.42, S. 412–413 (Catania, SE-Sturm). Wellenboje Mazara del Vallo November 2022: ISPRA, 2022 (bisher im Text zitiert). Häufigkeit von Scirocco und Mistral in der Straße nicht belegt, Befund. Keine Freigabe.
 

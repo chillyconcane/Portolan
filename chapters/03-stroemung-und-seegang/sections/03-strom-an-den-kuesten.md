@@ -21,7 +21,7 @@ Unregelmäßige, windabhängige Ströme; an der Nordküste nach Westen, zwischen
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Marsaxlokk ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.1, S. 388 (Sizilien); 14.15, S. 374 (Strom vor Marsaxlokk). Strom vor dem Ostende Maltas bis zur Hurd Bank aus der bisherigen Fassung, in der Ausgabe 2025 nicht nachgeschlagen. Keine Freigabe.
 

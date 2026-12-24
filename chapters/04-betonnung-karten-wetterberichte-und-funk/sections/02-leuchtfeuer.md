@@ -21,7 +21,7 @@ Die großen Ansteuerungsfeuer rund um Sizilien, auf den vorgelagerten Inseln und
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Satz zu den Sektionen des Leuchtfeuerverzeichnisses gestrichen, Tabelle auf Stand November 2025 gebracht. Belege: List of Lights Pub. 113, Stand November 2025 (`src-nga-pub113-2025-11`) Nr. 9784 Capo Peloro, 10092 Capo Granitola, 10228 Capo Passero (Tragweite jetzt 9 statt 11 sm), 10564 Delimara Point (Tragweite jetzt 15 statt 18 sm). Keine Freigabe.
 

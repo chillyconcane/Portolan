@@ -21,7 +21,7 @@ Italienische Karten des Istituto Idrografico della Marina in Genua, Übersichtsk
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Satz zu den US-Kartenserien und Quellennennungen aus dem Text genommen. Kartennummern: IIM, Catalogo generale, Ausgabe 2025, berichtigt bis Nachtrag 14/2026, maschinell ausgewertet; ENC: IIM, ENC. BA 211: Transport Malta, Bekanntmachung 059/2026. Nummern und vollständige Liste der Admiralty-Karten für Malta offen, Befund. Keine Freigabe.
 

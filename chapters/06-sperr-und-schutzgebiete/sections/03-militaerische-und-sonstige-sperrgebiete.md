@@ -21,7 +21,7 @@ Schießgebiet südöstlich von Isolotto Porri, Warngebiet und Sperrflächen mit 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, Text sprachlich geglättet, Kabelbaken nach der Ausgabe 2025 genauer beschrieben. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.35, S. 385–386 (Zieltonne SSE Isolotto Porri); 13.77, S. 353–356 (Seekabel, Baken mit gelb-schwarzen Kugeln und weißem T). Sperrgebiet Lampedusa aus der bisherigen Fassung, in der Ausgabe 2025 nicht nachgeschlagen. Keine Freigabe.
 

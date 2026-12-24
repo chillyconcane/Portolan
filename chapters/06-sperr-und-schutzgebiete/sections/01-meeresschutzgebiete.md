@@ -21,7 +21,7 @@ Die Meeresschutzgebiete des Reviers mit ihren wichtigsten Regeln für Yachten ne
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
+Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänzende Quellen im Quellenverzeichnis. Redaktionell überarbeitet, fachliche Schlussprüfung offen.
 
 **Initialisierung 16.12.2026:** Ziel und Kurzbeschreibung neu gefasst, die beiden Listen (bisher „Stand 2011“ und heutige Verordnungen) zu einer zusammengeführt, Quellennennungen aus dem Text genommen, Capo Milazzo und das Warngebiet um die Ägadischen Inseln ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.24, S. 380 (Ägadische Inseln, Warngebiet wegen Hindernissen und Munitionsresten, Wracks mit 0,11 sm Sperrkreis); 14.25, S. 380–381 (Marettimo); 14.4, S. 363 (Pelagische Inseln, Durchfahrtsverbot für Handelsschiffe über 500 BRZ); 15.28, S. 404–405 (Capo Milazzo); 15.40, S. 411 (Capo Mulini); 15.41, S. 411–412 (Isole Ciclopi). Verordnungen: DM vom 1.6.2010 (Egadi, teils maschinell ausgewertet), DM vom 4.2.2008 (Pelagie), DM vom 9.11.2004 (Ciclopi); Regelwerk Ustica (Zusammenfassung); Plemmirio-Verordnung 2009 nur als Bilddatei; Liparische Inseln: QdS, 22.5.2022. Ankerwarnung Egadi gegen Ankererlaubnis der Verordnung, Befund. Keine Freigabe.
 
