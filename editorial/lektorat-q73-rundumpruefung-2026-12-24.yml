@@ -1,0 +1,10 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-flussmuendungen-und-ankerangaben
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Flussmündungen und Ankerangaben“ verspricht Mündungen im Plural; behandelt werden Stomio und nur die Pinios-Mündung.
+  richtung: Titel auf „Stomio und die Pinios-Mündung“ ändern oder die Mündungen aus 1.1 hierher legen.
+  frage: Titel anpassen oder Mündungen zusammenlegen?
+  status: offen
