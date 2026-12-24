@@ -27,9 +27,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Kanälen gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.10, S. 460, 462. Marker entfernt. Keine Freigabe.
 
+**Ergänzung Liegeplätze 24.12.2026 (#1639, L-04):** Geschwindigkeiten nach La Nuova Venezia, 31.07.2025 (Barcavelox ab 01.08.2025). Venezia Certosa Marina nach veneziacertosamarina.it (Anfahrt, UKW 72) und Giornale della Vela, 12.06.2025 (400 Plätze, 70 m, 7 m Tiefgang; Salone Nautico nennt 8 m). Marina Santelena nach marinasantelena.com (Position) und Salone Nautico Venezia (100 Plätze, 6–60 m, 4–6 m, UKW 77; Yachtdigest abweichend 110 Plätze). Diporto Velico Veneziano nach dvv.it und CruisersWiki. Befund b-002 für 3.2 teilweise belegt. Stufe gering. Keine Freigabe.
+
 ## Manuskript
 
-Vom Lido führen die Kanäle zur Stadt und weiter durch die Lagune. Für Sportboote gelten in diesen Kanälen eigene Fahr- und Geschwindigkeitsregeln; belegte Angaben dazu liegen für diesen Stand nicht vor.
+Vom Lido führen die Kanäle zur Stadt und weiter durch die Lagune. Für Sportboote gelten in diesen Kanälen eigene Geschwindigkeitsgrenzen: 7 km/h im Canal Grande und im Bacino di San Marco, 11 km/h zwischen Giudecca und Fondamente Nove, 5 km/h in den inneren Kanälen der Stadt (Stand 2025). Die übrigen Regeln für die Lagune stehen in Abschnitt 4.3.
 
 ### Canale di San Nicolò
 
@@ -50,6 +52,14 @@ Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm 
 Der Canale di San Marco zweigt am Westende des Canale di San Nicolò südlich von Sant'Elena ab. Er führt an der Südseite der Stadt nach Nordwest und West und trifft bei der Punta della Salute auf den Canale della Giudecca. Bis zur Piazza San Marco am Eingang des Canal Grande ist er mit Kais eingefasst; dicht südöstlich der Piazza liegen zwei Festmachetonnen für große Schiffe.
 
 Der Canale della Giudecca führt nach Westen zur Stazione Marittima, dem Handelshafen an der Westseite der Stadt, mit einem Wendebecken von 10,4 m Tiefe. Im Kanalnetz liegen zahlreiche kleine Häfen und Marinas.
+
+### Liegeplätze für Yachten
+
+Gastyachten finden Plätze am Ostrand der Stadt, nahe der Einfahrt von Lido.
+
+Venezia Certosa Marina auf der Insel La Certosa hat 400 Plätze für Boote bis 70 m und bis 7 m Tiefgang an Schwimmstegen; die Liegeplätze sind gegen die vorherrschenden Winde geschützt und bei jedem Wasserstand rund um die Uhr erreichbar (Stand 2025). Man läuft über den Canale delle Vignole zwischen La Certosa und dem Forte Sant'Andrea oder über den Canale di Sant'Elena an. Querab vom Forte Sant'Andrea ruft man den Festmacherdienst auf UKW-Kanal 72.
+
+Die Marina Santelena (45°25,6'N, 12°22,0'E) liegt an der Südseite von Sant'Elena, am Eingang des Bacino di San Marco. Sie hat etwa 100 Plätze für Boote von 6 bis 60 m bei 4 bis 6 m Wassertiefe und hört UKW-Kanal 77 ab (Stand 2026). Dicht nördlich davon, an der Ostseite von Sant'Elena, liegt der Hafen des Segelvereins Diporto Velico Veneziano. Die Einfahrt bezeichnen zwei Briccole mit rotem und grünem Feuer; Gastyachten machen vorläufig am kleinen Steg vor dem Clubhaus fest und erhalten dort einen Platz. Plätze werden nur frei, wenn Mitglieder unterwegs sind; die Ankunft meldet man vorher telefonisch an.
 
 ### Canale Orfano
 

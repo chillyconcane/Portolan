@@ -5,21 +5,21 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Sportboothäfen, Liegeplätze und Versorgung (Goro, Porto Levante, Albarella, Chioggia, Sottomarina, Venedig mit Sant'Elena, Lido und Certosa, Caorle, Falconera, Baseleghe, Lignano, Aprilia Marittima, Laguna di Marano) nur als Lücke im Lesetext; Betreiberangaben fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht durchgegangen.
-  richtung: Nachlauf mit Browser, Betreiberseiten und Hafenämter (Capitanerie Chioggia, Venezia).
+  richtung: "Nachlauf mit Browser, Betreiberseiten und Hafenämter (Capitanerie Chioggia, Venezia). Stand 24.12.2026 (#1639): Betreiberangaben für Volano, Albarella, Porto Levante, Chioggia/Sottomarina, Venedig (Certosa, Santelena, DVV), Caorle und Lignano/Aprilia Marittima eingearbeitet; offen bleiben Goro, Porto Caleri, Lido, Marano Lagunare, Versorgung in Volano und Caorle sowie amtliche Zweitquellen (Capitanerie)."
   status: offen
 - id: b-002
   abschnitt: sec-04-03-fahren-in-der-lagune
   art: fakt
   schweregrad: wesentlich
   befund: Regeln für Sportboote in der Lagune von Venedig (Geschwindigkeit, Tiefgang, Briccole, Sperrzonen) und in den Kanälen der Stadt nicht belegt; Abschnitt 4.3 und 3.2 nennen nur die Lücke.
-  richtung: Nachlauf, Verordnungen der Capitaneria di porto Venezia und der Città metropolitana di Venezia (guardiacostiera.gov.it aus der Cloud gesperrt).
+  richtung: "Nachlauf, Verordnungen der Capitaneria di porto Venezia und der Città metropolitana di Venezia (guardiacostiera.gov.it aus der Cloud gesperrt). Stand 24.12.2026 (#1639): Geschwindigkeitsgrenzen, Briccole, Gleit- und Wellenverbot 2020 und Messanlagen in 3.2 und 4.3 nach Sekundärquellen eingearbeitet; offen bleiben Wortlaut der Ordinanza 175/2009, ZTLL-Regeln für Sportboote, Tiefgangsregeln und Liegeplätze an den Inseln."
   status: offen
 - id: b-003
   abschnitt: sec-03-01-porto-di-lido
   art: fakt
   schweregrad: wesentlich
   befund: Betrieb der Sperrwerke MOSE an den Einfahrten Lido, Malamocco und Chioggia und Durchfahrtsregeln für Sportboote bei geschlossenen Toren nicht belegt.
-  richtung: Nachlauf, Angaben des Provveditorato und der Capitaneria Venezia.
+  richtung: "Nachlauf, Angaben des Provveditorato und der Capitaneria Venezia. Stand 24.12.2026 (#1639): für Chioggia (2.1) Küstenwarnungen, 500 m Abstand und Ordinanza 01/2023 eingearbeitet; offen bleiben Betrieb der Schleusen für Sportboote und 3.1, 4.2."
   status: offen
 - id: b-004
   abschnitt: sec-04-02-porto-di-malamocco

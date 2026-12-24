@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.8, S. 455–456; Feuer Pub. 113 (Nov. 2025) Nr. 11452 (L.Fl.(2)W. 10s, 20 m, 15 sm), 11460, 11464. Der Satz zu den Bauarbeiten 2008 und der QUELLE-PRÜFEN-Vermerk sind entfernt; Sportboothäfen, MOSE und Hafenregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
 
+**Ergänzung Liegeplätze 24.12.2026 (#1639, L-03):** Darsena Mosella nach darsenamosella.it (300 Plätze, bis 40 m, sieben Stege, Slip 5 t) und Yachtdigest (Anfahrt um Forte San Felice, Tiefen 2–3,5 m; dort abweichend 220 Plätze). Marina di Chioggia nach marinadichioggia.com (200 Plätze, bis 15 m, 1.800 m Kai, Kran 60 t). Darsena Le Saline UKW 9 nach Mondo Barca Market, Speciale Porti 2017. 7 km/h Canale di Sottomarina nach Ordinanza 09/2002 Art. 8 (archeosub.it, Abschrift). MOSE: Küstenwarnung IT-70CB4073 (12./13.11.2026, 500 m Abstand) nach sealagom.com; Ordinanze 10/2023 Venezia und 01/2023 Chioggia nach velaveneta.it (15.07.2025); Schleusen in Chioggia und Lido nach Sky TG24. Befund b-003 für 2.1 damit teilweise belegt. Stufe gering. Keine Freigabe.
+
 ## Manuskript
 
 Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Der Hafen besteht aus dem Avamporto, wo Canale di Caroman und Canale Perognola zusammentreffen und Wasserwege nordwärts nach Malamocco und zum Lido abgehen, und dem Porto Interno: dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune.
@@ -51,4 +53,14 @@ Kleinere Fahrzeuge ankern um 45°14'N, 12°23'E, frei von den betonnten Muschelb
 
 Chioggia ist auch Frachthafen mit Kais von 4,7 bis 6,3 m Wassertiefe und einem Fluss-See-Terminal bei Val da Rio. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht; die Lotsen steigen etwa 1,5 sm östlich der Einfahrt über. Lotsen und Schlepper arbeiten auf UKW-Kanal 14, die Lotsen auch auf 16 (Stand 2025).
 
-Für Sportboothäfen in Chioggia und Sottomarina, Liegeplätze und Versorgung liegen für diesen Stand keine belegten Angaben vor; ebenso wenig für die geltenden Geschwindigkeitsregeln im Hafen.
+#### Liegeplätze für Yachten
+
+Die Darsena Mosella liegt in Sottomarina im Ortsteil San Felice, dicht an der Einfahrt. Sie hat rund 300 Plätze für Boote bis 40 m an sieben Schwimmstegen, Strom und Wasser am Steg sowie eine Slipanlage bis 5 t (Stand 2026). Man erreicht sie aus dem Avamporto, indem man das Forte San Felice an Backbord rundet und langsam im bezeichneten Kanal vor dem Fort weiterläuft, die Festmachetonnen an Steuerbord. Außerhalb des Kanals liegen Schlick- und Sandbänke; die Tiefen in der Darsena betragen 2 bis 3,5 m.
+
+Die Marina di Chioggia hat 200 Plätze für Motorboote bis 15 m an 1.800 m Kai, einen Kran bis 60 t und Abstellplätze an Land (Stand 2026). Die Darsena Le Saline hört UKW-Kanal 9 ab (Stand 2017).
+
+#### Geschwindigkeit und Sperrwerk
+
+In der Lagune gelten die Geschwindigkeitsgrenzen aus Abschnitt 4.3. Für den Canale di Sottomarina (Lusenzo) südlich der Lagunenbrücke setzte eine Verordnung von 2002 höchstens 7 km/h fest; ob dieser Wert heute noch gilt, ist nicht belegt.
+
+Bei Hochwasser schließen die Sperrwerke des MOSE auch die Einfahrt von Chioggia. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Die Sicherheitsregeln für den Betrieb setzt die Capitaneria di porto Chioggia (Verordnung 01/2023). Für Fischer- und Sportboote ist an der Einfahrt eine Schleuse gebaut; ob sie während einer Schließung für Yachten in Betrieb ist, ist nicht belegt.
