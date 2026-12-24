@@ -32,6 +32,7 @@ Die Srednja vrata (45°00'N, 14°29'E) führen zwischen dem Nordostteil von Cres
 ### Kanal Krušija
 
 Der Kanal Krušija westlich von Plavnik ist wegen seiner steilen Ufer und großen Tiefe der empfohlene Weg. Je nach Wetterlage kann dort zeitweise starker Strom laufen.
+
 ### Östlich von Plavnik
 
 Östlich von Plavnik liegen drei Untiefen im Fahrwasser: Sika od Kormata mit 4,6 m, Sika od Negrita mit 6,7 m und Plićina But mit 8,8 m, etwa 1,2 sm O, 1,7 sm ONO und 2,2 sm NO der Südostspitze von Plavnik.
