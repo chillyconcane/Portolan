@@ -59,3 +59,7 @@ Punta Gatillepis liegt 0,5 sm nördlich der Nordspitze der Cala de Culera; die K
 #### Naturpark Cap de Creus
 
 Für das Meeresgebiet des Naturparks Cap de Creus regelt der 2025 angenommene Nutzungs- und Verwaltungsplan (PRUG) Fahren und Ankern nach Zonen. Die Parkverwaltung weist ausdrücklich darauf hin, dass Seegras weder durch Anker noch durch Kette oder Schwojen beschädigt werden darf (Parc Natural de Cap de Creus, Abruf 04.12.2026).
+
+### Regeln des Naturparks im Einzelnen
+
+Nach dem Nutzungs- und Verwaltungsplan, der am 30. Juli 2025 im DOGC veröffentlicht wurde, darf im Meeresteil des Parks überall frei geankert werden, ausgenommen innerhalb der Bojenfelder (Montjoi, La Pelosa und Jóncols) und in den Sperrsektoren von Cala Murtra, Cala Jugadora und Cala Galladera, sobald dort die Abgrenzungsbojen liegen. Seegraswiesen sind zu schonen. Die Reserva Natural Integral s'Encalladora darf nicht befahren werden. In den teilweise geschützten Reserven ist die Fahrt zwischen Sonnenuntergang und Sonnenaufgang untersagt (Ausnahmen für die direkte Durchfahrt und genehmigte Ziele); Festmachen an Bojen und Ankern über Nacht sind dort verboten. Es gelten höchstens 12 kn, innerhalb von 300 m vor der Küste 5 kn und innerhalb von 50 m 3 kn. Die gelben Bojen des Parks sind vorrangig für Taucher, die orangefarbenen für Ausflugsschiffe bestimmt. Die genauen Grenzen zeigt die Karte der Parkverwaltung.
