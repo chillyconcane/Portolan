@@ -5,12 +5,12 @@ befunde:
   art: fakt
   schweregrad: blockierend
   befund: Aktueller amtlicher Nachweis der Warn- und Wetterversorgung fehlt.
-  richtung: Nautische Warngebiete/Zuständigkeiten, aktuelle NAVTEX-Stations- und Betriebsdaten sowie nutzbare amtliche Wetterbezugswege für die Route belegen. Ältere Sendepläne nicht als aktuell ausgeben.
+  richtung: 'Nautische Warngebiete/Zuständigkeiten, aktuelle NAVTEX-Stations- und Betriebsdaten sowie nutzbare amtliche Wetterbezugswege für die Route belegen. Ältere Sendepläne nicht als aktuell ausgeben. Entschieden 24.12.2026 (Peter, E10 Option C): im Text als „amtlich nicht bestätigt, Stand 12/2026“ gekennzeichnet; ein amtlicher Beleg ist nicht zu erwarten.'
   frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
   varianten:
   - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
   - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
-  status: offen
+  status: entschieden
   quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
 - id: b-002
   abschnitt: sec-04-02-landfallfeuer
