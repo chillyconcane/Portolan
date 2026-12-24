@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.22, S. 118–119; 6.23, S. 119; Feuer Pub. 113 (Nov. 2025) Nr. 22438, 22444, 22448, 22452. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Tipasa: keine Betreiber- oder Behördenseite zu Sportbootplätzen gefunden; nach E11 gekennzeichnet.
+
 ## Manuskript
 
 ### Cap Blanc
@@ -46,7 +48,7 @@ Die kleine, offene Bucht südlich von Cap Chenoua schützt kleine Fahrzeuge mit 
 
 Ras el Kalia liegt 3 sm südöstlich von Ras el Amouch; etwa 2 sm südöstlich steht ein markanter Funkmast. Die Banc des Romains mit 8 bis 18 m liegt etwa 0,4 sm nordnordöstlich der Spitze. Die Îlots Sidi-Saïd, zwei kleine Inselchen, liegen auf einer Untiefe etwa 0,5 sm östlich davon.
 
-Das Städtchen Tipasa liegt dicht südsüdöstlich von Ras el Kalia, davor ein kleiner Hafen für Kleinfahrzeuge. Große Schiffe ankern offen vor der Stadt nördlich der Banc des Romains auf 20 bis 30 m, kleine Fahrzeuge südlich der Bank auf 12 bis 14 m.
+Das Städtchen Tipasa liegt dicht südsüdöstlich von Ras el Kalia, davor ein kleiner Hafen für Kleinfahrzeuge, zu dem Gastliegeplätze, Tiefen und Versorgung nicht belegt sind (Stand 12/2026). Große Schiffe ankern offen vor der Stadt nördlich der Banc des Romains auf 20 bis 30 m, kleine Fahrzeuge südlich der Bank auf 12 bis 14 m.
 
 #### Landmarke
 

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.17, S. 116–117; 6.18, S. 117; Feuer Pub. 113 (Nov. 2025) Nr. 22492 bis 22520. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Hafenbefund bandweit (b-003): Sidi Fredj und Raïs Hamidou nach PredictWind-Hafenverzeichnis; übrige Häfen ohne Quelle (E11); Ténès nur über Guide Algérie genannt.
+
 ## Manuskript
 
 ### Cap Ivi
@@ -77,3 +79,7 @@ Ein Wrack liegt etwa auf 36°31'33"N, 1°18'51"E, ein gestrandetes Wrack etwa au
 #### Feuer
 
 Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q W, Feuerhöhe 10 m, Tragweite 10 sm; Ostkopf Iso G 4s, Feuerhöhe 10 m, Tragweite 6 sm; Mole, Nordostkopf Oc(2) R 6s, Feuerhöhe 10 m, Tragweite 8 sm; Mole, Nordwestkopf Oc(2) G 6s, Feuerhöhe 10 m, Tragweite 7 sm; Richtfeuer Dir F WG, Tragweite 8 sm, Steinhütte, weißer Sektor 1°.
+
+### Sportboote und Gastliegeplätze im Band
+
+Sidi Fredj ist die einzige Marina des Bandes mit belegten Angaben (Abschnitt 3.1); für Ras Acrata, Tipasa, Cherchell, Ténès und das Becken Vieux Port in Algier sind Gastliegeplätze, Tiefen und Versorgung nicht belegt (Stand 12/2026). Ein Reiseführer (Guide Algérie, nicht amtlich) nennt Ténès und Sidi Fredj unter den Yachthäfen des Landes.

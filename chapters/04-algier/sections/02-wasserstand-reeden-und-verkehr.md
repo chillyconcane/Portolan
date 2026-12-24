@@ -28,6 +28,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-005 bleibt offen: Pub. 131 (2026) Abschn. 6.26 hat die Angaben von 2021 (Arbeiten) und 2001 (Ankergebiet Nr. 3) nicht aktualisiert; ohne neueren Beleg unverändert. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Sperrzone: NAVAREA-III-Sammlung des Italienischen Hydrografischen Instituts (2021), navtex.online und Suche nach Bekanntmachungen ohne Treffer zur Sperre; nach E11 nicht belegt. Cap Matifou: Pub. 113 und Leuchtturmverzeichnis stimmen überein (Fl(3) W 15s, 74 m, weißer Turm); Pub. 131 nennt Bauwerkshöhe 11 m, wird als Turmhöhe gelesen (nicht amtlich bestätigt).
+
 ## Manuskript
 
 ### Algier
@@ -56,8 +58,8 @@ Wegen Bauarbeiten ist den Wellenbrecherköpfen weiter Abstand zu geben. Wegen Se
 
 Cap Matifou (Bordj el Bahri), die östliche Einfahrtsspitze der Bucht, ist das Westende eines niedrigen Vorgebirges. Dessen Nordseite fällt mit Kliffs ab und reicht 1,7 sm nach Osten; der Ostteil steigt zu einem oben flachen Hügel an, der von weitem wie eine Insel wirkt. Ein Ausläufer reicht etwa 0,5 sm westwärts vom Kap und ist mit einer Leuchttonne bezeichnet. Die Banc de Matifou mit mindestens 9 m Wassertiefe liegt etwa 2,2 sm nördlich des Kaps und ist ebenfalls mit einer Leuchttonne bezeichnet; über der Bank laufen starke Ströme, sie ist nicht zu überqueren.
 
-Feuer (Stand 2025): Cap Matifou Fl(3) W 15s, Feuerhöhe 74 m, Tragweite 17 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°.
+Feuer (Stand 2025): Cap Matifou Fl(3) W 15s, Feuerhöhe 74 m, Tragweite 17 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°. Pub. 131 nennt ein 11 m hohes Bauwerk; das ist die Höhe des Turms, die 74 m sind die Feuerhöhe über dem Meer, ein Widerspruch besteht nicht (Leuchtturmverzeichnis nach List of Lights, nicht amtlich: weißer Turm, Feuerhöhe 74 m).
 
 #### Gesperrte Küstenzone
 
-Östlich von Cap Matifou hat Algerien zwischen 3°15'E und 4°10'E die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste ausgesetzt; ein Datum für die Aufhebung ist nicht bekannt (Stand 2026). Wer von Algier nach Osten fährt, klärt vorher mit den Behörden, ob und wo er die Zone befahren darf (siehe Band Ostalgerien und Grundlagenband).
+Östlich von Cap Matifou hat Algerien zwischen 3°15'E und 4°10'E die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste ausgesetzt; ein Datum für die Aufhebung ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; ob die Aussetzung heute noch gilt und für Yachten, ist nicht belegt (Stand 12/2026). Wer von Algier nach Osten fährt, klärt vorher mit den Behörden, ob und wo er die Zone befahren darf (siehe Band Ostalgerien und Grundlagenband).

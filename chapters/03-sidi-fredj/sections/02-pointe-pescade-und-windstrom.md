@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.24, S. 119–120; Feuer Pub. 113 (Nov. 2025) Nr. 22424. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Raïs Hamidou (früher Pointe Pescade) nach predictwind.com; kein amtlicher Beleg für Plätze oder Tiefen.
+
 ## Manuskript
 
 ### Cap Caxine
@@ -33,5 +35,7 @@ Cap Caxine liegt 2,7 sm östlich von Ras Acrata und trägt einen Feuerturm mit W
 Feuer (Stand 2025): Cap Caxine Fl W 5s, Feuerhöhe 64 m, Tragweite 29 sm, gelber quadratischer Turm mit dunkelgrüner Spitze und Wohnhaus, sichtbar 075°–300°.
 
 ### Pointe Pescade
+
+Der Hafen Raïs Hamidou nahe der Pointe Pescade untersteht der Verwaltung der Fischerei- und Schutzhäfen der Wilaya Algier und nimmt nach deren Angabe Sportboote für einen vorübergehenden Halt auf (über PredictWind, nicht amtlich); Tiefen und Plätze sind nicht belegt (Stand 12/2026).
 
 Pointe Pescade, 2,7 sm östlich von Cap Caxine, ist das Nordende des Vorgebirges von Cap Caxine und hat eine Doppelspitze. Der Westteil endet in einem flachen Inselchen, das fast mit dem Ufer verbunden ist. Vor dem Ostteil liegen zwei Inselchen; darüber stehen die Ruinen eines Forts und ein Wasserturm. Im Lee von Pointe Pescade ankern kleine Fahrzeuge mit Ortskenntnis geschützt gegen Westwind.

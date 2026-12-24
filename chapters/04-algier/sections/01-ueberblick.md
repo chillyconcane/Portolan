@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.25, S. 120; 6.26, S. 120–122; Feuer Pub. 113 (Nov. 2025) Nr. 22376 bis 22420. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Vieux Port Algier: keine Quelle zu Sportbootliegeplätzen gefunden (E11).
+
 ## Manuskript
 
 ### Baie d'Alger
@@ -40,7 +42,7 @@ Die Nordzufahrt ist 176 m breit und 22 m tief, die Südzufahrt 240 m breit und 1
 
 #### Becken
 
-Der Hafen hat drei Becken. Das Bassin du Vieux Port im Norden wird durch die Passe Nord angelaufen, das Bassin de Mustapha im Süden durch eine 200 m breite Einfahrt. Das Arrière-Port de l'Agha in der Mitte ist nur aus den beiden anderen Becken erreichbar.
+Der Hafen hat drei Becken. Für Sportboote im Bassin du Vieux Port sind Gastliegeplätze, Tiefen und Versorgung nicht belegt (Stand 12/2026); Sidi Fredj (Abschnitt 3.1) ist die nächste beschriebene Marina. Das Bassin du Vieux Port im Norden wird durch die Passe Nord angelaufen, das Bassin de Mustapha im Süden durch eine 200 m breite Einfahrt. Das Arrière-Port de l'Agha in der Mitte ist nur aus den beiden anderen Becken erreichbar.
 
 #### Landmarken
 
