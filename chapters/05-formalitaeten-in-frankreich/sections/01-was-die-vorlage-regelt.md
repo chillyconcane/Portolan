@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Was die Vorlage regelt.
+Die Formalitäten für Yachten in Frankreich zusammenfassen: Einreise, Papiere, vorübergehende Verwendung, Versicherung, Gebühren und Kanalvignette.
 
 ## Kurzbeschreibung
 
-Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang aus Spanien.
+Einreise nach den Schengen-Regeln, Bootspapiere, vorübergehende Verwendung für Yachten aus Nicht-EU-Staaten, Versicherung und Führerschein, Liegeplatzgebühren, Kanalvignette der VNF.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -37,7 +37,7 @@ Wer aus einem anderen Schengen-Staat kommt, etwa aus Spanien oder Italien, wird 
 
 Kommt eine Yacht aus einem Staat außerhalb des Schengen-Raums oder läuft sie dorthin aus, muss sie eine Grenzübergangsstelle (point de passage frontalier) während deren Öffnungszeiten anlaufen. Das gilt für jede Person an Bord, gleich welcher Staatsangehörigkeit. Seit Juni 2024 ist die Einreise auch über einen von 53 dafür zugelassenen Sportboothäfen möglich. Der Skipper fragt dann beim Hafenbüro an und schickt mindestens 24 Stunden vor der Ankunft ein Meldeformular mit Crewliste und Angaben zum Boot; ist die Überfahrt kürzer, geht das Formular vor dem Auslaufen ab. Bei der Ausreise in einen Drittstaat ist dasselbe Formular fällig. Die Liste der Häfen und das Formular stellt der französische Zoll auf seiner Internetseite bereit.
 
-An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiffsführung; nach den Angaben der Revierportale kommen Kontrollen an Bord vor. An Bord bleiben nach dem Zoll für Boote unter fremder Flagge der Schiffspass (Registrierungsnachweis) und die Ausweise aller Personen an Bord.
+An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiffsführung; nach den Angaben der Revierportale kommen Kontrollen an Bord vor. Auf Booten unter fremder Flagge bleiben nach dem Zoll der Schiffspass (Registrierungsnachweis) und die Ausweise aller Personen an Bord.
 
 Yachten unter der Flagge eines Staats außerhalb der EU dürfen nach den Zollregeln der Union (Hinweise der Europäischen Kommission, 2018) bis zu 18 Monate ohne Zoll und Mehrwertsteuer in der EU fahren, wenn sie danach wieder ausgeführt werden (vorübergehende Verwendung). Dafür genügt meist das Überqueren der Zollgrenze; der Zoll kann aber eine Erklärung oder eine Sicherheit verlangen. Die Frist gilt für die ganze EU, nicht für einen einzelnen Staat, und lässt sich nur in Ausnahmefällen verlängern. Verlässt die Yacht die EU, beginnt bei der Rückkehr eine neue Frist; eine Mindestzeit außerhalb der EU schreiben die Zollregeln nicht vor. Bleibt die Yacht länger, werden Zoll und Mehrwertsteuer fällig.
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Küstenstrom.
+Den Küstenstrom vor der französischen Mittelmeerküste so beschreiben, dass der Skipper Richtung und Stärke einschätzen kann.
 
 ## Kurzbeschreibung
 
-Küstenstrom nach Westen, kurzer, steiler Seegang bei ablandigem Starkwind, Wasserstand und Versandung vor Lagunen- und Flussmündungen.
+Strom nach West und Südwest, Weststrom nach Südostwind zwischen Pointe du Sablon und Golfe de Fos, Ligurischer Strom, Umkehr bei anhaltendem Wind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

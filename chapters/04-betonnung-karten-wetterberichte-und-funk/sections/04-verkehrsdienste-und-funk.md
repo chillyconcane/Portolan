@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Verkehrsdienste und Funk.
+Verkehrsdienste, Fahrwasserregeln, Brückensignale und Notruf so darstellen, dass der Skipper vor den großen Häfen und im Canal de Caronte richtig handelt.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
+Port Control Marseille und Fos, Tankerfahrwasser vor Sète, Regeln für Segler nach Pub. 140, Brücken im Canal de Caronte, CROSS Méditerranée, UKW und Notruf 196.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -41,4 +41,4 @@ Für die Zufahrten und Ankerflächen von Port-Vendres, Port-la-Nouvelle und Mars
 
 Die Klappbrücke von Martigues öffnet (Stand September 2026) ganzjährig um 9.05, 14.05 und 19.05 Uhr, vom 15. Juni bis 15. September zusätzlich um 6.05, 10.55 und 21.00 Uhr; die Zeiten sind ohne Gewähr. Auskunft gibt die Hafenmeisterei von Port-de-Bouc. Der Eisenbahnviadukt von Caronte hat eine Drehbrücke mit 43 m breiter Durchfahrt; ihre Öffnungszeiten sind nicht ermittelt.
 
-Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das französische Umweltministerium (Ministère de la Transition écologique, Seite mer.gouv.fr, Stand Mai 2026) nennt UKW das unverzichtbare Mittel für die Sicherheit an Bord; das Telefon 196 ist eine Ergänzung und erfüllt nicht alle Funktionen einer UKW-Anlage. Die MMSI lautet nach Figaro Nautisme (Februar 2026) 002275400. Die Arbeitskanäle der Hafenmeistereien sind hier nicht ermittelt; sie gehören in die Hafenbände.
+Für Seenotfälle ist das CROSS Méditerranée in La Garde bei Toulon zuständig. Es hört UKW-Kanal 16 ab und ist von See aus über die Notrufnummer 196 zu erreichen. Das französische Umweltministerium (Ministère de la Transition écologique, Seite mer.gouv.fr, Stand Mai 2026) nennt UKW das unverzichtbare Mittel für die Sicherheit an Bord; das Telefon 196 ist eine Ergänzung und erfüllt nicht alle Funktionen einer UKW-Anlage. Die MMSI des CROSS Méditerranée lautet nach Figaro Nautisme (Februar 2026) 002275400. Die Arbeitskanäle der Hafenmeistereien sind hier nicht ermittelt; sie gehören in die Hafenbände.

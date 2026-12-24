@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Militärische Gebiete.
+Die militärischen Übungs- und Sperrgebiete nennen und sagen, wie ihre Aktivierung bekanntgegeben wird.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Marineübungen, Minen bei der Pointe de la Cride, Kabelgebiet südlich der Île des Embiez, Schießsignal bei der Île du Grand Gaou, Aktivierung über Nachrichten für Seefahrer, U-Boot-Übungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
