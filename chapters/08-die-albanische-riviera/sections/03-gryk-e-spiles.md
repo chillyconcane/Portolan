@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Gryk e Spiles
 
-Die Gryk e Spiles öffnet sich 2,5 sm NW von Porto Palermo. Die kleine Einbuchtung ist nach SW offen und steil, gibt aber mäßigen Schutz. Ortskundige kleine Fahrzeuge ankern etwa 250 m vor dem Nordufer auf 9 bis 28 m, Sand und Schlick.
+Die Gryk e Spiles öffnet sich 2,5 sm NW von Porto Palermo. Die kleine Einbuchtung ist nach SW offen und fällt steil ab, gibt aber mäßigen Schutz. Ortskundige kleine Fahrzeuge ankern etwa 250 m vor dem Nordufer auf 9 bis 28 m, Sand und Schlick.
 
 ### Hafen Himarë
 

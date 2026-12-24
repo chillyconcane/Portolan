@@ -31,6 +31,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kep i Rodonit (41°35'N, 19°27'E) ist ein schmaler, auffälliger Rücken, das steile Ende eines bewaldeten Vorgebirges. Das Feuer auf einer weißen, rot gebänderten Säule zeigt Fl(2)W 10s in 44 m Höhe, 9 sm Tragweite. Vor dem Kap liegt eine Bank mit ungleichmäßigen Tiefen; mindestens 3 sm Abstand halten.
+Kep i Rodonit (41°35'N, 19°27'E) ist ein schmaler, auffälliger Rücken, das steile Ende eines bewaldeten Vorgebirges. Das Feuer auf einer weißen, rot gebänderten Säule zeigt Fl(2)W 10 s in 44 m Höhe, 9 sm Tragweite. Vor dem Kap liegt eine Bank mit ungleichmäßigen Tiefen; mindestens 3 sm Abstand halten.
 
 Kep i Rodonit trennt die Zuständigkeiten der Hafenkapitanate Shëngjin und Durrës (siehe 1.1).

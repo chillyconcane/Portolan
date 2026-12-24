@@ -39,4 +39,4 @@ Die Selada-Bänke im Südteil reichen bis 4 sm nördlich von Kep i Lagit und wer
 
 ### Kep i Durrësit
 
-Kep i Durrësit trägt einen runden, 112 m hohen Hügel. Es ist das Südende des Mal i Durrësit, eines hohen Küstenrückens, der 4 sm nach Norden reicht und 1,5 sm nördlich des Kaps einen flachen, von See aus auffälligen Gipfel hat. Auf dem Kap steht ein auffälliger weißer achteckiger Turm von 14 m; das Feuer (41°18,9'N, 19°26,1'E) zeigt Fl(2)W 10s in 126 m Höhe, 20 sm Tragweite.
+Kep i Durrësit trägt einen runden, 112 m hohen Hügel. Es ist das Südende des Mal i Durrësit, eines hohen Küstenrückens, der 4 sm nach Norden reicht und 1,5 sm nördlich des Kaps einen flachen, von See aus auffälligen Gipfel hat. Auf dem Kap steht ein auffälliger weißer achteckiger Turm von 14 m; das Feuer (41°18,9'N, 19°26,1'E) zeigt Fl(2)W 10 s in 126 m Höhe, 20 sm Tragweite.

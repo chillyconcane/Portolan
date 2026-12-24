@@ -33,4 +33,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Kep i Shëngjinit liegt 14,8 sm NNE von Kep i Rodonit. Es ist das Südostende eines Bergrückens, der nahe seinem Nordwestende an der Maja e Zezë 561 m erreicht. Das Kap hebt sich deutlich von der Niederung im SO ab; auf ihm stehen mehrere Gebäude.
 
-Auf dem Rücken über dem Kap zeigt Mali Renzit (41°49,2'N, 19°34,0'E) ein Feuer Fl.W 5s in 32 m Höhe, 12 sm Tragweite.
+Auf dem Rücken über dem Kap zeigt Mali Renzit (41°49,2'N, 19°34,0'E) ein Feuer Fl.W 5 s in 32 m Höhe, 12 sm Tragweite.

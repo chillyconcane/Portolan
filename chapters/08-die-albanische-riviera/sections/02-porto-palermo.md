@@ -43,4 +43,4 @@ Am besten ankert man etwa 0,2 sm vor dem Ende der Armarida-Bucht, des nördliche
 
 Am Kai der Bucht kann man nach Seglerberichten vom 1. Juli bis 31. Oktober kostenlos längsseits liegen; die Kaimauer ist hoch, lange Leinen und gute Fender sind nötig. Abends können Fallwinde von den Bergen auftreten (noforeignland, Juni 2026).
 
-Kep i Palermos, das Südeinfahrtskap, ist 103 m hoch. Auf ihm steht ein weißer viereckiger Turm mit einem Feuer (40°02,9'N, 19°47,8'E) Fl.W 8s in 114 m Höhe, 6 sm Tragweite.
+Kep i Palermos, das Südeinfahrtskap, ist 103 m hoch. Auf ihm steht ein weißer viereckiger Turm mit einem Feuer (40°02,9'N, 19°47,8'E) Fl.W 8 s in 114 m Höhe, 6 sm Tragweite.

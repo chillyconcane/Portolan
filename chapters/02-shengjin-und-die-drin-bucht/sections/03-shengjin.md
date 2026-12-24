@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Ansteuerung und Fahrwasser
 
-Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kleinen Bucht östlich von Kep i Shëngjinit. Flache Bänke von beiden Seiten der Bucht versperren die Einfahrt; ein enges, betonntes Fahrwasser führt hinein. Von der Richtfeuerlinie ist nur noch das Oberfeuer verzeichnet (Fl.R 5s, 15 m, 5 sm), 75 m in 002° hinter dem früheren Unterfeuer; die Linie nur mit aktueller Seekarte benutzen. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 11 m, 4 sm, am Kopf der Ostmole Fl.G 5s, 6 m, 4 sm.
+Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kleinen Bucht östlich von Kep i Shëngjinit. Flache Bänke von beiden Seiten der Bucht versperren die Einfahrt; ein enges, betonntes Fahrwasser führt hinein. Von der Richtfeuerlinie ist nur noch das Oberfeuer verzeichnet (Fl.R 5 s, 15 m, 5 sm), 75 m in 002° hinter dem früheren Unterfeuer; die Linie nur mit aktueller Seekarte benutzen. Am Kopf der Südmole steht ein Feuer Fl.R 5 s, 11 m, 4 sm, am Kopf der Ostmole Fl.G 5 s, 6 m, 4 sm.
 
 ![](bild:img-08-02-shengjin-hafenplan)
 

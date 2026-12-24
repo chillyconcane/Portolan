@@ -31,4 +31,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Zwischen Durrës und der Grenze zu Montenegro setzt der Strom allgemein nach NW mit 0,5 bis 2 kn. Bei Südostwind, manchmal auch bei Flaute, setzt er oft mit etwa 0,7 kn auf das Land zu; bei flachen Flussmündungen und Bänken reichlich Abstand halten. Vor der Einfahrt der Boka Kotorska bilden sich bei Südostwind Wirbel (siehe Band 7).
 
-Der Gezeitenhub ist gering: In Shëngjin und Durrës liegt das höchste astronomische Hochwasser 0,4 m über Kartennull. Wind und Luftdruck verändern den Wasserstand stärker als die Gezeit (siehe Grundlagenband, Kapitel 4).
+Der Gezeitenhub ist gering: In Shëngjin und Durrës liegt das höchste astronomische Hochwasser 0,4 m über Kartennull. Wind und Luftdruck verändern den Wasserstand stärker als die Gezeit (siehe Grundlagenband, Kapitel 2).

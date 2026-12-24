@@ -39,6 +39,6 @@ Südöstlich von Ulcinj wird die Küste flach und sumpfig, besonders bei Rt Dera
 
 ### Landmarken von Norden
 
-Ulcinj liegt 4 sm NW von Hrid Deran; das Feuer auf der alten Festung zeigt Fl.W 3s in 27 m Höhe, 8 sm Tragweite. Weiter nördlich steht auf Rt Mendre ein Feuer Fl(3)W 10s, 35 m, 22 sm. Ulcinj, Rt Mendre und Bar beschreibt Band 7 („Dubrovnik und Montenegro“).
+Ulcinj liegt 4 sm NW von Hrid Deran; das Feuer auf der alten Festung zeigt Fl.W 3 s in 27 m Höhe, 8 sm Tragweite. Weiter nördlich steht auf Rt Mendre ein Feuer Fl(3)W 10 s, 35 m, 22 sm. Ulcinj, Rt Mendre und Bar beschreibt Band 7 („Dubrovnik und Montenegro“).
 
 Der Verkehrsdienst VTS Montenegro umfasst die montenegrinischen Hoheitsgewässer (UKW-Kanal 11 und 87). Teilnahmepflichtig sind unter anderem Fahrzeuge ab 50 m Länge, ab 300 BRZ und in internationaler Fahrt; ob das Sportboote auf dem Weg nach Albanien einschließt, ist nicht belegt.

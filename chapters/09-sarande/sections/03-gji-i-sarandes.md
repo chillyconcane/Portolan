@@ -41,7 +41,7 @@ Der Gji i Sarandës (39°51'N, 20°00'E), eine kleine Bucht, öffnet sich zwisch
 
 ![](bild:img-08-09-sarande-hafenplan)
 
-Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Hafen Sarandë. Unter Kep i Qefalit steht ein Feuer „SE. side“ (39°50,7'N, 20°01,3'E) Fl(4)W 12s, 37 m, 6 sm, auf einem runden Metallgerüst, das nach seiner Lage an der Südostseite der Bucht steht.
+Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Hafen Sarandë. Unter Kep i Qefalit steht ein Feuer „SE. side“ (39°50,7'N, 20°01,3'E) Fl(4)W 12 s, 37 m, 6 sm, auf einem runden Metallgerüst, das nach seiner Lage an der Südostseite der Bucht steht.
 
 ### Hafen
 
