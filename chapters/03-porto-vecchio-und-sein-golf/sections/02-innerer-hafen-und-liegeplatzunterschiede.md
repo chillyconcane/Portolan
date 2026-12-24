@@ -22,6 +22,8 @@ Yachthafen vor der Stadt und Handelskai bei den Salinen, Leitsektorfeuer, Pflich
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.11, S. 267; 11.12, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 8160, 8164, 8168, 8172, 8176. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
+**Fakten Q2.2 24.12.2026:** Porto-Vecchio nach Figaro Nautisme Bloc Marine und Interview mit dem Hafendirektor vom 20.05.2026 (`src-web-figaronautisme-info-port-porto-vecchio`): Liegeplätze, Tiefen, UKW 9, Anmeldung, Erweiterung bis 2027.
+
 ## Manuskript
 
 ### Porto-Vecchio
@@ -31,6 +33,8 @@ Porto-Vecchio liegt am Südwestende des Golfs. Die ummauerte Stadt steht auf ein
 Ein Leitsektorfeuer am Westufer des Golfs zeigt das Fahrwasser, Dir Oc WRG 4s (Stand 2025). Die Pointe Sud de Pozzoli trägt Dir Iso WRG 4s, die Südmole Fl(4) R 15s, 6 sm, und die Nordmole Fl(4) G 15s, 5 sm (Stand 2025). Ein Pflichtfahrwasser für Tanker führt von 0,6 sm nordnordwestlich der Punta de la Chiappa nach West und Südwest durch den Golf zum Hafen. Lotsenpflicht besteht für Schiffe über 60 m; die Lotsen kommen 1 sm nordöstlich der Chiappa an Bord.
 
 In der Zufahrt und auf den Ankerflächen von Porto-Vecchio halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht. Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz; Schwimmen, Tauchen und Windsurfen sind verboten. Im Golf nehmen Löschflugzeuge Wasser auf; ihre Fläche zeigt die Seekarte.
+
+Der Yachthafen La Marine vor der Stadt hat 550 Liegeplätze, davon 350 für Gäste bis 50 m. Der Vorhafen ist 4,5 m tief, die Becken 1 bis 4 m; die Einfahrt misst 30 m und soll nach dem Umbau 45 m breit sein. Man liegt an Kais, an Bojen und an Pendelleinen, Gäste erhalten ihren Platz im hinteren Teil des Hafens. Das Hafenbüro hört auf UKW 9 (Telefon 04 95 70 17 93); Plätze lassen sich über Resaportcorse, Navily oder per E-Mail anfragen. Der Hafen wird bis 2027 erweitert, für 2026 kamen 200 neue Plätze hinzu (Stand 12/2026).
 
 ### Punta di l'Arena
 

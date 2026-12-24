@@ -5,24 +5,24 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Yachthafen Porto-Vecchio: Liegeplätze, Tiefen, Funkkanal, Gastplätze nicht belegt.'
-  richtung: Hafenseite Port de plaisance Porto-Vecchio im Browser prüfen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Porto-Vecchio: Liegeplätze, Tiefen, UKW 9, Anmeldung in Abschnitt 3.2 eingearbeitet (Stand 12/2026).'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Yachthafen Campoloro: Tiefen, Liegeplätze, Funkkanal nicht belegt.'
-  richtung: Hafenseite Port de Taverna/Campoloro im Browser prüfen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Campoloro/Taverna: 450 Liegeplätze, Größengrenzen, UKW 9 in Abschnitt 1.1 eingearbeitet; Gästeplätze und Tiefen im Becken nicht belegt (Stand 12/2026), im Text vermerkt.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Hafen Solenzara: Tiefen, Liegeplätze, Funkkanal nicht belegt.'
-  richtung: Hafenseite Solenzara im Browser prüfen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Solenzara: Liegeplätze, Tiefgang, UKW 9, Anmeldung in Abschnitt 2.1 eingearbeitet (Stand 12/2026).'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-02-02-pinarellu-und-san-ciprianu

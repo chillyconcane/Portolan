@@ -380,3 +380,88 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-figaronautisme-info-port-porto-vecchio
+  type: webpage
+  title: 'Port Porto-Vecchio: Toutes les informations sur le port'
+  author:
+  - literal: Figaro Nautisme (Bloc Marine)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/16-informations-port-porto-vecchio
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-port-taverna
+  type: webpage
+  title: 'Port de Taverna – Port de Plaisance, Côte Orientale Corse'
+  author:
+  - literal: Port de Taverna
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.port-taverna.fr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-prefecture-haute-corse-taverna-step
+  type: webpage
+  title: 'Dossier daccompagnement du formulaire Cerfa 13617 – Station dépuration Taverna-Stareso'
+  author:
+  - literal: Préfecture de la Haute-Corse
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.haute-corse.gouv.fr/sites/default/files/contenu/telechargement/10747/87421/file/dossier_d_accompagnement_du_formulaire_cerfa%20STEP%20Taverna-STARESO.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-alta-rocca-solenzara
+  type: webpage
+  title: 'Plaisance – Port de plaisance de Solenzara'
+  author:
+  - literal: Office de tourisme de lAlta Rocca
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.alta-rocca-tourisme.com/transports/plaisance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-visit-corsica-solenzara
+  type: webpage
+  title: 'Sur le port de Solenzara le pavillon bleu continue de flotter en 2022'
+  author:
+  - literal: Agence du Tourisme de la Corse
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://www.visit-corsica.com/fr/La-destination-Corse/Inspirations-corses/Inspirations-mer-et-rivieres/Sur-le-port-de-Solenzara-le-pavillon-bleu-continue-de-flotter-en-2022
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
